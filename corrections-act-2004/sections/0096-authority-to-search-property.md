@@ -21,3 +21,9 @@
 - **(5)** Authority conferred by this Act to conduct a search of any vehicle includes the authority to search any item in that vehicle.
 
 - **(6)** Authority conferred by this Act to search any item includes the authority to use any force that is reasonable in the circumstances for the purpose of breaking open that item.
+
+- **(7)** Authority to search any cell or other place, vehicle, or item, includes the authority to use an aid or aids such as a chemical substance or x-ray or imaging equipment or some other mechanical, electrical, or electronic device, or other similar aid.
+
+## History
+
+- Section 96(7): added, on 3 April 2009, by section 9 of the Corrections Amendment Act 2009 (2009 No 3).

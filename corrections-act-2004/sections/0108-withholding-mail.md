@@ -8,7 +8,7 @@
 
   - **(c)** the other person is a prisoner, and neither prisoner has first notified the prison manager of his or her intention to correspond; or
 
-  - **(d)** it is correspondence that the manager has read under section 107(1), and the manager believes on reasonable grounds that it is likely to—
+  - **(d)** it is correspondence that the manager believes on reasonable grounds is likely to—
 
     - **(i)** threaten or intimidate a person to whom it is being sent by the prisoner; or
 
@@ -16,8 +16,19 @@
 
     - **(iii)** pose a threat to the security of the prison; or
 
-    - **(iv)** promote or encourage the commission of an offence, or involve, or facilitate the commission or possible commission of, an offence.
+    - **(iv)** promote or encourage the commission of an offence, or involve, or facilitate the commission or possible commission of, an offence; or
+
+    - **(v)** prejudice the maintenance of the law (including the prevention, detection, investigation, prosecution, and punishment of offences, and the right to a fair trial); or
+
+    - **(vi)** breach an order or direction of any court or constitute contempt of court.
 
 - **(2)** If mail or an unauthorised item found in any mail is withheld, the prisoner to or from whom the mail was directed must be informed that the mail or item, as the case may be, has been withheld, unless it is to be forwarded to an enforcement officer.
 
 - **(3)** This section is subject to sections 109 and 110.
+
+## History
+
+- Section 108(1)(d): amended, on 3 April 2009, by section 16(1) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 108(1)(d)(iv): amended, on 3 April 2009, by section 16(2) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 108(1)(d)(v): added, on 3 April 2009, by section 16(2) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 108(1)(d)(vi): added, on 3 April 2009, by section 16(2) of the Corrections Amendment Act 2009 (2009 No 3).

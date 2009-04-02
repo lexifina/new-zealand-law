@@ -2,7 +2,7 @@
 
 - **(1)** Inspectors of corrections have the following powers and functions:
 
-  - **(a)** the powers and functions conferred by subpart 6 of Part 2:
+  - **(a)** the powers and functions conferred by subpart 6 of Part 2:
 
   - **(b)** visiting and inspecting any prison, community work centre, probation office, or other place (including a dwellinghouse) at which a person under control or supervision is or was detained or required to attend, work, or live, and, at his or her discretion, interviewing any person who is or was under control or supervision:
 

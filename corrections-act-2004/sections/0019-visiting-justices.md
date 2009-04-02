@@ -30,7 +30,7 @@
 
 - **(5)** Whenever a Visiting Justice reports to the chief executive under subsection (4)(h) about any matter concerning a police jail or a prisoner detained in a police jail, the Visiting Justice must forward a copy of his or her report to the Commissioner of Police.
 
-- **(6)** A Visiting Justice appointed under subsection (2)
+- **(6)** A Visiting Justice appointed under subsection (2)—
 
   - **(a)** holds office for a term of 3 years; and
 
@@ -38,7 +38,7 @@
 
   - **(c)** unless he or she sooner vacates, or ceases to hold, or is removed from office under subsection (7), continues to hold office until his or her successor comes into office, even though the term for which he or she was appointed has expired.
 
-- **(7)** A Visiting Justice appointed under subsection (2)
+- **(7)** A Visiting Justice appointed under subsection (2)—
 
   - **(a)** may resign from the office by delivering to the Minister of Justice a notice in writing to that effect and stating when the resignation takes effect:
 

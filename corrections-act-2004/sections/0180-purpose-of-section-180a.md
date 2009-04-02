@@ -12,7 +12,7 @@
 
   - **(e)** section 180C.
 
-- **(2)** *Requesting department*, in subsection (1) and sections 180A and 180C, means—
+- **(2)** **Requesting department**, in subsection (1) and sections 180A and 180C, means—
 
   - **(a)** the department for the time being responsible for the administration of the Social Security Act 1964, in relation to information requested for the purposes of the operation of a provision of that Act:
 

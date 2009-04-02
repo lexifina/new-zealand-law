@@ -2,7 +2,7 @@
 
 *Made under s 205*
 
-### Items relating to Police Records
+### Items relating to “Police Records”
 
 Insert after paragraph (a) in the third column in the item relating to the Department of Corrections opposite the item Offender identity the following paragraph:
 
@@ -12,7 +12,7 @@ Omit from paragraph (b) in the third column opposite the item Protection orders 
 
 Omit from paragraph (b) in the third column opposite the item Restraining orders the words or community programme and substitute the words community programme, or community work.
 
-### Items relating to Department of Corrections records
+### Items relating to “Department of Corrections records”
 
 Omit from the third column opposite the item Community-based sentences and conditions of release the item relating to Police and substitute the following item:
 

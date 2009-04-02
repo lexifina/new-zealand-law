@@ -181,7 +181,7 @@
 - [Section 83: Use of force](sections/0083-use-of-force.md)
 - [Section 84: Provoking prisoners](sections/0084-provoking-prisoners.md)
 - [Section 85: Use of non-lethal weapons](sections/0085-use-of-non-lethal-weapons.md)
-- [Section 86: Possession, carriage, and use of firearms prohibited](sections/0086-possession-carriage-and-use-of-firearms-prohibited.md)
+- [Section 86: Possession, carriage, and use of firearms restricted](sections/0086-possession-carriage-and-use-of-firearms-restricted.md)
 - [Section 87: Restraint of prisoners](sections/0087-restraint-of-prisoners.md)
 - [Section 88: Reporting on use of force, weapons, and mechanical restraints](sections/0088-reporting-on-use-of-force-weapons-and-mechanical-restraints.md)
 
@@ -205,6 +205,7 @@
 
 *Opening and reading of mail and withholding of correspondence*
 
+- [Section 103A: Interpretation](sections/0103a-interpretation.md)
 - [Section 104: General considerations relating to mail](sections/0104-general-considerations-relating-to-mail.md)
 - [Section 105: Restriction on sending mail to other prisoners](sections/0105-restriction-on-sending-mail-to-other-prisoners.md)
 - [Section 106: Opening of mail](sections/0106-opening-of-mail.md)
@@ -212,6 +213,9 @@
 - [Section 108: Withholding mail](sections/0108-withholding-mail.md)
 - [Section 109: Mail between prisoners, official agencies, and members of Parliament](sections/0109-mail-between-prisoners-official-agencies-and-members-of-parliament.md)
 - [Section 110: Mail between prisoners and legal advisers](sections/0110-mail-between-prisoners-and-legal-advisers.md)
+- [Section 110A: Restrictions on disclosure of mail](sections/0110a-restrictions-on-disclosure-of-mail.md)
+- [Section 110B: Warnings in relation to mail](sections/0110b-warnings-in-relation-to-mail.md)
+- [Section 110C: Application of Privacy Act 1993](sections/0110c-application-of-privacy-act-1993.md)
 
 *Telephone calls may be monitored*
 
@@ -257,12 +261,13 @@
 
 *Other offences*
 
-- [Section 141: Unauthorised deliveries, communications, and recordings](sections/0141-unauthorised-deliveries-communications-and-recordings.md)
+- [Section 141: Unauthorised deliveries, communications, recordings, and possession of unauthorised items](sections/0141-unauthorised-deliveries-communications-recordings-and-possession-of-un.md)
+- [Section 141A: Unauthorised use or possession of electronic communication device by prisoner](sections/0141a-unauthorised-use-or-possession-of-electronic-communication-device-by-p.md)
 - [Section 142: Trespassing in, or loitering about, prison](sections/0142-trespassing-in-or-loitering-about-prison.md)
 - [Section 143: Restricted communications with, or deliveries to, prisoner outside prison](sections/0143-restricted-communications-with-or-deliveries-to-prisoner-outside-priso.md)
 - [Section 144: Pretending to be security officer or employee of department](sections/0144-pretending-to-be-security-officer-or-employee-of-department.md)
 - [Section 145: Failure to comply with direction or requirement under section 101(2)](sections/0145-failure-to-comply-with-direction-or-requirement-under-section-101-2.md)
-- [Section 146: Contravention of section 118](sections/0146-contravention-of-section-118.md)
+- [Section 146: Contravention of section 110A or 118](sections/0146-contravention-of-section-110a-or-118.md)
 - [Section 147: Injuring, interfering with, or obstructing dog used for searching](sections/0147-injuring-interfering-with-or-obstructing-dog-used-for-searching.md)
 - [Section 148: Offences in relation to requisitioning](sections/0148-offences-in-relation-to-requisitioning.md)
 - [Section 149: Power of arrest](sections/0149-power-of-arrest.md)
@@ -286,9 +291,15 @@
 
 #### Subpart 7: Miscellaneous
 
+> Heading: inserted, on 3 April 2009, by section 30 of the Corrections Amendment Act 2009 (2009 No 3).
+
 > Heading: substituted, on 9 April 2008, by section 5 of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
 
 > Heading: inserted, on 9 April 2008, by section 6 of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+
+> Heading: inserted, on 3 April 2009, by section 31 of the Corrections Amendment Act 2009 (2009 No 3).
+
+> Heading: inserted, on 3 April 2009, by section 34 of the Corrections Amendment Act 2009 (2009 No 3).
 
 
 *Other rights of inspection*
@@ -329,6 +340,14 @@
 - [Section 178: Application of Resource Management Act 1991](sections/0178-application-of-resource-management-act-1991.md)
 - [Section 179: Application of certain Acts to various office holders](sections/0179-application-of-certain-acts-to-various-office-holders.md)
 
+*Emergency management*
+
+- [Section 179A: Detention of prisoners eligible for release during outbreak or spread of infectious disease](sections/0179a-detention-of-prisoners-eligible-for-release-during-outbreak-or-spread.md)
+- [Section 179B: No compensation for detention in prison under Health Act 1956](sections/0179b-no-compensation-for-detention-in-prison-under-health-act-1956.md)
+- [Section 179C: Interpretation](sections/0179c-interpretation.md)
+- [Section 179D: Notification of emergency](sections/0179d-notification-of-emergency.md)
+- [Section 179E: Exclusion of liability while epidemic notice in force or during emergency](sections/0179e-exclusion-of-liability-while-epidemic-notice-in-force-or-during-emerge.md)
+
 *Disclosure of prisoner information*
 
 - [Section 180: Purpose of section 180A](sections/0180-purpose-of-section-180a.md)
@@ -340,7 +359,11 @@
 *Disclosure of offender information*
 
 - [Section 181: Offender information may be disclosed for immigration purposes](sections/0181-offender-information-may-be-disclosed-for-immigration-purposes.md)
-- [Section 182: Offender information may be disclosed to facilitate monitoring of certain offenders](sections/0182-offender-information-may-be-disclosed-to-facilitate-monitoring-of-cert.md)
+
+*Information sharing about highest-risk offenders*
+
+- [Section 181A: Disclosure of information relating to highest-risk offenders](sections/0181a-disclosure-of-information-relating-to-highest-risk-offenders.md)
+- [Section 182: Offender information may be disclosed to facilitate monitoring of persons on temporary release](sections/0182-offender-information-may-be-disclosed-to-facilitate-monitoring-of-pers.md)
 
 *Information sharing about child sex offenders*
 
@@ -365,6 +388,12 @@
 - [Section 187: Notification and payment of compensation](sections/0187-notification-and-payment-of-compensation.md)
 - [Section 188: Hearing of claims](sections/0188-hearing-of-claims.md)
 - [Section 189: Procedure, evidence, and appeals](sections/0189-procedure-evidence-and-appeals.md)
+
+*Detection, interception, etc, of radiocommunications within prison boundaries*
+
+- [Section 189A: Interpretation](sections/0189a-interpretation.md)
+- [Section 189B: Detection, interception, etc, of radiocommunications within prison boundaries](sections/0189b-detection-interception-etc-of-radiocommunications-within-prison-bounda.md)
+- [Section 189C: Recordings of unauthorised communications](sections/0189c-recordings-of-unauthorised-communications.md)
 
 *Annual report of department*
 

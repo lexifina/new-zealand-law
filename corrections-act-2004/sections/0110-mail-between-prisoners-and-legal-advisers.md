@@ -1,8 +1,8 @@
 # Section 110: Mail between prisoners and legal advisers
 
-- **(1)** A staff member must not open any mail, read any correspondence, or withhold any mail between a prisoner and his or her legal adviser, unless authorised to do so under any of subsections (2) to (6).
+- **(1)** An authorised officer must not open any mail, read any correspondence, or withhold any mail between a prisoner and his or her legal adviser, unless authorised to do so under any of subsections (2) to (6).
 
-- **(2)** A staff member may open any mail that—
+- **(2)** An authorised officer may open any mail that—
 
   - **(a)** is being sent by a prisoner to his or her legal adviser, but is not addressed to the legal adviser at the legal adviser's business address (including any postal address used for business purposes); or
 
@@ -33,3 +33,8 @@
 - **(8)** Mail read under subsection (4) must be read in the prisoner's presence.
 
 - **(9)** No mail between a prisoner and his or her legal adviser may contain any item other than correspondence or documents relating to the prisoner's legal affairs unless the prisoner and legal adviser first obtain the prison manager's written approval.
+
+## History
+
+- Section 110(1): amended, on 3 April 2009, by section 18 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 110(2): amended, on 3 April 2009, by section 18 of the Corrections Amendment Act 2009 (2009 No 3).

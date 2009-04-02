@@ -20,7 +20,7 @@ In this section and in sections 112 to 122, unless the context otherwise require
 
 **information** includes data in digital form
 
-**monitor** means to do any or all of the following
+**monitor** means to do any or all of the following:
 
 - **(a)** listen to, record, and take notes from:
 

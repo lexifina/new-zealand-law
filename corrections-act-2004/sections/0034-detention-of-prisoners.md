@@ -32,7 +32,7 @@
 
     - **(ii)** a further period of detention in a police jail that extends beyond the period authorised under paragraph (b) is justified,—
 
-  a period of detention not exceeding 14 days after the date on which the Visiting Justice authorises that extended period of detention in a police jail.
+    a period of detention not exceeding 14 days after the date on which the Visiting Justice authorises that extended period of detention in a police jail.
 
 - **(6)** The chief executive must consult with the Commissioner of Police before exercising the power conferred by subsection (5)(b).
 

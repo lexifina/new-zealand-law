@@ -70,13 +70,39 @@
 
   **disciplinary offence** means an offence against discipline under subpart 5 of Part 2
 
-  **disciplinary proceedings** means a hearing conducted by a hearing adjudicator or a Visiting Justice under subpart 5 of Part 2
+  **disciplinary proceedings** means a hearing conducted by a hearing adjudicator or a Visiting Justice under subpart 5 of Part 2
 
   **drug** means—
 
   - **(a)** a controlled drug within the meaning of the Misuse of Drugs Act 1975:
 
   - **(b)** a prescription medicine or restricted medicine within the meaning of the Medicines Act 1981
+
+  **electronic communication device**—
+
+  - **(a)** means an electronic communication device (other than a device used to assist with a disability) that is capable of any or all of the following actions:
+
+    - **(i)** transmitting sound:
+
+    - **(ii)** computing information:
+
+    - **(iii)** functioning as a telephone:
+
+    - **(iv)** communicating in any other way using any technology (including telecommunication, radiocommunication, Internet, and broadcasting technology):
+
+  - **(b)** includes any part of an electronic communication device (for example, a SIM card) regardless of whether the part—
+
+    - **(i)** is capable of any of the actions specified in paragraph (a); and
+
+    - **(ii)** is detachable and may be used in other electronic communication devices:
+
+  - **(c)** includes any device that enables or facilitates the functioning of an electronic communication device (for example, a recharger or charging device):
+
+  - **(d)** does not include—
+
+    - **(i)** any telephone facility provided for the use of prisoners under section 77; and
+
+    - **(ii)** any telephone facility or telephone system (whether inside or outside a prison) that a prisoner is permitted to use by a person under whose control or supervision the prisoner is
 
   **electronic message** means any communication transmitted by electronic means that is capable of being displayed on a visual display unit
 
@@ -184,7 +210,9 @@
 
     - **(iv)** any person appointed or engaged under section 17(2) to carry out the obligations of a security contractor under a contract to undertake escort duties or courtroom custodial duties, or both, but only while that person is carrying out functions set out in section 18(1) or the powers and functions referred to in section 18(2):
 
-    - **(v)** any employee of the department who the chief executive designates to carry out the powers and functions of an officer in respect of 2 or more prisons; but
+    - **(v)** any employee of the department who the chief executive designates to carry out the powers and functions of an officer in respect of 1 or more prisons
+
+    - **(vi)** in respect of any provision, any employee of the department whom the chief executive designates to carry out the powers and functions of an officer under that provision in respect of 1 or more prisons; but
 
   - **(b)** does not include any employee or independent contractor appointed or engaged to provide non-custodial services in respect of any prison or any prisoner
 
@@ -208,15 +236,13 @@
 
   - **(i)** the Independent Police Conduct Authority; or
 
-  - **(j)** the Privacy Commissioner
+  - **(j)** the Privacy Commissioner; or
+
+  - **(k)** a national preventive mechanism (as defined in section 16 of the Crimes of Torture Act 1989)
 
   **Ombudsman** includes any employee of the Office of the Ombudsmen
 
   **person under control or supervision** means—
-
-  - **(a)** a prisoner:
-
-  - **(b)** a person who is subject to a community-based sentence:
 
   - **(a)** a prisoner:
 
@@ -227,10 +253,6 @@
   - **(d)** a person who is serving a sentence of imprisonment on home detention:
 
   - **(e)** a person who is subject to conditions under the Parole Act 2002 or under section 80N or 93 of the Sentencing Act 2002
-
-  - **(c)** a person who is on home detention:
-
-  - **(d)** a person who is subject to conditions under the Parole Act 2002 or under section 93 of the Sentencing Act 2002
 
   **police jail** means a prison established or deemed to be established as a police jail under section 32(l)(b)
 
@@ -248,7 +270,7 @@
 
   - **(b)** includes, in relation to any site within a prison declared by the chief executive to be a discrete site for the purposes of this Act, the person (if any) appointed or engaged by the chief executive to exercise the powers and perform the functions of the prison manager in relation to that site
 
-  **prisoner** means any person for the time being in the legal custody under this Act of either of the following persons
+  **prisoner** means any person for the time being in the legal custody under this Act of either of the following persons:
 
   - **(a)** the chief executive:
 
@@ -312,13 +334,13 @@
 
     - **(i)** any officer of a prison; and
 
-    - **(ii)** any employee or independent contractor appointed or engaged to provide non-custodial services in respect of a prison or any prisoner detained in a prison; and
+    - **(ii)** any employee appointed or engaged to provide non-custodial services in respect of a prison or any prisoner detained in a prison; and
 
   - **(b)** in relation to any particular prison, means—
 
     - **(i)** any officer of that prison; and
 
-    - **(ii)** any employee or independent contractor appointed or engaged to provide non-custodial services in respect of that prison or any prisoner detained in that prison
+    - **(ii)** any employee appointed or engaged to provide non-custodial services in respect of that prison or any prisoner detained in that prison
 
   **statutory visitor** means—
 
@@ -336,7 +358,7 @@
 
   - **(g)** an Ombudsman; or
 
-  - **(h)** a member of the Human Rights Commission; or—
+  - **(h)** a member of the Human Rights Commission; or
 
   - **(i)** a member of Parliament exercising the right conferred by section 161; or
 
@@ -358,13 +380,15 @@
 
   - **(b)** any drug, alcohol, or other intoxicating substance:
 
-  - **(c)** any cellular telephone:
+  - **(c)** any electronic communication device:
 
   - **(d)** any thing that could be used for the purpose of facilitating the escape from lawful custody of any person:
 
   - **(e)** in relation to any person, any thing that may not lawfully be retained in the person's possession:
 
   - **(f)** any article or thing that is in the possession of any person in contravention or intended contravention of section 128, section 129(a), section 141, section 143, or section 144:
+
+  - **(fa)** any thing or substance that could be used to tamper with any sample that a prisoner is required to supply in accordance with a prescribed procedure under section 124:
 
   - **(g)** any offensive weapon within the meaning of section 202A of the Crimes Act 1961:
 
@@ -395,12 +419,22 @@
 ## History
 
 - Subsection (1) was amended, as from 15 December 2005, by section 3 Corrections Amendment Act 2005 (2005 No 97) by substituting Act for section where it first appears.
+- Section 3(1) *electronic communication device*: inserted, on 3 April 2009, by section 4(1) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *Independent Police Conduct Authority*: inserted, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) *legal adviser* paragraph (a): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 3(1) *officer* paragraph (a)(v): amended, on 3 April 2009, by section 4(2) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) *officer* paragraph (a)(v): amended, on 3 April 2009, by section 4(3) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) *officer* paragraph (a)(vi): added, on 3 April 2009, by section 4(3) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *official agency* paragraph (i): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 3(1) *official agency* paragraph (j): amended, on 3 April 2009, by section 4(4) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) *official agency* paragraph (k): added, on 3 April 2009, by section 4(4) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *person under control or supervision* second paragraph (a): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 3(1) *person under control or supervision* second paragraph (b): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 3(1) *person under control or supervision* first paragraph (c): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 3(1) *person under control or supervision* first paragraph (d): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 3(1) *person under control or supervision* paragraph (e): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 3(1) *Police Complaints Authority*: repealed, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 3(1) *staff member of a prison* or *staff member* paragraph (a)(ii): amended, on 3 April 2009, by section 4(5) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) *staff member of a prison* or *staff member* paragraph (b)(ii): amended, on 3 April 2009, by section 4(5) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) *unauthorised item* paragraph (c): substituted, on 3 April 2009, by section 4(6) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) *unauthorised item* paragraph (fa): inserted, on 3 April 2009, by section 4(7) of the Corrections Amendment Act 2009 (2009 No 3).

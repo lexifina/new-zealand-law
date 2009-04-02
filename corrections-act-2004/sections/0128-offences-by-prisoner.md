@@ -8,7 +8,7 @@
 
   - **(c)** behaves in an offensive, threatening, abusive, or intimidating manner:
 
-  - **(d)** without authority, communicates with any person inside or outside the prison by using a telephone or other electronic device:
+  - **(d)** without authority, communicates with any person inside or outside the prison by using a telephone or other electronic communication device:
 
   - **(e)** leaves or is absent from his or her cell or place of work or other place where the prisoner is required to be without permission or reasonable excuse:
 
@@ -45,3 +45,7 @@
     - **(i)** a hearing adjudicator who is employed at another prison or appointed in respect of another prison than the prison at which the staff member is employed; or
 
     - **(ii)** a Visiting Justice.
+
+## History
+
+- Section 128(1)(d): amended, on 3 April 2009, by section 21 of the Corrections Amendment Act 2009 (2009 No 3).

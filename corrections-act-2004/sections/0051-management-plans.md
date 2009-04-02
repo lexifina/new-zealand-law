@@ -2,9 +2,9 @@
 
 - **(1)** This section applies to every prisoner who is—
 
-  - **(a)** sentenced to imprisonment for a term of more than 2 months; or
+  - **(a)** sentenced to imprisonment for a term of more than 2 months; or
 
-  - **(b)** in custody for a continuous period of more than 2 months on remand.
+  - **(b)** in custody for a continuous period of more than 2 months on remand.
 
 - **(2)** The chief executive must ensure that an individual management plan is devised for every prisoner to whom this section applies.
 

@@ -29,7 +29,8 @@
     - **(ii)** provide opportunities for those identified communities to give their views on those policies and practices; and
 
     - **(iii)** ensure that those views are taken into account:
-      (1) any other powers and functions conferred by or under this Act or regulations made under this Act.
+
+  - **(l)** any other powers and functions conferred by or under this Act or regulations made under this Act.
 
 - **(2)** The chief executive must consult with the Commissioner of Police, or any person nominated for the purpose by the Commissioner, about the manner in which powers and functions conferred under this Act or any regulations made under this Act on the chief executive are to be exercised in relation to—
 

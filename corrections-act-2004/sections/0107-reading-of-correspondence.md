@@ -1,19 +1,16 @@
 # Section 107: Reading of correspondence
 
-- **(1)** A prison manager may read correspondence between a prisoner and another person if the manager suspects on reasonable grounds that the correspondence is likely to—
+- **(1)** An authorised officer may read correspondence between a prisoner and another person for the purpose of ascertaining whether it may be withheld under section 108(1).
 
-  - **(a)** threaten or intimidate a person to whom it is being sent by the prisoner; or
-
-  - **(b)** endanger the safety or welfare of any person; or
-
-  - **(c)** pose a threat to the security of the prison; or
-
-  - **(d)** refer to, involve, or facilitate the commission or possible commission of, an offence.
-
-- **(2)** For the purposes of subsection (1), the manager may—
+- **(2)** For the purposes of subsection (1), the authorised officer may—
 
   - **(a)** have translated into English any correspondence not written in English; or
 
   - **(b)** have translated into te reo Maori any correspondence not written in te reo Maori.
 
 - **(3)** This section is subject to sections 109 and 110.
+
+## History
+
+- Section 107(1): substituted, on 3 April 2009, by section 15(1) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 107(2): amended, on 3 April 2009, by section 15(2) of the Corrections Amendment Act 2009 (2009 No 3).

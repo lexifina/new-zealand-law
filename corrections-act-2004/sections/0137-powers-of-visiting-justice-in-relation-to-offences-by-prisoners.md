@@ -8,13 +8,13 @@
 
   - **(a)** forfeiture or postponement of privileges for any period not exceeding 3 months:
 
-  - **(b)** forfeiture of earnings for any period not exceeding 3 months:
+  - **(b)** forfeiture of earnings for any period not exceeding 3 months:
 
-  - **(c)** confinement in a cell for any period not exceeding 15 days.
+  - **(c)** confinement in a cell for any period not exceeding 15 days.
 
 - **(4)** If the offence proved is—
 
-  - **(a)** an offence against section 128(1)(f), the Visiting Justice may, after giving the prisoner an opportunity to provide reasons why the order should not be made, and whether or not he or she imposes a penalty under subsection (3), order that the article or other thing in respect of which the offence was committed be forfeited to the Crown:
+  - **(a)** any offence against section 128(1), 129, 130, or 131, the Visiting Justice may, after giving the prisoner an opportunity to provide reasons why the order should not be made, and whether or not he or she imposes a penalty under subsection (3), order that any article or thing used to commit the offence or in respect of which the offence was committed be forfeited to the Crown:
 
   - **(b)** an offence against section 128(1)(h), the Visiting Justice may, whether or not he or she imposes any penalty under subsection (3), order that a specified amount (not exceeding the lesser of the value of the damage to, or loss of, property involved or $500) be withdrawn or withheld from the earnings payable under section 66 or section 67 and credited to the prisoner:
 
@@ -31,3 +31,7 @@
   - **(a)** decline to proceed with the hearing; and
 
   - **(b)** request the appropriate authority to prosecute the prisoner and forward with the request a summary of the Visiting Justice's reasons for making that request.
+
+## History
+
+- Section 137(4)(a): substituted, on 3 April 2009, by section 24 of the Corrections Amendment Act 2009 (2009 No 3).

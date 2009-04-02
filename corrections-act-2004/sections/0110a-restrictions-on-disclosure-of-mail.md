@@ -1,0 +1,27 @@
+# Section 110A: Restrictions on disclosure of mail
+
+An authorised officer must not disclose any information obtained from correspondence contained in any mail between a prisoner and another person unless—
+
+- **(a)** the disclosure is made to another authorised officer for the purpose of determining whether—
+
+  - **(i)** mail may be withheld under section 108(1); or
+
+  - **(ii)** mail that is withheld under section 108(1) should be forwarded to an enforcement officer under section 108(2); or
+
+  - **(iii)** paragraph (c) applies; or
+
+- **(b)** the officer believes on reasonable grounds that the disclosure—
+
+  - **(i)** is necessary to avoid prejudice to the maintenance of the law by a public sector agency (within the meaning of the Privacy Act 1993), including the prevention, detection, investigation, prosecution, and punishment of offences; or
+
+  - **(ii)** is necessary for the conduct of proceedings (already commenced or reasonably in contemplation) before a court or tribunal; or
+
+  - **(iii)** is necessary to prevent or lessen a serious and imminent threat to public health, public safety, or the life or health of any person; or
+
+  - **(iv)** has been authorised by the Privacy Commissioner under section 54(1) of the Privacy Act 1993; or
+
+- **(c)** the disclosure is required by any enactment or rule of law.
+
+## History
+
+- Section 110A: inserted, on 3 April 2009, by section 19 of the Corrections Amendment Act 2009 (2009 No 3).

@@ -14,7 +14,10 @@
 
   - **(d)** to facilitate the reintegration of the offender into the community.
 
+- **(4)** Information disclosed for the purposes of this section may be disclosed prior to the offender’s release from prison.
+
 ## History
 
 - Section 182A and preceding heading were inserted, as from 8 July 2004, by section 14(5) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67)
 - Section 182A(3)(a): substituted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 182A(4): added, on 3 April 2009, by section 33 of the Corrections Amendment Act 2009 (2009 No 3).

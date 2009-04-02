@@ -8,13 +8,13 @@
 
   - **(a)** forfeiture or postponement of privileges for any period not exceeding 28 days:
 
-  - **(b)** forfeiture of earnings for any period not exceeding 7 days:
+  - **(b)** forfeiture of earnings for any period not exceeding 7 days:
 
-  - **(c)** confinement in a cell for any period not exceeding 7 days.
+  - **(c)** confinement in a cell for any period not exceeding 7 days.
 
 - **(4)** If the offence proved is—
 
-  - **(a)** an offence under section 128(1)(f), the hearing adjudicator may, after giving the prisoner an opportunity to provide reasons why the order should not be made, and whether or not he or she imposes a penalty under subsection (3), order that the article or thing in respect of which the offence was committed be forfeited to the Crown:
+  - **(a)** any offence against section 128(1), 129, 130, or 131, the hearing adjudicator may, after giving the prisoner an opportunity to provide reasons why the order should not be made, and whether or not he or she imposes a penalty under subsection (3), order that any article or thing used to commit the offence or in respect of which the offence was committed be forfeited to the Crown:
 
   - **(b)** an offence against section 128(1)(h), the hearing adjudicator may, whether or not he or she imposes any penalty under subsection (3), order that a specified amount (not exceeding the lesser of the value of the damage to, or loss of, property or $100) be withdrawn or withheld from the earnings payable under section 66 or section 67 and credited to the prisoner:
 
@@ -27,3 +27,7 @@
   - **(b)** request the appropriate authority to prosecute the prisoner and forward with that request a summary of the adjudicator's reasons for making the request.
 
 - **(6)** This section is subject to sections 134 to 140.
+
+## History
+
+- Section 133(4)(a): substituted, on 3 April 2009, by section 23 of the Corrections Amendment Act 2009 (2009 No 3).

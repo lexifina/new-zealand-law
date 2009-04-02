@@ -28,7 +28,7 @@ Omit from form 3 of the Schedule the word Superintendent and substitute the word
 
 Omit from rule 56(2) the words penal institution and substitute the word prison.
 
-### Children, Young Persons, and Their Families Rules 1989 (SR 1989/295)
+### Children, Young Persons, and Their Families Rules 198 (SR 1989/295)
 
 Omit from rule 63(2) the words penal institution and substitute the word prison.
 
@@ -58,27 +58,27 @@ Omit from form E.A.5 of the Schedule the word inmate and substitute the word pri
 
 ### Immigration Regulations 1999 (SR 1999/284)
 
-Omit from form 6 of Schedule 2 the words penal institution in both places where they appear and substitute in each case the word prison.
+Omit from form 6 of Schedule 2 the words *penal institution* in both places where they appear and substitute in each case the word *prison*.
 
-Omit from form 6 of Schedule 2 the word Superintendent in both places where it appears and substitute in each case the word Manager.
+Omit from form 6 of Schedule 2 the word *Superintendent* in both places where it appears and substitute in each case the word *Manager*.
 
-Omit from forms 7, 8, and 9 of Schedule 2 the words penal institution wherever they appear and substitute in each case the word prison.
+Omit from forms 7, 8, and 9 of Schedule 2 the words *penal institution* wherever they appear and substitute in each case the word *prison*.
 
 Omit from forms 7, 8, and 9 of Schedule 2 the word Superintendent in both places where it appears and substitute in each case the word Manager.
 
-Omit from form 9 of Schedule 2 the word Superintendent and substitute the word Manager.
+Omit from form 9 of Schedule 2 the word *Superintendent* and substitute the word *Manager*.
 
-Omit from forms 10 and 11 of Schedule 2 the words penal institution in both places where they appear and substitute in each case the word prison.
+Omit from forms 10 and 11 of Schedule 2 the words *penal institution* in both places where they appear and substitute in each case the word *prison*.
 
-Omit from forms 10 and 11 of Schedule 2 the word Superintendent in each place where it appears and substitute in each case the word Manager.
+Omit from forms 10 and 11 of Schedule 2 the word *Superintendent* in each place where it appears and substitute in each case the word *Manager*.
 
 ### International War Crimes Tribunals Regulations 1995 (SR 1995/138)
 
 Omit from form 2 of the Schedule the words Superintendent of the Penal Institution and substitute the words Manager of the Prison.
 
-Omit from form 2 of the Schedule the words Penal Institution and substitute the word Prison.
+Omit from form 2 of the Schedule the words *Penal Institution* and substitute the word *Prison*.
 
-Omit from form 2 of the Schedule the word Superintendent and substitute the word Manager.
+Omit from form 2 of the Schedule the word *Superintendent* and substitute the word *Manager*.
 
 ### Parole Regulations 2002 (SR 2002/179)
 
@@ -102,7 +102,7 @@ Omit from forms 4, 5, and 6 of the Schedule the word Superintendent wherever it 
 
 ### Student Allowances Regulations 1998 (SR 1998/277)
 
-Omit from the heading to regulation 28 the words penal institution and substitute the word prison.
+Omit from the heading to regulation 28 the words *penal institution* and substitute the word *prison*.
 
 Omit from regulation 28(1) the words penal institution, as defined in the Penal Institutions Act 1954 and substitute the words prison, as defined in section 3(1) of the Corrections Act 2004.
 
@@ -110,7 +110,7 @@ Omit from regulation 28(1) the words penal institution, as defined in the Penal 
 
 Omit from regulation 15A(1) the word Superintendent and substitute the word Manager.
 
-Omit from the heading to regulation 15N the word Superintendent's and substitute the word Manager's.
+Omit from the heading to regulation 15N the word *Superintendent's* and substitute the word *Manager's*.
 
 Omit from section 15N the word Superintendent in both places where it appears and substitute in each case the word Manager.
 
@@ -122,6 +122,6 @@ Omit from forms 9, 11, 24, 28, 43, and 47 of Schedule 1 the word Superintendent 
 
 Omit from forms 9 and 11 of Schedule 1 the words penal institution wherever they appear and substitute in each case the word prison.
 
-Omit from the heading to form 60 of Schedule 1 the word SUPERINTENDENT'S and substitute the word MANAGER'S.
+Omit from the heading to form 60 of Schedule 1 the word *SUPERINTENDENT'S* and substitute the word *MANAGER'S*.
 
 Omit from form 60 of Schedule 1 the word Superintendent and substitute the word Manager.

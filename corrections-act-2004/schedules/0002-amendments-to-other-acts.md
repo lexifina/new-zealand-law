@@ -52,7 +52,7 @@ Omit from paragraph (a) of the definition of *period of hospitalisation* and *pe
 
 Omit from sections 74(2) and 75(1)(a) the words prison inmate and substitute in each case the word prisoner.
 
-Omit from the heading to section 76 the words Prison inmate and substitute the word Prisoner.
+Omit from the heading to section 76 the words *Prison inmate* and substitute the word *Prisoner*.
 
 ### Children, Young Persons, and their Families Act 1989 (1989 No 24)
 
@@ -96,7 +96,7 @@ Omit from sections 26(1), 40(2), 119, 120(1)(b), 121(1) and (2), 122(a) and (b),
 
 Omit from section 40(2) the word inmate in both places where it appears and substitute in each case the word prisoner.
 
-Omit from the heading to section 119 the words penal institution and substitute the word prison.
+Omit from the heading to section 119 the words *penal institution* and substitute the word *prison*.
 
 Omit from sections 121(2)(aa) and 122(b) the words section 2 of the Penal Institutions Act 1954 and substitute in each case the words section 3(1) of the Corrections Act 2004.
 
@@ -114,6 +114,8 @@ Repeal the definition of *prison officer* in section 2(1) and substitute:
 
 **prison officer** means an officer as defined in section 3(1) of the Corrections Act 2004
 
+.
+
 Omit from sections 4A and 46(1)(c) the words penal institution in each place where they appear and substitute in each case the word prison.
 
 Omit from section 46(1)(c) the words the custody of a Superintendent in and substitute the word custody.
@@ -128,13 +130,17 @@ Repeal the definition of *penal institution* in section 2(1).
 
 Insert after the definition of *periodic detention centre* in section 2(1):
 
-**prison** means a prison established or deemed to be established under the Corrections Act 2004.
+**prison** means a prison established or deemed to be established under the Corrections Act 2004
+
+.
 
 Omit from the definition of *prison officer* in section 2(1) the words section 2 of the Penal Institutions Act 1954 and substitute the words section 3(1) of the Corrections Act 2004.
 
 Insert in section 2(1) after the definition of *prison officer*:
 
-**prisoner** means a person who is for the time being in legal custody under the Corrections Act 2004.
+**prisoner** means a person who is for the time being in legal custody under the Corrections Act 2004
+
+.
 
 Omit from the definition of *staff member of a penal institution* in section 2(1) the words section 2 of the Penal Institutions Act 1954 and substitute the words section 3(1) of the Corrections Act 2004.
 
@@ -150,7 +156,7 @@ Omit from section 147(1) the words penal institutions in each place where they a
 
 Omit from sections 28(3), 38(2) and (4), 41, and 46(1)(b) the words penal institution in each place where they appear and substitute in each case the word prison.
 
-Omit from the heading to section 41 the words penal institutions and substitute the word prisons.
+Omit from the heading to section 41 the words *penal institutions* and substitute the word *prisons*.
 
 Omit from section 41(1) and 46(1)(b) the word superintendent in every place where it appears and substitute in each case the word manager.
 
@@ -184,7 +190,7 @@ Insert in section 3(1) after the definition of *prescribed*:
 
 Omit from sections 72(5), 80(1)(d), and 81(1) the words penal institution in each place where they appear and substitute in each case the word prison.
 
-Omit from the heading to section 81 the words penal institution and substitute the word prison.
+Omit from the heading to section 81 the words *penal institution* and substitute the word *prison*.
 
 Omit from section 81(1) the word superintendent and substitute the words prison manager.
 
@@ -204,11 +210,11 @@ Insert in section 2(1) after the definition of *penalty*:
 
 .
 
-Omit from sections 2(4), 26(1)(a), 27, 28(2)(a), 32(1), 33(1) and (3), 34(1)(c) and (3), 46(1)(a), 48(1)(c), 51(1), 52, 53(2)(b)(i), 54(1), (2)(a), (3), and (6), 55(1)(c) and (4), 62(1)(a), 66(1)(c), 95(4), 96(3)(a) and (6), and 98(1)(a), (2), and (3) the words penal institution in each place where they appear and substitute in each case the word prison.
+Omit from sections 2(4), 26(1)(a), 27, 28(2)(a), 32(1), 33(1) and (3), 34(1)(c) and (3), 46(1)(a), 48(1)(c), 51(1), 52, 53(2)(b)(i), 54(1), (2)(a), (3), and (6), 55(1)(c) and (4), 62(1)(a), 66(1)(c), 95(4), 96(3)(a) and (6), and 98(1)(a), (2), and (3), the words penal institution in each place where they appear and substitute in each case the word prison.
 
 Omit from section 2(4)(c) the words under section 21 of the Penal Institutions Act 1954 and substitute the words under section 62 of the Corrections Act 2004.
 
-Omit from the headings to sections 27 and 52 the words penal institution and substitute in each case the word prison.
+Omit from the headings to sections 27 and 52 the words *penal institution* and substitute in each case the word *prison*.
 
 Omit from section 66(1)(c) the words Penal Institutions Act 1954 and substitute the words Corrections Act 2004.
 
@@ -254,7 +260,7 @@ Repeal section 62(3).
 
 Omit from sections 85(2) and (3), 86(2), 108(2), 109(2), 128(9) and (11), and 128B(9) the word superintendent and substitute in each case the word manager.
 
-Omit from the headings to sections 86 and 109 the words penal institution and substitute the word prison.
+Omit from the headings to sections 86 and 109 the words *penal institution* and substitute the word *prison*.
 
 Omit from section 102(2) the words a penal institution, and shall be treated for the purposes of the Penal Institutions Act 1954 as if that person were an inmate awaiting trial and substitute the words a prison.
 
@@ -288,6 +294,8 @@ Repeal the definition of *prison* in section 5(1) and substitute: .
 
 **prison** has the same meaning as in section 3(1) of the Corrections Act 2004
 
+.
+
 Insert after the definition of *prison* the following definition:
 
 **prisoner** means a person who is liable to be detained in a prison—
@@ -302,11 +310,11 @@ Omit from sections 6(2)(e), 29(1), 34(3), 35(2), 36, 39(1)(a), and 117(1)(f) the
 
 Omit from sections 29(1), 35(1), (2), and (3), and 36(a) the words the inmate and substitute the words the prisoner.
 
-Omit from the heading to section 29 the word inmate and substitute the word prisoner.
+Omit from the heading to section 29 the word *inmate* and substitute the word *prisoner*.
 
-Omit from the heading to Part 4, the headings to subpart 1 and subpart 2 of Part 4, and the heading to section 36 the word inmates and substitute the word prisoners.
+Omit from the heading to Part 4, the headings to subpart 1 and subpart 2 of Part 4, and the heading to section 36 the word *inmates* and substitute the word *prisoners*.
 
-Omit from sections 29(1), (3), 34(2), 35(1), (2) and (3), 38(3)(b), 39(3)(b) and (5), 42, and 67(5) the word superintendent in each place where it appears and substitute in each case the word manager.
+Omit from sections 29(1), (3), 34(2), 35(1), (2), and (3), 38(3)(b), 39(3)(b) and (5), 42, and 67(5) the word superintendent in each place where it appears and substitute in each case the word manager.
 
 Omit from section 35(2) the words the legal custody of the superintendent concerned and substitute the words legal custody under the Corrections Act 2004.
 
@@ -320,7 +328,7 @@ Omit from the definition of *New Zealand prisoner* in section 4(1) the words the
 
 Omit from the definition of *prison officer* in section 4(1) the words section 2 of the Penal Institutions Act 1954 and substitute the words section 3(1) of the Corrections Act 2004.
 
-Omit from sections 79(1) and (2) the word Superintendent and substitute in each case the words prison manager.
+Omit from sections 79(1)and (2) the word Superintendent and substitute in each case the words prison manager.
 
 Omit from section 97(4) the words in the legal custody of the superintendent of the penal institution from which he or she is so released and substitute the words in legal custody for the time being under the Corrections Act 2004.
 
@@ -338,11 +346,13 @@ Repeal section 141(3)(c) and (d) and substitute:
 
 .
 
-### International War Crimes Tribunal Act 1995 (1995 No 27)
+### International War Crimes Tribunal Act 199 (1995 No 27)
 
 Repeal the definition of *penal institution* in section 2 and substitute:
 
-**prison** has the same meaning as in section 3(1) of the Corrections Act 2004.
+**prison** has the same meaning as in section 3(1) of the Corrections Act 2004
+
+.
 
 Omit from the definition of *prisoner* in section 2 the words legal custody of the Superintendent of any penal institution and substitute the words legal custody under the Corrections Act 2004.
 
@@ -370,7 +380,7 @@ Omit from section 8(hb) the words section 2(1) of the Penal Institutions Act 195
 
 ### Law Practitioners Act 1982 (1982 No 123)
 
-Omit from the heading to section 68 the words inmate of penal institution and substitute the word prisoner.
+Omit from the heading to section 68 the words *inmate of penal institution* and substitute the word *prisoner*.
 
 Omit from section 68(1) the words an inmate of a penal institution within the meaning of the Penal Institutions Act 1954 shall, while he is such an inmate and substitute the words a prisoner within the meaning of the Corrections Act 2004 may, while the person is a prisoner.
 
@@ -392,11 +402,13 @@ Repeal the definition of *penal institution* in section 2(1).
 
 Insert in section 2(1) after the definition of *principal caregiver*:
 
-**prison** has the same meaning as in section 3(1) of the Corrections Act 2004; and in section 45 of this Act includes a hospital or a police station while it is deemed by section 36 of the Corrections Act 2004 to be a prison.
+**prison** has the same meaning as in section 3(1) of the Corrections Act 2004; and in section 45 of this Act includes a hospital or a police station while it is deemed by section 36 of the Corrections Act 2004 to be a prison
+
+.
 
 Omit from section 36(2)(b), 45(4)(c) and (5), 46, 47(2), (3), and (4), 50(2)(a), and 52(4) the words penal institution and substitute in each case the word prison.
 
-Omit from the headings to sections 45 and 47 the words penal institutions and substitute in each case the word prisons.
+Omit from the headings to sections 45 and 47 the words *penal institutions* and substitute in each case the word *prisons*.
 
 Omit from paragraph (a) of the definition of *institution* in section 45(1) the words penal institution and substitute the word prison.
 
@@ -436,7 +448,9 @@ Repeal the definition of *penal institution* in section 2(1).
 
 Insert in section 2(1) after the definition of *prescribed foreign country*:
 
-**prison** has the same meaning as in section 3(1) of the Corrections Act 2004.
+**prison** has the same meaning as in section 3(1) of the Corrections Act 2004
+
+.
 
 Omit from the definition of *prisoner* in section 2(1) the words legal custody of the Superintendent of any penal institution and substitute the words legal custody of any person under the Corrections Act 2004.
 
@@ -454,7 +468,9 @@ Repeal the definition of *penal institution* in section 4(1).
 
 Insert in section 4(1), after the definition of *pre-cd sentence*:
 
-**prison** means a prison established or deemed to be established under the Corrections Act 2004.
+**prison** means a prison established or deemed to be established under the Corrections Act 2004
+
+.
 
 Omit from the definition of *release date* in section 4(1) the words penal institution and substitute the word prison.
 
@@ -462,7 +478,7 @@ Omit from paragraph (b) of the definition of *statutory release date* in section
 
 Omit from sections 6(3) and (5)(a), 10(2), 11, 17(2), 21(1) and (2), 30(3), 31(1)(b), 32(1)(b), 35(2)(a), 37(3) and (4), 40(c), 43(1)(c), 51(1), (2), and (3), 52(1) and (3), 53(1), 54(1), 55(1) and (6), 59, 60(4)(a), 63(1) and (2), 66(1), (3), and (3A), 91(2)(a), (5), and (6), 92(1), and 94(a) and 107P(1) the words penal institution in each place where they occur and substitute in each case the word prison.
 
-Omit from the heading to section 21 the words penal institution and substitute the word prison.
+Omit from the heading to section 21 the words *penal institution* and substitute the word *prison*.
 
 Omit from sections 43(2)(c) and 55(1) to (6) the word superintendent in each place where it appears and substitute in each case the word manager.
 
@@ -478,7 +494,9 @@ Omit from section 91(2)(a) the words section 13 or section 26 of the Penal Insti
 
 Repeal the definition of *prison* in section 4(1) and substitute:
 
-**prison** means a prison established or deemed to be established under the Corrections Act 2004.
+**prison** means a prison established or deemed to be established under the Corrections Act 2004
+
+.
 
 Omit from section 41(4)(c) the word Superintendent and substitute the word manager.
 
@@ -508,7 +526,7 @@ Omit from sections 17(2)(b) and 60(3) the words penal institution and substitute
 
 ### Residential Tenancies Act 1986 (1986 No 120)
 
-Omit from section 5(c) the words penal institution of a kind specified in section 4(1) of the Penal Institutions Act 1954 and substitute the words Corrections prison or police jail.
+Omit from 5section (c) the words penal institution of a kind specified in section 4(1) of the Penal Institutions Act 1954 and substitute the words Corrections prison or police jail.
 
 ### Sale of Liquor Act 1989 (1989 No 63)
 
@@ -516,7 +534,9 @@ Repeal the definition of *penal institution* in section 2(1).
 
 Insert in section 2(1) after the definition of *principal entrance*:
 
-**prison** has the same meaning as in section 3(1) of the Corrections Act 2004.
+**prison** has the same meaning as in section 3(1) of the Corrections Act 2004
+
+.
 
 Omit from section 5(3)(f) the words penal institution and substitute the word prison.
 
@@ -524,13 +544,17 @@ Omit from section 5(3)(f) the words penal institution and substitute the word pr
 
 Repeal the definition of *penal institution* in section 4(1) and substitute:
 
-**prison** means a prison established or deemed to be established under the Corrections Act 2004.
+**prison** means a prison established or deemed to be established under the Corrections Act 2004
+
+.
 
 Repeal the definition of *staff member of a penal institution* in section 4(1) and substitute:
 
-**staff member of a prison** means a staff member within the meaning of section 3(1) of the Corrections Act 2004.
+**staff member of a prison** means a staff member within the meaning of section 3(1) of the Corrections Act 2004
 
-Omit from sections 29(1)(a) and (c) and s 99(3)(a), (d), and (4) the words penal institution and substitute in each case the word prison.
+.
+
+Omit from sections 29(1)(a) and (c) and 99(3)(a), (d), and (4) the words penal institution and substitute in each case the word prison.
 
 Omit from section 29(1)(a) the word Superintendent and substitute the word manager.
 
@@ -550,7 +574,7 @@ Omit from section 6(2)(c) the word inmate and substitute the word prisoner.
 
 Omit from section 27B(1)(e)(i) the words penal institution and substitute the word prison.
 
-Omit from the heading to section 76 the words penal institution and substitute the word prison.
+Omit from the heading to section 76 the words *penal institution* and substitute the word *prison*.
 
 Omit from section 76(1) the words penal institution, as defined in the Penal Institutions Act 1954 and substitute the word prison.
 
