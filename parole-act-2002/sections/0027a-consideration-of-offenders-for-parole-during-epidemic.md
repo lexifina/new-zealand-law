@@ -1,6 +1,6 @@
 # Section 27A: Consideration of offenders for parole during epidemic
 
-- **(1)** This subsection applies to a requirement in any of sections 21 to 27 for the Board to consider an offender for parole that (but for this section) would have the effect of requiring the Board to consider an offender for parole
+- **(1)** This subsection applies to a requirement in any of sections 21 to 27 for the Board to consider an offender for parole that (but for this section) would have the effect of requiring the Board to consider an offender for parole—
 
   - **(a)** while an epidemic management notice is in force; or
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 27A was inserted, as from 19 December 2006, by section 6 Parole Amendment Act 2006 (2006 No 88).
+- Section 27A: inserted, on 19 December 2006, by section 6 of the Parole Amendment Act 2006 (2006 No 88).

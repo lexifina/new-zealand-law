@@ -6,7 +6,7 @@
 
 - **(3)** On making a recall order, the Board must issue a warrant in the prescribed form for the arrest of the offender and for the offender to resume serving his or her sentence in a prison.
 
-- **(3A)** If a warrant is issued under subsection (3) in respect of an offender who is not currently detained, a member of the police may at any time arrest the offender, whether or not the member has possession of the warrant, for the purpose of returning the offender to a prison to resume serving his or her sentence.
+- **(3A)** If a warrant is issued under subsection (3) in respect of an offender who is not currently detained, a constable may at any time arrest the offender, whether or not the constable has possession of the warrant, for the purpose of returning the offender to a prison to resume serving his or her sentence.
 
 - **(4)** If the Board refuses a recall application,—
 
@@ -18,9 +18,10 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (3) was amended, as from 8 July 2004, by section 25(1) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67) by inserting arrest of the offender and for the after for the.
-- Subsection (3) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (3A) was inserted, as from 8 July 2004, by section 25(2) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Subsection (3A) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Section 66(4)(b): amended, on 1 October 2007, by section 42 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 66(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 66(3): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 66(3): amended, on 7 July 2004, by section 25(1) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 66(3A): inserted, on 7 July 2004, by section 25(2) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 66(3A): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 66(3A): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 66(4)(b): amended, on 1 October 2007, by section 42 of the Parole Amendment Act 2007 (2007 No 28).

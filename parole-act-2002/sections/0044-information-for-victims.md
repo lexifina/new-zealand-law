@@ -14,4 +14,4 @@ If a victim requests information on an offender under section 43(3), the Departm
 
 ## History
 
-- Section 44(d): repealed, on 1 October 2007, by section 24 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 44(d): repealed, on 1 October 2007, by section 24 of the Parole Amendment Act 2007 (2007 No 28).

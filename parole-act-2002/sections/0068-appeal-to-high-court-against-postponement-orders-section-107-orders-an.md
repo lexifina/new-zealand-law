@@ -1,6 +1,6 @@
 # Section 68: Appeal to High Court against postponement orders, section 107 orders, and final recall orders
 
-- **(1)** An offender who is subject to a postponement order, an order under section 107, or a final recall order may, within 28 days of the date of the decision on a review under section 67 (or whatever longer time the court permits), appeal to the High Court against the decision on the grounds that the order ought not to have been made.
+- **(1)** An offender who is subject to a postponement order, an order under section 107, or a final recall order may, within 28 days of the date of the decision on a review under section 67 (or whatever longer time the court permits), appeal to the High Court against the decision on the grounds that the order ought not to have been made.
 
 - **(2)** No appeal may be made under this section until the decision to make the order has been reviewed under section 67.
 

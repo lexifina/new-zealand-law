@@ -26,11 +26,11 @@
 
   - **(d)**
 
-  - **(e)** the Director of Area Mental Health Services (in the case of an offender currently detained, or on leave from in a hospital):
+  - **(e)** the Director of Area Mental Health Services (in the case of an offender currently detained, or on leave from, in a hospital):
 
   - **(ea)** the compulsory care co-ordinator (in the case of an offender currently detained in, or on leave from, a secure facility):
 
-  - **(f)** the police.
+  - **(f)** the Police.
 
 - **(3)** If the hearing relates to an offender who is subject to a long-term sentence, any victim who is notified must be advised that he or she may request information on the offender under section 44.
 
@@ -46,11 +46,11 @@
 
 ## History
 
-- Section 43(1): amended, on 1 October 2007, by section 23(1) of the Parole Amendment Act 2007 (2007 No 28).
-- Subsection (1)(ea) was inserted, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115) . *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
-- Subsection (1)(c) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prison for the words penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Section 43(1)(d): repealed, on 1 October 2007, by section 23(1) of the Parole Amendment Act 2007 (2007 No 28).
-- Subsection (2)(c) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word manager for the word superintendent. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Section 43(2)(d): repealed, on 1 October 2007, by section 23(2) of the Parole Amendment Act 2007 (2007 No 28).
-- Subsection (2)(e) was amended, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115) by inserting the words , or on leave from, after the word detained. *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
-- Subsection (2)(ea) was inserted, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
+- Section 43(1): amended, on 1 October 2007, by section 23(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 43(1)(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 43(1)(d): repealed, on 1 October 2007, by section 23(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 43(1)(ea): inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 43(2)(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 43(2)(d): repealed, on 1 October 2007, by section 23(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 43(2)(e): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 43(2)(ea): inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).

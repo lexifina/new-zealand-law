@@ -6,7 +6,7 @@
 - **(2)** Unless an offender has been released earlier under this Part, he or she must be released from detention on his or her statutory release date, and after that is no longer subject to recall.
   However, offenders may be subject to release conditions after their statutory release date.
 
-- **(3)** This subpart provides for 2 types of early release from a prison—
+- **(3)** This subpart provides for 2 types of early release from a prison—
 
   - **(a)** parole:
 
@@ -26,11 +26,11 @@
 
 - **(6)** Compassionate release has the following characteristics:
 
-  - **(a)** it may be granted by the Board in either of 2 specific circumstances:
+  - **(a)** it may be granted by the Board in either of 2 specific circumstances:
 
   - **(b)** the Board may impose release conditions, and may recall the offender.
 
 ## History
 
-- Section 6(3): substituted, on 1 October 2007, by section 5(1) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 6(5): repealed, on 1 October 2007, by section 5(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 6(3): substituted, on 1 October 2007, by section 5(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 6(5): repealed, on 1 October 2007, by section 5(2) of the Parole Amendment Act 2007 (2007 No 28).

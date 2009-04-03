@@ -1,10 +1,10 @@
 # Section 107N: Extension of short extended supervision order
 
-- **(1)** At any time before the expiry of an extended supervision order whose term is less than 10 years, the chief executive may apply to the sentencing court for an extension of the order up to the maximum term of 10 years.
+- **(1)** At any time before the expiry of an extended supervision order whose term is less than 10 years, the chief executive may apply to the sentencing court for an extension of the order up to the maximum term of 10 years.
 
 - **(2)** An application may be made under this section only if—
 
-  - **(a)** the offender to whom the order relates has been convicted under section 107T, in the 12 months preceding the application, of the offence of breaching a condition of the order; or
+  - **(a)** the offender to whom the order relates has been convicted under section 107T, in the 12 months preceding the application, of the offence of breaching a condition of the order; or
 
   - **(b)** the offender agrees in writing to the application being made.
 
@@ -16,8 +16,8 @@
 
   - **(b)** the offender agrees in writing to the extension of the order for the term ordered by the court.
 
-- **(5)** An extended supervision order may not be extended for a term that results in the total term of the order exceeding 10 years.
+- **(5)** An extended supervision order may not be extended for a term that results in the total term of the order exceeding 10 years.
 
 ## History
 
-- Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107N: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).

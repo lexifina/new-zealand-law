@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 117(3): added, on 1 October 2007, by section 70 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 117(3): added, on 1 October 2007, by section 70 of the Parole Amendment Act 2007 (2007 No 28).

@@ -2,7 +2,7 @@
 
 - **(1)** If an offender who is on parole is sentenced to a concurrent short-term sentence whose release date is before the offender's statutory release date, then (provided the offender is not recalled) the offender must be released from detention on the release date of the short-term sentence.
 
-- **(2)** If subsection (1) applies except that the offender is subject to more than 1 short-term sentence, the offender must be released on the release date of the short-term sentence (including any short-term notional single sentence) that has the latest release date.
+- **(2)** If subsection (1) applies except that the offender is subject to more than 1 short-term sentence, the offender must be released on the release date of the short-term sentence (including any short-term notional single sentence) that has the latest release date.
 
 - **(3)** To avoid doubt, subsection (2) does not apply in respect of any short-term sentences that are imposed cumulatively if the resulting notional single sentence is a long-term sentence.
 

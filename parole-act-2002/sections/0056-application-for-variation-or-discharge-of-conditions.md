@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 56(1): amended, on 1 October 2007, by section 34 (1) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 56(2): amended, on 1 October 2007, by section 34(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 56(1): amended, on 1 October 2007, by section 34(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 56(2): amended, on 1 October 2007, by section 34(2) of the Parole Amendment Act 2007 (2007 No 28).

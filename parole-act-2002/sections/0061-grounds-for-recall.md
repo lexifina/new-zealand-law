@@ -26,6 +26,6 @@ The grounds for recall are that—
 
 ## History
 
-- Section 61(b): amended, on 1 October 2007, by section 39(1) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 61(c): amended, on 1 October 2007, by section 39(2) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 61(d): substituted, on 1 October 2007, by section 39(3) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 61(b): amended, on 1 October 2007, by section 39(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 61(c): amended, on 1 October 2007, by section 39(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 61(d): substituted, on 1 October 2007, by section 39(3) of the Parole Amendment Act 2007 (2007 No 28).

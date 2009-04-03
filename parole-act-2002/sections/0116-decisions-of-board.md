@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 116(3): amended, on 1 October 2007, by section 69 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 116(3): amended, on 1 October 2007, by section 69 of the Parole Amendment Act 2007 (2007 No 28).

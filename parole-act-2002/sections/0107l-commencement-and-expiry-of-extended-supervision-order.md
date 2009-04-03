@@ -10,7 +10,7 @@
 
 - **(2A)** Any special conditions (including any special conditions imposed under section 107IA) to which the offender is subject when an extended supervision order comes into force continue in force—
 
-  - **(a)** until the date that is 3 months after the date on which the extended supervision order comes into force; or
+  - **(a)** until the date that is 3 months after the date on which the extended supervision order comes into force; or
 
   - **(b)** if an application is made to the Board seeking the imposition of special conditions under section 107K within that 3-month period, until the Board—
 
@@ -24,7 +24,7 @@
 
 ## History
 
-- Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 107L(1)(a): amended, on 1 October 2007, by section 63(1) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 107L(2): substituted, on 1 October 2007, by section 63(2) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 107L(2A): inserted, on 1 October 2007, by section 63(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107L: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107L(1)(a): amended, on 1 October 2007, by section 63(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107L(2): substituted, on 1 October 2007, by section 63(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107L(2A): inserted, on 1 October 2007, by section 63(2) of the Parole Amendment Act 2007 (2007 No 28).

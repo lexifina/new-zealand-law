@@ -1,6 +1,6 @@
 # Section 107B: Meaning of relevant offence
 
-- **(1)** In this Part, unless otherwise specified, relevant offence means any of the following:—
+- **(1)** In this Part, unless otherwise specified, **relevant offence** means any of the following:
 
   - **(a)** an offence referred to in subsection (2) or subsection (3):
 
@@ -30,7 +30,7 @@
 
   - **(j)** section 132(1) (sexual connection with child under 12):
 
-  - **(k)** section 132(2) (attempted sexual connection with child under 12):
+  - **(k)** section 130(2) (attempted sexual connection with child under 12):
 
   - **(l)** section 132(3) (indecent act on child under 12):
 
@@ -80,13 +80,13 @@
 
   - **(d)** an offence against the former section 140A of the Crimes Act 1961 (indecency with boy between 12 and 16) is equivalent to an offence against section 134(3) of that Act (indecent act on young person under 16):
 
-  - **(e)** an offence against the former section 142 of the Crimes Act 1961 (anal intercourse)
+  - **(e)** an offence against the former section 142 of the Crimes Act 1961 (anal intercourse)—
 
-    - **(i)** if the person upon whom the act of anal intercourse was committed was under the age of 12 years when the act was committed, is equivalent to an offence against section 132(1) of that Act (sexual connection with child under 12); and
+    - **(i)** if the person upon whom the act of anal intercourse was committed was under the age of 12 years when the act was committed, is equivalent to an offence against section 132(1) of that Act (sexual connection with child under 12); and
 
-    - **(ii)** if the person upon whom the act of anal intercourse was committed was of or over the age of 12 years when the act was committed, is equivalent to an offence against section 134(1) of that Act (sexual connection with young person under 16).
+    - **(ii)** if the person upon whom the act of anal intercourse was committed was of or over the age of 12 years when the act was committed, is equivalent to an offence against section 134(1) of that Act (sexual connection with young person under 16).
 
-- **(3)** An offence under the Films, Videos, and Publications Classification Act 1993 is also a relevant offence if the offence is punishable by imprisonment and any publication that is the subject of the offence is objectionable because it does any or all of the following:—
+- **(3)** An offence under the Films, Videos, and Publications Classification Act 1993 is also a relevant offence if the offence is punishable by imprisonment and any publication that is the subject of the offence is objectionable because it does any or all of the following:
 
   - **(a)** promotes or supports, or tends to promote or support, the exploitation of children, or young persons, or both, for sexual purposes:
 
@@ -96,8 +96,9 @@
 
 ## History
 
-- Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Subsection (2) was substituted, as from 20 May 2005, by section 10 Crimes Amendment Act 2005 (2005 No 41).
-- Section 107B(2)(oa): inserted, on 1 October 2007, by section 55(1) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 107B(2)(v): repealedd, on 1 October 2007, by section 55(2) of the Parole Amendment Act 2007 (2007 No 28).
-- Subsections (2A) and (2B) were inserted, as from 20 May 2005, by section 10 Crimes Amendment Act 2005 (2005 No 41).
+- Section 107B: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107B(2): substituted, on 20 May 2005, by section 10 of the Crimes Amendment Act 2005 (2005 No 41).
+- Section 107B(2)(oa): inserted, on 1 October 2007, by section 55(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107B(2)(v): repealed, on 1 October 2007, by section 55(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107B(2A): inserted, on 20 May 2005, by section 10 of the Crimes Amendment Act 2005 (2005 No 41).
+- Section 107B(2B): inserted, on 20 May 2005, by section 10 of the Crimes Amendment Act 2005 (2005 No 41).

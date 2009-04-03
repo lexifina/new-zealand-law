@@ -4,9 +4,9 @@
 
 - **(2)** If an offender who is subject to an extended supervision order is sentenced to a determinate sentence, time ceases to run on the order, and the conditions of the order are suspended and then reactivated, in accordance with section 107P.
 
-- **(3)** If an offender who is subject to an extended supervision order is sentenced to an indeterminate sentence, the order is can-celled; but if the sentence is subsequently quashed or otherwise set aside, the extended supervision order is to be treated as if it had not been cancelled.
+- **(3)** If an offender who is subject to an extended supervision order is sentenced to an indeterminate sentence, the order is cancelled; but if the sentence is subsequently quashed or otherwise set aside, the extended supervision order is to be treated as if it had not been cancelled.
 
 ## History
 
-- Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 107Q(1): amended, on 1 October 2007, by section 65 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107Q: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107Q(1): amended, on 1 October 2007, by section 65 of the Parole Amendment Act 2007 (2007 No 28).

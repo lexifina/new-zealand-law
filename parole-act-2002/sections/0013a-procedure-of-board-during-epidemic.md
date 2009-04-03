@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 13A was inserted, as from 19 December 2006, by section 5 Parole Amendment Act 2006 (2006 No 88).
+- Section 13A: inserted, on 19 December 2006, by section 5 of the Parole Amendment Act 2006 (2006 No 88).

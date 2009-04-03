@@ -42,4 +42,4 @@
 
 ## History
 
-- Section 45(7): amended, on 1 October 2007, by section 25 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 45(7): substituted, on 1 October 2007, by section 25 of the Parole Amendment Act 2007 (2007 No 28).

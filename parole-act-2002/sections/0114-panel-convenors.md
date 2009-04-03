@@ -1,8 +1,8 @@
 # Section 114: Panel convenors
 
-- **(1)** Every member who is appointed as a panel convenor must be a District Court Judge, a former District Court Judge, or a barrister or solicitor who has held a practising certificate for at least 7 years.
+- **(1)** Every member who is appointed as a panel convenor must be a District Court Judge, a former District Court Judge, or a barrister or solicitor who has held a practising certificate for at least 7 years.
 
-- **(2)** Despite subsection (1), at any time there may be appointed as a panel convenor 1 person who is a Judge of the High Court or a former Judge of the High Court.
+- **(2)** Despite subsection (1), at any time there may be appointed as a panel convenor 1 person who is a Judge of the High Court or a former Judge of the High Court.
 
 - **(3)** The functions of a panel convenor are—
 
@@ -30,5 +30,5 @@
 
 ## History
 
-- Section 114(3)(a): amended, on 1 October 2007, by section 68(1) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 114(3)(d): amended, on 1 October 2007, by section 68(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 114(3)(a): amended, on 1 October 2007, by section 68(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 114(3)(d): amended, on 1 October 2007, by section 68(2) of the Parole Amendment Act 2007 (2007 No 28).

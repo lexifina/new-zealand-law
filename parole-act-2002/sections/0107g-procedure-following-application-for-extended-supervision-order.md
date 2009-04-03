@@ -20,7 +20,7 @@
 
   - **(a)** if the offender was brought to court under section 65(3) of the Corrections Act 2004, section 65 of that Act applies; or
 
-  - **(b)** if the offender was brought to court following arrest under a warrant issued under subsection (3), the offender may be granted bail in accordance with subsection (6); but, if bail is not granted, the court must remand the offender in custody, in which case the period of the adjournment may not exceed 8 days unless the parties otherwise consent; or
+  - **(b)** if the offender was brought to court following arrest under a warrant issued under subsection (3), the offender may be granted bail in accordance with subsection (6); but, if bail is not granted, the court must remand the offender in custody, in which case the period of the adjournment may not exceed 8 days unless the parties otherwise consent; or
 
   - **(c)** in any other case (subject to subsection (9)),—
 
@@ -36,7 +36,7 @@
 
   - **(c)** if the sentencing court is the High Court, Part 4 of that Act applies.
 
-- **(7)** The following provisions of the Summary Proceedings Act 1957 apply, with all necessary modifications, to proceedings for an extended supervision order:—
+- **(7)** The following provisions of the Summary Proceedings Act 1957 apply, with all necessary modifications, to proceedings for an extended supervision order:
 
   - **(a)** section 71 (criminal records):
 
@@ -44,7 +44,7 @@
 
   - **(c)** section 203 (acts not generally to be done on Sunday), as if a warrant to arrest issued under this section were a warrant to arrest a person charged with an offence:
 
-  - **(d)** section 204 (proceedings not to be questioned for want of form) :
+  - **(d)** section 204 (proceedings not to be questioned for want of form):
 
   - **(e)** section 206 (contempt of court).
 
@@ -58,5 +58,5 @@
 
 ## History
 
-- Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 107G(5)(b): amended, on 1 October 2007, by section 58 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107G: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107G(5)(b): amended, on 1 October 2007, by section 58 of the Parole Amendment Act 2007 (2007 No 28).

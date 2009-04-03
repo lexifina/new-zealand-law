@@ -8,4 +8,4 @@ The Board, when directing the release on parole of an offender in respect of who
 
 ## History
 
-- Section 29A: inserted, on 1 October 2007, by section 19 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 29A: inserted, on 1 October 2007, by section 19 of the Parole Amendment Act 2007 (2007 No 28).

@@ -1,6 +1,6 @@
 # Section 115: Parole panels
 
-- **(1)** The Board must operate in panels of at least 3 members, 1 of whom must be a panel convenor or the chairperson.
+- **(1)** The Board must operate in panels of at least 3 members, one of whom must be a panel convenor or the chairperson.
 
 - **(2)** The decision of the majority of members on a panel is the decision of the panel.
 

@@ -4,7 +4,7 @@
 
 - **(2)** The non-parole period of a sentence in respect of which the court has imposed a minimum term of imprisonment (whether under section 86, section 89, or section 103 of the Sentencing Act 2002) is the minimum term imposed.
 
-- **(3)** The non-parole period of a sentence of imprisonment for life (other than one in respect of which the court has imposed a minimum term of imprisonment) is 10 years.
+- **(3)** The non-parole period of a sentence of imprisonment for life (other than one in respect of which the court has imposed a minimum term of imprisonment) is 10 years.
 
 - **(4)** The non-parole period of a long-term notional single sentence is the total obtained by adding together all the non-parole periods of every sentence that makes up the notional single sentence.
 

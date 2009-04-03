@@ -16,4 +16,4 @@ The Board may impose residential restrictions only if satisfied on reasonable gr
 
 ## History
 
-- Section 35: substituted, on 1 October 2007, by section 20(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 35: substituted, on 1 October 2007, by section 20(2) of the Parole Amendment Act 2007 (2007 No 28).

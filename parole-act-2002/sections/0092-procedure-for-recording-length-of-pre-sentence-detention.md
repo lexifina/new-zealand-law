@@ -6,9 +6,9 @@
 
   - **(b)** the total period during which the person is subsequently detained before sentence in that detention place, whether on the original charge or any other charge.
 
-- **(2)** After sentencing, the person in charge of the detention place (other than a police jail) must supply the offender with a copy of the record kept under subsection (1) and, if the offender disputes the accuracy of the record, he or she may apply to the person who made it to review it.
+- **(2)** After sentencing, the person in charge of the detention place (other than a Police jail) must supply the offender with a copy of the record kept under subsection (1) and, if the offender disputes the accuracy of the record, he or she may apply to the person who made it to review it.
 
-- **(3)** A person in charge of a detention place (other than a police jail) who receives an application under subsection (2) must immediately review the record and, having reviewed it, must notify the offender in writing of—
+- **(3)** A person in charge of a detention place (other than a Police jail) who receives an application under subsection (2) must immediately review the record and, having reviewed it, must notify the offender in writing of—
 
   - **(a)** whether the record is confirmed; or
 
@@ -20,6 +20,6 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115) by substituting the words hospital, or secure facility for the words or hospital. *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
-- Subsection (1) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prison for the words penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (5) was amended, as from 1 July 2002, by section 18(2) Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
+- Section 92(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 92(1): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 92(5): amended, on 30 June 2002, by section 18(2) of the Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).

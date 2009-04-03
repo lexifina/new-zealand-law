@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 107IA: inserted, on 1 October 2007, by section 60 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107IA: inserted, on 1 October 2007, by section 60 of the Parole Amendment Act 2007 (2007 No 28).

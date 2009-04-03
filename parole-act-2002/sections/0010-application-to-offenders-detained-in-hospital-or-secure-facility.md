@@ -16,10 +16,10 @@
 
 ## History
 
-- The heading to section 10 was amended, as from 8 July 2004, by section 4(1) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67) by omitting the words of Part.
-- The heading to section 10 was amended, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115) by inserting the words or secure facility. *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
-- Subsection (1) was substituted, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
-- Subsection (2) was amended, as from 8 July 2004, by section 4(2) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67) by inserting the words and Part 1A after the words of this Part.
-- Subsection (2) was amended, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115) by inserting the words or, as the case requires, a secure facility. *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
-- Subsection (2) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prison for the words penal institution in both places they appeared. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (4) was amended, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115) by inserting the words or, as the case requires, section 69(3) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003. *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
+- Section 10 heading: amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 10 heading: amended, on 7 July 2004, by section 4(1) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 10(1): substituted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 10(2): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 10(2): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 10(2): amended, on 7 July 2004, by section 4(2) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 10(4): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).

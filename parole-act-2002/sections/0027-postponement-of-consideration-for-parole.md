@@ -4,9 +4,9 @@
 
 - **(2)** If the Board makes a postponement order, it must specify the date by which the offender must be further considered for parole, which,—
 
-  - **(a)** in the case of an offender serving an indeterminate sentence, must be within 3 years of the offender's most recent parole hearing; or
+  - **(a)** in the case of an offender serving an indeterminate sentence, must be within 3 years of the offender's most recent parole hearing; or
 
-  - **(b)** in the case of an offender serving any other long-term sentence, must be within 2 years of the offender's most recent parole hearing.
+  - **(b)** in the case of an offender serving any other long-term sentence, must be within 2 years of the offender's most recent parole hearing.
 
 - **(3)** Despite being subject to a postponement order, an offender may at any time apply to the Board requesting consideration for parole on the grounds that there has been a significant change in his or her circumstances.
 
@@ -18,7 +18,7 @@
 
 - **(5)** The Board may not make a postponement order in relation to an offender unless it has first—
 
-  - **(a)** advised the offender, at least 14 days before the hearing, that it is to consider making a postponement order; and
+  - **(a)** advised the offender, at least 14 days before the hearing, that it is to consider making a postponement order; and
 
   - **(b)** given the offender an opportunity to make written submissions to the Board about whether the order should be made; and
 

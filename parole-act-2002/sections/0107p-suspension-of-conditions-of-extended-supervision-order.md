@@ -22,7 +22,7 @@
 
 ## History
 
-- Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 107P(1): substituted, on 1 October 2007, by section 64(1) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 107P(2)(a): amended, on 1 October 2007, by section 64(2) of the Parole Amendment Act 2007 (2007 No 28).
-- Subsection (3) was amended, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115) by inserting or secure facility under a compulsory care order or after a hospital. *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
+- Section 107P: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107P(1): substituted, on 1 October 2007, by section 64(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107P(2)(a): amended, on 1 October 2007, by section 64(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107P(3): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).

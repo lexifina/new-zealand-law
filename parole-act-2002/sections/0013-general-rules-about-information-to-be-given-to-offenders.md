@@ -2,13 +2,13 @@
 
 - **(1)** The Board must take all reasonable steps to ensure that the information received by the Board on which it will make any decision relating to an offender is made available to the offender—
 
-  - **(a)** at least 5 working days before the relevant hearing; or
+  - **(a)** at least 5 working days before the relevant hearing; or
 
   - **(b)** if that is not possible, as soon as practicable before the hearing.
 
 - **(2)** Despite subsection (1), the Board must ensure that—
 
-  - **(a)** No information is given to the offender that discloses the address or contact details of any victim (as defined in section 4 of the Victims' Rights Act 2002 of the offender; and
+  - **(a)** no information is given to the offender that discloses the address or contact details of any victim (as defined in section 4 of the Victims' Rights Act 2002) of the offender; and
 
   - **(b)** if any written submissions by a victim (as so defined) or any victim impact statements are shown to an offender, they are not retained by the offender.
 
@@ -24,7 +24,7 @@
 
 - **(7)** The Board must give a written copy of every order or determination to the offender who is the subject of the order or determination, along with information about how the offender may exercise any review or appeal rights that he or she has in relation to the order or determination.
 
-- **(8)** Any person who publishes information provided under this section in a form that identifies, or enables the identification of, a victim (as defined in section 4 of the Victims' Rights Act 2002 commits an offence and is liable on summary conviction to,—
+- **(8)** Any person who publishes information provided under this section in a form that identifies, or enables the identification of, a victim (as defined in section 4 of the Victims' Rights Act 2002) commits an offence and is liable on summary conviction to,—
 
   - **(a)** in the case of an individual, a term of imprisonment not exceeding 3 months or a fine not exceeding $2,000; and
 
@@ -32,8 +32,7 @@
 
 ## History
 
-- Subsection (2)(a) was amended, as from 17 December 2002, by section 53 Victims' Rights Act 2002 (2002 No 39) by inserting (as defined in section 4 of the Victims' Rights Act 2002) after victim.
-- Subsection (2)(a) was amended, as from 17 December 2002, by section 53 Victims' Rights Act 2002 (2002 No 39) by omitting (within the meaning of section 2 of the Victims of Offences Act 1987).
-- Subsection (2)(b) was amended, as from 17 December 2002, by section 53 Victims' Rights Act 2002 (2002 No 39) by inserting (as so defined) after a victim.
-- Section 13(5A): inserted, on 1 October 2007, by section 8 of the Parole Amendment Act 2007 (2007 No 28).
-- Subsection (8) was amended, as from 17 December 2002, by section 53 Victims' Rights Act 2002 (2002 No 39) by inserting (as defined in section 4 of the Victims' Rights Act 2002) after victim.
+- Section 13(2)(a): amended, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).
+- Section 13(2)(b): amended, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).
+- Section 13(5A): inserted, on 1 October 2007, by section 8 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 13(8): amended, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).

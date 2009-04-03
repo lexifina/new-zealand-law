@@ -6,4 +6,4 @@
 
 ## History
 
-- This Act, except section 99, came into force, as from 30 June 2002, pursuant to clause 2 Parole Act Commencement Order 2002 (SR 2002/177).
+- Section 2(1): Parole Act 2002 (except section 99) brought into force, on 30 June 2002, by the Parole Act Commencement Order 2002 (SR 2002/177).

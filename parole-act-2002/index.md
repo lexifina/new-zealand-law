@@ -18,7 +18,7 @@
 
 #### Subpart 2: Release
 
-> Heading: substituted, on 1 October 2007, by section 20(1) of the Parole Amendment Act 2007 (2007 No 28).
+> Heading: substituted, on 1 October 2007, by section 20(1) of the Parole Amendment Act 2007 (2007 No 28).
 
 
 *General provisions*
@@ -127,7 +127,7 @@
 - [Section 65: Procedure for determining recall applications](sections/0065-procedure-for-determining-recall-applications.md)
 - [Section 65A: Application of section 65 during epidemic](sections/0065a-application-of-section-65-during-epidemic.md)
 - [Section 66: Board may make final recall order](sections/0066-board-may-make-final-recall-order.md)
-- [Section 66A: Protection of members of police](sections/0066a-protection-of-members-of-police.md)
+- [Section 66A: Protection of constables](sections/0066a-protection-of-constables.md)
 
 *Reviews and appeals from decisions*
 
@@ -218,19 +218,21 @@
 
 ### Part 1A: Extended supervision orders
 
-> Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+> Part 1A: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 
-> Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+> Heading: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 
-> Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+> Heading: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 
-> Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+> Heading: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 
-> Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+> Heading: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 
-> Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+> Heading: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 
-> Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+> Heading: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+
+> Heading: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 
 
 *Preliminary*
@@ -281,19 +283,17 @@
 *Transitional measures*
 
 - [Section 107Y: Definitions](sections/0107y-definitions.md)
-- [Section 107Z: Applications in respect of transitional eligible offenders to be made within first 6 months after commencement](sections/0107z-applications-in-respect-of-transitional-eligible-offenders-to-be-made.md)
+- [Section 107Z: Applications in respect of transitional eligible offenders to be made within first 6 months after commencement](sections/0107z-applications-in-respect-of-transitional-eligible-offenders-to-be-made.md)
 
 ### Part 2: New Zealand Parole Board and amendments to other enactments relating to parole and release generally
 
-> Heading: inserted, on 1 October 2007, by section 71 of the Parole Amendment Act 2007 (2007 No 28).
+> Heading: inserted, on 1 October 2007, by section 71 of the Parole Amendment Act 2007 (2007 No 28).
 
 
-*Establishment of board*
+*Establishment of Board*
 
 - [Section 108: New Zealand Parole Board established](sections/0108-new-zealand-parole-board-established.md)
 - [Section 109: Functions of Board](sections/0109-functions-of-board.md)
-- [Section 109A: Board must follow parole guidelines](sections/0109a-board-must-follow-parole-guidelines.md) *(repealed)*
-- [Section 109B: Application of parole guidelines](sections/0109b-application-of-parole-guidelines.md) *(repealed)*
 - [Section 110: Department of Corrections to provide administrative and training support to Board](sections/0110-department-of-corrections-to-provide-administrative-and-training-suppo.md)
 
 *Membership of Board*
@@ -333,4 +333,4 @@
 
 ### Schedules
 
-- [Schedule: Amendments to other enactments](schedules/schedule-amendments-to-other-enactments.md)
+- [Schedule : Amendments to other enactments](schedules/9999-amendments-to-other-enactments.md)

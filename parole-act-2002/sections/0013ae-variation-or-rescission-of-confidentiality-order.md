@@ -4,4 +4,4 @@ The chairperson or a panel convenor may, on the application of the person who ap
 
 ## History
 
-- Section 13AE: inserted, on 1 October 2007, by section 9 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 13AE: inserted, on 1 October 2007, by section 9 of the Parole Amendment Act 2007 (2007 No 28).

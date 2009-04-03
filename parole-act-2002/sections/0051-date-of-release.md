@@ -8,5 +8,7 @@
 
 ## History
 
-- Section 51(3): amended, on 1 October 2007, by section 30 of the Parole Amendment Act 2007 (2007 No 28).
-- Subsections (1) to (3) were amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 51(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 51(2): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 51(3): amended, on 1 October 2007, by section 30 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 51(3): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

@@ -1,6 +1,6 @@
 # Section 119: Annual report
 
-- **(1)** The Board must, within 2 months of the end of each financial year, give the Attorney-General an annual report on the operation of the Board, and the performance of its functions, during the financial year.
+- **(1)** The Board must, within 2 months of the end of each financial year, give the Attorney-General an annual report on the operation of the Board, and the performance of its functions, during the financial year.
 
 - **(2)** The Board's annual report must include—
 

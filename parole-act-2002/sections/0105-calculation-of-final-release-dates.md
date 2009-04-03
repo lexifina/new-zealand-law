@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 8 July 2004, by section 30 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67) by substituting the words The final release date of an offender who is subject to a pre-cd sentence for the words An offender's final release date.
+- Section 105(1): amended, on 7 July 2004, by section 30 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).

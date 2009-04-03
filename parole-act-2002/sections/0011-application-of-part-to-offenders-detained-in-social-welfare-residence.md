@@ -4,4 +4,4 @@ This Part applies to every offender detained under section 142A of the Criminal 
 
 ## History
 
-- Section 11 was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prison for the words penal institution in both places they appeared. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 11: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

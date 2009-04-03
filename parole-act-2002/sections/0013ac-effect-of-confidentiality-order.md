@@ -1,6 +1,6 @@
 # Section 13AC: Effect of confidentiality order
 
-- **(1)** A person commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, or to imprisonment for a term not exceeding 3 months, or to both, who intentionally contravenes a confidentiality order.
+- **(1)** A person commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, or to imprisonment for a term not exceeding 3 months, or to both, who intentionally contravenes a confidentiality order.
 
 - **(2)** Despite any other enactment, the Board may hear a person whose identity may not be disclosed under a confidentiality order only if it is satisfied that procedures are in place to ensure that the hearing will not result in the disclosure of the person's identity to any person who is not, in terms of the order, permitted to have access to that information.
 
@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 13AC: inserted, on 1 October 2007, by section 9 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 13AC: inserted, on 1 October 2007, by section 9 of the Parole Amendment Act 2007 (2007 No 28).

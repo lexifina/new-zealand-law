@@ -6,7 +6,7 @@
 
   - **(a)** must impose the standard release conditions for a period of 6 months from the offender's statutory release date; and
 
-  - **(b)** may impose any special conditions for a period of up to 6 months from the offender's statutory release date.
+  - **(b)** may impose any special conditions for a period of up to 6 months from the offender's statutory release date.
 
 - **(2AA)** Despite subsection (2)(a), if the Board imposes any special conditions on the offender that the Board considers incompatible with all or any of the standard release conditions, the Board may suspend the incompatible standard release conditions during the period in which those special conditions are in force, and time runs on the suspended conditions during that period.
 
@@ -22,6 +22,6 @@
 
 ## History
 
-- Section 18(2AA): inserted, on 1 October 2007, by section 14 of the Parole Amendment Act 2007 (2007 No 28).
-- Subsection (2A) was inserted, as from 8 July 2004, by section 7 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 18(4): added, on 3 April 2009, by section 37 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 18(2AA): inserted, on 1 October 2007, by section 14 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 18(2A): inserted, on 7 July 2004, by section 7 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 18(4): added, on 3 April 2009, by section 37 of the Corrections Amendment Act 2009 (2009 No 3).

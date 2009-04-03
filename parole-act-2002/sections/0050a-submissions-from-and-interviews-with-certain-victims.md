@@ -8,9 +8,7 @@
 
 - **(2)** To avoid doubt, the person—
 
-  - **(a)** may, by writing to the Board, make submissions on, or give
-
-  information relevant to, the substantive matter to be decided at a hearing referred to in section 42; and
+  - **(a)** may, by writing to the Board, make submissions on, or give information relevant to, the substantive matter to be decided at a hearing referred to in section 42; and
 
   - **(b)** if the hearing is an unattended hearing, may, with the leave of the Board, have an interview before the hearing with 1 member of the panel allocated to conduct the hearing, in accordance with section 47(1) to (3); and
 
@@ -26,4 +24,4 @@
 
 ## History
 
-- Sections 50A and 50B were inserted, as from 17 December 2002, by section 53 Victims' Rights Act 2002 (2002 No 39).
+- Section 50A: inserted, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).

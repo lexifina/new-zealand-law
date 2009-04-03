@@ -1,6 +1,6 @@
 # Section 120: Term of appointment, and reappointment
 
-- **(1)** Every member, including the chairperson, must be appointed for a term of 3 years or less.
+- **(1)** Every member, including the chairperson, must be appointed for a term of 3 years or less.
 
 - **(2)** A member continues in office despite the expiry of his or her term of office until—
 

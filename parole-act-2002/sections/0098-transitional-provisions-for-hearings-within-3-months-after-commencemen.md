@@ -4,4 +4,4 @@
 
 - **(2)** To avoid doubt, during the transition period the Board may exercise any and all of its powers under sections 42 to 50 with respect to hearings due to be held after the end of the transition period.
 
-- **(3)** In this section and section 99, **transition period** means the period starting on the commencement date and ending on the date that is 3 months after the commencement date.
+- **(3)** In this section and section 99, **transition period** means the period starting on the commencement date and ending on the date that is 3 months after the commencement date.

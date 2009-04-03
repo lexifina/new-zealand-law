@@ -32,10 +32,10 @@
 
 - **(7)** In this section, **specified period**, in relation to an offender released from detention, means a period of—
 
-  - **(a)** 12 months from the date of release, if the offender is released on parole or compassionate release:
+  - **(a)** 12 months from the date of release, if the offender is released on parole or compassionate release:
 
-  - **(b)** 6 months from the date of release, if the offender is released at the statutory release date.
+  - **(b)** 6 months from the date of release, if the offender is released at the statutory release date.
 
 ## History
 
-- Section 29B: inserted, on 1 October 2007, by section 19 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 29B: inserted, on 1 October 2007, by section 19 of the Parole Amendment Act 2007 (2007 No 28).

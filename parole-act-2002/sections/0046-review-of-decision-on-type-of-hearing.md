@@ -1,6 +1,6 @@
 # Section 46: Review of decision on type of hearing
 
-- **(1)** An offender who has been notified, under section 45(5), of the decision that the hearing will be unattended may seek a review of the decision by writing to the Board within 10 days of the date of the notice.
+- **(1)** An offender who has been notified, under section 45(5), of the decision that the hearing will be unattended may seek a review of the decision by writing to the Board within 10 days of the date of the notice.
 
 - **(2)** A panel convenor other than the one allocated to conduct the particular hearing must review the decision as soon as practicable.
 
@@ -12,7 +12,7 @@
 
 ## History
 
-- Section 46(1): substituted, on 1 October 2007, by section 26(1) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 46(2): substituted, on 1 October 2007, by section 26(1) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 46(3): amended, on 1 October 2007, by section 26(2) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 46(5): amended, on 1 October 2007, by section 26(3) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 46(1): substituted, on 1 October 2007, by section 26(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 46(2): substituted, on 1 October 2007, by section 26(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 46(3): amended, on 1 October 2007, by section 26(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 46(5): amended, on 1 October 2007, by section 26(3) of the Parole Amendment Act 2007 (2007 No 28).

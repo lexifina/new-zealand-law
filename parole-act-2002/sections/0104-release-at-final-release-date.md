@@ -2,7 +2,7 @@
 
 - **(1)** An offender who is detained under a long-term pre-cd sentence must be released from detention on his or her final release date, subject to the provisions of this section.
 
-- **(2)** If the offender's final release date is also his or her statutory release date, the offender must be released under subpart 2 of this Part, and not under this section.
+- **(2)** If the offender's final release date is also his or her statutory release date, the offender must be released under subpart 2, and not under this section.
 
 - **(3)** An offender must not be released under this section if, on his or her final release date,—
 

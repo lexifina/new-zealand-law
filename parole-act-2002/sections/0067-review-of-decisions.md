@@ -1,6 +1,6 @@
 # Section 67: Review of decisions
 
-- **(1)** An offender who is the subject of any decision of the Board under this Act (other than a decision under any of the provisions referred to in subsection (2)) may, within 28 days of the decision, apply in writing to the Board for a review of that decision.
+- **(1)** An offender who is the subject of any decision of the Board under this Act (other than a decision under any of the provisions referred to in subsection (2)) may, within 28 days of the decision, apply in writing to the Board for a review of that decision.
 
 - **(2)** No review under this section may be sought of—
 
@@ -46,5 +46,5 @@
 
 ## History
 
-- Section 67(2)(aa): inserted, on 1 October 2007, by section 43 of the Parole Amendment Act 2007 (2007 No 28).
-- Section 67(2)(aab): inserted, on 1 October 2007, by section 43 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 67(2)(aa): inserted, on 1 October 2007, by section 43 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 67(2)(aab): inserted, on 1 October 2007, by section 43 of the Parole Amendment Act 2007 (2007 No 28).

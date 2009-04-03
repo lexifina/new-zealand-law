@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 79 was substituted, as from 8 July 2004, by section 28 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 79: substituted, on 7 July 2004, by section 28 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).

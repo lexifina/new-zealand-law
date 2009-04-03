@@ -12,4 +12,4 @@ To avoid doubt, if a person providing a report referred to in section 43 conside
 
 ## History
 
-- Section 43A was inserted, as from 17 December 2002, by section 53 Victims' Rights Act 2002 (2002 No 39).
+- Section 43A: inserted, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).

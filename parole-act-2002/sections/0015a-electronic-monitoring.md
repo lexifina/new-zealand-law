@@ -2,7 +2,7 @@
 
 - **(1)** The purpose of an electronic monitoring condition imposed under section 15(3)(f) is to deter the offender from breaching conditions that relate to his or her whereabouts, and to monitor compliance with those conditions.
 
-- **(2)** For the purposes of the Privacy Act 1993, information about an offender that is obtained through electronic monitoring may be used both for the purposes referred to in subsection (1) and for the following purposes:—
+- **(2)** For the purposes of the Privacy Act 1993, information about an offender that is obtained through electronic monitoring may be used both for the purposes referred to in subsection (1) and for the following purposes:
 
   - **(a)** to verify compliance with any release conditions or conditions of an extended supervision order:
 
@@ -24,14 +24,14 @@
 
     - **(i)** convicted for a breach of the condition; or
 
-    - **(ii)** convicted of any other offence.
+    - **(ii)** convicted of any other offence:
 
   - **(d)** a description of processes and systems relating to electronic monitoring that were in place during the year reported on.
 
 ## History
 
-- Section 15A was inserted, as from 8 July 2004, by section 6 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 15A(1): amended, on 1 October 2007, by section 12(1) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 15A(2)(a): amended, on 1 October 2007, by section 12(2) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 15A(2)(d): added, on 1 October 2007, by section 12(3) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 15A(4)(c): substituted, on 1 October 2007, by section 12(4) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 15A: inserted, on 7 July 2004, by section 6 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 15A(1): amended, on 1 October 2007, by section 12(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 15A(2)(a): amended, on 1 October 2007, by section 12(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 15A(2)(d): added, on 1 October 2007, by section 12(3) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 15A(4)(c): substituted, on 1 October 2007, by section 12(4) of the Parole Amendment Act 2007 (2007 No 28).

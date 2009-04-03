@@ -20,7 +20,7 @@
 
   - **(c)** conditions that the offender not associate with any person, persons, or class of persons:
 
-  - **(d)** conditions requiring the offender to take prescription medication.
+  - **(d)** conditions requiring the offender to take prescription medication:
 
   - **(e)** conditions prohibiting the offender from entering or remaining in specified places or areas, at specified times, or at all times:
 
@@ -36,6 +36,7 @@
 
 ## History
 
-- Section 15(1): amended, on 1 October 2007, by section 11(1) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 15(3)(ab): inserted, on 1 October 2007, by section 11(2) of the Parole Amendment Act 2007 (2007 No 28).
-- Subsection (3)(e) and (f) were inserted, as from 8 July 2004, by section 5 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 15(1): amended, on 1 October 2007, by section 11(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 15(3)(ab): inserted, on 1 October 2007, by section 11(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 15(3)(e): added, on 7 July 2004, by section 5 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 15(3)(f): added, on 7 July 2004, by section 5 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).

@@ -22,6 +22,6 @@
 
 ## History
 
-- Section 60(2)(c): amended, on 1 October 2007, by section 38(1) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 60(2A): inserted, on 1 October 2007, by section 38(2) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 60(4): substituted, on 1 October 2007, by section 38(3) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 60(2)(c): amended, on 1 October 2007, by section 38(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 60(2A): inserted, on 1 October 2007, by section 38(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 60(4): substituted, on 1 October 2007, by section 38(3) of the Parole Amendment Act 2007 (2007 No 28).

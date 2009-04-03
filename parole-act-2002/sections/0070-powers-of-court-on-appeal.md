@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 70(2)(b)(ii): amended, on 1 October 2007, by section 44 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 70(2)(b)(ii): amended, on 1 October 2007, by section 44 of the Parole Amendment Act 2007 (2007 No 28).

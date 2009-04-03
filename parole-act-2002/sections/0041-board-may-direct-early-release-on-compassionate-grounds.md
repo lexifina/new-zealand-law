@@ -24,4 +24,4 @@
 
   - **(c)** the chief executive; and
 
-  - **(d)** the police.
+  - **(d)** the Police.

@@ -16,15 +16,15 @@
 
   - **(d)** to submit, in accordance with the directions of a probation officer, to the electronic monitoring of compliance with his or her residential restrictions:
 
-  - **(e)** to keep in his or her possession the licence issued under section 53(3) and, if requested to do so by a member of the police or a probation officer, must produce the licence for inspection.
+  - **(e)** to keep in his or her possession the licence issued under section 53(3) and, if requested to do so by a constable or a probation officer, must produce the licence for inspection.
 
 - **(3)** Any conditions imposed under subsection (2)(c)(ii) may not be imposed for longer than the shortest of the following periods:
 
   - **(a)** the period for which the standard release conditions apply:
 
-  - **(b)** 12 months:
+  - **(b)** 12 months:
 
-  - **(c)** if those conditions have previously been imposed on the offender in respect of the same release from detention, 12 months less the time for which those conditions have previously been imposed.
+  - **(c)** if those conditions have previously been imposed on the offender in respect of the same release from detention, 12 months less the time for which those conditions have previously been imposed.
 
 - **(4)** An offender may, despite any conditions imposed under subsection (2)(c), leave the residence to which the residential restrictions relate—
 
@@ -50,4 +50,5 @@
 
 ## History
 
-- Section 33: substituted, on 1 October 2007, by section 20(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 33: substituted, on 1 October 2007, by section 20(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 33(2)(e): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

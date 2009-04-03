@@ -10,10 +10,10 @@
 
   - **(b)** the probation officer involved:
 
-  - **(c)** the police:
+  - **(c)** the Police:
 
   - **(d)** every victim of the offender; but the Board may withhold notice of a particular condition if disclosure of the condition would unduly interfere with the privacy of any other person (other than the offender).
 
 ## History
 
-- Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107O: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).

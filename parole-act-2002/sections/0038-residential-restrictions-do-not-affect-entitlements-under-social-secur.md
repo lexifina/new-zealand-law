@@ -4,4 +4,4 @@ The fact that a person is subject to residential restrictions does not, of itsel
 
 ## History
 
-- Section 38: substituted, on 1 October 2007, by section 21 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 38: substituted, on 1 October 2007, by section 21 of the Parole Amendment Act 2007 (2007 No 28).

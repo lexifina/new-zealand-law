@@ -22,5 +22,5 @@
 
 ## History
 
-- The heading to section 93 was amended, as from 1 July 2002, by section 18(3) Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
-- Subsection (3) was inserted as from 1 July 2002, by section 18(4) Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
+- Section 93 heading: amended, on 30 June 2002, by section 18(3) of the Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
+- Section 93(3): added, on 30 June 2002, by section 18(4) of the Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).

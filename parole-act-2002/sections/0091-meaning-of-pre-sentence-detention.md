@@ -10,9 +10,9 @@
 
 - **(2)** The types of detention that are pre-sentence detention are detention under an order made under section 24(2) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 and detention on remand pursuant to a court order—
 
-  - **(a)** in a prison (or in a police station in accordance with section 35 of the Corrections Act 2004):
+  - **(a)** in a prison (or in a Police station in accordance with section 35 of the Corrections Act 2004):
 
-  - **(b)** in a residence established under section 364 of the Children, Young Persons, and Their Families Act 1989, or detention in police custody under section 238(1)(e) of that Act:
+  - **(b)** in a residence established under section 364 of the Children, Young Persons, and Their Families Act 1989, or detention in Police custody under section 238(1)(e) of that Act:
 
   - **(c)** in a hospital or secure facility under any of sections 23, 35, 38(2), and 44(1) of the Criminal Procedure (Mentally Impaired Persons) Act 2003:
 
@@ -36,7 +36,7 @@
 
   - **(b)** in the case of an extradition offender, detained in custody under a sentence for an offence imposed under the law of the country from where the offender was extradited under the request for extradition.
 
-- **(6)** In subsection (5)(a), serving a sentence of imprisonment includes time spent in a prison following an application for a recall order, but only if—
+- **(6)** In subsection (5)(a), **serving a sentence of imprisonment** includes time spent in a prison following an application for a recall order, but only if—
 
   - **(a)** a final recall order is made following that application; and
 
@@ -44,14 +44,11 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115) by substituting section 24(2) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 for section 115(1) of the Criminal Justice Act 1985. *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
-- Subsection (2)(a) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (2)(a) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting section 35 of the Corrections Act 2004 for section 13 or section 26 of the Penal Institutions Act 1954. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (2)(c) was substituted, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
-- Subsection (2)(d) was amended, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115) by inserting or secure facility after hospital. *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
-- Subsection (2)(ea) was inserted, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
-- Subsection (4A) was inserted,as from 1 July 2002, by section 18(1) Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
-- Subsection (5) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Section 91(5)(a): substituted, on 1 October 2007, by section 50(1) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 91(6): substituted, on 1 October 2007, by section 50(2) of the Parole Amendment Act 2007 (2007 No 28).
-- Subsection (6) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution in both places they appear. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 91(2): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 91(2)(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 91(2)(c): substituted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 91(2)(d): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 91(2)(ea): inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 91(4A): inserted, on 30 June 2002, by section 18(1) of the Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
+- Section 91(5)(a): substituted, on 1 October 2007, by section 50(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 91(6): substituted, on 1 October 2007, by section 50(2) of the Parole Amendment Act 2007 (2007 No 28).

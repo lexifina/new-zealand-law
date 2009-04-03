@@ -10,5 +10,5 @@ Sections 43 to 50 apply to every hearing of the Board concerning an offender who
 
 ## History
 
-- Section 42(b): amended, on 1 October 2007, by section 22 of the Parole Amendment Act 2007 (2007 No 28).
-- Section 42(c): repealed, on 1 October 2007, by section 22 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 42(b): amended, on 1 October 2007, by section 22 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 42(c): repealed, on 1 October 2007, by section 22 of the Parole Amendment Act 2007 (2007 No 28).

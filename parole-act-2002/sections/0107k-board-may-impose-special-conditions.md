@@ -2,13 +2,15 @@
 
 - **(1)** At any time before an extended supervision order expires or is cancelled, and whether or not it has come into force, the Board may, on an application by the chief executive or a probation officer, impose on the offender any special condition that the Board is entitled to impose under section 15.
 
-- **(2)** Any residential restrictions imposed on the offender may include a requirement that the offender submit to being accompanied and monitored, for up to 24 hours a day, by an individual who has been approved, by a person authorised by the chief executive, to undertake person-to-person monitoring.
+- **(1A)** Despite section 35(c), the Board may impose residential restrictions without being satisfied that the offender agrees to comply with them.
+
+- **(2)** Any residential restrictions imposed on the offender that include the requirement in section 33(2)(c)(ii) may include a requirement that the offender submit to being accompanied and monitored, for up to 24 hours a day, by an individual who has been approved, by a person authorised by the chief executive, to undertake person-to-person monitoring.
 
 - **(3)** When the Board imposes special conditions under this section,—
 
   - **(a)** the Board must specify the duration of those conditions which may (subject to paragraph (b)) be for the full term of the order, or any lesser period; and
 
-  - **(b)** any residential restrictions may apply only within the first 12 months of the term of the order; and
+  - **(b)** any residential restrictions that include the requirement in section 33(2)(c)(ii) may apply only within the first 12 months of the term of the order; and
 
   - **(c)** if the Board considers that any special conditions imposed on the offender are incompatible with all or any of the standard extended supervision conditions, the Board may (despite section 107J(1)(a)) suspend those incompatible standard extended supervision conditions during the period in which those special conditions are in force, and time runs on the suspended conditions during that period.
 
@@ -26,13 +28,16 @@
 
   - **(b)** the chief executive:
 
-  - **(c)** the police:
+  - **(c)** the Police:
 
   - **(d)** every victim of the offender; but the Board may withhold notice of a particular condition if disclosure of the condition would unduly interfere with the privacy of any other person (other than the offender).
 
 ## History
 
-- Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 107K(1): substituted, on 1 October 2007, by section 62 of the Parole Amendment Act 2007 (2007 No 28).
-- Section 107K(2): substituted, on 1 October 2007, by section 62 of the Parole Amendment Act 2007 (2007 No 28).
-- Section 107K(3): substituted, on 1 October 2007, by section 62 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107K: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107K(1): substituted, on 1 October 2007, by section 62 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107K(1A): inserted, on 4 April 2009, by section 4(1) of the Parole (Extended Supervision Orders) Amendment Act 2009 (2009 No 6).
+- Section 107K(2): substituted, on 1 October 2007, by section 62 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107K(2): amended, on 4 April 2009, by section 4(2) of the Parole (Extended Supervision Orders) Amendment Act 2009 (2009 No 6).
+- Section 107K(3): substituted, on 1 October 2007, by section 62 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107K(3)(b): amended, on 4 April 2009, by section 4(3) of the Parole (Extended Supervision Orders) Amendment Act 2009 (2009 No 6).

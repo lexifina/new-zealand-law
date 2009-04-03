@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 8(1)(c): amended, on 1 October 2007, by section 7(1) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 8(1)(d): amended, on 1 October 2007, by section 7(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 8(1)(c): amended, on 1 October 2007, by section 7(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 8(1)(d): amended, on 1 October 2007, by section 7(2) of the Parole Amendment Act 2007 (2007 No 28).

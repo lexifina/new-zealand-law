@@ -22,5 +22,5 @@
 
 ## History
 
-- Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 107F(3): added, on 1 October 2007, by section 57 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107F: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107F(3): added, on 1 October 2007, by section 57 of the Parole Amendment Act 2007 (2007 No 28).

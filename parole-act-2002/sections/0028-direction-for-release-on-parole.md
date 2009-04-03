@@ -12,7 +12,7 @@
 
 - **(3)** If the Board directs the release of an offender on parole, it must specify the date on which the offender is to be released, which must be a date that is—
 
-  - **(a)** not later than 6 months after the hearing; and
+  - **(a)** not later than 6 months after the hearing; and
 
   - **(b)** not a non-release day.
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 28(1AA): inserted, on 1 October 2007, by section 17 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 28(1AA): inserted, on 1 October 2007, by section 17 of the Parole Amendment Act 2007 (2007 No 28).

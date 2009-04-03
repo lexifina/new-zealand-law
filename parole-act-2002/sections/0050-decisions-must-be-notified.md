@@ -12,7 +12,7 @@
 
 ## History
 
-- Section 50(1)(a): amended, on 1 October 2007, by section 28(1) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 50(1)(b): amended, on 1 October 2007, by section 28(2) of the Parole Amendment Act 2007 (2007 No 28).
-- Subsection (2) was substituted, as from 8 July 2004, by section 21 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 50(2): amended, on 1 October 2007, by section 28(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 50(1)(a): amended, on 1 October 2007, by section 28(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 50(1)(b): amended, on 1 October 2007, by section 28(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 50(2): substituted, on 7 July 2004, by section 21 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 50(2): amended, on 1 October 2007, by section 28(2) of the Parole Amendment Act 2007 (2007 No 28).

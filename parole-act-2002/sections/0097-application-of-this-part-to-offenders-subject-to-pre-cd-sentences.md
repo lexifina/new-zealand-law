@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 97(1)(b): amended, on 1 October 2007, by section 52 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 97(1)(b): amended, on 1 October 2007, by section 52 of the Parole Amendment Act 2007 (2007 No 28).

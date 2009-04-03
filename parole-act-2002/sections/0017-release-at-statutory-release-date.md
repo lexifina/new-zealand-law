@@ -8,6 +8,6 @@
 
 ## History
 
-- Section 17(2): amended, on 1 October 2007, by section 13 of the Parole Amendment Act 2007 (2007 No 28).
-- Subsection (2) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for the words penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Section 17(3): added, on 3 April 2009, by section 36(2) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 17(2): amended, on 1 October 2007, by section 13 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 17(2): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 17(3): added, on 3 April 2009, by section 36(2) of the Corrections Amendment Act 2009 (2009 No 3).

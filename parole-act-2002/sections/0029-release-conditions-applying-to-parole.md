@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 29: substituted, on 1 October 2007, by section 18 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 29: substituted, on 1 October 2007, by section 18 of the Parole Amendment Act 2007 (2007 No 28).

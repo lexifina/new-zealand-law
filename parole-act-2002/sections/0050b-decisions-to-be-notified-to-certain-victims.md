@@ -12,6 +12,6 @@
 
 ## History
 
-- Sections 50A and 50B were inserted, as from 17 December 2002, by section 53 Victims' Rights Act 2002 (2002 No 39).
-- Subsection (2) was substituted, as from 8 July 2004, by section 22 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 50B(2): amended, on 1 October 2007, by section 29 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 50B: inserted, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).
+- Section 50B(2): substituted, on 7 July 2004, by section 22 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 50B(2): amended, on 1 October 2007, by section 29 of the Parole Amendment Act 2007 (2007 No 28).
