@@ -1,0 +1,19 @@
+# Section 101: Police may obtain warrant to search for and seize evidence and property
+
+- **(1)** Any Judge may issue a warrant to search any place or thing, if the Judge is satisfied, on an application in writing made on oath, that there are reasonable grounds for believing that property or evidence of the kind referred to in subsection (2) is in or on the place or thing, or will come into or onto the place or thing, while the warrant is in force.
+
+- **(2)** The property or evidence in respect of which a search warrant may be issued under subsection (1) is—
+
+  - **(a)** evidence as to the nature and extent of any person’s interest in or control over property that is an instrument of crime:
+
+  - **(b)** an instrument of crime.
+
+- **(3)** An application for a warrant under subsection (1) may be made—
+
+  - **(a)** by a member of the police:
+
+  - **(b)** before, on, or after the making of a restraining order.
+
+- **(4)** A warrant may be issued under subsection (1) whether or not an information has been laid in respect of the relevant qualifying instrument forfeiture offence.
+
+- **(5)** However, if an information has not been laid in respect of that offence at the time when the application for the warrant is made, the Judge must not issue a warrant unless the Judge is satisfied that an information will be laid in respect of the offence within 48 hours of the issue of the warrant.

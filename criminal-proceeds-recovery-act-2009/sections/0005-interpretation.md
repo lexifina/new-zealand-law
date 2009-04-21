@@ -1,0 +1,167 @@
+# Section 5: Interpretation
+
+- **(1)** In this Act, unless the context otherwise requires,—
+
+  **all or part of a respondent’s property** means all or part of the property in which an identifiable respondent has an interest
+
+  **assets forfeiture order** means an order made under section 50(1)
+
+  **benefit** includes proceeds and property
+
+  **civil forfeiture order** means an assets forfeiture order or a profit forfeiture order
+
+  **Commissioner** means the Commissioner of Police
+
+  **convert** means, in relation to property, to change it from one form to another, whether by sale or by some other means (for example, selling a car and buying a boat with the proceeds of the sale)
+
+  **dealing with**, in relation to property,—
+
+  - **(a)** means to use or deal with property in any way and by any means; and
+
+  - **(b)** includes,—
+
+    - **(i)** if a debt is owed by a person, making a payment to any person to reduce that debt; and
+
+    - **(ii)** removing property from New Zealand; and
+
+    - **(iii)** receiving or making a gift of property; and
+
+    - **(iv)** registering an interest in property
+
+  **department** has the same meaning as in section 2(1) of the State Sector Act 1988
+
+  **document**—
+
+  - **(a)** means a document in any form (including, without limitation, a document in an electronic form); and
+
+  - **(b)** includes (without limitation) any of the following:
+
+    - **(i)** any writing on any material:
+
+    - **(ii)** information recorded or stored by means of a tape recorder, computer, or other device:
+
+    - **(iii)** material subsequently derived from information recorded or stored in the manner described in subparagraph (ii):
+
+    - **(iv)** labels, markings, or other writing that identifies or describes any thing of which it forms part, or to which it is attached by any means:
+
+    - **(v)** books, maps, plans, graphs, or drawings:
+
+    - **(vi)** photographs, films, negatives, tapes, or any other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
+
+  **financial institution** has the same meaning as in section 3 of the Financial Transactions Reporting Act 1996
+
+  **foreign country** has the same meaning as in section 2(1) of the Mutual Assistance in Criminal Matters Act 1992
+
+  **foreign forfeiture order** has the same meaning as in section 2(1) of the Mutual Assistance in Criminal Matters Act 1992
+
+  **foreign order** means a foreign forfeiture order or a foreign restraining order
+
+  **foreign qualifying forfeiture offence** has the same meaning as in section 2(1) of the Mutual Assistance in Criminal Matters Act 1992
+
+  **foreign restrained property** means property that is the subject of a foreign restraining order
+
+  **foreign restraining order** has the same meaning as in section 2(1) of the Mutual Assistance in Criminal Matters Act 1992
+
+  **forfeited property** means property that is the subject of a forfeiture order
+
+  **forfeiture order** means an assets forfeiture order, a profit forfeiture order, or an instrument forfeiture order
+
+  **former interest holder** means, in relation to a forfeiture order, any person whose interest in property has been forfeited by the order
+
+  **instrument forfeiture order** means an order made under section 142N of the Sentencing Act 2002
+
+  **instrument of crime** means—
+
+  - **(a)** property used (wholly or in part) to commit or facilitate the commission of a qualifying instrument forfeiture offence; and
+
+  - **(b)** in relation to a qualifying instrument forfeiture offence that is an offence against section 8(1) or (2A) of the Terrorism Suppression Act 2002, includes funds (as defined in section 4(1) of that Act) allocated for the purposes of committing that offence; and
+
+  - **(c)** in relation to any property referred to in paragraphs (a) and (b), the proceeds of any disposition of that property or any other property into which that property is converted, after the commission of the qualifying instrument forfeiture offence, except to the extent provided otherwise by any order of a court under this Act or the Sentencing Act 2002, excluding any severable interest or granting relief
+
+  **interest**, in relation to property of any kind (including, without limitation, restrained property or forfeited property), means—
+
+  - **(a)** a legal or equitable estate or interest in the property; or
+
+  - **(b)** a right, power, or privilege in connection with the property
+
+  **interim foreign restraining order** means an order applied for under section 128
+
+  **lawyer** means a barrister or solicitor, as those terms are defined in section 2 of the Law Practitioners Act 1982
+
+  **Official Assignee** means the Official Assignee of New Zealand
+
+  **organisation** means an organisation listed in Part 2 of Schedule 1 of the Ombudsmen Act 1975
+
+  **profit forfeiture order** means an order made under section 55
+
+  **property**—
+
+  - **(a)** means real or personal property of any kind—
+
+    - **(i)** whether situated in New Zealand or a foreign country; and
+
+    - **(ii)** whether tangible or intangible; and
+
+    - **(iii)** whether movable or immovable; and
+
+  - **(b)** includes an interest in real or personal property
+
+  **proposed restrained property** means property in relation to which a restraining order is sought
+
+  **prosecutor**—
+
+  - **(a)** means, in relation to an application for a restraining order relating to an instrument of crime or to any matter relating to an instrument forfeiture order, the person who is for the time being in charge of the file or files that relate to the criminal proceeding for the qualifying instrument forfeiture offence to which the restraining order or instrument forfeiture order relates; and
+
+  - **(b)** includes—
+
+    - **(i)** any other employee of the person or agency by whom the prosecutor is employed who has responsibilities for any matter directly connected with the proceedings; and
+
+    - **(ii)** any counsel representing the person who laid the information in the proceedings; and
+
+    - **(iii)** in the case of a private prosecution, the person who laid the information and any counsel representing that person
+
+  **qualifying instrument forfeiture offence**—
+
+  - **(a)** means an offence punishable by a maximum term of imprisonment of 5 years or more; and
+
+  - **(b)** includes an attempt to commit, conspiring to commit, or being an accessory to an offence if the maximum term of imprisonment for that attempt, conspiracy, or activity is 5 years or more
+
+  **relevant period of criminal activity**, in relation to an application for a profit forfeiture order, means the period that ends on the date the application is made and starts 7 years before—
+
+  - **(a)** the date of the application for the relevant restraining order, if the application for the profit forfeiture order relates, wholly or in part, to restrained property; or
+
+  - **(b)** the date of the application for the profit forfeiture order, if the application for the profit forfeiture order does not relate to restrained property
+
+  **respondent** means,—
+
+  - **(a)** in relation to an application for a restraining order or forfeiture order, the person identified in that application as the respondent (if any); and
+
+  - **(b)** in relation to a restraining order or forfeiture order that has been made, the person in relation to whom that order is made (if any)
+
+  **restrained property** means property that is the subject of a restraining order
+
+  **restraining order** means an order made under section 24, 25, or 26
+
+  **significant criminal activity** has the meaning given to it in section 6
+
+  **significant foreign criminal activity** has the same meaning as in section 2(1) of the Mutual Assistance in Criminal Matters Act 1992
+
+  **specific property** means identifiable property in relation to which there may, but need not, be a person who is an identifiable owner
+
+  **tainted property**—
+
+  - **(a)** means any property that has, wholly or in part, been—
+
+    - **(i)** acquired as a result of significant criminal activity; or
+
+    - **(ii)** directly or indirectly derived from significant criminal activity; and
+
+  - **(b)** includes any property that has been acquired as a result of, or directly or indirectly derived from, more than 1 activity if at least 1 of those activities is a significant criminal activity
+
+  **unlawfully benefited from significant criminal activity** has the meaning given to it in section 7.
+
+- **(2)** A reference in this Act to benefits, proceeds, or property being derived by a person (**person A**) includes benefits, proceeds, or property derived—
+
+  - **(a)** directly or indirectly by person A; and
+
+  - **(b)** by another person at the request or direction of person A.

@@ -1,0 +1,21 @@
+# Section 108: Power to obtain search warrant for non-compliance with production order or examination order
+
+- **(1)** The Commissioner may, on application in writing made on oath, apply to any Judge for a warrant to search any thing or place specified in the application.
+
+- **(2)** Any Judge may issue a warrant in the prescribed form if the Judge is satisfied—
+
+  - **(a)** that there are reasonable grounds for believing that—
+
+    - **(i)** a person has failed to produce all of the documents specified in a production order made under section 105 or an examination order made under section 107; or
+
+    - **(ii)** any information supplied under section 107 is intentionally false or misleading in a material particular; or
+
+    - **(iii)** a person has failed to comply with any obligation imposed under section 107; or
+
+    - **(iv)** the service of an order under section 105 or 107 might seriously prejudice the investigation; and
+
+  - **(b)** that there are reasonable grounds for believing that there is, at the place or thing specified in the application, or will come into or onto the place or thing, while the warrant is in force—
+
+    - **(i)** any document or information required to be produced or supplied under section 105 or 107; or
+
+    - **(ii)** if paragraph (a)(iv) applies, any document or information that could have been sought under section 105 or 107.

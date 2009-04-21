@@ -1,0 +1,23 @@
+# Section 94: Effect of final decision that exercise of powers unlawful
+
+- **(1)** This section applies in any case where it is declared, in a final decision given in any proceedings in respect of the exercise of any powers conferred on the Commissioner by this Act, that the exercise of any powers conferred on the Commissioner by this Act is unlawful.
+
+- **(2)** If this section applies, to the extent to which the exercise of those powers is declared unlawful the Commissioner must ensure that immediately after the decision of the court is given—
+
+  - **(a)** any information obtained as a consequence of the exercise of powers declared to be unlawful, and any record of that information, is destroyed:
+
+  - **(b)** any documents, or extracts from documents, or other things removed as a consequence of the exercise of powers declared to be unlawful are returned to the person previously having possession of them, or previously having them under his or her control, and any copies of those documents or extracts are destroyed:
+
+  - **(c)** any information derived from or based on such information, documents, extracts, or things is destroyed.
+
+- **(3)** Despite subsection (2), the court may, in the court’s discretion, order that any information, record, or copy of any document or extract from a document may, instead of being destroyed,—
+
+  - **(a)** be returned to the person from whom it was obtained; or
+
+  - **(b)** be retained by the police subject to any terms and conditions that the court imposes.
+
+- **(4)** No information obtained, and no documents or extracts from documents or other things removed, as a consequence of the exercise of any powers declared to be unlawful, and no record of any such information or documents,—
+
+  - **(a)** is admissible as evidence in any proceedings unless the court hearing the proceedings in which the evidence is sought to be adduced is satisfied that there was no unfairness in obtaining the evidence:
+
+  - **(b)** may be used in connection with the exercise of any power conferred by this Act unless the court that declared the exercise of the powers to be unlawful is satisfied that there was no unfairness in obtaining the evidence.
