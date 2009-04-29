@@ -72,6 +72,8 @@ Measles.
 
 Mumps.
 
+Non-seasonal influenza (capable of being transmitted between human beings)
+
 Neisseria meningitidis invasive disease.
 
 Pertussis.
@@ -109,6 +111,8 @@ Yellow fever.
 > Section B of Part 1 was amended, as from 12 February 2004, by clause 3 Infections and Notifiable Disease (Highly Pathogenic Avian Influenza) Order 2004 (SR 2004/8) by inserting the words Highly Pathogenic Avian Influenza (including HPAI subtype H5N1).
 
 > Schedule 1 Part 1 section B Invasive pneumococcal disease: inserted, on 16 October 2008, by clause 3 of the Infectious and Notifiable Disease (Invasive Pneumococcal Disease) Order 2008 (SR 2008/312).
+
+> Schedule 1 Part 1 Section B Non-seasonal influenza inserted, at 4 pm on 29 April 2009, by clause 3(a) of the Health (Non-Seasonal Influenza) Order 2009 (SR 2009/113).
 
 > Section B of Part 1 was amended, as from 4 September 1986, by clause 2 Infectious Diseases Order 1986 (SR 1986/195) by inserting the words Rheumatic fever.
 
@@ -152,6 +156,10 @@ Venereal granuloma.
 
 - **(3)** plague
 
-- **(4)** yellow fever.
+- **(4)** yellow fever
+
+- **(5)** non-seasonal influenza (capable of being transmitted between human beings)
 
 > Part 3 was inserted, as from 19 December 2006, by section 4(3) Health Amendment Act 2006 (2006 No 86).
+
+> Schedule 1 Part 3 non-seasonal influenza: added, at 4 pm on 29 April 2009, by clause 3(b) of the Health (Non-Seasonal Influenza) Order 2009 (SR 2009/113).
