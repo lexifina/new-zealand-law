@@ -16,8 +16,12 @@
 
 - **(2)** A disclosure under this section may be made to an Ombudsman only if—
 
-  - **(a)** it is in respect of a public sector organisation; and
+  - **(a)** it is in respect of a public sector organisation and it has not already been made to an Ombudsman under section 9; or
 
-  - **(b)** it has not already been made to an Ombudsman under section 9.
+  - **(b)** it is in respect of an organisation other than a public sector organisation and the disclosure is made for the purpose of allowing the Ombudsman to act under section 15 or 16.
 
 - **(3)** This section is subject to sections 12 to 14.
+
+## History
+
+- Section 10(2): substituted, on 6 May 2009, by section 7 of the Protected Disclosures Amendment Act 2009 (2009 No 11).

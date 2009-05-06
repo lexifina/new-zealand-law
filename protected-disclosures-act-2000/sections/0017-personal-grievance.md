@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 17 was substituted, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24).
+- Section 17: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
