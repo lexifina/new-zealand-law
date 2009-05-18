@@ -38,7 +38,8 @@
 
 - [Section 20: Adoption order may be varied or discharged](sections/0020-adoption-order-may-be-varied-or-discharged.md)
 - [Section 21: Court to which application for adoption order shall be made](sections/0021-court-to-which-application-for-adoption-order-shall-be-made.md) *(repealed)*
-- [Section 22: Applications not to be heard in open Court](sections/0022-applications-not-to-be-heard-in-open-court.md)
+- [Section 22: Attendance at hearings](sections/0022-attendance-at-hearings.md)
+- [Section 22A: Publication of reports of proceedings](sections/0022a-publication-of-reports-of-proceedings.md)
 - [Section 23: Inspection of adoption records](sections/0023-inspection-of-adoption-records.md)
 - [Section 23A: Report on application for inspection](sections/0023a-report-on-application-for-inspection.md)
 - [Section 24: Evidence in adoption cases](sections/0024-evidence-in-adoption-cases.md)
