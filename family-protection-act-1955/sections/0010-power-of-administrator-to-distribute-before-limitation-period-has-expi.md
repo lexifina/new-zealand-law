@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 10 was repealed by section 3(b) Administration Amendment Act 1960 (1960 No 100).
+- Section 10: repealed, on 25 October 1960, by section 3(b) of the Administration Amendment Act 1960 (1960 No 100).

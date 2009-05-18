@@ -1,27 +1,31 @@
 # Schedule: Enactments repealed
 
-*Made under Section 16(1)*
+*Made under s 16(1)*
 
-1908, No 60—The Family Protection Act 1908.
-(1931 Reprint, Vol III, p 292.)
+### Death Duties Amendment Act 1953 (1953 No 55)
 
-1921-22, No 33—The Family Protection Amendment Act 1921-22.
-(1931 Reprint, Vol III, p 302.)
+*Amendment(s) incorporated in the Act(s)*.
 
-1936, No 58—The Statutes Amendment Act 1936:
-Section 26.
+### Family Protection Act 1908 (1908 No 60) (Reprint of Statutes, Vol III, p 292)
 
-1939, No 39—The Statutes Amendment Act 1939:
-Sections 22 and 23.
+### Family Protection Amendment Act 1921–22 (1921–22 No 33) (Reprint of Statutes, Vol III, p 302)
 
-1943, No 20—The Statutes Amendment Act 1943:
-Section 14.
+### Social Security Amendment Act 1950 (1950 No 49)
 
-1947, No 60—The Statutes Amendment Act 1947:
-Section 15.
+*Amendment(s) incorporated in the Act(s)*.
 
-1950, No 49—The Social Security Amendment Act 1950:
-Section 18(3).
+### Statutes Amendment Act 1936 (1936 No 58)
 
-1953, No 55—The Death Duties Amendment Act 1953:
-Section 17.
+*Amendment(s) incorporated in the Act(s)*.
+
+### Statutes Amendment Act 1939 (1939 No 39)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Statutes Amendment Act 1943 (1943 No 20)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Statutes Amendment Act 1947 (1947 No 60)
+
+*Amendment(s) incorporated in the Act(s)*.

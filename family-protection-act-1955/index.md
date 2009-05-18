@@ -17,9 +17,9 @@
 - [Section 9: Limitation of proceedings](sections/0009-limitation-of-proceedings.md)
 - [Section 10: Power of Administrator to distribute before limitation period has expired](sections/0010-power-of-administrator-to-distribute-before-limitation-period-has-expi.md) *(repealed)*
 - [Section 11: Evidence as to deceased's reasons for dispositions](sections/0011-evidence-as-to-deceased-s-reasons-for-dispositions.md)
-- [Section 11A: Duty of administrator to assist Court](sections/0011a-duty-of-administrator-to-assist-court.md)
+- [Section 11A: Duty of administrator to assist court](sections/0011a-duty-of-administrator-to-assist-court.md)
 - [Section 12: Variation of orders](sections/0012-variation-of-orders.md)
-- [Section 13: Certain benefits under the Social Security Act to be disregarded](sections/0013-certain-benefits-under-the-social-security-act-to-be-disregarded.md)
+- [Section 13: Certain benefits under the Social Security Act 1938 to be disregarded](sections/0013-certain-benefits-under-the-social-security-act-1938-to-be-disregarded.md)
 - [Section 14: Duty on estate](sections/0014-duty-on-estate.md) *(repealed)*
 - [Section 15: Right of appeal](sections/0015-right-of-appeal.md)
 - [Section 16: Repeals and savings](sections/0016-repeals-and-savings.md)
