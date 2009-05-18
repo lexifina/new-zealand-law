@@ -28,4 +28,4 @@
 
   - **(k)** a lawyer:
 
-- **(1)** a specialist assessor from whom the care recipient has sought a second opinion about the care recipient's condition.
+  - **(l)** a specialist assessor from whom the care recipient has sought a second opinion about the care recipient's condition.

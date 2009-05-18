@@ -10,6 +10,6 @@
 
   - **(b)** copies of any relevant reports from the specialist assessor who gave that certificate and other specialist assessors involved in the case.
 
-- **(4)** Despite subsection (1), if a care recipient's court order lasts for not more than 6 months, then the report under that subsection is due not later than 2 months after the date of that order.
+- **(4)** Despite subsection (1), if a care recipient's court order lasts for not more than 6 months, then the report under that subsection is due not later than 2 months after the date of that order.
 
 - **(5)** If the co-ordinator has applied, or is about to apply, to the court for the cancellation of a care recipient's compulsory care order, the co-ordinator is not required to present a report under subsection (1).

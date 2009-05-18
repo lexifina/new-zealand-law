@@ -6,7 +6,7 @@
 
   - **(b)** if that is the case, to assess the level of care that is required to manage the risk that the proposed care recipient's behaviour poses to the health and safety of the proposed care recipient or of others.
 
-- **(2)** Unless consultation is not practicable, the specialist assessor or 1 of the assessors involved in the assessment examination must consult with the following persons about the proposed care recipient's condition and background:
+- **(2)** Unless consultation is not practicable, the specialist assessor or one of the assessors involved in the assessment examination must consult with the following persons about the proposed care recipient's condition and background:
 
   - **(a)** the proposed care recipient's principal caregiver:
 

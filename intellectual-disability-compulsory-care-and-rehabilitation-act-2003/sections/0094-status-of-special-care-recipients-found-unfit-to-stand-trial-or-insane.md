@@ -2,7 +2,7 @@
 
 - **(1)** On the date that a direction is given under section 31 or section 33 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 or section 105 or section 106 of this Act that a person be held as a care recipient, the direction becomes, for the purposes of this Act, a compulsory care order made under section 45 that must be regarded as—
 
-  - **(a)** having been made on that date in respect of that person for a term of 6 months; and
+  - **(a)** having been made on that date in respect of that person for a term of 6 months; and
 
   - **(b)** requiring that person to receive secure care.
 

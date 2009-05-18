@@ -50,12 +50,12 @@
 
 ### Part 4: Compulsory care and rehabilitation of prisoners and former special patients
 
-> The heading to Part 4 was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prisoners for the word inmates. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+> Part 4 heading: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 
 
 #### Subpart 1: Assessment of prisoners and former special patients
 
-> The heading to Subpart 1 was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prisoners for the word inmates. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+> Subpart 1 heading: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 
 - [Section 29: Application for assessment of prisoner or former special patient](sections/0029-application-for-assessment-of-prisoner-or-former-special-patient.md)
 - [Section 30: Matters to be stated in application](sections/0030-matters-to-be-stated-in-application.md)
@@ -70,7 +70,7 @@
 
 #### Subpart 2: Compulsory care orders for prisoners and former special patients
 
-> The heading to Subpart 2 was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prisoners for the word inmates. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+> Subpart 2 heading: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 
 
 *Applications for compulsory care orders*
@@ -181,7 +181,7 @@
 - [Section 85: Extension of compulsory care order](sections/0085-extension-of-compulsory-care-order.md)
 - [Section 86: Co-ordinator may seek variation of compulsory care order](sections/0086-co-ordinator-may-seek-variation-of-compulsory-care-order.md)
 - [Section 87: Court may defer expiry of order if application for extension pending](sections/0087-court-may-defer-expiry-of-order-if-application-for-extension-pending.md)
-- [Section 88: Co-ordinator and Court to have regard to specialist assessor's certificate](sections/0088-co-ordinator-and-court-to-have-regard-to-specialist-assessor-s-certifi.md)
+- [Section 88: Co-ordinator and court to have regard to specialist assessor's certificate](sections/0088-co-ordinator-and-court-to-have-regard-to-specialist-assessor-s-certifi.md)
 
 #### Subpart 4: Status of certain special care recipients
 
@@ -268,13 +268,13 @@
 - [Section 121: Attendance at hearing by care recipient and person in support](sections/0121-attendance-at-hearing-by-care-recipient-and-person-in-support.md)
 - [Section 122: Excusing or excluding care recipient](sections/0122-excusing-or-excluding-care-recipient.md)
 - [Section 123: Representation of persons entitled to be heard, and special rights of care recipient](sections/0123-representation-of-persons-entitled-to-be-heard-and-special-rights-of-c.md)
-- [Section 124: Appointment by Court of lawyer to represent care recipient](sections/0124-appointment-by-court-of-lawyer-to-represent-care-recipient.md)
+- [Section 124: Appointment by court of lawyer to represent care recipient](sections/0124-appointment-by-court-of-lawyer-to-represent-care-recipient.md)
 - [Section 125: Court may call for report on care recipient](sections/0125-court-may-call-for-report-on-care-recipient.md)
 - [Section 126: Evidence on report](sections/0126-evidence-on-report.md)
 - [Section 127: Court not bound by rules of evidence](sections/0127-court-not-bound-by-rules-of-evidence.md)
-- [Section 128: Power of Court to call witnesses](sections/0128-power-of-court-to-call-witnesses.md)
+- [Section 128: Power of court to call witnesses](sections/0128-power-of-court-to-call-witnesses.md)
 - [Section 129: Proceedings not open to public](sections/0129-proceedings-not-open-to-public.md)
-- [Section 130: Restriction of publication of reports of proceedings](sections/0130-restriction-of-publication-of-reports-of-proceedings.md)
+- [Section 130: Publication of reports of proceedings](sections/0130-publication-of-reports-of-proceedings.md)
 - [Section 131: Court may dispense with hearing in certain circumstances](sections/0131-court-may-dispense-with-hearing-in-certain-circumstances.md)
 - [Section 132: Care recipient to be given copy of order](sections/0132-care-recipient-to-be-given-copy-of-order.md)
 

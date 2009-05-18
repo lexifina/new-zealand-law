@@ -1,6 +1,6 @@
 # Section 110: Meaning of care recipient who has escaped
 
-In sections 111 to 113, care recipient who has escaped means a care recipient—
+In sections 111 to 113, **care recipient who has escaped** means a care recipient—
 
 - **(a)** who has left the care recipient's facility without authority; or
 

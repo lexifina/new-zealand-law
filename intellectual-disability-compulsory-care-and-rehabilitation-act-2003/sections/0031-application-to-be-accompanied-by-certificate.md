@@ -4,7 +4,7 @@
 
   - **(a)** is a medical practitioner or a psychologist; and
 
-  - **(b)** has examined the person to be assessed within the 3 days immediately before the date of the application.
+  - **(b)** has examined the person to be assessed within the 3 days immediately before the date of the application.
 
 - **(2)** Every certificate given under subsection (1) must state—
 

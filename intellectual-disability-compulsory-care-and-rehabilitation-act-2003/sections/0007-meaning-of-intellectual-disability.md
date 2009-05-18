@@ -1,6 +1,6 @@
 # Section 7: Meaning of intellectual disability
 
-- **(1)** A person has an intellectual disability if the person has a permanent impairment that—
+- **(1)** A person has an **intellectual disability** if the person has a permanent impairment that—
 
   - **(a)** results in significantly sub-average general intelligence; and
 
@@ -36,6 +36,6 @@
 
   - **(i)** leisure and work.
 
-- **(5)** For the purposes of subsection (1)(c), the developmental period of a person generally finishes when the person turns 18 years.
+- **(5)** For the purposes of subsection (1)(c), the developmental period of a person generally finishes when the person turns 18 years.
 
 - **(6)** This section is subject to section 8.

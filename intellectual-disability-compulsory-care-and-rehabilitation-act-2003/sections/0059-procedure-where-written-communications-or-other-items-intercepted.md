@@ -6,9 +6,9 @@
 
   - **(b)** if the address of the sender is not known to the care manager, it must either be—
 
-  - **(i)** sent to the responsible district inspector; or
+    - **(i)** sent to the responsible district inspector; or
 
-  - **(ii)** produced to the responsible district inspector when he or she next visits the facility after the receipt of the communication or thing.
+    - **(ii)** produced to the responsible district inspector when he or she next visits the facility after the receipt of the communication or thing.
 
 - **(2)** If the care manager directs, under section 57, that a written communication or other item not be sent, the communication or item must either be—
 

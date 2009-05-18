@@ -1,6 +1,6 @@
 # Section 60: Seclusion
 
-- **(1)** For the purposes of this section, seclusion, in relation to a care recipient, means placing the care recipient without others in a room or other area that—
+- **(1)** For the purposes of this section, **seclusion**, in relation to a care recipient, means placing the care recipient without others in a room or other area that—
 
   - **(a)** provides a safe environment for the care recipient throughout the care recipient's stay in the room or area; but
 

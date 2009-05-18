@@ -36,10 +36,6 @@
 
   **guardian** includes a welfare guardian
 
-  **inmate**
-
-> inmate: this definition was repealed, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50). *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-
   **intellectual disability** has the meaning given to it by section 7
 
   **lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
@@ -54,15 +50,11 @@
 
   **prison** has the same meaning as in section 3(1) of the Corrections Act 2004
 
-> prison: this definition was substituted, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50). *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-
   **prisoner** means a person who is liable to be detained in a prison—
 
   - **(a)** under a sentence; or
 
   - **(b)** while awaiting or during the course of a hearing or trial before a court or while awaiting sentence by a court or pending the determination of an appeal to a court
-
-> prisoner: this definition was inserted, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50). *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
 
   **proposed care recipient** has the meaning given to it by section 6(4)
 
@@ -92,16 +84,21 @@
 
   **welfare guardian** has the same meaning as in section 2 of the Protection of Personal and Property Rights Act 1988
 
-  **without notice**, in relation to an application, has the same meaning as ex parte
+  **without notice**, in relation to an application, has the same meaning as *ex parte*
 
   **young person** has the same meaning as in section 2(1) of the Children, Young Persons, and Their Families Act 1989.
 
-- **(2)** If this section comes into force before the commencement of section 114(1) of the Health Practitioners Competence Assurance Act 2003, then, until that commencement, subsection (1) must be read as if, for the definitions of medical practitioner and psychologist, there were substituted the following definitions:
+- **(2)** If this section comes into force before the commencement of section 114(1) of the Health Practitioners Competence Assurance Act 2003, then, until that commencement, subsection (1) must be read as if, for the definitions of *medical practitioner* and *psychologist*, there were substituted the following definitions:
 
   **medical practitioner** means a medical practitioner registered under the Medical Practitioners Act 1995
 
-  **psychologist** means a psychologist registered under the Psychologists Act 1981.
+  **psychologist** means a psychologist registered under the Psychologists Act 1981
+
+  .
 
 ## History
 
-- Section 5(1) *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 5(1) *inmate*: repealed, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 5(1) *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 5(1) *prison*: substituted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 5(1) *prisoner*: inserted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

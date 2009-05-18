@@ -20,11 +20,10 @@
 
   - **(i)** the responsible district inspector:
 
-  - **(j)** any other person the Court considers should be entitled to appear and be heard because of that person's interest in the welfare of the care recipient.
+  - **(j)** any other person the court considers should be entitled to appear and be heard because of that person's interest in the welfare of the care recipient.
 
 - **(2)** Subsection (1)(a) is subject to sections 122 and 123.
 
 ## History
 
-- Subsection (1)(f) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the words a prisoner for the words an inmate. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (1)(f) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word control for the word custody in both places it appeared. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 117(1)(f): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

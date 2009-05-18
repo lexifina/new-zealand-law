@@ -4,5 +4,4 @@ If after examining, under section 41, a proposed care recipient the Judge is sat
 
 ## History
 
-- Section 42 was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word control for the word custody in both places it appeared. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Section 42 was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word manager for the word superintendent. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 42: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

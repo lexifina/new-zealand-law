@@ -4,7 +4,7 @@
 
   - **(a)** the Judge:
 
-  - **(b)** officers of the Court:
+  - **(b)** officers of the court:
 
   - **(c)** parties to the proceeding and their lawyers, any person entitled under this Act to appear at the hearing, and any other person nominated by the care recipient:
 
@@ -14,4 +14,4 @@
 
 - **(2)** A witness must leave the courtroom if asked to do so by the Judge.
 
-- **(3)** Nothing in this section limits any other power of the Court to hear proceedings in private or to exclude any person from the Court.
+- **(3)** Nothing in this section limits any other power of the court to hear proceedings in private or to exclude any person from the court.

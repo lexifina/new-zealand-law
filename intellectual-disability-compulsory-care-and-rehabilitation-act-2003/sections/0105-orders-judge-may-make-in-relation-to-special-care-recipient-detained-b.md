@@ -1,6 +1,6 @@
 # Section 105: Orders Judge may make in relation to special care recipient detained because unfit to stand trial
 
-- **(1)** This section applies to a person who is detained as a special care recipient because of an order under the Criminal Procedure (Mentally Impaired Persons) Act 2003, made following a finding that the person is unfit to stand trial (the accused).
+- **(1)** This section applies to a person who is detained as a special care recipient because of an order under the Criminal Procedure (Mentally Impaired Persons) Act 2003, made following a finding that the person is unfit to stand trial (the **accused**).
 
 - **(2)** After examining the accused under section 102(2), the Judge may,—
 

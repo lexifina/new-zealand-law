@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to a person who is detained as a special care recipient because of an order, made under the Criminal Procedure (Mentally Impaired Persons) Act 2003, following a finding that the person is unfit to stand trial.
 
-- **(2)** When a specialist assessor completes a certificate, under section 79, for a person to whom this section applies, the assessor must state in respect of the person 1 of the following opinions:
+- **(2)** When a specialist assessor completes a certificate, under section 79, for a person to whom this section applies, the assessor must state in respect of the person one of the following opinions:
 
   - **(a)** the person is no longer unfit to stand trial:
 

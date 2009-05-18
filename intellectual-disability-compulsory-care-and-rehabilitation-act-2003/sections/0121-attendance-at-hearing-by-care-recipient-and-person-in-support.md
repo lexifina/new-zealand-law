@@ -4,7 +4,7 @@
 
   - **(a)** in the case of an application for a compulsory care order, the Judge who examines the care recipient in accordance with section 41 certifies that it would be in the best interests of the care recipient to excuse the care recipient from attending the hearing; or
 
-  - **(b)** the care recipient is excused or excluded by the Court under section 122.
+  - **(b)** the care recipient is excused or excluded by the court under section 122.
 
 - **(2)** The care recipient may be supported at the hearing of an application by a person nominated by the care recipient or by the care recipient's guardian, principal caregiver, or support person.
 

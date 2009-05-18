@@ -36,6 +36,6 @@
 
 ## History
 
-- Subsection (1)(a) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the words a prisoner for the words an inmate. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsections (3)(b) and (5) were amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word manager for the word superintendent. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (5) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word control for the word custody in both places it appeared. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 39(1)(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 39(3)(b): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 39(5): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

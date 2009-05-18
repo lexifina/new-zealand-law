@@ -23,7 +23,7 @@
   Every care and rehabilitation plan must be preceded by a needs assessment of the person.
   Wherever possible, the assessment must involve consultation with the assessor or assessors who diagnosed the person's intellectual disability, and with the person's lawyer, and with members of the person's family or whanau and others who are close to the person.
 
-- **(4)** Part 4 provides for a change of regimes from that under the Penal Institutions Act 1954 or the Mental Health (Compulsory Assessment and Treatment) Act 1992 to the regime under this Act.
+- **(4)** Part 4 provides for a change of regimes from that under the Corrections Act 2004 or the Mental Health (Compulsory Assessment and Treatment) Act 1992 to the regime under this Act.
   This is an option for certain prison inmates with an intellectual disability and for certain patients under the Mental Health (Compulsory Assessment and Treatment) Act 1992 with an intellectual disability.
   If such a person is to receive care under this Act, the co-ordinator has to apply to the Family Court for a compulsory care order for the person.
   The Family Court may make such an order if satisfied that the person has an intellectual disability, and that he or she has been assessed under Part 4 as well as Part 3.
@@ -75,4 +75,5 @@
 
 ## History
 
-- Subsections (1) and (4) were amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the expression Corrections Act 2004 for the expression Penal Institutions Act 1954. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 4(1)(b): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 4(4): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

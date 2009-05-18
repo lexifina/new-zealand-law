@@ -52,4 +52,4 @@
 
 ## History
 
-- Subsection (2)(e) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the words a prisoner for the words an inmate. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 6(2)(e): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

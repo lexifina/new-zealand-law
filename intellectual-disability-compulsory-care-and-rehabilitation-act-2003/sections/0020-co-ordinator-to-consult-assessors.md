@@ -6,4 +6,4 @@
 
   - **(b)** the care manager of the care recipient.
 
-- **(2)** In this section, assessor includes a health assessor within the meaning of the Criminal Procedure (Mentally Impaired Persons) Act 2003.
+- **(2)** In this section, **assessor** includes a health assessor within the meaning of the Criminal Procedure (Mentally Impaired Persons) Act 2003.

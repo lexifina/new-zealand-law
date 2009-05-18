@@ -14,10 +14,6 @@
 
 ## History
 
-- Subsections (1) and (2) were amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the words the prisoner for the words the inmate. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (1) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word manager for the word superintendent. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (2) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the words a prisoner for the words an inmate. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (2) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the words legal custody under the Corrections Act 2004 for the words the legal custody of the superintendent concerned. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (2) was to be amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word manager for the word superintendent. However, this amendment appears to be redundant as the word superintendent was substituted by another amendment made by section 206, see above. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (3) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the words the prisoner for the words the inmate in both places they appeared. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (3) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word manager for the word superintendent. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 35(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 35(2): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 35(3): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
