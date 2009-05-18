@@ -39,7 +39,7 @@
 - [Section 22: Evidence](sections/0022-evidence.md)
 - [Section 23: Power of Court to call witnesses](sections/0023-power-of-court-to-call-witnesses.md)
 - [Section 24: Proceedings not open to public](sections/0024-proceedings-not-open-to-public.md)
-- [Section 25: Restriction of publication of reports of proceedings](sections/0025-restriction-of-publication-of-reports-of-proceedings.md)
+- [Section 25: Publication of reports of proceedings](sections/0025-publication-of-reports-of-proceedings.md)
 - [Section 26: Court may dispense with hearing in certain circumstances](sections/0026-court-may-dispense-with-hearing-in-certain-circumstances.md)
 - [Section 27: Court to consider patient's condition](sections/0027-court-to-consider-patient-s-condition.md)
 - [Section 28: Compulsory treatment orders](sections/0028-compulsory-treatment-orders.md)
