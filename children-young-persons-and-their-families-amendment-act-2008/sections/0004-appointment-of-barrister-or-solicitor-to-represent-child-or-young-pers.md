@@ -12,7 +12,7 @@
 
 - **(3)** Section 159 is amended by repealing subsection (3) and substituting the following subsection:
 
-  - **(3)** Although the proceedings in respect of which any barrister or solicitor was appointed under subsection (1)(a) have been disposed of, or that the appointment is no longer required for any other purpose specified under subsection (1)(b), the Court may, if it is satisfied that it is necessary or desirable in the interests of the child or young person to do so,—
+  - **(3)** Although the proceedings in respect of which any barrister or solicitor was appointed under subsection (1)﻿(a) have been disposed of, or that the appointment is no longer required for any other purpose specified under subsection (1)﻿(b), the Court may, if it is satisfied that it is necessary or desirable in the interests of the child or young person to do so,—
 
     - **(a)** extend the barrister’s or solicitor’s appointment for any specified purpose; or
 
