@@ -6,7 +6,7 @@
 
   - **(a)** apply (with or without modification) specified District Courts rules to proceedings in a Family Court, or proceedings of a particular kind or description in a Family Court:
 
-  - **(b)** prescribe the amount of any fees payable by or to any person in respect of proceedings in a Family Court:
+  - **(b)**
 
   - **(c)** prescribe the form and contents of documents:
 
@@ -57,6 +57,7 @@
 ## History
 
 - Section 16A was inserted, as from 13 September 2002, by section 5 Family Courts Amendment Act 2000 (2000 No 65). *See* clause 2 Family Courts Amendment Act Commencement Order 2002 (SR 2002/254).
+- Section 16A(2)(b): repealed, on 18 May 2009, by section 8 of the Family Courts Amendment Act 2008 (2008 No 78).
 - Section 16A(4)(b): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Subsection (4)(da) was inserted, as from 26 April 2005, by section 46 Civil Union Act 2004 (2004 No 102).
 - Subsection (4)(i) was amended, as from 1 July 2005, by section 151 Care of Children Act 2004 (2004 No 90) by substituting the expression Care of Children Act 2004 for the expression Guardianship Act 1968.
