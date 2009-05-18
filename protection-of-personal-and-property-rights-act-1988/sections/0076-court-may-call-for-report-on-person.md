@@ -1,8 +1,12 @@
 # Section 76: Court may call for report on person
 
-- **(1)** On an application for the exercise of the Court's jurisdiction under this Act, a Court may, if it is satisfied that it is necessary for the proper disposition of the application, request any person whom it considers qualified to do so to prepare a medical, psychiatric, psychological, or other report on the person in respect of whom the application is made.
+- **(1)** On an application for the exercise of the Court’s jurisdiction under this Act, a Court may, if it is satisfied that it is necessary for the proper disposition of the application,—
 
-- **(2)** In deciding whether or not to request a report under subsection (1) of this section, a Court may ascertain and have regard to the wishes of the parties and of the person in respect of whom the application is made.
+  - **(a)** request any person whom it considers qualified to do so to prepare a medical, psychiatric, psychological, or other report on the person in respect of whom the application is made; or
+
+  - **(b)** direct the Registrar of the Court to request any person whom the Registrar considers qualified to do so to prepare a medical, psychiatric, psychological, or other report on the person in respect of whom the application is made.
+
+- **(2)** In deciding whether or not to request a report or make a direction under subsection (1) of this section, a Court may ascertain and have regard to the wishes of the parties and of the person in respect of whom the application is made.
 
 - **(3)** A copy of any report obtained under this section shall be given by the Registrar of the Court to—
 
@@ -26,6 +30,8 @@
 
 ## History
 
+- Section 76(1): substituted, on 18 May 2009, by section 5(1) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
+- Section 76(2): amended, on 18 May 2009, by section 5(2) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
 - Subsection (5) was substituted, and subsection (5A) was inserted, as from 1 July 1994, by section 8 Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
 - The previous subsection (5)(b) was amended, as from 1 July 1995, by section 10(1) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words Bank Account operated by the Department for Courts for the words Bank Account.
 - Subsection (5)(b) was substituted, as from 3 June 1998, by section 3 Protection of Personal and Property Rights Amendment Act 1998 (1998 No 58). *See* section 5 of that Act as to the transitional provision relating to appeals from the Family Court to the High Court.

@@ -1,6 +1,6 @@
-# Section 65: Appointment of barrister or solicitor by Court
+# Section 65: Appointment of barrister or solicitor by Court or Registrar
 
-- **(1)** On an application for the exercise of the Court's jurisdiction under this Act, a Court shall appoint a barrister or solicitor to represent the person in respect of whom the application is made, unless the Court is satisfied that the person has retained or will retain a barrister or solicitor.
+- **(1)** On an application for the exercise of the Court's jurisdiction under this Act, a Court or the Registrar of a Court must appoint a barrister or solicitor to represent the person in respect of whom the application is made, unless the Court or the Registrar is satisfied that the person has retained or will retain a barrister or solicitor.
 
 - **(2)** So far as may be practicable, it shall be the duty of the barrister or solicitor appointed under subsection (1) of this section to—
 
@@ -12,7 +12,7 @@
 
     - **(ii)** Enables or encourages the person in respect of whom the application is made to develop and exercise such capacity or competence that the person may have to the greatest extent possible.
 
-- **(3)** Without limiting anything in the preceding provisions of this section, in respect of any application for the exercise of the Court's jurisdiction under this Act, a Court may appoint a barrister or solicitor to assist the Court.
+- **(3)** Without limiting anything in the preceding provisions of this section, in respect of any application for the exercise of the Court's jurisdiction under this Act, a Court may appoint , or direct the Registrar of the Court to appoint, a barrister or solicitor to assist the Court.
 
 - **(4)** A barrister or solicitor appointed under this section may call any person as a witness in the proceedings, and may cross-examine witnesses called by any party to the proceedings or by the person in respect of whom the application is made or by the Court.
 
@@ -30,6 +30,10 @@
 
 ## History
 
+- Section 65 heading: amended, on 18 May 2009, by section 4(1) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
+- Section 65(1): amended, on 18 May 2009, by section 4(2)(a) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
+- Section 65(1): amended, on 18 May 2009, by section 4(2)(b) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
+- Section 65(3): amended, on 18 May 2009, by section 4(3) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
 - The original subsection (5) was amended, as from 1 July 1989, by section 86(1) Public Finance Act 1989 (1989 No 44) by substituting the word public for the words the Consolidated Account from.
 - Subsection (5) was substituted, as from 1 July 1994, by section 7 Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
 - The previous subsection (5)(b) was amended, as from 1 July 1995, by section 10(1) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words Bank Account operated by the Department for Courts for the words Bank Account.

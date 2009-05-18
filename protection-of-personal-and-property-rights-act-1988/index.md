@@ -88,7 +88,7 @@
 
 - [Section 63: Service of copy of application required](sections/0063-service-of-copy-of-application-required.md)
 - [Section 64: Applications may be joined, etc](sections/0064-applications-may-be-joined-etc.md)
-- [Section 65: Appointment of barrister or solicitor by Court](sections/0065-appointment-of-barrister-or-solicitor-by-court.md)
+- [Section 65: Appointment of barrister or solicitor by Court or Registrar](sections/0065-appointment-of-barrister-or-solicitor-by-court-or-registrar.md)
 
 *Pre-hearing conferences*
 
@@ -108,8 +108,8 @@
 - [Section 76: Court may call for report on person](sections/0076-court-may-call-for-report-on-person.md)
 - [Section 77: Evidence](sections/0077-evidence.md)
 - [Section 78: Power of Court to call witnesses](sections/0078-power-of-court-to-call-witnesses.md)
-- [Section 79: Proceedings not open to public](sections/0079-proceedings-not-open-to-public.md)
-- [Section 80: Restriction of publication of reports of proceedings](sections/0080-restriction-of-publication-of-reports-of-proceedings.md)
+- [Section 79: Attendance at hearings](sections/0079-attendance-at-hearings.md)
+- [Section 80: Publication of reports of proceedings](sections/0080-publication-of-reports-of-proceedings.md)
 - [Section 81: Costs](sections/0081-costs.md)
 
 ### Part 7: Appeals and reviews
