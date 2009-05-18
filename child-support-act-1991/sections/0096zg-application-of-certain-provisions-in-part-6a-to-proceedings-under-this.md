@@ -8,4 +8,4 @@ The following provisions of Part 6A apply to proceedings under this Part, with n
 
 ## History
 
-- Part 6B (comprising sections 96Q to 96ZG) was inserted, as from 26 September 2006, by section 24 Child Support Amendment Act 2006 (2006 No 42). *See* sections 46 to 49 of that Act as to the transitional provisions.
+- Section 96ZG: inserted, on 26 September 2006, by section 24 of the Child Support Amendment Act 2006 (2006 No 42).

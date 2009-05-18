@@ -1,13 +1,13 @@
 # Section 96M: Effect of pending applications
 
-Subject to section 96N of this Act, the fact that an application is made by any person under this Part of this Act does not suspend, interfere with, or affect—
+Subject to section 96N, the fact that an application is made by any person under this Part does not suspend, interfere with, or affect—
 
-- **(a)** Any formula assessment made in relation to the person; or
+- **(a)** any formula assessment made in relation to the person; or
 
-- **(b)** The obligation to pay child support; or
+- **(b)** the obligation to pay child support; or
 
-- **(c)** The right of the Commissioner to receive and recover child support.
+- **(c)** the right of the Commissioner to receive and recover child support.
 
 ## History
 
-- Part 6A, comprising sections 96A to 96P was inserted, as from 1 July 1994, by section 5 Child Support Amendment Act 1994 (1994 No 74).
+- Section 96M: inserted (with effect on 1 July 1994), on 15 July 1994, by section 5(1) of the Child Support Amendment Act 1994 (1994 No 74).

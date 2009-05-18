@@ -16,11 +16,11 @@
 
 - **(2)** Section 105(4) to (6) applies to the Commissioner in the exercise of his or her powers under this section as if—
 
-  - **(a)** any reference in those subsections to the Court were a reference to the Commissioner; and
+  - **(a)** any reference in those subsections to the court were a reference to the Commissioner; and
 
   - **(b)** any reference in those subsections to an order were a reference to a determination under this section.
 
-- **(3)** The Commissioner may make as a determination under this section any decision that the Court could make as an order under section 106(1), and the following provisions apply, with necessary modifications, as if a determination under this section were an order:
+- **(3)** The Commissioner may make as a determination under this section any decision that the court could make as an order under section 106(1), and the following provisions apply, with necessary modifications, as if a determination under this section were an order:
 
   - **(a)** section 98 (which sets the minimum liability in respect of child support):
 
@@ -32,4 +32,4 @@
 
 ## History
 
-- Part 5A (comprising sections 89A to 89ZE) was inserted, as from 26 September 2006, by section 17(1) Child Support Amendment Act 2006 (2006 No 42). *See* section 17(2) and 17(3) of that Act as to the application of this amendment, and sections 46 to 49 of that Act as to the transitional provisions.
+- Section 89N: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).

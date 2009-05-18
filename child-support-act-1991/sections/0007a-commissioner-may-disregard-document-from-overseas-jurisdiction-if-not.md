@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 7A was inserted, as from 26 September 2006, by section 6(1) Child Support Amendment Act 2006 (2006 No 42). *See* section 6(2) of that Act as to its application to documents provided to the Commissioner, and sections 46 to 49 of that Act as to the transitional provisions.
+- Section 7A: inserted, on 26 September 2006, by section 6(1) of the Child Support Amendment Act 2006 (2006 No 42).

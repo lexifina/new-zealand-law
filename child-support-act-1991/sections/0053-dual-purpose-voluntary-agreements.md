@@ -1,10 +1,10 @@
 # Section 53: Dual-purpose voluntary agreements
 
-- **(1)** If more than one voluntary agreement is made in the same document—
+- **(1)** If more than 1 voluntary agreement is made in the same document—
 
-  - **(a)** In respect of the maintenance of one or more qualifying children or parties to the agreement:
+  - **(a)** in respect of the maintenance of 1 or more qualifying children or parties to the agreement:
 
-  - **(b)** Requiring payments by 2 or more parties to the agreement,—
+  - **(b)** requiring payments by 2 or more parties to the agreement,—
 
   the document may be treated as if it contained a separate agreement made for each payee by each payer.
 

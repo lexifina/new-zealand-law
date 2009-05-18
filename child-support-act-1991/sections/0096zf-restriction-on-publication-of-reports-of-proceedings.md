@@ -1,0 +1,27 @@
+# Section 96ZF: Restriction on publication of reports of proceedings
+
+- **(1)** No person may, without the leave of the Commissioner or a Family Court, publish a report of any proceedings under this Part.
+
+- **(2)** The Commissioner or a Family Court may grant leave under subsection (1) with or without conditions.
+
+- **(3)** Every person who contravenes subsection (1) commits an offence against this Act and is liable on summary conviction,—
+
+  - **(a)** in the case of an individual, to imprisonment for a term not exceeding 3 months, or to a fine not exceeding $2,000:
+
+  - **(b)** in the case of a body corporate, to a fine not exceeding $10,000.
+
+- **(4)** Nothing in this section applies to the publication of any report in any publication that—
+
+  - **(a)** is of a bona fide professional or technical nature; and
+
+  - **(b)** is intended for circulation among members of the legal profession, employees of the Crown, relationship counsellors, mediators, or social workers.
+
+- **(5)** Nothing in section 81 of the Tax Administration Act 1994 prevents the publication of a report of any proceedings under this Part—
+
+  - **(a)** with the leave of the Commissioner or a Family Court; or
+
+  - **(b)** in accordance with subsection (4).
+
+## History
+
+- Section 96ZF: substituted, on 18 May 2009, by section 6 of the Child Support Amendment Act 2008 (2008 No 75).

@@ -6,22 +6,22 @@
 
 - **(3)** Without limiting the generality of subsection (2), those modifications include modifications so that—
 
-  - **(a)** References to **taxable income** include references to taxable income derived outside New Zealand:
+  - **(a)** references to taxable income include references to taxable income derived outside New Zealand:
 
-  - **(b)** References to **tax year** and **relevant tax year** are references to income periods of the relevant country that most appropriately correspond to the equivalent New Zealand periods:
+  - **(b)** references to tax year and relevant tax year are references to income periods of the relevant country that most appropriately correspond to the equivalent New Zealand periods:
 
   - **(c)**
 
-  - **(d)** Section 38 applies in respect of assessments and amended assessments of taxable income that are made by the Government of the relevant country as if made by the Commissioner, if the Commissioner has information as to the assessment or amended assessment:
+  - **(d)** section 38 applies in respect of assessments and amended assessments of taxable income that are made by the government of the relevant country as if made by the Commissioner, if the Commissioner has information as to the assessment or amended assessment:
 
-  - **(e)** Section 40 allows for elections to estimate taxable income by a liable parent outside New Zealand:
+  - **(e)** section 40 allows for elections to estimate taxable income by a liable parent outside New Zealand:
 
-  - **(f)** Section 44 allows for reconciliations of estimated and actual taxable income derived by a liable parent outside New Zealand:
+  - **(f)** section 44 allows for reconciliations of estimated and actual taxable income derived by a liable parent outside New Zealand:
 
-  - **(g)** Section 81 enables the Commissioner to require the liable parent to supply a return or estimate of the parent's overseas taxable income.
+  - **(g)** section 81 enables the Commissioner to require the liable parent to supply a return or estimate of the parent's overseas taxable income.
 
 ## History
 
-- Section 39A was inserted, as from 24 July 1999, by section 8 Child Support Amendment Act 1999 (1999 No 81).
-- Subsection (3)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year in both places they appear.
-- Subsection (3)(c) was repealed, by section 262(1) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) with application as from the 2002-03 income year.
+- Section 39A: inserted, on 24 July 1999, by section 8 of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 39A(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 39A(3)(c): repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by section 262(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

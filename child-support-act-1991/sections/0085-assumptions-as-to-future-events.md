@@ -4,4 +4,4 @@ In assessing the annual rate at which child support or domestic maintenance is p
 
 ## History
 
-- Section 85 was amended, as from 26 April 2005, by section 3 Child Support Amendment Act 2005 (2005 No 6) by substituting the words domestic maintenance for the words spousal maintenance.
+- Section 85: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).

@@ -2,10 +2,10 @@
 
 - **(1)** All money received by the Commissioner—
 
-  - **(a)** Pursuant to an order of the Court made under section 109 of this Act; or
+  - **(a)** pursuant to an order of the court made under section 109; or
 
-  - **(b)** Pursuant to an order to which Part 4 of this Act applies that provides for payments towards the support of a child,—
+  - **(b)** pursuant to an order to which Part 4 applies that provides for payments towards the support of a child,—
 
-  shall be paid to the qualifying custodian in accordance with this Part of this Act.
+  shall be paid to the qualifying custodian in accordance with this Part.
 
-- **(2)** Any such money shall not be taken into account under section 142 or section 143 of this Act.
+- **(2)** Any such money shall not be taken into account under section 142 or section 143.

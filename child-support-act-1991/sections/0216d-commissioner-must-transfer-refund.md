@@ -18,4 +18,4 @@
 
 ## History
 
-- Sections 216B to 216D were inserted, as from 26 September 2006, by section 42(1) Child Support Amendment Act 2006 (2006 No 42). *See* section 42(2) of that Act as to this amendment applying to amounts to be refunded on and after 26 September 2006. See sections 46 to 49 of that Act as to the transitional provisions.
+- Section 216D: inserted, on 26 September 2006, by section 42(1) of the Child Support Amendment Act 2006 (2006 No 42).

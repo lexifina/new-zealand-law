@@ -4,4 +4,4 @@ A parent who wishes to pay child support under a formula assessment may apply fo
 
 ## History
 
-- Section 10 was amended, as from 26 April 2005, by section 3 Child Support Amendment Act 2005 (2005 No 6) by substituting the words in a marriage, civil union or de facto relationship for the words as the legal spouse of that person or in a relationship in the nature of marriage.
+- Section 10: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).

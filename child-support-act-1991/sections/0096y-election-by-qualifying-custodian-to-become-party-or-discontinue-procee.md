@@ -6,7 +6,7 @@
 
   - **(a)** if he or she is not in receipt of a social security benefit, elect that the Commissioner discontinue proceedings under this Part in relation to formula assessment of child support that will become payable; and
 
-  - **(b)** if he or she was not in receipt of a social security benefit when child support was payable in relation to a particular period under a formula assessment, elect that the Commissioner discontinue proceedings under this Part in relation to formula assessment. of child support payable in relation to that period.
+  - **(b)** if he or she was not in receipt of a social security benefit when child support was payable in relation to a particular period under a formula assessment, elect that the Commissioner discontinue proceedings under this Part in relation to formula assessment of child support payable in relation to that period.
 
 - **(3)** If a qualifying custodian makes an election under subsection (1) or (2), the election must be—
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Part 6B (comprising sections 96Q to 96ZG) was inserted, as from 26 September 2006, by section 24 Child Support Amendment Act 2006 (2006 No 42). *See* sections 46 to 49 of that Act as to the transitional provisions.
+- Section 96Y: inserted, on 26 September 2006, by section 24 of the Child Support Amendment Act 2006 (2006 No 42).

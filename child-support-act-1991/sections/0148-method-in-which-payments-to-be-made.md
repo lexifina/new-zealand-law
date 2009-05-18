@@ -4,4 +4,4 @@ Any payment to be made to a payee under this section by the Commissioner shall, 
 
 ## History
 
-- Section 148 was amended, as from 24 July 1999, by section 27 Child Support Amendment Act 1999 (1999 No 81) by substituting the word nominated for the word held.
+- Section 148: amended, on 24 July 1999, by section 27 of the Child Support Amendment Act 1999 (1999 No 81).

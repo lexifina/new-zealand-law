@@ -4,4 +4,4 @@ An assessment of child support or domestic maintenance is to relate to all or pa
 
 ## History
 
-- Section 79 was amended, as from 26 April 2005, by section 3 Child Support Amendment Act 2005 (2005 No 6) by substituting the words domestic maintenance for the words spousal maintenance.
+- Section 79: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).

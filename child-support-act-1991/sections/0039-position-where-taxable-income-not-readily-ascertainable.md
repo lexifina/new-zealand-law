@@ -2,21 +2,21 @@
 
 - **(1)** Where—
 
-  - **(a)** The Commissioner is unable to readily ascertain a person's taxable income for the last relevant tax year; and
+  - **(a)** the Commissioner is unable to readily ascertain a person's taxable income for the last relevant tax year; and
 
-  - **(b)** The Commissioner has requested or required that person—
+  - **(b)** the Commissioner has requested or required that person—
 
-    - **(i)** To supply a return of income for the last relevant tax year; or
+    - **(i)** to supply a return of income for the last relevant tax year; or
 
-    - **(ii)** To supply an estimate of income for the last relevant tax year; or
+    - **(ii)** to supply an estimate of income for the last relevant tax year; or
 
-    - **(iii)** To supply an estimate of the income expected to be derived in the child support year; or
+    - **(iii)** to supply an estimate of the income expected to be derived in the child support year; or
 
-    - **(iv)** To give information (whether orally or in writing), or to produce a document,—
+    - **(iv)** to give information (whether orally or in writing), or to produce a document,—
 
     (whether the requirement was made under this Act, or under the Income Tax Act 1976 or the Tax Administration Act 1994 or otherwise) for the purposes of ascertaining that taxable income; and
 
-  - **(c)** The person has refused or failed to comply with the request or requirement,—
+  - **(c)** the person has refused or failed to comply with the request or requirement,—
 
   the Commissioner may, in making a formula assessment, estimate the taxable income derived by that person in the last relevant tax year.
 
@@ -24,16 +24,22 @@
 
 - **(3)** If—
 
-  - **(a)** The Commissioner has applied subsection (1) of this section in making a formula assessment; and
+  - **(a)** the Commissioner has applied subsection (1) in making a formula assessment; and
 
-  - **(b)** The Commissioner subsequently ascertains the person's taxable income for the last relevant tax year (whether or not an assessment has been made under the Income Tax Act 1976 or the Tax Administration Act 1994 in respect of that year),—
+  - **(b)** the Commissioner subsequently ascertains the person's taxable income for the last relevant tax year (whether or not an assessment has been made under the Income Tax Act 1976 or the Tax Administration Act 1994 in respect of that year),—
 
   the Commissioner shall, as soon as practicable, amend the formula assessment on the basis that the person's taxable income for the last relevant tax year is, and has always been, the subsequently ascertained taxable income.
 
 ## History
 
-- Section 39 was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year wherever they appear.
-- Subsection (1)(b) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by inserting the words or the Tax Administration Act 1994.
-- Subsection (2) was amended by section 7 Child Support Amendment Act 1999 (1999 No 81) by substituting the words the most recent income year for the words that last relevant income year with application to child support payable as from the child support year commencing on 1 April 2001.
-- Subsection (2) was amended by section 4 Child Support Amendment Act 2001 (2001 No 90) by substituting the expression 2.5 times for the word twice, with application to child support payable as from the child support year commencing on 1 April 2002.
-- Subsection (3)(b) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by inserting the words or the Tax Administration Act 1994.
+- Section 39(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 39(1)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 39(1)(b): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 39(1)(b)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 39(1)(b)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 39(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 39(2): amended, on 7 November 2001, by section 4(4) of the Child Support Amendment Act 2001 (2001 No 90).
+- Section 39(2): amended, on 24 July 1999, by section 7(1) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 39(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 39(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 39(3)(b): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).

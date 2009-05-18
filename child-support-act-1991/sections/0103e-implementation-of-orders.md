@@ -16,4 +16,4 @@
 
 ## History
 
-- Sections 103A to 103E were inserted, as from 26 September 2006, by section 25 Child Support Amendment Act 2006 (2006 No 42). *See* sections 46 to 49 of that Act as to the transitional provisions.
+- Section 103E: inserted, on 26 September 2006, by section 25 of the Child Support Amendment Act 2006 (2006 No 42).

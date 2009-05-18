@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 152A was inserted, as from 26 September 2006, by section 35 Child Support Amendment Act 2006 (2006 No 42). *See* sections 46 to 49 of that Act as to the transitional provisions.
+- Section 152A: inserted, on 26 September 2006, by section 35 of the Child Support Amendment Act 2006 (2006 No 42).

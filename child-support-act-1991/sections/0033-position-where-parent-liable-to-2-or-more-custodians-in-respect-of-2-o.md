@@ -2,18 +2,13 @@
 
 Where—
 
-- **(a)** A parent has 2 or more qualifying children; and
+- **(a)** a parent has 2 or more qualifying children; and
 
-- **(b)** Two or more eligible custodians have the ongoing daily care of any one or more of the children; and
+- **(b)** 2 or more eligible custodians have the ongoing daily care of any 1 or more of the children; and
 
-- **(c)** The parent is liable to pay child support to both or all of the custodians under a formula assessment,—
+- **(c)** the parent is liable to pay child support to both or all of the custodians under a formula assessment,—
 
-the annual rate of child support payable by the liable parent in relation to any one of those eligible custodians under a formula assessment shall be the amount calculated in accordance with section 29 of this Act multiplied by the factor calculated using the following formula:
-
-|  | n |  |
-| --- | --- | --- |
-|  | — |  |
-|  | t |  |
+the annual rate of child support payable by the liable parent in relation to any one of those eligible custodians under a formula assessment shall be the amount calculated in accordance with section 29 multiplied by the factor calculated using the following formula:
 
 where—
 

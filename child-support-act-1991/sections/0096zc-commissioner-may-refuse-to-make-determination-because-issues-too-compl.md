@@ -4,8 +4,8 @@
 
 - **(2)** The Commissioner must give the qualifying custodian and the liable parent the reasons, in writing, for refusing to make the determination.
 
-- **(3)** The Commissioner may recommend that the qualifying custodian make an application to the Court for an order under section 104.
+- **(3)** The Commissioner may recommend that the qualifying custodian make an application to the court for an order under section 104.
 
 ## History
 
-- Part 6B (comprising sections 96Q to 96ZG) was inserted, as from 26 September 2006, by section 24 Child Support Amendment Act 2006 (2006 No 42). *See* sections 46 to 49 of that Act as to the transitional provisions.
+- Section 96ZC: inserted, on 26 September 2006, by section 24 of the Child Support Amendment Act 2006 (2006 No 42).

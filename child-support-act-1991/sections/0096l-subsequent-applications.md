@@ -18,7 +18,7 @@
 
   - **(a)** the current application and any accompanying documentation; and
 
-  - **(b)** any matter taken into account by the Commissioner or the Court in the course of considering the previous application, determination, or appeal.
+  - **(b)** any matter taken into account by the Commissioner or the court in the course of considering the previous application, determination, or appeal.
 
 - **(4)** The Commissioner is required to take into account the matters specified in subsection (3) only to the extent that the Commissioner has knowledge of those matters.
 
@@ -28,5 +28,4 @@
 
 ## History
 
-- Part 6A, comprising sections 96A to 96P was inserted, as from 1 July 1994, by section 5 Child Support Amendment Act 1994 (1994 No 74).
-- Section 96L was substituted, as from 26 September 2006, by section 23 Child Support Amendment Act 2006 (2006 No 42). *See* sections 46 to 49 of that Act as to the transitional provisions.
+- Section 96L: substituted, on 26 September 2006, by section 23 of the Child Support Amendment Act 2006 (2006 No 42).

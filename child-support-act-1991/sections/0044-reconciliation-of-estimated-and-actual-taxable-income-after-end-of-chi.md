@@ -4,9 +4,9 @@
 
 - **(1A)** The person's child support income amount that is to be used in a formula assessment for that child support year is to be taken to be, and always to have been, the lesser of—
 
-  - **(a)** The amount of the taxable income derived by that person in that child support year; or
+  - **(a)** the amount of the taxable income derived by that person in that child support year; or
 
-  - **(b)** The child support income amount that would have been used for the purposes of a formula assessment for that child support year if the person had not made any election under section 40.
+  - **(b)** the child support income amount that would have been used for the purposes of a formula assessment for that child support year if the person had not made any election under section 40.
 
 - **(2)** Subsections (1) and (1A) have effect subject to any applicable income amount order.
 
@@ -14,12 +14,10 @@
 
 ## History
 
-- Section 44(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by inserting the words or the Tax Administration Act 1994 (other than section 106).
-- Subsection (1) was substituted by section 14(1) Child Support Amendment Act 1999 (1999 No 81) with application to child support payable as from the child support year commencing on 1 April 2000.
-- Subsection (1) was amended, by section 263(1)(a) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by omitting the words the Commissioner makes, with application as from the 2002-03 income year.
-- Subsection (1) was amended, by section 263(1)(b) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by inserting, after the word applied), the words has been made, with application as from the 2002-03 income year.
-- Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-- Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year in both places they appear.
-- Subsection (1A) was inserted, by section 14(1) Child Support Amendment Act 1999 (1999 No 81) with application to child support payable as from the child support year commencing on 1 April 2000.
-- Subsection (2) was amended, by section 14(2) Child Support Amendment Act 1999 (1999 No 81) by substituting the words Subsections (1) and (1A) have for the words Subsection (1) of this section has with application to child support payable as from the child support year commencing on 1 April 2000.
+- Section 44(1): substituted, on 24 July 1999, by section 14(1) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 44(1): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 44(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 44(1): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 263(1)(a) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 44(1): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 263(1)(b) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 44(1A): inserted, on 24 July 1999, by section 14(1) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 44(2): amended, on 24 July 1999, by section 14(2) of the Child Support Amendment Act 1999 (1999 No 81).

@@ -6,6 +6,6 @@
 
 - **(3)** In determining whether an application is properly made, the Commissioner—
 
-  - **(a)** May act on the basis of the application and the documents accompanying the application and any other information in the Commissioner's possession; and
+  - **(a)** may act on the basis of the application and the documents accompanying the application and any other information in the Commissioner's possession; and
 
-  - **(b)** Is not required to conduct any enquiries or investigations into the matter.
+  - **(b)** is not required to conduct any enquiries or investigations into the matter.

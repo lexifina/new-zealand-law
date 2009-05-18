@@ -1,6 +1,6 @@
 # Section 96ZB: Determinations that may be made
 
-- **(1)** The Commissioner may make as a determination under this Part any decision that the Court could make as an order under section 106(1), and the following provisions apply, with necessary modifications, as if a determination were an order:
+- **(1)** The Commissioner may make as a determination under this Part any decision that the court could make as an order under section 106(1), and the following provisions apply, with necessary modifications, as if a determination were an order:
 
   - **(a)** section 98 (which sets the minimum liability in respect of child support):
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Part 6B (comprising sections 96Q to 96ZG) was inserted, as from 26 September 2006, by section 24 Child Support Amendment Act 2006 (2006 No 42). *See* sections 46 to 49 of that Act as to the transitional provisions.
+- Section 96ZB: inserted, on 26 September 2006, by section 24 of the Child Support Amendment Act 2006 (2006 No 42).

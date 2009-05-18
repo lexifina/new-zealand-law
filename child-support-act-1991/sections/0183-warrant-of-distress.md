@@ -8,11 +8,11 @@
 
 - **(4)** For the purpose of executing any warrant of distress, the bailiff executing it may at any time enter on any premises, by force if necessary, if the bailiff has reasonable cause to believe that the property in respect of which it is issued is on those premises:
 
-  Provided that if any person in actual occupation of the premises requires the bailiff to produce evidence of his or her authority, the bailiff executing the warrant shall produce the warrant before entering on the premises.
+  provided that if any person in actual occupation of the premises requires the bailiff to produce evidence of his or her authority, the bailiff executing the warrant shall produce the warrant before entering on the premises.
 
 - **(5)** Where a person against whom a warrant of distress is issued pays or tenders to the bailiff executing the warrant the sum or sums therein mentioned together with the expenses of the distress up to the time of the payment or tender, the warrant shall be deemed to be satisfied.
 
-- **(6)** Where goods have been seized under a warrant of distress and some third person claims to be entitled to the goods either as owner under a hire purchase agreement or under a bill of sale or otherwise by way of security for a debt, a Court presided over by a Family Court Judge or District Court Judge may order a sale of the whole or part of the goods upon such terms as to payment of the whole or part of the secured debt or otherwise as the Court thinks fit, and may direct the application of the proceeds of the sale in such manner and upon such terms as it deems just.
+- **(6)** Where goods have been seized under a warrant of distress and some third person claims to be entitled to the goods either as owner under a hire purchase agreement or under a bill of sale or otherwise by way of security for a debt, a court presided over by a Family Court Judge or District Court Judge may order a sale of the whole or part of the goods upon such terms as to payment of the whole or part of the secured debt or otherwise as the court thinks fit, and may direct the application of the proceeds of the sale in such manner and upon such terms as it deems just.
 
 - **(7)** The surplus of the sale, if any, shall be handed by the bailiff to the Registrar, who shall pay the amount to the person against whom the warrant of distress is issued.
 

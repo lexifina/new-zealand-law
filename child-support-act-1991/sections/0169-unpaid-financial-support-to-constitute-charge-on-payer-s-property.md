@@ -1,14 +1,14 @@
 # Section 169: Unpaid financial support to constitute charge on payer's property
 
-- **(1)** Where a payer fails wholly or in part to make any deduction in accordance with that payer's obligations under this Part of this Act, or is liable to pay any sum to the Commissioner under this Part of this Act or the Tax Administration Act 1994, an amount equal to the total for the time being unpaid to the Commissioner in respect of that deduction or that sum (including any interest or penalty), and in respect of any judgment obtained therefor (including any costs, fees, or expenses included in the judgment or otherwise payable by the payer to the Commissioner in respect thereof) shall be a charge on all the real and personal property of the payer.
+- **(1)** Where a payer fails wholly or in part to make any deduction in accordance with that payer's obligations under this Part, or is liable to pay any sum to the Commissioner under this Part or the Tax Administration Act 1994, an amount equal to the total for the time being unpaid to the Commissioner in respect of that deduction or that sum (including any interest or penalty), and in respect of any judgment obtained therefor (including any costs, fees, or expenses included in the judgment or otherwise payable by the payer to the Commissioner in respect thereof) shall be a charge on all the real and personal property of the payer.
 
 - **(2)** Nothing in this section shall apply to a failure by a bank to make a deduction from a bank account.
 
 - **(3)** Every charge created by this section shall be subject to any mortgage, charge, or encumbrance that exists at the time of the creation of the charge and that either—
 
-  - **(a)** Has been registered under any registration Act to which the property is subject; or
+  - **(a)** has been registered under any registration Act to which the property is subject; or
 
-  - **(b)** That is valid and effectual under the Personal Property Securities Act 1999 without registration thereof,—
+  - **(b)** that is valid and effectual under the Personal Property Securities Act 1999 without registration thereof,—
 
   but, subject to this section, shall have priority over all other mortgages, charges, or encumbrances.
   Notwithstanding anything in any other Act, if any property subject to the charge created by this section is also subject to a charge created by that other Act, the charges shall rank equally with each other unless by virtue of that Act the charge created thereby would be deferred to the charge created by this section.
@@ -39,18 +39,18 @@
 
 - **(11)** Every such vesting order shall have the same effect as if all persons entitled to the property had been free from all disability and had duly executed all proper conveyances, transfers, and assignments of the property for such estate or interest as is specified in the order; and in the case of land which is subject to the Land Transfer Act 1952 the purchaser's title thereto shall be registered accordingly.
 
-- **(12)** This section shall apply subject to section 167 of this Act.
+- **(12)** This section shall apply subject to section 167.
 
 ## History
 
-- Subsection (1) was amended by section 3(a) Child Support Amendment Act 1996 (1996 No 65) by inserting the words or the Tax Administration Act 1994 with application to obligations, liabilities, and rights as from 1 April 1997.
-- Subsection (1) was amended by section 3(b) Child Support Amendment Act 1996 (1996 No 65) by substituting the words (including any interest or penalty) for the words (including any penalty) with application to obligations, liabilities, and rights as from 1 April 1997.
-- Subsection (3)(b) was amended, as from 1 May 2002, by section 191(1) Personal Property Securities Act 1999 (1999 No 126) by substituting the words the Personal Property Securities Act 1999 for the words section 57 of the Chattels Transfer Act 1924. *See* also Part 12 of that Act for transitional provisions.
-- Subsection (4) was substituted, as from 25 November 2003, by section 3 Child Support Amendment Act (No 2) 2003 (2003 No 125).
-- Subsection (4B) was inserted, as from 25 November 2003, by section 3 Child Support Amendment Act (No 2) 2003 (2003 No 125).
-- Subsection (5) was substituted, as from 1 May 2002, by section 191(1) Personal Property Securities Act 1999 (1999 No 126). *See* also Part 12 of that Act for transitional provisions.
-- Subsections (5) and (6) were substituted, as from 25 November 2003, by section 3 Child Support Amendment Act (No 2) 2003 (2003 No 125).
-- Subsection (6B) was inserted, as from 25 November 2003, by section 3 Child Support Amendment Act (No 2) 2003 (2003 No 125).
-- Subsection (7) was substituted, as from 25 November 2003, by section 3 Child Support Amendment Act (No 2) 2003 (2003 No 125).
-- Subsection (7B) was inserted, as from 25 November 2003, by section 3 Child Support Amendment Act (No 2) 2003 (2003 No 125).
-- Subsection (11) was amended, as from 20 May 1999, by section 7 Stamp Duty Abolition Act 1999 (1999 No 61) by omitting the words , and the order shall be subject to stamp duty accordingly.
+- Section 169(1): amended, on 26 July 1996, by section 3(a) of the Child Support Amendment Act 1996 (1996 No 65).
+- Section 169(1): amended, on 26 July 1996, by section 3(b) of the Child Support Amendment Act 1996 (1996 No 65).
+- Section 169(3)(b): amended, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 169(4): substituted, on 25 November 2003, by section 3 of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
+- Section 169(4B): inserted, on 25 November 2003, by section 3 of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
+- Section 169(5): substituted, on 25 November 2003, by section 3 of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
+- Section 169(6): substituted, on 25 November 2003, by section 3 of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
+- Section 169(6B): inserted, on 25 November 2003, by section 3 of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
+- Section 169(7): substituted, on 25 November 2003, by section 3 of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
+- Section 169(7B): inserted, on 25 November 2003, by section 3 of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
+- Section 169(11): amended, on 20 May 1999, by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).

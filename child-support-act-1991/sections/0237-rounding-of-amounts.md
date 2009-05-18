@@ -6,12 +6,12 @@
 
 - **(3)** This section does not apply in relation to—
 
-  - **(a)** The conversion of an annual rate of financial support into a daily, weekly, or monthly rate of financial support; or
+  - **(a)** the conversion of an annual rate of financial support into a daily, weekly, or monthly rate of financial support; or
 
-  - **(b)** The allocation of child support to a custodian pursuant to section 32 or section 33 of this Act; or
+  - **(b)** the allocation of child support to a custodian pursuant to section 32 or section 33; or
 
   - **(c)**
 
 ## History
 
-- Subsection (3)(c) was repealed, by section 17(2) Child Support Amendment Act 1999 (1999 No 81) with application to child support payable as from the child support year commencing on 1 April 1999.
+- Section 237(3)(c): repealed, on 24 July 1999, by section 17(2) of the Child Support Amendment Act 1999 (1999 No 81).

@@ -16,7 +16,7 @@
 
 - [Section 5: Children who qualify for child support](sections/0005-children-who-qualify-for-child-support.md)
 - [Section 6: Parents by whom child support payable](sections/0006-parents-by-whom-child-support-payable.md)
-- [Section 7: Meaning of *parent*](sections/0007-meaning-of-parent.md)
+- [Section 7: Meaning of parent](sections/0007-meaning-of-parent.md)
 - [Section 7A: Commissioner may disregard document from overseas jurisdiction if not satisfied that document is valid and authentic](sections/0007a-commissioner-may-disregard-document-from-overseas-jurisdiction-if-not.md)
 
 *Persons who may apply for formula assessment of child support*
@@ -60,16 +60,16 @@
 
 - [Section 27: Election by eligible custodian to end formula assessment](sections/0027-election-by-eligible-custodian-to-end-formula-assessment.md)
 
-### Part 2: Amount of child support payable under formula assessment made by commissioner
+### Part 2: Amount of child support payable under formula assessment made by Commissioner
 
 - [Section 28: This Part sets out rates of child support](sections/0028-this-part-sets-out-rates-of-child-support.md)
 - [Section 29: Basic amount of child support payable](sections/0029-basic-amount-of-child-support-payable.md)
-- [Section 30: Meaning of term *living allowance*](sections/0030-meaning-of-term-living-allowance.md)
+- [Section 30: Meaning of term living allowance](sections/0030-meaning-of-term-living-allowance.md)
 - [Section 31: Changes of circumstances that determine amount of living allowance](sections/0031-changes-of-circumstances-that-determine-amount-of-living-allowance.md)
 
 *Modifications to basic formula in certain circumstances*
 
-- [Section 32: Position where parent liable to 2 custodians in respect of one child](sections/0032-position-where-parent-liable-to-2-custodians-in-respect-of-one-child.md)
+- [Section 32: Position where parent liable to 2 custodians in respect of 1 child](sections/0032-position-where-parent-liable-to-2-custodians-in-respect-of-1-child.md)
 - [Section 33: Position where parent liable to 2 or more custodians in respect of 2 or more children](sections/0033-position-where-parent-liable-to-2-or-more-custodians-in-respect-of-2-o.md)
 - [Section 34: Position where custody of 2 or more children is split between 2 liable parents](sections/0034-position-where-custody-of-2-or-more-children-is-split-between-2-liable.md)
 - [Section 35: Position where liable parent shares custody of child](sections/0035-position-where-liable-parent-shares-custody-of-child.md)
@@ -85,7 +85,7 @@
 
 *Election that child support income be based on estimated taxable income for current year*
 
-- [Section 40: Election where taxable income for child support purposes is estimated to have fallen at least 15 percent](sections/0040-election-where-taxable-income-for-child-support-purposes-is-estimated.md)
+- [Section 40: Election where taxable income for child support purposes is estimated to have fallen at least 15%](sections/0040-election-where-taxable-income-for-child-support-purposes-is-estimated.md)
 - [Section 41: Effect of election](sections/0041-effect-of-election.md)
 - [Section 42: Revocation of election](sections/0042-revocation-of-election.md)
 - [Section 43: Effect of revocation](sections/0043-effect-of-revocation.md)
@@ -107,7 +107,7 @@
 - [Section 49: Minimum instalment required before agreement can be accepted](sections/0049-minimum-instalment-required-before-agreement-can-be-accepted.md)
 - [Section 50: Exception where payee is social security beneficiary](sections/0050-exception-where-payee-is-social-security-beneficiary.md)
 - [Section 51: Exception in respect of child support voluntary agreement where formula assessment in force](sections/0051-exception-in-respect-of-child-support-voluntary-agreement-where-formul.md)
-- [Section 52: Exception in respect of spousal voluntary agreement where Court order in force](sections/0052-exception-in-respect-of-spousal-voluntary-agreement-where-court-order.md)
+- [Section 52: Exception in respect of spousal voluntary agreement where court order in force](sections/0052-exception-in-respect-of-spousal-voluntary-agreement-where-court-order.md)
 - [Section 53: Dual-purpose voluntary agreements](sections/0053-dual-purpose-voluntary-agreements.md)
 - [Section 54: Act not to affect other provisions of agreement](sections/0054-act-not-to-affect-other-provisions-of-agreement.md)
 
@@ -139,21 +139,21 @@
 - [Section 66: Voluntary agreement no bar to application for maintenance order under Family Proceedings Act 1980](sections/0066-voluntary-agreement-no-bar-to-application-for-maintenance-order-under.md)
 - [Section 66A: Commissioner to give effect to orders made under Property (Relationships) Act 1976](sections/0066a-commissioner-to-give-effect-to-orders-made-under-property-relationship.md)
 
-### Part 4: Court maintenance orders made after 1 July 1992
+### Part 4: Court maintenance orders made after 1 July 1992
 
 - [Section 67: Application of this Part](sections/0067-application-of-this-part.md)
-- [Section 68: Effect of certain Court orders](sections/0068-effect-of-certain-court-orders.md)
+- [Section 68: Effect of certain court orders](sections/0068-effect-of-certain-court-orders.md)
 - [Section 69: Duty to make assessment](sections/0069-duty-to-make-assessment.md)
 - [Section 70: Election that Commissioner is not to enforce order](sections/0070-election-that-commissioner-is-not-to-enforce-order.md)
 - [Section 71: Period for which money payable under this Act](sections/0071-period-for-which-money-payable-under-this-act.md)
 
 ### Part 5: Assessment of child support and domestic maintenance
 
-> This heading was amended, as from 26 April 2005, by section 3 Child Support Amendment Act 2005 (2005 No 6) by substituting the words domestic maintenance for the words spousal maintenance.
+> Part 5 heading: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 
-> This heading was amended, as from 26 April 2005, by section 3 Child Support Amendment Act 2005 (2005 No 6) by substituting the words domestic maintenance for the words spousal maintenance.
+> Heading: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 
-> This heading was repealed, as from 26 September 2006, by section 15 Child Support Amendment Act 2006 (2006 No 42). *See* sections 46 to 49 of that Act as to the transitional provisions.
+> Heading: repealed, on 26 September 2006, by section 15 of the Child Support Amendment Act 2006 (2006 No 42).
 
 
 *Minimum rate of child support or domestic maintenance*
@@ -185,19 +185,29 @@
 
 ### Part 5A: Exemptions
 
-> Part 5A (comprising sections 89A to 89ZE) was inserted, as from 26 September 2006, by section 17(1) Child Support Amendment Act 2006 (2006 No 42). *See* section 17(2) and 17(3) of that Act as to the application of this amendment, and sections 46 to 49 of that Act as to the transitional provisions.
+> Part 5A: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
 
 #### Subpart 1: Outline and definitions
 
-> Part 5A (comprising sections 89A to 89ZE) was inserted, as from 26 September 2006, by section 17(1) Child Support Amendment Act 2006 (2006 No 42). *See* section 17(2) and 17(3) of that Act as to the application of this amendment, and sections 46 to 49 of that Act as to the transitional provisions.
+> Subpart 1: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
 - [Section 89A: Outline](sections/0089a-outline.md)
 - [Section 89B: Definitions for this Part](sections/0089b-definitions-for-this-part.md)
 
 #### Subpart 2: Exemptions for hospital patients, prisoners, and persons under 16 years
 
-> Part 5A (comprising sections 89A to 89ZE) was inserted, as from 26 September 2006, by section 17(1) Child Support Amendment Act 2006 (2006 No 42). *See* section 17(2) and 17(3) of that Act as to the application of this amendment, and sections 46 to 49 of that Act as to the transitional provisions.
+> Subpart 2: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+
+> Heading: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+
+> Heading: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+
+> Heading: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+
+> Heading: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+
+> Heading: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
 
 *Exemption for hospital patients*
@@ -225,7 +235,7 @@
 
 #### Subpart 3: Determinations in relation to exemptions for hospital patients, prisoners, and persons under 16 years
 
-> Part 5A (comprising sections 89A to 89ZE) was inserted, as from 26 September 2006, by section 17(1) Child Support Amendment Act 2006 (2006 No 42). *See* section 17(2) and 17(3) of that Act as to the application of this amendment, and sections 46 to 49 of that Act as to the transitional provisions.
+> Subpart 3: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
 - [Section 89K: Commissioner may make determinations in relation to exemptions](sections/0089k-commissioner-may-make-determinations-in-relation-to-exemptions.md)
 - [Section 89L: Application for determination](sections/0089l-application-for-determination.md)
@@ -240,11 +250,11 @@
 - [Section 89U: Subsequent applications](sections/0089u-subsequent-applications.md)
 - [Section 89V: Effect of pending applications](sections/0089v-effect-of-pending-applications.md)
 - [Section 89W: Commencement of determinations](sections/0089w-commencement-of-determinations.md)
-- [Section 89X: Restriction of publication of reports](sections/0089x-restriction-of-publication-of-reports.md)
+- [Section 89X: Restriction on publication of reports of proceedings](sections/0089x-restriction-on-publication-of-reports-of-proceedings.md)
 
 #### Subpart 4: Exemption for victims of sex offences
 
-> Part 5A (comprising sections 89A to 89ZE) was inserted, as from 26 September 2006, by section 17(1) Child Support Amendment Act 2006 (2006 No 42). *See* section 17(2) and 17(3) of that Act as to the application of this amendment, and sections 46 to 49 of that Act as to the transitional provisions.
+> Subpart 4: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
 - [Section 89Y: Application for exemption on grounds relating to sex offence](sections/0089y-application-for-exemption-on-grounds-relating-to-sex-offence.md)
 - [Section 89Z: Grant of exemption to victim of sex offence](sections/0089z-grant-of-exemption-to-victim-of-sex-offence.md)
@@ -252,7 +262,7 @@
 
 #### Subpart 5: Miscellaneous provisions concerning exemptions
 
-> Part 5A (comprising sections 89A to 89ZE) was inserted, as from 26 September 2006, by section 17(1) Child Support Amendment Act 2006 (2006 No 42). *See* section 17(2) and 17(3) of that Act as to the application of this amendment, and sections 46 to 49 of that Act as to the transitional provisions.
+> Subpart 5: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
 - [Section 89ZB: Commissioner must give effect to exemption and may take changes into account](sections/0089zb-commissioner-must-give-effect-to-exemption-and-may-take-changes-into-a.md)
 - [Section 89ZC: Exempted person must advise Commissioner of certain matters](sections/0089zc-exempted-person-must-advise-commissioner-of-certain-matters.md)
@@ -271,9 +281,9 @@
 
 ### Part 6A: Departure from formula assessment of child support initiated by liable parent or qualifying custodian
 
-> Part 6A, comprising sections 96A to 96P was inserted, as from 1 July 1994, by section 5 Child Support Amendment Act 1994 (1994 No 74).
+> Part 6A: inserted (with effect on 1 July 1994), on 15 July 1994, by section 5(1) of the Child Support Amendment Act 1994 (1994 No 74).
 
-> This heading was amended, as from 26 September 2006, by section 19 Child Support Amendment Act 2006 (2006 No 42) by adding the words initiated by liable parent or qualifying custodian. *See* sections 46 to 49 of that Act as to the transitional provisions.
+> Part 6A heading: amended, on 26 September 2006, by section 19 of the Child Support Amendment Act 2006 (2006 No 42).
 
 - [Section 96A: Commissioner may make determination](sections/0096a-commissioner-may-make-determination.md)
 - [Section 96B: Application for determination](sections/0096b-application-for-determination.md)
@@ -290,11 +300,11 @@
 - [Section 96M: Effect of pending applications](sections/0096m-effect-of-pending-applications.md)
 - [Section 96N: Suspension of liabilities](sections/0096n-suspension-of-liabilities.md)
 - [Section 96O: Commencement of determinations](sections/0096o-commencement-of-determinations.md)
-- [Section 96P: Restriction of publication of reports](sections/0096p-restriction-of-publication-of-reports.md)
+- [Section 96P: Restriction on publication of reports of proceedings](sections/0096p-restriction-on-publication-of-reports-of-proceedings.md)
 
 ### Part 6B: Departure from formula assessment of child support initiated by Commissioner
 
-> Part 6B (comprising sections 96Q to 96ZG) was inserted, as from 26 September 2006, by section 24 Child Support Amendment Act 2006 (2006 No 42). *See* sections 46 to 49 of that Act as to the transitional provisions.
+> Part 6B: inserted, on 26 September 2006, by section 24 of the Child Support Amendment Act 2006 (2006 No 42).
 
 - [Section 96Q: Commissioner may make determination under this Part](sections/0096q-commissioner-may-make-determination-under-this-part.md)
 - [Section 96R: Matters that Commissioner must be satisfied of before making determination](sections/0096r-matters-that-commissioner-must-be-satisfied-of-before-making-determina.md)
@@ -311,19 +321,19 @@
 - [Section 96ZC: Commissioner may refuse to make determination because issues too complex](sections/0096zc-commissioner-may-refuse-to-make-determination-because-issues-too-compl.md)
 - [Section 96ZD: Effect of pending proceedings under this Part](sections/0096zd-effect-of-pending-proceedings-under-this-part.md)
 - [Section 96ZE: Commencement of determinations](sections/0096ze-commencement-of-determinations.md)
-- [Section 96ZF: Restriction of publication of reports](sections/0096zf-restriction-of-publication-of-reports.md)
+- [Section 96ZF: Restriction on publication of reports of proceedings](sections/0096zf-restriction-on-publication-of-reports-of-proceedings.md)
 - [Section 96ZG: Application of certain provisions in Part 6A to proceedings under this Part](sections/0096zg-application-of-certain-provisions-in-part-6a-to-proceedings-under-this.md)
 
-### Part 7: Jurisdiction of Courts in relation to child support and domestic maintenance
+### Part 7: Jurisdiction of courts in relation to child support and domestic maintenance
 
-> This heading was amended, as from 26 April 2005, by section 3 Child Support Amendment Act 2005 (2005 No 6) by substituting the words domestic maintenance for the words spousal maintenance.
+> Part 7 heading: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 
-> This heading was inserted, as from 26 September 2006, by section 25 Child Support Amendment Act 2006 (2006 No 42). *See* sections 46 to 49 of that Act as to the transitional provisions.
+> Heading: inserted, on 26 September 2006, by section 25 of the Child Support Amendment Act 2006 (2006 No 42).
 
 
 *General provisions relating to jurisdiction*
 
-- [Section 97: Jurisdiction of Courts](sections/0097-jurisdiction-of-courts.md)
+- [Section 97: Jurisdiction of courts](sections/0097-jurisdiction-of-courts.md)
 - [Section 98: Minimum liability in respect of child support](sections/0098-minimum-liability-in-respect-of-child-support.md)
 - [Section 99: Declarations in respect of step-parents](sections/0099-declarations-in-respect-of-step-parents.md)
 
@@ -345,7 +355,7 @@
 *Orders for departure from formula assessment in special circumstances*
 
 - [Section 104: Application for departure from formula assessment in special circumstances](sections/0104-application-for-departure-from-formula-assessment-in-special-circumsta.md)
-- [Section 105: Matters as to which Court must be satisfied before making order](sections/0105-matters-as-to-which-court-must-be-satisfied-before-making-order.md)
+- [Section 105: Matters as to which court must be satisfied before making order](sections/0105-matters-as-to-which-court-must-be-satisfied-before-making-order.md)
 - [Section 106: Orders that may be made](sections/0106-orders-that-may-be-made.md)
 - [Section 107: Implementation of orders](sections/0107-implementation-of-orders.md)
 
@@ -374,33 +384,33 @@
 - [Section 116: Urgent maintenance orders](sections/0116-urgent-maintenance-orders.md)
 - [Section 117: Suspension orders](sections/0117-suspension-orders.md)
 
-*Provisions relating to Court orders*
+*Provisions relating to court orders*
 
-- [Section 118: General powers of Court](sections/0118-general-powers-of-court.md)
+- [Section 118: General powers of court](sections/0118-general-powers-of-court.md)
 - [Section 119: Cessation of orders under Act](sections/0119-cessation-of-orders-under-act.md)
 
 *Miscellaneous provisions*
 
-- [Section 120: Appeal from decisions of Courts](sections/0120-appeal-from-decisions-of-courts.md)
+- [Section 120: Appeal from decisions of courts](sections/0120-appeal-from-decisions-of-courts.md)
 - [Section 121: Evidence on hearing of appeal against disallowance](sections/0121-evidence-on-hearing-of-appeal-against-disallowance.md)
-- [Section 122: Social Security beneficiary to be compellable witness against liable parent](sections/0122-social-security-beneficiary-to-be-compellable-witness-against-liable-p.md)
+- [Section 122: Social security beneficiary to be compellable witness against liable parent](sections/0122-social-security-beneficiary-to-be-compellable-witness-against-liable-p.md)
 - [Section 123: Conduct of proceedings](sections/0123-conduct-of-proceedings.md)
-- [Section 124: Restriction of publication of reports](sections/0124-restriction-of-publication-of-reports.md)
+- [Section 124: Publication of reports of proceedings](sections/0124-publication-of-reports-of-proceedings.md)
 - [Section 125: Intervention in proceedings](sections/0125-intervention-in-proceedings.md)
 - [Section 126: Copies of orders to be forwarded to Commissioner](sections/0126-copies-of-orders-to-be-forwarded-to-commissioner.md)
 - [Section 127: Orders by consent](sections/0127-orders-by-consent.md)
 
 ### Part 8: Collection of financial support
 
-> This heading was inserted, as from 26 September 2006, by section 32(1) Child Support Amendment Act 2006 (2006 No 42). *See* section 32(2) of that Act as to the new sections 135 to 135O applying to penalties that are imposed before or after 26 September 2006. See sections 46 to 49 of that Act as to the transitional provisions.
+> Heading: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
-> This heading was inserted, as from 26 September 2006, by section 32(1) Child Support Amendment Act 2006 (2006 No 42). *See* section 32(2) of that Act as to the new sections 135 to 135O applying to penalties that are imposed before or after 26 September 2006. See sections 46 to 49 of that Act as to the transitional provisions.
+> Heading: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
-> This heading was inserted, as from 26 September 2006, by section 32(1) Child Support Amendment Act 2006 (2006 No 42). *See* section 32(2) of that Act as to the new sections 135 to 135O applying to penalties that are imposed before or after 26 September 2006. See sections 46 to 49 of that Act as to the transitional provisions.
+> Heading: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
-> This heading was inserted, as from 26 September 2006, by section 32(1) Child Support Amendment Act 2006 (2006 No 42). *See* section 32(2) of that Act as to the new sections 135 to 135O applying to penalties that are imposed before or after 26 September 2006. See sections 46 to 49 of that Act as to the transitional provisions.
+> Heading: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
-> This heading was inserted, as from 26 September 2006, by section 32(1) Child Support Amendment Act 2006 (2006 No 42). *See* section 32(2) of that Act as to the new sections 135 to 135O applying to penalties that are imposed before or after 26 September 2006. See sections 46 to 49 of that Act as to the transitional provisions.
+> Heading: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
 
 *Financial support is debt due to the Crown*
@@ -459,7 +469,7 @@
 ### Part 9: Payment of financial support
 
 
-*Establishment and operation of child support trust bank account*
+*Establishment and operation of Child Support Trust Bank Account*
 
 - [Section 139: Establishment of Child Support Trust Bank Account](sections/0139-establishment-of-child-support-trust-bank-account.md)
 - [Section 140: Payments into, and out of, Child Support Trust Bank Account](sections/0140-payments-into-and-out-of-child-support-trust-bank-account.md)
@@ -541,14 +551,14 @@
 *Provisions as to enforcement of financial support liability*
 
 - [Section 189: Order for enforcement of arrears](sections/0189-order-for-enforcement-of-arrears.md)
-- [Section 190: Power to issue summons to appear in Court](sections/0190-power-to-issue-summons-to-appear-in-court.md)
+- [Section 190: Power to issue summons to appear in court](sections/0190-power-to-issue-summons-to-appear-in-court.md)
 - [Section 191: Evidence of default](sections/0191-evidence-of-default.md)
 - [Section 192: Power to summons witnesses](sections/0192-power-to-summons-witnesses.md)
 - [Section 193: Execution of warrants](sections/0193-execution-of-warrants.md)
 - [Section 194: Conduct of examination](sections/0194-conduct-of-examination.md)
-- [Section 195: Orders by Court](sections/0195-orders-by-court.md)
+- [Section 195: Orders by court](sections/0195-orders-by-court.md)
 - [Section 196: Contempt procedures](sections/0196-contempt-procedures.md)
-- [Section 197: Application of Legal Services Act 1991](sections/0197-application-of-legal-services-act-1991.md)
+- [Section 197: Application of Legal Services Act 2000](sections/0197-application-of-legal-services-act-2000.md)
 - [Section 198: Liable person doing community work to be discharged on payment](sections/0198-liable-person-doing-community-work-to-be-discharged-on-payment.md)
 - [Section 199: Arrest of liable person](sections/0199-arrest-of-liable-person.md)
 
@@ -592,7 +602,7 @@
 
 *Miscellaneous provisions*
 
-- [Section 218: Meaning of *ordinarily resident* in New Zealand](sections/0218-meaning-of-ordinarily-resident-in-new-zealand.md)
+- [Section 218: Meaning of ordinarily resident in New Zealand](sections/0218-meaning-of-ordinarily-resident-in-new-zealand.md)
 - [Section 219: Power of Commissioner in respect of small amounts](sections/0219-power-of-commissioner-in-respect-of-small-amounts.md)
 - [Section 219A: Power of Commissioner where small debit results from exchange rate fluctuations](sections/0219a-power-of-commissioner-where-small-debit-results-from-exchange-rate-flu.md)
 - [Section 220: Evidentiary certificates by Commissioner](sections/0220-evidentiary-certificates-by-commissioner.md)
@@ -601,7 +611,7 @@
 - [Section 223: Service on protected person](sections/0223-service-on-protected-person.md)
 - [Section 224: Proceedings where respondent is absent from New Zealand or cannot be found](sections/0224-proceedings-where-respondent-is-absent-from-new-zealand-or-cannot-be-f.md)
 - [Section 225: Proceedings by or against minors](sections/0225-proceedings-by-or-against-minors.md)
-- [Section 226: Appointment of barrister or solicitor to assist Court or represent children](sections/0226-appointment-of-barrister-or-solicitor-to-assist-court-or-represent-chi.md)
+- [Section 226: Appointment of barrister or solicitor to assist court or represent children](sections/0226-appointment-of-barrister-or-solicitor-to-assist-court-or-represent-chi.md)
 - [Section 227: Vexatious proceedings](sections/0227-vexatious-proceedings.md)
 - [Section 228: Evidence](sections/0228-evidence.md)
 - [Section 229: Power of Family Court or District Court to call witnesses](sections/0229-power-of-family-court-or-district-court-to-call-witnesses.md)
@@ -650,12 +660,12 @@
 
 *Amendments to Income Tax Act 1976*
 
-- [Section 248: Incomes wholly exempt from tax](sections/0248-incomes-wholly-exempt-from-tax.md) *(repealed)*
-- [Section 249: Interpretation of term *pay-period taxpayer*](sections/0249-interpretation-of-term-pay-period-taxpayer.md) *(repealed)*
+- [Section 248: Incomes wholly exempt from tax](sections/0248-incomes-wholly-exempt-from-tax.md)
+- [Section 249: Interpretation of term pay-period taxpayer](sections/0249-interpretation-of-term-pay-period-taxpayer.md)
 
 *Amendment to Inland Revenue Department Act 1974*
 
-- [Section 250: Interpretation](sections/0250-interpretation.md) *(repealed)*
+- [Section 250: Interpretation](sections/0250-interpretation.md)
 
 *Amendments to Insolvency Act 1967*
 
@@ -664,9 +674,9 @@
 
 ### Part 16: Transitional and savings provisions
 
-> This heading was amended, as from 26 April 2005, by section 3 Child Support Amendment Act 2005 (2005 No 6) by omitting the word spousal. This heading previously read Continuation of existing spousal maintenance orders after 1 July 1992.
+> Heading: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 
-- [Section 253: No liability to pay financial support under this Act until 1 July 1992](sections/0253-no-liability-to-pay-financial-support-under-this-act-until-1-july-1992.md)
+- [Section 253: No liability to pay financial support under this Act until 1 July 1992](sections/0253-no-liability-to-pay-financial-support-under-this-act-until-1-july-1992.md)
 
 *Enforcement of maintenance liabilities after Royal assent*
 
@@ -688,7 +698,7 @@
 
 - [Section 261: Automatic applications for formula assessment in respect of existing liable parent contributors](sections/0261-automatic-applications-for-formula-assessment-in-respect-of-existing-l.md)
 
-*Child maintenance liabilities after 1 July 1992 under existing Court orders and registered agreements*
+*Child maintenance liabilities after 1 July 1992 under existing court orders and registered agreements*
 
 - [Section 262: Expiry of certain suspended child maintenance orders and agreements](sections/0262-expiry-of-certain-suspended-child-maintenance-orders-and-agreements.md)
 - [Section 263: Continuation of certain other child maintenance orders and agreements](sections/0263-continuation-of-certain-other-child-maintenance-orders-and-agreements.md)
@@ -704,9 +714,8 @@
 *Miscellaneous provisions*
 
 - [Section 269: Transfer of information during transitional period](sections/0269-transfer-of-information-during-transitional-period.md)
-- [Section 270: Beneficiaries to apply for child support from 16 March 1992](sections/0270-beneficiaries-to-apply-for-child-support-from-16-march-1992.md)
+- [Section 270: Beneficiaries to apply for child support from 16 March 1992](sections/0270-beneficiaries-to-apply-for-child-support-from-16-march-1992.md)
 - [Section 271: Assessment activity under Social Security Act 1964 to cease from 16 March 1992](sections/0271-assessment-activity-under-social-security-act-1964-to-cease-from-16-ma.md)
 - [Section 272: Transitional date for calculating living allowance](sections/0272-transitional-date-for-calculating-living-allowance.md)
 - [Section 273: Transitional date for departure order and lump sum order applications](sections/0273-transitional-date-for-departure-order-and-lump-sum-order-applications.md)
-- [Section 274](sections/0274.md) *(repealed)*
 - [Section 275: Application of repealed provisions of Tax Administration Act 1994](sections/0275-application-of-repealed-provisions-of-tax-administration-act-1994.md)

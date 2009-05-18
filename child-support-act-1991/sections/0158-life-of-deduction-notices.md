@@ -4,6 +4,6 @@
 
 - **(2)** The Commissioner may revoke any deduction notice by giving to the person to whom the notice was given—
 
-  - **(a)** A notice of revocation; or
+  - **(a)** a notice of revocation; or
 
-  - **(b)** A new deduction notice in respect of the liable person.
+  - **(b)** a new deduction notice in respect of the liable person.

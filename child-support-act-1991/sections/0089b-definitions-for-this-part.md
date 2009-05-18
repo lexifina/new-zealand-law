@@ -46,6 +46,6 @@ In this Part, unless the context otherwise requires,—
 
 ## History
 
-- Part 5A (comprising sections 89A to 89ZE) was inserted, as from 26 September 2006, by section 17(1) Child Support Amendment Act 2006 (2006 No 42). *See* section 17(2) and 17(3) of that Act as to the application of this amendment, and sections 46 to 49 of that Act as to the transitional provisions.
-- Section 89B *income* paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 89B *income* paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 89B: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89B *income* paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 89B *income* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

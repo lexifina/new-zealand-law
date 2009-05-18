@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 216A was inserted by section 5 Child Support Amendment Act 1998 (1998 No 103) with application on and after 1 April 2000.
-- Subsection (2) was inserted, as from 26 September 2006, by section 41 Child Support Amendment Act 2006 (2006 No 42). *See* sections 46 to 49 of that Act as to the transitional provisions.
+- Section 216A: inserted, on 7 October 1998, by section 5(1) of the Child Support Amendment Act 1998 (1998 No 103).
+- Section 216A(2): added, on 26 September 2006, by section 41 of the Child Support Amendment Act 2006 (2006 No 42).
