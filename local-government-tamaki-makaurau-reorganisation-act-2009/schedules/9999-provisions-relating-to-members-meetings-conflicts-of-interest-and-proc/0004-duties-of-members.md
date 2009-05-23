@@ -1,0 +1,9 @@
+# Clause 4: Duties of members
+
+A member, when exercising powers or performing duties as a member, must act—
+
+- **(a)** in good faith; and
+
+- **(b)** with reasonable care, diligence, and skill; and
+
+- **(c)** with honesty and integrity.
