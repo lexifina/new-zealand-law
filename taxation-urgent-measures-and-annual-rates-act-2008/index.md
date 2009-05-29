@@ -65,7 +65,7 @@
 
 - [Section 30: Income Tax Act 2007](sections/0030-income-tax-act-2007.md)
 - [Section 31: New heading and section LC 13](sections/0031-new-heading-and-section-lc-13.md)
-- [Section 32: Tax credits for independent earners](sections/0032-tax-credits-for-independent-earners.md)
+- [Section 32: Tax credits for independent earners](sections/0032-tax-credits-for-independent-earners.md) *(repealed)*
 - [Section 33: Interest](sections/0033-interest.md)
 - [Section 34: Standard method: new personal tax rate persons from 1 October 2008 to end 2012–13 income year](sections/0034-standard-method-new-personal-tax-rate-persons-from-1-october-2008-to-e.md)
 - [Section 35: GST ratio method: new personal tax rate persons from 1 October 2008 to end 2013–14 income year](sections/0035-gst-ratio-method-new-personal-tax-rate-persons-from-1-october-2008-to.md)

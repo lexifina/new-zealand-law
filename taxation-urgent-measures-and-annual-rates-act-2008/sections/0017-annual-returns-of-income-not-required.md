@@ -22,12 +22,8 @@
 
   - **(j)** in subparagraph (vib), more than $40,000 is replaced by more than $48,000.
 
-- **(2)** In section 33A(1)(b),––
+- **(2)**
 
-  - **(a)** in subparagraph (iv)(A), more than $48,000 but not more than $70,000 is replaced by more than $50,000 but not more than $70,000:
+## History
 
-  - **(b)** in subparagraph (v)(A), more than $48,000 but not more than $70,000 is replaced by more than $50,000 but not more than $70,000:
-
-  - **(c)** in subparagraph (vi)(A), more than $48,000 but not more than $70,000 is replaced by more than $50,000 but not more than $70,000:
-
-  - **(d)** in subparagraph (vib), more than $48,000 is replaced by more than $50,000.
+- Section 17(2): repealed, on 29 May 2009, by section 3 of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).

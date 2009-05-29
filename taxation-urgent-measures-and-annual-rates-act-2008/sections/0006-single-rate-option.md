@@ -2,4 +2,8 @@
 
 - **(1)** In section RD 58(1), 64% is replaced by 61%.
 
-- **(2)** In section RD 58(1), 61% is replaced by 59%.
+- **(2)**
+
+## History
+
+- Section 6(2): repealed, on 29 May 2009, by section 3 of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).

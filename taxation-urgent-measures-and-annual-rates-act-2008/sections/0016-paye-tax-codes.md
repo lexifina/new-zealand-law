@@ -8,10 +8,8 @@
 
   .
 
-- **(2)** Section 24B(3)(c) and (d) is replaced by the following:
+- **(2)**
 
-  - **(c)** S for secondary employment earnings for an employee whose annual income is not more than $50,000:
+## History
 
-  - **(d)** SH for secondary employment earnings for an employee whose annual income is more than $50,000 but is not more than $70,000:
-
-  .
+- Section 16(2): repealed, on 29 May 2009, by section 3 of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
