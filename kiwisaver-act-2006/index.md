@@ -439,6 +439,7 @@
 - [Section 233: Transitional provision: pre-1 July 2007 securities law documentation](sections/0233-transitional-provision-pre-1-july-2007-securities-law-documentation.md)
 - [Section 234: Protection from non-compliance: Taxation (KiwiSaver) Act 2007](sections/0234-protection-from-non-compliance-taxation-kiwisaver-act-2007.md)
 - [Section 235: Protection from non-compliance: Taxation (Urgent Measures and Annual Rates) Act 2008](sections/0235-protection-from-non-compliance-taxation-urgent-measures-and-annual-rat.md)
+- [Section 236: Protection from non-compliance: Taxation (Budget Tax Measures) Act 2009](sections/0236-protection-from-non-compliance-taxation-budget-tax-measures-act-2009.md)
 
 ### Schedules
 

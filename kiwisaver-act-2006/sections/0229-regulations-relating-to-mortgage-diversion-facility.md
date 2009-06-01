@@ -46,6 +46,8 @@
 
   - **(e)** whether payment via the mortgage diversion facility counts as payment by the mortgagor for the purpose of the terms of the mortgage; and
 
+  - **(eb)** closing the mortgage diversion facility to new participants by specifying a date before which a member of a KiwiSaver scheme or complying superannuation fund must request his or her mortgagee to participate in the facility in respect of the member's mortgage; and
+
   - **(f)** any other matters.
 
 - **(4)** If a provider chooses to participate in the mortgage diversion facility, any withdrawal made in accordance with those regulations must be treated as if it were a withdrawal that is permitted under the KiwiSaver scheme rules.
@@ -57,5 +59,6 @@
 - Section 229(2)(b): amended, on 19 December 2007, by section 99(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 229(2)(c)(ii): substituted, on 19 December 2007, by section 99(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 229(2)(e): amended, on 19 December 2007, by section 99(5) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 229(3)(eb): inserted, on 1 June 2009, by section 5 of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
 - Section 229(2)(f): amended, on 19 December 2007, by section 99(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 229(2)(i): substituted, on 19 December 2007, by section 99(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
