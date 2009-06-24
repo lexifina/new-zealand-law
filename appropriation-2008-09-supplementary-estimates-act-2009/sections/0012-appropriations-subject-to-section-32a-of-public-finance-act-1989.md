@@ -1,0 +1,7 @@
+# Section 12: Appropriations subject to section 32A of Public Finance Act 1989
+
+The appropriations listed in Schedule 6—
+
+- **(a)** are appropriations for which expenses or capital expenditure are to be incurred other than by departments or Offices of Parliament; and
+
+- **(b)** are subject to section 32A of the Public Finance Act 1989.
