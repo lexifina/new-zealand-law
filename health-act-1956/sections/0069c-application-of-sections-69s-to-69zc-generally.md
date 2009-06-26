@@ -29,3 +29,10 @@
 ## History
 
 - Section 69C: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69C(1): 1 July 2012 appointed as later date for the purposes of section 69C(1) of the Health Act 1956, on 26 June 2009, by clause 3(1) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
+- Section 69C(2): 1 July 2012 appointed as later date for the purposes of section 69C(2) of the Health Act 1956, on 26 June 2009, by clause 3(2) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
+- Section 69C(3): 1 July 2013 appointed as later date for the purposes of section 69C(3) of the Health Act 1956, on 26 June 2009, by clause 3(3) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
+- Section 69C(4): 1 July 2014 appointed as later date for the purposes of section 69C(4) of the Health Act 1956, on 26 June 2009, by clause 3(4) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
+- Section 69C(5): 1 July 2015 appointed as later date for the purposes of section 69C(5) of the Health Act 1956, on 26 June 2009, by clause 3(5) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
+- Section 69C(6): 1 July 2016 appointed as later date for the purposes of section 69C(1) of the Health Act 1956, on 26 June 2009, by clause 3(6) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
+- Section 69C(7): 1 July 2016 appointed as later date for the purposes of section 69C(7) of the Health Act 1956, on 26 June 2009, by clause 3(7) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
