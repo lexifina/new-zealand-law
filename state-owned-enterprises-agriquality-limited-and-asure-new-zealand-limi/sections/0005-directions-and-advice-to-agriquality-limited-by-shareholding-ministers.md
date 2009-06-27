@@ -12,7 +12,7 @@
 
   - **(b)** must advise the Board, by written notice to the Board, of the matters to be referred to in a direction to be given under subsection (1) at least 14 days before the direction is given; and
 
-  - **(c)** must consider any comments relating to the direction that the Board makes to them within 10 days of the date on which the Board receives the advice under paragraph (b).
+  - **(c)** must consider any comments relating to the direction that the Board makes to them within 10 days of the date on which the Board receives the advice under paragraph  (b).
 
 - **(3)** The shareholding Ministers may give a direction under subsection (1) or advice under subsection (2) despite anything to the contrary in sections 4 to 7 of the State-Owned Enterprises Act 1986, the Companies Act 1993, the Commerce Act 1986, or any other Act or rule of law.
 

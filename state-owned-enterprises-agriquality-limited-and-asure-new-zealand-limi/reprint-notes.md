@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the State-Owned Enterprises (AgriQuality Limited and Asure New Zealand Limited) Act 2007.
-The reprint incorporates all the amendments to the State-Owned Enterprises (AgriQuality Limited and Asure New Zealand Limited) Act 2007 as at 1 April 2008, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 27 June 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -79,4 +79,4 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+State-Owned Enterprises (AgriQuality Limited and Asure New Zealand Limited) Act 2007 (2007 No 21): section 11
