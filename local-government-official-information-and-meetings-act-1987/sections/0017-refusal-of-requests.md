@@ -14,6 +14,12 @@ A request made in accordance with section 10 of this Act may be refused only for
 
 - **(d)** That the information requested is or will soon be publicly available:
 
+- **(da)** that the request is made by a defendant or person acting on behalf of a defendant and is—
+
+  - **(i)** for information that could be sought by the defendant under the Criminal Disclosure Act 2008; or
+
+  - **(ii)** for information that could be sought by the defendant under that Act and that has been disclosed to, or withheld from, the defendant under that Act:
+
 - **(e)** That the document alleged to contain the information requested does not exist or cannot be found:
 
 - **(f)** That the information requested cannot be made available without substantial collation or research:
@@ -25,3 +31,7 @@ A request made in accordance with section 10 of this Act may be refused only for
   - **(ii)** Connected more closely with the functions of another local authority, or a Department or Minister of the Crown or organisation:
 
 - **(h)** That the request is frivolous or vexatious or that the information requested is trivial.
+
+## History
+
+- Section 17(da): inserted, on 29 June 2009, by section 37 of the Criminal Disclosure Act 2008 (2008 No 38).
