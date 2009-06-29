@@ -605,9 +605,9 @@
 - [Section 214: Repeals](sections/0214-repeals.md)
 - [Section 215: Amendments to other enactments](sections/0215-amendments-to-other-enactments.md)
 - [Section 216: Transitional regulations](sections/0216-transitional-regulations.md)
-- [Section 217: Expiry of section 216](sections/0217-expiry-of-section-216.md)
+- [Section 217: Expiry of section 216](sections/0217-expiry-of-section-216.md) *(repealed)*
 - [Section 218: Regulations and other enactments having effect under this Act](sections/0218-regulations-and-other-enactments-having-effect-under-this-act.md)
-- [Section 219: Expiry of section 218](sections/0219-expiry-of-section-218.md)
+- [Section 219: Expiry of section 218](sections/0219-expiry-of-section-218.md) *(repealed)*
 - [Section 220: Rules having effect under this Act](sections/0220-rules-having-effect-under-this-act.md)
 - [Section 221: Appointments](sections/0221-appointments.md)
 - [Section 222: Saving of certain land transport documents](sections/0222-saving-of-certain-land-transport-documents.md)
@@ -621,6 +621,38 @@
 - [Section 230: Savings relating to functions of Agency](sections/0230-savings-relating-to-functions-of-agency.md)
 - [Section 231: Savings relating to blood specimens taken under Transport Act 1962](sections/0231-savings-relating-to-blood-specimens-taken-under-transport-act-1962.md)
 - [Section 232: Savings relating to blood specimens taken under this Act and posted in accordance with Transport Act 1962](sections/0232-savings-relating-to-blood-specimens-taken-under-this-act-and-posted-in.md)
+
+### Part 17: Motor vehicle registration and licensing
+
+> Part 17: added, on 29 June 2009, by section 32(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+> Heading: added, on 29 June 2009, by section 32(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+> Heading: added, on 29 June 2009, by section 32(16) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+> Heading: added, on 29 June 2009, by section 32(17) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+> Heading: added, on 29 June 2009, by section 32(17) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+
+*Preliminary provisions*
+
+- [Section 233: Interpretation matters applying to this Part](sections/0233-interpretation-matters-applying-to-this-part.md)
+- [Section 241: Authorised access to name and address only](sections/0241-authorised-access-to-name-and-address-only.md)
+
+*Regulations*
+
+- [Section 269: Regulations](sections/0269-regulations.md)
+- [Section 270: Fees and charges identified as land transport revenue](sections/0270-fees-and-charges-identified-as-land-transport-revenue.md)
+
+*Appointment*
+
+- [Section 271: Appointment of Registrar](sections/0271-appointment-of-registrar.md)
+
+*Delegations and authorisations*
+
+- [Section 272: Delegations](sections/0272-delegations.md)
+- [Section 273: Authorisations by Registrar](sections/0273-authorisations-by-registrar.md)
 
 ### Schedules
 

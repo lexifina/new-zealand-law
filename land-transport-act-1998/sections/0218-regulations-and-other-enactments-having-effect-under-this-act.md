@@ -8,33 +8,33 @@
 
   - **(c)** The Heavy Motor Vehicle Regulations 1974 (SR 1974/218):
 
-  - **(d)** The Traffic Regulations 1976 (SR 1976/227):
+  - **(d)** The Traffic Regulations 1976 (SR 1976/227).
 
-  - **(e)** The Passenger Service Vehicle Construction Regulations 1978 (SR 1978/15):
+  - **(e)**
 
-  - **(f)** The Transport (Drivers Licensing) Regulations 1987 (SR 1987/205):
+  - **(f)**
 
-  - **(g)** The Transport (Vehicle Standards) Regulations 1990 (SR 1990/247):
+  - **(g)**
 
-  - **(h)** The Transport (Infringement Notices) Regulations 1990 (SR 1990/246):
+  - **(h)**
 
-  - **(i)** The Transport (Demerit Points) Regulations 1993 (SR 1993/6)
+  - **(i)**
 
-  - **(j)** The Land Transport (Offences) Regulations 1996 (SR 1996/339).
+  - **(j)**
 
 - **(2)** The following notices are to be treated as notices under section 2 or section 115 (as the case may be):
 
-  - **(a)** The Transport (Child Restraints and Seat Belts Approval) Notice 1984 (SR 1984/171):
+  - **(a)**
 
   - **(b)** The Transport (Breath Tests) Notice (No 2) 1989 (SR 1989/389):
 
-  - **(c)** The Transport (Blood Test Fee) Notice 1993 (SR 1993/341):
+  - **(c)**
 
-  - **(d)** The Transport (Approved Laboratory and Analyst in Charge) Notice 1993 (SR 1993/375):
+  - **(d)**
 
   - **(e)** The Transport (Approved Vehicle Surveillance Equipment) Notice 1994 (SR 1994/202):
 
-  - **(f)** The Transport (Ordering a Vehicle off the Road) Notice 1995 (SR 1995/156):
+  - **(f)**
 
   - **(g)** The Transport (Measurement of Weight) Notice 1997 (SR 1997/375).
 
@@ -44,4 +44,14 @@
 
 ## History
 
+- Section 218(1)(e): repealed, on 29 June 2009, by section 30(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 218(1)(f): repealed, on 29 June 2009, by section 30(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 218(1)(g): repealed, on 29 June 2009, by section 30(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 218(1)(h): repealed, on 29 June 2009, by section 30(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 218(1)(i): repealed, on 29 June 2009, by section 30(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 218(1)(j): repealed, on 29 June 2009, by section 30(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 218(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 218(2)(a): repealed, on 29 June 2009, by section 30(2) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 218(2)(c): repealed, on 29 June 2009, by section 30(2) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 218(2)(d): repealed, on 29 June 2009, by section 30(2) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 218(2)(f): repealed, on 29 June 2009, by section 30(2) of the Land Transport Amendment Act 2009 (2009 No 17).

@@ -38,7 +38,7 @@
 
     - **(i)** The date on which a summons in respect of an offence against this Act (which offence is an offence arising out of the circumstances in respect of which the blood specimen was taken) is served on the defendant; or
 
-    - **(ii)** If the defendant is arrested under a warrant under section 19 or section 147 of the Summary Proceedings Act 1957 in respect of any such offence, the date on which the defendant is so arrested; or
+    - **(ii)** If the defendant is arrested under a warrant under section 19 or section 150 of the Summary Proceedings Act 1957 in respect of any such offence, the date on which the defendant is so arrested; or
 
     - **(iii)** In any case to which subparagraph (i) or subparagraph (ii) does not apply, the date on which the defendant is first charged in court with any such offence; and
 
@@ -51,3 +51,4 @@
 ## History
 
 - Subsection (4) was amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word registered in both places it occurred. *See* sections 178 to 227 of that Act as to the transitional provisions.
+- Section 74(7)(a)(ii): amended, on 29 June 2009, by section 18 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).

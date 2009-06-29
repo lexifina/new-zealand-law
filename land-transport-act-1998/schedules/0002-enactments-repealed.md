@@ -2,7 +2,7 @@
 
 *Made under Section 214*
 
-### 1: Provisions of Transport Act 1962 repealed on 1 March 1999
+### Part 1: Provisions of Transport Act 1962 repealed on 1 March 1999
 
 Part 1 (which relates to transport inquiries).
 
@@ -106,9 +106,9 @@ Sections 37, 39, 40(1), 40(3), 40(4), 43, 44(2), 45A, and 46 (which relate to dr
 
 - **(14)** 1997, No 4—The Land Transport Amendment Act 1997 (which relates to the transfer of staff).
 
-### 5: Enactments repealed on 1 July 2009
+### Part 5: Enactments repealed on date or dates appointed by Order in Council
 
-> The heading to Part 5 was amended, as from 22 June 2005, pursuant to section 87 Land Transport Amendment Act 2005 (2005 No 77) by substituting the expression 2009 for the expression 2005.
+> Schedule 2 Part 5 heading: amended, on 29 June 2009, by section 35(2) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 1962, No 135—The Transport Act 1962.
 (RS Vol 16, p 659.)
