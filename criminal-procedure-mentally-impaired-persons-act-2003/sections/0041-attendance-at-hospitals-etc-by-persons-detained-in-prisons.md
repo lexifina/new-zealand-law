@@ -8,7 +8,6 @@
 
 ## History
 
-- The heading to section 41 was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prisons for the words penal institutions. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (1) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prison for the words penal institution in both places they appeared. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (1) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word manager for the word superintendent in both places it appeared. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (3) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the words legal custody under the Corrections Act 2004, even though the person is absent from the prison for the words the legal custody of the superintendent concerned, even though the person is absent from the penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 41 heading: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 41(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 41(3): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

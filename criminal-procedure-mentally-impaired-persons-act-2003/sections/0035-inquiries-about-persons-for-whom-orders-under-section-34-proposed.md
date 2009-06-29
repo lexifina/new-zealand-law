@@ -8,6 +8,6 @@
 
   - **(b)** remand the person to a hospital or a secure facility.
 
-- **(3)** The inquiries under subsection (1) must be completed as quickly as practicable and, in any event, within 30 days after the date of the order under which the inquiries are made.
+- **(3)** The inquiries under subsection (1) must be completed as quickly as practicable and, in any event, within 30 days after the date of the order under which the inquiries are made.
 
 - **(4)** A person who has an intellectual disability must, during the period in which the inquiries are made under subsection (1), be assessed under Part 3 of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003.

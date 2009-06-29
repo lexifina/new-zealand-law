@@ -1,6 +1,6 @@
 # Section 45: Disclosure of assessment reports
 
-- **(1)** In this section and in section 46, the person to whom a report under section 38 relates is called the subject.
+- **(1)** In this section and in section 46, the person to whom a report under section 38 relates is called the **subject**.
 
 - **(2)** When a report prepared under section 38 is submitted to a court, the Registrar of the court must give a copy of the report to the subject and (if the subject is represented) also to the subject's counsel.
 

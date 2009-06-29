@@ -10,6 +10,6 @@
 
 - **(3)** Despite any provision in the Bail Act 2000, in deciding whether or not to grant bail for the purposes of subsection (2)(a), the need to protect the public is the paramount consideration.
 
-- **(4)** The inquiries under subsection (1) must be completed as quickly as practicable and, in any event, within 30 days after the date of the order under which the inquiries are made.
+- **(4)** The inquiries under subsection (1) must be completed as quickly as practicable and, in any event, within 30 days after the date of the order under which the inquiries are made.
 
 - **(5)** A person who has an intellectual disability must, during the period in which the inquiries are made under subsection (1), be assessed under Part 3 of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003.

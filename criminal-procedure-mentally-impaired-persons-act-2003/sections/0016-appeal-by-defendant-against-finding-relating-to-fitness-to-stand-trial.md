@@ -1,6 +1,6 @@
 # Section 16: Appeal by defendant against finding relating to fitness to stand trial
 
-- **(1)** A defendant about whom a finding under section 14(2)(b) has been made may appeal against 1 or both of the following findings:
+- **(1)** A defendant about whom a finding under section 14(2)(b) has been made may appeal against one or both of the following findings:
 
   - **(a)** that the evidence against the defendant is sufficient to establish that the defendant caused the act or omission that forms the basis of the offence with which the defendant is charged:
 

@@ -18,5 +18,4 @@
 
 ## History
 
-- Subsection (1)(b) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prison for the words penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (1)(b) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word manager for the word superintendent. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 46(1)(b): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

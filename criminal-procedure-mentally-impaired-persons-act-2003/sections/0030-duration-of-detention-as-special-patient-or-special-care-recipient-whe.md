@@ -2,7 +2,7 @@
 
 - **(1)** The maximum period for which a defendant who has been found unfit to stand trial can be detained under section 24 as a special patient or a special care recipient is—
 
-  - **(a)** 10 years from the date of the making of the order under section 24 if the defendant was charged with an offence that was punishable by imprisonment for life; or
+  - **(a)** 10 years from the date of the making of the order under section 24 if the defendant was charged with an offence that was punishable by imprisonment for life; or
 
   - **(b)** if paragraph (a) does not apply, a period from the date of the order under section 24 equal to half the maximum term of imprisonment to which the defendant would have been liable if he or she had been convicted of the offence charged.
 

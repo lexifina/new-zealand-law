@@ -36,9 +36,9 @@
 
   **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
-  **special care recipient** has the same meaning as in the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
-
   **psychologist** means a health practitioner who is, or is deemed to be, registered with the Psychologists Board continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of psychology
+
+  **special care recipient** has the same meaning as in the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
 
   **unfit to stand trial**, in relation to a defendant,—
 
@@ -57,3 +57,5 @@
   **medical practitioner** means a medical practitioner registered under the Medical Practitioners Act 1995
 
   **psychologist** means a psychologist registered under the Psychologists Act 1981
+
+  .

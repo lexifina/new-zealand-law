@@ -14,9 +14,9 @@
 
   - **(a)** make it a condition of a grant of bail that the person go to a place approved by the court for the purpose of the assessment; or
 
-  - **(b)** order that the person be detained in a prison for the purpose of the assessment for any period not exceeding 14 days as the court thinks fit; or
+  - **(b)** order that the person be detained in a prison for the purpose of the assessment for any period not exceeding 14 days as the court thinks fit; or
 
-  - **(c)** order that the person be detained in a hospital or secure facility for the purpose of the assessment for any period not exceeding 14 days as the court thinks fit, if—
+  - **(c)** order that the person be detained in a hospital or secure facility for the purpose of the assessment for any period not exceeding 14 days as the court thinks fit, if—
 
     - **(i)** a remand to a prison for that purpose would be inappropriate for any reason; and
 
@@ -38,4 +38,6 @@
 
 ## History
 
-- Subsections (2) and (4) were amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prison for the words penal institution wherever they appeared. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 38(2)(b): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 38(2)(c)(i): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 38(4): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
