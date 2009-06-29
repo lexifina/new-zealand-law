@@ -2,11 +2,11 @@
 
 - **(1)** A discretionary restriction on surrender exists if, because of—
 
-  - **(a)** The trivial nature of the case; or
+  - **(a)** the trivial nature of the case; or
 
-  - **(b)** If the person is accused of an offence, the fact that the accusation against the person was not made in good faith in the interests of justice; or
+  - **(b)** if the person is accused of an offence, the fact that the accusation against the person was not made in good faith in the interests of justice; or
 
-  - **(c)** The amount of time that has passed since the offence is alleged to have been committed or was committed,—
+  - **(c)** the amount of time that has passed since the offence is alleged to have been committed or was committed,—
 
   and having regard to all the circumstances of the case, it would be unjust or oppressive to surrender the person.
 

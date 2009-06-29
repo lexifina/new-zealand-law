@@ -28,12 +28,14 @@
 
   - **(b)** to which the extradition treaty and (as the case may be) the migrants protocol, TOC convention, or the trafficking protocol, extend
 
-  **migrants protocol** means the Protocol against the Smuggling of Migrants, by Land, Sea and Air, supplementing the United Nations Convention Against Transnational Organised Crime, done at New York on 15 November 2000
+  **migrants protocol** means the Protocol against the Smuggling of Migrants, by Land, Sea and Air, supplementing the United Nations Convention Against Transnational Organised Crime, done at New York on 15 November 2000
 
-  **TOC convention** means the United Nations Convention against Transnational Organised Crime, done at New York on 15 November 2000
+  **TOC convention** means the United Nations Convention against Transnational Organised Crime, done at New York on 15 November 2000
 
-  **trafficking protocol** means the Protocol to Prevent, Suppress and Punish Trafficking of Persons, especially Women and Children, supplementing the United Nations Convention Against Transnational Organised Crime, done at New York on 15 November 2000.
+  **trafficking protocol** means the Protocol to Prevent, Suppress and Punish Trafficking of Persons, especially Women and Children, supplementing the United Nations Convention Against Transnational Organised Crime, done at New York on 15 November 2000.
 
 ## History
 
-- Section 101B was inserted by section 6 Extradition Amendment Act 2002 (2002 No 21). *See* cls 2 and 3 Extradition Amendment Act Commencement Order 2003 (SR 2003/238) which state that this amendment came into force as from 29 September 2003, so far as it implements the TOC convention, and as from 1 January 2004, so far as it implements the migrants protocol and the trafficking protocol.
+- Section 101B: inserted, by section 6 of the Extradition Amendment Act 2002 (2002 No 21).
+- Section 101B: brought into force, so far as it implements the TOC convention, on 29 September 2003, by clause 2 of the Extradition Amendment Act Commencement Order 2003 (SR 2003/238).
+- Section 101B: brought into force, so far as it implements the migrants protocol and trafficking protocol, on 1 January 2004, by clause 3 of the Extradition Amendment Act Commencement Order 2003 (SR 2003/238).

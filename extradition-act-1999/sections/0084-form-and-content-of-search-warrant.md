@@ -2,8 +2,12 @@
 
 A warrant issued under section 83 must—
 
-- **(a)** Be in the prescribed form; and
+- **(a)** be in the prescribed form; and
 
-- **(b)** Be directed to any member of the police by name, or to any class of members of the police specified in the warrant, or generally to every member of the police; and
+- **(b)** be directed to any constable by name, or to any class of constables specified in the warrant, or generally to every constable; and
 
-- **(c)** Be subject to such special conditions (if any) as the District Court Judge may specify in the warrant.
+- **(c)** be subject to such special conditions (if any) as the District Court Judge may specify in the warrant.
+
+## History
+
+- Section 84(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

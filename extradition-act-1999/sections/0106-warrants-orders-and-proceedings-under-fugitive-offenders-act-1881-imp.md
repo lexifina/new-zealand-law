@@ -14,4 +14,8 @@
 
 - **(7)** An order for the surrender of a person made before the commencement of this Act under the Extradition Act 1965 has effect as if it had been made under Part 3.
 
-- **(8)** Nothing in this section limits the Acts Interpretation Act 1924.
+- **(8)** Nothing in this section limits the Interpretation Act 1999.
+
+## History
+
+- Section 106(8): amended, on 1 November 1999, pursuant to section 38(1) of the Interpretation Act 1999 (1999 No 85).

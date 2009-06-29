@@ -6,14 +6,18 @@
 
 - **(3)** If the aircraft or ship that transports a transferee lands or calls at any place in New Zealand,—
 
-  - **(a)** The person holding the transferee in custody before the landing or call is made may hold the transferee in custody at the place or in police custody for a period not exceeding 24 hours; and
+  - **(a)** the person holding the transferee in custody before the landing or call is made may hold the transferee in custody at the place or in Police custody for a period not exceeding 24 hours; and
 
-  - **(b)** A court may, on the application of a member of the police, order that the transferee be held in custody for such period or periods as the court considers reasonably necessary to facilitate the transporting of the transferee.
+  - **(b)** a court may, on the application of a constable, order that the transferee be held in custody for such period or periods as the court considers reasonably necessary to facilitate the transporting of the transferee.
 
 - **(4)** If—
 
-  - **(a)** A person is being held in custody in accordance with an order made by a court under subsection (3); and
+  - **(a)** a person is being held in custody in accordance with an order made by a court under subsection (3); and
 
-  - **(b)** The person's transportation is not, in the opinion of the Minister, continued within a reasonable time,—
+  - **(b)** the person's transportation is not, in the opinion of the Minister, continued within a reasonable time,—
 
   the Minister must make a removal order under section 96.
+
+## History
+
+- Section 90(3)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

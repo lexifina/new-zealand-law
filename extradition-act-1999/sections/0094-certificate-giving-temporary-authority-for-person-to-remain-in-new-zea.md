@@ -2,11 +2,11 @@
 
 - **(1)** A certificate issued by the Minister under this section—
 
-  - **(a)** May be issued for a period, not exceeding 3 months, specified in the certificate; and
+  - **(a)** may be issued for a period, not exceeding 3 months, specified in the certificate; and
 
-  - **(b)** May, from time to time, be renewed for a further period not exceeding 3 months; and
+  - **(b)** may, from time to time, be renewed for a further period not exceeding 3 months; and
 
-  - **(c)** May, if the Minister thinks fit, order that the person named in the certificate be taken into custody.
+  - **(c)** may, if the Minister thinks fit, order that the person named in the certificate be taken into custody.
 
 - **(2)** The certificate is, while it remains in force, sufficient authority for the person named in the certificate to remain in New Zealand.
 
@@ -16,8 +16,8 @@
 
 - **(5)** If,—
 
-  - **(a)** Where the Minister referred the person's case to the Minister of Immigration under subsection (3), the Minister of Immigration declines to grant a permit; and
+  - **(a)** where the Minister referred the person's case to the Minister of Immigration under subsection (3), the Minister of Immigration declines to grant a permit; and
 
-  - **(b)** There do not appear to the Minister to be any other grounds on which the person should remain in New Zealand,—
+  - **(b)** there do not appear to the Minister to be any other grounds on which the person should remain in New Zealand,—
 
   the Minister must cancel the certificate issued under this section, and must make a removal order under section 96 in respect of the person.

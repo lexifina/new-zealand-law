@@ -2,9 +2,9 @@
 
 - **(1)** If a person is—
 
-  - **(a)** Surrendered or temporarily surrendered to New Zealand in relation to an extradition offence; or
+  - **(a)** surrendered or temporarily surrendered to New Zealand in relation to an extradition offence; or
 
-  - **(b)** A person to whom section 90 applies,—
+  - **(b)** a person to whom section 90 applies,—
 
   that person is not required to hold a permit under the Immigration Act 1987 if, and for so long as, the person is in New Zealand in accordance with the provisions of this Act.
 

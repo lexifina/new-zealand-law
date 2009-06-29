@@ -4,7 +4,7 @@
 
 ## Contents
 
-- [Section 1: Short Title and Commencement](sections/0001-short-title-and-commencement.md)
+- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 
 ### Part 1: Preliminary provisions
 
@@ -12,8 +12,8 @@
 *Interpretation*
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Meaning of *extraditable person*](sections/0003-meaning-of-extraditable-person.md)
-- [Section 4: Meaning of *extradition offence*](sections/0004-meaning-of-extradition-offence.md)
+- [Section 3: Meaning of extraditable person](sections/0003-meaning-of-extraditable-person.md)
+- [Section 4: Meaning of extradition offence](sections/0004-meaning-of-extradition-offence.md)
 - [Section 5: Interpretation provisions relating to offences](sections/0005-interpretation-provisions-relating-to-offences.md)
 
 *Application of Act*
@@ -209,7 +209,6 @@
 - [Section 101: Provision relating to surrender of New Zealand citizens](sections/0101-provision-relating-to-surrender-of-new-zealand-citizens.md)
 - [Section 101A: Treaties deemed to incorporate crimes](sections/0101a-treaties-deemed-to-incorporate-crimes.md)
 - [Section 101B: Certain crimes with transnational aspects deemed to be included in extradition treaties](sections/0101b-certain-crimes-with-transnational-aspects-deemed-to-be-included-in-ext.md)
-- [Section 101C: Certain offences involving trading in children or child prostitution deemed to be included in extradition treaties](sections/0101c-certain-offences-involving-trading-in-children-or-child-prostitution-d.md) *(repealed)*
 
 *Regulations*
 
@@ -234,5 +233,5 @@
 ### Schedules
 
 - [Schedule 1: United Kingdom Orders in Council relating to extradition having effect in New Zealand at commencement of this Act](schedules/0001-united-kingdom-orders-in-council-relating-to-extradition-having-effect.md)
-- [Schedule 2: United Kingdom Orders in Council relating to extradition that have ceased to have effect in New Zealand](schedules/0002-united-kingdom-orders-in-council-relating-to-extradition-that-have-cea.md)
+- [Schedule 2: United Kingdom Orders in Council relating to extradition that have ceased to have effect in New Zealand](schedules/0002-united-kingdom-orders-in-council-relating-to-extradition-that-have-cea.md)
 - [Schedule 3: Acts amended](schedules/0003-acts-amended.md)

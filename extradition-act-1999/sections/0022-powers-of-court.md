@@ -2,9 +2,9 @@
 
 - **(1)** In proceedings under this Part, except as expressly provided in this Act or in regulations made under section 102,—
 
-  - **(a)** The court has the same jurisdiction and powers, and must conduct the proceedings in the same manner, as if the proceedings were a preliminary hearing of an information for an indictable offence alleged to have been committed within the jurisdiction of New Zealand; and
+  - **(a)** the court has the same jurisdiction and powers, and must conduct the proceedings in the same manner, as if the proceedings were a committal hearing of an information for an indictable offence alleged to have been committed within the jurisdiction of New Zealand; and
 
-  - **(b)** The following provisions apply to the proceedings, so far as applicable and with the necessary modifications:
+  - **(b)** the following provisions apply to the proceedings, so far as applicable and with the necessary modifications:
 
     - **(i)** Parts 5 and 5A and sections 203, 204, and 206 of the Summary Proceedings Act 1957:
 
@@ -14,14 +14,15 @@
 
 - **(2)** Despite section 5 of the Summary Proceedings Act 1957, a District Court presided over by Justices or 1 or more Community Magistrates does not have jurisdiction to conduct proceedings under this Part.
 
-- **(3)** Despite section 46(1) and (2) of the Summary Proceedings Act 1957 (as applied by section 153 of that Act) and section 28(2) of the Bail Act 2000, a decision under this Part to remand a person in custody or on bail may be made only by a Judge.
+- **(3)** Despite section 46(1) and (2) of the Summary Proceedings Act 1957 (as applied by section 157 of that Act) and section 28(2) of the Bail Act 2000, a decision under this Part to remand a person in custody or on bail may be made only by a Judge.
 
 - **(4)**
 
 ## History
 
-- Subsection (1)(b) was substituted, as from 1 January 2001, by section 74(2) Bail Act 2000 (2000 No 38). *See* section 75 of that Act as to the savings provisions.
-- Subsection (1)(b)(iii) was substituted, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
-- Subsection (3) was amended, as from 1 January 2001, by section 74(2) Bail Act 2000 (2000 No 38) by substituting the expression (1) and (2) for the expression (1) to (3). *See* section 75 of that Act as to the savings provisions.
-- Subsection (3) was substituted, as from 19 December 2002, by section 6 Extradition Amendment Act (No 2) 2002 (2002 No 64).
-- Subsection (4) was repealed, as from 1 January 2001, by section 74(2) Bail Act 2000 (2000 No 38). *See* section 75 of that Act as to the savings provisions.
+- Section 22(1)(a): amended, on 29 June 2009, by section 18 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 22(1)(b): substituted, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
+- Section 22(1)(b)(iii): substituted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 22(3): substituted, on 19 December 2002, by section 6 of the Extradition Amendment Act (No 2) 2002 (2002 No 64).
+- Section 22(3): amended, on 29 June 2009, by section 18 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 22(4): repealed, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).

@@ -10,4 +10,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 18 June 2002, by section 3 Extradition Amendment Act 2002 (2002 No 21), by substituting the words is concluded for the words comes into force.
+- Section 15(1): amended, on 18 June 2002, by section 3 of the Extradition Amendment Act 2002 (2002 No 21).

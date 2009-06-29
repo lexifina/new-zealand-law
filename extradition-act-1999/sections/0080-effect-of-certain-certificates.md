@@ -4,9 +4,9 @@
 
 - **(2)** A certificate signed by the Secretary of Foreign Affairs and Trade—
 
-  - **(a)** Reciting the terms of an arrangement in force between New Zealand and another country; or
+  - **(a)** reciting the terms of an arrangement in force between New Zealand and another country; or
 
-  - **(b)** Reciting the terms of an undertaking given by another country—
+  - **(b)** reciting the terms of an undertaking given by another country—
 
   is sufficient evidence of the terms of that arrangement or undertaking.
 
@@ -14,9 +14,9 @@
 
   - **(a)** New Zealand or another specified country is a party to a specified treaty; or
 
-  - **(b)** The treaty entered into force for New Zealand or that other country, as the case may be, on a specified date; or
+  - **(b)** the treaty entered into force for New Zealand or that other country, as the case may be, on a specified date; or
 
-  - **(c)** As at the date of the certificate, the treaty remains in force for New Zealand or that other country—
+  - **(c)** as at the date of the certificate, the treaty remains in force for New Zealand or that other country—
 
   is, for the purposes of any proceedings under this Act, sufficient evidence of the facts stated in the certificate.
 

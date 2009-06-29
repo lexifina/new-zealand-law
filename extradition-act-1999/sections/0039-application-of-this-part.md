@@ -4,4 +4,4 @@ This Part applies to—
 
 - **(a)** Australia; and
 
-- **(b)** Any designated country.
+- **(b)** any designated country.

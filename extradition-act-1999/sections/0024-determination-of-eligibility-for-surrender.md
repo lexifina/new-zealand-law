@@ -28,18 +28,18 @@
 
   - **(b)** except in relation to a matter referred to in section 30(2)(ab), that the person's surrender would not be in accordance with the provisions of the treaty (if any) between New Zealand and the extradition country.
 
-- **(4)** The court may determine that the person is not eligible for surrender if the person satisfies the court that a discretionary restriction on the surrender of the person applies under section 8
+- **(4)** The court may determine that the person is not eligible for surrender if the person satisfies the court that a discretionary restriction on the surrender of the person applies under section 8.
 
 - **(5)** Subsections (3) and (4) are subject to section 105.
 
 - **(6)** Without limiting the circumstances in which the court may adjourn a hearing, if—
 
-  - **(a)** A document or documents containing a deficiency or deficiencies of relevance to the proceedings are produced; and
+  - **(a)** a document or documents containing a deficiency or deficiencies of relevance to the proceedings are produced; and
 
-  - **(b)** The court considers the deficiency or deficiencies to be minor in nature,—
+  - **(b)** the court considers the deficiency or deficiencies to be minor in nature,—
 
   the court may adjourn the hearing for such period as it considers reasonable to allow the deficiency or deficiencies to be remedied.
 
 ## History
 
-- Subsection (3)(b) was amended, as from 19 December 2002, by section 7 Extradition Amendment Act (No 2) 2002 (2002 No 64) by inserting the words except in relation to a matter referred to in section 30(2)(ab), before the word that.
+- Section 24(3)(b): amended, on 19 December 2002, by section 7 of the Extradition Amendment Act (No 2) 2002 (2002 No 64).

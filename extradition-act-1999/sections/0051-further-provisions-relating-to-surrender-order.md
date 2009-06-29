@@ -4,15 +4,15 @@
 
 - **(2)** If this subsection applies, the Minister may—
 
-  - **(a)** Make an order for the surrender of the person that is to come into effect when the person ceases to be liable to be detained; or
+  - **(a)** make an order for the surrender of the person that is to come into effect when the person ceases to be liable to be detained; or
 
-  - **(b)** Decline to make a surrender order.
+  - **(b)** decline to make a surrender order.
 
 - **(3)** Subsection (4) applies if—
 
-  - **(a)** The Minister has determined under section 49 that in all other respects the person is to be surrendered; but
+  - **(a)** the Minister has determined under section 49 that in all other respects the person is to be surrendered; but
 
-  - **(b)** In the Minister's opinion, compelling or extraordinary circumstances of the person including, without limitation, those relating to the age or health of the person, exist that would make it unjust or oppressive to surrender the person before the expiration of a particular period.
+  - **(b)** in the Minister's opinion, compelling or extraordinary circumstances of the person including, without limitation, those relating to the age or health of the person, exist that would make it unjust or oppressive to surrender the person before the expiration of a particular period.
 
 - **(4)** If this subsection applies, the Minister may make an order for the surrender of the person that is to come into effect after the expiration of a period specified in the order.
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prison for the words penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 51(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

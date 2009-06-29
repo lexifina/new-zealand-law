@@ -8,6 +8,6 @@
 
 - **(4)** If an application to be discharged is made under subsection (3), the Judge may, on proof that reasonable notice of the intention to make the application has been given to the Minister, unless sufficient cause is shown against the discharge,—
 
-  - **(a)** Discharge the surrender order; and
+  - **(a)** discharge the surrender order; and
 
-  - **(b)** Order the discharge of the person from the place where the person is detained, if the person is not liable to be detained under any other order for detention.
+  - **(b)** order the discharge of the person from the place where the person is detained, if the person is not liable to be detained under any other order for detention.
