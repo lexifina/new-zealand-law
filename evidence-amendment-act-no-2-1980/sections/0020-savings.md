@@ -14,8 +14,8 @@
 
   - **(d)** The rules of the common law relating to evidence of character:
 
-  - **(e)** The rules of the common law or the provisions of any Act relating to the reading in evidence of depositions taken in a preliminary hearing in a trial on indictment.
+  - **(e)** The rules of the common law or the provisions of any Act relating to the reading in evidence of depositions taken at a standard committal or for the purposes of a committal hearing in a trial on indictment.
 
 ## History
 
-- This Act was repealed, as from 1 August 2007, pursuant to section 215 Evidence Act 2006 (2006 No 69). *See* clause 2(2) Evidence Act 2006 Commencement Order 2007 (SR 2007/190).
+- Section 20(3)(e): amended, on 29 June 2009, by section 18 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
