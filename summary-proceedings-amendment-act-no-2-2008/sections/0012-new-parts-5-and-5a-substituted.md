@@ -172,7 +172,7 @@ Section 46, with the necessary modifications, applies to proceedings to which th
 
   - **(a)** an oral evidence order is made under section 178 allowing the oral examination of a prosecution witness; and
 
-  - **(b)** leave is granted to the defendant, on an application under section 13A(6)(d) of the Evidence Act 1908, to put any question to that witness relating to the identity of that witness or of another prosecution witness.
+  - **(b)** leave is granted to the defendant, on an application under section 109(1)(d) of the Evidence Act 2006, to put any question to that witness relating to the identity of that witness or of another prosecution witness.
 
 - **(3)** The withdrawal of an information is not a bar to any other proceedings in the same matter.
 
@@ -829,7 +829,7 @@ No objection on any ground whatever may be taken to any information to which the
 
 - **(5)** Nothing in this section applies to proceedings transferred to the High Court by order made under section 28J of the District Courts Act 1947.
 
-- **(6)** Nothing in this section applies to a proceeding involving a witness who is the subject of an anonymity order made under section 13C of the Evidence Act 1908.
+- **(6)** Nothing in this section applies to a proceeding involving a witness who is the subject of an anonymity order made under section 112 of the Evidence Act 2006.
 
 ## 184R: Notice of transfer of case to District Court
 
@@ -1150,3 +1150,8 @@ Every Court that hears the oral evidence of a complainant at a committal hearing
 ## 185F: Other powers of Court preserved
 
 Nothing in section 185C(2) or 185D or 185E limits or affects the powers of the Court to exclude any person or forbid any report or account of any evidence under section 206, or under section 138 of the Criminal Justice Act 1985, or under any other enactment.
+
+## History
+
+- Section 12 (substituted section 158(2)(b)): amended, on 29 June 2009, pursuant to section 215 of the Evidence Act 2006 (2006 No 69).
+- Section 12 (inserted section 184Q): amended, on 29 June 2009, pursuant to section 215 of the Evidence Act 2006 (2006 No 69).
