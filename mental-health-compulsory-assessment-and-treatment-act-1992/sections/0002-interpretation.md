@@ -158,7 +158,7 @@
 
     - **(i)** section 24(2)(a) or section 38(2)(c) or section 44(1) of the Criminal Procedure (Mentally Impaired Persons) Act 2003; or
 
-    - **(ii)** section 171(2) of the Summary Proceedings Act 1957; or
+    - **(ii)** section 184T(3) of the Summary Proceedings Act 1957; or
 
   - **(b)** a person who is remanded to a hospital under section 23 or section 35 of the Criminal Procedure (Mentally Impaired Persons) Act 2003; or
 
@@ -168,14 +168,13 @@
 
   - **(e)** a person who, in accordance with section 136(5)(a) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003, must be held as a special patient.
 
-> Special patient: this definition was substituted, as from 1 April 2000, by section 2(5) Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-
-> Special patient: this definition was substituted, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
-
   **Welfare guardian** has the same meaning as it has in section 2 of the Protection of Personal and Property Rights Act 1988.
 
 - **(2)**
 
 ## History
 
+- Special patient: this definition was substituted, as from 1 April 2000, by section 2(5) Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Special patient: this definition was substituted, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
+- Section 2(1) *special patient* paragraph (a)(ii): amended, on 29 June 2009, by section 18 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Subsection (2) was repealed, as from 1 April 2000, by section 2(6) Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
