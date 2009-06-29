@@ -28,7 +28,7 @@
 - [Section 22](sections/0022.md)
 - [Section 23: Resumption of sentence or order on determination of appeal](sections/0023-resumption-of-sentence-or-order-on-determination-of-appeal.md)
 - [Section 24: If evidence sufficient defendant may be committed for trial or for sentence](sections/0024-if-evidence-sufficient-defendant-may-be-committed-for-trial-or-for-sen.md) *(repealed)*
-- [Section 25](sections/0025.md)
+- [Section 25: Order for taking evidence of defence witness](sections/0025-order-for-taking-evidence-of-defence-witness.md) *(repealed)*
 - [Section 26: Power to take statement of person dangerously ill](sections/0026-power-to-take-statement-of-person-dangerously-ill.md) *(repealed)*
-- [Section 27](sections/0027.md)
+- [Section 27: Child complainant's evidence may be given by videotape](sections/0027-child-complainant-s-evidence-may-be-given-by-videotape.md) *(repealed)*
 - [Section 28](sections/0028.md)
