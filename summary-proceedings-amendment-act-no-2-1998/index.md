@@ -30,23 +30,23 @@
 - [Section 24: Appeals from decisions of Community Magistrates](sections/0024-appeals-from-decisions-of-community-magistrates.md)
 - [Section 25: Appeal to High Court on question of law](sections/0025-appeal-to-high-court-on-question-of-law.md)
 - [Section 26: Right of appeal against decisions relating to bail](sections/0026-right-of-appeal-against-decisions-relating-to-bail.md) *(repealed)*
-- [Section 27: Proceedings under Part 5](sections/0027-proceedings-under-part-5.md)
-- [Section 28: Issue of summons to or warrant to arrest defendant](sections/0028-issue-of-summons-to-or-warrant-to-arrest-defendant.md)
-- [Section 29: Issue of warrant where defendant who has been summoned does not attend](sections/0029-issue-of-warrant-where-defendant-who-has-been-summoned-does-not-attend.md)
+- [Section 27: Proceedings under Part 5](sections/0027-proceedings-under-part-5.md) *(repealed)*
+- [Section 28: Issue of summons to or warrant to arrest defendant](sections/0028-issue-of-summons-to-or-warrant-to-arrest-defendant.md) *(repealed)*
+- [Section 29: Issue of warrant where defendant who has been summoned does not attend](sections/0029-issue-of-warrant-where-defendant-who-has-been-summoned-does-not-attend.md) *(repealed)*
 - [Section 30: Application of provisions of Part 2](sections/0030-application-of-provisions-of-part-2.md) *(repealed)*
 - [Section 31: Defendant may plead guilty before or during preliminary hearing](sections/0031-defendant-may-plead-guilty-before-or-during-preliminary-hearing.md) *(repealed)*
-- [Section 32: Place of preliminary hearing](sections/0032-place-of-preliminary-hearing.md)
-- [Section 33: Depositions of witnesses](sections/0033-depositions-of-witnesses.md)
-- [Section 34: Statement of defendant who is unrepresented](sections/0034-statement-of-defendant-who-is-unrepresented.md)
-- [Section 35: Witnesses on behalf of defendant to be examined if defendant wishes](sections/0035-witnesses-on-behalf-of-defendant-to-be-examined-if-defendant-wishes.md)
-- [Section 36: If evidence sufficient defendant may be committed for trial or sentence](sections/0036-if-evidence-sufficient-defendant-may-be-committed-for-trial-or-sentenc.md)
+- [Section 32: Place of preliminary hearing](sections/0032-place-of-preliminary-hearing.md) *(repealed)*
+- [Section 33: Depositions of witnesses](sections/0033-depositions-of-witnesses.md) *(repealed)*
+- [Section 34: Statement of defendant who is unrepresented](sections/0034-statement-of-defendant-who-is-unrepresented.md) *(repealed)*
+- [Section 35: Witnesses on behalf of defendant to be examined if defendant wishes](sections/0035-witnesses-on-behalf-of-defendant-to-be-examined-if-defendant-wishes.md) *(repealed)*
+- [Section 36: If evidence sufficient defendant may be committed for trial or sentence](sections/0036-if-evidence-sufficient-defendant-may-be-committed-for-trial-or-sentenc.md) *(repealed)*
 - [Section 37: Release on bail of defendant committed for trial or sentence](sections/0037-release-on-bail-of-defendant-committed-for-trial-or-sentence.md) *(repealed)*
 - [Section 38: Power to take statement of person dangerously ill](sections/0038-power-to-take-statement-of-person-dangerously-ill.md) *(repealed)*
 - [Section 39: Evidence of statement made by person dangerously ill](sections/0039-evidence-of-statement-made-by-person-dangerously-ill.md) *(repealed)*
-- [Section 40: Provision for person in custody to be present at taking of statement](sections/0040-provision-for-person-in-custody-to-be-present-at-taking-of-statement.md)
-- [Section 41: Notice to witnesses to attend at High Court](sections/0041-notice-to-witnesses-to-attend-at-high-court.md)
-- [Section 42: When deposition or written statement may be read in evidence](sections/0042-when-deposition-or-written-statement-may-be-read-in-evidence.md)
-- [Section 43: Witness about to leave New Zealand may be arrested](sections/0043-witness-about-to-leave-new-zealand-may-be-arrested.md)
+- [Section 40: Provision for person in custody to be present at taking of statement](sections/0040-provision-for-person-in-custody-to-be-present-at-taking-of-statement.md) *(repealed)*
+- [Section 41: Notice to witnesses to attend at High Court](sections/0041-notice-to-witnesses-to-attend-at-high-court.md) *(repealed)*
+- [Section 42: When deposition or written statement may be read in evidence](sections/0042-when-deposition-or-written-statement-may-be-read-in-evidence.md) *(repealed)*
+- [Section 43: Witness about to leave New Zealand may be arrested](sections/0043-witness-about-to-leave-new-zealand-may-be-arrested.md) *(repealed)*
 - [Section 44: Part 7 amended](sections/0044-part-7-amended.md)
 - [Section 45: No action against District Court Judge, Justice, or Community Magistrate unless act in excess of jurisdiction or without jurisdiction](sections/0045-no-action-against-district-court-judge-justice-or-community-magistrate.md)
 - [Section 46: No action against District Court Judge, Justice, or Community Magistrate to be brought in District Court](sections/0046-no-action-against-district-court-judge-justice-or-community-magistrate.md)

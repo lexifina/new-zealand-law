@@ -2,7 +2,7 @@
 
 - **(1)** This subsection amended s 19(1)(a) of the principal Act.
 
-- **(2)**
+- **(2)** Section 19(1)(b) of the principal Act was amended—
 
   - **(a)** This paragraph amended s 19(1)(b) of the principal Act.
 
