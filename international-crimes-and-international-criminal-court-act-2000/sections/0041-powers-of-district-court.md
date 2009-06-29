@@ -18,15 +18,16 @@
 
 - **(4)**
 
-- **(5)** Section 171 of the Summary Proceedings Act 1957 and sections 52 and 54 of the Bail Act 2000 apply, so far as applicable and with the necessary modifications, to a person who is detained under section 46 or section 49.
+- **(5)** Section 184T of the Summary Proceedings Act 1957 and sections 52 and 54 of the Bail Act 2000 apply, so far as applicable and with the necessary modifications, to a person who is detained under section 46 or section 49.
 
 - **(6)** To avoid doubt, if an application is made for the variation of conditions of bail of a person who is detained under section 46 or section 49, the procedure in section 40(1) and (2) applies.
 
 ## History
 
-- Subsection (1)(b) was substituted, as from 19 December 2002, by section 4(1) International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
-- Subsection (1)(b)(iii) was amended, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115) by substituting the words sections 38 to 44 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 for the words section 121 of the Criminal Justice Act 1985. *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
-- Subsection (3) was amended, as from 19 December 2002, by section 4(2) International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67) by substituting the expression (1) and (2) for the expression (1) to (3).
-- Subsection (4) was repealed, as from 19 December 2002, by section 4(3) International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
-- Subsection (5) was substituted, as from 19 December 2002, by section 4(4) International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
-- Subsection (6) was inserted, as from 19 December 2002, by section 4(4) International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 41(1)(b): substituted, on 19 December 2002, by section 4(1) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 41(1)(b)(iii): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 41(3): amended, on 19 December 2002, by section 4(2) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 41(4): repealed, on 19 December 2002, by section 4(3) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 41(5): substituted, on 19 December 2002, by section 4(4) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 41(5): amended, on 29 June 2009, by section 18 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 41(6): added, on 19 December 2002, by section 4(4) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).

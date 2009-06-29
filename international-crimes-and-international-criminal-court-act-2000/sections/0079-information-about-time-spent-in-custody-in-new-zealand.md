@@ -14,5 +14,6 @@
 
 ## History
 
-- Subsection (1) was amended, as from 30 June 2002, by section 125 Parole Act 2002 (2002 No 10), by omitting the words under section 81(1) of the Criminal Justice Act 1985. *See* clause 2 Parole Act Commencement Order 2002 (SR 2002/177).
-- Subsections (1) and (2) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the words prison manager for the word superintendent. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 79(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 79(1): amended, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
+- Section 79(2): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

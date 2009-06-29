@@ -38,6 +38,6 @@
 
 ## History
 
-- The heading to section 68 was amended, as from 19 December 2002, by section 6(1) International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67) by inserting the words and Bail Act 2000.
-- Subsection (1)(h) was repealed, as from 19 December 2002, by section 6(2) International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
-- Subsection (2) was inserted, as from 19 December 2002, by section 6(3) International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 68 heading: amended, on 19 December 2002, by section 6(1) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 68(1)(h): repealed, on 19 December 2002, by section 6(2) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 68(2): added, on 19 December 2002, by section 6(3) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).

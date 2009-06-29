@@ -24,17 +24,11 @@
 
   **New Zealand prison** or **prison** means a prison within the meaning of section 3(1) of the Corrections Act 2004
 
-> New Zealand prison: this definition was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the words prison within the meaning of section 3(1) of the Corrections Act 2004 for the words penal institution within the meaning of section 2 of the Penal Institutions Act 1954. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-
   **New Zealand prisoner** or **prisoner** means a person who is for the time being in in legal custody at any New Zealand prison, whether or not that person has been convicted of an offence
-
-> New Zealand prisoner: this definition was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the words in legal custody at for the words the legal custody of the superintendent of. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
 
   **Pre-Trial Chamber** means the Pre-Trial Chamber of the ICC
 
   **prison officer** means a person who is an officer as defined in section 3(1) of the Corrections Act 2004
-
-> prison officer: this definition was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the words section 3(1) of the Corrections Act 2004 for the words section 2 of the Penal Institutions Act 1954. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
 
   **property** means real or personal property of every description, whether situated in New Zealand or elsewhere and whether tangible or intangible; and includes an interest in any such real or personal property
 
@@ -74,7 +68,10 @@
 
 ## History
 
-- Subsection (2)(b) was substituted, as from 30 June 2002, by section 125 Parole Act 2002 (2002 No 10). *See* clause 2 Parole Act Commencement Order 2002 (SR 2002/177).
+- Section 4(1) *New Zealand prison*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 4(1) *New Zealand prisoner*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 4(1) *prison officer*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 4(2)(b): substituted, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
 - Section 4(2)(ba): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
-- Subsection (2)(c) was repealed, as from 30 June 2002, by section 125 Parole Act 2002 (2002 No 10). *See* clause 2 Parole Act Commencement Order 2002 (SR 2002/177).
-- Subsection (2)(d) was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9) by substituting section 4(1) of the Sentencing Act 2002 for section 2 of the Criminal Justice Act 1985. *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Section 4(2)(c): repealed, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
+- Section 4(2)(d): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).

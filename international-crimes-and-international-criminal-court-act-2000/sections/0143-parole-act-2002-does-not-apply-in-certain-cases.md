@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 143 was amended, as from 30 June 2002, by section 125 Parole Act 2002 (2002 No 10), by substituting the expression Parole Act 2002 for the expression Criminal Justice Act 1985 wherever it appears. *See* clause 2 Parole Act Commencement Order 2002 (SR 2002/177).
+- Section 143: amended, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).

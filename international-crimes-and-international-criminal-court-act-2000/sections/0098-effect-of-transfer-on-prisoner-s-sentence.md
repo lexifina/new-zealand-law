@@ -14,4 +14,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 30 June 2002, by section 125 Parole Act 2002 (2002 No 10), by substituting the words section 90 of the Parole Act 2002 for the words section 81B of the Criminal Justice Act 1985. *See* clause 2 Parole Act Commencement Order 2002 (SR 2002/177).
+- Section 98(1): amended, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).

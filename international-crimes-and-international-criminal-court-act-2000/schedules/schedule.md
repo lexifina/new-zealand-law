@@ -1202,7 +1202,7 @@ These salaries and allowances shall not be reduced during their terms of office.
 
   - **(c)** Where necessary, provide for the protection and privacy of victims and witnesses, the preservation of evidence, the protection of persons who have been arrested or appeared in response to a summons, and the protection of national security information;
 
-  - **(d)** Authorize the Prosecutor to take specific investigative steps within the territory of a State Party without having secured the cooperation of that State under Part 9 if, whenever possible having regard to the views of the State concerned, the Pre-Trial Chamber has determined in that case that the State is clearly unable to execute a request for cooperation due to the unavailability of any authority or any component of its judicial system competent to execute the request for cooperation under Part 9.
+  - **(d)** Authorize the Prosecutor to take specific investigative steps within the territory of a State Party without having secured the cooperation of that State under Part 9 if, whenever possible having regard to the views of the State concerned, the Pre-Trial Chamber has determined in that case that the State is clearly unable to execute a request for cooperation due to the unavailability of any authority or any component of its judicial system competent to execute the request for cooperation under Part9.
 
   - **(e)** Where a warrant of arrest or a summons has been issued under article 58, and having due regard to the strength of the evidence and the rights of the parties concerned, as provided for in this Statute and the Rules of Procedure and Evidence, seek the cooperation of States pursuant to article 93, paragraph 1(k), to take protective measures for the purpose of forfeiture, in particular for the ultimate benefit of victims.
 
@@ -2001,7 +2001,7 @@ States Parties shall ensure that there are procedures available under their nati
 
 - **(4.)** In accordance with article 72, a State Party may deny a request for assistance, in whole or in part, only if the request concerns the production of any documents or disclosure of evidence which relates to its national security.
 
-- **(5.)** Before denying a request for assistance under paragraph 1(l), the requested State shall consider whether the assistance can be provided subject to specified conditions, or whether the assistance can be provided at a later date or in an alternative manner, provided that if the Court or the Prosecutor accepts the assistance subject to conditions, the Court or the Prosecutor shall abide by them.
+- **(5.)** Before denying a request for assistance under paragraph 1(1), the requested State shall consider whether the assistance can be provided subject to specified conditions, or whether the assistance can be provided at a later date or in an alternative manner, provided that if the Court or the Prosecutor accepts the assistance subject to conditions, the Court or the Prosecutor shall abide by them.
 
 - **(6.)** If a request for assistance is denied, the requested State Party shall promptly inform the Court or the Prosecutor of the reasons for such denial.
 
@@ -2049,7 +2049,7 @@ States Parties shall ensure that there are procedures available under their nati
 
       - **(b.)** The questioning of any person detained by order of the Court;
 
-    - **(ii)** In the case of assistance under subparagraph (b)(i)a:
+    - **(ii)** In the case of assistance under subparagraph (b)(i):
 
       - **(a.)** If the documents or other types of evidence have been obtained with the assistance of a State, such transmission shall require the consent of that State;
 
@@ -2181,7 +2181,7 @@ For the purposes of this Statute:
 
   - **(b)** Where the Court cannot agree to the circumstances referred to in subparagraph (a), it shall notify the State of enforcement and proceed in accordance with article 104, paragraph 1.
 
-- **(3.)** In exercising its discretion to make a designation under paragraph 1, the Court shall take into account the following:
+- **(3.)** In exercising its discretion to make a designation under paragraph (1), the Court shall take into account the following:
 
   - **(a)** The principle that States Parties should share the responsibility for enforcing sentences of imprisonment, in accordance with principles of equitable distribution, as provided in the Rules of Procedure and Evidence;
 
