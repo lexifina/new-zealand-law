@@ -1,6 +1,6 @@
 # Section 49: Application of provisions of Part 3
 
-- **(1)** The following provisions of Part 3, with the necessary modifications, apply with respect to proceedings to which Part 5 of the Summary Proceedings Act 1957 (which relates to preliminary hearings of indictable offences) applies, as if references in those provisions to the hearing were references to the preliminary hearing or the proceedings under section 153A of the Summary Proceedings Act 1957, as the case may be, namely:
+- **(1)** The following provisions of Part 3, with the necessary modifications, apply with respect to proceedings to which Part 5 of the Summary Proceedings Act 1957 (which relates to committal proceedings for indictable offences) applies as if references in those provisions to the hearing were references to the committal proceedings namely:
 
   - **(a)** section 28 (bail on adjournment):
 
@@ -25,3 +25,7 @@
   - **(k)** section 43 (appeal against entry of non-performance of condition of bail in Criminal Records).
 
 - **(2)** If, by virtue of any of the provisions applied by subsection (1) with respect to proceedings to which this Part applies, a defendant is granted or refused bail, or any District Court varies or revokes or substitutes or imposes any condition of bail, or refuses to vary or revoke or impose any condition of bail, the provisions of sections 41 and 42, as far as they are applicable and with all necessary modifications, apply accordingly.
+
+## History
+
+- Section 49(1): amended, on 29 June 2009, by section 18 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).

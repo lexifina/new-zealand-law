@@ -20,4 +20,4 @@
 
 ## History
 
-- Subsection (5) was repealed, as from 19 December 2002, by section 5 Bail Amendment Act 2002 (2002 No 57).
+- Section 41(5): repealed, on 19 December 2002, by section 5 of the Bail Amendment Act 2002 (2002 No 57).

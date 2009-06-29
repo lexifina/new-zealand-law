@@ -24,7 +24,7 @@
 
 ## History
 
-- Section 22 heading: amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Section 22(1): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Section 22(3): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Section 22(5)(b): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 22 heading: amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 22(1): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 22(3): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 22(5)(b): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

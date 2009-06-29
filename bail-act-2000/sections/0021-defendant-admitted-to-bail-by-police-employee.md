@@ -26,9 +26,9 @@
 
 ## History
 
-- Section 21 heading: amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Section 21(1): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Subsection (2A) was inserted, as from 19 December 2002, by section 4 Bail Amendment Act 2002 (2002 No 57).
-- Section 21(3)(a): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Section 21(3)(b): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Section 21(4): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 21 heading: amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 21(1): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 21(2A): inserted, on 19 December 2002, by section 4 of the Bail Amendment Act 2002 (2002 No 57).
+- Section 21(3)(a): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 21(3)(b): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 21(4): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

@@ -10,7 +10,7 @@
 
   - **(c)** require the defendant to sign the notice of bail.
 
-- **(3)** If a defendant is granted bail, the District Court or Registrar may direct that the defendant be detained in the custody of the Court—
+- **(3)** If a defendant is granted bail, the District Court or Registrar may direct that the defendant be detained in the custody of the court—
 
   - **(a)** for such time, not exceeding 2 hours, as may be necessary to enable the notice of bail to be prepared and signed; and
 
@@ -22,5 +22,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the words prison manager for the word Superintendent. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (2) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prison for the words penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 32(2): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

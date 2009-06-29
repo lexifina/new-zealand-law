@@ -1,6 +1,6 @@
 # Section 35: Defendant on bail may be arrested without warrant in certain circumstances
 
-- **(1)** Any member of the police may arrest without warrant a defendant who has been released on bail by a District Court or Registrar or member of the police if the member of the police believes on reasonable grounds that—
+- **(1)** Any constable may arrest without warrant a defendant who has been released on bail by a District Court or Registrar or constable if the constable believes on reasonable grounds that—
 
   - **(a)** the defendant has absconded or is about to abscond for the purpose of evading justice; or
 
@@ -12,4 +12,9 @@
 
 - **(4)** After a defendant has been arrested under subsection (1), the defendant cannot be bailed as of right and is bailable only under section 7(5).
 
-- **(5)** Nothing in this section prevents a member of the police from seeking a warrant to arrest a defendant under section 36.
+- **(5)** Nothing in this section prevents a constable from seeking a warrant to arrest a defendant under section 36.
+
+## History
+
+- Section 35(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 35(5): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

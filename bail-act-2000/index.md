@@ -42,13 +42,13 @@
 - [Section 21: Defendant admitted to bail by Police employee](sections/0021-defendant-admitted-to-bail-by-police-employee.md)
 - [Section 22: Mode of taking bail bond by Police employee](sections/0022-mode-of-taking-bail-bond-by-police-employee.md)
 - [Section 23: Bail and breach of protection order](sections/0023-bail-and-breach-of-protection-order.md)
-- [Section 24: Failure to answer police bail](sections/0024-failure-to-answer-police-bail.md)
-- [Section 25: Effect on bond of attendance or non-attendance of person bailed by member of police](sections/0025-effect-on-bond-of-attendance-or-non-attendance-of-person-bailed-by-mem.md)
-- [Section 26: Breach of condition of police bail](sections/0026-breach-of-condition-of-police-bail.md)
+- [Section 24: Failure to answer Police bail](sections/0024-failure-to-answer-police-bail.md)
+- [Section 25: Effect on bond of attendance or non-attendance of person bailed by constable](sections/0025-effect-on-bond-of-attendance-or-non-attendance-of-person-bailed-by-con.md)
+- [Section 26: Breach of condition of Police bail](sections/0026-breach-of-condition-of-police-bail.md)
 
 ### Part 3: Bail in summary proceedings
 
-> This heading was inserted, as from 7 July 2004, by section 22 Sentencing Amendment Act 2004 (2004 No 68).
+> Heading: inserted, on 7 July 2004, by section 22 of the Sentencing Amendment Act 2004 (2004 No 68).
 
 
 *Application of this Part*
@@ -96,18 +96,20 @@
 
 ### Part 4: Bail when proceedings taken by way of indictment
 
-> This heading was inserted, as from 7 July 2004, by section 24 Sentencing Amendment Act 2004 (2004 No 68).
+> Heading: amended, on 29 June 2009, by section 18 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+> Heading: inserted, on 7 July 2004, by section 24 of the Sentencing Amendment Act 2004 (2004 No 68).
 
 
 *Application of this Part*
 
 - [Section 48: Application of this Part](sections/0048-application-of-this-part.md)
 
-*Bail and preliminary hearing of indictable offences*
+*Bail and committal proceedings for indictable offences*
 
 - [Section 49: Application of provisions of Part 3](sections/0049-application-of-provisions-of-part-3.md)
-- [Section 50: Additional bail provisions if proceedings brought under section 153A of Summary Proceedings Act 1957](sections/0050-additional-bail-provisions-if-proceedings-brought-under-section-153a-o.md)
-- [Section 51: Bail if evidence adduced at preliminary hearing sufficient for defendant to be committed for trial or for sentence, and defendant then pleads guilty](sections/0051-bail-if-evidence-adduced-at-preliminary-hearing-sufficient-for-defenda.md)
+- [Section 50: Additional bail provisions if proceedings brought under section 160 of Summary Proceedings Act 1957](sections/0050-additional-bail-provisions-if-proceedings-brought-under-section-160-of.md)
+- [Section 51: Bail if evidence adduced at standard committal or committal hearing sufficient for defendant to be committed for trial or for sentence, and defendant then pleads guilty](sections/0051-bail-if-evidence-adduced-at-standard-committal-or-committal-hearing-su.md)
 
 *Bail after committal*
 

@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 28(2): substituted, on 1 October 2007, by section 5 of the Bail Amendment Act 2007 (2007 No 26).
+- Section 28(2): substituted, on 1 October 2007, by section 5 of the Bail Amendment Act 2007 (2007 No 26).

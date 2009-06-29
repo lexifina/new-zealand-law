@@ -12,7 +12,7 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 January 2004, by section 48(1) Supreme Court Act 2003 (2003 No 53) by inserting the words or the Supreme Court after the words the Court of Appeal. *See* sections 50 to 55 of that Act for the transitional and savings provisions.
-- Subsection (2) was amended, as from 1 January 2004, by section 48(1) Supreme Court Act 2003 (2003 No 53) by inserting the words or the Supreme Court (as the case may be) after the words The Court of Appeal. *See* sections 50 to 55 of that Act for the transitional and savings provisions.
-- Subsection (3) was substituted, as from 30 June 2002, by section 125 Parole Act 2002 (2002 No 10). *See* clause 2 Parole Act Commencement Order 2002 (SR 2002/177).
-- Subsection (5) was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9), by substituting the words section 83 of the Sentencing Act 2002 for the words section 73 of the Criminal Justice Act 1985. *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Section 70(1): amended, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).
+- Section 70(2): amended, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).
+- Section 70(3): substituted, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
+- Section 70(5): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).

@@ -1,6 +1,6 @@
 # Schedule 1: Modifications of Part 3 where appeal is from District Court presided over by Community Magistrate or Community Magistrates to District Court presided over by District Court Judge
 
-*Made under s 40(3)*
+*Made under s 40(3)*
 
 ### Section 41
 
@@ -28,7 +28,7 @@ Omit this section, and substitute the following section:
 
   - **(b)** in respect of whom a Community Magistrate or Community Magistrates have imposed any condition of bail or refused to impose any condition of bail, or any particular condition of bail—
 
-  may seek bail in the High Court under that Court's inherent jurisdiction.
+  may seek bail in the High Court under that court's inherent jurisdiction.
 
 - **(6)** An appeal under this section is by way of rehearing.
 
@@ -72,7 +72,7 @@ Omit this section, and substitute the following section:
 
 - **(3)** If, on an appeal in respect of any condition of bail, a District Court presided over by a District Court Judge varies or revokes any condition of bail or substitutes or imposes any other condition of bail, the following provisions apply:
 
-  - **(a)** if the defendant is present at the District Court to which the appeal was made, the Registrar of that Court must,—
+  - **(a)** if the defendant is present at the District Court to which the appeal was made, the Registrar of that court must,—
 
     - **(i)** as soon as is reasonably practicable, prepare a new notice of bail setting out the conditions of bail as amended (if any); and
 
@@ -102,4 +102,4 @@ Omit from subsection (3) the words High Court, and substitute the words District
 
 Insert, after the word Justice wherever it occurs, the words or Community Magistrate.
 
-> The item relating to section 45 was amended, as from 19 December 2002, by section 6 Bail Amendment Act 2002 (2002 No 57) by substituting the expression subsection (3) for the expression subsection (4).
+> Schedule 1 *section 45* second item: amended, on 19 December 2002, by section 6 of the Bail Amendment Act 2002 (2002 No 57).

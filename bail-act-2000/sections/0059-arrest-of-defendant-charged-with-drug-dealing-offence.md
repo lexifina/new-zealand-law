@@ -1,14 +1,14 @@
 # Section 59: Arrest of defendant charged with drug dealing offence
 
-- **(1)** If a defendant has been released on bail under section 16, any member of the police may arrest the defendant without warrant if—
+- **(1)** If a defendant has been released on bail under section 16, any constable may arrest the defendant without warrant if—
 
-  - **(a)** the member of the police believes on reasonable grounds that the defendant has absconded or is about to abscond for the purpose of evading justice; or
+  - **(a)** the constable believes on reasonable grounds that the defendant has absconded or is about to abscond for the purpose of evading justice; or
 
-  - **(b)** the police have been notified in writing by any surety for the defendant that the surety believes that the defendant has absconded or is about to abscond for the purpose of evading justice, and the member of the police is satisfied that there are reasonable grounds for that belief; or
+  - **(b)** the Police have been notified in writing by any surety for the defendant that the surety believes that the defendant has absconded or is about to abscond for the purpose of evading justice, and the constable is satisfied that there are reasonable grounds for that belief; or
 
-  - **(c)** the member of the police believes, on reasonable grounds, that the defendant has broken, is breaking, or is about to break, any condition of bail (whether imposed under section 31, or otherwise); or
+  - **(c)** the constable believes, on reasonable grounds, that the defendant has broken, is breaking, or is about to break, any condition of bail (whether imposed under section 31, or otherwise); or
 
-  - **(d)** the police have been notified in writing by any surety for the defendant that the surety believes that the defendant has broken, is breaking, or is about to break, any such condition of bail, and the member of the police is satisfied that there are reasonable grounds for that belief.
+  - **(d)** the Police have been notified in writing by any surety for the defendant that the surety believes that the defendant has broken, is breaking, or is about to break, any such condition of bail, and the constable is satisfied that there are reasonable grounds for that belief.
 
 - **(2)** A defendant who has been arrested under subsection (1) must be brought before a High Court Judge as soon as possible, and in any event not later than 72 hours after the arrest.
 
@@ -28,8 +28,14 @@
 
   - **(b)** a fresh bail bond is issued.
 
-- **(7)** Nothing in this section prevents a member of the police from seeking a warrant to arrest a defendant under section 60.
+- **(7)** Nothing in this section prevents a constable from seeking a warrant to arrest a defendant under section 60.
 
 ## History
 
-- Subsection (2) was amended, as from 22 October 2003, by section 4 Bail Amendment Act 2003 (2003 No 60) by substituting the expression 72 for the expression 48.
+- Section 59(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 59(1)(a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 59(1)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 59(1)(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 59(1)(d): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 59(2): amended, on 22 October 2003, by section 4 of the Bail Amendment Act 2003 (2003 No 60).
+- Section 59(7): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

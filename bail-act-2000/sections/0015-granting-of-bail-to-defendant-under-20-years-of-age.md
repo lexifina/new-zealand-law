@@ -4,7 +4,7 @@
 
 - **(2)** Subsection (1) is subject to—
 
-  - **(a)** sections 7 (except subsection (5)), 9 to 12, and 16 and 17 of this Act; and
+  - **(a)** sections 7 (except subsection (5)), 9 to 12, and 16 and 17; and
 
   - **(b)** subsections (4A) and (4B) of section 142 of the Criminal Justice Act 1985,—
 

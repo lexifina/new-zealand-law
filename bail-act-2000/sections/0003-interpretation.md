@@ -2,7 +2,7 @@
 
 In this Act, unless the context otherwise requires,—
 
-**committal for trial** means committal to the High Court or a District Court under section 168A of the Summary Proceedings Act 1957
+**committal for trial** means committal to the High Court or a District Court under section 184N or 184O of the Summary Proceedings Act 1957
 
 **conviction** includes an order; and **convicted** has a corresponding meaning
 
@@ -19,3 +19,7 @@ in relation to a Class A controlled drug, as defined by Schedule 1 of that Act, 
 **offence** means any act or omission for which anyone can be punished under the Crimes Act 1961 or under any other enactment, whether on conviction on indictment or on summary conviction
 
 **Registrar** means any Registrar of the High Court or of a District Court, as the case may require; and includes a Deputy Registrar.
+
+## History
+
+- Section 3 *committal for trial*: amended, on 29 June 2009, by section 18 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).

@@ -34,12 +34,12 @@
 
 - **(7)** In deciding whether or not to grant bail to a defendant to whom this section applies or allow the defendant to go at large, the need to protect the safety of the public and, where appropriate, the need to protect the safety of the victim or victims of the alleged offending, are primary considerations.
 
-- **(8)** For the purposes of this section, a reference in this section to a sentence of imprisonment includes a sentence of corrective training imposed under the Criminal Justice Act 1985 or any former Act.
+- **(8)** For the purposes of this section, a reference in this section to a **sentence of imprisonment** includes a sentence of corrective training imposed under the Criminal Justice Act 1985 or any former Act.
 
 ## History
 
-- Subsection (1)(a)(iii) was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9), by substituting the words sentence of imprisonment (within the meaning of that term in section 4(1) of the Sentencing Act 2002) for the words full-time custodial sentence (within the meaning of that term in section 2(1) of the Criminal Justice Act 1985). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (1)(b)(ii) was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9), by substituting the words sentences of imprisonment (within the meaning of that term in section 4(1) of the Sentencing Act 2002) for the words full-time custodial sentences (within the meaning of that term in section 2(1) of the Criminal Justice Act 1985). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (1)(b)(iii) was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9), substituting the words sentences of imprisonment for the words full-time custodial sentences. *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (2) was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9), by substituting the words sentence of imprisonment for the words full-time custodial sentence. *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (8) was inserted, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Section 12(1)(a)(iii): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 12(1)(b)(ii): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 12(1)(b)(iii): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 12(2): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 12(8): added, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).

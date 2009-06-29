@@ -20,9 +20,7 @@
 
 ## History
 
-- Section 39A was inserted, as from 7 July 2004, by section 22 Sentencing Amendment Act 2004 (2004 No 68).
-- Section 39A(1): amended, on 1 October 2007, by section 6(1) of the Bail Amendment Act 2007 (2007 No 26).
-- Section 39A(3)(a): substituted, on 1 October 2007, by section 6(2) of the Bail Amendment Act 2007 (2007 No 26).
-- Section 39A(3)(b): substituted, on 1 October 2007, by section 6(2) of the Bail Amendment Act 2007 (2007 No 26).
-- Subsection (3)(b) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the words prison manager for the word Superintendent.
-- Subsection (3)(b) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prison for the words penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 39A: inserted, on 7 July 2004, by section 22 of the Sentencing Amendment Act 2004 (2004 No 68).
+- Section 39A(1): amended, on 1 October 2007, by section 6(1) of the Bail Amendment Act 2007 (2007 No 26).
+- Section 39A(3)(a): substituted, on 1 October 2007, by section 6(2) of the Bail Amendment Act 2007 (2007 No 26).
+- Section 39A(3)(b): substituted, on 1 October 2007, by section 6(2) of the Bail Amendment Act 2007 (2007 No 26).

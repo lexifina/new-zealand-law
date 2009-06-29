@@ -10,5 +10,5 @@ A defendant commits an offence and is liable on summary conviction to imprisonme
 
 ## History
 
-- Paragraph (b) was amended, as from 7 July 2004, by section 23 Sentencing Amendment Act 2004 (2004 No 68) by inserting the word ; or.
-- Paragraph (c) was inserted, as from 7 July 2004, by section 23 Sentencing Amendment Act 2004 (2004 No 68).
+- Section 62(b): amended, on 7 July 2004, by section 23 of the Sentencing Amendment Act 2004 (2004 No 68).
+- Section 62(c): added, on 7 July 2004, by section 23 of the Sentencing Amendment Act 2004 (2004 No 68).

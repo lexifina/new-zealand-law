@@ -12,11 +12,11 @@
 
     - **(ii)** is punishable by a term of imprisonment of not more than 10 years.
 
-- **(3)** If a District Court or Registrar has, in granting bail to any defendant, imposed the condition that the defendant report to the police at such time or times and at such place or places as the Court or Registrar orders, any Registrar may, on the application of the defendant, make an order varying the time or times or the place or places at which the defendant is required to so report.
+- **(3)** If a District Court or Registrar has, in granting bail to any defendant, imposed the condition that the defendant report to the Police at such time or times and at such place or places as the court or Registrar orders, any Registrar may, on the application of the defendant, make an order varying the time or times or the place or places at which the defendant is required to so report.
 
 - **(4)** If a District Court or Registrar varies or revokes any condition of bail or substitutes or imposes any other condition of bail under subsection (1), the following provisions apply:
 
-  - **(a)** if the defendant is present at the Court, the Registrar must—
+  - **(a)** if the defendant is present at the court, the Registrar must—
 
     - **(i)** as soon as is reasonably practicable prepare a new notice of bail setting out the conditions of bail as amended (if any); and
 
@@ -24,6 +24,6 @@
 
     - **(iii)** require the defendant to sign the notice of bail:
 
-  - **(b)** if the defendant is not present at the Court, the Registrar must send written notice to the defendant requiring the defendant to attend at a specified time and place for the execution of a fresh notice of bail containing the conditions as amended (if any).
+  - **(b)** if the defendant is not present at the court, the Registrar must send written notice to the defendant requiring the defendant to attend at a specified time and place for the execution of a fresh notice of bail containing the conditions as amended (if any).
 
 - **(5)** If, in any case to which subsection (4) applies, the defendant fails without reasonable excuse to attend at the time and place required, or fails to sign a fresh notice of bail, the Registrar or a District Court Judge may issue a warrant for the arrest of the defendant.

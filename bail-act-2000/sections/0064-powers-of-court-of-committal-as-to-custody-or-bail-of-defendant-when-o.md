@@ -4,4 +4,4 @@ If an order is made for the trial of a defendant at a substituted court under se
 
 ## History
 
-- Section 64 was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prison for the words penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 64: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

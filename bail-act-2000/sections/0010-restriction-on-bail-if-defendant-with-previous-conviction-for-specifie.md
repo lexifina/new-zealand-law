@@ -38,4 +38,4 @@
 
 ## History
 
-- Subsection (2)(a) was substituted, as from 20 May 2005, by section 10 Crimes Amendment Act 2005 (2005 No 41).
+- Section 10(2)(a): substituted, on 20 May 2005, by section 10 of the Crimes Amendment Act 2005 (2005 No 41).

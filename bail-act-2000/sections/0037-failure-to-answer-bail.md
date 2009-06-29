@@ -6,9 +6,9 @@ A defendant commits an offence and is liable on summary conviction to imprisonme
 
 - **(b)** fails without reasonable excuse to attend personally at any time and place to which during the course of the proceedings the hearing has been adjourned; or
 
-- **(c)** fails without reasonable excuse to comply with. any condition imposed under section 39A(3).
+- **(c)** fails without reasonable excuse to comply with any condition imposed under section 39A(3).
 
 ## History
 
-- Paragraph (b) was amended, as from 7 July 2004, by section 21 Sentencing Amendment Act 2004 (2004 No 68) by inserting the word ; or.
-- Paragraph (c) was inserted, as from 7 July 2004, by section 21 Sentencing Amendment Act 2004 (2004 No 68).
+- Section 37(b): amended, on 7 July 2004, by section 21 of the Sentencing Amendment Act 2004 (2004 No 68).
+- Section 37(c): added, on 7 July 2004, by section 21 of the Sentencing Amendment Act 2004 (2004 No 68).
