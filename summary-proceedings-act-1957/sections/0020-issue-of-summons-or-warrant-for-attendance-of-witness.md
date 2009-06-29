@@ -2,6 +2,8 @@
 
 - **(1)** Either the informant or the defendant may at any time obtain from any District Court Judge or Justice or Community Magistrate or the Registrar a summons in the prescribed form calling on any person to appear as a witness at the hearing.
 
+- **(1A)** If an application for a non-party disclosure hearing is granted under section 25 of the Criminal Disclosure Act 2008, the defendant may apply to a District Court Judge or Justice or Community Magistrate or the Registrar for the issue of a summons in the prescribed form calling on any person to appear at that hearing.
+
 - **(2)** Any summons issued under subsection (1) of this section may require the person summoned to bring with him and produce at the hearing such books, deeds, papers, writings, and photographs as may be mentioned in the summons.
 
 - **(3)** No person who is required under a summons issued under subsection (1) of this section to travel more than 15 kilometres to attend the hearing shall be bound to attend, unless expenses in accordance with the scale prescribed by regulations made under this Act are tendered to him.
@@ -33,6 +35,7 @@
 ## History
 
 - Subsection (1) was amended, as from 30 June 1998, by section 5 Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words or Community Magistrate.
+- Section 20(1A): inserted, on 29 June 2009, by section 40(1) of the Criminal Disclosure Act 2008 (2008 No 38).
 - Subsection (3) was amended, as from 20 May 1981, by section 7 Summary Proceedings Amendment Act 1980 (1980 No 84) by substituting the expression 15 kilometres for the expression 10 miles.
 - Subsection (4) was amended, as from 1 September 1993, by section 3 Summary Proceedings Amendment Act 1993 (1993 No 47) by inserting the words or Registrar.
 - Subsections (4A) and (4B) were inserted, as from 23 November 1973, by section 6(1) Summary Proceedings Amendment Act 1973 (1973 No 117).

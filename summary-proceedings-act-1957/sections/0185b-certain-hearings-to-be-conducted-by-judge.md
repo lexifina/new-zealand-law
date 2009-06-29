@@ -1,30 +1,21 @@
 # Section 185B: Certain hearings to be conducted by Judge
 
-- **(1)** Every Court conducting a preliminary hearing of any of the following offences shall be presided over by a District Court Judge:
+Every Court that hears the oral evidence of a complainant at a committal hearing must be presided over by a District Court Judge if the defendant is charged with any of the following offences:
 
-  - **(a)** Sexual violation:
+- **(a)** sexual violation:
 
-  - **(b)** Attempted sexual violation:
+- **(b)** attempted sexual violation:
 
-  - **(c)** Assault with intent to commit sexual violation:
+- **(c)** assault with intent to commit sexual violation:
 
-  - **(d)** An offence against section 129A of the Crimes Act 1961 (sexual connection with consent induced by certain threats:
+- **(d)** an offence against section 129A of the Crimes Act 1961 (inducing sexual connection by coercion):
 
-  - **(e)** An offence against section 142A of that Act (compelling indecent act with an animal):
+- **(e)** an offence against section 142A of that Act (compelling indecent act with animal):
 
-  - **(f)** Being a party to the commission of any offence referred to in paragraphs (a) to (e) of this section:
+- **(f)** being a party to the commission of any offence referred to in paragraphs (a) to (e):
 
-  - **(g)** Conspiring with any person to commit any such offence.
-
-- **(2)** Nothing in this section applies in respect of any preliminary hearing in any case where,—
-
-  - **(a)** Before the preliminary hearing, all parties advise the Court or a Registrar (whether orally or in writing) that they agree that the preliminary hearing should proceed in accordance with section 160A of this Act; and
-
-  - **(b)** At the preliminary hearing, the Court proceeds in accordance with that section.
+- **(g)** conspiring with any person to commit any of those offences.
 
 ## History
 
-- Section 185B was inserted by section 4 Summary Proceedings Amendment Act (No 4) 1985 (1985 No 162).
-- Section 185B was substituted by section 4(1) Summary Proceedings Amendment Act (No 2) 1989 (1989 No 105).
-- Subsection (1)(d) was amended, as from 20 May 2005, by section 10 Crimes Amendment Act 2005 (2005 No 41) by substituting the words sexual connection with consent induced by certain threats for the words inducing sexual connection by coercion.
-- Subsection (2) was inserted, as from 2 September 1996, by section 5 Summary Proceedings Amendment Act (No 20 1996 (1996 No 146).
+- Section 185B: substituted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).

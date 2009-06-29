@@ -1,13 +1,17 @@
 # Section 154: Application of provisions of Part 2
 
-The following provisions of Part 2 of this Act, as far as they are applicable and with the necessary modifications, shall apply with respect to proceedings to which this Part of this Act applies, as if references in those provisions to the hearing were references to the preliminary hearing and references to the charge were references to the information, namely:
+The following provisions of Part 2, as far as they are applicable and with the necessary modifications, apply to proceedings to which this Part applies:
 
-- **(a)** Subsections (1), (2), and (3) of section 37 (which relate to the person who may conduct the proceedings):
+- **(a)** section 26 (which prescribes the mode of service of documents on any person other than the defendant):
 
-- **(b)** Section 38 (which relates to the issue of a warrant for the appearance of a witness):
+- **(b)** section 27 (which specifies who may serve documents on any person other than the defendant):
 
-- **(c)** Section 39 (which relates to the imprisonment of a witness refusing to give evidence):
+- **(c)** subject to the provisions of section 153, section 28 (which prescribes the mode of service in particular cases):
 
-- **(d)** Subsection (1) of section 40 (which relates to the power to order witnesses to remain outside the Court):
+- **(d)** section 29 (which prescribes the manner in which service may be proved):
 
-- **(e)** Section 60 (which requires evidence to be given on oath).
+- **(e)** section 30 (which relates to the translation of documents into the Maori language).
+
+## History
+
+- Section 154: substituted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).

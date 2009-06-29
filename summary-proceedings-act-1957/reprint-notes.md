@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Summary Proceedings Act 1957.
-It incorporates all the amendments to the Act as at 1 March 2009.
+It incorporates all the amendments to the Act as at 29 June 2009.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -33,6 +33,8 @@ Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (20
 Summary Proceedings Amendment Act (No 2) 2008
 
 District Courts Amendment Act (No 2) 2008 (2008 No 39): section 4(3)-(5)
+
+Criminal Disclosure Act 2008 (2008 No 38): section 40(1)
 
 Summary Proceedings Amendment Act 2008
 

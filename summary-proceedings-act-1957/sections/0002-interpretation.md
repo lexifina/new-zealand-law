@@ -38,9 +38,7 @@
 
 > Benefit: paragraph (b)(iv) was substituted, as from 1 April 2006, by section 21 Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.
 
-  **Committal for trial** means committal to the High Court or a District Court under section 168A of this Act
-
-> Committal for trial: this definition was inserted, as from 1 May 1981, by section 3(1) and (2) Summary Proceedings Amendment Act 1980 (1980 No 84).
+  **committal for trial** means committal to the High Court or a District Court under section 184N
 
   **constable** has the meaning given in section 4 of the Policing Act 2008
 
@@ -194,5 +192,6 @@
 
 ## History
 
+- Section 2(1) *committal for trial*: inserted, on 1 May 1981, by section 3 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 2(1) *committal for trial*: amended, on 29 June 2009, by section 15 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 2(1) *constable*: substituted, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Constable: this definition was amended, as from 1 December 1958, pursuant to section 66(4) Police Act 1958 (1958 No 109) by substituting a reference to the the Police for a reference to the the Police Force.

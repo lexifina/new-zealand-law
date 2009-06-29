@@ -29,11 +29,11 @@
 
 - **(5B)** Subsection (5A) is subject to subsection (7).
 
-- **(6)** A defendant who has elected under this section to be tried by a jury may, by leave of the Court at any time before he is committed for trial or for sentence, withdraw his election, and thereupon the Court may, notwithstanding anything in section 153A or section 168 of this Act, deal summarily with the case in all respects as if no such election had been made, and the foregoing provisions of this section shall no longer apply:
+- **(6)** A defendant who has elected under this section to be tried by a jury may, by leave of the Court at any time before he is committed for trial or for sentence, withdraw his election, and thereupon the Court may, notwithstanding anything in section 160, 161, 184I, 184J, or 184M, deal summarily with the case in all respects as if no such election had been made, and the foregoing provisions of this section shall no longer apply:
 
-  Provided that where the Court is presided over by 2 or more Justices or one or more Community Magistrates and the defendant has pleaded guilty to an offence which the Court does not have jurisdiction to deal with summarily by reason of its constitution, the Court shall record the plea and shall adjourn the proceedings for the defendant to be sentenced or otherwise dealt with by a Court presided over by a District Court Judge.
+  Provided that where the Court is presided over by 2 or more Justices or one or more Community Magistrates or a Registrar and the defendant has pleaded guilty to an offence which the Court does not have jurisdiction to deal with summarily by reason of its constitution, the Court shall record the plea and shall adjourn the proceedings for the defendant to be sentenced or otherwise dealt with by a Court presided over by a District Court Judge.
 
-- **(6A)** Where a defendant who has elected under this section to be tried by a jury has pleaded guilty pursuant to the provisions of section 168 of this Act and he is not represented by a barrister or solicitor, the Court, unless it considers that leave should not be granted to the defendant to withdraw his election, shall draw to his attention the provisions of subsection (6) of this section.
+- **(6A)** Where a defendant who has elected under this section to be tried by a jury has pleaded guilty under sections 184I and 184J and he is not represented by a barrister or solicitor, the Court, unless it considers that leave should not be granted to the defendant to withdraw his election, shall draw to his attention the provisions of subsection (6) of this section.
 
 - **(7)** Any barrister or solicitor who appears for the defendant may (whether or not the defendant is personally present) inform the Court on his behalf that the defendant does not elect to be tried by a jury, or may (where the defendant is personally present) inform the Court on his behalf that the defendant does elect to be so tried, and thereupon the Court may proceed as if the defendant had personally made the election:
 
@@ -46,8 +46,11 @@
 - Subsection (2) was amended, as from 1 November 1998, by section 10(2) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91) by inserting the words or section 66A(1).
 - Section 66(5A): inserted, on 26 June 2008, by section 8 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 66(5B): inserted, on 26 June 2008, by section 8 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 66(6): amended, on 29 June 2009, by section 15 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Subsection (6) was amended by section 20(1) Summary Proceedings Amendment Act 1976 (1976 No 169) by inserting the words section 153A or.
 - Subsection (6) was amended, as from 20 May 1981, by section 8(2) Summary Proceedings Amendment Act 1980 (1980 No 84) by omitting the words to the High Court (as amended by section 12 Judicature Amendment Act 1979 (1979 No 124).
 - The proviso to subsection (6) was inserted, as from 16 October 1964, by section 5(1) Summary Proceedings Amendment Act 1964 (1964 No 22).
+- Section 66(6) proviso: amended, on 29 June 2009, by section 15 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - The proviso to subsection (6) was amended, as from 30 June 1998, by section 17 Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words or one or more Community Magistrates.
 - Subsection (6A) was inserted, as from 16 October 1964, by section 5(2) Summary Proceedings Amendment Act 1964 (1964 No 22).
+- Section 66(6A): amended, on 29 June 2009, by section 15 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).

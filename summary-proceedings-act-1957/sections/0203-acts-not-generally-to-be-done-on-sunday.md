@@ -18,7 +18,7 @@
 
   - **(g)** Any person may be granted bail or released on bail:
 
-  - **(h)** Any statement may be taken under the provisions of section 175 of this Act:
+  - **(h)** Any statement may be taken under section 164:
 
   - **(i)** The evidence of any person may be given and his deposition taken in accordance with the provisions of this Act, if that person is dangerously ill and in the opinion of some medical practitioner not likely to recover from that illness:
 
@@ -40,6 +40,7 @@
 
 ## History
 
+- Section 203(2)(h): amended, on 29 June 2009, by section 15 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Subsection (2)(i) was amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word registered. *See* sections 178 to 227 of that Act as to the transitional provisions.
 - Subsection (2)(j) was inserted by section 18 Summary Proceedings Amendment Act 1976 (1976 No 169).
 - Subsection (2)(k) was inserted by section 17(4) Transport Amendment Act 1980 (1980 No 96), and repealed, as from 1 November 1987, by section 12 Summary Proceedings Amendment Act 1987 (1987 No 165).

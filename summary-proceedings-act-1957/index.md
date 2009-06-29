@@ -11,7 +11,7 @@
 ### Part 1: Criminal jurisdiction of District Court
 
 - [Section 4: Summary criminal jurisdiction of Court](sections/0004-summary-criminal-jurisdiction-of-court.md)
-- [Section 5: Jurisdiction to conduct preliminary hearing of indictable offences](sections/0005-jurisdiction-to-conduct-preliminary-hearing-of-indictable-offences.md)
+- [Section 5: Jurisdiction in relation to committal for indictable offences](sections/0005-jurisdiction-in-relation-to-committal-for-indictable-offences.md)
 - [Section 6: Summary jurisdiction in respect of indictable offences](sections/0006-summary-jurisdiction-in-respect-of-indictable-offences.md)
 - [Section 7: Maximum penalty on summary conviction for indictable offence](sections/0007-maximum-penalty-on-summary-conviction-for-indictable-offence.md)
 - [Section 8: Other jurisdictions and powers not affected](sections/0008-other-jurisdictions-and-powers-not-affected.md)
@@ -91,7 +91,7 @@
 - [Section 45A: Power of Registrar to adjourn](sections/0045a-power-of-registrar-to-adjourn.md)
 - [Section 46: Dealing with defendant on adjournment](sections/0046-dealing-with-defendant-on-adjournment.md)
 - [Section 46A: Registrar may prohibit publication of names](sections/0046a-registrar-may-prohibit-publication-of-names.md)
-- [Section 46AB: Application of section 45 during epidemic](sections/0046ab-application-of-section-45-during-epidemic.md)
+- [Section 46AB: Application of section 45 during epidemic](sections/0046ab-application-of-section-45-during-epidemic.md) *(repealed)*
 - [Section 46AC: Application of section 46 during epidemic](sections/0046ac-application-of-section-46-during-epidemic.md)
 - [Section 47: Warrant for detention of defendant remanded in custody](sections/0047-warrant-for-detention-of-defendant-remanded-in-custody.md)
 - [Section 48: Defendant, if bailable as of right, to be brought before Court on request](sections/0048-defendant-if-bailable-as-of-right-to-be-brought-before-court-on-reques.md) *(repealed)*
@@ -280,92 +280,194 @@
 - [Section 144A: Appeal to Supreme Court](sections/0144a-appeal-to-supreme-court.md)
 - [Section 144B: Powers of Court of Appeal and Supreme Court on appeal](sections/0144b-powers-of-court-of-appeal-and-supreme-court-on-appeal.md)
 
-### Part 5: Preliminary hearing of indictable offences
+### Part 5: Committal proceedings for indictable offences
 
-- [Section 145: Proceedings under this Part](sections/0145-proceedings-under-this-part.md)
+> Part 5: substituted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+- [Section 145: Purpose and overview](sections/0145-purpose-and-overview.md)
+- [Section 146: Interpretation](sections/0146-interpretation.md)
+
+*Commencement of proceedings under this Part*
+
+- [Section 147: Proceedings under this Part](sections/0147-proceedings-under-this-part.md)
 
 *Information, summons, and warrant*
 
-- [Section 146: Application of provisions of Part 2](sections/0146-application-of-provisions-of-part-2.md)
-- [Section 147: Issue of summons to or of warrant to arrest defendant](sections/0147-issue-of-summons-to-or-of-warrant-to-arrest-defendant.md)
-- [Section 148: Issue of warrant where defendant who has been summoned does not attend](sections/0148-issue-of-warrant-where-defendant-who-has-been-summoned-does-not-attend.md)
-- [Section 149: Defect in form or variance between charge and evidence](sections/0149-defect-in-form-or-variance-between-charge-and-evidence.md)
+- [Section 148: Application of provisions of Part 2](sections/0148-application-of-provisions-of-part-2.md)
+- [Section 149: Notice to defendant](sections/0149-notice-to-defendant.md)
+- [Section 150: Issue of summons or warrant](sections/0150-issue-of-summons-or-warrant.md)
+- [Section 151: Issue of warrant if defendant does not attend](sections/0151-issue-of-warrant-if-defendant-does-not-attend.md)
+- [Section 152: Defect in form or variance between charge and evidence](sections/0152-defect-in-form-or-variance-between-charge-and-evidence.md)
+- [Section 152A: Power of Registrar to adjourn](sections/0152a-power-of-registrar-to-adjourn.md) *(repealed)*
 
 *Service of documents*
 
-- [Section 150: Service of summons on defendant](sections/0150-service-of-summons-on-defendant.md)
-- [Section 151: Application of provisions of Part 2](sections/0151-application-of-provisions-of-part-2.md)
+- [Section 153: Service of summons on defendant](sections/0153-service-of-summons-on-defendant.md)
+- [Section 153A: Defendant may plead guilty before or during preliminary hearing](sections/0153a-defendant-may-plead-guilty-before-or-during-preliminary-hearing.md) *(repealed)*
+- [Section 154: Application of provisions of Part 2](sections/0154-application-of-provisions-of-part-2.md)
 
 *Adjournments and bail*
 
-- [Section 152: Power to adjourn](sections/0152-power-to-adjourn.md)
-- [Section 152A: Power of Registrar to adjourn](sections/0152a-power-of-registrar-to-adjourn.md)
-- [Section 153: Application of section 46](sections/0153-application-of-section-46.md)
+- [Section 155: Power to adjourn](sections/0155-power-to-adjourn.md)
+- [Section 156: Power of Registrar to adjourn](sections/0156-power-of-registrar-to-adjourn.md)
+- [Section 157: Application of section 46](sections/0157-application-of-section-46.md)
 
-*Plea of guilty before or during preliminary hearing*
+*Withdrawal of information and stay of proceedings*
 
-- [Section 153A: Defendant may plead guilty before or during preliminary hearing](sections/0153a-defendant-may-plead-guilty-before-or-during-preliminary-hearing.md)
+- [Section 158: Withdrawal of information by prosecutor](sections/0158-withdrawal-of-information-by-prosecutor.md)
+- [Section 159: Stay of proceedings](sections/0159-stay-of-proceedings.md)
 
-*Procedure at preliminary hearing*
+*Plea of guilty before committal*
 
-- [Section 154: Application of provisions of Part 2](sections/0154-application-of-provisions-of-part-2.md)
-- [Section 155: Place of preliminary hearing](sections/0155-place-of-preliminary-hearing.md)
-- [Section 156: Power to clear Court and forbid report of preliminary hearing](sections/0156-power-to-clear-court-and-forbid-report-of-preliminary-hearing.md) *(repealed)*
-- [Section 157: Withdrawal of information by informant](sections/0157-withdrawal-of-information-by-informant.md)
-- [Section 158: Preliminary hearing to take place in presence of defendant](sections/0158-preliminary-hearing-to-take-place-in-presence-of-defendant.md)
-- [Section 159: Preliminary hearing may be completed notwithstanding witness's failure to appear or to give evidence](sections/0159-preliminary-hearing-may-be-completed-notwithstanding-witness-s-failure.md)
-- [Section 160: Charge to be read to defendant](sections/0160-charge-to-be-read-to-defendant.md)
-- [Section 160A: Committal without consideration of evidence](sections/0160a-committal-without-consideration-of-evidence.md)
-- [Section 161: Depositions of witnesses](sections/0161-depositions-of-witnesses.md)
-- [Section 161A: Application for leave to question undercover police officer's identity to be removed into High Court](sections/0161a-application-for-leave-to-question-undercover-police-officer-s-identity.md)
-- [Section 162: Amendment of information](sections/0162-amendment-of-information.md)
-- [Section 163: Statement of defendant who is unrepresented](sections/0163-statement-of-defendant-who-is-unrepresented.md)
-- [Section 164: Admissions of defendant may be put in evidence](sections/0164-admissions-of-defendant-may-be-put-in-evidence.md)
-- [Section 165: Witnesses on behalf of defendant to be examined if defendant wishes](sections/0165-witnesses-on-behalf-of-defendant-to-be-examined-if-defendant-wishes.md)
-- [Section 166: No comment to be made on defendant's refraining from answering the charge](sections/0166-no-comment-to-be-made-on-defendant-s-refraining-from-answering-the-cha.md)
-- [Section 167: If evidence insufficient defendant to be discharged](sections/0167-if-evidence-insufficient-defendant-to-be-discharged.md)
-- [Section 168: If evidence sufficient defendant may be committed for trial or for sentence](sections/0168-if-evidence-sufficient-defendant-may-be-committed-for-trial-or-for-sen.md)
-- [Section 168A: Court to which defendant to be committed](sections/0168a-court-to-which-defendant-to-be-committed.md)
-- [Section 168AA: High Court Judge to determine Court of trial in certain cases](sections/0168aa-high-court-judge-to-determine-court-of-trial-in-certain-cases.md)
-- [Section 168AB: Notice of transfer of case to District Court](sections/0168ab-notice-of-transfer-of-case-to-district-court.md)
-- [Section 168B: Defendant to be warned as to law relating to notice of alibi](sections/0168b-defendant-to-be-warned-as-to-law-relating-to-notice-of-alibi.md)
-- [Section 168C: Defendant to be advised of his right to apply for trial before a Judge without a jury](sections/0168c-defendant-to-be-advised-of-his-right-to-apply-for-trial-before-a-judge.md)
-- [Section 169: Where defendant pleads guilty, no objection to be taken and plea not to be withdrawn without leave](sections/0169-where-defendant-pleads-guilty-no-objection-to-be-taken-and-plea-not-to.md)
-- [Section 170: Defendant committed for sentence to be brought before High Court](sections/0170-defendant-committed-for-sentence-to-be-brought-before-high-court.md)
-- [Section 171: Dealing with defendant committed for trial or for sentence](sections/0171-dealing-with-defendant-committed-for-trial-or-for-sentence.md)
-- [Section 172: Procedure on charge of offence against corporation](sections/0172-procedure-on-charge-of-offence-against-corporation.md)
-- [Section 173: Stay of proceedings](sections/0173-stay-of-proceedings.md)
+- [Section 160: Defendant may plead guilty before committal](sections/0160-defendant-may-plead-guilty-before-committal.md)
+- [Section 160A: Committal without consideration of evidence](sections/0160a-committal-without-consideration-of-evidence.md) *(repealed)*
+- [Section 161: Procedure if defendant makes request under section 160](sections/0161-procedure-if-defendant-makes-request-under-section-160.md)
+- [Section 161A: Application for leave to question undercover police officer's identity to be removed into High Court](sections/0161a-application-for-leave-to-question-undercover-police-officer-s-identity.md) *(repealed)*
+
+*Formal written statements for purposes of committal*
+
+- [Section 162: Formal written statements](sections/0162-formal-written-statements.md)
+- [Section 163: False statement in formal written statement deemed to be perjury](sections/0163-false-statement-in-formal-written-statement-deemed-to-be-perjury.md)
 
 *Special provisions for taking evidence*
 
-- [Section 173A: Written statements](sections/0173a-written-statements.md)
-- [Section 174: Order for taking evidence of defence witness](sections/0174-order-for-taking-evidence-of-defence-witness.md)
-- [Section 175: Power to take statement of person dangerously ill](sections/0175-power-to-take-statement-of-person-dangerously-ill.md)
-- [Section 176: Evidence of statement made by person dangerously ill](sections/0176-evidence-of-statement-made-by-person-dangerously-ill.md)
-- [Section 177: Provision for person in custody to be present at taking of statement](sections/0177-provision-for-person-in-custody-to-be-present-at-taking-of-statement.md)
-- [Section 178: Deposition of witness taken after defendant committed for trial](sections/0178-deposition-of-witness-taken-after-defendant-committed-for-trial.md)
+- [Section 164: Power to take statement of person dangerously ill](sections/0164-power-to-take-statement-of-person-dangerously-ill.md)
+- [Section 165: Evidence of statement made by person dangerously ill](sections/0165-evidence-of-statement-made-by-person-dangerously-ill.md)
+- [Section 166: Provision for person in custody to be present at taking of statement](sections/0166-provision-for-person-in-custody-to-be-present-at-taking-of-statement.md)
+
+*Preliminary provisions applicable to committal*
+
+- [Section 167: Place of committal](sections/0167-place-of-committal.md)
+- [Section 168: Obligations of prosecutor to file formal written statements within certain period](sections/0168-obligations-of-prosecutor-to-file-formal-written-statements-within-cer.md)
+- [Section 168A: Court to which defendant to be committed](sections/0168a-court-to-which-defendant-to-be-committed.md) *(repealed)*
+- [Section 168AA: High Court Judge to determine Court of trial in certain cases](sections/0168aa-high-court-judge-to-determine-court-of-trial-in-certain-cases.md) *(repealed)*
+- [Section 168AB: Notice of transfer of case to District Court](sections/0168ab-notice-of-transfer-of-case-to-district-court.md) *(repealed)*
+- [Section 168B: Defendant to be warned as to law relating to notice of alibi](sections/0168b-defendant-to-be-warned-as-to-law-relating-to-notice-of-alibi.md) *(repealed)*
+- [Section 168C: Defendant to be advised of his right to apply for trial before a Judge without a jury](sections/0168c-defendant-to-be-advised-of-his-right-to-apply-for-trial-before-a-judge.md) *(repealed)*
+- [Section 169: Standard committal is not hearing and does not involve prosecutor's or defendant's presence](sections/0169-standard-committal-is-not-hearing-and-does-not-involve-prosecutor-s-or.md)
+- [Section 170: Defendant's entitlement to be present during hearings](sections/0170-defendant-s-entitlement-to-be-present-during-hearings.md)
+- [Section 171: Charge to be read to defendant in certain circumstances](sections/0171-charge-to-be-read-to-defendant-in-certain-circumstances.md)
+- [Section 172: Amendment of information](sections/0172-amendment-of-information.md)
+- [Section 173: Persons who may give evidence under assumed name](sections/0173-persons-who-may-give-evidence-under-assumed-name.md)
+- [Section 173A: Written statements](sections/0173a-written-statements.md) *(repealed)*
+- [Section 174: No comment may be made on defendant refraining from answering charge](sections/0174-no-comment-may-be-made-on-defendant-refraining-from-answering-charge.md)
+- [Section 175: When formal written statement or record of oral evidence in other proceedings may be admitted as evidence at committal hearing or for purposes of standard committal](sections/0175-when-formal-written-statement-or-record-of-oral-evidence-in-other-proc.md)
+- [Section 176: Defendant must disclose evidence to be provided at committal hearing](sections/0176-defendant-must-disclose-evidence-to-be-provided-at-committal-hearing.md)
+
+*Timing and procedure at standard committal*
+
+- [Section 177: Timing and procedure at standard committal](sections/0177-timing-and-procedure-at-standard-committal.md)
+
+*Oral evidence orders*
+
+- [Section 178: Application for oral evidence order](sections/0178-application-for-oral-evidence-order.md)
 - [Section 178A: Persons who may sign statements by assumed name](sections/0178a-persons-who-may-sign-statements-by-assumed-name.md) *(repealed)*
-- [Section 179](sections/0179.md) *(repealed)*
+- [Section 179: Application for leave to question undercover police officer's identity must be removed into High Court](sections/0179-application-for-leave-to-question-undercover-police-officer-s-identity.md)
+- [Section 180: Determination of application for oral evidence order](sections/0180-determination-of-application-for-oral-evidence-order.md)
+- [Section 181: Judge may make oral evidence order of own motion](sections/0181-judge-may-make-oral-evidence-order-of-own-motion.md)
+- [Section 182: Oral evidence of witness who resides at distance, is ill, or is departing New Zealand may be taken at any Court](sections/0182-oral-evidence-of-witness-who-resides-at-distance-is-ill-or-is-departin.md)
 
-*Procedure after close of preliminary hearing*
+*When committal hearing must be held*
 
-- [Section 180: Depositions and written statements to be filed when defendant not sent for trial](sections/0180-depositions-and-written-statements-to-be-filed-when-defendant-not-sent.md)
-- [Section 181: Notice to witnesses to attend at High Court](sections/0181-notice-to-witnesses-to-attend-at-high-court.md)
-- [Section 182: On committal, documents to be sent to High Court](sections/0182-on-committal-documents-to-be-sent-to-high-court.md)
-- [Section 183: Every party entitled to copy of depositions or summary of facts](sections/0183-every-party-entitled-to-copy-of-depositions-or-summary-of-facts.md)
-- [Section 184: When deposition or written statement may be read in evidence](sections/0184-when-deposition-or-written-statement-may-be-read-in-evidence.md)
+- [Section 183: Committal hearing required if oral evidence order applies](sections/0183-committal-hearing-required-if-oral-evidence-order-applies.md)
+
+*Procedure at committal hearing*
+
+- [Section 184: Application of provisions of Part 2](sections/0184-application-of-provisions-of-part-2.md)
+- [Section 184A: Procedure at committal hearing](sections/0184a-procedure-at-committal-hearing.md)
+- [Section 184B: No oral evidence without order](sections/0184b-no-oral-evidence-without-order.md)
+- [Section 184C: Court may direct that formal written statements be read aloud](sections/0184c-court-may-direct-that-formal-written-statements-be-read-aloud.md)
+- [Section 184D: Oral evidence must be recorded in writing](sections/0184d-oral-evidence-must-be-recorded-in-writing.md)
+- [Section 184E: Committal hearing may be completed despite witness's failure to appear or give evidence](sections/0184e-committal-hearing-may-be-completed-despite-witness-s-failure-to-appear.md)
+
+*Determination at committal hearing*
+
+- [Section 184F: If evidence insufficient, defendant must be discharged](sections/0184f-if-evidence-insufficient-defendant-must-be-discharged.md)
+- [Section 184G: If evidence sufficient, defendant must be committed for trial](sections/0184g-if-evidence-sufficient-defendant-must-be-committed-for-trial.md)
+
+*Powers of Court if defendant seeks to provide undisclosed evidence at committal hearing*
+
+- [Section 184H: Powers of Court if defendant seeks to provide evidence at committal hearing that was not disclosed as required by section 176](sections/0184h-powers-of-court-if-defendant-seeks-to-provide-evidence-at-committal-he.md)
+
+*Committal for trial or sentence*
+
+- [Section 184I: Advice must be given to defendant on committal following committal hearing](sections/0184i-advice-must-be-given-to-defendant-on-committal-following-committal-hea.md)
+
+*Procedure if defendant pleads guilty*
+
+- [Section 184J: Procedure if defendant pleads guilty](sections/0184j-procedure-if-defendant-pleads-guilty.md)
+- [Section 184K: If defendant pleads guilty, no objection may be taken and plea must not be withdrawn without leave](sections/0184k-if-defendant-pleads-guilty-no-objection-may-be-taken-and-plea-must-not.md)
+- [Section 184L: Defendant committed for sentence must be brought before High Court](sections/0184l-defendant-committed-for-sentence-must-be-brought-before-high-court.md)
+
+*Procedure if defendant does not plead guilty*
+
+- [Section 184M: Procedure if standard committal occurs or defendant does not plead guilty](sections/0184m-procedure-if-standard-committal-occurs-or-defendant-does-not-plead-gui.md)
+- [Section 184N: Court to which defendant must be committed](sections/0184n-court-to-which-defendant-must-be-committed.md)
+- [Section 184O: Court to which defendant must be committed if related charge must be heard in High Court](sections/0184o-court-to-which-defendant-must-be-committed-if-related-charge-must-be-h.md)
+- [Section 184P: Committal to wrong Court](sections/0184p-committal-to-wrong-court.md)
+- [Section 184Q: High Court Judge must determine trial Court in certain cases](sections/0184q-high-court-judge-must-determine-trial-court-in-certain-cases.md)
+- [Section 184R: Notice of transfer of case to District Court](sections/0184r-notice-of-transfer-of-case-to-district-court.md)
+- [Section 184S: Defendant must be advised of right to apply for trial before Judge without jury](sections/0184s-defendant-must-be-advised-of-right-to-apply-for-trial-before-judge-wit.md)
+
+*Procedure after committal for trial or sentence*
+
+- [Section 184T: Dealing with defendant committed for trial or for sentence](sections/0184t-dealing-with-defendant-committed-for-trial-or-for-sentence.md)
+- [Section 184U: Evidence of witness taken after defendant committed for trial](sections/0184u-evidence-of-witness-taken-after-defendant-committed-for-trial.md)
+- [Section 184V: Notice to witnesses to attend at trial Court](sections/0184v-notice-to-witnesses-to-attend-at-trial-court.md)
+- [Section 184W: On committal, documents, etc, must be sent to trial Court or sentencing Court](sections/0184w-on-committal-documents-etc-must-be-sent-to-trial-court-or-sentencing-c.md)
+- [Section 184X: Every party entitled to records of oral evidence or summary of facts](sections/0184x-every-party-entitled-to-records-of-oral-evidence-or-summary-of-facts.md)
+- [Section 184Y: When formal written statement or record of oral evidence may be read in evidence at trial](sections/0184y-when-formal-written-statement-or-record-of-oral-evidence-may-be-read-i.md)
 - [Section 185: Witness about to leave New Zealand may be arrested](sections/0185-witness-about-to-leave-new-zealand-may-be-arrested.md)
 
-### Part 5A: Special provisions relating to preliminary hearings in cases of sexual nature
+### Part 5A: Special provisions relating to standard committal process and committal hearings in cases of sexual nature
 
-> Part 5A (headings and sections) was inserted by section 4 Summary Proceedings Amendment Act (No 4) 1985 (1985 No 162). The heading was amended by section 4(2) Summary Proceedings Amendment Act (No 2) 1989 (1989 No 105) by substituting the words CASES OF SEXUAL NATURE for the words CASES INVOLVING SEXUAL VIOLATION.
+> Part 5A: substituted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
 - [Section 185A: Application](sections/0185a-application.md)
 - [Section 185B: Certain hearings to be conducted by Judge](sections/0185b-certain-hearings-to-be-conducted-by-judge.md)
 - [Section 185C: Evidence of complainant](sections/0185c-evidence-of-complainant.md)
-- [Section 185CA: Child complainant's evidence may be given by videotape](sections/0185ca-child-complainant-s-evidence-may-be-given-by-videotape.md)
-- [Section 185D: Power of Court to prohibit publication of certain details](sections/0185d-power-of-court-to-prohibit-publication-of-certain-details.md)
-- [Section 185E: Other powers of Court preserved](sections/0185e-other-powers-of-court-preserved.md)
+- [Section 185CA: Child complainant's evidence may be given by videotape](sections/0185ca-child-complainant-s-evidence-may-be-given-by-videotape.md) *(repealed)*
+- [Section 185D: Child complainant's evidence may be given by video record](sections/0185d-child-complainant-s-evidence-may-be-given-by-video-record.md)
+- [Section 185E: Power of Court to prohibit publication of certain details](sections/0185e-power-of-court-to-prohibit-publication-of-certain-details.md)
+- [Section 185F: Other powers of Court preserved](sections/0185f-other-powers-of-court-preserved.md)
 
 ### Part 6: Conservation of the peace
 
