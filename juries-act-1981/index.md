@@ -61,6 +61,11 @@
 - [Section 29A: Routine sequestration on deliberation abolished](sections/0029a-routine-sequestration-on-deliberation-abolished.md)
 - [Section 29B: Retirement and non-communication](sections/0029b-retirement-and-non-communication.md)
 
+*Majority verdicts*
+
+- [Section 29C: Criminal cases](sections/0029c-criminal-cases.md)
+- [Section 29D: Civil cases](sections/0029d-civil-cases.md)
+
 *Miscellaneous provisions*
 
 - [Section 30: Payment of jurors](sections/0030-payment-of-jurors.md)
