@@ -1,4 +1,4 @@
-# Section 12
+# Section 12: Right of appeal against sentence for contempt of Court
 
 ## History
 

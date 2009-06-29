@@ -1,4 +1,4 @@
-# Section 3
+# Section 3: Summary procedure for minor offences
 
 ## History
 
