@@ -32,6 +32,12 @@
 
   - **(i)** The disclosure of the information would constitute contempt of Court or of the House of Representatives; or
 
+  - **(ia)** the request is made by a defendant or a defendant's agent and is—
+
+    - **(i)** for information that could be sought by the defendant under the Criminal Disclosure Act 2008; or
+
+    - **(ii)** for information that could be sought by the defendant under that Act and that has been disclosed to, or withheld from, the defendant under that Act; or
+
   - **(j)** The request is frivolous or vexatious, or the information requested is trivial.
 
 - **(2)** An agency may refuse a request made pursuant to principle 6 if—
@@ -68,4 +74,5 @@
 
 - Subsection (1)(g) was amended, as from 1 December 1995, by section 20 Radio New Zealand Act 1995 (1995 No 52) by substituting the words Radio New Zealand Limited, The Radio Company Limited, or for the words Radio New Zealand Limited or. *See* regulation 2 Radio New Zealand Act Commencement Order 1995 (SR 1995/226).
 - Subsection (1)(g) was further amended, as from 5 July 1996, by section 2 Radio New Zealand Act (No 2) 1995 (1995 No 53) by substituting the words Radio New Zealand Limited or for the words Radio New Zealand Limited, The Radio Company Limited, or. *See* clause 2 Radio New Zealand Act (No 2) Commencement Order 1996 (SR 1996/182).
+- Section 29(1)(ia): inserted, on 29 June 2009, by section 39(1) of the Criminal Disclosure Act 2008 (2008 No 38).
 - Subsection (4) was inserted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.

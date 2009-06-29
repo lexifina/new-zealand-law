@@ -46,7 +46,7 @@
 - [Section 28: Trade secrets](sections/0028-trade-secrets.md)
 - [Section 29: Other reasons for refusal of requests](sections/0029-other-reasons-for-refusal-of-requests.md)
 - [Section 30: Refusal not permitted for any other reason](sections/0030-refusal-not-permitted-for-any-other-reason.md)
-- [Section 31: Restriction where person sentenced to imprisonment](sections/0031-restriction-where-person-sentenced-to-imprisonment.md)
+- [Section 31: Restriction where person sentenced to imprisonment](sections/0031-restriction-where-person-sentenced-to-imprisonment.md) *(repealed)*
 - [Section 32: Information concerning existence of certain information](sections/0032-information-concerning-existence-of-certain-information.md)
 
 ### Part 5: Procedural provisions relating to access to and correction of personal information
