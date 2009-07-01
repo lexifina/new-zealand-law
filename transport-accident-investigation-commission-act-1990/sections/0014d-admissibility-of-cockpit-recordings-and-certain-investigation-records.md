@@ -2,9 +2,9 @@
 
 - **(1)** A record specified in section 14C(2) is not admissible in—
 
-  - **(a)** Civil proceedings other than proceedings of a kind to which section 14F applies; and
+  - **(a)** civil proceedings other than proceedings of a kind to which section 14F applies; and
 
-  - **(b)** Proceedings under the Armed Forces Discipline Act 1971.
+  - **(b)** proceedings under the Armed Forces Discipline Act 1971.
 
 - **(2)** A record specified in section 14C(2) is not admissible against a member of the flight crew of a military or a non-military aircraft in any proceedings.
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Sections 14A to 14R and the preceeding heading were inserted, as from 10 September 1999, by section 7 Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113). *See* section 8 of that Act as to the savings provisions.
+- Section 14D: inserted, on 10 September 1999, by section 7 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).

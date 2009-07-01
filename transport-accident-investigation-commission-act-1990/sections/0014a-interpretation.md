@@ -2,30 +2,31 @@
 
 For the purposes of this Part, unless the context otherwise requires,—
 
-**Disclose**, in relation to a record referred to in this Part, includes—
+**disclose**, in relation to a record referred to in this Part, includes—
 
-- **(a)** Relating the whole or part of the contents of the record orally; and
+- **(a)** relating the whole or part of the contents of the record orally; and
 
-- **(b)** Producing the record, or a copy of the record, in whole or in part in any form;—
+- **(b)** producing the record, or a copy of the record, in whole or in part in any form;—
 
 and *disclosed* and *disclosure* have corresponding meanings
 
-**Proceedings** means—
+**proceedings** means—
 
-- **(a)** Proceedings before a court or tribunal, including—
+- **(a)** proceedings before a court or tribunal, including—
 
-  - **(i)** A court of inquiry under section 200 of the Armed Forces Discipline Act 1971; and
+  - **(i)** a court of inquiry under section 200A of the Armed Forces Discipline Act 1971; and
 
-  - **(ii)** Proceedings relating to an offence under the Armed Forces Discipline Act 1971; and
+  - **(ii)** proceedings relating to an offence under the Armed Forces Discipline Act 1971; and
 
-- **(b)** Proceedings before any Coroner; and
+- **(b)** proceedings before any coroner; and
 
-- **(c)** An arbitration under the Arbitration Act 1996; and
+- **(c)** an arbitration under the Arbitration Act 1996; and
 
-- **(d)** Proceedings before a Commission of Inquiry under the Commissions of Inquiry Act 1908 or a body, other than the Commission, having the powers of such a Commission of Inquiry; and
+- **(d)** proceedings before a commission of inquiry under the Commissions of Inquiry Act 1908 or a body, other than the Commission, having the powers or any of the powers of such a commission of inquiry; and
 
-- **(e)** An inquiry or investigation by any person, other than the Commission, having authority to conduct the inquiry or investigation under any Act.
+- **(e)** an inquiry or investigation by any person, other than the Commission, having authority to conduct the inquiry or investigation under any Act.
 
 ## History
 
-- Sections 14A to 14R and the preceeding heading were inserted, as from 10 September 1999, by section 7 Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113). *See* section 8 of that Act as to the savings provisions.
+- Section 14A: inserted, on 10 September 1999, by section 7 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
+- Section 14A *proceedings* paragraph (a)(i): amended, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

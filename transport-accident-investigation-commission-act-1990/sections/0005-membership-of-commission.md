@@ -10,7 +10,6 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (2) was amended, as from 1 September 1990, by section 3 Transport Accident Investigation Commission Amendment Act 1992 (1992 No 112) by substituting the words qualifications and experience for the word expertise, and omitting the words in such matters.
-- Subsection (2) was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (4) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 5(1): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(4): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

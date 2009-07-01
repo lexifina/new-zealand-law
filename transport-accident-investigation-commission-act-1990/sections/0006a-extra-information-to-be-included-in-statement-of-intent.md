@@ -10,5 +10,4 @@
 
 ## History
 
-- Section 6A was inserted, as from 13 August 1996, by section 2 Transport Accident Investigation Commission Amendment Act 1996 (1996 No 92).
-- Section 6A was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 6A: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -4,4 +4,4 @@ No Judge, Justice, Community Magistrate, or Registrar may issue a search warrant
 
 ## History
 
-- Sections 14A to 14R and the preceeding heading were inserted, as from 10 September 1999, by section 7 Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113). *See* section 8 of that Act as to the savings provisions.
+- Section 14P: inserted, on 10 September 1999, by section 7 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).

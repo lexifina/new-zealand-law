@@ -4,10 +4,10 @@
 
 - **(2)** Every person who commits an offence against this section is liable on summary conviction,—
 
-  - **(a)** In the case of an individual, to a fine not exceeding $10,000:
+  - **(a)** in the case of an individual, to a fine not exceeding $10,000:
 
-  - **(b)** In the case of a body corporate, to a fine not exceeding $25,000.
+  - **(b)** in the case of a body corporate, to a fine not exceeding $25,000.
 
 ## History
 
-- Sections 14A to 14R and the preceeding heading were inserted, as from 10 September 1999, by section 7 Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113). *See* section 8 of that Act as to the savings provisions.
+- Section 14M: inserted, on 10 September 1999, by section 7 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).

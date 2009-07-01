@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 5A was inserted, as from 1 April 1993 by section 4 Transport Accident Investigation Commission Amendment Act 1992 (1992 No 112). *See* section 4(2) of that Act which declares any appointment of an assessor made before the commencement of this section to be lawful.
+- Section 5A: inserted, on 1 April 1993, by section 4 of the Transport Accident Investigation Commission Amendment Act 1992 (1992 No 112).
