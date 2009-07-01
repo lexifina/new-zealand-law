@@ -1,8 +1,8 @@
 # Section 25: Power of Auditor-General to obtain information
 
-- **(1)** For the purposes of exercising or performing the Auditor-General's functions, duties, or powers, the Auditor-General may require a public entity or any person to:
+- **(1)** For the purposes of exercising or performing the Auditor-General’s functions, duties, or powers, the Auditor-General may require a public entity or any person to:
 
-  - **(a)** produce to the Auditor-General a document in the entity's or person's custody, care, or control:
+  - **(a)** produce to the Auditor-General a document in the entity’s or person’s custody, care, or control:
 
   - **(b)** provide the Auditor-General with information or an explanation about any information.
 

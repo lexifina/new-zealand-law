@@ -34,9 +34,7 @@ Maori Purposes Fund Board
 
 Maori Soldiers Trust
 
-Maori Television Service
-
-Maori Trustee
+Māori Television Service
 
 Masterton Trust Lands Trust
 
@@ -54,13 +52,13 @@ New Zealand Horticulture Export Authority
 
 New Zealand Maori Arts and Crafts Institute
 
-New Zealand Registered Architects' Board
+New Zealand Registered Architects’ Board
 
-New Zealand Vice Chancellors' Committee
+New Zealand Vice Chancellors’ Committee
 
 Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund
 
-Ngati Whakaue Education Endowment Trust Board
+Ngāti Whakaue Education Endowment Trust Board
 
 Nursing Council of New Zealand
 
@@ -104,32 +102,34 @@ West Coast Development Trust
 
 Winston Churchill Memorial Trust
 
-> Architects Education and Registration Board: this item was repealed, as from 1 July 2006, by section 85(c) Registered Architects Act 2005 (2005 No 38).
+> Schedule 2 Architects Education and Registration Board: repealed, on 1 July 2006, by section 85(c) of the Registered Architects Act 2005 (2005 No 38).
 
-> Building Practitioners Board: this item was inserted, as from 31 March 2005, by section 414 Building Act 2004 (2004 No 72). *See* subpart 4 of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
+> Schedule 2 Building Practitioners Board: inserted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
 
-> Chartered Professional Engineers Council: this item was inserted, as from 1 July 2002, by section 69(2) Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
+> Schedule 2 Chartered Professional Engineers Council: inserted, on 1 July 2002, by section 69(2) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
 
-> Electricity Ashburton Limited: this item was omitted, as from 8 August 2001, by section 22(2)(a) Electricity Amendment Act 2001 (2001 No 40).
+> Schedule 2 Electricity Ashburton Limited: repealed, on 8 August 2001, by section 22(2)(a) of the Electricity Amendment Act 2001 (2001 No 40).
 
-> Engineers Registration Board: this item was omitted, as from 1 January 2004, by section 75(4) Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
+> Schedule 2 Engineers Registration Board: repealed, on 1 January 2004, by section 75(4) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
 
-> Maori Television Service: this item was inserted, as from 8 May 2003, by section 60 Maori Television Service (Te Aratuku Whakaata Irirangi Maori) Act 2003 (2003 No 21).
+> Schedule 2 Māori Television Service: inserted, on 8 May 2003, by section 60 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003 (2003 No 21).
 
-> Montfort Trimble Foundation: this item was inserted, as from 11 December 2003, by section 26 Masterton District Council (Montfort Trimble Foundation) Act 2003 (2003 No 5(L)).
+> Schedule 2 Maori Trustee: repealed, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 
-> New Zealand Registered Architects' Board: this item was inserted, as from 1 July 2005, by section 82(2) Registered Architects Act 2005 (2005 No 38).
+> Schedule 2 Montfort Trimble Foundation: inserted, on 11 December 2003, by section 26 of the Masterton District Council (Montfort Trimble Foundation) Act 2003 (2003 No 5 (L)).
 
-> Otago Power Limited: this item was omitted, as from 8 August 2001, by section 22(2)(b) Electricity Amendment Act 2001 (2001 No 40).
+> Schedule 2 New Zealand Registered Architects’ Board: inserted, on 1 July 2005, by section 82(2) of the Registered Architects Act 2005 (2005 No 38).
 
-> Overseas Investment Commission: this item was omitted, as from 25 August 2005, by section 75 Overseas Investment Act 2005 (2005 No 82). *See* sections 76 to 79 of that Act as to the transitional provisions. See clause 2 Overseas Investment Act Commencement Order 2005 (SR 2005/219).
+> Schedule 2 Otago Power Limited: repealed, on 8 August 2001, by section 22(2)(b) of the Electricity Amendment Act 2001 (2001 No 40).
 
-> Patriotic and Canteen Funds Board: this item was omitted, as from 17 May 2005, by section 22 Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+> Schedule 2 Overseas Investment Commission: repealed, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 
-> Royal New Zealand Foundation for the Blind: this item was omitted, as from 30 April 2003, by section 28(1) Royal New Zealand Foundation of the Blind Act (2002 No 3(P)). *See* clause 2 Royal New Zealand Foundation of the Blind Act Commencement Order 2003 (SR 2003/56).
+> Schedule 2 Patriotic and Canteen Funds Board: repealed, on 17 May 2005, by section 22 of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 
-> Survey Board of New Zealand: this item was omitted, as from 1 June 2002, by section 68(1) Cadastral Survey Act 2002 (2002 No 12).
+> Schedule 2 Royal New Zealand Foundation for the Blind: repealed, on 30 April 2003, by section 28(1) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
 
-> Treaty of Waitangi Fisheries Commission: this item was omitted, as from 29 November 2004, by section 214 Maori Fisheries Act 2004 (2004 No 78). *See* clause 3 Maori Fisheries (Appointed Day) Order 2004 (SR 2004/401).
+> Schedule 2 Survey Board of New Zealand: repealed, on 1 June 2002, by section 68(1) of the Cadastral Survey Act 2002 (2002 No 12).
 
-> West Coast Development Trust: this item was inserted, as from 21 March 2002, by clause 3 Public Audit (West Coast Development Trust) Order 2002 (SR 2002/17).
+> Schedule 2 Treaty of Waitangi Fisheries Commission: repealed, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+
+> Schedule 2 West Coast Development Trust: inserted, on 21 March 2002, by clause 3 of the Public Audit (West Coast Development Trust) Order 2002 (SR 2002/17).

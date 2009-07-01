@@ -40,8 +40,6 @@ In this Act, unless the context otherwise requires,—
 
 **local authority** has the same meaning as in section 5(1) of the Local Government Act 2002
 
-> Local authority: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-
 **office of Parliament** has the same meaning as in section 2(1) of the Public Finance Act 1989
 
 **public entity** has the meaning set out in section 5
@@ -53,3 +51,7 @@ In this Act, unless the context otherwise requires,—
 - **(a)** means a subsidiary within the meaning of sections 5 to 8 of the Companies Act 1993; and
 
 - **(b)** includes an entity that is classified as a subsidiary in any relevant approved financial reporting standard.
+
+## History
+
+- Section 4 *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

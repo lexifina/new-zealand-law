@@ -1,6 +1,6 @@
 # Section 35: Delegation of powers
 
-- **(1)** The Auditor-General may from time to time, either generally or particularly, delegate all or any of the Auditor-General's functions, duties, and powers (including this power of delegation) to an employee of the Auditor-General.
+- **(1)** The Auditor-General may from time to time, either generally or particularly, delegate all or any of the Auditor-General’s functions, duties, and powers (including this power of delegation) to an employee of the Auditor-General.
 
 - **(2)** However, the Auditor-General must not delegate—
 

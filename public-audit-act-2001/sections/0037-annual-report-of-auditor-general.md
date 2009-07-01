@@ -12,5 +12,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113) by inserting the words in accordance with section 43 of the Public Finance Act 1989.
-- Subsection (2)(a) was repealed, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113).
+- Section 37(1): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 37(2)(a): repealed, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

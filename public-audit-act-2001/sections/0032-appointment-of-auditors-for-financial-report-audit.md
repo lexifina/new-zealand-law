@@ -1,6 +1,6 @@
 # Section 32: Appointment of auditors for financial report audit
 
-- **(1)** The Auditor-General may from time to time appoint any of the following persons or bodies to act as an auditor and to carry out 1 or more audits of entities under section 15, or to provide a specific service under section 17, on the Auditor-General's behalf:
+- **(1)** The Auditor-General may from time to time appoint any of the following persons or bodies to act as an auditor and to carry out 1 or more audits of entities under section 15, or to provide a specific service under section 17, on the Auditor-General’s behalf:
 
   - **(a)** an employee of the Auditor-General:
 

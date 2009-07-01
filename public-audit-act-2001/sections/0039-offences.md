@@ -2,7 +2,7 @@
 
 - **(1)** Every person commits an offence who, without lawful justification or excuse,—
 
-  - **(a)** intentionally obstructs, hinders, or resists the Auditor-General or any other person in the exercise of the Auditor-General's or other person's powers under this Act:
+  - **(a)** intentionally obstructs, hinders, or resists the Auditor-General or any other person in the exercise of the Auditor-General’s or other person’s powers under this Act:
 
   - **(b)** intentionally refuses or fails to comply with any lawful requirement of the Auditor-General or any other person under this Act:
 

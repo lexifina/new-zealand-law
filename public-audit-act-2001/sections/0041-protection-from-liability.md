@@ -6,7 +6,7 @@
 
   - **(b)** the Deputy Auditor-General in his or her personal capacity; and
 
-  - **(c)** every person employed by the Auditor-General, whether acting as an appointed auditor or not, in connection with the performance or exercise of the Auditor-General's functions, duties, or powers.
+  - **(c)** every person employed by the Auditor-General, whether acting as an appointed auditor or not, in connection with the performance or exercise of the Auditor-General’s functions, duties, or powers.
 
 - **(2)** No person to whom this section applies is personally liable for an act or omission in connection with performing or exercising a function, duty, or power under this Act, unless the act or omission was done in bad faith.
 

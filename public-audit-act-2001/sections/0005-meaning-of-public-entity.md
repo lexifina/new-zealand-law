@@ -1,4 +1,4 @@
-# Section 5: Meaning of *public entity*
+# Section 5: Meaning of public entity
 
 - **(1)** In this Act, **public entity** means each of the following entities:
 
@@ -32,4 +32,4 @@
 
 ## History
 
-- Subsection (1)(b) was amended, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113) by substituting the expression section 45F(1)(b) for the expression section 40(b).
+- Section 5(1)(b): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

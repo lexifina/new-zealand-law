@@ -1,4 +1,4 @@
-# Section 22: Publication of Auditor-General's report relating to public entity named or described in Local Government Official Information and Meetings Act 1987
+# Section 22: Publication of Auditor-General’s report relating to public entity named or described in Local Government Official Information and Meetings Act 1987
 
 If the Auditor-General has prepared a report under section 20 or section 21 relating to a public entity named or described in Schedules 1 or 2 of the Local Government Official Information and Meetings Act 1987,—
 

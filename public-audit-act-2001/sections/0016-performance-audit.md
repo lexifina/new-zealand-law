@@ -4,7 +4,7 @@
 
   - **(a)** the extent to which a public entity is carrying out its activities effectively and efficiently:
 
-  - **(b)** a public entity's compliance with its statutory obligations:
+  - **(b)** a public entity’s compliance with its statutory obligations:
 
   - **(c)** any act or omission of a public entity, in order to determine whether waste has resulted or may have resulted or may result:
 

@@ -1,6 +1,6 @@
 # Section 26: Power to examine on oath
 
-- **(1)** The Auditor-General may, in the course of the exercise or performance of the Auditor-General's functions, duties, or powers, require a person to give evidence.
+- **(1)** The Auditor-General may, in the course of the exercise or performance of the Auditor-General’s functions, duties, or powers, require a person to give evidence.
 
 - **(2)** The Auditor-General may require the evidence to be given either orally or in writing.
 
