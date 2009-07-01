@@ -6,7 +6,7 @@
 
   - **(b)** either of the following:
 
-    - **(i)** 5 military members if the proceedings relate to an offence for which the maximum penalty is life imprisonment or a term of imprisonment of 20 years or more (a *serious offence*); or
+    - **(i)** 5 military members if the proceedings relate to an offence for which the maximum penalty is life imprisonment or a term of imprisonment of 20 years or more (a *serious offence*); or
 
     - **(ii)** 3 military members in any other case.
 

@@ -2,7 +2,7 @@
 
 - **(1)** A person who has custody of any record of the proceedings of the Court Martial held under this Act or the 1971 Act must deliver it as soon as practicable after the trial to the Judge Advocate General.
 
-- **(2)** The Judge Advocate General may give directions as to how the record must be kept (including directions as to how long it must be kept, which must be for a period of not less than 6 years from the conclusion of the trial).
+- **(2)** The Judge Advocate General may give directions as to how the record must be kept (including directions as to how long it must be kept, which must be for a period of not less than 6 years from the conclusion of the trial).
 
 - **(3)** A person who has been tried by the Court Martial (*person A*), or if person A is dead, his or her personal representative (*person B*), is entitled to be supplied with a copy of the record of the proceedings of the court if person A or B—
 
