@@ -112,7 +112,7 @@ In this Act, unless the context otherwise requires,—
 
 **Maori reserve** means any lands that are for the time being vested in the Maori Trustee as or for the purposes of a Maori reserve; and, in particular, includes all lands that are for the time being subject to the provisions of the Maori Reserved Land Act 1955
 
-**Maori Trustee** means the Maori Trustee appointed under the Maori Trustee Act 1953
+**Māori Trustee** means the Māori Trustee appointed under the Maori Trustee Act 1953
 
 **Minister** means the Minister of Maori Affairs
 
@@ -221,3 +221,6 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 4 heading was amended, as from 1 July 2002, by section 5(4) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16) by omitting the words of English terms.
+- Section 4 *Maori Trustee*: repealed, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 4 *Māori Trustee*: inserted, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 4 *Māori Trustee*: amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).

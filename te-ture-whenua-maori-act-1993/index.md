@@ -314,7 +314,7 @@
 - [Section 156: Effect of confirmation](sections/0156-effect-of-confirmation.md)
 - [Section 157: Execution of instrument of alienation to give effect to resolution](sections/0157-execution-of-instrument-of-alienation-to-give-effect-to-resolution.md)
 - [Section 158: Special valuation required except in special cases](sections/0158-special-valuation-required-except-in-special-cases.md)
-- [Section 159: Proceeds of alienation to be paid to Maori Trustee, Court appointed agent, or trustees](sections/0159-proceeds-of-alienation-to-be-paid-to-maori-trustee-court-appointed-age.md)
+- [Section 159: Proceeds of alienation to be paid to Māori Trustee, Court appointed agent, or trustees](sections/0159-proceeds-of-alienation-to-be-paid-to-maori-trustee-court-appointed-age.md)
 - [Section 160: Certain instruments require only certificate of confirmation by Registrar](sections/0160-certain-instruments-require-only-certificate-of-confirmation-by-regist.md)
 - [Section 161: Certain instruments require only noting by Registrar](sections/0161-certain-instruments-require-only-noting-by-registrar.md) *(repealed)*
 - [Section 162: Failure to act on resolution](sections/0162-failure-to-act-on-resolution.md)

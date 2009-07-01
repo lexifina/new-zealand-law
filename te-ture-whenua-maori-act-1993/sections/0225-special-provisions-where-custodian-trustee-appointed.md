@@ -28,7 +28,7 @@ Where any individual or body is appointed as a custodian trustee of a trust cons
 
 - **(k)** Subject to the order creating the trust and to any further order of the Court, in any case where remuneration is payable to the responsible trustees, remuneration or commission may be paid to both the responsible trustees and the custodian trustee, the amount to be determined—
 
-  - **(i)** where the custodian trustee is the Maori Trustee, by or under regulations made under the Maori Trustee Act 1953; or
+  - **(i)** where the custodian trustee is the Māori Trustee, by or under regulations made under the Maori Trustee Act 1953; or
 
   - **(ia)** where the custodian trustee is Public Trust, in accordance with Public Trust's scale of charges; or
 
@@ -39,3 +39,4 @@ Where any individual or body is appointed as a custodian trustee of a trust cons
 ## History
 
 - Paragraph (k)(i) was substituted, and paragraph (k)(ia) was inserted, as from 1 March 2002, by section 170(1) Public Trust Act 2001 (2001 No 100). *See* clause 2 Public Trust Act Commencement Order 2002 (SR 2002/11).
+- Section 225(k)(i): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
