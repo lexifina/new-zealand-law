@@ -22,7 +22,7 @@
 
   - **(i)**
 
-  - **(j)** Affect any liability imposed on the Maori Trustee or on the Crown Bank Account by the Maori Trustee Act 1953; or
+  - **(j)** Affect any liability imposed on the Māori Trustee or on the Crown Bank Account by the Maori Trustee Act 1953; or
 
   - **(k)** Affect any liability imposed on the Government Insurance Commissioner, the Government Insurance Department, or on the Crown Bank Account by the Government Life Insurance Act 1953; or
 
@@ -48,6 +48,7 @@
 - Subsection (2)(e) was amended, as from 1 April 1965, by section 135(1) Social Security Act 1964 (1964 No 136) by substituting the reference to Part II of the Social Security Act 1964 for a reference to Part III of the Social Security Act 1938.
 - Subsection (2)(i) was amended, as from 1 April 1958, pursuant to section 142(1) Public Trust Office Act 1957 (1957 No 36) by substituting the reference to the Public Trust Office Act 1957 for a reference to the Public Trust Office Act 1908.
 - Subsection (2)(i) was repealed, as from 1 March 2002, by section 170(1) Public Trust Act 2001 (2001 No 100). *See* clause 2 Public Trust Act Commencement Order 2002 (SR 2002/11).
+- Section 35(2)(j): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - The reference to the Maori Trustee Act 1953 in subsection (2)(j) was substituted, as from 1 April 1954, for a reference to the Maori Trustee Act 1930, by section 53(1) Maori Trustee Act 1953 (1953 No 95).
 - The reference to the Government Life Insurance Act 1953 in subsection (2)(k) was substituted, as from 1 January 1954, for a reference to the Government Life Insurance Act 1908 by section 41(1) Life Insurance Act 1953 (1953 No 58). The Government Life Insurance Act 1953 was repealed, as from 1 October 1983, by section 33(1) Government Life Insurance Corporation Act 1983 (1983 No 15). *See* now the Tower Corporation Act 1990 (1990 No 2)(P).
 - Subsection (2)(l) was amended, as from 18 October 1963, pursuant to section 36(4) State Insurance Act 1963 (1963 No 38) by substituting the words State Insurance General Manager for the words State Fire Insurance General Manager, and the words State Insurance Department for the words State Fire Insurance Department.

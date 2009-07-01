@@ -26,9 +26,11 @@
 
 > Court: the Workers' Compensation Act was repealed, as from 1 July 1992, by section 179(1) Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13).
 
-  **Government Department** or **Department** means Public Trust, the Maori Trustee, and every other Department or instrument of the Executive Government of New Zealand
+  **Government Department** or **department**—
 
-> Government Department: this definition was amended, as from 1 March 2002, by section 170(1) Public Trust Act 2001 (2001 No 100), by substituting the words Public Trust for the words the Public Trustee. *See* clause 2 Public Trust Act Commencement Order 2002 (SR 2002/11).
+  - **(a)** means Public Trust and every other department or instrument of the Executive Government of New Zealand; and
+
+  - **(b)** includes the Māori Trustee
 
   **Her Majesty** or the **Crown** means Her Majesty in right of Her Government in New Zealand
 
@@ -63,3 +65,8 @@
 - **(2)** Any reference in this Act to the Crown, in relation to any civil proceedings, or in relation to any order or judgment debt or costs in connection with any civil proceedings, shall be construed as including a reference to the Attorney-General or any Government Department or officer of the Crown where the Attorney-General, Department, or officer is a party or third party to the proceedings in accordance with section 14 of this Act:
 
   Provided that the Attorney-General shall not be deemed to be the Crown in relation to any proceedings by reason only of the fact that the proceedings are brought by the Attorney-General upon the relation of some other person.
+
+## History
+
+- Section 2 *Government Department* or *department*: substituted, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Government Department: this definition was amended, as from 1 March 2002, by section 170(1) Public Trust Act 2001 (2001 No 100), by substituting the words Public Trust for the words the Public Trustee. *See* clause 2 Public Trust Act Commencement Order 2002 (SR 2002/11).
