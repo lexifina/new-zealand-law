@@ -20,7 +20,7 @@
 - [Section 14: Application of certain provisions of Mining Act 1926 and Land Act 1948 to licences registered under Land Transfer Act](sections/0014-application-of-certain-provisions-of-mining-act-1926-and-land-act-1948.md)
 - [Section 15: Rent, etc, under licences to be paid to Land Information New Zealand](sections/0015-rent-etc-under-licences-to-be-paid-to-land-information-new-zealand.md)
 - [Section 16: Notice to be given to Commissioner of Crown Lands of transfer of licence](sections/0016-notice-to-be-given-to-commissioner-of-crown-lands-of-transfer-of-licen.md)
-- [Section 17: Payments to local authorities](sections/0017-payments-to-local-authorities.md)
+- [Section 17: Payments to territorial authorities](sections/0017-payments-to-territorial-authorities.md)
 - [Section 18: Licensees of Crown land may acquire fee simple](sections/0018-licensees-of-crown-land-may-acquire-fee-simple.md)
 - [Section 19: Residence site used as a business site to be treated as a business site](sections/0019-residence-site-used-as-a-business-site-to-be-treated-as-a-business-sit.md)
 - [Section 20: Special provisions as to residence area grants](sections/0020-special-provisions-as-to-residence-area-grants.md)
@@ -34,7 +34,7 @@
 
 ### Schedules
 
-- [Schedule 1: Mining Registrar's certificate as to title and occupations](schedules/0001-mining-registrar-s-certificate-as-to-title-and-occupations.md)
+- [Schedule 1](schedules/0001.md)
 - [Schedule 2: Provisions of Mining Act 1926 and its amendments that do not apply to licences of unalienated Crown land (not being Maori ceded land) registered under Land Transfer Act 1952](schedules/0002-provisions-of-mining-act-1926-and-its-amendments-that-do-not-apply-to.md)
 - [Schedule 3: Provisions of Land Act 1948 that apply to licences of unalienated Crown land (not being Maori ceded land) registered under the Land Transfer Act 1952](schedules/0003-provisions-of-land-act-1948-that-apply-to-licences-of-unalienated-crow.md)
-- [Schedule 4: Provisions of Mining Act 1926 that do not apply to licences of Maori land (including Maori ceded land) or private general land registered under Land Transfer Act 1952](schedules/0004-provisions-of-mining-act-1926-that-do-not-apply-to-licences-of-maori-l.md)
+- [Schedule 4: Provisions of Mining Act 1926 that do not apply to licences of Maori land (including Maori ceded land) or private General land registered under Land Transfer Act 1952](schedules/0004-provisions-of-mining-act-1926-that-do-not-apply-to-licences-of-maori-l.md)
