@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Summary Proceedings Act 1957.
-It incorporates all the amendments to the Act as at 29 June 2009.
+It incorporates all the amendments to the Act as at 1 July 2009.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -24,7 +24,11 @@ For more information about officialisation, please see Making online legislation
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
+Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19): section 11
+
 Electoral Amendment Act 2009 (2009 No 1): section 16
+
+Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): section 56(2)
 
 Policing Act 2008 (2008 No 72): section 130(1)
 

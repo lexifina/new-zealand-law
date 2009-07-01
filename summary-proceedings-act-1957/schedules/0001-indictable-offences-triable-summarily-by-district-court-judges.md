@@ -208,6 +208,7 @@
 |  | 32 | Offences in connection with false statements relating to civil union |
 | The Citizens Initiated Referenda Act 1993 | 43(4)(a) | Making false returns |
 |  | 43(4)(b) | Illegal practice regarding returns |
+| Climate Change Response Act 2002 | 133 | Evasion or similar offences |
 | The Commerce Act 1975 | 81F | Offences in relation to monopolies, mergers, and takeovers |
 |  | 81H(4) | Contravention of order restraining proposed transaction or sale of assets |
 | The Companies Act 1955 | 188A | Certain persons prohibited from managing companies |
@@ -467,6 +468,12 @@
 > The item relating to the Citizenship Act 1977 was inserted, as from 21 April 2005, by section 16 Citizenship Amendment Act 2005 (2005 No 43).
 
 > The item relating to the Civil Union Act 2004 was inserted, as from 26 April 2005, by section 46 Civil Union Act 2004 (2004 No 102).
+
+> Schedule 1 Part 2 Climate Change Response Act 2002: inserted, on 26 September 2008, by section 56(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+
+> Schedule 1 Part 2 Climate Change Response Act 2002: amended, on 1 July 2009, by section 11(2)(a) of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).
+
+> Schedule 1 Part 2 Climate Change Response Act 2002: amended, on 1 July 2009, by section 11(2)(b) of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).
 
 > The reference to the Commerce Act 1975 was substituted for the previous reference (as inserted by section 133(1) of that Act) by section 23(2) Commerce Amendment Act 1976.
 
