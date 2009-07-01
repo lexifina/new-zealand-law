@@ -28,10 +28,10 @@
 
   - **(c)** if the patient is a special patient who is, or is deemed to be, subject to an order under section 24(2)(a) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, the order is deemed to have been made under section 24(2)(b) of that Act; and
 
-  - **(d)** if the patient is subject to a compulsory treatment order, that order becomes a compulsory care order (within the meaning of that Act) that is deemed to have been made on the date of the removal for a term of 6 months; and
+  - **(d)** if the patient is subject to a compulsory treatment order, that order becomes a compulsory care order (within the meaning of that Act) that is deemed to have been made on the date of the removal for a term of 6 months; and
 
   - **(e)** if the patient is a special patient who is, or is deemed to be, subject to an order under section 34(1)(a)(i) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, the order is deemed to have been made under section 34(1)(a)(ii) of that Act.
 
 ## History
 
-- Section 47A was inserted, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
+- Section 47A: inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).

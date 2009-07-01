@@ -6,20 +6,20 @@
 
 - **(3)** The methods by which a document may be dealt with are—
 
-  - **(a)** Personally delivering it to the person; or
+  - **(a)** personally delivering it to the person; or
 
-  - **(b)** Posting it to a usual address of the person; or
+  - **(b)** posting it to a usual address of the person; or
 
-  - **(c)** Sending it to the person by fax or some other electronic means; or
+  - **(c)** sending it to the person by fax or some other electronic means; or
 
-  - **(d)** Providing it to the person in a manner approved by the person.
+  - **(d)** providing it to the person in a manner approved by the person.
 
 - **(4)** A document posted under subsection (3)(b) is deemed to have been delivered to the person at the time it would have been delivered in the ordinary course of post.
   For the purposes of proving delivery,—
 
-  - **(a)** It is sufficient to prove that the document was properly addressed; and
+  - **(a)** it is sufficient to prove that the document was properly addressed; and
 
-  - **(b)** The document is presumed, in the absence of proof to the contrary, to have been posted on the day on which it was dated.
+  - **(b)** the document is presumed, in the absence of proof to the contrary, to have been posted on the day on which it was dated.
 
 - **(5)** The receipt of an electronic message from the person posting the document stating that the message was dispatched at the same time as or after the posting of the document confers on the person to whom the message is addressed, on the date he or she receives it and within the next 7 days, the same authority as the receipt of the document.
 
@@ -27,4 +27,4 @@
 
 ## History
 
-- Section 133 was substituted, and section 133A was inserted, as from 1 April 2000, by section 73 Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 133: substituted, on 1 April 2000, by section 73 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

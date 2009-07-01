@@ -4,8 +4,8 @@
 
 - **(2)** If, at any time during the currency of the inpatient order, the responsible clinician considers that the patient can continue to be treated adequately as an outpatient, that clinician shall, by notice in writing,—
 
-  - **(a)** Direct that the patient be discharged from the hospital; and
+  - **(a)** direct that the patient be discharged from the hospital; and
 
-  - **(b)** Direct the patient to attend at the patient's place of residence, or at some other place nominated in the notice, for the purposes of treatment;—
+  - **(b)** direct the patient to attend at the patient's place of residence, or at some other place nominated in the notice, for the purposes of treatment;—
 
   and, in such a case, the inpatient order shall thereafter be deemed to be and to have effect as a community treatment order as if the terms of the notice were the terms of the order.

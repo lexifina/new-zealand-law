@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 99B was inserted, as from 1 April 2000, by section 54 Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 99B: inserted, on 1 April 2000, by section 54 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

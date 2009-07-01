@@ -4,22 +4,22 @@
 
 - **(2)** The events are—
 
-  - **(a)** Discharge from the hospital:
+  - **(a)** discharge from the hospital:
 
-  - **(b)** Transfer from the hospital:
+  - **(b)** transfer from the hospital:
 
-  - **(c)** Absence on leave from the hospital:
+  - **(c)** absence on leave from the hospital:
 
-  - **(d)** Cancellation of leave from the hospital:
+  - **(d)** cancellation of leave from the hospital:
 
-  - **(e)** Return from leave:
+  - **(e)** return from leave:
 
-  - **(f)** Escape from the hospital:
+  - **(f)** escape from the hospital:
 
-  - **(g)** Retaking after an escape.
+  - **(g)** retaking after an escape.
 
-- **(3)** The person in charge of the hospital must send the information within 14 days after the event occurs.
+- **(3)** The person in charge of the hospital must send the information within 14 days after the event occurs.
 
 ## History
 
-- Sections 42 and 43 were substituted, as from 1 April 2000, by section 31 Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 43: substituted, on 1 April 2000, by section 31 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

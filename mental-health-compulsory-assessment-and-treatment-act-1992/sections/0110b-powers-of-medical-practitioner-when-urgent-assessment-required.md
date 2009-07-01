@@ -6,8 +6,8 @@
 
 - **(3)** A medical practitioner acting under this section must make every reasonable effort to get the advice and assistance of a duly authorised officer.
 
-- **(4)** A medical practitioner who needs assistance to conduct an assessment examination under subsection (2) may call for police assistance under section 110C.
+- **(4)** A medical practitioner who needs assistance to conduct an assessment examination under subsection (2) may call for Police assistance under section 110C.
 
 ## History
 
-- Sections 110A to 110C were inserted, as from 1 April 2000, by section 60 Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 110B: inserted, on 1 April 2000, by section 60 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

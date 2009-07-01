@@ -4,4 +4,4 @@ A person who contravenes clause 8(1) of Schedule 1 commits an offence against th
 
 ## History
 
-- Section 116 were substituted, as from 1 April 2000, by section 66 Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 116: substituted, on 1 April 2000, by section 66 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

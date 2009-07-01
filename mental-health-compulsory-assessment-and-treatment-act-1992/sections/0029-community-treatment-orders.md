@@ -6,38 +6,41 @@
 
 - **(3)** If, at any time during the currency of the community treatment order, the responsible clinician considers that the patient cannot continue to be treated adequately as an outpatient, the responsible clinician may direct that the patient—
 
-  - **(a)** Be treated as an inpatient for a period of up to 14 days; or
+  - **(a)** be treated as an inpatient for a period of up to 14 days; or
 
-  - **(b)** Be re-assessed in accordance with sections 13 and 14.
+  - **(b)** be re-assessed in accordance with sections 13 and 14.
 
 - **(4)** The following provisions apply when a responsible clinician gives such a direction:
 
-  - **(a)** When the direction is given under subsection (3)(a), the community treatment order does not cease to have effect:
+  - **(a)** when the direction is given under subsection (3)(a), the community treatment order does not cease to have effect:
 
-  - **(b)** When the direction is given under subsection (3)(b),—
+  - **(b)** when the direction is given under subsection (3)(b),—
 
-    - **(i)** The community treatment order ceases to have effect; and
+    - **(i)** the community treatment order ceases to have effect; and
 
-    - **(ii)** Sections 13 to 15 and 17 to 27 apply, with any necessary modifications, to the re-assessment:
+    - **(ii)** sections 13 to 15 and 17 to 27 apply, with any necessary modifications, to the re-assessment:
 
-  - **(c)** When the direction is given under subsection (3)(a) or (b), the patient, or a person specified in section 10(4)(a)(ii) to (v), may apply to the Court to have the patient's condition reviewed under section 16.
+  - **(c)** when the direction is given under subsection (3)(a) or (b), the patient, or a person specified in section 10(4)(a)(ii) to (v), may apply to the court to have the patient's condition reviewed under section 16.
 
 - **(5)** The responsible clinician may not give a direction under subsection (3)(a) in respect of any patient more than twice in any 6-month period.
 
 - **(6)** As soon as practicable after giving a direction under subsection (3), the responsible clinician must notify the following:
 
-  - **(a)** Any welfare guardian of the patient:
+  - **(a)** any welfare guardian of the patient:
 
-  - **(b)** The patient's principal caregiver:
+  - **(b)** the patient's principal caregiver:
 
-  - **(c)** The medical practitioner who usually attended the patient immediately before the patient was required to undergo assessment and treatment under Part 1:
+  - **(c)** the medical practitioner who usually attended the patient immediately before the patient was required to undergo assessment and treatment under Part 1:
 
-  - **(d)** A district inspector:
+  - **(d)** a district inspector:
 
-  - **(e)** An official visitor.
+  - **(e)** an official visitor.
 
 ## History
 
-- Subsection (1) was amended, as from 1 April 2000, by section 22(1) Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140) by omitting the words institution or.
-- Subsection (2) was amended, as from 1 April 2000, by section 22(2) Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140) by omitting the words institution or.
-- Subsection (3) was substituted, and subsections (4) to (6) were inserted, as from 1 April 2000, by section 22(2) Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 29(1): amended, on 1 April 2000, by section 22(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 29(2): amended, on 1 April 2000, by section 22(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 29(3): substituted, on 1 April 2000, by section 22(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 29(4): added, on 1 April 2000, by section 22(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 29(5): added, on 1 April 2000, by section 22(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 29(6): added, on 1 April 2000, by section 22(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

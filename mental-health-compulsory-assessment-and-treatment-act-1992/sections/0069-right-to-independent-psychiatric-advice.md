@@ -4,4 +4,4 @@ Every patient is entitled to seek a consultation with a psychiatrist of his or h
 
 ## History
 
-- Section 69 was amended, as from 1 April 2000, by section 39 Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140) by inserting, after the word choice, the words in order to get a second opinion.
+- Section 69: amended, on 1 April 2000, by section 39 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

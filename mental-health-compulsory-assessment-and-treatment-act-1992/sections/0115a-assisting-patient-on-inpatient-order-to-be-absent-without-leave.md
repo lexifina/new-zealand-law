@@ -4,16 +4,16 @@
 
 - **(2)** Every such person commits an offence and is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000, if he or she—
 
-  - **(a)** Intentionally permits such a patient to become, or to attempt to become, absent without leave from the hospital; or
+  - **(a)** intentionally permits such a patient to become, or to attempt to become, absent without leave from the hospital; or
 
-  - **(b)** Connives at any such absence or attempted absence.
+  - **(b)** connives at any such absence or attempted absence.
 
 - **(3)** Every person commits an offence and is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000, if he or she—
 
-  - **(a)** Intentionally instigates or assists any patient who is subject to an inpatient order to become, or to attempt to become, absent without leave from the hospital specified in the order or to which the patient has been transferred under section 127; or
+  - **(a)** intentionally instigates or assists any patient who is subject to an inpatient order to become, or to attempt to become, absent without leave from the hospital specified in the order or to which the patient has been transferred under section 127; or
 
-  - **(b)** Intentionally assists any patient who is so absent to avoid, or to attempt to avoid, being retaken.
+  - **(b)** intentionally assists any patient who is so absent to avoid, or to attempt to avoid, being retaken.
 
 ## History
 
-- Sections 114 and 115 were substituted, and section 115A was inserted, as from 1 April 2000, by section 65 Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 115A: inserted, on 1 April 2000, by section 65 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

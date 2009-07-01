@@ -6,7 +6,7 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 2A: Meaning of **proposed patient**](sections/0002a-meaning-of-proposed-patient.md)
+- [Section 2A: Meaning of proposed patient](sections/0002a-meaning-of-proposed-patient.md)
 - [Section 3: Act to bind Crown](sections/0003-act-to-bind-crown.md)
 - [Section 4: General rules relating to liability to assessment or treatment](sections/0004-general-rules-relating-to-liability-to-assessment-or-treatment.md)
 - [Section 5: Powers to be exercised with proper respect for cultural identity and personal beliefs](sections/0005-powers-to-be-exercised-with-proper-respect-for-cultural-identity-and-p.md)
@@ -37,7 +37,7 @@
 - [Section 20: Right of patient and other persons to be heard and call evidence](sections/0020-right-of-patient-and-other-persons-to-be-heard-and-call-evidence.md)
 - [Section 21: Court may call for report on patient](sections/0021-court-may-call-for-report-on-patient.md)
 - [Section 22: Evidence](sections/0022-evidence.md)
-- [Section 23: Power of Court to call witnesses](sections/0023-power-of-court-to-call-witnesses.md)
+- [Section 23: Power of court to call witnesses](sections/0023-power-of-court-to-call-witnesses.md)
 - [Section 24: Proceedings not open to public](sections/0024-proceedings-not-open-to-public.md)
 - [Section 25: Publication of reports of proceedings](sections/0025-publication-of-reports-of-proceedings.md)
 - [Section 26: Court may dispense with hearing in certain circumstances](sections/0026-court-may-dispense-with-hearing-in-certain-circumstances.md)
@@ -54,7 +54,7 @@
 
 ### Part 3: Advice and assistance
 
-> The heading to Part 3 was substituted, as from 1 April 2000, by section 26 Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140). The former heading read as follows: ASSISTANCE FOR CAREGIVERS AND SUPERVISION OF OUTPATIENTS.
+> Part 3 heading: substituted, on 1 April 2000, by section 26 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 - [Section 37: Advice and assistance of general nature](sections/0037-advice-and-assistance-of-general-nature.md)
 - [Section 38: Assistance when person may need assessment](sections/0038-assistance-when-person-may-need-assessment.md)
@@ -75,7 +75,7 @@
 - [Section 44: Treatment of special patients generally](sections/0044-treatment-of-special-patients-generally.md)
 - [Section 45: Application for assessment may be made in respect of persons detained in prisons](sections/0045-application-for-assessment-may-be-made-in-respect-of-persons-detained.md)
 - [Section 46: Detained persons in need of care and treatment](sections/0046-detained-persons-in-need-of-care-and-treatment.md)
-- [Section 47: Removal of certain special patients to prison](sections/0047-removal-of-certain-special-patients-to-prison.md)
+- [Section 47: Removal of certain special patients to prisons](sections/0047-removal-of-certain-special-patients-to-prisons.md)
 - [Section 47A: Removal of certain intellectually disabled patients to facilities](sections/0047a-removal-of-certain-intellectually-disabled-patients-to-facilities.md)
 - [Section 48: Relationship between detention in hospital and sentence](sections/0048-relationship-between-detention-in-hospital-and-sentence.md)
 - [Section 49: Transfer of special patients](sections/0049-transfer-of-special-patients.md)
@@ -99,10 +99,10 @@
 - [Section 61: Special provision relating to brain surgery](sections/0061-special-provision-relating-to-brain-surgery.md)
 - [Section 62: Urgent treatment](sections/0062-urgent-treatment.md)
 - [Section 63: Withdrawal of consent](sections/0063-withdrawal-of-consent.md)
-- [Section 63A: Rights of proposed patients](sections/0063a-rights-of-proposed-patients.md)
 
 ### Part 6: Rights of patients
 
+- [Section 63A: Rights of proposed patients](sections/0063a-rights-of-proposed-patients.md)
 - [Section 64: General rights to information](sections/0064-general-rights-to-information.md)
 - [Section 65: Respect for cultural identity, etc](sections/0065-respect-for-cultural-identity-etc.md)
 - [Section 66: Right to treatment](sections/0066-right-to-treatment.md)
@@ -135,7 +135,7 @@
 - [Section 87: Age of consent](sections/0087-age-of-consent.md)
 - [Section 88: Brain surgery](sections/0088-brain-surgery.md)
 - [Section 89: Membership of Review Tribunal](sections/0089-membership-of-review-tribunal.md)
-- [Section 90: Review of patient about to attain age of 17 years](sections/0090-review-of-patient-about-to-attain-age-of-17-years.md)
+- [Section 90: Review of patient about to attain age of 17 years](sections/0090-review-of-patient-about-to-attain-age-of-17-years.md)
 
 ### Part 9: Administration
 
@@ -180,14 +180,14 @@
 
 ### Part 10: Enforcement and offences
 
-- [Section 109: Police may apprehend person appearing to be mentally disordered in public place](sections/0109-police-may-apprehend-person-appearing-to-be-mentally-disordered-in-pub.md)
+- [Section 109: Police powers in relation to person appearing to be mentally disordered in public place](sections/0109-police-powers-in-relation-to-person-appearing-to-be-mentally-disordere.md)
 - [Section 110: Powers of medical practitioner when urgent examination required](sections/0110-powers-of-medical-practitioner-when-urgent-examination-required.md)
 - [Section 110A: Power of medical practitioner who issues certificate to sedate when sedation urgently required](sections/0110a-power-of-medical-practitioner-who-issues-certificate-to-sedate-when-se.md)
 - [Section 110B: Powers of medical practitioner when urgent assessment required](sections/0110b-powers-of-medical-practitioner-when-urgent-assessment-required.md)
-- [Section 110C: Powers of police when urgent assistance required](sections/0110c-powers-of-police-when-urgent-assistance-required.md)
+- [Section 110C: Powers of Police when urgent assistance required](sections/0110c-powers-of-police-when-urgent-assistance-required.md)
 - [Section 111: Powers of nurse where urgent assessment required](sections/0111-powers-of-nurse-where-urgent-assessment-required.md)
 - [Section 112: Judge may authorise apprehension of patients and proposed patients](sections/0112-judge-may-authorise-apprehension-of-patients-and-proposed-patients.md) *(repealed)*
-- [Section 113: Authority of person in charge of hospital to admit and detain](sections/0113-authority-of-person-in-charge-of-hospital-to-admit-and-detain.md)
+- [Section 113: Authority of person in charge of hospital or service to admit and detain](sections/0113-authority-of-person-in-charge-of-hospital-or-service-to-admit-and-deta.md)
 - [Section 113A: Judge or Registrar may issue warrants](sections/0113a-judge-or-registrar-may-issue-warrants.md)
 - [Section 114: Neglect or ill-treatment of proposed patients and patients](sections/0114-neglect-or-ill-treatment-of-proposed-patients-and-patients.md)
 - [Section 115: Assisting patient on community treatment order not to attend for treatment](sections/0115-assisting-patient-on-community-treatment-order-not-to-attend-for-treat.md)
@@ -226,7 +226,7 @@
 
 ### Part 12: Transitional provisions
 
-- [Section 141: Persons detained under section 19 of Mental Health Act 1969](sections/0141-persons-detained-under-section-19-of-mental-health-act-1969.md)
+- [Section 141: Persons detained under section 19 of Mental Health Act 1969](sections/0141-persons-detained-under-section-19-of-mental-health-act-1969.md)
 - [Section 142: Proceedings for reception order commenced but not completed](sections/0142-proceedings-for-reception-order-commenced-but-not-completed.md)
 - [Section 143: Reception orders](sections/0143-reception-orders.md)
 - [Section 144: Committed patients on leave](sections/0144-committed-patients-on-leave.md)
@@ -238,5 +238,5 @@
 - [Schedule 1: Procedural provisions relating to Review Tribunals](schedules/0001-procedural-provisions-relating-to-review-tribunals.md)
 - [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)
 - [Schedule 3: Enactments amended](schedules/0003-enactments-amended.md)
-- [Schedule 4: Amendments to the Criminal Justice Act](schedules/0004-amendments-to-the-criminal-justice-act.md) *(repealed)*
+- [Schedule 4: Amendments to Criminal Justice Act 1985](schedules/0004-amendments-to-criminal-justice-act-1985.md) *(repealed)*
 - [Schedule 5: Amendments to Armed Forces Discipline Act 1971](schedules/0005-amendments-to-armed-forces-discipline-act-1971.md)

@@ -4,16 +4,16 @@
 
 - **(2)** Every patient is entitled to be kept informed of his or her rights as a patient, and, in particular,—
 
-  - **(a)** Of his or her legal status as a patient; and
+  - **(a)** of his or her legal status as a patient; and
 
-  - **(b)** Of his or her right, at any time during the first period of assessment and treatment or the second period of assessment and treatment, to have his or her condition reviewed by a Judge under section 16 of this Act; and
+  - **(b)** of his or her right, at any time during the first period of assessment and treatment or the second period of assessment and treatment, to have his or her condition reviewed by a Judge under section 16; and
 
-  - **(c)** Of his or her right, while detained in a hospital, to have his or her condition reviewed from time to time by the Review Tribunal in accordance with section 79 or section 80 of this Act; and
+  - **(c)** of his or her right, while detained in a hospital, to have his or her condition reviewed from time to time by the Review Tribunal in accordance with section 79 or section 80; and
 
-  - **(d)** Of his or her right to appeal under section 83 of this Act where the Review Tribunal decides under section 79 of this Act that he or she is not fit to be released from compulsory status; and
+  - **(d)** of his or her right to appeal under section 83 where the Review Tribunal decides under section 79 that he or she is not fit to be released from compulsory status; and
 
-  - **(e)** Of his or her right to seek a judicial inquiry under section 84 of this Act; and
+  - **(e)** of his or her right to seek a judicial inquiry under section 84; and
 
-  - **(f)** Of all orders made by a Court or the Review Tribunal in respect of his or her case; and
+  - **(f)** of all orders made by a court or the Review Tribunal in respect of his or her case; and
 
-  - **(g)** Of the functions and duties of district inspectors and official visitors appointed under section 94 of this Act.
+  - **(g)** of the functions and duties of district inspectors and official visitors appointed under section 94.

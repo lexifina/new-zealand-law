@@ -8,9 +8,9 @@
 
 - **(4)** The delegate may exercise the powers, duties, and functions—
 
-  - **(a)** Only when the maker of the delegation is absent from duty because he or she is ill or because he or she is on approved leave; but
+  - **(a)** only when the maker of the delegation is absent from duty because he or she is ill or because he or she is on approved leave; but
 
-  - **(b)** Otherwise in the same manner and with the same effect as if they had been conferred on the delegate directly by this Act.
+  - **(b)** otherwise in the same manner and with the same effect as if they had been conferred on the delegate directly by this Act.
 
 - **(5)** Every person purporting to act under a delegation is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation.
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Sections 92A and 92B were inserted, as from 1 April 2000, by section 46 Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 92B: inserted, on 1 April 2000, by section 46 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

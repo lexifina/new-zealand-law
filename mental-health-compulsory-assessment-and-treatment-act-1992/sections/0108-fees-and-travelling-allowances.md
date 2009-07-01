@@ -8,4 +8,5 @@
 
 ## History
 
-- Subsection (2) was substituted, and subsection (3) was inserted, as from 1 April 2000, by section 57 Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 108(2): substituted, on 1 April 2000, by section 57 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 108(3): added, on 1 April 2000, by section 57 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

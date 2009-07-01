@@ -4,16 +4,16 @@
 
 - **(2)** The information is—
 
-  - **(a)** Notice of the admission:
+  - **(a)** notice of the admission:
 
-  - **(b)** A copy of the order on which the patient was admitted:
+  - **(b)** a copy of the order on which the patient was admitted:
 
-  - **(c)** A copy of every medical certificate and other document that accompanied the order:
+  - **(c)** a copy of every medical certificate and other document that accompanied the order:
 
-  - **(d)** A statement of both the mental condition and the physical condition of the patient at the time of the patient's admission.
+  - **(d)** a statement of both the mental condition and the physical condition of the patient at the time of the patient's admission.
 
-- **(3)** The person in charge of the hospital must send the information within 14 days after the patient is admitted.
+- **(3)** The person in charge of the hospital must send the information within 14 days after the patient is admitted.
 
 ## History
 
-- Sections 42 and 43 were substituted, as from 1 April 2000, by section 31 Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 42: substituted, on 1 April 2000, by section 31 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

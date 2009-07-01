@@ -1,17 +1,17 @@
 # Section 4: General rules relating to liability to assessment or treatment
 
-The procedures prescribed by Parts 1 and 2 of this Act shall not be invoked in respect of any person by reason only of—
+The procedures prescribed by Parts 1 and 2 shall not be invoked in respect of any person by reason only of—
 
-- **(a)** That person's political, religious, or cultural beliefs; or
+- **(a)** that person's political, religious, or cultural beliefs; or
 
-- **(b)** That person's sexual preferences; or
+- **(b)** that person's sexual preferences; or
 
-- **(c)** That person's criminal or delinquent behaviour; or
+- **(c)** that person's criminal or delinquent behaviour; or
 
-- **(d)** Substance abuse; or
+- **(d)** substance abuse; or
 
-- **(e)** Intellectual disability.
+- **(e)** intellectual disability.
 
 ## History
 
-- Paragraph (e) was substituted, as from 1 April 2000, by section 4 Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 4(e): substituted, on 1 April 2000, by section 4 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

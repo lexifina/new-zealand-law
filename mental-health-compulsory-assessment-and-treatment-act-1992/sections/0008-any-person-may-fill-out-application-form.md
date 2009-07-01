@@ -6,10 +6,10 @@
 
 - **(3)** In sections 8A and 8B,—
 
-  - **(a)** The person who fills out the application form is called the *applicant*; and
+  - **(a)** the person who fills out the application form is called the *applicant*; and
 
-  - **(b)** The person who is the subject of the application is called the *person*.
+  - **(b)** the person who is the subject of the application is called the *person*.
 
 ## History
 
-- Section 8 was substituted, and sections 8A and 8B were inserted, as from 1 April 2000, by section 8 Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 8: substituted, on 1 April 2000, by section 8 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

@@ -2,15 +2,15 @@
 
 - **(1)** The Director may from time to time direct that any patient other than a special patient be transferred from any hospital or service in which the patient is detained to any other hospital or service specified in the direction, and may from time to time vary any such direction.
 
-- **(2)** The Director of Area Mental Health Services shall comply with any direction given under subsection (1) of this section at the time or within the period stated in the direction or, if no such time or period is so stated, as soon as practicable.
+- **(2)** The Director of Area Mental Health Services shall comply with any direction given under subsection (1) at the time or within the period stated in the direction or, if no such time or period is so stated, as soon as practicable.
 
 - **(3)** Notwithstanding anything in the preceding provisions of this section, the person in charge of any hospital or service (not being a security institution) may arrange with the person in charge of any other hospital or service (not being a security institution) for the transfer of any patient other than a special patient or a restricted patient to that other hospital or service, and may carry out such transfer in accordance with such arrangement.
 
-- **(4)** A direction given under subsection (1) of this section or an arrangement made under subsection (3) of this section shall be sufficient authority for the transfer of the patient and for his or her reception into the hospital or service to which it is directed or arranged that the patient be transferred.
+- **(4)** A direction given under subsection (1) or an arrangement made under subsection (3) shall be sufficient authority for the transfer of the patient and for his or her reception into the hospital or service to which it is directed or arranged that the patient be transferred.
 
-- **(5)** Subject to subsection (6) of this section, every direction for the transfer of a patient under this section shall be complied with as soon as practicable after the date of the direction, and in all cases within 14 days after that date.
+- **(5)** Subject to subsection (6), every direction for the transfer of a patient under this section shall be complied with as soon as practicable after the date of the direction, and in all cases within 14 days after that date.
 
-- **(6)** If the patient is not in a fit state to be removed within that period, the person in charge of the hospital or service in which the patient is detained shall send to the Director a certificate to that effect, but shall in that case transfer the patient within 14 days after the patient has become fit to be removed.
+- **(6)** If the patient is not in a fit state to be removed within that period, the person in charge of the hospital or service in which the patient is detained shall send to the Director a certificate to that effect, but shall in that case transfer the patient within 14 days after the patient has become fit to be removed.
 
 - **(7)** The transfer of a patient under this section shall not be deemed to be completed until the patient is actually received into the hospital or service to which the patient is transferred, and the responsibility for the patient's care and control shall be determined accordingly.
 
@@ -20,5 +20,6 @@
 
 ## History
 
-- Subsection (4) was amended, as from 1 April 2000, by section 70(1)(a) Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140) by substituting the words A direction given for the words An order made. It was further amended by section 70(1)(b) of that Act by substituting the word directed for the word ordered.
-- Subsection (5) was amended, as from 1 April 2000, by section 70(2) Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140) by substituting the word direction for the word order in each place where it appears.
+- Section 127(4): amended, on 1 April 2000, by section 70(1)(a) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 127(4): amended, on 1 April 2000, by section 70(1)(b) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 127(5): amended, on 1 April 2000, by section 70(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

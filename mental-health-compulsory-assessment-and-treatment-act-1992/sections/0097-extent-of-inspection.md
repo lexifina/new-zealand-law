@@ -4,13 +4,13 @@
 
 - **(2)** On every visit by a district inspector or an official visitor to any hospital or service for the purposes of this Act, there shall be laid before the district inspector or the official visitor by the responsible clinicians—
 
-  - **(a)** Such of the registers and records required to be kept by or under this Act, and such orders and other documents relating to any of the patients, as the district inspector or the official visitor requires to be so produced; and
+  - **(a)** such of the registers and records required to be kept by or under this Act, and such orders and other documents relating to any of the patients, as the district inspector or the official visitor requires to be so produced; and
 
-  - **(b)** All letters and other postal packets withheld by the responsible clinician pursuant to section 123 or section 124 of this Act.
+  - **(b)** all letters and other postal packets withheld by the responsible clinician pursuant to section 123 or section 124.
 
 - **(3)** The district inspector or the official visitor may sign any such registers, records, and books under the last entry.
 
 ## History
 
-- Subsection (1) was amended, as from 1 April 2000, by section 51(1) Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140) by substituting the word service for the words other service in each place where they appear.
-- Subsection (2) was amended, as from 1 April 2000, by section 51(2) Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140) by substituting the word service for the words other service.
+- Section 97(1): amended, on 1 April 2000, by section 51(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 97(2): amended, on 1 April 2000, by section 51(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

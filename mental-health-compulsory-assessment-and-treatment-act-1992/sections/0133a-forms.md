@@ -9,10 +9,10 @@
 
 - **(4)** The Director-General of Health or the Director—
 
-  - **(a)** May give an absolute dispensation or a dispensation to such extent as the Director-General of Health or the Director thinks fit; and
+  - **(a)** may give an absolute dispensation or a dispensation to such extent as the Director-General of Health or the Director thinks fit; and
 
-  - **(b)** May at any time revoke or vary the dispensation by giving notice.
+  - **(b)** may at any time revoke or vary the dispensation by giving notice.
 
 ## History
 
-- Section 133 was substituted, and section 133A was inserted, as from 1 April 2000, by section 73 Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 133A: inserted, on 1 April 2000, by section 73 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

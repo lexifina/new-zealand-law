@@ -4,16 +4,16 @@
 
 - **(2)** Every such person commits an offence and is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000, if he or she—
 
-  - **(a)** Intentionally permits any such patient not to attend, or to attempt not to attend, at the place; or
+  - **(a)** intentionally permits any such patient not to attend, or to attempt not to attend, at the place; or
 
-  - **(b)** Connives at any such absence or attempted absence.
+  - **(b)** connives at any such absence or attempted absence.
 
-- **(3)** Every person commits an offence and is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000, if he or she—
+- **(3)** Every person commits an offence and is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000, if he or she—
 
-  - **(a)** Intentionally instigates or assists any patient who is subject to a community treatment order not to attend, or to attempt not to attend, at any place at which the patient is required to attend for treatment; or
+  - **(a)** intentionally instigates or assists any patient who is subject to a community treatment order not to attend, or to attempt not to attend, at any place at which the patient is required to attend for treatment; or
 
-  - **(b)** Intentionally assists any patient who is so absent to avoid, or to attempt to avoid, being taken to the place.
+  - **(b)** intentionally assists any patient who is so absent to avoid, or to attempt to avoid, being taken to the place.
 
 ## History
 
-- Sections 114 and 115 were substituted, and section 115A was inserted, as from 1 April 2000, by section 65 Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 115: substituted, on 1 April 2000, by section 65 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
