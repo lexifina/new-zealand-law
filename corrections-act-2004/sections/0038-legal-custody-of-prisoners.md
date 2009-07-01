@@ -10,9 +10,9 @@
 
   - **(a)** every person lawfully detained in—
 
-    - **(i)** a police jail; or
+    - **(i)** a Police jail; or
 
-    - **(ii)** if section 35 applies, a police station:
+    - **(ii)** if section 35 applies, a Police station:
 
   - **(b)** every person under the control of a Police employee, while that person carries out courtroom custodial duties or escort duties.
 
@@ -22,7 +22,7 @@
 
   - **(b)** is for any reason outside the prison under the control or supervision of any security officer or officer of a corrections prison, staff member of a corrections prison, or probation officer, under the authority of this Act.
 
-- **(4)** Legal custody under subsection (2) commences as soon as the person is received within a police jail or is placed under the control of a Police employee and continues while the person—
+- **(4)** Legal custody under subsection (2) commences as soon as the person is received within a Police jail or is placed under the control of a Police employee and continues while the person—
 
   - **(a)** is detained in the prison; or
 

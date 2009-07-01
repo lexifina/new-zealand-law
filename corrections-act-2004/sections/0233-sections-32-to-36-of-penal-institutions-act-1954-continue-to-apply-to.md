@@ -4,6 +4,6 @@
 
 - **(2)** Every alleged offence to which this section applies may, on and after the commencement of this section, be dealt with under sections 32 to 36 of that Act, despite the repeal of those provisions by this Act, and sections 32 to 32A of the Penal Institutions Act 1954 continue to apply as if—
 
-  - **(a)** for every reference to Superintendent there were substituted the words prison manager ; and
+  - **(a)** for every reference to Superintendent there were substituted the words prison manager; and
 
   - **(b)** for every reference to inmate there were substituted the word prisoner.

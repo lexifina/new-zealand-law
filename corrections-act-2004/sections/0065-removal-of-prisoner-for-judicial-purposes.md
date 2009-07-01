@@ -22,4 +22,4 @@
 
 ## History
 
-- Subsection (2)(ab) was inserted, as from 8 July 2004, by section 14(4) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 65(2)(ab): inserted, on 7 July 2004, by section 14(4) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).

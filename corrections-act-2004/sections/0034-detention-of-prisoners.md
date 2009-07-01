@@ -2,7 +2,7 @@
 
 - **(1)** A person who is sentenced to imprisonment (other than a person who is serving a sentence of imprisonment on home detention) must serve the sentence in a corrections prison.
 
-- **(2)** Despite subsection (1), any person sentenced to imprisonment may be detained in a police jail on 1 or more occasions for a period not exceeding—
+- **(2)** Despite subsection (1), any person sentenced to imprisonment may be detained in a Police jail on 1 or more occasions for a period not exceeding—
 
   - **(a)** the maximum period of detention; or
 
@@ -10,7 +10,7 @@
 
 - **(3)** A person may be held in custody on remand in—
 
-  - **(a)** any police jail on 1 or more occasions for a period not exceeding—
+  - **(a)** any Police jail on 1 or more occasions for a period not exceeding—
 
     - **(i)** the maximum period of detention; or
 
@@ -24,15 +24,15 @@
 
   - **(a)** a period of detention not exceeding 7 days; or
 
-  - **(b)** if the chief executive considers that there is a shortage of accommodation in corrections prisons in the relevant area, or that the safety of the prisoner is in danger, one period of detention not exceeding 14 days after the date on which the chief executive authorises that extended period of detention in a police jail; or
+  - **(b)** if the chief executive considers that there is a shortage of accommodation in corrections prisons in the relevant area, or that the safety of the prisoner is in danger, one period of detention not exceeding 14 days after the date on which the chief executive authorises that extended period of detention in a Police jail; or
 
   - **(c)** if a Visiting Justice is satisfied, on application by the chief executive after the chief executive has given an authorisation under paragraph (b), that—
 
     - **(i)** there is a shortage of accommodation in corrections prisons in the relevant area or that the safety of the prisoner is in danger; and
 
-    - **(ii)** a further period of detention in a police jail that extends beyond the period authorised under paragraph (b) is justified,—
+    - **(ii)** a further period of detention in a Police jail that extends beyond the period authorised under paragraph (b) is justified,—
 
-    a period of detention not exceeding 14 days after the date on which the Visiting Justice authorises that extended period of detention in a police jail.
+    a period of detention not exceeding 14 days after the date on which the Visiting Justice authorises that extended period of detention in a Police jail.
 
 - **(6)** The chief executive must consult with the Commissioner of Police before exercising the power conferred by subsection (5)(b).
 

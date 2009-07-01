@@ -18,20 +18,24 @@
 
   - **(c)** limit any conditions set out in regulations made under this Act relating to the issue, keeping, or transfer of authorised property.
 
-  - **(3)** In this section, **the corrections authorities** include the following:
+- **(3)** In this section, **the corrections authorities** include the following:
 
-    - **(a)** the Crown:
+  - **(a)** the Crown:
 
-    - **(b)** a staff member:
+  - **(b)** a staff member:
 
-    - **(c)** a contractor:
+  - **(c)** a contractor:
 
-    - **(d)** an employee of a contractor:
+  - **(d)** an employee of a contractor:
 
-    - **(e)** a security contractor:
+  - **(e)** a security contractor:
 
-    - **(f)** an employee of a security contractor:
+  - **(f)** an employee of a security contractor:
 
-    - **(g)** a member of the police:
+  - **(g)** a constable:
 
-    - **(h)** a security officer.
+  - **(h)** a security officer.
+
+## History
+
+- Section 44(3)(g): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

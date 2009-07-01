@@ -18,4 +18,4 @@
 
   - **(h)** any other powers and functions conferred under this Act or any other enactment.
 
-- **(2)** Whenever an inspector of corrections reports to the chief executive under subsection (1)(g) about any matter concerning a police jail or a prisoner detained in a police jail, the inspector must forward a copy of his or her report to the Commissioner of Police.
+- **(2)** Whenever an inspector of corrections reports to the chief executive under subsection (1)(g) about any matter concerning a Police jail or a prisoner detained in a Police jail, the inspector must forward a copy of his or her report to the Commissioner of Police.

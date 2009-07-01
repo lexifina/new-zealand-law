@@ -20,4 +20,6 @@
 
   - **(b)** to incapacitate a person against whom it is used.
 
-- **(5)** This section does not limit the powers of a member of the police under any other enactment.
+- **(5)** This section does not limit the powers of a constable under any other enactment.
+
+> Section 85(5): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

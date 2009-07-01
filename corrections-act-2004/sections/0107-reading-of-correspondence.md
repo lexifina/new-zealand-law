@@ -6,7 +6,7 @@
 
   - **(a)** have translated into English any correspondence not written in English; or
 
-  - **(b)** have translated into te reo Maori any correspondence not written in te reo Maori.
+  - **(b)** have translated into te reo Māori any correspondence not written in te reo Māori.
 
 - **(3)** This section is subject to sections 109 and 110.
 

@@ -32,7 +32,7 @@
 
   - **(c)** the health or safety of any person is threatened.
 
-- **(3)** A prisoner detained in a police jail may be denied 1 or more of the minimum entitlements set out in subsection (1) (other than the entitlements referred to in subsection (1)(b), (c), (f), and (g), and the entitlement under subsection (1)(e) of access to statutory visitors) if, in the opinion of the prison manager or other person in charge, it is not practicable to provide those entitlements, having regard to the facilities available at the police jail and the resources available.
+- **(3)** A prisoner detained in a Police jail may be denied 1 or more of the minimum entitlements set out in subsection (1) (other than the entitlements referred to in subsection (1)(b), (c), (f), and (g), and the entitlement under subsection (1)(e) of access to statutory visitors) if, in the opinion of the prison manager or other person in charge, it is not practicable to provide those entitlements, having regard to the facilities available at the Police jail and the resources available.
 
 - **(4)** A prisoner—
 

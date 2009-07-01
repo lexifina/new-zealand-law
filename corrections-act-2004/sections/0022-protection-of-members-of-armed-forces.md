@@ -4,4 +4,4 @@ If, in accordance with section 9 of the Defence Act 1990, any part of the Armed 
 
 - **(a)** all the powers and functions of an officer; and
 
-- **(b)** all the powers, authority, protections, and privileges of a member of the police (including a constable).
+- **(b)** all the powers, authority, protections, and privileges of a member of the Police (including a constable).

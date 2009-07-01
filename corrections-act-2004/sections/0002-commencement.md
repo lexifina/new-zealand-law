@@ -8,5 +8,7 @@
 
 ## History
 
-- Subsection (1) was amended, as from 8 July 2004, by section 14(1) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67) by inserting 182A to 182E and sections after (except sections.
-- Subsection (1A) was inserted, as from 8 July 2004, by section 14(2) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 2(1): Corrections Act 2004 (except sections 182A–182E, 200–203) brought into force, on 1 June 2005, by the Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 2(1A): sections 182A–182E brought into force, on 7 July 2004, by the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 2(1): amended, on 7 July 2004, by section 14(1) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 2(1A): inserted, on 7 July 2004, by section 14(2) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).

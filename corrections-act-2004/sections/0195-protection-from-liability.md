@@ -6,4 +6,4 @@
 
 - **(3)** No person is exempted from liability under subsection (1) for any act or omission to act that constitutes bad faith or gross negligence on the part of that person.
 
-- **(4)** Nothing in this section prevents the Crown from making any ex gratia payment it considers justifiable on the basis of hardship or fairness.
+- **(4)** Nothing in this section prevents the Crown from making any *ex gratia* payment it considers justifiable on the basis of hardship or fairness.

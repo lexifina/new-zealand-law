@@ -4,7 +4,7 @@
 
 - **(2)** A request under subsection (1) must—
 
-  - **(a)** be in writing, and
+  - **(a)** be in writing; and
 
   - **(b)** be forwarded to the manager within 1 month after the prisoner has been transferred to the other prison.
 

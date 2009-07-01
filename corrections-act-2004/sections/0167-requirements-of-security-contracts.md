@@ -18,7 +18,7 @@
 
     - **(ii)** to a standard no lower than the standard of training received by any security officers employed by the chief executive; and
 
-  - **(d)** the co-ordination of services and processes of the security contractor with those of the department, the police, other government agencies, and other security contractors; and
+  - **(d)** the co-ordination of services and processes of the security contractor with those of the department, the Police, other government agencies, and other security contractors; and
 
   - **(e)** the arranging and maintenance, by the security contractor, of adequate insurance against the security contractor's liability for claims arising out of, or in connection with, the security contract; and
 

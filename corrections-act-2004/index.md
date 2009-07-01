@@ -71,7 +71,7 @@
 
 - [Section 34: Detention of prisoners](sections/0034-detention-of-prisoners.md)
 - [Section 35: Detention during transit](sections/0035-detention-during-transit.md)
-- [Section 36: Police station deemed police jail for certain purposes](sections/0036-police-station-deemed-police-jail-for-certain-purposes.md)
+- [Section 36: Police station deemed Police jail for certain purposes](sections/0036-police-station-deemed-police-jail-for-certain-purposes.md)
 - [Section 37: Effect of warrant, etc, for specified prisons](sections/0037-effect-of-warrant-etc-for-specified-prisons.md)
 - [Section 38: Legal custody of prisoners](sections/0038-legal-custody-of-prisoners.md)
 - [Section 39: Duty of prisoner to return if control or supervision ceases](sections/0039-duty-of-prisoner-to-return-if-control-or-supervision-ceases.md)
@@ -201,7 +201,7 @@
 - [Section 100: Search of staff lockers and other places](sections/0100-search-of-staff-lockers-and-other-places.md)
 - [Section 101: Search of vehicles](sections/0101-search-of-vehicles.md)
 - [Section 102: Reporting of unauthorised items discovered, certain searches, and placement in dry cells](sections/0102-reporting-of-unauthorised-items-discovered-certain-searches-and-placem.md)
-- [Section 103: Detention pending investigation by police](sections/0103-detention-pending-investigation-by-police.md)
+- [Section 103: Detention pending investigation by Police](sections/0103-detention-pending-investigation-by-police.md)
 
 *Opening and reading of mail and withholding of correspondence*
 
@@ -298,6 +298,8 @@
 > Heading: inserted, on 9 April 2008, by section 6 of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
 
 > Heading: inserted, on 3 April 2009, by section 31 of the Corrections Amendment Act 2009 (2009 No 3).
+
+> Heading: inserted, on 7 July 2004, by section 14(5) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 
 > Heading: inserted, on 3 April 2009, by section 34 of the Corrections Amendment Act 2009 (2009 No 3).
 
@@ -424,14 +426,14 @@
 
 - [Section 200: Regulations](sections/0200-regulations.md)
 - [Section 201: Regulations relating to good management of corrections system](sections/0201-regulations-relating-to-good-management-of-corrections-system.md)
-- [Section 202: Regulations relating to safe custody of prisoners Regulations made under section 200(1)(c) may include (without limitation) provisions—](sections/0202-regulations-relating-to-safe-custody-of-prisoners-regulations-made-und.md)
+- [Section 202: Regulations relating to safe custody of prisoners](sections/0202-regulations-relating-to-safe-custody-of-prisoners.md)
 - [Section 203: Regulations relating to treatment of prisoners](sections/0203-regulations-relating-to-treatment-of-prisoners.md)
 
-*Amendments to the Immigration Act 1987*
+*Amendment to Immigration Act 1987*
 
 - [Section 204: New section 141AC inserted](sections/0204-new-section-141ac-inserted.md)
 
-*Amendments to Privacy Act 1993*
+*Amendment to Privacy Act 1993*
 
 - [Section 205: Amendments to Privacy Act 1993](sections/0205-amendments-to-privacy-act-1993.md)
 

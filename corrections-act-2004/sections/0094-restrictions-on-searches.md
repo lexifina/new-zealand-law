@@ -8,7 +8,7 @@
 
   - **(a)** another officer:
 
-  - **(b)** a member of the police.
+  - **(b)** a constable.
 
 - **(4)** A strip search of a prisoner must not be carried out in view of another prisoner.
 
@@ -16,4 +16,9 @@
 
   - **(a)** another officer:
 
-  - **(b)** a member of the police.
+  - **(b)** a constable.
+
+## History
+
+- Section 94(3)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 94(5)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

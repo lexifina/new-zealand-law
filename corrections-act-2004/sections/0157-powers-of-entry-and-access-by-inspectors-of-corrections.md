@@ -1,6 +1,6 @@
 # Section 157: Powers of entry and access by inspectors of corrections
 
-- **(1)** For the purpose of performing any functions as an inspector, an inspector of corrections may, at any time, enter a prison (including any police station to which section 36 applies), community work centre, probation office, or any other place (including a dwellinghouse) at which a person under control or supervision is or was detained or required to attend, work, live, or from which his or her sentence or any condition of that sentence is or was monitored, and gain access to—
+- **(1)** For the purpose of performing any functions as an inspector, an inspector of corrections may, at any time, enter a prison (including any Police station to which section 36 applies), community work centre, probation office, or any other place (including a dwellinghouse) at which a person under control or supervision is or was detained or required to attend, work, live, or from which his or her sentence or any condition of that sentence is or was monitored, and gain access to—
 
   - **(a)** all parts of that place:
 
@@ -8,7 +8,7 @@
 
   - **(c)** all persons with responsibility for the control or supervision of those persons in that place, other persons employed in that place, and visitors in that place:
 
-  - **(d)** if the place is a prison, community work centre, or probation office, all records stored in that place (other than personnel records relating to a member or members of the police) that relate to—
+  - **(d)** if the place is a prison, community work centre, or probation office, all records stored in that place (other than personnel records relating to a constable or constables) that relate to—
 
     - **(i)** the place; or
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section 157(1): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 157(1)(d): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

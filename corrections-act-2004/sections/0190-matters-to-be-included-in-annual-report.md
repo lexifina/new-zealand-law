@@ -58,5 +58,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113) by substituting section 43 of the Public Finance Act 1989 for section 30 of the State Sector Act 1988.
-- Subsection (1)(b)(i) was amended, as from 15 December 2005, by section 5 Corrections Amendment Act 2005 (2005 No 97) by substituting control or supervision for control and supervision.
+- Section 190(1): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 190(1)(b)(i): amended, on 15 December 2005, by section 5 of the Corrections Amendment Act 2005 (2005 No 97).

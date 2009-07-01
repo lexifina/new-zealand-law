@@ -2,13 +2,13 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **attendance for judicial purposes**, in relation to any person, includes the attendance of that person, whether as a party or as a witness, before any of the following tribunals
+  **attendance for judicial purposes**, in relation to any person, includes the attendance of that person, whether as a party or as a witness, before any of the following tribunals:
 
   - **(a)** any court of justice:
 
   - **(b)** the House of Representatives or any Committee of that House:
 
-  - **(c)** any arbitrator or umpire, or any person or body of persons authorised by law to make an inquiry and take, evidence on oath:
+  - **(c)** any arbitrator or umpire, or any person or body of persons authorised by law to make an inquiry and take evidence on oath:
 
   - **(d)** any legal tribunal by which any legal right or liability can be established:
 
@@ -16,7 +16,7 @@
 
   - **(f)** any family group conference within the meaning of section 2(1) of the Children, Young Persons, and Their Families Act 1989:
 
-  - **(g)** any court-martial under the Armed Forces Discipline Act 1971:
+  - **(g)**
 
   - **(h)** any other person or body of persons the proceedings, or any part of the proceedings, of whom or of which are deemed to be a judicial proceeding for the purposes of section 108 of the Crimes Act 1961 (which relates to perjury)
 
@@ -52,7 +52,7 @@
 
   - **(a)** includes a prison operated by the department (including a temporary prison) and a contract prison; but
 
-  - **(b)** does not include a police jail
+  - **(b)** does not include a Police jail
 
   **correspondence**—
 
@@ -110,7 +110,7 @@
 
   **enforcement officer**—
 
-  - **(a)** means a person who is a member of the police, or who—
+  - **(a)** means a person who is a constable, or who—
 
     - **(i)** is an officer or employee of the Public Service (as defined in section 2 of the State Sector Act 1988) or a local authority; and
 
@@ -122,7 +122,7 @@
 
   - **(a)** means the transport of persons in custody—
 
-    - **(i)** to or from a prison or police station; or
+    - **(i)** to or from a prison or Police station; or
 
     - **(ii)** to or from any place at which their attendance is or has been required for judicial purposes; or
 
@@ -132,7 +132,7 @@
 
     - **(v)** for the purposes of the Mental Health (Compulsory Assessment and Treatment) Act 1992; and
 
-  - **(b)** includes their custody, control, and supervision during that transport, and any custody, control, and supervision while they are at any place to or from which they are transported (other than a prison or police station) that is incidental to that transport
+  - **(b)** includes their custody, control, and supervision during that transport, and any custody, control, and supervision while they are at any place to or from which they are transported (other than a prison or Police station) that is incidental to that transport
 
   **escort services** means the provision of persons to undertake escort duties
 
@@ -143,8 +143,6 @@
   - **(b)** the person's spouse, civil union partner, or de facto partner; and
 
   - **(c)** the person's family group
-
-> family: paragraph (b) of this definition was substituted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).
 
   **family group**, in relation to any person, means a family group or extended family—
 
@@ -162,7 +160,7 @@
 
   **hearing adjudicator** means a person designated as a hearing adjudicator under section 15
 
-  **Independent Police Conduct Authority** includes any employee of the Authority.
+  **Independent Police Conduct Authority** includes any employee of the Authority
 
   **inspector of corrections** or **inspector** means a person appointed as an inspector of corrections under section 28
 
@@ -172,7 +170,7 @@
 
   - **(a)** means a lawyer (within the meaning of the Lawyers and Conveyancers Act 2006) who represents a prisoner; and
 
-  - **(b)** includes, in relation to any member of the armed forces detained in a prison, any other member of the armed forces responsible for representing that member at a court-martial or other proceedings
+  - **(b)** includes, in relation to any member of the armed forces detained in a prison, any other member of the armed forces responsible for representing that member in the Court Martial or other proceedings
 
   **mail** means any letter, package, parcel, or postcard sent or delivered to or by a prisoner
 
@@ -210,7 +208,7 @@
 
     - **(iv)** any person appointed or engaged under section 17(2) to carry out the obligations of a security contractor under a contract to undertake escort duties or courtroom custodial duties, or both, but only while that person is carrying out functions set out in section 18(1) or the powers and functions referred to in section 18(2):
 
-    - **(v)** any employee of the department who the chief executive designates to carry out the powers and functions of an officer in respect of 1 or more prisons
+    - **(v)** any employee of the department who the chief executive designates to carry out the powers and functions of an officer in respect of 1 or more prisons:
 
     - **(vi)** in respect of any provision, any employee of the department whom the chief executive designates to carry out the powers and functions of an officer under that provision in respect of 1 or more prisons; but
 
@@ -254,7 +252,7 @@
 
   - **(e)** a person who is subject to conditions under the Parole Act 2002 or under section 80N or 93 of the Sentencing Act 2002
 
-  **police jail** means a prison established or deemed to be established as a police jail under section 32(l)(b)
+  **Police jail** means a prison established or deemed to be established as a Police jail under section 32(1)(b)
 
   **prescribed** means prescribed by this Act or by any regulations made under this Act
 
@@ -418,21 +416,21 @@
 
 ## History
 
-- Subsection (1) was amended, as from 15 December 2005, by section 3 Corrections Amendment Act 2005 (2005 No 97) by substituting Act for section where it first appears.
+- Section 3(1): amended, on 15 December 2005, by section 3 of the Corrections Amendment Act 2005 (2005 No 97).
+- Section 3(1) *attendance for judicial purposes* paragraph (g): repealed, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 - Section 3(1) *electronic communication device*: inserted, on 3 April 2009, by section 4(1) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) *enforcement officer* paragraph (a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 3(1) *family* paragraph (b): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(1) *Independent Police Conduct Authority*: inserted, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) *legal adviser* paragraph (a): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 3(1) *legal adviser* paragraph (b): amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 - Section 3(1) *officer* paragraph (a)(v): amended, on 3 April 2009, by section 4(2) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *officer* paragraph (a)(v): amended, on 3 April 2009, by section 4(3) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *officer* paragraph (a)(vi): added, on 3 April 2009, by section 4(3) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *official agency* paragraph (i): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) *official agency* paragraph (j): amended, on 3 April 2009, by section 4(4) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *official agency* paragraph (k): added, on 3 April 2009, by section 4(4) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 3(1) *person under control or supervision* second paragraph (a): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 3(1) *person under control or supervision* second paragraph (b): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 3(1) *person under control or supervision* first paragraph (c): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 3(1) *person under control or supervision* first paragraph (d): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 3(1) *person under control or supervision* paragraph (e): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 3(1) *person under control or supervision*: substituted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 3(1) *Police Complaints Authority*: repealed, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) *staff member of a prison* or *staff member* paragraph (a)(ii): amended, on 3 April 2009, by section 4(5) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *staff member of a prison* or *staff member* paragraph (b)(ii): amended, on 3 April 2009, by section 4(5) of the Corrections Amendment Act 2009 (2009 No 3).

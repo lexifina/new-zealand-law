@@ -24,7 +24,7 @@
 
 - **(6)** Nothing in this section—
 
-  - **(a)** prevents the Crown from making any ex gratia payment it considers justifiable on the basis of hardship or fairness:
+  - **(a)** prevents the Crown from making any *ex gratia* payment it considers justifiable on the basis of hardship or fairness:
 
   - **(b)** limits the operation of section 86 of the State Sector Act 1988:
 

@@ -35,7 +35,8 @@
 ## History
 
 - Section 25(1)(a): substituted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
-- Subsection (1)(ab) was inserted, as from 8 July 2004, by section 14(3) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Subsection (1)(ac) and (ad) were inserted, as from 15 December 2005, by section 4 Corrections Amendment Act 2005 (2005 No 97).
+- Section 25(1)(ab): inserted, on 7 July 2004, by section 14(3) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 25(1)(ac): inserted, on 15 December 2005, by section 4 of the Corrections Amendment Act 2005 (2005 No 97).
+- Section 25(1)(ad): inserted, on 15 December 2005, by section 4 of the Corrections Amendment Act 2005 (2005 No 97).
 - Section 25(1)(b): substituted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 25(1)(c): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).

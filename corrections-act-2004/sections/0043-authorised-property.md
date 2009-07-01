@@ -34,10 +34,10 @@
 
     - **(i)** subject to a penalty of forfeiture of privileges imposed under subpart 5 of Part 2; or
 
-    - **(ii)** the subject of a direction under section 60 for the reason described in section 60(l)(b) (which relates to assessing or ensuring the prisoner's mental health); or
+    - **(ii)** the subject of a direction under section 60 for the reason described in section 60(1)(b) (which relates to assessing or ensuring the prisoner's mental health); or
 
     - **(iii)** subject to cell confinement imposed as a penalty under subpart 5 of Part 2; or
 
-  - **(b)** if the prisoner is detained in a police jail and, in the opinion of the manager, having regard to the facilities available at the police jail and the resources available, it is not practicable to allow the prisoner to keep the item; or
+  - **(b)** if the prisoner is detained in a Police jail and, in the opinion of the manager, having regard to the facilities available at the Police jail and the resources available, it is not practicable to allow the prisoner to keep the item; or
 
   - **(c)** in any other circumstances specified in regulations made under this Act.

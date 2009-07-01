@@ -2,11 +2,11 @@
 
 - **(1)** The purpose of this section is—
 
-  - **(a)** to facilitate the disclosure of information by the department to the Commissioner of Police, to assist the monitoring of compliance by persons on temporary release with the conditions of their temporary release:
+  - **(a)** to facilitate the disclosure of information by the department to the Commissioner of Police, to assist the monitoring of compliance by persons on temporary release with the conditions of their temporary release.
 
   - **(b)**
 
-- **(2)** For the purpose of this section, the chief executive may, from time to time, in accordance with arrangements made from time to time between the Commissioner of Police and the chief executive, supply the information specified in subsection (3) to any member of the police.
+- **(2)** For the purpose of this section, the chief executive may, from time to time, in accordance with arrangements made from time to time between the Commissioner of Police and the chief executive, supply the information specified in subsection (3) to any constable.
 
 - **(3)** The information referred to in subsection (2) is as follows:
 
@@ -14,7 +14,7 @@
 
     - **(i)** the date of temporary release of the person, and the place from which the person was released:
 
-    - **(ii)** the conditions of the person's temporary release (whether imposed on release or imposed subsequently):
+    - **(ii)** the conditions of the person's temporary release (whether imposed on release or imposed subsequently).
 
   - **(b)**
 
@@ -28,10 +28,8 @@
 
 - Section 182 heading: amended, on 3 April 2009, by section 32(1) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 182(1)(b): repealed, on 3 April 2009, by section 32(2) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 182(1)(b): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 182(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 182(3)(b): repealed, on 3 April 2009, by section 32(3) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 182(3)(b): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 182(4): repealed, on 3 April 2009, by section 32(4) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 182(4): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 182(5): amended, on 3 April 2009, by section 32(5) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 182(6): repealed, on 3 April 2009, by section 32(6) of the Corrections Amendment Act 2009 (2009 No 3).

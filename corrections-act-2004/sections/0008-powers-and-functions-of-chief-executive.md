@@ -4,7 +4,7 @@
 
   - **(a)** ensuring that the corrections system operates in accordance with the purposes set out in section 5 and the principles set out in section 6:
 
-  - **(b)** ensuring the safe custody and welfare of prisoners (other than prisoners detained in police jails or in institutions that are not corrections prisons):
+  - **(b)** ensuring the safe custody and welfare of prisoners (other than prisoners detained in Police jails or in institutions that are not corrections prisons):
 
   - **(c)** ensuring the welfare of offenders serving a sentence of imprisonment on home detention, or subject to community-based sentences or sentences of home detention or conditions imposed under the Parole Act 2002 or Sentencing Act 2002, during periods while, in the presence of any employee of the department, those offenders carry out their sentences or undergo any supervision forming part of the conditions to which they are subject:
 
@@ -34,9 +34,9 @@
 
 - **(2)** The chief executive must consult with the Commissioner of Police, or any person nominated for the purpose by the Commissioner, about the manner in which powers and functions conferred under this Act or any regulations made under this Act on the chief executive are to be exercised in relation to—
 
-  - **(a)** any police jail; or
+  - **(a)** any Police jail; or
 
-  - **(b)** any prisoner detained in a police jail.
+  - **(b)** any prisoner detained in a Police jail.
 
 - **(3)** The chief executive must comply with any general direction given by the Minister under section 7(2).
 

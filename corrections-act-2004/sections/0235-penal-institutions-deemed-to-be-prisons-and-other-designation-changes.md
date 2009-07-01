@@ -8,7 +8,7 @@
 
   - **(b)** if declared to be a prison under section 4 of the Penal Institutions Act 1954, deemed to be established under section 32 of this Act as a corrections prison:
 
-  - **(c)** if declared to be a police jail under section 4 of the Penal Institutions Act 1954, deemed to be established under section 32 of this Act as a police jail.
+  - **(c)** if declared to be a Police jail under section 4 of the Penal Institutions Act 1954, deemed to be established under section 32 of this Act as a Police jail.
 
 - **(3)** In any Act, regulation, rule, order, agreement, deed, instrument, application, notice, or other document of any kind in force at the commencement of this section, every reference to a superintendent of a penal institution or the superintendent of a specified penal institution, must on the commencement of this section, unless the context otherwise requires, be read as a reference to a manager of a prison or the manager of the specified prison, as the case may require.
 

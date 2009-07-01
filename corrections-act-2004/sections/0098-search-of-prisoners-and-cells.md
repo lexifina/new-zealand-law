@@ -54,7 +54,7 @@
 
   - **(h)** immediately before any person visits the prisoner:
 
-  - **(i)** immediately after any person has visited the prisoner.
+  - **(i)** immediately after any person has visited the prisoner:
 
   - **(j)** if the prisoner is required under section 124 to submit to a prescribed procedure in the situation referred to in section 124(2)(d), immediately before the prisoner submits to that procedure.
 

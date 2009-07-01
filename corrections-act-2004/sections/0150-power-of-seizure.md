@@ -1,6 +1,6 @@
 # Section 150: Power of seizure
 
-- **(1)** Any member of the police or officer who has reasonable grounds to believe that there is any breach by any person of any of sections 141 to 145, or section 147 or section 148 may—
+- **(1)** Any constable or officer who has reasonable grounds to believe that there is any breach by any person of any of sections 141 to 145, or section 147 or section 148 may—
 
   - **(a)** seize any thing in respect of which he or she has reasonable grounds to believe that the breach has occurred; and
 
@@ -16,4 +16,5 @@
 
 ## History
 
+- Section 150(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 150(3): added, on 3 April 2009, by section 29 of the Corrections Amendment Act 2009 (2009 No 3).

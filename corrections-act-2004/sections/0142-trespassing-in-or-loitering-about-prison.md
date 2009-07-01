@@ -4,4 +4,6 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 
 - **(a)** without reasonable excuse, deliberately trespasses on any land, knowing or having reasonable cause to believe that it is part of a prison; or
 
-- **(b)** loiters about a place where prisoners are detained or employed, and refuses or fails to leave after being warned by a member of the police or a staff member of the prison.
+- **(b)** loiters about a place where prisoners are detained or employed, and refuses or fails to leave after being warned by a constable or a staff member of the prison.
+
+> Section 142(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

@@ -14,7 +14,7 @@
 
   - **(e)** raise his or her arms to expose his or her armpits:
 
-  - **(f)** with his or her legs spread apart, bend his or her knees.
+  - **(f)** with his or her legs spread apart, bend his or her knees:
 
   - **(g)** lift or raise any part of his or her body (including, for example, rolls of fat, genitalia, and breasts).
 

@@ -28,7 +28,7 @@
 
   - **(h)** reporting in writing to the chief executive on any of the matters referred to in paragraphs (a) to (g) or on any other matters related to the prison, as often as the Visiting Justice considers appropriate, and whenever requested to do so by the chief executive.
 
-- **(5)** Whenever a Visiting Justice reports to the chief executive under subsection (4)(h) about any matter concerning a police jail or a prisoner detained in a police jail, the Visiting Justice must forward a copy of his or her report to the Commissioner of Police.
+- **(5)** Whenever a Visiting Justice reports to the chief executive under subsection (4)(h) about any matter concerning a Police jail or a prisoner detained in a Police jail, the Visiting Justice must forward a copy of his or her report to the Commissioner of Police.
 
 - **(6)** A Visiting Justice appointed under subsection (2)—
 

@@ -10,9 +10,9 @@
 
   - **(c)** if the prisoner is a voluntary participant in any programme, regime, or custodial arrangement—
 
-    - **(i)** that that has as one of its aims the reduction of drug and alcohol use among prisoners; and
+    - **(i)** that has as one of its aims the reduction of drug and alcohol use among prisoners; and
 
-    - **(ii)** under which the prisoner agrees to submit, on demand made under this section, to any prescribed procedure.
+    - **(ii)** under which the prisoner agrees to submit, on demand made under this section, to any prescribed procedure:
 
   - **(d)** if the prisoner has submitted to a prescribed procedure under this section by supplying a sample and the prison manager believes, on reasonable grounds, that the sample supplied is dilute, tainted, or otherwise contaminated.
 

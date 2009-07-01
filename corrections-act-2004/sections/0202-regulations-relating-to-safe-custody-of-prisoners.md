@@ -1,4 +1,6 @@
-# Section 202: Regulations relating to safe custody of prisoners Regulations made under section 200(1)(c) may include (without limitation) provisions—
+# Section 202: Regulations relating to safe custody of prisoners
+
+Regulations made under section 200(1)(c) may include (without limitation) provisions—
 
 - **(a)** regulating the separation of prisoners, including (without limitation) provisions requiring the separation of—
 

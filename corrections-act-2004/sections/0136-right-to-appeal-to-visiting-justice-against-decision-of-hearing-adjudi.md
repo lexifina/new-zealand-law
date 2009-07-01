@@ -8,7 +8,7 @@
 
 - **(4)** If the appeal to the Visiting Justice relates to any finding of the hearing adjudicator, the Visiting Justice must rehear the whole case, and may—
 
-  - **(a)** either reverse that finding or confirm it, and
+  - **(a)** either reverse that finding or confirm it; and
 
   - **(b)** either confirm the penalty or, if in his or her opinion the circumstances require it, impose in its place any penalty that could have been imposed by the hearing adjudicator.
 

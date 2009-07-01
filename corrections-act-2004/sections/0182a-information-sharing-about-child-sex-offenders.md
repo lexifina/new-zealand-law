@@ -4,7 +4,7 @@
 
 - **(2)** Nothing in subsection (1) limits the operation of the Privacy Act 1993 or section 182 of this Act.
 
-- **(3)** The purposes for which personal information about a child sex offender may be disclosed under an information sharing agreement between specified agencies are:—
+- **(3)** The purposes for which personal information about a child sex offender may be disclosed under an information sharing agreement between specified agencies are:
 
   - **(a)** to monitor compliance by the child sex offender with his or her release conditions (including conditions imposed under section 93 of the Sentencing Act 2002), detention conditions (if the offender is serving a sentence of imprisonment on home detention), conditions of a sentence of supervision, intensive supervision, community detention, or home detention (imposed under section 80A of the Sentencing Act 2002), post-detention conditions of a sentence of home detention, or conditions of an extended supervision order:
 
@@ -18,6 +18,7 @@
 
 ## History
 
-- Section 182A and preceding heading were inserted, as from 8 July 2004, by section 14(5) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67)
+- Section 182A: inserted, on 7 July 2004, by section 14(5) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 182A heading: amended, on 7 July 2004, by section 32(1) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 182A(3)(a): substituted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 182A(4): added, on 3 April 2009, by section 33 of the Corrections Amendment Act 2009 (2009 No 3).

@@ -4,7 +4,7 @@
 
 - **(2)** While investigating a complaint, an inspector must be given access to—
 
-  - **(a)** any person within the prison (including any police station to which section 36 applies), community work centre, or probation office, or to any person at any other place (including a dwellinghouse) at which the complainant is or was detained or required to attend, work, or live; and
+  - **(a)** any person within the prison (including any Police station to which section 36 applies), community work centre, or probation office, or to any person at any other place (including a dwellinghouse) at which the complainant is or was detained or required to attend, work, or live; and
 
   - **(b)** any contractor, security contractor, or other person who is or has been responsible for—
 
@@ -22,7 +22,7 @@
 
     - **(iii)** the performance of any escort or courtroom custodial duties in relation to the complainant; and
 
-  - **(c)** any records held by an employee of the department or any other person referred to in paragraph (a) or paragraph (b) that are relevant to the complaint (other than personnel records relating to a member or members of the police).
+  - **(c)** any records held by an employee of the department or any other person referred to in paragraph (a) or paragraph (b) that are relevant to the complaint (other than personnel records relating to a constable or constables).
 
 - **(3)** If an inspector investigates a complaint, the inspector must conduct the investigation reasonably promptly, and must inform the complainant and the other persons concerned, promptly after the conclusion of the investigation and in a manner that the inspector considers appropriate, of—
 
@@ -35,3 +35,4 @@
 ## History
 
 - Section 156(2)(b)(ii): substituted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 156(2)(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

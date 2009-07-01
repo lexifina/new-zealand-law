@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 182D was inserted, as from 8 July 2004, by section 14(5) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67)
+- Section 182D: inserted, on 7 July 2004, by section 14(5) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).

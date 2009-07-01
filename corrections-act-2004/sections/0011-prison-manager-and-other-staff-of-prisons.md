@@ -1,6 +1,6 @@
 # Section 11: Prison manager and other staff of prisons
 
-- **(1)** For every prison (not being a contract prison or a police jail), the chief executive must appoint under the State Sector Act 1988—
+- **(1)** For every prison (not being a contract prison or a Police jail), the chief executive must appoint under the State Sector Act 1988—
 
   - **(a)** a suitable person as prison manager; and
 
@@ -12,13 +12,13 @@
 
   - **(b)** as many other suitable persons as are required as employees.
 
-- **(3)** For every police jail, the Commissioner of Police must appoint or designate—
+- **(3)** For every Police jail, the Commissioner of Police must appoint or designate—
 
   - **(a)** a suitable person as prison manager (who may be called the jail manager); and
 
   - **(b)** as many other suitable persons as are required as employees.
 
-- **(4)** The chief executive (in the case of a corrections prison), the contractor responsible for managing a contract prison (in the case of a contract prison), or the Commissioner of Police (in the case of a police jail) may, from time to time,—
+- **(4)** The chief executive (in the case of a corrections prison), the contractor responsible for managing a contract prison (in the case of a contract prison), or the Commissioner of Police (in the case of a Police jail) may, from time to time,—
 
   - **(a)** engage any suitable person as an independent contractor to provide non-custodial services in respect of the prison; or
 

@@ -4,7 +4,7 @@
 
   - **(a)** a corrections prison:
 
-  - **(b)** a police jail.
+  - **(b)** a Police jail.
 
 - **(2)** The Minister may, in the same way, declare any land or building or any part of any land or building to be added to, or excluded from, any prison.
 

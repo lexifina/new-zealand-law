@@ -16,4 +16,4 @@ For the purposes of section 182A, **specified agency** means—
 
 ## History
 
-- Section 182C was inserted, as from 8 July 2004, by section 14(5) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67)
+- Section 182C: inserted, on 7 July 2004, by section 14(5) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).

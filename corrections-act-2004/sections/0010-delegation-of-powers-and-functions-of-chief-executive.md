@@ -10,7 +10,7 @@ Despite anything in sections 41 and 42 of the State Sector Act 1988 or in any ot
 
 - **(d)** the power to appoint inspectors of corrections under section 28; or
 
-- **(e)** the power to authorise extended periods of detention in a police jail under section 34(5); or
+- **(e)** the power to authorise extended periods of detention in a Police jail under section 34(5); or
 
 - **(f)** the powers conferred by section 58 or section 59(1)(b) (which relate to the segregation of prisoners on the grounds of security, good order, or safety; or for the purpose of protective custody); or
 

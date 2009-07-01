@@ -30,7 +30,7 @@
 
   - **(n)** being a prisoner who is temporarily removed from prison under section 62, is in breach of any condition imposed under section 64.
 
-- **(2)** If an allegation referred to in subsection (l)(j) is against a staff member of a prison or a security officer,—
+- **(2)** If an allegation referred to in subsection (1)(j) is against a staff member of a prison or a security officer,—
 
   - **(a)** a charge alleging an offence under that provision may only be laid,—
 

@@ -1,6 +1,6 @@
 # Section 20: Medical officers
 
-- **(1)** For every prison (other than a police jail), there must be 1 or more medical officers responsible for providing medical care and medical treatment to prisoners.
+- **(1)** For every prison (other than a Police jail), there must be 1 or more medical officers responsible for providing medical care and medical treatment to prisoners.
 
 - **(2)** Each medical officer must be a medical practitioner.
 
