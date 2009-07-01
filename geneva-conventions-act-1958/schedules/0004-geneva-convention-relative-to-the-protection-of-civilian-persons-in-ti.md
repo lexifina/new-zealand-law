@@ -1,25 +1,23 @@
-# Schedule 4
+# Schedule 4: Geneva Convention relative to the Protection of Civilian Persons in Time of War of August 12, 1949
 
-### Geneva Convention relative to the Protection of Civilian Persons in Time of War of August 12, 1949
+The undersigned Plenipotentiaries of the Governments represented at the Diplomatic Conference held at Geneva from April 21 to August 12, 1949, for the purpose of establishing a Convention for the Protection of Civilian Persons in Time of War, have agreed as follows:
 
-PreambleThe undersigned Plenipotentiaries of the Governments represented at the Diplomatic Conference held at Geneva from April 21 to August 12, 1949, for the purpose of establishing a Convention for the Protection of Civilian Persons in Time of War, have agreed as follows:
+### Part I: General provisions
 
-### I: General Provisions
-
-## Article 1
+### Article 1
 
 The High Contracting Parties undertake to respect and to ensure respect for the present Convention in all circumstances.
 
-## Article 2
+### Article 2
 
-In addition to the provisions which shall be implemented in peacetime, the present Convention shall apply to all cases of declared war or of any other armed conflict which may arise between 2 or more of the High Contracting Parties, even if the state of war is not recognised by one of them.
+In addition to the provisions which shall be implemented in peacetime, the present Convention shall apply to all cases of declared war or of any other armed conflict which may arise between two or more of the High Contracting Parties, even if the state of war is not recognised by one of them.
 
 The Convention shall also apply to all cases of partial or total occupation of the territory of a High Contracting Party, even if the said occupation meets with no armed resistance.
 
 Although one of the Powers in conflict may not be a party to the present Convention, the Powers who are parties thereto shall remain bound by it in their mutual relations.
 They shall furthermore be bound by the Convention in relation to the said Power, if the latter accepts and applies the provisions thereof.
 
-## Article 3
+### Article 3
 
 In the case of armed conflict not of an international character occurring in the territory of one of the High Contracting Parties, each Party to the conflict shall be bound to apply, as a minimum, the following provisions:
 
@@ -43,7 +41,7 @@ In the case of armed conflict not of an international character occurring in the
 
   The application of the preceding provisions shall not affect the legal status of the Parties to the conflict.
 
-## Article 4
+### Article 4
 
 Persons protected by the Convention are those who, at a given moment and in any manner whatsoever, find themselves, in case of a conflict or occupation, in the hands of a Party to the conflict or Occupying Power of which they are not nationals.
 
@@ -52,9 +50,9 @@ Nationals of a neutral State who find themselves in the territory of a belligere
 
 The provisions of Part II are, however, wider in application, as defined in Article 13.
 
-Persons protected by the Geneva Convention for the Amelioration of the Condition of the Wounded and Sick in Armed Forces in the Field of August 12, 1949, or by the Geneva Convention for the Amelioration of the Condition of Wounded, Sick and Shipwrecked Members of Armed Forces at Sea of August 12, 1949, or by the Geneva Convention relative to the Treatment of Prisoners of War of August 12, 1949, shall not be considered as protected persons within the meaning of the present Convention.
+Persons protected by the Geneva Convention for the Amelioration of the Condition of the Wounded and Sick in Armed Forces in the Field of August 12, 1949, or by the Geneva Convention for the Amelioration of the Condition of Wounded, Sick and Shipwrecked Members of Armed Forces at Sea of August 12, 1949, or by the Geneva Convention relative to the Treatment of Prisoners of War of August 12, 1949, shall not be considered as protected persons within the meaning of the present Convention.
 
-## Article 5
+### Article 5
 
 Where, in the territory of a Party to the conflict, the latter is satisfied that an individual protected person is definitely suspected of or engaged in activities hostile to the security of the State, such individual person shall not be entitled to claim such rights and privileges under the present Convention as would, if exercised in the favour of such individual person, be prejudicial to the security of such State.
 
@@ -63,7 +61,7 @@ Where in occupied territory an individual protected person is detained as a spy 
 In each case, such person shall nevertheless be treated with humanity, and in case of trial, shall not be deprived of the rights of fair and regular trial prescribed by the present Convention.
 They shall also be granted the full rights and privileges of a protected person under the present Convention at the earliest date consistent with the security of the State or Occupying Power, as the case may be.
 
-## Article 6
+### Article 6
 
 The present Convention shall apply from the outset of any conflict or occupation mentioned in Article 2.
 
@@ -73,20 +71,20 @@ In the case of occupied territory, the application of the present Convention sha
 
 Protected persons whose release, repatriation or re-establishment may take place after such dates shall meanwhile continue to benefit by the present Convention.
 
-## Article 7
+### Article 7
 
 In addition to the agreements expressly provided for in Articles 11, 14, 15, 17, 36, 108, 109, 132, 133 and 149, the High Contracting Parties may conclude other special agreements for all matters concerning which they may deem it suitable to make separate provision.
 No special agreement shall adversely affect the situation of protected persons, as defined by the present Convention, nor restrict the rights which it confers upon them.
 
 Protected persons shall continue to have the benefit of such agreements as long as the Convention is applicable to them, except where express provisions to the contrary are contained in the aforesaid or in subsequent agreements, or where more favourable measures have been taken with regard to them by one or other of the Parties to the conflict.
 
-## Article 8
+### Article 8
 
 Protected persons may in no circumstances renounce in part or in entirety the rights secured to them by the present Convention, and by the special agreements referred to in the foregoing Article, if such there be.
 
-## Article 9
+### Article 9
 
-The present Convention shall be applied with the co-operation and under the scrutiny of the Protecting Powers whose duty it is to safeguard the interests of the parties to the conflict.
+The present Convention shall be applied with the cooperation and under the scrutiny of the Protecting Powers whose duty it is to safeguard the interests of the parties to the conflict.
 For this purpose, the Protecting Powers may appoint, apart from their diplomatic or consular staff, delegates from amongst their own nationals or the nationals of other neutral Powers.
 The said delegates shall be subject to the approval of the Power with which they are to carry out their duties.
 
@@ -95,11 +93,11 @@ The Parties to the conflict shall facilitate to the greatest extent possible the
 The representatives or delegates of the Protecting Powers shall not in any case exceed their mission under the present Convention.
 They shall, in particular, take account of the imperative necessities of security of the State wherein they carry out their duties.
 
-## Article 10
+### Article 10
 
 The provisions of the present Convention constitute no obstacle to the humanitarian activities which the International Committee of the Red Cross or any other impartial humanitarian organisation may, subject to the consent of the Parties to the conflict concerned, undertake for the protection of civilian persons and for their relief.
 
-## Article 11
+### Article 11
 
 The High Contracting Parties may at any time agree to entrust to an organisation which offers all guarantees of impartiality and efficacy the duties incumbent on the Protecting Powers by virtue of the present Convention.
 
@@ -109,13 +107,13 @@ If protection cannot be arranged accordingly, the Detaining Power shall request 
 
 Any neutral Power, or any organisation invited by the Power concerned or offering itself for these purposes, shall be required to act with a sense of responsibility towards the Party to the conflict on which persons protected by the present Convention depend, and shall be required to furnish sufficient assurances that it is in a position to undertake the appropriate functions and to discharge them impartially.
 
-No derogation from the preceding provisions shall be made by special agreements between Powers one of which is restricted, even temporarily, in its freedom to negotiate with the other Power or its allies by reason of military events, more particularly where the whole or a substantial part, of the territory of the said Power is occupied.
+No derogation from the preceding provisions shall be made by special agreements between Powers one of which is restricted, even temporarily, in its freedom to negotiate with the other Power or its allies by reason of military events, more particularly where the whole, or a substantial part, of the territory of the said Power is occupied.
 
 Whenever in the present Convention mention is made of a Protecting Power, such mention applies to substitute organisations in the sense of the present Article.
 
 The provisions of this Article shall extend and be adapted to cases of nationals of a neutral State who are in occupied territory or who find themselves in the territory of a belligerent State in which the State of which they are nationals has not normal diplomatic representation.
 
-## Article 12
+### Article 12
 
 In cases where they deem it advisable in the interest of protected persons, particularly in cases of disagreement between the Parties to the conflict as to the application or interpretation of the provisions of the present Convention, the Protecting Powers shall lend their good offices with a view to settling the disagreement.
 
@@ -123,13 +121,13 @@ For this purpose, each of the Protecting Powers may, either at the invitation of
 The Parties to the conflict shall be bound to give effect to the proposals made to them for this purpose.
 The Protecting Powers may, if necessary, propose for approval by the Parties to the conflict, a person belonging to a neutral Power or delegated by the International Committee of the Red Cross, who shall be invited to take part in such a meeting.
 
-### II: General Protection of Populations Against Certain Consequences of War
+### Part II: General protection of populations against certain consequences of war
 
-## Article 13
+### Article 13
 
-The provisions of Part II cover the whole of the populations of the countries in conflict, without any adverse distinction based, in particular, on race, nationality, religion or political opinion, and are intended to alleviate the suffering caused by war.
+The provisions of Part II cover the whole of the populations of the countries in conflict, without any adverse distinction based, in particular, on race, nationality, religion or political opinion, and are intended to alleviate the sufferings caused by war.
 
-## Article 14
+### Article 14
 
 In time of peace, the High Contracting Parties and, after the outbreak of hostilities, the Parties thereto, may establish in their own territory and, if the need arises, in occupied areas, hospital and safety zones and localities so organised as to protect from the effects of war, wounded, sick and aged persons, children under fifteen, expectant mothers and mothers of children under seven.
 
@@ -138,7 +136,7 @@ They may for this purpose implement the provisions of the Draft Agreement annexe
 
 The Protecting Powers and the International Committee of the Red Cross are invited to lend their good offices in order to facilitate the institution and recognition of these hospital and safety zones and localities.
 
-## Article 15
+### Article 15
 
 Any Party to the conflict may, either direct or through a neutral State or some humanitarian organisation, propose to the adverse Party to establish, in the regions where fighting is taking place, neutralised zones intended to shelter from the effects of war the following persons, without distinction:
 
@@ -149,17 +147,17 @@ Any Party to the conflict may, either direct or through a neutral State or some 
 When the Parties concerned have agreed upon the geographical position, administration, food supply and supervision of the proposed neutralised zone, a written agreement shall be concluded and signed by the representatives of the Parties to the conflict.
 The agreement shall fix the beginning and the duration of the neutralisation of the zone.
 
-## Article 16
+### Article 16
 
-The wounded and sick, as well as the infirm, and expectant mothers shall be the object of particular protection and respect.
+The wounded and sick, as well as the infirm, and expectant mothers, shall be the object of particular protection and respect.
 
 As far as military considerations allow, each Party to the conflict shall facilitate the steps taken to search for the killed and wounded, to assist the shipwrecked and other persons exposed to grave danger, and to protect them against pillage and ill-treatment.
 
-## Article 17
+### Article 17
 
 The Parties to the conflict shall endeavour to conclude local agreements for the removal from besieged or encircled areas, of wounded, sick, infirm, and aged persons, children and maternity cases, and for the passage of ministers of all religions, medical personnel and medical equipment on their way to such areas.
 
-## Article 18
+### Article 18
 
 Civilian hospitals organised to give care to the wounded and sick, the infirm and maternity cases, may in no circumstances be the object of attack, but shall at all times be respected and protected by the Parties to the conflict.
 
@@ -171,30 +169,30 @@ The Parties to the conflict shall, in so far as military considerations permit, 
 
 In view of the dangers to which hospitals may be exposed by being close to military objectives, it is recommended that such hospitals be situated as far as possible from such objectives.
 
-## Article 19
+### Article 19
 
 The protection to which civilian hospitals are entitled shall not cease unless they are used to commit, outside their humanitarian duties, acts harmful to the enemy.
 Protection may, however, cease only after due warning has been given, naming, in all appropriate cases, a reasonable time limit and after such warning has remained unheeded.
 
 The fact that sick or wounded members of the armed forces are nursed in these hospitals, or the presence of small arms and ammunition taken from such combatants and not yet handed to the proper service, shall not be considered to be acts harmful to the enemy.
 
-## Article 20
+### Article 20
 
 Persons regularly and solely engaged in the operation and administration of civilian hospitals, including the personnel engaged in the search for, removal and transporting of and caring for wounded and sick civilians, the infirm and maternity cases, shall be respected and protected.
 
 In occupied territory and in zones of military operations, the above personnel shall be recognisable by means of an identity card certifying their status, bearing the photograph of the holder and embossed with the stamp of the responsible authority, and also by means of a stamped, water-resistant armlet which they shall wear on the left arm while carrying out their duties.
-This armlet shall be issued by the State and shall bear the emblem provided for in Article 38 of the Geneva Convention for the Amelioration of the Condition of the Wounded and Sick in Armed Forces in the field of August 12, 1949.
+This armlet shall be issued by the State and shall bear the emblem provided for in Article 38 of the Geneva Convention for the Amelioration of the Condition of the Wounded and Sick in Armed Forces in the Field of August 12, 1949.
 
 Other personnel who are engaged in the operation and administration of civilian hospitals shall be entitled to respect and protection and to wear the armlet, as provided in and under the conditions prescribed in this Article, while they are employed on such duties.
 The identity card shall state the duties on which they are employed.
 
 The management of each hospital shall at all times hold at the disposal of the competent national or occupying authorities an up-to-date list of such personnel.
 
-## Article 21
+### Article 21
 
 Convoys of vehicles or hospital trains on land or specially provided vessels on sea, conveying wounded and sick civilians, the infirm and maternity cases shall be respected and protected in the same manner as the hospitals provided for in Article 18, and shall be marked, with the consent of the State, by the display of the distinctive emblem provided for in Article 38 of the Geneva Convention for the Amelioration of the Condition of the Wounded and Sick in Armed Forces in the Field of August 12, 1949.
 
-## Article 22
+### Article 22
 
 Aircraft exclusively employed for the removal of wounded and sick civilians, the infirm and maternity cases, or for the transport of medical personnel and equipment, shall not be attacked, but shall be respected while flying at heights, times and on routes specifically agreed upon between all the Parties to the conflict concerned.
 
@@ -205,10 +203,10 @@ Unless agreed otherwise, flights over enemy or enemy-occupied territory are proh
 Such aircraft shall obey every summons to land.
 In the event of a landing thus imposed, the aircraft with its occupants may continue its flight after examination, if any.
 
-## Article 23
+### Article 23
 
 Each High Contracting Party shall allow the free passage of all consignments of medical and hospital stores and objects necessary for religious worship intended only for civilians of another High Contracting Party, even if the latter is its adversary.
-It shall likewise permit the free passage of all consignments of essential foodstuffs, clothing and tonics intended for children under 15, expectant mothers and maternity cases.
+It shall likewise permit the free passage of all consignments of essential foodstuffs, clothing and tonics intended for children under fifteen, expectant mothers and maternity cases.
 
 The obligation of a High Contracting Party to allow the free passage of the consignments indicated in the preceding paragraph is subject to the condition that this Party is satisfied that there are no serious reasons for fearing:
 
@@ -222,34 +220,34 @@ The Power which allows the passage of the consignments indicated in the first pa
 
 Such consignments shall be forwarded as rapidly as possible, and the Power which permits their free passage shall have the right to prescribe the technical arrangements under which such passage is allowed.
 
-## Article 24
+### Article 24
 
-The Parties to the conflict shall take the necessary measures to ensure that children under 15, who are orphaned or are separated from their families as a result of the war, are not left to their own resources, and that their maintenance, the exercise of their religion and their education are facilitated in all circumstances.
+The Parties to the conflict shall take the necessary measures to ensure that children under fifteen, who are orphaned or are separated from their families as a result of the war, are not left to their own resources, and that their maintenance, the exercise of their religion and their education are facilitated in all circumstances.
 Their education shall, as far as possible, be entrusted to persons of a similar cultural tradition.
 
-The Parties to the conflict shall facilitate the reception of such children in a neutral country for the duration of the conflict with the consent of the Protecting power, if any, and under due safeguards for the observance of the principles stated in the first paragraph.
+The Parties to the conflict shall facilitate the reception of such children in a neutral country for the duration of the conflict with the consent of the Protecting Power, if any, and under due safeguards for the observance of the principles stated in the first paragraph.
 
 They shall, furthermore, endeavour to arrange for all children under twelve to be identified by the wearing of identity discs, or by some other means.
 
-## Article 25
+### Article 25
 
 All persons in the territory of a Party to the conflict, or in a territory occupied by it, shall be enabled to give news of a strictly personal nature to members of their families, wherever they may be, and to receive news from them.
 This correspondence shall be forwarded speedily and without undue delay.
 
-If, as a result of circumstances, it becomes difficult or impossible to exchange family correspondence by the ordinary post, the Parties to the conflict concerned shall apply to a neutral intermediary, such as the Central Agency provided for in Article 140, and shall decide in consultation with it how to ensure the fulfilment of their obligations under the best possible conditions, in particular with the co-operation of the national Red Cross (Red Crescent, Red Lion and Sun) societies.
+If, as a result of circumstances, it becomes difficult or impossible to exchange family correspondence by the ordinary post, the Parties to the conflict concerned shall apply to a neutral intermediary, such as the Central Agency provided for in Article 140, and shall decide in consultation with it how to ensure the fulfilment of their obligations under the best possible conditions, in particular with the cooperation of the national Red Cross (Red Crescent, Red Lion and Sun) societies.
 
-If the Parties to the conflict deem it necessary to restrict family correspondence, such restrictions shall be confined to the compulsory use of standard forms containing 25 freely chosen words, and to the limitation of the number of these forms dispatched to one each month.
+If the Parties to the conflict deem it necessary to restrict family correspondence, such restrictions shall be confined to the compulsory use of standard forms containing twenty-five freely chosen words, and to the limitation of the number of these forms dispatched to one each month.
 
-## Article 26
+### Article 26
 
 Each Party to the conflict shall facilitate inquiries made by members of families dispersed owing to the war, with the object of renewing contact with one another and of meeting, if possible.
 It shall encourage, in particular, the work of organisations engaged on this task provided they are acceptable to it and conform to its security regulations.
 
-### III: Status and Treatment of Protected Persons
+### Part III: Status and treatment of protected persons
 
-### Section I: Provisions Common to the Territories of the Parties to the Conflict and to Occupied Territories
+### Section I: Provisions common to the territories of the Parties to the conflict and to occupied territories
 
-## Article 27
+### Article 27
 
 Protected persons are entitled, in all circumstances, to respect for their persons, their honour, their family rights, their religious convictions and practices, and their manners and customs.
 They shall at all times be humanely treated, and shall be protected especially against all acts of violence or threats thereof and against insults and public curiosity.
@@ -260,15 +258,15 @@ Without prejudice to the provisions relating to their state of health, age and s
 
 However, the Parties to the conflict may take such measures of control and security in regard to protected persons as may be necessary as a result of the war.
 
-## Article 28
+### Article 28
 
 The presence of a protected person may not be used to render certain points or areas immune from military operations.
 
-## Article 29
+### Article 29
 
 The Party to the conflict in whose hands protected persons may be, is responsible for the treatment accorded to them by its agents irrespective of any individual responsibility which may be incurred.
 
-## Article 30
+### Article 30
 
 Protected persons shall have every facility for making application to the Protecting Powers, the International Committee of the Red Cross, the national Red Cross (Red Crescent, Red Lion and Sun) society of the country where they may be, as well as to any organisation that might assist them.
 
@@ -276,16 +274,16 @@ These several organisations shall be granted all facilities for that purpose by 
 
 Apart from the visits of the delegates of the Protecting Powers and of the International Committee of the Red Cross, provided for by Article 143, the Detaining or Occupying Powers shall facilitate as much as possible visits to protected persons by the representatives of other organisations whose object is to give spiritual aid or material relief to such persons.
 
-## Article 31
+### Article 31
 
 No physical or moral coercion shall be exercised against protected persons, in particular to obtain information from them or from third parties.
 
-## Article 32
+### Article 32
 
 The High Contracting Parties specifically agree that each of them is prohibited from taking any measure of such a character as to cause the physical suffering or extermination of protected persons in their hands.
 This prohibition applies not only to murder, torture, corporal punishment, mutilation and medical or scientific experiments not necessitated by the medical treatment of a protected person, but also to any other measures of brutality whether applied by civilian or military agents.
 
-## Article 33
+### Article 33
 
 No protected person may be punished for an offence he or she has not personally committed.
 Collective penalties and likewise all measures of intimidation or of terrorism are prohibited.
@@ -294,13 +292,13 @@ Pillage is prohibited.
 
 Reprisals against protected persons and their property are prohibited.
 
-## Article 34
+### Article 34
 
 The taking of hostages is prohibited.
 
-### Section II: Aliens in the Territory of a Party to the Conflict
+### Section II: Aliens in the territory of a Party to the conflict
 
-## Article 35
+### Article 35
 
 All protected persons who may desire to leave the territory at the outset of, or during a conflict, shall be entitled to do so, unless their departure is contrary to the national interests of the State.
 The applications of such persons to leave shall be determined in accordance with regularly established procedures and the decision shall be taken as rapidly as possible.
@@ -310,7 +308,7 @@ If any such person is refused permission to leave the territory, he shall be ent
 
 Upon request, representatives of the Protecting Power shall, unless reasons of security prevent it, or the persons concerned object, be furnished with the reasons for refusal of any request for permission to leave the territory and be given, as expeditiously as possible, the names of all persons who have been denied permission to leave.
 
-## Article 36
+### Article 36
 
 Departures permitted under the foregoing Article shall be carried out in satisfactory conditions as regards safety, hygiene, sanitation and food.
 All costs in connection therewith, from the point of exit in the territory of the Detaining Power, shall be borne by the country of destination or, in the case of accommodation in a neutral country, by the Power whose nationals are benefited.
@@ -318,13 +316,13 @@ The practical details of such movements may, if necessary, be settled by special
 
 The foregoing shall not prejudice such special agreements as may be concluded between Parties to the conflict concerning the exchange and repatriation of their nationals in enemy hands.
 
-## Article 37
+### Article 37
 
 Protected persons who are confined pending proceedings or serving a sentence involving loss of liberty, shall during their confinement be humanely treated.
 
 As soon as they are released, they may ask to leave the territory in conformity with the foregoing Articles.
 
-## Article 38
+### Article 38
 
 With the exception of special measures authorised by the present Convention, in particular by Articles 27 and 41 thereof, the situation of protected persons shall continue to be regulated, in principle, by the provisions concerning aliens in time of peace.
 In any case, the following rights shall be granted to them:
@@ -337,9 +335,9 @@ In any case, the following rights shall be granted to them:
 
 - **(4)** If they reside in an area particularly exposed to the dangers of war, they shall be authorised to move from that area to the same extent as the nationals of the State concerned;
 
-- **(5)** Children under 15 years, pregnant women and mothers of children under 7 years shall benefit by any preferential treatment to the same extent as the nationals of the State concerned.
+- **(5)** Children under fifteen years, pregnant women and mothers of children under seven years shall benefit by any preferential treatment to the same extent as the nationals of the State concerned.
 
-## Article 39
+### Article 39
 
 Protected persons who, as a result of the war, have lost their gainful employment, shall be granted the opportunity to find paid employment.
 That opportunity shall, subject to security considerations and to the provisions of Article 40, be equal to that enjoyed by the nationals of the Power in whose territory they are.
@@ -348,29 +346,29 @@ Where a Party to the conflict applies to a protected person methods of control w
 
 Protected persons may in any case receive allowances from their home country, the Protecting Power, or the relief societies referred to in Article 30.
 
-## Article 40
+### Article 40
 
 Protected persons may be compelled to work only to the same extent as nationals of the Party to the conflict in whose territory they are.
 
 If protected persons are of enemy nationality, they may only be compelled to do work which is normally necessary to ensure the feeding, sheltering, clothing, transport and health of human beings and which is not directly related to the conduct of military operations.
 
-In the cases mentioned in the 2 preceding paragraphs, protected persons compelled to work shall have the benefit of the same working conditions and of the same safeguards as national workers, in particular as regards wages, hours of labour, clothing and equipment, previous training and compensation for occupational accidents and diseases.
+In the cases mentioned in the two preceding paragraphs, protected persons compelled to work shall have the benefit of the same working conditions and of the same safeguards as national workers, in particular as regards wages, hours of labour, clothing and equipment, previous training and compensation for occupational accidents and diseases.
 
 If the above provisions are infringed, protected persons shall be allowed to exercise their right of complaint in accordance with Article 30.
 
-## Article 41
+### Article 41
 
 Should the Power in whose hands protected persons may be consider the measures of control mentioned in the present Convention to be inadequate, it may not have recourse to any other measure of control more severe than that of assigned residence or internment, in accordance with the provisions of Articles 42 and 43.
 
 In applying the provisions of Article 39, second paragraph, to the cases of persons required to leave their usual places of residence by virtue of a decision placing them in assigned residence elsewhere, the Detaining Power shall be guided as closely as possible by the standards of welfare set forth in Part III, Section IV of this Convention.
 
-## Article 42
+### Article 42
 
 The internment or placing in assigned residence of protected persons may be ordered only if the security of the Detaining Power makes it absolutely necessary.
 
 If any person, acting through the representatives of the Protecting Power, voluntarily demands internment, and if his situation renders this step necessary, he shall be interned by the Power in whose hands he may be.
 
-## Article 43
+### Article 43
 
 Any protected person who has been interned or placed in assigned residence shall be entitled to have such action reconsidered as soon as possible by an appropriate Court or administrative board designated by the Detaining Power for that purpose.
 If the internment or placing in assigned residence is maintained, the Court or administrative board shall periodically, and at least twice yearly, give consideration to his or her case, with a view to the favourable amendment of the initial decision, if circumstances permit.
@@ -378,11 +376,11 @@ If the internment or placing in assigned residence is maintained, the Court or a
 Unless the protected persons concerned object, the Detaining Power shall, as rapidly as possible, give the Protecting Power the names of any protected persons who have been interned or subjected to assigned residence, or who have been released from internment or assigned residence.
 The decisions of the Courts or boards mentioned in the first paragraph of the present Article shall also, subject to the same conditions, be notified as rapidly as possible to the Protecting Power.
 
-## Article 44
+### Article 44
 
 In applying the measures of control mentioned in the present Convention, the Detaining Power shall not treat as enemy aliens exclusively on the basis of their nationality *de jure* of an enemy State, refugees who do not, in fact, enjoy the protection of any Government.
 
-## Article 45
+### Article 45
 
 Protected persons shall not be transferred to a Power which is not a party to the Convention.
 
@@ -397,23 +395,23 @@ In no circumstances shall a protected person be transferred to a country where h
 
 The provisions of this Article do not constitute an obstacle to the extradition, in pursuance of extradition treaties concluded before the outbreak of hostilities, of protected persons accused of offences against ordinary criminal law.
 
-## Article 46
+### Article 46
 
 In so far as they have not been previously withdrawn, restrictive measures taken regarding protected persons shall be cancelled as soon as possible after the close of hostilities.
 
 Restrictive measures affecting their property shall be cancelled, in accordance with the law of the Detaining Power, as soon as possible after the close of hostilities.
 
-### Section III: Occupied Territories
+### Section III: Occupied territories
 
-## Article 47
+### Article 47
 
 Protected persons who are in occupied territory shall not be deprived, in any case or in any manner whatsoever, of the benefits of the present Convention by any change introduced, as the result of the occupation of a territory, into the institutions or government of the said territory, nor by any agreement concluded between the authorities of the occupied territories and the Occupying Power, nor by any annexation by the latter of the whole or part of the occupied territory.
 
-## Article 48
+### Article 48
 
 Protected persons who are not nationals of the Power whose territory is occupied, may avail themselves of the right to leave the territory subject to the provisions of Article 35, and decisions thereon shall be taken according to the procedure which the Occupying Power shall establish in accordance with the said Article.
 
-## Article 49
+### Article 49
 
 Individual or mass forcible transfers, as well as deportations of protected persons from occupied territory to the territory of the Occupying Power or to that of any other country, occupied or not, are prohibited, regardless of their motive.
 
@@ -429,9 +427,9 @@ The Occupying Power shall not detain protected persons in an area particularly e
 
 The Occupying Power shall not deport or transfer parts of its own civilian population into the territory it occupies.
 
-## Article 50
+### Article 50
 
-The Occupying Power shall, with the co-operation of the national and local authorities, facilitate the proper working of all institutions devoted to the care and education of children.
+The Occupying Power shall, with the cooperation of the national and local authorities, facilitate the proper working of all institutions devoted to the care and education of children.
 
 The Occupying Power shall take all necessary steps to facilitate the identification of children and the registration of their parentage.
 It may not, in any case, change their personal status, nor enlist them in formations or organisations subordinate to it.
@@ -441,14 +439,14 @@ Should the local institutions be inadequate for the purpose, the Occupying Power
 A special section of the Bureau set up in accordance with Article 136 shall be responsible for taking all necessary steps to identify children whose identity is in doubt.
 Particulars of their parents or other near relatives should always be recorded if available.
 
-The Occupying Power shall not hinder the application of any preferential measures in regard to food, medical care and protection against the effects of war, which may have been adopted prior to the occupation in favour of children under 15 years, expectant mothers, and mothers of children under 7 years.
+The Occupying Power shall not hinder the application of any preferential measures in regard to food, medical care and protection against the effects of war, which may have been adopted prior to the occupation in favour of children under fifteen years, expectant mothers, and mothers of children under seven years.
 
-## Article 51
+### Article 51
 
 The Occupying Power may not compel protected persons to serve in its armed or auxiliary forces.
 No pressure or propaganda which aims at securing voluntary enlistment is permitted.
 
-The Occupying Power may not compel protected persons to work unless they are over 18 years of age, and then only on work which is necessary either for the needs of the army of occupation, or for the public utility services, or for the feeding, sheltering, clothing, transportation or health of the population of the occupied country.
+The Occupying Power may not compel protected persons to work unless they are over eighteen years of age, and then only on work which is necessary either for the needs of the army of occupation, or for the public utility services, or for the feeding, sheltering, clothing, transportation or health of the population of the occupied country.
 Protected persons may not be compelled to undertake any work which would involve them in the obligation of taking part in military operations.
 The Occupying Power may not compel protected persons to employ forcible means to ensure the security of the installations where they are performing compulsory labour.
 
@@ -459,24 +457,24 @@ The legislation in force in the occupied country concerning working conditions, 
 
 In no case shall requisition of labour lead to a mobilisation of workers in an organisation of a military or semi-military character.
 
-## Article 52
+### Article 52
 
 No contract, agreement or regulation shall impair the right of any worker, whether voluntary or not and wherever he may be, to apply to the representatives of the Protecting Power in order to request the said Power's intervention.
 
 All measures aiming at creating unemployment or at restricting the opportunities offered to workers in an occupied territory, in order to induce them to work for the Occupying Power, are prohibited.
 
-## Article 53
+### Article 53
 
-Any destruction by the Occupying Power of real or personal property belonging individually or collectively to private persons, or to the State, or to other public authorities, or to social or co-operative organisations, is prohibited, except where such destruction is rendered absolutely necessary by military operations.
+Any destruction by the Occupying Power of real or personal property belonging individually or collectively to private persons, or to the State, or to other public authorities, or to social or cooperative organisations, is prohibited, except where such destruction is rendered absolutely necessary by military operations.
 
-## Article 54
+### Article 54
 
 The Occupying Power may not alter the status of public officials or Judges in the occupied territories, or in any way apply sanctions to or take any measures of coercion or discrimination against them, should they abstain from fulfilling their functions for reasons of conscience.
 
 This prohibition does not prejudice the application of the second paragraph of Article 51.
 It does not affect the right of the Occupying Power to remove public officials from their posts.
 
-## Article 55
+### Article 55
 
 To the fullest extent of the means available to it, the Occupying Power has the duty of ensuring the food and medical supplies of the population; it should, in particular, bring in the necessary foodstuffs, medical stores and other articles if the resources of the occupied territory are inadequate.
 
@@ -485,9 +483,9 @@ Subject to the provisions of other international Conventions, the Occupying Powe
 
 The Protecting Power shall, at any time, be at liberty to verify the state of the food and medical supplies in occupied territories, except where temporary restrictions are made necessary by imperative military requirements.
 
-## Article 56
+### Article 56
 
-To the fullest extent of the means available to it, the Occupying Power has the duty of ensuring and maintaining, with the co-operation of national and local authorities, the medical and hospital establishments and services, public health and hygiene in the occupied territory, with particular reference to the adoption and application of the prophylactic and preventive measures necessary to combat the spread of contagious diseases and epidemics.
+To the fullest extent of the means available to it, the Occupying Power has the duty of ensuring and maintaining, with the cooperation of national and local authorities, the medical and hospital establishments and services, public health and hygiene in the occupied territory, with particular reference to the adoption and application of the prophylactic and preventive measures necessary to combat the spread of contagious diseases and epidemics.
 Medical personnel of all categories shall be allowed to carry out their duties.
 
 If new hospitals are set up in occupied territory and if the competent organs of the occupied State are not operating there, the occupying authorities shall, if necessary, grant them the recognition provided for in Article 18.
@@ -495,19 +493,19 @@ In similar circumstances, the occupying authorities shall also grant recognition
 
 In adopting measures of health and hygiene and in their implementation, the Occupying Power shall take into consideration the moral and ethical susceptibilities of the population of the occupied territory.
 
-## Article 57
+### Article 57
 
 The Occupying Power may requisition civilian hospitals only temporarily and only in cases of urgent necessity for the care of military wounded and sick, and then on condition that suitable arrangements are made in due time for the care and treatment of the patients and for the needs of the civilian population for hospital accommodation.
 
 The material and stores of civilian hospitals cannot be requisitioned so long as they are necessary for the needs of the civilian population.
 
-## Article 58
+### Article 58
 
 The Occupying Power shall permit ministers of religion to give spiritual assistance to the members of their religious communities.
 
 The Occupying Power shall also accept consignments of books and articles required for religious needs and shall facilitate their distribution in occupied territory.
 
-## Article 59
+### Article 59
 
 If the whole or part of the population of an occupied territory is inadequately supplied, the Occupying Power shall agree to relief schemes on behalf of the said population, and shall facilitate them by all the means at its disposal.
 
@@ -517,14 +515,14 @@ All Contracting Parties shall permit the free passage of these consignments and 
 
 A Power granting free passage to consignments on their way to territory occupied by an adverse Party to the conflict shall, however, have the right to search the consignments, to regulate their passage according to prescribed times and routes, and to be reasonably satisfied through the Protecting Power that these consignments are to be used for the relief of the needy population and are not to be used for the benefit of the Occupying Power.
 
-## Article 60
+### Article 60
 
 Relief consignments shall in no way relieve the Occupying Power of any of its responsibilities under Articles 55, 56 and 59.
 The Occupying Power shall in no way whatsoever divert relief consignments from the purpose for which they are intended, except in cases of urgent necessity, in the interests of the population of the occupied territory and with the consent of the Protecting Power.
 
-## Article 61
+### Article 61
 
-The distribution of the relief consignments referred to in the foregoing Articles shall be carried out with the co-operation and under the supervision of the Protecting Power.
+The distribution of the relief consignments referred to in the foregoing Articles shall be carried out with the cooperation and under the supervision of the Protecting Power.
 This duty may also be delegated, by agreement between the Occupying Power and the Protecting Power, to a neutral Power, to the International Committee of the Red Cross or to any other impartial humanitarian body.
 
 Such consignments shall be exempt in occupied territory from all charges, taxes or Customs duties unless these are necessary in the interests of the economy of the territory.
@@ -532,11 +530,11 @@ The Occupying Power shall facilitate the rapid distribution of these consignment
 
 All Contracting Parties shall endeavour to permit the transit and transport, free of charge, of such relief consignments on their way to occupied territories.
 
-## Article 62
+### Article 62
 
 Subject to imperative reasons of security, protected persons in occupied territories shall be permitted to receive the individual relief consignments sent to them.
 
-## Article 63
+### Article 63
 
 Subject to temporary and exceptional measures imposed for urgent reasons of security by the Occupying Power:
 
@@ -547,29 +545,29 @@ Subject to temporary and exceptional measures imposed for urgent reasons of secu
 
 The same principles shall apply to the activities and personnel of special organisations of a non-military character, which already exist or which may be established, for the purpose of ensuring the living conditions of the civilian population by the maintenance of the essential public utility services, by the distribution of relief and by the organisation of rescues.
 
-## Article 64
+### Article 64
 
 The penal laws of the occupied territory shall remain in force, with the exception that they may be repealed or suspended by the Occupying Power in cases where they constitute a threat to its security or an obstacle to the application of the present Convention.
 Subject to the latter consideration and to the necessity for ensuring the effective administration of justice, the tribunals of the occupied territory shall continue to function in respect of all offences covered by the said laws.
 
 The Occupying Power may, however, subject the population of the occupied territory to provisions which are essential to enable the Occupying Power to fulfil its obligations under the present Convention, to maintain the orderly government of the territory, and to ensure the security of the Occupying Power, of the members and property of the occupying forces or administration, and likewise of the establishments and lines of communication used by them.
 
-## Article 65
+### Article 65
 
 The penal provisions enacted by the Occupying Power shall not come into force before they have been published and brought to the knowledge of the inhabitants in their own language.
 The effect of these penal provisions shall not be retroactive.
 
-## Article 66
+### Article 66
 
 In case of a breach of the penal provisions promulgated by it by virtue of the second paragraph of Article 64, the Occupying Power may hand over the accused to its properly constituted, non-political military Courts, on condition that the said Courts sit in the occupied country.
 Courts of appeal shall preferably sit in the occupied country.
 
-## Article 67
+### Article 67
 
 The Courts shall apply only those provisions of law which were applicable prior to the offence, and which are in accordance with general principles of law, in particular the principle that the penalty shall be proportionate to the offence.
 They shall take into consideration the fact that the accused is not a national of the Occupying Power.
 
-## Article 68
+### Article 68
 
 Protected persons who commit an offence which is solely intended to harm the Occupying Power, but which does not constitute an attempt on the life or limb of members of the occupying forces or administration, nor a grave collective danger, nor seriously damage the property of the occupying forces or administration or the installations used by them, shall be liable to internment or simple imprisonment, provided the duration of such internment or imprisonment is proportionate to the offence committed.
 Furthermore, internment or imprisonment shall, for such offences, be the only measure adopted for depriving protected persons of liberty.
@@ -579,27 +577,27 @@ The penal provisions promulgated by the Occupying Power in accordance with Artic
 
 The death penalty may not be pronounced against a protected person unless the attention of the Court has been particularly called to the fact that, since the accused is not a national of the Occupying Power, he is not bound to it by any duty of allegiance.
 
-In any case, the death penalty may not be pronounced against a protected person who was under 18 years of age at the time of the offence.
+In any case, the death penalty may not be pronounced against a protected person who was under eighteen years of age at the time of the offence.
 
-## Article 69
+### Article 69
 
 In all cases, the duration of the period during which a protected person accused of an offence is under arrest awaiting trial or punishment shall be deducted from any period of imprisonment awarded.
 
-## Article 70
+### Article 70
 
 Protected persons shall not be arrested, prosecuted or convicted by the Occupying Power for acts committed or for opinions expressed before the occupation, or during a temporary interruption thereof, with the exception of breaches of the laws and customs of war.
 
 Nationals of the Occupying Power who, before the outbreak of hostilities, have sought refuge in the territory of the occupied State, shall not be arrested, prosecuted, convicted or deported from the occupied territory, except for offences committed after the outbreak of hostilities, or for offences under common law committed before the outbreak of hostilities which, according to the law of the occupied State, would have justified extradition in time of peace.
 
-## Article 71
+### Article 71
 
 No sentence shall be pronounced by the competent Courts of the Occupying Power except after a regular trial.
 
 Accused persons who are prosecuted by the Occupying Power shall be promptly informed, in writing, in a language which they understand, of the particulars of the charges preferred against them, and shall be brought to trial as rapidly as possible.
-The Protecting Power shall be informed of all proceedings instituted by the Occupying Power against protected persons in respect of charges involving the death penalty or imprisonment for 2 years or more; it shall be enabled, at any time, to obtain information regarding the state of such proceedings.
+The Protecting Power shall be informed of all proceedings instituted by the Occupying Power against protected persons in respect of charges involving the death penalty or imprisonment for two years or more; it shall be enabled, at any time, to obtain information regarding the state of such proceedings.
 Furthermore, the Protecting Power shall be entitled, on request, to be furnished with all particulars of these and of any other proceedings instituted by the Occupying Power against protected persons.
 
-The notification to the Protecting Power, as provided for in the second paragraph above, shall be sent immediately, and shall in any case reach the Protecting Power 3 weeks before the date of the first hearing.
+The notification to the Protecting Power, as provided for in the second paragraph above, shall be sent immediately, and shall in any case reach the Protecting Power three weeks before the date of the first hearing.
 Unless, at the opening of the trial, evidence is submitted that the provisions of this Article are fully complied with, the trial shall not proceed.
 The notification shall include the following particulars:
 
@@ -613,7 +611,7 @@ The notification shall include the following particulars:
 
 - **(e)** Place and date of the first hearing.
 
-## Article 72
+### Article 72
 
 Accused persons shall have the right to present evidence necessary to their defence and may, in particular, call witnesses.
 They shall have the right to be assisted by a qualified advocate or counsel of their own choice, who shall be able to visit them freely and shall enjoy the necessary facilities for preparing the defence.
@@ -624,7 +622,7 @@ When an accused person has to meet a serious charge and the Protecting Power is 
 Accused persons shall, unless they freely waive such assistance, be aided by an interpreter, both during preliminary investigation and during the hearing in Court.
 They shall have the right at any time to object to the interpreter and to ask for his replacement.
 
-## Article 73
+### Article 73
 
 A convicted person shall have the right of appeal provided for by the laws applied by the Court.
 He shall be fully informed of his right to appeal or petition and of the time limit within which he may do so.
@@ -632,7 +630,7 @@ He shall be fully informed of his right to appeal or petition and of the time li
 The penal procedure provided in the present Section shall apply, as far as it is applicable, to appeals.
 Where the laws applied by the Court make no provision for appeals, the convicted person shall have the right to petition against the finding and sentence to the competent authority of the Occupying Power.
 
-## Article 74
+### Article 74
 
 Representatives of the Protecting Power shall have the right to attend the trial of any protected person, unless the hearing has, as an exceptional measure, to be held *in camera* in the interests of the security of the Occupying Power, which shall then notify the Protecting Power.
 A notification in respect of the date and place of trial shall be sent to the Protecting Power.
@@ -640,17 +638,17 @@ A notification in respect of the date and place of trial shall be sent to the Pr
 Any judgment involving a sentence of death, or imprisonment for two years or more, shall be communicated, with the relevant grounds, as rapidly as possible to the Protecting Power.
 The notification shall contain a reference to the notification made under Article 71, and, in the case of sentences of imprisonment, the name of the place where the sentence is to be served.
 A record of judgments other than those referred to above shall be kept by the Court and shall be open to inspection by representatives of the Protecting Power.
-Any period allowed for appeal in the case of sentences involving the death penalty or imprisonment of 2 years or more, shall not run until notification of judgment has been received by the Protecting Power.
+Any period allowed for appeal in the case of sentences involving the death penalty or imprisonment of two years or more, shall not run until notification of judgment has been received by the Protecting Power.
 
-## Article 75
+### Article 75
 
 In no case shall persons condemned to death be deprived of the right of petition for pardon or reprieve.
 
-No death sentence shall be carried out before the expiration of a period of at least 6 months, from the date of receipt by the Protecting Power of the notification of the final judgment confirming such death sentence, or of an order denying pardon or reprieve.
+No death sentence shall be carried out before the expiration of a period of at least six months from the date of receipt by the Protecting Power of the notification of the final judgment confirming such death sentence, or of an order denying pardon or reprieve.
 
-The 6 months' period of suspension of the death sentence herein prescribed may be reduced in individual cases in circumstances of grave emergency involving an organised threat to the security of the Occupying Power or its forces, provided always that the Protecting Power is notified of such reduction and is given reasonable time and opportunity to make representations to the competent occupying authorities in respect of such death sentences.
+The six months' period of suspension of the death sentence herein prescribed may be reduced in individual cases in circumstances of grave emergency involving an organised threat to the security of the Occupying Power or its forces, provided always that the Protecting Power is notified of such reduction and is given reasonable time and opportunity to make representations to the competent occupying authorities in respect of such death sentences.
 
-## Article 76
+### Article 76
 
 Protected persons accused of offences shall be detained in the occupied country, and if convicted they shall serve their sentences therein.
 They shall, if possible, be separated from other detainees and shall enjoy conditions of food and hygiene which will be sufficient to keep them in good health, and which will be at least equal to those obtaining in prisons in the occupied country.
@@ -667,34 +665,34 @@ Protected persons who are detained shall have the right to be visited by delegat
 
 Such persons shall have the right to receive at least one relief parcel monthly.
 
-## Article 77
+### Article 77
 
 Protected persons who have been accused of offences or convicted by the Courts in occupied territory, shall be handed over at the close of occupation, with the relevant records, to the authorities of the liberated territory.
 
-## Article 78
+### Article 78
 
 If the Occupying Power considers it necessary, for imperative reasons of security, to take safety measures concerning protected persons, it may, at the most, subject them to assigned residence or to internment.
 
 Decisions regarding such assigned residence or internment shall be made according to a regular procedure to be prescribed by the Occupying Power in accordance with the provisions of the present Convention.
 This procedure shall include the right of appeal for the parties concerned.
 Appeals shall be decided with the least possible delay.
-In the event of the decision being upheld, it shall be subject to periodical review, if possible every 6 months, by a competent body set up by the said Power.
+In the event of the decision being upheld, it shall be subject to periodical review, if possible every six months, by a competent body set up by the said Power.
 
 Protected persons made subject to assigned residence and thus required to leave their homes shall enjoy the full benefit of Article 39 of the present Convention.
 
-### Section IV: Regulations for the Treatment of Internees
+### Section IV: Regulations for the treatment of internees
 
-### I: General Provisions
+### Chapter I—General provisions
 
-## Article 79
+### Article 79
 
 The Parties to the conflict shall not intern protected persons, except in accordance with the provisions of Articles 41, 42, 43, 68 and 78.
 
-## Article 80
+### Article 80
 
 Internees shall retain their full civil capacity and shall exercise such attendant rights as may be compatible with their status.
 
-## Article 81
+### Article 81
 
 Parties to the conflict who intern protected persons shall be bound to provide free of charge for their maintenance, and to grant them also the medical attention required by their state of health.
 
@@ -702,7 +700,7 @@ No deduction from the allowances, salaries or credits due to the internees shall
 
 The Detaining Power shall provide for the support of those dependent on the internees, if such dependants are without adequate means of support or are unable to earn a living.
 
-## Article 82
+### Article 82
 
 The Detaining Power shall, as far as possible, accommodate the internees according to their nationality, language and customs.
 Internees who are nationals of the same country shall not be separated merely because they have different languages.
@@ -712,9 +710,9 @@ Internees may request that their children who are left at liberty without parent
 
 Wherever possible, interned members of the same family shall be housed in the same premises and given separate accommodation from other internees, together with facilities for leading a proper family life.
 
-### II: Places of Internment
+### Chapter II—Places of internment
 
-## Article 83
+### Article 83
 
 The Detaining Power shall not set up places of internment in areas particularly exposed to the dangers of war.
 
@@ -724,11 +722,11 @@ Whenever military considerations permit, internment camps shall be indicated by 
 The Powers concerned may, however, agree upon any other system of marking.
 No place other than an internment camp shall be marked as such.
 
-## Article 84
+### Article 84
 
 Internees shall be accommodated and administered separately from prisoners of war and from persons deprived of liberty for any other reason.
 
-## Article 85
+### Article 85
 
 The Detaining Power is bound to take all necessary and possible measures to ensure that protected persons shall, from the outset of their internment, be accommodated in buildings or quarters which afford every possible safeguard as regards hygiene and health, and provide efficient protection against the rigours of the climate and the effects of the war.
 In no case shall permanent places of internment be situated in unhealthy areas, or in districts the climate of which is injurious to the internees.
@@ -744,14 +742,14 @@ The necessary time shall be set aside for washing and for cleaning.
 
 Whenever it is necessary, as an exceptional and temporary measure, to accommodate women internees who are not members of a family unit in the same place of internment as men, the provision of separate sleeping quarters and sanitary conveniences for the use of such women internees shall be obligatory.
 
-## Article 86
+### Article 86
 
 The Detaining Power shall place at the disposal of interned persons, of whatever denomination, premises suitable for the holding of their religious services.
 
-## Article 87
+### Article 87
 
 Canteens shall be installed in every place of internment, except where other suitable facilities are available.
-The purpose shall be to enable internees to make purchases, at prices not higher than local market prices, of foodstuffs and articles of everyday use, including soap and tobacco, such as would increase their personal well-being and comfort.
+The purpose shall be to enable internees to make purchases, at prices not higher than local market prices, of foodstuffs and articles of everyday use, including soap and tobacco, such as would increase their personal well being and comfort.
 
 Profits made by canteens shall be credited to a welfare fund to be set up for each place of internment, and administered for the benefit of the internees attached to such place of internment.
 The Internee Committee provided for in Article 102 shall have the right to check the management of the canteen and of the said fund.
@@ -759,7 +757,7 @@ The Internee Committee provided for in Article 102 shall have the right to check
 When a place of internment is closed down, the balance of the welfare fund shall be transferred to the welfare fund of a place of internment for internees of the same nationality, or, if such a place does not exist, to a central welfare fund which shall be administered for the benefit of all internees remaining in the custody of the Detaining Power.
 In case of a general release, the said profits shall be kept by the Detaining Power, subject to any agreement to the contrary between the Powers concerned.
 
-## Article 88
+### Article 88
 
 In all places of internment exposed to air raids and other hazards of war, shelters adequate in number and structure to ensure the necessary protection shall be installed.
 In case of alarms, the internees shall be free to enter such shelters as quickly as possible, excepting those who remain for the protection of their quarters against the aforesaid hazards.
@@ -767,9 +765,9 @@ Any protective measures taken in favour of the population shall also apply to th
 
 All due precautions must be taken in places of internment against the danger of fire.
 
-### III: Food and clothing
+### Chapter III—Food and clothing
 
-## Article 89
+### Article 89
 
 Daily food rations for internees shall be sufficient in quantity, quality and variety to keep internees in a good state of health and prevent the development of nutritional deficiencies.
 Account shall also be taken of the customary diet of the internees.
@@ -783,7 +781,7 @@ Internees who work shall receive additional rations in proportion to the kind of
 
 Expectant and nursing mothers and children under fifteen years of age shall be given additional food, in proportion to their physiological needs.
 
-## Article 90
+### Article 90
 
 When taken into custody, internees shall be given all facilities to provide themselves with the necessary clothing, footwear and change of underwear, and later on, to procure further supplies if required.
 Should any internees not have sufficient clothing, account being taken of the climate, and be unable to procure any, it shall be provided free of charge to them by the Detaining Power.
@@ -792,9 +790,9 @@ The clothing supplied by the Detaining Power to internees and the outward markin
 
 Workers shall receive suitable working outfits, including protective clothing, whenever the nature of their work so requires.
 
-### IV: Hygiene and Medical Attention
+### Chapter IV—Hygiene and medical attention
 
-## Article 91
+### Article 91
 
 Every place of internment shall have an adequate infirmary, under the direction of a qualified doctor, where internees may have the attention they require, as well as an appropriate diet.
 Isolation wards shall be set aside for cases of contagious or mental diseases.
@@ -809,15 +807,15 @@ A duplicate of this certificate shall be forwarded to the Central Agency provide
 
 Treatment, including the provision of any apparatus necessary for the maintenance of internees in good health, particularly dentures and other artificial appliances and spectacles, shall be free of charge to the internee.
 
-## Article 92
+### Article 92
 
 Medical inspections of internees shall be made at least once a month.
 Their purpose shall be, in particular, to supervise the general state of health, nutrition and cleanliness of internees, and to detect contagious diseases, especially tuberculosis, malaria, and venereal diseases.
 Such inspections shall include, in particular, the checking of weight of each internee and, at least once a year, radioscopic examination.
 
-### V: Religious, Intellectual and Physical Activities
+### Chapter V—Religious, intellectual and physical activities
 
-## Article 93
+### Article 93
 
 Internees shall enjoy complete latitude in the exercise of their religious duties, including attendance at the services of their faith, on condition that they comply with the disciplinary routine prescribed by the detaining authorities.
 
@@ -832,7 +830,7 @@ When internees do not have at their disposal the assistance of ministers of thei
 The latter shall enjoy the facilities granted to the ministry he has assumed.
 Persons so appointed shall comply with all regulations laid down by the Detaining Power in the interests of discipline and security.
 
-## Article 94
+### Article 94
 
 The Detaining Power shall encourage intellectual, educational and recreational pursuits, sports and games amongst internees, whilst leaving them free to take part in them or not.
 It shall take all practicable measures to ensure the exercise thereof, in particular by providing suitable premises.
@@ -844,12 +842,12 @@ Internees shall be given opportunities for physical exercise, sports and outdoor
 For this purpose, sufficient open spaces shall be set aside in all places of internment.
 Special playgrounds shall be reserved for children and young people.
 
-## Article 95
+### Article 95
 
 The Detaining Power shall not employ internees as workers, unless they so desire.
 Employment which, if undertaken under compulsion by a protected person not in internment, would involve a breach of Articles 40 or 51 of the present Convention, and employment on work which is of a degrading or humiliating character are in any case prohibited.
 
-After a working period of 6 weeks, internees shall be free to give up work at any moment, subject to 8 days' notice.
+After a working period of six weeks, internees shall be free to give up work at any moment, subject to eight days' notice.
 
 These provisions constitute no obstacle to the right of the Detaining Power to employ interned doctors, dentists and other medical personnel in their professional capacity on behalf of their fellow internees, or to employ internees for administrative and maintenance work in places of internment and to detail such persons for work in the kitchens or for other domestic tasks, or to require such persons to undertake duties connected with the protection of internees against aerial bombardment or other war risks.
 No internee may, however, be required to perform tasks for which he is, in the opinion of a medical officer, physically unsuited.
@@ -860,18 +858,18 @@ Wages for work done shall be determined on an equitable basis by special agreeme
 Internees permanently detailed for categories of work mentioned in the third paragraph of this Article, shall be paid fair wages by the Detaining Power.
 The working conditions and the scale of compensation for occupational accidents and diseases to internees, thus detailed, shall not be inferior to those applicable to work of the same nature in the same district.
 
-## Article 96
+### Article 96
 
 All labour detachments shall remain part of and dependent upon a place of internment.
 The competent authorities of the Detaining Power and the commandant of a place of internment shall be responsible for the observance in a labour detachment of the provisions of the present Convention.
 The commandant shall keep an up-to-date list of the labour detachments subordinate to him and shall communicate it to the delegates of the Protecting Power, of the International Committee of the Red Cross and of other humanitarian organisations who may visit the places of internment.
 
-### VI: Personal Property and Financial Resources
+### Chapter VI—Personal property and financial resources
 
-## Article 97
+### Article 97
 
 Internees shall be permitted to retain articles of personal use.
-Moneys, cheques, bonds, etc., and valuables in their possession may not to be taken from them except in accordance with established procedure.
+Moneys, cheques, bonds, etc., and valuables in their possession may not be taken from them except in accordance with established procedure.
 Detailed receipts shall be given therefor.
 
 The amounts shall be paid into the account of every internee as provided for in Article 98.
@@ -890,13 +888,13 @@ If they have none, they shall be issued with special documents drawn up by the d
 
 Internees may keep on their persons a certain amount of money, in cash or in the shape of purchase coupons, to enable them to make purchases.
 
-## Article 98
+### Article 98
 
 All internees shall receive regular allowances, sufficient to enable them to purchase goods and articles, such as tobacco, toilet requisites, etc.
 Such allowances may take the form of credits or purchase coupons.
 
 Furthermore, internees may receive allowances from the Power to which they owe allegiance, the Protecting Powers, the organisations which may assist them, or their families, as well as the income on their property in accordance with the law of the Detaining Power.
-The amount of allowances granted by the Power to which they owe allegiance shall be the same for each category of internees (infirm, sick, pregnant woman, etc.), but may not be allocated by that Power or distributed by the Detaining Power on the basis of discriminations between internees which are prohibited by Article 27 of the present Convention.
+The amount of allowances granted by the Power to which they owe allegiance shall be the same for each category of internees (infirm, sick, pregnant women, etc.), but may not be allocated by that Power or distributed by the Detaining Power on the basis of discriminations between internees which are prohibited by Article 27 of the present Convention.
 
 The Detaining Power shall open a regular account for every internee, to which shall be credited the allowances named in the present Article, the wages earned and the remittances received, together with such sums taken from him as may be available under the legislation in force in the territory in which he is interned.
 Internees shall be granted all facilities consistent with the legislation in force in such territory to make remittances to their families and to other dependants.
@@ -904,9 +902,9 @@ They may draw from their accounts the amounts necessary for their personal expen
 They shall at all times be afforded reasonable facilities for consulting and obtaining copies of their accounts.
 A statement of accounts shall be furnished to the Protecting Power on request, and shall accompany the internee in case of transfer.
 
-### VII: Administration and Discipline
+### Chapter VII—Administration and discipline
 
-## Article 99
+### Article 99
 
 Every place of internment shall be put under the authority of a responsible officer, chosen from the regular military forces or the regular civil administration of the Detaining Power.
 The officer in charge of the place of internment must have in his possession a copy of the present Convention in the official language, or one of the official languages, of his country and shall be responsible for its application.
@@ -918,14 +916,14 @@ Regulations, orders, notices and the publications of every kind shall be communi
 
 Every order and command addressed to internees individually must likewise be given in a language which they understand.
 
-## Article 100
+### Article 100
 
 The disciplinary regime in places of internment shall be consistent with humanitarian principles, and shall in no circumstances include regulations imposing on internees any physical exertion dangerous to their health or involving physical or moral victimisation.
 Identification by tattooing or imprinting signs or markings on the body, is prohibited.
 
 In particular, prolonged standing and rollcalls, punishment drill, military drill and manoeuvres, or the reduction of food rations, are prohibited.
 
-## Article 101
+### Article 101
 
 Internees shall have the right to present to the authorities in whose power they are, any petition with regard to the conditions of internment to which they are subjected.
 
@@ -935,21 +933,21 @@ Such petitions and complaints shall be transmitted forthwith and without alterat
 
 Periodic reports on the situation in places of internment and as to the needs of the internees, may be sent by the Internee Committees to the representatives of the Protecting Powers.
 
-## Article 102
+### Article 102
 
-In every place of internment, the internees shall freely elect by secret ballot every 6 months, the members of a Committee empowered to represent them before the Detaining and Protecting Powers, the International Committee of the Red Cross and any other organisation which may assist them.
+In every place of internment, the internees shall freely elect by secret ballot every six months, the members of a Committee empowered to represent them before the Detaining and the Protecting Powers, the International Committee of the Red Cross and any other organisation which may assist them.
 The members of the Committee shall be eligible for re-election.
 
 Internees so elected shall enter upon their duties after their election has been approved by the detaining authorities.
 The reasons for any refusals or dismissals shall be communicated to the Protecting Powers concerned.
 
-## Article 103
+### Article 103
 
 The Internee Committees shall further the physical, spiritual and intellectual wellbeing of the internees.
 
 In case the internees decide, in particular, to organise a system of mutual assistance amongst themselves, this organisation would be within the competence of the Committees in addition to the special duties entrusted to them under other provisions of the present Convention.
 
-## Article 104
+### Article 104
 
 Members of Internee Committees shall not be required to perform any other work, if the accomplishment of their duties is rendered more difficult thereby.
 
@@ -962,22 +960,22 @@ Such communications shall not be limited, nor considered as forming a part of th
 
 Members of Internee Committees who are transferred shall be allowed a reasonable time to acquaint their successors with current affairs.
 
-### VIII: Relations with the Exterior
+### Chapter VIII—Relations with the exterior
 
-## Article 105
+### Article 105
 
 Immediately upon interning protected persons, the Detaining Powers shall inform them, the Power to which they owe allegiance and their Protecting Power of the measures taken for executing the provisions of the present Chapter.
 The Detaining Powers shall likewise inform the Parties concerned of any subsequent modifications of such measures.
 
-## Article 106
+### Article 106
 
 As soon as he is interned, or at the latest not more than one week after his arrival in a place of internment, and likewise in cases of sickness or transfer to another place of internment or to a hospital, every internee shall be enabled to send direct to his family, on the one hand, and to the Central Agency provided for by Article 140, on the other, an internment card similar, if possible, to the model annexed to the present Convention, informing his relatives of his detention, address and state of health.
 The said cards shall be forwarded as rapidly as possible and may not be delayed in any way.
 
-## Article 107
+### Article 107
 
 Internees shall be allowed to send and receive letters and cards.
-If the Detaining Power deems it necessary to limit the number of letters and cards sent by each internee, the said number shall not be less than 2 letters and 4 cards monthly; these shall be drawn up so as to conform as closely as possible to the models annexed to the present Convention.
+If the Detaining Power deems it necessary to limit the number of letters and cards sent by each internee, the said number shall not be less than two letters and four cards monthly; these shall be drawn up so as to conform as closely as possible to the models annexed to the present Convention.
 If limitations must be placed on the correspondence addressed to internees, they may be ordered only by the Power to which such internees owe allegiance, possibly at the request of the Detaining Power.
 Such letters and cards must be conveyed with reasonable dispatch; they may not be delayed or retained for disciplinary reasons.
 
@@ -987,7 +985,7 @@ They shall likewise benefit by this provision in cases which are recognised to b
 As a rule, internees' mail shall be written in their own language.
 The Parties to the conflict may authorise correspondence in other languages.
 
-## Article 108
+### Article 108
 
 Internees shall be allowed to receive, by post or by any other means, individual parcels or collective shipments containing in particular foodstuffs, clothing, medical supplies, as well as books and objects of a devotional, educational or recreational character which may meet their needs.
 Such shipments shall in no way free the Detaining Power from the obligations imposed upon it by virtue of the present Convention.
@@ -998,7 +996,7 @@ The conditions for the sending of individual parcels and collective shipments sh
 Parcels of clothing and foodstuffs may not include books.
 Medical relief supplies shall, as a rule, be sent in collective parcels.
 
-## Article 109
+### Article 109
 
 In the absence of special agreements between Parties to the conflict regarding the conditions for the receipt and distribution of collective relief shipments, the regulations concerning collective relief which are annexed to the present Convention shall be applied.
 
@@ -1006,7 +1004,7 @@ The special agreements provided for above shall in no case restrict the right of
 
 Nor shall such agreements restrict the right of representatives of the Protecting Powers, the International Committee of the Red Cross, or any other organisation giving assistance to internees and responsible for the forwarding of collective shipments, to supervise their distribution to the recipients.
 
-## Article 110
+### Article 110
 
 All relief shipments for internees shall be exempt from import, Customs and other dues.
 
@@ -1021,10 +1019,10 @@ Costs connected with the transport of such shipments, which are not covered by t
 
 The High Contracting Parties shall endeavour to reduce, so far as possible, the charges for telegrams sent by internees, or addressed to them.
 
-## Article 111
+### Article 111
 
 Should military operations prevent the Powers concerned from fulfilling their obligation to ensure the conveyance of the mail and relief shipments provided for in Articles 106, 107, 108 and 113, the Protecting Powers concerned, the International Committee of the Red Cross or any other organisation duly approved by the Parties to the conflict may undertake the conveyance of such shipments by suitable means (rail, motor vehicles, vessels or aircraft, etc.).
-For this purpose, the High Contracting Parties shall endeavour to supply them with such transport and to allow its circulation, especially by granting the necessary safe-conducts.
+For this purpose, the High Contracting Parties shall endeavour to supply them with such transport, and to allow its circulation, especially by granting the necessary safe-conducts.
 
 Such transport may also be used to convey:
 
@@ -1036,7 +1034,7 @@ These provisions in no way detract from the right of any Party to the conflict t
 
 The costs occasioned by the use of such means of transport shall be borne, in proportion to the importance of the shipments, by the Parties to the conflict whose nationals are benefited thereby.
 
-## Article 112
+### Article 112
 
 The censoring of correspondence addressed to internees or dispatched by them shall be done as quickly as possible.
 
@@ -1046,30 +1044,30 @@ The delivery to internees of individual or collective consignments shall not be 
 
 Any prohibition of correspondence ordered by the Parties to the conflict either for military or political reasons, shall be only temporary and its duration shall be as short as possible.
 
-## Article 113
+### Article 113
 
 The Detaining Powers shall provide all reasonable facilities for the transmission, through the Protecting Power or the Central Agency provided for in Article 140, or as otherwise required, of wills, powers of attorney, letters of authority, or any other documents intended for internees or dispatched by them.
 
 In all cases the Detaining Powers shall facilitate the execution and authentication in due legal form of such documents on behalf of internees, in particular by allowing them to consult a lawyer.
 
-## Article 114
+### Article 114
 
 The Detaining Power shall afford internees all facilities to enable them to manage their property, provided this is not incompatible with the conditions of internment and the law which is applicable.
 For this purpose, the said Power may give them permission to leave the place of internment in urgent cases and if circumstances allow.
 
-## Article 115
+### Article 115
 
 In all cases where an internee is a party to proceedings in any Court, the Detaining Power shall, if he so requests, cause the Court to be informed of his detention and shall, within legal limits, ensure that all necessary steps are taken to prevent him from being in any way prejudiced, by reason of his internment, as regards the preparation and conduct of his case or as regards the execution of any judgment of the Court.
 
-## Article 116
+### Article 116
 
 Every internee shall be allowed to receive visitors, especially near relatives, at regular intervals and as frequently as possible.
 
 As far as is possible, internees shall be permitted to visit their homes in urgent cases, particularly in cases of death or serious illness of relatives.
 
-### IX: Penal and Disciplinary Sanctions
+### Chapter IX—Penal and disciplinary sanctions
 
-## Article 117
+### Article 117
 
 Subject to the provisions of the present Chapter, the laws in force in the territory in which they are detained will continue to apply to internees who commit offences during internment.
 
@@ -1077,7 +1075,7 @@ If general laws, regulations or orders declare acts committed by internees to be
 
 No internee may be punished more than once for the same act, or on the same count.
 
-## Article 118
+### Article 118
 
 The Courts or authorities shall in passing sentence take as far as possible into account the fact that the defendant is not a national of the Detaining Power.
 They shall be free to reduce the penalty prescribed for the offence with which the internee is charged and shall not be obliged, to this end, to apply the minimum sentence prescribed.
@@ -1090,49 +1088,49 @@ The duration of preventive detention undergone by an internee shall be deducted 
 
 Internee Committees shall be informed of all judicial proceedings instituted against internees whom they represent, and of their result.
 
-## Article 119
+### Article 119
 
 The disciplinary punishments applicable to internees shall be the following:
 
-- **(1)** A fine which shall not exceed 50 percent of the wages which the internee would otherwise receive under the provisions of Article 95 during a period of not more than thirty days;
+- **(1)** A fine which shall not exceed 50 per cent of the wages which the internee would otherwise receive under the provisions of Article 95 during a period of not more than thirty days;
 
 - **(2)** Discontinuance of privileges granted over and above the treatment provided for by the present Convention;
 
-- **(3)** Fatigue duties, not exceeding 2 hours daily, in connection with the maintenance of the place of internment;
+- **(3)** Fatigue duties, not exceeding two hours daily, in connection with the maintenance of the place of internment;
 
 - **(4)** Confinement.
 
-  In no case shall disciplinary penalties be inhuman, brutal or dangerous for the health of internees.
-  Account shall be taken of the internee's age, sex and state of health.
+In no case shall disciplinary penalties be inhuman, brutal or dangerous for the health of internees.
+Account shall be taken of the internee's age, sex and state of health.
 
-  The duration of any single punishment shall in no case exceed a maximum of 30 consecutive days, even if the internee is answerable for several breaches of discipline when his case is dealt with, whether such breaches are connected or not.
+The duration of any single punishment shall in no case exceed a maximum of thirty consecutive days, even if the internee is answerable for several breaches of discipline when his case is dealt with, whether such breaches are connected or not.
 
-## Article 120
+### Article 120
 
 Internees who are recaptured after having escaped or when attempting to escape, shall be liable only to disciplinary punishment in respect of this act, even if it is a repeated offence.
 
 Article 118, paragraph 3, notwithstanding, internees punished as a result of escape or attempt to escape, may be subjected to special surveillance, on condition that such surveillance does not affect the state of their health, that it is exercised in a place of internment and that it does not entail the abolition of any of the safeguards granted by the present Convention.
 
-Internees who aid and abet and escape or attempt to escape, shall be liable on this count to disciplinary punishment only.
+Internees who aid and abet an escape or attempt to escape, shall be liable on this count to disciplinary punishment only.
 
-## Article 121
+### Article 121
 
 Escape, or attempt to escape, even if it is a repeated offence, shall not be deemed an aggravating circumstance in cases where an internee is prosecuted for offences committed during his escape.
 
 The Parties to the conflict shall ensure that the competent authorities exercise leniency in deciding whether punishment inflicted for an offence shall be of a disciplinary or judicial nature, especially in respect of acts committed in connection with an escape, whether successful or not.
 
-## Article 122
+### Article 122
 
 Acts which constitute offences against discipline shall be investigated immediately.
 This rule shall be applied, in particular, in cases of escape or attempt to escape.
 Recaptured internees shall be handed over to the competent authorities as soon as possible.
 
-In cases of offences against discipline, confinement awaiting trial shall be reduced to an absolute minimum for all internees, and shall not exceed 14 days.
+In cases of offences against discipline, confinement awaiting trial shall be reduced to an absolute minimum for all internees, and shall not exceed fourteen days.
 Its duration shall in any case be deducted from any sentence of confinement.
 
 The provisions of Articles 124 and 125 shall apply to internees who are in confinement awaiting trial for offences against discipline.
 
-## Article 123
+### Article 123
 
 Without prejudice to the competence of Courts and higher authorities, disciplinary punishment may be ordered only by the commandant of the place of internment, or by a responsible officer or official who replaces him, or to whom he has delegated his disciplinary powers.
 
@@ -1142,11 +1140,11 @@ The decision shall be announced in the presence of the accused and of a member o
 
 The period elapsing between the time of award of a disciplinary punishment and its execution shall not exceed one month.
 
-When an internee is awarded a further disciplinary punishment, a period of at least 3 days shall elapse between the execution of any 2 of the punishments, if the duration of one of these is 10 days or more.
+When an internee is awarded a further disciplinary punishment, a period of at least three days shall elapse between the execution of any two of the punishments, if the duration of one of these is ten days or more.
 
 A record of disciplinary punishments shall be maintained by the commandant of the place of internment and shall be open to inspection by representatives of the Protecting Power.
 
-## Article 124
+### Article 124
 
 Internees shall not in any case be transferred to penitentiary establishments (prisons, penitentiaries, convict prisons, etc.) to undergo disciplinary punishment therein.
 
@@ -1155,9 +1153,9 @@ Internees undergoing punishment shall be enabled to keep themselves in a state o
 
 Women internees undergoing disciplinary punishment shall be confined in separate quarters from male internees and shall be under the immediate supervision of women.
 
-## Article 125
+### Article 125
 
-Internees awarded disciplinary punishment shall be allowed to exercise and to stay in the open air at least 2 hours daily.
+Internees awarded disciplinary punishment shall be allowed to exercise and to stay in the open air at least two hours daily.
 
 They shall be allowed, if they so request, to be present at the daily medical inspections.
 They shall receive the attention which their state of health requires and, if necessary, shall be removed to the infirmary of the place of internment or to a hospital.
@@ -1167,13 +1165,13 @@ Parcels and remittances of money, however, may be withheld from them until the c
 
 No internee given a disciplinary punishment may be deprived of the benefit of the provisions of Articles 107 and 143 of the present Convention.
 
-## Article 126
+### Article 126
 
 The provisions of Articles 71 to 76 inclusive shall apply, by analogy, to proceedings against internees who are in the national territory of the Detaining Power.
 
-### X: Transfers of Internees
+### Chapter X—Transfers of internees
 
-## Article 127
+### Article 127
 
 The transfer of internees shall always be effected humanely.
 As a general rule, it shall be carried out by rail or other means of transport, and under conditions at least equal to those obtaining for the forces of the Detaining Power in their changes of station.
@@ -1188,21 +1186,21 @@ If the combat zone draws close to a place of internment, the internees in the sa
 
 When making decisions regarding the transfer of internees, the Detaining Power shall take their interests into account and, in particular, shall not do anything to increase the difficulties of repatriating them or returning them to their own homes.
 
-## Article 128
+### Article 128
 
-In the event of transfer internees shall be officially advised of their departure and of their new postal address.
+In the event of transfer, internees shall be officially advised of their departure and of their new postal address.
 Such notification shall be given in time for them to pack their luggage and inform their next of kin.
 
 They shall be allowed to take with them their personal effects, and the correspondence and parcels which have arrived for them.
-The weight of such baggage may be limited if the conditions of transfer so require, but in no case to less than 25 kilograms per internee.
+The weight of such baggage may be limited if the conditions of transfer so require, but in no case to less than twenty-five kilograms per internee.
 
 Mail and parcels addressed to their former place of internment shall be forwarded to them without delay.
 
 The commandant of the place of internment shall take, in agreement with the Internee Committee, any measures needed to ensure the transport of the internees' community property and of the luggage the internees are unable to take with them in consequence of restrictions imposed by virtue of the second paragraph.
 
-### XI: Deaths
+### Chapter XI—Deaths
 
-## Article 129
+### Article 129
 
 The wills of internees shall be received for safe keeping by the responsible authorities; and in the event of the death of an internee his will shall be transmitted without delay to a person whom he has previously designated.
 
@@ -1210,7 +1208,7 @@ Deaths of internees shall be certified in every case by a doctor, and a death ce
 
 An official record of the death, duly registered, shall be drawn up in accordance with the procedure relating thereto in force in the territory where the place of internment is situated, and a duly certified copy of such record shall be transmitted without delay to the Protecting Power as well as to the Central Agency referred to in Article 140.
 
-## Article 130
+### Article 130
 
 The detaining authorities shall ensure that internees who die while interned are honourably buried, if possible according to the rites of the religion to which they belonged, and that their graves are respected, properly maintained, and marked in such a way that they can always be recognised.
 
@@ -1222,7 +1220,7 @@ The ashes shall be retained for safe keeping by the detaining authorities and sh
 As soon as circumstances permit, and not later than the close of hostilities, the Detaining Power shall forward lists of graves of deceased internees to the Powers on whom the deceased internees depended through the Information Bureaux provided for in Article 136.
 Such lists shall include all particulars necessary for the identification of the deceased internees, as well as the exact location of their graves.
 
-## Article 131
+### Article 131
 
 Every death or serious injury of an internee, caused or suspected to have been caused by a sentry, another internee or any other person, as well as any death the cause of which is unknown, shall be immediately followed by an official inquiry by the Detaining Power.
 
@@ -1231,15 +1229,15 @@ The evidence of any witnesses shall be taken, and a report including such eviden
 
 If the inquiry indicates the guilt of one or more persons, the Detaining Power shall take all necessary steps to ensure the prosecution of the person or persons responsible.
 
-### XII: Release, Repatriation and Accommodation in Neutral Countries
+### Chapter XII—Release, repatriation and accommodation in neutral countries
 
-## Article 132
+### Article 132
 
 Each interned person shall be released by the Detaining Power as soon as the reasons which necessitated his internment no longer exist.
 
 The Parties to the conflict shall, moreover, endeavour during the course of hostilities, to conclude agreements for the release, the repatriation, the return to places of residence or the accommodation in a neutral country of certain classes of internees, in particular children, pregnant women and mothers with infants and young children, wounded and sick, and internees who have been detained for a long time.
 
-## Article 133
+### Article 133
 
 Internment shall cease as soon as possible after the close of hostilities.
 
@@ -1248,11 +1246,11 @@ The same shall apply to internees who have been previously sentenced to a punish
 
 By agreement between the Detaining Power and the Powers concerned, committees may be set up after the close of hostilities, or of the occupation of territories, to search for dispersed internees.
 
-## Article 134
+### Article 134
 
 The High Contracting Parties shall endeavour, upon the close of hostilities or occupation, to ensure the return of all internees to their last place of residence, or to facilitate their repatriation.
 
-## Article 135
+### Article 135
 
 The Detaining Power shall bear the expense of returning released internees to the places where they were residing when interned, or, if it took them into custody while they were in transit or on the high seas, the cost of completing their journey or of their return to their point of departure.
 
@@ -1266,14 +1264,14 @@ The foregoing shall not prejudice such special agreements as may be concluded be
 
 ### Section V: Information Bureaux and Central Agency
 
-## Article 136
+### Article 136
 
 Upon the outbreak of a conflict and in all cases of occupation, each of the Parties to the conflict shall establish an official Information Bureau responsible for receiving and transmitting information in respect of the protected persons who are in its power.
 
-Each of the Parties to the conflict shall, within the shortest possible period, give its Bureau information of any measure taken by it concerning any protected persons who are kept in custody for more than 2 weeks, who are subjected to assigned residence or who are interned.
+Each of the Parties to the conflict shall, within the shortest possible period, give its Bureau information of any measure taken by it concerning any protected persons who are kept in custody for more than two weeks, who are subjected to assigned residence or who are interned.
 It shall, furthermore, require its various departments concerned with such matters to provide the aforesaid Bureau promptly with information concerning all changes pertaining to these protected persons, as, for example, transfers, releases, repatriations, escapes, admittances to hospitals, births and deaths.
 
-## Article 137
+### Article 137
 
 Each national Bureau shall immediately forward information concerning protected persons by the most rapid means to the Powers of whom the aforesaid persons are nationals, or to Powers in whose territory they resided, though the intermediary of the Protecting Powers and likewise through the Central Agency provided for in Article 140.
 The Bureaux shall also reply to all inquiries which may be received regarding protected persons.
@@ -1283,23 +1281,23 @@ Even in such a case, the information may not be withheld from the Central Agency
 
 All communications in writing made by any Bureau shall be authenticated by a signature or a seal.
 
-## Article 138
+### Article 138
 
 The information received by the national Bureau and transmitted by it shall be of such a character as to make it possible to identify the protected person exactly and to advise his next of kin quickly.
 The information in respect of each person shall include at least his surname, first names, place and date of birth, nationality, last residence and distinguishing characteristics, the first name of the father and the maiden name of the mother, the date, place and nature of the action taken with regard to the individual, the address at which correspondence may be sent to him and the name and address of the person to be informed.
 
 Likewise, information regarding the state of health of internees who are seriously ill or seriously wounded shall be supplied regularly and if possible every week.
 
-## Article 139
+### Article 139
 
 Each national Information Bureau shall, furthermore, be responsible for collecting all personal valuables left by protected persons mentioned in Article 136, in particular those who have been repatriated or released, or who have escaped or died; it shall forward the said valuables to those concerned, either direct, or, if necessary, through the Central Agency.
 Such articles shall be sent by the Bureau in sealed packets which shall be accompanied by statements giving clear and full identity particulars of the person to whom the articles belonged, and by a complete list of the contents of the parcel.
 Detailed records shall be maintained of the receipt and dispatch of all such valuables.
 
-## Article 140
+### Article 140
 
 A Central Information Agency for protected persons, in particular for internees, shall be created in a neutral country.
-The International Committee of the Red Cross shall, if it deems necessary, propose to the Powers concerned the organisation of such an Agency, which may be the same as that provided for in Article 123 of the Geneva Convention relative to the Treatment of Prisoners of War of August 12, 1949.
+The International Committee of the Red Cross shall, if it deems necessary, propose to the Powers concerned the organisation of such an Agency, which may be the same as that provided for in Article 123 of the Geneva Convention relative to the Treatment of Prisoners of War of August 12, 1949.
 
 The function of the Agency shall be to collect all information of the type set forth in Article 136 which it may obtain through official or private channels and to transmit it as rapidly as possible to the countries of origin or of residence of the persons concerned, except in cases where such transmissions might be detrimental to the persons whom the said information concerns, or to their relatives.
 It shall receive from the Parties to the conflict all reasonable facilities for effecting such transmissions.
@@ -1308,15 +1306,15 @@ The High Contracting Parties, and in particular those whose nationals benefit by
 
 The foregoing provisions shall in no way be interpreted as restricting the humanitarian activities of the International Committee of the Red Cross and of the relief societies described in Article 142.
 
-## Article 141
+### Article 141
 
 The national Information Bureaux and the Central Information Agency shall enjoy free postage for all mail, likewise the exemptions provided for in Article 110, and further, so far as possible, exemption from telegraphic charges, or, at least, greatly reduced rates.
 
-### IV: Execution of the Convention
+### Part IV: Execution of the Convention
 
-### Section I: General Provisions
+### Section I: General provisions
 
-## Article 142
+### Article 142
 
 Subject to the measures which the Detaining Powers may consider essential to ensure their security or to meet any other reasonable need, the representatives of religious organisations, relief societies, or any other organisations assisting the protected persons, shall receive from these Powers, for themselves or their duly accredited agents, all facilities for visiting the protected persons, for distributing relief supplies and material from any source, intended for educational, recreational or religious purposes, or for assisting them in organising their leisure time within the places of internment.
 Such societies or organisations may be constituted in the territory of the Detaining Power, or in any other country, or they may have an international character.
@@ -1325,7 +1323,7 @@ The Detaining Power may limit the number of societies and organisations whose de
 
 The special position of the International Committee of the Red Cross in this field shall be recognised and respected at all times.
 
-## Article 143
+### Article 143
 
 Representatives or delegates of the Protecting Powers shall have permission to go to all places where protected persons are, particularly to places of internment, detention and work.
 
@@ -1335,22 +1333,22 @@ Such visits may not be prohibited except for reasons of imperative military nece
 Their duration and frequency shall not be restricted.
 
 Such representatives and delegates shall have full liberty to select the places they wish to visit.
-The Detaining or Occupying Power, the Protecting Power and when occasion arises Power of origin of the persons to be visited, may agree that compatriots of the internees shall be permitted to participate in the visits.
+The Detaining or Occupying Power, the Protecting Power and when occasion arises the Power of origin of the persons to be visited, may agree that compatriots of the internees shall be permitted to participate in the visits.
 
 The delegates of the International Committee of the Red Cross shall also enjoy the above prerogatives.
 The appointment of such delegates shall be submitted to the approval of the Power governing the territories where they will carry out their duties.
 
-## Article 144
+### Article 144
 
-The High Contracting parties undertake, in time of peace as in time of war, to disseminate the text of the present Convention as widely as possibly in their respective countries, and, in particular, to include the study thereof in their programmes of military and, if possible, civil instruction, so that the principles thereof may become known to the entire population.
+The High Contracting Parties undertake, in time of peace as in time of war, to disseminate the text of the present Convention as widely as possibly in their respective countries, and, in particular, to include the study thereof in their programmes of military and, if possible, civil instruction, so that the principles thereof may become known to the entire population.
 
 Any civilian, military, police or other authorities, who in time of war assume responsibilities in respect of protected persons, must possess the text of the Convention and be specially instructed as to its provisions.
 
-## Article 145
+### Article 145
 
 The High Contracting Parties shall communicate to one another through the Swiss Federal Council and, during hostilities, through the Protecting Powers, the official translations of the present Convention, as well as the laws and regulations which they may adopt to ensure the application thereof.
 
-## Article 146
+### Article 146
 
 The High Contracting Parties undertake to enact any legislation necessary to provide effective penal sanctions for persons committing or ordering to be committed, any of the grave breaches of the present Convention defined in the following Article.
 
@@ -1359,72 +1357,69 @@ It may also, if it prefers, and in accordance with the provisions of its own leg
 
 Each High Contracting Party shall take measures necessary for the suppression of all acts contrary to the provisions of the present Convention other than the grave breaches defined in the following Article.
 
-In all circumstances, the accused persons shall benefit by safeguards of proper trial and defence, which shall not be less favourable than those provided by article 105 and those following of the Geneva Convention relative to the Treatment of Prisoners of War of August 12, 1949.
+In all circumstances, the accused persons shall benefit by safeguards of proper trial and defence, which shall not be less favourable than those provided by Article 105 and those following of the Geneva Convention relative to the Treatment of Prisoners of War of August 12, 1949.
 
-Note:
-It appears the expression article 105 in the last paragraph of Article 146 should read as Article 105.
-
-## Article 147
+### Article 147
 
 Grave breaches to which the preceding Article relates shall be those involving any of the following acts, if committed against persons or property protected by the present Convention: wilful killing, torture or inhuman treatment, including biological experiments, wilfully causing great suffering or serious injury to body or health, unlawful deportation or transfer or unlawful confinement of a protected person, compelling a protected person to serve in the forces of a hostile Power, or wilfully depriving a protected person of the rights of fair and regular trial prescribed in the present Convention, taking of hostages and extensive destruction and appropriation of property, not justified by military necessity and carried out unlawfully and wantonly.
 
-## Article 148
+### Article 148
 
 No High Contracting Party shall be allowed to absolve itself or any other High Contracting Party of any liability incurred by itself or by another High Contracting Party in respect of breaches referred to in the preceding Article.
 
-## Article 149
+### Article 149
 
-At the request of a Party to the conflict, an enquiry shall be instituted, in a manner to be decided between the interested Parties, concerning any alleged violation of the Convention.
+At the request of a Party to the conflict, an inquiry shall be instituted, in a manner to be decided between the interested Parties, concerning any alleged violation of the Convention.
 
 If agreement has not been reached concerning the procedure for the enquiry, the Parties should agree on the choice of an umpire who will decide upon the procedure to be followed.
 
 Once the violation has been established, the Parties to the conflict shall put an end to it and shall repress it with the least possible delay.
 
-### Section II: Final Provisions
+### Section II: Final provisions
 
-## Article 150
+### Article 150
 
 The present Convention is established in English and in French.
 Both texts are equally authentic.
 
 The Swiss Federal Council shall arrange for official translations of the Convention to be made in the Russian and Spanish languages.
 
-## Article 151
+### Article 151
 
 The present Convention, which bears the date of this day, is open to signature until February 12, 1950, in the name of the Powers represented at the Conference which opened at Geneva on April 21, 1949.
 
-## Article 152
+### Article 152
 
 The present Convention shall be ratified as soon as possible and the ratifications shall be deposited at Berne.
 
 A record shall be drawn up of the deposit of each instrument of ratification and certified copies of this record shall be transmitted by the Swiss Federal Council to all the Powers in whose name the Convention has been signed, or whose accession has been notified.
 
-## Article 153
+### Article 153
 
-The present Convention shall come into force 6 months after not less than 2 instruments of ratification have been deposited.
+The present Convention shall come into force six months after not less than two instruments of ratification have been deposited.
 
-Thereafter, it shall come into force for each High Contracting Party 6 months after the deposit of the instrument of ratification.
+Thereafter, it shall come into force for each High Contracting Party six months after the deposit of the instrument of ratification.
 
-## Article 154
+### Article 154
 
-In the relations between the Powers who are bound by the Hague Conventions respecting the Laws and Customs of War on Land, whether that of July 29, 1899, or that of October 18, 1907, and who are parties to the present Convention, this last Convention shall be supplementary to Sections II and III of the Regulations annexed to the above-mentioned Conventions of The Hague.
+In the relations between the Powers who are bound by The Hague Conventions respecting the Laws and Customs of War on Land, whether that of July 29, 1899, or that of October 18, 1907, and who are parties to the present Convention, this last Convention shall be supplementary to Sections II and III of the Regulations annexed to the above-mentioned Conventions of The Hague.
 
-## Article 155
+### Article 155
 
 From the date of its coming into force, it shall be open to any Power in whose name the present Convention has not been signed, to accede to this Convention.
 
-## Article 156
+### Article 156
 
-Accessions shall be notified in writing to the Swiss Federal Council, and shall take effect 6 months after the date on which they are received.
+Accessions shall be notified in writing to the Swiss Federal Council, and shall take effect six months after the date on which they are received.
 
 The Swiss Federal Council shall communicate the accession to all the Powers in whose name the Convention has been signed, or whose accession has been notified.
 
-## Article 157
+### Article 157
 
 The situations provided for in Articles 2 and 3 shall give immediate effect to ratifications deposited and accessions notified by the Parties to the conflict before or after the beginning of hostilities or occupation.
 The Swiss Federal Council shall communicate by the quickest method any ratifications or accessions received from Parties to the conflict.
 
-## Article 158
+### Article 158
 
 Each of the High Contracting Parties shall be at liberty to denounce the present Convention.
 
@@ -1436,14 +1431,14 @@ However, a denunciation of which notification has been made at a time when the d
 The denunciation shall have effect only in respect of the denouncing Power.
 It shall in no way impair the obligations which the Parties to the conflict shall remain bound to fulfil by virtue of the principles of the law of nations, as they result from the usages established among civilised peoples, from the laws of humanity and the dictates of the public conscience.
 
-## Article 159
+### Article 159
 
 The Swiss Federal Council shall register the present Convention with the Secretariat of the United Nations.
 The Swiss Federal Council shall also inform the Secretariat of the United Nations of all ratifications, accessions and denunciations received by it with respect to the present Convention.
 
 In witness whereof the undersigned, having deposited their respective full powers, have signed the present Convention.
 
-Done at Geneva this 12th day of August 1949, in the English and French languages.
+Done at Geneva this twelfth day of August 1949, in the English and French languages.
 The original shall be deposited in the Archives of the Swiss Confederation.
 The Swiss Federal Council shall transmit certified copies thereof to each of the signatory and acceding States.
 

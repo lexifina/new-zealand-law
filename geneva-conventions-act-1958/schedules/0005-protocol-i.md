@@ -1,34 +1,34 @@
 # Schedule 5: Protocol I
 
-### Protocol Additional to the Geneva Conventions of 12 August 1949, and Relating to the Protection of Victims of International Armed Conflicts (Protocol I)
+### Protocol Additional to the Geneva Conventions of 12 August 1949, and relating to the Protection of Victims of International Armed Conflicts: (Protocol I)
 
-Preamble*The High Contracting Parties,**Proclaiming* their earnest wish to see peace prevail among peoples,*Recalling* that every State has the duty, in conformity with the Charter of the United Nations, to refrain in its international relations from the threat or use of force against the sovereignty,territorial integrity or political independence of any State, or in any other manner inconsistent with the purposes of the United Nations,*Believing* it necessary nevertheless to reaffirm and develop the provisions protecting the victims of armed conflicts and to supplement measures intended to reinforce their application,*Expressing* their conviction that nothing in this Protocol or in the Geneva Conventions of 12 August 1949 can be construed as legitimising or authorising any act of aggression or any other use of force inconsistent with the Charter of the United Nations,*Reaffirming* further that the provisions of the Geneva Conventions of 12 August 1949 and of this Protocol must be fully applied in all circumstances to all persons who are protected by those instruments, without any adverse distinction based on the nature or origin of the armed conflict or on the causes espoused by or attributed to the Parties to the conflict,*Have agreed* on the following:
+Preamble*The High Contracting Parties,**Proclaiming* their earnest wish to see peace prevail among peoples,*Recalling* that every State has the duty, in conformity with the Charter of the United Nations, to refrain in its international relations from the threat or use of force against the sovereignty, territorial integrity or political independence of any State, or in any other manner inconsistent with the purposes of the United Nations,*Believing* it necessary nevertheless to reaffirm and develop the provisions protecting the victims of armed conflicts and to supplement measures intended to reinforce their application,*Expressing* their conviction that nothing in this Protocol or in the Geneva Conventions of 12 August 1949 can be construed as legitimising or authorising any act of aggression or any other use of force inconsistent with the Charter of the United Nations,*Reaffirming* further that the provisions of the Geneva Conventions of 12 August 1949 and of this Protocol must be fully applied in all circumstances to all persons who are protected by those instruments, without any adverse distinction based on the nature or origin of the armed conflict or on the causes espoused by or attributed to the Parties to the conflict,*Have agreed* on the following:
 
-### I: General Provisions
+### Part I: General provisions
 
-## Article 1: General principles and scope of application
+### Article 1—General principles and scope of application
 
 - **(1.)** The High Contracting Parties undertake to respect and to ensure respect for this Protocol in all circumstances.
 
-- **(2.)** In cases not covered by this Protocol or by other international agreements, civilians and combatants remain under the protection an authority of the principles of international law derived from established custom, from the principles of humanity and from the dictates of public conscience.
+- **(2.)** In cases not covered by this Protocol or by other international agreements, civilians and combatants remain under the protection and authority of the principles of international law derived from established custom, from the principles of humanity and from the dictates of public conscience.
 
-- **(3.)** This Protocol, which supplements the Geneva Conventions of 12 August 1949 for the protection of war victims, shall apply in the situations referred to in Article 2 common to those Conventions.
+- **(3.)** This Protocol, which supplements the Geneva Conventions of 12 August 1949 for the protection of war victims, shall apply in the situations referred to in Article 2 common to those Conventions.
 
 - **(4.)** The situations referred to in the preceding paragraph include armed conflicts in which peoples are fighting against colonial domination and alien occupation and against racist regimes in the exercise of their right of self-determination, as enshrined in the Charter of the United Nations and the Declaration on Principles of International Law concerning Friendly Relations and Co-operation among States in accordance with the Charter of the United Nations.
 
-## Article 2: Definitions
+### Article 2—Definitions
 
 For the purposes of this Protocol:
 
-- **(a)** **First Convention**, **Second Convention**, **Third Convention** and **Fourth Convention** mean, respectively, the Geneva Convention for the Amelioration of the Condition of the Wounded and Sick in Armed Forces in the Field of 12 August 1949; the Geneva Convention for the Amelioration of the Condition of Wounded, Sick and Shipwrecked members of Armed Forces at Sea of 12 August 1949; the Geneva Convention relative to the Treatment of Prisoners of War of 12 August 1949; the Geneva Convention relative to the Protection of Civilian Persons in Time of War of 12 August 1949; **the Conventions** means the four Geneva Conventions of 12 August 1949 for the protection of war victims;
+- **(a)** First Convention, Second Convention, Third Convention and Fourth Convention mean, respectively, the Geneva Convention for the Amelioration of the Condition of the Wounded and Sick in Armed Forces in the Field of 12 August 1949; the Geneva Convention for the Amelioration of the Condition of Wounded, Sick and Shipwrecked Members of Armed Forces at Sea of 12 August 1949; the Geneva Convention relative to the Treatment of Prisoners of War of 12 August 1949; the Geneva Convention relative to the Protection of Civilian Persons in Time of War of 12 August 1949; the Conventions means the four Geneva Conventions of 12 August 1949 for the protection of war victims;
 
-- **(b)** **rules of international law applicable in armed conflict** means the rules applicable in armed conflict set forth in international agreements to which the Parties to the conflict are Parties and the generally recognised principles and rules of international law which are applicable to armed conflict;
+- **(b)** rules of international law applicable in armed conflict means the rules applicable in armed conflict set forth in international agreements to which the Parties to the conflict are Parties and the generally recognised principles and rules of international law which are applicable to armed conflict;
 
-- **(c)** **Protecting Power** means a neutral or other State not a Party to the conflict which has been designated by a Party to the conflict and accepted by the adverse Party and has agreed to carry out the functions assigned to a Protecting Power under the Conventions and this Protocol;
+- **(c)** Protecting Power means a neutral or other State not a Party to the conflict which has been designated by a Party to the conflict and accepted by the adverse Party and has agreed to carry out the functions assigned to a Protecting Power under the Conventions and this Protocol;
 
-- **(d)** **substitute** means an organisation acting in place of a Protecting Power in accordance with Article 5.
+- **(d)** substitute means an organisation acting in place of a Protecting Power in accordance with Article 5.
 
-## Article 3: Beginning and end of application
+### Article 3—Beginning and end of application
 
 Without prejudice to the provisions which are applicable at all times:
 
@@ -37,19 +37,19 @@ Without prejudice to the provisions which are applicable at all times:
 - **(b)** the application of the Conventions and of this Protocol shall cease, in the territory of Parties to the conflict, on the general close of military operations and, in the case of occupied territories, on the termination of the occupation, except, in either circumstance, for those persons whose final release, repatriation or re-establishment takes place thereafter.
   These persons shall continue to benefit from the relevant provisions of the Conventions and of this Protocol until their final release, repatriation or re-establishment.
 
-## Article 4: Legal status of the Parties to the conflict
+### Article 4—Legal status of the Parties to the conflict
 
-The application of the Conventions and of this Protocol, as well as the conclusion of the agreements provided for therein, shall no affect the legal status of the Parties to the conflict.
+The application of the Conventions and of this Protocol, as well as the conclusion of the agreements provided for therein, shall not affect the legal status of the Parties to the conflict.
 Neither the occupation of a territory nor the application of the Conventions and this Protocol shall affect the legal status of the territory in question.
 
-## Article 5: Appointment of Protecting Powers and of their substitute
+### Article 5—Appointment of Protecting Powers and of their substitute
 
 - **(1.)** It is the duty of the Parties to a conflict from the beginning of that conflict to secure the supervision and implementation of the Conventions and of this Protocol by the application of the system of Protecting Powers, including *inter alia* the designation and acceptance of those Powers, in accordance with the following paragraphs.
   Protecting Powers shall have the duty of safeguarding the interests of the Parties to the conflict.
 
 - **(2.)** From the beginning of a situation referred to in Article 1, each Party to the conflict shall without delay designate a Protecting Power for the purpose of applying the Conventions and this Protocol and shall, likewise without delay and for the same purpose, permit the activities of a Protecting Power which has been accepted by it as such after designation by the adverse Party.
 
-- **(3.)** If a Protecting Power has not been designated or accepted from the beginning of a situation referred to in Article 1, the International Committee of the Red Cross, without prejudice to the right other impartial humanitarian organisation to do likewise, shall offer its good offices to the Parties to the conflict with a view to the designation without delay of a Protecting Power to which the Parties to the conflict consent.
+- **(3.)** If a Protecting Power has not been designated or accepted from the beginning of a situation referred to in Article 1, the International Committee of the Red Cross, without prejudice to the right of any other impartial humanitarian organisation to do likewise, shall offer its good offices to the Parties to the conflict with a view to the designation without delay of a Protecting Power to which the Parties to the conflict consent.
   For that purpose it may, *inter alia,* ask each Party to provide it with a list of at least five States which that party considers acceptable to act as Protecting Power on its behalf in relation to an adverse Party, and ask each adverse Party to provide a list of at least five States which it would accept as the Protecting Power of the first Party; these lists shall be communicated to the Committee within two weeks after the receipt of the request; it shall compare them and seek the agreement of any proposed State named on both lists.
 
 - **(4.)** If, despite the foregoing, there is no Protecting Power, the Parties to the conflict shall accept without delay an offer which may be made by the International Committee of the Red Cross or by any other organisation which offers all guarantees of impartiality and efficacy, after due consultations with the said Parties and taking into account the result of these consultations, to act as a substitute.
@@ -61,7 +61,7 @@ Neither the occupation of a territory nor the application of the Conventions and
 
 - **(7.)** Any subsequent mention in this Protocol of a Protecting Power includes also a substitute.
 
-## Article 6: Qualified persons
+### Article 6—Qualified persons
 
 - **(1.)** The High Contracting Parties shall, also in peacetime, endeavour, with the assistance of the national Red Cross (Red Crescent, Red Lion and Sun) Societies, to train qualified personnel to facilitate the application of the Conventions and of this Protocol, and in particular the activities of the Protecting Powers.
 
@@ -71,25 +71,25 @@ Neither the occupation of a territory nor the application of the Conventions and
 
 - **(4.)** The conditions governing the employment of such personnel outside the national territory shall, in each case, be the subject of special agreements between the Parties concerned.
 
-## Article 7: Meetings
+### Article 7—Meetings
 
 The depositary of this Protocol shall convene a meeting of the High Contracting Parties, at the request of one or more of the said Parties and upon the approval of the majority of the said Parties, to consider general problems concerning the application of the Conventions and of the Protocol.
 
-### II: Wounded, Sick and Shipwrecked
+### Part II: Wounded, sick and shipwrecked
 
-### Section I: General Protection
+### Section I: General protection
 
-## Article 8: Terminology
+### Article 8—Terminology
 
 For the purposes of this Protocol:
 
-- **(a)** **wounded** and **sick** mean persons, whether military or civilian, who, because of trauma, disease or other physical or mental disorder or disability, are in need of medical assistance or care and who refrain from any act of hostility.
+- **(a)** wounded and sick mean persons, whether military or civilian, who, because of trauma, disease or other physical or mental disorder or disability, are in need of medical assistance or care and who refrain from any act of hostility.
   These terms also cover maternity cases, new-born babies and other persons who may be in need of immediate medical assistance or care, such as the infirm or expectant mothers, and who refrain from any act of hostility;
 
-- **(b)** **shipwrecked** means person, whether military or civilian, who are in peril at sea or in other waters as a result of misfortune affecting them or the vessel or aircraft carrying them and who refrain from any act of hostility.
+- **(b)** shipwrecked means persons, whether military or civilian, who are in peril at sea or in other waters as a result of misfortune affecting them or the vessel or aircraft carrying them and who refrain from any act of hostility.
   These persons, provided that they continue to refrain from any act of hostility, shall continue to be considered shipwrecked during their rescue until they acquire another status under the Conventions or this Protocol;
 
-- **(c)** **medical personnel** means those persons assigned, by a Party to the conflict, exclusively to the medical purposes enumerated under sub-paragraph (e) or to the administration of medical units or to the operation or administration of medical transports.
+- **(c)** medical personnel means those persons assigned, by a Party to the conflict, exclusively to the medical purposes enumerated under sub-paragraph (e) or to the administration of medical units or to the operation or administration of medical transports.
   Such assignments may be either permanent or temporary.
   The term includes:
 
@@ -99,7 +99,7 @@ For the purposes of this Protocol:
 
   - **(iii)** medical personnel of medical units or medical transports described in Article 9, paragraph 2;
 
-- **(d)** **religious personnel** means military or civilian persons, such as chaplains, who are exclusively engaged in the work of their ministry and attached:
+- **(d)** religious personnel means military or civilian persons, such as chaplains, who are exclusively engaged in the work of their ministry and attached:
 
   - **(i)** to the armed forces of a Party to the conflict;
 
@@ -111,27 +111,29 @@ For the purposes of this Protocol:
 
   The attachment of religious personnel may be either permanent or temporary, and the relevant provisions mentioned under subparagraph (k) apply to them;
 
-- **(e)** **medical units** means establishments and other units, whether military or civilian, organised for medical purposes, namely the search for, collection, transportation, diagnosis or treatment—including first-aid treatment—of the wounded, sick and shipwrecked, or for the prevention of disease.
+- **(e)** medical units means establishments and other units, whether military or civilian, organised for medical purposes, namely the search for, collection, transportation, diagnosis or treatment—including first-aid treatment—of the wounded, sick and shipwrecked, or for the prevention of disease.
   The term includes, for example, hospitals and other similar units, blood transfusion centres, preventive medicine centres and institutes, medical depots and the medical and pharmaceutical stores of such units.
+  Medical units may be fixed or mobile, permanent or temporary;
 
-- **(f)** **medical transportation** means the conveyance by land, water or air of the wounded, sick, shipwrecked, medical personnel, religious personnel, medical equipment or medical supplies protected by the Conventions and by this Protocol;
+- **(f)** medical transportation means the conveyance by land, water or air of the wounded, sick, shipwrecked, medical personnel, religious personnel, medical equipment or medical supplies protected by the Conventions and by this Protocol;
 
-- **(g)** **medical transports** means any means of transportation, whether military or civilian, permanent or temporary, assigned exclusively to medical transportation and under the control of a competent authority of a Party to the conflict;
+- **(g)** medical transports means any means of transportation, whether military or civilian, permanent or temporary, assigned exclusively to medical transportation and under the control of a competent authority of a Party to the conflict;
 
-- **(h)** **medical vehicles** means any medical transports by land;
+- **(h)** medical vehicles means any medical transports by land;
 
-- **(i)** **medical ships and craft** means any medical transports by water;
+- **(i)** medical ships and craft means any medical transports by water;
 
-- **(j)** **medical aircraft** means any medical transports by air;
+- **(j)** medical aircraft means any medical transports by air;
 
-- **(k)** **permanent medical personnel**, **permanent medical units** and **permanent medical transports** mean those assigned exclusively to medical purposes for an indeterminate period. **Temporary medical transports** mean those devoted exclusively to medical purposes for limited periods during the whole of such periods.
-  Unless otherwise specified, the terms **medical personnel**, **medical units** and **medical transports** cover both permanent and temporary categories;
+- **(k)** permanent medical personnel, permanent medical units and permanent medical transports mean those assigned exclusively to medical purposes for an indeterminate period.
+  Temporary medical personnel, temporary medical units and temporary medical transports mean those devoted exclusively to medical purposes for limited periods during the whole of such periods.
+  Unless otherwise specified, the terms medical personnel, medical units and medical transports cover both permanent and temporary categories;
 
-- **(l)** **distinctive emblem** means the distinctive emblem of the red cross, red crescent or red lion and sun on a white ground when used for the protection of medical units and transports, or medical and religious personnel, equipment or supplies;
+- **(l)** distinctive emblem means the distinctive emblem of the red cross, red crescent or red lion and sun on a white ground when used for the protection of medical units and transports, or medical and religious personnel, equipment or supplies;
 
-- **(m)** **distinctive signal** means any signal or message specified for the identification exclusively of medical units or transports in Chapter III of Annex I to this Protocol.
+- **(m)** distinctive signal means any signal or message specified for the identification exclusively of medical units or transports in Chapter III of Annex I to this Protocol.
 
-## Article 9: Field of application
+### Article 9—Field of application
 
 - **(1.)** This Part, the provisions of which are intended to ameliorate the condition of the wounded, sick and shipwrecked, shall apply to all those affected by a situation referred to in Article 1, without any adverse distinction founded on race, colour, sex, language, religion or belief, political or other opinion, national or social origin, wealth, birth or other status, or on any other similar criteria.
 
@@ -143,19 +145,19 @@ For the purposes of this Protocol:
 
   - **(c)** by an impartial international humanitarian organisation.
 
-## Article 10: Protection and care
+### Article 10—Protection and care
 
 - **(1.)** All the wounded, sick and shipwrecked, to whichever Party they belong, shall be respected and protected.
 
-- **(2.)** In all circumstances they shall be treated humanely and shall receive, to the fullest extent practicable and with the lease possible delay, the medical care and attention required by their condition.
+- **(2.)** In all circumstances they shall be treated humanely and shall receive, to the fullest extent practicable and with the least possible delay, the medical care and attention required by their condition.
   There shall be no distinction among them founded on any grounds other than medical ones.
 
-## Article 11: Protection of persons
+### Article 11—Protection of persons
 
 - **(1.)** The physical or mental health and integrity of persons who are in the power of the adverse Party or who are interned, detained or otherwise deprived of liberty as a result of a situation referred to in Article 1 shall not be endangered by any unjustified act or omission.
-  Accordingly, it is prohibited to subject the persons described in this Article to any medical procedure which is not indicated by the sate of health of the person concerned and which is not consistent with generally accepted medical standards which would be applied under similar medical circumstances to persons who are nationals of the Party conducting the procedure and who are in no way deprived of liberty.
+  Accordingly, it is prohibited to subject the persons described in this Article to any medical procedure which is not indicated by the state of health of the person concerned and which is not consistent with generally accepted medical standards which would be applied under similar medical circumstances to persons who are nationals of the Party conducting the procedure and who are in no way deprived of liberty.
 
-- **(2.)** It is, in particular prohibited to carry out on such persons, even with their consent:
+- **(2.)** It is, in particular, prohibited to carry out on such persons, even with their consent:
 
   - **(a)** physical mutilations;
 
@@ -170,13 +172,13 @@ For the purposes of this Protocol:
 - **(4.)** Any wilful act or omission which seriously endangers the physical or mental health or integrity of any person who is in the power of a Party other than the one on which he depends and which either violates any of the prohibitions in paragraphs 1 and 2 or fails to comply with the requirements of paragraph 3 shall be a grave breach of this Protocol.
 
 - **(5.)** The persons described in paragraph 1 have the right to refuse any surgical operation.
-  In case of refusal, medical personnel shal endeavour to obtain a written statement to that effect, signed or acknowledged by the patient.
+  In case of refusal, medical personnel shall endeavour to obtain a written statement to that effect, signed or acknowledged by the patient.
 
 - **(6.)** Each Party to the conflict shall keep a medical record for every donation of blood for transfusion or skin for grafting by persons referred to in paragraph 1, if that donation is made under the responsibility of that Party.
   In addition, each Party to the conflict shall endeavour to keep a record of all medical procedures undertaken with respect to any person who is interned, detained or otherwise deprived of liberty as a result of a situation referred to in Article 1.
   These records shall be available at all times for inspection by the Protecting Power.
 
-## Article 12: Protection of medical units
+### Article 12—Protection of medical units
 
 - **(1.)** Medical units shall be respected and protected at all times and shall not be the object of attack.
 
@@ -194,7 +196,7 @@ For the purposes of this Protocol:
 - **(4.)** Under no circumstances shall medical units be used in an attempt to shield military objectives from attack.
   Whenever possible, the Parties to the conflict shall ensure that medical units are so sited that attacks against military objectives do not imperil their safety.
 
-## Article 13: Discontinuance of protection of civilian medical units
+### Article 13—Discontinuance of protection of civilian medical units
 
 - **(1.)** The protection to which civilian medical units are entitled shall not cease unless they are used to commit, outside their humanitarian function, acts harmful to the enemy.
   Protection may, however, cease only after a warning has been given setting, whenever appropriate, a reasonable time-limit, and after such warning has remained unheeded.
@@ -209,7 +211,7 @@ For the purposes of this Protocol:
 
   - **(d)** that members of the armed forces or other combatants are in the unit for medical reasons.
 
-## Article 14: Limitations on requisition of civilian medical units
+### Article 14—Limitations on requisition of civilian medical units
 
 - **(1.)** The Occupying Power has the duty to ensure that the medical needs of the civilian population in occupied territory continue to be satisfied.
 
@@ -219,11 +221,11 @@ For the purposes of this Protocol:
 
   - **(a)** that the resources are necessary for the adequate and immediate medical treatment of the wounded and sick members of the armed forces of the Occupying Power or of prisoners of war;
 
-  - **(b)** that the requisition continues only while such necessity exists;and
+  - **(b)** that the requisition continues only while such necessity exists; and
 
   - **(c)** that immediate arrangements are made to ensure that the medical needs of the civilian population, as well as those of any wounded and sick under treatment who are affected by the requisition, continue to be satisfied.
 
-## Article 15: Protection of civilian medical and religious personnel
+### Article 15—Protection of civilian medical and religious personnel
 
 - **(1.)** Civilian medical personnel shall be respected and protected.
 
@@ -238,16 +240,16 @@ For the purposes of this Protocol:
 - **(5.)** Civilian religious personnel shall be respected and protected.
   The provisions of the Conventions and of this Protocol concerning the protection and identification of medical personnel shall apply equally to such persons.
 
-## Article 16: General protection of medical duties
+### Article 16—General protection of medical duties
 
 - **(1.)** Under no circumstances shall any person be punished for carrying out medical activities compatible with medical ethics, regardless of the person benefiting therefrom.
 
-- **(2.)** Persons engaged in medical activities shall not be compelled to perform acts or to carry out work contrary to the rules of medical ethics or to other medical rules designed from the benefit of the wounded and sick or to the provisions of the Conventions or of this Protocol, or to refrain from performing acts or from carrying out work required by those rules and provisions.
+- **(2.)** Persons engaged in medical activities shall not be compelled to perform acts or to carry out work contrary to the rules of medical ethics or to other medical rules designed for the benefit of the wounded and sick or to the provisions of the Conventions or of this Protocol, or to refrain from performing acts or from carrying out work required by those rules and provisions.
 
 - **(3.)** No person engaged in medical activities shall be compelled to give to anyone belonging either to an adverse Party, or to his own Party except as required by the law of the latter Party, any information concerning the wounded and sick who are, or who have been, under his care, if such information would, in his opinion, prove harmful to the patients concerned or to their families.
   Regulations for the compulsory notification of communicable diseases shall, however, be respected.
 
-## Article 17: Role of the civilian population and of aid societies
+### Article 17—Role of the civilian population and of aid societies
 
 - **(1.)** The civilian population shall respect the wounded, sick and shipwrecked, even if they belong to the adverse Party, and shall commit no act of violence against them.
   The civilian population and aid societies, such as national Red Cross (Red Crescent, Red Lion and Sun) Societies, shall be permitted, even on their own initiative, to collect and care for the wounded, sick and shipwrecked, even in invaded or occupied areas.
@@ -256,13 +258,13 @@ For the purposes of this Protocol:
 - **(2.)** The Parties to the conflict may appeal to the civilian population and the aid societies referred to in paragraph 1 to collect and care for the wounded, sick and shipwrecked, and to search for the dead and report their location; they shall grant both protection and the necessary facilities to those who respond to this appeal.
   If the adverse Party gains or regains control of the area, that Party also shall afford the same protection and facilities for so long as they are needed.
 
-## Article 18: Identification
+### Article 18—Identification
 
 - **(1.)** Each Party to the conflict shall endeavour to ensure that medical and religious personnel and medical units and transports are identifiable.
 
 - **(2.)** Each Party to the conflict shall also endeavour to adopt and to implement methods and procedures which will make it possible to recognise medical units and transports which use the distinctive emblem and distinctive signals.
 
-- **(3.)** In occupied territory and in areas where fighting is taking place or if likely to take place, civilian medical personnel and civilian religious personnel should be recognisable by the distinctive emblem and an identity card certifying their status.
+- **(3.)** In occupied territory and in areas where fighting is taking place or is likely to take place, civilian medical personnel and civilian religious personnel should be recognisable by the distinctive emblem and an identity card certifying their status.
 
 - **(4.)** With consent of the competent authority, medical units and transports shall be marked by the distinctive emblem.
   The ships and craft referred to in Article 22 of this Protocol shall be marked in accordance with the provisions of the Second Convention.
@@ -277,21 +279,21 @@ For the purposes of this Protocol:
 
 - **(8.)** The provisions of the Conventions and of this Protocol relating to supervision of the use of the distinctive emblem and to the prevention and repression of any misuse thereof shall be applicable to distinctive signals.
 
-## Article 19: Neutral and other states not parties to the conflict
+### Article 19—Neutral and other states not parties to the conflict
 
 Neutral and other States not Parties to the conflict shall apply the relevant provisions of this Protocol to persons protected by this Part who may be received or interned within their territory, and to any dead of the Parties to that conflict whom they may find.
 
-## Article 20: Prohibition of reprisals
+### Article 20—Prohibition of reprisals
 
 Reprisals against the persons and objects protected by this Part are prohibited.
 
-### Section II: Medical Transportation
+### Section II: Medical transportation
 
-## Article 21: Medical vehicles
+### Article 21—Medical vehicles
 
 Medical vehicles shall be respected and protected in the same way as mobile medical units under the Conventions and this Protocol.
 
-## Article 22: Hospital ships and coastal rescue craft
+### Article 22—Hospital ships and coastal rescue craft
 
 - **(1.)** The provisions of the Conventions relating to:
 
@@ -318,7 +320,7 @@ Medical vehicles shall be respected and protected in the same way as mobile medi
 - **(3.)** Small craft described in Article 27 of the Second Convention shall be protected even if the notification envisaged by that Article has not been made.
   The Parties to the conflict are, nevertheless, invited to inform each other of any details of such craft which will facilitate their identification and recognition.
 
-## Article 23: Other medical ships and craft
+### Article 23—Other medical ships and craft
 
 - **(1.)** Medical ships and craft other than those referred to in Article 22 of this Protocol and Article 38 of the Second Convention shall, whether at sea or in other waters, be respected and protected in the same way as mobile medical units under the Conventions and this Protocol.
   Since this protection can only be effective if they can be identified and recognised as medical ships or craft, such vessels should be marked with the distinctive emblem and as far as possible comply with the second paragraph of Article 43 of the Second Convention.
@@ -338,30 +340,30 @@ Medical vehicles shall be respected and protected in the same way as mobile medi
 - **(6.)** The provisions of the Second Convention shall apply to the wounded, sick and shipwrecked belonging to the categories referred to in Article 13 of the Second Convention and in Article 44 of this Protocol who may be on board such medical ships and craft.
   Wounded, sick and shipwrecked civilians who do not belong to any of the categories mentioned in Article 13 of the Second Convention shall not be subject, at sea, either to surrender to any Party which is not their own, or to removal from such ships or craft; if they find themselves in the power of a Party to the conflict other than their own, they shall be covered by the Fourth Convention and by this Protocol.
 
-## Article 24: Protection of medical aircraft
+### Article 24—Protection of medical aircraft
 
 Medical aircraft shall be respected and protected, subject to the provisions of this Part.
 
-## Article 25: Medical aircraft in areas not controlled by an adverse Party
+### Article 25—Medical aircraft in areas not controlled by an adverse Party
 
 In and over land areas physically controlled by friendly forces, or in and over sea areas not physically controlled by an adverse Party, the respect and protection of medical aircraft of a Party to the conflict is not dependent on any agreement with an adverse Party.
 For greater safety, however, a Party to the conflict operating its medical aircraft in these areas may notify the adverse Party, as provided in Article 29, in particular when such aircraft are making flights bringing them within range of surface-to-air weapons systems of the adverse Party.
 
-## Article 26: Medical aircraft in contact or similar zones
+### Article 26—Medical aircraft in contact or similar zones
 
 - **(1.)** In and over those parts of the contact zone which are physically controlled by friendly forces and in and over those areas the physical control of which is not clearly established, protection for medical aircraft can be fully effective only by prior agreement between the competent military authorities of the Parties to the conflict, as provided for in Article 29.
   Although, in the absence of such an agreement, medical aircraft operate at their own risk, they shall nevertheless be respected after they have been recognized as such.
 
-- **(2.)** **Contact zone** means any area on land where the forward elements of opposing forces are in contact with each other, especially where the are exposed to direct fire from the ground.
+- **(2.)** Contact zone means any area on land where the forward elements of opposing forces are in contact with each other, especially where they are exposed to direct fire from the ground.
 
-## Article 27: Medical aircraft in areas controlled by an adverse Party
+### Article 27—Medical aircraft in areas controlled by an adverse Party
 
 - **(1.)** The medical aircraft of a Party to the conflict shall continue to be protected while flying over land or sea areas physically controlled by an adverse Party, provided that prior agreement to such flights has been obtained from the competent authority of that adverse Party.
 
-- **(2.)** A medical aircraft which flies over an area physically controlled by an adverse Party without, or in deviation from the terms of, a agreement provided for in paragraph 1, either through navigational error or because of an emergency affecting the safety of the flight, shall make every effort to identify itself and to inform the adverse Party of the circumstances.
-  As soon as such medical aircraft has bee recognized by the adverse Party, that Party shall make all reasonable efforts to give the order to land or to alight on water, referred to in Article 30, paragraph 1, or to take other measures to safeguard its own interests, and, in either case, to allow the aircraft time for compliance, before resorting to an attack against the aircraft.
+- **(2.)** A medical aircraft which flies over an area physically controlled by an adverse Party without, or in deviation from the terms of, an agreement provided for in paragraph 1, either through navigational error or because of an emergency affecting the safety of the flight, shall make every effort to identify itself and to inform the adverse Party of the circumstances.
+  As soon as such medical aircraft has been recognized by the adverse Party, that Party shall make all reasonable efforts to give the order to land or to alight on water, referred to in Article 30, paragraph 1, or to take other measures to safeguard its own interests, and, in either case, to allow the aircraft time for compliance, before resorting to an attack against the aircraft.
 
-## Article 28: Restrictions on operations of medical aircraft
+### Article 28—Restrictions on operations of medical aircraft
 
 - **(1.)** The Parties to the conflict are prohibited from using their medical aircraft to attempt to acquire any military advantage over an adverse Party.
   The presence of medical aircraft shall not be used in an attempt to render military objectives immune from attack.
@@ -370,11 +372,11 @@ For greater safety, however, a Party to the conflict operating its medical aircr
   They are prohibited from carrying any persons or cargo not included within the definition in Article 8, sub-paragraph (f).
   The carrying on board of the personal effects of the occupants or of equipment intended solely to facilitate navigation, communication or identification shall not be considered as prohibited.
 
-- **(3.)** Medical aircraft shall not carry any armament except small arms and ammunition taken from the wounded, sick and shipwrecked on boar and not yet handed to the proper service, and such light individual weapons as may be necessary to enable the medical personnel on board to defend themselves and the wounded, sick and shipwrecked in their charge.
+- **(3.)** Medical aircraft shall not carry any armament except small arms and ammunition taken from the wounded, sick and shipwrecked on board and not yet handed to the proper service, and such light individual weapons as may be necessary to enable the medical personnel on board to defend themselves and the wounded, sick and shipwrecked in their charge.
 
 - **(4.)** While carrying out the flights referred to in Articles 26 and 27, medical aircraft shall not, except by prior agreement with the adverse Party, be used to search for the wounded, sick and shipwrecked.
 
-## Article 29: Notifications and agreements concerning medical aircraft
+### Article 29—Notifications and agreements concerning medical aircraft
 
 - **(1.)** Notifications under Article 25, or requests for prior agreement under Articles 26, 27, 28 (paragraph 4), or 31 shall state the proposed number of medical aircraft, their flight plans and means of identification, and shall be understood to mean that every flight will be carried out in compliance with Article 28.
 
@@ -394,7 +396,7 @@ For greater safety, however, a Party to the conflict operating its medical aircr
 
 - **(5.)** The Parties shall also take the necessary measures to disseminate rapidly the substance of any such notifications and agreements to the military units concerned and shall instruct those units regarding the means of identification that will be used by the medical aircraft in question.
 
-## Article 30: Landing and inspection of medical aircraft
+### Article 30—Landing and inspection of medical aircraft
 
 - **(1.)** Medical aircraft flying over areas which are physically controlled by an adverse Party, or over areas the physical control of which is not clearly established, may be ordered to land or to alight on water, as appropriate, to permit inspection in accordance with the following paragraphs.
   Medical aircraft shall obey any such order.
@@ -426,7 +428,7 @@ For greater safety, however, a Party to the conflict operating its medical aircr
   Its occupants shall be treated in conformity with the relevant provisions of the Conventions and of this Protocol.
   Any aircraft seized which had been assigned as a permanent medical aircraft may be used thereafter only as a medical aircraft.
 
-## Article 31: Neutral or other States not Parties to the conflict
+### Article 31—Neutral or other States not Parties to the conflict
 
 - **(1.)** Except by prior agreement, medical aircraft shall not fly over or land in the territory of a neutral or other State not a Party to the conflict.
   However, with such an agreement, they shall be respected throughout their flight and also for the duration of any calls in the territory.
@@ -447,13 +449,13 @@ For greater safety, however, a Party to the conflict operating its medical aircr
 
 - **(5.)** Neutral or other States not Parties to the conflict shall apply any conditions and restrictions on the passage of medical aircraft over, or on the landing of medical aircraft in, their territory equally to all Parties to the conflict.
 
-### Section III: Missing and Dead Persons
+### Section III: Missing and dead persons
 
-## Article 32: General principle
+### Article 32—General principle
 
 In the implementation of this Section, the activities of the High Contracting Parties, of the Parties to the conflict and of the international humanitarian organizations mentioned in the Conventions and in this Protocol shall be prompted mainly by the right of families to know the fate of their relatives.
 
-## Article 33: Missing persons
+### Article 33—Missing persons
 
 - **(1.)** As soon as circumstances permit, and at the latest from the end of active hostilities, each Party to the conflict shall search for the persons who have been reported missing by an adverse Party.
   Such adverse Party shall transmit all relevant information concerning such persons in order to facilitate such searches.
@@ -470,9 +472,9 @@ In the implementation of this Section, the activities of the High Contracting Pa
 - **(4.)** The Parties to the conflict shall endeavour to agree on arrangements for teams to search for, identify and recover the dead from battlefield areas, including arrangements, if appropriate, for such teams to be accompanied by personnel of the adverse Party while carrying out these missions in areas controlled by the adverse Party.
   Personnel of such teams shall be respected and protected while exclusively carrying out these duties.
 
-## Article 34: Remains of deceased
+### Article 34—Remains of deceased
 
-- **(1.)** The remains of persons who have died for reasons related to occupation or in detention resulting from occupation or hostilities and those of persons not nationals of the country in which they have died as a result of hostilities shall be respected, and the gravesites of all such persons shall be respected, maintained and marked as provided for in Article 130 of the Fourth Convention, where their remains or gravesites would not receive more favourable considerations under the Conventions and this Protocol.
+- **(1.)** The remains of persons who have died for reasons related to occupation or in detention resulting from occupation or hostilities and those of persons not nationals of the country in which they have died as a result of hostilities shall be respected, and the gravesites of all such persons shall be respected, maintained and marked as provided for in Article 130 of the Fourth Convention, where their remains or gravesites would not receive more favourable consideration under the Conventions and this Protocol.
 
 - **(2.)** As soon as circumstances and the relations between the adverse Parties permit, the High Contracting Parties in whose territories graves and, as the case may be, other locations of the remains of persons who have died as a result of hostilities or during occupation or in detention are situated, shall conclude agreements in order:
 
@@ -487,15 +489,15 @@ In the implementation of this Section, the activities of the High Contracting Pa
 
 - **(4.)** A High Contracting Party in whose territory the gravesites referred to in this Article are situated shall be permitted to exhume the remains only:
 
-  - **(a)** in accordance with paragraphs (2)(c) and 3, or
+  - **(a)** in accordance with paragraphs (2)﻿(c) and 3, or
 
   - **(b)** where exhumation is a matter of overriding public necessity, including cases of medical and investigative necessity, in which case the High Contracting Party shall at all times respect the remains, and shall give notice to the home country of its intention to exhume the remains together with details of the intended place of reinterment.
 
-### III: Methods and Means of Warfare, Combatant and Prisoner-of-War Status
+### Part III: Methods and means of warfare. Combatant and prisoner-of-war status
 
-### Section I: Methods and Means of Warfare
+### Section I: Methods and means of warfare
 
-## Article 35: Basic rules
+### Article 35—Basic rules
 
 - **(1.)** In any armed conflict, the right of the Parties to the conflict to choose methods or means of warfare is not unlimited.
 
@@ -503,11 +505,11 @@ In the implementation of this Section, the activities of the High Contracting Pa
 
 - **(3.)** It is prohibited to employ methods or means of warfare which are intended, or may be expected, to cause widespread, long-term and severe damage to the natural environment.
 
-## Article 36: New weapons
+### Article 36—New weapons
 
 In the study, development, acquisition or adoption of a new weapon, means or method of warfare, a High Contracting Party is under an obligation to determine whether its employment would, in some or all circumstances, be prohibited by this Protocol or by any other rule of international law applicable to the High Contracting Party.
 
-## Article 37: Prohibition of perfidy
+### Article 37—Prohibition of perfidy
 
 - **(1.)** It is prohibited to kill, injure or capture an adversary by resort to perfidy.
   Acts inviting the confidence of an adversary to lead him to believe that he is entitled to, or is obliged to accord, protection under the rules of international law applicable in armed conflict, with intent to betray that confidence, shall constitute perfidy.
@@ -525,14 +527,14 @@ In the study, development, acquisition or adoption of a new weapon, means or met
   Such ruses are acts which are intended to mislead an adversary or to induce him to act recklessly but which infringe no rule of international law applicable in armed conflict and which are not perfidious because they do not invite the confidence of an adversary with respect to protection under that law.
   The following are examples of such ruses: the use of camouflage, decoys, mock operations and misinformation.
 
-## Article 38: Recognized emblems
+### Article 38—Recognized emblems
 
 - **(1.)** It is prohibited to make improper use of the distinctive emblem of the red cross, red crescent or red lion and sun or of other emblems, signs or signals provided for by the Conventions or by this Protocol.
   It is also prohibited to misuse deliberately in an armed conflict other internationally recognised protective emblems, signs or signals, including the flag of truce, and the protective emblem of cultural property.
 
-- **(2.)** It is prohibited to make use of the distinctive emblem of the United Nations, except as authorised by that Organisations.
+- **(2.)** It is prohibited to make use of the distinctive emblem of the United Nations, except as authorised by that Organisation.
 
-## Article 39: Emblems of nationality
+### Article 39—Emblems of nationality
 
 - **(1.)** It is prohibited to make use in an armed conflict of the flags or military emblems, insignia or uniforms of neutral or other States not Parties to the conflict.
 
@@ -540,11 +542,11 @@ In the study, development, acquisition or adoption of a new weapon, means or met
 
 - **(3.)** Nothing in this Article or in Article 37, paragraph 1(d), shall affect the existing generally recognised rules of international law applicable to espionage or to the use of flags in the conduct of armed conflict at sea.
 
-## Article 40: Quarter
+### Article 40—Quarter
 
 It is prohibited to order that there shall be no survivors, to threaten an adversary therewith or to conduct hostilities on this basis.
 
-## Article 41: Safeguard of an enemy hors de combat
+### Article 41—Safeguard of an enemy hors de combat
 
 - **(1.)** A person who is recognised or who, in the circumstances, should be recognised to be *hors de combat* shall not be made the object of attack.
 
@@ -560,7 +562,7 @@ It is prohibited to order that there shall be no survivors, to threaten an adver
 
 - **(3.)** When persons entitled to protection as prisoners of war have fallen into the power of an adverse Party under unusual conditions of combat which prevent their evacuation as provided for in Part III, Section I, of the Third Convention, they shall be released and all feasible precautions shall be taken to ensure their safety.
 
-## Article 42: Occupants of aircraft
+### Article 42—Occupants of aircraft
 
 - **(1.)** No person parachuting from an aircraft in distress shall be made the object of attack during his descent.
 
@@ -568,9 +570,9 @@ It is prohibited to order that there shall be no survivors, to threaten an adver
 
 - **(3.)** Airborne troops are not protected by this Article.
 
-### Section II: Combatant and Prisoner-of-War Status
+### Section II: Combatant and prisoner-of-war status
 
-## Article 43: Armed forces
+### Article 43—Armed forces
 
 - **(1.)** The armed forces of a Party to a conflict consist of all organised armed forces, groups and units which are under a command responsible to that Party for the conduct of its subordinates, even if that Party is represented by a government or an authority not recognised by an adverse Party.
   Such armed forces shall be subject to an internal disciplinary system which, *inter alia*, shall enforce compliance with the rules of international law applicable in armed conflict.
@@ -579,7 +581,7 @@ It is prohibited to order that there shall be no survivors, to threaten an adver
 
 - **(3.)** Whenever a Party to a conflict incorporates a paramilitary or armed law enforcement agency into its armed forces it shall so notify the other Parties to the conflict.
 
-## Article 44: Combatants and prisoners of war
+### Article 44—Combatants and prisoners of war
 
 - **(1.)** Any combatant, as defined in Article 43, who falls into the power of an adverse Party shall be a prisoner of war.
 
@@ -605,9 +607,9 @@ It is prohibited to order that there shall be no survivors, to threaten an adver
 
 - **(8.)** In addition to the categories of persons mentioned in Article 13 of the First and Second Conventions, all members of the armed forces of a Party to the conflict, as defined in Article 43 of this Protocol, shall be entitled to protection under those Conventions if they are wounded or sick or, in the case of the Second Convention, shipwrecked at sea or in other waters.
 
-## Article 45: Protection of persons who have taken part in hostilities
+### Article 45—Protection of persons who have taken part in hostilities
 
-- **(1.)** A person who takes part in hostilities and falls into the power of an adverse Party and shall be presumed to be a prisoner of war, and therefore shall be protected by the Third Convention, if he claims the status of prisoner of war, or if he appears to be entitled to such status, or if the Party on which he depends claims such status on his behalf by notification to the detaining Power or to the Protecting Power.
+- **(1.)** A person who takes part in hostilities and falls into the power of an adverse Party shall be presumed to be a prisoner of war, and therefore shall be protected by the Third Convention, if he claims the status of prisoner of war, or if he appears to be entitled to such status, or if the Party on which he depends claims such status on his behalf by notification to the detaining Power or to the Protecting Power.
   Should any doubt arise as to whether any such person is entitled to the status of prisoner of war, he shall continue to have such status and, therefore, to be protected by the Third Convention and this Protocol until such time as his status has been determined by a competent tribunal.
 
 - **(2.)** If a person who has fallen into the power of an adverse Party is not held as a prisoner of war and is to be tried by that Party for an offence arising out of the hostilities, he shall have the right to assert his entitlement to prisoner-of-war status before a judicial tribunal and to have that question adjudicated.
@@ -618,7 +620,7 @@ It is prohibited to order that there shall be no survivors, to threaten an adver
 - **(3.)** Any person who has taken part in hostilities, who is not entitled to prisoner-of-war status and who does not benefit from more favourable treatment in accordance with the Fourth Convention shall have the right at all times to the protection of Article 75 of this Protocol.
   In occupied territory, any such person, unless he is held as a spy, shall be entitled, notwithstanding Article 5 of the Fourth Convention, to his rights of communication under that Convention.
 
-## Article 46: Spies
+### Article 46—Spies
 
 - **(1.)** Notwithstanding any other provision of the Conventions or of this Protocol, any member of the armed forces of a Party to the conflict who falls into the power of an adverse Party while engaging in espionage shall not have the right to the status of prisoner of war and may be treated as a spy.
 
@@ -629,7 +631,7 @@ It is prohibited to order that there shall be no survivors, to threaten an adver
 
 - **(4.)** A member of the armed forces of a Party to the conflict who is not a resident of territory occupied by an adverse Party and who has engaged in espionage in that territory shall not lose his right to the status of prisoner of war and may not be treated as a spy unless he is captured before he has rejoined the armed forces to which he belongs.
 
-## Article 47: Mercenaries
+### Article 47—Mercenaries
 
 - **(1.)** A mercenary shall not have the right to be a combatant or a prisoner of war.
 
@@ -647,19 +649,19 @@ It is prohibited to order that there shall be no survivors, to threaten an adver
 
   - **(f)** has not been sent by a State which is not a Party to the conflict on official duty as a member of its armed forces.
 
-### IV: Civilian Population
+### Part IV: Civilian population
 
-### Section I: General Protection Against Effects of Hostilities
+### Section I: General protection against effects of hostilities
 
-### I: Basic Rule and Field of Application
+### Chapter I—Basic rule and field of application
 
-## Article 48: Basic rule
+### Article 48—Basic rule
 
 In order to ensure respect for and protection of the civilian population and civilian objects, the Parties to the conflict shall at all times distinguish between the civilian population and combatants and between civilian objects and military objectives and accordingly shall direct their operations only against military objectives.
 
-## Article 49: Definition of attacks and scope of application
+### Article 49—Definition of attacks and scope of application
 
-- **(1.)** **Attacks** means acts of violence against the adversary, whether in offence or in defence.
+- **(1.)** Attacks means acts of violence against the adversary, whether in offence or in defence.
 
 - **(2.)** The provisions of this Protocol with respect to attacks apply to all attacks in whatever territory conducted, including the national territory belonging to a Party to the conflict but under the control of an adverse Party.
 
@@ -668,9 +670,9 @@ In order to ensure respect for and protection of the civilian population and civ
 
 - **(4.)** The provisions of this Section are additional to the rules concerning humanitarian protection contained in the Fourth Convention, particularly in Part II thereof, and in other international agreements binding upon the High Contracting Parties, as well as to other rules of international law relating to the protection of civilians and civilian objects on land, at sea or in the air against the effects of hostilities.
 
-### II: Civilians and Civilian Population
+### Chapter II—Civilians and civilian population
 
-## Article 50: Definition of civilians and civilian population
+### Article 50—Definition of civilians and civilian population
 
 - **(1.)** A civilian is any person who does not belong to one of the categories of persons referred to in Article 4A(1), (2), (3) and (6) of the Third Convention and in Article 43 of this Protocol.
   In case of doubt whether a person is a civilian, that person shall be considered to be a civilian.
@@ -679,7 +681,7 @@ In order to ensure respect for and protection of the civilian population and civ
 
 - **(3.)** The presence within the civilian population of individuals who do not come within the definition of civilians does not deprive the population of its civilian character.
 
-## Article 51: Protection of the civilian population
+### Article 51—Protection of the civilian population
 
 - **(1.)** The civilian population and individual civilians shall enjoy general protection against dangers arising from military operations.
   To give effect to this protection, the following rules, which are additional to other applicable rules of international law, shall be observed in all circumstances.
@@ -711,11 +713,11 @@ In order to ensure respect for and protection of the civilian population and civ
 - **(7.)** The presence or movements of the civilian population or individual civilians shall not be used to render certain points or areas immune from military operations, in particular in attempts to shield military objectives from attacks or to shield, favour or impede military operations.
   The Parties to the conflict shall not direct the movement of the civilian population or individual civilians in order to attempt to shield military objectives from attacks or to shield military operations.
 
-- **(8.)** Any violation of these prohibitions shall not release the Parties to the conflict from their legal obligation with respect to the civilian population and civilians, including the obligation to take the precautionary measures provided for in Article 57.
+- **(8.)** Any violation of these prohibitions shall not release the Parties to the conflict from their legal obligations with respect to the civilian population and civilians, including the obligation to take the precautionary measures provided for in Article 57.
 
-### III: Civilian Objects
+### Chapter III—Civilian objects
 
-## Article 52: General protection of civilian object
+### Article 52—General protection of civilian objects
 
 - **(1.)** Civilian objects shall not be the object of attack or of reprisals.
   Civilian objects are all objects which are not military objectives as defined in paragraph 2.
@@ -725,7 +727,7 @@ In order to ensure respect for and protection of the civilian population and civ
 
 - **(3.)** In case of doubt whether an object which is normally dedicated to civilian purposes, such as a place of worship, a house or other dwelling or a school, is being used to make an effective contribution to military action, it shall be presumed not to be so used.
 
-## Article 53: Protection of cultural objects and of places of worship
+### Article 53—Protection of cultural objects and of places of worship
 
 Without prejudice to the provisions of the Hague Convention for the Protection of Cultural Property in the Event of Armed Conflict of 14 May 1954, and of other relevant international instruments, it is prohibited:
 
@@ -735,7 +737,7 @@ Without prejudice to the provisions of the Hague Convention for the Protection o
 
 - **(c)** to make such objects the object of reprisals.
 
-## Article 54: Protection of objects indispensable to the survival of the civilian population
+### Article 54—Protection of objects indispensable to the survival of the civilian population
 
 - **(1.)** Starvation of civilians as a method of warfare is prohibited.
 
@@ -751,16 +753,16 @@ Without prejudice to the provisions of the Hague Convention for the Protection o
 
 - **(5.)** In recognition of the vital requirements of any Party to the conflict in the defence of its national territory against invasion, derogation from the prohibitions contained in paragraph 2 may be made by a Party to the conflict within such territory under its own control where required by imperative military necessity.
 
-## Article 55: Protection of the natural environment
+### Article 55—Protection of the natural environment
 
 - **(1.)** Care shall be taken in warfare to protect the natural environment against widespread, long-term and severe damage.
   This protection includes a prohibition of the use of methods or means of warfare which are intended or may be expected to cause such damage to the natural environment and thereby to prejudice the health or survival of the population.
 
 - **(2.)** Attacks against the natural environment by way of reprisals are prohibited.
 
-## Article 56: Protection of works and installations containing dangerous forces
+### Article 56—Protection of works and installations containing dangerous forces
 
-- **(1.)** Works or installations containing dangerous forces, namely dams, dykes and nuclear electrical generating stations, shall not be made the object or attack, even where these objects are military objectives, if such attack may cause the release of dangerous forces and consequent severe losses among the civilian population.
+- **(1.)** Works or installations containing dangerous forces, namely dams, dykes and nuclear electrical generating stations, shall not be made the object of attack, even where these objects are military objectives, if such attack may cause the release of dangerous forces and consequent severe losses among the civilian population.
   Other military objectives located at or in the vicinity of these works or installations shall not be made the object of attack if such attack may cause the release of dangerous forces from the works or installations and consequent severe losses among the civilian population.
 
 - **(2.)** The special protection against attack provided by paragraph 1 shall cease:
@@ -774,7 +776,7 @@ Without prejudice to the provisions of the Hague Convention for the Protection o
 - **(3.)** In all cases, the civilian population and individual civilians shall remain entitled to all the protection accorded them by international law, including the protection of the precautionary measures provided for in Article 57.
   If the protection ceases and any of the works, installations or military objectives mentioned in paragraph 1 is attacked, all practical precautions shall be taken to avoid the release of the dangerous forces.
 
-- **(4.)** It is prohibited to make any of the works, installations or military objectives mentioned paragraph 1 the object of reprisals.
+- **(4.)** It is prohibited to make any of the works, installations or military objectives mentioned in paragraph 1 the object of reprisals.
 
 - **(5.)** The Parties to the conflict shall endeavour to avoid locating any military objectives in the vicinity of the works or installations mentioned in paragraph 1.
   Nevertheless, installations erected for the sole purpose of defending the protected works or installations from attack are permissible and shall not themselves be made the object of attack, provided that they are not used in hostilities except for defensive actions necessary to respond to attacks against the protected works or installations and that their armament is limited to weapons capable only of repelling hostile action against the protected works or installations.
@@ -784,9 +786,9 @@ Without prejudice to the provisions of the Hague Convention for the Protection o
 - **(7.)** In order to facilitate the identification of the objects protected by this Article, the Parties to the conflict may mark them with a special sign consisting of a group of three bright orange circles placed on the same axis, as specified in Article 16 of Annex I to this Protocol.
   The absence of such marking in no way relieves any Party to the conflict of its obligations under this Article.
 
-### IV: Precautionary Measures
+### Chapter IV—Precautionary measures
 
-## Article 57: Precautions in attack
+### Article 57—Precautions in attack
 
 - **(1.)** In the conduct of military operations, constant care shall be taken to spare the civilian population, civilians and civilian objects.
 
@@ -796,7 +798,7 @@ Without prejudice to the provisions of the Hague Convention for the Protection o
 
     - **(i)** do everything feasible to verify that the objectives to be attacked are neither civilians nor civilian objects and are not subject to special protection but are military objectives within the meaning of paragraph 2 of Article 52 and that it is not prohibited by the provisions of this Protocol to attack them;
 
-    - **(ii)** take all feasible precautions in the choice of means and methods of attack with a view to avoiding, and in any event to minimising, incidental loss of civilian life, injury to civilians and damage to civilian objects;
+    - **(ii)** take all feasible precautions in the choice of means and methods of attack with a view to avoiding, and in any event to minimizing, incidental loss of civilian life, injury to civilians and damage to civilian objects;
 
     - **(iii)** refrain from deciding to launch any attack which may be expected to cause incidental loss of civilian life, injury to civilians, damage to civilian objects, or a combination thereof, which would be excessive in relation to the concrete and direct military advantage anticipated;
 
@@ -808,23 +810,23 @@ Without prejudice to the provisions of the Hague Convention for the Protection o
 
 - **(4.)** In the conduct of military operations at sea or in the air, each Party to the conflict shall, in conformity with its rights and duties under the rules of international law applicable in armed conflict, take all reasonable precautions to avoid losses of civilian lives and damage to civilian objects.
 
-- **(5.)** No provision of this Article may be construed as authorizing any attacks against the civilian population, civilians or civilian objects.
+- **(5)** No provision of this Article may be construed as authorizing any attacks against the civilian population, civilians or civilian objects.
 
-## Article 58: Precautions against the effects of attacks
+### Article 58—Precautions against the effects of attacks
 
 The Parties to the conflict shall, to the maximum extent feasible:
 
-- **(a)** without prejudice to Article 49, of the Fourth Convention, endeavour to remove the civilian population, individual civilians and civilian objects under their control from the vicinity of military objectives;
+- **(a)** without prejudice to Article 49 of the Fourth Convention, endeavour to remove the civilian population, individual civilians and civilian objects under their control from the vicinity of military objectives;
 
 - **(b)** avoid locating military objectives within or near densely populated areas;
 
 - **(c)** take the other necessary precautions to protect the civilian population, individual civilians and civilian objects under their control against the dangers resulting from military operations.
 
-### V: Localities and Zones Under Special Protection
+### Chapter V—Localities and zones under special protection
 
-## Article 59: Non-defended localities
+### Article 59—Non-defended localities
 
-- **(1.)** It is prohibited for the Parties to the conflict to attack, by an means whatsoever, non-defended localities.
+- **(1.)** It is prohibited for the Parties to the conflict to attack, by any means whatsoever, non-defended localities.
 
 - **(2.)** The appropriate authorities of a Party to the conflict may declare as a non-defended locality any inhabited place near or in a zone where armed forces are in contact which is open for occupation by an adverse Party.
   Such a locality shall fulfil the following conditions:
@@ -849,9 +851,9 @@ The Parties to the conflict shall, to the maximum extent feasible:
 - **(6.)** The Party which is in control of a locality governed by such an agreement shall mark it, so far as possible, by such signs as may be agreed upon with the other Party, which shall be displayed where they are clearly visible, especially on its perimeter and limits and on highways.
 
 - **(7.)** A locality loses it status as a non-defended locality when it ceases to fulfil the conditions laid down in paragraph 2 or in the agreement referred to in paragraph 5.
-  In such an eventually, the locality shall continue to enjoy the protection provided by the other provisions of this Protocol and the other rules of international law applicable in armed conflict.
+  In such an eventuality, the locality shall continue to enjoy the protection provided by the other provisions of this Protocol and the other rules of international law applicable in armed conflict.
 
-## Article 60: Demilitarized zones
+### Article 60—Demilitarized zones
 
 - **(1.)** It is prohibited for the Parties to the conflict to extend their military operations to zones on which they have conferred by agreement the status of demilitarized zone, if such extension is contrary to the terms of this agreement.
 
@@ -879,13 +881,13 @@ The Parties to the conflict shall, to the maximum extent feasible:
 - **(7.)** If one of the Parties to the conflict commits a material breach of the provisions of paragraphs 3 or 6, the other Party shall be released from its obligations under the agreement conferring upon the zone the status of demilitarized zone.
   In such an eventuality, the zone loses its status but shall continue to enjoy the protection provided by the other provisions of this Protocol and the other rules of international law applicable in armed conflict.
 
-### VI: Civil Defence
+### Chapter VI—Civil defence
 
-## Article 61: Definitions and scope
+### Article 61—Definitions and scope
 
 For the purposes of this Protocol:
 
-- **(a)** **civil defence** means the performance of some or all of the undermentioned humanitarian tasks intended to protect the civilian population against the dangers, and to help it to recover from the immediate effects, of hostilities or disasters and also to provide the conditions necessary for its survival.
+- **(a)** civil defence means the performance of some or all of the undermentioned humanitarian tasks intended to protect the civilian population against the dangers, and to help it to recover from the immediate effects, of hostilities or disasters and also to provide the conditions necessary for its survival.
   These tasks are:
 
   - **(i)** warning;
@@ -916,15 +918,15 @@ For the purposes of this Protocol:
 
   - **(xiv)** assistance in the preservation of objects essential for survival;
 
-  - **(xv)** complementary activities necessary to carry out any of the tasks mentioned above, including, but not limited to, planning and organization;
+  - **(xv)** complementary activities necessary to carry out any of the tasks mentioned above, including, but not limited to, planning and organisation;
 
-- **(b)** **civil defence organizations** means those establishments and other units which are organized or authorized by the competent authorities of a Party to the conflict to perform any of the tasks mentioned under sub-paragraph (a), and which are assigned and devoted exclusively to such tasks;
+- **(b)** civil defence organizations means those establishments and other units which are organized or authorized by the competent authorities of a Party to the conflict to perform any of the tasks mentioned under sub-paragraph (a), and which are assigned and devoted exclusively to such tasks;
 
-- **(c)** **personnel** of civil defence organizations means those persons assigned by a Party to the conflict exclusively to the performance of the tasks mentioned under sub-paragraph (a), including personnel assigned by the competent authority of that Party exclusively to the administration of these organizations;
+- **(c)** personnel of civil defence organizations means those persons assigned by a Party to the conflict exclusively to the performance of the tasks mentioned under sub-paragraph (a), including personnel assigned by the competent authority of that Party exclusively to the administration of these organizations;
 
-- **(d)** **matériel** of civil defence organizations means equipment, supplies and transports used by these organizations for the performance of the tasks mentioned under sub-paragraph (a).
+- **(d)** *matériel* of civil defence organizations means equipment, supplies and transports used by these organizations for the performance of the tasks mentioned under sub-paragraph (a).
 
-## Article 62: General protection
+### Article 62—General protection
 
 - **(1.)** Civilian civil defence organizations and their personnel shall be respected and protected, subject to the provisions of this Protocol, particularly the provisions of this Section.
   They shall be entitled to perform their civil defence tasks except in case of imperative military necessity.
@@ -934,7 +936,7 @@ For the purposes of this Protocol:
 - **(3.)** Buildings and *matériel* used for civil defence purposes and shelters provided for the civilian population are covered by Article 52.
   Objects used for civil defence purposes may not be destroyed or diverted from their proper use except by the Party to which they belong.
 
-## Article 63: Civil defence in occupied territories
+### Article 63—Civil defence in occupied territories
 
 - **(1.)** In occupied territories, civilian civil defence organizations shall receive from the authorities the facilities necessary for the performance of their tasks.
   In no circumstances shall their personnel be compelled to perform activities which would interfere with the proper performance of these tasks.
@@ -955,7 +957,7 @@ For the purposes of this Protocol:
 
 - **(6.)** The Occupying Power shall neither divert nor requisition shelters provided for the use of the civilian population or needed by such population.
 
-## Article 64: Civilian civil defence organizations of neutral or other States not Parties to the conflict and international co-ordinating organizations
+### Article 64—Civilian civil defence organizations of neutral or other States not Parties to the conflict and international co-ordinating organizations
 
 - **(1.)** Articles 62, 63, 65 and 66 shall also apply to the personnel and *matériel* of civilian civil defence organizations of neutral or other States not Parties to the conflict which perform civil defence tasks mentioned in Article 61 in the territory of a Party to the conflict, with the consent and under the control of that Party.
   Notification of such assistance shall be given as soon as possible to any adverse Party concerned.
@@ -967,7 +969,7 @@ For the purposes of this Protocol:
 
 - **(3.)** In occupied territories, the Occupying Power may only exclude or restrict the activities of civilian civil defence organizations of neutral or other States not Parties to the conflict and of international co-ordinating organizations if it can ensure the adequate performance of civil defence tasks from its own resources or those of the occupied territory.
 
-## Article 65: Cessation of protection
+### Article 65—Cessation of protection
 
 - **(1.)** The protection to which civilian civil defence organizations, their personnel, buildings, shelters and *matériel* are entitled shall not cease unless they commit or are used to commit, outside their proper tasks, acts harmful to the enemy.
   Protection may, however, cease only after a warning has been given setting, whenever appropriate, a reasonable time-limit, and after such warning has remained unheeded.
@@ -982,11 +984,11 @@ For the purposes of this Protocol:
 
 - **(3.)** It shall also not be considered as an act harmful to the enemy that civilian civil defence personnel bear light individual weapons for the purpose of maintaining order or for self-defence.
   However, in areas where land fighting is taking place or is likely to take place, the Parties to the conflict shall undertake the appropriate measures to limit these weapons to handguns, such as pistols or revolvers, in order to assist in distinguishing between civil defence personnel and combatants.
-  Although civil defence personnel bear other light individual weapons in such areas, they shall nevertheless be respected and protected as soon as they have been recognised as such.
+  Although civil defence personnel bear other light individual weapons in such areas, they shall nevertheless be respected and protected as soon as they have been recognized as such.
 
 - **(4.)** The formation of civilian civil defence organizations along military lines, and compulsory service in them, shall also not deprive them of the protection conferred by this Chapter.
 
-## Article 66: Identification
+### Article 66—Identification
 
 - **(1.)** Each Party to the conflict shall endeavour to ensure that its civil defence organizations, their personnel, buildings and *matériel*, are identifiable while they are exclusively devoted to the performance of civil defence tasks.
   Shelters provided for the civilian population should be similarly identifiable.
@@ -1001,13 +1003,13 @@ For the purposes of this Protocol:
 
 - **(6.)** The application of the provisions of paragraphs 1 to 4 is governed by Chapter V of Annex I to this Protocol.
 
-- **(7.)** In time of peace, the sign described in paragraph 4 may, with the consent of the competent national authorities, be use for civil defence identification purposes.
+- **(7.)** In time of peace, the sign described in paragraph 4 may, with the consent of the competent national authorities, be used for civil defence identification purposes.
 
 - **(8.)** The High Contracting Parties and the Parties to the conflict shall take the measures necessary to supervise the display of the international distinctive sign of civil defence and to prevent and repress any misuse thereof.
 
 - **(9.)** The identification of civil defence medical and religious personnel, medical units and medical transports is also governed by Article 18.
 
-## Article 67: Members of the armed forces and military units assigned to civil defence organizations
+### Article 67—Members of the armed forces and military units assigned to civil defence organizations
 
 - **(1.)** Members of the armed forces and military units assigned to civil defence organizations shall be respected and protected, provided that:
 
@@ -1035,21 +1037,21 @@ For the purposes of this Protocol:
 - **(4.)** The *matériel* and buildings of military units permanently assigned to civil defence organizations and exclusively devoted to the performance of civil defence tasks shall, if they fall into the hands of an adverse Party, remain subject to the laws of war.
   They may not be diverted from their civil defence purpose so long as they are required for the performance of civil defence tasks, except in case of imperative military necessity, unless previous arrangements have been made for adequate provision for the needs of the civilian population.
 
-### Section II: Relief in Favour of the Civilian Population
+### Section II: Relief in favour of the civilian population
 
-## Article 68: Field of application
+### Article 68—Field of application
 
 The provisions of this Section apply to the civilian population as defined in this Protocol and are supplementary to Articles 23, 55, 59, 60, 61 and 62 and other relevant provisions of the Fourth Convention.
 
-## Article 69: Basic needs in occupied territories
+### Article 69—Basic needs in occupied territories
 
 - **(1.)** In addition to the duties specified in Article 55 of the Fourth Convention concerning food and medical supplies, the Occupying Power shall, to the fullest extent of the means available to it and without any adverse distinction, also ensure the provision of clothing, bedding, means of shelter, other supplies essential to the survival of the civilian population of the occupied territory and objects necessary for religious worship.
 
 - **(2.)** Relief actions for the benefit of the civilian population of occupied territories are governed by Articles 59, 60, 61, 62, 108, 109, 110 and 111, of the Fourth Convention, and by Article 71 of this Protocol, and shall be implemented without delay.
 
-## Article 70: Relief actions
+### Article 70—Relief actions
 
-- **(1.)** If the civilian population of any territory under the control of a Party to the conflict, other than occupied territory, is not adequately provide with the supplies mentioned in Article 69, relief actions which are humanitarian and impartial in character and conducted without any adverse distinction shall be undertaken, subject to the agreement of the Parties concerned in such relief actions.
+- **(1.)** If the civilian population of any territory under the control of a Party to the conflict, other than occupied territory, is not adequately provided with the supplies mentioned in Article 69, relief actions which are humanitarian and impartial in character and conducted without any adverse distinction shall be undertaken, subject to the agreement of the Parties concerned in such relief actions.
   Offers of such relief shall not be regarded as interference in the armed conflict or as unfriendly acts.
   In the distribution of relief consignments, priority shall be given to those persons, such as children, expectant mothers, maternity cases and nursing mothers, who, under the Fourth Convention or under this Protocol, are to be accorded privileged treatment or special protection.
 
@@ -1067,7 +1069,7 @@ The provisions of this Section apply to the civilian population as defined in th
 
 - **(5.)** The Parties to the conflict and each High Contracting Party concerned shall encourage and facilitate effective international co-ordination of the relief actions referred to in paragraph 1.
 
-## Article 71: Personnel participating in relief actions
+### Article 71—Personnel participating in relief actions
 
 - **(1.)** Where necessary, relief personnel may form part of the assistance provided in any relief action, in particular for the transportation and distribution of relief consignments; the participation of such personnel shall be subject to the approval of the Party in whose territory they will carry out their duties.
 
@@ -1080,23 +1082,23 @@ The provisions of this Section apply to the civilian population as defined in th
   In particular they shall take account of the security requirements of the Party in whose territory they are carrying out their duties.
   The mission of any of the personnel who do not respect these conditions may be terminated.
 
-### Section III: Treatment of Persons in the Power of A Party to the Conflict
+### Section III: Treatment of persons in the power of a party to the conflict
 
-### I: Field of Application and Protection of Persons and Objects
+### Chapter I—Field of application and protection of persons and objects
 
-## Article 72: Field of application
+### Article 72—Field of application
 
 The provisions of this Section are additional to the rules concerning humanitarian protection of civilians and civilian objects in the power of a Party to the conflict contained in the Fourth Convention, particularly Parts I and III thereof, as well as to other applicable rules of international law relating to the protection of fundamental human rights during international armed conflict.
 
-## Article 73: Refugees and stateless persons
+### Article 73—Refugees and stateless persons
 
 Persons who, before the beginning of hostilities, were considered as stateless persons or refugees under the relevant international instruments accepted by the Parties concerned or under the national legislation of the State of refuge or State of residence shall be protected persons within the meaning of Parts I and III of the Fourth Convention, in all circumstances and without any adverse distinction.
 
-## Article 74: Reunion of dispersed families
+### Article 74—Reunion of dispersed families
 
 The High Contracting Parties and the Parties to the conflict shall facilitate in every possible way the reunion of families dispersed as a result of armed conflicts and shall encourage in particular the work of the humanitarian organizations engaged in this task in accordance with the provisions of the Conventions and of this Protocol and in conformity with their respective security regulations.
 
-## Article 75: Fundamental guarantees
+### Article 75—Fundamental guarantees
 
 - **(1.)** In so far as they are affected by a situation referred to in Article 1 of this Protocol, persons who are in the power of a Party to the conflict and who do not benefit from more favourable treatment under the Conventions or under this Protocol shall be treated humanely in all circumstances and shall enjoy, as a minimum, the protection provided by this Article without any adverse distinction based upon race, colour, sex, language, religion or belief, political or other opinion, national or social origin, wealth, birth or other status, or on any other similar criteria.
   Each Party shall respect the person, honour, convictions and religious practices of all such persons.
@@ -1140,7 +1142,7 @@ The High Contracting Parties and the Parties to the conflict shall facilitate in
 
   - **(g)** anyone charged with an offence shall have the right to examine, or have examined, the witnesses against him and to obtain the attendance and examination of witnesses on his behalf under the same conditions as witnesses against him;
 
-  - **(h)** no one shall be prosecuted or punished by the same Party for an offence in respect of which a final judgement acquitting or convicting that person has been previously pronounced under the same law and,judicial procedure;
+  - **(h)** no one shall be prosecuted or punished by the same Party for an offence in respect of which a final judgement acquitting or convicting that person has been previously pronounced under the same law and judicial procedure;
 
   - **(i)** anyone prosecuted for an offence shall have the right to have the judgement pronounced publicly; and
 
@@ -1150,7 +1152,7 @@ The High Contracting Parties and the Parties to the conflict shall facilitate in
   They shall be under the immediate supervision of women.
   Nevertheless, in cases where families are detained or interned, they shall, whenever possible, be held in the same place and accommodated as family units.
 
-- **(6.)** Persons who are arrested, detained or interned for reasons relating to the armed conflict shall enjoy the protection provided by this Article until their final release, repatriation or re-establishment, even after the end of the armed conflict.
+- **(6.)** Persons who are arrested, detained or interned for reasons related to the armed conflict shall enjoy the protection provided by this Article until their final release, repatriation or re-establishment, even after the end of the armed conflict.
 
 - **(7.)** In order to avoid any doubt concerning the prosecution and trial of persons accused of war crimes or crimes against humanity, the following principles shall apply:
 
@@ -1160,9 +1162,9 @@ The High Contracting Parties and the Parties to the conflict shall facilitate in
 
 - **(8.)** No provision of this Article may be construed as limiting or infringing any other more favourable provision granting greater protection, under any applicable rules of international law, to persons covered by paragraph 1.
 
-### II: Measures in Favour of Women and Children
+### Chapter II—Measures in favour of women and children
 
-## Article 76: Protection of women
+### Article 76—Protection of women
 
 - **(1.)** Women shall be the object of special respect and shall be protected in particular against rape, forced prostitution and any other form of indecent assault.
 
@@ -1171,7 +1173,7 @@ The High Contracting Parties and the Parties to the conflict shall facilitate in
 - **(3.)** To the maximum extent feasible, the Parties to the conflict shall endeavour to avoid the pronouncement of the death penalty on pregnant women or mothers having dependent infants, for an offence related to the armed conflict.
   The death penalty for such offences shall not be executed on such women.
 
-## Article 77: Protection of children
+### Article 77—Protection of children
 
 - **(1.)** Children shall be the object of special respect and shall be protected against any form of indecent assault.
   The Parties to the conflict shall provide them with the care and aid they require, whether because of their age or for any other reason.
@@ -1185,9 +1187,9 @@ The High Contracting Parties and the Parties to the conflict shall facilitate in
 
 - **(5.)** The death penalty for an offence related to the armed conflict shall not be executed on persons who had not attained the age of eighteen years at the time the offence was committed.
 
-## Article 78: Evacuation of children
+### Article 78—Evacuation of children
 
-- **(1.)** No Party to the conflict shall arrange for the evacuation of children, other then its own nationals, to a foreign country except for a temporary evacuation where compelling reasons of the health or medical treatment of the children or, except in occupied territory, their safety, so require.
+- **(1.)** No Party to the conflict shall arrange for the evacuation of children, other than its own nationals, to a foreign country except for a temporary evacuation where compelling reasons of the health or medical treatment of the children or, except in occupied territory, their safety, so require.
   Where the parents or legal guardians can be found, their written consent to such evacuation is required.
   If these persons cannot be found, the written consent to such evacuation of the persons who by law or custom are primarily responsible for the care of the children is required.
   Any such evacuation shall be supervised by the Protecting Power in agreement with the Parties concerned, namely, the Party arranging for the evacuation, the Party receiving the children and any Parties whose nationals are being evacuated.
@@ -1212,7 +1214,7 @@ The High Contracting Parties and the Parties to the conflict shall facilitate in
 
   - **(g)** the child's next-of-kin;
 
-  - **(h)** the child's nationally;
+  - **(h)** the child's nationality;
 
   - **(i)** the child's native language, and any other languages he speaks;
 
@@ -1236,9 +1238,9 @@ The High Contracting Parties and the Parties to the conflict shall facilitate in
 
   - **(s)** should the child die before his return, the date, place and circumstances of death and place of interment.
 
-### III: Journalists
+### Chapter III—Journalists
 
-## Article 79: Measures for protection for journalists
+### Article 79—Measures of protection for journalists
 
 - **(1.)** Journalists engaged in dangerous professional missions in areas of armed conflict shall be considered as civilians within the meaning of Article 50, paragraph 1.
 
@@ -1247,43 +1249,43 @@ The High Contracting Parties and the Parties to the conflict shall facilitate in
 - **(3.)** They may obtain an identity card similar to the model in Annex II of this Protocol.
   This card, which shall be issued by the government of the State of which the journalist is a national or in whose territory he resides or in which the news medium employing him is located, shall attest to his status as a journalist.
 
-### V: Execution of the Conventions and of this Protocol
+### Part V: Execution of the Conventions and of this Protocol
 
-### Section 1: General Provisions
+### Section 1: General provisions
 
-## Article 80: Measures for execution
+### Article 80—Measures for execution
 
 - **(1.)** The High Contracting Parties and the Parties to the conflict shall without delay take all necessary measures for the execution of their obligations under the Conventions and this Protocol.
 
 - **(2.)** The High Contracting Parties and the Parties to the conflict shall give orders and instructions to ensure observance of the Conventions and this Protocol, and shall supervise their execution.
 
-## Article 81: Activities of the Red Cross and other humanitarian organizations
+### Article 81—Activities of the Red Cross and other humanitarian organizations
 
 - **(1.)** The Parties to the conflict shall grant to the International Committee of the Red Cross all facilities within their power so as to enable it to carry out the humanitarian functions assigned to it by the Conventions and this Protocol in order to ensure protection and assistance to the victims of conflicts; the International Committee of the Red Cross may also carry out any other humanitarian activities in favour of these victims, subject to the consent of the Parties to the conflict concerned.
 
 - **(2.)** The Parties to the conflict shall grant to their respective Red Cross (Red Crescent, Red Lion and Sun) organizations the facilities necessary for carrying out their humanitarian activities in favour of the victims of the conflict, in accordance with the provisions of the Conventions and this Protocol and the fundamental principles of the Red Cross as formulated by the International Conferences of the Red Cross.
 
-- **(3.)** The High Contracting Parties and the Parties to the conflict shall facilitate in every possible way the assistance with Red Cross (Red Crescent, Red Lion and Sun) organizations and the League of Red Cross Societies extend to the victims of conflicts in accordance with the provisions of the Conventions and this Protocol and with the fundamental principles of the Red Cross as formulated by the International Conferences of the Red Cross.
+- **(3.)** The High Contracting Parties and the Parties to the conflict shall facilitate in every possible way the assistance which Red Cross (Red Crescent, Red Lion and Sun) organizations and the League of Red Cross Societies extend to the victims of conflicts in accordance with the provisions of the Conventions and this Protocol and with the fundamental principles of the Red Cross as formulated by the International Conferences of the Red Cross.
 
 - **(4.)** The High Contracting Parties and the Parties to the conflict shall, as far as possible, make facilities similar to those mentioned in paragraphs 2 and 3 available to the other humanitarian organizations referred to in the Conventions and this Protocol which are duly authorized by the respective Parties to the conflict and which perform their humanitarian activities in accordance with the provisions of the Conventions and this Protocol.
 
-## Article 82: Legal advisers in armed forces
+### Article 82—Legal advisers in armed forces
 
 The High Contracting Parties at all times, and the Parties to the conflict in time of armed conflict, shall ensure that legal advisers are available, when necessary, to advise military commanders at the appropriate level on the application of the Conventions and this Protocol and on the appropriate instruction to be given to the armed forces on this subject.
 
-## Article 83: Dissemination
+### Article 83—Dissemination
 
 - **(1.)** The High Contracting Parties undertake, in time of peace as in time of armed conflict, to disseminate the Conventions and this Protocol as widely as possible in their respective countries and, in particular, to include the study thereof in their programmes of military instruction and to encourage the study thereof by the civilian population, so that those instruments may become known to the armed forces and to the civilian population.
 
 - **(2.)** Any military or civilian authorities who, in time of armed conflict, assume responsibilities in respect of the application of the Conventions and this Protocol shall be fully acquainted with the text thereof.
 
-## Article 84: Rules of application
+### Article 84—Rules of application
 
 The High Contracting Parties shall communicate to one another, as soon as possible, through the depositary and, as appropriate, through the Protecting Powers, their official translations of this Protocol, as well as the laws and regulations which they may adopt to ensure its application.
 
-### Section II: Repression of Breaches of the Conventions and of this Protocol
+### Section II: Repression of breaches of the Conventions and of this Protocol
 
-## Article 85: Repression of breaches of this Protocol
+### Article 85—Repression of breaches of this Protocol
 
 - **(1.)** The provisions of the Conventions relating to the repression of breaches and grave breaches, supplemented by this Section, shall apply to the repression of breaches and grave breaches of this Protocol.
 
@@ -1293,21 +1295,21 @@ The High Contracting Parties shall communicate to one another, as soon as possib
 
   - **(a)** making the civilian population or individual civilians the object of attack;
 
-  - **(b)** launching an indiscriminate attack affecting the civilian population or civilian objects in the knowledge that such attack will cause excessive loss of life, injury to civilians or damage to civilian objects, as defined in Article 57, paragraph 2(a)(iii);
+  - **(b)** launching an indiscriminate attack affecting the civilian population or civilian objects in the knowledge that such attack will cause excessive loss of life, injury to civilians or damage to civilian objects, as defined in Article 57, paragraph 2(a)﻿(iii);
 
-  - **(c)** launching an attack against works or installations containing dangerous forces in the knowledge that such attack will cause excessive loss of life, injury to civilians or damage to civilian objects, as defined in Article 57, paragraph 2(a)(iii);
+  - **(c)** launching an attack against works or installations containing dangerous forces in the knowledge that such attack will cause excessive loss of life, injury to civilians or damage to civilian objects, as defined in Article 57, paragraph 2(a)﻿(iii);
 
   - **(d)** making non-defended localities and demilitarized zones the object of attack;
 
   - **(e)** making a person the object of attack in the knowledge that he is *hors de combat*;
 
-  - **(f)** the perfidious use, in violation of Article 37, of the distinctive emblem of the red cross, red crescent or red lion and sun of other protective signs recognized by the Conventions or this Protocol.
+  - **(f)** the perfidious use, in violation of Article 37, of the distinctive emblem of the red cross, red crescent or red lion and sun or of other protective signs recognized by the Conventions or this Protocol.
 
 - **(4.)** In addition to the grave breaches defined in the preceding paragraphs and in the Conventions, the following shall be regarded as grave breaches of this Protocol, when committed wilfully and in violation of the Conventions or the Protocol:
 
   - **(a)** the transfer by the Occupying Power of parts of its own civilian population into the territory it occupies, or the deportation or transfer of all or parts of the population of the occupied territory within or outside this territory, in violation of Article 49 of the Fourth Convention;
 
-  - **(b)** unjustifiable delay in repatriation of prisoners of war or civilians;
+  - **(b)** unjustifiable delay in the repatriation of prisoners of war or civilians;
 
   - **(c)** practices of *apartheid* and other inhuman and degrading practices involving outrages upon personal dignity, based on racial discrimination;
 
@@ -1317,21 +1319,21 @@ The High Contracting Parties shall communicate to one another, as soon as possib
 
 - **(5.)** Without prejudice to the application of the Conventions and of this Protocol, grave breaches of these instruments shall be regarded as war crimes.
 
-## Article 86: Failure to act
+### Article 86—Failure to act
 
 - **(1.)** The High Contracting Parties and the Parties to the conflict shall repress grave breaches, and take measures necessary to suppress all other breaches, of the Conventions or of this Protocol which result from a failure to act when under a duty to do so.
 
-- **(2.)** The fact that a breach of the Conventions or of this Protocol was committed by a subordinate does not absolve his superiors from penal or disciplinary responsibility, as the case may be, if they knew, or had information which should have enabled them to conclude in the circumstances at that time, that he was committing or was going to commit such a breach and if they did not take all feasible measures within their power to prevent or repress the breach.
+- **(2.)** The fact that a breach of the Conventions or of this Protocol was committed by a subordinate does not absolve his superiors from penal or disciplinary responsibility, as the case may be, if they knew, or had information which should have enabled them to conclude in the circumstances at the time, that he was committing or was going to commit such a breach and if they did not take all feasible measures within their power to prevent or repress the breach.
 
-## Article 87: Duty of commanders
+### Article 87—Duty of commanders
 
 - **(1.)** The High Contracting Parties and the Parties to the conflict shall require military commanders, with respect to members of the armed forces under their command and other persons under their control, to prevent and, where necessary, to suppress and to report to competent authorities breaches of the Conventions and of this Protocol.
 
 - **(2.)** In order to prevent and suppress breaches, High Contracting Parties and Parties to the conflict shall require that, commensurate with their level of responsibility, commanders ensure that members of the armed forces under their command are aware of their obligations under the Conventions and this Protocol.
 
-- **(3.)** The High Contracting Parties and Parties to the conflict shall require any commander who is aware that subordinates or other persons under his control are going to commit or have committed a breach of the Conventions or of this Protocol, to initiate such steps as necessary to prevent such violations of the Conventions or this Protocol, and, where appropriate, to initiate disciplinary or penal action against violators thereof.
+- **(3.)** The High Contracting Parties and Parties to the conflict shall require any commander who is aware that subordinates or other persons under his control are going to commit or have committed a breach of the Conventions or of this Protocol, to initiate such steps as are necessary to prevent such violations of the Conventions or this Protocol, and, where appropriate, to initiate disciplinary or penal action against violators thereof.
 
-## Article 88: Mutual assistance in criminal matters
+### Article 88—Mutual assistance in criminal matters
 
 - **(1.)** The High Contracting Parties shall afford one another the greatest measure of assistance in connection with criminal proceedings brought in respect of grave breaches of the Conventions or of this Protocol.
 
@@ -1341,70 +1343,44 @@ The High Contracting Parties shall communicate to one another, as soon as possib
 - **(3.)** The law of the High Contracting Party requested shall apply in all cases.
   The provisions of the preceding paragraphs shall not, however, affect the obligations arising from the provisions of any other treaty of a bilateral or multilateral nature which governs or will govern the whole or part of the subject of mutual assistance in criminal matters.
 
-## Article 89: Co-operation
+### Article 89—Co-operation
 
 In situations of serious violations of the Conventions or of this Protocol, the High Contracting Parties undertake to act, jointly or individually, in co-operation with the United Nations and in conformity with the United Nations Charter.
 
-## Article 90: International Fact-Finding Commission
+### Article 90—International Fact-Finding Commission
 
-- **(1.)**
+| 1. | (a) | An International Fact-Finding Commission (hereinafter referred to as the Commission) consisting of fifteen members of high moral standing and acknowledged impartiality shall be established. |
+| --- | --- | --- |
+|  | (b) | When not less than twenty High Contracting Parties have agreed to accept the competence of the Commission pursuant to paragraph 2, the depositary shall then, and at intervals of five years thereafter, convene a meeting of representatives of those High Contracting Parties for the purpose of electing the members of the Commission. At the meeting, the representatives shall elect the members of the Commission by secret ballot from a list of persons to which each of those High Contracting Parties may nominate one person. |
+|  | (c) | The members of the Commission shall serve in their personal capacity and shall hold office until the election of new members at the ensuing meeting. |
+|  | (d) | At the election, the High Contracting Parties shall ensure that the persons to be elected to the Commission individually possess the qualifications required and that, in the Commission as a whole, equitable geographical representation is assured. |
+|  | (e) | In the case of a casual vacancy, the Commission itself shall fill the vacancy, having due regard to the provisions of the preceding sub-paragraphs. |
+|  | (f) | The depositary shall make available to the Commission the necessary administrative facilities for the performance of its functions. |
 
-  - **(a)** An International Fact-Finding Commission (hereinafter referred to as *the Commission*) consisting of fifteen members of high moral standing and acknowledged impartiality shall be established.
+| 2. | (a) | The High Contracting Parties may at the time of signing, ratifying or acceding to the Protocol, or at any other subsequent time, declare that they recognize *ipso facto* and without special agreement, in relation to any other High Contracting Party accepting the same obligation, the competence of the Commission to enquire into allegations by such other Party, as authorized by this Article. |  |
+| --- | --- | --- | --- |
+|  | (b) | The declarations referred to above shall be deposited with the depositary, which shall transmit copies thereof to the High Contracting Parties. |  |
+|  | (c) | The Commission shall be competent to: |  |
+|  |  | (i) | enquire into any facts alleged to be a grave breach as defined in the Conventions and this Protocol or other serious violation of the Conventions or of this Protocol; |
+|  |  | (ii) | facilitate, through its good offices, the restoration of an attitude of respect for the Conventions and this Protocol. |
+|  | (d) | In other situations, the Commission shall institute an enquiry at the request of a Party to the conflict only with the consent of the other Party or Parties concerned. |  |
+|  | (e) | Subject to the foregoing provisions of this paragraph, the provisions of Article 52 of the First Convention, Article 53 of the Second Convention, Article 132 of the Third Convention and Article 149 of the Fourth Convention shall continue to apply to any alleged violation of the Conventions and shall extend to any alleged violation of this Protocol. |  |
 
-  - **(b)** When not less than twenty High Contracting Parties have agreed to accept the competence of the Commission pursuant to paragraph 2, the depositary shall then, and at intervals of five years thereafter, convene a meeting of representatives of those High Contracting Parties for the purpose of electing the members of the Commission.
-    At the meeting, the representatives shall elect the members of the Commission by secret ballot from a list of persons to which each of those High Contracting Parties may nominate one person.
+| 3. | (a) | Unless otherwise agreed by the Parties concerned, all enquiries shall be undertaken by a Chamber consisting of seven members appointed as follows: |  |
+| --- | --- | --- | --- |
+|  |  | (i) | five members of the Commission, not nationals of any Party to the conflict, appointed by the President of the Commission on the basis of equitable representation of the geographical areas, after consultation with the Parties to the conflict; |
+|  |  | (ii) | two *ad hoc* members, not nationals of any Party to the conflict, one to be appointed by each side. |
+|  | (b) | Upon receipt of the request for an enquiry, the President of the Commission shall specify an appropriate time limit for setting up a Chamber. If any *ad hoc* member has not been appointed within the time limit, the President shall immediately appoint such additional member or members of the Commission as may be necessary to complete the membership of the Chamber. |  |
 
-  - **(c)** The members of the Commission shall serve in their personal capacity and shall hold office until the election of new members at the ensuing meeting.
+| 4. | (a) | The Chamber set up under paragraph 3 to undertake an enquiry shall invite the Parties to the conflict to assist it and to present evidence. The Chamber may also seek such other evidence as it deems appropriate and may carry out an investigation of the situation *in loco*. |
+| --- | --- | --- |
+|  | (b) | All evidence shall be fully disclosed to the Parties, which shall have the right to comment on it to the Commission. |
+|  | (c) | Each Party shall have the right to challenge such evidence. |
 
-  - **(d)** At the election, the High Contracting Parties, shall ensure that the persons to be elected to the Commission individually possess the qualifications required and that, in the Commission as a whole, equitable geographical representation is assured.
-
-  - **(e)** In the case of a casual vacancy, the Commission itself shall fill the vacancy, having due regard to the provisions of the preceding sub-paragraphs.
-
-  - **(f)** The depositary shall make available to the Commission the necessary administrative facilities for the performance of its functions.
-
-- **(2.)**
-
-  - **(a)** The High Contracting Parties may at the time of signing, ratifying or acceding to the Protocol, or at any other subsequent time, declare that they recognize *ipso facto* and without special agreement, in relation to any other High Contracting Party accepting the same obligation, the competence of the Commission to enquire into allegations by such other Party, as authorized by this Article.
-
-  - **(b)** The declarations referred to above shall be deposited with the depositary, which shall transmit copies thereof to the High Contracting Parties.
-
-  - **(c)** The Commission shall be competent to:
-
-    - **(i)** enquire into any facts alleged to be a grave breach as defined in the Conventions and this Protocol or other serious violation of the Conventions or of this Protocol;
-
-    - **(ii)** facilitate, through its good offices, the restoration of an attitude of respect for the Conventions and this Protocol.
-
-  - **(d)** In other situations, the Commission shall institute an enquiry at the request of a Party to the conflict only with the consent of the other Party or Parties concerned.
-
-  - **(e)** Subject to the foregoing provisions of this paragraph, the provisions of Article 52 of the First Convention, Article 53 of the Second Convention, Article 132 of the Third Convention and Article 149 of the Fourth Convention shall continue to apply to any alleged violation of the Conventions and shall extend to any alleged violation of this Protocol.
-
-- **(3.)**
-
-  - **(a)** Unless otherwise agreed by the Parties concerned, all enquiries shall be undertaken by a Chamber consisting of seven members appointed as follows:-
-
-    - **(i)** five members of the Commission, not nationals of any Party to the conflict, appointed by the President of the Commission on the basis of equitable representation of the geographical areas, after consultation with the Parties to the conflict;
-
-    - **(ii)** two *ad hoc* members, not nationals of any Party to the conflict, one to be appointed by each side.
-
-  - **(b)** Upon receipt of the request for an enquiry, the President of the Commission shall specify an appropriate time limit for setting up a Chamber.
-    If any *ad hoc* member has not been appointed within the time limit, the President shall immediately appoint such additional member or members of the Commission as may be necessary to complete the membership of the Chamber.
-
-- **(4.)**
-
-  - **(a)** The Chamber set up under paragraph 3 to undertake an enquiry shall invite the Parties to the conflict to assist it and to present evidence.
-    The Chamber may also seek such other evidence as it deems appropriate and may carry out an investigation of the situation *in loco*.
-
-  - **(b)** All evidence shall be fully disclosed to the Parties, which shall have the right to comment on it to the Commission.
-
-  - **(c)** Each Party shall have the right to challenge such evidence.
-
-- **(5.)**
-
-  - **(a)** The Commission shall submit to the Parties a report on the findings of fact of the Chamber, with such recommendations as it may deem appropriate.
-
-  - **(b)** If the Chamber is unable to secure sufficient evidence for factual and impartial findings, the Commission shall state the reasons for that inability.
-
-  - **(c)** The Commission shall not report its findings publicly, unless all the Parties to the conflict have requested the Commission to do so.
+| 5. | (a) | The Commission shall submit to the Parties a report on the findings of fact of the Chamber, with such recommendations as it may deem appropriate. |
+| --- | --- | --- |
+|  | (b) | If the Chamber is unable to secure sufficient evidence for factual and impartial findings, the Commission shall state the reasons for that inability. |
+|  | (c) | The Commission shall not report its findings publicly, unless all the Parties to the conflict have requested the Commission to do so. |
 
 - **(6.)** The Commission shall establish its own rules, including rules for the presidency of the Commission and the presidency of the Chamber.
   Those rules shall ensure that the functions of the President of the Commission are exercised at all times and that, in the case of an enquiry, they are exercised by a person who is not a national of a Party to the conflict.
@@ -1413,34 +1389,34 @@ In situations of serious violations of the Conventions or of this Protocol, the 
   The Party or Parties to the conflict requesting an enquiry shall advance the necessary funds for expenses incurred by a Chamber and shall be reimbursed by the Party or Parties against which the allegations are made to the extent of fifty percent of the costs of the Chamber.
   Where there are counter-allegations before the Chamber each side shall advance fifty percent of the necessary funds.
 
-## Article 91: Responsibility
+### Article 91—Responsibility
 
 A Party to the conflict which violates the provisions of the Conventions or of this Protocol shall, if the case demands, be liable to pay compensation.
 It shall be responsible for all acts committed by persons forming part of its armed forces.
 
-### VI: Final Provisions
+### Part VI: Final provisions
 
-## Article 92: Signature
+### Article 92—Signature
 
 This Protocol shall be open for signature by the Parties to the Conventions six months after the signing of the Final Act and will remain open for a period of twelve months.
 
-## Article 93: Ratification
+### Article 93—Ratification
 
 This Protocol shall be ratified as soon as possible.
 The instruments of ratification shall be deposited with the Swiss Federal Council, depositary of the Conventions.
 
-## Article 94: Accession
+### Article 94—Accession
 
-This Protocol shall be open for accession by an Party to the Conventions which has not signed it.
+This Protocol shall be open for accession by any Party to the Conventions which has not signed it.
 The instruments of accession shall be deposited with the depositary.
 
-## Article 95: Entry into force
+### Article 95—Entry into force
 
 - **(1.)** This Protocol shall enter into force six months after two instruments of ratification or accession have been deposited.
 
 - **(2.)** For each Party to the Conventions thereafter ratifying or acceding to this Protocol, it shall enter into force six months after the deposit by such Party of its instrument of ratification or accession.
 
-## Article 96: Treaty relations upon entry into force of this Protocol
+### Article 96—Treaty relations upon entry into force of this Protocol
 
 - **(1.)** When the Parties to the Conventions are also Parties to this Protocol, the Conventions shall apply as supplemented by this Protocol.
 
@@ -1456,14 +1432,14 @@ The instruments of accession shall be deposited with the depositary.
 
   - **(c)** the Conventions and this Protocol are equally binding upon all parties to the conflict.
 
-## Article 97: Amendment
+### Article 97—Amendment
 
 - **(1.)** Any High Contracting Party may propose amendments to this Protocol.
   The text of any proposed amendment shall be communicated to the depositary, which shall decide, after consultation with all the High Contracting Parties and the International Committee of the Red Cross, whether a conference should be convened to consider the proposed amendment.
 
 - **(2.)** The depositary shall invite to that conference all the High Contracting Parties as well as the Parties to the Conventions, whether or not they are signatories of this Protocol.
 
-## Article 98: Revision of Annex I
+### Article 98—Revision of Annex I
 
 - **(1.)** Not later than four years after the entry into force of this Protocol and thereafter at intervals of not less than four years, the International Committee of the Red Cross shall consult the High Contracting Parties concerning Annex I to this Protocol and, if it considers it necessary, may propose a meeting of technical experts to review Annex I and to propose such amendments to it as may appear to be desirable.
   Unless, within six months of the communication of a proposal for such a meeting to the High Contracting Parties, one-third of them object, the International Committee of the Red Cross shall convene the meeting, inviting also observers of appropriate international organizations.
@@ -1481,7 +1457,7 @@ The instruments of accession shall be deposited with the depositary.
 
 - **(6.)** The depositary shall notify the High Contracting Parties and the Parties to the Conventions of the entry into force of any amendment, of the Parties bound thereby, of the date of its entry into force in relation to each Party, of declarations of non-acceptance made in accordance with paragraph 4, and of withdrawals of such declarations.
 
-## Article 99: Denunciation
+### Article 99—Denunciation
 
 - **(1.)** In case a High Contracting Party should denounce this Protocol, the denunciation shall only take effect one year after receipt of the instrument of denunciation.
   If, however, on the expiry of that year the denouncing Party is engaged in one of the situations referred to in Article 1, the denunciation shall not take effect before the end of the armed conflict or occupation and not, in any case, before operations connected with the final release, repatriation or re-establishment of the persons protected by the Conventions or this Protocol have been terminated.
@@ -1492,7 +1468,7 @@ The instruments of accession shall be deposited with the depositary.
 
 - **(4.)** Any denunciation under paragraph 1 shall not affect the obligations already incurred, by reason of the armed conflict, under this Protocol by such denouncing Party in respect of any act committed before this denunciation becomes effective.
 
-## Article 100: Notifications
+### Article 100—Notifications
 
 The depositary shall inform the High Contracting Parties as well as the Parties to the Conventions, whether or not they are signatories of this Protocol, of:
 
@@ -1506,13 +1482,13 @@ The depositary shall inform the High Contracting Parties as well as the Parties 
 
 - **(e)** denunciations under Article 99.
 
-## Article 101: Registration
+### Article 101—Registration
 
 - **(1.)** After its entry into force, this Protocol shall be transmitted by the depositary to the Secretariat of the United Nations for registration and publication, in accordance with Article 102 of the Charter of the United Nations.
 
 - **(2.)** The depositary shall also inform the Secretariat of the United Nations of all ratifications, accessions and denunciations received by it with respect to this Protocol.
 
-## Article 102: Authentic texts
+### Article 102—Authentic texts
 
 The original of this Protocol, of which the Arabic, Chinese, English, French, Russian, and Spanish texts are equally authentic, shall be deposited with the depositary, which shall transmit certified true copies thereof to all the Parties to the Conventions.
 
@@ -1520,4 +1496,4 @@ The original of this Protocol, of which the Arabic, Chinese, English, French, Ru
 
 ## History
 
-- Schedules 5 and 6 were inserted, as from 10 July 1987, by section 7 Geneva Conventions Amendment Act 1987 (1987 No 144).
+- Schedule 5: inserted, on 10 July 1987, by section 7 of the Geneva Conventions Amendment Act 1987 (1987 No 144).
