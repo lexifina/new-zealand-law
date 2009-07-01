@@ -16,7 +16,7 @@
 
   - **(f)** such other matters as the appropriate Minister considers relevant.
 
-- **(3)** Where the owner of the mineral or any person to whom the owner of the mineral has granted any rights in relation to the mineral, as the case may be, has secured the right, under the Resource Management Act 1991, to exclusive occupation of Crown land in the coastal marine area (as defined in section 2(1) of that Act), it is not necessary for the owner of the mineral or that person to enter into an access arrangement in respect of that land.
+- **(3)** Where the owner of the mineral or any person to whom the owner of the mineral has granted any rights in relation to the mineral, as the case may be, has secured the right, under the Resource Management Act 1991, to exclusive occupation of Crown land in the coastal marine area (as defined in section 2(1) of that Act), it is not necessary for the owner of the mineral or that person to enter into an access arrangement in respect of that land.
 
 ## History
 

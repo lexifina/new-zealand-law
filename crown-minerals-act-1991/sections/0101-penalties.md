@@ -8,7 +8,7 @@
 
 - **(4)** A court may sentence any person who commits an offence against this Act to a sentence of community work, and the provisions of Part 2 of the Sentencing Act 2002, with all necessary modifications, apply accordingly.
 
-- **(5)** Where a person is convicted of an offence against section 77, the Court may, instead of, or in addition to, imposing a fine, cancel or revoke the right of access or impose additional conditions on the right where it considers it is appropriate to do so in the circumstances.
+- **(5)** Where a person is convicted of an offence against section 77, the court may, instead of, or in addition to, imposing a fine, cancel or revoke the right of access or impose additional conditions on the right where it considers it is appropriate to do so in the circumstances.
 
 - **(6)** The continued existence of anything, or the intermittent repetition of any actions, contrary to any provision of this Act shall be deemed to be a continuing offence.
 

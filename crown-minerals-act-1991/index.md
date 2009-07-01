@@ -51,7 +51,7 @@
 - [Section 24: Allocation by public tender](sections/0024-allocation-by-public-tender.md)
 - [Section 25: Grant of permit](sections/0025-grant-of-permit.md)
 - [Section 25A: Record of permit](sections/0025a-record-of-permit.md)
-- [Section 26: Priority of applications if more than one made and no minerals programme](sections/0026-priority-of-applications-if-more-than-one-made-and-no-minerals-program.md)
+- [Section 26: Priority of applications if more than 1 made and no minerals programme](sections/0026-priority-of-applications-if-more-than-1-made-and-no-minerals-programme.md)
 - [Section 27: Provisions relating to granting of permit](sections/0027-provisions-relating-to-granting-of-permit.md)
 - [Section 28: Restriction on granting of prospecting permits](sections/0028-restriction-on-granting-of-prospecting-permits.md)
 - [Section 29: Minister may require survey to be done](sections/0029-minister-may-require-survey-to-be-done.md)
@@ -203,11 +203,11 @@
 - [Section 120: Repeals and revocations](sections/0120-repeals-and-revocations.md)
 - [Section 121: Consequential amendments](sections/0121-consequential-amendments.md)
 - [Section 122: Savings as to compensation claims](sections/0122-savings-as-to-compensation-claims.md)
-- [Section 123: Savings as to Court proceedings](sections/0123-savings-as-to-court-proceedings.md)
+- [Section 123: Savings as to court proceedings](sections/0123-savings-as-to-court-proceedings.md)
 
 ### Schedules
 
 - [Schedule 1: Enactments repealed](schedules/0001-enactments-repealed.md) *(repealed)*
 - [Schedule 2: Regulations revoked](schedules/0002-regulations-revoked.md)
 - [Schedule 3: Enactments amended](schedules/0003-enactments-amended.md)
-- [Schedule 4: Description of Crown land to which section 61(1a) applies](schedules/0004-description-of-crown-land-to-which-section-61-1a-applies/index.md)
+- [Schedule 4: Description of Crown land to which section 61(1A) applies](schedules/0004-description-of-crown-land-to-which-section-61-1a-applies.md)

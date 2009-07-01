@@ -32,7 +32,7 @@
 
   - **(m)** prohibiting or regulating activities under a permit near the boundaries of the land comprised in the permit and on or near land comprised in other permits:
 
-  - **(n)** for the purposes of the definition of *minimum impact activity*, prescribing impacts as prohibited impacts and land as prohibited land:
+  - **(n)** for the purposes of the definition of minimum impact activity, prescribing impacts as prohibited impacts and land as prohibited land:
 
   - **(o)** generally regulating activities carried out under permits:
 

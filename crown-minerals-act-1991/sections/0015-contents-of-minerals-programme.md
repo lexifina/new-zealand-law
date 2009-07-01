@@ -18,6 +18,6 @@
 
   - **(e)** the principal reasons for and against adopting the policies, procedures, and provisions included in the minerals programme.
 
-- **(2)** There shall not be more than one minerals programme for any mineral but a minerals programme may provide that different policies, procedures, and provisions apply to different areas within New Zealand.
+- **(2)** There shall not be more than 1 minerals programme for any mineral but a minerals programme may provide that different policies, procedures, and provisions apply to different areas within New Zealand.
 
 - **(3)** On the request of an iwi, a minerals programme may provide that defined areas of land of particular importance to its mana are excluded from the operation of the minerals programme or shall not be included in any permit.

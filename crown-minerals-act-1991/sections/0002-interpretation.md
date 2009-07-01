@@ -20,23 +20,23 @@
 
   **controlling authority**, in relation to land, means—
 
-  - **(a)** in the case of land within 20 metres of a road, the authority having control of the road:
+  - **(a)** in the case of land within 20 metres of a road, the authority having control of the road:
 
-  - **(b)** in the case of land within 100 metres of a public bridge, the authority having control of the public bridge:
+  - **(b)** in the case of land within 100 metres of a public bridge, the authority having control of the public bridge:
 
-  - **(c)** in the case of land within 60 metres of a private bridge, the person owning or having control of the private bridge:
+  - **(c)** in the case of land within 60 metres of a private bridge, the person owning or having control of the private bridge:
 
-  - **(d)** in the case of land within 100 metres of a railway, the person responsible for the administration of that railway:
+  - **(d)** in the case of land within 100 metres of a railway, the person responsible for the administration of that railway:
 
-  - **(e)** in the case of land within 60 metres of any river control or flood protection work, the authority having control of the river control or flood protection work
+  - **(e)** in the case of land within 60 metres of any river control or flood protection work, the authority having control of the river control or flood protection work
 
   **crop** means plants grown on cultivated land, the produce of which is to be harvested
 
   **Crown land** means all land held in allodium by, or the fee simple title to which is vested in, the Crown whether by virtue of Crown prerogative, operation of law, any enactment, or any deed or instrument; and includes—
 
-  - **(a)** land alienated by way of lease or licence under section 66, section 68, or section 69 of the Land Act 1948; and
+  - **(a)** land alienated by way of lease or licence under section 66, section 68, or section 69 of the Land Act 1948; and
 
-  - **(b)** crown land within the meaning of paragraphs (a) to (f) of the definition of the term *Crown land* in section 2 of the Land Act 1948:
+  - **(b)** Crown land within the meaning of paragraphs (a) to (f) of the definition of the term Crown land in section 2 of the Land Act 1948
 
   **Crown owned mineral** means any mineral that is the property of the Crown
 
@@ -44,15 +44,15 @@
 
   **discovery** means the discovery of a deposit or occurrence of a mineral
 
-  **draft minerals programme** means a programme prepared or in the course of preparation under section 14
+  **draft minerals programme** means a programme prepared or in the course of preparation under section 14
 
   **dwellinghouse** means any building, whether permanent or temporary, that is occupied, in whole or in part, as a residence; and includes any structure or outdoor living area that is accessory to, and used wholly or principally for the purposes of, the residence; but does not include the land upon which the residence is sited
 
-  **enforcement officer** means any person authorised under section 7
+  **enforcement officer** means any person authorised under section 7
 
   **enter** includes to re-enter; and **entry** has a similar meaning
 
-  **exploration** means any activity undertaken for the purpose of identifying mineral deposits or occurrences and evaluating the feasibility of mining particular deposits or occurrences of one or more minerals; and includes any drilling, dredging, or excavations (whether surface or sub-surface) that are reasonably necessary to determine the nature and size of a mineral deposit or occurrence; and **to explore** has a corresponding meaning
+  **exploration** means any activity undertaken for the purpose of identifying mineral deposits or occurrences and evaluating the feasibility of mining particular deposits or occurrences of 1 or more minerals; and includes any drilling, dredging, or excavations (whether surface or subsurface) that are reasonably necessary to determine the nature and size of a mineral deposit or occurrence; and **to explore** has a corresponding meaning
 
   **exploration permit** means an exploration permit granted under this Act
 
@@ -62,7 +62,7 @@
 
   **gold** includes any substance containing gold, or having gold mixed in it
 
-  **gold fossicking area** means any area declared under section 98 to be a gold fossicking area
+  **gold fossicking area** means any area declared under section 98 to be a gold fossicking area
 
   **in**, in relation to land, means on or under the surface of land
 
@@ -78,9 +78,9 @@
 
   **mineral** means a naturally occurring inorganic substance beneath or at the surface of the earth, whether or not under water; and includes all metallic minerals, non-metallic minerals, fuel minerals, precious stones, industrial rocks and building stones, and a prescribed substance within the meaning of the Atomic Energy Act 1945
 
-  **minerals programme** means a programme issued by the Governor-General under section 18 that is current
+  **minerals programme** means a programme issued by the Governor-General under section 18 that is current
 
-  **minimum impact activity** means any of the following
+  **minimum impact activity** means any of the following:
 
   - **(a)** geological, geochemical, and geophysical surveying:
 
@@ -108,7 +108,7 @@
 
   - **(l)** any impacts prescribed as prohibited impacts; or
 
-  - **(m)** entry on land prescribed as prohibited land:
+  - **(m)** entry on land prescribed as prohibited land
 
   **mining** means to take, win, or extract, by whatever means, a mineral existing in its natural state in land, or a chemical substance from that mineral, for the purpose of obtaining the mineral or chemical substance; but does not include prospecting or exploration; and **to mine** has a corresponding meaning
 
@@ -134,19 +134,19 @@
 
   **non-metallic minerals** includes asbestos, barite, bentonite, calcite, clays, dolomite, feldspar, fluorite, magnesite, mica, phosphate, potash, quartz, salt, silica lump, silica sand, sulphur, talc, and wax
 
-  **occupier**, in relation to land, means a person who has a right to occupy the land by virtue of a lease, sub-lease, licence, or any renewal thereof, granted by the owner of the land; and includes—
+  **occupier**, in relation to land, means a person who has a right to occupy the land by virtue of a lease, sublease, licence, or any renewal thereof, granted by the owner of the land; and includes—
 
   - **(a)** a holder of an exploration permit or mining permit who has a right of access in respect of the land for the purpose of carrying out an activity under the permit or mining operations; and
 
-  - **(b)** a person in actual occupation of the land by virtue of being the holder of an existing privilege as defined in section 106 (other than an exploration licence or prospector's right granted under the Mining Act 1971, or an authorisation granted under Part 2 of the Petroleum Act 1937); and
+  - **(b)** a person in actual occupation of the land by virtue of being the holder of an existing privilege as defined in section 106 (other than an exploration licence or prospector's right granted under the Mining Act 1971, or an authorisation granted under Part 2 of the Petroleum Act 1937); and
 
-  - **(c)** a controlling authority in respect of the land:
+  - **(c)** a controlling authority in respect of the land
 
   **owner** means—
 
   - **(a)** in relation to Crown land, the appropriate Minister within the meaning of subsection (2); and
 
-  - **(b)** in relation to land other than Crown land, the person or persons who hold the fee simple title to the land; and includes, except for the purposes of sections 8 and 49 to 52, the person or persons (other than the Crown) who owns or own the minerals in the land:
+  - **(b)** in relation to land other than Crown land, the person or persons who hold the fee simple title to the land; and includes, except for the purposes of sections 8 and 49 to 52, the person or persons (other than the Crown) who owns or own the minerals in the land
 
   **permit** means a prospecting permit, an exploration permit, or a mining permit to the extent that it remains current; or, if the context requires, all or any of these permits
 
@@ -160,9 +160,9 @@
 
   - **(b)** any naturally occurring mixture of hydrocarbons (other than coal) whether in a gaseous, liquid, or solid state; or
 
-  - **(c)** any naturally occurring mixture of one or more hydrocarbons (other than coal) whether in a gaseous, liquid, or solid state, and one or more of the following, namely hydrogen sulphide, nitrogen, helium, or carbon dioxide—
+  - **(c)** any naturally occurring mixture of 1 or more hydrocarbons (other than coal) whether in a gaseous, liquid, or solid state, and 1 or more of the following, namely hydrogen sulphide, nitrogen, helium, or carbon dioxide—
 
-  and, except in sections 10 and 11, includes any petroleum as so defined which has been mined or otherwise recovered from its natural condition, or which has been so mined or otherwise recovered but which has been returned to a natural reservoir for storage purposes in the same or an adjacent area
+  and, except in sections 10 and 11, includes any petroleum as so defined which has been mined or otherwise recovered from its natural condition, or which has been so mined or otherwise recovered but which has been returned to a natural reservoir for storage purposes in the same or an adjacent area
 
   **petroleum mining permit** means a mining permit for petroleum
 
@@ -186,11 +186,11 @@
 
   **public bridge** means a bridge or culvert intended for public use or for use in connection with any public work within the meaning of the Public Works Act 1981 and under the control of the Government or any public authority
 
-  **public foreshore and seabed** has the same meaning as in section 5 of the Foreshore and Seabed Act 2004
+  **public foreshore and seabed** has the same meaning as in section 5 of the Foreshore and Seabed Act 2004
 
-  **public notice**, when given by the Minister, means notice published in one or more daily newspapers circulating in the main metropolitan areas
+  **public notice**, when given by the Minister, means notice published in 1 or more daily newspapers circulating in the main metropolitan areas
 
-  **railway** means a railway within the meaning of the New Zealand Railways Corporation Act 1981 and also within the meaning of section 2 of the Public Works Act 1981
+  **railway** means a railway within the meaning of the New Zealand Railways Corporation Act 1981 and also within the meaning of section 2 of the Public Works Act 1981
 
   **regulations** means regulations made under this Act
 
@@ -204,7 +204,7 @@
 
     - **(ii)** that applies to the initial permit by virtue of a term of that permit; and
 
-  - **(c)** in relation to a subsequent permit or an application for a subsequent permit, means, except where paragraph (d) applies, a minerals programme that, in accordance with paragraph (b) of this definition, is the relevant minerals programme in relation to the initial permit that relates to the subsequent permit or application; and
+  - **(c)** in relation to a subsequent permit or an application for a subsequent permit, means, except where paragraph (d) applies, a minerals programme that, in accordance with paragraph (b), is the relevant minerals programme in relation to the initial permit that relates to the subsequent permit or application; and
 
   - **(d)** in relation to an application for a subsequent mining permit in respect of a discovery made under a subsequent mining permit, means a minerals programme that applies to the mineral to which the application applies, that was in force at the commencement of the exploration activities resulting in the discovery
 
@@ -212,9 +212,9 @@
 
   **road** means—
 
-  - **(a)** a road within the meaning of section 121 of the Public Works Act 1981 or section 315 of the Local Government Act 1974:
+  - **(a)** a road within the meaning of section 121 of the Public Works Act 1981 or section 315 of the Local Government Act 1974:
 
-  - **(b)** a motorway within the meaning of section 2 of the Public Works Act 1981:
+  - **(b)** a motorway within the meaning of section 2 of the Public Works Act 1981:
 
   - **(c)** a limited access road within the meaning of section 153 of the Public Works Act 1981 or section 346 of the Local Government Act 1974:
 
@@ -226,7 +226,7 @@
 
   **sand** does not include ironsand
 
-  **secretary** means the chief executive of the Ministry of Economic Development
+  **Secretary** means the chief executive of the Ministry of Economic Development
 
   **serve** means serve in accordance with section 352 or section 353 of the Resource Management Act 1991
 
@@ -234,11 +234,11 @@
 
   **submission** means a written submission
 
-  **subsequent permit** means a permit granted in accordance with section 32
+  **subsequent permit** means a permit granted in accordance with section 32
 
-  **territorial sea** means the territorial sea of New Zealand as defined by section 3 of the Territorial Sea and Exclusive Economic Zone Act 1977
+  **territorial sea** means the territorial sea of New Zealand as defined by section 3 of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
 
-  **Treaty of Waitangi (Te Tiriti o Waitangi)** has the same meaning as the word *Treaty* as defined in section 2 of the Treaty of Waitangi Act 1975
+  **Treaty of Waitangi (Te Tiriti o Waitangi)** has the same meaning as the word Treaty as defined in section 2 of the Treaty of Waitangi Act 1975
 
   **uranium** includes thorium and all natural substances, chemical compounds, and physical combinations of uranium or thorium
 
@@ -246,9 +246,9 @@
 
   - **(a)** a Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
-  - **(b)** a day in the period commencing with the 20th day of December in any year and ending with the 15th day of January in the following year.
+  - **(b)** a day in the period commencing with 20 December in any year and ending with 15 January in the following year.
 
-- **(2)** **appropriate Minister**, in relation to Crown land, means—
+- **(2)** **Appropriate Minister**, in relation to Crown land, means—
 
   - **(a)** the Minister charged with the administration of the land or of the enactment (if any) that the land is subject to; and
 
@@ -276,15 +276,16 @@
 
 ## History
 
-- Section 2(1) *enforcement officer*: inserted, on 28 September 1993, by section 2(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 2(1) *exploration permit*: amended, on 28 September 1993, by section 2(2)(a) of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 2(1) *industrial rocks and building stones*: amended, on 28 September 1993, by section 2(2)(b) of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 2(1) *Maori land*: amended for a reference to the repealed Maori Affairs Act 1953.
-- Section 2(1) *metallic minerals*: amended, on 28 September 1993, by section 2(2)(c) of the Crown Minerals Amendment Act 1993 (1992 No 139).
-- Section 2(1) *mining permit*: amended, on 28 September 1993, by section 2(2)(d) of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 2(1) *occupier*: paragraph (a): amended, on 21 August 2003, by section 3 of the Crown Minerals Amendment Act 2003 (2003 No 45).
-- Section 2(1) *owner*: amended, on 28 September 1993, by section 2(2)(e) of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 2(1) *prospecting permit*: amended, on 28 September 1993, by section 2(2)(f) of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 2(1) *public foreshore and seabed*: inserted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
-- Section 2(1) *secretary*: substituted, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
-- Section 2(2): substituted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 2(1) *enforcement officer*: inserted, on 28 September 1993, by section 2(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 2(1) *exploration permit*: amended, on 28 September 1993, by section 2(2)(a) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 2(1) *industrial rocks and building stones*: amended, on 28 September 1993, by section 2(2)(b) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 2(1) *Maori land*: amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 2(1) *metallic minerals*: amended, on 28 September 1993, by section 2(2)(c) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 2(1) *mining permit*: amended, on 28 September 1993, by section 2(2)(d) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 2(1) *occupier* paragraph (a): amended, on 21 August 2003, by section 3 of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 2(1) *owner* paragraph (b): amended, on 28 September 1993, by section 2(2)(e) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 2(1) *prospecting permit*: amended, on 28 September 1993, by section 2(2)(f) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 2(1) *public foreshore and seabed*: inserted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 2(1) *Secretary*: substituted, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
+- Section 2(1) *territorial sea*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Section 2(2): substituted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).

@@ -8,7 +8,7 @@
 
   - **(c)** prospecting, exploration, or mining carried out below the surface of any land constitutes prospecting, exploration, or mining on or in land for the purposes of section 53 or section 54—
 
-  a party to the dispute may apply to a District Court for that Court to determine the matter.
+  a party to the dispute may apply to a District Court for that court to determine the matter.
 
 - **(2)** At least 10 days' notice in writing of any such application shall be given by the applicant to every other party to the dispute.
 

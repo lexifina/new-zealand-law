@@ -4,7 +4,7 @@
 
   - **(a)** the owner or occupier of any land which is subject to a permit fails or refuses to enter into an access arrangement with the holder of the permit in respect of such land by the end of 60 days after the holder has served on the owner or occupier a notice of intention to obtain an access arrangement as specified in section 59; and
 
-  - **(b)** the land is not Maori land, or land registered in the name of Pootatau Te Wherowhero under section 19 of the Waikato Raupatu Claims Settlement Act 1995, or land defined as private land by section 5(1) of the Mining Act 1971, or a class of land to which any of paragraphs (a) to (g) of section 55(2) relate—
+  - **(b)** the land is not Maori land, or land registered in the name of Pootatau Te Wherowhero under section 19 of the Waikato Raupatu Claims Settlement Act 1995, or land defined as private land by section 5(1) of the Mining Act 1971, or a class of land to which any of paragraphs (a) to (g) of section 55(2) relate—
 
   the permit holder may apply to the Secretary for a declaration by the Governor-General that an arbitrator may proceed to determine an access arrangement between the permit holder and owner or occupier in respect of the land concerned, on the grounds of the public interest.
 

@@ -20,8 +20,8 @@
 
 - **(3)** Subsection (1) does not prohibit prospecting or exploring for, or mining, gold in a gold fossicking area by means of hand held non-motorised machinery.
 
-- **(4)** This section applies subject to section 86 of the Ngati Awa Claims Settlement Act 2005.
+- **(4)** This section applies subject to section 86 of the Ngāti Awa Claims Settlement Act 2005.
 
 ## History
 
-- Section 8(4): inserted, on 25 March 2005, by section 87 of the Ngati Awa Claims Settlement Act 2005 (2005 No 28).
+- Section 8(4): added, on 25 March 2005, by section 87 of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).

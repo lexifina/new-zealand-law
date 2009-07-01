@@ -6,7 +6,7 @@ The Minister shall have the following functions under this Act:
 
 - **(b)** the grant of minerals permits:
 
-- **(c)** the monitoring of the effect and implementation of minerals programmes and minerals permits.
+- **(c)** the monitoring of the effect and implementation of minerals programmes and minerals permits:
 
 - **(d)** the collection and disclosure of information in connection with petroleum reserves and petroleum production in order to—
 
@@ -16,4 +16,4 @@ The Minister shall have the following functions under this Act:
 
 ## History
 
-- Section 5(d): inserted, on 18 October 2004, by section 3 of the Crown Minerals Amendment Act 2004 (2004 No 84).
+- Section 5(d): added, on 18 October 2004, by section 3 of the Crown Minerals Amendment Act 2004 (2004 No 84).

@@ -30,9 +30,9 @@
 
 - **(5B)** On the granting of a certificate of change in relation to a permit, the Secretary must forward 1 copy of the certificate of change to the permit holder.
 
-- **(5C)** If the certificate of change is for an extension of land to which a permit relates and that extension of land was granted in respect of Maori land, the Secretary must also forward 1 copy of the certificate to the Registrar of the Maori Land Court.
+- **(5C)** If the certificate of change is for an extension of land to which a permit relates and that extension of land was granted in respect of Māori land, the Secretary must also forward 1 copy of the certificate to the Registrar of the Māori Land Court.
 
-- **(5D)** On receiving a copy of a certificate of change under subsection (5C), the Registrar of the Maori Land Court must enter in his or her records the particulars of that certificate.
+- **(5D)** On receiving a copy of a certificate of change under subsection (5C), the Registrar of the Māori Land Court must enter in his or her records the particulars of that certificate.
 
 - **(6)** Every application under this section shall be in the form and contain the information required by the Minister in that case.
 

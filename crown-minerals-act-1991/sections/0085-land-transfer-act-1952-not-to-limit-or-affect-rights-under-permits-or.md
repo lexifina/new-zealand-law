@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 85(2): inserted, on 21 August 2003, by section 13 of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 85(2): added, on 21 August 2003, by section 13 of the Crown Minerals Amendment Act 2003 (2003 No 45).

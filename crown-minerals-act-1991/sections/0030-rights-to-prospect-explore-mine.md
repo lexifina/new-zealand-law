@@ -14,7 +14,7 @@
 
   - **(b)** within the period notified to the permit holder under subsection (6).
 
-- **(6)** On receiving a notice from a permit holder under subsection (5), the Minister shall notify the permit holder in writing of the period which in the Minister's opinion is reasonable to allow for—
+- **(6)** On receiving a notice from a permit holder under subsection (5), the Minister shall notify the permit holder in writing of the period which in the Minister's opinion is reasonable to allow for—
 
   - **(a)** the carrying out of the necessary appraisal work in respect of the discovery; and
 

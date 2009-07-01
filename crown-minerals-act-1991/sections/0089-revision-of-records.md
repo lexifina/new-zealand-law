@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 89(2): inserted, on 21 August 2003, by section 17 of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 89(2): added, on 21 August 2003, by section 17 of the Crown Minerals Amendment Act 2003 (2003 No 45).

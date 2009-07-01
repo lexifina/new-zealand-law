@@ -18,7 +18,7 @@
 
     - **(ii)** the effects of the action or event were adequately mitigated or remedied by the defendant after it occurred.
 
-- **(3)** Except with the leave of the Court, subsection (2) does not apply unless, within 7 days after the service of the summons or within such further time as the Court may allow, the defendant delivers to the prosecutor a written notice—
+- **(3)** Except with the leave of the court, subsection (2) does not apply unless, within 7 days after the service of the summons or within such further time as the court may allow, the defendant delivers to the prosecutor a written notice—
 
   - **(a)** stating that he or she intends to rely on subsection (2); and
 

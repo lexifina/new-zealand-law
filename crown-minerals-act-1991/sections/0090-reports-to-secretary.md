@@ -16,7 +16,7 @@
 
 - **(6)** When all or part of a permit is revoked under section 39 or surrendered under section 40, the permit holder shall provide to the Secretary separate certified copies of all geological, geophysical, and other reports previously provided to, or requested by, the Secretary under subsections (1) and (4) showing, separately, details in respect of the area of land in respect of which the revocation or surrender occurred.
 
-- **(7)** All information supplied by a permit holder under subsections (1) and (4) (other than information supplied in respect of a non-exclusive prospecting permit) shall, on the payment of a reasonable charge for the cost of labour and materials incurred in making the information available, be made available to any person who requests it—
+- **(7)** All information supplied by a permit holder under subsections (1) and (4) (other than information supplied in respect of a non-exclusive prospecting permit) shall, on the payment of a reasonable charge for the cost of labour and materials incurred in making the information available, be made available to any person who requests it—
 
   - **(a)** after the expiry of 5 years after the date on which the information was obtained by the permit holder; or
 
@@ -24,11 +24,11 @@
 
   whichever first occurs.
 
-- **(7A)** Nothing in subsection (4) or subsection (7) requires the Secretary to send or make available any records, reports, information, or returns relating to the calculation and payment of royalties by permit holders.
+- **(7A)** Nothing in subsection (4) or subsection (7) requires the Secretary to send or make available any records, reports, information, or returns relating to the calculation and payment of royalties by permit holders.
 
-- **(8)** All information supplied by a permit holder under subsections (1) and (4) in respect of a non-exclusive prospecting permit shall be made available to any person who requests it after the expiry of 5 years after the date on which the information was obtained by the permit holder.
+- **(8)** All information supplied by a permit holder under subsections (1) and (4) in respect of a non-exclusive prospecting permit shall be made available to any person who requests it after the expiry of 5 years after the date on which the information was obtained by the permit holder.
 
-- **(8A)** Until information supplied under this section is required to be made available to any person who so requests under subsection (7) or subsection (8), the Minister may use any such information for the purpose of exercising any power or performing any function conferred on the Minister under this Act, but (subject to the Official Information Act 1982) shall not use it for any other purpose without the prior consent of the person who provided the information.
+- **(8A)** Until information supplied under this section is required to be made available to any person who so requests under subsection (7) or subsection (8), the Minister may use any such information for the purpose of exercising any power or performing any function conferred on the Minister under this Act, but (subject to the Official Information Act 1982) shall not use it for any other purpose without the prior consent of the person who provided the information.
 
 - **(9)** This section shall apply to every record, report, and other material held or provided by the holder of a licence issued under any previous enactment in respect of any mineral as if the licence holder was a permit holder.
 

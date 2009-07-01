@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 38(4): substituted, on 15 August 1991, by section 3(5) of the Judicature Amendment Act 1991 (1991 No 60).
+- Section 38(4): amended, on 15 August 1991, pursuant to section 3(5) of the Judicature Amendment Act 1991 (1991 No 60).

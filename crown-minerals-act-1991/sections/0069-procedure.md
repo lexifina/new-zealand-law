@@ -4,4 +4,4 @@
 
 - **(2)** An arbitrator shall act according to equity, good conscience, and the substantial merits of the case without regard for technicalities or legal forms.
 
-- **(3)** An arbitrator may conduct a hearing even though one or more of the parties to the hearing fails to attend the hearing.
+- **(3)** An arbitrator may conduct a hearing even though 1 or more of the parties to the hearing fails to attend the hearing.

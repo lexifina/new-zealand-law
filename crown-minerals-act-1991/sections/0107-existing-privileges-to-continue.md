@@ -20,6 +20,6 @@
 
 ## History
 
-- Section 107: substituted, on 1 October 1991, by section 16(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 107: substituted (with effect on 1 October 1991), on 28 September 1993, by section 16(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 107(1)(d): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 107(2): amended, on 21 August 2003, by section 20 of the Crown Minerals Amendment Act 2003 (2003 No 45).

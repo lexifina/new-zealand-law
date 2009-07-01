@@ -8,7 +8,7 @@
 
   - **(c)** during the duration of, and on the termination of, an existing privilege, the appropriate consent authority shall be entitled to the full amount of any increase in the deposit or bond under subsection (2).
 
-- **(2)** Where the regional council for the region within which any land subject to a coal mining right is wholly or predominantly situated is satisfied, after consultation with the appropriate territorial authority, that the amount of the deposit or bond lodged in respect of that right pursuant to section 71(1) of the Coal Mines Act 1979 is insufficient to meet the amount that is or may become payable under section 71(3) of that Act (as continued in force by section 107 of this Act), the regional council may, at intervals of not less than 3 years, require the holder of the coal mining right to increase the amount of the deposit or bond accordingly; and the holder of the coal mining right shall comply with any such requirement.
+- **(2)** Where the regional council for the region within which any land subject to a coal mining right is wholly or predominantly situated is satisfied, after consultation with the appropriate territorial authority, that the amount of the deposit or bond lodged in respect of that right pursuant to section 71(1) of the Coal Mines Act 1979 is insufficient to meet the amount that is or may become payable under section 71(3) of that Act (as continued in force by section 107 of this Act), the regional council may, at intervals of not less than 3 years, require the holder of the coal mining right to increase the amount of the deposit or bond accordingly; and the holder of the coal mining right shall comply with any such requirement.
 
 - **(3)** Within 15 working days after the date on which notice is given to the holder of the coal mining right that a regional council has increased the amount of deposit or bond pursuant to subsection (2), the holder of the coal mining right may appeal against the decision of the regional council by lodging a notice of appeal, in the prescribed form, with the Environment Court.
 
@@ -35,17 +35,17 @@
 ## History
 
 - Section 109(1)(b): amended, on 28 September 1993, by section 18(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 109(1)(c): inserted, on 28 September 1993, by section 18(2) of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 109(2): inserted, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 109(3): inserted, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 109(1)(c): added, on 28 September 1993, by section 18(2) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 109(2): added, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 109(3): added, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 109(3): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 109(4): inserted, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 109(4): added, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 109(4): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 109(5): inserted, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 109(5): added, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 109(5): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 109(6): inserted, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 109(6): added, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 109(6): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 109(7): inserted, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 109(7): added, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 109(7): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 109(8): inserted, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 109(8): added, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 109(8): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).

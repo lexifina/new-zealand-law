@@ -8,7 +8,7 @@
 
   shall be exercisable by the appropriate consent authority within the meaning of that Act; and the provisions of the Act relating to the existing privilege, with all necessary modifications, shall apply accordingly.
 
-- **(2)** Where there is doubt as to which person is responsible for exercising a particular function, power, or duty, and that doubt cannot be resolved by agreement between those persons, any such person may apply to the Environment Court for an order determining the matter, and the Court may grant such an order on such conditions as it thinks fit.
+- **(2)** Where there is doubt as to which person is responsible for exercising a particular function, power, or duty, and that doubt cannot be resolved by agreement between those persons, any such person may apply to the Environment Court for an order determining the matter, and the court may grant such an order on such conditions as it thinks fit.
 
 - **(3)** Before the Minister of Energy varies the terms and conditions of an existing privilege, or takes any enforcement action against the holder of an existing privilege in respect of that existing privilege, the Minister shall give written notice to the consent authority which has any functions, powers, and duties in relation to the privilege under this section, of the proposed action and the reasons therefor.
 
@@ -30,15 +30,15 @@
 
 - **(9)** Despite section 107(1)(c), the functions, powers, and duties—
 
-  - **(a)** that before the commencement of this Act would have been exercisable by an inspector and that would have arisen in respect of an existing privilege, or of any condition of an existing privilege, or of any provisions of an Act that relate to an existing privilege; and
+  - **(a)** that before the commencement of this Act would have been exercisable by an Inspector and that would have arisen in respect of an existing privilege, or of any condition of an existing privilege, or of any provisions of an Act that relate to an existing privilege; and
 
-  - **(b)** that concern matters that are not within the functions of a local authority under section 30 or section 31 of the Resource Management Act 1991 or an inspector under section 29(1) of the Health and Safety in Employment Act 1992—
+  - **(b)** that concern matters that are not within the functions of a local authority under section 30 or section 31 of the Resource Management Act 1991 or an Inspector under section 29(1) of the Health and Safety in Employment Act 1992—
 
   are exercisable by the Secretary, and the provisions of the Act relating to the existing privilege, with all the necessary modifications, apply accordingly.
 
 ## History
 
-- Section 108: substituted by section 2(1) of the Crown Minerals Amendment Act 1991 (1991 No 102).
+- Section 108: substituted, on 1 October 1991, by section 2(1) of the Crown Minerals Amendment Act 1991 (1991 No 102).
 - Section 108(2): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 108(8): inserted, on 1 April 1993, by section 17(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 108(9): inserted, on 21 August 2003, by section 21 of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 108(8): added (with effect on 1 April 1993), on 28 September 1993, by section 17(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 108(9): added, on 21 August 2003, by section 21 of the Crown Minerals Amendment Act 2003 (2003 No 45).

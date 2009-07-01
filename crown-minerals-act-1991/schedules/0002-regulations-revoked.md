@@ -2,10 +2,10 @@
 
 *Made under s 120(2)*
 
-### The Coal Mining (Licensing) Regulations 1980 (SR 1980/50)
+### Coal Mining (Licensing) Regulations 1980 (SR 1980/50)
 
-### The Mining Regulations 1981 (SR 1981/347)
+### Mining Regulations 1981 (SR 1981/347)
 
-*Amendment(s) incorporated in the regulation(s)*
+*Amendment(s) incorporated in the regulations.*
 
-### The Mining Regulations 1981, Amendment No 3 (SR 1988/329)
+### Mining Regulations 1981, Amendment No 3 (SR 1988/329)

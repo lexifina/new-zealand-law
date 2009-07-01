@@ -14,7 +14,7 @@
 
 - **(3)** Every person commits an offence against this Act who wilfully obstructs, hinders, resists, or deceives any person in the execution of any powers conferred on that person by or under this Act.
 
-- **(4)** Notwithstanding anything in the Summary Proceedings Act 1957, any information in respect of any offence against subsection (1) may be laid by any person at any time within 6 months after the time when the contravention giving rise to the information first became known, or should have become known, to the Secretary.
+- **(4)** Notwithstanding anything in the Summary Proceedings Act 1957, any information in respect of any offence against subsection (1) may be laid by any person at any time within 6 months after the time when the contravention giving rise to the information first became known, or should have become known, to the Secretary.
 
 ## History
 

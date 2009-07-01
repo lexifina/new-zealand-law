@@ -1,6 +1,6 @@
-# Section 26: Priority of applications if more than one made and no minerals programme
+# Section 26: Priority of applications if more than 1 made and no minerals programme
 
-- **(1)** Subject to the provisions of this Act, if more than one application is made for a permit in respect of all or part of the same land and in respect of a common mineral, and there is no minerals programme for that mineral, the applicant whose application is first received by the Secretary shall have a right in priority over every other applicant to have the permit applied for by him or her granted in respect of such land and mineral.
+- **(1)** Subject to the provisions of this Act, if more than 1 application is made for a permit in respect of all or part of the same land and in respect of a common mineral, and there is no minerals programme for that mineral, the applicant whose application is first received by the Secretary shall have a right in priority over every other applicant to have the permit applied for by him or her granted in respect of such land and mineral.
 
 - **(2)** If 2 or more applications in respect of the same or partly the same land and a common mineral appear to have been received at the same time, the applicant to have a prior right shall be determined as the Minister thinks fit.
 
