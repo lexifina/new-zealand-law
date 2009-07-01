@@ -18,7 +18,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(c)** the Children's Commissioner:
 
-- **(d)** visiting officers appointed in accordance with relevant Defence Force Orders issued pursuant to sections 175 and 206 of the Armed Forces Discipline Act 1971:
+- **(d)** the Registrar of the Court Martial of New Zealand appointed under section 79 of the Court Martial Act 2007:
 
 - **(e)** any other person, body or agency that is designated a National Preventive Mechanism
 
@@ -48,3 +48,4 @@ In this Part, unless the context otherwise requires,—
 
 - Part 2 (comprising sections 15 to 37) was inserted, as from 5 December 2006, by section 7 Crimes of Torture Amendment Act 2006 (2006 No 68).
 - Section 16 *National Preventive Mechanism* paragraph (b): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 16 *National Preventive Mechanism* paragraph (d): substituted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
