@@ -6,9 +6,9 @@
 
 - **(3)** The identity card must—
 
-  - **(a)** State the court security officer's name; and
+  - **(a)** state the court security officer's name; and
 
-  - **(b)** Contain the court security officer's photograph and signature.
+  - **(b)** contain the court security officer's photograph and signature.
 
 - **(4)** A person who ceases to be a court security officer must return the person's identity card to the chief executive as soon as practicable after ceasing to be a court security officer.
 

@@ -2,11 +2,11 @@
 
 - **(1)** This section applies if—
 
-  - **(a)** A person complies with a request under section 15(1); and
+  - **(a)** a person complies with a request under section 15(1); and
 
-  - **(b)** The item handed over is not of such a nature as to give the court security officer reasonable grounds to believe that the person may recently have committed a specified offence in the court or in an area immediately adjacent to it or may be about to commit such an offence; and
+  - **(b)** the item handed over is not of such a nature as to give the court security officer reasonable grounds to believe that the person may recently have committed a specified offence in the court or in an area immediately adjacent to it or may be about to commit such an offence; and
 
-  - **(c)** The officer has reasonable grounds to believe that the item may threaten the security of the court.
+  - **(c)** the officer has reasonable grounds to believe that the item may threaten the security of the court.
 
 - **(2)** A court security officer may ask the person to leave the item with a court security officer to be returned when the person leaves the court.
 

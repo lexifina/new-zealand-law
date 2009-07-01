@@ -1,75 +1,76 @@
-# Section 3: Meaning of *court* and *courtroom*
+# Section 3: Meaning of court and courtroom
 
 - **(1)** **Court** means—
 
-  - **(a)** Each area described in subsection (3); and
+  - **(a)** each area described in subsection (3); and
 
-  - **(b)** Each area described in subsection (4).
+  - **(b)** each area described in subsection (4).
 
 - **(2)** In this Act, **courtroom** means the place in which proceedings before a body listed in subsection (5) are heard, subject to the following:
 
-  - **(a)** If the place is usually a place in which such proceedings are heard, it is a courtroom whether or not such proceedings are being heard:
+  - **(a)** if the place is usually a place in which such proceedings are heard, it is a courtroom whether or not such proceedings are being heard:
 
-  - **(b)** If the place is not usually a place in which such proceedings are heard, it is a courtroom only on a day when such proceedings are scheduled to be heard, before the proceedings are heard and while they are being heard.
+  - **(b)** if the place is not usually a place in which such proceedings are heard, it is a courtroom only on a day when such proceedings are scheduled to be heard, before the proceedings are heard and while they are being heard.
 
-- **(3)** For the purposes of subsection (1)(a), the area is—
+- **(3)** For the purposes of subsection (1)﻿(a), the area is—
 
-  - **(a)** Each courtroom of each of the bodies listed in subsection (5); and
+  - **(a)** each courtroom of each of the bodies listed in subsection (5); and
 
-  - **(b)** If the courtroom is located in a building,—
+  - **(b)** if the courtroom is located in a building,—
 
-    - **(i)** That part of the building associated with the servicing of the courtroom, including, for example, a foyer or a waiting area; and
+    - **(i)** that part of the building associated with the servicing of the courtroom, including, for example, a foyer or a waiting area; and
 
-    - **(i)** The grounds immediately adjacent to the building and either belonging to the building or servicing the building; and
+    - **(ii)** the grounds immediately adjacent to the building and either belonging to the building or servicing the building; and
 
-    - **(iii)** Any car parking area in the building or in the grounds.
+    - **(iii)** any car parking area in the building or in the grounds.
 
-- **(4)** For the purposes of subsection (1)(b), the area is—
+- **(4)** For the purposes of subsection (1)﻿(b), the area is—
 
-  - **(a)** Each set of judge's chambers of each of the bodies listed in subsection (5)(a) to (h); and
+  - **(a)** each set of Judge's chambers of each of the bodies listed in subsection (5)﻿(a) to (h); and
 
-  - **(b)** That part of the building in which each set of judge's chambers is located that is associated with the servicing of the judge's chambers, including, for example, a foyer or a waiting area; and
+  - **(b)** that part of the building in which each set of Judge's chambers is located that is associated with the servicing of the Judge's chambers, including, for example, a foyer or a waiting area; and
 
-  - **(c)** The grounds immediately adjacent to the building and either belonging to the building or servicing the building; and
+  - **(c)** the grounds immediately adjacent to the building and either belonging to the building or servicing the building; and
 
-  - **(d)** Any car parking area in the building or in the grounds.
+  - **(d)** any car parking area in the building or in the grounds.
 
 - **(5)** The bodies are—
 
   - **(aa)** the Supreme Court:
 
-  - **(a)** The Court of Appeal:
+  - **(a)** the Court of Appeal:
 
-  - **(b)** The High Court:
+  - **(b)** the High Court:
 
-  - **(c)** Every District Court:
+  - **(c)** every District Court:
 
-  - **(d)** The following divisions of District Courts:
+  - **(d)** the following divisions of District Courts:
 
-    - **(i)** Every Disputes Tribunal:
+    - **(i)** every Disputes Tribunal:
 
-    - **(ii)** Every Family Court:
+    - **(ii)** every Family Court:
 
-    - **(iii)** Every Youth Court:
+    - **(iii)** every Youth Court:
 
-  - **(e)** The Environment Court:
+  - **(e)** the Environment Court:
 
-  - **(f)** The Maori Appellate Court:
+  - **(f)** the Maori Appellate Court:
 
-  - **(g)** The Maori Land Court:
+  - **(g)** the Maori Land Court:
 
-  - **(h)** The Courts Martial Appeal Court:
+  - **(h)** the Court Martial Appeal Court:
 
-  - **(i)** The Waitangi Tribunal:
+  - **(i)** the Waitangi Tribunal:
 
-  - **(j)** The Tenancy Tribunal:
+  - **(j)** the Tenancy Tribunal:
 
-  - **(k)** A Coroner:
+  - **(k)** a coroner:
 
-  - **(l)** Every court or tribunal declared by regulations made under section 36 to be a body to which this Act applies:
+  - **(l)** every court or tribunal declared by regulations made under section 36 to be a body to which this Act applies:
 
-  - **(m)** Every place described in regulations made under section 36, and declared by the regulations to be a body to which this Act applies, for the period specified in the regulations.
+  - **(m)** every place described in regulations made under section 36, and declared by the regulations to be a body to which this Act applies, for the period specified in the regulations.
 
 ## History
 
-- Subsection (5)(aa) was inserted, as from 1 January 2004, by section 48(1) Supreme Court Act 2003 (2003 No 53). *See* sections 50 to 55 of that Act for the transitional and savings provisions.
+- Section 3(5)﻿(aa): inserted, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).
+- Section 3(5)﻿(h): substituted, on 1 July 2009, by section 35 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
