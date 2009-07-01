@@ -34,7 +34,7 @@
 
 - **(5)** Subject to the provisions of the instrument (if any) creating the trust and to any order made by the Court, in any case where remuneration is payable to the trustee of any trust property, remuneration or commission may be paid to both the responsible trustee and the advisory trustee, and subject as aforesaid the amount thereof shall be determined,—
 
-  - **(a)** where the responsible trustee is the Maori Trustee, by or under regulations made under the Maori Trustee Act 1953:
+  - **(a)** where the responsible trustee is the Māori Trustee, by or under regulations made under the Maori Trustee Act 1953:
 
   - **(aa)** where the responsible trustee is Public Trust, in accordance with Public Trust's scale of charges:
 
@@ -49,5 +49,6 @@
 - In subsection (2)(d) the Mental Health Act 1969 has been substituted for the repealed Mental Health Act 1911.
 - In subsection (3) the word hereafter was omitted by section 14(b) of the Trustee Amendment Act 1968.
 - Subsection (5)(a) was substituted, and subsection (5)(aa) was inserted, as from 1 March 2002, by section 170(1) Public Trust Act 2001 (2001 No 100). *See* clause 2 Public Trust Act Commencement Order 2002 (SR 2002/11).
+- Section 49(5)(a): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - In the original subsection (5)(a) the Public Trust Office Act 1957 was substituted for the repealed Public Trust Office Act 1908.
 - Subsection (6) was repealed by section 11(a) Public Trust Office Amendment Act 1968.

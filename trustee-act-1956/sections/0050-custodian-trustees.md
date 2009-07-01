@@ -28,7 +28,7 @@
 
 - **(4)** Subject to the provisions of the instrument (if any) creating the trust and to any order made by the Court, in any case where remuneration or commission is payable to the trustee of any trust property, remuneration may be paid to both the custodian trustee and the managing trustees, and subject as aforesaid the amount thereof shall be determined,—
 
-  - **(a)** as regards the custodian trustee in any case where the custodian trustee is the Maori Trustee, by or under regulations made under the Maori Trustee Act 1953:
+  - **(a)** as regards the custodian trustee in any case where the custodian trustee is the Māori Trustee, by or under regulations made under the Maori Trustee Act 1953:
 
   - **(aa)** as regards the custodian trustee in any case where the custodian trustee is Public Trust, in accordance with Public Trust's scale of charges:
 
@@ -41,6 +41,7 @@
 ## History
 
 - Subsection (4)(a) was substituted, and subsection (4)(aa) was inserted, as from 1 March 2002, by section 170(1) Public Trust Act 2001 (2001 No 100). *See* clause 2 Public Trust Act Commencement Order 2002 (SR 2002/11).
+- Section 50(4)(a): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - In the original subsection (4)(a) the Public Trust Office Act 1957 was substituted for the repealed Public Trust Office Act 1908.
 - Subsection (4)(b) was substituted, and subsection (4)(c) was inserted, by section 15 Trustee Amendment Act 1968.
 - Subsection (5) was repealed by section 11(a) Public Trust Office Amendment Act 1968.
