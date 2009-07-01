@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (3) was amended, as from 1 July 1998, by section 54(1) Ratings Valuations Act 1998 (1998 No 69) by substituting the words Minister of Justice in consultation with the Minister of Maori Affairs for the word Valuer-General. *See* sections 55 to 63 for the savings and transitional provisions.
+- Section 73(3): amended, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).

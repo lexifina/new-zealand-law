@@ -6,10 +6,11 @@
 
 - **(3)** The following provisions shall apply in respect of any payment under this section:
 
-  - **(a)** The remuneration, allowances, and expenses of any member appointed on the nomination of the Minister of Justice in consultation with the Minister of Maori Affairs who is not an officer of the Public Service are to be paid without further appropriation than this section out of such account as those Ministers determine:
+  - **(a)** the remuneration, allowances, and expenses of any member appointed on the nomination of the Minister of Justice in consultation with the Minister of Maori Affairs who is not an officer of the Public Service are to be paid without further appropriation than this section out of such account as those Ministers determine:
 
-  - **(b)** The remuneration, allowances, and expenses of the members other than the Chairman shall be paid by the Maori Trustee and shall, as to the remuneration, allowances, and expenses of the member nominated by the said Executive Committee, be recoverable as a debt in any Court of competent jurisdiction from the lessee under the lease concerned.
+  - **(b)** the remuneration, allowances, and expenses of the members other than the Chairman shall be paid by the Māori Trustee and shall, as to the remuneration, allowances, and expenses of the member nominated by the said Executive Committee, be recoverable as a debt in any court of competent jurisdiction from the lessee under the lease concerned.
 
 ## History
 
-- Subsection (3)(a) was substituted, as from 1 July 1998, by section 54(1) Ratings Valuations Act 1998 (1998 No 69). *See* sections 55 to 63 for the savings and transitional provisions.
+- Section 71(3)﻿(a): replaced, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
+- Section 71(3)﻿(b): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).

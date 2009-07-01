@@ -1,12 +1,14 @@
 # Section 27: Conversion of leases of Maori reserves or township land
 
-- **(1)** The Maori Trustee may, in his absolute discretion, at any time accept the surrender of a subsisting lease of any Maori reserve or township land for the purpose of granting to the lessee or his nominees one or more prescribed leases:
+- **(1)** The Māori Trustee may, in his absolute discretion, at any time accept the surrender of a subsisting lease of any Maori reserve or township land for the purpose of granting to the lessee or his nominees 1 or more prescribed leases:
 
-  Provided that where the subsisting lease is subject to a mortgage, no surrender of that lease shall be accepted by the Maori Trustee without the consent of the mortgagee.
+  provided that where the subsisting lease is subject to a mortgage, no surrender of that lease shall be accepted by the Māori Trustee without the consent of the mortgagee.
 
-- **(2)** Where a lease which does not confer on the lessee a right of renewal in perpetuity or a right to compensation for improvements is surrendered under this section, the lessee shall pay to the Maori Trustee, either in one sum or by instalments, as may be agreed between the lessee and the Maori Trustee, an amount equal to the value of the reversionary interest of the Maori Trustee in the improvements on the land comprised in the lease as estimated by a registered valuer in accordance with section 45 of the Valuation of Land Act 1951 from a special valuation made for the purposes of this section by a registered valuer at the request of the Maori Trustee and on the payment by him of the appropriate fee.
+- **(2)** Where a lease which does not confer on the lessee a right of renewal in perpetuity or a right to compensation for improvements is surrendered under this section, the lessee shall pay to the Māori Trustee, either in 1 sum or by instalments, as may be agreed between the lessee and the Māori Trustee, an amount equal to the value of the reversionary interest of the Māori Trustee in the improvements on the land comprised in the lease as estimated by a registered valuer in accordance with section 45 of the Valuation of Land Act 1951 from a special valuation made for the purposes of this section by a registered valuer at the request of the Māori Trustee and on the payment by him of the appropriate fee.
 
 ## History
 
-- In subsection (2), section 45 of the Valuation of Land Act 1951 was repealed, as from 1 March 1971, by section 7 Valuation of Land Amendment Act (No 2) 1970 (1970 No 135) but section 8(5) of the last-mentioned Act expressly saves the provisions of this section.
-- Subsection (2) was amended, as from 1 July 1998, by section 54(1) Ratings Valuations Act 1998 (1998 No 69) by substituting the words as estimated by a registered valuer and the words by a registered valuer for the words as estimated by the Valuer-General and the words by the Valuer-General respectively. *See* sections 55 to 63 for the savings and transitional provisions.
+- Section 27(1): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 27(1) proviso: amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 27(2): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 27(2): amended, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).

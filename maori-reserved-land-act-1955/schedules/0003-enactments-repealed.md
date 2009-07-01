@@ -1,106 +1,121 @@
 # Schedule 3: Enactments repealed
 
-*Made under Section 93*
+*Made under s 93*
 
-1880, No 39—The West Coast Settlement (North Island) Act 1880.
+### Carrington Compensation Award Satisfaction Act 1904 (1904 No 30)
 
-1882, No 52— The Maori Reserves Act 1882.
+### Maori Affairs Act 1953 (1953 No 94)
 
-1887, No 29—The Westland and Nelson Maori Reserves Act 1887.
+*Amendment(s) incorporated in the Act(s)*.
 
-1892, No 22—The West Coast Settlement Reserves Act 1892.
+### Maori Purposes Act 1931 (1931 No 32)
 
-1893, No 17—The West Coast Settlement Reserves Act Amendment Act 1893.
+*Amendment(s) incorporated in the Act(s)*.
 
-1895, No 53—The Maori Reserves Act Amendment Act 1895.
+### Maori Purposes Act 1933 (1933 No 50)
 
-1895, No 55—The Westland and Nelson Maori Reserves Act Amendment Act 1895.
+*Amendment(s) incorporated in the Act(s)*.
 
-1896, No 38—The Tauranga Educational Endowment Reserves Act 1896.
+### Maori Purposes Act 1935 (1935 No 39)
 
-1896, No 41—The Maori Reserves Act Amendment Act 1896.
+*Amendment(s) incorporated in the Act(s)*.
 
-1898, No 39—The Reserves, Endowments, and Crown and Maori Lands Exchange, Sale, Disposal, and Enabling Act 1898:
-Section 20.
+### Maori Purposes Act 1937 (1937 No 34)
 
-1899, No 21—The Maori Reserves Act Amendment Act 1899.
+*Amendment(s) incorporated in the Act(s)*.
 
-1900, No 30—The West Coast Settlement Reserves Act Amendment Act 1900.
+### Maori Purposes Act 1938 (1938 No 23)
 
-1901, No 43—The Pariroa Maori Reserve Act 1901.
+*Amendment(s) incorporated in the Act(s)*.
 
-1902, No 36—The West Coast Settlement Reserves Act Amendment Act 1902.
+### Maori Purposes Act 1940 (1940 No 25)
 
-1904, No 30—The Carrington Compensation Award Satisfaction Act 1904.
+*Amendment(s) incorporated in the Act(s)*.
 
-1905, No 24—The Taumutu Maori Commonage Act 1905.
+### Maori Purposes Act 1941 (1941 No 22)
 
-1908, No 218—The Taupo No 2 Block Act 1908.
+*Amendment(s) incorporated in the Act(s)*.
 
-1910, No 18—The Maori Townships Act 1910.
-(1931 Reprint, Vol VI, p 358)
+### Maori Purposes Act 1942 (1942 No 15)
 
-1912, No 46—The Reserves and Other Lands Disposal and Public Bodies Empowering Act 1912:
-Section 37.
+*Amendment(s) incorporated in the Act(s)*.
 
-1913, No 59—The West Coast Settlement Reserves Amendment Act 1913.
+### Maori Purposes Act 1943 (1943 No 24)
 
-1914, No 50—The West Coast Settlement Reserves Amendment Act 1914.
+*Amendment(s) incorporated in the Act(s)*.
 
-1915, No 62—The West Coast Settlement Reserves Amendment Act 1915.
+### Maori Purposes Act 1944 (1944 No 17)
 
-1919, No 22—The Maori Townships Amendment Act 1919.
-(1931 Reprint, Vol VI, p 365.)
+*Amendment(s) incorporated in the Act(s)*.
 
-1930, No 33—The Maori Trustee Act 1930.
-(1931 Reprint, Vol VI, p 373)
+### Maori Purposes Act 1946 (1946 No 37)
 
-1931, No 32—The Maori Purposes Act 1931:
-Sections, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 23, 24, 26, and 58.
+*Amendment(s) incorporated in the Act(s)*.
 
-1933, No 50—The Maori Purposes Act 1933:
-Section 3.
+### Maori Purposes Act 1947 (1947 No 59)
 
-1935, No 39—The Maori Purposes Act 1935:
-Section 9.
+*Amendment(s) incorporated in the Act(s)*.
 
-1937, No 34—The Maori Purposes Act 1937:
-Sections 8 and 14.
+### Maori Purposes Act 1949 (1949 No 46)
 
-1938, No 23—The Maori Purposes Act 1938:
-Section 4.
+*Amendment(s) incorporated in the Act(s)*.
 
-1940, No 25—The Maori Purposes Act 1940:
-Section 10.
+### Maori Purposes Act 1950 (1950 No 98)
 
-1941, No 22—The Maori Purposes Act 1941:
-Sections 15 and 16.
+*Amendment(s) incorporated in the Act(s)*.
 
-1942, No 15—The Maori Purposes Act 1942:
-Section 9.
+### Maori Purposes Act 1951 (1951 No 75)
 
-1943, No 24—The Maori Purposes Act 1943:
-Section 14.
+*Amendment(s) incorporated in the Act(s)*.
 
-1944, No 17—The Maori Purposes Act 1944:
-Sections 9 and 12.
+### Maori Reserves Act 1882 (1882 No 52)
 
-1946, No 37—The Maori Purposes Act 1946:
-Section 15.
+### Maori Reserves Act Amendment Act 1895 (1895 No 53)
 
-1947, No 59—The Maori Purposes Act 1947:
-Sections 47 and 54.
+### Maori Reserves Act Amendment Act 1896 (1986 No 41)
 
-1948, No 75—The West Coast Settlement Reserves Amendment Act 1948.
+### Maori Reserves Act Amendment Act 1899 (1899 No 21)
 
-1949, No 46—The Maori Purposes Act 1949:
-Sections 17 and 32.
+### Maori Townships Act 1910 (1910 No 18) (Reprint of Statutes, Vol VI, p 358)
 
-1950, No 98—The Maori Purposes Act 1950:
-Section 9.
+### Maori Townships Amendment Act 1919 (1919 No 22) (Reprint of Statutes, Vol VI, p 365)
 
-1951, No 75—The Maori Purposes Act 1951:
-Sections 27, 28, 29, 30, and 39, and Schedule 2.
+### Maori Trustee Act 1930 (1930 No 33) (Reprint of Statutes, Vol VI, p 373)
 
-1953, No 94—The Maori Affairs Act 1953:
-Section 144.
+### Pariroa Maori Reserve Act 1901 (1901 No 43)
+
+### Reserves and Other Lands Disposal and Public Bodies Empowering Act 1912 (1912 No 46)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Reserves, Endowments, and Crown and Maori Lands Exchange, Sale, Disposal, and Enabling Act 1898 (1898 No 39)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Taumutu Maori Commonage Act 1905 (1905 No 24)
+
+### Taupo No 2 Block Act 1908 (1908 No 218)
+
+### Tauranga Educational Endowment Reserves Act 1896 (1896 No 38)
+
+### West Coast Settlement (North Island) Act 1880 (1880 No 39)
+
+### West Coast Settlement Reserves Act 1892 (1892 No 22)
+
+### West Coast Settlement Reserves Act Amendment Act 1893 (1893 No 17)
+
+### West Coast Settlement Reserves Act Amendment Act 1900 (1900 No 30)
+
+### West Coast Settlement Reserves Act Amendment Act 1902 (1902 No 36)
+
+### West Coast Settlement Reserves Amendment Act 1913 (1913 No 59)
+
+### West Coast Settlement Reserves Amendment Act 1914 (1914 No 50)
+
+### West Coast Settlement Reserves Amendment Act 1915 (1915 No 62)
+
+### West Coast Settlement Reserves Amendment Act 1948 (1948 No 75)
+
+### Westland and Nelson Maori Reserves Act 1887 (1887 No 29)
+
+### Westland and Nelson Maori Reserves Act Amendment Act 1895 (1895 No 55)
