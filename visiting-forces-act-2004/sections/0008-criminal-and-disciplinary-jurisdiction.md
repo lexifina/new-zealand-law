@@ -26,7 +26,7 @@
 
   - **(a)** arrest, identify, detain, or search a member of the visiting force, a, member of its civilian component, or a dependant; or
 
-  - **(b)** enter and search any ship, aircraft, vehicle, or premises belonging to or occupied by the visiting force or a person referred to in paragraph (a); or .
+  - **(b)** enter and search any ship, aircraft, vehicle, or premises belonging to or occupied by the visiting force or a person referred to in paragraph (a); or
 
   - **(c)** seize or take possession of any property, article, or thing found on or in the possession of any person referred to in paragraph (a) or in or on any ship, aircraft, vehicle, or premises referred to in paragraph (b).
 

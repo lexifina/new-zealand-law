@@ -4,7 +4,7 @@
 
   **applicable agreement**, in relation to a visiting force, means a status of forces agreement entered into between New Zealand and the sending State (the text of which agreement may, as provided in subsection (2), be set out in regulations made under section 23)
 
-  **armed forces**, in relation to a sending State, includes any armed forces raised in any territory for whose international relations the government of that State is responsible
+  **armed forces**, in relation to a sending State, includes any armed forces raised in any territory for whose international relations the Government of that State is responsible
 
   **Armed Forces of New Zealand** has the same meaning as Armed Forces has in section 2(1) of the Defence Act 1990
 
@@ -72,4 +72,4 @@
 
 ## History
 
-- Section 4(1) *Registrar*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 4(1) *Registrar*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

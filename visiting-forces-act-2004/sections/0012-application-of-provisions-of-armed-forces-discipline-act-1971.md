@@ -2,10 +2,17 @@
 
 The following provisions of the Armed Forces Discipline Act 1971, with the necessary modifications, apply in relation to proceedings held in New Zealand by a service tribunal of a visiting force:
 
-- **(a)** section 141 (privileges and immunities of judge advocates and members of courts-martial, and protection of witnesses and counsel):
+- **(a)** section 150A (protection of military tribunals and courts of inquiry from civil proceedings):
 
-- **(b)** section 144 (powers of courts-martial in relation to contempt):
+- **(b)** section 150B (privileges and immunities of witnesses and of certain other persons appearing before military tribunals or courts of inquiry):
 
-- **(c)** section 146 (witnesses may be compelled to attend courts-martial):
+- **(c)** section 150C (power to summons witnesses):
 
-- **(d)** section 200(5) to (7) (privileges and immunities of members of and persons appearing before courts of inquiry).
+- **(d)** sections 150E to 150G (contempt of military tribunals or courts of inquiry).
+
+## History
+
+- Section 12(a): substituted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 12(b): substituted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 12(c): substituted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 12(d): substituted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

@@ -31,7 +31,7 @@
 
 - **(7)** Subsection (6) does not prevent a coroner from—
 
-  - **(a)** taking evidence of the fact that the person has died, of the person's identity, and of the place and date of death; or
+  - **(a)** taking evidence of the fact that the person has died, of the person’s identity, and of the place and date of death; or
 
   - **(b)** providing information to a Registrar for the purpose of registering the death; or
 
@@ -39,13 +39,13 @@
 
 ## History
 
-- Section 19 heading: amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
-- Section 19(1): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
-- Section 19(1)(a): substituted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
-- Section 19(1)(b): substituted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
-- Section 19(4)(a): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 19(4)(b): substituted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
-- Section 19(5): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 19(6): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
-- Section 19(6)(a): substituted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
-- Section 19(6)(b): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 19 heading: amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 19(1): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 19(1)(a): substituted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 19(1)(b): substituted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 19(4)(a): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 19(4)(b): substituted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 19(5): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 19(6): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 19(6)(a): substituted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 19(6)(b): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
