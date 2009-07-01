@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Lawyers and Conveyancers Act 2006.
-The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -84,6 +84,8 @@ Policing Act 2008 (2008 No 72): sections 116(a)(ii), (iii), 130(1)
 Lawyers and Conveyancers Amendment Act 2008
 
 Lawyers and Conveyancers Act Commencement Order 2008
+
+Court Martial Act 2007 (2007 No 101): section 87
 
 Property Law Act 2007 (2007 No 91): section 364(1)
 

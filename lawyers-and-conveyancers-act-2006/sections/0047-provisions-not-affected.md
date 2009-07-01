@@ -4,7 +4,7 @@ This Part does not limit or affect—
 
 - **(a)** section 168 of the Animal Welfare Act 1999; or
 
-- **(b)** section 142 of the Armed Forces Discipline Act 1971; or
+- **(b)** section 68 of the Court Martial Act 2007; or
 
 - **(c)** sections 323 and 324 of the Children, Young Persons, and Their Families Act 1989; or
 
@@ -25,3 +25,7 @@ This Part does not limit or affect—
 - **(k)** section 37 of the Summary Proceedings Act 1957; or
 
 - **(l)** section 190 of the Trade Marks Act 2002.
+
+## History
+
+- Section 47(b): substituted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
