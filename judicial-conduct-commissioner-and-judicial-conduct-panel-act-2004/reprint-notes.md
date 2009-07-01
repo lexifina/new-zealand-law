@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004.
-The reprint incorporates all the amendments to the Act as at 1 July 2007, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -78,6 +78,12 @@ In outline, the editorial changes made in reprints under the authority of sectio
 - **(•)** format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
+
+Court Martial Act 2007 (2007 No 101): section 87
+
+Court Martial Appeals Amendment Act 2007 (2007 No 99): section 35
+
+Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98): section 81
 
 Coroners Act 2006 (2006 No 38): section 145
 

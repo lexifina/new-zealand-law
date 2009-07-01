@@ -30,7 +30,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(d)** in relation to the Employment Court, the Chief Judge of the Employment Court:
 
-- **(e)** in relation to the Courts Martial Appeal Court, the Chief Justice:
+- **(eaa)** in relation to the Court Martial, the Judge Advocate General:
+
+- **(e)** in relation to the Court Martial Appeal Court, the Chief High Court Judge:
+
+- **(ea)** in relation to the Summary Appeal Court of New Zealand, the Judge Advocate General:
 
 - **(f)** in relation to a District Court, the Chief District Court Judge:
 
@@ -52,7 +56,9 @@ In this Act, unless the context otherwise requires,—
 
   - **(iv)** a Judge of the Employment Court; or
 
-  - **(v)** a Judge of the Courts Martial Appeal Court; or
+  - **(iva)** a Judge of the Court Martial; or
+
+  - **(v)** a Judge of the Court Martial Appeal Court; or
 
   - **(vi)** a District Court Judge; or
 
@@ -74,7 +80,12 @@ In this Act, unless the context otherwise requires,—
 
 - Section 5 *coroner*: inserted, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
 - Section 5 *District Court Judge*: inserted, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
+- Section 5 *Head of Bench* paragraph (eaa): inserted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+- Section 5 *Head of Bench* paragraph (e): substituted, on 1 July 2009, by section 35 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 5 *Head of Bench* paragraph (ea): inserted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 5 *Head of Bench* paragraph (h): substituted, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
 - Section 5 *Head of Bench* paragraph (i): added, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
+- Section 5 *Judge* paragraph (a)(iva): inserted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+- Section 5 *Judge* paragraph (a)(v): amended, on 1 July 2009, by section 35 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 5 *Judge* paragraph (a)(viii): substituted, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
 - Section 5 *Judge* paragraph (a)(ix): added, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
