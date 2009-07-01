@@ -34,7 +34,7 @@
 
 - **(2)** The chief executive—
 
-  - **(a)** must publish the information specified in subsection (1) by 30 June in each year; and
+  - **(a)** must publish the information specified in subsection (1) by 30 June in each year; and
 
   - **(b)** may publish the information specified in subsection (1), in whole or in part, at any other time and in whatever manner and format that the chief executive considers appropriate.
 
@@ -46,4 +46,4 @@
 
 ## History
 
-- Section 89: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 89: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

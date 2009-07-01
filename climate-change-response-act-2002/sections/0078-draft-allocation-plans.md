@@ -44,7 +44,7 @@
 
   - **(a)** public notice is given of any draft allocation plan; and
 
-  - **(b)** the draft allocation plan is made available in hard copy at the office of, and is accessible via the Internet site of the department of, the chief executive responsible for the administration of the Act and at such other places as the Minister considers appropriate.
+  - **(b)** the draft allocation plan is made available in hard copy at the office of, and is accessible via the Internet site of the department of, the chief executive responsible for the administration of this Act and at such other places as the Minister considers appropriate.
 
 - **(4)** The notice of a draft allocation plan given under subsection (3) must specify—
 
@@ -58,4 +58,5 @@
 
 ## History
 
-- Section 78: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 78: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 78(3)(b): amended, on 1 July 2009, by section 9 of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).

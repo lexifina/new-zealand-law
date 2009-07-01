@@ -26,8 +26,8 @@
 
 - **(5)** If an order is made under subsection (3), the Minister must ensure that the Crown holds the required number of units by the date specified in the order.
 
-- **(6)** For the purposes of subsection (1), **true-up period** means the 100 days, beginning on a date determined by the Conference of the Parties (acting as the Meeting of the Parties to the Protocol), providing Parties with an additional period for fulfilment of their obligation under Article 3.1 of the Protocol.
+- **(6)** For the purposes of subsection (1), **true-up period** means the 100 days, beginning on a date determined by the Conference of the Parties (acting as the Meeting of the Parties to the Protocol), providing Parties with an additional period for fulfilment of their obligation under Article 3.1 of the Protocol.
 
 ## History
 
-- Section 86: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 86: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

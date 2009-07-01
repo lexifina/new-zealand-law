@@ -12,4 +12,4 @@ A participant must, in respect of each activity listed in Schedule 3 or 4 that i
 
 ## History
 
-- Section 62: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 62: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

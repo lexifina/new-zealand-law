@@ -38,8 +38,8 @@
 
 ## History
 
-- Section 25: substituted, on 19 November 2007, by section 20 of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 25(1): substituted, on 26 September 2008, by section 29(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 25(3): amended, on 26 September 2008, by section 29(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 25(3)(c)(ii): substituted, on 26 September 2008, by section 29(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 25(3)(c)(iii): substituted, on 26 September 2008, by section 29(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 25: substituted, on 19 November 2007, by section 20 of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 25(1): substituted, on 26 September 2008, by section 29(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 25(3): amended, on 26 September 2008, by section 29(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 25(3)(c)(ii): substituted, on 26 September 2008, by section 29(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 25(3)(c)(iii): substituted, on 26 September 2008, by section 29(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

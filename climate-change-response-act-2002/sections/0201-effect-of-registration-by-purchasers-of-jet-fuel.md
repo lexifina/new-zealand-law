@@ -4,4 +4,4 @@ A participant in respect of an activity listed in Part 2 of Schedule 3 is not re
 
 ## History
 
-- Section 201: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 201: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

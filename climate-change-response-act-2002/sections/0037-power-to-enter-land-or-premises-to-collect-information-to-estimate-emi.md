@@ -18,7 +18,7 @@
 
 - **(4)** Reasonable effort must be made to give notice under subsection (3) to the owner or owners of the land or premises.
 
-- **(5)** If the owner or owners are not given notice, reasonable effort must be made to identify any wahi tapu areas and archaeological sites on the land by other means.
+- **(5)** If the owner or owners are not given notice, reasonable effort must be made to identify any wāhi tapu areas and archaeological sites on the land by other means.
 
 - **(6)** An inspector who exercises the power of entry under this section may use any assistance that is reasonably necessary to exercise the power.
 
@@ -26,5 +26,5 @@
 
 ## History
 
-- Section 37(1): amended, on 26 September 2008, by section 40 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 37(2): amended, on 26 September 2008, by section 40 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 37(1): amended, on 26 September 2008, by section 40 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 37(2): amended, on 26 September 2008, by section 40 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

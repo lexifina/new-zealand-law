@@ -28,5 +28,5 @@
 
 ## History
 
-- Section 15 heading: amended, on 26 September 2008, by section 13(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 15(1A): inserted, on 26 September 2008, by section 13(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 15 heading: amended, on 26 September 2008, by section 13(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 15(1A): inserted, on 26 September 2008, by section 13(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

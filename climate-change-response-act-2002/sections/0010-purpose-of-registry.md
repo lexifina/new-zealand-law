@@ -34,15 +34,15 @@
 
 ## History
 
-- Section 10: amended, on 26 September 2008, by section 10(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 10(1)(a): amended, on 26 September 2008, by section 10(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 10(a): amended, on 19 November 2007, by section 9(1) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 10(1)(a)(i): amended, on 26 September 2008, by section 10(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 10(1)(a)(i): amended, on 26 September 2008, by section 10(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 10(a)(i): amended, on 19 November 2007, by section 9(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 10(a)(iii): added, on 19 November 2007, by section 9(3) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 10(1)(b)(ii): amended, on 26 September 2008, by section 10(5) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 10(1)(b)(ii): amended, on 26 September 2008, by section 10(6) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 10(1)(c): repealed, on 26 September 2008, by section 10(7) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 10(2): added, on 26 September 2008, by section 10(8) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 10(3): added, on 26 September 2008, by section 10(8) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 10(1): amended, on 26 September 2008, by section 10(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 10(1)(a): amended, on 26 September 2008, by section 10(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 10(1)(a): amended, on 19 November 2007, by section 9(1) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 10(1)(a)(i): amended, on 26 September 2008, by section 10(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 10(1)(a)(i): amended, on 26 September 2008, by section 10(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 10(1)(a)(i): amended, on 19 November 2007, by section 9(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 10(1)(a)(iii): added, on 19 November 2007, by section 9(3) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 10(1)(b)(ii): amended, on 26 September 2008, by section 10(5) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 10(1)(b)(ii): amended, on 26 September 2008, by section 10(6) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 10(1)(c): repealed, on 26 September 2008, by section 10(7) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 10(2): added, on 26 September 2008, by section 10(8) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 10(3): added, on 26 September 2008, by section 10(8) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

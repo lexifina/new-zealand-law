@@ -8,4 +8,4 @@ The chief executive may extend the time for the submission of an emissions retur
 
 ## History
 
-- Section 119: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 119: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

@@ -10,4 +10,4 @@ A printed search result, or a copy of a printed search result, that purports to 
 
 ## History
 
-- Sections 28 and 29 were substituted, as from 14 November 2006, by section 23 Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 29: substituted, on 14 November 2006, by section 23 of the Climate Change Response Amendment Act 2006 (2006 No 59).

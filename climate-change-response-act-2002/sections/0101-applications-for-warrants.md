@@ -20,10 +20,11 @@
 
   - **(f)** carry out surveys, investigations, tests, inspections, or measurements (including those that involve leaving measuring equipment on the land or premises).
 
-- **(3)** An enforcement officer may not enter a dwellinghouse or marae unless that enforcement officer is accompanied by a member of the police.
+- **(3)** An enforcement officer may not enter a dwellinghouse or marae unless that enforcement officer is accompanied by a constable.
 
 - **(4)** A person who provides assistance under subsection (2)(d) may exercise the powers provided to enforcement officers under subsection (2)(a), (b), (c), and (f).
 
 ## History
 
-- Section 101: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 101: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 101(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

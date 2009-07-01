@@ -22,9 +22,9 @@
 
 ## History
 
-- Section 36(1): amended, on 26 September 2008, by section 39(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 36(1): amended, on 26 September 2008, by section 39(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 36(2): amended, on 26 September 2008, by section 39(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 36(3): amended, on 26 September 2008, by section 39(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 36(4): amended, on 26 September 2008, by section 39(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 36(5): amended, on 26 September 2008, by section 39(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 36(1): amended, on 26 September 2008, by section 39(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 36(1): amended, on 26 September 2008, by section 39(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 36(2): amended, on 26 September 2008, by section 39(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 36(3): amended, on 26 September 2008, by section 39(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 36(4): amended, on 26 September 2008, by section 39(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 36(5): amended, on 26 September 2008, by section 39(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

@@ -4,19 +4,19 @@
 
   - **(a)** a person who carries out an activity listed in—
 
-    - **(i)** Part 2 of Schedule 3 in the period 1 January 2009 to 31 December 2009:
+    - **(i)** Part 2 of Schedule 3 in the period 1 January 2009 to 31 December 2009:
 
-    - **(ii)** Part 5 of Schedule 3 in the period 1 January 2011 to 31 December 2011:
+    - **(ii)** Part 5 of Schedule 3 in the period 1 January 2011 to 31 December 2011:
 
-    - **(iii)** subpart 2 of Part 4 of Schedule 3 or Part 6 of Schedule 3 in the period 1 January 2011 to 31 December 2011; or
+    - **(iii)** subpart 2 of Part 4 of Schedule 3 or Part 6 of Schedule 3 in the period 1 January 2011 to 31 December 2011; or
 
   - **(b)** a person who is a participant in relation to an activity listed in—
 
-    - **(i)** Part 3 of Schedule 4 in the period 1 January 2009 to 31 December 2009:
+    - **(i)** Part 3 of Schedule 4 in the period 1 January 2009 to 31 December 2009:
 
-    - **(ii)** subpart 3 of Part 2 of Schedule 4 in the period 1 January 2011 to 31 December 2011:
+    - **(ii)** subpart 3 of Part 2 of Schedule 4 in the period 1 January 2011 to 31 December 2011:
 
-    - **(iii)** subpart 1 or 2 of Part 5 of Schedule 4, if an Order in Council is made under section 2A(15) or (16), in the period 1 January 2011 to 31 December 2011.
+    - **(iii)** subpart 1 or 2 of Part 5 of Schedule 4, if an Order in Council is made under section 2A(15) or (16), in the period 1 January 2011 to 31 December 2011.
 
 - **(2)** Despite anything in this Act, a person to whom this section applies—
 
@@ -34,4 +34,4 @@
 
 ## History
 
-- Section 218: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 218: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

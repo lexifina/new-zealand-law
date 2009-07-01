@@ -1,4 +1,4 @@
-# Section 169: Incorporation by reference in regulations made under section 163
+# Section 169: Incorporation by reference in regulations made under section 163, 164, 165, 167, or 168
 
 - **(1)** The following written material may be incorporated by reference in regulations made under section 163, 164, 165, 167, or 168:
 
@@ -16,4 +16,5 @@
 
 ## History
 
-- Section 169: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 169: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 169 heading: amended, on 1 July 2009, by section 10 of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).

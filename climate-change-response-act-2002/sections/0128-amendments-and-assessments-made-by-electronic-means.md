@@ -8,4 +8,4 @@ Any amendment or assessment made by the chief executive for the purpose of this 
 
 ## History
 
-- Section 128: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 128: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

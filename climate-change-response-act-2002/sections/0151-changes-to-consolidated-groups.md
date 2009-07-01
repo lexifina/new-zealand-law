@@ -26,12 +26,12 @@
 
 - **(4)** If a participant has elected under subsection (1) to join a consolidated group, that participant must be treated for the purposes of this Part or Part 5 as being a member of that consolidated group,—
 
-  - **(a)** if notice of the election to join the group is received by the chief executive by 30 September in any year, from the beginning of the following year:
+  - **(a)** if notice of the election to join the group is received by the chief executive by 30 September in any year, from the beginning of the following year:
 
-  - **(b)** if notice of the election to join the group is received by the chief executive after 30 September in any year, from the beginning of the year following the next year.
+  - **(b)** if notice of the election to join the group is received by the chief executive after 30 September in any year, from the beginning of the year following the next year.
 
 - **(5)** If an entity referred to in section 150(2) has elected by notice under subsection (1) to join a consolidated group, that entity must be treated for the purposes of this Part as being a member of that consolidated group from the date of receipt by the chief executive of the notice, or from any later date that may be specified in the notice.
 
 ## History
 
-- Section 151: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 151: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

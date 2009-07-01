@@ -16,6 +16,5 @@
 
 ## History
 
-- Section 3(1): substituted, on 26 September 2008, by section 5 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Subsection (1)(a) was amended, as from 14 November 2006, by section 4 Climate Change Response Amendment Act 2006 (2006 No 59) by inserting the word first after the words New Zealand in the.
-- First section 3(2): inserted, on 26 September 2008, by section 5 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 3(1): substituted, on 26 September 2008, by section 5 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 3 first subsection (2): inserted, on 26 September 2008, by section 5 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

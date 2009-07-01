@@ -4,4 +4,4 @@ No inspector or person called upon to assist an inspector who does an act or omi
 
 ## History
 
-- Section 45A: inserted, on 26 September 2008, by section 42 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 45A: inserted, on 26 September 2008, by section 42 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

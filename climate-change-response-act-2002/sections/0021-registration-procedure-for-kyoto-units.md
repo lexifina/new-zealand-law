@@ -46,18 +46,15 @@
 
 ## History
 
-- Section 21 heading: amended, on 26 September 2008, by section 23(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 21(1): substituted, on 19 November 2007, by section 16(1) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 21(1): amended, on 26 September 2008, by section 23(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 21(1): amended, on 26 September 2008, by section 23(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 21(1)(b): substituted, on 26 September 2008, by section 23(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 21(1)(c): added, on 26 September 2008, by section 23(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 21(2): substituted, on 26 September 2008, by section 23(5) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 21(2): substituted, on 19 November 2007, by section 16(1) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 21(3): amended, on 26 September 2008, by section 23(6) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 21(3): amended, on 26 September 2008, by section 23(7) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 21(3)(c): substituted, on 26 September 2008, by section 23(8) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 21(3)(c)(ii): repealed, on 19 November 2007, by section 16(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 21(3)(c)(iii): substituted, on 19 November 2007, by section 16(3) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 21(3)(d): added, on 26 September 2008, by section 23(8) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 21(4): amended, on 26 September 2008, by section 23(9) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 21 heading: amended, on 26 September 2008, by section 23(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 21(1): substituted, on 19 November 2007, by section 16(1) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 21(1): amended, on 26 September 2008, by section 23(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 21(1): amended, on 26 September 2008, by section 23(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 21(1)(b): substituted, on 26 September 2008, by section 23(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 21(1)(c): added, on 26 September 2008, by section 23(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 21(2): substituted, on 26 September 2008, by section 23(5) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 21(3): amended, on 26 September 2008, by section 23(6) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 21(3): amended, on 26 September 2008, by section 23(7) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 21(3)(c): substituted, on 26 September 2008, by section 23(8) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 21(3)(d): added, on 26 September 2008, by section 23(8) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 21(4): amended, on 26 September 2008, by section 23(9) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

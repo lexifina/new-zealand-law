@@ -18,7 +18,7 @@
 
   - **(c)** if there is no subsequent commitment period specified or determined under the Protocol or no successor international agreement to the Protocol, have regard to the following matters:
 
-    - **(i)** New Zealand’s annual emissions for the 5 years (on record) prior to the year of the direction under consideration; and
+    - **(i)** New Zealand’s annual emissions for the 5 years (on record) prior to the year of the direction under consideration; and
 
     - **(ii)** the report of the most recent review completed under section 160(1); and
 
@@ -40,4 +40,4 @@
 
 ## History
 
-- Section 69: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 69: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

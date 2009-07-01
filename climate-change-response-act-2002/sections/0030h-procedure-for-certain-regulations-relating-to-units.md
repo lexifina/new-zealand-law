@@ -10,7 +10,7 @@
 
   - **(c)** adequate and appropriate consideration of submissions.
 
-- **(3)** Unless subsection (4) applies or a later date is specified in the regulations, regulations referred to in this section come into force 3 months after the date of their notification in the *Gazette*.
+- **(3)** Unless subsection (4) applies or a later date is specified in the regulations, regulations referred to in this section come into force 3 months after the date of their notification in the *Gazette*.
 
 - **(4)** Subsections (1) and (3) do not apply in respect of any regulations if the Minister considers it is in the national interest that they be made urgently.
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 30H: inserted, on 26 September 2008, by section 34 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 30H: inserted, on 26 September 2008, by section 34 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

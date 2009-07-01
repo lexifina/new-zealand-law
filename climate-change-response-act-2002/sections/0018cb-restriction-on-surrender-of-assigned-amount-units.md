@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 18CB: inserted, on 26 September 2008, by section 20 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 18CB: inserted, on 26 September 2008, by section 20 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

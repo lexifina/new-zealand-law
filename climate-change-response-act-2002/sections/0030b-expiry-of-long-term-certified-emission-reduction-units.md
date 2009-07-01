@@ -2,7 +2,7 @@
 
 - **(1)** A long-term certified emission reduction unit expires at the end of the last crediting period for the clean development mechanism project to which it relates.
 
-- **(2)** A person who holds a long-term certified emission reduction unit in a retirement account or a long-term certified emission reduction replacement account must replace that unit before it expires by transferring 1 of the following units to the long-term certified emission reduction replacement account:
+- **(2)** A person who holds a long-term certified emission reduction unit in a retirement account or a long-term certified emission reduction replacement account must replace that unit before it expires by transferring one of the following units to the long-term certified emission reduction replacement account:
 
   - **(a)** an assigned amount unit; or
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Sections 30A to 30D were inserted, as from 14 November 2006, by section 24 Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 30B: inserted, on 14 November 2006, by section 24 of the Climate Change Response Amendment Act 2006 (2006 No 59).

@@ -1,6 +1,6 @@
 # Section 190: Special rules regarding surrender of units in relation to post-1989 forest land
 
-- **(1)** Despite anything in this Act, a person who is or was a participant in respect of an activity listed in Part 1 of Schedule 4is not liable to surrender more units in relation to any area of post-1989 forest land than the number of units transferred for removals from that land, less units previously surrendered for emissions from the land, calculated in accordance with subsection (2).
+- **(1)** Despite anything in this Act, a person who is or was a participant in respect of an activity listed in Part 1 of Schedule 4 is not liable to surrender more units in relation to any area of post-1989 forest land than the number of units transferred for removals from that land, less units previously surrendered for emissions from the land, calculated in accordance with subsection (2).
 
 - **(2)** To determine the maximum number of units required to be surrendered in respect of a carbon accounting area in respect of any emissions return (or, where relevant, in respect of an emissions return under section 191 or 193, in respect of part of a carbon accounting area), a person must—
 
@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 190: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 190: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

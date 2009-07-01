@@ -1,12 +1,12 @@
 # Section 70: Notification of intention regarding New Zealand units
 
-- **(1)** The Minister must recommend that the Governor-General make an Order in Council containing notification of the Crown's intentions to issue and sell or allocate free of charge New Zealand units at least 9 months before the end of each of the following periods:
+- **(1)** The Minister must recommend that the Governor-General make an Order in Council containing notification of the Crown's intentions to issue and sell or allocate free of charge New Zealand units at least 9 months before the end of each of the following periods:
 
   - **(a)** the first commitment period and each subsequent commitment period (if any); and
 
   - **(b)** if there is no subsequent commitment period,—
 
-    - **(i)** the 5-year period commencing on 1 January 2013; or
+    - **(i)** the 5-year period commencing on 1 January 2013; or
 
     - **(ii)** each subsequent 5-year period after the period specified in subparagraph (i).
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 70: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 70: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

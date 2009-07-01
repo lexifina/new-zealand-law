@@ -10,4 +10,4 @@ A direction by the Minister of Finance or an application by an account holder to
 
 ## History
 
-- Section 21A: inserted, on 19 November 2007, by section 17 of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 21A: inserted, on 19 November 2007, by section 17 of the Climate Change Response Amendment Act 2006 (2006 No 59).

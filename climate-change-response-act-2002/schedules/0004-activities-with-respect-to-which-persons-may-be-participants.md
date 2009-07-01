@@ -4,7 +4,7 @@
 
 ### Part 1: Forestry removal activities
 
-### (applies on and after 1 January 2008)
+### (applies on and after 1 January 2008)
 
 Owning post-1989 forest land, other than post-1989 forest land that is subject to a forest sink covenant registered under section 67ZD of the Forests Act 1949.
 
@@ -16,7 +16,7 @@ Being a party to a Crown conservation contract.
 
 ### Subpart 1
 
-### (applies on and after 1 January 2010)
+### (applies on and after 1 January 2010)
 
 Producing a product that contains a substance—
 
@@ -50,7 +50,7 @@ Storing of carbon dioxide after capture, where—
 
 ### Subpart 3
 
-### (applies, subject to sections 218, 219, and 220, on and after 1 January 2011)
+### (applies, subject to sections 218, 219, and 220, on and after 1 January 2011)
 
 Exporting hydro fluorocarbons, per fluorocarbons, or sulphur hexafluoride, including hydro fluorocarbons, per fluorocarbons, or sulphur hexafluoride contained in goods, where any prescribed threshold is met.
 
@@ -58,13 +58,13 @@ Destroying hydro fluorocarbons, per fluorocarbons, or sulphur hexafluoride where
 
 ### Part 3: Liquid fossil fuels
 
-### (applies, subject to sections 218, 219, and 221, on and after 1 January 2008)
+### (applies, subject to sections 218, 219, and 221, on and after 1 January 2008)
 
 Purchasing obligation jet fuel from 1 or more participants who carry out an activity listed in Part 2 of Schedule 3, if the obligation jet fuel purchased exceeds 10 million litres per year.
 
 ### Part 4: Stationary energy
 
-### (applies on and after 1 January 2009)
+### (applies on and after 1 January 2009)
 
 Purchasing coal from 1 or more participants who mine coal where the total coal purchased exceeds 250 000 tonnes per year.
 
@@ -92,4 +92,4 @@ Farming, raising, growing, or keeping ruminant animals—
 
 ## History
 
-- Schedule 4: added, on 26 September 2008, by section 52 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Schedule 4: added, on 26 September 2008, by section 52 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

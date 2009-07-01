@@ -1,6 +1,6 @@
 # Section 144: Request for review of decisions
 
-- **(1)** A person affected by a decision of the chief executive under a provision in this Part or Part 5 who is dissatisfied with the decision may, by notice to the chief executive within the period of 30 days after receiving notice of the decision, or within any further period that the chief executive allows, request the chief executive to review the decision.
+- **(1)** A person affected by a decision of the chief executive under a provision in this Part or Part 5 who is dissatisfied with the decision may, by notice to the chief executive within the period of 30 days after receiving notice of the decision, or within any further period that the chief executive allows, request the chief executive to review the decision.
 
 - **(2)** The request must set out the grounds on which it is believed that the original decision should be reviewed.
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 144: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 144: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

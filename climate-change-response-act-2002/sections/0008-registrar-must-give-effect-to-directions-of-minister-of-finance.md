@@ -4,4 +4,4 @@ The Registrar must give effect to any directions given by the Minister of Financ
 
 ## History
 
-- Section 8: amended, on 26 September 2008, by section 8 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 8: amended, on 26 September 2008, by section 8 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

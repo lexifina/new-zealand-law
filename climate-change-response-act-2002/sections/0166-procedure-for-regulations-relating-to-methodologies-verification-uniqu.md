@@ -10,10 +10,10 @@
 
   - **(c)** adequate and appropriate consideration of submissions.
 
-- **(3)** Regulations referred to in this section come into force 3 months after the date of their notification in the *Gazette* or any later date that may be set out in the regulations.
+- **(3)** Regulations referred to in this section come into force 3 months after the date of their notification in the *Gazette* or any later date that may be set out in the regulations.
 
 - **(4)** A failure to comply with this section does not affect the validity of regulations made under section 163, 164, or 165.
 
 ## History
 
-- Section 166: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 166: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

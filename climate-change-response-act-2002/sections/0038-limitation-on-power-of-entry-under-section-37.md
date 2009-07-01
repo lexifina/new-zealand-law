@@ -8,4 +8,4 @@ The Minister may only authorise an inspector to exercise the power of entry unde
 
 ## History
 
-- Section 38: amended, on 26 September 2008, by section 41 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 38: amended, on 26 September 2008, by section 41 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

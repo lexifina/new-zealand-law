@@ -6,7 +6,7 @@
 
   - **(b)** prescribing agencies whose employees may act as inspectors under section 36, being—
 
-    - **(i)** a Department of the Public Service listed in the First Schedule of the State Sector Act 1988; or
+    - **(i)** a Department of the Public Service listed in Schedule 1 of the State Sector Act 1988; or
 
     - **(ii)** a Crown Research Institute within the meaning of the Crown Research Institutes Act 1992:
 
@@ -72,16 +72,16 @@
 
 ## History
 
-- Section 50(1)(a): repealed, on 26 September 2008, by section 47(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 50(1)(c): repealed, on 26 September 2008, by section 47(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 50(1)(ca): repealed, on 26 September 2008, by section 47(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 50(1)(d): repealed, on 26 September 2008, by section 47(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 50(1)(e): repealed, on 26 September 2008, by section 47(5) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 50(1)(f): repealed, on 26 September 2008, by section 47(6) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 50(1)(g): repealed, on 26 September 2008, by section 47(7) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 50(1)(h): repealed, on 26 September 2008, by section 47(8) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 50(1)(i): amended, on 26 September 2008, by section 47(9) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 50(1)(k): amended, on 26 September 2008, by section 47(10) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 50(2): amended, on 26 September 2008, by section 47(11) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 50(3): amended, on 26 September 2008, by section 47(11) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 50(5): substituted, on 26 September 2008, by section 47(12) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(1)(a): repealed, on 26 September 2008, by section 47(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(1)(c): repealed, on 26 September 2008, by section 47(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(1)(ca): repealed, on 26 September 2008, by section 47(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(1)(d): repealed, on 26 September 2008, by section 47(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(1)(e): repealed, on 26 September 2008, by section 47(5) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(1)(f): repealed, on 26 September 2008, by section 47(6) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(1)(g): repealed, on 26 September 2008, by section 47(7) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(1)(h): repealed, on 26 September 2008, by section 47(8) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(1)(i): amended, on 26 September 2008, by section 47(9) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(1)(k): amended, on 26 September 2008, by section 47(10) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(2): amended, on 26 September 2008, by section 47(11) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(3): amended, on 26 September 2008, by section 47(11) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(5): substituted, on 26 September 2008, by section 47(12) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

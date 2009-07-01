@@ -20,16 +20,16 @@
 
   - **(a)** takes effect for the removal activity or activities concerned on and from—
 
-    - **(i)** 1 January of the next year, if made on or before 30 June in any year; or
+    - **(i)** 1 January of the next year, if made on or before 30 June in any year; or
 
-    - **(ii)** 1 July of the next year, if made on or after 1 July in any year; and
+    - **(ii)** 1 July of the next year, if made on or after 1 July in any year; and
 
   - **(b)** expires,—
 
-    - **(i)** if made on or before 30 June in any year, on the close of 31 December of that year, except so far as it is expressly confirmed by Act of Parliament passed during that year; or
+    - **(i)** if made on or before 30 June in any year, on the close of 31 December of that year, except so far as it is expressly confirmed by Act of Parliament passed during that year; or
 
-    - **(ii)** if made on or after 1 July in any year, on the close of 30 June in the following year, except so far as it is expressly confirmed by Act of Parliament passed before the latter date.
+    - **(ii)** if made on or after 1 July in any year, on the close of 30 June in the following year, except so far as it is expressly confirmed by Act of Parliament passed before the latter date.
 
 ## History
 
-- Section 162: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 162: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

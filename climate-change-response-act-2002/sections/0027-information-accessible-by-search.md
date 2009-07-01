@@ -22,7 +22,7 @@
 
   - **(d)** any other information prescribed in regulations made under this Part.
 
-- **(2)** The following information must be made accessible by a search of the unit register, and be available by 31 January in each year, in a form that shows the relevant totals at the end of the previous year:
+- **(2)** The following information must be made accessible by a search of the unit register, and be available by 31 January in each year, in a form that shows the relevant totals at the end of the previous year:
 
   - **(a)** the total holdings of Kyoto units in the Registry; and
 
@@ -106,12 +106,4 @@
 
 ## History
 
-- Section 27: substituted, on 26 September 2008, by section 31 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 27: amended, on 19 November 2007, by section 22(1) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 27(a)(iii): substituted, on 19 November 2007, by section 22(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 27(b): amended, on 19 November 2007, by section 22(3) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 27(b)(iv): amended, on 19 November 2007, by section 22(4) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 27(b)(xia): inserted, on 19 November 2007, by section 22(5) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 27(b)(xib): inserted, on 19 November 2007, by section 22(5) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 27(b)(xic): inserted, on 19 November 2007, by section 22(5) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 27(b)(xii): repealed, on 19 November 2007, by section 22(6) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 27: substituted, on 26 September 2008, by section 31 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

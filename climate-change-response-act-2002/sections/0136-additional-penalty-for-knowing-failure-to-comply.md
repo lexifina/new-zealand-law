@@ -20,7 +20,7 @@
 
     - **(ii)** amount of the excess emissions penalty to which the person is liable; and
 
-  - **(b)** requires the person to surrender the additional units and pay the penalty within 90 days after the date of the notice; and
+  - **(b)** requires the person to surrender the additional units and pay the penalty within 90 days after the date of the notice; and
 
   - **(c)** advises that, unless both the units are surrendered and the penalty paid in full by the due date, interest on the amount of the penalty will accrue in accordance with section 137.
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 136: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 136: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

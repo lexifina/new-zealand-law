@@ -14,7 +14,7 @@
 
 - **(2)** Every person who commits an offence against subsection (1) is liable on conviction on indictment to—
 
-  - **(a)** imprisonment for a term not exceeding 5 years; or
+  - **(a)** imprisonment for a term not exceeding 5 years; or
 
   - **(b)** a fine not exceeding $50,000; or
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 133: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 133: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

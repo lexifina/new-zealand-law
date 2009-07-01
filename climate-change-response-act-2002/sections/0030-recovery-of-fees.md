@@ -6,6 +6,6 @@
 
 ## History
 
-- Section 30(1): amended, on 26 September 2008, by section 32(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 30(1): amended, on 26 September 2008, by section 32(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 30(2): amended, on 26 September 2008, by section 32(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 30(1): amended, on 26 September 2008, by section 32(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 30(1): amended, on 26 September 2008, by section 32(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 30(2): amended, on 26 September 2008, by section 32(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

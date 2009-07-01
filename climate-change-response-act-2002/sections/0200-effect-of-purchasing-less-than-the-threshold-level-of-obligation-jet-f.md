@@ -10,4 +10,4 @@ If a person is a participant in respect of the activity listed in Part 3 of Sche
 
 ## History
 
-- Section 200: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 200: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

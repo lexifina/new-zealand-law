@@ -12,4 +12,4 @@ The Registrar may refuse access to the Registry, or otherwise suspend the operat
 
 ## History
 
-- Section 13: substituted, on 19 November 2007, by section 10 of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 13: substituted, on 19 November 2007, by section 10 of the Climate Change Response Amendment Act 2006 (2006 No 59).

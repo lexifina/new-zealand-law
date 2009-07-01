@@ -12,7 +12,7 @@ For the purposes of managing the Crown's holding of units and discharging New Ze
 
 ## History
 
-- Section 9: amended, on 19 November 2007, by section 8(1) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 9(b)(ii): amended, on 26 September 2008, by section 9 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 9(b)(ii): amended, on 19 November 2007, by section 8(2)(a) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 9(b)(ii): amended, on 19 November 2007, by section 8(2)(b) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 9: amended, on 19 November 2007, by section 8(1) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 9(b)(ii): amended, on 26 September 2008, by section 9 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 9(b)(ii): amended, on 19 November 2007, by section 8(2)(a) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 9(b)(ii): amended, on 19 November 2007, by section 8(2)(b) of the Climate Change Response Amendment Act 2006 (2006 No 59).

@@ -8,7 +8,6 @@
 
 ## History
 
-- Section 24(1): substituted, on 26 September 2008, by section 28(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 24(1): amended, on 19 November 2007, by section 19(1) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 24(2): amended, on 19 November 2007, by section 19(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 24(3): added, on 26 September 2008, by section 28(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 24(1): substituted, on 26 September 2008, by section 28(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 24(2): amended, on 19 November 2007, by section 19(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 24(3): added, on 26 September 2008, by section 28(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

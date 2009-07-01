@@ -1,6 +1,6 @@
 # Section 75: Allocation to fishing vessel operators
 
-- **(1)** The Minister must exercise his or her powers under this subpart to ensure that an allocation plan that provides for the matters in this section and section 78(2) is in force for the period from 1 January 2011 to 31 December 2013.
+- **(1)** The Minister must exercise his or her powers under this subpart to ensure that an allocation plan that provides for the matters in this section and section 78(2) is in force for the period from 1 January 2011 to 31 December 2013.
 
 - **(2)** The matters that an allocation plan must provide for are—
 
@@ -34,4 +34,4 @@
 
 ## History
 
-- Section 75: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 75: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

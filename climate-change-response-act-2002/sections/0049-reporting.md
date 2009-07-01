@@ -4,4 +4,4 @@ For the purpose of reporting to the Secretariat under the Convention and the Pro
 
 ## History
 
-- Section 49: amended, on 26 September 2008, by section 46 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 49: amended, on 26 September 2008, by section 46 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

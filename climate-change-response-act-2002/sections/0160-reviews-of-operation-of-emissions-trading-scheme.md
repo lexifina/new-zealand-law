@@ -1,6 +1,6 @@
 # Section 160: Reviews of operation of emissions trading scheme
 
-- **(1)** The Minister responsible for the administration of this Act must initiate a review of the operation and effectiveness of the emissions trading scheme established by this Act to be completed no later than 12 months before the end of—
+- **(1)** The Minister responsible for the administration of this Act must initiate a review of the operation and effectiveness of the emissions trading scheme established by this Act to be completed no later than 12 months before the end of—
 
   - **(a)** the first commitment period; or
 
@@ -8,7 +8,7 @@
 
   - **(c)** if there is no subsequent commitment period,—
 
-    - **(i)** the 5-year period commencing on 1 January 2013:
+    - **(i)** the 5-year period commencing on 1 January 2013:
 
     - **(ii)** each subsequent 5-year period after the period specified in subparagraph (i).
 
@@ -56,9 +56,9 @@
 
   - **(l)** the implications (if any) of the following matters for the notification of intention under section 70:
 
-    - **(i)** New Zealand’s annual emissions for the 5 years before notification; and
+    - **(i)** New Zealand’s annual emissions for the 5 years before notification; and
 
-    - **(ii)** the average price of units for the 2 years before notification; and
+    - **(ii)** the average price of units for the 2 years before notification; and
 
   - **(m)** the operation of the Innovation Fund established under section 74; and
 
@@ -82,4 +82,4 @@
 
 ## History
 
-- Section 160: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 160: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

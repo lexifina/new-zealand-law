@@ -8,6 +8,8 @@
 
   - **(c)** prescribing the manner in which 25 or more owners of land may be described in the register of participants under section 56 or 57, for the purposes of section 157(2)(c); and
 
+  - **(ca)** prescribing a date by which an application to the chief executive must be submitted under section 183, which must be no later than 1 July 2010; and
+
   - **(d)** prescribing forest species that are tree weeds for the purposes of section 184; and
 
   - **(e)** prescribing criteria for carbon accounting areas; and
@@ -36,4 +38,5 @@
 
 ## History
 
-- Section 168: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 168: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 168(1)(ca): inserted, on 1 July 2009, by section 4 of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).

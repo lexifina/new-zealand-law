@@ -26,12 +26,12 @@
 
 - **(6)** If 2 or more participants have elected under subsection (1) to form a consolidated group, those participants must be treated for the purposes of this Part and Part 5 as being members of a consolidated group,—
 
-  - **(a)** if notice of the formation of the group is received by the chief executive by 30 September in any year, from the beginning of the following year:
+  - **(a)** if notice of the formation of the group is received by the chief executive by 30 September in any year, from the beginning of the following year:
 
-  - **(b)** if notice of the formation of the group is received by the chief executive after 30 September in any year, from the beginning of the year following the next year.
+  - **(b)** if notice of the formation of the group is received by the chief executive after 30 September in any year, from the beginning of the year following the next year.
 
 - **(7)** To avoid doubt, a participant may be a member of more than 1 consolidated group in relation to different activities.
 
 ## History
 
-- Section 150: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 150: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

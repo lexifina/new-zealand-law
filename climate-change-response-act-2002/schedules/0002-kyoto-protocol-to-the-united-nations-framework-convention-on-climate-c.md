@@ -2,28 +2,28 @@
 
 *Made under s 4*
 
-Preamble*The Parties to this Protocol,**Being* Parties to the United Nations Framework Convention on Climate Change, hereinafter referred to as **the Convention**,*In pursuit* of the ultimate objective of the Convention as stated in its Article 2,*Recalling* the provisions of the Convention,*Being guided* by Article 3 of the Convention,*Pursuant to* the Berlin Mandate adopted by decision 1/CP.1 of the Conference of the Parties to the Convention at its first session,Have agreed as follows:
+*The Parties to this Protocol,**Being* Parties to the United Nations Framework Convention on Climate Change, hereinafter referred to as the Convention,*In pursuit* of the ultimate objective of the Convention as stated in its Article 2,*Recalling* the provisions of the Convention,*Being guided* by Article 3 of the Convention,*Pursuant to* the Berlin Mandate adopted by decision 1/CP.1 of the Conference of the Parties to the Convention at its first session,Have agreed as follows:
 
-## Article 1
+### Article 1
 
 For the purposes of this Protocol, the definitions contained in Article 1 of the Convention shall apply.
 In addition:
 
-- **(1.)** **Conference of the Parties** means the Conference of the Parties to the Convention.
+- **(1.)** Conference of the Parties means the Conference of the Parties to the Convention.
 
-- **(2.)** **Convention** means the United Nations Framework Convention on Climate Change, adopted in New York on 9 May 1992.
+- **(2.)** Convention means the United Nations Framework Convention on Climate Change, adopted in New York on 9 May 1992.
 
-- **(3.)** **Intergovernmental Panel on Climate Change** means the Intergovernmental Panel on Climate Change established in 1988 jointly by the World Meteorological Organization and the United Nations Environment Programme.
+- **(3.)** Intergovernmental Panel on Climate Change means the Intergovernmental Panel on Climate Change established in 1988 jointly by the World Meteorological Organization and the United Nations Environment Programme.
 
-- **(4.)** **Montreal Protocol** means the Montreal Protocol on Substances that Deplete the Ozone Layer, adopted in Montreal on 16 September 1987 and as subsequently adjusted and amended.
+- **(4.)** Montreal Protocol means the Montreal Protocol on Substances that Deplete the Ozone Layer, adopted in Montreal on 16 September 1987 and as subsequently adjusted and amended.
 
-- **(5.)** **Parties present and voting** means Parties present and casting an affirmative or negative vote.
+- **(5.)** Parties present and voting means Parties present and casting an affirmative or negative vote.
 
-- **(6.)** **Party** means, unless the context otherwise indicates, a Party to this Protocol.
+- **(6.)** Party means, unless the context otherwise indicates, a Party to this Protocol.
 
-- **(7.)** **Party included in Annex I** means a Party included in Annex I to the Convention, as may be amended, or a Party which has made a notification under Article 4, paragraph 2(g), of the Convention.
+- **(7.)** Party included in Annex I means a Party included in Annex I to the Convention, as may be amended, or a Party which has made a notification under Article 4, paragraph 2(g), of the Convention.
 
-## Article 2
+### Article 2
 
 - **(1.)** Each Party included in Annex I, in achieving its quantified emission limitation and reduction commitments under Article 3, in order to promote sustainable development, shall:
 
@@ -56,7 +56,7 @@ In addition:
 
 - **(4.)** The Conference of the Parties serving as the meeting of the Parties to this Protocol, if it decides that it would be beneficial to coordinate any of the policies and measures in paragraph 1(a) above, taking into account different national circumstances and potential effects, shall consider ways and means to elaborate the coordination of such policies and measures.
 
-## Article 3
+### Article 3
 
 - **(1.)** The Parties included in Annex I shall, individually or jointly, ensure that their aggregate anthropogenic carbon dioxide equivalent emissions of the greenhouse gases listed in Annex A do not exceed their assigned amounts, calculated pursuant to their quantified emission limitation and reduction commitments inscribed in Annex B and in accordance with the provisions of this Article, with a view to reducing their overall emissions of such gases by at least 5 per cent below 1990 levels in the commitment period 2008 to 2012.
 
@@ -95,7 +95,7 @@ In addition:
   In line with relevant decisions of the Conference of the Parties on the implementation of those paragraphs, the Conference of the Parties serving as the meeting of the Parties to this Protocol shall, at its first session, consider what actions are necessary to minimize the adverse effects of climate change and/or the impacts of response measures on Parties referred to in those paragraphs.
   Among the issues to be considered shall be the establishment of funding, insurance and transfer of technology.
 
-## Article 4
+### Article 4
 
 - **(1.)** Any Parties included in Annex I that have reached an agreement to fulfil their commitments under Article 3 jointly, shall be deemed to have met those commitments provided that their total combined aggregate anthropogenic carbon dioxide equivalent emissions of the greenhouse gases listed in Annex A do not exceed their assigned amounts calculated pursuant to their quantified emission limitation and reduction commitments inscribed in Annex B and in accordance with the provisions of Article 3.
   The respective emission level allocated to each of the Parties to the agreement shall be set out in that agreement.
@@ -112,21 +112,21 @@ In addition:
 
 - **(6.)** If Parties acting jointly do so in the framework of, and together with, a regional economic integration organization which is itself a Party to this Protocol, each member State of that regional economic integration organization individually, and together with the regional economic integration organization acting in accordance with Article 24, shall, in the event of failure to achieve the total combined level of emission reductions, be responsible for its level of emissions as notified in accordance with this Article.
 
-## Article 5
+### Article 5
 
 - **(1.)** Each Party included in Annex I shall have in place, no later than one year prior to the start of the first commitment period, a national system for the estimation of anthropogenic emissions by sources and removals by sinks of all greenhouse gases not controlled by the Montreal Protocol.
   Guidelines for such national systems, which shall incorporate the methodologies specified in paragraph 2 below, shall be decided upon by the Conference of the Parties serving as the meeting of the Parties to this Protocol at its first session.
 
 - **(2.)** Methodologies for estimating anthropogenic emissions by sources and removals by sinks of all greenhouse gases not controlled by the Montreal Protocol shall be those accepted by the Intergovernmental Panel on Climate Change and agreed upon by the Conference of the Parties at its third session.
   Where such methodologies are not used, appropriate adjustments shall be applied according to methodologies agreed upon by the Conference of the Parties serving as the meeting of the Parties to this Protocol at its first session.
-  Based on the work of, inter alia, the Intergovernmental Panel on Climate Change and advice provided by the Subsidiary Body for Scientific and Technological Advice, the Conference of the Parties serving as the meeting of the Parties to this Protocol shall regularly review and, as appropriate, revise such methodologies and adjustments, taking fully into account any relevant decisions by the Conference of the Parties.
+  Based on the work of, *inter alia*, the Intergovernmental Panel on Climate Change and advice provided by the Subsidiary Body for Scientific and Technological Advice, the Conference of the Parties serving as the meeting of the Parties to this Protocol shall regularly review and, as appropriate, revise such methodologies and adjustments, taking fully into account any relevant decisions by the Conference of the Parties.
   Any revision to methodologies or adjustments shall be used only for the purposes of ascertaining compliance with commitments under Article 3 in respect of any commitment period adopted subsequent to that revision.
 
 - **(3.)** The global warming potentials used to calculate the carbon dioxide equivalence of anthropogenic emissions by sources and removals by sinks of greenhouse gases listed in Annex A shall be those accepted by the Intergovernmental Panel on Climate Change and agreed upon by the Conference of the Parties at its third session.
-  Based on the work of, inter alia, the Intergovernmental Panel on Climate Change and advice provided by the Subsidiary Body for Scientific and Technological Advice, the Conference of the Parties serving as the meeting of the Parties to this Protocol shall regularly review and, as appropriate, revise the global warming potential of each such greenhouse gas, taking fully into account any relevant decisions by the Conference of the Parties.
+  Based on the work of, *inter alia*, the Intergovernmental Panel on Climate Change and advice provided by the Subsidiary Body for Scientific and Technological Advice, the Conference of the Parties serving as the meeting of the Parties to this Protocol shall regularly review and, as appropriate, revise the global warming potential of each such greenhouse gas, taking fully into account any relevant decisions by the Conference of the Parties.
   Any revision to a global warming potential shall apply only to commitments under Article 3 in respect of any commitment period adopted subsequent to that revision.
 
-## Article 6
+### Article 6
 
 - **(1.)** For the purpose of meeting its commitments under Article 3, any Party included in Annex I may transfer to, or acquire from, any other such Party emission reduction units resulting from projects aimed at reducing anthropogenic emissions by sources or enhancing anthropogenic removals by sinks of greenhouse gases in any sector of the economy, provided that:
 
@@ -144,7 +144,7 @@ In addition:
 
 - **(4.)** If a question of implementation by a Party included in Annex I of the requirements referred to in this Article is identified in accordance with the relevant provisions of Article 8, transfers and acquisitions of emission reduction units may continue to be made after the question has been identified, provided that any such units may not be used by a Party to meet its commitments under Article 3 until any issue of compliance is resolved.
 
-## Article 7
+### Article 7
 
 - **(1.)** Each Party included in Annex I shall incorporate in its annual inventory of anthropogenic emissions by sources and removals by sinks of greenhouse gases not controlled by the Montreal Protocol, submitted in accordance with the relevant decisions of the Conference of the Parties, the necessary supplementary information for the purposes of ensuring compliance with Article 3, to be determined in accordance with paragraph 4 below.
 
@@ -157,7 +157,7 @@ In addition:
 - **(4.)** The Conference of the Parties serving as the meeting of the Parties to this Protocol shall adopt at its first session, and review periodically thereafter, guidelines for the preparation of the information required under this Article, taking into account guidelines for the preparation of national communications by Parties included in Annex I adopted by the Conference of the Parties.
   The Conference of the Parties serving as the meeting of the Parties to this Protocol shall also, prior to the first commitment period, decide upon modalities for the accounting of assigned amounts.
 
-## Article 8
+### Article 8
 
 - **(1.)** The information submitted under Article 7 by each Party included in Annex I shall be reviewed by expert review teams pursuant to the relevant decisions of the Conference of the Parties and in accordance with guidelines adopted for this purpose by the Conference of the Parties serving as the meeting of the Parties to this Protocol under paragraph 4 below.
   The information submitted under Article 7, paragraph 1, by each Party included in Annex I shall be reviewed as part of the annual compilation and accounting of emissions inventories and assigned amounts.
@@ -180,7 +180,7 @@ In addition:
 
 - **(6.)** Pursuant to its consideration of the information referred to in paragraph 5 above, the Conference of the Parties serving as the meeting of the Parties to this Protocol shall take decisions on any matter required for the implementation of this Protocol.
 
-## Article 9
+### Article 9
 
 - **(1.)** The Conference of the Parties serving as the meeting of the Parties to this Protocol shall periodically review this Protocol in the light of the best available scientific information and assessments on climate change and its impacts, as well as relevant technical, social and economic information.
   Such reviews shall be coordinated with pertinent reviews under the Convention, in particular those required by Article 4, paragraph 2(d), and Article 7, paragraph 2(a), of the Convention.
@@ -189,7 +189,7 @@ In addition:
 - **(2.)** The first review shall take place at the second session of the Conference of the Parties serving as the meeting of the Parties to this Protocol.
   Further reviews shall take place at regular intervals and in a timely manner.
 
-## Article 10
+### Article 10
 
 All Parties, taking into account their common but differentiated responsibilities and their specific national and regional development priorities, objectives and circumstances, without introducing any new commitments for Parties not included in Annex I, but reaffirming existing commitments under Article 4, paragraph 1, of the Convention, and continuing to advance the implementation of these commitments in order to achieve sustainable development, taking into account Article 4, paragraphs 3, 5 and 7, of the Convention, shall:
 
@@ -197,7 +197,7 @@ All Parties, taking into account their common but differentiated responsibilitie
 
 - **(b)** Formulate, implement, publish and regularly update national and, where appropriate, regional programmes containing measures to mitigate climate change and measures to facilitate adequate adaptation to climate change:
 
-  - **(i)** Such programmes would, inter alia, concern the energy, transport and industry sectors as well as agriculture, forestry and waste management.
+  - **(i)** Such programmes would, *inter alia*, concern the energy, transport and industry sectors as well as agriculture, forestry and waste management.
     Furthermore, adaptation technologies and methods for improving spatial planning would improve adaptation to climate change; and
 
   - **(ii)** Parties included in Annex I shall submit information on action under this Protocol, including national programmes, in accordance with Article 7; and other Parties shall seek to include in their national communications, as appropriate, information on programmes which contain measures that the Party believes contribute to addressing climate change and its adverse impacts, including the abatement of increases in greenhouse gas emissions, and enhancement of and removals by sinks, capacity building and adaptation measures;
@@ -213,7 +213,7 @@ All Parties, taking into account their common but differentiated responsibilitie
 
 - **(g)** Give full consideration, in implementing the commitments under this Article, to Article 4, paragraph 8, of the Convention.
 
-## Article 11
+### Article 11
 
 - **(1.)** In the implementation of Article 10, Parties shall take into account the provisions of Article 4, paragraphs 4, 5, 7, 8 and 9, of the Convention.
 
@@ -224,11 +224,11 @@ All Parties, taking into account their common but differentiated responsibilitie
   - **(b)** Also provide such financial resources, including for the transfer of technology, needed by the developing country Parties to meet the agreed full incremental costs of advancing the implementation of existing commitments under Article 4, paragraph 1, of the Convention that are covered by Article 10 and that are agreed between a developing country Party and the international entity or entities referred to in Article 11 of the Convention, in accordance with that Article.
 
   The implementation of these existing commitments shall take into account the need for adequacy and predictability in the flow of funds and the importance of appropriate burden sharing among developed country Parties.
-  The guidance to the entity or entities entrusted with the operation of the financial mechanism of the Convention in relevant decisions of the Conference of the Parties, including those agreed before the adoption of this Protocol, shall apply mutatis mutandis to the provisions of this paragraph.
+  The guidance to the entity or entities entrusted with the operation of the financial mechanism of the Convention in relevant decisions of the Conference of the Parties, including those agreed before the adoption of this Protocol, shall apply *mutatis mutandis* to the provisions of this paragraph.
 
 - **(3.)** The developed country Parties and other developed Parties in Annex II to the Convention may also provide, and developing country Parties avail themselves of, financial resources for the implementation of Article 10, through bilateral, regional and other multilateral channels.
 
-## Article 12
+### Article 12
 
 - **(1.)** A clean development mechanism is hereby defined.
 
@@ -260,7 +260,7 @@ All Parties, taking into account their common but differentiated responsibilitie
 
 - **(10.)** Certified emission reductions obtained during the period from the year 2000 up to the beginning of the first commitment period can be used to assist in achieving compliance in the first commitment period.
 
-## Article 13
+### Article 13
 
 - **(1.)** The Conference of the Parties, the supreme body of the Convention, shall serve as the meeting of the Parties to this Protocol.
 
@@ -292,7 +292,7 @@ All Parties, taking into account their common but differentiated responsibilitie
 
   - **(j)** Exercise such other functions as may be required for the implementation of this Protocol, and consider any assignment resulting from a decision by the Conference of the Parties.
 
-- **(5.)** The rules of procedure of the Conference of the Parties and financial procedures applied under the Convention shall be applied mutatis mutandis under this Protocol, except as may be otherwise decided by consensus by the Conference of the Parties serving as the meeting of the Parties to this Protocol.
+- **(5.)** The rules of procedure of the Conference of the Parties and financial procedures applied under the Convention shall be applied *mutatis mutandis* under this Protocol, except as may be otherwise decided by consensus by the Conference of the Parties serving as the meeting of the Parties to this Protocol.
 
 - **(6.)** The first session of the Conference of the Parties serving as the meeting of the Parties to this Protocol shall be convened by the secretariat in conjunction with the first session of the Conference of the Parties that is scheduled after the date of the entry into force of this Protocol.
   Subsequent ordinary sessions of the Conference of the Parties serving as the meeting of the Parties to this Protocol shall be held every year and in conjunction with ordinary sessions of the Conference of the Parties, unless otherwise decided by the Conference of the Parties serving as the meeting of the Parties to this Protocol.
@@ -303,14 +303,14 @@ All Parties, taking into account their common but differentiated responsibilitie
   Any body or agency, whether national or international, governmental or non-governmental, which is qualified in matters covered by this Protocol and which has informed the secretariat of its wish to be represented at a session of the Conference of the Parties serving as the meeting of the Parties to this Protocol as an observer, may be so admitted unless at least one third of the Parties present object.
   The admission and participation of observers shall be subject to the rules of procedure, as referred to in paragraph 5 above.
 
-## Article 14
+### Article 14
 
 - **(1.)** The secretariat established by Article 8 of the Convention shall serve as the secretariat of this Protocol.
 
 - **(2.)** Article 8, paragraph 2, of the Convention on the functions of the secretariat, and Article 8, paragraph 3, of the Convention on arrangements made for the functioning of the secretariat, shall apply *mutatis mutandis* to this Protocol.
   The secretariat shall, in addition, exercise the functions assigned to it under this Protocol.
 
-## Article 15
+### Article 15
 
 - **(1.)** The Subsidiary Body for Scientific and Technological Advice and the Subsidiary Body for Implementation established by Articles 9 and 10 of the Convention shall serve as, respectively, the Subsidiary Body for Scientific and Technological Advice and the Subsidiary Body for Implementation of this Protocol.
   The provisions relating to the functioning of these two bodies under the Convention shall apply *mutatis mutandis* to this Protocol.
@@ -321,27 +321,27 @@ All Parties, taking into account their common but differentiated responsibilitie
 
 - **(3.)** When the subsidiary bodies established by Articles 9 and 10 of the Convention exercise their functions with regard to matters concerning this Protocol, any member of the Bureaux of those subsidiary bodies representing a Party to the Convention but, at that time, not a party to this Protocol, shall be replaced by an additional member to be elected by and from amongst the Parties to this Protocol.
 
-## Article 16
+### Article 16
 
 The Conference of the Parties serving as the meeting of the Parties to this Protocol shall, as soon as practicable, consider the application to this Protocol of, and modify as appropriate, the multilateral consultative process referred to in Article 13 of the Convention, in the light of any relevant decisions that may be taken by the Conference of the Parties.
 Any multilateral consultative process that may be applied to this Protocol shall operate without prejudice to the procedures and mechanisms established in accordance with Article 18.
 
-## Article 17
+### Article 17
 
 The Conference of the Parties shall define the relevant principles, modalities, rules and guidelines, in particular for verification, reporting and accountability for emissions trading.
 The Parties included in Annex B may participate in emissions trading for the purposes of fulfilling their commitments under Article 3.
 Any such trading shall be supplemental to domestic actions for the purpose of meeting quantified emission limitation and reduction commitments under that Article.
 
-## Article 18
+### Article 18
 
 The Conference of the Parties serving as the meeting of the Parties to this Protocol shall, at its first session, approve appropriate and effective procedures and mechanisms to determine and to address cases of non-compliance with the provisions of this Protocol, including through the development of an indicative list of consequences, taking into account the cause, type, degree and frequency of non-compliance.
 Any procedures and mechanisms under this Article entailing binding consequences shall be adopted by means of an amendment to this Protocol.
 
-## Article 19
+### Article 19
 
 The provisions of Article 14 of the Convention on settlement of disputes shall apply *mutatis mutandis* to this Protocol.
 
-## Article 20
+### Article 20
 
 - **(1.)** Any Party may propose amendments to this Protocol.
 
@@ -358,7 +358,7 @@ The provisions of Article 14 of the Convention on settlement of disputes shall a
 
 - **(5.)** The amendment shall enter into force for any other Party on the ninetieth day after the date on which that Party deposits with the Depositary its instrument of acceptance of the said amendment.
 
-## Article 21
+### Article 21
 
 - **(1.)** Annexes to this Protocol shall form an integral part thereof and, unless otherwise expressly provided, a reference to this Protocol constitutes at the same time a reference to any annexes thereto.
   Any annexes adopted after the entry into force of this Protocol shall be restricted to lists, forms and any other material of a descriptive nature that is of a scientific, technical, procedural or administrative character.
@@ -380,21 +380,21 @@ The provisions of Article 14 of the Convention on settlement of disputes shall a
 
 - **(7.)** Amendments to Annexes A and B to this Protocol shall be adopted and enter into force in accordance with the procedure set out in Article 20, provided that any amendment to Annex B shall be adopted only with the written consent of the Party concerned.
 
-## Article 22
+### Article 22
 
 - **(1.)** Each Party shall have one vote, except as provided for in paragraph 2 below.
 
 - **(2.)** Regional economic integration organizations, in matters within their competence, shall exercise their right to vote with a number of votes equal to the number of their member States that are Parties to this Protocol.
   Such an organization shall not exercise its right to vote if any of its member States exercises its right, and vice versa.
 
-## Article 23
+### Article 23
 
 The Secretary-General of the United Nations shall be the Depositary of this Protocol.
 
-## Article 24
+### Article 24
 
 - **(1.)** This Protocol shall be open for signature and subject to ratification, acceptance or approval by States and regional economic integration organizations which are Parties to the Convention.
-  It shall be open for signature at United Nations Headquarters in New York from 16 March 1998 to 15 March 1999.
+  It shall be open for signature at United Nations Headquarters in New York from 16 March 1998 to 15 March 1999.
   This Protocol shall be open for accession from the day after the date on which it is closed for signature.
   Instruments of ratification, acceptance, approval or accession shall be deposited with the Depositary.
 
@@ -405,21 +405,21 @@ The Secretary-General of the United Nations shall be the Depositary of this Prot
 - **(3.)** In their instruments of ratification, acceptance, approval or accession, regional economic integration organizations shall declare the extent of their competence with respect to the matters governed by this Protocol.
   These organizations shall also inform the Depositary, who shall in turn inform the Parties, of any substantial modification in the extent of their competence.
 
-## Article 25
+### Article 25
 
 - **(1.)** This Protocol shall enter into force on the ninetieth day after the date on which not less than 55 Parties to the Convention, incorporating Parties included in Annex I which accounted in total for at least 55 per cent of the total carbon dioxide emissions for 1990 of the Parties included in Annex I, have deposited their instruments of ratification, acceptance, approval or accession.
 
-- **(2.)** For the purposes of this Article, **the total carbon dioxide emissions for 1990 of the Parties included in Annex I** means the amount communicated on or before the date of adoption of this Protocol by the Parties included in Annex I in their first national communications submitted in accordance with Article 12 of the Convention.
+- **(2.)** For the purposes of this Article, the total carbon dioxide emissions for 1990 of the Parties included in Annex I means the amount communicated on or before the date of adoption of this Protocol by the Parties included in Annex I in their first national communications submitted in accordance with Article 12 of the Convention.
 
 - **(3.)** For each State or regional economic integration organization that ratifies, accepts or approves this Protocol or accedes thereto after the conditions set out in paragraph 1 above for entry into force have been fulfilled, this Protocol shall enter into force on the ninetieth day following the date of deposit of its instrument of ratification, acceptance, approval or accession.
 
 - **(4.)** For the purposes of this Article, any instrument deposited by a regional economic integration organization shall not be counted as additional to those deposited by States members of the organization.
 
-## Article 26
+### Article 26
 
 No reservations may be made to this Protocol.
 
-## Article 27
+### Article 27
 
 - **(1.)** At any time after three years from the date on which this Protocol has entered into force for a Party, that Party may withdraw from this Protocol by giving written notification to the Depositary.
 
@@ -427,7 +427,7 @@ No reservations may be made to this Protocol.
 
 - **(3.)** Any Party that withdraws from the Convention shall be considered as also having withdrawn from this Protocol.
 
-## Article 28
+### Article 28
 
 The original of this Protocol, of which the Arabic, Chinese, English, French, Russian and Spanish texts are equally authentic, shall be deposited with the Secretary-General of the United Nations.
 
@@ -435,7 +435,7 @@ The original of this Protocol, of which the Arabic, Chinese, English, French, Ru
 
 *IN WITNESS WHEREOF* the undersigned, being duly authorized to that effect, have affixed their signatures to this Protocol on the dates indicated.
 
-### A
+### *Annex A*
 
 ### *Greenhouse gases*
 
@@ -519,7 +519,7 @@ Waste incineration
 
 Other
 
-### B
+### *Annex B*
 
 | *Party* | *Quantified emission limitation or reduction commitment* (percentage of base year or period) |
 | --- | --- |
@@ -560,6 +560,6 @@ Other
 | Sweden | 92 |
 | Switzerland | 92 |
 | Ukraine* | 100 |
-| United Kingdom of Great Britain Northern Ireland | 92 |
+| United Kingdom of Great Britain and Northern Ireland | 92 |
 | United States of America | 93 |
 | * Countries that are undergoing the process of transition to a market economy. |  |

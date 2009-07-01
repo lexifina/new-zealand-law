@@ -48,9 +48,9 @@
 
 - **(6)** The clearing of a tree weed on exempt land must be—
 
-  - **(a)** commenced within 12 months of the date of notification of the exemption; and
+  - **(a)** commenced within 12 months of the date of notification of the exemption; and
 
-  - **(b)** completed within 24 months of that date.
+  - **(b)** completed within 24 months of that date.
 
 - **(7)** Any land that is declared to be exempt land under this section ceases to be exempt land if either of the conditions specified in subsection (6) is breached.
 
@@ -76,4 +76,4 @@
 
 ## History
 
-- Section 184: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 184: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

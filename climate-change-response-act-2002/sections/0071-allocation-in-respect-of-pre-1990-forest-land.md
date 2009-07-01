@@ -1,6 +1,6 @@
 # Section 71: Allocation in respect of pre-1990 forest land
 
-- **(1)** The Minister must exercise his or her powers under this subpart to ensure that an allocation plan that provides for the matters in this section and section 78(2) is in force for the period from 1 January 2008 to 31 December 2021.
+- **(1)** The Minister must exercise his or her powers under this subpart to ensure that an allocation plan that provides for the matters in this section and section 78(2) is in force for the period from 1 January 2008 to 31 December 2021.
 
 - **(2)** The matters that an allocation plan must provide for are—
 
@@ -12,29 +12,28 @@
 
   - **(b)** a total number of New Zealand units available for allocation free of charge under the allocation plan consisting of—
 
-    - **(i)** 21 million New Zealand units in the period from 1 January 2008 to 31 December 2012, reduced by 1 New Zealand unit for each tonne of emissions that the Minister estimates will result from the activities specified in subsection (5) in that period; and
+    - **(i)** 21 million New Zealand units in the period from 1 January 2008 to 31 December 2012, reduced by 1 New Zealand unit for each tonne of emissions that the Minister estimates will result from the activities specified in subsection (5) in that period; and
 
-    - **(ii)** 34 million New Zealand units in the period from 1 January 2013 to 31 December 2021, reduced by 1 New Zealand unit for each tonne of emissions that the Minister estimates will result from the activities specified in subsection (5) in that period; and
+    - **(ii)** 34 million New Zealand units in the period from 1 January 2013 to 31 December 2021, reduced by 1 New Zealand unit for each tonne of emissions that the Minister estimates will result from the activities specified in subsection (5) in that period; and
 
   - **(c)** an allocation of New Zealand units free of charge consisting of—
 
-    - **(i)** 18 New Zealand units for each hectare of eligible land that was Crown forest licence land on 1 January 2008 and—
+    - **(i)** 18 New Zealand units for each hectare of eligible land that was Crown forest licence land on 1 January 2008 and—
 
       - **(A)** will not have been transferred to iwi as part of a Treaty of Waitangi settlement by the date on which the allocation plan is issued; or
 
-      - **(B)** has been, or will have been, transferred to iwi as part of a Treaty of Waitangi settlement either on or after 1 January 2008 but before the date on which the allocation plan is issued:
+      - **(B)** has been, or will have been, transferred to iwi as part of a Treaty of Waitangi settlement either on or after 1 January 2008 but before the date on which the allocation plan is issued:
 
     - **(ii)** 39 New Zealand units for each hectare of eligible land that was transferred to the landowner, or former landowner, of the land—
 
-      - **(A)** after 31 October 2002; or
+      - **(A)** after 31 October 2002; or
 
-      - **(B)** prior to 1 November 2002 if, since that date, ownership of any body corporate owning the land has changed in the manner and to the extent specified in the allocation plan:
+      - **(B)** prior to 1 November 2002 if, since that date, ownership of any body corporate owning the land has changed in the manner and to the extent specified in the allocation plan:
 
     - **(iii)** for any hectare of eligible land not covered in subparagraph (i) or (ii), the number of New Zealand units calculated in accordance with the following formula:
 
-|  | A= | B − C |  |
-| --- | --- | --- | --- |
-|  | D |  |  |
+|  |
+| --- |
 
       where
 
@@ -72,4 +71,4 @@
 
 ## History
 
-- Section 71: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 71: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

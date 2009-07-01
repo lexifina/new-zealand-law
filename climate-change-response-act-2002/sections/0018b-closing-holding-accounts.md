@@ -38,11 +38,11 @@
 
 ## History
 
-- Section 18B: inserted, on 19 November 2007, by section 14 of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 18B(2): amended, on 26 September 2008, by section 18(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 18B(2)(a): amended, on 26 September 2008, by section 18(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 18B(2)(b)(i): amended, on 26 September 2008, by section 18(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 18B(2)(b)(ii)(B): amended, on 26 September 2008, by section 18(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 18B(2)(b)(ii)(B): amended, on 26 September 2008, by section 18(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 18B(2)(b)(ii)(C): amended, on 26 September 2008, by section 18(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 18B(6): substituted, on 26 September 2008, by section 18(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 18B: inserted, on 19 November 2007, by section 14 of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 18B(2): amended, on 26 September 2008, by section 18(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 18B(2)(a): amended, on 26 September 2008, by section 18(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 18B(2)(b)(i): amended, on 26 September 2008, by section 18(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 18B(2)(b)(ii)(B): amended, on 26 September 2008, by section 18(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 18B(2)(b)(ii)(B): amended, on 26 September 2008, by section 18(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 18B(2)(b)(ii)(C): amended, on 26 September 2008, by section 18(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 18B(6): substituted, on 26 September 2008, by section 18(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

@@ -6,7 +6,7 @@
 
 - **(3)** The Minister—
 
-  - **(a)** must ensure that there is an Innovation Fund for the period from 1 January 2010 to 31 December 2012; and
+  - **(a)** must ensure that there is an Innovation Fund for the period from 1 January 2010 to 31 December 2012; and
 
   - **(b)** may, following the completion of a review under section 160(1), continue the Innovation Fund for—
 
@@ -14,7 +14,7 @@
 
     - **(ii)** if there is no subsequent commitment period following the first commitment period,—
 
-      - **(A)** the 5-year period commencing on 1 January 2013; or
+      - **(A)** the 5-year period commencing on 1 January 2013; or
 
       - **(B)** any subsequent 5-year period after the period specified in subsubparagraph (A); and
 
@@ -22,9 +22,9 @@
 
 - **(4)** An allocation plan—
 
-  - **(a)** must provide for 150,000 of the New Zealand units available for allocation under the plan in each year from 1 January 2010 to 31 December 2012 to be allocated to the Innovation Fund; and
+  - **(a)** must provide for 150,000 of the New Zealand units available for allocation under the plan in each year from 1 January 2010 to 31 December 2012 to be allocated to the Innovation Fund; and
 
-  - **(b)** may, if the Innovation Fund is continued after 31 December 2012, provide for any number of New Zealand units available for allocation under the plan to be allocated to the Innovation Fund.
+  - **(b)** may, if the Innovation Fund is continued after 31 December 2012, provide for any number of New Zealand units available for allocation under the plan to be allocated to the Innovation Fund.
 
 - **(5)** The Minister may make grants of New Zealand units from the Innovation Fund.
 
@@ -50,4 +50,4 @@
 
 ## History
 
-- Section 74: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 74: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

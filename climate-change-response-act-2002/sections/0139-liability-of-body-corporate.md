@@ -4,4 +4,4 @@ If, in the course of proceedings against a body corporate for an offence under t
 
 ## History
 
-- Section 139: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 139: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

@@ -4,7 +4,7 @@
 
 - **(2)** Despite anything in section 18C or 30E, the Registrar may not transfer any New Zealand units to which this section applies to a surrender account or a conversion account until—
 
-  - **(a)** 1 January 2013; or
+  - **(a)** 1 January 2013; or
 
   - **(b)** any later date specified in the allocation plan.
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 30F: inserted, on 26 September 2008, by section 34 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 30F: inserted, on 26 September 2008, by section 34 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

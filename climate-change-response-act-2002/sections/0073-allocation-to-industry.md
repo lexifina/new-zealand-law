@@ -8,9 +8,9 @@
 
   - **(c)** if there is no subsequent commitment period,—
 
-    - **(i)** the 5-year period commencing on 1 January 2013; or
+    - **(i)** the 5-year period commencing on 1 January 2013; or
 
-    - **(ii)** each subsequent 5-year period after the period specified in subparagraph (i), but expiring no later than 31 December 2029.
+    - **(ii)** each subsequent 5-year period after the period specified in subparagraph (i), but expiring no later than 31 December 2029.
 
 - **(2)** The matters that an allocation plan must provide for are—
 
@@ -26,7 +26,7 @@
 
       - **(B)** as a result of the obligations imposed by this Act on participants who carry out an activity listed in Part 3 of Schedule 3, face increased costs in respect of the person's direct use of coal, natural gas, or geothermal steam, direct combustion of any used oil or waste oil for the purpose of generating electricity or industrial heat, or direct consumption of electricity; and
 
-  - **(b)** if the allocation plan is in force in any year from 1 January 2010 to 31 December 2018, a total number of New Zealand units available for allocation free of charge under the allocation plan, in each year that the allocation plan is in force, consisting of—
+  - **(b)** if the allocation plan is in force in any year from 1 January 2010 to 31 December 2018, a total number of New Zealand units available for allocation free of charge under the allocation plan, in each year that the allocation plan is in force, consisting of—
 
     - **(i)** 90 New Zealand units for each 100 tonnes of emissions that the Minister is satisfied resulted from the persons specified in paragraph (a)—
 
@@ -38,7 +38,7 @@
 
     - **(ii)** a number of New Zealand units that the Minister is satisfied is sufficient to compensate the persons specified in paragraph (a) for 90% of the electricity cost increase that the Minister estimates those persons would face, due to the obligation imposed by this Act on participants to surrender units, in the period for which the allocation plan is in force, as if those persons purchased and consumed the same amount of electricity per year in that period as those persons did in 2005; and
 
-  - **(c)** if the allocation plan is in force in any year from 1 January 2019 to 31 December 2029, a total number of New Zealand units available for allocation free of charge under the allocation plan that is equal to eleven-twelfths of N in 2019, and then declining in each subsequent year at a linear rate to reach a number equal to one-twelfth of N in 2029, where N equals the total number of New Zealand units available for allocation under paragraph (b) in 2018; and
+  - **(c)** if the allocation plan is in force in any year from 1 January 2019 to 31 December 2029, a total number of New Zealand units available for allocation free of charge under the allocation plan that is equal to eleven-twelfths of N in 2019, and then declining in each subsequent year at a linear rate to reach a number equal to one-twelfth of N in 2029, where N equals the total number of New Zealand units available for allocation under paragraph (b) in 2018; and
 
   - **(d)** the matters that the Minister must have regard to when considering if a person is likely to be trade-exposed, including (but not limited to)—
 
@@ -54,10 +54,10 @@
 
       - **(B)** is unable to pass-on some or all of the person’s costs due to the competition the person faces.
 
-- **(3)** If, after 31 December 2018, a person becomes eligible for an allocation of New Zealand units in accordance with an allocation plan providing for the matters in this section, the allocation plan may provide for the matters in subsection (2)(c) as if the person had been eligible for an allocation of New Zealand units in accordance with an allocation plan providing for the matters in this section that was in force in 2018.
+- **(3)** If, after 31 December 2018, a person becomes eligible for an allocation of New Zealand units in accordance with an allocation plan providing for the matters in this section, the allocation plan may provide for the matters in subsection (2)(c) as if the person had been eligible for an allocation of New Zealand units in accordance with an allocation plan providing for the matters in this section that was in force in 2018.
 
-- **(4)** Nothing in subsection (3) entitles a person who becomes an eligible person after 31 December 2018 to an allocation of New Zealand units free of charge in any year before the year in which the person becomes an eligible person.
+- **(4)** Nothing in subsection (3) entitles a person who becomes an eligible person after 31 December 2018 to an allocation of New Zealand units free of charge in any year before the year in which the person becomes an eligible person.
 
 ## History
 
-- Section 73: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 73: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

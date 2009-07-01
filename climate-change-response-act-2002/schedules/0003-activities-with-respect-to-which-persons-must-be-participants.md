@@ -4,13 +4,13 @@
 
 ### Part 1: Forestry
 
-### (applies on and after 1 January 2008)
+### (applies on and after 1 January 2008)
 
-Deforesting pre-1990 forest land other than exempt land, if the area deforested is more than 2 hectares in the 5-year period commencing on 1 January 2008, or in any subsequent 5-year period after that.
+Deforesting pre-1990 forest land other than exempt land, if the area deforested is more than 2 hectares in the 5-year period commencing on 1 January 2008, or in any subsequent 5-year period after that.
 
 ### Part 2: Liquid fossil fuels
 
-### (applies, subject to sections 218 and 219, on and after 1 January 2009)
+### (applies, subject to sections 218 and 219, on and after 1 January 2009)
 
 Owning obligation fuel—
 
@@ -24,7 +24,7 @@ Owning obligation fuel—
 
 ### Part 3: Stationary energy
 
-### (applies on and after 1 January 2010)
+### (applies on and after 1 January 2010)
 
 Importing coal.
 
@@ -44,7 +44,7 @@ Refining petroleum where the refining involves the use of intermediate crude oil
 
 ### Subpart 1
 
-### (applies on and after 1 January 2010)
+### (applies on and after 1 January 2010)
 
 Producing iron or steel.
 
@@ -60,7 +60,7 @@ Producing cable using a nitrogen cure process.
 
 ### Subpart 2
 
-### (applies, subject to sections 218 and 219, on and after 1 January 2011)
+### (applies, subject to sections 218 and 219, on and after 1 January 2011)
 
 Importing sulphur hexafluoride, including sulphur hexafluoride contained in goods.
 
@@ -76,19 +76,19 @@ Manufacturing sulphur hexafluoride, hydro fluorocarbons or per fluorocarbons, ot
 
 ### Subpart 1—Fertiliser (processor)
 
-### (applies, subject to sections 218 and 219, on and after 1 January 2011 unless subpart 2 brought into force)
+### (applies, subject to sections 218 and 219, on and after 1 January 2011 unless subpart 2 brought into force)
 
 Importing or manufacturing synthetic fertilisers containing nitrogen.
 
 ### Subpart 2—Fertiliser (farmer)
 
-### (applies, subject to sections 218 and 219, from 1 January 2011, if determined by Order in Council)
+### (applies, subject to sections 218 and 219, from 1 January 2011, if determined by Order in Council)
 
 Purchasing, other than for on-selling, synthetic fertiliser containing nitrogen.
 
 ### Subpart 3—Animals (processor)
 
-### (applies, subject to sections 218 and 219, on and after 1 January 2011 unless subpart 4 brought into force)
+### (applies, subject to sections 218 and 219, on and after 1 January 2011 unless subpart 4 brought into force)
 
 Slaughtering ruminant animals, pigs, horses, or poultry by a person who—
 
@@ -100,7 +100,7 @@ Dairy processing of milk or colostrum.
 
 ### Subpart 4—Animals (farmer)
 
-### (applies, subject to sections 218 and 219, from 1 January 2011, if determined by Order in Council)
+### (applies, subject to sections 218 and 219, from 1 January 2011, if determined by Order in Council)
 
 Farming, raising, growing, or keeping ruminant animals, pigs, horses, or poultry for—
 
@@ -110,10 +110,10 @@ Farming, raising, growing, or keeping ruminant animals, pigs, horses, or poultry
 
 ### Part 6: Waste
 
-### (applies, subject to sections 218 and 219, on and after 1 January 2011)
+### (applies, subject to sections 218 and 219, on and after 1 January 2011)
 
 Operating a disposal facility.
 
 ## History
 
-- Schedule 3: added, on 26 September 2008, by section 52 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Schedule 3: added, on 26 September 2008, by section 52 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

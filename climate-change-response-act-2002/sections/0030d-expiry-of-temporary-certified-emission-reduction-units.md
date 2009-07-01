@@ -2,7 +2,7 @@
 
 - **(1)** A temporary certified emission reduction unit expires at the end of the subsequent commitment period that immediately follows the relevant commitment period.
 
-- **(2)** A person who holds a temporary certified emission reduction unit in a retirement account or a temporary certified emission reduction replacement account must replace that unit before it expires by transferring 1 of the following units to the temporary certified emission reduction replacement account:
+- **(2)** A person who holds a temporary certified emission reduction unit in a retirement account or a temporary certified emission reduction replacement account must replace that unit before it expires by transferring one of the following units to the temporary certified emission reduction replacement account:
 
   - **(a)** an assigned amount unit; or
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Sections 30A to 30D were inserted, as from 14 November 2006, by section 24 Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 30D: inserted, on 14 November 2006, by section 24 of the Climate Change Response Amendment Act 2006 (2006 No 59).

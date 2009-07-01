@@ -10,7 +10,7 @@
 
   - **(c)** must submit any emissions return required by subsection (4) or section 191 or 193 in respect of that activity.
 
-- **(3)** A person to whom this section applies may, before 31 March in any year, submit an emissions return that—
+- **(3)** A person to whom this section applies may, before 31 March in any year, submit an emissions return that—
 
   - **(a)** relates to the preceding year or years; and
 
@@ -26,9 +26,9 @@
 
       - **(C)** the day after the end of the period covered by the last emissions return submitted for the carbon accounting area; and
 
-    - **(ii)** ending on 31 December in the last year to which it relates.
+    - **(ii)** ending on 31 December in the last year to which it relates.
 
-- **(4)** A person to whom this section applies must, if registered as a participant on the last day of any mandatory emissions return period, within 3 months of the end of that period, submit an emissions return that—
+- **(4)** A person to whom this section applies must, if registered as a participant on the last day of any mandatory emissions return period, within 3 months of the end of that period, submit an emissions return that—
 
   - **(a)** is in respect of each of the carbon accounting areas in respect of which the person was recorded as a participant on the last day of the mandatory emissions return period; and
 
@@ -104,7 +104,7 @@
 
   - **(b)** any subsequent commitment period or, if there is no subsequent commitment period,—
 
-    - **(i)** the 5-year period commencing on 1 January 2013:
+    - **(i)** the 5-year period commencing on 1 January 2013:
 
     - **(ii)** each subsequent 5-year period after the period specified in subparagraph (i)
 
@@ -114,4 +114,4 @@
 
 ## History
 
-- Section 189: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 189: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

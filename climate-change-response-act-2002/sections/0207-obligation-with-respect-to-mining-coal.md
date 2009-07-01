@@ -8,4 +8,4 @@ A participant who carries out the activity of mining coal, where the volume of c
 
 ## History
 
-- Section 207: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 207: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

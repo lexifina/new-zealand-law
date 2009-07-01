@@ -2,11 +2,11 @@
 
 - **(1)** This section applies to a participant who submits an annual emissions return in respect of the activity in—
 
-  - **(a)** Part 1 of Schedule 3 that relates to the period from 1 January 2008 to 31 December 2009; or
+  - **(a)** Part 1 of Schedule 3 that relates to the period from 1 January 2008 to 31 December 2009; or
 
-  - **(b)** Part 2 of Schedule 3 or Part 3 of Schedule 4 that relates to the year from 1 January 2011 to 31 December 2011; or
+  - **(b)** Part 2 of Schedule 3 or Part 3 of Schedule 4 that relates to the year from 1 January 2011 to 31 December 2011; or
 
-  - **(c)** Part 3 of Schedule 3, subpart 1 of Part 4 of Schedule 3, and Part 4 of Schedule 4 that relates to the year from 1 January 2010 to 31 December 2010; or
+  - **(c)** Part 3 of Schedule 3, subpart 1 of Part 4 of Schedule 3, and Part 4 of Schedule 4 that relates to the year from 1 January 2010 to 31 December 2010; or
 
   - **(d)** subpart 2 of Part 4 of Schedule 3, Part 5 or 6 of Schedule 3, or Part 5 of Schedule 4 that relates to the year from 1 January 2013 to 31 December 2013.
 
@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 217: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 217: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

@@ -2,71 +2,36 @@
 
 *Made under s 4*
 
-### Contents
+*Contents*(*This table of contents is not part of the Convention.*)*Article No**Page No*1Definitions2522Objective2533Principles2534Commitments2545Research and systematic observation2616Education, training and public awareness2627Conference of the parties2628Secretariat2659Subsidiary body for scientific and technological advice26610Subsidiary body for implementation26711Financial mechanism26712Communication of information related to implementation26913Resolution of questions regarding implementation27114Settlement of disputes27115Amendments to the Convention27316Adoption and amendment of annexes to the Convention27317Protocols27418Right to vote27519Depositary27520Signature27521Interim arrangements27622Ratification, acceptance, approval or accession27623Entry into force27724Reservations27725Withdrawal27726Authentic texts278Annex I279Annex II281*The Parties to this Convention,**Acknowledging* that change in the Earth's climate and its adverse effects are a common concern of humankind,*Concerned* that human activities have been substantially increasing the atmospheric concentrations of greenhouse gases, that these increases enhance the natural greenhouse effect, and that this will result on average in an additional warming of the Earth's surface and atmosphere and may adversely affect natural ecosystems and humankind,*Noting* that the largest share of historical and current global emissions of greenhouse gases has originated in developed countries, that per capita emissions in developing countries are still relatively low and that the share of global emissions originating in developing countries will grow to meet their social and development needs,*Aware* of the role and importance in terrestrial and marine ecosystems of sinks and reservoirs of greenhouse gases,*Noting* that there are many uncertainties in predictions of climate change, particularly with regard to the timing, magnitude and regional patterns thereof,*Acknowledging* that the global nature of climate change calls for the widest possible cooperation by all countries and their participation in an effective and appropriate international response, in accordance with their common but differentiated responsibilities and respective capabilities and their social and economic conditions,*Recalling* the pertinent provisions of the Declaration of the United Nations Conference on the Human Environment, adopted at Stockholm on 16 June 1972,*Recalling also* that States have, in accordance with the Charter of the United Nations and the principles of international law, the sovereign right to exploit their own resources pursuant to their own environmental and developmental policies, and the responsibility to ensure that activities within their jurisdiction or control do not cause damage to the environment of other States or of areas beyond the limits of national jurisdiction,*Reaffirming* the principle of sovereignty of States in international cooperation to address climate change,*Recognizing* that States should enact effective environmental legislation, that environmental standards, management objectives and priorities should reflect the environmental and developmental context to which they apply, and that standards applied by some countries may be inappropriate and of unwarranted economic and social cost to other countries, in particular developing countries,*Recalling* the provisions of General Assembly resolution 44/228 of 22 December 1989 on the United Nations Conference on Environment and Development, and resolutions 43/53 of 6 December 1988, 44/207 of 22 December 1989, 45/212 of 21 December 1990 and 46/169 of 19 December 1991 on protection of global climate for present and future generations of mankind,*Recalling also* the provisions of General Assembly resolution 44/206 of 22 December 1989 on the possible adverse effects of sea-level rise on islands and coastal areas, particularly low-lying coastal areas and the pertinent provisions of General Assembly resolution 44/172 of 19 December 1989 on the implementation of the Plan of Action to Combat Desertification,*Recalling further* the Vienna Convention for the Protection of the Ozone Layer, 1985, and the Montreal Protocol on Substances that Deplete the Ozone Layer, 1987, as adjusted and amended on 29 June 1990,*Noting* the Ministerial Declaration of the Second World Climate Conference adopted on 7 November 1990,*Conscious* of the valuable analytical work being conducted by many States on climate change and of the important contributions of the World Meteorological Organization, the United Nations Environment Programme and other organs, organizations and bodies of the United Nations system, as well as other international and intergovernmental bodies, to the exchange of results of scientific research and the coordination of research,*Recognizing* that steps required to understand and address climate change will be environmentally, socially and economically most effective if they are based on relevant scientific, technical and economic considerations and continually re-evaluated in the light of new findings in these areas,*Recognizing* that various actions to address climate change can be justified economically in their own right and can also help in solving other environmental problems,*Recognizing also* the need for developed countries to take immediate action in a flexible manner on the basis of clear priorities, as a first step towards comprehensive response strategies at the global, national and, where agreed, regional levels that take into account all greenhouse gases, with due consideration of their relative contributions to the enhancement of the greenhouse effect,*Recognizing further* that low-lying and other small island countries, countries with low-lying coastal, arid and semi-arid areas or areas liable to floods, drought and desertification, and developing countries with fragile mountainous ecosystems are particularly vulnerable to the adverse effects of climate change,*Recognizing* the special difficulties of those countries, especially developing countries, whose economies are particularly dependent on fossil fuel production, use and exportation, as a consequence of action taken on limiting greenhouse gas emissions,*Affirming* that responses to climate change should be coordinated with social and economic development in an integrated manner with a view to avoiding adverse impacts on the latter, taking into full account the legitimate priority needs of developing countries for the achievement of sustained economic growth and the eradication of poverty,*Recognizing* that all countries, especially developing countries, need access to resources required to achieve sustainable social and economic development and that, in order for developing countries to progress towards that goal, their energy consumption will need to grow taking into account the possibilities for achieving greater energy efficiency and for controlling greenhouse gas emissions in general, including through the application of new technologies on terms which make such an application economically and socially beneficial,*Determined* to protect the climate system for present and future generations,*Have agreed as follows:*
 
-| *Contents* |  |  |
-| --- | --- | --- |
-| (*This table of contents is not part of the Convention.*) |  |  |
-| *Article No* |  | *Page No* |
-| 1 | Definitions | 34 |
-| 2 | Objective | 35 |
-| 3 | Principles | 35 |
-| 4 | Commitments | 36 |
-| 5 | Research and systematic observation | 43 |
-| 6 | Education, training and public awareness | 43 |
-| 7 | Conference of the parties | 44 |
-| 8 | Secretariat | 47 |
-| 9 | Subsidiary body for scientific and technological advice | 47 |
-| 10 | Subsidiary body for implementation | 48 |
-| 11 | Financial mechanism | 49 |
-| 12 | Communication of information related to implementation | 50 |
-| 13 | Resolution of questions regarding implementation | 52 |
-| 14 | Settlement of disputes | 53 |
-| 15 | Amendments to the Convention | 54 |
-| 16 | Adoption and amendment of annexes to the Convention | 55 |
-| 17 | Protocols | 56 |
-| 18 | Right to vote | 56 |
-| 19 | Depositary | 57 |
-| 20 | Signature | 57 |
-| 21 | Interim arrangements | 57 |
-| 22 | Ratification, acceptance, approval or accession | 58 |
-| 23 | Entry into force | 58 |
-| 24 | Reservations | 59 |
-| 25 | Withdrawal | 59 |
-| 26 | Authentic texts | 59 |
-|  | Annex I | 61 |
-|  | Annex II | 63 |
-
-Preamble*The Parties to this Convention,**Acknowledging* that change in the Earth's climate and its adverse effects are a common concern of humankind,*Concerned* that human activities have been substantially increasing the atmospheric concentrations of greenhouse gases, that these increases enhance the natural greenhouse effect, and that this will result on average in an additional warming of the Earth's surface and atmosphere and may adversely affect natural ecosystems and humankind,*Noting* that the largest share of historical and current global emissions of greenhouse gases has originated in developed countries, that per capita emissions in developing countries are still relatively low and that the share of global emissions originating in developing countries will grow to meet their social and development needs,*Aware* of the role and importance in terrestrial and marine ecosystems of sinks and reservoirs of greenhouse gases,*Noting* that there are many uncertainties in predictions of climate change, particularly with regard to the timing, magnitude and regional patterns thereof,*Acknowledging* that the global nature of climate change calls for the widest possible cooperation by all countries and their participation in an effective and appropriate international response, in accordance with their common but differentiated responsibilities and respective capabilities and their social and economic conditions,*Recalling* the pertinent provisions of the Declaration of the United Nations Conference on the Human Environment, adopted at Stockholm on 16 June 1972,*Recalling also* that States have, in accordance with the Charter of the United Nations and the principles of international law, the sovereign right to exploit their own resources pursuant to their own environmental and developmental policies, and the responsibility to ensure that activities within their jurisdiction or control do not cause damage to the environment of other States or of areas beyond the limits of national jurisdiction,*Reaffirming* the principle of sovereignty of States in international cooperation to address climate change,*Recognizing* that States should enact effective environmental legislation, that environmental standards, management objectives and priorities should reflect the environmental and developmental context to which they apply, and that standards applied by some countries may be inappropriate and of unwarranted economic and social cost to other countries, in particular developing countries,*Recalling* the provisions of General Assembly resolution 44/228 of 22 December 1989 on the United Nations Conference on Environment and Development, and resolutions 43/53 of 6 December 1988, 44/207 of 22 December 1989, 45/212 of 21 December 1990 and 46/169 of 19 December 1991 on protection of global climate for present and future generations of mankind,*Recalling also* the provisions of General Assembly resolution 44/206 of 22 December 1989 on the possible adverse effects of sea-level rise on islands and coastal areas, particularly low-lying coastal areas and the pertinent provisions of General Assembly resolution 44/172 of 19 December 1989 on the implementation of the Plan of Action to Combat Desertification,*Recalling further* the Vienna Convention for the Protection of the Ozone Layer, 1985, and the Montreal Protocol on Substances that Deplete the Ozone Layer, 1987, as adjusted and amended on 29 June 1990,*Noting* the Ministerial Declaration of the Second World Climate Conference adopted on 7 November 1990,*Conscious* of the valuable analytical work being conducted by many States on climate change and of the important contributions of the World Meteorological Organization, the United Nations Environment Programme and other organs, organizations and bodies of the United Nations system, as well as other international and intergovernmental bodies, to the exchange of results of scientific research and the coordination of research,*Recognizing* that steps required to understand and address climate change will be environmentally, socially and economically most effective if they are based on relevant scientific, technical and economic considerations and continually re-evaluated in the light of new findings in these areas,*Recognizing* that various actions to address climate change can be justified economically in their own right and can also help in solving other environmental problems,*Recognizing also* the need for developed countries to take immediate action in a flexible manner on the basis of clear priorities, as a first step towards comprehensive response strategies at the global, national and, where agreed, regional levels that take into account all greenhouse gases, with due consideration of their relative contributions to the enhancement of the greenhouse effect,*Recognizing further* that low-lying and other small island countries, countries with low-lying coastal, arid and semi-arid areas or areas liable to floods, drought and desertification, and developing countries with fragile mountainous ecosystems are particularly vulnerable to the adverse effects of climate change,*Recognizing* the special difficulties of those countries, especially developing countries, whose economies are particularly dependent on fossil fuel production, use and exportation, as a consequence of action taken on limiting greenhouse gas emissions,*Affirming* that responses to climate change should be coordinated with social and economic development in an integrated manner with a view to avoiding adverse impacts on the latter, taking into full account the legitimate priority needs of developing countries for the achievement of sustained economic growth and the eradication of poverty,*Recognizing* that all countries, especially developing countries, need access to resources required to achieve sustainable social and economic development and that, in order for developing countries to progress towards that goal, their energy consumption will need to grow taking into account the possibilities for achieving greater energy efficiency and for controlling greenhouse gas emissions in general, including through the application of new technologies on terms which make such an application economically and socially beneficial,*Determined* to protect the climate system for present and future generations,*Have agreed as follows:*
-
-## ARTICLE 1: DEFINITIONSTitles of articles are included solely to assist the reader.
+### Article 1: DefinitionsTitles of articles are included solely to assist the reader.
 
 For the purposes of this Convention:
 
-- **(1.)** **Adverse effects of climate change** means changes in the physical environment or biota resulting from climate change which have significant deleterious effects on the composition, resilience or productivity of natural and managed ecosystems or on the operation of socio-economic systems or on human health and welfare.
+- **(1.)** “Adverse effects of climate change” means changes in the physical environment or biota resulting from climate change which have significant deleterious effects on the composition, resilience or productivity of natural and managed ecosystems or on the operation of socio-economic systems or on human health and welfare.
 
-- **(2.)** **Climate change** means a change of climate which is attributed directly or indirectly to human activity that alters the composition of the global atmosphere and which is in addition to natural climate variability observed over comparable time periods.
+- **(2.)** “Climate change” means a change of climate which is attributed directly or indirectly to human activity that alters the composition of the global atmosphere and which is in addition to natural climate variability observed over comparable time periods.
 
-- **(3.)** **Climate system** means the totality of the atmosphere, hydrosphere, biosphere and geosphere and their interactions.
+- **(3.)** “Climate system” means the totality of the atmosphere, hydrosphere, biosphere and geosphere and their interactions.
 
-- **(4.)** **Emissions** means the release of greenhouse gases and/or their precursors into the atmosphere over a specified area and period of time.
+- **(4.)** “Emissions” means the release of greenhouse gases and/or their precursors into the atmosphere over a specified area and period of time.
 
-- **(5.)** **Greenhouse gases** means those gaseous constituents of the atmosphere, both natural and anthropogenic, that absorb and re-emit infrared radiation.
+- **(5.)** “Greenhouse gases” means those gaseous constituents of the atmosphere, both natural and anthropogenic, that absorb and re-emit infrared radiation.
 
-- **(6.)** **Regional economic integration organization** means an organization constituted by sovereign States of a given region which has competence in respect of matters governed by this Convention or its protocols and has been duly authorized, in accordance with its internal procedures, to sign, ratify, accept, approve or accede to the instruments concerned.
+- **(6.)** “Regional economic integration organization” means an organization constituted by sovereign States of a given region which has competence in respect of matters governed by this Convention or its protocols and has been duly authorized, in accordance with its internal procedures, to sign, ratify, accept, approve or accede to the instruments concerned.
 
-- **(7.)** **Reservoir** means a component or components of the climate system where a greenhouse gas or a precursor of a greenhouse gas is stored.
+- **(7.)** “Reservoir” means a component or components of the climate system where a greenhouse gas or a precursor of a greenhouse gas is stored.
 
-- **(8.)** **Sink** means any process, activity or mechanism which removes a greenhouse gas, an aerosol or a precursor of a greenhouse gas from the atmosphere.
+- **(8.)** “Sink” means any process, activity or mechanism which removes a greenhouse gas, an aerosol or a precursor of a greenhouse gas from the atmosphere.
 
-- **(9.)** **Source** means any process or activity which releases a greenhouse gas, an aerosol or a precursor of a greenhouse gas into the atmosphere.
+- **(9.)** “Source” means any process or activity which releases a greenhouse gas, an aerosol or a precursor of a greenhouse gas into the atmosphere.
 
-## ARTICLE 2: OBJECTIVE
+### Article 2: Objective
 
 The ultimate objective of this Convention and any related legal instruments that the Conference of the Parties may adopt is to achieve, in accordance with the relevant provisions of the Convention, stabilization of greenhouse gas concentrations in the atmosphere at a level that would prevent dangerous anthropogenic interference with the climate system.
 Such a level should be achieved within a time-frame sufficient to allow ecosystems to adapt naturally to climate change, to ensure that food production is not threatened and to enable economic development to proceed in a sustainable manner.
 
-## ARTICLE 3: PRINCIPLES
+### Article 3: Principles
 
 In their actions to achieve the objective of the Convention and to implement its provisions, the Parties shall be guided, *inter alia*, by the following:
 
@@ -86,7 +51,7 @@ In their actions to achieve the objective of the Convention and to implement its
 - **(5.)** The Parties should cooperate to promote a supportive and open international economic system that would lead to sustainable economic growth and development in all Parties, particularly developing country Parties, thus enabling them better to address the problems of climate change.
   Measures taken to combat climate change, including unilateral ones, should not constitute a means of arbitrary or unjustifiable discrimination or a disguised restriction on international trade.
 
-## ARTICLE 4: COMMITMENTS
+### Article 4: Commitments
 
 - **(1.)** All Parties, taking into account their common but differentiated responsibilities and their specific national and regional development priorities, objectives and circumstances, shall:
 
@@ -112,7 +77,7 @@ In their actions to achieve the objective of the Convention and to implement its
 
 - **(2.)** The developed country Parties and other Parties included in Annex I commit themselves specifically as provided for in the following:
 
-  - **(a)** Each of these Parties shall adopt national This includes policies and measures adopted by regional economic integration organizations. policies and take corresponding measures on the mitigation of climate change, by limiting its anthropogenic emissions of greenhouse gases and protecting and enhancing its greenhouse gas sinks and reservoirs.
+  - **(a)** Each of these Parties shall adopt nationalThis includes policies and measures adopted by regional economic integration organizations. policies and take corresponding measures on the mitigation of climate change, by limiting its anthropogenic emissions of greenhouse gases and protecting and enhancing its greenhouse gas sinks and reservoirs.
     These policies and measures will demonstrate that developed countries are taking the lead in modifying longer-term trends in anthropogenic emissions consistent with the objective of the Convention, recognizing that the return by the end of the present decade to earlier levels of anthropogenic emissions of carbon dioxide and other greenhouse gases not controlled by the Montreal Protocol would contribute to such modification, and taking into account the differences in these Parties' starting points and approaches, economic structures and resource bases, the need to maintain strong and sustainable economic growth, available technologies and other individual circumstances, as well as the need for equitable and appropriate contributions by each of these Parties to the global effort regarding that objective.
     These Parties may implement such policies and measures jointly with other Parties and may assist other Parties in contributing to the achievement of the objective of the Convention and, in particular, that of this subparagraph;
 
@@ -126,15 +91,15 @@ In their actions to achieve the objective of the Convention and to implement its
     Such review shall be carried out in the light of the best available scientific information and assessment on climate change and its impacts, as well as relevant technical, social and economic information.
     Based on this review, the Conference of the Parties shall take appropriate action, which may include the adoption of amendments to the commitments in subparagraphs (a) and (b) above.
     The Conference of the Parties, at its first session, shall also take decisions regarding criteria for joint implementation as indicated in subparagraph (a) above.
-    A second review of subparagraphs (a) and (b) shall take place not later than 31 December 1998, and thereafter at regular intervals determined by the Conference of the Parties, until the objective of the Convention is met;
+    A second review of subparagraphs (a) and (b) shall take place not later than 31 December 1998, and thereafter at regular intervals determined by the Conference of the Parties, until the objective of the Convention is met;
 
-  - **(e)** Each of these Parties shall :
+  - **(e)** Each of these Parties shall:
 
     - **(i)** Coordinate as appropriate with other such Parties, relevant economic and administrative instruments developed to achieve the objective of the Convention; and
 
     - **(ii)** Identify and periodically review its own policies and practices which encourage activities that lead to greater levels of anthropogenic emissions of greenhouse gases not controlled by the Montreal Protocol than would otherwise occur;
 
-  - **(f)** The Conference of the Parties shall review, not later than 31 December 1998, available information with a view to taking decisions regarding such amendments to the lists in Annexes I and II as may be appropriate, with the approval of the Party concerned;
+  - **(f)** The Conference of the Parties shall review, not later than 31 December 1998, available information with a view to taking decisions regarding such amendments to the lists in Annexes I and II as may be appropriate, with the approval of the Party concerned;
 
   - **(g)** Any Party not included in Annex I may, in its instrument of ratification, acceptance, approval or accession, or at any time thereafter, notify the Depositary that it intends to be bound by subparagraphs (a) and (b) above.
     The Depositary shall inform the other signatories and Parties of any such notification.
@@ -180,7 +145,7 @@ In their actions to achieve the objective of the Convention and to implement its
 - **(10.)** The Parties shall, in accordance with Article 10, take into consideration in the implementation of the commitments of the Convention the situation of Parties, particularly developing country Parties, with economies that are vulnerable to the adverse effects of the implementation of measures to respond to climate change.
   This applies notably to Parties with economies that are highly dependent on income generated from the production, processing and export, and/or consumption of fossil fuels and associated energy-intensive products and/or the use of fossil fuels for which such Parties have serious difficulties in switching to alternatives.
 
-## ARTICLE 5: RESEARCH AND SYSTEMATIC OBSERVATION
+### Article 5: Research and systematic observation
 
 In carrying out their commitments under Article 4, paragraph 1(g), the Parties shall:
 
@@ -190,7 +155,7 @@ In carrying out their commitments under Article 4, paragraph 1(g), the Parties s
 
 - **(c)** Take into account the particular concerns and needs of developing countries and cooperate in improving their endogenous capacities and capabilities to participate in the efforts referred to in subparagraphs (a) and (b) above.
 
-## ARTICLE 6: EDUCATION, TRAINING AND PUBLIC AWARENESS
+### Article 6: Education, training and public awareness
 
 In carrying out their commitments under Article 4, paragraph 1(i), the Parties shall:
 
@@ -210,7 +175,7 @@ In carrying out their commitments under Article 4, paragraph 1(i), the Parties s
 
   - **(ii)** The development and implementation of education and training programmes, including the strengthening of national institutions and the exchange or secondment of personnel to train experts in this field, in particular for developing countries.
 
-## ARTICLE 7: CONFERENCE OF THE PARTIES
+### Article 7: Conference of the parties
 
 - **(1.)** A Conference of the Parties is hereby established.
 
@@ -255,7 +220,7 @@ In carrying out their commitments under Article 4, paragraph 1(i), the Parties s
   Any body or agency, whether national or international, governmental or non-governmental, which is qualified in matters covered by the Convention, and which has informed the secretariat of its wish to be represented at a session of the Conference of the Parties as an observer, may be so admitted unless at least one third of the Parties present object.
   The admission and participation of observers shall be subject to the rules of procedure adopted by the Conference of the Parties.
 
-## ARTICLE 8: SECRETARIAT
+### Article 8: Secretariat
 
 - **(1.)** A secretariat is hereby established.
 
@@ -277,7 +242,7 @@ In carrying out their commitments under Article 4, paragraph 1(i), the Parties s
 
 - **(3.)** The Conference of the Parties, at its first session, shall designate a permanent secretariat and make arrangements for its functioning.
 
-## ARTICLE 9: SUBSIDIARY BODY FOR SCIENTIFIC AND TECHNOLOGICAL ADVICE
+### Article 9: Subsidiary body for scientific and technological advice
 
 - **(1.)** A subsidiary body for scientific and technological advice is hereby established to provide the Conference of the Parties and, as appropriate, its other subsidiary bodies with timely information and advice on scientific and technological matters relating to the Convention.
   This body shall be open to participation by all Parties and shall be multidisciplinary.
@@ -298,7 +263,7 @@ In carrying out their commitments under Article 4, paragraph 1(i), the Parties s
 
 - **(3.)** The functions and terms of reference of this body may be further elaborated by the Conference of the Parties.
 
-## ARTICLE 10: SUBSIDIARY BODY FOR IMPLEMENTATION
+### Article 10: Subsidiary body for implementation
 
 - **(1.)** A subsidiary body for implementation is hereby established to assist the Conference of the Parties in the assessment and review of the effective implementation of the Convention.
   This body shall be open to participation by all Parties and comprise government representatives who are experts on matters related to climate change.
@@ -312,7 +277,7 @@ In carrying out their commitments under Article 4, paragraph 1(i), the Parties s
 
   - **(c)** Assist the Conference of the Parties, as appropriate, in the preparation and implementation of its decisions.
 
-## ARTICLE 11: FINANCIAL MECHANISM
+### Article 11: Financial mechanism
 
 - **(1.)** A mechanism for the provision of financial resources on a grant or concessional basis, including for the transfer of technology, is hereby defined.
   It shall function under the guidance of and be accountable to the Conference of the Parties, which shall decide on its policies, programme priorities and eligibility criteria related to this Convention.
@@ -335,7 +300,7 @@ In carrying out their commitments under Article 4, paragraph 1(i), the Parties s
 
 - **(5.)** The developed country Parties may also provide and developing country Parties avail themselves of, financial resources related to the implementation of the Convention through bilateral, regional and other multilateral channels.
 
-## ARTICLE 12: COMMUNICATION OF INFORMATION RELATED TO IMPLEMENTATION
+### Article 12: Communication of information related to implementation
 
 - **(1.)** In accordance with Article 4, paragraph 1, each Party shall communicate to the Conference of the Parties, through the secretariat, the following elements of information:
 
@@ -372,11 +337,11 @@ In carrying out their commitments under Article 4, paragraph 1(i), the Parties s
 
 - **(10.)** Subject to paragraph 9 above, and without prejudice to the ability of any Party to make public its communication at any time, the secretariat shall make communications by Parties under this Article publicly available at the time they are submitted to the Conference of the Parties.
 
-## ARTICLE 13: RESOLUTION OF QUESTIONS REGARDING IMPLEMENTATION
+### Article 13: Resolution of questions regarding implementation
 
 The Conference of the Parties shall, at its first session, consider the establishment of a multilateral consultative process, available to Parties on their request, for the resolution of questions regarding the implementation of the Convention.
 
-## ARTICLE 14: SETTLEMENT OF DISPUTES
+### Article 14: Settlement of disputes
 
 - **(1.)** In the event of a dispute between any two or more Parties concerning the interpretation or application of the Convention, the Parties concerned shall seek a settlement of the dispute through negotiation or any other peaceful means of their own choice.
 
@@ -402,7 +367,7 @@ The Conference of the Parties shall, at its first session, consider the establis
 
 - **(8.)** The provisions of this Article shall apply to any related legal instrument which the Conference of the Parties may adopt, unless the instrument provides otherwise.
 
-## ARTICLE 15: AMENDMENTS TO THE CONVENTION
+### Article 15: Amendments to the Convention
 
 - **(1.)** Any Party may propose amendments to the Convention.
 
@@ -419,9 +384,9 @@ The Conference of the Parties shall, at its first session, consider the establis
 
 - **(5.)** The amendment shall enter into force for any other Party on the ninetieth day after the date on which that Party deposits with the Depositary its instrument of acceptance of the said amendment.
 
-- **(6.)** For the purposes of this Article, **Parties present and voting** means Parties present and casting an affirmative or negative vote.
+- **(6.)** For the purposes of this Article, Parties present and voting means Parties present and casting an affirmative or negative vote.
 
-## ARTICLE 16: ADOPTION AND AMENDMENT OF ANNEXES TO THE CONVENTION
+### Article 16: Adoption and amendment of annexes to the Convention
 
 - **(1.)** Annexes to the Convention shall form an integral part thereof and, unless otherwise expressly provided, a reference to the Convention constitutes at the same time a reference to any annexes thereto.
   Without prejudice to the provisions of Article 14, paragraphs 2(b) and 7, such annexes shall be restricted to lists, forms and any other material of a descriptive nature that is of a scientific, technical, procedural or administrative character.
@@ -435,7 +400,7 @@ The Conference of the Parties shall, at its first session, consider the establis
 
 - **(5.)** If the adoption of an annex or an amendment to an annex involves an amendment to the Convention, that annex or amendment to an annex shall not enter into force until such time as the amendment to the Convention enters into force.
 
-## ARTICLE 17: PROTOCOLS
+### Article 17: Protocols
 
 - **(1.)** The Conference of the Parties may, at any ordinary session, adopt protocols to the Convention.
 
@@ -447,24 +412,24 @@ The Conference of the Parties shall, at its first session, consider the establis
 
 - **(5.)** Decisions under any protocol shall be taken only by the Parties to the protocol concerned.
 
-## ARTICLE 18: RIGHT TO VOTE
+### Article 18: Right to vote
 
 - **(1.)** Each Party to the Convention shall have one vote, except as provided for in paragraph 2 below.
 
 - **(2.)** Regional economic integration organizations, in matters within their competence, shall exercise their right to vote with a number of votes equal to the number of their member States that are Parties to the Convention.
   Such an organization shall not exercise its right to vote if any of its member States exercises its right, and vice versa.
 
-## ARTICLE 19: DEPOSITARY
+### Article 19: Depositary
 
 The Secretary-General of the United Nations shall be the Depositary of the Convention and of protocols adopted in accordance with Article 17.
 
-## ARTICLE 20: SIGNATURE
+### Article 20: Signature
 
-This Convention shall be open for signature by States Members of the United Nations or of any of its specialized agencies or that are Parties to the Statute of the International Court of Justice and by regional economic integration organizations at Rio de Janeiro, during the United Nations Conference on Environment and Development, and thereafter at United Nations Headquarters in New York from 20 June 1992 to 19 June 1993.
+This Convention shall be open for signature by States Members of the United Nations or of any of its specialized agencies or that are Parties to the Statute of the International Court of Justice and by regional economic integration organizations at Rio de Janeiro, during the United Nations Conference on Environment and Development, and thereafter at United Nations Headquarters in New York from 20 June 1992 to 19 June 1993.
 
-## ARTICLE 21: INTERIM ARRANGEMENTS
+### Article 21: Interim arrangements
 
-- **(1.)** The secretariat functions referred to in Article 8 will be carried out on an interim basis by the secretariat established by the General Assembly of the United Nations in its resolution 45/212 of 21 December 1990, until the completion of the first session of the Conference of the Parties.
+- **(1.)** The secretariat functions referred to in Article 8 will be carried out on an interim basis by the secretariat established by the General Assembly of the United Nations in its resolution 45/212 of 21 December 1990, until the completion of the first session of the Conference of the Parties.
 
 - **(2.)** The head of the interim secretariat referred to in paragraph 1 above will cooperate closely with the Intergovernmental Panel on Climate Change to ensure that the Panel can respond to the need for objective scientific and technical advice.
   Other relevant scientific bodies could also be consulted.
@@ -472,7 +437,7 @@ This Convention shall be open for signature by States Members of the United Nati
 - **(3.)** The Global Environment Facility of the United Nations Development Programme, the United Nations Environment Programme and the International Bank for Reconstruction and Development shall be the international entity entrusted with the operation of the financial mechanism referred to in Article 11 on an interim basis.
   In this connection, the Global Environment Facility should be appropriately restructured and its membership made universal to enable it to fulfil the requirements of Article 11.
 
-## ARTICLE 22: RATIFICATION, ACCEPTANCE, APPROVAL OR ACCESSION
+### Article 22: Ratification, acceptance, approval or accession
 
 - **(1.)** The Convention shall be subject to ratification, acceptance, approval or accession by States and by regional economic integration organizations.
   It shall be open for accession from the day after the date on which the Convention is closed for signature.
@@ -485,7 +450,7 @@ This Convention shall be open for signature by States Members of the United Nati
 - **(3.)** In their instruments of ratification, acceptance, approval or accession, regional economic integration organizations shall declare the extent of their competence with respect to the matters governed by the Convention.
   These organizations shall also inform the Depositary, who shall in turn inform the Parties, of any substantial modification in the extent of their competence.
 
-## ARTICLE 23: ENTRY INTO FORCE
+### Article 23: Entry into force
 
 - **(1.)** The Convention shall enter into force on the ninetieth day after the date of deposit of the fiftieth instrument of ratification, acceptance, approval or accession.
 
@@ -493,11 +458,11 @@ This Convention shall be open for signature by States Members of the United Nati
 
 - **(3.)** For the purposes of paragraphs 1 and 2 above, any instrument deposited by a regional economic integration organization shall not be counted as additional to those deposited by States members of the organization.
 
-## ARTICLE 24: RESERVATIONS
+### Article 24: Reservations
 
 No reservations may be made to the Convention.
 
-## ARTICLE 25: WITHDRAWAL
+### Article 25: Withdrawal
 
 - **(1.)** At any time after three years from the date on which the Convention has entered into force for a Party, that Party may withdraw from the Convention by giving written notification to the Depositary.
 
@@ -505,7 +470,7 @@ No reservations may be made to the Convention.
 
 - **(3.)** Any Party that withdraws from the Convention shall be considered as also having withdrawn from any protocol to which it is a Party.
 
-## ARTICLE 26: AUTHENTIC TEXTS
+### Article 26: Authentic texts
 
 The original of this Convention, of which the Arabic, Chinese, English, French, Russian and Spanish texts are equally authentic, shall be deposited with the Secretary-General of the United Nations.
 
@@ -513,29 +478,29 @@ The original of this Convention, of which the Arabic, Chinese, English, French, 
 
 *DONE* at New York this ninth day of May one thousand nine hundred and ninety-two.
 
-### I
+### *Annex I*
 
 Australia
 
 Austria
 
-BelarusCountries that are undergoing the process of transition to a market economy.
+Belarus*a/*
 
 Belgium
 
-Bulgaria
+Bulgaria*a/*
 
 Canada
 
-CroatiaCountries added to Annex I by an amendment that entered into force on 13 August 1998 pursuant to decision 4/CP.3 adopted at COP 3.
+Croatia*a/**
 
-Czech Republic
+Czech Republic*a/**
 
 Denmark
 
 European Economic Community
 
-Estonia
+Estonia*a/*
 
 Finland
 
@@ -545,7 +510,7 @@ Germany
 
 Greece
 
-Hungary
+Hungary*a/*
 
 Iceland
 
@@ -555,15 +520,15 @@ Italy
 
 Japan
 
-Latvia
+Latvia*a/*
 
-Liechenstein
+Liechenstein*
 
-Lithuania
+Lithuania*a/*
 
 Luxembourg
 
-Monaco
+Monaco*
 
 Netherlands
 
@@ -571,17 +536,17 @@ New Zealand
 
 Norway
 
-Poland
+Poland*a/*
 
 Portugal
 
-Romania
+Romania*a/*
 
-Russian Federation
+Russian Federation*a/*
 
-Slovakia
+Slovakia*a/**
 
-Slovenia
+Slovenia*a/**
 
 Spain
 
@@ -591,13 +556,17 @@ Switzerland
 
 Turkey
 
-Ukraine
+Ukraine*a/*
 
 United Kingdom of Great Britain and Northern Ireland
 
 United States of America
 
-### II
+| *a/* | Countries that are undergoing the process of transition to a market economy. |
+| --- | --- |
+| * | Countries added to Annex I by an amendment that entered into force on 13 August 1998 pursuant to decision 4/CP.3 adopted at COP 3. |
+
+### *Annex II*
 
 Australia
 

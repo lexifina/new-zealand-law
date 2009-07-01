@@ -18,10 +18,10 @@
 
   - **(a)** include the records specified in section 62(d); and
 
-  - **(b)** in the case where they relate to an activity listed in Part 1 of Schedule 3 or 4, be retained for a period of at least 20 years after the end of the year to which they relate; and
+  - **(b)** in the case where they relate to an activity listed in Part 1 of Schedule 3 or 4, be retained for a period of at least 20 years after the end of the year to which they relate; and
 
-  - **(c)** in every other case, be retained for a period of at least 7 years after the end of the year to which they relate.
+  - **(c)** in every other case, be retained for a period of at least 7 years after the end of the year to which they relate.
 
 ## History
 
-- Section 67: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 67: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

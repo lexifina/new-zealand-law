@@ -18,8 +18,10 @@
 
   - **(g)** use any force to enter (whether by breaking doors or otherwise) that is reasonable in the circumstances.
 
-- **(3)** An inspector may not enter a dwellinghouse unless that inspector is accompanied by a member of the police.
+- **(3)** An inspector may not enter a dwellinghouse unless that inspector is accompanied by a constable.
 
 - **(4)** A person who provides assistance under subsection (2)(f) may exercise the powers provided to inspectors under subsection (2)(a), (b), (d), (e), and (g).
 
 - **(5)** Nothing in this section limits the privilege against self-incrimination.
+
+> Section 40(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
