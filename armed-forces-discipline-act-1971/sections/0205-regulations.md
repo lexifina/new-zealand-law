@@ -2,33 +2,45 @@
 
 - **(1)** The Governor-General may from time to time, by Order in Council, make regulations, not inconsistent with this Act, for all or any of the following purposes:
 
-  - **(a)** Providing, in cases where a person subject to this Act is convicted of any offence by a civil court or a court-martial or is found guilty of an offence by an officer exercising summary powers, for the forfeiture of the whole or part of one day's pay and allowances (in the case of a member of the Armed Forces) or salary, wages, and other emoluments (in the case of any other person subject to this Act who is paid by the Crown in right of New Zealand) for each day or part of a day during which he is held in civil or service custody (including imprisonment or detention) or is suspended from duty or is otherwise absent from duty by reason of the offence; and for the continuance or withholding of pay and allowances or salary, wages, and emoluments pending his conviction or acquittal:
+  - **(a)** providing, in cases where a person subject to this Act (whether a member of the Armed Forces or any other person subject to this Act who is paid by the Crown in right of New Zealand) is convicted of any offence by a civil court or the Court Martial or is found guilty of an offence by a disciplinary officer, for all or any of the following:
 
-  - **(aa)** Where regulations are made for the purposes of paragraph (a) of this subsection, providing for the recovery of any pay and allowances or salary, wages, and emoluments that are to be forfeited under those regulations—
+    - **(i)** the forfeiture of the whole or part of 1 day’s pay and allowances for each day or part of a day during which he or she is held in civil or service custody (including imprisonment or detention) after being convicted or found guilty:
 
-    - **(i)** In the case of any member of the Armed Forces, by deduction from, or withholding or delaying payment of, any money due, owing, or payable to him by the Crown in relation to his service in the Armed Forces; and
+    - **(ii)** the forfeiture of the whole or part of 1 day’s pay and allowances for each day or part of a day during which he or she is held in civil custody before being convicted or found guilty:
 
-    - **(ii)** In the case of any other person subject to this Act who is paid by the Crown in right of New Zealand, by deduction from his salary or wages or from any other emoluments payable to him:
+    - **(iii)** the forfeiture of the whole or part of 1 day’s allowances for each day or part of a day during which he or she is suspended from duty by reason of the offence:
 
-  - **(b)** Providing, in cases where a person subject to this Act has been convicted by court-martial or found guilty by an officer exercising summary powers of an offence against this Act, for deductions from, or withholding or delaying payment of, any money, due, owing, or payable to him by the Crown in relation to his service in the Armed Forces for the purpose of paying any fine, or compensation, or other payment for which he may be liable under this Act:
+    - **(iv)** the continuance or withholding of pay and allowances pending his or her conviction or acquittal:
 
-  - **(c)** Providing for the payment of such fees, allowances, and expenses as may be fixed or determined by or in accordance with the regulations to the following persons (other than members of the Armed Forces) in respect of matters arising out of or relating to service law:
+  - **(aa)** if regulations are made for the purposes of paragraph (a), providing for the recovery of any pay and allowances that are to be forfeited under those regulations—
 
-    - **(i)** The Judge Advocate General and the Deputy Judge Advocate General:
+    - **(i)** in the case of any member of the Armed Forces, by deduction from, or withholding or delaying payment of, any money due, owing, or payable to him or her by the Crown in relation to his or her service in the Armed Forces; and
 
-    - **(ii)** Persons engaged in preparing for or attending courts-martial as judge advocates, counsel, interpreters, shorthand writers, and typists:
+    - **(ii)** in the case of any other person subject to this Act who is paid by the Crown in right of New Zealand, by deduction from the pay or allowances payable to him or her:
 
-    - **(iii)**
+  - **(b)** providing, in cases where a person subject to this Act has been convicted by the Court Martial or found guilty by a disciplinary officer of an offence against this Act, for deductions from, or withholding or delaying payment of, any money, due, owing, or payable to him by the Crown in relation to his service in the Armed Forces for the purpose of paying any fine, or compensation, or other payment for which he may be liable under this Act:
 
-    - **(iv)** Counsel appointed to represent the Chief of Defence Force pursuant to section 15 of the Courts Martial Appeals Act 1953:
+  - **(c)** providing for the payment of such fees, allowances, and expenses as may be fixed or determined by or in accordance with the regulations to the following persons (other than members of the Armed Forces) in respect of matters arising out of or relating to service law:
 
-    - **(v)** Persons engaged from time to time by or under the authority of the Chief of Defence Force to lecture on any matter of service law.
+    - **(i)** counsel appointed to advise a person who is being questioned by the service authorities or is being held under close arrest:
 
-  - **(d)** Providing for such matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
+    - **(ii)** counsel appointed to appear for the Crown in the Summary Appeal Court, the Court Martial, the Court Martial Appeal Court, or any other court or tribunal that makes, or will make, a determination that may affect service discipline or the operations of the Armed Forces:
 
-- **(1A)** In subsection (1)(a) of this section the term **civil court**, in relation to any offence, means a court exercising ordinary criminal jurisdiction whether in New Zealand or elsewhere; and includes a court of summary jurisdiction.
+    - **(iii)** counsel appointed to appear for an accused or an appellant who is on legal aid in the Summary Appeal Court, the Court Martial, the Court Martial Appeal Court, the Court of Appeal, or the Supreme Court:
 
-- **(1B)** No regulations made under subsection (1) of this section shall make any provision contrary to or inconsistent with section 92 of the Government Superannuation Fund Act 1956.
+    - **(iv)** persons engaged by or under the authority of the Chief of Defence Force to lecture on any matter of service law:
+
+    - **(v)** the person appointed as a member of the Discipline Committee under section 160(2)(i):
+
+    - **(vi)** counsel appointed to assist a court of inquiry under section 200B(3):
+
+  - **(ca)** determining the nature and content of the punishments of reduction of rank, forfeiture of seniority, and stay of seniority:
+
+  - **(d)** providing for such matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
+
+- **(1A)** In subsection (1)(a) the term **civil court**, in relation to any offence, means a court exercising ordinary criminal jurisdiction whether in New Zealand or elsewhere; and includes a court of summary jurisdiction.
+
+- **(1B)** No regulations made under subsection (1) shall make any provision contrary to or inconsistent with section 92 of the Government Superannuation Fund Act 1956.
 
 - **(2)** All regulations made under this Act shall come into force on the date of their notification in the *Gazette*, or on such later date as may be specified in the regulations.
 
@@ -36,11 +48,20 @@
 
 ## History
 
-- Subsection (1)(a) and (b) were substituted, and subsection (1)(aa) was inserted, as from 1 December 1983, by section 21(1) Armed Forces Discipline Amendment Act 1980 (1980 No 37).
-- Subsection (1)(a) and (aa) was amended, as from 1 April 1990, by section 105(1) Defence Act 1990 (1990 No 28) by substituting member of the Armed Forces for Serviceman.
-- Subsection (1)(c) was substituted, as from 15 December 1988, by section 3 Armed Forces Discipline Amendment Act (No 2) 1988 (1988 No 176).
-- Subsection (1)(c) was amended, as from 1 April 1990, section 105(1) Defence Act 1990 (1990 No 28) by substituting Chief of Defence Force for Defence Council in subparagraph (iv) and for Secretary of Defence in subparagraph (v). Subs (1)(c)(i) was amended by the same provision by substituting members for servicemen.
-- Subsection (1)(c) was amended, as from 3 June 1998, by section 2(a) Armed Forces Discipline Amendment Act 1998 (1998 No 27) by substituting Armed Forces for regular forces.
-- Subsection (1)(c)(iii) was repealed, as from 3 June 1998, by section 2(b) Armed Forces Discipline Amendment Act 1998 (1998 No 27).
-- Subsection (1A) was inserted, as from 1 December 1983, by section 17 Armed Forces Discipline Amendment Act 1981 (1981 No 48).
-- Subsection (1B) was originally inserted as subsection (1A) (but was amended to subsection (1B), as from 1 December 1983, by section 17 Armed Forces Discipline Amendment Act 1981 (1981 No 48)) by section 21(2) Armed Forces Discipline Amendment Act 1980 (1980 No 37), as from 1 December 1983.
+- Section 205(1)(a): substituted, on 1 July 2009, by section 74(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 205(1)(aa): substituted, on 1 July 2009, by section 74(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 205(1)(b): substituted, on 1 December 1983, by section 21(1) of the Armed Forces Discipline Amendment Act 1980 (1980 No 37).
+- Section 205(1)(b): amended, on 1 July 2009, by section 74(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 205(1)(c): substituted, on 15 December 1988, by section 3 of the Armed Forces Discipline Amendment Act (No 2) 1988 (1988 No 176).
+- Section 205(1)(c): amended, on 3 June 1998, by section 2(a) of the Armed Forces Discipline Amendment Act 1998 (1998 No 27).
+- Section 205(1)(c): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
+- Section 205(1)(c)(i): substituted, on 1 July 2009, by section 74(3) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 205(1)(c)(ii): substituted, on 1 July 2009, by section 74(3) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 205(1)(c)(iii): substituted, on 1 July 2009, by section 74(3) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 205(1)(c)(iv): substituted, on 1 July 2009, by section 74(3) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 205(1)(c)(v): substituted, on 1 July 2009, by section 74(3) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 205(1)(c)(vi): added, on 1 July 2009, by section 74(3) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 205(1)(ca): inserted, on 1 July 2009, by section 74(4) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 205(1A): inserted, on 1 December 1983, by section 17 of the Armed Forces Discipline Amendment Act 1981 (1981 No 48).
+- Section 205(1B): inserted, as section 205(1A), on 1 December 1983, by section 21(2) of the Armed Forces Discipline Amendment Act 1980 (1980 No 37).
+- Section 205(1B) subsection number: substituted, on 1 December 1983, by section 17 of the Armed Forces Discipline Amendment Act 1981 (1981 No 48).

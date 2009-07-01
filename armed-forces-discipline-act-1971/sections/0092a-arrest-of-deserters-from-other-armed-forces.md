@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 92A was inserted, as from 1 July 2004, by section 26 Visiting Forces Act 2004 (2004 No 59).
+- Section 92A: inserted, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).

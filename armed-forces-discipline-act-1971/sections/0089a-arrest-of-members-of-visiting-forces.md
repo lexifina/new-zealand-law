@@ -8,10 +8,11 @@
 
   - **(b)** the warrant must specify the maximum punishment for the offence under the service law of the sending State.
 
-- **(3)** A member of the police who arrests a person in execution of a warrant issued under subsection (1) must, as soon as practicable, deliver that person into the custody of the visiting force.
+- **(3)** A constable who arrests a person in execution of a warrant issued under subsection (1) must, as soon as practicable, deliver that person into the custody of the visiting force.
 
 - **(4)** The provisions of this section are in addition to those of section 92A.
 
 ## History
 
-- Section 89A was inserted, as from 1 July 2004, by section 26 Visiting Forces Act 2004 (2004 No 59).
+- Section 89A: inserted, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).
+- Section 89A(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

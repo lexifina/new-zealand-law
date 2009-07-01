@@ -4,4 +4,4 @@ Every person subject to this Act commits an offence, and is liable to imprisonme
 
 ## History
 
-- Section 32 was substituted, as from 26 December 1989, by section 5(5) Abolition of the Death Penalty Act 1989 (1989 No 119).
+- Section 32: substituted, on 26 December 1989, by section 5(5) of the Abolition of the Death Penalty Act 1989 (1989 No 119).

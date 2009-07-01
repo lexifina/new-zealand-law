@@ -13,7 +13,7 @@
 ### Part 1: Jurisdiction
 
 - [Section 6: Persons in the Navy, the Army, and the Air Force](sections/0006-persons-in-the-navy-the-army-and-the-air-force.md)
-- [Section 7: Provisions of Act may be modified, etc, in relation to certain classes of persons](sections/0007-provisions-of-act-may-be-modified-etc-in-relation-to-certain-classes-o.md)
+- [Section 7: Provisions of Act may be modified, etc, in relation to certain classes of persons](sections/0007-provisions-of-act-may-be-modified-etc-in-relation-to-certain-classes-o.md) *(repealed)*
 - [Section 8: Members of the Armed Forces attached to forces of another country remain subject to this Act](sections/0008-members-of-the-armed-forces-attached-to-forces-of-another-country-rema.md)
 - [Section 9: Members of other forces attached to Armed Forces under section 23A of Defence Act 1990](sections/0009-members-of-other-forces-attached-to-armed-forces-under-section-23a-of.md)
 - [Section 10: Volunteers](sections/0010-volunteers.md)
@@ -28,7 +28,7 @@
 - [Section 19: Status and rank of person deemed to be subject to this Act when imprisoned or detained](sections/0019-status-and-rank-of-person-deemed-to-be-subject-to-this-act-when-impris.md)
 - [Section 20: Limitation of time within which charges may be dealt with summarily or tried under this Act](sections/0020-limitation-of-time-within-which-charges-may-be-dealt-with-summarily-or.md)
 - [Section 21: Person may not be tried under this Act and under the civil law in respect of same act or omission](sections/0021-person-may-not-be-tried-under-this-act-and-under-the-civil-law-in-resp.md)
-- [Section 22: Persons not to be tried under this Act for offences already disposed of](sections/0022-persons-not-to-be-tried-under-this-act-for-offences-already-disposed-o.md)
+- [Section 22: Persons cannot be tried under this Act for offences already disposed of](sections/0022-persons-cannot-be-tried-under-this-act-for-offences-already-disposed-o.md)
 
 ### Part 2: Offences
 
@@ -67,6 +67,7 @@
 
 - [Section 44: Resisting arrest](sections/0044-resisting-arrest.md)
 - [Section 45: Escape from custody](sections/0045-escape-from-custody.md)
+- [Section 45A: Failure to answer bail](sections/0045a-failure-to-answer-bail.md)
 - [Section 46: Permitting the escape of prisoners](sections/0046-permitting-the-escape-of-prisoners.md)
 
 *Desertion, absence, and malingering*
@@ -109,7 +110,7 @@
 
 - [Section 68: False accusation](sections/0068-false-accusation.md)
 - [Section 69: Delay or denial of justice](sections/0069-delay-or-denial-of-justice.md)
-- [Section 70: Offences relating to proceedings of courts-martial, etc](sections/0070-offences-relating-to-proceedings-of-courts-martial-etc.md)
+- [Section 70: Offences relating to proceedings of military tribunal or court of inquiry](sections/0070-offences-relating-to-proceedings-of-military-tribunal-or-court-of-inqu.md)
 - [Section 71: False evidence](sections/0071-false-evidence.md)
 
 *Miscellaneous offences*
@@ -124,12 +125,14 @@
 - [Section 76: Attempts to commit offences against this Act](sections/0076-attempts-to-commit-offences-against-this-act.md)
 - [Section 77: Accessories after the fact](sections/0077-accessories-after-the-fact.md)
 
-### Part 3: Jurisdiction of courts-martial and punishment of offenders
+### Part 3: Jurisdiction of Court Martial and punishment of offenders
 
-- [Section 78: Jurisdiction of courts-martial](sections/0078-jurisdiction-of-courts-martial.md)
-- [Section 79: Court-martial to pass one sentence only](sections/0079-court-martial-to-pass-one-sentence-only.md)
-- [Section 80: Discretion of court-martial as to punishment](sections/0080-discretion-of-court-martial-as-to-punishment.md)
-- [Section 81](sections/0081.md) *(repealed)*
+> Part 3 heading: amended, on 1 July 2009, by section 21 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+- [Section 78: Jurisdiction of Court Martial](sections/0078-jurisdiction-of-court-martial.md)
+- [Section 79: Court Martial to pass 1 sentence only](sections/0079-court-martial-to-pass-1-sentence-only.md)
+- [Section 80: Discretion of Court Martial as to punishment](sections/0080-discretion-of-court-martial-as-to-punishment.md)
+- [Section 81: Consent of Governor-General required before sentence of death can be carried out](sections/0081-consent-of-governor-general-required-before-sentence-of-death-can-be-c.md) *(repealed)*
 - [Section 81A: Effect of period spent in custody before being sentenced](sections/0081a-effect-of-period-spent-in-custody-before-being-sentenced.md)
 - [Section 82: Dismissal from service and reduction in rank](sections/0082-dismissal-from-service-and-reduction-in-rank.md)
 - [Section 83: Maximum term of detention](sections/0083-maximum-term-of-detention.md)
@@ -137,7 +140,7 @@
 - [Section 85: Punishment by fine](sections/0085-punishment-by-fine.md)
 - [Section 86: Compensation for loss of or damage to property](sections/0086-compensation-for-loss-of-or-damage-to-property.md)
 - [Section 87: Restitution of property](sections/0087-restitution-of-property.md)
-- [Section 87A: Suspension of compensation and restitution orders made by courts-martial, etc](sections/0087a-suspension-of-compensation-and-restitution-orders-made-by-courts-marti.md)
+- [Section 87A: Suspension of compensation and restitution orders made by Court Martial, etc](sections/0087a-suspension-of-compensation-and-restitution-orders-made-by-court-martia.md)
 
 ### Part 4: Arrest and search
 
@@ -160,110 +163,378 @@
 - [Section 99: Disposal of property taken in search](sections/0099-disposal-of-property-taken-in-search.md)
 - [Section 100: Duty of persons arresting](sections/0100-duty-of-persons-arresting.md)
 - [Section 101: Delay in dealing with person after arrest](sections/0101-delay-in-dealing-with-person-after-arrest.md)
+- [Section 101A: Judge Advocate General may grant bail pending trial](sections/0101a-judge-advocate-general-may-grant-bail-pending-trial.md)
+- [Section 101B: Issue of warrant to arrest person absconding or breaching bail condition](sections/0101b-issue-of-warrant-to-arrest-person-absconding-or-breaching-bail-conditi.md)
+- [Section 101C: Person arrested under warrant for absconding or breaching bail condition must be brought before Judge Advocate General](sections/0101c-person-arrested-under-warrant-for-absconding-or-breaching-bail-conditi.md)
+- [Section 101D: Restrictions in relation to midshipmen, officer cadets, and chaplains](sections/0101d-restrictions-in-relation-to-midshipmen-officer-cadets-and-chaplains.md)
 
-### Part 5: Investigation and summary disposal of charges
+### Part 4A: Director of Military Prosecutions
 
-- [Section 102: Summary punishments](sections/0102-summary-punishments.md)
-- [Section 103: Investigation of charges](sections/0103-investigation-of-charges.md)
-- [Section 104: Disposal of charges by commanding officers](sections/0104-disposal-of-charges-by-commanding-officers.md)
-- [Section 105: Disposal of charges by superior commanders](sections/0105-disposal-of-charges-by-superior-commanders.md)
-- [Section 106: Orders for compensation and restitution](sections/0106-orders-for-compensation-and-restitution.md)
-- [Section 106A: Suspension of compensation and restitution orders made summarily, etc](sections/0106a-suspension-of-compensation-and-restitution-orders-made-summarily-etc.md)
-- [Section 107: Additional limitations on powers of a commanding officer or superior commander](sections/0107-additional-limitations-on-powers-of-a-commanding-officer-or-superior-c.md)
-- [Section 108: Reference back of a charge by a convening officer](sections/0108-reference-back-of-a-charge-by-a-convening-officer.md)
-- [Section 109: Replacement of officer investigating or disposing of charge](sections/0109-replacement-of-officer-investigating-or-disposing-of-charge.md)
-- [Section 110: Confession of desertion](sections/0110-confession-of-desertion.md)
-- [Section 111: Reduction in rank](sections/0111-reduction-in-rank.md)
-- [Section 112: Fines](sections/0112-fines.md)
-- [Section 113: Chief of Defence Force may make orders in respect of certain summary punishments](sections/0113-chief-of-defence-force-may-make-orders-in-respect-of-certain-summary-p.md)
-- [Section 114: Powers and functions of a detachment commander](sections/0114-powers-and-functions-of-a-detachment-commander.md)
-- [Section 115: Delegation of powers by commanding officers](sections/0115-delegation-of-powers-by-commanding-officers.md)
-- [Section 115A: Punishments of detention may be suspended](sections/0115a-punishments-of-detention-may-be-suspended.md)
-- [Section 116: Reduction of punishments](sections/0116-reduction-of-punishments.md)
+> Part 4A: inserted, on 1 July 2009, by section 36 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 
-*Review of summary proceedings*
+- [Section 101E: Appointment of Director of Military Prosecutions](sections/0101e-appointment-of-director-of-military-prosecutions.md)
+- [Section 101F: Functions and duties of Director of Military Prosecutions](sections/0101f-functions-and-duties-of-director-of-military-prosecutions.md)
+- [Section 101G: Power of Director of Military Prosecutions to direct investigation](sections/0101g-power-of-director-of-military-prosecutions-to-direct-investigation.md)
+- [Section 101H: Power of Director of Military Prosecutions to stay proceedings](sections/0101h-power-of-director-of-military-prosecutions-to-stay-proceedings.md)
+- [Section 101I: Director of Military Prosecutions to perform functions and duties, and exercise powers, independently of ministerial control and of command](sections/0101i-director-of-military-prosecutions-to-perform-functions-and-duties-and.md)
+- [Section 101J: Director of Military Prosecutions must report annually to Attorney-General on performance of functions and duties, and exercise of powers](sections/0101j-director-of-military-prosecutions-must-report-annually-to-attorney-gen.md)
+- [Section 101K: Director of Military Prosecutions must act under general supervision of Solicitor-General](sections/0101k-director-of-military-prosecutions-must-act-under-general-supervision-o.md)
+- [Section 101L: Delegation of functions, duties, or powers of Director of Military Prosecutions](sections/0101l-delegation-of-functions-duties-or-powers-of-director-of-military-prose.md)
 
-- [Section 117: Summary findings and punishments to be reviewed by reviewing authorities](sections/0117-summary-findings-and-punishments-to-be-reviewed-by-reviewing-authoriti.md)
+### Part 5: Investigation and summary trial of charges
 
-### Part 6: Courts-martial
+> Part 5: substituted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 
 
-*Constitution of courts-martial*
+#### Subpart 1: General provisions
 
-- [Section 118: General courts-martial and restricted courts-martial](sections/0118-general-courts-martial-and-restricted-courts-martial.md)
-- [Section 119: Authority to convene courts-martial](sections/0119-authority-to-convene-courts-martial.md)
-- [Section 120: Constitution of general courts-martial](sections/0120-constitution-of-general-courts-martial.md)
-- [Section 121: Constitution of restricted courts-martial](sections/0121-constitution-of-restricted-courts-martial.md)
-- [Section 122: Disqualifications for membership of court-martial or appointment as judge advocate](sections/0122-disqualifications-for-membership-of-court-martial-or-appointment-as-ju.md)
-- [Section 123: Additional factors governing the composition of courts-martial](sections/0123-additional-factors-governing-the-composition-of-courts-martial.md)
-- [Section 124: Eligibility of officers of other forces to be members of court-martial](sections/0124-eligibility-of-officers-of-other-forces-to-be-members-of-court-martial.md)
-- [Section 125: Recording of opinion of convening officer](sections/0125-recording-of-opinion-of-convening-officer.md)
-- [Section 126: Waiting members](sections/0126-waiting-members.md)
-- [Section 127: Judge advocate](sections/0127-judge-advocate.md)
+> Subpart 1: inserted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: inserted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+- [Section 102: Investigation of charges](sections/0102-investigation-of-charges.md)
+- [Section 103: Disposal of charges by commanding officers](sections/0103-disposal-of-charges-by-commanding-officers.md)
+- [Section 104: Disposal of charges by superior commanders](sections/0104-disposal-of-charges-by-superior-commanders.md)
+- [Section 105: Disposal of charges by detachment commanders](sections/0105-disposal-of-charges-by-detachment-commanders.md)
+- [Section 106: Disposal of charges by subordinate commanders](sections/0106-disposal-of-charges-by-subordinate-commanders.md)
+- [Section 106A: Suspension of compensation and restitution orders made summarily, etc](sections/0106a-suspension-of-compensation-and-restitution-orders-made-summarily-etc.md) *(repealed)*
+- [Section 107: Effect of delegation](sections/0107-effect-of-delegation.md)
+
+*When officer is empowered to act as disciplinary officer*
+
+- [Section 108: Officer is empowered to act as disciplinary officer](sections/0108-officer-is-empowered-to-act-as-disciplinary-officer.md)
+
+#### Subpart 2: Preliminary procedures and investigation of charges
+
+> Subpart 2: inserted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: inserted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: inserted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: inserted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: inserted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: substituted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: inserted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: inserted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: inserted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: inserted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+
+*Initial referral of charges*
+
+- [Section 109: Charge must be referred to subordinate commander in certain circumstances](sections/0109-charge-must-be-referred-to-subordinate-commander-in-certain-circumstan.md)
+- [Section 110: Charge must be referred to commanding officer, superior commander, or detachment commander in certain circumstances](sections/0110-charge-must-be-referred-to-commanding-officer-superior-commander-or-de.md)
+- [Section 111: Accused must be remanded for trial in Court Martial and charge must be referred to Director of Military Prosecutions in certain circumstances](sections/0111-accused-must-be-remanded-for-trial-in-court-martial-and-charge-must-be.md)
+
+*Certification and amendment of charges*
+
+- [Section 112: Charge must be certified if disciplinary officer may impose certain punishments](sections/0112-charge-must-be-certified-if-disciplinary-officer-may-impose-certain-pu.md)
+- [Section 113: Amendment of charge](sections/0113-amendment-of-charge.md)
+
+*Assignment of defending and presenting officers*
+
+- [Section 114: Assistance to accused](sections/0114-assistance-to-accused.md)
+- [Section 115: Assignment of presenting officer](sections/0115-assignment-of-presenting-officer.md)
+- [Section 115A: Punishments of detention may be suspended](sections/0115a-punishments-of-detention-may-be-suspended.md) *(repealed)*
+
+*Arraignment*
+
+- [Section 116: Arraignment by disciplinary officer](sections/0116-arraignment-by-disciplinary-officer.md)
+
+*Plea of guilty*
+
+- [Section 117: Plea of guilty](sections/0117-plea-of-guilty.md)
+- [Section 117A: Subordinate commander may punish accused or refer charge to commanding officer or detachment commander](sections/0117a-subordinate-commander-may-punish-accused-or-refer-charge-to-commanding.md)
+- [Section 117B: Commanding officer, detachment commander, or superior commander who receives guilty plea or receives referral must consider certain matters](sections/0117b-commanding-officer-detachment-commander-or-superior-commander-who-rece.md)
+- [Section 117C: Consideration of whether accused who pleads guilty should be given right to elect trial by Court Martial](sections/0117c-consideration-of-whether-accused-who-pleads-guilty-should-be-given-rig.md)
+- [Section 117D: Accused who pleads guilty must be informed if he or she has right to elect trial by Court Martial](sections/0117d-accused-who-pleads-guilty-must-be-informed-if-he-or-she-has-right-to-e.md)
+- [Section 117E: Accused who pleads guilty must be punished in certain circumstances](sections/0117e-accused-who-pleads-guilty-must-be-punished-in-certain-circumstances.md)
+- [Section 117F: Accused must be remanded for trial in Court Martial and charge must be referred to Director of Military Prosecutions in certain circumstances](sections/0117f-accused-must-be-remanded-for-trial-in-court-martial-and-charge-must-be.md)
+
+*Other matters relating to pleas*
+
+- [Section 117G: Procedure following mixed pleas](sections/0117g-procedure-following-mixed-pleas.md)
+- [Section 117H: Change or amendment of plea](sections/0117h-change-or-amendment-of-plea.md)
+
+*Investigation following plea of not guilty*
+
+- [Section 117I: Procedure following plea of not guilty](sections/0117i-procedure-following-plea-of-not-guilty.md)
+- [Section 117J: Disciplinary officer must determine whether prima facie case is made out after hearing of evidence in support of charge](sections/0117j-disciplinary-officer-must-determine-whether-prima-facie-case-is-made-o.md)
+
+*Disciplinary officer must consider certain matters*
+
+- [Section 117K: Disciplinary officer must consider whether he or she has sufficient powers of punishment and whether he or she can act as disciplinary officer](sections/0117k-disciplinary-officer-must-consider-whether-he-or-she-has-sufficient-po.md)
+
+*Right to elect trial by Court Martial*
+
+- [Section 117L: Disciplinary officer must consider whether accused should be given right to elect trial by Court Martial](sections/0117l-disciplinary-officer-must-consider-whether-accused-should-be-given-rig.md)
+- [Section 117M: Disciplinary officer must inform accused if accused has right to elect trial by Court Martial](sections/0117m-disciplinary-officer-must-inform-accused-if-accused-has-right-to-elect.md)
+- [Section 117N: Disciplinary officer must remand accused for trial in Court Martial or try charge summarily](sections/0117n-disciplinary-officer-must-remand-accused-for-trial-in-court-martial-or.md)
+
+#### Subpart 3: Trying charges summarily
+
+> Subpart 3: inserted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+- [Section 117O: Disciplinary officer must advise accused and hear evidence on behalf of accused](sections/0117o-disciplinary-officer-must-advise-accused-and-hear-evidence-on-behalf-o.md)
+- [Section 117P: Presenting officer and disciplinary officer may call or recall witnesses](sections/0117p-presenting-officer-and-disciplinary-officer-may-call-or-recall-witness.md)
+- [Section 117Q: Disciplinary officer must determine whether accused is guilty or not guilty](sections/0117q-disciplinary-officer-must-determine-whether-accused-is-guilty-or-not-g.md)
+
+#### Subpart 4: Punishment
+
+> Subpart 4: inserted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: inserted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: inserted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+- [Section 117R: Procedures to be followed before imposing punishment](sections/0117r-procedures-to-be-followed-before-imposing-punishment.md)
+- [Section 117S: Disciplinary officer may impose punishment, order offender to appear for punishment if called on, or discharge offender](sections/0117s-disciplinary-officer-may-impose-punishment-order-offender-to-appear-fo.md)
+- [Section 117T: Order to come up for punishment if called on](sections/0117t-order-to-come-up-for-punishment-if-called-on.md)
+- [Section 117U: Offender to come up for punishment](sections/0117u-offender-to-come-up-for-punishment.md)
+
+*Summary punishments*
+
+- [Section 117V: Types and maximum amounts of summary punishments](sections/0117v-types-and-maximum-amounts-of-summary-punishments.md)
+- [Section 117W: Certain punishments must not be imposed unless offender was given right to elect trial by Court Martial](sections/0117w-certain-punishments-must-not-be-imposed-unless-offender-was-given-righ.md)
+- [Section 117X: Punishment must be imposed for all offences of which person is found guilty](sections/0117x-punishment-must-be-imposed-for-all-offences-of-which-person-is-found-g.md)
+- [Section 117Y: Provisions relating to punishment of detention](sections/0117y-provisions-relating-to-punishment-of-detention.md)
+- [Section 117Z: Reduction of punishments](sections/0117z-reduction-of-punishments.md)
+
+*Compensation and restitution*
+
+- [Section 117ZA: Orders for compensation and restitution](sections/0117za-orders-for-compensation-and-restitution.md)
+
+#### Subpart 5: Miscellaneous matters
+
+> Subpart 5: inserted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: inserted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: inserted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: inserted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: inserted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: inserted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: inserted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+
+*Rights under New Zealand Bill of Rights Act 1990*
+
+- [Section 117ZB: Accused deemed to have waived certain rights in certain circumstances](sections/0117zb-accused-deemed-to-have-waived-certain-rights-in-certain-circumstances.md)
+- [Section 117ZC: Implications of election must be explained to accused](sections/0117zc-implications-of-election-must-be-explained-to-accused.md)
+- [Section 117ZD: Accused does not have certain rights if accused is tried summarily or otherwise dealt with under this Part](sections/0117zd-accused-does-not-have-certain-rights-if-accused-is-tried-summarily-or.md)
+
+*Recording of proceedings*
+
+- [Section 117ZE: Recording proceedings before disciplinary officer](sections/0117ze-recording-proceedings-before-disciplinary-officer.md)
+
+*Referral of charges*
+
+- [Section 117ZF: Referral of charge must include referral of related charges](sections/0117zf-referral-of-charge-must-include-referral-of-related-charges.md)
+- [Section 117ZG: Documents and information to be provided to accused and Director of Military Prosecutions](sections/0117zg-documents-and-information-to-be-provided-to-accused-and-director-of-mi.md)
+- [Section 117ZH: Reference back of charge by Director of Military Prosecutions](sections/0117zh-reference-back-of-charge-by-director-of-military-prosecutions.md)
+- [Section 117ZI: Director of Military Prosecutions may lay charge before Court Martial](sections/0117zi-director-of-military-prosecutions-may-lay-charge-before-court-martial.md)
+
+*Procedures for certain persons*
+
+- [Section 117ZJ: Procedures for prisoners of war, spies, midshipmen, officer cadets, and chaplains](sections/0117zj-procedures-for-prisoners-of-war-spies-midshipmen-officer-cadets-and-ch.md)
+
+*Evidence*
+
+- [Section 117ZK: Relevant evidence admissible unless excluded](sections/0117zk-relevant-evidence-admissible-unless-excluded.md)
+- [Section 117ZL: Taking of evidence on oath](sections/0117zl-taking-of-evidence-on-oath.md)
+- [Section 117ZM: Admission in evidence of written statements instead of oral evidence](sections/0117zm-admission-in-evidence-of-written-statements-instead-of-oral-evidence.md)
+- [Section 117ZN: Disciplinary officers and Summary Appeal Court to take judicial notice of certain matters](sections/0117zn-disciplinary-officers-and-summary-appeal-court-to-take-judicial-notice.md)
+
+*Other miscellaneous matters*
+
+- [Section 117ZO: General power to make orders or give directions](sections/0117zo-general-power-to-make-orders-or-give-directions.md)
+- [Section 117ZP: Construction of charges](sections/0117zp-construction-of-charges.md)
+- [Section 117ZQ: Replacement of disciplinary officer](sections/0117zq-replacement-of-disciplinary-officer.md)
+- [Section 117ZR: Objection relating to personal interest](sections/0117zr-objection-relating-to-personal-interest.md)
+
+### Part 5A: Summary Appeal Court of New Zealand
+
+> Part 5A: inserted, on 1 July 2009, by section 38 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: substituted, on 1 July 2009, by section 38 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: inserted, on 1 July 2009, by section 38 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: repealed, on 1 July 2009, by section 86 of the Court Martial Act 2007 (2007 No 101).
+
+> Heading: inserted, on 1 July 2009, by section 38 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: inserted, on 1 July 2009, by section 38 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: repealed, on 1 July 2009, by section 86 of the Court Martial Act 2007 (2007 No 101).
+
+> Heading: inserted, on 1 July 2009, by section 38 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: inserted, on 1 July 2009, by section 38 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: substituted, on 1 July 2009, by section 38 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: repealed, on 1 July 2009, by section 86 of the Court Martial Act 2007 (2007 No 101).
+
+
+*Establishment of Summary Appeal Court of New Zealand*
+
+- [Section 118: Summary Appeal Court of New Zealand established](sections/0118-summary-appeal-court-of-new-zealand-established.md)
+- [Section 119: Constitution of Summary Appeal Court](sections/0119-constitution-of-summary-appeal-court.md)
+- [Section 120: Summary Appeal Court must sit in divisions](sections/0120-summary-appeal-court-must-sit-in-divisions.md)
+- [Section 121: Registrar, clerks, and other officers of Summary Appeal Court](sections/0121-registrar-clerks-and-other-officers-of-summary-appeal-court.md)
+- [Section 122: Chief Judge may delegate to Registrar duty to assign Judges](sections/0122-chief-judge-may-delegate-to-registrar-duty-to-assign-judges.md)
+- [Section 123: Registrar may delegate functions, duties, or powers to clerk or officer of Summary Appeal Court](sections/0123-registrar-may-delegate-functions-duties-or-powers-to-clerk-or-officer.md)
+
+*Right of appeal*
+
+- [Section 124: Right of appeal](sections/0124-right-of-appeal.md)
+- [Section 125: Notice of appeal](sections/0125-notice-of-appeal.md)
+- [Section 126: Registrar and disciplinary officer must provide copies of documents](sections/0126-registrar-and-disciplinary-officer-must-provide-copies-of-documents.md)
+- [Section 127: Abandonment of appeal](sections/0127-abandonment-of-appeal.md)
 
 *Sittings, etc, of courts-martial*
 
-- [Section 128: Sittings and adjournments of courts-martial](sections/0128-sittings-and-adjournments-of-courts-martial.md)
-- [Section 129: Challenges by the accused](sections/0129-challenges-by-the-accused.md)
-- [Section 130: Administration of oaths](sections/0130-administration-of-oaths.md)
-- [Section 131: Courts-martial to sit in open court](sections/0131-courts-martial-to-sit-in-open-court.md)
-- [Section 131A: Special provisions in cases involving sexual violation](sections/0131a-special-provisions-in-cases-involving-sexual-violation.md)
-- [Section 132: Dissolution of court-martial](sections/0132-dissolution-of-court-martial.md)
+- [Section 128: Effect of appeal on punishments and orders](sections/0128-effect-of-appeal-on-punishments-and-orders.md)
+
+*Special reference by Judge Advocate General*
+
+- [Section 129: Special references to Summary Appeal Court](sections/0129-special-references-to-summary-appeal-court.md)
+- [Section 130: Person found guilty must be informed of reference and may comment](sections/0130-person-found-guilty-must-be-informed-of-reference-and-may-comment.md)
+
+*Powers of Summary Appeal Court*
+
+- [Section 131: Appeals to proceed by way of rehearing and general power of Summary Appeal Court](sections/0131-appeals-to-proceed-by-way-of-rehearing-and-general-power-of-summary-ap.md)
+- [Section 131A: Special provisions in cases involving sexual violation](sections/0131a-special-provisions-in-cases-involving-sexual-violation.md) *(repealed)*
+- [Section 132: Power of Summary Appeal Court in respect of finding of guilty](sections/0132-power-of-summary-appeal-court-in-respect-of-finding-of-guilty.md)
 
 *Findings, etc, of courts-martial*
 
-- [Section 133: Decisions of courts-martial](sections/0133-decisions-of-courts-martial.md)
-- [Section 134: Rulings by judge advocate](sections/0134-rulings-by-judge-advocate.md)
-- [Section 135: Power to convict of an offence other than that charged](sections/0135-power-to-convict-of-an-offence-other-than-that-charged.md)
-- [Section 136: Recording of finding on alternative charges](sections/0136-recording-of-finding-on-alternative-charges.md)
-- [Section 137: Announcement of finding and sentence](sections/0137-announcement-of-finding-and-sentence.md)
-- [Section 138: Certain sentences may be suspended](sections/0138-certain-sentences-may-be-suspended.md)
-- [Section 139: Other offences may be taken into consideration in passing sentence](sections/0139-other-offences-may-be-taken-into-consideration-in-passing-sentence.md)
+- [Section 133: Power of Summary Appeal Court in respect of punishments](sections/0133-power-of-summary-appeal-court-in-respect-of-punishments.md)
+- [Section 134: Power of Summary Appeal Court in respect of orders for compensation and restitution and orders to come up for punishment if called on](sections/0134-power-of-summary-appeal-court-in-respect-of-orders-for-compensation-an.md)
+- [Section 135: Supplementary powers of Summary Appeal Court](sections/0135-supplementary-powers-of-summary-appeal-court.md)
 
-*Evidential and procedural matters*
+*Decisions of Summary Appeal Court*
 
-- [Section 140: Court to take judicial notice of certain matters](sections/0140-court-to-take-judicial-notice-of-certain-matters.md)
-- [Section 141: Privileges and immunities of judge advocates and members of courts-martial, and protection of witnesses and counsel](sections/0141-privileges-and-immunities-of-judge-advocates-and-members-of-courts-mar.md)
-- [Section 142: Defence of accused](sections/0142-defence-of-accused.md)
-- [Section 143: Proceedings not invalid for want of form](sections/0143-proceedings-not-invalid-for-want-of-form.md)
+- [Section 136: Decisions of Summary Appeal Court final](sections/0136-decisions-of-summary-appeal-court-final.md)
+
+*Sittings of Summary Appeal Court*
+
+- [Section 137: Sittings of Summary Appeal Court](sections/0137-sittings-of-summary-appeal-court.md)
+- [Section 138: When Summary Appeal Court must hold proceedings in closed court](sections/0138-when-summary-appeal-court-must-hold-proceedings-in-closed-court.md)
+- [Section 139: Summary Appeal Court may limit scope of open court](sections/0139-summary-appeal-court-may-limit-scope-of-open-court.md)
+
+*Miscellaneous procedural provisions*
+
+- [Section 140: Right of appellant to present his or her case in writing and restricted right of appellant to be present](sections/0140-right-of-appellant-to-present-his-or-her-case-in-writing-and-restricte.md)
+- [Section 141: Defence of appeals and representation of appellant](sections/0141-defence-of-appeals-and-representation-of-appellant.md)
+- [Section 142: Costs of appeal](sections/0142-costs-of-appeal.md)
+- [Section 143: Removal of prisoners for purposes of proceedings under this Part](sections/0143-removal-of-prisoners-for-purposes-of-proceedings-under-this-part.md)
 
 *Contempt of courts-martial*
 
-- [Section 144: Powers of courts-martial in relation to contempt](sections/0144-powers-of-courts-martial-in-relation-to-contempt.md)
+- [Section 144: Duties of Registrar with respect to appeals](sections/0144-duties-of-registrar-with-respect-to-appeals.md)
 
-### Part 7: Provisions relating to evidence and procedure generally
+### Part 6: Courts-martial
 
-- [Section 145: Records of court-martial proceedings](sections/0145-records-of-court-martial-proceedings.md)
-- [Section 146: Witnesses may be compelled to attend courts-martial, etc](sections/0146-witnesses-may-be-compelled-to-attend-courts-martial-etc.md)
-- [Section 147: Evidence in proceedings under this Act](sections/0147-evidence-in-proceedings-under-this-act.md)
+> Part 6: repealed, on 1 July 2009, by section 86 of the Court Martial Act 2007 (2007 No 101).
+
+
+### Part 7: Other provisions relating to proceedings generally
+
+> Part 7 heading: substituted, on 1 July 2009, by section 39 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: inserted, on 1 July 2009, by section 43 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: inserted, on 1 July 2009, by section 43 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: inserted, on 1 July 2009, by section 43 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: inserted, on 1 July 2009, by section 43 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+- [Section 145: Application of sections 139 to 141 of Criminal Justice Act 1985 to proceedings under this Act](sections/0145-application-of-sections-139-to-141-of-criminal-justice-act-1985-to-pro.md)
+- [Section 146: Witnesses may be compelled to attend courts-martial, etc](sections/0146-witnesses-may-be-compelled-to-attend-courts-martial-etc.md) *(repealed)*
+- [Section 147: Evidence in proceedings under this Act](sections/0147-evidence-in-proceedings-under-this-act.md) *(repealed)*
 - [Section 148: Evidence of civil conviction or acquittal](sections/0148-evidence-of-civil-conviction-or-acquittal.md)
-- [Section 149: Evidence of proceedings of court-martial](sections/0149-evidence-of-proceedings-of-court-martial.md)
+- [Section 149: Evidence of proceedings of court-martial](sections/0149-evidence-of-proceedings-of-court-martial.md) *(repealed)*
+
+*Rules of procedure*
+
 - [Section 150: Rules of procedure](sections/0150-rules-of-procedure.md)
 
-### Part 8: Review of convictions and sentences of courts-martial
+*Protection from civil liability, privileges, and immunities*
 
-- [Section 151: Constitution of reviewing authorities](sections/0151-constitution-of-reviewing-authorities.md)
-- [Section 152: Review of proceedings](sections/0152-review-of-proceedings.md)
-- [Section 153: Power to quash convictions and order a new trial](sections/0153-power-to-quash-convictions-and-order-a-new-trial.md)
-- [Section 154: Revision of sentence on quashing of conviction](sections/0154-revision-of-sentence-on-quashing-of-conviction.md)
-- [Section 155: Substitution of convictions and sentences](sections/0155-substitution-of-convictions-and-sentences.md)
-- [Section 156: Substitution of a valid for an invalid sentence](sections/0156-substitution-of-a-valid-for-an-invalid-sentence.md)
-- [Section 157: Variation, postponement, and suspension of sentences](sections/0157-variation-postponement-and-suspension-of-sentences.md)
-- [Section 158: Two or more punishments may be imposed in certain cases](sections/0158-two-or-more-punishments-may-be-imposed-in-certain-cases.md)
-- [Section 159: Substituted conviction or sentence deemed to be conviction or sentence of court-martial](sections/0159-substituted-conviction-or-sentence-deemed-to-be-conviction-or-sentence.md)
-- [Section 160: Reviewing authority may make an order for the payment of compensation or restitution of property](sections/0160-reviewing-authority-may-make-an-order-for-the-payment-of-compensation.md)
-- [Section 160A: Reviewing authority to review decision to take other offences into consideration](sections/0160a-reviewing-authority-to-review-decision-to-take-other-offences-into-con.md)
-- [Section 161: Decision of reviewing authority to be promulgated](sections/0161-decision-of-reviewing-authority-to-be-promulgated.md)
-- [Section 162: Further reviews](sections/0162-further-reviews.md)
-- [Section 163: Fresh evidence](sections/0163-fresh-evidence.md)
-- [Section 164: New trial procedure](sections/0164-new-trial-procedure.md)
-- [Section 165: Effect of appeal](sections/0165-effect-of-appeal.md)
+- [Section 150A: Protection from civil liability](sections/0150a-protection-from-civil-liability.md)
+- [Section 150B: Privileges and immunities of witnesses and of certain other persons appearing before military tribunals and courts of inquiry](sections/0150b-privileges-and-immunities-of-witnesses-and-of-certain-other-persons-ap.md)
 
-*Reconsideration of sentences of imprisonment and detention*
+*Power to summon witnesses*
 
-- [Section 166: Constitution and powers of reconsidering authorities](sections/0166-constitution-and-powers-of-reconsidering-authorities.md)
+- [Section 150C: Power to summon witnesses](sections/0150c-power-to-summon-witnesses.md)
+- [Section 150D: Service of summons](sections/0150d-service-of-summons.md)
+
+*Contempt*
+
+- [Section 150E: Contempt of military tribunal or court of inquiry](sections/0150e-contempt-of-military-tribunal-or-court-of-inquiry.md)
+- [Section 150F: District Court may deal with person who has committed contempt](sections/0150f-district-court-may-deal-with-person-who-has-committed-contempt.md)
+- [Section 150G: Contempt by counsel](sections/0150g-contempt-by-counsel.md)
+
+### Part 8: Reconsideration of sentences of imprisonment or detention
+
+> Part 8: substituted, on 1 July 2009, by section 44 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+- [Section 151: Reconsidering Authority established](sections/0151-reconsidering-authority-established.md)
+- [Section 152: Functions and powers of Authority](sections/0152-functions-and-powers-of-authority.md)
+- [Section 153: Petition for reconsideration](sections/0153-petition-for-reconsideration.md)
+- [Section 154: Authority must consider petition for reconsideration](sections/0154-authority-must-consider-petition-for-reconsideration.md)
+- [Section 155: Procedure for reconsideration](sections/0155-procedure-for-reconsideration.md)
+- [Section 156: Authority may call for written reports and hear evidence](sections/0156-authority-may-call-for-written-reports-and-hear-evidence.md)
+- [Section 157: Authority may regulate its procedure](sections/0157-authority-may-regulate-its-procedure.md)
+- [Section 158: Power of Authority to remit whole or part of sentence](sections/0158-power-of-authority-to-remit-whole-or-part-of-sentence.md)
+- [Section 159: Chief Judge may delegate to Registrar of Court Martial duty to appoint Judge to Authority](sections/0159-chief-judge-may-delegate-to-registrar-of-court-martial-duty-to-appoint.md)
+
+### Part 8A: Armed Forces Discipline Committee
+
+> Part 8A: inserted, on 1 July 2009, by section 44 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: inserted, on 1 July 2009, by section 44 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Heading: inserted, on 1 July 2009, by section 44 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+
+*Establishment of Armed Forces Discipline Committee*
+
+- [Section 160: Armed Forces Discipline Committee established](sections/0160-armed-forces-discipline-committee-established.md)
+- [Section 160A: Reviewing authority to review decision to take other offences into consideration](sections/0160a-reviewing-authority-to-review-decision-to-take-other-offences-into-con.md) *(repealed)*
+- [Section 161: Purpose of Discipline Committee](sections/0161-purpose-of-discipline-committee.md)
+- [Section 162: Functions of Discipline Committee](sections/0162-functions-of-discipline-committee.md)
+- [Section 163: Chief of Defence Force must publish sentencing guidelines](sections/0163-chief-of-defence-force-must-publish-sentencing-guidelines.md)
+
+*Administrative provisions relating to Discipline Committee*
+
+- [Section 164: Appointed member](sections/0164-appointed-member.md)
+- [Section 165: Remuneration of members](sections/0165-remuneration-of-members.md)
+- [Section 166: Procedure of Discipline Committee generally](sections/0166-procedure-of-discipline-committee-generally.md)
+- [Section 166A: Quorum for meetings](sections/0166a-quorum-for-meetings.md)
+- [Section 166B: Other procedure at meetings](sections/0166b-other-procedure-at-meetings.md)
+- [Section 166C: Voting at meetings](sections/0166c-voting-at-meetings.md)
+- [Section 166D: Protection from liability](sections/0166d-protection-from-liability.md)
 
 ### Part 9: Provisions relating to the carrying out of punishments
+
+> Heading: repealed, on 26 December 1989, pursuant to section 5(1) of the Abolition of the Death Penalty Act 1989 (1989 No 119).
+
+> Heading: repealed, on 1 July 2009, by section 55 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 
 
 *Death*
@@ -273,25 +544,25 @@
 *Imprisonment and detention*
 
 - [Section 168: Manner in which sentences of imprisonment and detention are to be served](sections/0168-manner-in-which-sentences-of-imprisonment-and-detention-are-to-be-serv.md)
-- [Section 169: Committal, removal, release, etc, of members of the Armed Forces serving imprisonment or detention](sections/0169-committal-removal-release-etc-of-members-of-the-armed-forces-serving-i.md)
-- [Section 170: Duty of superintendents of prisons, etc, to receive service prisoners](sections/0170-duty-of-superintendents-of-prisons-etc-to-receive-service-prisoners.md)
+- [Section 169: Committal, removal, release, etc, of servicemen serving imprisonment or detention](sections/0169-committal-removal-release-etc-of-servicemen-serving-imprisonment-or-de.md)
+- [Section 170: Duty of prison managers, etc, to receive service prisoners](sections/0170-duty-of-prison-managers-etc-to-receive-service-prisoners.md)
 - [Section 171: Places in which sentences of imprisonment or detention may be served](sections/0171-places-in-which-sentences-of-imprisonment-or-detention-may-be-served.md)
 - [Section 172: Imprisonment and detention of members of other forces attached to Armed Forces](sections/0172-imprisonment-and-detention-of-members-of-other-forces-attached-to-arme.md)
 - [Section 173: Imprisonment and detention of members of Armed Forces attached to other forces](sections/0173-imprisonment-and-detention-of-members-of-armed-forces-attached-to-othe.md)
-- [Section 174: Interim custody of member of the Armed Forces serving imprisonment or detention](sections/0174-interim-custody-of-member-of-the-armed-forces-serving-imprisonment-or.md)
+- [Section 174: Interim custody of serviceman serving imprisonment or detention](sections/0174-interim-custody-of-serviceman-serving-imprisonment-or-detention.md)
 - [Section 175: Establishment and regulation of service prisons and detention quarters](sections/0175-establishment-and-regulation-of-service-prisons-and-detention-quarters.md)
 - [Section 176: Provisions as to service prisons and detention quarters outside New Zealand](sections/0176-provisions-as-to-service-prisons-and-detention-quarters-outside-new-ze.md)
 - [Section 177: Commencement of sentences](sections/0177-commencement-of-sentences.md)
 - [Section 177A: Effect of period spent in custody before being sentenced](sections/0177a-effect-of-period-spent-in-custody-before-being-sentenced.md)
 - [Section 178: Consecutive sentences](sections/0178-consecutive-sentences.md)
-- [Section 179: Limitation of term of detention under one or more sentences](sections/0179-limitation-of-term-of-detention-under-one-or-more-sentences.md)
+- [Section 179: Limitation of term of detention under 1 or more sentences](sections/0179-limitation-of-term-of-detention-under-1-or-more-sentences.md)
 - [Section 180: Periods of unlawful absence](sections/0180-periods-of-unlawful-absence.md)
 
 *Suspended sentences*
 
-- [Section 181: Effect of suspension of sentences](sections/0181-effect-of-suspension-of-sentences.md)
-- [Section 182: Termination of suspension of sentence](sections/0182-termination-of-suspension-of-sentence.md)
-- [Section 183: Offender under suspended sentence convicted or found guilty of further offence](sections/0183-offender-under-suspended-sentence-convicted-or-found-guilty-of-further.md)
+- [Section 181: Effect of suspension of sentences](sections/0181-effect-of-suspension-of-sentences.md) *(repealed)*
+- [Section 182: Termination of suspension of sentence](sections/0182-termination-of-suspension-of-sentence.md) *(repealed)*
+- [Section 183: Offender under suspended sentence convicted or found guilty of further offence](sections/0183-offender-under-suspended-sentence-convicted-or-found-guilty-of-further.md) *(repealed)*
 
 *Prison officers, etc*
 
@@ -301,32 +572,34 @@
 
 - [Section 185: Recovery in District Court of fines imposed under this Act](sections/0185-recovery-in-district-court-of-fines-imposed-under-this-act.md)
 - [Section 186: Fines to be paid into Crown Bank Account](sections/0186-fines-to-be-paid-into-crown-bank-account.md)
-- [Section 186A: Compensation to victims of offences occasioning physical harm](sections/0186a-compensation-to-victims-of-offences-occasioning-physical-harm.md)
+- [Section 186A: Compensation to victims of offences causing physical harm](sections/0186a-compensation-to-victims-of-offences-causing-physical-harm.md)
 
 ### Part 10: Special provisions for dealing with mentally impaired persons
 
-> This heading was amended, as from 1 January 1986, by section 35 Armed Forces Discipline Amendment Act 1985 (1985 No 199) by substituting MENTALLY DISORDERED for INSANE.
+> Part 10 heading: amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 
-> This heading was amended, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115) by substituting impaired for disordered. *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
+> Part 10 heading: amended, on 1 January 1986, by section 35 of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
 
 - [Section 187: Interpretation of terms used in this Part](sections/0187-interpretation-of-terms-used-in-this-part.md)
-- [Section 188: When court may find accused unfit to stand trial](sections/0188-when-court-may-find-accused-unfit-to-stand-trial.md)
+- [Section 188: When Court may find accused unfit to stand trial](sections/0188-when-court-may-find-accused-unfit-to-stand-trial.md)
 - [Section 188A: Determining if accused unfit to stand trial](sections/0188a-determining-if-accused-unfit-to-stand-trial.md)
-- [Section 188B: Court may postpone finding as to unfitness to stand trial](sections/0188b-court-may-postpone-finding-as-to-unfitness-to-stand-trial.md)
+- [Section 188B: Court Martial may postpone finding as to unfitness to stand trial](sections/0188b-court-martial-may-postpone-finding-as-to-unfitness-to-stand-trial.md)
 - [Section 189: When plea of not guilty may be substituted for plea of guilty](sections/0189-when-plea-of-not-guilty-may-be-substituted-for-plea-of-guilty.md) *(repealed)*
 - [Section 190: Finding of insanity](sections/0190-finding-of-insanity.md)
 - [Section 191: Order to be made if person unfit to stand trial or insane](sections/0191-order-to-be-made-if-person-unfit-to-stand-trial-or-insane.md)
 - [Section 192: Duration of order for detention as special patient where defendant unfit to stand trial](sections/0192-duration-of-order-for-detention-as-special-patient-where-defendant-unf.md)
 - [Section 193: Duration of order for detention as special patient when person acquitted on account of his insanity](sections/0193-duration-of-order-for-detention-as-special-patient-when-person-acquitt.md)
-- [Section 194: Power of court-martial to commit to hospital on conviction](sections/0194-power-of-court-martial-to-commit-to-hospital-on-conviction.md)
+- [Section 194: Power of Court Martial to commit to hospital on conviction](sections/0194-power-of-court-martial-to-commit-to-hospital-on-conviction.md)
 - [Section 195: Notice to be sent to Public Trustee of certain orders](sections/0195-notice-to-be-sent-to-public-trustee-of-certain-orders.md) *(repealed)*
 - [Section 196: Insanity of certain persons while serving sentences of imprisonment under this Act](sections/0196-insanity-of-certain-persons-while-serving-sentences-of-imprisonment-un.md)
-- [Section 197: Substitution of finding and quashing of sentence where accused was insane](sections/0197-substitution-of-finding-and-quashing-of-sentence-where-accused-was-ins.md)
-- [Section 198: Powers of reviewing authority if person found unfit to stand trial](sections/0198-powers-of-reviewing-authority-if-person-found-unfit-to-stand-trial.md)
+- [Section 197: Substitution of finding and quashing of sentence where accused was insane](sections/0197-substitution-of-finding-and-quashing-of-sentence-where-accused-was-ins.md) *(repealed)*
+- [Section 198: Powers of reviewing authority if person found unfit to stand trial](sections/0198-powers-of-reviewing-authority-if-person-found-unfit-to-stand-trial.md) *(repealed)*
 
 ### Part 11: Miscellaneous provisions
 
-> This heading was substituted, and section 207 was repealed, as from 28 July 1997, by section 3 Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+> 
+
+> Heading: substituted, on 28 July 1997, by section 3 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 
 
 *Prerogative of mercy*
@@ -335,7 +608,27 @@
 
 *Courts of inquiry*
 
-- [Section 200: Courts of Inquiry](sections/0200-courts-of-inquiry.md)
+- [Section 200: Interpretation](sections/0200-interpretation.md)
+- [Section 200A: Courts of inquiry may be assembled](sections/0200a-courts-of-inquiry-may-be-assembled.md)
+- [Section 200B: Composition of court of inquiry](sections/0200b-composition-of-court-of-inquiry.md)
+- [Section 200C: Order assembling court of inquiry](sections/0200c-order-assembling-court-of-inquiry.md)
+- [Section 200D: Rank and seniority of members](sections/0200d-rank-and-seniority-of-members.md)
+- [Section 200E: Terms of reference](sections/0200e-terms-of-reference.md)
+- [Section 200F: Court of inquiry to sit in private](sections/0200f-court-of-inquiry-to-sit-in-private.md)
+- [Section 200G: Assembly and procedure](sections/0200g-assembly-and-procedure.md)
+- [Section 200H: Sittings of court of inquiry](sections/0200h-sittings-of-court-of-inquiry.md)
+- [Section 200I: Attendance of witnesses](sections/0200i-attendance-of-witnesses.md)
+- [Section 200J: Witness to be sworn](sections/0200j-witness-to-be-sworn.md)
+- [Section 200K: Collecting and recording of evidence](sections/0200k-collecting-and-recording-of-evidence.md)
+- [Section 200L: Interpreters and recorders](sections/0200l-interpreters-and-recorders.md)
+- [Section 200M: Procedure if conduct of superior officer may be in question](sections/0200m-procedure-if-conduct-of-superior-officer-may-be-in-question.md)
+- [Section 200N: Rights of person who may be affected by inquiry](sections/0200n-rights-of-person-who-may-be-affected-by-inquiry.md)
+- [Section 200O: Matters president must take into account in determining whether person affected by inquiry may be legally represented](sections/0200o-matters-president-must-take-into-account-in-determining-whether-person.md)
+- [Section 200P: What happens if person affected by inquiry wishes to call witness](sections/0200p-what-happens-if-person-affected-by-inquiry-wishes-to-call-witness.md)
+- [Section 200Q: Exhibits](sections/0200q-exhibits.md)
+- [Section 200R: Signing and dispatch of record of proceedings](sections/0200r-signing-and-dispatch-of-record-of-proceedings.md)
+- [Section 200S: Admissibility of record of proceedings, etc](sections/0200s-admissibility-of-record-of-proceedings-etc.md)
+- [Section 200T: Record of proceedings not to be disclosed](sections/0200t-record-of-proceedings-not-to-be-disclosed.md)
 - [Section 201: Inquiry on absence of member of the Armed Forces](sections/0201-inquiry-on-absence-of-member-of-the-armed-forces.md)
 
 *Pay, etc, of deserters and absentees*
@@ -351,10 +644,10 @@
 
 - [Section 204: Orders by convoy commanders and commanding officers of escorting ships](sections/0204-orders-by-convoy-commanders-and-commanding-officers-of-escorting-ships.md)
 
-*Regulations and Chief of Defence Force orders*
+*Regulations and Defence Council Orders*
 
 - [Section 205: Regulations](sections/0205-regulations.md)
-- [Section 206: Chief of Defence Force orders](sections/0206-chief-of-defence-force-orders.md)
+- [Section 206: Defence Force Orders](sections/0206-defence-force-orders.md)
 
 *Repeals, amendments, and savings*
 
@@ -363,11 +656,11 @@
 
 ### Schedules
 
-- [Schedule 1: Civilians subject to this Act](schedules/0001-civilians-subject-to-this-act.md)
-- [Schedule 2: Scale of punishments which may be imposed by court-martial](schedules/0002-scale-of-punishments-which-may-be-imposed-by-court-martial.md)
-- [Schedule 3: Scale of authorised summary punishments](schedules/0003-scale-of-authorised-summary-punishments.md)
-- [Schedule 4: Summary punishments which may be imposed by a commanding officer exercising summary powers under Part 5 of this Act](schedules/0004-summary-punishments-which-may-be-imposed-by-a-commanding-officer-exerc.md)
-- [Schedule 5: Summary punishments which may be imposed by a superior commander exercising summary powers under Part 5 of this Act](schedules/0005-summary-punishments-which-may-be-imposed-by-a-superior-commander-exerc.md)
-- [Schedule 6: Alternative offences of which accused may be convicted by court-martial](schedules/0006-alternative-offences-of-which-accused-may-be-convicted-by-court-martia.md)
+- [Schedule 1: Civilians subject to this Act](schedules/0001-civilians-subject-to-this-act/index.md)
+- [Schedule 2: Scale of punishments which may be imposed by Court Martial](schedules/0002-scale-of-punishments-which-may-be-imposed-by-court-martial/index.md)
+- [Schedule 3: Scale of authorised summary punishments](schedules/0003-scale-of-authorised-summary-punishments/index.md)
+- [Schedule 4: Summary punishments that may be imposed by commanding officer, detachment commander, or subordinate commander acting as disciplinary officer under Part 5](schedules/0004-summary-punishments-that-may-be-imposed-by-commanding-officer-detachme.md)
+- [Schedule 5: Summary punishments that may be imposed by superior commander acting as disciplinary officer under Part 5](schedules/0005-summary-punishments-that-may-be-imposed-by-superior-commander-acting-a.md)
+- [Schedule 6: Alternative offences of which accused may be convicted by court-martial](schedules/0006-alternative-offences-of-which-accused-may-be-convicted-by-court-martia.md) *(repealed)*
 - [Schedule 7: Enactments amended](schedules/0007-enactments-amended.md)
 - [Schedule 8: Enactments repealed](schedules/0008-enactments-repealed.md)

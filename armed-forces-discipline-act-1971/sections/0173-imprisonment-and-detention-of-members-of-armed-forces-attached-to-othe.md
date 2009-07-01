@@ -12,10 +12,10 @@
 
   - **(c)** under that arrangement the member is received into the custody of a New Zealand force (whether in New Zealand or elsewhere).
 
-- **(2)** The provisions of this Act apply to that member in all respects, with the necessary modifications, as if the member had been sentenced by court-martial under this Act.
+- **(2)** The provisions of this Act apply to that member in all respects, with the necessary modifications, as if the member had been sentenced by the Court Martial under this Act.
 
 ## History
 
-- Paragraphs (a) and (b) were amended, as from 1 April 1990, by section 105(1) Defence Act 1990 (1990 No 28) by substituting member of the Armed Forces for serviceman.
-- Section 173 was substituted, as from 1 July 2004, by section 26 Visiting Forces Act 2004 (2004 No 59).
-- Subsection (1)(b)(ii) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 173: substituted, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).
+- Section 173(1)(b)(ii): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 173(2): amended, on 1 July 2009, by section 49 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

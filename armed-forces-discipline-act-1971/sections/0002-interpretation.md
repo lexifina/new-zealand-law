@@ -2,41 +2,31 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **Able rank**, in relation to the Navy, includes ordinary rank and apprentices
+  **able rank**, in relation to the Navy, includes ordinary rank and apprentices
 
-> Able rank: this definition was substituted, as from 1 January 1986, by section 2(1) Armed Forces Discipline Amendment Act 1985 (1985 No 199).
+  **accused**, in relation to a person subject to this Act, means a person charged with having committed an offence against this Act
 
-  **Accused**, in relation to a person subject to this Act, means a person charged with having committed an offence against this Act
-
-  **Acquittal** includes an acquittal on account of insanity; and **acquitted** has a corresponding meaning
-
-  **Aircraft** has the meaning assigned to that term by section 2(1) of the Defence Act 1990
-
-> Aircraft: this definition was amended, as from 28 July 1997, by section 4 Armed Forces Discipline Amendment Act 1997 (1997 No 34) by substituting section 2(1) of the Defence Act 1990 for section 2 of the Defence Act 1971.
-
-  **Aircraft material** includes—
-
-  - **(a)** Parts of, and components of or accessories for, aircraft, whether for the time being in aircraft or not:
-
-  - **(b)** Engines, armaments, ammunition, and bombs and other missiles of any description in, or for use in, aircraft:
-
-  - **(c)** Any other gear, apparatus, or instruments in, or for use in, aircraft:
-
-  - **(d)** Any apparatus used in connection with the taking-off or landing of aircraft or for detecting the movement of aircraft:
-
-  - **(e)** Any fuel used for the propulsion of aircraft and any material used as a lubricant for aircraft or aircraft material:
+  **acquittal** includes an acquittal on account of insanity; and **acquitted** has a corresponding meaning
 
   **Air Force** means the Royal New Zealand Air Force constituted under section 11(5) of the Defence Act 1990
 
-> Air Force: this definition was amended, as from 28 July 1997, by section 4 Armed Forces Discipline Amendment Act 1997 (1997 No 34) by substituting section 11(5) of the Defence Act 1990 for section 5 of the Defence Act 1971.
+  **Air Force base** has the meaning assigned to that term by section 2(1) of the Defence Act 1990
 
-  **Air force base** has the meaning assigned to that term by section 2(1) of the Defence Act 1990
+  **aircraft** has the meaning assigned to that term by section 2(1) of the Defence Act 1990
 
-> Air Force Base: this definition was amended, as from 28 July 1997, by section 4 Armed Forces Discipline Amendment Act 1997 (1997 No 34) by substituting section 2(1) of the Defence Act 1990 for section 2 of the Defence Act 1971.
+  **aircraft material** includes—
 
-  **Airman** has the meaning assigned to that term by section 2(1) of the Defence Act 1990
+  - **(a)** parts of, and components of or accessories for, aircraft, whether for the time being in aircraft or not:
 
-> Airman: this definition was amended, as from 28 July 1997, by section 4 Armed Forces Discipline Amendment Act 1997 (1997 No 34) by substituting section 2(1) of the Defence Act 1990 for section 2 of the Defence Act 1971.
+  - **(b)** engines, armaments, ammunition, and bombs and other missiles of any description in, or for use in, aircraft:
+
+  - **(c)** any other gear, apparatus, or instruments in, or for use in, aircraft:
+
+  - **(d)** any apparatus used in connection with the taking-off or landing of aircraft or for detecting the movement of aircraft:
+
+  - **(e)** any fuel used for the propulsion of aircraft and any material used as a lubricant for aircraft or aircraft material
+
+  **airman** has the meaning assigned to that term by section 2(1) of the Defence Act 1990
 
   **Allied force** means a force or part of a force of another country acting in co-operation with a part of the Armed Forces
 
@@ -44,320 +34,367 @@
 
   **Armed Forces Canteen Council** means the Armed Forces Canteen Council constituted under the Armed Forces Canteens Act 1948
 
-  **Armoured fighting vehicle** includes a track-based self-propelled gun or missile
+  **armoured fighting vehicle** includes a track-based self-propelled gun or missile
 
   **Army** means the New Zealand Army constituted under section 11(4) of the Defence Act 1990
 
-> Army: this definition was amended, as from 28 July 1997, by section 4 Armed Forces Discipline Amendment Act 1997 (1997 No 34) by substituting section 11(4) of the Defence Act 1990 for section 5 of the Defence Act 1971.
-
   **Army camp** has the meaning assigned to that term by section 2(1) of the Defence Act 1990
 
-> Army camp: this definition was amended, as from 28 July 1997, by section 4 Armed Forces Discipline Amendment Act 1997 (1997 No 34) by substituting section 2(1) of the Defence Act 1990 for section 2 of the Defence Act 1971.
+  **Authority** means the Reconsidering Authority established under section 151
 
-  **Basic pay**, in relation to a member of the Armed Forces, means the daily amount payable to the member as determined by the Chief of Defence Force, but excluding allowances
+  **basic pay**, in relation to a member of the Armed Forces, means the daily amount payable to the member as determined by the Chief of Defence Force, but excluding allowances
 
-> Basic pay: this definition was amended, as from 1 January 1985, by section 2(2) Armed Forces Discipline Amendment Act 1985 (1985 No 199) by omitting and badge pay.
+  **before the enemy**, in relation to any person subject to this Act, means that he is in the presence or vicinity of the enemy, or is engaged in any action or operation against the enemy, or is under orders to be prepared for any action or operation by or against the enemy
 
-> Basic pay: this definition was substituted, as from 1 April 1990, by section 105(1) Defence Act 1990 (1990 No 28).
+  **cadet forces** means the cadet forces raised and maintained under Part 6 of the Defence Act 1990
 
-  **Before the enemy**, in relation to any person subject to this Act, means that he is in the presence or vicinity of the enemy, or is engaged in any action or operation against the enemy, or is under orders to be prepared for any action or operation by or against the enemy
-
-  **Cadet forces** means the cadet forces raised and maintained under Part 6 of the Defence Act 1990
-
-> Cadet Forces: this definition was amended, as from 28 July 1997, by section 4 Armed Forces Discipline Amendment Act 1997 (1997 No 34) by substituting Part 6 of the Defence Act 1990 for Part 3 of the Defence Act 1971.
+  **Chief Judge** means the Chief Judge of the Court Martial
 
   **Chief of Defence Force** means the officer appointed under section 8 of the Defence Act 1990
 
-> Chief of Defence Force: this definition was inserted, as from 28 July 1997, by section 2 Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+  **civil court** in relation to any offence, means a court exercising ordinary criminal jurisdiction in New Zealand; and includes a court of summary jurisdiction
 
-  **Civil court** in relation to any offence, means a court exercising ordinary criminal jurisdiction in New Zealand; and includes a court of summary jurisdiction
+  **civil custody** means the custody of the Police or other civil authority authorised to retain persons in civil custody; and includes confinement in a civil prison
 
-  **Civil custody** means the custody of the police or other civil authority authorised to retain persons in civil custody; and includes confinement in a civil prison
+  **claim of right** has the same meaning as it has in section 2(1) of the Crimes Act 1961
 
-  **claim of right** has the same meaning as it has in section 2(1) of the Crimes Act 1961.
+  **commanding officer**—
 
-> claim of right: this definition was inserted, as from 1 October 2003, by section 34 Crimes Amendment Act 2003 (2003 No 39).
+  - **(a)** means—
 
-  **Colour of right**
+    - **(i)** an officer for the time being appointed or authorised to be a commanding officer for the purposes of this Act by a superior commander:
 
-> Colour of right: this definition was repealed, as from 1 October 2003, by section 34 Crimes Amendment Act 2003 (2003 No 39).
+    - **(ii)** an officer who is named as a commanding officer under section 16:
 
-  **commanding officer** means—
+    - **(iii)** the officer who is in command of one of Her Majesty’s New Zealand ships in commission (other than a tender or a boat):
 
-  - **(a)** an officer for the time being appointed or authorised to be a commanding officer for the purposes of this Act by an officer authorised to convene courts-martial:
+    - **(iv)** the officer who is in command of one of Her Majesty’s New Zealand naval establishments in commission:
 
-  - **(b)** an officer who is named as a commanding officer in accordance with section 16:
+    - **(v)** the officer who is in command of a ship declared by the Chief of Defence Force, the Chief of Navy, the Chief of Army, or the Chief of Air Force to be a service ship:
 
-  - **(c)** the officer who is in command of—
+    - **(vi)** the officer who is in command of a battalion or regiment:
 
-    - **(i)** one of Her Majesty's New Zealand ships in commission (other than a tender or a boat); or
+    - **(vii)** an officer of a force of another State that is declared to be serving together with a New Zealand force under section 23B of the Defence Act 1990, who is for the time being appointed or authorised to be a commanding officer for the purposes of this Act by a superior commander; but
 
-    - **(ii)** one of Her Majesty's New Zealand naval establishments in commission; or
-
-    - **(iii)** a ship declared by the Chief of Defence Force, the Chief of Navy, the Chief of Army, or the Chief of Air Force to be a service ship:
-
-    - **(iv)** a battalion or regiment:
-
-  - **(d)** an officer of a force of another State that is for the time being declared to be serving together with a New Zealand force under section 23B of the Defence Act 1990, who is for the time being appointed or authorised to be a commanding officer for the purposes of this Act by an officer authorised to convene courts-martial.
-
-> Commanding officer: paragraph (a) of this definition was amended, as from 1 January 1986, by section 2(3) Armed Forces Discipline Amendment Act 1985 (1985 No 199) by inserting other than a tender or a boat.
-
-> Commanding officer: paragraph (d) was substituted, and paras (e) to (h) were repealed, as from 7 May 1999, by section 2 Armed Forces Discipline Amendment Act 1999 (1999 No 28).
-
-> Commanding officer: paragraph (i) was repealed, as from 1 December 1983, by section 2 Armed Forces Discipline Amendment Act 1980 (1980 No 37).
-
-> Commanding officer: this definition was substituted, as from 1 July 2004, by section 26 Visiting Forces Act 2004 (2004 No 59).
-
-> commanding officer: paragraph (c)(iii) of this definition was substituted, as from 17 May 2005, by section 3(1) Armed Forces Discipline Amendment Act 2005 (2005 No 46).
+  - **(b)** does not include any midshipman or officer cadet or chaplain
 
   **Commonwealth force** means a naval, military, or air force raised in any part of the Commonwealth
 
-  **Competent service authority** means every superior commander; and also includes any officer, not below the rank of lieutenant-commander, major, or squadron leader, appointed as a competent service authority by a superior commander
+  **competent service authority**—
 
-  **Constable**
+  - **(a)** means every superior commander; and
 
-> Constable: this definition was omitted, as from 15 December 1988, by Armed Forces Discipline Amendment Act 1988 (1988 No 176).
+  - **(b)** includes any officer, not below the rank of lieutenant commander in the Navy, major in the Army, or squadron leader in the Air Force, appointed as a competent service authority by a superior commander; but
 
-  **Controlled drug** means a controlled drug within the meaning of the Misuse of Drugs Act 1975
+  - **(c)** does not include any chaplain
 
-> Controlled drug: this definition was inserted, as from 1 January 1985, by section 2(4) Armed Forces Discipline Amendment Act 1985 (1985 No 199).
+  **controlled drug** means a controlled drug within the meaning of the Misuse of Drugs Act 1975
 
-  **Convening officer** means—
+  **corps** means such part of the Army as may from time to time be declared by Defence Force Order to be a corps for the purposes of this Act
 
-  - **(a)** In relation to a general court-martial, a person authorised under subsection (1) of section 119 of this Act to convene a general court-martial; and
+  **Court Martial** means the Court Martial of New Zealand established under section 8 of the Court Martial Act 2007
 
-  - **(b)** In relation to a restricted court-martial, a person authorised under subsection (2) of that section to convene a restricted court-martial:
+  **decoration** means the insignia of any decoration or order, or any medal, clasp, or good conduct badge; and includes any miniature of any of them
 
-  **Corps** means such part of the Army as may from time to time be declared by Defence Force Order to be a corps for the purposes of this Act
+  **defence area** has the meaning assigned to that term by section 2(1) of the Defence Act 1990
 
-> Corps: this definition was amended, as from 1 April 1990, by section 105(1) Defence Act 1990 (1990 No 28) by substituting Force for Council.
-
-  **Court-martial**, or **court**, means a court-martial constituted under Part 6 of this Act
-
-  **Deal summarily with**, in relation to the summary disposal of any charge, means to deal summarily with the charge in the manner prescribed by, and in accordance with the provisions of, the rules of procedure; and **dealt with summarily** has a corresponding meaning
-
-> Deal summarily with: this definition was inserted, as from 1 December 1983, by section 2(1) Armed Forces Discipline Amendment Act 1981 (1981 No 48).
-
-  **Decoration** means the insignia of any decoration or order, or any medal, clasp, or good conduct badge; and includes any miniature of any of them
-
-  **Defence area** has the meaning assigned to that term by section 2(1) of the Defence Act 1990
-
-> Defence Area: this definition was amended, as from 28 July 1997, by section 4 Armed Forces Discipline Amendment Act 1997 (1997 No 34) by substituting section 2(1) of the Defence Act 1990 for section 2 of the Defence Act 1971.
-
-  **Defence Council**
-
-> Defence Council: this definition was repealed, as from 1 April 1990, by section 105(1) Defence Act 1990 (1990 No 28).
+  **Defence Force Orders** means orders issued under section 206 of this Act or section 27 of the Defence Act 1990
 
   **dental practitioner** means a health practitioner who is, or is deemed to be, registered with the Dental Council established by section 114(2) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of dentistry
 
-> dental practitioner: this definition was inserted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
+  **Deputy Chief Judge** means a Deputy Chief Judge of the Court Martial
 
-  **Detachment commander**,—
+  **detachment commander**,—
 
-  - **(a)** In relation to the Navy, means an officer who is for the time being posted, or authorised by his commanding officer to be, in command of—
+  - **(a)** in relation to the Navy, means an officer who is for the time being posted, or authorised by his or her commanding officer to be, in command of—
 
-    - **(i)** A tender or boat; or
+    - **(i)** a tender or boat; or
 
-    - **(ii)** A body of persons stationed or employed at a distance from the ship or establishment to which they belong:
+    - **(ii)** a body of persons stationed or employed at a distance from the ship or establishment to which they belong; and
 
-  - **(b)** In relation to the Army and the Air Force, means an officer who is for the time being authorised by his commanding officer to act as detachment commander of a part of a unit stationed or employed at a distance from its unit headquarters:
+  - **(b)** in relation to the Army and the Air Force, means an officer who is for the time being authorised by his or her commanding officer to act as detachment commander of a part of a unit stationed or employed at a distance from its unit headquarters; but
 
-> Detachment commander: this definition was substituted, as from 1 December 1983, by section 2(2) Armed Forces Discipline Amendment Act 1981 (1981 No 48).
+  - **(c)** does not include any midshipman or officer cadet or chaplain
 
-  **Detainee** means a person under a sentence that includes the punishment of detention imposed pursuant to this Act by a court-martial or an officer exercising summary powers
+  **detainee** means a person under a sentence that includes the punishment of detention imposed under this Act by the Court Martial or a disciplinary officer
 
-  **Detention quarter** means a building or part of a building set aside under this Act as a detention quarter
+  **detention quarter** means a building or part of a building set aside under this Act as a detention quarter
 
-  **Dismissed from Her Majesty's Service**, in relation to a member of the Armed Forces sentenced for an offence against this Act, means that he is dismissed from the service to which he belongs; and **dismissal from Her Majesty's Service** has a corresponding meaning
+  **Director of Military Prosecutions** means the person appointed under section 101E
 
-> Dismissed from Her Majesty's Service: this definition was amended, as from 1 April 1990, by section 105(1) Defence Act 1990 (1990 No 28) by substituting member of the Armed Forces for serviceman.
+  **disciplinary officer**—
 
-  **Enemy** has the meaning assigned to that term by section 2(1) of the Defence Act 1990
+  - **(a)** means any officer who exercises the summary powers of discipline under Part 5; but
 
-> Enemy: this definition was amended, as from 28 July 1997, by section 4 Armed Forces Discipline Amendment Act 1997 (1997 No 34) by substituting section 2(1) of the Defence Act 1990 for section 2 of the Defence Act 1971.
+  - **(b)** does not include any chaplain
 
-  **Is liable** means is liable on conviction by court-martial
+  **Discipline Committee** means the Armed Forces Discipline Committee established under section 160
 
-  **Joint force** means a joint force established under section 12(1) of the Defence Act 1990
+  **dismissed from Her Majesty’s Service**, in relation to a member of the Armed Forces sentenced for an offence against this Act, means that he is dismissed from the service to which he belongs; and **dismissal from Her Majesty’s Service** has a corresponding meaning
 
-> Joint force: this definition was inserted, as from 15 December 1988, by section 2(2) Armed Forces Discipline Amendment Act 1988 (1988 No 176).
+  **enemy** has the meaning assigned to that term by section 2(1) of the Defence Act 1990
 
-> Joint force: this definition was amended, as from 1 April 1990, by section 105(1) Defence Act 1990 (1990 No 28) by substituting section 12(1)(a) of the Defence Act 1990 for section 5A(1)(a) of the Defence Act 1971.
+  **is liable** means is liable on conviction by the Court Martial
 
-> Joint force: this definition was amended, as from 28 July 1997, by section 4 Armed Forces Discipline Amendment Act 1997 (1997 No 34) by omitting (a).
+  **joint force** means a joint force established under section 12(1) of the Defence Act 1990
 
-  **Judge Advocate General** means the Judge Advocate General of the Armed Forces appointed under section 203 of this Act
+  **Judge**—
 
-  **Leading aircraftman** includes an aircraftman, a general service hand, and an air force cadet
+  - **(a)** means a Judge of the Court Martial; and
 
-> Leading aircraftman: this definition was substituted, as from 1 January 1986, by section 2(5) Armed Forces Discipline Amendment Act 1985 (1985 No 199).
+  - **(b)** includes the Chief Judge and a Deputy Chief Judge
 
-  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
+  **Judge Advocate General** means the Judge Advocate General of the Armed Forces appointed under section 203
 
-> medical practitioner: this definition was inserted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
+  **lawyer** means a person who holds a current practising certificate as a barrister or as a barrister and solicitor
 
-  **Member of the Armed Forces** means a person subject to this Act by virtue of section 6, or section 9, or section 10, or section 11 of this Act
+  **leading aircraftman** includes an aircraftman, a general service hand, and an air force cadet
 
-> Member of the Armed Forces: this definition was inserted, as from 1 April 1990, by section 105(1) Defence Act 1990 (1990 No 28).
+  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+
+  **member of the Armed Forces** means a person subject to this Act by virtue of section 6, or section 9, or section 10, or section 11
+
+  **member of the Court Martial** means a Judge or a military member
+
+  **military member**, in relation to the Court Martial, means an officer or a warrant officer who is assigned by the Registrar of the Court Martial to be a member of that Court
+
+  **military tribunal** means any of the following:
+
+  - **(a)** a disciplinary officer:
+
+  - **(b)** the Summary Appeal Court:
+
+  - **(c)** the Court Martial
 
   **Minister** means the Minister of Defence; and includes any other Minister for the time being lawfully exercising his powers
 
-  **Mutiny** means a combination between 2 or more persons subject to service law, or between persons of whom at least 2 are persons subject to service law, to overthrow or resist lawful authority in a part of the Armed Forces or in a force of another country acting in co-operation with a part of the Armed Forces
+  **mutiny** means a combination between 2 or more persons subject to service law, or between persons of whom at least 2 are persons subject to service law, to overthrow or resist lawful authority in a part of the Armed Forces or in a force of another country acting in co-operation with a part of the Armed Forces
 
-  **Narcotic**
-
-> Narcotic: this definition was repealed, as from 1 January 1986, by section 2(6) Armed Forces Discipline Amendment Act 1985 (1985 No 199).
-
-  **Naval establishment** and **naval ship** have the meanings assigned to those terms by section 2(1) of the Defence Act 1990
-
-> Naval establishment and naval ship: these definitions were amended, as from 28 July 1997, by section 4 Armed Forces Discipline Amendment Act 1997 (1997 No 34) by substituting section 2(1) of the Defence Act 1990 for section 2 of the Defence Act 1971.
+  **naval establishment** and **naval ship** have the meanings assigned to those terms by section 2(1) of the Defence Act 1990
 
   **Navy** means the New Zealand Naval Forces constituted under section 11(3) of the Defence Act 1990
 
-> Navy: this definition was amended, as from 28 July 1997, by section 4 Armed Forces Discipline Amendment Act 1997 (1997 No 34) by substituting section 11(3) of the Defence Act 1990 for section 5 of the Defence Act 1971.
+  **New Zealand force** or **force** has the same meaning as New Zealand force in the section 2(1) of the Defence Act 1990
 
-  **New Zealand force** or **force** has the same meaning as New Zealand force in the section 2(1) of the Defence Act 1990.
+  **non-commissioned officer** has the meaning assigned to that term by section 2(1) of the Defence Act 1990
 
-> New Zealand force or force: this definition was substituted, as from 1 July 2004, by section 26 Visiting Forces Act 2004 (2004 No 59).
+  **oath** includes an *affirmation*; and references to swearing shall be construed accordingly
 
-  **Non-commissioned officer** has the meaning assigned to that term by section 2(1) of the Defence Act 1990
+  **officer** has the meaning assigned to that term by section 2(1) of the Defence Act 1990
 
-> Non-commissioned officer: this definition was amended, as from 28 July 1997, by section 4 Armed Forces Discipline Amendment Act 1997 (1997 No 34) by substituting section 2(1) of the Defence Act 1990 for section 2 of the Defence Act 1971.
+  **part of the Commonwealth** means a country (other than New Zealand) which is a member of the Commonwealth of Nations; and includes every territory for whose international relations the Government of any such country is responsible
 
-  **Oath** includes an *affirmation*; and references to swearing shall be construed accordingly
+  **prescribed** means prescribed by this Act, or by rules of procedure or regulations made under this Act, or by regulations made under the Defence Act 1990 or by Defence Force Orders issued under this Act or the Defence Act 1990
 
-  **Officer** has the meaning assigned to that term by section 2(1) of the Defence Act 1990
-
-> Officer: this definition was amended, as from 28 July 1997, by section 4 Armed Forces Discipline Amendment Act 1997 (1997 No 34) by substituting section 2(1) of the Defence Act 1990 for section 2 of the Defence Act 1971.
-
-  **Officer exercising summary powers** means any officer authorised to exercise the summary powers of discipline under Part 5 of this Act
-
-  **Part of the Commonwealth** means a country (other than New Zealand) which is a member of the Commonwealth of Nations; and includes every territory for whose international relations the Government of any such country is responsible
-
-  **Penal institution**
-
-> Penal institution: this definition was repealed, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50). *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-
-  **Prescribed** means prescribed by this Act, or by rules of procedure or regulations made under this Act, or by regulations made under the Defence Act 1990 or by Defence Force Orders issued under this Act or the Defence Act 1990
-
-> Prescribed: this definition was amended, as from 1 April 1990, by section 105(1) Defence Act 1990 (1990 No 28) by substituting Force Orders for Council Orders.
-
-> Prescribed: this definition was substituted, as from 28 July 1997, by section 4 Armed Forces Discipline Amendment Act 1997 (1997 No 34).
-
-  **President** means the president of a court-martial or, as the case may be, of a court of inquiry
+  **president** means the president of a court of inquiry
 
   **prison** means any prison established or deemed to be established under the Corrections Act 2004
 
-> prison: this definition was inserted, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50). *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+  **private** includes a gunner, trooper, sapper, signalman, driver, or craftsman
 
-  **Private** includes a gunner, trooper, sapper, signalman, driver, or craftsman
+  **provost officer**—
 
-> Private: this definition was amended, as from 1 January 1986, by section 2(7) Armed Forces Discipline Amendment Act 1985 (1985 No 199) by omitting ; and includes the equivalent woman's ranks in the Army.
+  - **(a)** means a provost marshal, assistant provost marshal, or other officer of the Navy, the Army, or the Air Force duly appointed to exercise the functions conferred by this Act on a provost officer; and
 
-  **Provost officer** means a provost marshal, assistant provost marshal, or other officer of the Navy, the Army, or the Air Force duly appointed to exercise the functions conferred by this Act on a provost officer; and includes a person duly attached or lent as a provost officer to or seconded for service or appointed for duty as a provost officer with any part of the Armed Forces
+  - **(b)** includes a person duly attached or lent as a provost officer to, or seconded for service or appointed for duty as a provost officer with, any part of the Armed Forces; but
 
-  **Rank**, in relation to any member of the Armed Forces, means the rank held by him for the time being, whether substantive, temporary, acting, or honorary
+  - **(c)** does not include any midshipman or officer cadet or chaplain
 
-> Rank: this definition was amended, as from 1 April 1990, by section 105(1) Defence Act 1990 (1990 No 28) by substituting member of the Armed Forces for serviceman.
+  **rank**, in relation to any member of the Armed Forces, means the rank held by him for the time being, whether substantive, temporary, acting, or honorary
 
-  **Rating** has the meaning assigned to that term by section 2 of the Defence Act 1971
+  **rating** has the meaning assigned to that term by section 2(1) of the Defence Act 1990
 
-  **Record officer** means any person who has custody of any records of any of the Armed Forces and whose duty it is to make or record entries in those records or to take extracts from them
+  **record officer** means any person who has custody of any records of any of the Armed Forces and whose duty it is to make or record entries in those records or to take extracts from them
+
+  **Registrar** means the Registrar of the Summary Appeal Court
 
   **relative rank** means the appropriate rank prescribed under section 17 of the Defence Act 1990
 
-> relative rank: this definition was inserted, as from 1 July 2004, by section 26 Visiting Forces Act 2004 (2004 No 59).
+  **rules of procedure** means rules of procedure made under section 150
 
-  **Reviewing authority** means—
+  **service** means either the Navy, the Army, or the Air Force; and, when used adjectivally, means belonging or pertaining to, or connected with, 1 or more of those services or any part of 1 or more of those services
 
-  - **(a)** In relation to any proceedings before an officer exercising summary powers, a reviewing authority within the meaning of subsection (1) of section 117 of this Act; and
+  **service law** includes the provisions of this Act and the law of another country whose forces are acting in co-operation with a part of the Armed Forces which provides for the disciplinary control of that country’s forces
 
-  - **(b)** In relation to court-martial proceedings, a reviewing authority constituted under section 151 of this Act:
+  **service penal establishment** includes—
 
-  **Rules of procedure** means rules of procedure made under section 150 of this Act
+  - **(a)** any service prison or detention quarter (whether in New Zealand or elsewhere); and
 
-  **Service** means either the Navy, the Army, or the Air Force; and, when used adjectivally, means belonging or pertaining to, or connected with, one or more of those services or any part of one or more of those services
+  - **(b)** any prison, naval detention quarters, military or air force prison, detention barrack, corrective training centre, detention room, cell, or similar establishment set aside in New Zealand or elsewhere for the confinement of members of the Armed Forces of an allied force undergoing punishment
 
-> Service: this definition was amended, as from 15 December 1988, by section 2(3) Armed Forces Discipline Amendment Act 1988 (1988 No 176) by inserting or any part of one or more of those services.
+  **service prison** means a building or part of a building set aside under this Act as a service prison
 
-  **Service law** includes the provisions of this Act and the law of another country whose forces are acting in co-operation with a part of the Armed Forces which provides for the disciplinary control of that country's forces
+  **service prisoner** means a person under a sentence that includes imprisonment imposed under this Act by the Court Martial
 
-  **Serviceman**
+  **service property** means any property belonging to the Crown in right of New Zealand; and also includes any other property (whether belonging to the Crown or not) used by or in the possession or under the control of the Armed Forces or an allied force, or a service mess, band, club, institution, or the Armed Forces Canteen Council
 
-> Serviceman: this definition was repealed, as from 1 April 1990, by section 105(1) Defence Act 1990 (1990 No 28).
+  **ship** has the meaning assigned to that term by section 2(1) of the Defence Act 1990
 
-  **Service penal establishment** includes—
+  **soldier** has the meaning assigned to that term by section 2(1) of the Defence Act 1990
 
-  - **(a)** Any service prison or detention quarter (whether in New Zealand or elsewhere); and
+  **stealing** has the meaning assigned to that term by section 219 of the Crimes Act 1961
 
-  - **(b)** Any prison, naval detention quarters, military or air force prison, detention barrack, corrective training centre, detention room, cell, or similar establishment set aside in New Zealand or elsewhere for the confinement of members of the Armed Forces of an allied force undergoing punishment:
+  **subject to this Act**, in relation to any person, means that he is subject to the law established by this Act
 
-> Service penal establishment: this definition was amended, as from 1 April 1990, by section 105(1) Defence Act 1990 (1990 No 28) by substituting members of the Armed Forces for servicemen.
+  **subordinate commander** means an officer to whom all or any of the powers to act as a disciplinary officer have been delegated under section 106
 
-  **Service prison** means a building or part of a building set aside under this Act as a service prison
+  **Summary Appeal Court** means the Summary Appeal Court of New Zealand established under section 118
 
-  **Service prisoner** means a person under a sentence that includes imprisonment imposed under this Act by a court-martial
+  **superior commander**—
 
-  **Service property** means any property belonging to the Crown in right of New Zealand; and also includes any other property (whether belonging to the Crown or not) used by or in the possession or under the control of the Armed Forces or an allied force, or a service mess, band, club, institution, or the Armed Forces Canteen Council
+  - **(a)** means any of the following:
 
-  **Ship** has the meaning assigned to that term by section 2 of the Defence Act 1971
+    - **(i)** the Chief of Defence Force; or
 
-  **Soldier** has the meaning assigned to that term by section 2 of the Defence Act 1971
+    - **(ii)** the Vice Chief of Defence Force; or
 
-  **Stealing** has the meaning assigned to that term by section 219 of the Crimes Act 1961
+    - **(iii)** the Chief of Navy; or
 
-> Stealing: this definition was amended, as from 1 October 2003, by section 34 Crimes Amendment Act 2003 (2003 No 39) by substituting section 219 for section 220.
+    - **(iv)** the Chief of Army; or
 
-  **Subject to this Act**, in relation to any person, means that he is subject to the law established by this Act
+    - **(v)** the Chief of Air Force; or
 
-  **superior commander** means—
+    - **(vi)** the Commander Joint Forces New Zealand; or
 
-  - **(a)** an officer (not below the rank of captain in the Navy, colonel in the Army, or group captain in the Air Force) who—
+    - **(vii)** an officer who is not below the rank of captain in the Navy, colonel in the Army, or group captain in the Air Force and who is appointed by any of the officers referred to in subparagraphs (i) to (vi) to act as a disciplinary officer under Part 5 in respect of charges against officers who—
 
-    - **(i)** is, in accordance with section 119, authorised to convene a general court-martial; or
+      - **(A)** are not below the rank of lieutenant commander in the Navy, major in the Army, or squadron leader in the Air Force; and
 
-    - **(ii)** is authorised under the rules of procedure to try summarily or to deal summarily with charges against junior officers and warrant officers of the rank specified in Schedule 5; or
+      - **(B)** are under his or her command; and
 
-    - **(iii)** is appointed by the Chief of Defence Force, the Chief of Navy, the Chief of Army, or the Chief of Air Force to try summarily or to deal summarily with charges against junior officers and warrant officers of the rank specified in Schedule 5; or
+      - **(C)** hold a rank at least 2 grades below his or her own rank; or
 
-    - **(iv)** if the force is on active service outside New Zealand, is commanding the force (not being its commanding officer) and any officer (not below the rank of captain in the Navy, colonel in the Army, or group captain in the Air Force) appointed by him or her to try summarily or to deal summarily with charges against junior officers and warrant officers of the rank specified in Schedule 5; or
+    - **(viii)** an officer of a force of another State that is declared to be serving together with a New Zealand force under section 23B of the Defence Act 1990 who is not below the relative rank of captain in the Navy, colonel in the Army, or group captain in the Air Force and who is authorised by the Chief of Defence Force to act as a disciplinary officer under Part 5 in respect of charges against other officers who—
 
-  - **(b)** an officer (not below the relative rank of captain in the Navy, colonel in the Army, or group captain in the Air Force) of a force of another State that is for the time being declared to be serving together with a New Zealand force under section 23B of the Defence Act 1990 who—
+      - **(A)** are not below the rank of lieutenant commander in the Navy, major in the Army, or squadron leader in the Air Force; and
 
-    - **(i)** is, in accordance with section 119, authorised to convene a general court-martial; or
+      - **(B)** are under his or her command; and
 
-    - **(ii)** is appointed by the Chief of Defence Force to try summarily or to deal summarily with charges against junior officers and warrant officers of the rank specified in Schedule 5.
+      - **(C)** hold a relative rank at least 2 grades below his or her own rank; but
 
-> Superior commander: paragraphs (b), (c), and (d) of this definition were amended, as from 1 December 1983, by section 2(3) Armed Forces Discipline Amendment Act 1981 (1981 No 48), by inserting to try summarily or.
+  - **(b)** does not include a commanding officer or chaplain
 
-> Superior commander: paragraph (c) was amended, as from 15 December 1988, by section 2(4) Armed Forces Discipline Amendment Act 1988 (1988 No 89) by inserting, after the words appointed by, the words the Chief of Defence Staff,. The words the Chief of Defence Force were substituted for the Chief of Defence Staff, as from 1 April 1990, by section 105(1) Defence Act 1990 (1990 No 28).
+  **superior officer**, in relation to any member of the Armed Forces,—
 
-> Superior commander: this definition was substituted, as from 1 July 2004, by section 26 Visiting Forces Act 2004 (2004 No 59).
+  - **(a)** means another member holding a higher rank (not being an honorary rank); and
 
-> superior commander: paragraph (a)(iii) of this definition was amended, as from 17 May 2005, by section 3(2) Armed Forces Discipline Amendment Act 2005 (2005 No 46) by substituting the Chief of Navy, the Chief of Army, or the Chief of Air Force for the Chief of Naval Staff, the Chief of General Staff, or the Chief of Air Staff.
+  - **(b)** includes another member of equal rank (except an honorary rank) who is entitled to exercise powers of command over him or her; but
 
-  **Superior officer**, in relation to any member of the Armed Forces, means another member holding a higher rank (not being an honorary rank); and includes another member of equal rank (not being an honorary rank) who is entitled to exercise powers of command over him or her
+  - **(c)** does not include,—
 
-> Superior officer: this definition was amended, as from 27 May 1988, by section 2(5) Armed Forces Discipline Amendment Act 1988 (1988 No 89) by omitting in the same service.
+    - **(i)** for the purposes of sections 35, 36, and 38, a midshipman or an officer cadet except if, in the course and for the purposes of the training he or she is undergoing or the instruction he or she is receiving, he or she is posted to a naval ship or he or she is authorised in writing by his or her commanding officer to exercise powers of command:
 
-> Superior officer: this definition was substituted, as from 1 April 1990, by section 105(1) Defence Act 1990 (1990 No 28).
+    - **(ii)** for the purposes of section 38, a chaplain
 
-  **Try summarily**, in relation to the summary disposal of any charge, means to try that charge summarily in the manner prescribed by, and in accordance with the provisions of, the rules of procedure; and **tried summarily** has a corresponding meaning
+  **visiting force** has the same meaning as in section 4 of the Visiting Forces Act 2004
 
-> Try summarily: this definition was inserted, as from 1 December 1983, by section 2(4) Armed Forces Discipline Amendment Act 1981 (1981 No 48).
-
-  **visiting force** has the same meaning as in section 4 of the Visiting Forces Act 2004.
-
-> visiting force: this definition was inserted, as from 1 July 2004, by section 26 Visiting Forces Act 2004 (2004 No 59).
-
-  **Warrant officer** has the meaning assigned to that term by section 2 of the Defence Act 1971.
+  **warrant officer** has the meaning assigned to that term by section 2(1) of the Defence Act 1990.
 
 - **(2)** For the purposes of this Act, in all matters relating to the sailing or handling of a ship or the flying or handling of an aircraft, or affecting the safety of a ship or aircraft every person subject to this Act who is in or near the ship or aircraft shall, whatever his rank or whatever his rank is deemed to be, be under the direction of the person in command of the ship or aircraft, as the case may be, whether the person in command is a member of the Armed Forces or not.
 
 - **(3)** In this Act and in any instrument made under this Act, unless the context otherwise requires, mention of a person by reference to the designation of his office or appointment includes a reference to any person who for the time being is lawfully performing the functions or duties of, or acting in, that office or appointment—
 
-  - **(a)** By virtue of a permanent, temporary, or acting appointment; or
+  - **(a)** by virtue of a permanent, temporary, or acting appointment; or
 
-  - **(b)** By assumption of the functions or duties of the office or appointment pursuant to this Act or any other Act; or
+  - **(b)** by assumption of the functions or duties of the office or appointment pursuant to this Act or any other Act; or
 
-  - **(c)** Pursuant to an order, or to a custom of the service which pertains to the office or appointment.
+  - **(c)** pursuant to an order, or to a custom of the service which pertains to the office or appointment.
+
+- **(4)** In this Act, a reference to the relationship between rank grades is a reference to the relationship that is to be regarded as existing between those rank grades as prescribed under section 17 of the Defence Act 1990.
+
+- **(5)** In this Act, a reference to this Act includes, unless the context otherwise requires, a reference to the Court Martial Act 2007.
+
+- **(6)** In this Act, a reference to counsel for an accused includes, unless the context otherwise requires, a reference to a member of the Armed Forces who undertakes the defence of an accused in the Court Martial.
+
+- **(7)** If a charge against a person in respect of an offence is tried summarily, or otherwise dealt with, under Part 5 or 5A, the following paragraphs apply for the purposes of references in this Act to conviction, acquittal, sentence or passing sentence, or to any related expressions:
+
+  - **(a)** if a disciplinary officer finds the accused guilty on the charge, that must be treated as a conviction:
+
+  - **(b)** any punishment imposed by a disciplinary officer, or by the Summary Appeal Court, must be treated as a sentence passed by the officer or Summary Appeal Court:
+
+  - **(c)** if a disciplinary officer dismisses the charge or finds the accused not guilty on the charge, or the Summary Appeal Court directs a finding of not guilty of having committed the offence to be entered, that must be treated as an acquittal.
+
+## History
+
+- Section 2(1) *able rank*: substituted, on 1 January 1986, by section 2(1) of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
+- Section 2(1) *Air Force*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 2(1) *Air Force base*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 2(1) *aircraft*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 2(1) *airman*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 2(1) *Army*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 2(1) *Army camp*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 2(1) *Authority*: inserted, on 1 July 2009, by section 4(13) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *basic pay*: substituted, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
+- Section 2(1) *cadet forces*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 2(1) *Chief Judge*: inserted, on 1 July 2009, by section 4(13) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *Chief of Defence Force*: inserted, on 28 July 1997, by section 2 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 2(1) *claim of right*: inserted, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 2(1) *colour of right*: repealed, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 2(1) *commanding officer*: substituted, on 1 July 2009, by section 4(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *competent service authority*: substituted, on 1 July 2009, by section 4(3) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *constable*: repealed, on 27 May 1988, by section 2(1) of the Armed Forces Discipline Amendment Act 1988 (1988 No 89).
+- Section 2(1) *controlled drug*: inserted, on 1 January 1986, by section 2(4) of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
+- Section 2(1) *convening officer*: repealed, on 1 July 2009, by section 4(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *corps*: amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
+- Section 2(1) *Court Martial*: substituted, on 1 July 2009, by section 4(4) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *deal summarily with*: repealed, on 1 July 2009, by section 4(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *defence area*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 2(1) *Defence Council*: repealed, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
+- Section 2(1) *Defence Force Orders*: inserted, on 1 July 2009, by section 4(13) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *dental practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *Deputy Chief Judge*: inserted, on 1 July 2009, by section 4(13) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *detachment commander*: substituted, on 1 July 2009, by section 4(5) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *detainee*: substituted, on 1 July 2009, by section 4(6) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *Director of Military Prosecutions*: inserted, on 1 July 2009, by section 4(13) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *disciplinary officer*: inserted, on 1 July 2009, by section 4(13) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *Discipline Committee*: inserted, on 1 July 2009, by section 4(13) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *dismissed from Her Majesty’s Service*: amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
+- Section 2(1) *enemy*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 2(1) *is liable*: amended, on 1 July 2009, by section 4(7) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *joint force*: inserted, on 27 May 1988, by section 2(2) of the Armed Forces Discipline Amendment Act 1988 (1988 No 89).
+- Section 2(1) *joint force*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 2(1) *joint force*: amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
+- Section 2(1) *Judge*: inserted, on 1 July 2009, by section 4(13) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *lawyer*: inserted, on 1 July 2009, by section 4(13) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *leading aircraftman*: substituted, on 1 January 1986, by section 2(5) of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
+- Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *member of the Armed Forces*: inserted, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
+- Section 2(1) *member of the Court Martial*: inserted, on 1 July 2009, by section 4(13) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *military member*: inserted, on 1 July 2009, by section 4(13) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *military tribunal*: inserted, on 1 July 2009, by section 4(13) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *narcotic*: repealed, on 1 January 1986, by section 2(6) of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
+- Section 2(1) *naval establishment* and *naval ship*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 2(1) *Navy*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 2(1) *New Zealand force* or *force*: substituted, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).
+- Section 2(1) *non-commissioned officer*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 2(1) *officer*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 2(1) *officer exercising summary powers*: repealed, on 1 July 2009, by section 4(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *penal institution*: repealed, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 2(1) *prescribed*: substituted, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 2(1) *president*: substituted, on 1 July 2009, by section 4(8) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *prison*: inserted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 2(1) *private*: amended, on 1 January 1986, by section 2(7) of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
+- Section 2(1) *provost officer*: substituted, on 1 July 2009, by section 4(9) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *rank*: amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
+- Section 2(1) *rating*: amended, on 1 April 1990, pursuant to section 105(2) of the Defence Act 1990 (1990 No 28).
+- Section 2(1) *Registrar*: inserted, on 1 July 2009, by section 4(13) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *relative rank*: inserted, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).
+- Section 2(1) *reviewing authority*: repealed, on 1 July 2009, by section 4(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *service*: amended, on 27 May 1988, by section 2(3) of the Armed Forces Discipline Amendment Act 1988 (1988 No 89).
+- Section 2(1) *service penal establishment*: amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
+- Section 2(1) *service prisoner*: amended, on 1 July 2009, by section 4(10) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *serviceman*: repealed, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
+- Section 2(1) *ship*: amended, on 1 April 1990, pursuant to section 105(2) of the Defence Act 1990 (1990 No 28).
+- Section 2(1) *soldier*: amended, on 1 April 1990, pursuant to section 105(2) of the Defence Act 1990 (1990 No 28).
+- Section 2(1) *stealing*: amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 2(1) *subordinate commander*: inserted, on 1 July 2009, by section 4(13) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *Summary Appeal Court*: inserted, on 1 July 2009, by section 4(13) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *superior commander*: substituted, on 1 July 2009, by section 4(11) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *superior officer*: substituted, on 1 July 2009, by section 4(12) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *try summarily*: repealed, on 1 July 2009, by section 4(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *visiting force*: inserted, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).
+- Section 2(1) *warrant officer*: amended, on 1 April 1990, pursuant to section 105(2) of the Defence Act 1990 (1990 No 28).
+- Section 2(4): added, on 1 July 2009, by section 4(14) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(5): added, on 1 July 2009, by section 4(14) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(6): added, on 1 July 2009, by section 4(14) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(7): added, on 1 July 2009, by section 4(14) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

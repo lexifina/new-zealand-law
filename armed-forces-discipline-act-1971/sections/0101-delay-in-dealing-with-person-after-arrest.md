@@ -2,30 +2,33 @@
 
 - **(1)** Where any person has been committed to service custody, the person who committed him shall cause to be delivered at the time of the committal, or, if it is not practicable to do so at that time, not later than 24 hours afterwards, to the person to whose custody the arrested person has been committed a report signed by himself stating the offence that the arrested person is alleged to have committed.
 
-- **(2)** The person to whose custody any such arrested person is committed shall, as soon as practicable after the time of committal, or, if it is not practicable to do so at that time, not later than 24 hours afterwards, notify in writing to the officer to whom it is his duty to report—
+- **(2)** The person to whose custody any such arrested person is committed shall, as soon as practicable after the time of committal, or, if it is not practicable to do so at that time, not later than 24 hours afterwards, notify in writing to the officer to whom it is his duty to report—
 
-  - **(a)** So far as may be known to him,—
+  - **(a)** so far as may be known to him,—
 
-    - **(i)** The name of the arrested person and the offence that he is alleged to have committed; and
+    - **(i)** the name of the arrested person and the offence that he is alleged to have committed; and
 
-    - **(ii)** The name and the rank or other description of the person who is making the allegation; and
+    - **(ii)** the name and the rank or other description of the person who is making the allegation; and
 
-  - **(b)** If he has received it, the report required by subsection (1) of this section.
+  - **(b)** if he has received it, the report required by subsection (1).
 
 - **(3)** Where a person subject to this Act has been placed under arrest in respect of any alleged offence, his commanding officer shall, within 48 hours after the arrest, unless it is impracticable to do so, ensure either—
 
-  - **(a)** That proceedings for the hearing and determination of the allegation are set in motion; or
+  - **(a)** that proceedings for the hearing and determination of the allegation are set in motion; or
 
-  - **(b)** That he is released from arrest.
+  - **(b)** that he is released from arrest.
 
-- **(4)** If any person subject to this Act remains in service custody after the expiration of 8 days from the date of his arrest without an application being made for his trial by court-martial or without his being tried summarily or dealt with summarily, his commanding officer shall make a report in writing to the appropriate convening officer stating the reasons for the delay.
+- **(4)** If any person subject to this Act remains in service custody after the expiration of 4 days from the date of his or her arrest without the alleged offence being referred to the Director of Military Prosecutions for trial by the Court Martial or without him or her being tried summarily, or otherwise dealt with, under Part 5, his or her commanding officer must make a report in writing to the Judge Advocate General stating the reasons for the delay.
 
-- **(5)** The commanding officer shall make a similar report to the convening officer at the conclusion of each subsequent period of 8 days if the person is still held in service custody without an application being made for his trial by court-martial or without his being tried summarily or dealt with summarily.
+- **(5)** The commanding officer must make a report in writing to the Judge Advocate General stating the reasons for the delay at the conclusion of each subsequent period of 8 days, if the person is still held in service custody without the alleged offence being referred to the Director of Military Prosecutions for trial by the Court Martial or without him or her being tried summarily, or otherwise dealt with, under Part 5.
 
-- **(6)** If a person remains in service custody for more than 40 days and his trial by court-martial has not commenced, the appropriate convening officer shall notify the officer immediately superior to him of the reasons why the trial has not commenced or why the person has not been tried summarily or dealt with summarily.
+- **(6)**
 
-- **(7)** On receiving a notice in accordance with subsection (6) of this section, the officer immediately superior to the convening officer may, if he thinks it is just to do so, order the release of the arrested person from custody.
+- **(7)**
 
 ## History
 
-- Subsections (4), (5), and (6) were amended, as from 1 December 1983, by section 3 Armed Forces Discipline Amendment Act 1981 (1981 No 48) by inserting tried summarily or.
+- Section 101(4): substituted, on 1 July 2009, by section 34 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 101(5): substituted, on 1 July 2009, by section 34 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 101(6): repealed, on 1 July 2009, by section 34 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 101(7): repealed, on 1 July 2009, by section 34 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

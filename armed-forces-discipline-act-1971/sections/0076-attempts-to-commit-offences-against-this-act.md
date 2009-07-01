@@ -10,4 +10,4 @@
 
 ## History
 
-- Subsection (4) was substituted, as from 26 December 1989, by section 5(6) Abolition of Death Penalty Act 1989 (1989 No 119).
+- Section 76(4): substituted, on 26 December 1989, by section 5(6) of the Abolition of the Death Penalty Act 1989 (1989 No 119).

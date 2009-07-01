@@ -6,12 +6,12 @@
 
 - **(3)** For the purposes of this section—
 
-  **Bribe** means any money, valuable consideration, office or employment, or any benefit, whether direct or indirect
+  **bribe** means any money, valuable consideration, office or employment, or any benefit, whether direct or indirect
 
-  **Official** means any person subject to this Act who is acting in his official capacity in or in connection with the Armed Forces; and in particular includes any person subject to this Act who is for the time being acting—
+  **official** means any person subject to this Act who is acting in his official capacity in or in connection with the Armed Forces; and in particular includes any person subject to this Act who is for the time being acting—
 
-  - **(a)** As an official of a service mess, band, club, canteen, or other service institution; or
+  - **(a)** as an official of a service mess, band, club, canteen, or other service institution; or
 
-  - **(b)** As a trustee of any unit, mess, or canteen fund, or of any other non-public service fund; or
+  - **(b)** as a trustee of any unit, mess, or canteen fund, or of any other non-public service fund; or
 
-  - **(c)** Under the control or direction of the Armed Forces Canteen Council.
+  - **(c)** under the control or direction of the Armed Forces Canteen Council.

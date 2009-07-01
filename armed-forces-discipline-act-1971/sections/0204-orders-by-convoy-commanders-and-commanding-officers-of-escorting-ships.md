@@ -2,9 +2,9 @@
 
 - **(1)** Where any vessel forms part of a convoy which is under the command of an officer of the Navy or which is under the command of any other person appointed by the Chief of Defence Force for the purpose, the master or other person for the time being in command of the vessel shall obey—
 
-  - **(a)** If the convoy is escorted by any naval ship, any directions relating to the navigation or security of the convoy given by the commanding officer of the ship; or
+  - **(a)** if the convoy is escorted by any naval ship, any directions relating to the navigation or security of the convoy given by the commanding officer of the ship; or
 
-  - **(b)** In any other case, any directions relating to the navigation or security of the convoy given by the officer or other person in command of the convoy—
+  - **(b)** in any other case, any directions relating to the navigation or security of the convoy given by the officer or other person in command of the convoy—
 
   and shall take such precautions for avoiding the enemy (if any) as may be required by any such directions.
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 April 1990, pursuant to section 105(1) Defence Act 1990 (1990 No 28) by substituting Chief of Defence Force for Defence Council.
+- Section 204(1): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).

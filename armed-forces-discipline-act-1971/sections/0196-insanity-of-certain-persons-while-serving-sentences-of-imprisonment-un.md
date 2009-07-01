@@ -6,6 +6,6 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 1 November 1992, by section 140(2) Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
-- Subsection (1) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (2) was amended, as from 1 November 1992, by section 140(2) Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46) by omitting psychiatric, and by substituting Mental Health (Compulsory Assessment and Treatment) Act 1992 as if it were a compulsory treatment order under that Act for Mental Health Act 1969 as if it were a reception order made pursuant to an application under section 42 of that Act.
+- Section 196(1): substituted, on 1 November 1992, by section 140(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
+- Section 196(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 196(2): amended, on 1 November 1992, by section 140(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).

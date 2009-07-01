@@ -4,4 +4,5 @@ A member of the Armed Forces who is temporarily attached to the forces of anothe
 
 ## History
 
-- Section 8 was amended, as from 1 April 1990, by section 105(1) Defence Act 1990 (1990 No 28) by substituting member of the Armed Forces for serviceman.
+- Section 8 heading: amended, on 1 April 1990, pursuant to section 105(1) of the Defence Act 1990 (1990 No 28).
+- Section 8: amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).

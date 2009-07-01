@@ -2,7 +2,7 @@
 
 - **(1)** This section applies if—
 
-  - **(a)** a member of the armed forces of another State is attached to any Service under section 23A of the Defence Act 1990 and is sentenced by court-martial under this Act to imprisonment or detention; and
+  - **(a)** a member of the armed forces of another State is attached to any Service under section 23A of the Defence Act 1990 and is sentenced by the Court Martial under this Act to imprisonment or detention; and
 
   - **(b)** an arrangement is for the time being in force with the appropriate authority of that State that enables the return of the member for the purpose of serving any such sentence in that State.
 
@@ -16,4 +16,5 @@
 
 ## History
 
-- Section 172 was substituted, as from 1 July 2004, by section 26 Visiting Forces Act 2004 (2004 No 59).
+- Section 172: substituted, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).
+- Section 172(1)(a): amended, on 1 July 2009, by section 48 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

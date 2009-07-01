@@ -2,9 +2,9 @@
 
 - **(1)** Every person subject to this Act commits an offence, and is liable to imprisonment for a term not exceeding 7 years, who receives—
 
-  - **(a)** Any service property; or
+  - **(a)** any service property; or
 
-  - **(b)** Any property belonging to a person subject to service law or in which a person subject to service law has a special property or interest—
+  - **(b)** any property belonging to a person subject to service law or in which a person subject to service law has a special property or interest—
 
   knowing the property to have been stolen or fraudulently misapplied.
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 October 2003, by section 34 Crimes Amendment Act 2003 (2003 No 39) by substituting section 246(2) to (5) for sections 260 and 261 and subsections (2) and (3) of section 258.
+- Section 58(2): amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).

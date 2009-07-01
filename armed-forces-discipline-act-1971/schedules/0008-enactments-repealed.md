@@ -1,59 +1,53 @@
 # Schedule 8: Enactments repealed
 
-*Made under Section 208(2)*
+*Made under s 208(2)*
 
-### 1: Repeal of enactments relating to the Naval Forces
+### Part 1: Repeal of enactments relating to the Naval Forces
 
-1954, No 53—The Navy Act 1954.
-(1957 Reprint, Vol 10, p 897.)
+### Navy Act 1954 (1954 No 53) (1957 Reprint, Vol 10, p 897)
 
-1958, No 22—The Navy Amendment Act 1958.
+### Navy Amendment Act 1958 (1958 No 22)
 
-1958, No 87—The Police Offences Amendment Act 1958:
-Section 3.
+### Navy Amendment Act 1967 (1967 No 28)
 
-1967, No 28—The Navy Amendment Act 1967.
+### Police Offences Amendment Act 1958 (1958 No 87)
 
-### 2: Repeal of enactments relating to the Army
+*Amendment(s) incorporated in the Act(s)*.
 
-1950, No 39—The New Zealand Army Act 1950.
-(1957 Reprint, Vol 11, p 1)
+### Part 2: Repeal of enactments relating to the Army
 
-1954, No 20—The New Zealand Army Amendment Act 1954.
-(1957 Reprint, Vol 11, p 110.)
+### New Zealand Army Act 1950 (1950 No 39) (1957 Reprint, Vol 11, p 1)
 
-1957, No 33—The New Zealand Army Amendment Act 1957.
-(1957 Reprint, Vol 11, p 112.)
+### New Zealand Army Amendment Act 1954 (1954 No 20) (1957 Reprint, Vol 11, p 110)
 
-1959, No 26—The New Zealand Army Amendment Act 1959.
+### New Zealand Army Amendment Act 1957 (1957 No 33) (1957 Reprint, Vol 11, p 112)
 
-1961, No 29—The New Zealand Army Amendment Act 1961.
+### New Zealand Army Amendment Act 1959 (1959 No 26)
 
-1963, No 105—The New Zealand Army Amendment Act 1963.
+### New Zealand Army Amendment Act 1961 (1961 No 29)
 
-1965, No 54—The New Zealand Army Amendment Act 1965.
+### New Zealand Army Amendment Act 1963 (1963 No 105)
 
-1967, No 26—The New Zealand Army Amendment Act 1967.
+### New Zealand Army Amendment Act 1965 (1965 No 54)
 
-### 3: Repeal of enactments relating to the Air Force
+### New Zealand Army Amendment Act 1967 (1967 No 26)
 
-1950, No 40—The Royal New Zealand Air Force Act 1950.
-(1957 Reprint, Vol 13, p 455.)
+### Part 3: Repeal of enactments relating to the Air Force
 
-1954, No 21—The Royal New Zealand Air Force Amendment Act 1954.
-(1957 Reprint, Vol 13, p 561.)
+### Royal New Zealand Air Force Act 1950 (1950 No 40) (1957 Reprint, Vol 13, p 455)
 
-1957, No 34—The Royal New Zealand Air Force Amendment Act 1957.
-(1957 Reprint, Vol. 13, p. 563.)
+### Royal New Zealand Air Force Amendment Act 1954 (1954 No 21) (1957 Reprint, Vol 13, p 561)
 
-1959, No 27—The Royal New Zealand Air Force Amendment Act 1959.
+### Royal New Zealand Air Force Amendment Act 1957 (1957 No 34) (1957 Reprint, Vol 13, p 563)
 
-1960, No 88—The Royal New Zealand Air Force Amendment Act 1960.
+### Royal New Zealand Air Force Amendment Act 1959 (1959 No 27)
 
-1961, No 97—The Royal New Zealand Air Force Amendment Act 1961.
+### Royal New Zealand Air Force Amendment Act 1960 (1960 No 88)
 
-1965, No 55—The Royal New Zealand Air Force Amendment Act 1965.
+### Royal New Zealand Air Force Amendment Act 1961 (1961 No 97)
 
-1967, No 27—The Royal New Zealand Air Force Amendment Act 1967.
+### Royal New Zealand Air Force Amendment Act 1965 (1965 No 55)
 
-1968, No 58—The Royal New Zealand Air Force Amendment Act 1968.
+### Royal New Zealand Air Force Amendment Act 1967 (1967 No 27)
+
+### Royal New Zealand Air Force Amendment Act 1968 (1968 No 58)

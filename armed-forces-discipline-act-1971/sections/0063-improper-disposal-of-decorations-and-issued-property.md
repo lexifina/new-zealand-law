@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 April 1990, by section 105(1) Defence Act 1990 (1990 No 28) by substituting Chief of Defence Force for Secretary of Defence.
+- Section 63(1): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
