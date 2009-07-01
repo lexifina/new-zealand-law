@@ -4,7 +4,11 @@
 
   - **(a)** the Chief Justice, the other Judges of the Supreme Court, the President of the Court of Appeal, the other Judges of the Court of Appeal, the Chief High Court Judge, and the other Judges of the High Court; and
 
+  - **(aa)** the appointed Judges of the Court Martial Appeal Court; and
+
   - **(b)** The Chief District Court Judge, the Principal Family Court Judge, the Principal Youth Court Judge, the Principal Environment Judge, and the other District Court Judges; and
+
+  - **(ba)** the Chief Judge of the Court Martial and the other Judges of the Court Martial; and
 
   - **(c)** The Chief Judge of the Employment Court and the other Judges of the Employment Court; and
 
@@ -48,7 +52,9 @@
 - Section 12B was substituted, as from 1 July 1992, by section 3(1) Higher Salaries Commission Amendment Act 1992 (1992 No 66).
 - Section 12B was amended, as from 1 April 2003, by section 3(2) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the word Authority for the word Commission wherever it appears.
 - Subsection (1)(a) was substituted, as from 1 January 2004, by section 48(1) Supreme Court Act 2003 (2003 No 53). *See* sections 50 to 55 of that Act for the transitional and savings provisions.
+- Section 12B(1)(aa): inserted, on 1 July 2009, by section 35 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Subsection (1)(b) was amended, as from 2 September 1996, pursuant to section 6(2)(b) Resource Management Amendment Act 1996 (1996 No 160) by substituting the words Environment Judge for the words Planning Judge
+- Section 12B(1)(ba): inserted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 - Section 12B(1)(e): substituted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
 - Section 12B(1)(f): inserted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
 - Subsection (2)(b) was substituted, as from 1 October 1995, by section 32(2) Government Superannuation Fund Amendment Act 1995.

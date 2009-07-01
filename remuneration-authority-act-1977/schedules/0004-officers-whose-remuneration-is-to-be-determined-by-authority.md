@@ -80,9 +80,21 @@ The Chief of Air Force.
 
 The adjudicator of the Motor Vehicle Disputes Tribunal appointed under section 83 of the Motor Vehicle Sales Act 2003.
 
-> Schedule 4 The Police Complaints Authority and the Deputy Police Complaints Authority: repealed, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+Māori Trustee
+
+The Registrar of the Summary Appeal Court of New Zealand.
+
+The Registrar of the Court Martial
+
+> Schedule 4 Māori Trustee: inserted, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 
 > Schedule 4 The members of the Independent Police Conduct Authority: inserted, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+
+> Schedule 4 The Police Complaints Authority and the Deputy Police Complaints Authority: repealed, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+
+> Schedule 4 The Registrar of the Summary Appeal Court of New Zealand: added, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+> Schedule 4 The Registrar of the Court Martial: added, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 
 ## History
 
