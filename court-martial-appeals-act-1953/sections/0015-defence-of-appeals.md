@@ -1,8 +1,9 @@
 # Section 15: Defence of appeals
 
-On an appeal under this Act to the Court against a conviction by a court martial under the Armed Forces Discipline Act 1971, it shall be the duty of the Chief of Defence Force to undertake the defence of the appeal.
+On an appeal under this Act to the court against a conviction by the Court Martial under the Armed Forces Discipline Act 1971, it shall be the duty of the Director of Military Prosecutions to undertake the defence of the appeal.
 
 ## History
 
-- Section 15 was substituted by section 208(1) Armed Forces Discipline Act 1971. *See* SR 1983/232.
-- Section 15 was amended, as from 1 April 1990, by section 105(1) Defence Act 1990 (1990 No 28) by substituting the words Chief of Defence Force for the words Defence Council.
+- Section 15: substituted, on 1 December 1983, by section 208(1) of the Armed Forces Discipline Act 1971 (1971 No 53).
+- Section 15: amended, on 1 July 2009, by section 24(a) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 15: amended, on 1 July 2009, by section 24(b) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).

@@ -1,23 +1,33 @@
-# Section 11: Supplementary powers of the Court
+# Section 11: Supplementary powers of the court
 
-For the purposes of this Act the Court may, if it thinks it necessary or expedient in the interests of justice,—
+- **(1)** For the purposes of this Act the court may, if it thinks it necessary or expedient in the interests of justice,—
 
-- **(a)** Order the production of any document, exhibit, or other thing connected with the proceedings the production of which appears to the Court to be necessary for the determination of the case:
+  - **(a)** order the production of any document, exhibit, or other thing connected with the proceedings the production of which appears to the court to be necessary for the determination of the case:
 
-- **(b)** Order the taking of such steps as are requisite to obtain from any member of the court martial by which the appellant was tried or the person who officiated as Judge Advocate at the trial a report giving his opinion upon the case or upon any point arising therein or containing a statement as to any facts whereof the ascertainment appears to the Court to be material for the purpose of the determination of the case:
+  - **(b)** order that all necessary steps be taken to obtain from any military member who sat in the Court Martial at the trial of the appellant, or from the Judge at that trial, a report that—
 
-  Provided that the Court shall not make an order under this paragraph for the purpose of obtaining a report from a member of a court martial other than the President thereof unless it also makes such an order for the purpose of obtaining a report from the President or is satisfied that the obtaining of a report from him is impracticable or would involve undue delay:
+    - **(i)** sets out that person’s opinion on the case or on any point arising in the case; or
 
-- **(c)** Order any witnesses who would have been compellable witnesses at the trial to attend and be examined before the Court, whether they were or were not called at the trial, or order the examination of any such witnesses to be conducted in the prescribed manner before any Judge of the Court or before any other person appointed by the Court for that purpose, and allow the admission of any depositions so taken as evidence before the Court:
+    - **(ii)** contains a statement of any facts that the court considers to be in need of clarification because they appear to the court to be material for the purpose of the determination of the case:
 
-- **(d)** Receive the evidence, if tendered, of any witness (including the appellant) who is a competent but not compellable witness and, if the appellant makes an application for the purpose, of the spouse or civil union partner of the appellant in cases where the evidence of the spouse or civil union partner could not have been given at the trial except on such an application:
+  - **(c)** order any witnesses who would have been compellable witnesses at the trial to attend and be examined before the court, whether they were or were not called at the trial, or order the examination of any such witnesses to be conducted in the prescribed manner before any Judge of the court or before any other person appointed by the court for that purpose, and allow the admission of any depositions so taken as evidence before the court:
 
-- **(e)** Where any question arising on the appeal involves prolonged examination of documents or accounts, or any scientific or local investigation, which cannot in the opinion of the Court conveniently be conducted before the Court, order the reference of the question in the prescribed manner for inquiry and report to a special commissioner appointed by the Court, and act upon the report of any such commissioner so far as the Court thinks fit to adopt it:
+  - **(d)** receive the evidence, if tendered, of any witness (including the appellant) who is a competent but not compellable witness and, if the appellant makes an application for the purpose, of the spouse or civil union partner of the appellant in cases where the evidence of the spouse or civil union partner could not have been given at the trial except on such an application:
 
-- **(f)** Appoint any person with special expert knowledge to act as an assessor to the Court in any case where it appears to the Court that such special knowledge is required for the proper determination of the case,—
+  - **(e)** where any question arising on the appeal involves prolonged examination of documents or accounts, or any scientific or local investigation, which cannot in the opinion of the court conveniently be conducted before the court, order the reference of the question in the prescribed manner for inquiry and report to a special commissioner appointed by the court, and act upon the report of any such commissioner so far as the court thinks fit to adopt it:
 
-and may issue any warrants necessary for enforcing the orders or sentences of the Court.
+  - **(f)** appoint any person with special expert knowledge to act as an assessor to the court in any case where it appears to the court that such special knowledge is required for the proper determination of the case,—
+
+  and may issue any warrants necessary for enforcing the orders or sentences of the court.
+
+- **(2)** The court must not make an order under subsection (1)(b) for the purpose of obtaining a report from a military member of the Court Martial unless—
+
+  - **(a)** it also makes an order for the purpose of obtaining a report from the Judge at the trial; or
+
+  - **(b)** it is satisfied that obtaining a report from the Judge at the trial is impracticable or would involve undue delay.
 
 ## History
 
-- Paragraph (d) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words spouse or civil union partner for the words husband or wife in both places where they appear.
+- Section 11(1)(b): substituted, on 1 July 2009, by section 21(1) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 11(1)(d): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 11(2): added, on 1 July 2009, by section 21(2) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
