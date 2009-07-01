@@ -1,6 +1,6 @@
 # Section 28: Declarations instead of oaths in certain cases
 
-- **(1)** Where in any case not provided for by this Act or included within the savings provisions in section 29 of this Act any person would by virtue of any law now in force be required to take any oath on or as a condition of his accepting any employment or office, or being admitted to any rights or privileges, a declaration shall be substituted for that oath in such form as the person who would have administered the oath thinks fit, but so that the declaration shall be to the like effect in all respects as the oath for which it is substituted.
+- **(1)** Where in any case not provided for by this Act or included within the savings provisions in section 29 any person would by virtue of any law now in force be required to take any oath on or as a condition of his accepting any employment or office, or being admitted to any rights or privileges, a declaration shall be substituted for that oath in such form as the person who would have administered the oath thinks fit, but so that the declaration shall be to the like effect in all respects as the oath for which it is substituted.
 
 - **(2)** The making of any such declaration shall in all respects have the same effect as the taking of the oath for which the same is substituted would have had if this Act had not been passed.
 

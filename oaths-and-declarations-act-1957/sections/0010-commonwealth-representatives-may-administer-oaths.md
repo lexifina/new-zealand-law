@@ -2,11 +2,11 @@
 
 - **(1)** In this section, unless the context otherwise requires,—
 
-  **Affidavit** includes any affirmation, acknowledgment, examination, or attestation or protestation of honour
+  **affidavit** includes any affirmation, acknowledgment, examination, or attestation or protestation of honour
 
-  **Oath** includes an affirmation
+  **oath** includes an affirmation
 
-  **Swear** includes affirm and protest.
+  **swear** includes affirm and protest.
 
 - **(2)** Every Commonwealth representative exercising his functions in any place outside New Zealand may, in that place, administer any oath and take any affidavit, and also do any notarial act which any notary public can do within New Zealand; and every oath, affidavit, and notarial act administered, sworn, or done by or before any such representative shall be as effectual as if duly administered, sworn, or done by or before any lawful authority in New Zealand.
 

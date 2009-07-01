@@ -1,6 +1,6 @@
 # Section 30A: Regulations
 
-The Governor-General may, by Order in Council, make regulations prescribing te reo Maori equivalents for any or all of the following:
+The Governor-General may, by Order in Council, make regulations prescribing te reo Māori equivalents for any or all of the following:
 
 - **(a)** the affirmation set out in section 4(2):
 
@@ -24,4 +24,4 @@ The Governor-General may, by Order in Council, make regulations prescribing te r
 
 ## History
 
-- Section 30A was inserted, as from 19 December 2002, by section 6 Oaths and Declarations Amendment Act 2002 (2002 No 71).
+- Section 30A: inserted, on 19 December 2002, by section 6 of the Oaths and Declarations Amendment Act 2002 (2002 No 71).
