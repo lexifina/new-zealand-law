@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 January 2004, by section 48(1) Supreme Court Act 2003 (2003 No 53) by inserting the words and the Supreme Court after the words Court of Appeal. *See* sections 50 to 55 of that Act for the transitional and savings provisions.
+- Section 20(1): amended, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).

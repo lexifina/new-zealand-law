@@ -1,10 +1,10 @@
 # Section 11: Interim orders for release from detention
 
-- **(1)** The High Court may make an interim order for the release from detention of the detained person pending final determination of the application, and may attach any conditions to the order that the Court thinks appropriate to the circumstances.
+- **(1)** The High Court may make an interim order for the release from detention of the detained person pending final determination of the application, and may attach any conditions to the order that the court thinks appropriate to the circumstances.
 
-- **(2)** In the case of a detained person who is charged with an offence to which the Bail Act 2000 applies, the Court must not make an order under this section if the Court is of the opinion that bail would not be granted to that person under that Act.
+- **(2)** In the case of a detained person who is charged with an offence to which the Bail Act 2000 applies, the court must not make an order under this section if the court is of the opinion that bail would not be granted to that person under that Act.
 
-- **(3)** If a person has been released from detention under an interim order, the Court may, on the application of the person released or any party to the proceeding or on the Court's own initiative, make an order—
+- **(3)** If a person has been released from detention under an interim order, the court may, on the application of the person released or any party to the proceeding or on the court's own initiative, make an order—
 
   - **(a)** revoking the interim order; or
 

@@ -4,13 +4,13 @@
 
 - **(2)** Despite subsection (1), nothing in that subsection excludes the inherent jurisdiction of the High Court to hear and to make an order on an oral application at any time in circumstances of unusual urgency.
 
-- **(3)** Despite subsection (1), the provisions of any High Court Rule providing for directions by the Court before the hearing, or affecting the hearing, of an originating application or empowering the Court to convene a conference of the parties to an originating application do not apply to an application.
+- **(3)** Despite subsection (1), the provisions of any High Court Rule providing for directions by the court before the hearing, or affecting the hearing, of an originating application or empowering the court to convene a conference of the parties to an originating application do not apply to an application.
 
 - **(4)** No applicant may be disqualified for lack of capacity or standing.
 
 - **(5)** In a proceeding for a writ of habeas corpus—
 
-  - **(a)** No party to the proceeding is entitled to general or special discovery of the documents of any other party to the proceeding or to an order for security for costs; and
+  - **(a)** no party to the proceeding is entitled to general or special discovery of the documents of any other party to the proceeding or to an order for security for costs; and
 
   - **(b)** the High Court Rules concerning discovery and inspection of documents and security for costs do not apply.
 

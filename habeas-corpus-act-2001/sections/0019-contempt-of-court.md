@@ -4,7 +4,7 @@
 
   - **(a)** wilfully hinders the prompt disposal of an application; or
 
-  - **(b)** being aware that an application has been made to the High Court seeking the release from detention of a person, removes or attempts to remove that person from the jurisdiction of the Court; or
+  - **(b)** being aware that an application has been made to the High Court seeking the release from detention of a person, removes or attempts to remove that person from the jurisdiction of the court; or
 
   - **(c)** having been released under an interim order made under section 11, fails to comply with a condition attached to the order; or
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 January 2004, by section 48(1) Supreme Court Act 2003 (2003 No 53) by inserting the words or the Supreme Court after the words Court of Appeal. *See* sections 50 to 55 of that Act for the transitional and savings provisions.
+- Section 19(2): amended, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).
