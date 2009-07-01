@@ -1,6 +1,6 @@
 # Section 36: Application of sections 34 and 35
 
-- **(1)** Sections 34 and 35 of this Act shall not apply to any will made before the 1st day of January 1971.
+- **(1)** Sections 34 and 35 shall not apply to any will made before 1 January 1971.
 
 - **(2)** For the purposes of this section every will which is re-executed or confirmed or revived by any codicil shall be deemed to have been made at the time when it was first made, and not at the time when it was re-executed or confirmed or revived.
 
@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 36(3): substituted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 36(3): replaced, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).

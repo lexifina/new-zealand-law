@@ -4,4 +4,4 @@ Where the estate within the meaning of Part 6 of the Insolvency Act 2006 of any 
 
 ## History
 
-- Section 31: amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 31: amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

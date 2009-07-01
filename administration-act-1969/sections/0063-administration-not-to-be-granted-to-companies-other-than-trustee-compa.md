@@ -6,10 +6,10 @@
 
 - **(3)** Nothing in this section shall—
 
-  - **(a)** Prevent the grant of probate of the will of any deceased person to any company or to a syndic of the company in any case where the company is appointed as executor of the will and the actual document providing for the appointment was made before the 1st day of January 1963:
+  - **(a)** prevent the grant of probate of the will of any deceased person to any company or to a syndic of the company in any case where the company is appointed as executor of the will and the actual document providing for the appointment was made before 1 January 1963:
 
-  - **(b)** Prevent the grant of probate of the will of any deceased person to any person nominated as executor of the will by a company or the directors of a company pursuant to a power granted by any testamentary instrument, if the actual document granting the power was made before the 1st day of January 1963:
+  - **(b)** prevent the grant of probate of the will of any deceased person to any person nominated as executor of the will by a company or the directors of a company pursuant to a power granted by any testamentary instrument, if the actual document granting the power was made before 1 January 1963:
 
-  - **(c)** Prevent the resealing in New Zealand of probate or letters of administration granted to a company in any other country:
+  - **(c)** prevent the resealing in New Zealand of probate or letters of administration granted to a company in any other country:
 
-  - **(d)** Affect any grant of probate or letters of administration subsisting at the date of the commencement of this section.
+  - **(d)** affect any grant of probate or letters of administration subsisting at the date of the commencement of this section.

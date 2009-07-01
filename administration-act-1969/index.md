@@ -16,7 +16,7 @@
 
 - [Section 5: Probate jurisdiction of High Court](sections/0005-probate-jurisdiction-of-high-court.md)
 - [Section 5A: Killer not competent to be granted administration](sections/0005a-killer-not-competent-to-be-granted-administration.md)
-- [Section 6: Discretion of Court as to person to whom administration is granted](sections/0006-discretion-of-court-as-to-person-to-whom-administration-is-granted.md)
+- [Section 6: Discretion of court as to person to whom administration is granted](sections/0006-discretion-of-court-as-to-person-to-whom-administration-is-granted.md)
 - [Section 7: Administration pending legal proceedings](sections/0007-administration-pending-legal-proceedings.md)
 - [Section 8: Grant of special administration where administrator is out of New Zealand](sections/0008-grant-of-special-administration-where-administrator-is-out-of-new-zeal.md)
 - [Section 9: Administration during minority of executor](sections/0009-administration-during-minority-of-executor.md)
@@ -32,7 +32,7 @@
 - [Section 17: Administration as evidence](sections/0017-administration-as-evidence.md)
 - [Section 18: Certificates of administration](sections/0018-certificates-of-administration.md)
 - [Section 19: Proceedings where executor neglects to prove will](sections/0019-proceedings-where-executor-neglects-to-prove-will.md)
-- [Section 20: When powers, etc, of Public Trust or Maori Trustee to pass to executor](sections/0020-when-powers-etc-of-public-trust-or-maori-trustee-to-pass-to-executor.md)
+- [Section 20: When powers, etc, of Public Trust or Māori Trustee to pass to executor](sections/0020-when-powers-etc-of-public-trust-or-maori-trustee-to-pass-to-executor.md)
 - [Section 21: Discharge or removal of administrator](sections/0021-discharge-or-removal-of-administrator.md)
 
 *The administering of estates*
@@ -70,20 +70,20 @@
 - [Section 51: Restriction on following assets](sections/0051-restriction-on-following-assets.md)
 - [Section 52: Liability of person fraudulently obtaining or retaining estate of deceased](sections/0052-liability-of-person-fraudulently-obtaining-or-retaining-estate-of-dece.md)
 
-*Powers and procedure of Court*
+*Powers and procedure of court*
 
 - [Section 53: Direction to executor to prove or renounce, etc](sections/0053-direction-to-executor-to-prove-or-renounce-etc.md)
 - [Section 54: Production of instruments purporting to be testamentary](sections/0054-production-of-instruments-purporting-to-be-testamentary.md)
 - [Section 55: Continuance of legal proceedings after revocation of temporary administration](sections/0055-continuance-of-legal-proceedings-after-revocation-of-temporary-adminis.md)
 - [Section 56: Question of fact may be tried by a jury](sections/0056-question-of-fact-may-be-tried-by-a-jury.md)
-- [Section 57: Practice of Court in its administration jurisdiction](sections/0057-practice-of-court-in-its-administration-jurisdiction.md)
-- [Section 58: Form of order to Public Trust or Maori Trustee](sections/0058-form-of-order-to-public-trust-or-maori-trustee.md)
+- [Section 57: Practice of court in its administration jurisdiction](sections/0057-practice-of-court-in-its-administration-jurisdiction.md)
+- [Section 58: Form of order to Public Trust or Māori Trustee](sections/0058-form-of-order-to-public-trust-or-maori-trustee.md)
 - [Section 59: Power to make rules](sections/0059-power-to-make-rules.md)
 
 *Caveats*
 
 - [Section 60: Caveat may be lodged](sections/0060-caveat-may-be-lodged.md)
-- [Section 61: Where a caveat lodged, Court may grant order *nisi*](sections/0061-where-a-caveat-lodged-court-may-grant-order-nisi.md)
+- [Section 61: Where a caveat lodged, court may grant order nisi](sections/0061-where-a-caveat-lodged-court-may-grant-order-nisi.md)
 
 *Miscellaneous provisions*
 
@@ -98,7 +98,7 @@
 
 ### Part 1A: Nominations of accounts
 
-> Part 1A (comprising sections 68A-68D) was inserted, as from 11 December 1982, by section 2 Administration Amendment Act 1982 (1982 No 43).
+> Part 1A: inserted, on 11 December 1982, by section 2 of the Administration Amendment Act 1982 (1982 No 43).
 
 - [Section 68A: Interpretation](sections/0068a-interpretation.md)
 - [Section 68B: Application of Part](sections/0068b-application-of-part.md)
@@ -109,14 +109,14 @@
 
 - [Section 69: Interpretation](sections/0069-interpretation.md)
 - [Section 70: Estate of person dying abroad not to vest without administration obtained in New Zealand](sections/0070-estate-of-person-dying-abroad-not-to-vest-without-administration-obtai.md)
-- [Section 71: Resealing of probate, etc.](sections/0071-resealing-of-probate-etc.md)
+- [Section 71: Resealing of probate, etc](sections/0071-resealing-of-probate-etc.md)
 - [Section 72: Seal not to be affixed till fees are paid and administration bond is entered into](sections/0072-seal-not-to-be-affixed-till-fees-are-paid-and-administration-bond-is-e.md)
 - [Section 73: No probate, etc, granted out of New Zealand to be evidence unless resealed](sections/0073-no-probate-etc-granted-out-of-new-zealand-to-be-evidence-unless-reseal.md)
 - [Section 74: Effect of sections 70 and 73](sections/0074-effect-of-sections-70-and-73.md)
 
 ### Part 3: Distribution of intestate estates
 
-- [Section 75: Application of this Part of this Act](sections/0075-application-of-this-part-of-this-act.md)
+- [Section 75: Application of this Part](sections/0075-application-of-this-part.md)
 - [Section 76: Abolition of escheat](sections/0076-abolition-of-escheat.md)
 - [Section 77: Succession to real and personal estate on intestacy](sections/0077-succession-to-real-and-personal-estate-on-intestacy.md)
 - [Section 77A: Effect on succession on intestacy of separation order](sections/0077a-effect-on-succession-on-intestacy-of-separation-order.md)
@@ -137,6 +137,6 @@
 ### Schedules
 
 - [Schedule 1: Certificate of administration](schedules/0001-certificate-of-administration.md)
-- [Schedule 2: Order to Public Trust or Maori Trustee to administer](schedules/0002-order-to-public-trust-or-maori-trustee-to-administer.md)
+- [Schedule 2: Order to Public Trust or Māori Trustee to administer](schedules/0002-order-to-public-trust-or-maori-trustee-to-administer.md)
 - [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)
 - [Schedule 4: Enactments declared not to have effect in New Zealand](schedules/0004-enactments-declared-not-to-have-effect-in-new-zealand.md)

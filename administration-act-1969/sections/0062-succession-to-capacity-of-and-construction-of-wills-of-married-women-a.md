@@ -4,9 +4,9 @@
 
 - **(2)** This section shall apply to the following persons:
 
-  - **(a)** Every married woman who dies after the 31st day of December 1948 and who would be domiciled in New Zealand at her death if she could retain and acquire a domicile distinct from that of her husband:
+  - **(a)** every married woman who dies after 31 December 1948 and who would be domiciled in New Zealand at her death if she could retain and acquire a domicile distinct from that of her husband:
 
-  - **(b)** Every minor who dies in New Zealand after the 31st day of December 1948 and whose mother would be domiciled in New Zealand at the death of the minor or the mother, whichever first occurs, if the mother could retain and acquire a domicile distinct from that of her husband.
+  - **(b)** every minor who dies in New Zealand after 31 December 1948 and whose mother would be domiciled in New Zealand at the death of the minor or the mother, whichever first occurs, if the mother could retain and acquire a domicile distinct from that of her husband.
 
 - **(2A)** This section shall not apply to any person who dies after the commencement of the Domicile Act 1976.
 
@@ -16,6 +16,6 @@
 
 ## History
 
-- Subsection (2A) was inserted, as from 1 January 1981, by section 14(1) Domicile Act 1976 (1976 No 17).
-- Subsection (3) was amended, as from 24 May 1999, by section 17 Estate Duty Repeal Act 1999 (1999 No 64) by substituting the words would be determined for the purpose of the Estate and Gift Duties Act 1968 (as in force before the Estate Duty Repeal Act 1999 was enacted) for the words is determined for the purposes of the Estate and Gift Duties Act 1968.
-- Subsection (4) was repealed, as from 24 May 1999, by section 17 Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 62(2A): inserted, on 1 January 1981, by section 14(1) of the Domicile Act 1976 (1976 No 17).
+- Section 62(3): amended, on 24 May 1999 (applying on and after 24 May 1999), by section 15(1) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 62(4): repealed, on 24 May 1999 (applying on and after 24 May 1999), by section 15(1) of the Estate Duty Repeal Act 1999 (1999 No 64).

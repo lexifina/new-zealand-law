@@ -8,4 +8,4 @@ A person who is a killer of a victim for the purposes of the Succession (Homicid
 
 ## History
 
-- Section 5A: inserted, on 17 November 2007, by section 17 of the Succession (Homicide) Act 2007 (2007 No 95).
+- Section 5A: inserted, on 17 November 2007, by section 17 of the Succession (Homicide) Act 2007 (2007 No 95).

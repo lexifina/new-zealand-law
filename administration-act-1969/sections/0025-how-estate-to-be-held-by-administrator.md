@@ -2,8 +2,8 @@
 
 Subject to the provisions of this Act, the administrator shall hold—
 
-- **(a)** The estate of any person who dies or has died either before or after the commencement of this Act leaving a will according to the trusts and dispositions of the will, so far as the will affects that estate:
+- **(a)** the estate of any person who dies or has died either before or after the commencement of this Act leaving a will according to the trusts and dispositions of the will, so far as the will affects that estate:
 
-- **(b)** The estate of any person who dies after the commencement of this Act intestate as to that estate according to the provisions of Part 3 of this Act:
+- **(b)** the estate of any person who dies after the commencement of this Act intestate as to that estate according to the provisions of Part 3:
 
-- **(c)** The estate of any person who has died before the commencement of this Act intestate as to that estate according to the provisions of the enactments and law which would have applied thereto if this Act had not been passed.
+- **(c)** the estate of any person who has died before the commencement of this Act intestate as to that estate according to the provisions of the enactments and law which would have applied thereto if this Act had not been passed.

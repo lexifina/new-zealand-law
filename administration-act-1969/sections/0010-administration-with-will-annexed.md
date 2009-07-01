@@ -1,3 +1,3 @@
 # Section 10: Administration with will annexed
 
-Where the Court grants administration of the estate of a deceased person with the will annexed, the will of the deceased shall be performed and observed in like manner as if probate thereof had been granted to an executor.
+Where the court grants administration of the estate of a deceased person with the will annexed, the will of the deceased shall be performed and observed in like manner as if probate thereof had been granted to an executor.
