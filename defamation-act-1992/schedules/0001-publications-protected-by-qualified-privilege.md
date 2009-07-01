@@ -2,7 +2,7 @@
 
 *Made under Sections 16, 17, 18, and 19*
 
-### 1: Publications not subject to restrictions in section 18
+### Part 1: Publications not subject to restrictions in section 18
 
 ## 1
 
@@ -40,7 +40,7 @@ The publication of a fair and accurate translation of words from one language to
 
 - **(b)** Is by that person in his or her capacity as translator of those words.
 
-### 2: Publications subject to restrictions in section 18
+### Part 2: Publications subject to restrictions in section 18
 
 ## 1
 
@@ -152,14 +152,16 @@ A notice or advertisement published for the purpose of complying with a New Zeal
 
 A copy or a fair and accurate report or summary of a statement, notice, or other matter issued for the information of the public by or on behalf of the Government or any department or departmental officer, or any local authority or officer of the authority.
 
-### 3: Interpretation
+### Part 3: Interpretation
 
 In this Schedule, unless the context otherwise requires,—
 
-**Court** includes the International Court of Justice and any other judicial or arbitral tribunal deciding matters in dispute between states; and also includes a court martial
+**Court** includes the International Court of Justice and any other judicial or arbitral tribunal deciding matters in dispute between states; and also includes the Court Martial of New Zealand established under section 8 of the Court Martial Act 2007
 
 **Government**, in relation to a territory outside New Zealand that is subject to a central and a local government, means either of those governments
 
 **Legislature**, in relation to a territory outside New Zealand that is subject to a central and a local legislature, means either of those legislatures
 
 **Local authority** means a local body or public body named or specified in Schedule 1 or Schedule 2 to the Local Government Official Information and Meetings Act 1987.
+
+> Schedule 1 Part 3 *Court*: amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
