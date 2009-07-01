@@ -22,7 +22,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** means a conviction entered by a court in New Zealand for an offence, including a conviction for a traffic offence; and
 
-- **(b)** does not include a conviction entered by a court or court-martial under the Armed Forces Discipline Act 1971 or resulting from an appeal from a decision under that Act
+- **(b)** does not include a conviction entered by the Court Martial of New Zealand or a disciplinary officer under the Armed Forces Discipline Act 1971 or resulting from an appeal from a decision under that Act
 
 **criminal record** means,—
 
@@ -218,6 +218,7 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 4 *conviction* paragraph (b): substituted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 4 *criminal record* paragraph (b)(ii): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 4 *criminal record* paragraph (b)(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4 *non-custodial sentence*: amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
