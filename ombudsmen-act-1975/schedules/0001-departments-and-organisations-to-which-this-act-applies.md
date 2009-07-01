@@ -380,7 +380,7 @@ The Maori Purposes Fund Board
 
 Maori Television Service and every subsidiary of the Maori Television Service (if any)
 
-The Maori Trustee
+The Māori Trustee
 
 Maritime New Zealand
 
@@ -795,6 +795,10 @@ Te Waka Toi
 > Maori Heritage Council: this item was inserted, as from 1 July 1993, by section 118(2) Historic Places Act 1993 (1993 No 38).
 
 > Maori Television Service and every subsidiary of the Maori Television Service (if any): this item was inserted, as from 8 May 2003, by section 57 Maori Television Service (Te Aratuku Whakaata Irirangi Maori) Act 2003 (2003 No 21).
+
+> Schedule 1 Part 2 The Maori Trustee: repealed, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+
+> Schedule 1 Part 2 The Māori Trustee: inserted, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 
 > Marginal Lands Boards: this item was omitted, as from 1 April 1987, by section 24(3)(d) Official Information Amendment Act 1987 (1987 No 8).
 
