@@ -4,4 +4,5 @@ Subject to the foregoing provisions of this Act, the practice and procedure of t
 
 ## History
 
-- In the reference to the Land Valuation Proceedings Act 1948 the word Proceedings was substituted for the word Court by section 3(3) of the Land Valuation Proceedings Amendment Act 1968.
+- Section 52: amended, on 1 September 1977, by section 6(6) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
+- Section 52: amended, on 1 April 1969, pursuant to section 3(3) of the Land Valuation Proceedings Amendment Act 1968 (1968 No 42).

@@ -6,5 +6,5 @@
 
 ## History
 
-- In subsection (1) the reference to the District Court was substituted for a reference to the Magistrate's Court (which had been substituted for the words the Court by section 6(6) of the Land Valuation Proceedings Amendment Act 1977) by section 18(2) of the District Courts Amendment Act 1979.
-- In subsection (2) the word Tribunal's was substituted for the word Committee's by section 6(6) of the Land Valuation Proceedings Amendment Act 1977.
+- Section 45(1): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 45(2): amended, on 1 September 1977, by section 6(6) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).

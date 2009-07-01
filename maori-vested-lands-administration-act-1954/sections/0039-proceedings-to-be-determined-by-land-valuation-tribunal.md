@@ -4,4 +4,5 @@ All such proceedings shall be heard and determined by the Land Valuation Tribuna
 
 ## History
 
-- The words Land Valuation Tribunal were substituted for the words Valuation Court and not by a Land Valuation Committee by section 6(6) of the Land Valuation Proceedings Amendment Act 1977.
+- Section 39 heading: amended, on 1 September 1977, pursuant to section 6(6) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
+- Section 39: amended, on 1 September 1977, by section 6(6) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
