@@ -106,11 +106,11 @@ The following persons have the same privileges and immunities as witnesses, coun
 
 - **(2)** The summons must,—
 
-  - **(a)** if it is served under subsection (1)(a), be served at least 24 hours before the attendance of the witness is required:
+  - **(a)** if it is served under subsection (1)﻿(a), be served at least 24 hours before the attendance of the witness is required:
 
-  - **(b)** if it is served under subsection (1)(b), be served at least 10 days before the date on which the attendance of the witness is required.
+  - **(b)** if it is served under subsection (1)﻿(b), be served at least 10 days before the date on which the attendance of the witness is required.
 
-- **(3)** If the summons is posted by registered letter, it is deemed for the purposes of subsection (2)(b) to be served at the time when the letter would be delivered in the ordinary course of post.
+- **(3)** If the summons is posted by registered letter, it is deemed for the purposes of subsection (2)﻿(b) to be served at the time when the letter would be delivered in the ordinary course of post.
 
 ### Contempt
 
@@ -152,7 +152,7 @@ A person who is not subject to this Act commits a contempt of a military tribuna
 
   - **(b)** if the military tribunal or court of inquiry is held in New Zealand, to arrest the person and take him or her before the nearest District Court.
 
-- **(4)** If a person alleged to have committed contempt of a military tribunal or court of inquiry is brought before a District Court under subsection (3)(b), the District Court Judge
+- **(4)** If a person alleged to have committed contempt of a military tribunal or court of inquiry is brought before a District Court under subsection (3)﻿(b), the District Court Judge
 
   - **(a)** must inquire into the alleged contempt; and
 
@@ -174,7 +174,7 @@ A person who is not subject to this Act commits a contempt of a military tribuna
 
   - **(c)** counsel—
 
-    - **(i)** is guilty of professional misconduct if lie or she disobeys any of those rules; and
+    - **(i)** is guilty of professional misconduct if he or she disobeys any of those rules; and
 
     - **(ii)** commits a contempt of the military tribunal or court of inquiry if he or she perseveres in the disobedience:
 

@@ -56,7 +56,7 @@ The following sections are inserted after section 101:
 
     - **(iii)** a member of the police.
 
-- **(3)** For the purpose of executing the warrant, a person referred to in subsection (2)(b) may, at any time, enter on to any premises, by force if necessary, if he or she has reasonable grounds to believe that the person against whom the warrant is issued is on those premises.
+- **(3)** For the purpose of executing the warrant, a person referred to in subsection (2)﻿(b) may, at any time, enter on to any premises, by force if necessary, if he or she has reasonable grounds to believe that the person against whom the warrant is issued is on those premises.
 
 - **(4)** The person executing the warrant—
 
@@ -64,7 +64,7 @@ The following sections are inserted after section 101:
 
   - **(b)** must produce it on initial entry and, if requested, at any subsequent time; and
 
-  - **(c)** if he or she is not in uniform, produce evidence that he or she is 1 of the persons referred to in subsection (2)(b).
+  - **(c)** if he or she is not in uniform, produce evidence that he or she is 1 of the persons referred to in subsection (2)﻿(b).
 
 ## 101C: Person arrested under warrant for absconding or breaching bail condition must be brought before Judge Advocate General
 

@@ -12,4 +12,4 @@
 
 - **(4)** Section 191(4) is amended by omitting report the matter to the convening officer and substituting refer the matter to the Director of Military Prosecutions.
 
-- **(5)** Section 191(7) is amended by omitting has been approved by a reviewing authority under section 198(4)(a) of this Act.
+- **(5)** Section 191(7) is amended by omitting has been approved by a reviewing authority under section 198(4)﻿(a) of this Act.

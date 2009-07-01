@@ -100,7 +100,7 @@ Every person found guilty of an offence by a disciplinary officer may appeal to 
 
   - **(b)** any further time that the Summary Appeal Court may allow on application made before or after the expiration of that period.
 
-- **(2)** An application under subsection (1)(b) must—
+- **(2)** An application under subsection (1)﻿(b) must—
 
   - **(a)** be in the prescribed form; and
 
@@ -172,7 +172,7 @@ A punishment, a combination of punishments, or an order appealed against under t
 
   - **(d)** specify any other particulars that are prescribed by the rules of procedure for the purposes of this section.
 
-- **(4)** If a person has been found guilty of an offence by a disciplinary officer, any person (including the person found guilty) may, in the prescribed manner, petition the Judge Advocate General to refer to the Summary Appeal Court under this section 1 or more of the matters referred to in subsection (1)(a) to (d).
+- **(4)** If a person has been found guilty of an offence by a disciplinary officer, any person (including the person found guilty) may, in the prescribed manner, petition the Judge Advocate General to refer to the Summary Appeal Court under this section 1 or more of the matters referred to in subsection (1)﻿(a) to (d).
 
 ## 130: Person found guilty must be informed of reference and may comment
 
@@ -194,9 +194,9 @@ A punishment, a combination of punishments, or an order appealed against under t
 
   - **(b)** otherwise indicates that he or she does not require an oral hearing of the matter; or
 
-  - **(c)** does not provide written advice under subsection (1)(b)(ii) within the prescribed period.
+  - **(c)** does not provide written advice under subsection (1)﻿(b)﻿(ii) within the prescribed period.
 
-- **(3)** In this section, **prescribed period** means a period of 21 days commencing on the day after the day that the notice under subsection (1)(b) is sent to the person found guilty of the offence.
+- **(3)** In this section, **prescribed period** means a period of 21 days commencing on the day after the day that the notice under subsection (1)﻿(b) is sent to the person found guilty of the offence.
 
 ### Powers of Summary Appeal Court
 
@@ -236,13 +236,13 @@ A punishment, a combination of punishments, or an order appealed against under t
 
     - **(iii)** make any other order that justice requires.
 
-- **(4)** In making an order under subsection (3)(b)(ii), the Summary Appeal Court must—
+- **(4)** In making an order under subsection (3)﻿(b)﻿(ii), the Summary Appeal Court must—
 
   - **(a)** advise the disciplinary officer or the Court Martial (as the case may be) of its reasons for so doing; and
 
   - **(b)** give to the disciplinary officer or the Court Martial (as the case may be) any directions that it thinks fit.
 
-- **(5)** In conducting a new trial of the charge, the disciplinary officer or the Court Martial (as the case may be) must have regard to the Summary Appeal Court's reasons for making an order under subsection (3)(b)(ii), and to the Court's directions under subsection (4).
+- **(5)** In conducting a new trial of the charge, the disciplinary officer or the Court Martial (as the case may be) must have regard to the Summary Appeal Court's reasons for making an order under subsection (3)﻿(b)﻿(ii), and to the Court's directions under subsection (4).
 
 ## 133: Power of Summary Appeal Court in respect of punishments
 
@@ -264,7 +264,7 @@ A punishment, a combination of punishments, or an order appealed against under t
 
   - **(c)** dismiss the appeal.
 
-- **(2)** The Summary Appeal Court may vary the punishment, or the combination of punishments, under subsection (1)(b) by substituting a punishment, or combination of punishments, that—
+- **(2)** The Summary Appeal Court may vary the punishment, or the combination of punishments, under subsection (1)﻿(b) by substituting a punishment, or combination of punishments, that—
 
   - **(a)** the disciplinary officer would have had the power to impose; and
 
@@ -298,7 +298,7 @@ A punishment, a combination of punishments, or an order appealed against under t
 
   - **(c)** dismiss the appeal.
 
-- **(2)** If an order under section 117T is quashed under subsection (1)(a)(iv),—
+- **(2)** If an order under section 117T is quashed under subsection (1)﻿(a)﻿(iv),—
 
   - **(a)** the Summary Appeal Court may impose a punishment, or combination of punishments, that the disciplinary officer would have had the power to impose; and
 
@@ -308,7 +308,7 @@ A punishment, a combination of punishments, or an order appealed against under t
 
     - **(ii)** has effect as if imposed on the day on which the order under section 117T was made.
 
-- **(3)** The Summary Appeal Court may vary the order under subsection (1)(b) by substituting an order—
+- **(3)** The Summary Appeal Court may vary the order under subsection (1)﻿(b) by substituting an order—
 
   - **(a)** that the disciplinary officer would have had the power to make; and
 
@@ -364,7 +364,7 @@ For the purposes of any proceedings in the Summary Appeal Court, the Court may�
 
   - **(c)** may conduct its proceedings by teleconference or by any means of communication that allows individuals a reasonable opportunity to participate in the proceedings.
 
-- **(2)** Subsection (1)(c) is subject to the rules of procedure.
+- **(2)** Subsection (1)﻿(c) is subject to the rules of procedure.
 
 - **(3)** A sitting of the Summary Appeal Court may be adjourned from time to time and from place to place.
 
@@ -416,7 +416,7 @@ For the purposes of any proceedings in the Summary Appeal Court, the Court may�
 
     - **(v)** a person expressly permitted by the Summary Appeal Court to be present.
 
-- **(3)** However, the Summary Appeal Court may make an order specified in subsection (2)(c) that has the effect of excluding any accredited news media reporter from the proceedings only on the grounds specified in subsection (1)(a), but not on any of the grounds specified in subsection (1)(b).
+- **(3)** However, the Summary Appeal Court may make an order specified in subsection (2)﻿(c) that has the effect of excluding any accredited news media reporter from the proceedings only on the grounds specified in subsection (1)﻿(a), but not on any of the grounds specified in subsection (1)﻿(b).
 
 - **(4)** An order specified in subsection (2)—
 
@@ -482,4 +482,4 @@ Provision may be made by orders made by the Chief of Defence Force, or by regula
 
   - **(c)** provide the necessary forms and instructions relating to notices of appeal under this Part to any person who asks for them, to persons in charge of places where persons punished by a disciplinary officer may lawfully be detained, and to any other persons that the Registrar thinks fit.
 
-- **(2)** Every person in charge of a place referred to in subsection (1)(c) must cause the forms and instructions to be placed at the disposal of persons detained in that place who desire to lodge a notice of appeal under this Part.
+- **(2)** Every person in charge of a place referred to in subsection (1)﻿(c) must cause the forms and instructions to be placed at the disposal of persons detained in that place who desire to lodge a notice of appeal under this Part.

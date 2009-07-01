@@ -1,8 +1,8 @@
 # Section 13: Person may not be tried under this Act and under the civil law in respect of same act or omission
 
-- **(1)** Section 21(1)(a) and (c) are amended by omitting a court-martial and substituting in each case the Court Martial.
+- **(1)** Section 21(1)﻿(a) and (c) are amended by omitting a court-martial and substituting in each case the Court Martial.
 
-- **(2)** Section 21(1)(b) is amended by omitting an officer exercising summary powers and substituting a disciplinary officer.
+- **(2)** Section 21(1)﻿(b) is amended by omitting an officer exercising summary powers and substituting a disciplinary officer.
 
 - **(3)** Section 21 is amended by repealing subsections (3) and (4) and substituting the following subsections:
 

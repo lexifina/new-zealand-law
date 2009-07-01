@@ -6,7 +6,7 @@
 
   - **(1A)** However, if the period of absence is less than 24 hours, the Court Martial or the disciplinary officer may cancel the forfeiture under subsection (1), in whole or in part, as the Court Martial or disciplinary officer thinks just.
 
-- **(2)** Section 202(5)(a) is repealed and the following paragraph
+- **(2)** Section 202(5)﻿(a) is repealed and the following paragraph
 
   - **(a)** is less than 24 hours, it must be counted (except for the purposes of subsection (1A)) as 1 day; or
 

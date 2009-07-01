@@ -30,7 +30,7 @@ Section 70 is repealed and the following section substituted:
 
 - **(2)** A person who commits an offence under subsection (1) is liable to imprisonment for a term not exceeding 6 months.
 
-- **(3)** Despite subsection (2), if a person commits an offence against subsection (1)(e) to (i) in relation to the Court Martial, that Court may, by order of the Judge, sentence the person for the offence,—
+- **(3)** Despite subsection (2), if a person commits an offence against subsection (1)﻿(e) to (i) in relation to the Court Martial, that Court may, by order of the Judge, sentence the person for the offence,—
 
   - **(a)** in the case of a convicted member of the Armed Forces,—
 

@@ -1,6 +1,6 @@
 # Section 74: Regulations
 
-- **(1)** Section 205(1)(a) and (aa) are repealed and the following paragraphs substituted:
+- **(1)** Section 205(1)﻿(a) and (aa) are repealed and the following paragraphs substituted:
 
   - **(a)** providing, in cases where a person subject to this Act (whether a member of the Armed Forces or any other person subject to this Act who is paid by the Crown in right of New Zealand) is convicted of any offence by a civil court or the Court Martial or is found guilty of an offence by a disciplinary officer, for all or any of the following:
 
@@ -20,9 +20,9 @@
 
   .
 
-- **(2)** Section 205(1)(b) is amended by omitting court-martial or found guilty by an officer exercising summary powers and substituting the Court Martial or found guilty by a disciplinary officer.
+- **(2)** Section 205(1)﻿(b) is amended by omitting court-martial or found guilty by an officer exercising summary powers and substituting the Court Martial or found guilty by a disciplinary officer.
 
-- **(3)** Section 205(1)(c)(i) to (v) are repealed and the following subparagraphs substituted:
+- **(3)** Section 205(1)﻿(c)﻿(i) to (v) are repealed and the following subparagraphs substituted:
 
   - **(i)** counsel appointed to advise a person who is being questioned by the service authorities or is being held under close arrest:
 
@@ -32,7 +32,7 @@
 
   - **(iv)** persons engaged by or under the authority of the Chief of Defence Force to lecture on any matter of service law:
 
-  - **(v)** the person appointed as a member of the Discipline Committee under section 160(2)(i):
+  - **(v)** the person appointed as a member of the Discipline Committee under section 160(2)﻿(i):
 
   - **(vi)** counsel appointed to assist a court of inquiry under section 200B(3):
 

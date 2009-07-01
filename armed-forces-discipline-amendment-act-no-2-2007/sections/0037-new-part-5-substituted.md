@@ -80,7 +80,7 @@ Part 5 is repealed and the following Part substituted:
 
   - **(b)** the officer is personally interested in the charge; or
 
-  - **(c)** an order made under section 206(1)(ab) specifies that the offence alleged by the charge may not be tried summarily, or otherwise dealt with, under this Part by the officer.
+  - **(c)** an order made under section 206(1)﻿(ab) specifies that the offence alleged by the charge may not be tried summarily, or otherwise dealt with, under this Part by the officer.
 
 - **(3)** For the purposes of this section, **relevant time** means,—
 
@@ -286,7 +286,7 @@ When the accused is brought before a disciplinary officer under this Part, the d
 
   - **(b)** the accused pleads unintelligibly; or
 
-  - **(c)** the disciplinary officer is not satisfied of any of the matters referred to in subsection (1)(a) to (c).
+  - **(c)** the disciplinary officer is not satisfied of any of the matters referred to in subsection (1)﻿(a) to (c).
 
 ## 117A: Subordinate commander may punish accused or refer charge to commanding officer or detachment commander
 
@@ -360,7 +360,7 @@ When the accused is brought before a disciplinary officer under this Part, the d
 
   - **(c)** give the accused the opportunity to consult a lawyer in respect of the accused's election if it is reasonably practicable to do so.
 
-- **(2)** The period of adjournment under subsection (1)(b) must be at least 24 hours if the accused wishes it.
+- **(2)** The period of adjournment under subsection (1)﻿(b) must be at least 24 hours if the accused wishes it.
 
 ## 117E: Accused who pleads guilty must be punished in certain circumstances
 
@@ -444,7 +444,7 @@ When the accused is brought before a disciplinary officer under this Part, the d
 
   - **(b)** ask the accused if he or she has had adequate time and facilities to prepare a defence.
 
-- **(2)** If the disciplinary officer considers, after acting under subsection (1)(b), that the accused has not had adequate time or facilities (or both) to prepare a defence, the disciplinary officer must adjourn the proceedings to allow the accused—
+- **(2)** If the disciplinary officer considers, after acting under subsection (1)﻿(b), that the accused has not had adequate time or facilities (or both) to prepare a defence, the disciplinary officer must adjourn the proceedings to allow the accused—
 
   - **(a)** adequate time to prepare a defence; and
 
@@ -492,7 +492,7 @@ When the accused is brought before a disciplinary officer under this Part, the d
 
   - **(b)** has insufficient powers of punishment or is not empowered to act as a disciplinary officer in relation to the charge, he or she must refer the charge to the accused's commanding officer or detachment commander without recording, a finding.
 
-- **(3)** After a charge is referred to a commanding officer or detachment commander under subsection (2)(b), he or she—
+- **(3)** After a charge is referred to a commanding officer or detachment commander under subsection (2)﻿(b), he or she—
 
   - **(a)** becomes the disciplinary officer in relation to the charge; and
 
@@ -532,7 +532,7 @@ When the accused is brought before a disciplinary officer under this Part, the d
 
   - **(c)** give the accused the opportunity to consult a lawyer in respect of the accused's election if it is reasonably practicable to do so.
 
-- **(2)** The period of adjournment under subsection (1)(b) must be at least 24 hours if the accused wishes it.
+- **(2)** The period of adjournment under subsection (1)﻿(b) must be at least 24 hours if the accused wishes it.
 
 ## 117N: Disciplinary officer must remand accused for trial in Court Martial or try charge summarily
 
@@ -674,7 +674,7 @@ After the disciplinary officer has received all the evidence under subpart 2 and
 
   - **(b)** fails to comply with any other order referred to in section 117T(4); or
 
-  - **(c)** fails to comply with any agreement, or fails to take any measure or action, of a kind referred to in section 10(1)(b), (d), or (e) of the Sentencing Act 2002 that was brought to the attention of the disciplinary officer at the time the, disciplinary officer made the order under section 117T.
+  - **(c)** fails to comply with any agreement, or fails to take any measure or action, of a kind referred to in section 10(1)﻿(b), (d), or (e) of the Sentencing Act 2002 that was brought to the attention of the disciplinary officer at the time the, disciplinary officer made the order under section 117T.
 
 - **(2)** An offender's commanding officer may, at any time within the period specified in the order made under section 117T, order the offender to appear before the commanding officer or another disciplinary officer to be dealt with for the original offence.
 
@@ -858,13 +858,13 @@ If a disciplinary officer is required to refer a charge against an accused to an
 
 ## 117ZH: Reference back of charge by Director of Military Prosecutions
 
-- **(1)** If a charge is referred by a disciplinary officer to the Director of Military Prosecutions under section 117F(1)(a) or 117K(4), the Director of Military Prosecutions may, after giving due consideration to the circumstances of the case, refer the charge (together with all or any other charges referred under section 117ZF) back to the disciplinary officer with a direction that the officer must—
+- **(1)** If a charge is referred by a disciplinary officer to the Director of Military Prosecutions under section 117F(1)﻿(a) or 117K(4), the Director of Military Prosecutions may, after giving due consideration to the circumstances of the case, refer the charge (together with all or any other charges referred under section 117ZF) back to the disciplinary officer with a direction that the officer must—
 
   - **(a)** continue to act as a disciplinary officer in relation to the charge or charges; or
 
   - **(b)** dismiss the charge or charges.
 
-- **(2)** If, after a charge is referred by a disciplinary officer to the Director of Military Prosecutions under section 117F(1)(b) or 117N(1), the accused withdraws, in the prescribed manner, his or her election for trial by the Court Martial, the Director of Military Prosecutions may, after giving due consideration to the circumstances of the case, refer the charge (together with all or any other charges referred under section 117ZF) back to the disciplinary officer with a direction that the officer must—
+- **(2)** If, after a charge is referred by a disciplinary officer to the Director of Military Prosecutions under section 117F(1)﻿(b) or 117N(1), the accused withdraws, in the prescribed manner, his or her election for trial by the Court Martial, the Director of Military Prosecutions may, after giving due consideration to the circumstances of the case, refer the charge (together with all or any other charges referred under section 117ZF) back to the disciplinary officer with a direction that the officer must—
 
   - **(a)** continue to act as a disciplinary officer in relation to the charge or charges; or
 
@@ -876,7 +876,7 @@ If a disciplinary officer is required to refer a charge against an accused to an
 
   - **(b)** any other procedural directions that the Director of Military Prosecutions thinks fit.
 
-- **(4)** If a charge is referred by a disciplinary officer to the Director of Military Prosecutions under section 117F(1)(b) or 117N(1), the Director of Military Prosecutions may, after giving due consideration to the circumstances of the case, refer the charge (together with all or any other charges referred under section 117ZF) back to the disciplinary officer with a direction that the officer must dismiss the charge or charges.
+- **(4)** If a charge is referred by a disciplinary officer to the Director of Military Prosecutions under section 117F(1)﻿(b) or 117N(1), the Director of Military Prosecutions may, after giving due consideration to the circumstances of the case, refer the charge (together with all or any other charges referred under section 117ZF) back to the disciplinary officer with a direction that the officer must dismiss the charge or charges.
 
 - **(5)** On reference back of a charge under this section, the disciplinary officer must dispose of the charge in accordance with the directions.
 
@@ -942,7 +942,7 @@ If a disciplinary officer is required to refer a charge against an accused to an
 
   - **(b)** the Summary Appeal Court, oral evidence must be given on oath.
 
-- **(2)** For the purposes of subsection (1)(a), if the accused requires the oral evidence to be given on oath, all witnesses who are to give evidence orally in the proceedings (including the accused if he or she gives evidence orally) must be sworn.
+- **(2)** For the purposes of subsection (1)﻿(a), if the accused requires the oral evidence to be given on oath, all witnesses who are to give evidence orally in the proceedings (including the accused if he or she gives evidence orally) must be sworn.
 
 - **(3)** However, if the disciplinary officer or Summary Appeal Court considers that a child who is called as a witness does not understand the nature of an oath, the child's evidence may be received even though it is not given on oath so long as the officer or Court is of the opinion that the child—
 

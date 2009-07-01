@@ -1,6 +1,6 @@
 # Section 9: Certain civilians closely associated with Armed Forces subject to this Act
 
-- **(1)** Section 16(7)(d) is amended by omitting or dealt with summarily and substituting , or otherwise dealt with, under Part 5.
+- **(1)** Section 16(7)﻿(d) is amended by omitting or dealt with summarily and substituting , or otherwise dealt with, under Part 5.
 
 - **(2)** Section 16(7) is amended by repealing paragraphs (e) and (f) and substituting the following paragraphs:
 

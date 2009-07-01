@@ -134,7 +134,7 @@ The assembling authority must—
 
   - **(b)** by a summons signed by the president, if the witness is not subject to this Act.
 
-- **(2)** Every summons to a witness issued under subsection (1)(b) must—
+- **(2)** Every summons to a witness issued under subsection (1)﻿(b) must—
 
   - **(a)** be in the form prescribed by the Chief of Defence Force; and
 
@@ -234,7 +234,7 @@ The assembling authority must—
 
 ## 200O: Matters president must take into account in determining whether person affected by inquiry may be legally represented
 
-For the purposes of section 200N(2)(f), the president must take into account the following matters in determining whether a person who is affected or is likely to be affected by an inquiry should be legally represented at the inquiry:
+For the purposes of section 200N(2)﻿(f), the president must take into account the following matters in determining whether a person who is affected or is likely to be affected by an inquiry should be legally represented at the inquiry:
 
 - **(a)** the seriousness of any allegations made against, or any potential penalty that may be imposed on, that person:
 
@@ -250,7 +250,7 @@ For the purposes of section 200N(2)(f), the president must take into account the
 
 ## 200P: What happens if person affected by inquiry wishes to call witness
 
-- **(1)** If the person who is affected or is likely to be affected by an inquiry wishes to call a witness to give evidence under section 200N(2)(d), the president must take the necessary steps under the rules of procedure to secure the attendance of the witness, unless it is impracticable to do so.
+- **(1)** If the person who is affected or is likely to be affected by an inquiry wishes to call a witness to give evidence under section 200N(2)﻿(d), the president must take the necessary steps under the rules of procedure to secure the attendance of the witness, unless it is impracticable to do so.
 
 - **(2)** if it is impracticable to secure the attendance of a witness, the president must note that fact in the record of proceedings.
 

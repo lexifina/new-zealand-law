@@ -2,7 +2,7 @@
 
 - **(1)** The heading to section 206 is amended by omitting *Chief of*.
 
-- **(2)** Section 206(1)(a) is repealed and the following paragraphs are substituted:
+- **(2)** Section 206(1)﻿(a) is repealed and the following paragraphs are substituted:
 
   - **(a)** determining the nature and content of the punishments of stay of seniority, confinement to ship or barracks, extra work and drill, stoppage of leave, and extra duty:
 
@@ -22,7 +22,7 @@
 
   .
 
-- **(3)** Section 206(1)(b) is amended—
+- **(3)** Section 206(1)﻿(b) is amended—
 
   - **(a)** by omitting by court-martial and substituting by the Court Martial ; and
 
@@ -30,9 +30,9 @@
 
   - **(c)** by omitting in court-martial and substituting in the Court's.
 
-- **(4)** Section 206(1)(c) is amended by omitting officials of courts-martial and substituting officers of the Court Martial.
+- **(4)** Section 206(1)﻿(c) is amended by omitting officials of courts-martial and substituting officers of the Court Martial.
 
-- **(5)** Section 206(1)(e) is repealed and the following paragraphs are substituted:
+- **(5)** Section 206(1)﻿(e) is repealed and the following paragraphs are substituted:
 
   - **(e)** providing for legal aid to be granted at public expense in respect of—
 

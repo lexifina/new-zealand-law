@@ -6,7 +6,7 @@
 
 ### Crimes Act 1961 (1961 No 413)
 
-Section 108(4)(f): repeal and substitute:
+Section 108(4)﻿(f): repeal and substitute:
 
 - **(f)** a disciplinary officer, the Summary Appeal Court of New Zealand, or the Court Martial of New Zealand acting under the Armed Forces Discipline Act 1971.
 
@@ -38,7 +38,7 @@ Definition of *Head of Bench* in section 5: insert after paragraph (e):
 
 Definition of *special patient* in section 2(1): insert after paragraph (d):
 
-- **(da)** a person who is liable to be detained in a hospital under section 191(2)(a) of the Armed Forces Discipline Act 1971; or
+- **(da)** a person who is liable to be detained in a hospital under section 191(2)﻿(a) of the Armed Forces Discipline Act 1971; or
 
 .
 
@@ -50,17 +50,17 @@ Paragraph (a) of the definition of *service detainee* in section 4: repeal and s
 
 .
 
-Section 5(1)(b): repeal and substitute:
+Section 5(1)﻿(b): repeal and substitute:
 
 - **(b)** for all other purposes, a person found guilty (alone or with others) by a court or the Court Martial of the offence that affected the victim, or found guilty of that offence (alone or with others) by a disciplinary officer under the Armed Forces Discipline Act 1971, or who pleads guilty to that offence (alone or with others) before a court or the Court Martial or a disciplinary officer.
 
-Section 24(3)(a): repeal and substitute:
+Section 24(3)﻿(a): repeal and substitute:
 
 - **(a)** relate to criminal proceedings, proceedings of a disciplinary officer under the Armed Forces Discipline Act 1971, or proceedings of the Court Martial; and
 
 .
 
-Section 35(2)(d): repeal and substitute:
+Section 35(2)﻿(d): repeal and substitute:
 
 - **(d)** any documents or records (for example, a charge report) created in connection with, and retained after, the summary trial or disposal of a charge by a disciplinary officer under the Armed Forces Discipline Act 1971.
 

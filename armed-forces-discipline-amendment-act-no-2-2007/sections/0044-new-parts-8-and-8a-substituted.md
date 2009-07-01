@@ -62,13 +62,13 @@ Part 8 is repealed and the following Parts are substituted:
 
   - **(b)** be legally represented at the hearing.
 
-- **(3)** If the service prisoner or detainee requests a hearing under subsection (2)(a), the Director of Military Prosecutions—
+- **(3)** If the service prisoner or detainee requests a hearing under subsection (2)﻿(a), the Director of Military Prosecutions—
 
   - **(a)** must be given reasonable prior written notice of the date and time of the hearing; and
 
   - **(b)** may attend and be heard at the hearing (whether personally or through an agent).
 
-- **(4)** If the service prisoner or detainee does not request a hearing under subsection (2)(a), the Authority must conduct the reconsideration of the sentence by way of a hearing on the papers.
+- **(4)** If the service prisoner or detainee does not request a hearing under subsection (2)﻿(a), the Authority must conduct the reconsideration of the sentence by way of a hearing on the papers.
 
 ## 156: Authority may call for written reports and hear evidence
 
@@ -100,7 +100,7 @@ The Authority—
 
 ## 159: Chief Judge may delegate to Registrar of Court Martial duty to appoint Judge to Authority
 
-- **(1)** The Chief Judge may, either generally or particularly, delegate to the Registrar of the Court Martial the Chief Judge's duty under section 151(2)(a) to appoint a Judge to the Authority.
+- **(1)** The Chief Judge may, either generally or particularly, delegate to the Registrar of the Court Martial the Chief Judge's duty under section 151(2)﻿(a) to appoint a Judge to the Authority.
 
 - **(2)** A delegation—
 
@@ -146,7 +146,7 @@ The Authority—
 
 - **(3)** The Judge Advocate General must—
 
-  - **(a)** make an appointment under subsection (2)(i) by written notice to the person concerned; and
+  - **(a)** make an appointment under subsection (2)﻿(i) by written notice to the person concerned; and
 
   - **(b)** provide a copy of the notice to the Chief of Defence Force.
 
@@ -196,7 +196,7 @@ The Chief of Defence Force must publish any sentencing guidelines produced by th
 
 ## 164: Appointed member
 
-- **(1)** A person who is appointed under section 160(2)(i) to be a member of the Discipline Committee (an **appointed member**) holds office for a term of up to 5 years as stated in the notice of appointment.
+- **(1)** A person who is appointed under section 160(2)﻿(i) to be a member of the Discipline Committee (an **appointed member**) holds office for a term of up to 5 years as stated in the notice of appointment.
 
 - **(2)** An appointed member may be reappointed for 1 further term, but the total of the further term together with the initial term must not exceed 7 years.
 
@@ -214,7 +214,7 @@ The Chief of Defence Force must publish any sentencing guidelines produced by th
 
 - **(1)** A person who is a member of the Discipline Committee because of his or her office is not entitled to receive any fees, allowances, or expenses for services as a member in addition to his or her remuneration in respect of that office.
 
-- **(2)** An appointed member is entitled to receive the fees, allowances, and expenses for services as a member that are fixed or determined by or in accordance with regulations made under section 205(1)(c).
+- **(2)** An appointed member is entitled to receive the fees, allowances, and expenses for services as a member that are fixed or determined by or in accordance with regulations made under section 205(1)﻿(c).
 
 ## 166: Procedure of Discipline Committee generally
 

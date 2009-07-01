@@ -6,4 +6,4 @@
 
   - **(1A)** Subsection (1) is subject to the provisions of this Part.
 
-- **(2)** Section 177(3)(a) is amended by omitting a court-martial and substituting the Court Martial.
+- **(2)** Section 177(3)﻿(a) is amended by omitting a court-martial and substituting the Court Martial.
