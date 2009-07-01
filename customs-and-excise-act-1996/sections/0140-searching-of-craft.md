@@ -20,4 +20,4 @@
 
 ## History
 
-- Subsection (1)(d) was amended, as from 1 October 1996, by section 4 Customs and Excise Amendment Act 1996 (1996 No 80) by inserting that is within New Zealand and. *See* clause 2 Customs and Excise Amendment Act Commencement Order 1996 (SR 1996/230).
+- Subsection (1)(d) was amended, as from 1 October 1996, by section 4 Customs and Excise Amendment Act 1996 (1996 No 80).

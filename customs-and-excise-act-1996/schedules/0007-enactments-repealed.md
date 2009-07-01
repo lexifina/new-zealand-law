@@ -1,154 +1,147 @@
 # Schedule 7: Enactments repealed
 
-*Made under Section 290(1)*
+*Made under s 290(1)*
 
-1966, No 19—The Customs Act 1966.
-(RS Vol 2, p 57.)
+### Age of Majority Act 1970 (1970 No 137)
 
-1966, No 96—The Customs Acts Amendment Act 1966.
-(RS Vol 2, p 246.)
-
-1967, No 137—The Customs Amendment Act 1967.
-(RS Vol 2, p 217.)
-
-1968, No 31—The Customs Amendment Act 1968.
-(RS Vol 2, p 219.)
-
-1970, No 28—The Customs Acts Amendment Act 1970.
-(RS Vol 2, p 249.)
-
-1970, No 137—The Age of Majority Act 1970:
-So much of Schedule 1 as relates to the Customs Act 1966.
-(RS Vol 21, p 1.)
-
-1971, No 42—The Customs Amendment Act 1971.
-(RS Vol 2, p 221.)
-
-1972, No 7—The Customs Amendment Act 1972.
-(RS Vol 2, p 225.)
-
-1973, No 110—The Customs Amendment Act 1973.
-(RS Vol 2, p 225.)
-
-1974, No 4—The Customs Acts Amendment Act 1974.
-(RS Vol 2, p 249.)
-
-1974, No 142—The Customs Acts Amendment Act (No 2) 1974.
-(RS Vol 2, p 251.)
-
-1975, No 3—The Customs Acts Amendment Act 1975.
-(RS Vol 2, p 252.)
-
-1976, No 5—The Customs Acts Amendment Act 1976.
-(RS Vol 2, p 255.)
-
-1976, No 15—The Customs Amendment Act 1976.
-(RS Vol 2, p 232.)
-
-1977, No 85—The Customs Acts Amendment Act (No 2) 1977.
-(RS Vol 2, p 266.)
-
-1978, No 2—The Customs Acts Amendment Act 1978.
-(RS Vol 2, p 268.)
-
-1978, No 78—The Customs Acts Amendment Act (No 2) 1978.
-(RS Vol 2, p 269.)
-
-1979, No 137—The Customs Acts Amendment Act (No 2) 1979.
-
-1980, No 5—The Customs Acts Amendment Act 1980.
-
-1980, No 33—The Customs Acts Amendment Act (No 2) 1980.
-
-1981, No 2—The Customs Acts Amendment Act 1981.
-
-1981, No 6—The Customs Acts Amendment Act (No 2) 1981.
-
-1981, No 20—The Customs Amendment Act 1981.
-
-1982, No 9—The Customs Acts Amendment Act 1982.
-
-1982, No 112—The Customs Acts Amendment Act (No 2) 1982.
-
-1982, No 126—The Customs Amendment Act 1982.
-
-1983, No 5—The Customs Acts Amendment Act 1983.
-
-1983, No 41—The Customs Acts Amendment Act (No 2) 1983.
-
-1984, No 6—The Customs Acts Amendment Act 1984.
-
-1985, No 131—The Customs Amendment Act 1985.
-
-1985, No 145—The Customs Acts Amendment Act 1985.
-
-1986, No 43—The Goods and Services Tax Amendment Act 1986:
-Section 10.
-(RS Vol 19, p 485.)
-
-1986, No 44—The Customs Amendment Act 1986.
-
-1986, No 114—The Constitution Act 1986:
 So much of Schedule 1 as relates to the Customs Act 1966.
 
-1987, No 8—The Official Information Amendment Act 1987:
-So much of Schedule 3 as relates to the Customs Act 1966.
-(RS Vol 21, p 634.)
+### Constitution Act 1986 (1986 No 114)
 
-1987, No 63—The Customs Amendment Act 1987.
-
-1987, No 75—The Customs Amendment Act (No 2) 1987.
-
-1987, No 117—The State-Owned Enterprises Amendment Act 1987:
 So much of Schedule 1 as relates to the Customs Act 1966.
 
-1987, No 128—The Customs Amendment Act (No 4) 1987.
+### Customs Act 1966 (1966 No 19)
 
-1988, No 7—The Goods and Services Tax Amendment Act 1988:
-Section 9.
+### Customs Acts Amendment Act 1966 (1966 No 96)
 
-1988, No 17—The Customs Amendment Act 1988.
+### Customs Amendment Act 1967 (1967 No 137)
 
-1988, No 20—The State Sector Act 1988:
-So much of Schedule 5 as relates to the Customs Act 1966.
+### Customs Amendment Act 1968 (1968 No 31)
 
-1988, No 127—The Customs Amendment Act (No 2) 1988.
+### Customs Acts Amendment Act 1970 (1970 No 28)
 
-1988, No 155—The Tariff Act 1988:
-So much of Schedule 2 as relates to the Customs Act 1966.
+### Customs Amendment Act 1971 (1971 No 42)
 
-1988, No 158—The Dumping and Countervailing Duties Act 1988:
+### Customs Amendment Act 1972 (1972 No 7)
+
+### Customs Amendment Act 1973 (1973 No 110 )
+
+### Customs Acts Amendment Act 1974 (1974 No 4)
+
+### Customs Acts Amendment Act (No 2) 1974 (1974 No 142)
+
+### Customs Acts Amendment Act 1975 (1975 No 3)
+
+### Customs Acts Amendment Act 1976 (1976 No 5)
+
+### Customs Amendment Act 1976 (1976 No 15)
+
+### Customs Acts Amendment Act (No 2) 1977 (1977 No 85)
+
+### Customs Acts Amendment Act 1978 (1978 No 2)
+
+### Customs Acts Amendment Act (No 2) 1978 (1978 No 78)
+
+### Customs Acts Amendment Act (No 2) 1979 (1979 No 137)
+
+### Customs Acts Amendment Act 1980 (1980 No 5)
+
+### Customs Acts Amendment Act (No 2) 1980 (1980 No 33)
+
+### Customs Acts Amendment Act 1981 (1981 No 2)
+
+### Customs Acts Amendment Act (No 2) 1981 (1981 No 6)
+
+### Customs Amendment Act 1981 (1981 No 20)
+
+### Customs Acts Amendment Act 1982 (1982 No 9)
+
+### Customs Acts Amendment Act (No 2) 1982 (1982 No 112)
+
+### Customs Amendment Act 1982 (1982 No 126)
+
+### Customs Acts Amendment Act 1983 (1983 No 5)
+
+### Customs Acts Amendment Act (No 2) 1983 (1983 No 41)
+
+### Customs Acts Amendment Act 1984 (1984 No 6)
+
+### Customs Amendment Act 1985 (1985 No 131)
+
+### Customs Acts Amendment Act 1985 (1985 No 145)
+
+### Customs Amendment Act 1986 (1986 No 44)
+
+### Customs Amendment Act 1987 (1987 No 63).
+
+### Customs Amendment Act (No 2) 1987 (1987 No 75).
+
+### Customs Amendment Act (No 4) 1987 (1987 No 128)
+
+### Customs Amendment Act 1988 (1988 No 17)
+
+### Customs Amendment Act (No 2) 1988 (1988 No 127)
+
+### Customs Amendment Act (No 3) 1988 (1988 No 182)
+
+### Customs Amendment Act 1989 (1989 No 47)
+
+### Customs Amendment Act 1990 (1990 No 89)
+
+### Customs Amendment Act (No 2) 1990 (1990 No 117)
+
+### Customs Amendment Act 1991 (1991 No 73)
+
+### Customs Amendment Act (No 2) 1991 (1991 No 84)
+
+### Customs Amendment Act (No 3) 1991 (1991 No 130)
+
+### Customs Amendment Act 1992 (1992 No 30)
+
+### Customs Amendment Act 1994 (1994 No 129)
+
+### Customs Amendment Act (No 2) 1994 (1994 No 136)
+
+### Customs Amendment Act 1995 (1995 No 7)
+
+### Dumping and Countervailing Duties Act 1988 (1988 No 158)
+
 Section 20.
 
-1988, No 182—The Customs Amendment Act (No 3) 1988.
+### Finance Act 1989 (1989 No 13)
 
-1989, No 8—The Goods and Services Tax Amendment Act 1989:
-Section 4.
-
-1989, No 13—The Finance Act 1989:
 Section 17.
 
-1989, No 44—The Public Finance Act 1989:
+### Goods and Services Tax Amendment Act 1986 (1986 No 43)
+
+Section 10.
+
+### Goods and Services Tax Amendment Act 1988 (1988 No 7)
+
+Section 9
+
+### Goods and Services Tax Amendment Act 1989 (1989 No 8)
+
+Section 4.
+
+### Official Information Amendment Act 1987 (1987 No 8)
+
+So much of Schedule 3 as relates to the Customs Act 1966.
+
+### Public Finance Act 1989 (1989 No 44)
+
 So much of Schedule 1 as relates to the Customs Act 1966.
 
-1989, No 47—The Customs Amendment Act 1989.
+### State-Owned Enterprises Amendment Act 1987 (1987 No 117)
 
-1989, No 48—The Tariff Amendment Act 1989.
+So much of Schedule 1 as relates to the Customs Act 1966.
 
-1990, No 89—The Customs Amendment Act 1990.
+### State Sector Act 1988 (1988 No 20)
 
-1990, No 117—The Customs Amendment Act (No 2) 1990.
+So much of Schedule 5 as relates to the Customs Act 1966.
 
-1991, No 73—The Customs Amendment Act 1991.
+### Tariff Act 1988 (1988 No 155)
 
-1991, No 84—The Customs Amendment Act (No 2) 1991.
+So much of Schedule 2 as relates to the Customs Act 1966.
 
-1991, No 130—The Customs Amendment Act (No 3) 1991.
-
-1992, No 30—The Customs Amendment Act 1992.
-
-1994, No 129—The Customs Amendment Act 1994.
-
-1994, No 136—The Customs Amendment Act (No 2) 1994.
-
-1995, No 7—The Customs Amendment Act 1995.
+### Tariff Amendment Act 1989 (1989 No 48)

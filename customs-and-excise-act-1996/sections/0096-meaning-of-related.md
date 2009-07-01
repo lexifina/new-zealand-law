@@ -28,5 +28,5 @@ For the purposes of section 97 of this Act, one person is related to another per
 
 ## History
 
-- Paragraph (a) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by inserting civil union, de facto relationship, after the word marriage, where it first appears.
+- Paragraph (a) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).
 - Paragraph (a)(ii) was substituted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).

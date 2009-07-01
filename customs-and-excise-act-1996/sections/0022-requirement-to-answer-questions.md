@@ -24,8 +24,8 @@
 
 ## History
 
-- Subsection (1) was amended, as from 2 July 2004, by section 11(1) Customs and Excise Amendment Act 2004 (2004 No 55) by substituting Subsection (2) for This section.
-- Subsection (1)(c) was amended, as from 1 October 1996, by section 3(1) Customs and Excise Amendment Act 1996 (1996 No 80) by inserting that is within New Zealand and. *See* clause 2 Customs and Excise Amendment Act Commencement Order 1996 (SR 1996/230).
-- Subsection (1)(d) was amended, as from 1 October 1996, by section 3(2) Customs and Excise Amendment Act 1996 (1996 No 80) by inserting that is within New Zealand and. *See* clause 2 Customs and Excise Amendment Act Commencement Order 1996 (SR 1996/230).
-- Subsection (2) was amended, as from 2 July 2004, by section 11(2) Customs and Excise Amendment Act 2004 (2004 No 55) by substituting subsection for section.
+- Subsection (1) was amended, as from 2 July 2004, by section 11(1) Customs and Excise Amendment Act 2004 (2004 No 55).
+- Subsection (1)(c) was amended, as from 1 October 1996, by section 3(1) Customs and Excise Amendment Act 1996 (1996 No 80).
+- Subsection (1)(d) was amended, as from 1 October 1996, by section 3(2) Customs and Excise Amendment Act 1996 (1996 No 80).
+- Subsection (2) was amended, as from 2 July 2004, by section 11(2) Customs and Excise Amendment Act 2004 (2004 No 55).
 - Subsection (3) was inserted, as from 2 July 2004, by section 11(3) Customs and Excise Amendment Act 2004 (2004 No 55).

@@ -53,4 +53,4 @@
 ## History
 
 - Subsection (1)(a) was substituted, as from 6 March 2007, by section 17 Customs and Excise Amendment Act 2007 (2007 No 9).
-- Subsection (1)(e) was amended, as from 2 July 2004, by section 37 Customs and Excise Amendment Act 2004 (2004 No 55) by inserting or being any other person (other than a Customs officer or authorised person), after any craft,.
+- Subsection (1)(e) was amended, as from 2 July 2004, by section 37 Customs and Excise Amendment Act 2004 (2004 No 55).

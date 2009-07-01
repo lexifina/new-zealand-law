@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 2 July 2004, by section 34(3) Customs and Excise Amendment Act 2004 (2004 No 55) by substituting x-ray or imaging equipment, or some other for or a.
+- Subsection (1) was amended, as from 2 July 2004, by section 34(3) Customs and Excise Amendment Act 2004 (2004 No 55).

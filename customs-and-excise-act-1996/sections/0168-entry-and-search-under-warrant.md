@@ -60,4 +60,4 @@
 - Subsection (3) was substituted, as from 8 January 2003, by section 15 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Subsections 3A to 3D were inserted, as from 8 January 2003, by section 15 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Subsection (4) was substituted, as from 8 January 2003, by section 15 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Subsections (5) to (7) were amended, as from 30 June 1998, by section 7 District Courts Amendment Act 1998 (1998 No 76) by inserting or Community Magistrate.
+- Subsections (5) to (7) were amended, as from 30 June 1998, by section 7 District Courts Amendment Act 1998 (1998 No 76).

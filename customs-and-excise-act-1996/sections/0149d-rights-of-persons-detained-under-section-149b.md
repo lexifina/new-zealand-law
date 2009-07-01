@@ -8,15 +8,15 @@
 
   - **(a)** in the case of a person detained under section 149B(1),—
 
-    - **(i)** if it appears to the reviewer that there is reasonable cause to suspect that the person has hidden on or about his or her person any thing described in section 149B(1)(a), (b), or (c), direct that the person be searched; or
+    - **(i)** if it appears to the reviewer that there is reasonable cause to suspect that the person has hidden on or about his or her person any thing described in section 149B(l)(a), (b), or (c), direct that the person be searched; or
 
-    - **(ii)** if it does not appear to the reviewer that there is reasonable cause to suspect that the person has hidden on or about his or her person any thing described in section 149B(1)(a), (b), or (c), direct that the person be released; or
+    - **(ii)** if it does not appear to the reviewer that there is reasonable cause to suspect that the person has hidden on or about his or her person any thing described in section 149B(l)(a), (b), or (c), direct that the person be released; or
 
   - **(b)** in the case of a person detained under section 149B(2) or (3),—
 
-    - **(i)** if it appears to the reviewer that there is reasonable cause to believe that the person has hidden on or about his or her person any thing described in section 149B(1)(a), (b), or (c), direct that the person be searched; or
+    - **(i)** if it appears to the reviewer that there is reasonable cause to believe that the person has hidden on or about his or her person any thing described in section 149B(l)(a), (b), or (c), direct that the person be searched; or
 
-    - **(ii)** if it does not appear to the reviewer that there is reasonable cause to believe that the person has hidden on or about his or her person any thing described in section 149B(1)(a), (b), or (c), direct that the person be released.
+    - **(ii)** if it does not appear to the reviewer that there is reasonable cause to believe that the person has hidden on or about his or her person any thing described in section 149B(l)(a), (b), or (c), direct that the person be released.
 
 ## History
 

@@ -73,7 +73,7 @@
 ## History
 
 - Subsection (1)(d) was substituted, as from 9 October 2002, by section 47(2) Customs and Excise Amendment Act 2004 (2004 No 55).
-- Subsection (1)(d) was amended, as from 6 March 2007, by section 21(1) Customs and Excise Amendment Act 2007 (2007 No 9) by adding or section 149C(1A)(b).
+- Subsection (1)(d) was amended, as from 6 March 2007, by section 21(1) Customs and Excise Amendment Act 2007 (2007 No 9).
 - Subsection (1)(da) was inserted, as from 9 October 2002, by section 47(3) Customs and Excise Amendment Act 2004 (2004 No 55).
 - Subsection (1)(da) was amended, as from 6 March 2007, by section 21(2) Customs and Excise Amendment Act 2007 (2007 No 9) by adding or section 149C(1)(b).
 - Subsection (1)(l) was amended, as from 9 October 2002, by section 22(1) Customs and Excise Amendment Act (No 2) 2002 (2002 No 31) by substituting section 2(1) for section 2.

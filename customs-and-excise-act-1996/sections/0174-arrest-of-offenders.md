@@ -18,5 +18,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 8 January 2003, by section 16 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31) by inserting or section 188A after the expression 176.
+- Subsection (1) was amended, as from 8 January 2003, by section 16 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Subsection (2) was substituted, as from 18 June 2002, by section 8(2) Crimes Amendment Act 2002 (2002 No 20)

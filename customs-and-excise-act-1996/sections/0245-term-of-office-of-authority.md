@@ -10,4 +10,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 January 2002, by section 70(1) Human Rights Amendment Act 2001 (2001 No 96), by substituting inability to perform the functions of the office for disability.
+- Subsection (2) was amended, as from 1 January 2002, by section 70(1) Human Rights Amendment Act 2001 (2001 No 96).

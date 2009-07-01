@@ -32,6 +32,6 @@
 
 ## History
 
-- Subsection (1)(a) was amended, as from 2 July 2004, by section 24(1) Customs and Excise Amendment Act 2004 (2004 No 55) by substituting are for is in the first place where it occurs.
-- Subsection (2)(a) was amended, as from 2 July 2004, by section 24(2) Customs and Excise Amendment Act 2004 (2004 No 55) by substituting are for is.
+- Subsection (1)(a) was amended, as from 2 July 2004, by section 24(1) Customs and Excise Amendment Act 2004 (2004 No 55).
+- Subsection (2)(a) was amended, as from 2 July 2004, by section 24(2) Customs and Excise Amendment Act 2004 (2004 No 55).
 - Subsections (3) and (4) were inserted, as from 2 July 2004, by section 24(3) Customs and Excise Amendment Act 2004 (2004 No 55).

@@ -22,6 +22,6 @@
 
 ## History
 
-- Subsection (3) was amended, as from 3 June 1998, by section 6 Customs and Excise Amendment (No 2) 1998 (1998 No 38) by substituting may for shall.
+- Subsection (3) was amended, as from 3 June 1998, by section 6 Customs and Excise Amendment (No 2) 1998 (1998 No 38).
 - Subsection (3) was substituted, as from 27 September 2001, by section 8 Customs and Excise Amendment Act 2001 (2001 No 61)
-- Subsection (5) was amended, as from 7 September 2000, by section 8(1) Ministry of Economic Development Act 2000 (2000 No 28) by substituting chief executive of the Ministry of Economic Development for Secretary of Commerce.
+- Subsection (5) was amended, as from 7 September 2000, by section 8(1) Ministry of Economic Development Act 2000 (2000 No 28).

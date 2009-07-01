@@ -32,4 +32,4 @@
 
 ## History
 
-- Subsection (7) was amended, as from 7 September 2000, by section 8(1) Ministry of Economic Development Act 2000 (2000 No 28) by substituting chief executive of the Ministry of Economic Development for Secretary of Commerce.
+- Subsection (7) was amended, as from 7 September 2000, by section 8(1) Ministry of Economic Development Act 2000 (2000 No 28).

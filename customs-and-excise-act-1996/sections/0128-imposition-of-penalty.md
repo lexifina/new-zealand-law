@@ -81,7 +81,7 @@
 ## History
 
 - Subsection (1AA) was inserted, as from 9 October 2002, by section 9 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Subsection (7)(f) was amended, as from 3 June 1998, by section 7(1) Customs and Excise Amendment (No 2) 1998 (1998 No 38) by omitting and date, and the invoice amount.
+- Subsection (7)(f) was amended, as from 3 June 1998, by section 7(1) Customs and Excise Amendment (No 2) 1998 (1998 No 38).
 - Subsection (7)(j) was substituted, as from 3 June 1998, by section 7(2) Customs and Excise Amendment (No 2) 1998 (1998 No 38).
 - Subsection (7)(o) was substituted, as from 3 June 1998, by section 7(3) Customs and Excise Amendment (No 2) 1998 (1998 No 38).
 - Subsection (7)(p) was inserted, as from 3 June 1998, by section 7(3) Customs and Excise Amendment (No 2) 1998 (1998 No 38).

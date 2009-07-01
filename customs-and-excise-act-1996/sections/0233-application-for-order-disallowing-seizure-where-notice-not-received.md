@@ -22,4 +22,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 9 October 2002, by section 23 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31) by inserting or section 234A after the expression 232.
+- Subsection (1) was amended, as from 9 October 2002, by section 23 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).

@@ -24,4 +24,4 @@
 
 ## History
 
-- Subsection (5) was amended, as from 9 October 2002, by section 25 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31) by substituting any of the Minister's powers under this section, except this power of delegation for the power to waive forfeiture exercisable under this section.
+- Subsection (5) was amended, as from 9 October 2002, by section 25 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).

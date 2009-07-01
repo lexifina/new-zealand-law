@@ -1,6 +1,6 @@
 # Schedule 2: Valuation of goods for the purposes of the Tariff
 
-*Made under Sections 60, 61*
+*Made under s 60, 61*
 
 ## 1: Interpretation
 
@@ -18,9 +18,9 @@
 
   - **(b)** For the purposes of—
 
-    - **(i)** Clause 6, were exported from any country; and
+    - **(i)** clause 6, were exported from any country; and
 
-    - **(ii)** Clause 7, were produced in and exported from the country in and from which the goods being valued were produced and exported:
+    - **(ii)** clause 7, were produced in and exported from the country in and from which the goods being valued were produced and exported:
 
   **Identical goods** means imported goods that—
 
@@ -124,7 +124,7 @@
 
 - **(3)** In any case where the Chief Executive is of the opinion that the relationship between the buyer and seller of any goods influenced the price paid or payable for the goods, the Chief Executive shall inform the importer, in writing if so requested, of the grounds on which the Chief Executive formed that opinion, and shall give the importer a reasonable opportunity to satisfy the Chief Executive that the relationship did not influence the price.
 
-- **(4)** Where subclause (2) of this clause applies, the importer shall, without limiting the generality of subclause (2), provide the following information:
+- **(4)** Where subclause (2) of this clause applies, the importer shall, without limiting the generality of subclause (2) , provide the following information:
 
   - **(a)** The nature of the goods being valued:
 
@@ -254,7 +254,7 @@
 
 ## 4: Transaction value of identical goods as Customs value
 
-- **(1)** Subject to subclauses (2) to (4) of this clause, where the Customs value of imported goods cannot, in the opinion of the Chief Executive, be determined under clause 2 of this Schedule, the Customs value of the goods shall be the transaction value of identical goods in respect of a sale of those goods for export to New Zealand if that transaction value is the Customs value of the identical goods and the identical goods were exported at the same or substantially the same time as the goods being valued and were sold under the following conditions:
+- **(1)** Subject to subclauses (2) to (4)\ of this clause, where the Customs value of imported goods cannot, in the opinion of the Chief Executive, be determined under clause 2 of this Schedule, the Customs value of the goods shall be the transaction value of identical goods in respect of a sale of those goods for export to New Zealand if that transaction value is the Customs value of the identical goods and the identical goods were exported at the same or substantially the same time as the goods being valued and were sold under the following conditions:
 
   - **(a)** To a buyer at the same or substantially the same trade level as the buyer of the goods being valued; and
 

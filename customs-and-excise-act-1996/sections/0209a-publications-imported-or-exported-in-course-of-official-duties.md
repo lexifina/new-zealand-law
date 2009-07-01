@@ -8,7 +8,7 @@
 
 - **(2)** In this section,—
 
-  **New Zealand official** means a person referred to in any of paragraphs (a) to (l) of section 131(4) of the Films, Videos, and Publications Classification Act 1993
+  **New Zealand official** means a person referred to in any of paragraphs (a) to (l) of section 131(4)of the Films, Videos, and Publications Classification Act 1993
 
   **overseas official** means a person in a country other than New Zealand who holds an office in that country that corresponds to an office referred to in section 131(4) of the Films, Videos, and Publications Classification Act 1993, and who is exercising or performing the duties, functions, or powers of that office
 
@@ -17,5 +17,5 @@
 ## History
 
 - Section 209A was inserted, as from 9 October 2002, by section 20 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- The heading to section 209A was amended, as from 22 February 2005, by section 43(1) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by inserting or exported after the word imported.
+- The heading to section 209A was amended, as from 22 February 2005, by section 43(1) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Subsection (1) was substituted, as from 22 February 2005, by section 43(2) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

@@ -26,4 +26,4 @@
 - Section 80(1A): inserted, on 1 August 2008, by section 49(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 80(2): amended, on 1 August 2008, by section 49(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 80(3): amended, on 1 August 2008, by section 49(5) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsections (1) and (3) were amended, as from 1 January 2006, by section 5 Customs and Excise (Motor Spirits) Amendment Act 2005 (2005 No 1) by substituting or section 79A(1) for of this Act.
+- Subsections (1) and (3) were amended, as from 1 January 2006, by section 5 Customs and Excise (Motor Spirits) Amendment Act 2005 (2005 No 1).

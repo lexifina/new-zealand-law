@@ -28,5 +28,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 30 June 1998, by section 7 District Courts Amendment Act 1998 (1998 No 76), by inserting or Community Magistrate.
+- Subsection (1) was amended, as from 30 June 1998, by section 7 District Courts Amendment Act 1998 (1998 No 76).
 - Subsection (1) was substituted, as from 8 January 2003, by section 14 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).

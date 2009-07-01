@@ -20,7 +20,7 @@
 
 ## History
 
-- The heading to section 148 was amended, as from 2 July 2004, by section 29 Customs and Excise Amendment Act 2004 (2004 No 55) by inserting questioned about goods or debt.
+- The heading to section 148 was amended, as from 2 July 2004, by section 29 Customs and Excise Amendment Act 2004 (2004 No 55).
 - Subsection (2) was substituted, as from 3 July 1998, by section 2 Customs and Excise Amendment Act (No 3) 1998 (1998 No 83).
 - Subsection (2)(b)(v) was inserted, as from 22 November 2004, by section 85 Human Assisted Reproductive Technology Act 2004 (2004 No 92).
 - Subsection (2) was substituted, as from 6 March 2007, by section 28 Customs and Excise Amendment Act 2007 (2007 No 9).

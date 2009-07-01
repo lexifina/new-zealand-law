@@ -58,14 +58,14 @@
 
 ## History
 
-- Subsection (1)(a) was amended, as from 22 February 2005, by section 42(1) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by substituting by or under section 54 for under section 54 of this Act.
-- Subsection (1)(b) was amended, as from 22 February 2005, by section 42(2) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by substituting or under section 56 for an Order in Council made under section 56(2) of this Act.
-- Subsection (1)(c) was amended, as from 22 February 2005, by section 42(4) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by inserting (other than objectionable publications) after the word goods.
+- Subsection (1)(a) was amended, as from 22 February 2005, by section 42(1) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Subsection (1)(b) was amended, as from 22 February 2005, by section 42(2) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Subsection (1)(c) was amended, as from 22 February 2005, by section 42(4) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Subsection (1)(ca) was inserted, as from 6 March 2007, by section 20(1) Customs and Excise Amendment Act 2007 (2007 No 9).
-- Subsection (1)(d) and (e) was amended, as from 22 February 2005, by section 42(1) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by substituting by or under section 54 for under section 54 of this Act.
-- Subsection (1)(e) was amended, as from 22 February 2005, by section 42(4) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by inserting (other than objectionable publications) after goods.
+- Subsection (1)(d) and (e) was amended, as from 22 February 2005, by section 42(1) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Subsection (1)(e) was amended, as from 22 February 2005, by section 42(4) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 209(1A): substituted, on 17 September 2008, by section 12 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
 - Subsections (1A) and (1B) were inserted, as from 22 February 2005, by section 42(3) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Subsection (3) was amended, as from 6 March 2007, by section 20(2) Customs and Excise Amendment Act 2007 (2007 No 9) by inserting (ca) after (b).
+- Subsection (3) was amended, as from 6 March 2007, by section 20(2) Customs and Excise Amendment Act 2007 (2007 No 9).
 - Subsection (4A) was inserted, as from 6 March 2007, by section 20(3) Customs and Excise Amendment Act 2007 (2007 No 9).
 - Subsections (5) and (6) were inserted, as from 22 February 2005, by section 42(5) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

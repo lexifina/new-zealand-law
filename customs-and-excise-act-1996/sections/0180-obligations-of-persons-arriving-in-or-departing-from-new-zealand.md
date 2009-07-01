@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 6 March 2007, by section 31 Customs and Excise Amendment Act 2007 (2007 No 9) by substituting sections 27 to 32C (other than section 32A) for sections 27 to 32 of this Act.
+- Subsection (1) was amended, as from 6 March 2007, by section 31 Customs and Excise Amendment Act 2007 (2007 No 9).

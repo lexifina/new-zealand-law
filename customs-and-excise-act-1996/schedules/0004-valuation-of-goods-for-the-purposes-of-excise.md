@@ -1,6 +1,6 @@
 # Schedule 4: Valuation of goods for the purposes of excise
 
-*Made under Section 73(3)*
+*Made under s 73(3)*
 
 ## 1: Value of goods for excise duty
 

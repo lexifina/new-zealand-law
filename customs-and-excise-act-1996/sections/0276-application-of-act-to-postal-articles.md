@@ -16,4 +16,4 @@
 
 ## History
 
-- Subsection (2) was substituted, as from 1 April 1998, by section 62(1) Postal Services Act 1998 (1998 No 2). *See* clause 2 Postal Services Act Commencement Order 1998 (SR 1998/49).
+- Subsection (2) was substituted, as from 1 April 1998, by section 62(1) Postal Services Act 1998 (1998 No 2).

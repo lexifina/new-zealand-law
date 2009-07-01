@@ -20,4 +20,4 @@
 
 ## History
 
-- Subsections (1), (4), and (8) were amended, as from 30 June 1998, by section 7 District Courts Amendment Act 1998 (1998 No 76), by inserting or Community Magistrate.
+- Subsections (1), (4), and (8) were amended, as from 30 June 1998, by section 7 District Courts Amendment Act 1998 (1998 No 76).

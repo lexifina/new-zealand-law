@@ -8,4 +8,4 @@ It is a defence to any prosecution for an offence against sections 191 to 194A i
 
 ## History
 
-- Section 195 was amended, as from 6 March 2007, by section 33 Customs and Excise Amendment Act 2007 (2007 No 9) by substituting sections 191 to 194A for sections 191 to 194 of this Act.
+- Section 195 was amended, as from 6 March 2007, by section 33 Customs and Excise Amendment Act 2007 (2007 No 9).

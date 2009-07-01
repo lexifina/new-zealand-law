@@ -377,7 +377,7 @@
 
 ### Part 13: Offences and penalties
 
-> This heading was amended, as from 6 March 2007, by section 32 Customs and Excise Amendment Act 2007 (2007 No 9) by adding and persons.
+> This heading was amended, as from 6 March 2007, by section 32 Customs and Excise Amendment Act 2007 (2007 No 9).
 
 
 *Offences in relation to Customs*

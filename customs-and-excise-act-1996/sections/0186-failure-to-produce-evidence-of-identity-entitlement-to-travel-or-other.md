@@ -6,5 +6,5 @@
 
 ## History
 
-- The heading to section 186 was amended, as from 2 July 2004, by section 36(1) Customs and Excise Amendment Act 2004 (2004 No 55) by substituting , entitlement to travel, or other matters for and entitlement to travel.
-- Subsection (1) was amended, as from 2 July 2004, by section 36(2) Customs and Excise Amendment Act 2004 (2004 No 55) by substituting or section 147A for of this Act.
+- The heading to section 186 was amended, as from 2 July 2004, by section 36(1) Customs and Excise Amendment Act 2004 (2004 No 55).
+- Subsection (1) was amended, as from 2 July 2004, by section 36(2) Customs and Excise Amendment Act 2004 (2004 No 55).

@@ -23,4 +23,4 @@
 ## History
 
 - Section 161 was substituted, as from 9 October 2002, by section 13 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Subsection (2) was amended, as from 1 August 2007, by section 216 Evidence Act 2006 (2006 No 69) by substituting , despite section 75 of the Evidence Act 2006, for , despite section 47B or 47C of the Evidence Act 1908,. *See* clause 2(2) Evidence Act 2006 Commencement Order 2007 (SR 2007/190).
+- Subsection (2) was amended, as from 1 August 2007, by section 216 Evidence Act 2006 (2006 No 69).

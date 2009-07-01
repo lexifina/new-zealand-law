@@ -30,5 +30,5 @@
 
 ## History
 
-- The heading to section 145 was amended, as from 2 July 2004, by section 25 Customs and Excise Amendment Act 2004 (2004 No 55) by inserting about goods and debt.
+- The heading to section 145 was amended, as from 2 July 2004, by section 25 Customs and Excise Amendment Act 2004 (2004 No 55).
 - Subsection (2) was substituted, as from 9 October 2002, by section 10 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).

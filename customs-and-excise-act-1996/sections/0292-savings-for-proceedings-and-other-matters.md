@@ -6,7 +6,7 @@
 
   - **(b)** The laying of any information pursuant to section 259 of the Customs Act 1966 by any person who was a Collector under that Act in respect of an alleged offence committed before the commencement of this Act:
 
-  - **(c)** An application under subsection (1) of section 19A of the Customs Act 1966 made before the commencement of this Act:
+  - **(c)** An application under of section 19A of the Customs Act 1966 made before the commencement of this Act:
 
   - **(d)** Any Tariff classification opinion given by a Collector of Customs under section 19A of the Customs Act 1966 on or after the 1st day of May 1994 or by the Comptroller of Customs on or after the 9th day of December 1994:
 

@@ -106,8 +106,8 @@
 - Subsection (1)(b) was substituted, as from 6 March 2007, by section 8(1) Customs and Excise Amendment Act 2007 (2007 No 9).
 - Subsection (1)(c) was inserted, as from 6 March 2007, by section 8(1) Customs and Excise Amendment Act 2007 (2007 No 9).
 - Subsection (1A) was inserted, as from 22 February 2005, by section 41 Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Subsection (1A) was amended, as from 6 March 2007, by section 8(2) Customs and Excise Amendment Act 2007 (2007 No 9) by substituting subsection (1) for subsection (1)(a).
+- Subsection (1A) was amended, as from 6 March 2007, by section 8(2) Customs and Excise Amendment Act 2007 (2007 No 9).
 - Subsection (2) was substituted, as from 6 March 2007, by section 8(3) Customs and Excise Amendment Act 2007 (2007 No 9).
 - Subsections (2A) to (2I) were inserted, as from 6 March 2007, by section 8(3) Customs and Excise Amendment Act 2007 (2007 No 9).
 - Subsection (3)(b) was amended, as from 6 March 2007, by section 8(4) Customs and Excise Amendment Act 2007 (2007 No 9) by inserting or electronic publications after goods.
-- Subsection (4) was amended, as from 6 March 2007, by section 8(5) Customs and Excise Amendment Act 2007 (2007 No 9) by inserting or electronic publications after goods.
+- Subsection (4) was amended, as from 6 March 2007, by section 8(5) Customs and Excise Amendment Act 2007 (2007 No 9).
