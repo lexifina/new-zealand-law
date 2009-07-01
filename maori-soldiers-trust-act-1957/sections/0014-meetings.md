@@ -1,9 +1,9 @@
 # Section 14: Meetings
 
-- **(1)** Meetings of the Trust Committee or of any district committee shall be held at such times and places as the Chairman appoints for the purpose or as any such body by resolution directs.
+- **(1)** Meetings of the Trust Committee or of any district committee shall be held at such times and places as the chairman appoints for the purpose or as any such body by resolution directs.
 
-- **(2)** The Chairman shall preside at any such meeting at which he is present.
-  In the absence of the Chairman the Deputy Chairman (if any) shall preside and, in the absence of both the Chairman and the Deputy Chairman, the members present shall appoint one of their number to preside at that meeting.
+- **(2)** The chairman shall preside at any such meeting at which he is present.
+  In the absence of the chairman the deputy chairman (if any) shall preside and, in the absence of both the chairman and the deputy chairman, the members present shall appoint one of their number to preside at that meeting.
 
 - **(3)** The Maori Trustee or, in the case of a district committee, the chairman, if he is unable to attend any such meeting, may nominate in writing some person, being an officer of the Maori Trust Office, to attend the meeting in his stead, and any such person shall be deemed a member for the purposes of the meeting.
 

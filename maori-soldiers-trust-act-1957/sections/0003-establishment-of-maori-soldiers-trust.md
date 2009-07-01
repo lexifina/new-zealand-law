@@ -4,8 +4,8 @@
 
 - **(2)** Subject to the provisions of this Act, the Maori Trustee shall have, in addition to the powers and authorities expressly conferred upon him thereby, power and authority to do all such things as he considers necessary for the due administration of the Trust.
 
-- **(3)** Without limiting the authority conferred on the Maori Trustee by subsection (2) of this section, it is hereby declared that he may, with the prior approval of the Trust Committee, borrow money for the general purposes of the Trust upon the security of any property held by him on behalf of the Trust.
+- **(3)** Without limiting the authority conferred on the Maori Trustee by subsection (2), it is hereby declared that he may, with the prior approval of the Trust Committee, borrow money for the general purposes of the Trust upon the security of any property held by him on behalf of the Trust.
 
 ## History
 
-- Subs (3) was added by section 9 of the Maori Purposes Act 1962.
+- Section 3(3): inserted, on 14 December 1962, by section 9 of the Maori Purposes Act 1962 (1962 No 119).

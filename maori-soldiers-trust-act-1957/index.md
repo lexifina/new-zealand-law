@@ -12,7 +12,7 @@
 - [Section 3: Establishment of Maori Soldiers Trust](sections/0003-establishment-of-maori-soldiers-trust.md)
 - [Section 4: Separate accounts established](sections/0004-separate-accounts-established.md)
 - [Section 5: Accounting provisions](sections/0005-accounting-provisions.md)
-- [Section 5A: Investment otherwise than in Maori Trustee's Common Fund](sections/0005a-investment-otherwise-than-in-maori-trustee-s-common-fund.md)
+- [Section 5A: Investment otherwise than in Māori Trustee's Common Fund](sections/0005a-investment-otherwise-than-in-maori-trustee-s-common-fund.md)
 - [Section 6: Farming and development of Trust property](sections/0006-farming-and-development-of-trust-property.md)
 - [Section 7: Acquisition and disposition of land](sections/0007-acquisition-and-disposition-of-land.md)
 

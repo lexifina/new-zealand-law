@@ -4,8 +4,8 @@
 
 - **(2)** Without limiting the general provisions hereinbefore contained, the Maori Trustee shall have and may exercise, for the purposes of the management or administration of any such farm, the following powers:
 
-  - **(a)** He may carry out works for the improvement or development of the land comprised in the farm:
+  - **(a)** he may carry out works for the improvement or development of the land comprised in the farm:
 
-  - **(b)** He may acquire and dispose of any stock and chattels:
+  - **(b)** he may acquire and dispose of any stock and chattels:
 
-  - **(c)** He may, with the prior approval of the Trust Committee, borrow money upon the security of any property held by him for the purposes of the Trust.
+  - **(c)** he may, with the prior approval of the Trust Committee, borrow money upon the security of any property held by him for the purposes of the Trust.

@@ -2,9 +2,9 @@
 
 In this Act, unless the context otherwise requires,—
 
-**District Committee** means a committee appointed pursuant to section 12 of this Act
+**district committee** means a committee appointed pursuant to section 12
 
-**Financial year** means a year ending on the 30th day of June
+**financial year** means a year ending on 30 June
 
 **General Account** means the General Account established by this Act
 
