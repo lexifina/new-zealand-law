@@ -12,4 +12,8 @@
 
 - **(4)** The Chief District Court Judge may designate another Tribunal to deal with some or all of a claim or application if the Tribunal to which it has been referred under this section is, because of exceptional circumstances, unable to deal with all or that part of the claim or application.
 
-- **(5)** However, the Chief District Court Judge must consult with the Judge Advocate General before designating a Tribunal under this section if a claim to which the designation relates involves an offender convicted by a court martial, or found guilty by an officer exercising summary powers, under the Armed Forces Discipline Act 1971.
+- **(5)** However, the Chief District Court Judge must consult with the Judge Advocate General before designating a Tribunal under this section if a claim to which the designation relates involves an offender convicted by the Court Martial, or found guilty by a disciplinary officer, under the Armed Forces Discipline Act 1971.
+
+## History
+
+- Section 30(5): substituted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).

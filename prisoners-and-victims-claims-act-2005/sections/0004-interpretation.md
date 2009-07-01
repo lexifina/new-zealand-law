@@ -30,6 +30,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(d)** does not include an amount required or agreed to be paid as, or towards, the costs of making a claim
 
+**Court Martial** means the Court Martial of New Zealand established under section 8 of the Court Martial Act 2007
+
 **detention quarter** means a building or part of a building set aside under the Armed Forces Discipline Act 1971 as a detention quarter
 
 **fine** includes—
@@ -146,7 +148,7 @@ In this Act, unless the context otherwise requires,—
 
 **service detainee** means a person who is—
 
-- **(a)** undergoing a sentence, imposed under the Armed Forces Discipline Act 1971 by a court martial or an officer exercising summary powers, that includes the punishment of detention; and
+- **(a)** undergoing a sentence, imposed under the Armed Forces Discipline Act 1971 by the Court Martial or a disciplinary officer, that includes the punishment of detention; and
 
 - **(b)** in accordance with that Act, for the time being in or outside New Zealand—
 
@@ -160,7 +162,7 @@ In this Act, unless the context otherwise requires,—
 
 **service prisoner** means a person who is—
 
-- **(a)** undergoing a sentence, imposed under the Armed Forces Discipline Act 1971 by a court martial, that includes imprisonment; and
+- **(a)** undergoing a sentence, imposed under the Armed Forces Discipline Act 1971 by the Court Martial, that includes imprisonment; and
 
 - **(b)** in accordance with that Act, for the time being in or outside New Zealand—
 
@@ -186,5 +188,8 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 4 *Court Martial*: inserted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 - Section 4 *home detention*: repealed, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4 *person under control or supervision*: substituted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 4 *service detainee* paragraph (a): substituted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 4 *service prisoner* paragraph (a): amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).

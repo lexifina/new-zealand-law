@@ -1,4 +1,4 @@
-# Section 37: Relevant findings in criminal proceedings or proceedings of court martial or officer to be evidence
+# Section 37: Relevant findings in criminal proceedings or proceedings of Court Martial or officer to be evidence
 
 - **(1)** A finding of fact is conclusive evidence of the matters to which it relates for the purposes of the determination of a victim’s claim filed under section 28 if the finding—
 
@@ -15,3 +15,7 @@
   - **(c)** a fact disclosed by evidence at the hearing or trial, accepted as proved, and recorded in a decision.
 
 - **(3)** This section does not affect rights of appeal under section 51.
+
+## History
+
+- Section 37 heading: amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
