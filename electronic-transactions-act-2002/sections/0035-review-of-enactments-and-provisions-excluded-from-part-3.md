@@ -1,6 +1,6 @@
 # Section 35: Review of enactments and provisions excluded from Part 3
 
-- **(1)** The Ministry of Economic Development must, within 2 years after the commencement of this Act, report to the Minister—
+- **(1)** The Ministry of Economic Development must, within 2 years after the commencement of this Act, report to the Minister—
 
   - **(a)** whether it is desirable that the enactments and provisions set out in the Schedule continue to be excluded from Part 3; and
 

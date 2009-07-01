@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 21 April 2005, by section 67(1) Public Records Act 2005 (2005 No 40) by substituting the words Public Records Act 2005 for the words Archives Act 1957.
+- Section 25(2): amended, on 21 April 2005, by section 67(1) of the Public Records Act 2005 (2005 No 40).
