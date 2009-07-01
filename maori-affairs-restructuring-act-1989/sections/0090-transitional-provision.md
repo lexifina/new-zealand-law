@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (2) was inserted, as from 20 June 1991, by section 6 Maori Affairs Restructuring Amendment Act 1991 (1991 No 42).
+- Section 90(2): added, on 20 June 1991, by section 6 of the Maori Affairs Restructuring Amendment Act 1991 (1991 No 42).

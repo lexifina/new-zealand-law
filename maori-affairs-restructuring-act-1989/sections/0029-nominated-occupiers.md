@@ -1,6 +1,6 @@
 # Section 29: Nominated occupiers
 
-- **(1)** The chief executive may from time to time by licence appoint one or more suitable persons to be the nominated occupier or the joint nominated occupiers of any area of land that is for the time being subject to this Part of this Act.
+- **(1)** The chief executive may from time to time by licence appoint 1 or more suitable persons to be the nominated occupier or the joint nominated occupiers of any area of land that is for the time being subject to this Part.
   The nominated occupier shall, subject to the terms of his or her licence, have the exclusive right to the possession and use of the land of which he or she is the nominated occupier.
 
 - **(2)** A nominated occupier may be the owner or one of the owners of the land or may be any other person appointed by the chief executive in that behalf.
@@ -17,5 +17,8 @@
 
 ## History
 
-- The words chief executive (of the Ministry of Maori Development) were substituted, as from 1 January 1992, for the words General-Manager (of the Iwi Transition Agency) pursuant to section 9(2) Ministry of Maori Development Act 1991 (1991 No 145).
-- Subsection (7) was repealed, as from 20 May 1999, by section 7 Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 29(1): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 29(2): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 29(4): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 29(5): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 29(7): repealed, on 20 May 1999, by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).

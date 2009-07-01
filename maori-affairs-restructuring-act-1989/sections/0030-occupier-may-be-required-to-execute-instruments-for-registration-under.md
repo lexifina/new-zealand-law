@@ -6,4 +6,4 @@
 
 ## History
 
-- The words chief executive (of the Ministry of Maori Development) were substituted, as from 1 January 1992, for the words General-Manager (of the Iwi Transition Agency) pursuant to section 9(2) Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 30(1): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).

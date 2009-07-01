@@ -15,7 +15,7 @@
 - [Section 6: Primary objective of Iwi Transition Agency](sections/0006-primary-objective-of-iwi-transition-agency.md) *(repealed)*
 - [Section 7: Functions of Iwi Transition Agency](sections/0007-functions-of-iwi-transition-agency.md) *(repealed)*
 - [Section 8: Iwi Transition Agency to take over from Department](sections/0008-iwi-transition-agency-to-take-over-from-department.md) *(repealed)*
-- [Section 9: Administration of Court transferred to Department of Justice](sections/0009-administration-of-court-transferred-to-department-of-justice.md)
+- [Section 9: Administration of court transferred to Department of Justice](sections/0009-administration-of-court-transferred-to-department-of-justice.md) *(repealed)*
 - [Section 10: Enactments amended consequential upon restructuring of Department](sections/0010-enactments-amended-consequential-upon-restructuring-of-department.md) *(repealed)*
 - [Section 11: Board of Maori Affairs abolished](sections/0011-board-of-maori-affairs-abolished.md) *(repealed)*
 - [Section 12: General manager to take over from Board](sections/0012-general-manager-to-take-over-from-board.md) *(repealed)*
@@ -23,6 +23,10 @@
 - [Section 13A: Registration of documents following change of owner](sections/0013a-registration-of-documents-following-change-of-owner.md)
 
 ### Part 2: Maori land development
+
+> Heading: amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
+
+> Heading: amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
 
 - [Section 14: Main purpose of this Part](sections/0014-main-purpose-of-this-part.md)
 - [Section 15: Chief executive to implement policy of Government](sections/0015-chief-executive-to-implement-policy-of-government.md)
@@ -34,7 +38,7 @@
 - [Section 21: Land subject to this Part may be excluded from Part](sections/0021-land-subject-to-this-part-may-be-excluded-from-part.md)
 - [Section 22: Notices may be registered against title](sections/0022-notices-may-be-registered-against-title.md)
 - [Section 23: Record of valuations to be kept](sections/0023-record-of-valuations-to-be-kept.md)
-- [Section 23A: Special valuations made for the purposes of this Part on or after 1 July 1998](sections/0023a-special-valuations-made-for-the-purposes-of-this-part-on-or-after-1-ju.md)
+- [Section 23A: Special valuations made for the purposes of this Part on or after 1 July 1998](sections/0023a-special-valuations-made-for-the-purposes-of-this-part-on-or-after-1-ju.md)
 
 *Utilisation of land subject to this Part*
 
@@ -62,7 +66,7 @@
 - [Section 39: Chief executive may reduce or remit rent](sections/0039-chief-executive-may-reduce-or-remit-rent.md)
 - [Section 40: Compensation for improvements](sections/0040-compensation-for-improvements.md)
 - [Section 41: Compensation to be ascertained by valuation](sections/0041-compensation-to-be-ascertained-by-valuation.md)
-- [Section 42: Rent to be paid to Maori Trustee](sections/0042-rent-to-be-paid-to-maori-trustee.md)
+- [Section 42: Rent to be paid to Māori Trustee](sections/0042-rent-to-be-paid-to-maori-trustee.md)
 - [Section 43: Sinking fund to provide compensation for lessees of Maori land](sections/0043-sinking-fund-to-provide-compensation-for-lessees-of-maori-land.md)
 - [Section 44: Compensation for improvements to lessees of Crown land](sections/0044-compensation-for-improvements-to-lessees-of-crown-land.md)
 - [Section 45: Payment of value of improvements to lessee with perpetual right of renewal](sections/0045-payment-of-value-of-improvements-to-lessee-with-perpetual-right-of-ren.md)
@@ -123,7 +127,9 @@
 
 ### Part 3: Other powers of chief executive
 
-- [Section 85: Advances to Maori occupiers of land that is not subject to Part 2 of this Act](sections/0085-advances-to-maori-occupiers-of-land-that-is-not-subject-to-part-2-of-t.md)
+> Part 3 heading: amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
+
+- [Section 85: Advances to Maori occupiers of land that is not subject to Part 2](sections/0085-advances-to-maori-occupiers-of-land-that-is-not-subject-to-part-2.md)
 - [Section 86: Advances and other assistance to Maori](sections/0086-advances-and-other-assistance-to-maori.md) *(repealed)*
 - [Section 86A: Provisional registration of mortgages to Crown or State Loan Department](sections/0086a-provisional-registration-of-mortgages-to-crown-or-state-loan-departmen.md)
 - [Section 87: Authorising establishment and maintenance of Kokiri Centres](sections/0087-authorising-establishment-and-maintenance-of-kokiri-centres.md) *(repealed)*

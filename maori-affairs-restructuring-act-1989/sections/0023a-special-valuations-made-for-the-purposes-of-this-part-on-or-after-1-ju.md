@@ -1,25 +1,25 @@
-# Section 23A: Special valuations made for the purposes of this Part on or after 1 July 1998
+# Section 23A: Special valuations made for the purposes of this Part on or after 1 July 1998
 
-- **(1)** This section applies on and after 1 July 1998 to any case where—
+- **(1)** This section applies on and after 1 July 1998 to any case where—
 
-  - **(a)** This Part or any lease of land subject to this Part requires or provides for any special valuation to be made; and
+  - **(a)** this Part or any lease of land subject to this Part requires or provides for any special valuation to be made; and
 
-  - **(b)** The Valuer-General has not made the valuation concerned before 1 July 1998;—
+  - **(b)** the Valuer-General has not made the valuation concerned before 1 July 1998;—
 
   and this Part, and any lease of land subject to this Part, are to be read accordingly with any necessary modifications and as if the references to the Valuer-General were references to a registered valuer.
 
 - **(2)** In the case of any special valuation to which this section applies, the valuation is to be made not by the Valuer-General but by a registered valuer chosen in accordance with the following provisions:
 
-  - **(a)** The lessor, whether of the lessor's own motion or at the request of the lessee, must—
+  - **(a)** the lessor, whether of the lessor's own motion or at the request of the lessee, must—
 
-    - **(i)** Nominate a registered valuer to conduct the valuation; and
+    - **(i)** nominate a registered valuer to conduct the valuation; and
 
-    - **(ii)** Notify the lessee in writing of the name of the registered valuer:
+    - **(ii)** notify the lessee in writing of the name of the registered valuer:
 
-  - **(b)** If the lessee does not object to the registered valuer within 14 days after being notified of the nomination, that valuer may conduct the valuation:
+  - **(b)** if the lessee does not object to the registered valuer within 14 days after being notified of the nomination, that valuer may conduct the valuation:
 
-  - **(c)** If the lessee does object within 14 days after the notification, and no agreement as to who should conduct the valuation can be reached, the valuation is to be conducted by a registered valuer nominated by the President of the New Zealand Institute of Valuers.
+  - **(c)** if the lessee does object within 14 days after the notification, and no agreement as to who should conduct the valuation can be reached, the valuation is to be conducted by a registered valuer nominated by the President of the New Zealand Institute of Valuers.
 
 ## History
 
-- Section 23A was inserted, as from 1 July 1998, by section 54(1) Ratings Valuations Act 1998 (1998 No 69). *See* sections 55 to 63 for the savings and transitional provisions.
+- Section 23A: inserted, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).

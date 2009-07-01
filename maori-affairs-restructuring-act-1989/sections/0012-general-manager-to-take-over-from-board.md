@@ -4,4 +4,4 @@
 
 ## History
 
-- Sections 10 to 12 were repealed, as from 1 January 1992, by section 10(1) Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 12: repealed, on 1 January 1992, by section 10(1) of the Ministry of Maori Development Act 1991 (1991 No 145).
