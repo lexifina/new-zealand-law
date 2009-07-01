@@ -38,7 +38,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** the Supreme Court, the Court of Appeal, the High Court, or a District Court; or
 
-- **(b)** any of the following specialist courts: a court-martial constituted under Part 6 of the Armed Forces Discipline Act 1971, the Courts Martial Appeal Court constituted by the Courts Martial Appeals Act 1953, the Employment Court, the Environment Court, the Maori Appellate Court, and the Maori Land Court
+- **(b)** any of the following specialist courts: the Court Martial of New Zealand established under section 8 of the Court Martial Act 2007, the Court Martial Appeal Court constituted by the Court Martial Appeals Act 1953, the Employment Court, the Environment Court, the Maori Appellate Court, and the Maori Land Court
 
 **permanent Judge** means a Judge of the Supreme Court who is not an acting Judge
 
@@ -54,4 +54,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** the day observed as anniversary day in Wellington; or
 
-- **(c)** a day in the period commencing on 25 December in one year and ending with 15 January in the next year.
+- **(c)** a day in the period commencing on 25 December in one year and ending with 15 January in the next year.
+
+## History
+
+- Section 4 *New Zealand court* paragraph (b): amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).

@@ -12,7 +12,7 @@
 
     - **(i)** the person otherwise responsible for payment of the fee is unable to pay or absorb the fee in whole or in part; or
 
-    - **(ii)** unless one or more of those powers are exercised in respect of a proceeding that concerns a matter of genuine public interest, the proceeding is unlikely to be commenced or continued:
+    - **(ii)** unless 1 or more of those powers are exercised in respect of a proceeding that concerns a matter of genuine public interest, the proceeding is unlikely to be commenced or continued:
 
   - **(e)** prescribing, for the purposes of the exercise of a power under paragraph (d), the criteria—
 
@@ -32,6 +32,10 @@
 
     - **(ii)** for restrictions to apply (after the expiry of the period of postponement and for so long as the fee remains unpaid) on the steps that may be taken in the proceeding in respect of which the fee is payable:
 
-  - **(h)** providing for the manner in which an application for the exercise of a power specified in paragraph (d) or paragraph (f) is to be made, including (without limitation) requiring the application to be in a form approved for the purpose by the chief executive of the Department for Courts.
+  - **(h)** providing for the manner in which an application for the exercise of a power specified in paragraph (d) or paragraph (f) is to be made, including (without limitation) requiring the application to be in a form approved for the purpose by the chief executive of the Ministry of Justice.
 
 - **(2)** No fee is payable for an application for the exercise of a power specified in paragraph (d) or paragraph (f) of subsection (1).
+
+## History
+
+- Section 39(1)(h): amended, on 1 January 2004, pursuant to section 14(2) of the State Sector Amendment Act 2003 (2003 No 41).

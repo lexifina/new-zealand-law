@@ -9,4 +9,4 @@
 - **(4)** The fact that the senior Judge of the Supreme Court performs a duty of the Chief Justice or exercises a power of the Chief Justice is conclusive proof of his or her authority to do so.
   No action of the Judge, and no decision of the Court, may be questioned on the ground that the occasion for the Judge to perform the duty or exercise the power had not arisen or had ceased.
 
-- **(5)** This section does not affect clause XII of the Letters Patent constituting the Office of Governor-General of New Zealand 1983 (SR 1983/225).
+- **(5)** This section does not affect clause 12 of the Letters Patent constituting the Office of Governor-General of New Zealand 1983 (SR 1983/225).

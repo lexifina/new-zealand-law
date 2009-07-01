@@ -2,9 +2,9 @@
 
 - **(1)** This subsection applies to a decision if—
 
-  - **(a)** it was made by any New Zealand court before 1 January 2004; or
+  - **(a)** it was made by any New Zealand court before 1 January 2004; or
 
-  - **(b)** it was made by the Court of Appeal after 31 December 2003 in a proceeding whose hearing was completed before 1 January 2004.
+  - **(b)** it was made by the Court of Appeal after 31 December 2003 in a proceeding whose hearing was completed before 1 January 2004.
 
 - **(2)** There is no right to appeal to the Supreme Court against a decision to which subsection (1) applies if—
 

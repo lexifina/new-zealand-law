@@ -1,6 +1,6 @@
 # Section 53: Transitional arrangements for leave applications
 
-- **(1)** In subsection (2), leave application means an application to the Supreme Court for leave to appeal to the Supreme Court.
+- **(1)** In subsection (2), **leave application** means an application to the Supreme Court for leave to appeal to the Supreme Court.
 
 - **(2)** Until the commencement of the first rules made under section 51C of the Judicature Act 1908 (or under that section and section 409 of the Crimes Act 1961) containing provisions regulating the making of leave applications,—
 

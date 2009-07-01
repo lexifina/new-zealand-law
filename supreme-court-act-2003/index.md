@@ -99,8 +99,8 @@
 - [Section 51: Limitation on right to appeal to Supreme Court in certain existing proceedings](sections/0051-limitation-on-right-to-appeal-to-supreme-court-in-certain-existing-pro.md)
 - [Section 52: Transitional effect of sections 42 and 49](sections/0052-transitional-effect-of-sections-42-and-49.md)
 - [Section 53: Transitional arrangements for leave applications](sections/0053-transitional-arrangements-for-leave-applications.md)
-- [Section 54: No new rights of appeal against decisions made before 1 January 2004](sections/0054-no-new-rights-of-appeal-against-decisions-made-before-1-january-2004.md)
-- [Section 55: Hearings not to begin before 1 July 2004](sections/0055-hearings-not-to-begin-before-1-july-2004.md)
+- [Section 54: No new rights of appeal against decisions made before 1 January 2004](sections/0054-no-new-rights-of-appeal-against-decisions-made-before-1-january-2004.md)
+- [Section 55: Hearings not to begin before 1 July 2004](sections/0055-hearings-not-to-begin-before-1-july-2004.md)
 
 ### Schedules
 
