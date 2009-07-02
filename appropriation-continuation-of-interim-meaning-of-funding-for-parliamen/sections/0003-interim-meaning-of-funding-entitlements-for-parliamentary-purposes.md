@@ -28,7 +28,7 @@
 
   - **(b)** all directions given by the Speaker of the House of Representatives under the Parliamentary Service Act 2000:
 
-  - **(c)** the scope set out under the column headed Scope of 2007/08 Appropriations in Part B1 - Details of Appropriations set out in Part B - Statement of Appropriations for Vote Parliamentary Service in The Estimates of Appropriations for the Government of New Zealand for the year ending 30 June 2008 (B.5) alongside each of the following categories of other expenses to be incurred by the Crown:
+  - **(c)** the scope set out under the column headed Scope of 2007/08 Appropriations in Part B1 - Details of Appropriations set out in Part B - Statement of Appropriations for Vote Parliamentary Service in The Estimates of Appropriations for the Government of New Zealand for the year ending 30 June 2008 (B.5) alongside each of the following categories of other expenses to be incurred by the Crown:
 
     - **(i)** Members' Communications:
 
@@ -52,7 +52,7 @@
 
     - **(xi)** Travel of Members and Others:
 
-  - **(d)** the scope of each category of other expenses to be incurred by the Crown in Vote Parliamentary Service in any Supplementary Estimates of Appropriations for the Government of New Zealand for the year ending 30 June 2008, or in The Estimates of Appropriations or any Supplementary Estimates of Appropriations for the Government of New Zealand for the year ending 30 June 2009, that—
+  - **(d)** the scope of each category of other expenses to be incurred by the Crown in Vote Parliamentary Service in any Supplementary Estimates of Appropriations for the Government of New Zealand for the year ending 30 June 2008, or in The Estimates of Appropriations or any Supplementary Estimates of Appropriations for the Government of New Zealand for the year ending 30 June 2009, that—
 
     - **(i)** is the same as a category stated in paragraph (c); or
 
