@@ -12,8 +12,11 @@
 
   - **(b)** A copy of any documents registered under this Act for the purpose of extending the period during which allotments may be made under the registered prospectus.
 
+- **(3)** However, subsection (2)(a) does not apply to a simplified disclosure prospectus.
+
 ## History
 
 - Section 34 was substituted, as from 1 September 1983, by section 14 Securities Amendment Act 1982 (1982 No 147)).
 - Subsection (1)(a) was substituted, as from 28 July 1997, by section 6 Securities Amendment Act (No 2) 1997 (1997 No 54).
 - Subsection (2) was inserted, as from 1 October 1997, by section 12 Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
+- Section 34(3): added, on 28 July 2009, by section 8 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).

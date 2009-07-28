@@ -158,6 +158,8 @@
 
 > Debt security: this definition was substituted, as from 1 October 1997, by section 3(6) Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
 
+  **delayed allotment order** means an order made by the Commission under section 44A(2) or (3) that delays the date of allotment of a security that is offered in a simplified disclosure prospectus
+
   **Director** means—
 
   - **(a)** In relation to a company, any person occupying the position of a director of the company by whatever name called:
@@ -169,6 +171,18 @@
   - **(d)** In relation to a body corporate or unincorporate, other than a company, partnership, or special partnership or limited partnership, any person occupying a position in the body that is comparable with that of a director of a company:
 
   - **(e)** In relation to any other person, that person:
+
+  **disclosure obligation** means—
+
+  - **(a)** the requirements of the continuous disclosure provisions as defined in section 19D of the Securities Markets Act 1988; and
+
+  - **(b)** any obligation that—
+
+    - **(i)** requires ongoing disclosure of information to the public or to a person who has a role in monitoring the person who disclosed the information; and
+
+    - **(ii)** is imposed by an enactment; and
+
+    - **(iii)** is specified in the regulations
 
   **Distribute** includes—
 
@@ -302,6 +316,12 @@
 
   **Offer** includes an invitation, and any proposal or invitation to make an offer; and **to offer** has a corresponding meaning
 
+  **offered in a simplified disclosure prospectus** means an offer of securities to the public for subscription that is made—
+
+  - **(a)** by or on behalf of an issuer; and
+
+  - **(b)** in, or accompanied by, a simplified disclosure prospectus
+
   **overseas regulator** means a body in another country with functions corresponding to those of the Commission
 
 > overseas regulator: this definition was inserted, as from 1 December 2002, by section 3(3) Securities Amendment Act 2002 (2002 No 43).
@@ -343,6 +363,8 @@
     Provided that for the purposes of this Act, a person shall not be regarded as a person in accordance with whose directions or instructions any or all of the directors of a body are accustomed to act by reason only that the directors act on advice given by him or her solely in a professional capacity:
 
 > Principal officer: this definition was amended, as from 3 May 2001, pursuant to section 5(e) Securities Amendment Act 2001 (2001 No 25) by inserting after the word him the words or her.
+
+  **prohibition order** means an order made by the Commission under section 44AE(1) that prohibits a person from using a simplified disclosure prospectus
 
   **Promoter**, in relation to securities offered to the public for subscription,—
 
@@ -430,6 +452,12 @@
 
 > Send: this definition was inserted by section 3(19) Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
 
+  **simplified disclosure prospectus** means a registered prospectus that may be used only if—
+
+  - **(a)** the issuer is subject to a disclosure obligation; and
+
+  - **(b)** the regulations provide for the use of a simplified disclosure prospectus by a person who is subject to that type of disclosure obligation
+
   **Statutory supervisor** means a person appointed as a statutory supervisor in respect of participatory securities for the purposes of, and in accordance with, this Act
 
   **Subscribe** includes purchase and contribute to, whether by way of cash or otherwise; and **subscription** and **subscriber** have corresponding meanings
@@ -511,19 +539,24 @@
 - Convertible note: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section FZ 2 of the Income Tax Act 1994 for the words section 196 of the Income Tax Act 1976.
 - Convertible note: this definition was amended, as from 15 April 2004, by section 3(3) Securities Amendment Act 2004 (2004 No 31) by substituting the expression section OB 1 for the expression section FZ 2.
 - Convertible note: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 2(1) *delayed allotment order*: inserted, on 28 July 2009, by section 4 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Director: this definition was substituted, as from 16 December 1982, by section 2(7) Securities Amendment Act 1982 (1982 No 147).
 - Section 2(1) *director* paragraph (b): amended, on 2 May 2008, by section 121(3) of the Limited Partnerships Act 2008 (2008 No 1).
 - Section 2(1) *director* paragraph (c): amended, on 2 May 2008, by section 121(3) of the Limited Partnerships Act 2008 (2008 No 1).
 - Section 2(1) *director* paragraph (d): amended, on 2 May 2008, by section 121(3) of the Limited Partnerships Act 2008 (2008 No 1).
+- Section 2(1) *disclosure obligation*: inserted, on 28 July 2009, by section 4 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 2(1) *local authority*: inserted, on 9 April 2008, by section 4 of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
 - Local authority: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 - Local authority: this definition was repealed, as from 15 April 2004, by section 3(6) Securities Amendment Act 2004 (2004 No 31).
+- Section 2(1) *offered in a simplified disclosure prospectus*: inserted, on 28 July 2009, by section 4 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 2(1) *portfolio investment entity*: inserted, on 1 October 2007, by section 232 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 2(1) *portfolio investment interest*: inserted, on 1 October 2007, by section 232 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 2(1) *prohibition order*: inserted, on 28 July 2009, by section 4 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 2(1) *Registrar*: amended, on 20 September 2007, by section 4 of the Securities Amendment Act 2007 (2007 No 79).
 - Registrar: this definition was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2(1) *relative*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Relative: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words Income Tax Act 1994 for the words Income Tax Act 1976.
 - Relative: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 2(1) *simplified disclosure prospectus*: inserted, on 28 July 2009, by section 4 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Subsection (2) was inserted, as from 16 December 1982, by section 2(12) Securities Amendment Act 1982 (1982 No 147).
 - Subsection (2) was repealed by section 3(22) Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.

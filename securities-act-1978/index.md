@@ -11,6 +11,7 @@
 - [Section 2C: Meaning of *qualified auditor*](sections/0002c-meaning-of-qualified-auditor.md)
 - [Section 2D: Meaning of *security*](sections/0002d-meaning-of-security.md)
 - [Section 3: Construction of references to offering securities to the public](sections/0003-construction-of-references-to-offering-securities-to-the-public.md)
+- [Section 3A: Status of examples](sections/0003a-status-of-examples.md)
 - [Section 4: Application of this Act](sections/0004-application-of-this-act.md)
 - [Section 5: Exemptions from this Act](sections/0005-exemptions-from-this-act.md)
 - [Section 5A: Exemption for employer superannuation schemes](sections/0005a-exemption-for-employer-superannuation-schemes.md)
@@ -90,6 +91,8 @@
 > This heading was inserted, as from 15 April 2004, by section 14 Securities Amendment Act 2004 (2004 No 31).
 
 > The heading *Authorised advertisements* was substituted, as from 1 October 1997, by section 16(1) Securities Amendment Act 1996 (1996 No 100).
+
+> Heading: inserted, on 28 July 2009, by section 12 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 
 > The heading Contributory Mortgages was inserted, as from 1 October 1997, by section 21 Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
 
@@ -189,9 +192,18 @@
 - [Section 43: Amendment of registered prospectus](sections/0043-amendment-of-registered-prospectus.md)
 - [Section 44: Suspension and cancellation of registration of registered prospectus](sections/0044-suspension-and-cancellation-of-registration-of-registered-prospectus.md)
 
+*Delayed allotment orders and prohibition orders concerning simplified disclosure prospectuses*
+
+- [Section 44A: Commission may make delayed allotment orders](sections/0044a-commission-may-make-delayed-allotment-orders.md)
+- [Section 44AB: Notices and submissions concerning delayed allotment orders](sections/0044ab-notices-and-submissions-concerning-delayed-allotment-orders.md)
+- [Section 44AC: Limited notice and submissions for urgent delayed allotment orders](sections/0044ac-limited-notice-and-submissions-for-urgent-delayed-allotment-orders.md)
+- [Section 44AD: Effect of delayed allotment orders](sections/0044ad-effect-of-delayed-allotment-orders.md)
+- [Section 44AE: Commission may make prohibition orders](sections/0044ae-commission-may-make-prohibition-orders.md)
+- [Section 44AF: Notices and submissions concerning prohibition orders](sections/0044af-notices-and-submissions-concerning-prohibition-orders.md)
+- [Section 44AG: Effect of prohibition orders](sections/0044ag-effect-of-prohibition-orders.md)
+
 *Contributory mortgages*
 
-- [Section 44A: Prohibition of advertisements](sections/0044a-prohibition-of-advertisements.md) *(repealed)*
 - [Section 44B: Commission's powers in respect of contributory mortgages](sections/0044b-commission-s-powers-in-respect-of-contributory-mortgages.md)
 - [Section 44C: Powers and duties of persons appointed to act as broker](sections/0044c-powers-and-duties-of-persons-appointed-to-act-as-broker.md)
 - [Section 44D: Powers and duties of person appointed to act as director or secretary of Nominee Company](sections/0044d-powers-and-duties-of-person-appointed-to-act-as-director-or-secretary.md)

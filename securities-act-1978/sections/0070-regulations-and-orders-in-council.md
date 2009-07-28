@@ -18,7 +18,7 @@
 
   - **(ca)** prescribing, in respect of securities offered to the public, the kinds of information that must be sent to security holders periodically or on request; and different kinds of information may be prescribed in respect of different kinds of securities:
 
-  - **(d)**
+  - **(d)** specifying obligations that are disclosure obligations for the purposes of this Act:
 
   - **(e)**
 
@@ -54,6 +54,7 @@
 - Subsection (1)(c) was substituted, as from 16 December 1982, by section 35 Securities Amendment Act 1982 (1982 No 147).
 - Subsection (1)(c) was amended, as from 2 September 1996, by section 37(3) Securities Amendment Act 1996 (1996 No 100) by inserting, after the word advertisement, in each place where it occurs, the words , investment statement,.
 - Subsection (1)(ca) was inserted, as from 2 September 1996, by section 37(4) Securities Amendment Act 1996 (1996 No 100).
+- Section 70(1)(d): substituted, on 28 July 2009, by section 15 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Subsection (1)(d) to (f) was repealed, as from 16 December 1982, by section 35 Securities Amendment Act 1982 (1982 No 147).
 - Section 70(2): amended, on 12 March 2009, by section 25(2) of the Securities Amendment Act 2002 (2002 No 43).
 - Section 70(3): substituted, on 12 March 2009, by section 25(3) of the Securities Amendment Act 2002 (2002 No 43).

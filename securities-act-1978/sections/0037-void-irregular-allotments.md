@@ -2,6 +2,12 @@
 
 - **(1)** No allotment of a security offered to the public for subscription shall be made unless at the time of the subscription for the security there was a registered prospectus relating to the security.
 
+- **(1A)** No allotment of a security that is offered in a simplified disclosure prospectus may be made—
+
+  - **(a)** by a person who is subject to a prohibition order while that order is in force; or
+
+  - **(b)** in contravention of section 44AD(1).
+
 - **(2)** No allotment shall be made of an equity security or a participatory security or a unit in an unit trust offered to the public for subscription unless the amount stated in the registered prospectus relating thereto as the minimum amount which, in the opinion of the directors of the issuer, must be raised by the issue of the securities in order to provide for the matters specified in regulations made under this Act, is subscribed, and that amount is paid to, and received by, the issuer within 4 months after the date of the registered prospectus; and, for the purposes of this subsection—
 
   - **(a)** A sum shall be deemed to have been paid to, and received by, the issuer if a cheque for that sum is received in good faith by the issuer and the directors of the issuer have no reason to suspect that the cheque will not be paid:
@@ -33,6 +39,7 @@
 ## History
 
 - Section 37 was substituted, as from 1 September 1983, by section 15 Securities Amendment Act 1982 (1982 No 147)).
+- Section 37(1A): inserted, on 28 July 2009, by section 9 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Subsection (2) was amended, as from 1 October 1997, by section 14(1) Securities Amendment Act 1996 (1996 No 100) by inserting the words or a unit in an unit trust. *See* section 2 of that Act for transitional provisions relating to its application.
 - Subsection (2) was amended, as from 15 April 2004, by section 11(1) Securities Amendment Act 2004 (2004 No 31) by omitting the words if the allotment is the first allotment of such security to the public.
 - Subsection (2A) was inserted, as from 15 April 2004, by section 11(2) Securities Amendment Act 2004 (2004 No 31).
