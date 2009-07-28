@@ -6,7 +6,7 @@
 
     - **(i)** decline authorisation under section 55(4); or
 
-    - **(ii)** decline QFE status under section 67(4): or
+    - **(ii)** decline QFE status under section 67(4); or
 
     - **(iii)** take any action referred to in section 59(2) or 71(2); or
 
@@ -19,3 +19,7 @@
   - **(a)** must be brought to the District Court by way of notice of appeal in accordance with the rules of court; and
 
   - **(b)** must be lodged within 20 working days after notice of the decision is communicated to the appellant, or within any further time a District Court Judge allows on application made before or after the period expires.
+
+## History
+
+- Section 138(1)(a)(ii): amended, on 28 July 2009, by section 13 of the Financial Advisers Amendment Act 2009 (2009 No 24).

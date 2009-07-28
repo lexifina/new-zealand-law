@@ -42,7 +42,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** a bank term deposit; or
 
-- **(c)** an insurance product excluding a life insurance policy issued after 31 December 2008; or
+- **(c)** an insurance product excluding a life insurance policy issued after 31 December 2008; or
 
 - **(d)** a consumer credit contract as defined in section 11 of the Credit Contracts and Consumer Finance Act 2003; or
 
@@ -116,7 +116,7 @@ In this Act, unless the context otherwise requires,—
 
 **lecturer** means a person who is employed by a university, polytechnic, or college of education to teach or instruct students of the university, polytechnic, or college of education
 
-**licensed service** has the same meaning as in section 4 of the *FSP Act*
+**licensed service** has the same meaning as in section 4 of the FSP Act
 
 **life insurance policy** has the same meaning as in section 2(1) of the Securities Act 1978
 

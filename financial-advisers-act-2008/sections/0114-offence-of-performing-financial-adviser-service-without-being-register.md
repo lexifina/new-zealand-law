@@ -1,6 +1,6 @@
 # Section 114: Offence of performing financial adviser service without being registered
 
-- **(1)** A person who performs a financial adviser service without being registered commits an offence and is liable on summary conviction,—
+- **(1)** A person who, without being registered, performs a financial adviser service that under this Act only a registered financial adviser may perform commits an offence and is liable on summary conviction,—
 
   - **(a)** in the case of an individual, to a fine not exceeding $5,000:
 
@@ -15,3 +15,7 @@
   - **(c)** the financial adviser service is performed by A's employee or agent, and the employee or agent is registered.
 
 - **(3)** A person who performs a financial adviser service without being registered does not commit an offence under section 11(2) of the FSP Act.
+
+## History
+
+- Section 114(1): amended, on 28 July 2009, by section 12 of the Financial Advisers Amendment Act 2009 (2009 No 24).

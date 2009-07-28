@@ -10,8 +10,10 @@
 
 - **(5)** Sections 42B(d), 42D, 42E, 42G(3)(b), 42N(b), 42P(c), 42S(f), 42T(2)(b), 42ZC, 42ZD, 43D, 43E(1)(a), 43E(3)(a) and (b), and 43K to 43N are repealed.
 
-- **(6)** Section 42(2) is repealed and the following subsection substituted:
-
-  - **(2)** However, the Court must not make a declaration of contravention or a pecuniary penalty order under this section for a contravention of section 13 (general dealing misconduct prohibition).
+- **(6)**
 
 - **(7)** Sections 48(1)(c) and 49C are repealed.
+
+## History
+
+- Section 164(6): repealed (without coming into force), on 28 July 2009, by section 16 of the Financial Advisers Amendment Act 2009 (2009 No 24).

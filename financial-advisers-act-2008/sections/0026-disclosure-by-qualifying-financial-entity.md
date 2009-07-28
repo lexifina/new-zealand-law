@@ -1,10 +1,28 @@
 # Section 26: Disclosure by qualifying financial entity
 
-- **(1)** This section applies if a financial adviser (*A*)—
+- **(1)** This section applies—
 
-  - **(a)** is an employee or agent of a QFE; and
+  - **(a)** if a financial adviser (*A*)—
 
-  - **(b)** performs a financial adviser service in relation to a category 2 product in the course of the QFE’s business (the *financial adviser service*).
+    - **(i)** is not an authorised financial adviser; and
+
+    - **(ii)** is an employee or agent of a QFE; and
+
+    - **(iii)** performs a financial adviser service in relation to a category 2 product in the course of the QFE's business; or
+
+  - **(b)** if a financial adviser (*A*)—
+
+    - **(i)** is not an authorised financial adviser; and
+
+    - **(ii)** is an employee of a QFE; and
+
+    - **(iii)** performs a financial adviser service in relation to a category 1 product of which the QFE is the issuer in the course of the QFE's business.
+
+- **(1A)** In this section, **the financial adviser service** means a financial adviser service referred to in—
+
+  - **(a)** subsection (1)(a)(iii); or
+
+  - **(b)** subsection (1)(b)(iii).
 
 - **(2)** In any case to which this section applies,—
 
@@ -21,3 +39,8 @@
   - **(c)** whether the QFE provides any other licensed service.
 
 - **(4)** Regulations may prescribe the form of disclosure.
+
+## History
+
+- Section 26(1): substituted, on 28 July 2009, by section 7 of the Financial Advisers Amendment Act 2009 (2009 No 24).
+- Section 26(1A): inserted, on 28 July 2009, by section 7 of the Financial Advisers Amendment Act 2009 (2009 No 24).

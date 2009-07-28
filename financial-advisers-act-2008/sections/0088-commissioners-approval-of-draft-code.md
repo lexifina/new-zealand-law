@@ -14,6 +14,10 @@
 
   - **(c)** the draft code is consistent with this Act.
 
-- **(3)** A failure by the code committee to comply with its obligations under subsection 87(2) does not affect the validity of the code.
+- **(3)** A failure by the code committee to comply with its obligations under section 87(2) does not affect the validity of the code.
 
 - **(4)** This section is subject to section 89.
+
+## History
+
+- Section 88(3): amended, on 28 July 2009, by section 9 of the Financial Advisers Amendment Act 2009 (2009 No 24).

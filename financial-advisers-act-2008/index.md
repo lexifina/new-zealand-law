@@ -300,6 +300,7 @@
 
 *Other legislation affected*
 
+- [Section 161A: Financial Service Providers (Registration and Dispute Resolution) Act 2008 amended](sections/0161a-financial-service-providers-registration-and-dispute-resolution-act-20.md)
 - [Section 162: KiwiSaver Act 2006 amended](sections/0162-kiwisaver-act-2006-amended.md)
 - [Section 163: Securities Act 1978 amended](sections/0163-securities-act-1978-amended.md)
 - [Section 164: Securities Markets Act 1988 amended](sections/0164-securities-markets-act-1988-amended.md)

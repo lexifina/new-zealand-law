@@ -8,8 +8,12 @@
 
   - **(c)** the Commission's available resources.
 
-- **(2)** The Commission need not investigate a complaint if is satisfied that—
+- **(2)** The Commission need not investigate a complaint if it is satisfied that—
 
   - **(a)** the complaint is vexatious; or
 
   - **(b)** the complaint is not sufficiently serious to warrant investigation.
+
+## History
+
+- Section 97(2): amended, on 28 July 2009, by section 10 of the Financial Advisers Amendment Act 2009 (2009 No 24).

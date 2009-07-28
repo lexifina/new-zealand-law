@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 2: Part 1 and sections 7-13, 78-95, 152-155, and 163(1)-(6) brought into force, on 5 December 2008, by the Financial Advisers Act Commencement Order 2008 (SR 2008/412).
+- Section 2: Part 1 and sections 7–13, 78–95, 152–155, and 163(1)–(6) brought into force, on 5 December 2008, by the Financial Advisers Act Commencement Order 2008 (SR 2008/412).
