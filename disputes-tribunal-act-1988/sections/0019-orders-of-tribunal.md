@@ -24,22 +24,29 @@
 
 - **(5)** Subject to subsection (7) of this section, the monetary restrictions that apply for the purposes of subsection (4) of this section are as follows:
 
-  - **(a)** An order under subsection (1)(a) of this section or under section 47(3)(b) of this Act shall not require payment of money exceeding $7,500:
+  - **(a)** An order under subsection (1)(a) of this section or under section 47(3)(b) of this Act shall not require payment of money exceeding $15,000:
 
-  - **(b)** A declaration under subsection (1)(b) of this section shall not relate to a claim or demand exceeding $7,500:
+  - **(b)** A declaration under subsection (1)(b) of this section shall not relate to a claim or demand exceeding $15,000:
 
-  - **(c)** An order under subsection (1)(c) of this section shall not relate to any property exceeding $7,500 in value:
+  - **(c)** An order under subsection (1)(c) of this section shall not relate to any property exceeding $15,000 in value:
 
-  - **(d)** The work to be done or matters to be attended to under a work order shall not exceed $7,500 in value:
+  - **(d)** The work to be done or matters to be attended to under a work order shall not exceed $15,000 in value:
 
-  - **(e)** An order under paragraph (e) or paragraph (f) of subsection (1) of this section shall not be made in respect of an agreement if the total amount in respect of which an order of the Tribunal is sought exceeds $7,500.
+  - **(e)** An order under paragraph (e) or paragraph (f) of subsection (1) of this section shall not be made in respect of an agreement if the total amount in respect of which an order of the Tribunal is sought exceeds $15,000.
 
-- **(6)** Except as provided in subsection (3) of this section, and subject to subsection (7) of this section, a Tribunal shall not, in respect of a claim, make more than one of the orders authorised by paragraphs (a) to (d) of subsection (1) of this section, or by any other enactment, if the aggregate amount or value of those orders exceeds $7,500, and every order so made contrary to this subsection shall be entirely of no effect.
+- **(6)** Except as provided in subsection (3) of this section, and subject to subsection (7) of this section, a Tribunal shall not, in respect of a claim, make more than one of the orders authorised by paragraphs (a) to (d) of subsection (1) of this section, or by any other enactment, if the aggregate amount or value of those orders exceeds $15,000, and every order so made contrary to this subsection shall be entirely of no effect.
 
-- **(7)** Where, in respect of any claim, the jurisdiction of a Tribunal has been extended under an agreement made pursuant to section 13 of this Act, subsections (5) and (6) of this section shall be read as if every reference in those subsections to $7,500 were a reference to $12,000.
+- **(7)** Where, in respect of any claim, the jurisdiction of a Tribunal has been extended under an agreement made pursuant to section 13 of this Act, subsections (5) and (6) of this section shall be read as if every reference in those subsections to $15,000 were a reference to $20,000.
 
 - **(8)** Nothing in subsection (1) of this section shall restrict the making by a Tribunal of any order that it is authorised to make by any other enactment.
 
 ## History
 
-- Subsections (5) to (7) were amended, as from 3 July 1998, by section 8(a) Disputes Tribunals Amendment Act 1998 (1998 No 84) by substituting the expression $7,500 for the expression $3,000. Subsection (7) was further amended by section 8(b) of that Act by substituting the expression $12,000 for the expression $5,000.
+- Section 19(5)(a): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(5)(b): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(5)(c): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(5)(d): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(5)(e): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(6): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(7): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(7): amended, on 1 August 2009, by section 7(2) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
