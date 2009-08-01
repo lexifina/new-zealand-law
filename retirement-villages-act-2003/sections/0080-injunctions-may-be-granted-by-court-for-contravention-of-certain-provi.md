@@ -1,6 +1,6 @@
-# Section 80: Injunctions may be granted by Court for contravention of certain provisions
+# Section 80: Injunctions may be granted by court for contravention of certain provisions
 
-- **(1)** The Court may, on the application of the Registrar, a statutory supervisor of a retirement village, or any other person, grant an injunction restraining a person from engaging in conduct that constitutes or would constitute any of the following:
+- **(1)** The court may, on the application of the Registrar, a statutory supervisor of a retirement village, or any other person, grant an injunction restraining a person from engaging in conduct that constitutes or would constitute any of the following:
 
   - **(a)** a contravention of any of sections 25 to 33:
 
@@ -14,21 +14,21 @@
 
   - **(f)** conspiring with any other person to contravene any of those provisions.
 
-- **(2)** The Court may, at any time, rescind or vary an injunction granted under this section.
+- **(2)** The court may, at any time, rescind or vary an injunction granted under this section.
 
-- **(3)** If an application is made to the Court under this section for the grant of an injunction restraining a person from engaging in conduct of a particular kind, the Court may,—
+- **(3)** If an application is made to the court under this section for the grant of an injunction restraining a person from engaging in conduct of a particular kind, the court may,—
 
   - **(a)** if it is satisfied that the person has engaged in conduct of that kind, grant an injunction restraining the person from engaging in conduct of that kind; or
 
-  - **(b)** if, in the opinion of the Court, it is desirable to do so, grant an interim injunction restraining the person from engaging in conduct of that kind.
+  - **(b)** if, in the opinion of the court, it is desirable to do so, grant an interim injunction restraining the person from engaging in conduct of that kind.
 
-- **(4)** An injunction referred to in subsection (3) may be granted whether or not it appears to the Court that the person intends to engage again, or to continue to engage, in conduct of that kind.
+- **(4)** An injunction referred to in subsection (3) may be granted whether or not it appears to the court that the person intends to engage again, or to continue to engage, in conduct of that kind.
 
-- **(5)** If an application is made to the Court under this section for the grant of an injunction restraining a person from engaging in conduct of a particular kind, the Court may,—
+- **(5)** If an application is made to the court under this section for the grant of an injunction restraining a person from engaging in conduct of a particular kind, the court may,—
 
-  - **(a)** if it appears to the Court that, in the event that an injunction is not granted, it is likely that the person will engage in conduct of that kind, grant an injunction restraining the person from engaging in conduct of that kind; or
+  - **(a)** if it appears to the court that, in the event that an injunction is not granted, it is likely that the person will engage in conduct of that kind, grant an injunction restraining the person from engaging in conduct of that kind; or
 
-  - **(b)** if, in the opinion of the Court, it is desirable to do so, grant an interim injunction restraining the person from engaging in conduct of that kind.
+  - **(b)** if, in the opinion of the court, it is desirable to do so, grant an interim injunction restraining the person from engaging in conduct of that kind.
 
 - **(6)** To avoid doubt, an injunction referred to in subsection (5) may be granted—
 

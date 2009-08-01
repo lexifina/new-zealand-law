@@ -2,7 +2,7 @@
 
 A statutory supervisor must—
 
-- **(a)** provide a stakeholder facility (for example, under section 29(l)) for intending residents and residents who pay deposits or progress payments in respect of occupation right agreements or uncompleted residential units or facilities at the retirement village; and
+- **(a)** provide a stakeholder facility (for example, under section 29(1)) for intending residents and residents who pay deposits or progress payments in respect of occupation right agreements or uncompleted residential units or facilities at the retirement village; and
 
 - **(b)** monitor the financial position of the retirement village; and
 

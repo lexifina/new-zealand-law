@@ -4,7 +4,7 @@
 
   - **(a)** without having to give any reason, by notice given not later than 15 working days after the agreement is signed by the resident; and
 
-  - **(b)** if the agreement relates to a residential unit to be built or completed at a later date and the residential unit is not finished to the point of practical completion within 6 months after the proposed date for completion of the unit, by notice given at any time after the expiry of that 6-month period.
+  - **(b)** if the agreement relates to a residential unit to be built or completed at a later date and the residential unit is not finished to the point of practical completion within 6 months after the proposed date for completion of the unit, by notice given at any time after the expiry of that 6-month period.
 
 - **(2)** Notice of cancellation—
 

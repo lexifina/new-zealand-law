@@ -6,7 +6,7 @@
 
   - **(b)** given to a resident (or his or her nominated representative) on request.
 
-- **(2)** A resident is entitled to bring any alleged breach of a right referred to in the code of residents' rights to the attention of 1 or more of the following:
+- **(2)** A resident is entitled to bring any alleged breach of a right referred to in the code of residents' rights to the attention of 1 or more of the following:
 
   - **(a)** the operator of the retirement village:
 

@@ -56,7 +56,11 @@ The matters that must be addressed in the code of practice are—
 
 - **(b)** requirements for informing a resident about progress on the resident's complaint at regular intervals:
 
-- **(c)** the procedures for (i) resolving complaints; and (ii) making decisions on complaints where resolution is not possible:
+- **(c)** the procedures for—
+
+  - **(i)** resolving complaints; and
+
+  - **(ii)** making decisions on complaints where resolution is not possible:
 
 - **(d)** time limits within which the person dealing with the complaint on behalf of the operator must make and notify a decision on the complaint:
 
@@ -106,4 +110,4 @@ The matters that must be addressed in the code of practice are—
 
 The matters that must be addressed in the code of practice are requirements in relation to communication by the operator of a retirement village with residents or intending residents for whom English is a second language or whose ability to communicate is limited.
 
-> Schedule 5: amended, on 20 September 2007, by section 4 of the Retirement Villages Amendment Act 2007 (2007 No 78).
+> Schedule 5: amended, on 20 September 2007, by section 4 of the Retirement Villages Amendment Act 2007 (2007 No 78).

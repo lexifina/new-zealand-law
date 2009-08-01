@@ -10,7 +10,7 @@
 
   - **(c)** on the terms and conditions that the Commissioner thinks appropriate.
 
-- **(3)** The Retirement Commissioner's approval may be for a limited period, but in any event not longer than 5 years.
+- **(3)** The Retirement Commissioner's approval may be for a limited period, but in any event not longer than 5 years.
 
 - **(4)** The Retirement Commissioner must remove the name of a person from the list if that person,—
 
@@ -22,7 +22,7 @@
 
   - **(d)** has requested the removal of his or her name; or
 
-  - **(e)** has been on the list for more than 5 years; or
+  - **(e)** has been on the list for more than 5 years; or
 
   - **(f)** for any other sufficient reason should not, in the Commissioner's opinion, be appointed to a disputes panel.
 

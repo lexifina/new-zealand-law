@@ -15,7 +15,7 @@
 - [Section 6: Meaning of retirement village](sections/0006-meaning-of-retirement-village.md)
 - [Section 7: Obligations of operator](sections/0007-obligations-of-operator.md)
 - [Section 8: Operator and director, trustee, or office holder of operator not to be exempt from liability](sections/0008-operator-and-director-trustee-or-office-holder-of-operator-not-to-be-e.md)
-- [Section 9: Power of Court to grant relief in proceedings for negligence, etc](sections/0009-power-of-court-to-grant-relief-in-proceedings-for-negligence-etc.md)
+- [Section 9: Power of court to grant relief in proceedings for negligence, etc](sections/0009-power-of-court-to-grant-relief-in-proceedings-for-negligence-etc.md)
 
 ### Part 2: Registration, occupation right agreements, and related requirements and rules
 
@@ -143,7 +143,7 @@
 - [Section 77: Jurisdiction of District Court](sections/0077-jurisdiction-of-district-court.md)
 - [Section 78: Jurisdiction of Disputes Tribunal](sections/0078-jurisdiction-of-disputes-tribunal.md)
 - [Section 79: Contraventions of certain provisions an offence](sections/0079-contraventions-of-certain-provisions-an-offence.md)
-- [Section 80: Injunctions may be granted by Court for contravention of certain provisions](sections/0080-injunctions-may-be-granted-by-court-for-contravention-of-certain-provi.md)
+- [Section 80: Injunctions may be granted by court for contravention of certain provisions](sections/0080-injunctions-may-be-granted-by-court-for-contravention-of-certain-provi.md)
 - [Section 81: Order to disclose information or publish advertisement](sections/0081-order-to-disclose-information-or-publish-advertisement.md)
 - [Section 82: Other orders](sections/0082-other-orders.md)
 - [Section 83: Monetary limits and exercise of jurisdiction](sections/0083-monetary-limits-and-exercise-of-jurisdiction.md)
@@ -199,7 +199,7 @@
 ### Schedules
 
 - [Schedule 1: Registration and register](schedules/0001-registration-and-register.md)
-- [Schedule 2: Disclosure statements](schedules/0002-disclosure-statements.md)
+- [Schedule 2: Disclosure statements](schedules/0002-disclosure-statements/index.md)
 - [Schedule 3: Occupation right agreements](schedules/0003-occupation-right-agreements.md)
 - [Schedule 4: Code of residents' rights](schedules/0004-code-of-residents-rights.md)
 - [Schedule 5: Matters to be included in code of practice](schedules/0005-matters-to-be-included-in-code-of-practice.md)

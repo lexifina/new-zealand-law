@@ -20,4 +20,4 @@
 
 ## History
 
-- Subsection (2) was repealed, as from 21 April 2005, by section 10(2) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 36(2): repealed, on 21 April 2005, by section 10(2) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).

@@ -10,7 +10,7 @@
 
 - **(2)** Subsection (1) applies whether or not the security interest is registered against the certificate of title.
 
-- **(3)** The holder of the security interest, or any receiver or liquidator or statutory manager of property comprising the retirement village or of an operator of the village, may apply to the High Court for an exemption from any requirement of subsection (1), and that exemption may be granted subject to any conditions that the Court considers appropriate.
+- **(3)** The holder of the security interest, or any receiver or liquidator or statutory manager of property comprising the retirement village or of an operator of the village, may apply to the High Court for an exemption from any requirement of subsection (1), and that exemption may be granted subject to any conditions that the court considers appropriate.
 
 - **(4)** This section does not affect—
 
@@ -18,7 +18,7 @@
 
   - **(b)** the exercise of any specified right by a person who—
 
-    - **(i)** was the holder of a security interest in the retirement village on 31 December 2002 (being a security interest that continues to secure the payment or repayment of all or any part of a sum secured by it on that date, that has not been paid or repaid); and
+    - **(i)** was the holder of a security interest in the retirement village on 31 December 2002 (being a security interest that continues to secure the payment or repayment of all or any part of a sum secured by it on that date, that has not been paid or repaid); and
 
     - **(ii)** has not, since that date, obtained any new security interest in the village or agreed to any increase—
 
@@ -30,8 +30,8 @@
 
     - **(iii)** has failed or refused to consent to the registration of the village.
 
-- **(5)** In subsection (4)(b), **specified right** means any right conferred by the security interest referred to in subsection (4)(b)(i) (being a right provided in that security interest as at 31 December 2002).
+- **(5)** In subsection (4)(b), **specified right** means any right conferred by the security interest referred to in subsection (4)(b)(i) (being a right provided in that security interest as at 31 December 2002).
 
 ## History
 
-- Section 22(1)(b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 22(1)(b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

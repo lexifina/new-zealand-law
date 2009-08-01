@@ -6,6 +6,6 @@
 
   - **(b)** direct the operator to operate the retirement village in a specified manner; or
 
-  - **(c)** apply to the Court under section 49 of the Securities Act 1978 which applies with all necessary modifications.
+  - **(c)** apply to the court under section 49 of the Securities Act 1978 which applies with all necessary modifications.
 
 - **(2)** The statutory supervisor may direct that an advertisement that the statutory supervisor considers is inconsistent with this Act or regulations made under this Act, or the disclosure statement, occupation right agreement, or code of practice, not be published or distributed to the public.

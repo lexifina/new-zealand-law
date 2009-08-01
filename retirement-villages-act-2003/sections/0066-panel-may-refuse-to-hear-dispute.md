@@ -26,4 +26,4 @@
 
 ## History
 
-- Subsection (7) was inserted, as from 15 December 2005, by section 7 Retirement Villages Amendment Act 2005 (2005 No 113).
+- Section 66(7): added, on 15 December 2005, by section 7 of the Retirement Villages Amendment Act 2005 (2005 No 113).

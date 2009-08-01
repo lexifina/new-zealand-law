@@ -6,42 +6,58 @@
 
 This is a summary of the basic rights given to you by the Retirement Villages Act 2003.
 
-### Services and other benefits
+### **Services and other benefits**
 
-- **(1)** You have the right to services and other benefits promised to you in your occupation right agreement.
+## *1*
 
-### Information
+You have the right to services and other benefits promised to you in your occupation right agreement.
 
-- **(2)** You have the right to information relating to any matters affecting, or likely to affect, the terms or conditions of your residency.
+### **Information**
 
-### Consultation
+## *2*
 
-- **(3)** You have the right to be consulted by the operator about any proposed changes in the services and benefits provided or the charges that you pay that will or might have a material impact on your—
+You have the right to information relating to any matters affecting, or likely to affect, the terms or conditions of your residency.
 
-  - **(a)** occupancy; or
+### **Consultation**
 
-  - **(b)** ability to pay for the services and benefits provided.
+## *3*
 
-### Right to complain
+You have the right to be consulted by the operator about any proposed changes in the services and benefits provided or the charges that you pay that will or might have a material impact on your—
 
-- **(4)** You have the right to complain to the operator and to receive a response within a reasonable time.
+- **(a)** occupancy; or
 
-### Disputes
+- **(b)** ability to pay for the services and benefits provided.
 
-- **(5)** You have the right to a speedy and efficient process for resolving disputes between you and the operator or between you and other residents of the village.
+### **Right to complain**
 
-### Use of support person or representative
+## *4*
 
-- **(6)** You have the right, in your dealings with the operator or other residents of the village, to involve a support person or a person to represent you.
-  The cost of involving a support person or person to represent you must be met by you.
+You have the right to complain to the operator and to receive a response within a reasonable time.
 
-### Right to be treated with courtesy and have rights respected
+### **Disputes**
 
-- **(7)** You have the right to be treated with courtesy and have your rights respected by the operator, the people who work at the village, and the people who provide services at the village.
+## *5*
 
-### Right not to be exploited
+You have the right to a speedy and efficient process for resolving disputes between you and the operator or between you and other residents of the village.
 
-- **(8)** You have the right not to be exploited by the operator, the people who work at the village, and the people who provide services at the village.
+### **Use of support person or representative**
+
+## *6*
+
+You have the right, in your dealings with the operator or other residents of the village, to involve a support person or a person to represent you.
+The cost of involving a support person or person to represent you must be met by you.
+
+### **Right to be treated with courtesy and have rights respected**
+
+## *7*
+
+You have the right to be treated with courtesy and have your rights respected by the operator, the people who work at the village, and the people who provide services at the village.
+
+### **Right not to be exploited**
+
+## *8*
+
+You have the right not to be exploited by the operator, the people who work at the village, and the people who provide services at the village.
 
 ### Your obligations to others
 
@@ -50,7 +66,7 @@ In the same way that these people are expected to respect your rights, it is exp
 
 ### Operator's contact person
 
-If you want more information about your rights or wish to make a complaint against the operator or another resident, the operator's contact person is [name] [telephone number].
+If you want more information about your rights or wish to make a complaint against the operator or another resident, the operator's contact person is [*name*] [*telephone number*].
 
 ### Other contact persons
 
@@ -58,7 +74,7 @@ Other contact persons, if you want to make a complaint about a breach of your ri
 
 - **(a)** the statutory supervisor (if there is one):
 
-- **(b)** the Registrar of Retirement Villages:
+- **(b)** the Registrar of Retirement Villages.
 
 - **(c)**
 
@@ -66,6 +82,6 @@ Other contact persons, if you want to make a complaint about a breach of your ri
 
 The Retirement Commissioner publishes information on the code of residents' rights and disputes procedures available under the Retirement Villages Act 2003 that may assist to resolve your complaint.
 
-> Paragraph (c) of the item Other contact persons was repealed, as from 15 December 2005, by section 8(1) Retirement Villages Amendment Act 2005 (2005 No 113).
+> Schedule 4 *Information*: added, on 15 December 2005, by section 8(2) of the Retirement Villages Amendment Act 2005 (2005 No 113).
 
-> The item Information was inserted, as from 15 December 2005, by section 8(2) Retirement Villages Amendment Act 2005 (2005 No 113).
+> Schedule 4 *Other contact persons* paragraph (c): repealed, on 15 December 2005, by section 8(1) of the Retirement Villages Amendment Act 2005 (2005 No 113).

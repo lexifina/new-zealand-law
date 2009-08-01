@@ -1,6 +1,6 @@
 # Section 6: Meaning of retirement village
 
-- **(1)** In this Act, but subject to subsections (2) to (6), retirement village means the part of any property, building, or other premises that contains 2 or more residential units that provide, or are intended to provide, residential accommodation together with services or facilities, or both, predominantly for persons in their retirement, or persons in their retirement and their spouses or partners, or both, and for which the residents pay, or agree to pay, a capital sum as consideration and regardless of whether—
+- **(1)** In this Act, but subject to subsections (2) to (6), **retirement village** means the part of any property, building, or other premises that contains 2 or more residential units that provide, or are intended to provide, residential accommodation together with services or facilities, or both, predominantly for persons in their retirement, or persons in their retirement and their spouses or partners, or both, and for which the residents pay, or agree to pay, a capital sum as consideration and regardless of whether—
 
   - **(a)** a resident's right of occupation of any residential unit is provided by way of freehold or leasehold title, crosslease title, unit title, lease, licence to occupy, residential tenancy, or other form of assurance, for life or any other term; or
 

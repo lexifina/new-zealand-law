@@ -24,4 +24,4 @@
 
 - **(6)** Every person commits an offence who, without reasonable excuse, contravenes any other provision of this Act and is liable on summary conviction to a fine not exceeding $5,000.
 
-- **(7)** Proceedings under this section may be commenced at any time within 3 years after the matter giving rise to the contravention arose.
+- **(7)** Proceedings under this section may be commenced at any time within 3 years after the matter giving rise to the contravention arose.

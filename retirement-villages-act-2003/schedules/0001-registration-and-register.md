@@ -6,15 +6,15 @@
 
 ### Register
 
-## 1
+## *1*
 
 The Registrar must ensure that a register of retirement villages registered under Part 2, the application for registration and supporting documents, and the other documents required to be registered under this Act is kept.
 
-## 2
+## *2*
 
 The New Zealand register may be divided into different parts, which may be kept in any places in New Zealand that the Registrar determines from time to time.
 
-## 3
+## *3*
 
 The register may be—
 
@@ -24,19 +24,19 @@ The register may be—
 
 ### Registrar may direct transfer
 
-## 4
+## *4*
 
 The Registrar may direct the transfer of part of the register and of any record relating to a retirement village from one place in New Zealand to another place in New Zealand.
 
-## 5
+## *5*
 
 Despite clause 4, the Registrar must not direct the transfer of any part of the register or of any record relating to a particular retirement village unless the operator of the retirement village has requested the transfer and written notice of the proposed transfer is given to the operator.
 
-## 6
+## *6*
 
 The Registrar must give notice in the *Gazette* of any transfer under clause 4 as soon as practicable after the transfer is made.
 
-## 7
+## *7*
 
 Nothing in clauses 5 and 6 applies to the transfer of part of the register or of any record relating to a particular retirement village from one place in New Zealand to another place in New Zealand if—
 
@@ -44,13 +44,13 @@ Nothing in clauses 5 and 6 applies to the transfer of part of the register or of
 
 - **(b)** the transfer is of the whole of the register kept in that place.
 
-## 8
+## *8*
 
 All the records relating to a particular retirement village must be kept in the same place.
 
 ### Registration of documents
 
-## 9
+## *9*
 
 On receipt of an application for registration as a retirement village or any other document for registration under this Act, the Registrar must,—
 
@@ -58,7 +58,7 @@ On receipt of an application for registration as a retirement village or any oth
 
 - **(b)** give written advice of the registration to the person from whom the document was received.
 
-## 10
+## *10*
 
 The Registrar may refuse to register a document received by the Registrar for registration under this Act if that document—
 
@@ -74,7 +74,7 @@ The Registrar may refuse to register a document received by the Registrar for re
 
 - **(f)** contains material that is not clearly legible.
 
-## 11
+## *11*
 
 If the Registrar refuses to register a document in reliance on clause 10, the Registrar must request either—
 
@@ -82,21 +82,21 @@ If the Registrar refuses to register a document in reliance on clause 10, the Re
 
 - **(b)** that a fresh document be submitted in its place.
 
-## 12
+## *12*
 
-A document is **registered** when—
+A document is *registered* when—
 
 - **(a)** the document itself is constituted as part of the register; or
 
 - **(b)** particulars of the document are entered in any device or facility referred to in clause 3.
 
-## 13
+## *13*
 
 Neither registration nor refusal of registration of a document by the Registrar affects, or creates a presumption as to, the validity or invalidity of the document or the correctness or otherwise of the information contained in it.
 
 ### Inspection and evidence of register
 
-## 14
+## *14*
 
 A person may, on payment of fees (if any) that are prescribed, inspect—
 
@@ -106,7 +106,7 @@ A person may, on payment of fees (if any) that are prescribed, inspect—
 
 - **(c)** any registered document, particulars of which have been entered in the register.
 
-## 15
+## *15*
 
 A person may, on payment of any prescribed fees, require the Registrar to give or certify—
 
@@ -116,7 +116,7 @@ A person may, on payment of any prescribed fees, require the Registrar to give o
 
 - **(c)** a copy of, or extract from, a registered document, particulars of which have been entered in that register.
 
-## 16
+## *16*
 
 A process to compel the production of—
 
@@ -124,9 +124,9 @@ A process to compel the production of—
 
 - **(b)** evidence of the entry of particulars of a registered document in the register referred to in clause 3—
 
-must not issue from the Court without the leave of the Court, and, if it is issued from the Court with the leave of the Court, it must have a statement attached to it that it is issued with the leave of the Court.
+must not issue from the court without the leave of the court, and, if it is issued from the court with the leave of the court, it must have a statement attached to it that it is issued with the leave of the court.
 
-## 17
+## *17*
 
 A copy of, or extract from, a registered document—
 
@@ -136,6 +136,6 @@ A copy of, or extract from, a registered document—
 
 that is certified to be a true copy or extract by the Registrar is admissible in evidence in legal proceedings to the same extent as the original document.
 
-## 18
+## *18*
 
 An extract certified by the Registrar as containing particulars of a registered document that have been entered in the register referred to in clause 3 is, in the absence of proof to the contrary, conclusive evidence of the entry of those particulars.

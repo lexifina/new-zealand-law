@@ -14,4 +14,4 @@
 
     - **(ii)** the High Court in any other case:
 
-  - **(b)** if it is an order to pay money, creates a judgement debt.
+  - **(b)** if it is an order to pay money, creates a judgment debt.

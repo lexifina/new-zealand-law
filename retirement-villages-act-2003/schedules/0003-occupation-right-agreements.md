@@ -4,7 +4,7 @@
 
 ### Required information and provisions
 
-## 1
+## *1*
 
 The occupation right agreement must contain—
 
@@ -54,7 +54,7 @@ The occupation right agreement must contain—
 
 - **(f)** information on the code of residents' rights and the code of practice.
 
-## 2
+## *2*
 
 The provisions referred to in paragraphs (a) to (e) of clause 1 must be consistent with—
 

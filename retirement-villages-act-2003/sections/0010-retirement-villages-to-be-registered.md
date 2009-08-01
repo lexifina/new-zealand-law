@@ -38,4 +38,4 @@
 
 ## History
 
-- Subsection (3)(b) was amended, as from 15 December 2005, by section 3 Retirement Villages Amendment Act 2005 (2005 No 113) by substituting the expression subsection (2) for the expression subsection (1).
+- Section 10(3)(b): amended, on 15 December 2005, by section 3 of the Retirement Villages Amendment Act 2005 (2005 No 113).

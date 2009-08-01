@@ -10,6 +10,6 @@
 
   - **(a)** the operator must appoint at least 3 members to the panel; and
 
-  - **(b)** 1 of the members must be a retired Judge or have held a practising certificate as a barrister or solicitor for at least 7 years; and
+  - **(b)** one of the members must be a retired Judge or have held a practising certificate as a barrister or solicitor for at least 7 years; and
 
   - **(c)** the person referred to in paragraph (b) must chair the panel.

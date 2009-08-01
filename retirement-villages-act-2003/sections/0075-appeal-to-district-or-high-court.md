@@ -10,10 +10,10 @@
 
   - **(c)** the High Court in any other case.
 
-- **(3)** The appeal must be heard by the Court in accordance with the directions made by the Court after the appeal has been filed.
+- **(3)** The appeal must be heard by the court in accordance with the directions made by the court after the appeal has been filed.
 
-- **(4)** The Court must hear the appeal by rehearing the dispute.
+- **(4)** The court must hear the appeal by rehearing the dispute.
 
-- **(5)** The appeal must be filed in the appropriate Court within 20 working days after the disputes panel has made the decision.
+- **(5)** The appeal must be filed in the appropriate court within 20 working days after the disputes panel has made the decision.
 
-- **(6)** The decision of the Court hearing the appeal is final, and there is no further appeal.
+- **(6)** The decision of the court hearing the appeal is final, and there is no further appeal.

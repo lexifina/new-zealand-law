@@ -10,6 +10,6 @@ In this Part,—
 
 - **(a)** a resident of a retirement village; or
 
-- **(b)** a former resident.
+- **(b)** a former resident
 
 **respondent** means a person who is given a dispute notice under section 52.

@@ -18,7 +18,7 @@
 
   - **(e)** a liquidator for the purposes of the liquidation of a retirement village or an operator of a retirement village.
 
-- **(3)** A person authorised - by the Registrar for the purposes of section 97 who has—
+- **(3)** A person authorised by the Registrar for the purposes of section 97 who has—
 
   - **(a)** obtained a document or information in the course of making an inspection under that section; or
 
@@ -36,7 +36,7 @@
 
   - **(a)** in accordance with subsection (2) or subsection (3); or
 
-  - **(b)** subject to the approval of the Registrar, with the con sent of the person to whom it relates; or
+  - **(b)** subject to the approval of the Registrar, with the consent of the person to whom it relates; or
 
   - **(c)** subject to the approval of the Registrar, for the purposes of this Act or in connection with the exercise of powers conferred by this Act; or
 

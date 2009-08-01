@@ -24,7 +24,7 @@
 
   - **(b)** any earlier code of practice ceases to apply to that operator and the retirement village to which the election relates.
 
-- **(4)** The code of practice approved under section 89(1) or (4) maybe varied by the Minister after considering any recommendations of—
+- **(4)** The code of practice approved under section 89(1) or (4) may be varied by the Minister after considering any recommendations of—
 
   - **(a)** the Retirement Commissioner; and
 

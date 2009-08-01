@@ -8,7 +8,7 @@
 
   - **(b)** paying the prescribed fee.
 
-- **(3)** The Registrar may exempt the operator on the terms and conditions, and for any period (not exceeding 2 years), that the Registrar thinks appropriate in the particular circumstances.
+- **(3)** The Registrar may exempt the operator on the terms and conditions, and for any period (not exceeding 2 years), that the Registrar thinks appropriate in the particular circumstances.
 
 - **(4)** The Registrar may revoke an exemption, or vary its terms or conditions, if the Registrar is satisfied that—
 

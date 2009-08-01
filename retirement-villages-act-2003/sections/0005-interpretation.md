@@ -2,7 +2,7 @@
 
 In this Act, unless the context otherwise requires,—
 
-**advertisement** —
+**advertisement**—
 
 - **(a)** means any publication to the public or to any section of the public or to any individual of any words, whether written or printed, spoken, or in any electronic form, or of any pictorial representation or design or device, used to promote a retirement village,—
 
@@ -12,7 +12,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** includes a disclosure statement
 
-**capital sum**, in relation to a residential unit, means any of the following
+**capital sum**, in relation to a residential unit, means any of the following:
 
 - **(a)** any lump sum or sums payable for the right to occupy the unit (other than a sum that is a bond or rent within the meaning of section 2 of the Residential Tenancies Act 1986):
 
@@ -26,9 +26,9 @@ In this Act, unless the context otherwise requires,—
 
 **code of residents' rights** means the code of residents' right described in Schedule 4
 
-**Court** means the High Court of New Zealand
+**court** means the High Court of New Zealand
 
-**deed of supervision** —
+**deed of supervision**—
 
 - **(a)** means the document setting out the terms and conditions on which a statutory supervisor is appointed under section 38; and
 
@@ -52,7 +52,7 @@ In this Act, unless the context otherwise requires,—
 
 **intending resident** means a person—
 
-- **(a)** who has within the last 3 months,—
+- **(a)** who has within the last 3 months,—
 
   - **(i)** indicated to an operator of a retirement village or the operator's agent that he or she is interested in becoming a resident of the retirement village; or
 
@@ -60,7 +60,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** in respect of whom the operator or the operator's agent has a current address, or sufficient other contact details to enable the operator to send notices to that person
 
-**lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006.
+**lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
 
 **Minister** means the Minister of the Crown who is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
 
@@ -72,7 +72,7 @@ In this Act, unless the context otherwise requires,—
 
 **offer of occupation** means an offer made to any person to become a resident of a retirement village
 
-**operator**, in relation to a retirement village, means any person who is 1 or more of the following
+**operator**, in relation to a retirement village, means any person who is 1 or more of the following:
 
 - **(a)** a person who is, or will be, liable to fulfil all or any of the obligations under occupation right agreements to residents of the village:
 
@@ -98,7 +98,7 @@ In this Act, unless the context otherwise requires,—
 
 **Registrar** means the Registrar of Retirement Villages appointed under section 87
 
-**resident** means any of the following
+**resident** means any of the following:
 
 - **(a)** a person who enters into an occupation right agreement with the operator of a retirement village:
 
@@ -106,17 +106,17 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** if the occupation right agreement so provides or with the consent of the operator of the retirement village, the spouse, civil union partner, or de facto partner of the person referred to in paragraph (b) who is occupying the residential unit with that person, or after that person's death or departure from the retirement village
 
-> resident: paragraph (c) of this definition was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words , civil union partner, or de facto partner for the words or partner.
-
 **residential unit or unit** means a building, or part of a building, that is a house, flat, townhouse, unit, serviced unit or apartment (whether or not it has cooking facilities), villa, or similar dwelling erected, or currently used, primarily and principally as a unit of accommodation; and includes any land, improvements, or appurtenances belonging to the unit or usually enjoyed with it
 
 **rest home** has the meaning specified in section 58(4) of the Health and Disability Services (Safety) Act 2001
 
-**Retirement Commissioner** means the Retirement Commissioner appointed under the Retirement Income Act 1993 retirement village has the meaning specified in section 6
+**Retirement Commissioner** means the Retirement Commissioner appointed under the Retirement Income Act 1993
+
+**retirement village** has the meaning specified in section 6
 
 **security interest**, in relation to a retirement village, means an interest that a person (other than as an intending resident or resident of the retirement village or a person whose occupation right agreement has terminated) has in all or any part of the retirement village as a consequence of the person holding a debt security or participatory security (within the meaning of the Securities Act 1978) over that part of the retirement village
 
-**services** means services provided at a retirement village of 1 or more of the following kinds
+**services** means services provided at a retirement village of 1 or more of the following kinds:
 
 - **(a)** gardening, repair, or maintenance services:
 
@@ -144,4 +144,5 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 5 *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 5 *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 5 *resident* paragraph (c): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

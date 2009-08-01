@@ -24,4 +24,4 @@
 
 ## History
 
-- Subsection (3)(b) was substituted, as from 15 December 2005, by section 4 Retirement Villages Amendment Act 2005 (2005 No 113).
+- Section 13(3)(b): substituted, on 15 December 2005, by section 4 of the Retirement Villages Amendment Act 2005 (2005 No 113).

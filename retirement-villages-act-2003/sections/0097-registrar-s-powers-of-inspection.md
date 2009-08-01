@@ -1,12 +1,14 @@
 # Section 97: Registrar's powers of inspection
 
-- **(1)** The Registrar or a person authorised by the Registrar may,(a) for the purpose of—
+- **(1)** The Registrar or a person authorised by the Registrar may,—
 
-  - **(i)** ascertaining whether a retirement village or operator complies, or has complied, with this Act or the Financial Reporting Act 1993; or
+  - **(a)** for the purpose of—
 
-  - **(ii)** ascertaining whether the Registrar should exercise any of his or her rights or powers under this Act or the Financial Reporting Act 1993; or
+    - **(i)** ascertaining whether a retirement village or operator complies, or has complied, with this Act or the Financial Reporting Act 1993; or
 
-  - **(iii)** detecting offences against this Act or the Financial Reporting Act 1993; and
+    - **(ii)** ascertaining whether the Registrar should exercise any of his or her rights or powers under this Act or the Financial Reporting Act 1993; or
+
+    - **(iii)** detecting offences against this Act or the Financial Reporting Act 1993; and
 
   - **(b)** if, in the Registrar's opinion, it is in the public interest to do so,—
 
@@ -20,7 +22,7 @@
 
 - **(3)** A person must not obstruct or hinder the Registrar or a person authorised by the Registrar while exercising a power conferred by subsection (1).
 
-- **(4)** In this section relevant document, in relation to a retirement village, means a document that contains information relating to—
+- **(4)** In this section **relevant document**, in relation to a retirement village, means a document that contains information relating to—
 
   - **(a)** the retirement village; or
 
