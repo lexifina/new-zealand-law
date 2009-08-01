@@ -17,7 +17,7 @@
 - [Section 5: Fencing covenants and agreements registrable](sections/0005-fencing-covenants-and-agreements-registrable.md)
 - [Section 6: Registration of fencing covenants to expire after 12 years](sections/0006-registration-of-fencing-covenants-to-expire-after-12-years.md)
 - [Section 7: Creation of fencing covenants](sections/0007-creation-of-fencing-covenants.md)
-- [Section 8: Fence not to encroach without consent or Court Order](sections/0008-fence-not-to-encroach-without-consent-or-court-order.md)
+- [Section 8: Fence not to encroach without consent or court order](sections/0008-fence-not-to-encroach-without-consent-or-court-order.md)
 
 ### Part 3: Liability for work on a fence
 
@@ -40,7 +40,7 @@
 ### Part 4: Procedure
 
 - [Section 23: Proceedings to be in accordance with District Courts Act 1947](sections/0023-proceedings-to-be-in-accordance-with-district-courts-act-1947.md)
-- [Section 24: Jurisdiction of the Court](sections/0024-jurisdiction-of-the-court.md)
+- [Section 24: Jurisdiction of the court](sections/0024-jurisdiction-of-the-court.md)
 - [Section 24A: Jurisdiction of Disputes Tribunals](sections/0024a-jurisdiction-of-disputes-tribunals.md)
 - [Section 25: Power to come in and defend proceedings](sections/0025-power-to-come-in-and-defend-proceedings.md)
 

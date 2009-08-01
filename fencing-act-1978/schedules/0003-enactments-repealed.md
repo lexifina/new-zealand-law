@@ -1,21 +1,19 @@
 # Schedule 3: Enactments repealed
 
-*Made under Section 28(1)*
+*Made under s 28(1)*
 
-1908, No 61—The Fencing Act 1908.
-(1957 Reprint, Vol 4, p 869.)
+### Age of Majority Act 1970 (1970 No 137)
 
-1922, No 33—The Fencing Amendment Act 1922.
-(1957 Reprint, Vol 4, p 893.)
+*Amendment(s) incorporated in the Act(s)*.
 
-1953, No 40—The Fencing Amendment Act 1953.
-(1957 Reprint, Vol 4, p 893.)
+### Fencing Act 1908 (1908 No 61) (1957 Reprint, Vol 4, p 869)
 
-1955, No 90—The Fencing Amendment Act 1955.
-(1957 Reprint, Vol 4, p 894.)
+### Fencing Amendment Act 1922 (1922 No 33) (1957 Reprint, Vol 4, p 893)
 
-1970, No 137—The Age of Majority Act 1970:
-So much of Schedule 1 as relates to the Fencing Act 1908.
+### Fencing Amendment Act 1953 (1953 No 40) (1957 Reprint, Vol 4, p 893)
 
-1975, No 36—The Property Law Amendment Act 1975:
-Section 14.
+### Fencing Amendment Act 1955 (1955 No 90) (1957 Reprint, Vol 4, p 894)
+
+### Property Law Amendment Act 1975 (1975 No 36)
+
+*Amendment(s) incorporated in the Act(s)*.
