@@ -106,7 +106,7 @@
 - [Section 64: Repeals](sections/0064-repeals.md)
 - [Section 65: Other amendments to principal Act and amendments to other Acts](sections/0065-other-amendments-to-principal-act-and-amendments-to-other-acts.md)
 - [Section 66: Transitional provisions relating to easements](sections/0066-transitional-provisions-relating-to-easements.md)
-- [Section 67: Transitional provisions relating to landbrokers](sections/0067-transitional-provisions-relating-to-landbrokers.md)
+- [Section 67: Transitional provisions relating to landbrokers](sections/0067-transitional-provisions-relating-to-landbrokers.md) *(repealed)*
 
 ### Schedules
 
