@@ -1,0 +1,25 @@
+# Section 115: Recording memorials on computer registers for RFR land
+
+- **(1)** The chief executive of LINZ must issue to the Registrar-General certificates that identify—
+
+  - **(a)** the RFR land for which there is a computer register on the settlement date; and
+
+  - **(b)** the RFR land for which a computer register is first created after the settlement date; and
+
+  - **(c)** land for which there is a computer register that becomes RFR land after the settlement date.
+
+- **(2)** The chief executive must issue a certificate as soon as is reasonably practicable after—
+
+  - **(a)** the settlement date, in the case of RFR land for which there is a computer register on the settlement date; or
+
+  - **(b)** receiving a notice under section 111 that a computer register has been created for the RFR land or that the land has become RFR land, in any other case.
+
+- **(3)** Each certificate must state that it is issued under this section.
+
+- **(4)** The chief executive must provide a copy of each certificate to the trustees as soon as is reasonably practicable after issuing the certificate.
+
+- **(5)** The Registrar-General must, as soon as is reasonably practicable after receiving a certificate issued under this section, record on the computer register for the RFR land identified in the certificate that the land is—
+
+  - **(a)** RFR land as defined in section 92 of this Act; and
+
+  - **(b)** subject to this subpart of this Act (which restricts disposal, including leasing, of the land).

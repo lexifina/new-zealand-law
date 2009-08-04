@@ -1,0 +1,11 @@
+# Section 117: Removal of memorials when RFR period ends
+
+- **(1)** The chief executive of LINZ must, as soon as is reasonably practicable after the RFR period ends, issue to the Registrar-General a certificate that—
+
+  - **(a)** identifies each allotment of land that is contained in a computer register that still has a memorial recorded on it under section 115; and
+
+  - **(b)** states that it is issued under this section.
+
+- **(2)** The chief executive must provide a copy of each certificate to the trustees as soon as is reasonably practicable after issuing the certificate.
+
+- **(3)** The Registrar-General must, as soon as is reasonably practicable after receiving a certificate issued under this section, remove a memorial recorded under section 115 from any computer register for the land identified in the certificate.
