@@ -22,6 +22,8 @@ Ngāti Tūrangitukua Claims Settlement Act 1999, section 9(3) and (4).
 
 Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005, section 15(3) and (4).
 
+Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009, section 10(4) and (5)
+
 Pouakani Claims Settlement Act 2000, section 12(3) and (4).
 
 Te Arawa Lakes Settlement Act 2006, section 15(4) and (5).
@@ -35,6 +37,8 @@ Waikato Raupatu Claims Settlement Act 1995, section 9(2).
 > Schedule 3 Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008: inserted, on 4 June 2009, by section 15 of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (2008 No 98).
 
 > Schedule 3 Central North Island Forests Land Collective Settlement Act 2008: inserted, on 30 September 2008, by section 33(2) of the Central North Island Forests Land Collective Settlement Act 2008 (2008 No 99).
+
+> Schedule 3 Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009: inserted, on 5 August 2009, by section 11 of the Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26).
 
 > Schedule 3 Te Roroa Claims Settlement Act 2008: inserted, on 30 September 2008, by section 14 of the Te Roroa Claims Settlement Act 2008 (2008 No 100).
 
