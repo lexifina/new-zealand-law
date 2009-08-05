@@ -1,7 +1,7 @@
-# Section 3: Amendment of names of land owners in Court records
+# Section 3: Amendment of names of land owners in court records
 
-The principal Act is hereby amended by inserting, after section 60, the following section:
+*[repealed]*
 
-## 60A
+## History
 
-On the application of an owner of Maori freehold land the Registrar may amend any entry in the records of the Court relating to the interest of the applicant in the land if he is satisfied that an amendment is necessary to show correctly the name of the applicant, or the name by which the applicant is or desires to be commonly known, including, in the case of an applicant who is a married woman, her married name.
+- Section 3: repealed, on 1 July 1993, by section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
