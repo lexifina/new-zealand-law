@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 3 was repealed by section 3(2) Maori Purposes Act 1970.
+- Section 3: repealed, on 27 November 1970, by section 3(2) of the Maori Purposes Act 1970 (1970 No 120).
