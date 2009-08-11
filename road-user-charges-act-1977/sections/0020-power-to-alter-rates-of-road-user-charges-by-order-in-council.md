@@ -2,6 +2,8 @@
 
 - **(1)** The Governor-General may from time to time, by Order in Council, reduce or increase any or all of the rates of road user charges specified in Schedule 3 to this Act.
 
+- **(1A)** An Order in Council made under this section that increases all or any of the rates of road user charges specified in Schedule 3 comes into force 42 days after the date of its notification in the *Gazette*, or on any later date that may be specified in the order.
+
 - **(2)** Every Order in Council made under this section shall be laid before the House of Representatives not later than the sixteenth sitting day of the House of Representatives after the day on which it is made.
 
 - **(3)** Every Order in Council made under this section shall,—
@@ -20,7 +22,5 @@
 
 ## History
 
-- The original subsection (1) was amended, as from 28 October 1986, by section 12 Road User Charges Amendment Act 1986 (1986 No 77) by repealing the proviso.
-- The original subsection (2) was amended, as from 28 October 1986, by the same provision by substituting the words displayed behind for the words affixed to the inside of and inserting the words or the previous and inserting subsection (4) and (5).
-- Section 20 was amended, as from 1 January 1987, by section 29(2) Constitution Act 1986 (1986 No 114) by substituting the reference to the General Assembly of New Zealand for a reference to the Parliament of New Zealand.
 - Section 20 was substituted, as from 1 October 1989, by section 11 Road User Charges Amendment Act 1989 (1989 No 79).
+- Section 20(1A): inserted, on 11 August 2009, by section 5 of the Road User Charges Amendment Act 2009 (2009 No 27).

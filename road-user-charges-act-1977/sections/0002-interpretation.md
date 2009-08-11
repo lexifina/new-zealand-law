@@ -56,6 +56,8 @@
 
 > Licence category: this definition was repealed, as from 21 October 1982, by section 3(5) Road User Charges Amendment Act 1982 (1982 No 29).
 
+  **light electric motor vehicle** means a motor vehicle whose motive power is wholly or partly derived from an external source of electricity and whose gross laden weight is 3.5 tonnes or less
+
   **Maximum gross weight**, in relation to a licence, means the weight specified in the licence as the maximum gross weight
 
   **Maximum reading**, in relation to a distance licence or a supplementary licence, means the figure specified in the licence as the maximum reading
@@ -169,6 +171,7 @@
 ## History
 
 - Section 2(1) *biofuel*: inserted, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 2(1) *light electric motor vehicle*: inserted, on 11 August 2009, by section 4 of the Road User Charges Amendment Act 2009 (2009 No 27).
 - Petrol: this definition was inserted, as from 23 November 1979, by section 4(2) Road User Charges Amendment Act 1979 (1979 No 65). It was substituted, as from 1 April 1982, by section 2(1) Road User Charges Amendment Act 1981 (1981 No 29) and further substituted, as from 1 October 1982, by section 4(1) Transport Amendment Act (No 2) 1982 (1982 No 10).
 - Section 2(1) *petrol* paragraph (a): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Subsection (3) was amended, as from 22 December 1980, by section 5 Road User Charges Amendment Act 1980 (1980 No 71).

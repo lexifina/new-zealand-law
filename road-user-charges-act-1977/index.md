@@ -49,7 +49,7 @@
 
 - [Section 19: Display of licences](sections/0019-display-of-licences.md)
 - [Section 20: Power to alter rates of road user charges by Order in Council](sections/0020-power-to-alter-rates-of-road-user-charges-by-order-in-council.md)
-- [Section 21: Distance and supplementary licences become invalid 1 month after road user charge altered](sections/0021-distance-and-supplementary-licences-become-invalid-1-month-after-road.md) *(repealed)*
+- [Section 21: Distance and supplementary licences for certain motor vehicles become invalid 1 month after road user charge rate increased](sections/0021-distance-and-supplementary-licences-for-certain-motor-vehicles-become.md)
 - [Section 21A: Additional charges for default in payment of amounts due](sections/0021a-additional-charges-for-default-in-payment-of-amounts-due.md)
 - [Section 22: Road user charges to be paid into national land transport fund](sections/0022-road-user-charges-to-be-paid-into-national-land-transport-fund.md)
 - [Section 22AA: Other amounts received under this Act](sections/0022aa-other-amounts-received-under-this-act.md)
