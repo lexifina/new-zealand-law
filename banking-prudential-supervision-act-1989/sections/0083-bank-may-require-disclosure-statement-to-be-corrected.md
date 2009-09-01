@@ -16,4 +16,4 @@ the Bank may, by notice in writing to the registered bank, require the registere
 
 ## History
 
-- Section 83(d): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 83(d): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

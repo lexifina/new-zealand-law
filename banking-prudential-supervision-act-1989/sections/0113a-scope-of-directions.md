@@ -22,4 +22,4 @@ A direction given under section 113 may require a registered bank or an associat
 
 ## History
 
-- Section 113A: inserted, on 21 August 2003, by section 30 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 113A: inserted, on 21 August 2003, by section 30 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

@@ -24,10 +24,10 @@
 
 ## History
 
-- Section 106(1): amended, on 21 August 2003, by section 28(3) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 106(1)(aaa): inserted, on 21 August 2003, by section 28(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 106(1)(aa): inserted, on 21 August 2003, by section 28(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 106(1)(ba): inserted, on 21 August 2003, by section 28(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 106(1)(bb): inserted, on 21 August 2003, by section 28(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 106(2): amended, on 21 August 2003, by section 28(4) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 106(3): substituted, on 21 August 2003, by section 28(5) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 106(1): amended, on 21 August 2003, by section 28(3) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 106(1)(aaa): inserted, on 21 August 2003, by section 28(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 106(1)(aa): inserted, on 21 August 2003, by section 28(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 106(1)(ba): inserted, on 21 August 2003, by section 28(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 106(1)(bb): inserted, on 21 August 2003, by section 28(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 106(2): amended, on 21 August 2003, by section 28(4) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 106(3): substituted, on 21 August 2003, by section 28(5) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

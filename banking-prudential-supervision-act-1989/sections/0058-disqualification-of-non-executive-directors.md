@@ -22,7 +22,7 @@ No person shall be appointed, or reappointed, to the office of non-executive dir
 
 ## History
 
-- Section 58(f): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 58(g): repealed, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
-- Section 58(h): substituted, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
-- Section 58(i): repealed, on 10 September 2008, by section 15(4) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 58(f): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 58(g): repealed, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
+- Section 58(h): substituted, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
+- Section 58(i): repealed, on 10 September 2008, by section 15(4) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).

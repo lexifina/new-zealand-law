@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 81A: inserted, on 24 March 1995, by section 7 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Section 81A: inserted, on 24 March 1995, by section 7 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).

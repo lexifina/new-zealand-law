@@ -4,4 +4,4 @@ If a trustee has reasonable grounds to believe that a failure on the part of the
 
 ## History
 
-- Section 157ZF: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 157ZF: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).

@@ -48,5 +48,5 @@
 
 ## History
 
-- Section 53(1)(a): substituted, on 10 September 2008, by section 14(1) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
-- Section 53(3)(f)(iii): amended, on 10 September 2008, by section 14(2) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 53(1)(a): substituted, on 10 September 2008, by section 14(1) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 53(3)(f)(iii): amended, on 10 September 2008, by section 14(2) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).

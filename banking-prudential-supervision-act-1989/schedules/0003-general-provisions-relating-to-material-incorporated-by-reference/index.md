@@ -14,4 +14,4 @@
 
 ## History
 
-- Schedule 3: added, on 10 September 2008, by section 30 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Schedule 3: added, on 10 September 2008, by section 30 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).

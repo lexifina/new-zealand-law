@@ -106,15 +106,15 @@
 
 ### Part 4: Use of words ‘bank’, ‘banker’, and ‘banking’
 
-> Part 4: substituted, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Part 4: substituted, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
-> Heading: inserted, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: inserted, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
-> Heading: inserted, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: inserted, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
-> Heading: inserted, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: inserted, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
-> Heading: inserted, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: inserted, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 
 *Limit on use of restricted words in name or title*
@@ -147,15 +147,15 @@
 
 ### Part 5: Registration of banks and prudential supervision of registered banks
 
-> Heading: repealed, on 24 March 1995, by section 8 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+> Heading: repealed, on 24 March 1995, by section 8 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 
-> Heading: substituted, on 24 March 1995, by section 9 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+> Heading: substituted, on 24 March 1995, by section 9 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 
-> Heading: inserted, on 21 August 2003, by section 26 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: inserted, on 21 August 2003, by section 26 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
-> Heading: substituted, on 21 August 2003, by section 29 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: substituted, on 21 August 2003, by section 29 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
-> Heading: inserted, on 21 August 2003, by section 40 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: inserted, on 21 August 2003, by section 40 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 - [Section 67A: Interpretation in this Part](sections/0067a-interpretation-in-this-part.md)
 - [Section 67: Registration and prudential supervision](sections/0067-registration-and-prudential-supervision.md)
@@ -316,21 +316,21 @@
 
 ### Part 5A: Retention of documents by banks
 
-> Part 5A: inserted, on 30 June 1995, by section 2 of the Reserve Bank of New Zealand Amendment Act (No 2) 1995 (1995 No 34).
+> Part 5A: inserted, on 30 June 1995, by section 2 of the Reserve Bank of New Zealand Amendment Act (No 2) 1995 (1995 No 34).
 
 - [Section 156A: Retention of documents by banks](sections/0156a-retention-of-documents-by-banks.md)
 
 ### Part 5B: Oversight of payment systems
 
-> Part 5B: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Part 5B: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
-> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
-> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
-> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
-> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 
 *General*
@@ -356,19 +356,19 @@
 
 ### Part 5C: Designated payment systems
 
-> Part 5C: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Part 5C: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
-> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
-> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
-> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
-> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
-> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
-> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 
 *General*
@@ -412,31 +412,33 @@
 
 ### Part 5D: Deposit takers
 
-> Part 5D: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Part 5D: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
-> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
-> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
-> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: inserted, on 1 September 2009, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
-> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
-> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
-> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
-> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
-> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
-> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
-> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
-> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
-> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 
 *Preliminary provisions*
@@ -454,6 +456,12 @@
 
 - [Section 157J: Bank may approve rating agencies](sections/0157j-bank-may-approve-rating-agencies.md)
 - [Section 157K: Regulations relating to credit ratings](sections/0157k-regulations-relating-to-credit-ratings.md)
+
+*Risk management*
+
+- [Section 157M: Deposit taker must have and comply with risk management programme](sections/0157m-deposit-taker-must-have-and-comply-with-risk-management-programme.md)
+- [Section 157N: Risk management programme must be provided to trustee and must be amended if required by trustee](sections/0157n-risk-management-programme-must-be-provided-to-trustee-and-must-be-amen.md)
+- [Section 157O: Trustee may require deposit taker to have risk management programme audited](sections/0157o-trustee-may-require-deposit-taker-to-have-risk-management-programme-au.md)
 
 *Minimum capital requirement*
 
@@ -524,17 +532,17 @@
 
 ### Part 6: Financial and accountability matters
 
-> Part 6 heading: substituted, on 10 September 2008, by section 21 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Part 6 heading: substituted, on 10 September 2008, by section 21 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
-> Heading: inserted, on 10 September 2008, by section 22 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: inserted, on 10 September 2008, by section 22 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
-> Heading: inserted, on 10 September 2008, by section 23 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: inserted, on 10 September 2008, by section 23 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
-> Heading: inserted, on 10 September 2008, by section 26 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: inserted, on 10 September 2008, by section 26 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
-> Heading: inserted, on 10 September 2008, by section 28 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: inserted, on 10 September 2008, by section 28 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
-> Heading: inserted, on 10 September 2008, by section 29 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: inserted, on 10 September 2008, by section 29 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 - [Section 157: Financial year](sections/0157-financial-year.md)
 

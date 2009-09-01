@@ -8,4 +8,4 @@ Every person who commits an offence against this Act for which no penalty is pro
 
 ## History
 
-- Section 176: amended, on 24 March 1995, by section 10 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Section 176: amended, on 24 March 1995, by section 10 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).

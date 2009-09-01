@@ -12,4 +12,4 @@ The Governor-General may, by Order in Council, on the advice of the Minister giv
 
 ## History
 
-- Section 157K: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 157K: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).

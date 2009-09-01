@@ -10,4 +10,4 @@ A person is not liable under section 90 in relation to false or misleading infor
 
 ## History
 
-- Section 91: substituted, on 24 March 1995, by section 9 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Section 91: substituted, on 24 March 1995, by section 9 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).

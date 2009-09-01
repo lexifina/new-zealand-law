@@ -4,4 +4,4 @@ A person appointed under section 157ZJ(2)(b) must not enter and search any place
 
 ## History
 
-- Section 157ZL: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 157ZL: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).

@@ -4,4 +4,4 @@ A deposit taker must maintain minimum capital of not less than the amount prescr
 
 ## History
 
-- Section 157R: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 157R: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).

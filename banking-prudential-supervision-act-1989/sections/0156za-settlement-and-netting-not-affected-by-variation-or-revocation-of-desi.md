@@ -4,4 +4,4 @@ The variation or revocation of a designation made under section 156M does not af
 
 ## History
 
-- Section 156ZA: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 156ZA: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

@@ -4,4 +4,4 @@ A deposit taker and the trustee must comply with any requirement imposed by regu
 
 ## History
 
-- Section 157T: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 157T: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).

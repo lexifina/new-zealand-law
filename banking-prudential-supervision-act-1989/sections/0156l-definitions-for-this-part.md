@@ -74,7 +74,7 @@ In this Part, unless the context otherwise requires,—
 
 ## History
 
-- Section 156L: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 156L *insolvency* paragraph (a)(ia): inserted, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
-- Section 156L *insolvency* paragraph (a)(iv): amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
-- Section 156L *insolvency* paragraph (b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 156L: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 156L *insolvency* paragraph (a)(ia): inserted, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
+- Section 156L *insolvency* paragraph (a)(iv): amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
+- Section 156L *insolvency* paragraph (b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

@@ -8,4 +8,4 @@ The powers conferred on the Governor-General, the Minister, and the Bank by this
 
 ## History
 
-- Section 157A: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 157A: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).

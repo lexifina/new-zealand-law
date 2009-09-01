@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 73(2): substituted, on 21 August 2003, by section 14 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 73(2): substituted, on 21 August 2003, by section 14 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

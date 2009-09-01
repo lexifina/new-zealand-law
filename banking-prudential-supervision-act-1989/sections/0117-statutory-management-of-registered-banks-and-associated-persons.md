@@ -34,10 +34,10 @@
 
 ## History
 
-- Section 117(1)(b): amended, on 21 August 2003, by section 32(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 117(1A): inserted, on 21 August 2003, by section 32(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 117(2): substituted, on 21 August 2003, by section 32(3) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 117(2A): inserted, on 21 August 2003, by section 32(3) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 117(4): added, on 26 April 1999, by section 2 of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
-- Section 117(5): added, on 26 April 1999, by section 2 of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
-- Section 117(6): added, on 21 August 2003, by section 32(4) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 117(1)(b): amended, on 21 August 2003, by section 32(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 117(1A): inserted, on 21 August 2003, by section 32(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 117(2): substituted, on 21 August 2003, by section 32(3) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 117(2A): inserted, on 21 August 2003, by section 32(3) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 117(4): added, on 26 April 1999, by section 2 of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 117(5): added, on 26 April 1999, by section 2 of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 117(6): added, on 21 August 2003, by section 32(4) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 186(4): repealed, on 1 July 1994, by section 63 of the Companies Amendment Act 1993 (1993 No 108).
+- Section 186(4): repealed, on 1 July 1994, by section 63 of the Companies Amendment Act 1993 (1993 No 108).

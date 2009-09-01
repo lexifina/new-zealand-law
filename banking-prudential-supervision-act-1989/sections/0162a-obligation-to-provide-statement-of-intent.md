@@ -4,4 +4,4 @@ The Bank must, in each financial year, provide to the Minister a statement of in
 
 ## History
 
-- Section 162A: inserted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 162A: inserted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

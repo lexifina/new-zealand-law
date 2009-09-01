@@ -28,7 +28,7 @@
 
 ## History
 
-- Section 78(1)(b): amended, on 21 August 2003, by section 19(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 78(1)(fa): inserted, on 21 August 2003, by section 19(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 78(1)(fb): inserted, on 21 August 2003, by section 19(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 78(3): amended, on 24 March 1995, by section 5 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Section 78(1)(b): amended, on 21 August 2003, by section 19(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 78(1)(fa): inserted, on 21 August 2003, by section 19(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 78(1)(fb): inserted, on 21 August 2003, by section 19(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 78(3): amended, on 24 March 1995, by section 5 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).

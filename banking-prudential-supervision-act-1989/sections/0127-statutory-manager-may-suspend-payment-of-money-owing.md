@@ -15,10 +15,10 @@
 
 ## History
 
-- Section 127(1): substituted, on 21 August 2003, by section 36(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 127(2): substituted, on 21 August 2003, by section 36(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 127(3): amended, on 21 August 2003, by section 36(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 127(3): amended, on 26 April 1999, by section 4(1) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
-- Section 127(4): added, on 26 April 1999, by section 4(2) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
-- Section 127(4): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
-- Section 127(4): amended, on 21 August 2003, by section 36(3) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 127(1): substituted, on 21 August 2003, by section 36(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 127(2): substituted, on 21 August 2003, by section 36(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 127(3): amended, on 21 August 2003, by section 36(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 127(3): amended, on 26 April 1999, by section 4(1) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 127(4): added, on 26 April 1999, by section 4(2) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 127(4): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 127(4): amended, on 21 August 2003, by section 36(3) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

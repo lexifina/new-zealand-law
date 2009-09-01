@@ -38,4 +38,4 @@
 
 ## History
 
-- Section 98A: inserted, on 21 August 2003, by section 26 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 98A: inserted, on 21 August 2003, by section 26 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

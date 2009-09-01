@@ -8,4 +8,4 @@ Nothing in section 64(1) applies to a person using a name or title that includes
 
 ## History
 
-- Section 66: substituted, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 66: substituted, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

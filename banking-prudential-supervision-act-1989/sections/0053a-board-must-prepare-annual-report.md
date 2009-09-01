@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 53A: inserted, on 21 August 2003, by section 6 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 53A(3): substituted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 53A: inserted, on 21 August 2003, by section 6 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 53A(3): substituted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

@@ -28,5 +28,5 @@
 
 ## History
 
-- Section 159(1): substituted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 159(1)(da): inserted, on 10 September 2008, by section 19 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 159(1): substituted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 159(1)(da): inserted, on 10 September 2008, by section 19 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).

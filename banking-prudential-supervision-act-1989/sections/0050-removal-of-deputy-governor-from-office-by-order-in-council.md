@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 50(2)(a): repealed, on 21 August 2003, by section 5 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 50(2)(d)(iii): amended, on 10 September 2008, by section 13 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 50(2)(a): repealed, on 21 August 2003, by section 5 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 50(2)(d)(iii): amended, on 10 September 2008, by section 13 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).

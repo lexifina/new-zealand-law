@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 61(2): substituted, on 8 August 1990, by section 3 of the Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).
+- Section 61(2): substituted, on 8 August 1990, by section 3 of the Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).

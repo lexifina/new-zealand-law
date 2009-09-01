@@ -28,10 +28,10 @@
 
 ## History
 
-- Section 46(1)(b): amended, on 10 September 2008, by section 11 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
-- Section 46(1)(d): amended, on 25 January 2005, by section 19(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 46(1)(h): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 46(1)(i): repealed, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
-- Section 46(1)(j): substituted, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
-- Section 46(1)(j): amended, on 10 September 2008, by section 15(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
-- Section 46(1)(k): repealed, on 10 September 2008, by section 15(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 46(1)(b): amended, on 10 September 2008, by section 11 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 46(1)(d): amended, on 25 January 2005, by section 19(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 46(1)(h): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 46(1)(i): repealed, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
+- Section 46(1)(j): substituted, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
+- Section 46(1)(j): amended, on 10 September 2008, by section 15(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 46(1)(k): repealed, on 10 September 2008, by section 15(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).

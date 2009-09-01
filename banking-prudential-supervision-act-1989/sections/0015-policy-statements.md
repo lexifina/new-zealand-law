@@ -2,7 +2,7 @@
 
 - **(1)** The Bank shall deliver to the Minister and publish, in accordance with subsection (1A), policy statements for the period of 6 months from and after the date of publication.
 
-- **(1A)** The Bank shall deliver and publish a policy statement on or before 1 October 1990 and thereafter at intervals not exceeding 6 months from the date of publication of each preceding statement.
+- **(1A)** The Bank shall deliver and publish a policy statement on or before 1 October 1990 and thereafter at intervals not exceeding 6 months from the date of publication of each preceding statement.
 
 - **(1B)** The Bank shall, if directed to do so by the Minister, in addition to its obligation under subsection (1), deliver to the Minister and publish policy statements at such intervals and for such periods as may be specified in the direction.
 
@@ -20,7 +20,7 @@
 
 ## History
 
-- Section 15(1): substituted, on 8 August 1990, by section 2 of the Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).
-- Section 15(1A): inserted, on 8 August 1990, by section 2 of the Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).
-- Section 15(1B): inserted, on 8 August 1990, by section 2 of the Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).
-- Section 15(3): substituted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 15(1): substituted, on 8 August 1990, by section 2 of the Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).
+- Section 15(1A): inserted, on 8 August 1990, by section 2 of the Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).
+- Section 15(1B): inserted, on 8 August 1990, by section 2 of the Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).
+- Section 15(3): substituted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

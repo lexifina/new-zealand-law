@@ -12,4 +12,4 @@ A resolution is as valid and effectual as if it had been passed at a meeting of 
 
 ## History
 
-- Section 60A: inserted, on 21 August 2003, by section 9 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 60A: inserted, on 21 August 2003, by section 9 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

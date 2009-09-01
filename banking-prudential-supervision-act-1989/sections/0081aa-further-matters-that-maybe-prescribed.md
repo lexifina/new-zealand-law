@@ -38,6 +38,6 @@
 
 ## History
 
-- Section 81AA: inserted, on 21 August 2003, by section 21 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 81AA(2)(g): added, on 10 September 2008, by section 16(1) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
-- Section 81AA(3): added, on 10 September 2008, by section 16(2) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 81AA: inserted, on 21 August 2003, by section 21 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 81AA(2)(g): added, on 10 September 2008, by section 16(1) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 81AA(3): added, on 10 September 2008, by section 16(2) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).

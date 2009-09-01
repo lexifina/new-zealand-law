@@ -26,4 +26,4 @@ The purpose of the 3 accountability documents required under this Part is as fol
 
 ## History
 
-- Section 162AA: inserted, on 10 September 2008, by section 22 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162AA: inserted, on 10 September 2008, by section 22 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).

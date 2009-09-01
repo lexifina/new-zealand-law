@@ -10,7 +10,7 @@ Subject to section 91, the following persons are liable to pay compensation to a
 
 ## History
 
-- Section 90: substituted, on 24 March 1995, by section 9 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
-- Section 90(a): substituted, on 21 August 2003, by section 24 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 90(b): substituted, on 21 August 2003, by section 24 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 90(c): added, on 21 August 2003, by section 24 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 90: substituted, on 24 March 1995, by section 9 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Section 90(a): substituted, on 21 August 2003, by section 24 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 90(b): substituted, on 21 August 2003, by section 24 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 90(c): added, on 21 August 2003, by section 24 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

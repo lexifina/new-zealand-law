@@ -50,5 +50,5 @@
 
 ## History
 
-- Section 156A: inserted, on 30 June 1995, by section 2 of the Reserve Bank of New Zealand Amendment Act (No 2) 1995 (1995 No 34).
-- Section 156A(4)(b): amended, on 1 August 2007, by section 216 of the Evidence Act 2006 (2006 No 69).
+- Section 156A: inserted, on 30 June 1995, by section 2 of the Reserve Bank of New Zealand Amendment Act (No 2) 1995 (1995 No 34).
+- Section 156A(4)(b): amended, on 1 August 2007, by section 216 of the Evidence Act 2006 (2006 No 69).

@@ -34,4 +34,4 @@
 
 ## History
 
-- Section 49(2)(h)(iii): amended, on 10 September 2008, by section 12 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 49(2)(h)(iii): amended, on 10 September 2008, by section 12 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).

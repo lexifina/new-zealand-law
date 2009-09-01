@@ -14,8 +14,8 @@
 
 ## History
 
-- Section 139: substituted, on 1 July 1994, by section 4 of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
-- Section 139(1): amended, on 20 September 2007, by section 4(1) of the Reserve Bank of New Zealand Amendment Act 2007 (2007 No 76).
-- Section 139(1): amended, on 26 April 1999, by section 6(1) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
-- Section 139(1)(c): substituted, on 26 April 1999, by section 6(2) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
-- Section 139(3): added, on 20 September 2007, by section 4(2) of the Reserve Bank of New Zealand Amendment Act 2007 (2007 No 76).
+- Section 139: substituted, on 1 July 1994, by section 4 of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
+- Section 139(1): amended, on 20 September 2007, by section 4(1) of the Reserve Bank of New Zealand Amendment Act 2007 (2007 No 76).
+- Section 139(1): amended, on 26 April 1999, by section 6(1) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 139(1)(c): substituted, on 26 April 1999, by section 6(2) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 139(3): added, on 20 September 2007, by section 4(2) of the Reserve Bank of New Zealand Amendment Act 2007 (2007 No 76).

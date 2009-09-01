@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 128(1): amended, on 26 April 1999, by section 5 of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 128(1): amended, on 26 April 1999, by section 5 of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).

@@ -4,4 +4,4 @@ Nothing in any Act, other than this Act or the Official Information Act 1982, re
 
 ## History
 
-- Section 156I: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 156I: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

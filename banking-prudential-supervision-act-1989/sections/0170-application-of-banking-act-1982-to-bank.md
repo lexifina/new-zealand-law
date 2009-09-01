@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 170: repealed, on 30 June 1995, by section 2(4) of the Banking Act Repeal Act 1995 (1995 No 32).
+- Section 170: repealed, on 30 June 1995, by section 2(4) of the Banking Act Repeal Act 1995 (1995 No 32).

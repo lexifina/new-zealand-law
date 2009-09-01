@@ -4,4 +4,4 @@ Nothing in section 157ZI(2) or 157ZJ(2) requires a person to produce any informa
 
 ## History
 
-- Section 157ZK: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 157ZK: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).

@@ -4,4 +4,4 @@ Nothing in the Official Information Act 1982 or any other Act, other than this A
 
 ## History
 
-- Section 157ZQ: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 157ZQ: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).

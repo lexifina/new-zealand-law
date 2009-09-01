@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Reserve Bank of New Zealand Act 1989.
-The reprint incorporates all the amendments to the Act as at 10 September 2008, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 September 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -32,16 +32,16 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 A number of editorial conventions are followed in the preparation of reprints.
 For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted.
-For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4: Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
 Section 17C of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in sections 17D and 17E of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice.
 Changes that would alter the effect of the legislation are not permitted.
 
-A new format of legislation was introduced on 1 January 2000.
+A new format of legislation was introduced on 1 January 2000.
 Changes to legislative drafting style have also been made since 1997, and are ongoing.
-To the extent permitted by section 17C of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+To the extent permitted by section 17C of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
 
 In outline, the editorial changes made in reprints under the authority of section 17C of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
 
@@ -57,7 +57,7 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 - **(•)** format of definitions (eg, the defined term now appears in bold type, without quotation marks)
 
-- **(•)** format of dates (eg, a date formerly expressed as the 1st day of January 1999 is now expressed as 1 January 1999)
+- **(•)** format of dates (eg, a date formerly expressed as the 1st day of January 1999 is now expressed as 1 January 1999)
 
 - **(•)** position of the date of assent (it now appears on the front page of each Act)
 
@@ -77,70 +77,70 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 - **(•)** format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
-### 5: List of amendments incorporated in this reprint(most recent first)
+### 5: List of amendments incorporated in this reprint(most recent first)
 
-Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): section 15
+Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): section 15
 
 Reserve Bank of New Zealand Amendment Act 2008
 
-Property Law Act 2007 (2007 No 91): section 364(1)
+Property Law Act 2007 (2007 No 91): section 364(1)
 
 Reserve Bank of New Zealand Amendment Act 2007
 
-Evidence Act 2006 (2006 No 69): section 216
+Evidence Act 2006 (2006 No 69): section 216
 
-Companies Amendment Act (No 2) 2006 (2006 No 62): section 17
+Companies Amendment Act (No 2) 2006 (2006 No 62): section 17
 
-Companies Amendment Act 2006 (2006 No 56): section 41
+Companies Amendment Act 2006 (2006 No 56): section 41
 
-Insolvency Act 2006 (2006 No 55): section 445
+Insolvency Act 2006 (2006 No 55): section 445
 
 Reserve Bank of New Zealand Amendment Act 2006
 
-Securities Amendment Act 2006 (2006 No 46): section 25
+Securities Amendment Act 2006 (2006 No 46): section 25
 
-Overseas Investment Act 2005 (2005 No 82): section 75
+Overseas Investment Act 2005 (2005 No 82): section 75
 
-State Sector Amendment Act (No 2) 2004 (2004 No 114): section 19(1)
+State Sector Amendment Act (No 2) 2004 (2004 No 114): section 19(1)
 
-Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
+Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
 
 Reserve Bank of New Zealand Amendment Act 2003
 
-Human Rights Amendment Act 2001 (2001 No 96): section 70(1)
+Human Rights Amendment Act 2001 (2001 No 96): section 70(1)
 
-Housing Corporation Amendment Act 2001 (2001 No 37): section 25(1)(c)
+Housing Corporation Amendment Act 2001 (2001 No 37): section 25(1)(c)
 
-Public Audit Act 2001 (2001 No 10): section 53
+Public Audit Act 2001 (2001 No 10): section 53
 
-Personal Property Securities Act 1999 (1999 No 126): section 191(1)
+Personal Property Securities Act 1999 (1999 No 126): section 191(1)
 
-Trustee Banks Restructuring Act Repeal Act 1999 (1999 No 53): section 5
+Trustee Banks Restructuring Act Repeal Act 1999 (1999 No 53): section 5
 
 Reserve Bank of New Zealand Amendment Act 1999
 
-Treasurer (Statutory References) Act 1997 (1997 No 20): section 2
+Treasurer (Statutory References) Act 1997 (1997 No 20): section 2
 
-Financial Reporting Amendment Act 1997 (1997 No 17): section 6
+Financial Reporting Amendment Act 1997 (1997 No 17): section 6
 
-Securities Amendment Act 1996 (1996 No 100): sections 6(6), 16(2)(b)
+Securities Amendment Act 1996 (1996 No 100): sections 6(6), 16(2)(b)
 
 Reserve Bank of New Zealand Act Commencement Order 1995
 
-Reserve Bank of New Zealand Amendment Act (No 2) 1995 (1995 No 34)
+Reserve Bank of New Zealand Amendment Act (No 2) 1995 (1995 No 34)
 
-Banking Act Repeal Act 1995 (1995 No 32): section 2(4)
+Banking Act Repeal Act 1995 (1995 No 32): section 2(4)
 
-Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5)
+Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5)
 
-Income Tax Act 1994 (1994 No 164): section YB 3(1)
+Income Tax Act 1994 (1994 No 164): section YB 3(1)
 
-Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): section 2
+Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): section 2
 
 Reserve Bank of New Zealand Amendment Act 1993
 
-Companies Amendment Act 1993 (1993 No 108): section 63
+Companies Amendment Act 1993 (1993 No 108): section 63
 
-Reserve Bank of New Zealand Amendment Act 1992 (1992 No 32)
+Reserve Bank of New Zealand Amendment Act 1992 (1992 No 32)
 
-Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96)
+Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96)
