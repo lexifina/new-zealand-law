@@ -1,5 +1,7 @@
 # Section 6: Authority to incur expenses
 
-- **(1)** Expenses may, during the 2009/10 year, be incurred in advance of appropriation in relation to any Vote.
+*[repealed]*
 
-- **(2)** Expenses incurred under subsection (1) during the 2009/10 year must not exceed in the aggregate the sum of $11,300 million.
+## History
+
+- Section 6: repealed, on 2 September 2009, by section 3(1).
