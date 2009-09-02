@@ -2,7 +2,7 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **Estimates** means *The Estimates of Appropriations for the Government of New Zealand for the Year Ending 30 June 2009* (B.5)
+  **Estimates** means *The Estimates of Appropriations for the Government of New Zealand for the Year Ending 30 June 2009* (B.5)
 
   **scope shown in the Estimates** means,—
 
@@ -12,6 +12,6 @@
 
   - **(c)** for each appropriation under section 8, the scope as shown in the statement directly under the title of each appropriation under the column headed Type, Title, Scope and Period of Appropriations in the table Multi-Year Appropriations set out in the Details of Appropriations for the relevant Vote in the Estimates
 
-  **this year** means the financial year ending with 30 June 2009.
+  **this year** means the financial year ending with 30 June 2009.
 
 - **(2)** In this Act, unless the context otherwise requires, **benefit**, **capital expenditure**, **class of outputs**, **Crown**, **department**, **expenses**, **financial year**, **intelligence and security department**, **multi-class output expense appropriation**, **Office of Parliament**, **other expenses**, **output expenses**, and **Vote** have the meanings given to them by section 2(1) of the Public Finance Act 1989.

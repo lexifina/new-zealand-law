@@ -4,7 +4,7 @@
 
 | *Column 1* |  | *Column 2* |  | *Column 3* |  | *Column 4* |  | *Column 5* |  | *Column 6* |  | *Column 7* |  | *Column 8* |  | *Column 9* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| *Department or Office of Parliament* |  | *Page reference in Estimates**(B.5)* |  | *Projected amount of net assets at 1 July 2008**$(000)* |  | *Projected capital injections**$(000)* |  | *Projected capital withdrawals**$(000)* |  | *Projected surplus to be retained (deficit incurred)**$(000)* |  | *Projected other movements**$(000)* |  | *Projected total movements in net assets**$(000)* |  | *Projected balance of net assets at 30 June 2009**$(000)* |
+| *Department or Office of Parliament* |  | *Page reference in Estimates**(B.5)* |  | *Projected amount of net assets at 1 July 2008**$(000)* |  | *Projected capital injections**$(000)* |  | *Projected capital withdrawals**$(000)* |  | *Projected surplus to be retained (deficit incurred)**$(000)* |  | *Projected other movements**$(000)* |  | *Projected total movements in net assets**$(000)* |  | *Projected balance of net assets at 30 June 2009**$(000)* |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Agriculture and Forestry, Ministry of |  | 9 |  | 32,205 |  | 6,809 |  | (595) |  | - |  | - |  | 6,214 |  | 38,419 |
 | Archives New Zealand |  | 212 |  | 64,760 |  | - |  | - |  | - |  | - |  | - |  | 64,760 |
