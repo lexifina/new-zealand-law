@@ -4,8 +4,8 @@
 
 - **(2)** Any assets and liabilities of the Transition Agency remaining at the time of its dissolution become assets and liabilities of the Auckland Council.
 
-- **(3)** To avoid doubt, section 36 does not apply to—
+- **(3)**
 
-  - **(a)** a person appointed under section 12(1) (being the chief executive of the Transition Agency); or
+## History
 
-  - **(b)** any staff employed by that person under section 12(2)(d).
+- Section 27(3): repealed, on 23 September 2009, by section 41 of the Local Government (Auckland Council) Act 2009 (2009 No 32).

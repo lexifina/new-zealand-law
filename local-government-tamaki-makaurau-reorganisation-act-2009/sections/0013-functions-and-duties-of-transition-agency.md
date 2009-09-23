@@ -12,6 +12,8 @@
 
     - **(ii)** at the end of the transition period, by submitting a final report on its affairs for presentation to the House of Representatives (together with the financial statements required by section 45J of the Public Finance Act 1989):
 
+  - **(ca)** to approve a process for, and oversee, the planning and management of the integration of Auckland's water supply and wastewater services by Watercare Services Limited (acting under section 30A):
+
   - **(d)** to provide information to existing local government organisations and their employees in relation to the reorganisation:
 
   - **(e)** to provide information to the public of Auckland, or any section of that public, as it thinks fit, in relation to the reorganisation:
@@ -27,6 +29,8 @@
     - **(iii)** appointing an interim chief executive for the Auckland Council under section 17; and
 
     - **(iv)** assisting and supporting the interim chief executive of the Auckland Council in carrying out his or her responsibilities under section 18 (and, in certain circumstances, carrying out those responsibilities under section 19); and
+
+    - **(iva)** preparing a planning document for the Auckland Council for the period 1 November 2010 to 30 June 2011 in accordance with section 19A; and
 
     - **(v)** reviewing, under section 20, a decision made by, or on behalf of, an existing local government organisation or any item on the agenda for a meeting of an existing local government organisation (or any committee of an existing local government organisation) to be held during the transition period; and
 
@@ -55,3 +59,11 @@
   - **(a)** by the existing local government organisation; and
 
   - **(b)** on terms and conditions that are agreed between the Transition Agency, the existing local government organisation, and the employee.
+
+- **(5)** Nothing in subsection (1)(ca) applies to stormwater drainage services.
+
+## History
+
+- Section 13(1)(ca): inserted, on 23 September 2009, by section 38(1) of the Local Government (Auckland Council) Act 2009 (2009 No 32).
+- Section 13(1)(g)(iva): inserted, on 23 September 2009, by section 38(2) of the Local Government (Auckland Council) Act 2009 (2009 No 32).
+- Section 13(5): added, on 23 September 2009, by section 38(3) of the Local Government (Auckland Council) Act 2009 (2009 No 32).

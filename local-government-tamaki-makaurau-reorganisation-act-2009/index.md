@@ -38,6 +38,7 @@
 - [Section 17: Appointment of interim chief executive for Auckland Council](sections/0017-appointment-of-interim-chief-executive-for-auckland-council.md)
 - [Section 18: Interim chief executive may appoint staff and enter into contracts](sections/0018-interim-chief-executive-may-appoint-staff-and-enter-into-contracts.md)
 - [Section 19: Transition Agency may exercise powers under section 18 in certain circumstances](sections/0019-transition-agency-may-exercise-powers-under-section-18-in-certain-circ.md)
+- [Section 19A: Preparation of planning document](sections/0019a-preparation-of-planning-document.md)
 - [Section 20: Review of existing local government organisation decisions and meeting agendas during transition period](sections/0020-review-of-existing-local-government-organisation-decisions-and-meeting.md)
 - [Section 21: Confirmation of decisions of existing local government organisations](sections/0021-confirmation-of-decisions-of-existing-local-government-organisations.md)
 
@@ -60,7 +61,11 @@
 #### Subpart 2: Existing local authorities and local government organisations
 
 - [Section 29: Obligations of existing local authorities during transition period](sections/0029-obligations-of-existing-local-authorities-during-transition-period.md)
+- [Section 29A: Obligations of existing local authorities in relation to 2010/2011 annual plan](sections/0029a-obligations-of-existing-local-authorities-in-relation-to-2010-2011-ann.md)
+- [Section 29B: Rates and other revenue mechanisms](sections/0029b-rates-and-other-revenue-mechanisms.md)
+- [Section 29C: Obligations of existing local authorities in relation to 2010/2011 annual report](sections/0029c-obligations-of-existing-local-authorities-in-relation-to-2010-2011-ann.md)
 - [Section 30: Obligations of existing local government organisations (other than existing local authorities) during transition period](sections/0030-obligations-of-existing-local-government-organisations-other-than-exis.md)
+- [Section 30A: Watercare Services to plan and manage integration of water supply and wastewater services](sections/0030a-watercare-services-to-plan-and-manage-integration-of-water-supply-and.md)
 - [Section 31: Decision making during transition period](sections/0031-decision-making-during-transition-period.md)
 - [Section 32: No October 2010 triennial general election for existing local authorities](sections/0032-no-october-2010-triennial-general-election-for-existing-local-authorit.md)
 - [Section 33: Extraordinary vacancy during transition period](sections/0033-extraordinary-vacancy-during-transition-period.md)
