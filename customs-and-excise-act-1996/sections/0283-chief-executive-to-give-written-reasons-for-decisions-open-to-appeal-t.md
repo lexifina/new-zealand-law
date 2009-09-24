@@ -4,4 +4,4 @@ Without limiting any other obligation imposed on the Chief Executive to give not
 
 ## History
 
-- Section 283 was amended, as from 27 September 2001, by section 11 Customs and Excise Amendment Act 2001 (2001 No 61) by inserting must be given without undue delay and after Chief Executive in the third place where it occurs.
+- Section 283: amended, on 27 September 2001, by section 11 of the Customs and Excise Amendment Act 2001 (2001 No 61).

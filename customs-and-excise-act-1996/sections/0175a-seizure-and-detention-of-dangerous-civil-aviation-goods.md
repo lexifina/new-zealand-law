@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 175A was inserted, as from 9 October 2002, by section 17 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Section 175A was substituted, as from 6 March 2007, by section 16 Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 175A: inserted, on 9 October 2002, by section 17 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 175A: substituted, on 6 March 2007, by section 16 of the Customs and Excise Amendment Act 2007 (2007 No 9).

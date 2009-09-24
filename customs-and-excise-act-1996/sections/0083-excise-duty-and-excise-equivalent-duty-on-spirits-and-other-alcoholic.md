@@ -22,5 +22,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 27 September 2001, by section 6 Customs and Excise Amendment Act 2001 (2001 No 61) by substituting 99.55.00D for 99.55.00A.
-- Section 83 was substituted, as from 6 March 2007, by section 11 Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 83(1): amended, on 27 September 2001, by section 6 of the Customs and Excise Amendment Act 2001 (2001 No 61).
+- Section 83: substituted, on 6 March 2007, by section 11 of the Customs and Excise Amendment Act 2007 (2007 No 9).

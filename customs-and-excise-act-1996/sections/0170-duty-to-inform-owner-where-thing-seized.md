@@ -4,12 +4,12 @@
 
 - **(2)** The person executing the warrant must inform the owner or occupier by—
 
-  - **(a)** Delivering to him or her a written notice containing such information; or
+  - **(a)** delivering to him or her a written notice containing such information; or
 
-  - **(b)** Leaving such a notice in a prominent position at the place searched or attached to the thing searched, as the case may be; or
+  - **(b)** leaving such a notice in a prominent position at the place searched or attached to the thing searched, as the case may be; or
 
-  - **(c)** By sending such a notice to the owner or occupier by registered mail; or
+  - **(c)** by sending such a notice to the owner or occupier by registered mail; or
 
-  - **(d)** In such other manner as a Judge may direct in any particular case.
+  - **(d)** in such other manner as a Judge may direct in any particular case.
 
 - **(3)** A person affected by the execution of a search warrant may apply to a Judge for an order for the disclosure of the application for the warrant, and any documents submitted in support of the application, and the Judge may, if satisfied that the disclosure of the information will not prejudice the prevention, investigation, or detection of offences, or endanger the safety of any person, order the disclosure of the whole or any part of the application and supporting documents.

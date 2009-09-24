@@ -16,6 +16,6 @@
 
 ## History
 
-- Section 209A was inserted, as from 9 October 2002, by section 20 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- The heading to section 209A was amended, as from 22 February 2005, by section 43(1) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Subsection (1) was substituted, as from 22 February 2005, by section 43(2) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 209A: inserted, on 9 October 2002, by section 20 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- The heading to section 209A: amended, on 22 February 2005, by section 43(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 209A(1): substituted, on 22 February 2005, by section 43(2) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

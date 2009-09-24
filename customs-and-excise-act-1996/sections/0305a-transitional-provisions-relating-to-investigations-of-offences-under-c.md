@@ -4,11 +4,11 @@
 
 - **(2)** For the purposes of subsection (1), a reference to this Act—
 
-  - **(a)** In relation to any offence in sections 152(1), 165(1), 166(1), and 167(1):
+  - **(a)** in relation to any offence in sections 152(1), 165(1), 166(1), and 167(1):
 
-  - **(b)** In relation to goods in section 160(1):
+  - **(b)** in relation to goods in section 160(1):
 
-  - **(c)** In relation to a thing in section 167(1)(c),—
+  - **(c)** in relation to a thing in section 167(1)(c),—
 
   is taken to include a reference to the Customs Act 1966.
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 305A was inserted, as from 3 June 1998, by section 9 Customs and Excise Amendment (No 2) 1998 (1998 No 38).
+- Section 305A: inserted, on 3 June 1998, by section 9 of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).

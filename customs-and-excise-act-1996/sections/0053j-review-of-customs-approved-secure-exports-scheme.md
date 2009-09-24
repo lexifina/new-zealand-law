@@ -4,4 +4,4 @@ The Chief Executive may, at any time, review the operation of any Customs-approv
 
 ## History
 
-- Sections 53A to 53J were inserted, as from 2 July 2004, by section 19 Customs and Excise Amendment Act 2004 (2004 No 55).
+- Sections 53A to 53J: inserted, on 2 July 2004, by section 19 of the Customs and Excise Amendment Act 2004 (2004 No 55).

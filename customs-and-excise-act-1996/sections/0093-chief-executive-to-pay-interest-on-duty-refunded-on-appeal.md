@@ -4,19 +4,23 @@
 
 - **(2)** Interest payable in accordance with this section shall be calculated by reference to qualifying periods consisting of 12 consecutive months from the 1st day of April in any year until the 31st day of March in the following year, and shall be the sum of the amounts of interest payable in respect of each applicable qualifying period, the amount of interest in respect of an applicable qualifying period being determined in accordance with the following formula:
 
+|  | X × Y | × Z |  |
+| --- | --- | --- | --- |
+|  | 365 |  |  |
+
   where—
 
   - **(X)** is the number of days in the period that commences on the later of—
 
-    - **(a)** The day on which the relevant duty is lodged to the credit of the Chief Executive; or
+    - **(a)** the day on which the relevant duty is lodged to the credit of the Chief Executive; or
 
-    - **(b)** The first day of the qualifying period of 12 consecutive months;—
+    - **(b)** the first day of the qualifying period of 12 consecutive months;—
 
     and ends on the earlier of—
 
-    - **(c)** The day on which the relevant duty is refunded by the Chief Executive in accordance with this section; or
+    - **(c)** the day on which the relevant duty is refunded by the Chief Executive in accordance with this section; or
 
-    - **(d)** The last day of the qualifying period of 12 consecutive months; and
+    - **(d)** the last day of the qualifying period of 12 consecutive months; and
 
   - **(Y)** is the amount of any duty being the relevant duty, which, having been paid in accordance with section 91(1) of this Act, is caused to be refunded in accordance with the outcome of a successful appeal; and
 

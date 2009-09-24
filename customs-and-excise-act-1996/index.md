@@ -18,13 +18,13 @@
 
 ### Part 2: Customs places, Customs controlled areas, and Customs-approved areas for storing exports
 
-> The heading to Part 2 was amended, as from 2 July 2004, by section 4 Customs and Excise Amendment Act 2004 (2004 No 55) by substituting Customs controlled areas, and Customs-approved areas for storing exports for and Customs controlled areas.
+> The heading to Part 2: amended, on 2 July 2004, by section 4 Customs and Excise Amendment Act 2004 (2004 No 55).
 
-> This heading was inserted, as from 2 July 2004, by section 5 Customs and Excise Amendment Act 2004 (2004 No 55).
+> This heading: inserted, on 2 July 2004, by section 5of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
-> This heading was inserted, as from 2 July 2004, by section 6 Customs and Excise Amendment Act 2004 (2004 No 55).
+> This heading: inserted, on 2 July 2004, by section 6 Customs and Excise Amendment Act 2004 (2004 No 55).
 
-> This heading was inserted, as from 2 July 2004, by section 8 Customs and Excise Amendment Act 2004 (2004 No 55).
+> This heading: inserted, on 2 July 2004, by section 8 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 
 *Customs places*
@@ -57,7 +57,7 @@
 
 ### Part 3: Arrival and departure of goods, persons, and craft
 
-> This heading was inserted, as from 6 March 2007, by section 6 Customs and Excise Amendment Act 2007 (2007 No 9).
+> This heading: inserted, on 6 March 2007, by section 6 of the Customs and Excise Amendment Act 2007 (2007 No 9).
 
 - [Section 20: Goods subject to control of Customs](sections/0020-goods-subject-to-control-of-customs.md)
 
@@ -100,7 +100,7 @@
 
 ### Part 3A: Customs access to and use of information about border-crossing goods, persons, and craft
 
-> Part 3A (sections 38A to 38Q) was inserted, as from 1 October 2004, by section 15 Customs and Excise Amendment Act 2004 (2004 No 55).
+> Part 3A (sections 38A to 38Q): inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 
 *Preliminary provisions*
@@ -140,9 +140,9 @@
 
 ### Part 4: Entry and accounting for goods
 
-> This heading was inserted, as from 2 July 2004, by section 19 Customs and Excise Amendment Act 2004 (2004 No 55).
+> This heading: inserted, on 2 July 2004, by section 19 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
-> This heading was inserted, as from 2 July 2004, by section 19 Customs and Excise Amendment Act 2004 (2004 No 55).
+> This heading: inserted, on 2 July 2004, by section 19 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 
 *Importation of goods*
@@ -377,7 +377,7 @@
 
 ### Part 13: Offences and penalties
 
-> This heading was amended, as from 6 March 2007, by section 32 Customs and Excise Amendment Act 2007 (2007 No 9).
+> This heading: amended, on 6 March 2007, by section 32 of the Customs and Excise Amendment Act 2007 (2007 No 9).
 
 
 *Offences in relation to Customs*
@@ -455,6 +455,10 @@
 
 ### Part 14: Forfeiture and seizure
 
+> Heading: substituted, on 24 September 2009, by section 16 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+
+> Heading: inserted, on 24 September 2009, by section 16 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+
 - [Section 224: Application of this Part](sections/0224-application-of-this-part.md)
 - [Section 225: Goods forfeited](sections/0225-goods-forfeited.md)
 - [Section 226: Procedure for seizure](sections/0226-procedure-for-seizure.md)
@@ -463,14 +467,20 @@
 - [Section 229: Delivery of goods seized on deposit of value](sections/0229-delivery-of-goods-seized-on-deposit-of-value.md)
 - [Section 230: Sale of certain seized goods](sections/0230-sale-of-certain-seized-goods.md)
 
-*Appeals against seizure*
+*Applications to review seizure of goods*
 
-- [Section 231: Application for order disallowing seizure](sections/0231-application-for-order-disallowing-seizure.md)
-- [Section 232: Court may disallow seizure](sections/0232-court-may-disallow-seizure.md)
-- [Section 233: Application for order disallowing seizure where notice not received](sections/0233-application-for-order-disallowing-seizure-where-notice-not-received.md)
-- [Section 234: Condemnation if no appeal against seizure](sections/0234-condemnation-if-no-appeal-against-seizure.md)
-- [Section 234A: Condemnation if application discontinued](sections/0234a-condemnation-if-application-discontinued.md)
-- [Section 235: Waiver of forfeiture](sections/0235-waiver-of-forfeiture.md)
+- [Section 231: Application for review of seizure](sections/0231-application-for-review-of-seizure.md)
+- [Section 232: Conduct of review](sections/0232-conduct-of-review.md)
+- [Section 233: Decision on review](sections/0233-decision-on-review.md)
+- [Section 234: Matters concerning grant of relief](sections/0234-matters-concerning-grant-of-relief.md)
+- [Section 234A: Condemnation if application discontinued](sections/0234a-condemnation-if-application-discontinued.md) *(repealed)*
+- [Section 235: Determinations where relief granted](sections/0235-determinations-where-relief-granted.md)
+- [Section 235A: Condemnation of seized goods](sections/0235a-condemnation-of-seized-goods.md)
+
+*Appeal from review*
+
+- [Section 235B: Right of appeal to Customs Appeal Authority from decision on review](sections/0235b-right-of-appeal-to-customs-appeal-authority-from-decision-on-review.md)
+- [Section 235C: Condemnation of goods subject to appeal](sections/0235c-condemnation-of-goods-subject-to-appeal.md)
 
 *General provisions as to forfeiture*
 

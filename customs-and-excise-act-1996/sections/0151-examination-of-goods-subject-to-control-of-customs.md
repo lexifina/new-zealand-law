@@ -26,6 +26,6 @@
 
 ## History
 
-- Subsection (4) was substituted, as from 2 July 2004, by section 34(1) Customs and Excise Amendment Act 2004 (2004 No 55).
-- Subsection (6) was inserted, as from 27 September 2001, by section 9 Customs and Excise Amendment Act 2001 (2001 No 61).
-- Subsections (7) and (8) were inserted, as from 2 July 2004, by section 34(4) Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 151(4): substituted, on 2 July 2004, by section 34(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 151(6): inserted, on 27 September 2001, by section 9 of the Customs and Excise Amendment Act 2001 (2001 No 61).
+- Section 151(7) and (8): inserted, on 2 July 2004, by section 34(4) of the Customs and Excise Amendment Act 2004 (2004 No 55).

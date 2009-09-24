@@ -2,11 +2,11 @@
 
 - **(1)** Subject to any prescribed exceptions, restrictions, or conditions, the Chief Executive may refund or remit any duty where the Chief Executive is satisfied that imported goods, or goods manufactured in New Zealand, as the case may be,—
 
-  - **(a)** Have been damaged, destroyed, pillaged, or lost, or have diminished in value or deteriorated in condition, prior to their release from the control of the Customs; or
+  - **(a)** have been damaged, destroyed, pillaged, or lost, or have diminished in value or deteriorated in condition, prior to their release from the control of the Customs; or
 
-  - **(b)** Are of faulty manufacture; or
+  - **(b)** are of faulty manufacture; or
 
-  - **(c)** Have been abandoned to the Crown for destruction or other form of disposal prior to their release from the control of the Customs.
+  - **(c)** have been abandoned to the Crown for destruction or other form of disposal prior to their release from the control of the Customs.
 
 - **(2)** Sample goods of such nature or value as may be prescribed and samples of the bulk of goods subject to the control of the Customs may, subject to such conditions as may be prescribed, be delivered free of duty.
 
@@ -22,6 +22,6 @@
 
 ## History
 
-- Subsection (3) was amended, as from 3 June 1998, by section 6 Customs and Excise Amendment (No 2) 1998 (1998 No 38).
-- Subsection (3) was substituted, as from 27 September 2001, by section 8 Customs and Excise Amendment Act 2001 (2001 No 61)
-- Subsection (5) was amended, as from 7 September 2000, by section 8(1) Ministry of Economic Development Act 2000 (2000 No 28).
+- Section 113(3): amended, on 3 June 1998, by section 6 of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
+- Section 113(3): substituted, on 27 September 2001, by section 8 of the Customs and Excise Amendment Act 2001 (2001 No 61)
+- Section 113(5): amended, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).

@@ -6,9 +6,9 @@
 
 - **(3)** The amount of the excise duty or excise-equivalent duty that may be claimed by the licensee of a manufacturing area as a credit relating to materials—
 
-  - **(a)** To which subsection (1) of this section applies, is the amount of excise duty or excise-equivalent duty originally paid by the licensee of a Customs controlled area, importer, or owner in respect of the materials; or
+  - **(a)** to which subsection (1) of this section applies, is the amount of excise duty or excise-equivalent duty originally paid by the licensee of a Customs controlled area, importer, or owner in respect of the materials; or
 
-  - **(b)** To which subsection (2) of this section applies, is the amount of excise duty or excise-equivalent duty paid by the licensee—
+  - **(b)** to which subsection (2) of this section applies, is the amount of excise duty or excise-equivalent duty paid by the licensee—
 
   but, in either case, does not include any additional excise duty paid pursuant to section 87 of this Act.
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Subsections (1), (2), and (3) were amended, as from 1 December 2001, by section 7(1) Customs and Excise Amendment Act 2001 (2001 No 61), by inserting after excise duty the words or excise-equivalent duty.
+- Section 85(1), (2), and (3): amended, on 1 December 2001, by section 7(1) of the Customs and Excise Amendment Act 2001 (2001 No 61).

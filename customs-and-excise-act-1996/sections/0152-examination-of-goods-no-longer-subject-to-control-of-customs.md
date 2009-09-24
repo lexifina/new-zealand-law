@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 152 was substituted, as from 9 October 2002, by section 12 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 152: substituted, on 9 October 2002, by section 12 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).

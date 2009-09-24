@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 134A was inserted, as from 2 July 2004, by section 22 Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 134A: inserted, on 2 July 2004, by section 22 of the Customs and Excise Amendment Act 2004 (2004 No 55).

@@ -2,9 +2,9 @@
 
 - **(1)** If any craft comes to or is found within New Zealand having—
 
-  - **(a)** Any part or place adapted for the purpose of concealing goods or persons; or
+  - **(a)** any part or place adapted for the purpose of concealing goods or persons; or
 
-  - **(b)** Any hole, pipe, or device adapted for the purpose of concealing goods or persons,—
+  - **(b)** any hole, pipe, or device adapted for the purpose of concealing goods or persons,—
 
   the person in charge and the owner of the craft each commits an offence.
 

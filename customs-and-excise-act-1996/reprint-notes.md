@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Customs and Excise Act 1996.
-It incorporates all the amendments to the Act as at 1 July 2009.
+It incorporates all the amendments to the Act as at 24 September 2009.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 

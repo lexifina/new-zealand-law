@@ -4,8 +4,8 @@
 
 - **(2)** Every person who commits an offence against this section is liable on conviction,—
 
-  - **(a)** In the case of an individual, to a fine not exceeding $10,000; or
+  - **(a)** in the case of an individual, to a fine not exceeding $10,000; or
 
-  - **(b)** In the case of a body corporate, to a fine not exceeding $50,000; or
+  - **(b)** in the case of a body corporate, to a fine not exceeding $50,000; or
 
-  - **(c)** In either case, to a fine of an amount not exceeding 3 times the value of the goods to which the offence relates.
+  - **(c)** in either case, to a fine of an amount not exceeding 3 times the value of the goods to which the offence relates.

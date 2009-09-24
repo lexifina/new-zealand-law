@@ -2,9 +2,9 @@
 
 - **(1)** Any place that was, immediately before the commencement of this Act,—
 
-  - **(a)** Staff accommodation or facilities directed by the Minister of Customs to be for the exclusive use of officers of Customs pursuant to section 33(1)(a) of the Customs Act 1966; or
+  - **(a)** staff accommodation or facilities directed by the Minister of Customs to be for the exclusive use of officers of Customs pursuant to section 33(1)(a) of the Customs Act 1966; or
 
-  - **(b)** A transit building declared by the Minister of Customs to be required pursuant to section 33(1)(b) of the Customs Act 1966—
+  - **(b)** a transit building declared by the Minister of Customs to be required pursuant to section 33(1)(b) of the Customs Act 1966—
 
   shall be deemed for the purposes of this Act to be a Customs controlled area licensed under section 12 of this Act for the purposes described in paragraphs (d) and (e) of section 10 of this Act.
 

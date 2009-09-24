@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 149BA was inserted, as from 2 July 2004, by section 32 Customs and Excise Amendment Act 2004 (2004 No 55).
-- Subsection (2) was repealed, as from 6 March 2007, by section 30(1) Customs and Excise Amendment Act 2007 (2007 No 9).
-- Subsection (5)(a) was amended, as from 6 March 2007, by section 30(2) Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 149BA: inserted, on 2 July 2004, by section 32 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 149BA(2): repealed, on 6 March 2007, by section 30(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 149BA(5)(a): amended, on 6 March 2007, by section 30(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).

@@ -4,17 +4,17 @@
 
 - **(2)** Subsection (1) of this section does not apply to beer manufactured in quantities of not more than 100 litres per month by an individual other than the licensee where—
 
-  - **(a)** The beer is exclusively for that individual's personal use and not for sale to any other person; and
+  - **(a)** the beer is exclusively for that individual's personal use and not for sale to any other person; and
 
-  - **(b)** The licensee of the premises does not engage in any aspect or part of the brewing or bottling operation and provides no equipment, ingredients, or service other than—
+  - **(b)** the licensee of the premises does not engage in any aspect or part of the brewing or bottling operation and provides no equipment, ingredients, or service other than—
 
-    - **(i)** The equipment for the brewing and bottling of beer and the filling of kegs:
+    - **(i)** the equipment for the brewing and bottling of beer and the filling of kegs:
 
-    - **(ii)** Kegs, bottles, bottle caps, and labels:
+    - **(ii)** kegs, bottles, bottle caps, and labels:
 
-    - **(iii)** The ingredients for brewing beer, in an unmixed and unfermented state:
+    - **(iii)** the ingredients for brewing beer, in an unmixed and unfermented state:
 
-    - **(iv)** The written or oral instructions for the manufacture of the beer.
+    - **(iv)** the written or oral instructions for the manufacture of the beer.
 
 - **(2A)** Subsection (1) does not apply to wine manufactured in quantities of not more than 45 litres per month by an individual other than the licensee where—
 
@@ -34,13 +34,13 @@
 
 - **(4)** Notwithstanding anything in this Part of this Act, if the excise duty is a combination of a specific rate and an ad valorem rate, the excise duty payable shall be determined as the aggregate of—
 
-  - **(a)** The amount of excise duty calculated by applying the specific rate; and
+  - **(a)** the amount of excise duty calculated by applying the specific rate; and
 
-  - **(b)** The amount of excise duty calculated by applying the ad valorem rate to the value for duty.
+  - **(b)** the amount of excise duty calculated by applying the ad valorem rate to the value for duty.
 
 - **(5)** For the purposes of this section, **wine** means the goods referred to in any of excise item numbers 99.20.20L, 99.25.20B, 99.30.21D, 99.30.26E, 99.30.32K, and 99.30.47H of Part A of Schedule 3.
 
 ## History
 
-- Subsection (2A) was inserted, as from 15 November 2000, by section 3(1) Customs and Excise Amendment Act (No 2) 2000 (2000 No 58).
-- Subsection (5) was inserted, as from 15 November 2000, by section 3(2) Customs and Excise Amendment Act (No 2) 2000 (2000 No 58).
+- Section 73(2A): inserted, on 15 November 2000, by section 3(1) of the Customs and Excise Amendment Act (No 2) 2000 (2000 No 58).
+- Section 73(5): inserted, on 15 November 2000, by section 3(2) of the Customs and Excise Amendment Act (No 2) 2000 (2000 No 58).

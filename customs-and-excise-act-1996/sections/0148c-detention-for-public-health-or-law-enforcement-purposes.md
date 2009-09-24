@@ -46,4 +46,4 @@
 
 ## History
 
-- Section 148C was inserted, as from 6 March 2007, by section 12 Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 148C: inserted, on 6 March 2007, by section 12 of the Customs and Excise Amendment Act 2007 (2007 No 9).

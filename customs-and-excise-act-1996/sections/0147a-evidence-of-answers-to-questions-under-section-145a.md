@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 147A was inserted, as from 2 July 2004, by section 28 Customs and Excise Amendment Act 2004 (2004 No 55).
-- Subsection (3) was inserted, as from 6 March 2007, by section 27 Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 147A: inserted, on 2 July 2004, by section 28 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 147A(3): inserted, on 6 March 2007, by section 27 of the Customs and Excise Amendment Act 2007 (2007 No 9).

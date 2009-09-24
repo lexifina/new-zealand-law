@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 6 March 2007, by section 31 Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 180(1): amended, on 6 March 2007, by section 31 of the Customs and Excise Amendment Act 2007 (2007 No 9).

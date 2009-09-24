@@ -16,4 +16,4 @@
 
 ## History
 
-- Subsections (4A) and (4B) were inserted, as from 27 September 2001, by section 10 Customs and Excise Amendment Act 2001 (2001 No 61).
+- Section 156(4A) and (4B): inserted, on 27 September 2001, by section 10 of the Customs and Excise Amendment Act 2001 (2001 No 61).

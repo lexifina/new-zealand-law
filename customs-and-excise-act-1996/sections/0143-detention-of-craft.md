@@ -24,5 +24,5 @@
 
 ## History
 
-- Subsection (1AA) was inserted, as from 18 June 2002, by section 8(1) Crimes Amendment Act 2002 (2002 No 20)
-- Subsection (1) was substituted, as from 18 June 2002, by section 8(1) Crimes Amendment Act 2002 (2002 No 20)
+- Section 143(1AA): inserted, on 18 June 2002, by section 8(1) of the Crimes Amendment Act 2002 (2002 No 20)
+- Section 143(1): substituted, on 18 June 2002, by section 8(1) of the Crimes Amendment Act 2002 (2002 No 20)

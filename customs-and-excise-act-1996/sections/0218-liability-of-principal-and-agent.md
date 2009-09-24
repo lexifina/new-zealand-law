@@ -6,11 +6,11 @@
 
 - **(3)** For the purposes of this section,—
 
-  - **(a)** An employee of the agent; or
+  - **(a)** an employee of the agent; or
 
-  - **(b)** A person performing any function of or for the agent; or
+  - **(b)** a person performing any function of or for the agent; or
 
-  - **(c)** A person acting under the instruction of the agent,—
+  - **(c)** a person acting under the instruction of the agent,—
 
   is deemed also to be the agent of the principal.
 

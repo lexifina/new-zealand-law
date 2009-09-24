@@ -10,7 +10,7 @@ Sections 149A, 149B(1), and 149BA apply to—
 
 ## History
 
-- Subsections (6) to (8) were amended, as from 30 June 1998, by section 7 District Courts Amendment Act 1998 (1998 No 76),.
-- Section 149 was substituted, as from 9 October 2002, by section 11 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- The heading to section 149 was amended, as from 2 July 2004, by section 31(1) Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 149 was amended, as from 2 July 2004, by section 31(2) Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 149(6) to (8): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76),.
+- Section 149: substituted, on 9 October 2002, by section 11 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- The heading to section 149: amended, on 2 July 2004, by section 31(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 149: amended, on 2 July 2004, by section 31(2) of the Customs and Excise Amendment Act 2004 (2004 No 55).

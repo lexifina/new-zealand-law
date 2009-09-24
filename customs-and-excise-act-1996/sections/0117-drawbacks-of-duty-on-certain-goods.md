@@ -2,21 +2,21 @@
 
 - **(1)** Subject to this section, drawbacks of duty may be allowed, at such amounts and subject to such conditions as may be prescribed, on—
 
-  - **(a)** Goods imported into New Zealand that are later exported from New Zealand:
+  - **(a)** goods imported into New Zealand that are later exported from New Zealand:
 
-  - **(b)** Goods that are produced in a manufacturing area and exported from New Zealand:
+  - **(b)** goods that are produced in a manufacturing area and exported from New Zealand:
 
-  - **(c)** Imported parts and materials used in, worked into, or attached to, goods manufactured or produced in New Zealand and exported from New Zealand:
+  - **(c)** imported parts and materials used in, worked into, or attached to, goods manufactured or produced in New Zealand and exported from New Zealand:
 
-  - **(d)** Imported materials, except fuel or plant equipment, consumed in the manufacture or production of goods produced in New Zealand and exported from New Zealand.
+  - **(d)** imported materials, except fuel or plant equipment, consumed in the manufacture or production of goods produced in New Zealand and exported from New Zealand.
 
 - **(2)** Where—
 
-  - **(a)** The Chief Executive is satisfied that goods have been shipped for export; or
+  - **(a)** the Chief Executive is satisfied that goods have been shipped for export; or
 
-  - **(b)** Goods have been packed for export into a bulk cargo container in a Customs place or Customs controlled area and the container has been secured to the satisfaction of the Chief Executive; or
+  - **(b)** goods have been packed for export into a bulk cargo container in a Customs place or Customs controlled area and the container has been secured to the satisfaction of the Chief Executive; or
 
-  - **(c)** Goods have been entered into an export warehouse and the Chief Executive is satisfied that they will be exported,—
+  - **(c)** goods have been entered into an export warehouse and the Chief Executive is satisfied that they will be exported,—
 
   the Chief Executive may, for the purposes of this section, if he or she thinks fit, treat the goods as having been exported.
 
@@ -36,4 +36,4 @@
 
 ## History
 
-- Subsection (8) was amended, as from 7 September 2000, by section 8(1) Ministry of Economic Development Act 2000 (2000 No 28) by substituting chief executive of the Ministry of Economic Development for Secretary of Commerce.
+- Section 117(8): amended, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).

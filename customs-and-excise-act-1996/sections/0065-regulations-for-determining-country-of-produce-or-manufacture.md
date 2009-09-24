@@ -22,4 +22,4 @@ Without limiting the power to make regulations conferred by section 286, the Gov
 
 ## History
 
-- Section 65 was substituted, as from 6 March 2007, by section 9 Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 65: substituted, on 6 March 2007, by section 9 of the Customs and Excise Amendment Act 2007 (2007 No 9).

@@ -2,9 +2,9 @@
 
 - **(1)** Where a party to the proceedings has requested the issue of a witness summons, that party—
 
-  - **(a)** Shall be liable for payment of the witness's fees, allowances, and expenses; and
+  - **(a)** shall be liable for payment of the witness's fees, allowances, and expenses; and
 
-  - **(b)** Shall, on making application for the issue of a witness summons, deposit with the Authority such sums as the Authority thinks sufficient.
+  - **(b)** shall, on making application for the issue of a witness summons, deposit with the Authority such sums as the Authority thinks sufficient.
 
 - **(2)** The amounts of a witness's fees, allowances, and expenses shall be paid out of the sum deposited under subsection (1)(b) of this section.
 

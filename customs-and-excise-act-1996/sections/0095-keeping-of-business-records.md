@@ -4,11 +4,11 @@
 
 - **(2)** Every such person must, as and when required by a Customs officer,—
 
-  - **(a)** Make the records available to the Customs; and
+  - **(a)** make the records available to the Customs; and
 
-  - **(b)** Provide copies of the records as required; and
+  - **(b)** provide copies of the records as required; and
 
-  - **(c)** Answer any questions relevant to matters arising under this Act asked by any officer in respect of them.
+  - **(c)** answer any questions relevant to matters arising under this Act asked by any officer in respect of them.
 
 - **(3)** Where, for the purposes of complying with subsection (2) of this section, information is recorded or stored by means of an electronic or other device, the licensee, importer, exporter, or agent thereof, shall, at the request of a Customs officer, operate the device, or cause it to be operated, to make the information available to the Customs officer.
 

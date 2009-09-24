@@ -14,14 +14,14 @@
 
 - **(7)** Where goods, including any craft, vehicle, or animal, have been seized under this section, any Customs officer may leave those goods in the custody of either—
 
-  - **(a)** The person from whom the goods have been seized; or
+  - **(a)** the person from whom the goods have been seized; or
 
-  - **(b)** Any other person authorised by the Customs officer and who consents to having such custody.
+  - **(b)** any other person authorised by the Customs officer and who consents to having such custody.
 
 - **(8)** Every person who has the custody of goods under subsection (7) of this section must hold them in safekeeping, without charge to the Crown and in accordance with any reasonable conditions that may be imposed by the Customs, until a final decision is made as to whether or not they are to remain forfeit, and must—
 
-  - **(a)** Make the goods available to a Customs officer on request; and
+  - **(a)** make the goods available to a Customs officer on request; and
 
-  - **(b)** Not alter, or dispose of, or remove the goods from New Zealand, unless he or she is authorised to do so by a Customs officer; and
+  - **(b)** not alter, or dispose of, or remove the goods from New Zealand, unless he or she is authorised to do so by a Customs officer; and
 
-  - **(c)** Return the goods on demand to the custody of the Customs.
+  - **(c)** return the goods on demand to the custody of the Customs.

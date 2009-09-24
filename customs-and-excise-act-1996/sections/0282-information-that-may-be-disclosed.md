@@ -30,4 +30,4 @@
 
 ## History
 
-- Sections 281 and 282 were substituted, as from 2 July 2004, by section 43 Customs and Excise Amendment Act 2004 (2004 No 55).
+- Sections 281 and 282: substituted, on 2 July 2004, by section 43 of the Customs and Excise Amendment Act 2004 (2004 No 55).

@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 2 July 2004, by section 34(3) Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 172(1): amended, on 2 July 2004, by section 34(3) of the Customs and Excise Amendment Act 2004 (2004 No 55).

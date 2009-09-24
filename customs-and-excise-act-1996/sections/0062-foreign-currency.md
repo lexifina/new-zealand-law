@@ -4,6 +4,6 @@
 
 - **(2)** Where an amount is required to be converted into New Zealand currency pursuant to subsection (1) of this section, the amount shall be converted,—
 
-  - **(a)** In the case of goods in respect of which an entry has been made, at the rate applying as at the date of the making of the first entry (not being an entry for removal) for those goods:
+  - **(a)** in the case of goods in respect of which an entry has been made, at the rate applying as at the date of the making of the first entry (not being an entry for removal) for those goods:
 
-  - **(b)** In the case of other goods, at the rate applying as at the date of the first assessment of Customs duty on those goods.
+  - **(b)** in the case of other goods, at the rate applying as at the date of the first assessment of Customs duty on those goods.

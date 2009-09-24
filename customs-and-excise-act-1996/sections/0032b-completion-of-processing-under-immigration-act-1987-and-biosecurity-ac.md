@@ -42,8 +42,8 @@
 
     - **(ii)** may not be exercised or performed by any authorised officer present at the designated place at the time of the request; but
 
-    - **(iii)** may be exercised or performed by the authorised officer to whom that request is made.
+    - **(iii)** may be exercised or performed by the authorised officer to whom that request is made
 
 ## History
 
-- Sections 32A to 32C were inserted, as from 6 March 2007, by section 6 Customs and Excise Amendment Act 2007 (2007 No 9).
+- Sections 32A to 32C: inserted, on 6 March 2007, by section 6 of the Customs and Excise Amendment Act 2007 (2007 No 9).

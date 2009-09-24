@@ -8,4 +8,4 @@ A Customs officer must, within 5 working days of using reasonable force under an
 
 ## History
 
-- Section 288A was inserted, as from 2 July 2004, by section 46 Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 288A: inserted, on 2 July 2004, by section 46 of the Customs and Excise Amendment Act 2004 (2004 No 55).

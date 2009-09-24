@@ -2,9 +2,9 @@
 
 - **(1)** If the Chief Executive is satisfied that duty has been paid in error, either of law or of fact, the Chief Executive shall, unless there is good reason not to, refund the duty—
 
-  - **(a)** At any time within 4 years after it has been paid; or
+  - **(a)** at any time within 4 years after it has been paid; or
 
-  - **(b)** At any later time, on an application made within 4 years after it has been paid.
+  - **(b)** at any later time, on an application made within 4 years after it has been paid.
 
 - **(2)** This section extends and applies to duties paid in error before the commencement of this Act.
 

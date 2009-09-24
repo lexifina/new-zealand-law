@@ -4,8 +4,8 @@
 
 - **(2)** If goods entered for export are not exported according to the entry, the person making the entry must immediately give notice to the Customs of the failure to export and the reasons for it and, in any such case, the Chief Executive—
 
-  - **(a)** Shall cancel or amend the entry; and
+  - **(a)** shall cancel or amend the entry; and
 
-  - **(b)** May, where applicable, allow the goods to be released from the control of the Customs.
+  - **(b)** may, where applicable, allow the goods to be released from the control of the Customs.
 
 - **(3)** Notwithstanding subsection (1) of this section, where the licence conditions of a Customs controlled area allow, an export entry may be made in the case of goods removed from that area for sales made for delivery to persons on their arrival in New Zealand from a point outside New Zealand.

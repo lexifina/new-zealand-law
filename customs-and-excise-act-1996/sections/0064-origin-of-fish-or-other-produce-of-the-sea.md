@@ -8,5 +8,5 @@
 
 ## History
 
-- Subsection (2) was amended, as from 27 September 2001, by section 5(1) Customs and Excise Amendment Act 2001 (2001 No 61) by omitting , whose decision shall be final.
-- Subsection (3) was inserted, as from 27 September 2001, by section 5(2) Customs and Excise Amendment Act 2001 (2001 No 61).
+- Section 64(2): amended, on 27 September 2001, by section 5(1) of the Customs and Excise Amendment Act 2001 (2001 No 61).
+- Section 64(3): inserted, on 27 September 2001, by section 5(2) of the Customs and Excise Amendment Act 2001 (2001 No 61).

@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 161 was substituted, as from 9 October 2002, by section 13 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Subsection (2) was amended, as from 1 August 2007, by section 216 Evidence Act 2006 (2006 No 69).
+- Section 161: substituted, on 9 October 2002, by section 13 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 161(2): amended, on 1 August 2007, by section 216 of the Evidence Act 2006 (2006 No 69).

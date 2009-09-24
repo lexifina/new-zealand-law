@@ -1,6 +1,6 @@
 # Schedule 1: Prohibited imports
 
-*Made under Section 54(1)*
+*Made under s 54(1)*
 
 False or counterfeit coin or banknotes; and any coin that is not of the established standard in weight or composition; and any coin or banknotes that are intended for circulation in New Zealand and are not legal tender in New Zealand.
 
@@ -10,8 +10,8 @@ Every article whose sale in New Zealand would be an offence against the Food Act
 
 Every pipe or other utensil whose importation into New Zealand is absolutely prohibited by a notice issued under section 22(1A) of the Misuse of Drugs Act 1975.
 
-> An item relating to all publications within the meaning of the Films, Videos, and Publications Classification Act 1993 that are objectionable was repealed, as from 22 February 2005, by section 44 Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+> An item relating to all publications within the meaning of the Films, Videos, and Publications Classification Act 1993 that are objectionable: repealed, on 22 February 2005, by section 44 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 
-> The item relating to articles was amended, as from 6 March 2007, by section 35 Customs and Excise Amendment Act 2007 (2007 No 9) by substituting Food (Safety) Regulations 2002 for Food Regulations 1984.
+> The item relating to articles: amended, on 6 March 2007, by section 35 of the Customs and Excise Amendment Act 2007 (2007 No 9).
 
-> The item relating to pipes and other utensils was inserted, as from 21 August 1997, by section 3 Misuse of Drugs Amendment Act 1997 (1997 No 57).
+> The item relating to pipes and other utensils: inserted, on 21 August 1997, by section 3 of the Misuse of Drugs Amendment Act 1997 (1997 No 57).

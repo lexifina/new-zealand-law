@@ -2,21 +2,21 @@
 
 - **(1)** This section applies to—
 
-  - **(a)** Any person who—
+  - **(a)** any person who—
 
-    - **(i)** Has within the preceding 72 hours arrived in New Zealand; or
+    - **(i)** has within the preceding 72 hours arrived in New Zealand; or
 
-    - **(ii)** Is departing from New Zealand; or
+    - **(ii)** is departing from New Zealand; or
 
-  - **(b)** Any person, not being a person to whom paragraph (a) of this subsection applies, who is within a Customs controlled area licensed for—
+  - **(b)** any person, not being a person to whom paragraph (a) of this subsection applies, who is within a Customs controlled area licensed for—
 
-    - **(i)** The temporary holding of imported goods for the purposes of the examination of those goods under section 151 of this Act (including the holding of the goods while they are awaiting examination); or
+    - **(i)** the temporary holding of imported goods for the purposes of the examination of those goods under section 151 of this Act (including the holding of the goods while they are awaiting examination); or
 
-    - **(ii)** The disembarkation, embarkation, or processing of persons arriving in or departing from New Zealand; or
+    - **(ii)** the disembarkation, embarkation, or processing of persons arriving in or departing from New Zealand; or
 
-    - **(iii)** The processing of craft arriving in or departing from New Zealand or the loading or unloading of goods onto or from such craft; or
+    - **(iii)** the processing of craft arriving in or departing from New Zealand or the loading or unloading of goods onto or from such craft; or
 
-  - **(c)** Any person, not being a person to whom paragraph (a) of this subsection applies, who is on board or is in the process of embarking onto or disembarking from a craft that has arrived from, or is departing to, a point outside New Zealand, while the craft is within New Zealand.
+  - **(c)** any person, not being a person to whom paragraph (a) of this subsection applies, who is on board or is in the process of embarking onto or disembarking from a craft that has arrived from, or is departing to, a point outside New Zealand, while the craft is within New Zealand.
 
 - **(2)** A Customs officer may question a person to whom this section applies as to any 1 or more of the following matters:
 
@@ -30,5 +30,5 @@
 
 ## History
 
-- The heading to section 145 was amended, as from 2 July 2004, by section 25 Customs and Excise Amendment Act 2004 (2004 No 55).
-- Subsection (2) was substituted, as from 9 October 2002, by section 10 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- The heading to section 145: amended, on 2 July 2004, by section 25 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 145(2): substituted, on 9 October 2002, by section 10 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).

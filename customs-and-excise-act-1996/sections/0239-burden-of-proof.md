@@ -2,17 +2,17 @@
 
 - **(1)** In any proceedings under this Act instituted by or on behalf of or against the Crown (other than a prosecution for an indictable offence) every allegation made on behalf of the Crown in any statement of claim, statement of defence, plea, or information, that relates to—
 
-  - **(a)** The identity or nature of any goods; or
+  - **(a)** the identity or nature of any goods; or
 
-  - **(b)** The value of any goods for duty; or
+  - **(b)** the value of any goods for duty; or
 
-  - **(c)** The country or time of exportation of any goods; or
+  - **(c)** the country or time of exportation of any goods; or
 
-  - **(d)** The fact or time of the importation of any goods; or
+  - **(d)** the fact or time of the importation of any goods; or
 
-  - **(e)** The place of manufacture, production, or origin of any goods; or
+  - **(e)** the place of manufacture, production, or origin of any goods; or
 
-  - **(f)** The payment of any duty on goods,—
+  - **(f)** the payment of any duty on goods,—
 
   shall be presumed to be true unless the contrary is proved.
 

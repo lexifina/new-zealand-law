@@ -2,9 +2,9 @@
 
 - **(1)** Every person commits an offence who—
 
-  - **(a)** Threatens or assaults; or
+  - **(a)** threatens or assaults; or
 
-  - **(b)** By force resists or intentionally obstructs or intimidates,—
+  - **(b)** by force resists or intentionally obstructs or intimidates,—
 
   any Customs officer in the execution of his or her duties or a person acting in the officer's aid.
 

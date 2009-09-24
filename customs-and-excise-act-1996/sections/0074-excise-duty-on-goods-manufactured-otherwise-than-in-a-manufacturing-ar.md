@@ -4,9 +4,9 @@
 
 - **(2)** Subsection (1) of this section does not apply in respect of goods—
 
-  - **(a)** That are manufactured in an area that pursuant to a direction of the Chief Executive under section 12(4) of this Act is not required to be licensed; or
+  - **(a)** that are manufactured in an area that pursuant to a direction of the Chief Executive under section 12(4) of this Act is not required to be licensed; or
 
-  - **(b)** That are covered by an exemption prescribed under section 10 of this Act; or
+  - **(b)** that are covered by an exemption prescribed under section 10 of this Act; or
 
   - **(c)** that are manufactured in accordance with the conditions specified by section 68A.
 

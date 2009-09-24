@@ -2,15 +2,15 @@
 
 - **(1)** Subject to any regulations made under section 50 of this Act, goods that are exported or that are to be exported must be entered by the exporter—
 
-  - **(a)** In such form and manner (including by electronic means into a computer or other device) as may be prescribed; and
+  - **(a)** in such form and manner (including by electronic means into a computer or other device) as may be prescribed; and
 
-  - **(b)** Within such time as may be prescribed or such further time as the Chief Executive may allow.
+  - **(b)** within such time as may be prescribed or such further time as the Chief Executive may allow.
 
 - **(2)** Every person who makes an entry under this section must—
 
-  - **(a)** Answer any question relevant to matters arising under this Act asked by a Customs officer with respect to the goods; and
+  - **(a)** answer any question relevant to matters arising under this Act asked by a Customs officer with respect to the goods; and
 
-  - **(b)** At the request of a Customs officer, present the goods to the officer, remove any covering from the goods, unload any conveyance or open any part of it, or open and unpack any package that the officer wishes to examine.
+  - **(b)** at the request of a Customs officer, present the goods to the officer, remove any covering from the goods, unload any conveyance or open any part of it, or open and unpack any package that the officer wishes to examine.
 
 - **(3)** In the case of goods to be exported under drawback, the making of any such entry is deemed to be the making of a claim for drawback.
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Subsection (5) was amended, as from 1 October 2004, by section 16 Customs and Excise Amendment Act 2004 (2004 No 55) by inserting and passed after the word made.
+- Section 49(5): amended, on 1 October 2004, by section 16 of the Customs and Excise Amendment Act 2004 (2004 No 55).

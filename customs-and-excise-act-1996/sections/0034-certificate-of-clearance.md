@@ -12,5 +12,5 @@ Unless otherwise approved by the Chief Executive, before any certificate of clea
 
 ## History
 
-- Paragraph (a) was amended, as from 2 July 2004, by section 12 Customs and Excise Amendment Act 2004 (2004 No 55) by inserting within such time or times as may be prescribed after the word Customs.
-- Section 34 was substituted, as from 6 March 2007, by section 7 Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 34(a): amended, on 2 July 2004, by section 12 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 34: substituted, on 6 March 2007, by section 7 of the Customs and Excise Amendment Act 2007 (2007 No 9).

@@ -6,11 +6,11 @@
 
 - **(3)** Notwithstanding subsection (2) of this section, if the amendment to the ruling has the effect of increasing any duty liability in respect of any goods,—
 
-  - **(a)** Where the goods are imported within 3 months of the date notice of the amendment is given, pursuant to a binding contract entered into before that date; or
+  - **(a)** where the goods are imported within 3 months of the date notice of the amendment is given, pursuant to a binding contract entered into before that date; or
 
-  - **(b)** Where the goods have left the place of manufacture or warehouse in the country from which they are being exported for direct shipment to New Zealand at the date notice of the amendment of the ruling is given; or
+  - **(b)** where the goods have left the place of manufacture or warehouse in the country from which they are being exported for direct shipment to New Zealand at the date notice of the amendment of the ruling is given; or
 
-  - **(c)** Where the goods are imported on or before the date notice of the amendment is given but have not been entered for home consumption,—
+  - **(c)** where the goods are imported on or before the date notice of the amendment is given but have not been entered for home consumption,—
 
   then the ruling as given prior to amendment under this section shall be applied to those goods.
 

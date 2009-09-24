@@ -10,9 +10,9 @@
 
 - **(3)** The Chief Executive may—
 
-  - **(a)** Grant the application subject to such conditions as the Chief Executive thinks fit; or
+  - **(a)** grant the application subject to such conditions as the Chief Executive thinks fit; or
 
-  - **(b)** Refuse the application.
+  - **(b)** refuse the application.
 
 - **(4)** The Chief Executive shall give notice in writing to the applicant of his or her decision.
 
@@ -20,5 +20,5 @@
 
 ## History
 
-- The heading to section 132 was substituted, as from 2 July 2004, by section 21(1) Customs and Excise Amendment Act 2004 (2004 No 55) .
-- Subsection (2) was substituted, as from 2 July 2004, by section 21(2) Customs and Excise Amendment Act 2004 (2004 No 55).
+- The heading to section 132: substituted, on 2 July 2004, by section 21(1) of the Customs and Excise Amendment Act 2004 (2004 No 55) .
+- Subsection (2): substituted, on 2 July 2004, by section 21(2) of the Customs and Excise Amendment Act 2004 (2004 No 55).

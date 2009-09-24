@@ -4,9 +4,9 @@
 
 - **(2)** A person who,—
 
-  - **(a)** Not being a registered user, uses a unique user identifier; or
+  - **(a)** not being a registered user, uses a unique user identifier; or
 
-  - **(b)** Being a registered user, uses the unique user identifier of any other registered user,—
+  - **(b)** being a registered user, uses the unique user identifier of any other registered user,—
 
   to authenticate a transmission of information to the Customs computerised entry processing system commits an offence.
 

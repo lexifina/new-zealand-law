@@ -2,15 +2,15 @@
 
 - **(1)** Section 99 of this Act applies to the recovery of unpaid duty that is due in relation to goods by—
 
-  - **(a)** An individual who is bankrupt; or
+  - **(a)** an individual who is bankrupt; or
 
-  - **(b)** A company that is in liquidation; or
+  - **(b)** a company that is in liquidation; or
 
-  - **(c)** A company in respect of the property of which a receiver has been appointed in circumstances to which section 30 of the Receiverships Act 1993 applies; or
+  - **(c)** a company in respect of the property of which a receiver has been appointed in circumstances to which section 30 of the Receiverships Act 1993 applies; or
 
-  - **(d)** An unincorporated body of persons (including a partnership or a joint venture or the trustees of a trust) that is put into liquidation; or
+  - **(d)** an unincorporated body of persons (including a partnership or a joint venture or the trustees of a trust) that is put into liquidation; or
 
-  - **(e)** An unincorporated body of persons (including a partnership or a joint venture or the trustees of a trust) in respect of the property of which a receiver is appointed by the High Court—
+  - **(e)** an unincorporated body of persons (including a partnership or a joint venture or the trustees of a trust) in respect of the property of which a receiver is appointed by the High Court—
 
   where the unpaid duty is a charge on the goods.
 

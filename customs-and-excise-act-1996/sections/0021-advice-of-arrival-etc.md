@@ -24,4 +24,4 @@
 
 ## History
 
-- Subsection (1)(a) was substituted, as from 1 October 2004, by section 10 Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 21(1)(a): substituted, on 1 October 2004, by section 10 of the Customs and Excise Amendment Act 2004 (2004 No 55).

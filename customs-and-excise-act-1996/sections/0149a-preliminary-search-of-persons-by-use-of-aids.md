@@ -12,5 +12,5 @@
 
 ## History
 
-- Sections 149A to 149D were inserted, as from 9 October 2002, by section 11 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Subsection (2)(b) was amended, as from 2 July 2004, by section 34(2) Customs and Excise Amendment Act 2004 (2004 No 55).
+- Sections 149A to 149D: inserted, on 9 October 2002, by section 11 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 149A(2)(b): amended, on 2 July 2004, by section 34(2) of the Customs and Excise Amendment Act 2004 (2004 No 55).

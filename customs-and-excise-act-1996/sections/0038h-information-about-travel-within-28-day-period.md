@@ -22,8 +22,8 @@
 
     - **(i)** whether that travel is travel within New Zealand or overseas; and
 
-    - **(ii)** whether that travel is travel that occurred, is occurring, or will occur, before or after the arrival or departure of that kind.
+    - **(ii)** whether that travel is travel that occurred, is occurring, or will occur, before or after the arrival or departure of that kind
 
 ## History
 
-- Part 3A (sections 38A to 38Q) was inserted, as from 1 October 2004, by section 15 Customs and Excise Amendment Act 2004 (2004 No 55).
+- Part 3A (sections 38A to 38Q): inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).

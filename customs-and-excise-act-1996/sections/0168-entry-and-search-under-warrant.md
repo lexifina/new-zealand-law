@@ -2,11 +2,11 @@
 
 - **(1)** Every search warrant shall authorise the Customs officer executing the warrant—
 
-  - **(a)** To enter and search the place or thing on one occasion within 10 working days of the date of issue of the warrant at any time that is reasonable in the circumstances, but subject to any conditions imposed by the issuer under section 167(4) of this Act; and
+  - **(a)** to enter and search the place or thing on one occasion within 10 working days of the date of issue of the warrant at any time that is reasonable in the circumstances, but subject to any conditions imposed by the issuer under section 167(4) of this Act; and
 
-  - **(b)** To use such assistance as is reasonable in the circumstances; and
+  - **(b)** to use such assistance as is reasonable in the circumstances; and
 
-  - **(c)** To use such force for making entry (whether by breaking open doors or otherwise) and for breaking open any thing as is reasonable in the circumstances and for preventing the removal from the premises of any thing as is reasonable in the circumstances.
+  - **(c)** to use such force for making entry (whether by breaking open doors or otherwise) and for breaking open any thing as is reasonable in the circumstances and for preventing the removal from the premises of any thing as is reasonable in the circumstances.
 
 - **(2)** Every search warrant authorises the officer executing the warrant to search for and seize any thing referred to in section 167(1) and, while on the premises in accordance with the warrant, to seize either or both of the following:
 
@@ -44,9 +44,9 @@
 
 - **(7)** The nominated officer or Justice of the Peace or Community Magistrate before whom the person is taken may,—
 
-  - **(a)** If it appears to that nominated officer or Justice of the Peace or Community Magistrate that there is reasonable cause to believe that the thing referred to in the warrant may be on that person's body, direct that the person be searched; or
+  - **(a)** if it appears to that nominated officer or Justice of the Peace or Community Magistrate that there is reasonable cause to believe that the thing referred to in the warrant may be on that person's body, direct that the person be searched; or
 
-  - **(b)** If it does not appear to that nominated officer or Justice of the Peace or Community Magistrate that there is reasonable cause to believe that the thing referred to in the warrant may be on that person's body, direct that the person not be searched.
+  - **(b)** if it does not appear to that nominated officer or Justice of the Peace or Community Magistrate that there is reasonable cause to believe that the thing referred to in the warrant may be on that person's body, direct that the person not be searched.
 
 - **(8)** Where there is no suitable searcher available at the place where the search is to take place, the person to be searched may be taken to another place to be searched.
 
@@ -56,8 +56,8 @@
 
 ## History
 
-- Subsection (2) was substituted, as from 6 March 2007, by section 14 Customs and Excise Amendment Act 2007 (2007 No 9).
-- Subsection (3) was substituted, as from 8 January 2003, by section 15 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Subsections 3A to 3D were inserted, as from 8 January 2003, by section 15 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Subsection (4) was substituted, as from 8 January 2003, by section 15 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Subsections (5) to (7) were amended, as from 30 June 1998, by section 7 District Courts Amendment Act 1998 (1998 No 76).
+- Section 168(2): substituted, on 6 March 2007, by section 14 of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 168(3): substituted, on 8 January 2003, by section 15 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 1683A to 3D: inserted, on 8 January 2003, by section 15 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 168(4): substituted, on 8 January 2003, by section 15 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 168(5) to (7): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).

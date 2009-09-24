@@ -18,5 +18,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 8 January 2003, by section 16 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Subsection (2) was substituted, as from 18 June 2002, by section 8(2) Crimes Amendment Act 2002 (2002 No 20)
+- Section 174(1): amended, on 8 January 2003, by section 16 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 174(2): substituted, on 18 June 2002, by section 8(2) of the Crimes Amendment Act 2002 (2002 No 20)

@@ -20,13 +20,13 @@
 
 - **(3)** Every search warrant shall be—
 
-  - **(a)** Directed to and executed by a designated Customs officer; or
+  - **(a)** directed to and executed by a designated Customs officer; or
 
-  - **(b)** Directed to Customs officers generally and be executed by a Customs officer or Customs officers.
+  - **(b)** directed to Customs officers generally and be executed by a Customs officer or Customs officers.
 
 - **(4)** Any warrant may be issued subject to such reasonable conditions as the issuer specifies in the warrant.
 
 ## History
 
-- Subsection (1) was amended, as from 30 June 1998, by section 7 District Courts Amendment Act 1998 (1998 No 76).
-- Subsection (1) was substituted, as from 8 January 2003, by section 14 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 167(1): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 167(1): substituted, on 8 January 2003, by section 14 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).

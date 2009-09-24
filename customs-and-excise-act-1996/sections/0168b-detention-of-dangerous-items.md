@@ -14,4 +14,4 @@
 
 ## History
 
-- Sections 168A and 168B were inserted, as from 6 March 2007, by section 15 Customs and Excise Amendment Act 2007 (2007 No 9).
+- Sections 168A and 168B: inserted, on 6 March 2007, by section 15 of the Customs and Excise Amendment Act 2007 (2007 No 9).

@@ -2,11 +2,11 @@
 
 - **(1)** Where an applicant has relied on a Customs ruling in relation to specific goods or a specific matter, and, as a result,—
 
-  - **(a)** The applicant has not paid the amount of duty that, but for this section, is payable on the goods; or
+  - **(a)** the applicant has not paid the amount of duty that, but for this section, is payable on the goods; or
 
-  - **(b)** The applicant would, but for this section, be liable to the imposition of a penalty under section 128 of this Act; or
+  - **(b)** the applicant would, but for this section, be liable to the imposition of a penalty under section 128 of this Act; or
 
-  - **(c)** Goods, but for this section, would be liable to seizure under this Act,—
+  - **(c)** goods, but for this section, would be liable to seizure under this Act,—
 
   the amount of the duty otherwise payable is not recoverable as a debt due to the Crown and no penalty shall be imposed under section 128 of this Act and the goods shall not be liable to seizure under this Act, as the case may be.
 

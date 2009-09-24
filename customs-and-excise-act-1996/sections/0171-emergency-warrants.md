@@ -20,4 +20,4 @@
 
 ## History
 
-- Subsections (1), (4), and (8) were amended, as from 30 June 1998, by section 7 District Courts Amendment Act 1998 (1998 No 76).
+- Sections 171(1), (4), and (8): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).

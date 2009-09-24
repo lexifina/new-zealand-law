@@ -4,9 +4,9 @@
 
 - **(2)** The authorisation under subsection (1) of this section shall be in writing (including any writing in electronic form) and shall specify—
 
-  - **(a)** The function or power that may be performed or exercised by the authorised person; and
+  - **(a)** the function or power that may be performed or exercised by the authorised person; and
 
-  - **(b)** The term of the authorisation, which shall be such period, not exceeding 3 years, as the Chief Executive thinks fit.
+  - **(b)** the term of the authorisation, which shall be such period, not exceeding 3 years, as the Chief Executive thinks fit.
 
 - **(3)** The Chief Executive may from time to time renew any authorisation given under this section for such further period, not exceeding 3 years, as the Chief Executive thinks fit.
 

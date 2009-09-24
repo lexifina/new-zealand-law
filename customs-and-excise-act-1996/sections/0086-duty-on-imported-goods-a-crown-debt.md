@@ -6,23 +6,23 @@
 
 - **(3)** Subject to this Act, such debt becomes due and payable when—
 
-  - **(a)** Goods have been entered in accordance with section 39 of this Act and the entry has been passed for home consumption; or
+  - **(a)** goods have been entered in accordance with section 39 of this Act and the entry has been passed for home consumption; or
 
-  - **(b)** Goods have been entered in accordance with section 39 of this Act for removal to a manufacturing area; or
+  - **(b)** goods have been entered in accordance with section 39 of this Act for removal to a manufacturing area; or
 
-  - **(c)** Goods have been wrongfully landed or otherwise wrongfully dealt with without having been entered pursuant to section 39 of this Act; or
+  - **(c)** goods have been wrongfully landed or otherwise wrongfully dealt with without having been entered pursuant to section 39 of this Act; or
 
-  - **(d)** An offence has been committed against this Act in respect of the goods.
+  - **(d)** an offence has been committed against this Act in respect of the goods.
 
 - **(4)** Such debt is recoverable by action at the suit of the Chief Executive on behalf of the Crown.
 
 - **(5)** The right to recover duty as a debt due to the Crown is not affected by the fact that—
 
-  - **(a)** The goods have ceased to be subject to the control of the Customs; or
+  - **(a)** the goods have ceased to be subject to the control of the Customs; or
 
-  - **(b)** A bond or other security has been given for the payment of duty; or
+  - **(b)** a bond or other security has been given for the payment of duty; or
 
-  - **(c)** No proper assessment of duty has been made under this Act or that a deficient assessment of duty has been made.
+  - **(c)** no proper assessment of duty has been made under this Act or that a deficient assessment of duty has been made.
 
 - **(6)** The Chief Executive may, subject to such terms and conditions as he or she may impose, approve any person or class of persons as persons who may defer the payment of duty due under this section and, for that purpose, may determine a duty accounting period; and may suspend or withdraw that approval or vary any term or condition under which the approval is given or vary the duty accounting period.
 

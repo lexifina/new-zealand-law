@@ -36,4 +36,4 @@
 
 ## History
 
-- Section 146 was substituted, as from 2 July 2004, by section 27 Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 146: substituted, on 2 July 2004, by section 27 of the Customs and Excise Amendment Act 2004 (2004 No 55).

@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 223 was substituted, as from 9 October 2002, by section 21 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Subsection (1)(b) was amended, as from 6 March 2007, by section 34 Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 223: substituted, on 9 October 2002, by section 21 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 223(1)(b): amended, on 6 March 2007, by section 34 of the Customs and Excise Amendment Act 2007 (2007 No 9).

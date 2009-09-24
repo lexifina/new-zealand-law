@@ -2,13 +2,13 @@
 
 - **(1)** Subject to sections 21 and 25 of this Act, the person in charge of a craft—
 
-  - **(a)** That arrives within New Zealand on a journey from a point outside New Zealand; or
+  - **(a)** that arrives within New Zealand on a journey from a point outside New Zealand; or
 
-  - **(b)** That is carrying—
+  - **(b)** that is carrying—
 
-    - **(i)** Persons; or
+    - **(i)** persons; or
 
-    - **(ii)** Goods subject to the control of the Customs—
+    - **(ii)** goods subject to the control of the Customs—
 
     brought in that craft or any other craft from a point outside New Zealand—must ensure that the craft lands, anchors, or otherwise arrives only at a Customs place, which, in the case of a craft to which section 21 of this Act applies, shall be the Customs place nominated by that person in accordance with that section.
 

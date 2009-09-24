@@ -18,4 +18,4 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 2 July 2004, by section 23 Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 135(1): substituted, on 2 July 2004, by section 23 of the Customs and Excise Amendment Act 2004 (2004 No 55).

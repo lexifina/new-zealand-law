@@ -4,9 +4,9 @@
 
 - **(2)** A notice to the appellant under subsection (1) of this section—
 
-  - **(a)** Shall, in addition to the matters referred to in subsection (1) of this section, inform the appellant of the provisions of subsections (5) and (6) of this section; and
+  - **(a)** shall, in addition to the matters referred to in subsection (1) of this section, inform the appellant of the provisions of subsections (5) and (6) of this section; and
 
-  - **(b)** Shall be served on the appellant by personal service or by post in accordance with section 284(4)(b) of this Act.
+  - **(b)** shall be served on the appellant by personal service or by post in accordance with section 284(4)(b) of this Act.
 
 - **(3)** At the hearing of an appeal before an Authority the appellant and the Chief Executive may call evidence and shall be given an opportunity to be heard either in person or by a person authorised by the appellant or the Chief Executive, as the case may be, in that behalf whether or not that person is a barrister or solicitor of the High Court.
 

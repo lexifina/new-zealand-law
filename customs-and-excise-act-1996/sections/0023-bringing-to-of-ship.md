@@ -2,9 +2,9 @@
 
 - **(1)** The master of a ship arriving within New Zealand must, on being directed by a Customs officer to do so,—
 
-  - **(a)** Stop and bring the ship to for boarding; and
+  - **(a)** stop and bring the ship to for boarding; and
 
-  - **(b)** Ensure that the ship remains stopped until a Customs officer directs that the ship may proceed.
+  - **(b)** ensure that the ship remains stopped until a Customs officer directs that the ship may proceed.
 
 - **(2)** The craft carrying the Customs officer or officers or other authorised persons shall identify itself as being a craft in the service of the Crown.
 

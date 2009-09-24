@@ -6,9 +6,9 @@
 
 - **(3)** If—
 
-  - **(a)** Dutiable goods are removed from a Customs controlled area without the authority of the Customs; or
+  - **(a)** dutiable goods are removed from a Customs controlled area without the authority of the Customs; or
 
-  - **(b)** Dutiable goods are not produced by the licensee to the Customs and are not accounted for as having been lawfully delivered from the Customs controlled area,—
+  - **(b)** dutiable goods are not produced by the licensee to the Customs and are not accounted for as having been lawfully delivered from the Customs controlled area,—
 
   duty becomes due and payable as if the goods were removed for home consumption, or entry has been made and passed for home consumption.
 

@@ -14,4 +14,4 @@ Nothing in this Part—
 
 ## History
 
-- Part 3A (sections 38A to 38Q) was inserted, as from 1 October 2004, by section 15 Customs and Excise Amendment Act 2004 (2004 No 55).
+- Part 3A (sections 38A to 38Q): inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).

@@ -8,8 +8,8 @@
 
 - **(4)** On and after the commencement of this Act,—
 
-  - **(a)** All proceedings that were pending by or against the Customs Department immediately before the commencement of this Act may be carried on, completed, or enforced by or against the New Zealand Customs Service; and
+  - **(a)** all proceedings that were pending by or against the Customs Department immediately before the commencement of this Act may be carried on, completed, or enforced by or against the New Zealand Customs Service; and
 
-  - **(b)** All rights and obligations of the Customs Department existing immediately before the commencement of this Act shall become the rights and obligations of the New Zealand Customs Service.
+  - **(b)** all rights and obligations of the Customs Department existing immediately before the commencement of this Act shall become the rights and obligations of the New Zealand Customs Service.
 
 - **(5)** Every reference in any enactment or Order in Council in force immediately before the commencement of this Act to Schedule 3 to the Customs Act 1966 shall, on and after the commencement of this Act, be read as a reference to Schedule 3 to this Act.

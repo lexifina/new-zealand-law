@@ -72,9 +72,9 @@ So much of Schedule 1 as relates to the Customs Act 1966.
 
 ### Customs Amendment Act 1986 (1986 No 44)
 
-### Customs Amendment Act 1987 (1987 No 63).
+### Customs Amendment Act 1987 (1987 No 63)
 
-### Customs Amendment Act (No 2) 1987 (1987 No 75).
+### Customs Amendment Act (No 2) 1987 (1987 No 75)
 
 ### Customs Amendment Act (No 4) 1987 (1987 No 128)
 
@@ -118,7 +118,7 @@ Section 10.
 
 ### Goods and Services Tax Amendment Act 1988 (1988 No 7)
 
-Section 9
+Section 9.
 
 ### Goods and Services Tax Amendment Act 1989 (1989 No 8)
 

@@ -34,9 +34,9 @@
 
 ## History
 
-- Sections 148A and 148B were inserted, as from 2 July 2004, by section 30 Customs and Excise Amendment Act 2004 (2004 No 55).
+- Sections 148A and 148B: inserted, on 2 July 2004, by section 30 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 148B(1): amended, on 17 September 2008, by section 10 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
-- Subsection (1)(e) was amended, as from 6 March 2007, by section 29(1) Customs and Excise Amendment Act 2007 (2007 No 9).
-- Subsection (1)(f) was inserted, as from 6 March 2007, by section 29(1) Customs and Excise Amendment Act 2007 (2007 No 9).
-- Subsection (3) was repealed, as from 6 March 2007, by section 29(2) Customs and Excise Amendment Act 2007 (2007 No 9).
-- Subsection (4) was substituted, as from 6 March 2007, by section 29(3) Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 148B(1)(e): amended, on 6 March 2007, by section 29(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 148B(1)(f): inserted, on 6 March 2007, by section 29(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 148B(3): repealed, on 6 March 2007, by section 29(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 148B(4): substituted, on 6 March 2007, by section 29(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).

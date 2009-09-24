@@ -2,17 +2,17 @@
 
 - **(1)** Subject to subsection (2) of this section, any information or document is, for the purposes of sections 160 and 161 of this Act, privileged from disclosure if—
 
-  - **(a)** It is a confidential communication, whether oral or written, passing between—
+  - **(a)** it is a confidential communication, whether oral or written, passing between—
 
-    - **(i)** A legal practitioner in his or her professional capacity and another legal practitioner in that capacity; or
+    - **(i)** a legal practitioner in his or her professional capacity and another legal practitioner in that capacity; or
 
-    - **(ii)** A legal practitioner in his or her professional capacity and his or her client,—
+    - **(ii)** a legal practitioner in his or her professional capacity and his or her client,—
 
     whether made directly or indirectly through an agent of either; and
 
-  - **(b)** It is made or brought into existence for the purpose of obtaining or giving legal advice or assistance; and
+  - **(b)** it is made or brought into existence for the purpose of obtaining or giving legal advice or assistance; and
 
-  - **(c)** It is not made or brought into existence for the purpose of committing or furthering the commission of an illegal or wrongful act.
+  - **(c)** it is not made or brought into existence for the purpose of committing or furthering the commission of an illegal or wrongful act.
 
 - **(2)** Where the information or document consists wholly of payments, income, expenditure, or financial transactions of a specified person (whether a legal practitioner, his or her client, or any other person), it shall not be privileged from disclosure if it is contained in, or comprises the whole or part of, any book, account, statement, or other record prepared or kept by the legal practitioner in connection with a trust account of the legal practitioner within the meaning of section 6 of the Lawyers and Conveyancers Act 2006.
 

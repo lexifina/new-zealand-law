@@ -6,6 +6,6 @@
 
 - **(3)** Subject to such exemptions as may be prescribed, every person who has disembarked from a craft to which this section applies must, unless otherwise directed by the Customs,—
 
-  - **(a)** Go to a Customs controlled area; and
+  - **(a)** go to a Customs controlled area; and
 
-  - **(b)** Remain there for such reasonable time as the Customs may require for the purposes of enabling any Customs officer to exercise in relation to that person any power under this Act.
+  - **(b)** remain there for such reasonable time as the Customs may require for the purposes of enabling any Customs officer to exercise in relation to that person any power under this Act.

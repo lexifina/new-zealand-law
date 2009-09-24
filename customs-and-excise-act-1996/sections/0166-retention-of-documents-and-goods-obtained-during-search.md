@@ -8,19 +8,19 @@
 
 - **(4)** Where a Customs officer or authorised person takes possession of and retains documents or goods under this section, the following provisions shall apply:
 
-  - **(a)** In any proceedings for an offence relating to the documents or goods, the Court may order, either at the hearing or on a subsequent application, that the documents or goods be delivered to the person appearing to the Court to be entitled to them, or that they be otherwise disposed of in such manner and under such conditions as the Court thinks fit:
+  - **(a)** in any proceedings for an offence relating to the documents or goods, the Court may order, either at the hearing or on a subsequent application, that the documents or goods be delivered to the person appearing to the Court to be entitled to them, or that they be otherwise disposed of in such manner and under such conditions as the Court thinks fit:
 
-  - **(b)** A Customs officer or an authorised person may at any time, unless an order has been made under paragraph (a) of this subsection, return the documents or goods to the person from whom they were taken or apply to a District Court Judge for an order as to their disposal; and on any such application the District Court Judge may make any order that a Court may make under paragraph (a) of this subsection:
+  - **(b)** a Customs officer or an authorised person may at any time, unless an order has been made under paragraph (a) of this subsection, return the documents or goods to the person from whom they were taken or apply to a District Court Judge for an order as to their disposal; and on any such application the District Court Judge may make any order that a Court may make under paragraph (a) of this subsection:
 
-  - **(c)** If proceedings for an offence relating to the goods or documents are not brought within a period of 3 months after the date on which possession of the document or goods was taken, any person claiming to be entitled to the goods or documents may, after the expiration of that period, apply to a District Court Judge for an order that they be delivered to that person; and on any such application the District Court Judge may adjourn the application, on such terms as he or she thinks fit, for proceedings to be brought, or may make any order that a Court may make under paragraph (a) of this subsection.
+  - **(c)** if proceedings for an offence relating to the goods or documents are not brought within a period of 3 months after the date on which possession of the document or goods was taken, any person claiming to be entitled to the goods or documents may, after the expiration of that period, apply to a District Court Judge for an order that they be delivered to that person; and on any such application the District Court Judge may adjourn the application, on such terms as he or she thinks fit, for proceedings to be brought, or may make any order that a Court may make under paragraph (a) of this subsection.
 
 - **(5)** Where a person is convicted in proceedings for an offence relating to documents or goods to which this section applies, and an order is made under this section, the operation of the order shall be suspended,—
 
-  - **(a)** In any case until the expiration of the time prescribed by the Summary Proceedings Act 1957 or, as the case may require, the time prescribed by the Crimes Act 1961 for the filing of notice of appeal or of an application for leave to appeal; and
+  - **(a)** in any case until the expiration of the time prescribed by the Summary Proceedings Act 1957 or, as the case may require, the time prescribed by the Crimes Act 1961 for the filing of notice of appeal or of an application for leave to appeal; and
 
-  - **(b)** Where notice of appeal is filed within the time so prescribed, until the determination of the appeal; and
+  - **(b)** where notice of appeal is filed within the time so prescribed, until the determination of the appeal; and
 
-  - **(c)** Where application for leave to appeal is filed within the time so prescribed, until the application is determined and, where leave to appeal is granted, until the determination of the appeal.
+  - **(c)** where application for leave to appeal is filed within the time so prescribed, until the application is determined and, where leave to appeal is granted, until the determination of the appeal.
 
 - **(6)** Where the operation of any such order is suspended until the determination of the appeal, the Court determining the appeal may by order annul or vary the order made under this section; and that order, if annulled shall not take effect, and, if varied, shall take effect as so varied.
 

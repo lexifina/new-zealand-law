@@ -8,25 +8,25 @@
 
 - **(4)** For the purposes of this section, **purchaser** means—
 
-  - **(a)** A person (other than a person liable to pay the duty) who acquired the goods from a person liable to pay the duty; or
+  - **(a)** a person (other than a person liable to pay the duty) who acquired the goods from a person liable to pay the duty; or
 
-  - **(b)** A subsequent purchaser of the goods.
+  - **(b)** a subsequent purchaser of the goods.
 
 - **(5)** In any case where a person claims, at or before the taking of possession of the goods by the Chief Executive, that he or she is a purchaser to whom subsection (3) of this section applies, and there is a dispute as to whether that subsection applies, the Chief Executive may,—
 
-  - **(a)** Where the goods are in the possession or control of the importer, take possession of the goods and, subject to subsection (7) of this section, retain possession of them:
+  - **(a)** where the goods are in the possession or control of the importer, take possession of the goods and, subject to subsection (7) of this section, retain possession of them:
 
-  - **(b)** Where the goods are in the possession or control of the purchaser, by notice in writing, direct the purchaser, subject to subsection (7) of this section, to retain the possession or control of the goods,—
+  - **(b)** where the goods are in the possession or control of the purchaser, by notice in writing, direct the purchaser, subject to subsection (7) of this section, to retain the possession or control of the goods,—
 
   pending the resolution of the dispute, and subsections (7) to (9) of this section shall apply.
 
 - **(6)** In any case where—
 
-  - **(a)** Possession of the goods has been taken by the Chief Executive but the goods have not been sold; and
+  - **(a)** possession of the goods has been taken by the Chief Executive but the goods have not been sold; and
 
-  - **(b)** A person notifies the Chief Executive that he or she claims that he or she is a purchaser to whom subsection (3) of this section applies; and
+  - **(b)** a person notifies the Chief Executive that he or she claims that he or she is a purchaser to whom subsection (3) of this section applies; and
 
-  - **(c)** There is a dispute as to whether that subsection applies,—
+  - **(c)** there is a dispute as to whether that subsection applies,—
 
   the Chief Executive shall, subject to subsection (7) of this section, retain possession of the goods pending the resolution of the dispute, and subsections (7) to (9) of this section shall apply.
 

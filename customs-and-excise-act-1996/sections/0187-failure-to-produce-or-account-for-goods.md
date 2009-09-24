@@ -8,5 +8,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 9 October 2002, by section 18(a) Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Subsection (1) was amended, as from 9 October 2002, by section 18(b) Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 187(1): amended, on 9 October 2002, by section 18(a) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 187(1): amended, on 9 October 2002, by section 18(b) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).

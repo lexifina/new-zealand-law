@@ -12,13 +12,13 @@
 
 - **(6)** The price payable by the Crown for the goods acquired under this section shall be—
 
-  - **(a)** Equal to their declared Customs value with the addition of—
+  - **(a)** equal to their declared Customs value with the addition of—
 
-    - **(i)** Such charges for freight, insurance, and other matters incidental to their importation as the Chief Executive thinks reasonable; and
+    - **(i)** such charges for freight, insurance, and other matters incidental to their importation as the Chief Executive thinks reasonable; and
 
-    - **(ii)** Any duties already paid on the goods; and
+    - **(ii)** any duties already paid on the goods; and
 
-  - **(b)** Paid to the importer without further appropriation than this section within 10 working days of the acquisition of the goods.
+  - **(b)** paid to the importer without further appropriation than this section within 10 working days of the acquisition of the goods.
 
 - **(7)** Nothing in this section limits or affects any other powers of the Customs in respect of the goods or any liability of the importer or any other person in respect of an offence committed in respect of the goods.
 

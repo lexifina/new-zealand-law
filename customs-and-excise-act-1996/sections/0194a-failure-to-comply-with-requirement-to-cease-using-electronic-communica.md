@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 194A was inserted, as from 6 March 2007, by section 19 Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 194A: inserted, on 6 March 2007, by section 19 of the Customs and Excise Amendment Act 2007 (2007 No 9).

@@ -76,23 +76,23 @@
 
 - **(3)** A prohibition imposed under this section—
 
-  - **(a)** May be general; or
+  - **(a)** may be general; or
 
-  - **(b)** May be limited to the export of goods or electronic publications to a specified place or by or to a specified person or class of persons; or
+  - **(b)** may be limited to the export of goods or electronic publications to a specified place or by or to a specified person or class of persons; or
 
-  - **(c)** May, whether general or limited, be absolute or conditional.
+  - **(c)** may, whether general or limited, be absolute or conditional.
 
 - **(4)** A conditional prohibition may allow the exportation of goods or electronic publications—
 
-  - **(a)** Under the authority of a licence, permit, or consent, to be granted by the Chief Executive or by any other person named in the Order in Council, on or subject to such terms or conditions (if any) not inconsistent with the provisions of the prohibition, as may be imposed by the Chief Executive or other person granting the licence, permit, or consent; or
+  - **(a)** under the authority of a licence, permit, or consent, to be granted by the Chief Executive or by any other person named in the Order in Council, on or subject to such terms or conditions (if any) not inconsistent with the provisions of the prohibition, as may be imposed by the Chief Executive or other person granting the licence, permit, or consent; or
 
-  - **(b)** On or subject to any other prescribed conditions.
+  - **(b)** on or subject to any other prescribed conditions.
 
 - **(5)** An Order in Council made under subsection (2) of this section shall,—
 
-  - **(a)** If made on or before the 30th day of June in any year, expire on the close of the 31st day of December of that year except so far as it is expressly confirmed by Act of Parliament passed during that year; and
+  - **(a)** if made on or before the 30th day of June in any year, expire on the close of the 31st day of December of that year except so far as it is expressly confirmed by Act of Parliament passed during that year; and
 
-  - **(b)** If made on or after the 1st day of July in any year, expire on the close of the 31st day of December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
+  - **(b)** if made on or after the 1st day of July in any year, expire on the close of the 31st day of December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
 
 - **(6)** The expiry of an Order in Council under subsection (5) of this section shall not affect the validity of any act done pursuant to or in accordance with the provisions of that Order in Council before the date on which the Order in Council expires in accordance with that subsection.
 
@@ -102,12 +102,12 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 22 February 2005, by section 41 Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Subsection (1)(b) was substituted, as from 6 March 2007, by section 8(1) Customs and Excise Amendment Act 2007 (2007 No 9).
-- Subsection (1)(c) was inserted, as from 6 March 2007, by section 8(1) Customs and Excise Amendment Act 2007 (2007 No 9).
-- Subsection (1A) was inserted, as from 22 February 2005, by section 41 Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Subsection (1A) was amended, as from 6 March 2007, by section 8(2) Customs and Excise Amendment Act 2007 (2007 No 9).
-- Subsection (2) was substituted, as from 6 March 2007, by section 8(3) Customs and Excise Amendment Act 2007 (2007 No 9).
-- Subsections (2A) to (2I) were inserted, as from 6 March 2007, by section 8(3) Customs and Excise Amendment Act 2007 (2007 No 9).
-- Subsection (3)(b) was amended, as from 6 March 2007, by section 8(4) Customs and Excise Amendment Act 2007 (2007 No 9) by inserting or electronic publications after goods.
-- Subsection (4) was amended, as from 6 March 2007, by section 8(5) Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(1): substituted, on 22 February 2005, by section 41 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 56(1)(b): substituted, on 6 March 2007, by section 8(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(1)(c): inserted, on 6 March 2007, by section 8(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(1A): inserted, on 22 February 2005, by section 41 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 56(1A): amended, on 6 March 2007, by section 8(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(2): substituted, on 6 March 2007, by section 8(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(2A) to (2I): inserted, on 6 March 2007, by section 8(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(3)(b): amended, on 6 March 2007, by section 8(4) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(4): amended, on 6 March 2007, by section 8(5) of the Customs and Excise Amendment Act 2007 (2007 No 9).

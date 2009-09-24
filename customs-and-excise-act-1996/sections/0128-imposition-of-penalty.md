@@ -4,23 +4,23 @@
 
 - **(1)** Subject to section 130 of this Act, where the Chief Executive is satisfied that an entry of goods pursuant to section 39 of this Act contains an error or omission and that as a result—
 
-  - **(a)** An amount of duty payable under this Act has not been paid or declared for payment or would not have been paid or declared for payment; or
+  - **(a)** an amount of duty payable under this Act has not been paid or declared for payment or would not have been paid or declared for payment; or
 
-  - **(b)** The entry is otherwise materially incorrect,—
+  - **(b)** the entry is otherwise materially incorrect,—
 
   the Chief Executive may give notice in writing to the person who made the entry stating that unless, within 20 working days after the date on which notice is given, that person satisfies the Chief Executive that the person is entitled to be exempted from the imposition of a penalty under section 130 of this Act, the Chief Executive will issue a penalty notice under subsection (2) of this section.
 
 - **(2)** Where a person to whom a notice is given under subsection (1) of this section does not, within the period referred to in that subsection, satisfy the Chief Executive that the person is entitled to be exempted under section 130 of this Act from the imposition of a penalty under this section, the Chief Executive shall issue a notice to that person requiring that person to pay to the Chief Executive by way of penalty and in addition to the duty, if any, payable under this Act,—
 
-  - **(a)** In any case where, as a result of the error or omission, an amount of duty payable under this Act (not consisting solely of goods and services tax) has not been paid or declared for payment,—
+  - **(a)** in any case where, as a result of the error or omission, an amount of duty payable under this Act (not consisting solely of goods and services tax) has not been paid or declared for payment,—
 
     - **(i)** $50; or
 
-    - **(ii)** An amount equal to 20 percent of the duty unpaid or not declared, up to a maximum amount of $10,000,—
+    - **(ii)** an amount equal to 20 percent of the duty unpaid or not declared, up to a maximum amount of $10,000,—
 
     whichever is the greater:
 
-  - **(b)** In any case (to which paragraph (a) of this subsection does not apply) where the error or omission has resulted in the entry being materially incorrect or, as a result of the error or omission, an amount of goods and services tax was not paid or declared for payment, as the case may be, $50 in respect of each such entry.
+  - **(b)** in any case (to which paragraph (a) of this subsection does not apply) where the error or omission has resulted in the entry being materially incorrect or, as a result of the error or omission, an amount of goods and services tax was not paid or declared for payment, as the case may be, $50 in respect of each such entry.
 
 - **(3)** The due date for the payment of any penalty imposed under this section is the date that is 20 working days after the date on which notice of the penalty is given by the Chief Executive.
 
@@ -32,45 +32,45 @@
 
 - **(7)** For the purposes of this section, **materially incorrect** means that the entry contains an error or omission in relation to any of the following matters:
 
-  - **(a)** The identity of the overseas supplier:
+  - **(a)** the identity of the overseas supplier:
 
-  - **(b)** The identity of the importer:
+  - **(b)** the identity of the importer:
 
-  - **(c)** The identity of the person making the entry:
+  - **(c)** the identity of the person making the entry:
 
-  - **(d)** The identification of the importing craft or its voyage number:
+  - **(d)** the identification of the importing craft or its voyage number:
 
-  - **(e)** The Bill of Lading, Air Waybill, or container identification details:
+  - **(e)** the Bill of Lading, Air Waybill, or container identification details:
 
-  - **(f)** The supplier's invoice number:
+  - **(f)** the supplier's invoice number:
 
-  - **(g)** Any permit number or code:
+  - **(g)** any permit number or code:
 
-  - **(h)** The Tariff item in which the goods are classified under the Tariff Act 1988:
+  - **(h)** the Tariff item in which the goods are classified under the Tariff Act 1988:
 
-  - **(i)** The statistical quantity of the goods:
+  - **(i)** the statistical quantity of the goods:
 
-  - **(j)** The currency code for the currency in which the goods are traded:
+  - **(j)** the currency code for the currency in which the goods are traded:
 
-  - **(k)** The value for duty expressed in the currency in which the goods are traded:
+  - **(k)** the value for duty expressed in the currency in which the goods are traded:
 
-  - **(l)** The value for duty expressed in New Zealand currency:
+  - **(l)** the value for duty expressed in New Zealand currency:
 
-  - **(m)** The country of origin of the goods:
+  - **(m)** the country of origin of the goods:
 
-  - **(n)** The country from which the goods have been exported:
+  - **(n)** the country from which the goods have been exported:
 
-  - **(o)** The amount paid or payable to transport the goods to New Zealand from the country of exportation, including any amount paid or payable for internal transportation of the goods in that country:
+  - **(o)** the amount paid or payable to transport the goods to New Zealand from the country of exportation, including any amount paid or payable for internal transportation of the goods in that country:
 
-  - **(p)** The insurance costs associated with transporting the goods to New Zealand, inclusive of any insurance costs in the country of exportation.
+  - **(p)** the insurance costs associated with transporting the goods to New Zealand, inclusive of any insurance costs in the country of exportation.
 
 - **(8)** Where any penalty imposed under this section remains unpaid by the due date for payment, there shall be imposed—
 
-  - **(a)** An additional penalty of 5 percent of the amount of the penalty unpaid by the due date; and
+  - **(a)** an additional penalty of 5 percent of the amount of the penalty unpaid by the due date; and
 
-  - **(b)** An additional penalty of 2 percent of the amount of the penalty, including any additional penalty, unpaid at the end of the period of one month after the due date; and
+  - **(b)** an additional penalty of 2 percent of the amount of the penalty, including any additional penalty, unpaid at the end of the period of one month after the due date; and
 
-  - **(c)** An additional penalty of 2 percent of the amount of the penalty, including additional penalty, unpaid at the end of each succeeding period of one month.
+  - **(c)** an additional penalty of 2 percent of the amount of the penalty, including additional penalty, unpaid at the end of each succeeding period of one month.
 
 - **(9)** Notwithstanding subsection (8) of this section, the Chief Executive may, in his or her discretion, remit or refund the whole or any part of any additional penalty imposed by that subsection.
 
@@ -80,8 +80,8 @@
 
 ## History
 
-- Subsection (1AA) was inserted, as from 9 October 2002, by section 9 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Subsection (7)(f) was amended, as from 3 June 1998, by section 7(1) Customs and Excise Amendment (No 2) 1998 (1998 No 38).
-- Subsection (7)(j) was substituted, as from 3 June 1998, by section 7(2) Customs and Excise Amendment (No 2) 1998 (1998 No 38).
-- Subsection (7)(o) was substituted, as from 3 June 1998, by section 7(3) Customs and Excise Amendment (No 2) 1998 (1998 No 38).
-- Subsection (7)(p) was inserted, as from 3 June 1998, by section 7(3) Customs and Excise Amendment (No 2) 1998 (1998 No 38).
+- Section 128(1AA): inserted, on 9 October 2002, by section 9 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 128(7)(f): amended, on 3 June 1998, by section 7(1) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
+- Section 128(7)(j): substituted, on 3 June 1998, by section 7(2) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
+- Section 128(7)(o): substituted, on 3 June 1998, by section 7(3) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
+- Section 128(7)(p): inserted, on 3 June 1998, by section 7(3) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).

@@ -2,11 +2,11 @@
 
 - **(1)** For the purposes of dealing with the matters before it, an Authority or any person authorised by the Authority in writing to do so may—
 
-  - **(a)** Inspect and examine any papers, documents, records, or things:
+  - **(a)** inspect and examine any papers, documents, records, or things:
 
-  - **(b)** Require any person to produce for examination any papers, documents, records, or things in that person's possession or under that person's control, and to allow copies of or extracts from any such papers, documents, or records to be made:
+  - **(b)** require any person to produce for examination any papers, documents, records, or things in that person's possession or under that person's control, and to allow copies of or extracts from any such papers, documents, or records to be made:
 
-  - **(c)** Require any person to furnish, in a form approved by or acceptable to the Authority, any information or particulars that may be required by it, and any copies of or extracts from any papers, documents, or records in that person's possession or under that person's control.
+  - **(c)** require any person to furnish, in a form approved by or acceptable to the Authority, any information or particulars that may be required by it, and any copies of or extracts from any papers, documents, or records in that person's possession or under that person's control.
 
 - **(2)** The Authority may, if it thinks fit, require that any written information or particulars or any copies or extracts furnished under this section shall be verified by statutory declaration or otherwise as the Authority may require.
 

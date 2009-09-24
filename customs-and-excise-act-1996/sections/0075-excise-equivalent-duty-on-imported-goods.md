@@ -6,8 +6,8 @@
 
 - **(3)** Excise-equivalent duty becomes payable—
 
-  - **(a)** When entry for home consumption is passed; or
+  - **(a)** when entry for home consumption is passed; or
 
-  - **(b)** If, before entry for home consumption, the goods are dealt with in breach of a provision of this Act.
+  - **(b)** if, before entry for home consumption, the goods are dealt with in breach of a provision of this Act.
 
 - **(4)** If the excise-equivalent duty applicable to such goods is an ad valorem duty, the value of the goods for the purposes of that excise-equivalent duty shall be determined in accordance with Schedule 2 to this Act.

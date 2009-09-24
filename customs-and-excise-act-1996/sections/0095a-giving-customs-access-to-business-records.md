@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 95A was inserted, as from 1 October 2004, by section 20 Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 95A: inserted, on 1 October 2004, by section 20 of the Customs and Excise Amendment Act 2004 (2004 No 55).

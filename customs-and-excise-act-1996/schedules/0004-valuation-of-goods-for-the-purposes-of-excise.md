@@ -6,9 +6,9 @@
 
 The value of any goods for the purposes of section 73(3) of this Act shall be the price at which the goods are sold exclusive of excise duty and goods and services tax by a person licensed under section 12 of this Act if—
 
-- **(a)** The sale is a sale in the open market as defined in clause 4(1)(c) of this Schedule; and
+- **(a)** the sale is a sale in the open market as defined in clause 4(1)(c) of this Schedule; and
 
-- **(b)** The sale is made on or prior to the date on which the goods are removed from the manufacturing area.
+- **(b)** the sale is made on or prior to the date on which the goods are removed from the manufacturing area.
 
 ## 2: Value of goods manufactured by contractor
 
@@ -22,25 +22,25 @@ Where the value of the goods cannot be determined under clause 1 of this Schedul
 
 - **(1)** For the purposes of this section,—
 
-  - **(a)** The expression **identical goods** means goods that are the same in all respects, including physical characteristics, quality, and reputation, as the goods being valued, except for minor differences (if any) in appearance that do not affect the value of the goods:
+  - **(a)** the expression **identical goods** means goods that are the same in all respects, including physical characteristics, quality, and reputation, as the goods being valued, except for minor differences (if any) in appearance that do not affect the value of the goods:
 
-  - **(b)** The expression **similar goods** means goods that closely resemble the goods being valued in respect of component materials and parts and characteristics and are functionally and commercially interchangeable with the goods being valued, having regard to the quality and reputation of the goods being valued:
+  - **(b)** the expression **similar goods** means goods that closely resemble the goods being valued in respect of component materials and parts and characteristics and are functionally and commercially interchangeable with the goods being valued, having regard to the quality and reputation of the goods being valued:
 
-  - **(c)** A sale in the open market means—
+  - **(c)** a sale in the open market means—
 
-    - **(i)** That the price is the sole consideration; and
+    - **(i)** that the price is the sole consideration; and
 
-    - **(ii)** That the price is not influenced by any commercial, financial, or other ties, whether by contract or otherwise, between the seller, or any person associated in business with the seller, and the buyer, or any person associated in business with the buyer (other than the relationship created by the sale of the goods in question); and
+    - **(ii)** that the price is not influenced by any commercial, financial, or other ties, whether by contract or otherwise, between the seller, or any person associated in business with the seller, and the buyer, or any person associated in business with the buyer (other than the relationship created by the sale of the goods in question); and
 
-    - **(iii)** That no part of the proceeds of any subsequent resale, use, or disposal of the goods will accrue, either directly or indirectly, to the seller, or to any person associated in business with the seller.
+    - **(iii)** that no part of the proceeds of any subsequent resale, use, or disposal of the goods will accrue, either directly or indirectly, to the seller, or to any person associated in business with the seller.
 
-  - **(d)** Two persons shall be deemed to be associated in business with each other if, whether directly or indirectly, either of them has any interest in the business or property of the other, or both have a common interest in any business or property, or some third person has an interest in the business or property of both of them:
+  - **(d)** two persons shall be deemed to be associated in business with each other if, whether directly or indirectly, either of them has any interest in the business or property of the other, or both have a common interest in any business or property, or some third person has an interest in the business or property of both of them:
 
-  - **(e)** In determining a fair market value in accordance with this section, the Chief Executive shall—
+  - **(e)** in determining a fair market value in accordance with this section, the Chief Executive shall—
 
-    - **(i)** Use only those prices which represent a sale between buyers and sellers independent of each other; and
+    - **(i)** use only those prices which represent a sale between buyers and sellers independent of each other; and
 
-    - **(ii)** Exclude from the price any excise duty and goods and services tax.
+    - **(ii)** exclude from the price any excise duty and goods and services tax.
 
 - **(2)** For the purposes of this Schedule, the fair market value of any goods shall be determined by proceeding sequentially through subclauses (3) to (8) of this clause to the first such subclause under which fair market value can be determined.
 

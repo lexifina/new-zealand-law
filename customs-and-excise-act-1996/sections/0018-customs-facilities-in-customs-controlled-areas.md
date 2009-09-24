@@ -6,11 +6,11 @@
 
 - **(3)** Notwithstanding anything in the Airport Authorities Act 1966, no charge shall be levied on the Customs in respect of any operating area in a Customs controlled area where that operating area is used for—
 
-  - **(a)** The processing of persons arriving in or departing from New Zealand; or
+  - **(a)** the processing of persons arriving in or departing from New Zealand; or
 
-  - **(b)** The processing of craft arriving in or departing from New Zealand; or
+  - **(b)** the processing of craft arriving in or departing from New Zealand; or
 
-  - **(c)** The processing of postal articles arriving in or departing from New Zealand.
+  - **(c)** the processing of postal articles arriving in or departing from New Zealand.
 
 - **(4)** The licensee of every Customs controlled area shall store goods subject to the control of the Customs in such manner and in such location as the Chief Executive may direct.
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- The heading to section 18 was amended, as from 2 July 2004, by section 7 Customs and Excise Amendment Act 2004 (2004 No 55) by inserting in Customs controlled areas.
+- The heading to section 18: amended, on 2 July 2004, by section 7 of the Customs and Excise Amendment Act 2004 (2004 No 55).
