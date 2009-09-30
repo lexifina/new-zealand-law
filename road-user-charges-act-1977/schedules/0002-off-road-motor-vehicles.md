@@ -1,8 +1,8 @@
 # Schedule 2: Off-road motor vehicles
 
-*Made under Section 2*
+*Made under s 2*
 
-| Class of Motor Vehicle | Vehicle Type Number |  |
+| *Class of motor vehicle* | *Vehicle type number* |  |
 | --- | --- | --- |
 | 1. | Trailer scrapers | 70 |
 | 2. | Plant for servicing oil filled cables | 71 |
@@ -27,10 +27,10 @@
 | 21. | Unregistered motor vehicles operated under trade plates | 90 |
 | 22. | Cable jinkers | 91 |
 
-> Item 12 was amended, as from 28 October 1986, by section 15 Road User Charges Amendment Act 1986 (1986 No 77) by inserting the words and log skidders.
+> Schedule 2 item 12: amended, on 28 October 1986, by section 15 of the Road User Charges Amendment Act 1986 (1986 No 77).
 
-> Item 19 was substituted, as from 1 April 1993, by section 15 Road User Charges Amendment Act 1992 (1992 No 114).
+> Schedule 2 item 19: substituted, on 1 April 1993, by section 15 of the Road User Charges Amendment Act 1992 (1992 No 114).
 
 ## History
 
-- Schedule 2 was substituted, as from 21 October 1982, by section 3(2) Road User Charges Amendment Act 1982 (1982 No 29). It was further substituted, as from 21 September 1984, by section 4(2) Road User Charges Amendment Act 1984 (1984 No 5).
+- Schedule 2: substituted, on 21 September 1984, by section 4(2) of the Road User Charges Amendment Act 1984 (1984 No 5).

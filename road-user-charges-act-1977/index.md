@@ -11,6 +11,8 @@
 
 ### Part 1: Road user licences
 
+> Heading: inserted, on 22 December 1980, by section 6 of the Road User Charges Amendment Act 1980 (1980 No 71).
+
 
 *Motor vehicles not to be on road unless licensed under this Act*
 
@@ -25,15 +27,15 @@
 - [Section 10: Issue of licences](sections/0010-issue-of-licences.md)
 - [Section 10A: Current licence to be delivered to purchaser on sale of vehicle](sections/0010a-current-licence-to-be-delivered-to-purchaser-on-sale-of-vehicle.md)
 - [Section 11: Issue of new licence where mistake made](sections/0011-issue-of-new-licence-where-mistake-made.md)
-- [Section 12](sections/0012.md) *(repealed)*
-- [Section 13](sections/0013.md) *(repealed)*
+- [Section 12: Issue of duplicate licence on loss, etc, of original licence](sections/0012-issue-of-duplicate-licence-on-loss-etc-of-original-licence.md) *(repealed)*
+- [Section 13: Issue of new licence where distance recorder replaced](sections/0013-issue-of-new-licence-where-distance-recorder-replaced.md) *(repealed)*
 
 *Refunds and surrender of licences*
 
 - [Section 14: Refund of distance licence charge where supplementary licence issued](sections/0014-refund-of-distance-licence-charge-where-supplementary-licence-issued.md)
 - [Section 15: Refund of current distance licence charge where new distance licence issued](sections/0015-refund-of-current-distance-licence-charge-where-new-distance-licence-i.md)
 - [Section 16: Refunds and remissions for off-road travel](sections/0016-refunds-and-remissions-for-off-road-travel.md)
-- [Section 16A](sections/0016a.md) *(repealed)*
+- [Section 16A: Remission of debt where off-road travel](sections/0016a-remission-of-debt-where-off-road-travel.md) *(repealed)*
 - [Section 17: Surrender of road user licences](sections/0017-surrender-of-road-user-licences.md)
 - [Section 17A: Verification of application for refund or remission](sections/0017a-verification-of-application-for-refund-or-remission.md)
 - [Section 18: Further provisions relating to refunds](sections/0018-further-provisions-relating-to-refunds.md)
@@ -69,19 +71,19 @@
 
 - [Section 25: Powers of constables and traffic officers](sections/0025-powers-of-constables-and-traffic-officers.md)
 - [Section 26: Repeal of provisions relating to heavy-traffic licences](sections/0026-repeal-of-provisions-relating-to-heavy-traffic-licences.md)
-- [Section 27](sections/0027.md) *(repealed)*
-- [Section 28](sections/0028.md) *(repealed)*
-- [Section 29](sections/0029.md) *(repealed)*
-- [Section 30](sections/0030.md) *(repealed)*
+- [Section 27: Refund of motor spirits duty](sections/0027-refund-of-motor-spirits-duty.md) *(repealed)*
+- [Section 28: Amount of motor spirits duty credited to Consolidated Revenue Account, and refunds of such duty, may be altered by Order in Council](sections/0028-amount-of-motor-spirits-duty-credited-to-consolidated-revenue-account.md) *(repealed)*
+- [Section 29: Repeal of provisions relating to mileage tax](sections/0029-repeal-of-provisions-relating-to-mileage-tax.md) *(repealed)*
+- [Section 30: Evidence of testing and accuracy of weighing devices](sections/0030-evidence-of-testing-and-accuracy-of-weighing-devices.md) *(repealed)*
 - [Section 31: Consequential repeals](sections/0031-consequential-repeals.md)
 
 *Amendments to National Roads Act 1953*
 
-- [Section 32](sections/0032.md) *(repealed)*
-- [Section 33](sections/0033.md) *(repealed)*
-- [Section 34](sections/0034.md) *(repealed)*
-- [Section 35](sections/0035.md) *(repealed)*
-- [Section 36](sections/0036.md) *(repealed)*
+- [Section 32: Board to submit budget to Minister each year](sections/0032-board-to-submit-budget-to-minister-each-year.md) *(repealed)*
+- [Section 33: Amount payable to local authorities for collection of heavy-traffic fees](sections/0033-amount-payable-to-local-authorities-for-collection-of-heavy-traffic-fe.md) *(repealed)*
+- [Section 34: National Roads Fund](sections/0034-national-roads-fund.md) *(repealed)*
+- [Section 35: Allocation of estimated revenue of Fund](sections/0035-allocation-of-estimated-revenue-of-fund.md) *(repealed)*
+- [Section 36: Board to prepare programme of road works](sections/0036-board-to-prepare-programme-of-road-works.md) *(repealed)*
 
 ### Schedules
 

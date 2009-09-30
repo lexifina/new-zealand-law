@@ -6,4 +6,4 @@
 
 ## History
 
-- This section was inserted, as from 1 April 1993, by section 6 Road User Charges Amendment Act 1992 (1992 No 114).
+- Section 10A: inserted, on 1 April 1993, by section 6 of the Road User Charges Amendment Act 1992 (1992 No 114).

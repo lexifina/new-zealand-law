@@ -1,6 +1,6 @@
 # Section 23D: Delegation of chief executive's functions or powers to persons outside Ministry
 
-- **(1)** Subject to subsection (2) of this section, the chief executive may from time to time, either generally or particularly, delegate to such persons (not being employees of the Ministry) as he or she specifies any of his or her functions or powers under this Act.
+- **(1)** Subject to subsection (2), the chief executive may from time to time, either generally or particularly, delegate to such persons (not being employees of the Ministry) as he or she specifies any of his or her functions or powers under this Act.
 
 - **(2)** The chief executive shall not delegate any function or power to any person or any class of persons not employed in the State services (within the meaning of the State Sector Act 1988), except with the consent in writing of the Minister.
 
@@ -20,6 +20,6 @@
 
 ## History
 
-- This section was inserted, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88).
-- Subsection (2A) was inserted, as from 29 July 1995, by section 4 Road User Charges Amendment Act 1995 (1995 No 46).
-- Subsection (8) was inserted, as from 30 April 1997, by section 5 Road User Charges Amendment Act 1997 (1997 No 7).
+- Section 23D: inserted, on 20 August 1993, by section 35(1) of the Land Transport Act 1993 (1993 No 88).
+- Section 23D(2A): inserted, on 29 July 1995, by section 4 of the Road User Charges Amendment Act 1995 (1995 No 46).
+- Section 23D(8): added, on 30 April 1997, by section 5 of the Road User Charges Amendment Act 1997 (1997 No 7).

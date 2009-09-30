@@ -10,9 +10,10 @@
 
 ## History
 
-- This section was inserted, as from 23 November 1979, by section 11(1) Road User Charges Amendment Act 1979 (1979 No 65).
-- Subsection (1) was amended, as from 28 October 1986, by section 13 Road User Charges Amendment Act 1986 (1986 No 77) by inserting the words , loss, or displacement.
-- Subsection (2) was amended, as from 30 April 1986, by section 56(2) Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6) by substituting the words Part 1 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 for the words Part 2 of the Transport Act 1962.
-- Subsections (2) and (3) were amended, as from 1 April 1988, by section 3 Road User Charges Amendment Act 1988 (1988 No 46) by substituting the words chief executive for the word Commissioner.
-- Subsection (3) was amended, as from 1 April 1988, by section 4(1) Road User Charges Amendment Act 1988 (1988 No 46) by substituting the words chief executive for the words Secretary for Transport.
-- Subsection (4) was substituted, as from 1 April 1988, by section 4(2) Road User Charges Amendment Act 1988 (1988 No 46).
+- Section 22A: inserted, on 23 November 1979, by section 11(1) of the Road User Charges Amendment Act 1979 (1979 No 65).
+- Section 22A(1): amended, on 28 October 1986, by section 13 of the Road User Charges Amendment Act 1986 (1986 No 77).
+- Section 22A(2): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
+- Section 22A(2): amended, on 30 April 1986, by section 56(2) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6).
+- Section 22A(3): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
+- Section 22A(3): amended, on 1 April 1988, by section 4(1) of the Road User Charges Amendment Act 1988 (1988 No 46).
+- Section 22A(4): substituted, on 1 April 1988, by section 4(2) of the Road User Charges Amendment Act 1988 (1988 No 46).

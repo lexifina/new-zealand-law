@@ -4,8 +4,8 @@
 
 - **(2)** The chief executive may take extracts from or make copies of any books or records so produced.
 
-- **(3)** The powers conferred by this section are in addition to, and not in substitution for or in derogation of, the powers conferred by section 17A of this Act.
+- **(3)** The powers conferred by this section are in addition to, and not in substitution for or in derogation of, the powers conferred by section 17A.
 
 ## History
 
-- Sections 23A to 23C were inserted, as from 1 April 1993, by section 13 Road User Charges Amendment Act 1992 (1992 No 114).
+- Section 23C: inserted, on 1 April 1993, by section 13 of the Road User Charges Amendment Act 1992 (1992 No 114).

@@ -4,4 +4,4 @@ Where an issuing officer is satisfied that a mistake has been made by an issuing
 
 ## History
 
-- This section was substituted, as from 23 November 1979, by section 6 Road User Charges Amendment Act 1979 (1979 No 65).
+- Section 11: substituted, on 23 November 1979, by section 6 of the Road User Charges Amendment Act 1979 (1979 No 65).

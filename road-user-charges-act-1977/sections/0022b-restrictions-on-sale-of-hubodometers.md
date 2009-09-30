@@ -8,12 +8,12 @@
 
 - **(4)** In any case where a hubodometer is required to be registered, the chief executive shall—
 
-  - **(a)** Cause a unique identifier to be assigned to the hubodometer; and
+  - **(a)** cause a unique identifier to be assigned to the hubodometer; and
 
-  - **(b)** Cause a label bearing that identifier to be affixed to the hubodometer to seal the device.
+  - **(b)** cause a label bearing that identifier to be affixed to the hubodometer to seal the device.
 
 - **(5)** For the purposes of this section, **sell** includes supply for the purposes of fitting to a vehicle.
 
 ## History
 
-- This section was inserted, as from 1 April 1994, by section 11(1) and (2) Road User Charges Amendment Act 1992 (1992 No 114).
+- Section 22B: inserted, on 1 April 1994, by section 11(1) of the Road User Charges Amendment Act 1992 (1992 No 114).
