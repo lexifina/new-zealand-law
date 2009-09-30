@@ -8,7 +8,8 @@
 
 ## History
 
-- Section 161 was amended, as from 9 September 1999, pursuant to section 90(2) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by substituting the words chief executive for word Registrar.
-- Subsection (1) was amended, as from 1 October 2001, by section 46(1) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by inserting the words or the holder of any provisional catch history, after the word shares. *See* clause 3(2) Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
-- Subsection (2) was amended, as from 1 October 2001, by section 46(2) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by inserting the words or the holder of any provisional catch history, after the word shares. *See* clause 3(2) Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
-- Subsection (3) was inserted, as from 1 October 2001, by section 46(3) Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause 3(2) Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
+- Section 161(1): amended, on 1 October 2001, by section 46(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 161(1): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 161(2): amended, on 1 October 2001, by section 46(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 161(2): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 161(3): added, on 1 October 2001, by section 46(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

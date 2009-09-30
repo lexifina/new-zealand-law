@@ -24,5 +24,5 @@ The Minister may recommend the alteration of any quota management area under sec
 
 ## History
 
-- Sections 25A and 25B were inserted, as from 1 October 2001, by section 10 Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause 3(2) Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
-- Paragraph (d) was substituted, as 1 October 2001, section 7 Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 25B: inserted, on 1 October 2001, by section 10 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 25B(d): substituted, on 1 October 2001, section 7 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).

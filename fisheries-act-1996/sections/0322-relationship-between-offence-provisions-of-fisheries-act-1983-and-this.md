@@ -4,9 +4,9 @@
 
 - **(2)** Until the repeal of sections 76 to 80, sections 81 to 83, and section 95 of the Fisheries Act 1983, the provisions of those sections shall—
 
-  - **(a)** Continue to apply; and
+  - **(a)** continue to apply; and
 
-  - **(b)** Apply in relation to the enforcement and administration of the provisions of this Act as if the provisions of this Act were provisions of the Fisheries Act 1983.
+  - **(b)** apply in relation to the enforcement and administration of the provisions of this Act as if the provisions of this Act were provisions of the Fisheries Act 1983.
 
 - **(3)** On the commencement of Part 11 of this Act, that Part shall apply in relation to the provisions of the Fisheries Act 1983 as if those provisions were provisions of this Act.
 

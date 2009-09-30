@@ -4,4 +4,4 @@ Section 186S applies subject to sections 30 and 31 of the Aquaculture Reform (Re
 
 ## History
 
-- Part 9A (comprising sections 186C to 186ZL) was inserted, as from 1 January 2005, by section 8 Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186T: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).

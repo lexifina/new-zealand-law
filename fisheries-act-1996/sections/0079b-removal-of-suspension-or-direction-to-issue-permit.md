@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 79B was inserted, as from 1 October 2001, by section 14 Fisheries Amendment Act 2001 (2001 No 65).
+- Section 79B: inserted, on 1 October 2001, by section 14 of the Fisheries Amendment Act 2001 (2001 No 65).

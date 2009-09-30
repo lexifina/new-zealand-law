@@ -2,15 +2,15 @@
 
 - **(1)** Notwithstanding the provisions of this Act relating to the transfer of quota, no person shall be entitled to own—
 
-  - **(a)** A number of quota shares for any one species the total quota weight equivalent of which is more than 45 percent of the combined total allowable commercial catches for every stock of that species (which species shall be a species named in Schedule 5 to this Act):
+  - **(a)** a number of quota shares for any one species the total quota weight equivalent of which is more than 45 percent of the combined total allowable commercial catches for every stock of that species (which species shall be a species named in Schedule 5 to this Act):
 
-  - **(b)** More than 10,000,000 quota shares (10 percent of the total allowable commercial catch) for spiny rock lobster in any one quota management area:
+  - **(b)** more than 10,000,000 quota shares (10 percent of the total allowable commercial catch) for spiny rock lobster in any one quota management area:
 
-  - **(c)** More than 20,000,000 quota shares (20 percent of the total allowable commercial catch) for paua in any one quota management area:
+  - **(c)** more than 20,000,000 quota shares (20 percent of the total allowable commercial catch) for paua in any one quota management area:
 
-  - **(d)** In the case of bluenose (*Hyperoglyphe antarctica*), a number of quota shares for that species the quota weight equivalent of which is more than 20 percent of the combined total allowable commercial catches for every stock of that species:
+  - **(d)** in the case of bluenose (*Hyperoglyphe antarctica*), a number of quota shares for that species the quota weight equivalent of which is more than 20 percent of the combined total allowable commercial catches for every stock of that species:
 
-  - **(e)** In any other case, a number of quota shares for any one species the total quota weight equivalent of which is more than 35 percent of the combined total allowable commercial catches for every stock of that species.
+  - **(e)** in any other case, a number of quota shares for any one species the total quota weight equivalent of which is more than 35 percent of the combined total allowable commercial catches for every stock of that species.
 
 - **(2)** Subject to subsection (5) of this section, nothing in subsection (1) of this section prevents any person being allocated more than the permitted number of quota shares; but, except as may be permitted by any consent granted under section 60 of this Act, no such person may acquire any more such quota.
 
@@ -26,7 +26,7 @@
 
   - **(a)** 980 Foveaux Strait dredge oysters (or such other number as may be fixed by the Minister under section 188(5) of this Act or section 3A(6) of the Fisheries Act 1983) are to be treated as equivalent to 100 kilogrammes; and
 
-  - **(b)** The total allowable commercial catch for Foveaux Strait dredge oysters and the quota weight equivalent of quota shares held by any person for Foveaux Strait dredge oysters are to be calculated in kilogrammes accordingly before being aggregated with the relevant weight-related figures in respect of the other dredge oyster stock.
+  - **(b)** the total allowable commercial catch for Foveaux Strait dredge oysters and the quota weight equivalent of quota shares held by any person for Foveaux Strait dredge oysters are to be calculated in kilogrammes accordingly before being aggregated with the relevant weight-related figures in respect of the other dredge oyster stock.
 
 - **(7)** The Governor-General may, by Order in Council made on the recommendation of the Minister, following consultation with such persons or organisations who are representative of those classes of persons the Minister considers have an interest in this section, add the name of any new species to, or delete the name of any existing species from, Schedule 5 to this Act.
 
@@ -80,23 +80,24 @@
 
   - **(a)** Te Ohu Kai Moana Trustee Limited is not to be regarded as being included with any other person; and
 
-  - **(b)** No person is to be regarded as being included with any other person merely because either or both of those persons would be included with Te Ohu Kai Moana Trustee Limited but for paragraph (a); and
+  - **(b)** no person is to be regarded as being included with any other person merely because either or both of those persons would be included with Te Ohu Kai Moana Trustee Limited but for paragraph (a); and
 
-  - **(c)** No bank registered under the Reserve Bank of New Zealand Act 1989 is to be regarded as being included with any other person merely because the bank has, in the ordinary course of its business as a financier, been granted any interest in quota owned by the person; and
+  - **(c)** no bank registered under the Reserve Bank of New Zealand Act 1989 is to be regarded as being included with any other person merely because the bank has, in the ordinary course of its business as a financier, been granted any interest in quota owned by the person; and
 
-  - **(d)** No person is to be regarded as included with any other person solely because they are both beneficiaries of the same trust.
+  - **(d)** no person is to be regarded as included with any other person solely because they are both beneficiaries of the same trust.
 
 ## History
 
-- Subsection (6A) was inserted, as from 1 April 1998, by section 4 Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6). *See* clause 2(4) and (5) Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
-- Subsection (6) was repealed, as from 1 October 2001, by section 9(1) Fisheries Amendment Act 2001 (2001 No 65).
-- Subsection (8) was amended, as from 29 November 2004, by section 214 Maori Fisheries Act 2004 (2004 No 78) by inserting the words , Te Ohu Kai Moana Trustee Limited, after the words Chatham Islands Enterprise Trust. *See* clause 3 Maori Fisheries (Appointed Day) Order 2004 (SR 2004/401).
-- Subsection (8A) was inserted, as from 29 November 2004, by section 214 Maori Fisheries Act 2004 (2004 No 78). *See* clause 3 Maori Fisheries (Appointed Day) Order 2004 (SR 2004/401).
-- Subsection (9) was repealed, as from 1 October 2001, by section 9(1) Fisheries Amendment Act 2001 (2001 No 65).
-- Subsections (10) and (11) were inserted, as from 1 October 2001, by section 9(2) Fisheries Amendment Act 2001 (2001 No 65).
+- Section 59(6): repealed, on 1 October 2001, by section 9(1) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 59(6A): inserted, on 1 April 1998, by section 4 of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 59(8): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 59(8A): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 59(9): repealed (without coming into force), on 1 October 2001, by section 9(1) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 59(10): added, on 1 October 2001, by section 9(2) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 59(10)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (10(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words paragraphs (c) and (d) of the definition of that term in section OB 1 of the Income Tax Act 2004 for the words paragraph (a) of the definition of that term in section OB 1 of the Income Tax Act 1994.
+- Section 59(10)(c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 59(10)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (10(d) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words 2004, except that paragraph (e) for the words 1994, except that subparagraph (a)(v).
-- Subsection (10A) was inserted, as from 29 November 2004, by section 214 Maori Fisheries Act 2004 (2004 No 78). *See* clause 3 Maori Fisheries (Appointed Day) Order 2004 (SR 2004/401).
-- Subsection (11) was amended, as from 29 November 2004, by section 214 Maori Fisheries Act 2004 (2004 No 78) by substituting the words Te Ohu Kai Moana Trustee Limited for the words the Commission in both places where they appear. *See* clause 3 Maori Fisheries (Appointed Day) Order 2004 (SR 2004/401).
+- Section 59(10A): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 59(11): added, on 1 October 2001, by section 9(2) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 59(11)(a): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 59(11)(b): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).

@@ -30,6 +30,4 @@
 
 ## History
 
-- Section 269 was substituted, as from 23 June 1998, by section 23 Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
-- Part 14 (comprising sections 261 to 271) was substituted, as from 1 February 2001, by section 63 Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause 3(2) Fisheries Act Commencement Order 2000 (SR 2000/182).
-- Section 269 was substituted, as from 1 January 2005, by section 13 Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 269: substituted, on 1 January 2005, by section 13 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).

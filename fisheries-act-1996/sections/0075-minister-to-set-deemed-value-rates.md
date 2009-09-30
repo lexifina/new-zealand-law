@@ -4,21 +4,21 @@
 
 - **(2)** In setting an interim deemed value rate or an annual deemed value rate, the Minister—
 
-  - **(a)** Must take into account the need to provide an incentive for every commercial fisher to acquire or maintain sufficient annual catch entitlement in respect of each fishing year that is not less than the total catch of that stock taken by that commercial fisher; and
+  - **(a)** must take into account the need to provide an incentive for every commercial fisher to acquire or maintain sufficient annual catch entitlement in respect of each fishing year that is not less than the total catch of that stock taken by that commercial fisher; and
 
-  - **(b)** May have regard to—
+  - **(b)** may have regard to—
 
-    - **(i)** The desirability of commercial fishers landing catch for which they do not have annual catch entitlement; and
+    - **(i)** the desirability of commercial fishers landing catch for which they do not have annual catch entitlement; and
 
-    - **(ii)** The market value of the annual catch entitlement for the stock; and
+    - **(ii)** the market value of the annual catch entitlement for the stock; and
 
-    - **(iii)** The market value of the stock; and
+    - **(iii)** the market value of the stock; and
 
-    - **(iv)** The economic benefits obtained by the most efficient commercial fisher, licensed fish receiver, retailer, or any other person from the taking, processing, or sale of the fish, aquatic life, or seaweed, or of any other fish, aquatic life, or seaweed that is commonly taken in association with the fish, aquatic life, or seaweed; and
+    - **(iv)** the economic benefits obtained by the most efficient commercial fisher, licensed fish receiver, retailer, or any other person from the taking, processing, or sale of the fish, aquatic life, or seaweed, or of any other fish, aquatic life, or seaweed that is commonly taken in association with the fish, aquatic life, or seaweed; and
 
-    - **(v)** The extent to which catch of that stock has exceeded or is likely to exceed the total allowable commercial catch for the stock in any year; and
+    - **(v)** the extent to which catch of that stock has exceeded or is likely to exceed the total allowable commercial catch for the stock in any year; and
 
-    - **(vi)** Any other matters that the Minister considers relevant.
+    - **(vi)** any other matters that the Minister considers relevant.
 
 - **(3)** The Minister must set annual deemed value rates for a stock that are greater than interim deemed value rates set for that stock.
 
@@ -28,9 +28,9 @@
 
 - **(6)** The Minister must not—
 
-  - **(a)** Have regard to the personal circumstances of any individual or class of person liable to pay the deemed value of any fish, aquatic life, or seaweed; or
+  - **(a)** have regard to the personal circumstances of any individual or class of person liable to pay the deemed value of any fish, aquatic life, or seaweed; or
 
-  - **(b)** Set separate deemed value rates in individual cases—
+  - **(b)** set separate deemed value rates in individual cases—
 
   when setting an interim deemed value rate or an annual deemed value rate.
 
@@ -38,5 +38,5 @@
 
 ## History
 
-- Section 75 was substituted, as from 1 May 2001, by section 26 Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause 2(1)(c) Fisheries Act Commencement Order 2001 (SR 2001/38).
-- Subsection (1) was amended, as from 1 October 2004, by section 29 Fisheries Amendment Act (No 3) 2004 (2004 No 76) by substituting unless for until. *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
+- Section 75: substituted, on 1 May 2001, by section 26 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 75(1): amended, on 1 October 2004, by section 29 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

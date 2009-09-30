@@ -4,17 +4,17 @@
 
 - **(2)** The Commissioner shall seek and consider—
 
-  - **(a)** Submissions from parties to the inquiry; and
+  - **(a)** submissions from parties to the inquiry; and
 
-  - **(b)** Submissions from such other persons or organisations as the Commissioner considers appropriate.
+  - **(b)** submissions from such other persons or organisations as the Commissioner considers appropriate.
 
 - **(3)** The Commissioner may receive in evidence any statement, document, information, or matter, that may, in the Commissioner's opinion, assist the Commissioner to deal effectively with the dispute before him or her, whether or not the same would otherwise be admissible in a court of law.
 
 - **(4)** The Commissioner may—
 
-  - **(a)** Examine, on oath or otherwise, one or more of the parties, or any person whose evidence has been received by the Commissioner under subsection (3) of this section:
+  - **(a)** examine, on oath or otherwise, one or more of the parties, or any person whose evidence has been received by the Commissioner under subsection (3) of this section:
 
-  - **(b)** Require any person to verify by statutory declaration any statement made by that person with respect to the dispute.
+  - **(b)** require any person to verify by statutory declaration any statement made by that person with respect to the dispute.
 
 - **(5)** If the Commissioner is not satisfied that the dispute is one to which this Part of this Act applies, he or she shall refer the dispute back to the Minister and give reasons for doing so.
 

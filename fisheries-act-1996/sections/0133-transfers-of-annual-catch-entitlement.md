@@ -2,9 +2,9 @@
 
 - **(1)** No transfer of annual catch entitlement for any stock shall be registered under this Act unless, at the time the transfer is to be registered,—
 
-  - **(a)** The transferor owns the annual catch entitlement to be transferred; and
+  - **(a)** the transferor owns the annual catch entitlement to be transferred; and
 
-  - **(b)** The amount of annual catch entitlement to be transferred is not subject to any caveat registered under this Act; and
+  - **(b)** the amount of annual catch entitlement to be transferred is not subject to any caveat registered under this Act; and
 
   - **(c)** the person is not an overseas person or, if an overseas person, either has obtained consent under the overseas investment fishing provisions to acquire annual catch entitlement or is exempt from the requirement for that consent.
 
@@ -16,6 +16,7 @@
 
 ## History
 
-- Subsection (1)(b) was amended, as from 25 August 2005, by section 75 Overseas Investment Act 2005 (2005 No 82) by inserting the word ; and. *See* sections 76 to 79 of that Act as to the transitional provisions. See clause 2 Overseas Investment Act Commencement Order 2005 (SR 2005/219).
-- Subsection (1)(c) was inserted, as from 25 August 2005, by section 75 Overseas Investment Act 2005 (2005 No 82). *See* sections 76 to 79 of that Act as to the transitional provisions. See clause 2 Overseas Investment Act Commencement Order 2005 (SR 2005/219).
-- Subsections (2) and (4) were amended, as from 9 September 1999, pursuant to section 90(2) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by substituting the words chief executive for word Registrar.
+- Section 133(1)(b): amended, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 133(1)(c): added, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 133(2): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 133(4): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

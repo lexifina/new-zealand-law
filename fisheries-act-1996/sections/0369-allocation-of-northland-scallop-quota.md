@@ -12,12 +12,12 @@
 
 - **(6)** The Minister may, by notice in the *Gazette*,—
 
-  - **(a)** Specify any Northland scallop fishery season before the season commences; and
+  - **(a)** specify any Northland scallop fishery season before the season commences; and
 
-  - **(b)** Extend or shorten any Northland scallop fishery season while it is current.
+  - **(b)** extend or shorten any Northland scallop fishery season while it is current.
 
 - **(7)** Every person commits an offence and is liable to the penalty specified in section 252(5) who contravenes subsection (5) of this section.
 
 ## History
 
-- Subsection (7) was inserted, as from 23 June 1998, by section 32 Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 369(7): added, on 23 June 1998, by section 32 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).

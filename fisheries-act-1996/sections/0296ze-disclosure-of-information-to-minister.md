@@ -4,13 +4,13 @@
 
 - **(2)** For the purposes of this Part, **a serious problem** means the organisation—
 
-  - **(a)** Is not operating, or is likely not to operate, in any material respect in accordance with—
+  - **(a)** is not operating, or is likely not to operate, in any material respect in accordance with—
 
-    - **(i)** The provisions of this Act or the Fisheries Act 1983 under which the organisation performs or exercises its functions, duties, or powers; or
+    - **(i)** the provisions of this Act or the Fisheries Act 1983 under which the organisation performs or exercises its functions, duties, or powers; or
 
-    - **(ii)** Any applicable standards and specifications; or
+    - **(ii)** any applicable standards and specifications; or
 
-    - **(iii)** An applicable direction under section 296Q; or
+    - **(iii)** an applicable direction under section 296Q; or
 
   - **(b)** Is insolvent or likely to become insolvent.
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Part 15A, consisting of sections 296A to 296ZI, was inserted, as from 9 September 1999, by section 65 Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 296ZE: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

@@ -8,5 +8,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 9 September 1999, pursuant to section 90(2) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by substituting the words chief executive for the word Registrar.
-- Subsection (2) was amended, as from 9 September 1999, pursuant to section 90(2) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by substituting the words chief executive and chief executive's for the words Registrar or a Deputy Registrar and Registrar's.
+- Section 166(1): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 166(2): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

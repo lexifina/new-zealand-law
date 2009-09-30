@@ -2,9 +2,9 @@
 
 - **(1)** Every approved service delivery organisation must supply to the chief executive,—
 
-  - **(a)** Within 5 working days after the statements and information are first made available, a copy of all statements and information made available to the public under regulations made under section 296ZA; and
+  - **(a)** within 5 working days after the statements and information are first made available, a copy of all statements and information made available to the public under regulations made under section 296ZA; and
 
-  - **(b)** Any further statements, reports, agreements, particulars, or other information requested in writing by the chief executive that are reasonably necessary for the purpose of monitoring the organisation's compliance with those regulations.
+  - **(b)** any further statements, reports, agreements, particulars, or other information requested in writing by the chief executive that are reasonably necessary for the purpose of monitoring the organisation's compliance with those regulations.
 
 - **(2)** Every approved service delivery organisation to whom a request is made under subsection (1)(b) must comply with the request within 30 days after receiving it, or within such further period as the chief executive may, in any particular case, allow.
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Part 15A, consisting of sections 296A to 296ZI, was inserted, as from 9 September 1999, by section 65 Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 296ZB: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

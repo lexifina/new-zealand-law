@@ -4,12 +4,12 @@
 
 - **(2)** The Fisheries (Declaration of New Stock Subject to Quota Management System) Notice 1997 (SR 1997/279) is consequentially amended—
 
-  - **(a)** By revoking clause 2(c):
+  - **(a)** by revoking clause 2(c):
 
-  - **(b)** By inserting in clause 3(2), after the words Southern blue whiting, the words in any of quota management areas 1, 2, 3, 4, 5, 7, 8, 9, and 10:
+  - **(b)** by inserting in clause 3(2), after the words Southern blue whiting, the words in any of quota management areas 1, 2, 3, 4, 5, 7, 8, 9, and 10:
 
-  - **(c)** By revoking so much of the Schedule as relates to southern blue whiting in quota management areas 6B, 6I, and 6P.
+  - **(c)** by revoking so much of the Schedule as relates to southern blue whiting in quota management areas 6B, 6I, and 6P.
 
 ## History
 
-- Sections 369A to 369F were inserted, as from 9 September 1999, by section 83 Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 369B: inserted, on 9 September 1999, by section 83 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

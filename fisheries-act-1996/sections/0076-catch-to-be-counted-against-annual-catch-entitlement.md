@@ -8,23 +8,23 @@
 
 - **(1A)** As soon as practicable after the 15th day of each month (other than the first month) of every fishing year, the chief executive must, in accordance with regulations made for that purpose under section 297, in respect of every commercial fisher,—
 
-  - **(a)** Compare—
+  - **(a)** compare—
 
-    - **(i)** The annual catch entitlement for each stock (if any) for the fishing year owned by that commercial fisher as at the close of the 15th day of that month; and
+    - **(i)** the annual catch entitlement for each stock (if any) for the fishing year owned by that commercial fisher as at the close of the 15th day of that month; and
 
-    - **(ii)** The reported catch for that stock (in kilogrammes) calculated in accordance with regulations made for that purpose under section 297, taken by that commercial fisher during the fishing year up to the end of the preceding month; and
+    - **(ii)** the reported catch for that stock (in kilogrammes) calculated in accordance with regulations made for that purpose under section 297, taken by that commercial fisher during the fishing year up to the end of the preceding month; and
 
-  - **(b)** Calculate, in respect of each stock, whether that commercial fisher's annual catch entitlement referred to in paragraph (a)(i) exceeds that commercial fisher's reported catch referred to in paragraph (a)(ii).
+  - **(b)** calculate, in respect of each stock, whether that commercial fisher's annual catch entitlement referred to in paragraph (a)(i) exceeds that commercial fisher's reported catch referred to in paragraph (a)(ii).
 
 - **(1B)** As soon as practicable after the 15th day after the end of the fishing year for each stock, the chief executive must, in accordance with regulations made for that purpose under section 297, in respect of every commercial fisher,—
 
-  - **(a)** Compare
+  - **(a)** compare—
 
-    - **(i)** The annual catch entitlement for each stock (if any) for the relevant fishing year owned by that commercial fisher as at the close of the 15th day after the end of the fishing year; and
+    - **(i)** the annual catch entitlement for each stock (if any) for the relevant fishing year owned by that commercial fisher as at the close of the 15th day after the end of the fishing year; and
 
-    - **(ii)** The reported catch for that stock (in kilogrammes), calculated in accordance with regulations made for that purpose under section 297, taken by that commercial fisher during the fishing year up to the end of the fishing year; and
+    - **(ii)** the reported catch for that stock (in kilogrammes), calculated in accordance with regulations made for that purpose under section 297, taken by that commercial fisher during the fishing year up to the end of the fishing year; and
 
-  - **(b)** Calculate, in respect of each stock, whether that commercial fisher's annual catch entitlement referred to in paragraph (a)(i) exceeds that commercial fisher's reported catch referred to in paragraph (a)(ii).
+  - **(b)** calculate, in respect of each stock, whether that commercial fisher's annual catch entitlement referred to in paragraph (a)(i) exceeds that commercial fisher's reported catch referred to in paragraph (a)(ii).
 
 - **(2)** Following the calculation referred to in subsection (1A) of this section, the chief executive shall calculate the amount of interim deemed value that is to be demanded from, or remitted to, that commercial fisher in accordance with regulations made for the purpose under section 297 of this Act and thereafter shall demand or remit the amount, as the case may be.
 
@@ -36,13 +36,13 @@
 
 - **(3)** A demand for an amount of interim deemed value made by the chief executive under this section may be satisfied by—
 
-  - **(a)** Payment of the sum of money so demanded; or
+  - **(a)** payment of the sum of money so demanded; or
 
-  - **(b)** Acquiring, for the relevant fishing year and within the time limit specified in section 134, annual catch entitlement for the relevant stock; or
+  - **(b)** acquiring, for the relevant fishing year and within the time limit specified in section 134, annual catch entitlement for the relevant stock; or
 
   - **(c)**
 
-  - **(d)** Any combination of those options.
+  - **(d)** any combination of those options.
 
 - **(3A)** A demand for an amount of annual deemed value made by the chief executive under this section must be satisfied by payment of the sum of money so demanded.
 
@@ -52,21 +52,23 @@
 
 - **(6)** Any deemed value amount paid to the chief executive under this section in respect of fish, aquatic life, or seaweed taken in any fishing year shall cease to be held on trust and become the property of the Crown on the later of—
 
-  - **(a)** The close of the 15th day of the third month after the end of the fishing year; or
+  - **(a)** the close of the 15th day of the third month after the end of the fishing year; or
 
-  - **(b)** Five working days after the final determination of any request for a review by a commercial fisher of a notification under section 80 of this Act.
+  - **(b)** five working days after the final determination of any request for a review by a commercial fisher of a notification under section 80 of this Act.
 
 - **(7)** Notwithstanding section 69 of the Public Finance Act 1989, no interest is payable in respect of any amount that is held on trust under this section, whether remitted to any commercial fisher or not.
 
 ## History
 
-- Subsection (1) was substituted, as from 1 October 2001, by section 27(1) Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause 3(2) Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
-- Subsection (1) was substituted, as from 1 October 2004, by section 30 Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
-- Subsections (1A) and (1B) were inserted, as from 1 October 2001, by section 27(1) Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause 3(2) Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
-- Subsection (2) was amended, as from 1 October 2001, by section 27(2)(a) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by substituting the expression subsection (1A) for the words subsection (1) of this section. *See* clause 3(2) Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
-- Subsection (2) was amended, as from 1 October 2001, by section 27(2)(b) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by inserting the word interim after the words the amount of.
-- Subsections (2A) to (2C) were inserted, as from 1 October 2001, by section 27(3) Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause 3(2) Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
-- Subsection (3) was amended, as from 1 October 2001, by section 27(4)(a) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by inserting the word interim after the words amount of. *See* clause 3(2) Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
-- Subsection (3)(b) was amended, as from 1 October 2001, by section 27(4)(b) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by inserting the words and within the time limit specified in section 134 after the word year. *See* clause 3(2) Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
-- Subsection (3)(c) was repealed, as from 1 October 2001, by section 27(4)(c) Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause 3(2) Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
-- Subsection (3A) was inserted, as from 1 October 2001, by section 27(5) Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause 3(2) Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
+- Section 76(1): substituted, on 1 October 2004, by section 30 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 76(1A): inserted, on 1 October 2001, by section 27(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(1B): inserted, on 1 October 2001, by section 27(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(2): amended, on 1 October 2001, by section 27(2)(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(2): amended, on 1 October 2001, by section 27(2)(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(2A): inserted, on 1 October 2001, by section 27(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(2B): inserted, on 1 October 2001, by section 27(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(2C): inserted, on 1 October 2001, by section 27(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(3): amended, on 1 October 2001, by section 27(4)(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(3)(b): amended, on 1 October 2001, by section 27(4)(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(3)(c): repealed, on 1 October 2001, by section 27(4)(c) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(3A): inserted, on 1 October 2001, by section 27(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

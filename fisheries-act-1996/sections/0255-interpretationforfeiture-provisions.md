@@ -58,6 +58,6 @@
 
 ## History
 
-- Section 255 was substituted, as from 1 October 2001, by section 59 Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause 3(2) Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
-- Section 255 was substituted, as from 1 October 2001, by section 24 Fisheries Amendment Act 2001 (2001 No 65).
-- Subsections (4) and (5) were amended, as from 29 November 2004, by section 214 Maori Fisheries Act 2004 (2004 No 78) by substituting the words Te Ohu Kai Moana Trustee Limited for the words the Commission wherever they appear. *See* clause 3 Maori Fisheries (Appointed Day) Order 2004 (SR 2004/401).
+- Section 255: substituted, on 1 October 2001, by section 24 of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 255(4): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 255(5): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).

@@ -2,23 +2,23 @@
 
 - **(1)** In considering any matter before it, the Catch History Review Committee shall—
 
-  - **(a)** Confine itself to the evidence, written submissions received under section 291(3) of this Act, submissions presented by the parties, and its own expertise and knowledge; and
+  - **(a)** confine itself to the evidence, written submissions received under section 291(3) of this Act, submissions presented by the parties, and its own expertise and knowledge; and
 
-  - **(b)** Exclude any member's personal knowledge of the matter gained otherwise than through the hearing of the matter before the Committee.
+  - **(b)** exclude any member's personal knowledge of the matter gained otherwise than through the hearing of the matter before the Committee.
 
 - **(2)** Every decision of the Committee shall—
 
-  - **(a)** Be in writing; and
+  - **(a)** be in writing; and
 
-  - **(b)** State the reasons for the decision; and
+  - **(b)** state the reasons for the decision; and
 
-  - **(c)** Be notified to the parties, and the chief executive; and
+  - **(c)** be notified to the parties, and the chief executive; and
 
-  - **(d)** Be available to the public, except that the Committee may—
+  - **(d)** be available to the public, except that the Committee may—
 
-    - **(i)** Delete information that it considers commercially sensitive:
+    - **(i)** delete information that it considers commercially sensitive:
 
-    - **(ii)** Make copies of the decision available on payment of a reasonable charge.
+    - **(ii)** make copies of the decision available on payment of a reasonable charge.
 
 - **(3)** The Committee shall record its decisions in a register.
 
@@ -30,5 +30,5 @@
 
 ## History
 
-- Subsection (2)(c) was amended, as from 9 September 1999, pursuant to section 90(2) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by substituting the words chief executive for the word relevant Registrar of Quota.
-- Subsection (5) was amended, as from 1 October 2001, by section 29 Fisheries Amendment Act 2001 (2001 No 65) by substituting the expression 90 days for the expression 3 months.
+- Section 293(2)(c): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 293(5): amended, on 1 October 2001, by section 29 of the Fisheries Amendment Act 2001 (2001 No 65).

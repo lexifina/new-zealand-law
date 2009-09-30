@@ -4,6 +4,6 @@ If any decision in respect of a fishing permit or high seas fishing permit is ma
 
 ## History
 
-- Section 94 was amended, as from 1 October 2001, by section 8(a) Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103) by inserting, after the words fishing permit the first 2 times they appear, the words or high seas fishing permit.
-- Section 94 was amended, as from 1 October 2001, by section 8(b) Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103) by substituting the words or Part 6A for the words of this Act.
-- Section 94 was amended, as from 1 October 2001, by section 8(c) Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103) by substituting the words holder of the permit for the words fishing permit holder. *See* clause 4 Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
+- Section 94: amended, on 1 October 2001, by section 8(a) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 94: amended, on 1 October 2001, by section 8(b) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 94: amended, on 1 October 2001, by section 8(c) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

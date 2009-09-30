@@ -8,4 +8,6 @@
 
 ## History
 
-- Section 129 was amended, as from 1 October 2001, pursuant to section 90(2) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by substituting the words the chief executive for the words a Registrar.
+- Section 129(1): amended, on 1 October 2001, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 129(2): amended, on 1 October 2001, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 129(3): amended, on 1 October 2001, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

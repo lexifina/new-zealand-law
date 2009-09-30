@@ -38,6 +38,6 @@
 
 ## History
 
-- Section 17B was inserted, as from 1 October 2004, by section 5 Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
+- Section 17B: inserted, on 1 October 2004, by section 5 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 17B(5)(b)(ii): substituted, on 27 March 2008, by section 4 of the Fisheries Amendment Act 2008 (2008 No 11).
 - Section 17B(5)(b)(iii): substituted, on 27 March 2008, by section 4 of the Fisheries Amendment Act 2008 (2008 No 11).

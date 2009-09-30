@@ -4,11 +4,11 @@
 
 - **(2)** A Commissioner shall make an order described in subsection (1) of this section only if satisfied that the order is necessary—
 
-  - **(a)** To avoid serious offence to tikanga Maori or to avoid the disclosure of the location of wahi tapu; or
+  - **(a)** to avoid serious offence to tikanga Maori or to avoid the disclosure of the location of wahi tapu; or
 
-  - **(b)** To avoid the disclosure of a trade secret; or
+  - **(b)** to avoid the disclosure of a trade secret; or
 
-  - **(c)** To avoid unreasonable prejudice to the position of the person who supplied, or is the subject of, the information,—
+  - **(c)** to avoid unreasonable prejudice to the position of the person who supplied, or is the subject of, the information,—
 
   and is satisfied that, in the circumstances of the dispute, the importance of protecting the interests referred to in this section outweighs the public interest in making the information available.
 

@@ -2,9 +2,9 @@
 
 - **(1)** The purpose of this section is—
 
-  - **(a)** To enable approved service delivery organisations to assign to any person specified in section 189 unique identifiers that have been assigned by the chief executive; and
+  - **(a)** to enable approved service delivery organisations to assign to any person specified in section 189 unique identifiers that have been assigned by the chief executive; and
 
-  - **(b)** To restrict approved service delivery organisations from using such unique identifiers for purposes other than carrying out the specified functions, duties, or powers transferred to them under section 296B.
+  - **(b)** to restrict approved service delivery organisations from using such unique identifiers for purposes other than carrying out the specified functions, duties, or powers transferred to them under section 296B.
 
 - **(2)** Despite Information Privacy Principle 12(2) of the Privacy Act 1993, an approved service delivery organisation may assign to any person specified in section 189 any unique identifier assigned to that person by the chief executive.
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Part 15A, consisting of sections 296A to 296ZI, was inserted, as from 9 September 1999, by section 65 Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 296ZH: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

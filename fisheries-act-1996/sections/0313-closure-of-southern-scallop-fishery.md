@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (3) was inserted, as from 1 October 1998, by section 26 Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 313(3): added, on 1 October 1998, by section 26 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).

@@ -6,11 +6,11 @@
 
 - **(3)** An approved service delivery organisation commits an offence against this Act if it—
 
-  - **(a)** Fails to comply with any requirements of the Minister under this section; or
+  - **(a)** fails to comply with any requirements of the Minister under this section; or
 
-  - **(b)** Supplies information or data that the organisation is required to supply under this section knowing that it is false or misleading in a material particular; or
+  - **(b)** supplies information or data that the organisation is required to supply under this section knowing that it is false or misleading in a material particular; or
 
-  - **(c)** Knowingly omits any material particular in any information or data that the organisation is required to supply under this section.
+  - **(c)** knowingly omits any material particular in any information or data that the organisation is required to supply under this section.
 
 - **(4)** The penalty on conviction for an offence against subsection (3)(a) is set out in section 252(3).
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Part 15A, consisting of sections 296A to 296ZI, was inserted, as from 9 September 1999, by section 65 Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 296ZC: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

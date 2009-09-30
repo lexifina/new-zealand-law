@@ -46,4 +46,4 @@
 
 ## History
 
-- Schedules 4B to 4D were inserted, as from 1 October 2004, by section 61 Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
+- Schedule 4B: inserted, on 1 October 2004, by section 61 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

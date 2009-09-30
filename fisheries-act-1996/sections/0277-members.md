@@ -2,13 +2,13 @@
 
 - **(1)** The Minister may from time to time appoint to be members of the National Fisheries Advisory Council—
 
-  - **(a)** If appropriate, a representative of Chatham Islanders; and
+  - **(a)** if appropriate, a representative of Chatham Islanders; and
 
-  - **(b)** Such other members from time to time determined by the Minister after consultation with—
+  - **(b)** such other members from time to time determined by the Minister after consultation with—
 
-    - **(i)** The Minister of Maori Affairs, the Minister of Conservation, the Minister of Research, Science, and Technology, and the Minister for the Environment; and
+    - **(i)** the Minister of Maori Affairs, the Minister of Conservation, the Minister of Research, Science, and Technology, and the Minister for the Environment; and
 
-    - **(ii)** Such persons or organisations as the Minister considers are representative of classes of persons having an interest in the particular matter for which the Council is being established, including Maori, environmental, commercial, and recreational interests.
+    - **(ii)** such persons or organisations as the Minister considers are representative of classes of persons having an interest in the particular matter for which the Council is being established, including Maori, environmental, commercial, and recreational interests.
 
 - **(2)** Every member of the Council shall hold office during the pleasure of the Minister.
 

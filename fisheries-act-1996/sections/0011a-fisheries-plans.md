@@ -6,22 +6,22 @@
 
 - **(3)** Without limiting anything in subsection (2), a fisheries plan may include—
 
-  - **(a)** Fisheries management objectives to support the purpose and principles of the Act:
+  - **(a)** fisheries management objectives to support the purpose and principles of the Act:
 
-  - **(b)** Strategies to achieve fisheries management objectives, which may include—
+  - **(b)** strategies to achieve fisheries management objectives, which may include—
 
-    - **(i)** Sustainability measures set or varied under any of sections 11, 13, 14, and 15:
+    - **(i)** sustainability measures set or varied under any of sections 11, 13, 14, and 15:
 
-    - **(ii)** Rules to manage the interaction between different fisheries sectors:
+    - **(ii)** rules to manage the interaction between different fisheries sectors:
 
-  - **(c)** Performance criteria to measure the achievement of the objectives and strategies:
+  - **(c)** performance criteria to measure the achievement of the objectives and strategies:
 
-  - **(d)** Conservation services or fisheries services:
+  - **(d)** conservation services or fisheries services:
 
-  - **(e)** Contingency strategies to deal with foreseeable variations in circumstances.
+  - **(e)** contingency strategies to deal with foreseeable variations in circumstances.
 
 - **(4)** Nothing in this section prevents the Minister from considering a proposal under Part 9.
 
 ## History
 
-- Section 11A was inserted, as from 9 September 1999, by section 6 Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 11A: inserted, on 9 September 1999, by section 6 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

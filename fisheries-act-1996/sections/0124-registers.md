@@ -2,9 +2,9 @@
 
 - **(1)** The chief executive shall keep, in respect of each quota management stock,—
 
-  - **(a)** A register to be called the Quota Register:
+  - **(a)** a register to be called the Quota Register:
 
-  - **(b)** A register to be called the Annual Catch Entitlement Register; and there shall be separate Annual Catch Entitlement Registers for each fishing year.
+  - **(b)** a register to be called the Annual Catch Entitlement Register; and there shall be separate Annual Catch Entitlement Registers for each fishing year.
 
 - **(2)** The registers may be kept in the form of information stored by means of a computer.
 

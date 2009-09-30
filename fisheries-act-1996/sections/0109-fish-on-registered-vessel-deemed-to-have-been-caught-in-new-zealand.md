@@ -4,11 +4,10 @@
 
 - **(2)** Subsection (1) applies—
 
-  - **(a)** Unless the contrary is proved; and
+  - **(a)** unless the contrary is proved; and
 
-  - **(b)** Whether the fish, aquatic life, or seaweed is found on board, or landed, or transferred within New Zealand or New Zealand fisheries waters or elsewhere.
+  - **(b)** whether the fish, aquatic life, or seaweed is found on board, or landed, or transferred within New Zealand or New Zealand fisheries waters or elsewhere.
 
 ## History
 
-- Subsection (3) was repealed, as from 9 September 1999, by section 86 Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 109 was substituted, as from 1 October 2001, by section 14 Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103). *See* clause 4 Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
+- Section 109: substituted, on 1 October 2001, by section 14 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

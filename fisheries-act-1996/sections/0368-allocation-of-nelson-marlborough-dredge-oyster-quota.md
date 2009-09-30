@@ -12,6 +12,6 @@
 
 - **(6)** The Minister may, by notice in the *Gazette*,—
 
-  - **(a)** Specify any Nelson-Marlborough dredge oyster season before the season commences; and
+  - **(a)** specify any Nelson-Marlborough dredge oyster season before the season commences; and
 
-  - **(b)** Extend or shorten any Nelson-Marlborough dredge oyster season while it is current.
+  - **(b)** extend or shorten any Nelson-Marlborough dredge oyster season while it is current.

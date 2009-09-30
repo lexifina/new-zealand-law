@@ -2,11 +2,11 @@
 
 - **(1)** If satisfied that there is or has been—
 
-  - **(a)** An outbreak of disease; or
+  - **(a)** an outbreak of disease; or
 
-  - **(b)** A serious decline in the abundance or reproductive potential of one or more stocks or species; or
+  - **(b)** a serious decline in the abundance or reproductive potential of one or more stocks or species; or
 
-  - **(c)** A significant adverse change in the aquatic environment,—
+  - **(c)** a significant adverse change in the aquatic environment,—
 
   the Minister may, by notice in the *Gazette*, impose such emergency measures in respect of any stocks or areas affected, or both, as the Minister considers necessary or expedient in the circumstances.
 
@@ -22,14 +22,14 @@
 
 - **(7)** For the purposes of this section, the term **emergency measures** means one or more of the following:
 
-  - **(a)** Closing any area by prohibiting the harvesting of all or any fish, aquatic life, or seaweed in that area:
+  - **(a)** closing any area by prohibiting the harvesting of all or any fish, aquatic life, or seaweed in that area:
 
-  - **(b)** Restricting the methods that may be used to take any fish, aquatic life, or seaweed in any area:
+  - **(b)** restricting the methods that may be used to take any fish, aquatic life, or seaweed in any area:
 
-  - **(c)** Restricting the taking of any fish, aquatic life, or seaweed in any area by reference to the size, sex, or biological state of that fish, aquatic life, or seaweed and, for that purpose, setting or altering limits in respect of the size, sex, or biological state of any fish, aquatic life, or seaweed:
+  - **(c)** restricting the taking of any fish, aquatic life, or seaweed in any area by reference to the size, sex, or biological state of that fish, aquatic life, or seaweed and, for that purpose, setting or altering limits in respect of the size, sex, or biological state of any fish, aquatic life, or seaweed:
 
-  - **(d)** Setting or altering the fishing season for any stock in any area:
+  - **(d)** setting or altering the fishing season for any stock in any area:
 
-  - **(e)** Imposing reporting requirements for any stock, area, or fishing method that are additional to reporting requirements for the time being in force under any other provision of this Act:
+  - **(e)** imposing reporting requirements for any stock, area, or fishing method that are additional to reporting requirements for the time being in force under any other provision of this Act:
 
-  - **(f)** Requiring the disposal of any fish, aquatic life, or seaweed in a specified manner.
+  - **(f)** requiring the disposal of any fish, aquatic life, or seaweed in a specified manner.

@@ -1,12 +1,12 @@
 # Schedule 9: Quota allocations for jack mackerel, dredge oysters, and northland scallops
 
-*Made under Sections 367, 368, and 369*
+*Made under ss 367, 368, and 369*
 
-### 1: Jack mackerel quota allocations
+### Part 1: Jack mackerel quota allocations
 
 ### Quota management areas 1 and 2
 
-| Legal Name | Client Number | Quota Allocation (Tonnes) |
+| *Legal name* | *Client number* | *Quota allocation (tonnes)* |
 | --- | --- | --- |
 | Amaltal Fishing Co Limited | 8460042 | 2.20 |
 | Ashby, Ray John | 8420078 | 1.00 |
@@ -127,13 +127,11 @@
 | Yardley, Kenneth Laurie and Yardley, Irene May | 8710141 | .65 |
 |  | TOTAL | 10,000.00 |
 
-### 2: Jack mackerel quota allocations
-
-> Part 2 was amended, as from 23 June 1998, by section 34 Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67) by substituting the word relating to Southfish Limited for an item relating to the Southland Fishermen Co-operative Society Limited.
+### Part 2: Jack mackerel quota allocations
 
 ### Quota management areas 3, 4, 5, and 6
 
-| Legal Name | Client Number | Quota Allocation (Tonnes) |
+| *Legal name* | *Client number* | *Quota allocation (tonnes)* |
 | --- | --- | --- |
 | Amalgamated Marketing Limited | 8820078 | 400.00 |
 | Amaltal Fishing Co Limited | 8460042 | 940.50 |
@@ -176,7 +174,6 @@
 | South Pacific Fishing Company Limited | 9060092 | .80 |
 | Southern Ocean Trawlers Limited | 9080009 | 105.00 |
 | Southfish Limited | 8492272 | 150.00 |
-|  |  |  |
 | Staunton Investments Limited | 8470000 | 1,672.70 |
 | Summerton, Gregory Mark | 8472325 | .40 |
 | Takaroa Fisheries Limited | 9170023 | 6.00 |
@@ -185,11 +182,15 @@
 | Vela Fishing Limited | 8640050 | 700.00 |
 |  | TOTAL | 18,000.00 |
 
-### 3: Nelson/Marlborough dredge oyster quota allocations
+> Schedule 9 Part 2 Southfish Limited: inserted, on 23 June 1998, by section 34 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+
+> Schedule 9 Part 2 Southland Fishermen Co-operative Society Limited: repealed, on 23 June 1998, by section 34 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+
+### Part 3: Nelson/Marlborough dredge oyster quota allocations
 
 ### Nelson/Marlborough dredge oyster fishery
 
-| Legal Name | Client Number | Quota Allocation (Greenweight Tonnes) |
+| *Legal name* | *Client number* | *Quota allocation (Greenweight tonnes)* |
 | --- | --- | --- |
 | Aston, Craig Anthony | 8460082 | 12.110 |
 | Aurora Fishing Partnership being Hosie, Brian Ernest and Hosie, Teressa Joan | 8760284 | 15.224 |
@@ -233,14 +234,14 @@
 | Wells, Bernard William and Barry Alexander | 8462589 | 9.707 |
 | Whalan, Patrick Albert | 8462608 | 7.496 |
 | Whiting, George Albert | 8462625 | 3.000 |
-| Wratt, Margaret as excutrix sic: executrix of the Estate of Gerald Bruce Wratt | 9160096 | 3.000 |
+| Wratt, Margaret as excutrix of the Estate of Gerald Bruce Wratt | 9160096 | 3.000 |
 |  | TOTAL | 505.000 |
 
-### 4: Northland scallops quota allocations
+### Part 4: Northland scallops quota allocations
 
 ### Northland scallop fishery
 
-| Legal Name | Client Number | Quota Allocation (Meatweight Tonnes) |
+| *Legal name* | *Client number* | *Quota allocation (Meatweight tonnes)* |
 | --- | --- | --- |
 | Wedding, Patrick Hugh and Wedding, Marguerita Bernadette | 8412585 | 2.50 |
 | Keyte, Dennis Austin | 8411307 | 2.50 |
@@ -282,11 +283,11 @@
 | Treaty of Waitangi Fisheries Commission | 8600300 | 37.712 |
 |  | TOTAL | 188.561 |
 
-### 5: Foveaux strait dredge oyster quota allocations
+### Part 5: Foveaux strait dredge oyster quota allocations
 
-> Part 5 of this Schedule was inserted, as from 1 April 1998, by section 14(2) Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+> Schedule 9 Part 5: added, on 1 April 1998, by section 14(2) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 
-| Legal Name | Client Number | Quota Allocation (Oyster Numbers) |
+| *Legal name* | *Client number* | *Quota allocation (oyster numbers)* |
 | --- | --- | --- |
 | Calder, William Ernest | 8890037 | 650 000 |
 | Cowan, Kay Ravine | 8890036 | 650 000 |
@@ -305,13 +306,13 @@
 | Urwin and Co Ltd | 8492485 | 650 000 |
 |  | TOTAL | 14 950 000 |
 
-### 6: Pale ghost shark quota allocations
+### Part 6: Pale ghost shark quota allocations
 
-> Parts 6 to 12 of this Schedule were inserted, as from 9 September 1999, by section 88(5) Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Schedule 9 Part 6: added, on 9 September 1999, by section 88(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 ### Quota management area GSP 1
 
-| Legal Name | Client Number | Quota Allocation (Tonnes) |
+| *Legal name* | *Client number* | *Quota allocation (tonnes)* |
 | --- | --- | --- |
 | Sanford Ltd | 8422125 | 4.620 |
 | Simunovich Fisheries Ltd | 8422209 | 5.932 |
@@ -418,13 +419,13 @@
 | Amos, Cushla May | 9510053 | .064 |
 |  | TOTAL | 509.000 |
 
-### 7: Pale ghost shark quota allocations
+### Part 7: Pale ghost shark quota allocations
 
-> Parts 6 to 12 of this Schedule were inserted, as from 9 September 1999, by section 88(5) Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Schedule 9 Part 7: added, on 9 September 1999, by section 88(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 ### Quota management area GSP 5
 
-| Legal Name | Client Number | Quota Allocation (Tonnes) |
+| *Legal name* | *Client number* | *Quota allocation (tonnes)* |
 | --- | --- | --- |
 | Sanford Ltd | 8422125 | 2.588 |
 | Amaltal Fishing Co Ltd | 8460042 | .351 |
@@ -455,13 +456,13 @@
 | Te Ika Paewai Ltd | 9260029 | 15.258 |
 |  | TOTAL | 118.000 |
 
-### 8: Pale ghost shark quota allocations
+### Part 8: Pale ghost shark quota allocations
 
-> Parts 6 to 12 of this Schedule were inserted, as from 9 September 1999, by section 88(5) Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Schedule 9 Part 8: added, on 9 September 1999, by section 88(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 ### Quota management area GSP 7
 
-| Legal Name | Client Number | Quota Allocation (tonnes) |
+| *Legal name* | *Client number* | *Quota allocation (tonnes)* |
 | --- | --- | --- |
 | Douglass, Adrian | 8410627 | .001 |
 | Sanford Ltd | 8422125 | .053 |
@@ -539,13 +540,13 @@
 | JS Fishing Ltd | 9660039 | .985 |
 |  | TOTAL | 176.000 |
 
-### 9: Southern blue whiting quota allocations
+### Part 9: Southern blue whiting quota allocations
 
-> Parts 6 to 12 of this Schedule were inserted, as from 9 September 1999, by section 88(5) Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Schedule 9 Part 9: added, on 9 September 1999, by section 88(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 ### Quota management area SBW6A
 
-| Legal Name | Client Number | Quota Allocation (Tonnes) |
+| *Legal name* | *Client number* | *Quota allocation (tonnes)* |
 | --- | --- | --- |
 | Amalgamated Marketing Limited | 8820078 | 92.321 |
 | Independent Fisheries Limited | 8471188 | 278.913 |
@@ -558,13 +559,13 @@
 | South Island Deep Water Fisheries Limited | 8472269 | 21.207 |
 | Treaty of Waitangi Fisheries Commission | 8600300 | 328.000 |
 
-### 10: Southern blue whiting quota allocations
+### Part 10: Southern blue whiting quota allocations
 
-> Parts 6 to 12 of this Schedule were inserted, as from 9 September 1999, by section 88(5) Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Schedule 9 Part 10: added, on 9 September 1999, by section 88(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 ### Quota management area SBW6B
 
-| Legal Name | Client Number | Quota Allocation (Tonnes) |
+| *Legal name* | *Client number* | *Quota allocation (tonnes)* |
 | --- | --- | --- |
 | Amalgamated Marketing Limited | 8820078 | 866.914 |
 | Independent Fisheries Limited | 8471188 | 2,619.062 |
@@ -577,13 +578,13 @@
 | South Island Deep Water Fisheries Limited | 8472269 | 199.138 |
 | Treaty of Waitangi Fisheries Commission | 8600300 | 3,080.000 |
 
-### 11: Southern blue whiting quota allocations
+### Part 11: Southern blue whiting quota allocations
 
-> Parts 6 to 12 of this Schedule were inserted, as from 9 September 1999, by section 88(5) Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Schedule 9 Part 11: added, on 9 September 1999, by section 88(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 ### Quota management area SBW6I
 
-| Legal Name | Client Number | Quota Allocation (Tonnes) |
+| *Legal name* | *Client number* | *Quota allocation (tonnes)* |
 | --- | --- | --- |
 | Amalgamated Marketing Limited | 8820078 | 1,996.153 |
 | Independent Fisheries Limited | 8471188 | 6,030.646 |
@@ -596,13 +597,13 @@
 | South Island Deep Water Fisheries Limited | 8472269 | 458.534 |
 | Treaty of Waitangi Fisheries Commission | 8600300 | 7,092.000 |
 
-### 12: Southern blue whiting quota allocations
+### Part 12: Southern blue whiting quota allocations
 
-> Parts 6 to 12 of this Schedule were inserted, as from 9 September 1999, by section 88(5) Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Schedule 9 Part 12: added, on 9 September 1999, by section 88(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 ### Quota management area SBW6R
 
-| Legal Name | Client Number | Quota Allocation (Tonnes) |
+| *Legal name* | *Client number* | *Quota allocation (tonnes)* |
 | --- | --- | --- |
 | Amalgamated Marketing Limited | 8820078 | 309.612 |
 | Independent Fisheries Limited | 8471188 | 935.379 |
@@ -617,4 +618,4 @@
 
 ## History
 
-- The Schedule title was amended, as from 1 April 1998, by section 14(1) Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6) by omitting the expression NELSON-MARLBOROUGH.
+- Schedule 9 heading: amended, on 1 April 1998, by section 14(1) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).

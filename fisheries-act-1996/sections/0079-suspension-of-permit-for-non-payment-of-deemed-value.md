@@ -38,10 +38,10 @@
 
   - **(b)** Aotearoa Fisheries Limited is not to be regarded as being included with another person merely because the other person holds, or benefits from, income shares in Aotearoa Fisheries Limited; and
 
-  - **(c)** No bank registered under the Reserve Bank of New Zealand Act 1989 is to be regarded as being included with any other person merely because the bank has, in the ordinary course of its business as a financier, been granted any interest in quota owned by that person.
+  - **(c)** no bank registered under the Reserve Bank of New Zealand Act 1989 is to be regarded as being included with any other person merely because the bank has, in the ordinary course of its business as a financier, been granted any interest in quota owned by that person.
 
 ## History
 
-- Subsection (1) was substituted, as from 1 October 2001, by section 29 Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause 3(2) Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
-- Section 79 was substituted, as from 1 October 2001, by section 14 Fisheries Amendment Act 2001 (2001 No 65).
-- Subsection (6)(a) and (b) was substituted, as from 29 November 2004, by section 214 Maori Fisheries Act 2004 (2004 No 78). *See* clause 3 Maori Fisheries (Appointed Day) Order 2004 (SR 2004/401).
+- Section 79: substituted, on 1 October 2001, by section 14 of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 79(6)(a): substituted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 79(6)(b): substituted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).

@@ -8,17 +8,17 @@
 
 - **(4)** An observer may collect any information on fisheries resources, fishing (including catch and effort information), the effect of fishing on the aquatic environment, and the transportation of fish, aquatic life, or seaweed, including—
 
-  - **(a)** The species, quantity, size, age, and condition of fish, aquatic life, or seaweed taken:
+  - **(a)** the species, quantity, size, age, and condition of fish, aquatic life, or seaweed taken:
 
-  - **(b)** The methods by which, the areas in which, and the depths at which, fish, aquatic life, or seaweed are taken:
+  - **(b)** the methods by which, the areas in which, and the depths at which, fish, aquatic life, or seaweed are taken:
 
-  - **(c)** The effects of fishing methods on fish, aquatic life, seaweed, and the aquatic environment (including seabirds and protected species):
+  - **(c)** the effects of fishing methods on fish, aquatic life, seaweed, and the aquatic environment (including seabirds and protected species):
 
-  - **(d)** All aspects of the operation of any vessel:
+  - **(d)** all aspects of the operation of any vessel:
 
-  - **(e)** Processing, transportation, transhipment, storage, or disposal of any fish, aquatic life, or seaweed:
+  - **(e)** processing, transportation, transhipment, storage, or disposal of any fish, aquatic life, or seaweed:
 
-  - **(f)** Any other matter that may assist the chief executive or the Minister to obtain, analyse, or verify information for the purposes of fisheries research, fisheries management, and fisheries enforcement.
+  - **(f)** any other matter that may assist the chief executive or the Minister to obtain, analyse, or verify information for the purposes of fisheries research, fisheries management, and fisheries enforcement.
 
 - **(5)** No fishery officer or any person with the powers of a fishery officer shall be appointed under subsection (2) of this section.
 

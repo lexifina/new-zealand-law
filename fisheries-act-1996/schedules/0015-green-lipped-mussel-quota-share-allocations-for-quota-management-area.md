@@ -17,8 +17,10 @@
 | Te Ohu Kai Moana Trustee Limited | 8600300 | 20 000 000 |
 | The Crown in right of New Zealand acting by and through the Minister of Fisheries or the Ministry of Fisheries, either individually or collectively | 8600000 | 9 670 000 |
 
-> Schedule 15 was amended, as from 29 November 2004, by section 214 Maori Fisheries Act 2004 (2004 No 78) by substituting the words Te Ohu Kai Moana Trustee Limited for the words Treaty of Waitangi Fisheries Commission.
+> Schedule 15 Treaty of Waitangi Fisheries Commission: repealed, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+
+> Schedule 15 Te Ohu Kai Moana Trustee Limited: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 
 ## History
 
-- Schedules 15 and 16 were inserted, as from 1 October 2004, by section 63 Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
+- Schedule 15: added, on 1 October 2004, by section 63 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

@@ -16,20 +16,20 @@
 
 - **(8)** The Governor-General may from time to time, by Order in Council,—
 
-  - **(a)** Omit the name of any stock from Schedule 3 to this Act:
+  - **(a)** omit the name of any stock from Schedule 3 to this Act:
 
-  - **(b)** Add to that Schedule the name of any stock if—
+  - **(b)** add to that Schedule the name of any stock if—
 
-    - **(i)** It is not possible, because of the biological characteristics of the species, to estimate maximum sustainable yield; or
+    - **(i)** it is not possible, because of the biological characteristics of the species, to estimate maximum sustainable yield; or
 
-    - **(ii)** A national allocation for New Zealand has been determined as part of an international agreement; or
+    - **(ii)** a national allocation for New Zealand has been determined as part of an international agreement; or
 
-    - **(iii)** The stock is managed on a rotational or enhanced basis; or.
+    - **(iii)** the stock is managed on a rotational or enhanced basis; or.
 
     - **(iv)** the stock comprises 1 or more highly migratory species.
 
 ## History
 
-- Subsection (8)(b)(ii) was amended, as from 1 October 2004, by section 4(1) Fisheries Amendment Act (No 3) 2004 (2004 No 76) by substituting the words national allocation for the words catch limit. *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
-- Subsection (8)(b)(iii) was amended, as from 1 October 2004, by section 4(2) Fisheries Amendment Act (No 3) 2004 (2004 No 76) by adding the expression ; or. *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
-- Subsection (8)(b)(iv) was inserted, as from 1 October 2004, by section 4(2) Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
+- Section 14(8)(b)(ii): amended, on 1 October 2004, by section 4(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 14(8)(b)(iii): amended, on 1 October 2004, by section 4(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 14(8)(b)(iv): added, on 1 October 2004, by section 4(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

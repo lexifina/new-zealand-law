@@ -4,4 +4,4 @@
 
 ## History
 
-- Sections 69 to 71 were repealed, as from 9 September 1999, by section 85(c) Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 70: repealed, on 9 September 1999, by section 85(c) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

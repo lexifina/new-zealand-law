@@ -2,15 +2,16 @@
 
 - **(1)** If—
 
-  - **(a)** The total allowable catch in respect of any stock is increased during a fishing year in accordance with section 13(7) or section 14(6) of this Act; and
+  - **(a)** the total allowable catch in respect of any stock is increased during a fishing year in accordance with section 13(7) or section 14(6) of this Act; and
 
-  - **(b)** The Minister believes that, after considering the matters referred to in section 21(1) of this Act, he or she would have increased the total allowable commercial catch but for section 20(4) of this Act,—
+  - **(b)** the Minister believes that, after considering the matters referred to in section 21(1) of this Act, he or she would have increased the total allowable commercial catch but for section 20(4) of this Act,—
 
   the Minister shall create an additional amount of annual catch entitlement for the stock that equals the amount by which he or she would have increased the total allowable commercial catch.
 
 - **(2)** Subject to subsections (2A), (2B), and (3) of this section, the chief executive shall allocate to every person owning quota for the stock an amount of the annual catch entitlement created by the Minister under subsection (1) of this section calculated in accordance with the following formula:
 
-  (a / 100,000,000) x b = c
+| (a ÷ 100,000,000) × b = c |
+| --- |
 
   where—
 
@@ -32,9 +33,9 @@
 
 - **(3)** Any annual catch entitlement calculated under subsection (2) or subsections (2A) and (2B) of this section that any quota owner is entitled to be allocated under this section shall be rounded up or rounded down by the chief executive to ensure that—
 
-  - **(a)** The sum of all annual catch entitlements allocated under this section equals the amount of the increase that would have been made to the total allowable commercial catch but for section 20(4) of this Act; and
+  - **(a)** the sum of all annual catch entitlements allocated under this section equals the amount of the increase that would have been made to the total allowable commercial catch but for section 20(4) of this Act; and
 
-  - **(b)** No quota owner holds part of a kilogramme of annual catch entitlement consequent upon such allocation.
+  - **(b)** no quota owner holds part of a kilogramme of annual catch entitlement consequent upon such allocation.
 
 - **(4)** The chief executive shall, after any rounding under subsection (3) of this section, notify every quota owner of the amount of annual catch entitlement allocated to that quota owner under this section.
 
@@ -44,6 +45,7 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 October 2004, by section 28(1) Fisheries Amendment Act (No 3) 2004 (2004 No 76) by substituting the expression subsections (2A), (2B), and (3) for the expression subsection (3). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
-- Subsections (2A) and (2B) were inserted, as from 1 October 2004, by section 28(2) Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
-- Subsection (3) was amended, as from 1 October 2004, by section 28(3) Fisheries Amendment Act (No 3) 2004 (2004 No 76) by inserting the words or subsections (2A) and (2B) after the expression subsection (2). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
+- Section 68(2): amended, on 1 October 2004, by section 28(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 68(2A): inserted, on 1 October 2004, by section 28(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 68(2B): inserted, on 1 October 2004, by section 28(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 68(3): amended, on 1 October 2004, by section 28(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

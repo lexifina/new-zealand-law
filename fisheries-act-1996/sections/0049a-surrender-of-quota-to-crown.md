@@ -4,5 +4,5 @@ Any owner of quota who does not also hold any fishing permit, high seas fishing 
 
 ## History
 
-- Section 49A was inserted, as from 1 October 2004, by section 22 Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
-- Section 49A was amended, as from 29 November 2004, by section 214 Maori Fisheries Act 2004 (2004 No 78) by inserting the words (other than a settlement quota interest) after the words quota register. *See* clause 3 Maori Fisheries (Appointed Day) Order 2004 (SR 2004/401).
+- Section 49A: inserted, on 1 October 2004, by section 22 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 49A: amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).

@@ -2,7 +2,7 @@
 
 *Made under s 265A*
 
-### 1: Amounts of settlement sum to be credited to stock
+### Part 1: Amounts of settlement sum to be credited to stock
 
 | *Species or other grouping* | *Stock or species code* | *Settlement sum allocated ($)* |
 | --- | --- | --- |
@@ -358,19 +358,19 @@
 | Yellowfin tuna | YFN1 | 101,078 |
 | Aquaculture |  | 172,360 |
 
-> Part 1 of schedule 9A was amended, as from 1 July 2004, by clause 3(1)(b) Fisheries (Schedule 9A) Order 2004 (SR 2004/171) by substituting the expression LFE17 for the expression LFE4.
+> Schedule 9A Part 1 Bigeye tuna: amended, on 1 October 2004, by clause 3(1)(a) of the Fisheries (Schedule 9A) Order 2004 (SR 2004/171).
 
-> Part 1 of schedule 9A was amended, as from 1 July 2004, by clause 3(1)(c) Fisheries (Schedule 9A) Order 2004 (SR 2004/171) by substituting the expression SFE17 for the expression SFE4.
+> Schedule 9A Part 1 Long-finned freshwater eel: amended, on 1 July 2004, by clause 3(1)(b) of the Fisheries (Schedule 9A) Order 2004 (SR 2004/171).
 
-> Part 1 of Schedule 9A was amended, as from 1 October 2004, by section 62 Fisheries Amendment Act (No 3) 2004 (2004 No 76) by substituting the items relating to spiny dogfish. *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
+> Schedule 9A Part 1 Short-finned freshwater eel: amended, on 1 July 2004, by clause 3(1)(c) of the Fisheries (Schedule 9A) Order 2004 (SR 2004/171).
 
-> Part 1 of Schedule 9A was amended, as from 1 October 2004, by clause 3(1)(a) Fisheries (Schedule 9A) Order 2004 (SR 2004/171) by substituting the expression BIG1 for the expression BIG, with application as from 1 October 2004.
+> Schedule 9A Part 1 Spiny dogfish: substituted, on 1 October 2004, by section 62 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 
-> Part 1 of Schedule 9A was amended, as from 1 October 2004, by clause 3(1)(d) Fisheries (Schedule 9A) Order 2004 (SR 2004/171) by substituting the expression SWO1 for the expression SWO, with application as from 1 October 2004.
+> Schedule 9A Part 1 Swordfish: amended, on 1 October 2004, by clause 3(1)(d) of the Fisheries (Schedule 9A) Order 2004 (SR 2004/171).
 
-> Part 1 of Schedule 9A was amended, as from 1 October 2004, by clause 3(1)(e) Fisheries (Schedule 9A) Order 2004 (SR 2004/171) by substituting the expression YFN1 for the expression YFN, with application as from 1 October 2004.
+> Schedule 9A Part 1 Yellowfin tuna:amended, on 1 October 2004, by clause 3(1)(e) of the Fisheries (Schedule 9A) Order 2004 (SR 2004/171).
 
-### 2: Amounts of settlement sum to be charged to stock
+### Part 2: Amounts of settlement sum to be charged to stock
 
 | *Species* | *Stock or species code* | *Settlement sum allocated ($)* |
 | --- | --- | --- |
@@ -396,4 +396,4 @@
 
 ## History
 
-- Schedule 9A was inserted, as from 19 March 2004, by section 12(1) Fisheries Amendment Act 2004 (2004 No 6).
+- Schedule 9A: inserted, on 19 March 2004, by section 12(1) of the Fisheries Amendment Act 2004 (2004 No 6).

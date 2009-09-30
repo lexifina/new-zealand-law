@@ -2,21 +2,21 @@
 
 - **(1)** Every application to become a notified user in relation to a fishing vessel shall—
 
-  - **(a)** Be made jointly by the operator in whose name the fishing vessel is registered and the person who is to be the notified user in relation to the vessel; and
+  - **(a)** be made jointly by the operator in whose name the fishing vessel is registered and the person who is to be the notified user in relation to the vessel; and
 
-  - **(b)** Be made to the chief executive in the approved form and be accompanied by the prescribed fee (if any).
+  - **(b)** be made to the chief executive in the approved form and be accompanied by the prescribed fee (if any).
 
 - **(2)** Upon receipt of an application made in accordance with subsection (1) of this section, the chief executive shall, as soon as practicable,—
 
-  - **(a)** Note the name of the notified user on the Fishing Vessel Register; and
+  - **(a)** note the name of the notified user on the Fishing Vessel Register; and
 
-  - **(b)** Issue to the operator and the notified user a certificate of notification in respect of the notified user.
+  - **(b)** issue to the operator and the notified user a certificate of notification in respect of the notified user.
 
 - **(3)** No person shall be a notified user in relation to—
 
-  - **(a)** Any foreign-owned New Zealand fishing vessel; or
+  - **(a)** any foreign-owned New Zealand fishing vessel; or
 
-  - **(b)** Any vessel other than a vessel of a type or in a class specified by Order in Council under subsection (5) of this section.
+  - **(b)** any vessel other than a vessel of a type or in a class specified by Order in Council under subsection (5) of this section.
 
 - **(4)** No overseas person shall be a notified user in relation to a fishing vessel.
 
@@ -24,4 +24,5 @@
 
 ## History
 
-- Subsections (1) and (2) were amended, as from 1 October 2001, pursuant to section 90(2) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by substituting the words chief executive for the word Registrar.
+- Section 104(1)(b): amended, on 1 October 2001, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 104(2): amended, on 1 October 2001, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

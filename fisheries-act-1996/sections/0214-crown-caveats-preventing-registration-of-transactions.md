@@ -2,9 +2,9 @@
 
 - **(1)** If—
 
-  - **(a)** Any person has been charged with an offence under this Act and conviction for that offence may result in forfeiture of quota under section 255C or section 255D of this Act; or
+  - **(a)** any person has been charged with an offence under this Act and conviction for that offence may result in forfeiture of quota under section 255C or section 255D of this Act; or
 
-  - **(b)** A fishery officer believes on reasonable grounds that any person has committed such an offence,—
+  - **(b)** a fishery officer believes on reasonable grounds that any person has committed such an offence,—
 
   the chief executive may direct that a caveat be registered under this Act in respect of any quota owned by that person or associated quota (as defined in section 255) owned by any other person, at the time of registration of the caveat, and the caveat may apply to a number of quota shares not exceeding the number of quota shares held at the time the offence was committed.
 
@@ -26,9 +26,9 @@
 
 ## History
 
-- Subsection (1)(a) was amended, as from 1 October 2001, by section 50(1)(a) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by substituting the words section 255C or section 255D for the words section 255 of this Act. *See* clause 3(2) Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
-- Subsection (1) was amended, as from 1 October 2001, by section 50(1)(b) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by substituting the words direct that a caveat be registered under this Act for the words direct the Registrar to register a caveat. *See* clause 3(2) Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
-- Subsection (1) was amended, as from 1 October 2001, by section 21(1) Fisheries Amendment Act 2001 (2001 No 65) by substituting the words owned by that person or associated quota (as defined in section 255) owned by any other person for the words held by that person or by any associated person.
-- Subsection (2) was amended, as from 1 October 2001, by section 21(2) Fisheries Amendment Act 2001 (2001 No 65) by inserting after the words owner of any quota the words or the owner of any quota alleged to be associated quota.
-- Subsection (8) was substituted, as from 1 October 2001, by section 50(2) Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause 3(2) Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
-- Subsection (9) was inserted, as from 1 October 2001, by section 21(3) Fisheries Amendment Act 2001 (2001 No 65).
+- Section 214(1): amended, on 1 October 2001, by section 50(1)(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 214(1): amended, on 1 October 2001, by section 21(1) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 214(1)(a): amended, on 1 October 2001, by section 50(1)(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 214(2): amended, on 1 October 2001, by section 21(2) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 214(8): substituted, on 1 October 2001, by section 50(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 214(9): added, on 1 October 2001, by section 21(3) of the Fisheries Amendment Act 2001 (2001 No 65).

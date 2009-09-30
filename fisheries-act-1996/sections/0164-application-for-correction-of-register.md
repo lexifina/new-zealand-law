@@ -4,12 +4,12 @@
 
 - **(2)** Every application made under subsection (1) of this section shall—
 
-  - **(a)** Be made within 14 days after the registration notice issued under section 159(b) of this Act is forwarded to that person; and
+  - **(a)** be made within 14 days after the registration notice issued under section 159(b) of this Act is forwarded to that person; and
 
-  - **(b)** Be in the approved form (if any); and
+  - **(b)** be in the approved form (if any); and
 
-  - **(c)** Include a copy of the registration notice issued under section 159(b) of this Act that relates to the record on the register to which the application relates.
+  - **(c)** include a copy of the registration notice issued under section 159(b) of this Act that relates to the record on the register to which the application relates.
 
 ## History
 
-- Subsection (1) was amended, as from 9 September 1999, pursuant to section 90(2) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by substituting the words chief executive for word Registrar.
+- Section 164(1): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

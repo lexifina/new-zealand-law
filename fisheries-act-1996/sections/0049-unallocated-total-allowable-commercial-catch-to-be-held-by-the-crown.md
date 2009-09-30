@@ -2,7 +2,7 @@
 
 - **(1)** Immediately after quota is allocated under section 44 or section 47 of this Act, all of the remaining quota shares in a stock that have not been allocated under those sections shall be automatically allocated to the Crown—
 
-  - **(a)** In the form of provisional individual transferable quota; or
+  - **(a)** in the form of provisional individual transferable quota; or
 
   - **(b)** if no appeals under section 51 have been lodged in respect of that stock, in the form of individual transferable quota.
 
@@ -14,5 +14,5 @@
 
 ## History
 
-- Subsection (1)(b) was substituted, as from 1 October 2004, by section 21 Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
-- Subsection (3) was amended, as from 23 June 1998, by section 13 Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67) by inserting the words all disputes of a kind referred to in subsection (1)(b) and.
+- Section 49(1)(b): substituted, on 1 October 2004, by section 21 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 49(3): amended, on 23 June 1998, by section 13 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).

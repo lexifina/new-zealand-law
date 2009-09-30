@@ -6,4 +6,4 @@
 
 ## History
 
-- Sections 75A and 75B were inserted, as from 1 May 2001, by section 26 Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause 2(1)(c) Fisheries Act Commencement Order 2001 (SR 2001/38).
+- Section 75B: inserted, on 1 May 2001, by section 26 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

@@ -4,19 +4,19 @@
 
 - **(2)** For the purposes of subsection (1) of this section, fish, aquatic life, or seaweed shall be deemed to have been landed at a place outside New Zealand if—
 
-  - **(a)** It is transported beyond the outer limits of the exclusive economic zone by the vessel that took it; or
+  - **(a)** it is transported beyond the outer limits of the exclusive economic zone by the vessel that took it; or
 
-  - **(b)** It is taken (otherwise than from a vessel) and transferred to a vessel and then transported (whether in that vessel or any other vessel) beyond the outer limits of the exclusive economic zone without having been lawfully purchased or acquired by a licensed fish receiver in New Zealand before transportation; or
+  - **(b)** it is taken (otherwise than from a vessel) and transferred to a vessel and then transported (whether in that vessel or any other vessel) beyond the outer limits of the exclusive economic zone without having been lawfully purchased or acquired by a licensed fish receiver in New Zealand before transportation; or
 
-  - **(c)** It is transhipped, from the vessel that took the fish, aquatic life, or seaweed, to another vessel.
+  - **(c)** it is transhipped, from the vessel that took the fish, aquatic life, or seaweed, to another vessel.
 
 - **(3)** The conditions that may be imposed on any approval granted under subsection (1) of this section include conditions relating to one or more of the following:
 
-  - **(a)** The vessel that will take the fish, aquatic life, or seaweed:
+  - **(a)** the vessel that will take the fish, aquatic life, or seaweed:
 
-  - **(b)** Any vessel which will receive the fish, aquatic life, or seaweed:
+  - **(b)** any vessel which will receive the fish, aquatic life, or seaweed:
 
-  - **(c)** The manner and conditions under which the storage, transportation, transhipment, recording, reporting, landing, and disposal of the fish, aquatic life, or seaweed will take place.
+  - **(c)** the manner and conditions under which the storage, transportation, transhipment, recording, reporting, landing, and disposal of the fish, aquatic life, or seaweed will take place.
 
 - **(4)**
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Subsection (4) was repealed, as from 9 September 1999, by section 86 Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 110(4): repealed, on 9 September 1999, by section 86 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

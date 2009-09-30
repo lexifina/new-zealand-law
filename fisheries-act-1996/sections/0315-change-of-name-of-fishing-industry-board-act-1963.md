@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 315 was repealed, as from 26 May 2001, by section 5 Fishing Industry Board Repeal Act 2001 (2001 No 34).
+- Section 315: repealed, on 26 May 2001, by section 5 of the Fishing Industry Board Repeal Act 2001 (2001 No 34).

@@ -8,22 +8,24 @@
 
 - **(4)** The following provisions apply in relation to every authorisation under subsection (1) of this section:
 
-  - **(a)** An authorisation shall be directed to any fishery officer by name or generally to every fishery officer, and may be executed by any fishery officer:
+  - **(a)** an authorisation shall be directed to any fishery officer by name or generally to every fishery officer, and may be executed by any fishery officer:
 
-  - **(b)** Every person exercising the power of entry conferred by an authorisation shall have the authorisation with him or her and produce it if required to do so:
+  - **(b)** every person exercising the power of entry conferred by an authorisation shall have the authorisation with him or her and produce it if required to do so:
 
-  - **(c)** An authorisation is valid for 30 days after the date of issue unless otherwise specified in the authorisation:
+  - **(c)** an authorisation is valid for 30 days after the date of issue unless otherwise specified in the authorisation:
 
-  - **(d)** An authorisation shall authorise entry on only one occasion within the period referred to in paragraph (c) of this subsection, unless otherwise stated in the authorisation:
+  - **(d)** an authorisation shall authorise entry on only one occasion within the period referred to in paragraph (c) of this subsection, unless otherwise stated in the authorisation:
 
-  - **(e)** If the owner or occupier is not present when the examination or search is undertaken, the fishery officer executing the examination or search shall take reasonable steps to promptly advise the owner or occupier of the examination or search, unless otherwise directed by the authorisation:
+  - **(e)** if the owner or occupier is not present when the examination or search is undertaken, the fishery officer executing the examination or search shall take reasonable steps to promptly advise the owner or occupier of the examination or search, unless otherwise directed by the authorisation:
 
-  - **(f)** An authorisation may be executed at any time:
+  - **(f)** an authorisation may be executed at any time:
 
-  - **(g)** An authorisation shall be in the form set out in Schedule 7 to this Act.
+  - **(g)** an authorisation shall be in the form set out in Schedule 7 to this Act.
 
 - **(5)** For the purposes of this section, a place is a private dwelling if private dwelling is the dominant purpose for which the place is used.
 
 ## History
 
-- Subsections (1), (2), and (3) were amended, as from 30 June 1998, by section 7 District Courts Amendment Act 1998 (1998 No 76), by inserting the words Community Magistrate,.
+- Section 200(1): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 200(2): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 200(3): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).

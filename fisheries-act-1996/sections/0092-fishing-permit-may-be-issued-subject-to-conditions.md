@@ -40,6 +40,5 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 1 October 2001, by section 33 Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause 3(2) Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
-- Subsection (1) was substituted, as from 1 October 2004, by section 37(1) Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 37(2) to (4) of that Act as to fishing permits issued before 1 October 1994. See section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
-- Subsection (1A) was inserted, as from 1 October 2004, by section 37(1) Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 37(2) to (4) of that Act as to fishing permits issued before 1 October 1994. See section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
+- Section 92(1): substituted, on 1 October 2004, by section 37(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 92(1A): inserted, on 1 October 2004, by section 37(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

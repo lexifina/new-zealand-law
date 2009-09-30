@@ -4,9 +4,9 @@
 
 - **(2)** For the purpose of this Act—
 
-  - **(a)** Every officer in command of any vessel or aircraft of the New Zealand Defence Force; and
+  - **(a)** every officer in command of any vessel or aircraft of the New Zealand Defence Force; and
 
-  - **(b)** Every member of the Police—
+  - **(b)** every member of the Police—
 
   shall be deemed to be a fishery officer and may, without warrant, exercise the powers conferred on fishery officers under this Act.
 

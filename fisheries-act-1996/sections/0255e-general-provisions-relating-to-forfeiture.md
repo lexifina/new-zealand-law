@@ -6,25 +6,25 @@
 
 - **(2)** For the avoidance of doubt, any vessel used by the offender to take or transport fish, aquatic life, or seaweed must be treated as property used in the commission of the offence if the fish, aquatic life, or seaweed is the subject of an offence against—
 
-  - **(a)** Section 230 or section 231; or
+  - **(a)** section 230 or section 231; or
 
-  - **(b)** Regulations made under section 297 or section 298 or section 299, which regulations relate to—
+  - **(b)** regulations made under section 297 or section 298 or section 299, which regulations relate to—
 
-    - **(i)** Making any false or misleading statements in any return; or
+    - **(i)** making any false or misleading statements in any return; or
 
-    - **(ii)** Omitting any information in any return; or
+    - **(ii)** omitting any information in any return; or
 
-    - **(iii)** Completing, keeping, or providing any return.
+    - **(iii)** completing, keeping, or providing any return.
 
 - **(3)** At the time of conviction of any offence against this Act, the Court must determine what, if any, of the following is forfeit under any of sections 255A to 255D:
 
-  - **(a)** Fish and any proceeds from the sale of such fish:
+  - **(a)** fish and any proceeds from the sale of such fish:
 
-  - **(b)** Illegal fishing gear:
+  - **(b)** illegal fishing gear:
 
-  - **(c)** Property used in the commission of the offence:
+  - **(c)** property used in the commission of the offence:
 
-  - **(d)** Quota.
+  - **(d)** quota.
 
   - **(e)** associated quota, unless the Court is satisfied that subsection (3B) applies to preclude forfeiture.
 
@@ -42,8 +42,9 @@
 
 ## History
 
-- Sections 255A to 255E were inserted, as from 1 October 2001, by section 59 Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause 3(2) Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
-- Subsection (1A) was inserted, as from 29 November 2004, by section 214 Maori Fisheries Act 2004 (2004 No 78). *See* clause 3 Maori Fisheries (Appointed Day) Order 2004 (SR 2004/401).
-- Subsection (3)(e) was inserted, as from 1 October 2001, by section 27(1) Fisheries Amendment Act 2001 (2001 No 65).
-- Subsections (3A) and (3B) were inserted, as from 1 October 2001, by section 27(2) Fisheries Amendment Act 2001 (2001 No 65).
-- Subsection (4) was substituted, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Section 255E: inserted, on 1 October 2001, by section 59 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 255E(1A): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 255E(3)(e): added, on 1 October 2001, by section 27(1) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 255E(3A): inserted, on 1 October 2001, by section 27(2) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 255E(3B): inserted, on 1 October 2001, by section 27(2) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 255E(4): substituted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).

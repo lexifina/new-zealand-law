@@ -26,9 +26,8 @@
 
 - **(5)** The Minister must, as soon as practicable after making any recommendation under section 264 that has required an adjustment under subsection (1)(b)(i) or subsection (2) or subsection (3), state the remaining balance for each affected stock or grouping by notice in the *Gazette*.
 
-- **(6)** In this section, **remaining balance** means the relevant settlement sum allocated to a stock or grouping under Part 1 of Schedule 9A less all previous adjustments made by the Minister under subsection (l)(b)(i) or subsection (2), and less or plus (as the case may require) any adjustments made by the Minister under subsection (3).
+- **(6)** In this section, **remaining balance** means the relevant settlement sum allocated to a stock or grouping under Part 1 of Schedule 9A less all previous adjustments made by the Minister under subsection (1)(b)(i) or subsection (2), and less or plus (as the case may require) any adjustments made by the Minister under subsection (3).
 
 ## History
 
-- Section 265A was inserted, as from 19 December 2002, by section 3 Fisheries Amendment Act 2002 (2002 No 66).
-- Section 265A was substituted, as from 19 March 2004, by section 10(1) Fisheries Amendment Act 2004 (2004 No 6). *See* section 10(2) of that Act as to levies payable for the year commencing on 1 October 2003.
+- Section 265A: substituted, on 19 March 2004, by section 10(1) of the Fisheries Amendment Act 2004 (2004 No 6).

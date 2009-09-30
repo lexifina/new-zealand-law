@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 17 was substituted, as from 1 October 2004, by section 5 Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
+- Section 17: substituted, on 1 October 2004, by section 5 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

@@ -14,4 +14,4 @@
 
 ## History
 
-- Sections 29A and 29B were inserted, as from 1 October 2004, by section 7 Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
+- Section 29A: inserted, on 1 October 2004, by section 7 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

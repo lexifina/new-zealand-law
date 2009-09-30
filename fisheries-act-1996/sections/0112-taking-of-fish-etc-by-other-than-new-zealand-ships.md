@@ -2,9 +2,9 @@
 
 - **(1)** No person shall use any vessel that is not a New Zealand ship to take fish, aquatic life, or seaweed in New Zealand fisheries waters (other than the exclusive economic zone), except—
 
-  - **(a)** For fisheries research, experimental, sports, or recreational fishing purposes; and
+  - **(a)** for fisheries research, experimental, sports, or recreational fishing purposes; and
 
-  - **(b)** With the prior approval of the chief executive and in accordance with any conditions the chief executive may impose.
+  - **(b)** with the prior approval of the chief executive and in accordance with any conditions the chief executive may impose.
 
 - **(2)** If any vessel has any tender carried by, or attached to, or operated in conjunction with, the vessel, then, whether or not the vessel is within New Zealand fisheries waters (other than the exclusive economic zone), the vessel shall for the purposes of this section be deemed to be used in fishing at the time and place the tender is being so used, as well as at that time and place.
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Subsection (3) was repealed, as from 9 September 1999, by section 86 Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 112(3): repealed, on 9 September 1999, by section 86 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

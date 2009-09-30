@@ -2,9 +2,9 @@
 
 - **(1)** The Minister must require each approved service delivery organisation—
 
-  - **(a)** To provide the chief executive with a monetary deposit or bond; or
+  - **(a)** to provide the chief executive with a monetary deposit or bond; or
 
-  - **(b)** To establish and maintain an alternative arrangement that satisfies the Minister that the specified functions, duties, or powers to be performed or exercised by the approved service delivery organisation can be transferred, at no cost to the Crown, to the Crown or an approved service delivery organisation on the expiry or earlier revocation of an order made under section 296B.
+  - **(b)** to establish and maintain an alternative arrangement that satisfies the Minister that the specified functions, duties, or powers to be performed or exercised by the approved service delivery organisation can be transferred, at no cost to the Crown, to the Crown or an approved service delivery organisation on the expiry or earlier revocation of an order made under section 296B.
 
 - **(2)** If a monetary deposit or bond is required under subsection (1), it must be sufficient, in the opinion of the Minister, to meet the Crown's transfer costs.
 
@@ -22,10 +22,10 @@
 
 - **(9)** In this section, **the Crown's transfer costs**—
 
-  - **(a)** Means any costs to the Crown arising from the transfer of specified functions, duties, or powers from the approved service delivery organisation to the chief executive or to another approved service delivery organisation on the expiry or earlier revocation of an order made under section 296B; but
+  - **(a)** means any costs to the Crown arising from the transfer of specified functions, duties, or powers from the approved service delivery organisation to the chief executive or to another approved service delivery organisation on the expiry or earlier revocation of an order made under section 296B; but
 
-  - **(b)** Does not include the value to the Crown of any property, rights, or obligations transferred under section 296H.
+  - **(b)** does not include the value to the Crown of any property, rights, or obligations transferred under section 296H.
 
 ## History
 
-- Part 15A, consisting of sections 296A to 296ZI, was inserted, as from 9 September 1999, by section 65 Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 296D: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

@@ -24,9 +24,9 @@
 
 ## History
 
-- Section 296ZAA was inserted, as from 1 October 2004, by section 54 Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
-- Subsection (1) was amended, as from 1 January 2005, by section 16(1) Fisheries Amendment Act (No 3) 2004 (2004 No 104) by inserting the words or fish farmer's registration after the word licence.
-- Subsection (2) was amended, as from 1 January 2005, by section 16(2)(a) Fisheries Amendment Act (No 3) 2004 (2004 No 104) by inserting the words or fish farmer's registration after the word licence in the first place where it occurs.
-- Subsection (2) was amended, as from 1 January 2005, by section 16(2)(b) Fisheries Amendment Act (No 3) 2004 (2004 No 104) by inserting the words or registration after the word licence in the second place where it occurs.
-- Subsection (4) was amended, as from 1 January 2005, by section 16(3) Fisheries Amendment Act (No 3) 2004 (2004 No 104) by inserting the words or a fish farmer's registration after the word licence.
-- Subsection (7) was amended, as from 1 January 2005, by section 16(4) Fisheries Amendment Act (No 3) 2004 (2004 No 104) by inserting the words or a fish farmer's registration after the word licence.
+- Section 296ZAA: inserted, on 1 October 2004, by section 54 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 296ZAA(1): amended, on 1 January 2005, by section 16(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 296ZAA(2): amended, on 1 January 2005, by section 16(2)(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 296ZAA(2): amended, on 1 January 2005, by section 16(2)(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 296ZAA(4): amended, on 1 January 2005, by section 16(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 296ZAA(7): amended, on 1 January 2005, by section 16(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).

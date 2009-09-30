@@ -4,4 +4,4 @@ The production by a fishery officer, honorary fishery officer, or examiner of a 
 
 ## History
 
-- Section 218 was substituted, as from 1 October 2001, by section 21 Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103). *See* clause 4 Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
+- Section 218: substituted, on 1 October 2001, by section 21 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

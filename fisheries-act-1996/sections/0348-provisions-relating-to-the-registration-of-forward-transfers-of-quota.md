@@ -8,7 +8,8 @@
 
 - **(4)** For the purposes of this section, the number of quota shares to be transferred under this section shall be calculated in accordance with the following formula:
 
-  (a / b) x 100,000,000 = c
+| (a ÷ b) × 100,000,000 = c |
+| --- |
 
   where—
 
@@ -20,4 +21,5 @@
 
 ## History
 
-- Subsections (1) and (2) were amended, as from 9 September 1999, pursuant to section 90(2) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by substituting the words chief executive for the words Registrar of Quota.
+- Section 348(1): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 348(2): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

@@ -6,4 +6,4 @@ In this subpart, unless the context otherwise requires,—
 
 ## History
 
-- Part 9A (comprising sections 186C to 186ZL) was inserted, as from 1 January 2005, by section 8 Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186ZD: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).

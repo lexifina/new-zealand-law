@@ -10,10 +10,10 @@
 
 - **(5)** A total allowable commercial catch for any quota management stock shall not—
 
-  - **(a)** Be set unless the total allowable catch for that stock has been set under section 13 or section 14 of this Act; or
+  - **(a)** be set unless the total allowable catch for that stock has been set under section 13 or section 14 of this Act; or
 
-  - **(b)** Be greater than the total allowable catch set for that stock.
+  - **(b)** be greater than the total allowable catch set for that stock.
 
 ## History
 
-- Subsection (1) was amended, as from 1 October 2001, by section 5 Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67) by inserting the words , or until an alteration of the quota management area for that stock takes effect in accordance with sections 25 and 26.
+- Section 20(1): amended, on 1 October 2001, by section 5 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).

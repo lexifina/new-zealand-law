@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 October 2001, by section 16 Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33) by substituting the words must execute for the words shall endorse on the mortgage.
+- Section 146(1): amended, on 1 October 2001, by section 16 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).

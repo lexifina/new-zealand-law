@@ -12,5 +12,4 @@ Without limiting anything in section 264, but subject to section 265A, the Minis
 
 ## History
 
-- Part 14 (comprising sections 261 to 271) was substituted, as from 1 February 2001, by section 63 Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause 3(2) Fisheries Act Commencement Order 2000 (SR 2000/182).
-- Section 265 was substituted, as from 19 March 2004, by section 9 Fisheries Amendment Act 2004 (2004 No 6).
+- Section 265: substituted, on 19 March 2004, by section 9 of the Fisheries Amendment Act 2004 (2004 No 6).

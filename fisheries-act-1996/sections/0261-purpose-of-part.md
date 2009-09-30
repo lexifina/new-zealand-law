@@ -4,4 +4,4 @@ The purpose of this Part is to enable the Crown to recover its costs in respect 
 
 ## History
 
-- Part 14 (comprising sections 261 to 271) was substituted, as from 1 February 2001, by section 63 Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause 3(2) Fisheries Act Commencement Order 2000 (SR 2000/182).
+- Section 261: substituted, on 1 February 2001, by section 63 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

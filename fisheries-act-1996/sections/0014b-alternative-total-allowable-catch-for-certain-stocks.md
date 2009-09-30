@@ -18,4 +18,4 @@
 
 ## History
 
-- Sections 14A, 14B and 14C were inserted, as from 9 September 1999, by section 8 Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 14B: inserted, on 9 September 1999, by section 8 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

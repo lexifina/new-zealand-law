@@ -38,4 +38,4 @@
 
 ## History
 
-- Section 192A was inserted, as from 1 January 2005, by section 10 Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 192A: inserted, on 1 January 2005, by section 10 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).

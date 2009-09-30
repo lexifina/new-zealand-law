@@ -1,20 +1,20 @@
 # Schedule 12: Enactments amended
 
-*Made under Section 304*
+*Made under s 304*
 
-### 1: Amendments deemed to have come into force on 1 July 1995
+### Part 1: Amendments deemed to have come into force on 1 July 1995
 
 | Enactment | Amendment |
 | --- | --- |
 | 1995, No 31—The Ministry of Agriculture and Fisheries (Restructuring) Act 1995 | By omitting from section 13(4)(a) the words or Honorary Fishery Officers and the words or on examiners under section 67B of that Act. By repealing section 15(1). By inserting in section 16(1), after the word All, the words inspectors, registrars, officers, and. By inserting in section 17, before the word powers in both places where it occurs, the words functions or. By omitting from section 17 the word any where it secondly occurs, and substituting the word the. By repealing section 20(b). By inserting, after section 20, the following section:20AExpiry of section 20(c)Section 20(c) of this Act shall expire 12 months after the date of commencement of this Act and, as from the close of that date, shall be deemed to have been repealed. |
 
-### 2: Amendments to Fisheries Act 1983 deemed to have come into force on 1 October 1995
+### Part 2: Amendments to Fisheries Act 1983 deemed to have come into force on 1 October 1995
 
 | Enactment | Amendment |
 | --- | --- |
 | 1983, No 14—The Fisheries Act 1983 (RS Vol 27, p 137) | By adding to section 28BD (as inserted by section 3 of the Fisheries Amendment Act (No 3) 1995), the following subsections:4Nothing in section 28S of this Act prevents any person holding, selling, purchasing, leasing, or taking on lease less than 3 tonnes of individual transferable quota for paua in PAU5A or PAU5B or PAU5D during the period commencing on the 1st day of October 1995 and ending on the close of the 31st day of January 1996.5Notwithstanding section 28S of this Act, on the expiry of the period referred to in subsection (4) of this section, any person who holds less than 3 tonnes of individual transferable quota for paua in PAU5A or PAU5B or PAU5D may continue to take paua under that quota.6For the avoidance of doubt, nothing in this section shall prevent any person from taking shellfish in any area other than in PAU5A or PAU5B or PAU5D, pursuant to any individual transferable quota if—aThat person was lawfully entitled to take shellfish under section 28S of this Act immediately prior to the 1st day of October 1995; andbThat person continues to hold individual transferable quota for that shellfish. By inserting in section 107EH(b) (as inserted by section 5 of the Fisheries Amendment Act 1995), before the expression (ah) to (ak) of section 5(2), the expression (af) and. |
 
-### 3: Amendments coming into force on appointed date
+### Part 3: Amendments coming into force on appointed date
 
 | Enactment | Amendment |
 | --- | --- |
@@ -24,25 +24,25 @@
 | 1991, No 69–The Resource Management Act 1991 (RS Vol 32, p 131) | By omitting from section 30(2) the words enhance, protect, allocate, or manage any fishery controlled by the Fisheries Act 1983, and substituting the words use, conserve, enhance, or develop any fisheries resources controlled under the Fisheries Act 1996. By repealing subparagraph (iii) of section 61(2)(a), and substituting the following subparagraph:iiiRegulations relating to ensuring sustainability, or the conservation, management, or sustainability of fisheries resources (including regulations or bylaws relating to taiapure, mahinga mataitai, or other non- commercial Maori customary fishing); and. By repealing subparagraph (iii) of section 66(2)(c), and substituting the following subparagraph:iiiRegulations relating to ensuring sustainability, or the conservation, management, or sustainability of fisheries resources (including regulations or bylaws relating to taiapure, mahinga mataitai, or other non- commercial Maori customary fishing); and. By repealing subparagraph (iii) of section 74(2)(b), and substituting the following subparagraph:iiiRegulations relating to ensuring sustainability, or the conservation, management, or sustainability of fisheries resources (including regulations or bylaws relating to taiapure, mahinga mataitai, or other non- commercial Maori customary fishing),—. |
 | 144, No 104–The Maritime Transport Act 1994 | By inserting in section 27(1), after the words other than, the words persons to be employed or engaged in fishing within the meaning of the Fisheries Act 1996 and |
 
-### 4: Amendments to Privacy Act 1993
+### Part 4: Amendments to Privacy Act 1993
 
 | Enactment | Amendment |
 | --- | --- |
 | 1993, No 28—The Privacy Act 1993 | By adding to the appropriate columns in Part 1 of Schedule 2, the following item:Fisheries Act 1996Sections 98, 124 |
 
-### 5: Amendments to Territorial Sea and Exclusive Economic Zone Act 1977
+### Part 5: Amendments to Territorial Sea and Exclusive Economic Zone Act 1977
 
 | Enactment | Amendment |
 | --- | --- |
 | 1977, No 28—The Territorial Sea and Exclusive Economic Zone Act 1977 (RS Vol 27, p 877) | By repealing the definitions of the terms *fish*, *fishery*, *fishing*, *fishing craft*, *foreign fishing craft*, *licence*, *licensee*, *master*, *owner*, *shellfish*, *take*, and *total allowable catch* in section 2(1). By repealing section 32, and substituting the following section:32Onus of proof in respect of certain offencesIf, in any proceedings under this Act, a defendant is charged with having contravened any provision in any regulations made under this Act under which a licence or permit, or the consent of any person, is required for the doing of any act, the defendant has the onus of proving that at the time to which the charge relates, the requisite licence, permit, or consent was duly held. |
 
-### 6: Amendments to Summary Proceedings Act 1957
+### Part 6: Amendments to Summary Proceedings Act 1957
 
 | Enactment | Amendment |
 | --- | --- |
 | 1957, No 9—The Summary Proceedings Act 1957 (RS Vol 9, p 583) | By adding to the appropriate columns in Part 2 of Schedule 1, the following item:The Fisheries Act 1996231(1) and (2)Knowingly making a false or misleading statement or using a false document to obtain a benefit233(1)Knowingly receiving or possessing fish for sale or engaging in a commercial activity, otherwise than in accordance with the Act |
 
-### 7: Amendment to Fisheries Act 1983 and other Acts
+### Part 7: Amendment to Fisheries Act 1983 and other Acts
 
 | Enactment | Amendment |
 | --- | --- |
@@ -50,13 +50,13 @@
 | 1989, No 159—The Maori Fisheries Act 1989 (RS Vol 27, p 677) | By repealing Schedule 3. |
 | 1995, No 51—The Fisheries Amendment Act 1995 | By omitting from section 7(4) the word scallops, and substituting the words southern scallops, northland scallops, and Nelson-Marlborough dredge oysters. By omitting from section 7(4) the words to which any, and substituting the words to which any relevant. |
 
-### 8: Amendments to Fisheries Act 1983
+### Part 8: Amendments to Fisheries Act 1983
 
 | Enactment | Amendment |
 | --- | --- |
 | 1983, No 14—The Fisheries Act 1983 (RS Vol 27, p 137) | By omitting from section 28ZD(1) the words at a time when the fisherman has a current right to take any species or class of fish subject to the quota management system,. By adding to section 28ZD(2A) the expression ; and and the following paragraph:cIs liable for the deemed value amount incurred in respect of fish taken in excess of a written authority under section 28ZA(2)(c) of this Act. |
 
-### 9: Amendments to Fisheries Act 1983
+### Part 9: Amendments to Fisheries Act 1983
 
 | Enactment | Amendment |
 | --- | --- |

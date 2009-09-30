@@ -1,6 +1,6 @@
 # Schedule 7: Authority to enter private dwelling house, enclosed garden, or curtilage, or Maori reservation
 
-*Made under Section 200*
+*Made under s 200*
 
 I AM SATISFIED having considered:
 (a) An application made in writing on oath/affirmation, (b) An oral application made on oath/affirmation, THAT THERE ARE REASONABLE GROUNDS FOR REQUIRING ENTRY TO: [insert address or description of dwelling place, curtilage, or enclosed garden of such a dwelling place, or Maori reservation] BECAUSE:

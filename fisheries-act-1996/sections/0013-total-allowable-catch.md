@@ -4,15 +4,15 @@
 
 - **(2)** The Minister shall set a total allowable catch that—
 
-  - **(a)** Maintains the stock at or above a level that can produce the maximum sustainable yield, having regard to the interdependence of stocks; or
+  - **(a)** maintains the stock at or above a level that can produce the maximum sustainable yield, having regard to the interdependence of stocks; or
 
-  - **(b)** Enables the level of any stock whose current level is below that which can produce the maximum sustainable yield to be altered—
+  - **(b)** enables the level of any stock whose current level is below that which can produce the maximum sustainable yield to be altered—
 
-    - **(i)** In a way and at a rate that will result in the stock being restored to or above a level that can produce the maximum sustainable yield, having regard to the interdependence of stocks; and
+    - **(i)** in a way and at a rate that will result in the stock being restored to or above a level that can produce the maximum sustainable yield, having regard to the interdependence of stocks; and
 
-    - **(ii)** Within a period appropriate to the stock, having regard to the biological characteristics of the stock and any environmental conditions affecting the stock; or
+    - **(ii)** within a period appropriate to the stock, having regard to the biological characteristics of the stock and any environmental conditions affecting the stock; or
 
-  - **(c)** Enables the level of any stock whose current level is above that which can produce the maximum sustainable yield to be altered in a way and at a rate that will result in the stock moving towards or above a level that can produce the maximum sustainable yield, having regard to the interdependence of stocks.
+  - **(c)** enables the level of any stock whose current level is above that which can produce the maximum sustainable yield to be altered in a way and at a rate that will result in the stock moving towards or above a level that can produce the maximum sustainable yield, having regard to the interdependence of stocks.
 
 - **(2A)** For the purposes of setting a total allowable catch under this section, if the Minister considers that the current level of the stock or the level of the stock that can produce the maximum sustainable yield is not able to be estimated reliably using the best available information, the Minister must—
 
@@ -45,13 +45,13 @@
 
 ## History
 
-- Subsection (1) was amended, as from 23 June 1998, by section 4(1) Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67) by adding the words , or until an alteration of the quota management area for that stock takes effect in accordance with sections 25 and 26.
-- Subsection (2)(b) was substituted, as from 23 June 1998, by section 4(2) Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 13(1): amended, on 23 June 1998, by section 4(1) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 13(2)(b): substituted, on 23 June 1998, by section 4(2) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 13(2A): inserted, on 28 September 2008, by section 4(1) of the Fisheries Act 1996 Amendment Act 2008 (2008 No 96).
 - Section 13(3): amended, on 28 September 2008, by section 4(2) of the Fisheries Act 1996 Amendment Act 2008 (2008 No 96).
 - Section 13(4): amended, on 28 September 2008, by section 4(3) of the Fisheries Act 1996 Amendment Act 2008 (2008 No 96).
-- Subsection (4) was amended, as from 23 June 1998, by section 4(3) Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67) by adding the words When considering any variation, the Minister is to have regard to the matters specified in subsections (2) and (3).
+- Section 13(4): amended, on 23 June 1998, by section 4(3) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 13(7): amended, on 28 September 2008, by section 4(3) of the Fisheries Act 1996 Amendment Act 2008 (2008 No 96).
-- Subsection (7) was amended, as from 23 June 1998, by section 4(4) Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67) by adding the words and after having regard to the matters specified in subsections (2) and (3),.
-- Subsection (8) was amended, as from 23 June 1998, by section 4(5) Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67) by substituting the expression subsection (7) for the words subsection (6).
-- Subsection (10) was inserted, as from 23 June 1998, by section 4(6) Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 13(7): amended, on 23 June 1998, by section 4(4) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 13(8): amended, on 23 June 1998, by section 4(5) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 13(10): added, on 23 June 1998, by section 4(6) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).

@@ -8,4 +8,4 @@
 
 ## History
 
-- Sections 369A to 369F were inserted, as from 9 September 1999, by section 83 Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 369D: inserted, on 9 September 1999, by section 83 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

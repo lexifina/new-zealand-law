@@ -6,20 +6,20 @@
 
 - **(3)** A copy of any account, record, return, or other document referred to in subsection (1) or subsection (2) of this section (including a copy of such a copy) shall be admissible in evidence only if—
 
-  - **(a)** The prosecutor or an agent of the prosecutor serves on the defendant, or the defendant's agent or counsel, not less than 20 working days before the hearing at which it is proposed to tender the copy in evidence,—
+  - **(a)** the prosecutor or an agent of the prosecutor serves on the defendant, or the defendant's agent or counsel, not less than 20 working days before the hearing at which it is proposed to tender the copy in evidence,—
 
-    - **(i)** Notice of the prosecutor's intention to tender the copy in evidence; and
+    - **(i)** notice of the prosecutor's intention to tender the copy in evidence; and
 
-    - **(ii)** A copy of the copy which is to be so tendered; and
+    - **(ii)** a copy of the copy which is to be so tendered; and
 
   - **(b)** The Court has not, on the application of the defendant made not less than 10 working days after receipt of the copy referred to in paragraph (a) of this subsection, ordered, not less than 5 working days before the hearing (or such lesser period as the Court in the special circumstances of the case thinks fit), that the copy is inadmissible as evidence in the proceedings.
 
 - **(4)** The Court shall not make an order under subsection (3) of this section unless it is satisfied that there is reasonable doubt as to—
 
-  - **(a)** The accuracy of the information contained or referred to in the document; or
+  - **(a)** the accuracy of the information contained or referred to in the document; or
 
-  - **(b)** The validity of the document.
+  - **(b)** the validity of the document.
 
 ## History
 
-- Subsection (1) was amended, as from 9 September 1999, pursuant to section 90(2) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by omitting the words or a Registrar.
+- Section 249(1): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

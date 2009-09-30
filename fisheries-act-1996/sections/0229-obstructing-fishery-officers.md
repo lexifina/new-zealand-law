@@ -2,27 +2,27 @@
 
 - **(1)** Every person commits an offence who—
 
-  - **(a)** Resists or obstructs, or aids, abets, incites, or encourages any other person to resist or obstruct,—
+  - **(a)** resists or obstructs, or aids, abets, incites, or encourages any other person to resist or obstruct,—
 
-    - **(i)** Any fishery officer executing his or her powers or duties; or
+    - **(i)** any fishery officer executing his or her powers or duties; or
 
-    - **(ii)** Any person assisting a fishery officer in accordance with section 219 of this Act; or
+    - **(ii)** any person assisting a fishery officer in accordance with section 219 of this Act; or
 
-    - **(iii)** Any person acting under the directions of a fishery officer in accordance with section 196(3) of this Act; or
+    - **(iii)** any person acting under the directions of a fishery officer in accordance with section 196(3) of this Act; or
 
-  - **(b)** Uses threatening language or behaves in a threatening manner towards—
+  - **(b)** uses threatening language or behaves in a threatening manner towards—
 
-    - **(i)** Any fishery officer executing his or her powers or duties; or
+    - **(i)** any fishery officer executing his or her powers or duties; or
 
-    - **(ii)** Any person assisting a fishery officer in accordance with section 219 of this Act; or
+    - **(ii)** any person assisting a fishery officer in accordance with section 219 of this Act; or
 
-    - **(iii)** Any person acting under the directions of a fishery officer in accordance with section 196(3) of this Act; or
+    - **(iii)** any person acting under the directions of a fishery officer in accordance with section 196(3) of this Act; or
 
-  - **(c)** Fails to comply with any lawful requirement of any fishery officer; or
+  - **(c)** fails to comply with any lawful requirement of any fishery officer; or
 
-  - **(d)** Provides to any fishery officer any particulars that are false or misleading in any material respect; or
+  - **(d)** provides to any fishery officer any particulars that are false or misleading in any material respect; or
 
-  - **(e)** Personates or falsely claims to be a fishery officer or a person lawfully assisting a fishery officer.
+  - **(e)** personates or falsely claims to be a fishery officer or a person lawfully assisting a fishery officer.
 
 - **(2)** Every person who refuses to allow any fishery officer, any person assisting a fishery officer in accordance with section 219 of this Act, or any person acting under the directions of a fishery officer in accordance with section 196(3) of this Act, to exercise any of the powers conferred on that fishery officer or person by this Act shall be deemed to be obstructing that fishery officer or person.
 

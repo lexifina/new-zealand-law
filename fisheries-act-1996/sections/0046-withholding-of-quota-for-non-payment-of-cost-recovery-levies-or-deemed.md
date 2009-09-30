@@ -4,4 +4,4 @@ If a fishing permit or high seas fishing permit has been suspended under this Ac
 
 ## History
 
-- Section 46 was amended, as from 1 October 2004, by section 18 Fisheries Amendment Act (No 3) 2004 (2004 No 76) by inserting the words or high seas fishing permit after the words fishing permit. *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
+- Section 46: amended, on 1 October 2004, by section 18 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

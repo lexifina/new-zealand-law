@@ -4,12 +4,12 @@
 
 - **(2)** Subsection (1) of this section does not apply in respect of any action brought by any person deprived of rights in relation to any quota or of any rights as mortgagee of any quota, by fraud, as against—
 
-  - **(a)** The person registered as owner of the quota through fraud; or
+  - **(a)** the person registered as owner of the quota through fraud; or
 
-  - **(b)** A person deriving otherwise than as a transferee bona fide for value from, or through, a person registered as owner of the quota through fraud.
+  - **(b)** a person deriving otherwise than as a transferee bona fide for value from, or through, a person registered as owner of the quota through fraud.
 
 - **(3)** Subsection (1) of this section does not apply in respect of provisional individual transferable quota, annual catch entitlement, or provisional catch history.
 
 ## History
 
-- Section 168 was amended, as from 9 September 1999, pursuant to section 90(2) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by substituting the words chief executive and chief executive's for the words Registrar or a Deputy Registrar and Registrar's.
+- Section 168: amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

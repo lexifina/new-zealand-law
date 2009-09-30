@@ -9,9 +9,9 @@
 ### Part 1: Preliminary provisions
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Meaning of term *associated person*](sections/0003-meaning-of-term-associated-person.md) *(repealed)*
-- [Section 3A: Meaning of *associated person* in relation to issue of fishing permits](sections/0003a-meaning-of-associated-person-in-relation-to-issue-of-fishing-permits.md) *(repealed)*
-- [Section 4: Meaning of terms *overseas person*, *ordinarily resident in New Zealand*, and *nominee*](sections/0004-meaning-of-terms-overseas-person-ordinarily-resident-in-new-zealand-an.md) *(repealed)*
+- [Section 3: Meaning of term associated person](sections/0003-meaning-of-term-associated-person.md) *(repealed)*
+- [Section 3A: Meaning of associated person in relation to issue of fishing permits](sections/0003a-meaning-of-associated-person-in-relation-to-issue-of-fishing-permits.md) *(repealed)*
+- [Section 4: Meaning of terms overseas person, ordinarily resident in New Zealand, and nominee](sections/0004-meaning-of-terms-overseas-person-ordinarily-resident-in-new-zealand-an.md) *(repealed)*
 - [Section 5: Application of international obligations and Treaty of Waitangi (Fisheries Claims) Settlement Act 1992](sections/0005-application-of-international-obligations-and-treaty-of-waitangi-fisher.md)
 - [Section 6: Application of Resource Management Act 1991](sections/0006-application-of-resource-management-act-1991.md)
 - [Section 7: Act to bind the Crown](sections/0007-act-to-bind-the-crown.md)
@@ -37,21 +37,23 @@
 
 ### Part 4: Quota management system
 
-> This heading was substituted, as from 1 October 2004, by section 5 Fisheries Amendment Act (No 3) 2004 (2004 No 76). It previously read Declaration of quota management system *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
+> Heading: substituted, on 1 October 2004, by section 5 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 
-> This heading was inserted, as from 1 October 2004, by section 7 Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
+> Heading: inserted, on 1 October 2004, by section 5 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 
-> The heading Allocation of provisional catch history based on individual catch entitlement was repealed, as from 1 October 2004, by section 15 Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
+> Heading: repealed, on 9 September 1999, by section 85(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
-> This heading was inserted, as from 1 July 2000, by section 11 Fisheries Amendment Act 2000 (2000 No 20).
+> Heading: inserted, on 1 October 2004, by section 7 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 
-> This heading was repealed, as from 1 October 2004, by section 23(1) Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 23(2) of that Act as to the continued application of sections 50A to 50G. See section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
+> Heading: repealed, on 1 October 2004, by section 15 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 
-> This heading was substituted, as from 25 August 2005, by section 73 Overseas Investment Act 2005 (2005 No 82). It previously read Foreign ownership and aggregation of quota. *See* sections 76 to 79 of that Act as to the transitional provisions. See clause 2 Overseas Investment Act Commencement Order 2005 (SR 2005/219).
+> Heading: repealed, on 1 October 2004, by section 23(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 
-> The heading Order of Transactions was substituted, as from 1 October 2001, by section 22 Fisheries Act 1996 Amendment Act 1999 (1999 No 101). The heading previously read Order of transactions at end of fishing year and beginning of fishing year.
+> Heading: substituted, on 25 August 2005, by section 73 of the Overseas Investment Act 2005 (2005 No 82).
 
-> This heading was substituted, as from 1 October 2001, by section 30(3) Fisheries Act 1996 Amendment Act 1999 (1999 No 101). The heading previously read Notification of Balances. *See* clause 3(2) Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
+> Heading: substituted, on 1 October 2001, by section 22 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+
+> Heading: substituted, on 1 October 2001, by section 30(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 
 *Application of this Part*
@@ -76,6 +78,9 @@
 - [Section 25A: Alteration of quota management areas with agreement of quota owners](sections/0025a-alteration-of-quota-management-areas-with-agreement-of-quota-owners.md)
 - [Section 25B: Alteration of quota management areas without agreement of quota owners](sections/0025b-alteration-of-quota-management-areas-without-agreement-of-quota-owners.md)
 - [Section 26: Effect on quota if quota management area altered](sections/0026-effect-on-quota-if-quota-management-area-altered.md)
+
+*Definition of rights relating to quota*
+
 - [Section 27: Characteristics of individual transferable quota](sections/0027-characteristics-of-individual-transferable-quota.md) *(repealed)*
 - [Section 28: Characteristics of provisional individual transferable quota](sections/0028-characteristics-of-provisional-individual-transferable-quota.md) *(repealed)*
 - [Section 29: Characteristics of provisional catch history](sections/0029-characteristics-of-provisional-catch-history.md) *(repealed)*
@@ -264,7 +269,19 @@
 
 ### Part 6A: High seas fishing
 
-> Part 6A (comprising sections 113B to 113ZF) was inserted, as from 1 May 2001, by section 16 Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103). *See* clause 2(1)(e) Fisheries Act Commencement Order 2001 (SR 2001/38). *See* the Fisheries (Transitional Provisions) Regulations 2001 (SR 2001/39) which, as from 1 May 2001, contain transitional provisions necessary for bringing into force Part 6A (relating to high seas fishing) of this Act.
+> Part 6A: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+
+> Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+
+> Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+
+> Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+
+> Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+
+> Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+
+> Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 
 - [Section 113B: Interpretation](sections/0113b-interpretation.md)
 - [Section 113C: Notification and certification by Secretary of Foreign Affairs and Trade](sections/0113c-notification-and-certification-by-secretary-of-foreign-affairs-and-tra.md)
@@ -337,7 +354,7 @@
 
 ### Part 8: Registration of transfers, mortgages, caveats, etc
 
-> This heading was inserted, as from 29 November 2004, by section 214 Maori Fisheries Act 2004 (2004 No 78). *See* clause 3 Maori Fisheries (Appointed Day) Order 2004 (SR 2004/401).
+> Heading: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 
 
 *Administration*
@@ -453,11 +470,13 @@
 
 ### Part 9A: Aquaculture
 
-> Part 9A (comprising sections 186C to 186ZL) was inserted, as from 1 January 2005, by section 8 Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+> Part 9A: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 
 - [Section 186C: Interpretation](sections/0186c-interpretation.md)
 
 #### Subpart 1: Aquaculture decisions in relation to aquaculture management areas
+
+> Subpart 1: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 
 - [Section 186D: Request for aquaculture decision](sections/0186d-request-for-aquaculture-decision.md)
 - [Section 186E: Chief executive to make aquaculture decision](sections/0186e-chief-executive-to-make-aquaculture-decision.md)
@@ -468,6 +487,8 @@
 - [Section 186J: Judicial review of aquaculture decision](sections/0186j-judicial-review-of-aquaculture-decision.md)
 
 #### Subpart 2: Fish farmers
+
+> Subpart 2: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 
 - [Section 186K: Fish farmer register](sections/0186k-fish-farmer-register.md)
 - [Section 186L: Information to be shown in fish farmer register](sections/0186l-information-to-be-shown-in-fish-farmer-register.md)
@@ -490,12 +511,18 @@
 
 #### Subpart 3: Spat catching
 
+> Subpart 3: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+
+> Heading: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+
 
 *Harvestable spat*
 
 - [Section 186ZC: Alteration of Schedule 8A](sections/0186zc-alteration-of-schedule-8a.md)
 
 #### Subpart 4: Aquaculture agreements
+
+> Subpart 4: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 
 - [Section 186ZD: Interpretation](sections/0186zd-interpretation.md)
 - [Section 186ZE: Register of aquaculture agreements](sections/0186ze-register-of-aquaculture-agreements.md)
@@ -604,7 +631,7 @@
 
 ### Part 13: Offences and penalties
 
-> This heading was inserted, as from 1 October 2001, by section 62 Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause 3(2) Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
+> Heading: inserted, on 1 October 2001, by section 62 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 - [Section 228: Breach of conditions or requirements](sections/0228-breach-of-conditions-or-requirements.md)
 - [Section 229: Obstructing fishery officers](sections/0229-obstructing-fishery-officers.md)
@@ -665,7 +692,7 @@
 
 ### Part 14: Cost recovery
 
-> Part 14 (comprising sections 261 to 271) was substituted, as from 1 February 2001, by section 63 Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause 3(2) Fisheries Act Commencement Order 2000 (SR 2000/182).
+> Part 14: substituted, on 1 February 2001, by section 63 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 - [Section 261: Purpose of part](sections/0261-purpose-of-part.md)
 - [Section 262: Cost recovery principles](sections/0262-cost-recovery-principles.md)
@@ -718,6 +745,20 @@
 - [Section 296: Electronic transmission](sections/0296-electronic-transmission.md)
 
 ### Part 15A: Performance of services by approved organisations
+
+> Part 15A: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+
+> Heading: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+
+> Heading: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+
+> Heading: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+
+> Heading: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+
+> Heading: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+
+> Heading: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 - [Section 296A: Interpretation](sections/0296a-interpretation.md)
 - [Section 296B: Transfer of specified functions, duties, or powers to approved service delivery organisations](sections/0296b-transfer-of-specified-functions-duties-or-powers-to-approved-service-d.md)
@@ -776,6 +817,8 @@
 
 ### Part 16: Miscellaneous provisions
 
+> Heading: inserted, on 9 September 1999, by section 70 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+
 - [Section 297: General regulations](sections/0297-general-regulations.md)
 - [Section 298: Regulations relating to sustainability measures](sections/0298-regulations-relating-to-sustainability-measures.md)
 - [Section 299: Regulations relating to foreign licensed access](sections/0299-regulations-relating-to-foreign-licensed-access.md)
@@ -806,11 +849,11 @@
 
 ### Part 17: Repeals, amendments, validations, savings, and transitional provisions
 
-> This heading was inserted, as from 13 August 2004, by section 5 Fisheries Amendment Act (No 2) 2004 (2004 No 71).
+> Heading: inserted, on 13 August 2004, by section 5 of the Fisheries Amendment Act (No 2) 2004 (2004 No 71).
 
-> This heading was inserted, as from 6 September 2004, by section 59(1) Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 59(2) of that Act as to the allocation of quota shares. See section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
+> Heading: inserted, on 6 September 2004, by section 59(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 
-> This heading was inserted, as from 6 September 2004, by section 59(1) Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 59(2) of that Act as to the allocation of quota shares. See section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
+> Heading: inserted, on 6 September 2004, by section 59(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 
 
 *Repeals and amendments*

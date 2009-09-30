@@ -4,14 +4,14 @@
 
 - **(2)** The Committee may, if it thinks fit, in respect of any matter before it,—
 
-  - **(a)** Examine on oath or otherwise all or any of the following:
+  - **(a)** examine on oath or otherwise all or any of the following:
 
-    - **(i)** The appellant:
+    - **(i)** the appellant:
 
-    - **(ii)** Any other party (including any person granted permission under section 291(4) of this Act):
+    - **(ii)** any other party (including any person granted permission under section 291(4) of this Act):
 
-    - **(iii)** Any person whose evidence has been received by the Committee under subsection (1) of this section:
+    - **(iii)** any person whose evidence has been received by the Committee under subsection (1) of this section:
 
-  - **(b)** Require any person to verify by statutory declaration any statement made by him or her with respect to the proceedings.
+  - **(b)** require any person to verify by statutory declaration any statement made by him or her with respect to the proceedings.
 
 - **(3)** Any proceedings (including any application made or information filed before the commencement of any proceedings) before the Committee shall be judicial proceedings for the purposes of this Act or any other Act (including the Crimes Act 1961).

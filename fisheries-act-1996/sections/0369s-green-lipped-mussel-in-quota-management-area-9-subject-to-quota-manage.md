@@ -12,4 +12,4 @@
 
 ## History
 
-- Sections 369S and 369T were inserted, as from 6 September 2004, by section 59(1) Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 59(2) of that Act as to the allocation of quota shares. See section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
+- Section 369S: inserted, on 6 September 2004, by section 59(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

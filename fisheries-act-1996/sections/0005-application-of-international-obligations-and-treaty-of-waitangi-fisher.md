@@ -4,4 +4,4 @@ This Act shall be interpreted, and all persons exercising or performing function
 
 - **(a)** New Zealand's international obligations relating to fishing; and
 
-- **(b)** The provisions of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992.
+- **(b)** the provisions of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992.

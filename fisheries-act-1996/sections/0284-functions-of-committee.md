@@ -2,9 +2,9 @@
 
 - **(1)** The Catch History Review Committee shall hear and determine appeals made under section 51 of this Act, except that if the chief executive—
 
-  - **(a)** Has decided that a person is ineligible to receive provisional catch history because the chief executive believes the person to be an overseas person; and
+  - **(a)** has decided that a person is ineligible to receive provisional catch history because the chief executive believes the person to be an overseas person; and
 
-  - **(b)** Has advised the Committee of that decision,—
+  - **(b)** has advised the Committee of that decision,—
 
   the Committee shall not hear any appeal made by that person unless the High Court declares the person not to be an overseas person.
 

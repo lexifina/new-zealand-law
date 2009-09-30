@@ -16,22 +16,22 @@
 
 - **(8)** On completion of the inquiry, the tribunal shall, having regard to the provisions of section 176(2) of this Act,—
 
-  - **(a)** Make a report and recommendations to the Minister on the objections and submissions made to it, which report and recommendations may include recommended amendments to the proposal; or
+  - **(a)** make a report and recommendations to the Minister on the objections and submissions made to it, which report and recommendations may include recommended amendments to the proposal; or
 
-  - **(b)** Recommend to the Minister that no action be taken as a result of the objections and submissions made to it.
+  - **(b)** recommend to the Minister that no action be taken as a result of the objections and submissions made to it.
 
 - **(9)** The Minister, after taking into account the report and recommendations of the tribunal and after having regard to the provisions of section 176(2) of this Act, and after consultation with the Minister of Maori Affairs,—
 
-  - **(a)** May—
+  - **(a)** may—
 
-    - **(i)** Accept those recommendations; or
+    - **(i)** accept those recommendations; or
 
-    - **(ii)** Decline to accept all or any of those recommendations; and
+    - **(ii)** decline to accept all or any of those recommendations; and
 
-  - **(b)** Shall publish in the *Gazette*—
+  - **(b)** shall publish in the *Gazette*—
 
-    - **(i)** The report and recommendations of the tribunal; and
+    - **(i)** the report and recommendations of the tribunal; and
 
-    - **(ii)** The decision of the Minister on the report and recommendations of the tribunal.
+    - **(ii)** the decision of the Minister on the report and recommendations of the tribunal.
 
 - **(10)** Subject to section 182 of this Act, no appeal shall lie from any report or recommendation or decision made under this section.

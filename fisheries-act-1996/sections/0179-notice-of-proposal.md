@@ -4,10 +4,10 @@
 
 - **(2)** A copy of the proposal shall be deposited in—
 
-  - **(a)** The office of the Maori Land Court nearest to the locality of the area to which the proposal relates; and
+  - **(a)** the office of the Maori Land Court nearest to the locality of the area to which the proposal relates; and
 
-  - **(b)** The Ministry's head office; and
+  - **(b)** the Ministry's head office; and
 
-  - **(c)** The office of the territorial authority for the area to which the proposal relates; and
+  - **(c)** the office of the territorial authority for the area to which the proposal relates; and
 
-  - **(d)** The office of the regional council for the area to which the proposal relates.
+  - **(d)** the office of the regional council for the area to which the proposal relates.

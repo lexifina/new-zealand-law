@@ -10,10 +10,10 @@
 
 - **(5)** The following provisions are for the avoidance of doubt:
 
-  - **(a)** Any initial total allowable commercial catch referred to in this section may be altered from time to time under section 20 of this Act or section 28OB of the Fisheries Act 1983:
+  - **(a)** any initial total allowable commercial catch referred to in this section may be altered from time to time under section 20 of this Act or section 28OB of the Fisheries Act 1983:
 
-  - **(b)** Any initial total allowable catch referred to in this section may be altered from time to time under section 13 of this Act.
+  - **(b)** any initial total allowable catch referred to in this section may be altered from time to time under section 13 of this Act.
 
 ## History
 
-- Sections 369A to 369F were inserted, as from 9 September 1999, by section 83 Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 369F: inserted, on 9 September 1999, by section 83 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 May 2001, by section 28 Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103) by inserting the words , generally throughout the high seas,. *See* clause 4(f) Fisheries Act Commencement Order 2001 (SR 2001/38).
+- Section 302(1): amended, on 1 May 2001, by section 28 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

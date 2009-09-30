@@ -10,7 +10,7 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 October 2001, by section 23(1) Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103) by inserting, after the word officer, the words or high seas fishery inspector. *See* clause 4 Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
-- Subsection (2) was amended, as from 1 October 2001, by section 23(2) Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103) by inserting, after the expression section 196(3), the words or under the directions of a high seas fishery inspector under section 113Q(3). *See* clause 4 Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
-- Subsection (3) was amended, as from 1 October 2001, by section 23(3) Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103) by inserting, after the word officer, the words or high seas fishery inspector. *See* clause 4 Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
-- Subsection (4) was substituted, as from 1 October 2001, by section 23(4) Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103). *See* clause 4 Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
+- Section 220(1): amended, on 1 October 2001, by section 23(1) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 220(2): amended, on 1 October 2001, by section 23(2) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 220(3): amended, on 1 October 2001, by section 23(3) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 220(4): substituted, on 1 October 2001, by section 23(4) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

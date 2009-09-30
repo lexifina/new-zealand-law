@@ -10,10 +10,10 @@
 
 - **(5)** If a fishery officer arrests a person under subsection (4) of this section,—
 
-  - **(a)** The fishery officer shall cause the person to be delivered into the custody of a member of the Police as soon as practicable; and
+  - **(a)** the fishery officer shall cause the person to be delivered into the custody of a member of the Police as soon as practicable; and
 
-  - **(b)** If the person so delivered into custody is released by a member of the Police without bail pursuant to section 19A of the Summary Proceedings Act 1957, the duties under subsections (3) to (5) of that section relating to the laying and filing of an information shall be carried out by a fishery officer and not a member of the Police.
+  - **(b)** if the person so delivered into custody is released by a member of the Police without bail pursuant to section 19A of the Summary Proceedings Act 1957, the duties under subsections (3) to (5) of that section relating to the laying and filing of an information shall be carried out by a fishery officer and not a member of the Police.
 
 ## History
 
-- Subsection (2) was amended, as from 1 October 2004, by section 46 Fisheries Amendment Act (No 3) 2004 (2004 No 76) by substituting the words the person's full legal name, any other name by which the person is commonly known, and the person's date of birth, actual place of residence, and occupation. for the words the name by which that person is commonly known and the person's family name or surname, date of birth, actual place of residence, and occupation. *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
+- Section 203(2): amended, on 1 October 2004, by section 46 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

@@ -1,6 +1,6 @@
 # Schedule 5A: Stocks to which sections 67A and 340A do not apply
 
-*Made under Sections 67A and 340A*
+*Made under ss 67A and 340A*
 
 ANG11
 
@@ -84,18 +84,36 @@ SCACS
 
 SFE17
 
-> Schedule 5A was inserted, as from 9 September 1999, by section 88(2) Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Schedule 5A ANG11: inserted, on 1 October 2001, by clause 3 of the Fisheries (Schedule 5A) Order 2001 (SR 2001/252).
 
-> Schedule 5A was amended, as from 1 October 2001, by clause 3 Fisheries (Schedule 5A) Order 2001 (SR 2001/252) by inserting the following stocks: ANG11, ANG12, ANG13, ANG14, ANG15 and ANG16.
+> Schedule 5A ANG12: inserted, on 1 October 2001, by clause 3 of the Fisheries (Schedule 5A) Order 2001 (SR 2001/252).
 
-> Schedule 5A was amended, as from 1 October 2002, by clause 3 Fisheries (Schedules 5A and 6) Order 2002 (SR 2002/279) by inserting the following stocks: COC1A, COC7A, COC7B, and QSC3.
+> Schedule 5A ANG13: inserted, on 1 October 2001, by clause 3 of the Fisheries (Schedule 5A) Order 2001 (SR 2001/252).
 
-> Schedule 5A was amended, as from 1 April 2003, by clause 4 Fisheries (Schedules 2, 5A, and 6) Order 2002 (SR 2002/154) by inserting the following stock: SCACS.
+> Schedule 5A ANG14: inserted, on 1 October 2001, by clause 3 of the Fisheries (Schedule 5A) Order 2001 (SR 2001/252).
 
-> Schedule 5A was amended, as from 1 April 2003, by clause 4 Fisheries (Schedules 2, 5A, and 6) Order 2003 (SR 2003/48) by inserting the following stock: SCA4.
+> Schedule 5A ANG15: inserted, on 1 October 2001, by clause 3 of the Fisheries (Schedule 5A) Order 2001 (SR 2001/252).
 
-> Schedule 5A was amended, as from 1 October 2003, by clause 3(a) Fisheries (Schedules 5A and 6) Order 2003 (SR 2003/231) by inserting the item LFE17 after the item CRA10.
+> Schedule 5A ANG16: inserted, on 1 October 2001, by clause 3 of the Fisheries (Schedule 5A) Order 2001 (SR 2001/252).
 
-> Schedule 5A was amended, as from 1 October 2003, by clause 3(b) Fisheries (Schedules 5A and 6) Order 2003 (SR 2003/231) by inserting the item SFE17.
+> Schedule 5A COC1A: inserted, on 1 October 2002, by clause 3 of the Fisheries (Schedules 5A and 6) Order 2002 (SR 2002/279).
 
-> Schedule 5A was amended, as from 1 October 2004, by clause 4 Fisheries (Schedules 3 5A and 6) Order 2004 (SR 2004/278) by inserting the item PPI1A.
+> Schedule 5A COC7A: inserted, on 1 October 2002, by clause 3 of the Fisheries (Schedules 5A and 6) Order 2002 (SR 2002/279).
+
+> Schedule 5A COC7B: inserted, on 1 October 2002, by clause 3 of the Fisheries (Schedules 5A and 6) Order 2002 (SR 2002/279).
+
+> Schedule 5A LFE17: inserted, on 1 October 2003, by clause 3(a) of the Fisheries (Schedules 5A and 6) Order 2003 (SR 2003/231).
+
+> Schedule 5A PPI1A: inserted, on 1 October 2004, by clause 4 of the Fisheries (Schedules 3 5A and 6) Order 2004 (SR 2004/278).
+
+> Schedule 5A QSC3: inserted, on 1 October 2002, by clause 3 of the Fisheries (Schedules 5A and 6) Order 2002 (SR 2002/279).
+
+> Schedule 5A SCA4: inserted, on 1 April 2003, by clause 4 of the Fisheries (Schedules 2, 5A, and 6) Order 2003 (SR 2003/48).
+
+> Schedule 5A SCACS: added, on 1 April 2003, by clause 4 of the Fisheries (Schedules 2, 5A, and 6) Order 2002 (SR 2002/154).
+
+> Schedule 5A SFE17: added, on 1 October 2003, by clause 3(b) of the Fisheries (Schedules 5A and 6) Order 2003 (SR 2003/231).
+
+## History
+
+- Schedule 5A: inserted, on 9 September 1999, by section 88(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

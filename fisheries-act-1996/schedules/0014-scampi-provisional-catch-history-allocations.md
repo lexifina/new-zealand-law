@@ -2,7 +2,7 @@
 
 *Made under s 369O*
 
-### 1: Quota management area SCI1
+### Part 1: Quota management area SCI1
 
 | *Legal name* | *Client number* | *Provisional catch history allocation (kgs)* |
 | --- | --- | --- |
@@ -13,7 +13,7 @@
 | Petromont Holdings Limited | 9120012 | 696 |
 | Simunovich Fisheries Limited | 8422209 | 187 989 |
 
-### 2: Quota management area SCI2
+### Part 2: Quota management area SCI2
 
 | *Legal name* | *Client number* | *Provisional catch history allocation (kgs)* |
 | --- | --- | --- |
@@ -24,7 +24,7 @@
 | Simunovich Fisheries Limited | 8422209 | 151 798 |
 | Vautier Shelf Company No 14 Limited | 9040015 | 38 509 |
 
-### 3: Quota management area SCI3
+### Part 3: Quota management area SCI3
 
 | *Legal name* | *Client number* | *Provisional catch history allocation (kgs)* |
 | --- | --- | --- |
@@ -36,7 +36,7 @@
 | Simunovich Fisheries Limited | 8422209 | 106 727 |
 | Vautier Shelf Company No 14 Limited | 9040015 | 21 213 |
 
-### 4: Quota management area SCI4A
+### Part 4: Quota management area SCI4A
 
 | *Legal name* | *Client number* | *Provisional catch history allocation (kgs)* |
 | --- | --- | --- |
@@ -46,13 +46,13 @@
 | Simunovich Fisheries Limited | 8422209 | 98 412 |
 | Vautier Shelf Company No 14 Limited | 9040015 | 155 |
 
-### 5: Quota management area SCI5
+### Part 5: Quota management area SCI5
 
 | *Legal name* | *Client number* | *Provisional catch history allocation (kgs)* |
 | --- | --- | --- |
 | Deadman. Brian Sydney & Lees, Robert Whitelaw trading as Mount Fish Market | 8630094 | 258 |
 
-### 6: Quota management area SCI6A
+### Part 6: Quota management area SCI6A
 
 | *Legal name* | *Client number* | *Provisional catch history allocation (kgs)* |
 | --- | --- | --- |
@@ -64,7 +64,7 @@
 | Simunovich Fisheries Limited | 8422209 | 130 385 |
 | Vautier Shelf Company No 14 Limited | 9040015 | 15 797 |
 
-### 7: Quota management area SCI9
+### Part 7: Quota management area SCI9
 
 | *Legal name* | *Client number* | *Provisional catch history allocation (kgs)* |
 | --- | --- | --- |
@@ -72,4 +72,4 @@
 
 ## History
 
-- Schedules 13 and 14 were inserted, as from 13 August 2004, by section 6 Fisheries Amendment Act (No 2) 2004 (2004 No 71).
+- Schedule 14: added, on 13 August 2004, by section 6 of the Fisheries Amendment Act (No 2) 2004 (2004 No 71).

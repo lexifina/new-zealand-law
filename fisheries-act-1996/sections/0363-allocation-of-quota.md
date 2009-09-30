@@ -4,25 +4,25 @@
 
 - **(2)** For the purposes of this section,—
 
-  - **(a)** Any reference in the sections referred to in subsection (1) of this section to a notice made under section 18 of this Act shall be read as a reference to the notice under section 28B of the Fisheries Act 1983:
+  - **(a)** any reference in the sections referred to in subsection (1) of this section to a notice made under section 18 of this Act shall be read as a reference to the notice under section 28B of the Fisheries Act 1983:
 
   - **(b)**
 
-  - **(c)** Any reference in the sections referred to in subsection (1) of this section to quota shares shall be read as referring to individual transferable quota, provisional individual transferable quota, or both, as the case may be:
+  - **(c)** any reference in the sections referred to in subsection (1) of this section to quota shares shall be read as referring to individual transferable quota, provisional individual transferable quota, or both, as the case may be:
 
-  - **(d)** Any reference in the sections referred to in subsection (1) of this section to the Registrar of Quota shall be read as a reference to the chief executive, and every reference to the Register of Quota shall be read as a reference to the registers maintained under section 28P of the Fisheries Act 1983, in each case until Part 8 of this Act comes into force:
+  - **(d)** any reference in the sections referred to in subsection (1) of this section to the Registrar of Quota shall be read as a reference to the chief executive, and every reference to the Register of Quota shall be read as a reference to the registers maintained under section 28P of the Fisheries Act 1983, in each case until Part 8 of this Act comes into force:
 
-  - **(e)** The references in sections 35(6) and 39(2) of this Act to the quota weight equivalent of 80,000,000 shares shall be read as references to 80 percent of the total allowable commercial catch:
+  - **(e)** the references in sections 35(6) and 39(2) of this Act to the quota weight equivalent of 80,000,000 shares shall be read as references to 80 percent of the total allowable commercial catch:
 
-  - **(f)** The reference in section 44(1) of this Act to 20,000,000 shares of individual transferable quota shall be read as a reference to an amount of individual transferable quota equivalent to 20 percent of the total allowable commercial catch:
+  - **(f)** the reference in section 44(1) of this Act to 20,000,000 shares of individual transferable quota shall be read as a reference to an amount of individual transferable quota equivalent to 20 percent of the total allowable commercial catch:
 
-  - **(fa)** The reference in section 44(3)(a) to 80 000 000 quota shares must be read as a reference to an amount of quota equivalent to 80% of the total allowable commercial catch:
+  - **(fa)** the reference in section 44(3)(a) to 80 000 000 quota shares must be read as a reference to an amount of quota equivalent to 80% of the total allowable commercial catch:
 
-  - **(g)** The reference in section 46 of this Act to levies payable under Part 14 or to deemed value amounts shall be read as references to levies payable under the Fisheries Act 1983 and to deemed values demanded under section 28ZD of the Fisheries Act 1983, respectively, until the commencement of Part 14 or Part 4 of this Act, as the case may be:
+  - **(g)** the reference in section 46 of this Act to levies payable under Part 14 or to deemed value amounts shall be read as references to levies payable under the Fisheries Act 1983 and to deemed values demanded under section 28ZD of the Fisheries Act 1983, respectively, until the commencement of Part 14 or Part 4 of this Act, as the case may be:
 
-  - **(h)** Section 47(1)(a) of this Act shall be read as if the words The number of shares the quota weight equivalent of were omitted, and there were substituted the words An amount of individual transferable quota:
+  - **(h)** section 47(1)(a) of this Act shall be read as if the words The number of shares the quota weight equivalent of were omitted, and there were substituted the words An amount of individual transferable quota:
 
-  - **(i)** Section 47(1)(b) of this Act shall be read as if the words The number of shares that bears the same proportion to the 80,000,000 shares of quota were omitted, and there were substituted the words An amount of individual transferable quota that bears the same proportion to the 80 percent of the total allowable commercial catch.
+  - **(i)** section 47(1)(b) of this Act shall be read as if the words The number of shares that bears the same proportion to the 80,000,000 shares of quota were omitted, and there were substituted the words An amount of individual transferable quota that bears the same proportion to the 80 percent of the total allowable commercial catch.
 
   - **(j)** section 50B(2)(b)(i) must be read as if the words the number of shares the quota weight equivalent of were omitted, and there were substituted the words an amount of quota:
 
@@ -48,19 +48,28 @@
 
     - **(ii)** to the period of 35 working days referred to in section 62(3) or section 256(3) of this Act must be read as a reference to the 30-day period referred to in section 107C of the Fisheries Act 1983.
 
-- **(3)** The chief executive shall not notify any person of the matters specified in paragraphs (c) and (d) of section 48 of this Act, but instead shall notify each person of the amount of individual transferable quota or provisional individual transferable quota allocated to that person, as the case may be.
+- **(3)** The chief executive shall not notify any person of the matters specified in paragraphs (c) and (d) of section 48of this Act, but instead shall notify each person of the amount of individual transferable quota or provisional individual transferable quota allocated to that person, as the case may be.
 
 - **(4)** Despite section 53(1), in relation to every person to whom this section applies and is entitled to receive a transfer of individual transferable quota under section 52, the chief executive must—
 
-  - **(a)** Calculate the percentage of the total allowable commercial catch the person would have received under section 47 if he or she (and all other persons whose provisional catch history has since been altered) had owned the revised amount of provisional catch history on the date on which quota was allocated for that stock under section 47; and
+  - **(a)** calculate the percentage of the total allowable commercial catch the person would have received under section 47 if he or she (and all other persons whose provisional catch history has since been altered) had owned the revised amount of provisional catch history on the date on which quota was allocated for that stock under section 47; and
 
-  - **(b)** Allocate the quota weight equivalent of the percentage calculated under paragraph (a) based on the total allowable commercial catch notified for that stock at the close of the last day of the fishing year in which section 52 applies.
+  - **(b)** allocate the quota weight equivalent of the percentage calculated under paragraph (a) based on the total allowable commercial catch notified for that stock at the close of the last day of the fishing year in which section 52 applies.
 
 ## History
 
-- Subsection (1) was amended, as from 1 July 2000, by section 14(1) Fisheries Amendment Act 2000 (2000 No 20) by inserting the expression 50A to 50G,.
-- Subsection (1) was amended, as from 1 October 2004, by section 58 Fisheries Amendment Act (No 3) 2004 (2004 No 76) by omitting the expression 38,. *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
-- Subsection (2)(b) was repealed, as from 1 October 1999, by section 31(3) Fisheries Amendment Act 2000 (2000 No 20).
-- Subsection (2)(fa) was inserted, as from 1 July 2000, by section 14(2) Fisheries Amendment Act 2000 (2000 No 20).
-- Subsection (2)(j) to (s) was inserted, as from 1 July 2000, by section 14(3) Fisheries Amendment Act 2000 (2000 No 20).
-- Subsection (4) was inserted, as from 29 September 2000, by section 32 Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103). *See* clause 4(1) Fisheries Act Commencement Order 2000 (SR 2000/182).
+- Section 363(1): amended, on 1 July 2000, by section 14(1) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(1): amended, on 1 October 2004, by section 58 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 363(2)(b): repealed, on 1 October 1999, by section 31(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)(fa): inserted, on 1 July 2000, by section 14(2) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)(j): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)(k): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)(l): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)(m): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)(n): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)(o): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)(p): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)(q): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)(r): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)(s): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(4): added, on 29 September 2000, by section 32 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

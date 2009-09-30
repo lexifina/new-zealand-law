@@ -10,8 +10,8 @@
 
 - **(5)** No regulations made under any section referred to in subsection (1) of this section, and made pursuant to a recommendation under that subsection, shall provide for any person—
 
-  - **(a)** To be refused access to, or the use of, any taiapure-local fishery; or
+  - **(a)** to be refused access to, or the use of, any taiapure-local fishery; or
 
-  - **(b)** To be required to leave or cease to use any taiapure-local fishery,—
+  - **(b)** to be required to leave or cease to use any taiapure-local fishery,—
 
   because of the colour, race, or ethnic or national origins of that person or of any relative or associate of that person.

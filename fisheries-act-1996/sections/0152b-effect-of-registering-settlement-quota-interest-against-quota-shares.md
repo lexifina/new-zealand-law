@@ -20,4 +20,4 @@
 
 ## History
 
-- Sections 152A and 152B were inserted, as from 29 November 2004, by section 214 Maori Fisheries Act 2004 (2004 No 78). *See* clause 3 Maori Fisheries (Appointed Day) Order 2004 (SR 2004/401).
+- Section 152B: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).

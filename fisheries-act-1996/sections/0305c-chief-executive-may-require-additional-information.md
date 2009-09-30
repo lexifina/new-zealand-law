@@ -6,4 +6,4 @@
 
 ## History
 
-- Sections 305A, 305B and 305C were inserted, as from 9 September 1999, by section 70 Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 305C: inserted, on 9 September 1999, by section 70 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

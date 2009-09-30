@@ -10,19 +10,19 @@
 
 - **(5)** Without limiting the application of section 241 of this Act, it is a defence to any offence under subsection (4) of this section if—
 
-  - **(a)** The return was a return of parts of fish, aquatic life, or seaweed lawfully processed on a vessel; or
+  - **(a)** the return was a return of parts of fish, aquatic life, or seaweed lawfully processed on a vessel; or
 
-  - **(b)** The fish, aquatic life, or seaweed was returned or abandoned to ensure the safety of the vessel or any crew member; or
+  - **(b)** the fish, aquatic life, or seaweed was returned or abandoned to ensure the safety of the vessel or any crew member; or
 
-  - **(c)** The following provisions were complied with, namely,—
+  - **(c)** the following provisions were complied with, namely,—
 
-    - **(i)** A fishery officer or observer was present when the fish, aquatic life, or seaweed was taken; and
+    - **(i)** a fishery officer or observer was present when the fish, aquatic life, or seaweed was taken; and
 
-    - **(ii)** The fishery officer or observer authorised the return or abandonment of the fish, aquatic life, or seaweed; and
+    - **(ii)** the fishery officer or observer authorised the return or abandonment of the fish, aquatic life, or seaweed; and
 
-    - **(iii)** The commercial fisher returned or abandoned the fish, aquatic life, or seaweed under the supervision of the fishery officer or observer, and complied with any directions of the fishery officer or observer; and
+    - **(iii)** the commercial fisher returned or abandoned the fish, aquatic life, or seaweed under the supervision of the fishery officer or observer, and complied with any directions of the fishery officer or observer; and
 
-    - **(iv)** The amount of fish, aquatic life, or seaweed was included in the returns for the appropriate period that are required to be made by the commercial fisher under this Act.
+    - **(iv)** the amount of fish, aquatic life, or seaweed was included in the returns for the appropriate period that are required to be made by the commercial fisher under this Act.
 
 - **(6)** Any fish, aquatic life, or seaweed returned or abandoned in accordance with subsection (5)(c) of this section shall be included in the commercial fisher's reported catch for the purposes of section 76 of this Act.
 

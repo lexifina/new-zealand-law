@@ -2,19 +2,19 @@
 
 - **(1)** No power conferred by any mortgage to sell any quota shares shall, subject to section 141 of this Act, become or be deemed to have become exercisable because of—
 
-  - **(a)** Any default in the payment of any money secured by any mortgage of any quota shares; or
+  - **(a)** any default in the payment of any money secured by any mortgage of any quota shares; or
 
-  - **(b)** Any default in the performance or observance of any other covenant expressed or implied in the mortgage,—
+  - **(b)** any default in the performance or observance of any other covenant expressed or implied in the mortgage,—
 
   unless and until the mortgagee serves on the mortgagor a notice that complies with the requirements of this section, and (in any case if the default complained of is capable of remedy) the mortgagor fails to remedy the default before the date stated in the notice.
 
 - **(2)** Every notice under subsection (1) of this section shall inform the mortgagor of—
 
-  - **(a)** The nature and extent of the default complained of; and
+  - **(a)** the nature and extent of the default complained of; and
 
-  - **(b)** The date by which the mortgagor is required to remedy the default (if it is capable of remedy); and
+  - **(b)** the date by which the mortgagor is required to remedy the default (if it is capable of remedy); and
 
-  - **(c)** The rights that the mortgagee will be entitled to exercise if the default is not remedied within the stated period.
+  - **(c)** the rights that the mortgagee will be entitled to exercise if the default is not remedied within the stated period.
 
 - **(3)** Any notice given under subsection (1) of this section that does not comply with subsection (2) of this section shall be void unless the failure does not materially prejudice the interests of the mortgagor.
 
@@ -30,10 +30,10 @@
 
 - **(8)** Notwithstanding any enactment or rule of law or anything contained in any deed or instrument by or under which the power of sale is conferred,—
 
-  - **(a)** It is not a defence to proceedings against a mortgagee for a breach of the duty imposed by subsection (7) of this section that the mortgagee was acting as the mortgagor's agent or under a power of attorney from the mortgagor:
+  - **(a)** it is not a defence to proceedings against a mortgagee for a breach of the duty imposed by subsection (7) of this section that the mortgagee was acting as the mortgagor's agent or under a power of attorney from the mortgagor:
 
-  - **(b)** A mortgagee is not entitled to compensation or indemnity from the mortgaged quota shares or the mortgagor in respect of any liability incurred by the mortgagee arising from a breach of the duty imposed by subsection (7) of this section.
+  - **(b)** a mortgagee is not entitled to compensation or indemnity from the mortgaged quota shares or the mortgagor in respect of any liability incurred by the mortgagee arising from a breach of the duty imposed by subsection (7) of this section.
 
 ## History
 
-- Subsection (5A) was inserted, as from 29 November 2004, by section 214 Maori Fisheries Act 2004 (2004 No 78). *See* clause 3 Maori Fisheries (Appointed Day) Order 2004 (SR 2004/401).
+- Section 140(5A): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).

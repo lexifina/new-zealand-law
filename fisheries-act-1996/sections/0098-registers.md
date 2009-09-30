@@ -2,11 +2,11 @@
 
 - **(1)** The chief executive shall keep the following registers:
 
-  - **(a)** A register to be called the Fishing Vessel Register:
+  - **(a)** a register to be called the Fishing Vessel Register:
 
-  - **(b)** A register to be called the Permit Register.
+  - **(b)** a register to be called the Permit Register.
 
-  - **(c)** A register to be called the High Seas Permit Register.
+  - **(c)** a register to be called the High Seas Permit Register.
 
 - **(2)** The registers may be kept in the form of information stored by means of a computer.
 
@@ -20,5 +20,5 @@
 
 ## History
 
-- Subsection (1)(c) was inserted, as from 1 October 2001, by section 9(1) Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103). *See* clause 4 Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
-- Subsection (4) was amended, as from 1 October 2001, by section 9(2) Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103) by inserting, after the words Permit Register, the words or the High Seas Permit Register. *See* clause 4 Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
+- Section 98(1)(c): added, on 1 October 2001, by section 9(1) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 98(4): amended, on 1 October 2001, by section 9(2) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

@@ -4,10 +4,10 @@
 
 - **(2)** Subsection (1) of this section does not apply to powers, duties, and functions of—
 
-  - **(a)** The Governor-General; or
+  - **(a)** the Governor-General; or
 
-  - **(b)** The Minister; or
+  - **(b)** the Minister; or
 
-  - **(c)** A fishery officer; or
+  - **(c)** a fishery officer; or
 
-  - **(d)** The Fisheries Authority.
+  - **(d)** the Fisheries Authority.

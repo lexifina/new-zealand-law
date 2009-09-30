@@ -2,9 +2,9 @@
 
 - **(1)** No provision in any regional plan or coastal permit is enforceable to the extent that it provides for—
 
-  - **(a)** The allocation to one or more fishing sectors in preference to any other fishing sector of access to any fisheries resources in the coastal marine area; or
+  - **(a)** the allocation to one or more fishing sectors in preference to any other fishing sector of access to any fisheries resources in the coastal marine area; or
 
-  - **(b)** The conferral on any fisher of a right to occupy any land in the coastal marine area or any related part of the coastal marine area, if the right to occupy would exclude any other fisher from fishing in any part of the coastal marine area.
+  - **(b)** the conferral on any fisher of a right to occupy any land in the coastal marine area or any related part of the coastal marine area, if the right to occupy would exclude any other fisher from fishing in any part of the coastal marine area.
 
 - **(2)** Subsection (1) does not—
 
@@ -18,24 +18,24 @@
 
   **Fishing sector** means—
 
-  - **(a)** Commercial fishers:
+  - **(a)** commercial fishers:
 
-  - **(b)** Recreational fishers:
+  - **(b)** recreational fishers:
 
   - **(c)** Maori non-commercial customary fishers:
 
-  - **(d)** Fish farmers:
+  - **(d)** fish farmers:
 
-  - **(e)** Other fishers authorised under this Act to take fish, aquatic life, or seaweed:
+  - **(e)** other fishers authorised under this Act to take fish, aquatic life, or seaweed:
 
-  **Occupy** has the same meaning as in section 2(1) of the Resource Management Act 1991.
+  **occupy** has the same meaning as in section 2(1) of the Resource Management Act 1991.
 
-> Occupy: this definition was amended, as from 1 January 2005, by section 5(2) Fisheries Amendment Act (No 3) 2004 (2004 No 104) by substituting the expression 2(1) for the expression 12(4).
+> 
 
 - **(4)**
 
 ## History
 
-- Subsection (2) was substituted, as from 1 January 2005, by section 5(1) Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Subsection (4) was inserted, as from 26 March 2002, by section 16 Resource Management (Aquaculture Moratorium) Amendment Act 2002 (2002 No 5).
-- Subsection (4) was repealed, as from 1 January 2005, by section 5(3) Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 6(2): substituted, on 1 January 2005, by section 5(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 6(3) *occupy*: amended, on 1 January 2005, by section 5(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 6(4): repealed, on 1 January 2005, by section 5(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).

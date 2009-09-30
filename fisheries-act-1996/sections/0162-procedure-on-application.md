@@ -8,6 +8,7 @@
 
 ## History
 
-- Section 162 was amended, as from 9 September 1999, pursuant to section 90(2) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by substituting the words chief executive for word Registrar.
-- Section 162 was amended, as from 1 October 2001, by section 47 Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by inserting the words or as the holder of any provisional catch history, after the word quota. *See* clause 3(2) Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
-- Subsections (2) and (3) were inserted, as from 1 October 2001, by section 19 Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 162(1): amended, on 1 October 2001, by section 47 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 162(1): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 162(2): added, on 1 October 2001, by section 19 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 162(3): added, on 1 October 2001, by section 19 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).

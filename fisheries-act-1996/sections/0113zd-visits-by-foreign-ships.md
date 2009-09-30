@@ -4,7 +4,7 @@
 
 - **(2)** If the chief executive is satisfied that a vessel has undermined international conservation and management measures, the chief executive may, by notice to the master of a vessel to which subsection (1) applies, direct the vessel—
 
-  - **(a)** Not to enter the internal waters or a port of New Zealand; or
+  - **(a)** not to enter the internal waters or a port of New Zealand; or
 
   - **(b)** if it has entered the internal waters or a port of New Zealand, to leave those waters or that port.
 
@@ -16,8 +16,10 @@
 
 ## History
 
-- Part 6A (comprising sections 113B to 113ZF) was inserted, as from 1 May 2001, by section 16 Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103). *See* clause 2(1)(e) Fisheries Act Commencement Order 2001 (SR 2001/38). *See* the Fisheries (Transitional Provisions) Regulations 2001 (SR 2001/39) which, as from 1 May 2001, contain transitional provisions necessary for bringing into force Part 6A (relating to high seas fishing) of this Act.
-- Subsections (1) and (2)(a) were amended, as from 1 October 2004, by section 41(1) Fisheries Amendment Act (No 3) 2004 (2004 No 76) by inserting the words or a port after the words internal waters. *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
-- Subsection (2)(b) was substituted, as from 1 October 2004, by section 41(2) Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
-- Subsections (3) and (4) were amended, as from 1 October 2004, by section 41(3) Fisheries Amendment Act (No 3) 2004 (2004 No 76) by inserting the words or a port after the words internal waters. *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
-- Subsection (5) was substituted, as from 1 October 2004, by section 41(4) Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
+- Section 113ZD: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113ZD(1): amended, on 1 October 2004, by section 41(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 113ZD(2)(a): amended, on 1 October 2004, by section 41(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 113ZD(2)(b): substituted, on 1 October 2004, by section 41(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 113ZD(3): amended, on 1 October 2004, by section 41(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 113ZD(4): amended, on 1 October 2004, by section 41(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 113ZD(5): substituted, on 1 October 2004, by section 41(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

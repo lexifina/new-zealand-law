@@ -2,9 +2,9 @@
 
 - **(1)** The Fisheries (Cost Recovery Levies) Order 1995 (SR 1995/280) is hereby amended—
 
-  - **(a)** By omitting from clauses 3(1), 4, 5(1), 7, and 11 the words an annual wherever they occur, and substituting in each case the word monthly:
+  - **(a)** by omitting from clauses 3(1), 4, 5(1), 7, and 11 the words an annual wherever they occur, and substituting in each case the word monthly:
 
-  - **(b)** By omitting from clauses 3(2) and 5(2) the word annual wherever it occurs, and substituting in each case the word monthly.
+  - **(b)** by omitting from clauses 3(2) and 5(2) the word annual wherever it occurs, and substituting in each case the word monthly.
 
 - **(2)** The Fisheries (Cost Recovery Levies) Order 1995 is hereby amended by revoking clause 9, and substituting the following clause:
 
@@ -12,13 +12,13 @@
 
 There shall be payable to the Crown in respect of—
 
-- **(a)** Every guaranteed minimum individual transferable quota; and
+- **(a)** every guaranteed minimum individual transferable quota; and
 
-- **(b)** Every individual transferable quota; and
+- **(b)** every individual transferable quota; and
 
-- **(c)** Every guaranteed minimum transferable term quota; and
+- **(c)** every guaranteed minimum transferable term quota; and
 
-- **(d)** Every transferable term quota—
+- **(d)** every transferable term quota—
 
 an annual levy for each tonne or part of a tonne of quota at the appropriate rate according to the species or class of fish, aquatic life, or seaweed as specified in Part G of the Schedule to this order.
 
@@ -26,9 +26,9 @@ an annual levy for each tonne or part of a tonne of quota at the appropriate rat
 
 - **(4)** The Fisheries (Cost Recovery Levies) Order 1995 is hereby amended—
 
-  - **(a)** By revoking clause 11:
+  - **(a)** by revoking clause 11:
 
-  - **(b)** By revoking the Schedule, and substituting the Schedule set out in Schedule 10 to this Act.
+  - **(b)** by revoking the Schedule, and substituting the Schedule set out in Schedule 10 to this Act.
 
 - **(5)** Nothing in this section shall affect the liability of any person to pay the levies imposed by the Fisheries (Cost Recovery Levies) Order 1995 before its revocation.
 

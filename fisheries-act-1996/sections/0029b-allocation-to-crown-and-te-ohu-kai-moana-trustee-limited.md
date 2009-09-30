@@ -10,6 +10,6 @@
 
 ## History
 
-- Sections 29A and 29B were inserted, as from 1 October 2004, by section 7 Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
-- The heading to section 29B was amended, as from 29 November 2004, by section 214 Maori Fisheries Act 2004 (2004 No 78) by substituting the words Te Ohu Kai Moana Trustee Limited for the word Commission. *See* clause 3 Maori Fisheries (Appointed Day) Order 2004 (SR 2004/401).
-- Subsection (1) was amended, as from 29 November 2004, by section 214 Maori Fisheries Act 2004 (2004 No 78) by substituting the words Te Ohu Kai Moana Trustee Limited for the word Commission. *See* clause 3 Maori Fisheries (Appointed Day) Order 2004 (SR 2004/401).
+- Section 29B: inserted, on 1 October 2004, by section 7 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 29B heading: amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 29B(1)(b): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).

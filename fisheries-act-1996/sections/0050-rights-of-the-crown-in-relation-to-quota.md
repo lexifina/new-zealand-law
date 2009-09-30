@@ -2,13 +2,13 @@
 
 - **(1)** Without limiting any other provision of this Act, the chief executive may, on behalf of the Crown,—
 
-  - **(a)** Purchase any individual transferable quota or provisional catch history:
+  - **(a)** purchase any individual transferable quota or provisional catch history:
 
-  - **(b)** Hold any quota allocated or acquired, or any provisional catch history, without being obliged to offer it to any person:
+  - **(b)** hold any quota allocated or acquired, or any provisional catch history, without being obliged to offer it to any person:
 
-  - **(c)** Transfer any individual transferable quota or provisional catch history held by or on behalf of the Crown:
+  - **(c)** transfer any individual transferable quota or provisional catch history held by or on behalf of the Crown:
 
-  - **(d)** Cancel any provisional catch history held by the Crown (and notify the Registrar accordingly).
+  - **(d)** cancel any provisional catch history held by the Crown (and notify the Registrar accordingly).
 
 - **(1A)** Despite subsection (1), if settlement quota is held by the Crown as a result of forfeiture under this Act, the chief executive must, as soon as practicable after the date of forfeiture, endeavour to sell the quota to Te Ohu Kai Moana Trustee Limited or to 1 or more mandated iwi organisations in accordance with sections 161 (except subsection (2)) and 163 of the Maori Fisheries Act 2004.
 
@@ -20,5 +20,7 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 1 October 2001, by section 14 Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
-- Subsections (1A) to (1C) were inserted, as from 29 November 2004, by section 214 Maori Fisheries Act 2004 (2004 No 78). *See* clause 3 Maori Fisheries (Appointed Day) Order 2004 (SR 2004/401).
+- Section 50(1): substituted, on 1 October 2001, by section 14 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 50(1A): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 50(1B): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 50(1C): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).

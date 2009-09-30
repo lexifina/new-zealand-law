@@ -20,10 +20,4 @@
 
 ## History
 
-- Subsections (2) to (4) were amended, as from 1 October 1999, by section 18(1) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by inserting the words and the Minister for the time being responsible for the administration of the Overseas Investment Act 1973.
-- Subsection (3) was amended, as from 1 October 1999, by section 18(2) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by inserting the words (if any).
-- Subsection (4)(b)(iii) was amended, as from 1 October 1999, by section 18(3) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by substituting the word think for the word thinks.
-- Subsection (5) was substituted, as from 1 October 1999, by section 18(4) Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Subsection (6) was amended, as from 1 October 1999, by section 18(5)(a) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by inserting the words and the Minister for the time being responsible for the administration of the Overseas Investment Act 1973.
-- Subsection (6) was amended, as from 1 October 1999, by section 18(5)(b) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by substituting the words they think for the word he or she thinks.
-- Section 57 was substituted, as from 25 August 2005, by section 73 Overseas Investment Act 2005 (2005 No 82). *See* sections 76 to 79 of that Act as to the transitional provisions. See clause 2 Overseas Investment Act Commencement Order 2005 (SR 2005/219).
+- Section 57: substituted, on 25 August 2005, by section 73 of the Overseas Investment Act 2005 (2005 No 82).

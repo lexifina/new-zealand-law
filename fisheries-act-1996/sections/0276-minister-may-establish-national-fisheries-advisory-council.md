@@ -6,12 +6,12 @@
 
 - **(3)** Without limiting subsection (1) or subsection (2) of this section, the Minister may require the Council to advise him or her on—
 
-  - **(a)** Ensuring sustainability, including the setting of total allowable catches and other sustainability measures:
+  - **(a)** ensuring sustainability, including the setting of total allowable catches and other sustainability measures:
 
-  - **(b)** The utilisation of New Zealand's fisheries resources, including the setting of total allowable commercial catches and the introduction of new species into the quota management system:
+  - **(b)** the utilisation of New Zealand's fisheries resources, including the setting of total allowable commercial catches and the introduction of new species into the quota management system:
 
-  - **(c)** Fisheries research, including the establishment of priorities, standards, and specifications for such research:
+  - **(c)** fisheries research, including the establishment of priorities, standards, and specifications for such research:
 
-  - **(d)** Fisheries administration services, including planning and the establishment of priorities, standards, and specifications for such services:
+  - **(d)** fisheries administration services, including planning and the establishment of priorities, standards, and specifications for such services:
 
-  - **(e)** Enforcement issues, including the establishment of standards and specifications for enforcement.
+  - **(e)** enforcement issues, including the establishment of standards and specifications for enforcement.

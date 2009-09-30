@@ -12,9 +12,9 @@
 
   - **(c)** is the lesser of—
 
-    - **(a)** The number of unencumbered quota shares for the stock owned by the Crown immediately before the reduction in the total allowable commercial catch for the stock takes effect:
+    - **(a)** the number of unencumbered quota shares for the stock owned by the Crown immediately before the reduction in the total allowable commercial catch for the stock takes effect:
 
-    - **(b)** The number of quota shares for the stock the quota weight equivalent of which is equivalent to the amount of the reduction in the total allowable commercial catch for the stock; and
+    - **(b)** the number of quota shares for the stock the quota weight equivalent of which is equivalent to the amount of the reduction in the total allowable commercial catch for the stock; and
 
   - **(d)** is the number of quota shares to be transferred to the quota owner under this section.
 
@@ -22,11 +22,11 @@
 
 - **(3)** The chief executive shall, as soon as practicable after the reduction takes effect, notify every quota owner affected by a reduction in the total allowable commercial catch for any stock of—
 
-  - **(a)** The reduced total allowable commercial catch; and
+  - **(a)** the reduced total allowable commercial catch; and
 
-  - **(b)** Any consequential change in the number of the quota shares for that stock that are owned by that person; and
+  - **(b)** any consequential change in the number of the quota shares for that stock that are owned by that person; and
 
-  - **(c)** The quota weight equivalent of 1 quota share of the reduced total allowable commercial catch.
+  - **(c)** the quota weight equivalent of 1 quota share of the reduced total allowable commercial catch.
 
 - **(4)** The chief executive shall, as soon as practicable after any reduction in the total allowable commercial catch for any stock takes effect, notify the Registrar of Quota for any stock of any quota transfer necessary to give effect to the reduction.
 
@@ -34,4 +34,4 @@
 
 ## History
 
-- Subsection (1) item c paragraph (b) was amended, as from 1 October 2001, by section 4 Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33) by omitting the words unencumbered and owned by the Crown.
+- Section 22(1) formula item c paragraph (b): amended, on 1 October 2001, by section 4 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).

@@ -10,8 +10,8 @@
 
 - **(5)** The Minister shall from time to time, at such intervals as he or she considers appropriate, review the approved statement of procedure and may, at any time,—
 
-  - **(a)** Amend the statement; or
+  - **(a)** amend the statement; or
 
-  - **(b)** Revoke the statement and substitute a new statement;—
+  - **(b)** revoke the statement and substitute a new statement;—
 
   and subsections (2) to (4) of this section, with any necessary modifications, shall apply to every such amendment or substituted statement.

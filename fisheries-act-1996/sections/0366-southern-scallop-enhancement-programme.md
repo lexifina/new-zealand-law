@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 23 June 1998, by section 31 Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67) by substituting the expression section 28ZZE for the expression section 28ZZG.
+- Section 366(1): amended, on 23 June 1998, by section 31 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
