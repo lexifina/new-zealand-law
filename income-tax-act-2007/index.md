@@ -3211,7 +3211,7 @@
 - [Section LH 12: Internal software development: associated internal software developer with different income year](sections/lh-0012-internal-software-development-associated-internal-software-developer-w.md) *(repealed)*
 - [Section LH 13: Internal software development: limit](sections/lh-0013-internal-software-development-limit.md) *(repealed)*
 - [Section LH 14: Treatment of depreciation loss for certain depreciable property](sections/lh-0014-treatment-of-depreciation-loss-for-certain-depreciable-property.md) *(repealed)*
-- [Section LH 15: Listed research providers](sections/lh-0015-listed-research-providers.md)
+- [Section LH 15: Listed research providers](sections/lh-0015-listed-research-providers.md) *(repealed)*
 - [Section LH 16: Industry research co-operatives](sections/lh-0016-industry-research-co-operatives.md) *(repealed)*
 - [Section LH 17: Some definitions](sections/lh-0017-some-definitions.md)
 
@@ -4835,7 +4835,7 @@
 - [Schedule 18: Categories of livestock for which national standard costs to be declared](schedules/0018-categories-of-livestock-for-which-national-standard-costs-to-be-declar.md)
 - [Schedule 19: Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant](schedules/0019-expenditure-in-avoiding-remedying-or-mitigating-detrimental-effects-of.md)
 - [Schedule 20: Expenditure on farming, horticultural, aquacultural, and forestry improvements](schedules/0020-expenditure-on-farming-horticultural-aquacultural-and-forestry-improve.md)
-- [Schedule 21: Expenditure and activities related to research and development](schedules/0021-expenditure-and-activities-related-to-research-and-development.md)
+- [Schedule 21: Expenditure and activities related to research and development](schedules/0021-expenditure-and-activities-related-to-research-and-development.md) *(repealed)*
 - [Schedule 24: International tax rules: grey list countries](schedules/0024-international-tax-rules-grey-list-countries.md)
 - [Schedule 25: Foreign investment funds](schedules/0025-foreign-investment-funds.md)
 - [Schedule 26: Low tax jurisdictions or territories](schedules/0026-low-tax-jurisdictions-or-territories.md)

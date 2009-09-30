@@ -1235,8 +1235,6 @@ Australian wine producer rebate) for the purposes of that section
 
 **distribution** is defined in section HC 14 (Distributions from trusts) for the purposes of the trust rules
 
-**district health board** means a district health board established by or under section 19 of the New Zealand Public Health and Disability Act 2000
-
 **dividend**—
 
 - **(a)** is defined in sections CD 3 to CD 21 (which relate to income from equity) for the purposes of this Act, except for the **definition of investment society dividend**:
@@ -2363,8 +2361,6 @@ Australian wine producer rebate) for the purposes of that section
 
 **indirect income interest** is defined in section EX 10 (Indirect income interests)
 
-**industry research co-operative** means a person who is an industry research co-operative under section LH 16 (Industry research co-operatives).
-
 **initial period** is defined in section FZ 3(4) (Income of lessor under specified lease) for the purposes of that section
 
 **initial provisional tax liability**, means—
@@ -2770,8 +2766,6 @@ Australian wine producer rebate) for the purposes of that section
 - **(b)** meets the definition of **overseas limited partnership** in section 4 of that Act
 
 **listed PAYE intermediary** means a person which the Commissioner may list as an intermediary under section 15G of the Tax Administration Act 1994
-
-**listed research provider** means a person who is listed as a listed research provider under section LH 15 (Listed research providers).
 
 **livestock on the Chatham Islands** means livestock that are on hand on the Chatham Islands at the end of an income year
 
@@ -3544,8 +3538,6 @@ Australian wine producer rebate) for the purposes of that section
 - **(a)** in section FA 10 (Treatment when lease ends: lessor acquiring asset), includes principal, interest, and penalties that are owing by the lessee to the lessor on the date that the lease is terminated
 
 - **(b)** is defined in section FZ 2(9) (Effect of specified lease on lessor and lessee) for the purposes of sections FZ 2 and FZ 3 (which relate to specified leases)
-
-**overseas eligible expenditure is** defined in section LH 6(5) (Research and development activities outside New Zealand) for the purposes of subpart LH (Tax credits for expenditure on research and development)
 
 **overseas pension** is defined in section CW 28(2) (Pensions) for the purposes of that section
 
@@ -4424,8 +4416,6 @@ Australian wine producer rebate) for the purposes of that section
 **research** is defined in section DB 35 (Some definitions) for the purposes of that section and section DB 34 (Research or development)
 
 **research and development activities** is defined in section LH 7(1) (Research and development activities and related terms) for the purposes of subpart LH (Tax credits for expenditure on research and development)
-
-**research and development project** is defined in section LH 6(3) (Research and development activities outside New Zealand)
 
 **resident foreign trustee** is defined in section 3(1) of the Tax Administration Act 1994
 
@@ -5315,8 +5305,6 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(b)** on the attainment of a result specified on the issue of the shares
 
-**tertiary institution** means a body established under section 162 of the Education Act 1989
-
 **thinning operations** is defined in section EH 79 (Other definitions)
 
 **thinning operations deposit** is defined in section EH 79 (Other definitions)
@@ -5667,7 +5655,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *development*: amended, on 1 April 2008, by section 550(10) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *dispose* paragraph (g): amended, on 1 April 2008, by section 23(4) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *dispose* paragraph (h): added, on 1 April 2008, by section 23(4) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section YA 1 *district health board*: inserted, on 1 April 2008, by section 550(11) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *district health board*: repealed, on 1 October 2009, by section 20(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 *employee* paragraph (c)(i): amended, on 1 April 2008, by section 550(12) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *employee's superannuation accumulation* paragraph (a): substituted, on 1 April 2008, by section 135(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 *employer contribution*: inserted, on 1 April 2008, by section 135(5) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -5689,7 +5677,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *group of companies*: amended, on 1 April 2008, by section 550(22) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *IFRS*: inserted, on 1 April 2008, by section 550(23) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *impaired credit adjustment*: inserted, on 1 April 2008, by section 550(23) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 *industry research co-operative*: inserted, on 1 April 2008, by section 550(24) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *industry research co-operative*: repealed, on 1 October 2009, by section 20(3) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 *initial provisional tax liability* paragraph (b)(ii): amended, on 1 April 2009, by section 22(2) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section YA 1 *internal software development*: inserted, on 1 April 2008, by section 550(25) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *internal software development controller*: inserted, on 1 April 2008, by section 550(25) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -5705,7 +5693,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *limited partnership*: inserted, on 1 April 2008, by section 23(8) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *limited partnership net deduction*: inserted, on 1 April 2008, by section 23(8) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *listed limited partnership*: inserted, on 1 April 2008, by section 23(9) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section YA 1 *listed research provider*: inserted, on 1 April 2008, by section 550(28) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *listed research provider*: repealed, on 1 October 2009, by section 20(4) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 *member credit contribution*: inserted, on 1 April 2008, by section 135(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 *minimum family tax credit*: inserted, on 1 April 2008, by section 550(29) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *net family scheme income*: amended, on 1 April 2008, by section 550(30) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -5723,7 +5711,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *NZIAS 39*: inserted, on 1 April 2008, by section 550(35) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *NZIAS 41*: inserted, on 1 April 2008, by section 550(35) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *old company tax rate*: inserted, on 1 April 2008, by section 550(36) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 *overseas eligible expenditure*: inserted, on 1 April 2008, by section 550(37) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *overseas eligible expenditure*: repealed, on 1 October 2009, by section 20(5) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 *partner*: substituted, on 1 April 2008, by section 23(11) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *partner’s associate*: inserted, on 1 April 2008, by section 23(11) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *partner’s interests*: inserted, on 1 April 2008, by section 23(11) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -5763,7 +5751,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *reporting standard*: amended, on 1 April 2008, by section 550(53) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *research*: amended, on 1 April 2008, by section 550(54) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *research and development activities*: inserted, on 1 April 2008, by section 550(55) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 *research and development project*: inserted, on 1 April 2008, by section 550(55) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *research and development project*: repealed, on 1 October 2009, by section 20(6) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 *residual income tax* paragraph (b)(iiib): inserted, on 1 April 2008, by section 550(56) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *residual income tax* paragraph (b)(vb): inserted, on 1 April 2008, by section 550(56) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *retirement savings scheme*: inserted, on 1 April 2008, by section 550(57) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -5783,7 +5771,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *systematic, investigative, and experimental activities*: inserted, on 1 April 2008, by section 550(62) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *tax charity*: inserted, on 1 July 2008, by section 48(5) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section YA 1 *technology*: inserted, on 1 April 2008, by section 550(63) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 *tertiary institution*: inserted, on 1 April 2008, by section 550(64) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *tertiary institution*: repealed, on 1 October 2009, by section 20(7) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 *Tokelau International Trust Fund*: inserted, on 1 April 2008, by section 550(65) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *transitional period*: inserted, on 1 April 2008, by section 550(66) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *turnover*: amended, on 1 April 2008, by section 23(14) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
