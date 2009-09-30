@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 25 was repealed, as from 5 May 2003, by section 28(2) Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 25: repealed, on 5 May 2003, by section 28(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

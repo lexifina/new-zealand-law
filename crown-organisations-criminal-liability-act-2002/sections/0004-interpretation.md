@@ -6,9 +6,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** has the same meaning as in section 7(1) of the Crown Entities Act 2004; and
 
-- **(b)** includes an organisation named or described in Schedule 4 of the Public Finance Act 1989.
-
-> Crown entity: this definition was substituted, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113).
+- **(b)** includes an organisation named or described in Schedule 4 of the Public Finance Act 1989
 
 **Crown organisation** means a Crown entity, government department, or government-related organisation
 
@@ -35,3 +33,7 @@ In this Act, unless the context otherwise requires,—
 - **(i)** the Parliamentary Service
 
 **Office of Parliament** has the same meaning as in section 2(1) of the Public Finance Act 1989.
+
+## History
+
+- Section 4 *Crown entity*: substituted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

@@ -36,7 +36,7 @@
 
 - [Section 19: Interpretation](sections/0019-interpretation.md)
 - [Section 20: Costs of the prosecutor](sections/0020-costs-of-the-prosecutor.md)
-- [Section 21: Payment of defendant's costs](sections/0021-payment-of-defendant-s-costs.md)
+- [Section 21: Payment of defendant’s costs](sections/0021-payment-of-defendants-costs.md)
 - [Section 22: Enforcement of order as to costs made on an appeal](sections/0022-enforcement-of-order-as-to-costs-made-on-an-appeal.md)
 
 *Amendments to Health and Safety in Employment Act 1992*
@@ -56,4 +56,4 @@
 - [Section 29: Interpretation](sections/0029-interpretation.md)
 - [Section 30: Mode of service of documents on defendant](sections/0030-mode-of-service-of-documents-on-defendant.md)
 - [Section 31: Stay of proceedings](sections/0031-stay-of-proceedings.md)
-- [Section 32: Informant's right of appeal against sentence](sections/0032-informant-s-right-of-appeal-against-sentence.md)
+- [Section 32: Informant’s right of appeal against sentence](sections/0032-informants-right-of-appeal-against-sentence.md)

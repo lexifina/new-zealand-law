@@ -2,7 +2,7 @@
 
 A Crown organisation that is not a body corporate has a separate legal personality for the purposes of—
 
-- **(a)** compliance with the obligations imposed by the Building Act 2004 and the Health and Safety in Employment Act 1992; and
+- **(a)** compliance with the obligations imposed by the Building Act 2004, the Health and Safety in Employment Act 1992, or the Resource Management Act 1991; and
 
 - **(b)** the bringing, hearing, and determination of proceedings against it for an offence referred to in section 6; and
 
@@ -12,4 +12,4 @@ A Crown organisation that is not a body corporate has a separate legal personali
 
 ## History
 
-- Paragraph (a) was amended, as from 31 March 2005, by section 414 Building Act 2004 (2004 No 72) by substituting Building Act 2004 for Building Act 1991. *See* subpart 4 of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
+- Section 7(a): substituted, on 1 October 2009, by section 163(4) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).

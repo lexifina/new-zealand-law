@@ -8,4 +8,8 @@
 
 - **(4)** Despite subsection (3), a court may not sentence a Crown organisation to pay a fine in respect of an offence referred to in section 6.
 
-- **(5)** This section is subject to section 54 of the Health and Safety in Employment Act 1992 and sections 77A and 115A of the Summary Proceedings Act 1957.
+- **(5)** This section is subject to section 54 of the Health and Safety in Employment Act 1992, sections 77A and 115A of the Summary Proceedings Act 1957, and section 4(9) of the Resource Management Act 1991.
+
+## History
+
+- Section 8(5): substituted, on 1 October 2009, by section 163(5) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).

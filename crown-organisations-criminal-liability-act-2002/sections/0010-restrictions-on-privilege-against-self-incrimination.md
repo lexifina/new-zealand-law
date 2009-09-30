@@ -14,9 +14,11 @@
 
     - **(iv)** section 26 of the Public Finance Act 1977; or
 
-    - **(v)** section 133 of the Crown Entities Act 2004; or.
+    - **(v)** section 133 of the Crown Entities Act 2004; or
 
     - **(vi)** section 9 or section 10 of the State Sector Act 1988; or
+
+    - **(vii)** section 22 of the Resource Management Act 1991; or
 
   - **(c)** a request for official information made in accordance with section 12 of the Official Information Act 1982; or
 
@@ -30,4 +32,5 @@
 
 ## History
 
-- Subsection (1)(b)(v) was substituted, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113).
+- Section 10(1)(b)(v): substituted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 10(1)(b)(vii): added, on 1 October 2009, by section 163(6) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).

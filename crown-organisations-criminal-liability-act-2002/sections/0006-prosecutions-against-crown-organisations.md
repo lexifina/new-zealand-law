@@ -4,10 +4,13 @@
 
   - **(a)** an offence against the Building Act 2004:
 
-  - **(b)** an offence under section 49 or section 50 of the Health and Safety in Employment Act 1992.
+  - **(b)** an offence under section 49 or section 50 of the Health and Safety in Employment Act 1992:
+
+  - **(c)** an offence against the Resource Management Act 1991.
 
 - **(2)** This section does not affect any liability of a Crown organisation that arises independently of this section to prosecution for an offence.
 
 ## History
 
-- Subsection (1)(a) was amended, as from 31 March 2005, by section 414 Building Act 2004 (2004 No 72) by substituting an offence against the Building Act 2004 for an offence against section 80 of the Building Act 1991. *See* subpart 4 of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
+- Section 6(1)(a): substituted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 6(1)(c): added, on 1 October 2009, by section 163(3) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
