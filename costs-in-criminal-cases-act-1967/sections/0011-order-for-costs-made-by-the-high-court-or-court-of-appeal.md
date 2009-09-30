@@ -4,4 +4,5 @@ Any order made by the High Court or the Court of Appeal, other than on an appeal
 
 ## History
 
-- The references to High Court replace earlier references to Supreme Court, pursuant to section 12 Judicature Amendment Act 1979 (1979 No 124).
+- Section 11 heading: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 11: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
