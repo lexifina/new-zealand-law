@@ -2,7 +2,9 @@
 
 *Made under Section 2*
 
-### 1: Classes of local authorities
+### Part 1: Classes of local authorities
+
+> Schedule 1 Part 1: amended, on 1 October 2009, by section 165 of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 > Part 1 was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84), by omitting the item relating to city councils. *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
@@ -20,7 +22,7 @@ Administering bodies of reserves as defined in section 2(1) of the Reserves Act 
 
 Airport Authorities (other than airport companies (as defined in section 2 of the Airport Authorities Act 1966))
 
-Community boards, boards of inquiry, public bodies, special tribunals, or any person given authority to conduct hearings under sections 33, 34, 34A, 117, 146, or 202 of the Resource Management Act 1991
+Community boards, boards of inquiry, public bodies, special tribunals, or any person given authority to conduct hearings under sections 33, 34, 34A, 117, 149J, or 202 of the Resource Management Act 1991
 
 Community Boards
 
