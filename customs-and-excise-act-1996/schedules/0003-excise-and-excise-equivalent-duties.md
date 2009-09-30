@@ -23,6 +23,24 @@
 
 > Schedule 3: amended, on 1 January 2008, by clause 3 of the Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2007 (SR 2007/345).
 
+> Schedule 3 Part A: amended, on 1 October 2009, by clause 3(a) of the Excise and Excise-equivalent Duties (Motor Spirits) Amendment Order 2009 (SR 2009/221).
+
+> Schedule 3 Part A: amended, on 1 October 2009, by clause 3(b) of the Excise and Excise-equivalent Duties (Motor Spirits) Amendment Order 2009 (SR 2009/221).
+
+> Schedule 3 Part A: amended, on 1 October 2009, by clause 3(c) of the Excise and Excise-equivalent Duties (Motor Spirits) Amendment Order 2009 (SR 2009/221).
+
+> Schedule 3 Part A: amended, on 1 October 2009, by clause 3(d) of the Excise and Excise-equivalent Duties (Motor Spirits) Amendment Order 2009 (SR 2009/221).
+
+> Schedule 3 Part A: amended, on 1 October 2009, by clause 3(e) of the Excise and Excise-equivalent Duties (Motor Spirits) Amendment Order 2009 (SR 2009/221).
+
+> Schedule 3 Part A: amended, on 1 October 2009, by clause 3(f) of the Excise and Excise-equivalent Duties (Motor Spirits) Amendment Order 2009 (SR 2009/221).
+
+> Schedule 3 Part A: amended, on 1 October 2009, by clause 3(g) of the Excise and Excise-equivalent Duties (Motor Spirits) Amendment Order 2009 (SR 2009/221).
+
+> Schedule 3 Part A: amended, on 1 October 2009, by clause 3(h) of the Excise and Excise-equivalent Duties (Motor Spirits) Amendment Order 2009 (SR 2009/221).
+
+> Schedule 3 Part A: amended, on 1 October 2009, by clause 3(i) of the Excise and Excise-equivalent Duties (Motor Spirits) Amendment Order 2009 (SR 2009/221).
+
 > Schedule 3 Part A: amended, on 1 January 2009, by clause 3 of the Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2008 (SR 2008/441).
 
 > Schedule 3 Part A: amended, on 1 October 2008, by section 7(2) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
@@ -32,6 +50,24 @@
 > Schedule 3 Part A: amended, on 1 October 2008, by section 7(4) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
 
 > Schedule 3 Part A: amended, on 1 October 2008, by clause 3 of the Excise and Excise-equivalent Duties (Other Spirits Restructure) Amendment Order 2008 (SR 2008/260).
+
+> Schedule 3 Part B: amended, on 1 October 2009, by clause 3(j) of the Excise and Excise-equivalent Duties (Motor Spirits) Amendment Order 2009 (SR 2009/221).
+
+> Schedule 3 Part B: amended, on 1 October 2009, by clause 3(k) of the Excise and Excise-equivalent Duties (Motor Spirits) Amendment Order 2009 (SR 2009/221).
+
+> Schedule 3 Part B: amended, on 1 October 2009, by clause 3(l) of the Excise and Excise-equivalent Duties (Motor Spirits) Amendment Order 2009 (SR 2009/221).
+
+> Schedule 3 Part B: amended, on 1 October 2009, by clause 3(m) of the Excise and Excise-equivalent Duties (Motor Spirits) Amendment Order 2009 (SR 2009/221).
+
+> Schedule 3 Part B: amended, on 1 October 2009, by clause 3(n) of the Excise and Excise-equivalent Duties (Motor Spirits) Amendment Order 2009 (SR 2009/221).
+
+> Schedule 3 Part B: amended, on 1 October 2009, by clause 3(o) of the Excise and Excise-equivalent Duties (Motor Spirits) Amendment Order 2009 (SR 2009/221).
+
+> Schedule 3 Part B: amended, on 1 October 2009, by clause 3(p) of the Excise and Excise-equivalent Duties (Motor Spirits) Amendment Order 2009 (SR 2009/221).
+
+> Schedule 3 Part B: amended, on 1 October 2009, by clause 3(q) of the Excise and Excise-equivalent Duties (Motor Spirits) Amendment Order 2009 (SR 2009/221).
+
+> Schedule 3 Part B: amended, on 1 October 2009, by clause 3(r) of the Excise and Excise-equivalent Duties (Motor Spirits) Amendment Order 2009 (SR 2009/221).
 
 > Schedule 3 Part B: amended, on 1 January 2009, by clause 3 of the Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2008 (SR 2008/441).
 
