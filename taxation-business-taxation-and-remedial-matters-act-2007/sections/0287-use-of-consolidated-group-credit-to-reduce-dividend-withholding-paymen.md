@@ -14,6 +14,10 @@
 
     - **(c)** does not relate to the election.
 
-- **(2)** Subsection (1) applies for a person for the 2005–06 and later income years, unless the person has, for the relevant income year, taken a tax position in a return of income furnished to the Commissioner before 17 May 2007 that ignores the existence of subsection (1).
+- **(2)** Subsection (1) applies for a person for the 1997–98 and later income years, unless the person has, for the relevant income year, taken a tax position in a return of income furnished to the Commissioner before 17 May 2007 that ignores the existence of subsection (1).
 
 - **(3)** If subsection (1) does not apply to a person for an income year because of subsection (2), the person may treat subsection (1) as not existing.
+
+## History
+
+- Section 287(2): amended (with effect on 1 April 1997), on 6 October 2009, by section 860 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
