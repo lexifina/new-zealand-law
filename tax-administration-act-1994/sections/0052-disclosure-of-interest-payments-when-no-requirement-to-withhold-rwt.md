@@ -14,13 +14,13 @@ A person who in a year pays an amount of resident passive income that is interes
 
 shall, in the return of income that the payer is required under this Act to furnish in relation to that year, provide the Commissioner with the following information in relation to each person (in this section called the **recipient**) to whom such a payment was made in that year:
 
-- **(d)** The full name and last known address of the recipient; and
+- **(d)** the full name and last known address of the recipient; and
 
-- **(e)** The total resident passive income, being interest, paid by the payer to the recipient in that tax year; and
+- **(e)** the total resident passive income, being interest, paid by the payer to the recipient in that tax year; and
 
-- **(f)** The tax file number of the recipient; and
+- **(f)** the tax file number of the recipient; and
 
-- **(g)** Such further information as the Commissioner may require.
+- **(g)** such further information as the Commissioner may require.
 
 ## History
 

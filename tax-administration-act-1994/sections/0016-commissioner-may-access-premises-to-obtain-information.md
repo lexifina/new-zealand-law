@@ -36,16 +36,16 @@
 
   **Judicial officer** means any District Court Judge, justice, Community Magistrate, or Registrar of a District Court; but does not include any person who is an officer or employee of the Department
 
-> Judicial officer: this definition was amended, as from 30 June 1998, by section 7 District Courts Amendment Act 1998 (1998 No 76), by inserting the words Community Magistrate,.
+> Section 16 *Judicial officer*: amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
 
   **Private dwelling** means any building or part of a building occupied as residential accommodation (including any garage, shed, and other building used in connection therewith); and includes any business premises that are or are within a private dwelling.
 
 ## History
 
-- The heading to section 16 was substituted, as from 26 March 2003, by section 83(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Subsection (2) was substituted, as from 26 March 2003, by section 83(2) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Subsection (2A) was inserted, as from 26 March 2003, by section 83(2) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Subsection (3) was amended, as from 26 March 2003, by section 83(3) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting the words , an authorised officer, or a person accompanying the Commissioner or the authorised officer, for the words or an authorised officer
-- Subsection (4) was amended, as from 26 March 2003, by section 83(4) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting the words an authorised officer for the words authorised officer named in the application
+- Section 16 heading: substituted, on 26 March 2003, by section 83(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 16(2): substituted, on 26 March 2003, by section 83(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 16(2A); inserted, on 26 March 2003, by section 83(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 16(3): amended, on 26 March 2003, by section 83(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 16(4): amended, on 26 March 2003, by section 83(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 16(5)(b): substituted, on 26 March 2003, by section 83(5) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 16(5)(ba): inserted, on 26 March 2003, by section 83(5) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

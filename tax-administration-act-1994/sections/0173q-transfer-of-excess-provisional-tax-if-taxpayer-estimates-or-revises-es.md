@@ -18,12 +18,15 @@
 
   where—
 
-| provisional tax paid | is the provisional tax paid for a tax year on or before date A, including: |
-| --- | --- |
-| (a) voluntary payments made under section RC 12 of the Income Tax Act 2007; and |  |
-| (b) tax transferred to the taxpayer: |  |
-| refunds | are the refunds of the provisional tax that are paid to the taxpayer on or before date A, including transfers by the taxpayer or offsets by the Commissioner against unpaid tax: |
-| estimated RIT | is the taxpayer's estimated residual income tax or revised estimated residual income tax that would be due by date A for the purpose of calculating interest under Part 7, calculated as if the estimated residual income tax or revised estimated residual income tax were residual income tax and section 120KE(1) did not apply. |
+  - **(provisional tax paid)** is the provisional tax paid for a tax year on or before date A, including:
+
+    - **((a))** voluntary payments made under section RC 12 of the Income Tax Act 2007; and
+
+    - **((b))** tax transferred to the taxpayer:
+
+  - **(refunds)** are the refunds of the provisional tax that are paid to the taxpayer on or before date A, including transfers by the taxpayer or offsets by the Commissioner against unpaid tax:
+
+  - **(estimated RIT)** is the taxpayer's estimated residual income tax or revised estimated residual income tax that would be due by date A for the purpose of calculating interest under Part 7, calculated as if the estimated residual income tax or revised estimated residual income tax were residual income tax and section 120KE(1) did not apply.
 
 - **(3)** The Commissioner must not transfer an amount on date A if, as a result,—
 
@@ -35,7 +38,7 @@
 
   - **(a)** if subsection (1)(b)(i) applies, the net provisional tax paid less the revised estimated residual income tax for the tax year:
 
-  - **(b)** If subsection (1)(b)(ii) applies, the net provisional tax paid less the estimated residual income tax for the tax year.
+  - **(b)** if subsection (1)(b)(ii) applies, the net provisional tax paid less the estimated residual income tax for the tax year.
 
 ## History
 

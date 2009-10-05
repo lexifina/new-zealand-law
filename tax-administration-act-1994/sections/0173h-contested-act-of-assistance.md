@@ -6,9 +6,9 @@
 
 - **(3)** On receipt of a request under subsection (2), the competent authority must, without undue delay,—
 
-  - **(a)** Endeavour to resolve with the person the dispute concerning the contested act of assistance; or
+  - **(a)** endeavour to resolve with the person the dispute concerning the contested act of assistance; or
 
-  - **(b)** Refer the request, together with reasons, to the competent authority of the other territory, and endeavour, by mutual agreement, to resolve the dispute.
+  - **(b)** refer the request, together with reasons, to the competent authority of the other territory, and endeavour, by mutual agreement, to resolve the dispute.
 
 ## History
 

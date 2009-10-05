@@ -14,17 +14,17 @@
 
 - **(3)** Subsection (1) applies to—
 
-  - **(a)** The time bar occurring under section 25 of the Income Tax Act 1976 after the period of 4 years from the end of the year in which the notice of original assessment was issued; and
+  - **(a)** the time bar occurring under section 25 of the Income Tax Act 1976 after the period of 4 years from the end of the year in which the notice of original assessment was issued; and
 
-  - **(b)** The time bar occurring under section 107A after the period of 4 years from the end of the year in which the notice of original assessment was issued; and
+  - **(b)** the time bar occurring under section 107A after the period of 4 years from the end of the year in which the notice of original assessment was issued; and
 
-  - **(c)** The time bar occurring under section 108 (as that section applied before it was amended by section 29 of the Tax Administration Amendment Act (No 2) 1996) after the period of 4 years from the end of the year in which the notice of original assessment was issued; and
+  - **(c)** the time bar occurring under section 108 (as that section applied before it was amended by section 29 of the Tax Administration Amendment Act (No 2) 1996) after the period of 4 years from the end of the year in which the notice of original assessment was issued; and
 
-  - **(d)** The time bar occurring under section 108(1) (as amended by section 29 of the Tax Administration Amendment Act (No 2) 1996) after the period of 4 years from the end of the tax year in which the taxpayer provides a return of income; and
+  - **(d)** the time bar occurring under section 108(1) and (1A) (as amended by section 29 of the Tax Administration Amendment Act (No 2) 1996) after the period of 4 years from the end of the tax year in which the taxpayer provides a return of income; and
 
-  - **(e)** The time bar occurring under the former section 31 of the Goods and Services Tax Act 1985 (as that section applied on 30 September 1996) after the period of 4 years from the end of the month in which the GST return was provided or, as the case may be, the assessment made; and
+  - **(e)** the time bar occurring under the former section 31 of the Goods and Services Tax Act 1985 (as that section applied on 30 September 1996) after the period of 4 years from the end of the month in which the GST return was provided or, as the case may be, the assessment made; and
 
-  - **(f)** The time bar occurring under section 108A(1) after the period of 4 years from the end of the GST return period in which the GST tax return was provided.
+  - **(f)** the time bar occurring under section 108A(1) after the period of 4 years from the end of the GST return period in which the GST tax return was provided.
 
   - **(g)**
 
@@ -36,6 +36,7 @@
 - Subsection (1B) was inserted, as from 21 December 2004, by section 116(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005.
 - Subsection (2) was amended, as from 18 December 2006, by section 194(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting the words An agreement under subsection (1)(a) for the words A waiver under subsection (1).
 - Subsection (2B) was inserted, as from 18 December 2006, by section 194(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 108B(3)(d): amended (with effect on 1 April 2008), on 6 October 2009, by section 660(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 108B(3)(d): amended, on 19 December 2007, by section 233(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (3)(d) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
 - Subsection (3)(f) was amended, as from 21 December 2004, by section 116(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words in which the GST tax return was provided. for the words for which the GST return was provided or, as the case may be, the assessment made; and with application for GST return periods beginning on or after 1 April 2005.

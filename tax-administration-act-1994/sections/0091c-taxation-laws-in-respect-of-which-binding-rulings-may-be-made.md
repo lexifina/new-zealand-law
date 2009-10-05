@@ -2,29 +2,29 @@
 
 - **(1)** The Commissioner may make a binding ruling on any provision of—
 
-  - **(a)** The Estate and Gift Duties Act 1968; or
+  - **(a)** the Estate and Gift Duties Act 1968; or
 
-  - **(b)** The Gaming Duties Act 1971; or
+  - **(b)** the Gaming Duties Act 1971; or
 
-  - **(c)** The Goods and Services Tax Act 1985, except sections 12 and 13 of that Act; or
+  - **(c)** the Goods and Services Tax Act 1985, except sections 12 and 13 of that Act; or
 
-  - **(d)** The Stamp and Cheque Duties Act 1971; or
+  - **(d)** the Stamp and Cheque Duties Act 1971; or
 
-  - **(e)** The Income Tax Act 1994, on an application to which section YA 4(1)(a)(i) of the Income Tax Act 2004 applies, except to the extent to which the matter in question is or could have been, before the repeal of the Income Tax Act 1994 the subject of a determination of the Commissioner under—
+  - **(e)** the Income Tax Act 1994, on an application to which section YA 4(1)(a)(i) of the Income Tax Act 2004 applies, except to the extent to which the matter in question is or could have been, before the repeal of the Income Tax Act 1994 the subject of a determination of the Commissioner under—
 
-    - **(i)** Sections 90 or 90AC of this Act in relation to a financial arrangement; or
+    - **(i)** sections 90 or 90AC of this Act in relation to a financial arrangement; or
 
-    - **(iA)** Section 90A of this Act in relation to the extent to which a financial arrangement provides funds to a party under the arrangement; or
+    - **(iA)** section 90A of this Act in relation to the extent to which a financial arrangement provides funds to a party under the arrangement; or
 
-    - **(ii)** Section 91 of this Act in relation to petroleum mining; or
+    - **(ii)** section 91 of this Act in relation to petroleum mining; or
 
-    - **(iii)** Section EF 1(3) of the Income Tax Act 1994 in relation to accrual expenditure; or
+    - **(iii)** section EF 1(3) of the Income Tax Act 1994 in relation to accrual expenditure; or
 
-    - **(iv)** Any of sections EG 4, EG 10, EG 11, and EG 12 of the Income Tax Act 1994 in relation to depreciable property; or
+    - **(iv)** any of sections EG 4, EG 10, EG 11, and EG 12 of the Income Tax Act 1994 in relation to depreciable property; or
 
-    - **(v)** Section EL 4 of the Income Tax Act 1994 in relation to specified livestock; or
+    - **(v)** section EL 4 of the Income Tax Act 1994 in relation to specified livestock; or
 
-    - **(vi)** Section EL 9(3) of the Income Tax Act 1994 in relation to non-specified livestock; or
+    - **(vi)** section EL 9(3) of the Income Tax Act 1994 in relation to non-specified livestock; or
 
   - **(eb)** the Income Tax Act 2004, on an application to which section ZA 4(1)(a)(i) of the Income Tax Act 2007 applies, except to the extent to which the matter in question is or could be the subject of a determination of the Commissioner under—
 
@@ -54,9 +54,9 @@
 
     - **(vi)** section EA 3(8) of the Income Tax Act 2007 in relation to accrual expenditure; or
 
-  - **(f)** Any Order in Council or regulation made under section 225 of this Act or under any of the Acts listed in paragraphs (a) to (eb) of this subsection, except—
+  - **(f)** any Order in Council or regulation made under section 225 of this Act or under any of the Acts listed in paragraphs (a) to (eb) of this subsection, except—
 
-    - **(i)** Any provision to the extent that it is or could be the subject of a determination referred to in paragraph (e) or (eb); or
+    - **(i)** any provision to the extent that it is or could be the subject of a determination referred to in paragraph (e) or (eb); or
 
     - **(ii)** section RD 24 of the Income Tax Act 2007.
 
@@ -66,13 +66,13 @@
 
 - **(3)** The Commissioner may not make a binding ruling on a provision that authorises or requires the Commissioner to—
 
-  - **(a)** Impose or remit a penalty; or
+  - **(a)** impose or remit a penalty; or
 
-  - **(b)** Inquire into the correctness of any return or other information supplied by any person; or
+  - **(b)** inquire into the correctness of any return or other information supplied by any person; or
 
-  - **(c)** Prosecute any person; or
+  - **(c)** prosecute any person; or
 
-  - **(d)** Recover any debt owing by any person.
+  - **(d)** recover any debt owing by any person.
 
 - **(4)** Despite subsection (1), the Commissioner may not make a binding ruling on the following provisions and matters:
 

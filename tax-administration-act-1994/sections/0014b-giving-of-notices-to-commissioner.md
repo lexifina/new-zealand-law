@@ -28,5 +28,5 @@
 
 ## History
 
-- Sections 14B and 14C were inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
-- Subsection (8) was substituted, as from 1 April 2005, by section 171 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 14B: inserted, 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 14B(8): substituted, on 1 April 2005, by section 171 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

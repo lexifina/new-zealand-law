@@ -2,9 +2,9 @@
 
 - **(1)** If the Commissioner considers that the correctness of a product ruling would depend on assumptions being made about a future event or other matter, the Commissioner may—
 
-  - **(a)** Make the assumptions that the Commissioner considers to be most appropriate; or
+  - **(a)** make the assumptions that the Commissioner considers to be most appropriate; or
 
-  - **(b)** Decline to make the ruling.
+  - **(b)** decline to make the ruling.
 
 - **(2)** The Commissioner may not make assumptions about information which the applicant can provide.
 

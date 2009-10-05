@@ -2,13 +2,13 @@
 
 Nothing in this Part applies to—
 
-- **(a)** A person (other than an employer and the Commissioner) specified in section 157A in relation to the person's obligations under a tax law specified in that section:
+- **(a)** a person (other than an employer and the Commissioner) specified in section 157A in relation to the person's obligations under a tax law specified in that section:
 
-- **(b)** A liable person in relation to child support (both as defined in the Child Support Act 1991):
+- **(b)** a liable person in relation to child support (both as defined in the Child Support Act 1991):
 
 - **(bb)** an employer in relation to amounts of compulsory employer contributions that must be paid under Part 3, subpart 3A of the KiwiSaver Act 2006 to the Commissioner, including an amount of compulsory employer contributions unpaid, specified in a notice under section 101I(5) of that Act:
 
-- **(c)** A borrower in relation to repayment obligation (both as defined in the Student Loan Scheme Act 1992).
+- **(c)** a borrower in relation to repayment obligation (both as defined in the Student Loan Scheme Act 1992).
 
 ## History
 

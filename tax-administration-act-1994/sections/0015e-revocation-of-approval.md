@@ -1,12 +1,12 @@
-# Section 15H: Revocation of approval
+# Section 15E: Revocation of approval
 
-- **(1)** The Commissioner may revoke an approval given under section 15G if the person—
+- **(1)** The Commissioner may revoke an approval given under section 15D if the person—
 
   - **(a)** does not comply with the PAYE rules:
 
   - **(b)** does not comply with the ESCT rules when they have assumed an employer’s obligations under those rules:
 
-  - **(c)** is no longer fit to be a PAYE intermediary because they do not meet the requirements of section 15I:
+  - **(c)** is no longer fit to be a PAYE intermediary because they do not meet the requirements of section 15F:
 
   - **(d)** when they are not a natural person, has been put into liquidation or receivership:
 
@@ -19,4 +19,4 @@
 
 ## History
 
-- Section 15H: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 15E: inserted (with effect on 1 April 2008), on 6 October 2009, by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

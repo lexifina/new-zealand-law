@@ -50,17 +50,27 @@
 
 - **(5A)** An incremental late payment penalty is not to be added if, for a month during which the tax to pay remains unpaid, the Commissioner has exercised powers available under section 157 of this Act or section 43 of the Goods and Services Tax Act 1985 or any similar tax law and has received the tax withheld or deducted in accordance with the requirements for the month of a notice issued as a result of the Commissioner exercising those powers.
 
+- **(5B)** A taxpayer is liable to pay a late payment penalty under subsection (2) in relation to a default date if—
+
+  - **(a)** the Commissioner has given the taxpayer a notice of a further date for the payment of unpaid tax under subsection (1)(c)(i); and
+
+  - **(b)** after giving the notice, the Commissioner becomes aware of a default by the taxpayer that arose before the date of the notice; and
+
+  - **(c)** the further date for payment referred to in paragraph (a)—
+
+    - **(i)** falls outside the period referred to in subsection (1)(b); and
+
+    - **(ii)** should have been given in relation to the default referred to in paragraph (b).
+
+- **(5C)** If the taxpayer enters into an instalment arrangement for the default under section 177B and a late payment penalty is imposed under section 139BA(1), the taxpayer is treated for the purposes of this section as paying on time, to the extent of the default, the amount of tax due for payment.
+
 - **(6)** In this section and section 139BA—
 
-  - **(a)** The term **tax to pay** means, at any time, an amount equal to the unpaid tax together with any late payment penalty that has been imposed in whole or in part in respect of the unpaid tax, to the extent that at that time the amount remains unpaid:
+  - **(a)** the term **tax to pay** means, at any time, an amount equal to the unpaid tax together with any late payment penalty that has been imposed in whole or in part in respect of the unpaid tax, to the extent that at that time the amount remains unpaid:
 
-  - **(b)** The unpaid tax is deemed to be the last part of any tax to pay, that a taxpayer pays:
+  - **(b)** the unpaid tax is deemed to be the last part of any tax to pay, that a taxpayer pays:
 
-  - **(c)** The term **unpaid tax**—
-
-    - **(i)** Includes an amount of tax that must be withheld or deducted and paid to the Commissioner under a tax law; but
-
-    - **(ii)** Does not include a late payment penalty.
+  - **(c)** The term **unpaid tax** includes an amount of tax that must be withheld or deducted and paid to the Commissioner under a tax law but does not include a late payment penalty or a shortfall penalty imposed under section 141ED.
 
 ## History
 
@@ -87,5 +97,8 @@
 - Subsection (5A)(b) was amended by section 88(5) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by inserting the words and has received the tax deducted in accordance with the requirements of a notice issued as a result of the Commissioner exercising those powers with application to instalment arrangements entered into as from 1 April 2002.
 - Subsection (5A) was substituted by section 88(6) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 1 December 2002.
 - Section 139B(5A): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 139B(5B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 672(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 139B(5C): inserted (with effect on 1 April 2008), on 6 October 2009, by section 672(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsection (6) was amended by section 88(7) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by inserting the words and section 139BA with application as from 1 July 2002.
+- Section 139B(6)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 672(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 139B(6)(c)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

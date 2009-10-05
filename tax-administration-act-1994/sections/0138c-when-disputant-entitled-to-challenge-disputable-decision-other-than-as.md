@@ -2,9 +2,9 @@
 
 A disputant is entitled to challenge a disputable decision that is not an assessment by commencing proceedings in a hearing authority if—
 
-- **(a)** The disputable decision was the subject of an adjustment proposed by the disputant which the Commissioner has rejected; and
+- **(a)** the disputable decision was the subject of an adjustment proposed by the disputant which the Commissioner has rejected; and
 
-- **(b)** The disputant files the proceedings in accordance with the Taxation Review Authority Regulations 1994 (or any regulations made in substitution for those regulations) or the High Court Rules, within the response period for the notice from the Commissioner rejecting the proposed adjustment.
+- **(b)** the disputant files the proceedings in accordance with the Taxation Review Authority Regulations 1994 (or any regulations made in substitution for those regulations) or the High Court Rules, within the response period for the notice from the Commissioner rejecting the proposed adjustment.
 
 ## History
 

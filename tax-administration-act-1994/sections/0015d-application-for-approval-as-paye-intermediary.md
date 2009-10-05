@@ -1,8 +1,8 @@
-# Section 15G: Application for approval as PAYE intermediary
+# Section 15D: Application for approval as PAYE intermediary
 
 - **(1)** In order to become a PAYE intermediary, a person must—
 
-  - **(a)** meet the requirements of section 15I; and
+  - **(a)** meet the requirements of section 15F; and
 
   - **(b)** have established a trust account that meets the requirements of section RP 6 of the Income Tax Act 2007; and
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 15G: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 15D: inserted (with effect on 1 April 2008), on 6 October 2009, by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

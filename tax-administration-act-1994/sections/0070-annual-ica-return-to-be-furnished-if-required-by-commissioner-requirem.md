@@ -14,11 +14,11 @@
 
 - **(4)** An annual ICA return furnished under this section shall, except where the Commissioner otherwise specifies, contain the matters referred to in section 69 as if the references in that section to a tax year were—
 
-  - **(a)** In the case of a return required to be furnished under subsection (1) of this section, references to the period specified by the Commissioner:
+  - **(a)** in the case of a return required to be furnished under subsection (1) of this section, references to the period specified by the Commissioner:
 
-  - **(b)** In the case of a return required to be furnished under subsection (2) of this section, references to the period referred to in that subsection:
+  - **(b)** in the case of a return required to be furnished under subsection (2) of this section, references to the period referred to in that subsection:
 
-  - **(c)** In the case of a return furnished under subsection (3) of this section, references to the period referred to in that subsection.
+  - **(c)** in the case of a return furnished under subsection (3) of this section, references to the period referred to in that subsection.
 
 ## History
 

@@ -2,35 +2,35 @@
 
 The Commissioner must issue a notice of proposed adjustment before the Commissioner makes an assessment, unless—
 
-- **(a)** The assessment corresponds with a tax return that has been provided by the taxpayer; or
+- **(a)** the assessment corresponds with a tax return that has been provided by the taxpayer; or
 
-- **(b)** The taxpayer has provided a tax return which, in the Commissioner's opinion, appears to contain a simple or obvious mistake or oversight, and the assessment merely corrects the mistake or oversight; or
+- **(b)** the taxpayer has provided a tax return which, in the Commissioner's opinion, appears to contain a simple or obvious mistake or oversight, and the assessment merely corrects the mistake or oversight; or
 
-- **(c)** The assessment corrects a tax position previously taken by the taxpayer in a way or manner agreed by the Commissioner and the taxpayer; or
+- **(c)** the assessment corrects a tax position previously taken by the taxpayer in a way or manner agreed by the Commissioner and the taxpayer; or
 
-- **(d)** The assessment reflects an agreement reached between the Commissioner and the taxpayer; or
+- **(d)** the assessment reflects an agreement reached between the Commissioner and the taxpayer; or
 
 - **(db)** the assessment is made in relation to a matter for which the material facts and relevant law are identical to those for an assessment of the taxpayer for another period that is at the time the subject of court proceedings; or
 
-- **(e)** The Commissioner has reasonable grounds to believe a notice may cause the taxpayer or an associated person—
+- **(e)** the Commissioner has reasonable grounds to believe a notice may cause the taxpayer or an associated person—
 
-  - **(i)** To leave New Zealand; or
+  - **(i)** to leave New Zealand; or
 
-  - **(ii)** To take steps, in relation to the existence or location of the taxpayer's assets, making it harder for the Commissioner to collect the tax from the taxpayer; or
+  - **(ii)** to take steps, in relation to the existence or location of the taxpayer's assets, making it harder for the Commissioner to collect the tax from the taxpayer; or
 
 - **(eb)** the Commissioner has reasonable grounds to believe that the taxpayer has been involved in fraudulent activity; or
 
-- **(f)** The assessment corrects a tax position previously taken by a taxpayer that, in the opinion of the Commissioner is, or is the result of, a vexatious or frivolous act of, or vexatious or frivolous failure to act by, the taxpayer; or
+- **(f)** the assessment corrects a tax position previously taken by a taxpayer that, in the opinion of the Commissioner is, or is the result of, a vexatious or frivolous act of, or vexatious or frivolous failure to act by, the taxpayer; or
 
-- **(g)** The assessment is made as a result of a direction or determination of a court or the Taxation Review Authority; or
+- **(g)** the assessment is made as a result of a direction or determination of a court or the Taxation Review Authority; or
 
-- **(h)** The taxpayer has not provided a tax return when and as required by a tax law; or
+- **(h)** the taxpayer has not provided a tax return when and as required by a tax law; or
 
 - **(i)** the assessment is made following the failure by a taxpayer to withhold or deduct an amount required to be withheld or deducted by a tax law or to account for an amount withheld or deducted in the manner required by a tax law; or
 
-- **(j)** The taxpayer is entitled to issue a notice of proposed adjustment in respect of a tax return provided by the taxpayer, and has done so; or
+- **(j)** the taxpayer is entitled to issue a notice of proposed adjustment in respect of a tax return provided by the taxpayer, and has done so; or
 
-- **(k)** The assessment corrects a tax position taken by the taxpayer or an associated person as a consequence or result of an incorrect tax position taken by another taxpayer, and, at the time the Commissioner makes the assessment, the Commissioner has made, or is able to make, an assessment for that other taxpayer for the correct amount of tax payable by that other taxpayer; or
+- **(k)** the assessment corrects a tax position taken by the taxpayer or an associated person as a consequence or result of an incorrect tax position taken by another taxpayer, and, at the time the Commissioner makes the assessment, the Commissioner has made, or is able to make, an assessment for that other taxpayer for the correct amount of tax payable by that other taxpayer; or
 
 - **(l)** The assessment results from an income statement under Part 3A; or
 

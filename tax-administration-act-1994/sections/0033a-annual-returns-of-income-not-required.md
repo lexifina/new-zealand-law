@@ -4,11 +4,11 @@
 
   - **(a)** had assessable income for the tax year that was derived only from—
 
-    - **(i)** Income from employment that is subject to the PAYE rules; or
+    - **(i)** income from employment that is subject to the PAYE rules; or
 
-    - **(ii)** Interest or a dividend that is subject to the RWT rules; or
+    - **(ii)** interest or a dividend that is subject to the RWT rules; or
 
-    - **(iii)** Interest or a dividend that does not have a New Zealand source; or
+    - **(iii)** interest or a dividend that does not have a New Zealand source; or
 
     - **(iiib)** a taxable Maori authority distribution; or
 
@@ -18,13 +18,13 @@
 
     - **(iv)**
 
-  - **(b)** Derives a total of $200 or less of—
+  - **(b)** derives a total of $200 or less of—
 
     - **(i)** income that is subject to the PAYE rules in relation to which the person's obligations under those rules are not met; and
 
     - **(ii)** income that is subject to the PAYE rules and to a student loan repayment deduction under sections 19 and 20 of the Student Loan Scheme Act 1992, in relation to which the person's obligations under those rules are not met; and
 
-    - **(iii)** Income from employment from which the earner premium or earner levy is not withheld or deducted correctly; and
+    - **(iii)** income from employment from which the earner premium or earner levy is not withheld or deducted correctly; and
 
     - **(iv)** interest or a dividend that is resident passive income to which section RE 3(1)(c) of the Income Tax Act 2007 applies (other than interest for which an RWT withholding certificate did not have to be prepared under section 25(7)), from which RWT has been withheld at a rate other than that specified in—
 
@@ -36,7 +36,7 @@
 
       - **(B)** schedule 1, part D, table 2, row 4 or 5 of the Income Tax Act 2007 if that person’s annual gross income is more than $70,000; and
 
-    - **(v)** Income from employment being extra emoluments from which tax has been withheld at a rate other than that specified in—
+    - **(v)** income from employment being extra emoluments from which tax has been withheld at a rate other than that specified in—
 
       - **(AA)**
 
@@ -46,7 +46,7 @@
 
       - **(B)** schedule 2, part B, table 1, row 3 of the Income Tax Act 2007 if that person's annual gross income is more than $70,000; and
 
-    - **(vi)** Income from employment being secondary employment earnings from which tax has been withheld at a rate other than that specified in—
+    - **(vi)** income from employment being secondary employment earnings from which tax has been withheld at a rate other than that specified in—
 
       - **(AA)**
 
@@ -56,7 +56,7 @@
 
       - **(B)** schedule 2, part A, clause 6 of the Income Tax Act 2007 if that person's annual gross income is more than $70,000; and
 
-    - **(via)** Dividends if that person's annual gross income is more than $70,000; and
+    - **(via)** dividends if that person's annual gross income is more than $70,000; and
 
     - **(vib)** taxable Maori authority distributions if the person's annual gross income is more than $48,000; and
 
@@ -64,13 +64,17 @@
 
     - **(viii)** interest, dividends, or taxable Maori authority distributions, if the person has an IRD loan balance (as defined in section 2 of the Student Loan Scheme Act 1992), other than a balance of nil on the last day of the tax year, and income that is more than the student loan repayment threshold (as defined in section 2 of the Student Loan Scheme Act 1992) for that tax year; and
 
-    - **(ix)** Salary or wages from employment as an election day worker, if the worker has used the EDW tax code; and
+    - **(ix)** salary or wages from employment as an election day worker, if the worker has used the EDW tax code; and
 
     - **(ixa)** salary or wages from employment as a casual agricultural employee, if the employee has used the CAE tax code; and
 
-    - **(x)** Interest or a dividend that—
+    - **(ixb)** salary or wages from employment as a non-resident seasonal worker if the employee has used the NSW tax code; and
 
-      - **(A)** Does not have a New Zealand source; and
+    - **(ixc)** salary or wages from employment as a non-resident seasonal worker; and
+
+    - **(x)** interest or a dividend that—
+
+      - **(A)** does not have a New Zealand source; and
 
       - **(B)** was not resident passive income to which section RE 3(1)(c) of the Income Tax Act 2007 applies; and
 
@@ -78,25 +82,27 @@
 
   - **(c)** does not receive income from employment from which an amount of tax is withheld or deducted and the amount is determined in whole or in part by a special tax code certificate issued under section 24F; and
 
-  - **(d)** Is not issued a family notice of entitlement for any part of the tax year; and
+  - **(d)** is not issued a family notice of entitlement for any part of the tax year; and
 
   - **(e)** is not living in a marriage, civil union, or de facto relationship, with a person who is issued with a family notice of entitlement for any part of the tax year; and
 
   - **(f)** or the person with whom the natural person lives in a marriage, civil union, or de facto relationship, is not paid by the chief executive of the administering department a family assistance credit for which the amount of family credit abatement under section MD 13 of the Income Tax Act 2007 is greater than zero; and
 
-  - **(g)** is a person who has a nil IRD loan balance on the last day of the tax year; and.
+  - **(g)** is a person who has a nil IRD loan balance on the last day of the tax year; and
 
   - **(h)** is not eligible to receive a full interest write-off under section 38B of the Student Loan Scheme Act 1992; and
 
-  - **(i)** is not eligible to receive a base interest write-off or reduction under section 39 or section 40 of the Student Loan Scheme Act 1992.
+  - **(i)** is not eligible to receive a base interest write-off or reduction under section 39 or section 40 of the Student Loan Scheme Act 1992; and
+
+  - **(j)** is a non-resident seasonal worker.
 
 - **(2)** Subsection (1) does not apply to a natural person who, in the tax year—
 
-  - **(a)** Is a non-resident; or
+  - **(a)** is a non-resident other than a non-resident seasonal worker employed under the recognised seasonal employment scheme; or
 
-  - **(b)** Is a provisional taxpayer; or
+  - **(b)** is a provisional taxpayer; or
 
-  - **(c)** Is not a cash basis person; or
+  - **(c)** is not a cash basis person; or
 
   - **(cb)**
 
@@ -228,6 +234,8 @@
 - Subsection (1)(b)(vii) and (1)(b)(viii) were amended by section 90(3) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting interest, dividends, or taxable Maori authority distributions for interest or dividends with application as from the 2004–05 income year.
 - Subsection (1)(b)(vii) and (1)(b)(viii) were amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting tax year for income year wherever they appear.
 - Subsection (1)(b)(ixa) was inserted by section 61(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 1 April 1999.
+- Section 33A(1)(b)(ixb): inserted (with effect on 1 April 2009), on 6 October 2009, by section 619(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 33A(1)(b)(ixc): inserted (with effect on 1 April 2008), on 6 October 2009, by section 619(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 33A(1)(b)(x)(B): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(b)(x)(B) was substituted by section 126(2) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 33A(1)(b)(xi): added, on 1 October 2007, by section 53 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
@@ -247,8 +255,11 @@
 - Subsection (1)(g) and (h) were substituted, by section 15 Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
 - Section (1)(g) was substituted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
 - Subsection (1)(i) was inserted by section 15 Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
+- Section 33A(1)(i): amended (with effect on 1 April 2008), on 6 October 2009, by section 619(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 33A(1)(j): added (with effect on 1 April 2008), on 6 October 2009, by section 619(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsection (2) was substituted by section 61(1) Taxation (Remedial Matters) Act 1999 (1999 No 98) with application as from the 1999-2000 income year.
 - Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting in the tax year for in an income year.
+- Section 33A(2)(a): substituted (with effect on 1 April 2009), on 6 October 2009, by section 619(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsection (2)(c) was substituted by section 65(2) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) with application as from the 1999-2000 income year.
 - Section 33A(2)(cb): repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2)(cb) was inserted by section 107(4) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) with application as from the 2002-03 income year.

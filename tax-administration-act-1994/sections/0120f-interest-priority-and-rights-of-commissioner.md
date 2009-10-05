@@ -2,9 +2,9 @@
 
 - **(1)** If, for a return period,—
 
-  - **(a)** A taxpayer has unpaid tax to pay; and
+  - **(a)** a taxpayer has unpaid tax to pay; and
 
-  - **(b)** The taxpayer is liable to pay interest on the unpaid tax,—
+  - **(b)** the taxpayer is liable to pay interest on the unpaid tax,—
 
   any payment the Commissioner receives or applies on account of the taxpayer's liability to pay the unpaid tax and interest for the return period must first be applied towards payment of the interest.
 
@@ -14,21 +14,21 @@
 
 - **(4)** If, for a period,—
 
-  - **(a)** A taxpayer is liable to pay the Commissioner interest on unpaid tax; and
+  - **(a)** a taxpayer is liable to pay the Commissioner interest on unpaid tax; and
 
-  - **(b)** The Commissioner is liable to pay the taxpayer interest on overpaid tax,—
+  - **(b)** the Commissioner is liable to pay the taxpayer interest on overpaid tax,—
 
   the Commissioner may—
 
-  - **(c)** Assess the taxpayer for the net amount of interest payable by the taxpayer for the period; or
+  - **(c)** assess the taxpayer for the net amount of interest payable by the taxpayer for the period; or
 
-  - **(d)** Pay the taxpayer the net amount of interest payable by the Commissioner for the period.
+  - **(d)** pay the taxpayer the net amount of interest payable by the Commissioner for the period.
 
 - **(5)** In this section, the expressions **unpaid tax** and **overpaid tax** include—
 
-  - **(a)** Any tax which has not been paid or which has been overpaid; and
+  - **(a)** any tax which has not been paid or which has been overpaid; and
 
-  - **(b)** Any civil penalty imposed in respect of that tax which has not been paid or which has been overpaid,—
+  - **(b)** any civil penalty imposed in respect of that tax which has not been paid or which has been overpaid,—
 
   as if the tax and the civil penalty were a single tax type.
 

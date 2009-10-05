@@ -6,35 +6,35 @@
 
 - **(3)** Unless the disputant has issued a notice of proposed adjustment, the Commissioner must, when issuing a disclosure notice,—
 
-  - **(a)** Provide the disputant with the Commissioner's statement of position; and
+  - **(a)** provide the disputant with the Commissioner's statement of position; and
 
-  - **(b)** Include in the disclosure notice—
+  - **(b)** include in the disclosure notice—
 
-    - **(i)** A reference to section 138G; and
+    - **(i)** a reference to section 138G; and
 
-    - **(ii)** A statement as to the effect of the evidence exclusion rule.
+    - **(ii)** a statement as to the effect of the evidence exclusion rule.
 
 - **(4)** The Commissioner's statement of position in the prescribed form must, with sufficient detail to fairly inform the disputant,—
 
-  - **(a)** Give an outline of the facts on which the Commissioner intends to rely; and
+  - **(a)** give an outline of the facts on which the Commissioner intends to rely; and
 
-  - **(b)** Give an outline of the evidence on which the Commissioner intends to rely; and
+  - **(b)** give an outline of the evidence on which the Commissioner intends to rely; and
 
-  - **(c)** Give an outline of the issues that the Commissioner considers will arise; and
+  - **(c)** give an outline of the issues that the Commissioner considers will arise; and
 
-  - **(d)** Specify the propositions of law on which the Commissioner intends to rely.
+  - **(d)** specify the propositions of law on which the Commissioner intends to rely.
 
 - **(5)** If the Commissioner issues a disclosure notice to a disputant, the disputant must issue the Commissioner with the disputant's statement of position within the response period for the disclosure notice.
 
 - **(6)** A disputant's statement of position in the prescribed form must, with sufficient detail to fairly inform the Commissioner,—
 
-  - **(a)** Give an outline of the facts on which the disputant intends to rely; and
+  - **(a)** give an outline of the facts on which the disputant intends to rely; and
 
-  - **(b)** Give an outline of the evidence on which the disputant intends to rely; and
+  - **(b)** give an outline of the evidence on which the disputant intends to rely; and
 
-  - **(c)** Give an outline of the issues that the disputant considers will arise; and
+  - **(c)** give an outline of the issues that the disputant considers will arise; and
 
-  - **(d)** Specify the propositions of law on which the disputant intends to rely.
+  - **(d)** specify the propositions of law on which the disputant intends to rely.
 
 - **(6B)** In subsections (4)(b) and (6)(b), **evidence** refers to the available documentary evidence on which the person intends to rely, but does not include a list of potential witnesses, whether or not identified by name.
 
@@ -46,23 +46,23 @@
 
 - **(8)** The Commissioner—
 
-  - **(a)** May, within the response period for a disputant's statement of position, provide the disputant with additional information in response to the disputant's statement of position; and
+  - **(a)** may, within the response period for a disputant's statement of position, provide the disputant with additional information in response to the disputant's statement of position; and
 
-  - **(b)** Must provide the additional information as far as possible in the manner required by subsection (4).
+  - **(b)** must provide the additional information as far as possible in the manner required by subsection (4).
 
 - **(9)** The additional information provided by the Commissioner under subsection (8) is deemed to form part of the Commissioner's statement of position.
 
 - **(10)** The Commissioner may apply to the High Court for more time to reply to a disputant's statement of position if—
 
-  - **(a)** The Commissioner applies before the expiry of the response period for the disputant's statement of position; and
+  - **(a)** the Commissioner applies before the expiry of the response period for the disputant's statement of position; and
 
-  - **(b)** The Commissioner considers it is unreasonable to reply to the disputant's statement of position within the response period, because of the number or complexity or novelty of matters raised in the disputant's statement of position.
+  - **(b)** the Commissioner considers it is unreasonable to reply to the disputant's statement of position within the response period, because of the number or complexity or novelty of matters raised in the disputant's statement of position.
 
 - **(11)** The disputant may apply to the High Court for more time within which to reply to the Commissioner's statement of position if—
 
-  - **(a)** The disputant applies before the expiry of the response period for the Commissioner's statement of position; and
+  - **(a)** the disputant applies before the expiry of the response period for the Commissioner's statement of position; and
 
-  - **(b)** The disputant considers it unreasonable to reply to the Commissioner's statement of position within the response period, because the issues in dispute had not previously been discussed between the Commissioner and the disputant.
+  - **(b)** the disputant considers it unreasonable to reply to the Commissioner's statement of position within the response period, because the issues in dispute had not previously been discussed between the Commissioner and the disputant.
 
 - **(12)** The High Court shall, in considering an application under subsection (11), have regard to the provisions of section 89A and the conduct of the parties to the dispute.
 

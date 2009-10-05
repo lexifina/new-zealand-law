@@ -2,25 +2,25 @@
 
 - **(1)** The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the department for the time being responsible for the administration of the Social Security Act 1964 for the purposes of—
 
-  - **(a)** Identifying a qualifying person and the person (if any) with whom the qualifying person lives in a marriage, civil union, or de facto relationship who are in receipt of a WFF tax credit from both the Commissioner and the chief executive of that department; and
+  - **(a)** identifying a qualifying person and the person (if any) with whom the qualifying person lives in a marriage, civil union, or de facto relationship who are in receipt of a WFF tax credit from both the Commissioner and the chief executive of that department; and
 
-  - **(b)** Verifying whether a qualifying person is or was entitled to any benefit.
+  - **(b)** verifying whether a qualifying person is or was entitled to any benefit.
 
 - **(2)** For the purpose of subsection (1), the Commissioner may, at any time, supply to an authorised officer of the department for the time being responsible for the administration of the Social Security Act 1964 all or any of the following information that is held by the Inland Revenue Department in relation to a qualifying person and the person (if any) with whom the qualifying person lives in a marriage, civil union, or de facto relationship:
 
-  - **(a)** The name and address of the qualifying person and the person (if any) with whom the qualifying person lives in a marriage, civil union, or de facto relationship; and
+  - **(a)** the name and address of the qualifying person and the person (if any) with whom the qualifying person lives in a marriage, civil union, or de facto relationship; and
 
-  - **(b)** The tax file number of the qualifying person and the person (if any) with whom the qualifying person lives in a marriage, civil union, or de facto relationship; and
+  - **(b)** the tax file number of the qualifying person and the person (if any) with whom the qualifying person lives in a marriage, civil union, or de facto relationship; and
 
-  - **(c)** The date of birth of the qualifying person and the person (if any) with whom the qualifying person lives in a marriage, civil union, or de facto relationship.
+  - **(c)** the date of birth of the qualifying person and the person (if any) with whom the qualifying person lives in a marriage, civil union, or de facto relationship.
 
 - **(3)** Where, in relation to any qualifying person and the person (if any) with whom the qualifying person lives in a marriage, civil union, or de facto relationship, information is supplied by the Commissioner to any authorised officer of the department for the time being responsible for the administration of the Social Security Act 1964, the chief executive of that department may compare that information with any beneficiary information held by the department which relates to that qualifying person and person (if any).
 
 - **(4)** Where the results of any comparison carried out under subsection (3) indicate that a qualifying person (and any person with whom the qualifying person lives in a marriage, civil union, or de facto relationship) is in receipt of a WFF tax credit from both the Commissioner and the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964, the chief executive shall—
 
-  - **(a)** Transfer the results of that comparison to the Commissioner; and
+  - **(a)** transfer the results of that comparison to the Commissioner; and
 
-  - **(b)** Retain a copy of the results for the purposes of verifying a person's current or previous entitlement to a benefit.
+  - **(b)** retain a copy of the results for the purposes of verifying a person's current or previous entitlement to a benefit.
 
 - **(5)** The provisions of this section shall apply notwithstanding any other provision of this Act.
 

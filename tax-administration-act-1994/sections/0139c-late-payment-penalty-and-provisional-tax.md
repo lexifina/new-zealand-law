@@ -21,9 +21,9 @@
 
   **Provisional tax paid**, in respect of an instalment date or a Commissioner-set instalment date, means the amount of provisional tax paid by the provisional taxpayer on or before the instalment date or Commissioner-set instalment date, in relation to that instalment date or Commissioner-set instalment date; and includes any amount of provisional tax—
 
-  - **(a)** Paid in excess of the amount of provisional tax payable on any earlier instalment date or Commissioner-set instalment date for that tax year; and
+  - **(a)** paid in excess of the amount of provisional tax payable on any earlier instalment date or Commissioner-set instalment date for that tax year; and
 
-  - **(b)** Not credited to the amount of provisional tax payable on any earlier instalment date or Commissioner set instalment date for that tax year:
+  - **(b)** not credited to the amount of provisional tax payable on any earlier instalment date or Commissioner set instalment date for that tax year:
 
 > Provisional tax paid: paragraphs (a) and (b) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
 
@@ -47,7 +47,7 @@
 
     - **(ii)** the amount calculated as payable under section RC 11 of that Act, if the GST ratio is substituted for a GST ratio which is calculated using the taxpayer's residual income tax for the tax year and taxable supplies for the corresponding income year:
 
-  - **(b)** In respect of a Commissioner-set instalment date, means the provisional tax payable on the Commissioner-set instalment date in accordance with section 119(4)(a).
+  - **(b)** in respect of a Commissioner-set instalment date, means the provisional tax payable on the Commissioner-set instalment date in accordance with section 119(4)(a).
 
 ## History
 

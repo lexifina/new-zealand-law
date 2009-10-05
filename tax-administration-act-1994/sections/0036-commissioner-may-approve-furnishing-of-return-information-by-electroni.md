@@ -4,21 +4,21 @@
 
 - **(2)** Any approval given under subsection (1)—
 
-  - **(a)** May relate to an individual taxpayer or registered person or agent or to any class or classes of taxpayers or registered persons:
+  - **(a)** may relate to an individual taxpayer or registered person or agent or to any class or classes of taxpayers or registered persons:
 
-  - **(b)** May relate to any one or more classes of return:
+  - **(b)** may relate to any one or more classes of return:
 
-  - **(c)** Shall be subject to any conditions that may be specified by the Commissioner, whether generally or in any particular case.
+  - **(c)** shall be subject to any conditions that may be specified by the Commissioner, whether generally or in any particular case.
 
 - **(3)** Where a taxpayer or registered person, or agent of a taxpayer or registered person, transmits to the Commissioner in the prescribed electronic format the information contained in any return of the taxpayer or registered person in accordance with an approval given under subsection (1),—
 
-  - **(a)** The taxpayer or registered person shall retain or cause to be retained a hard-copy transcript of the information so transmitted; and
+  - **(a)** the taxpayer or registered person shall retain or cause to be retained a hard-copy transcript of the information so transmitted; and
 
-  - **(b)** The hard-copy transcript shall be deemed to be the return of the taxpayer or registered person, and shall be signed by the taxpayer or registered person in accordance with section 40 and held by the taxpayer or registered person on behalf of the Commissioner; and
+  - **(b)** the hard-copy transcript shall be deemed to be the return of the taxpayer or registered person, and shall be signed by the taxpayer or registered person in accordance with section 40 and held by the taxpayer or registered person on behalf of the Commissioner; and
 
-  - **(ba)** Paragraph (b) does not apply to an employer monthly schedule or annual reconciliation statement under section 57B furnished electronically; and
+  - **(ba)** paragraph (b) does not apply to an employer monthly schedule or annual reconciliation statement under section 57B furnished electronically; and
 
-  - **(c)** The information transmitted to the Commissioner shall be treated for the purposes of this Act and the Goods and Services Tax Act 1985 as if it were a return furnished under such provisions of this Act or the Goods and Services Tax Act 1985 as relate to the kind of return in question.
+  - **(c)** the information transmitted to the Commissioner shall be treated for the purposes of this Act and the Goods and Services Tax Act 1985 as if it were a return furnished under such provisions of this Act or the Goods and Services Tax Act 1985 as relate to the kind of return in question.
 
 - **(4)** In this section, registered person has the same meaning as in section 2(1) of the Goods and Services Tax Act 1985.
 

@@ -9,11 +9,11 @@
 
 - **(3)** If the Commissioner withdraws a private ruling—
 
-  - **(a)** The ruling does not apply if the arrangement was entered into after the date of withdrawal; but
+  - **(a)** the ruling does not apply if the arrangement was entered into after the date of withdrawal; but
 
-  - **(b)** The ruling continues to apply, for the remainder of the period or tax year specified in the ruling, if the arrangement was entered into before the date of withdrawal; and
+  - **(b)** the ruling continues to apply, for the remainder of the period or tax year specified in the ruling, if the arrangement was entered into before the date of withdrawal; and
 
-  - **(c)** A status ruling that has been made on the private ruling continues to apply, for the remainder of the period or tax year specified in the private ruling, if the arrangement was entered into before the date of withdrawal.
+  - **(c)** a status ruling that has been made on the private ruling continues to apply, for the remainder of the period or tax year specified in the private ruling, if the arrangement was entered into before the date of withdrawal.
 
 ## History
 

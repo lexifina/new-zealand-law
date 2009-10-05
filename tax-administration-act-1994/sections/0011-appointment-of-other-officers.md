@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 11 was repealed, as from 10 April 1995, by section 5 Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 11: repealed, on 10 April 1995, by section 5 of the Tax Administration Amendment Act 1995 (1995 No 24).

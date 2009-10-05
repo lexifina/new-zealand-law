@@ -2,23 +2,23 @@
 
 - **(1)** Where a taxpayer has made default in the payment to the Commissioner of any income tax (or a part of any income tax) or any interest under Part 7 payable by the taxpayer or any civil penalty (or a part of any civil penalty) incurred by the taxpayer, the Commissioner may from time to time by notice require any person to—
 
-  - **(a)** Deduct or extract, in one sum, from any amount that is, or becomes, an amount payable in relation to the taxpayer such sum as is equal to the lesser of—
+  - **(a)** deduct or extract, in one sum, from any amount that is, or becomes, an amount payable in relation to the taxpayer such sum as is equal to the lesser of—
 
-    - **(i)** The amount that, according to the notice, is required to be deducted or extracted:
+    - **(i)** the amount that, according to the notice, is required to be deducted or extracted:
 
-    - **(ii)** The amount that, at the time at which the deduction or extraction is required to be made in compliance with the notice, is the amount payable in relation to the taxpayer:
+    - **(ii)** the amount that, at the time at which the deduction or extraction is required to be made in compliance with the notice, is the amount payable in relation to the taxpayer:
 
-  - **(b)** Subject to subsection (3), deduct or extract from time to time, by way of instalment, from any amount that is, or from time to time becomes, an amount payable in relation to the taxpayer such sum as is equal to the lesser of—
+  - **(b)** subject to subsection (3), deduct or extract from time to time, by way of instalment, from any amount that is, or from time to time becomes, an amount payable in relation to the taxpayer such sum as is equal to the lesser of—
 
-    - **(i)** The amount that, at the time at which the deduction or extraction is required to be made in compliance with the notice, is the amount required to be so deducted or extracted:
+    - **(i)** the amount that, at the time at which the deduction or extraction is required to be made in compliance with the notice, is the amount required to be so deducted or extracted:
 
     - **(ii)** The amount that, at the time at which, according to the notice, the amount of the instalment is required to be deducted or extracted, is the amount payable,—
 
     and require that person to pay to the Commissioner, within such time as is specified in the notice, every sum so deducted or extracted, to the credit of,—
 
-  - **(c)** To the extent that that sum is in respect of or in relation to income tax (or any part of any income tax) or any interest under Part 7 assessed on an income tax liability, the taxpayer who has that income tax liability:
+  - **(c)** to the extent that that sum is in respect of or in relation to income tax (or any part of any income tax) or any interest under Part 7 assessed on an income tax liability, the taxpayer who has that income tax liability:
 
-  - **(d)** To the extent that that sum is in respect of or in relation to the whole or any part of an amount of tax withheld or deducted or interest payable to the Commissioner or a civil penalty, an account maintained by the Commissioner in relation to that amount of tax or that interest or that civil penalty.
+  - **(d)** to the extent that that sum is in respect of or in relation to the whole or any part of an amount of tax withheld or deducted or interest payable to the Commissioner or a civil penalty, an account maintained by the Commissioner in relation to that amount of tax or that interest or that civil penalty.
 
 - **(1A)** A notice of amount to be deducted or extracted issued under subsection (1) may include a daily amount of interest as well as the amount required to be deducted or extracted.
 
@@ -28,11 +28,11 @@
 
 - **(3)** Where any notice under this section relates to any amount payable that consists of wages or salary, the sums required to be deducted from that amount shall be computed so as to not exceed the greater of—
 
-  - **(a)** An amount equal to the lesser of—
+  - **(a)** an amount equal to the lesser of—
 
-    - **(i)** An amount calculated at the rate of 10% per week of the income tax due and payable by the taxpayer at the date of the notice:
+    - **(i)** an amount calculated at the rate of 10% per week of the income tax due and payable by the taxpayer at the date of the notice:
 
-    - **(ii)** An amount calculated at the rate of 20% of the wages or salary payable:
+    - **(ii)** an amount calculated at the rate of 20% of the wages or salary payable:
 
   - **(b)** $10 per week.
 
@@ -48,13 +48,13 @@
 
 - **(9)** Where, in relation to any notice under this section and during any period, that period being—
 
-  - **(a)** Where a notice under subsection (1) requires any person, being a bank, to deduct or extract no more than one sum, the period that commences on the day on which the notice to the person is given and expires with the day on which the deduction or extraction is required to be made in compliance with the notice:
+  - **(a)** where a notice under subsection (1) requires any person, being a bank, to deduct or extract no more than one sum, the period that commences on the day on which the notice to the person is given and expires with the day on which the deduction or extraction is required to be made in compliance with the notice:
 
-  - **(b)** Where a notice under subsection (1) requires any person, being a bank, to deduct or extract more than one sum, by way of instalment,—
+  - **(b)** where a notice under subsection (1) requires any person, being a bank, to deduct or extract more than one sum, by way of instalment,—
 
-    - **(i)** In relation to the sum first required to be deducted or extracted in compliance with the notice, the period that commences on the day on which the notice to the person is given and expires with the day on which the deduction or extraction is so required to be made:
+    - **(i)** in relation to the sum first required to be deducted or extracted in compliance with the notice, the period that commences on the day on which the notice to the person is given and expires with the day on which the deduction or extraction is so required to be made:
 
-    - **(ii)** In relation to each succeeding sum required to be deducted or extracted in compliance with the notice, the period that commences on the day immediately following the day on which the previous deduction or extraction (being the deduction or extraction that, in relation to that succeeding sum, was the deduction or extraction last required to be made) was required to be made in compliance with the notice and expires with the day on which that succeeding sum is so required to be deducted or extracted,—
+    - **(ii)** in relation to each succeeding sum required to be deducted or extracted in compliance with the notice, the period that commences on the day immediately following the day on which the previous deduction or extraction (being the deduction or extraction that, in relation to that succeeding sum, was the deduction or extraction last required to be made) was required to be made in compliance with the notice and expires with the day on which that succeeding sum is so required to be deducted or extracted,—
 
   any amount is, or becomes, an amount payable in relation to the taxpayer, that amount, or the aggregate of all such amounts, shall, until the expiry of that period and to the extent of an amount equal to the sum that, in compliance with the notice, is required to be deducted or extracted, be deemed to be an amount held in trust for the Crown, and without prejudice to any other remedies against the debtor or any person, shall, if the deduction or extraction required to be made under the notice is not so made, be recoverable in the same manner in all respects as if it were income tax payable by the debtor.
 
@@ -62,51 +62,51 @@
 
   **Amount payable**, in relation to a person and to any taxpayer, means—
 
-  - **(a)** Any amount that, on the day on which a notice to the person is given under subsection (1) in relation to the taxpayer, is payable by the person (whether on the person's own account, or as an agent, or as a trustee, or otherwise however) to the taxpayer:
+  - **(a)** any amount that, on the day on which a notice to the person is given under subsection (1) in relation to the taxpayer, is payable by the person (whether on the person's own account, or as an agent, or as a trustee, or otherwise however) to the taxpayer:
 
-  - **(b)** Any amount that, on any day following the day referred to in paragraph (a), is, or becomes, before any revocation (under subsection (4)) of the notice so given, payable by the person (whether on the person's own account, or as an agent, or as a trustee, or otherwise), to the taxpayer;—
+  - **(b)** any amount that, on any day following the day referred to in paragraph (a), is, or becomes, before any revocation (under subsection (4)) of the notice so given, payable by the person (whether on the person's own account, or as an agent, or as a trustee, or otherwise), to the taxpayer;—
 
   and includes—
 
-  - **(c)** Where the person is a bank, money (including any interest on that money) that—
+  - **(c)** where the person is a bank, money (including any interest on that money) that—
 
-    - **(i)** On the day on which a notice to the person is given under subsection (1) in relation to the taxpayer, is on deposit or is deposited with the person to the credit of the taxpayer; or
+    - **(i)** on the day on which a notice to the person is given under subsection (1) in relation to the taxpayer, is on deposit or is deposited with the person to the credit of the taxpayer; or
 
-    - **(ii)** On any day following the day referred to in subparagraph (i) is on deposit or is deposited, before any revocation (under subsection (4)) of the notice so given, with the person to the credit of the taxpayer,—
+    - **(ii)** on any day following the day referred to in subparagraph (i) is on deposit or is deposited, before any revocation (under subsection (4)) of the notice so given, with the person to the credit of the taxpayer,—
 
     whether the deposit or the depositing is on current account, or so as to bear interest for a fixed term or without limitation of time, and whether or not the taxpayer has made any application to withdraw or uplift the money;—
 
   but does not include money deposited in any account that is—
 
-  - **(d)** A Home Lay-by Account within the meaning of the Post Office Act 1959; or
+  - **(d)** a Home Lay-by Account within the meaning of the Post Office Act 1959; or
 
-  - **(e)** A Home Ownership Account within the meaning of the Home Ownership Savings Act 1974; or
+  - **(e)** a Home Ownership Account within the meaning of the Home Ownership Savings Act 1974; or
 
-  - **(f)** A Farm Ownership Account within the meaning of the Farm Ownership Savings Act 1974; or
+  - **(f)** a Farm Ownership Account within the meaning of the Farm Ownership Savings Act 1974; or
 
-  - **(g)** A Fishing Vessel Ownership Account within the meaning of the Fishing Vessel Ownership Savings Act 1977:
+  - **(g)** a Fishing Vessel Ownership Account within the meaning of the Fishing Vessel Ownership Savings Act 1977:
 
   **Bank** means—
 
-  - **(a)** Any building society registered under the Building Societies Act 1965, in respect of any deposits with the building society:
+  - **(a)** any building society registered under the Building Societies Act 1965, in respect of any deposits with the building society:
 
-  - **(b)** Any person (not being a person of the kind referred to in paragraph (a)) that is a bank within the meaning of the Banking Act 1982:
+  - **(b)** any person (not being a person of the kind referred to in paragraph (a)) that is a bank within the meaning of the Banking Act 1982:
 
   **Income tax** includes—
 
-  - **(a)** Income tax payable under the Income Tax Act 2007 and the Income Tax Act 2004 and the Income Tax Act 1994 and the Income Tax Act 1976.
+  - **(a)** income tax payable under the Income Tax Act 2007 and the Income Tax Act 2004 and the Income Tax Act 1994 and the Income Tax Act 1976.
 
   - **(b)** an amount of tax withheld, or combined tax and earner-related payment, to which section RD 4(1) of the Income Tax Act 2007 applies, or a tax deduction or combined tax and earner premium deduction or combined tax and earner levy deduction to which section NC 15 of the Income Tax Act 2004 or of the Income Tax Act 1994 and, where applicable, section 115 of the Accident Rehabilitation and Compensation Insurance Act 1992 or section 285 of the Accident Insurance Act 1998 or section 221 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 applies or a tax deduction to which section 353 of the Income Tax Act 1976 applied:
 
   - **(bb)** amounts paid to an intermediary in accordance with sections RP 17 to RP 21 of the Income Tax Act 2007 or subpart MBA of the Income Tax Act 2004:
 
-  - **(c)** An amount to which section RD 4(2)(a) of the Income Tax Act 2007 or section NC 16(b) of the Income Tax Act 2004 or of the Income Tax Act 1994 applies or section 355(b) of the Income Tax Act 1976 applied:
+  - **(c)** an amount to which section RD 4(2)(a) of the Income Tax Act 2007 or section NC 16(b) of the Income Tax Act 2004 or of the Income Tax Act 1994 applies or section 355(b) of the Income Tax Act 1976 applied:
 
-  - **(d)** An amount which, under section 168 of this Act or section 366 of the Income Tax Act 1976, constitutes a debt payable to the Commissioner:
+  - **(d)** an amount which, under section 168 of this Act or section 366 of the Income Tax Act 1976, constitutes a debt payable to the Commissioner:
 
-  - **(e)** An amount that under sections RA 10 and RD 70 of the Income Tax Act 2007 or section NE 5of the Income Tax Act 2004 or of the Income Tax Act 1994 or section 336ZF of the Income Tax Act 1976 constitutes a debt payable to the Commissioner:
+  - **(e)** an amount that under sections RA 10 and RD 70 of the Income Tax Act 2007 or section NE 5of the Income Tax Act 2004 or of the Income Tax Act 1994 or section 336ZF of the Income Tax Act 1976 constitutes a debt payable to the Commissioner:
 
-  - **(f)** An amount of unpaid tax subject to Part 10A:
+  - **(f)** an amount of unpaid tax subject to Part 10A:
 
   - **(g)** an amount of unpaid contribution that was payable under subpart 1 of Part 3 of the KiwiSaver Act 2006:
 

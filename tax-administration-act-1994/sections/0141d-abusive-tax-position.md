@@ -20,19 +20,19 @@
 
 - **(6)** A taxpayer's tax position may be an abusive tax position if the tax position is an incorrect tax position under, or as a result of, either or both of—
 
-  - **(a)** A general tax law; or
+  - **(a)** a general tax law; or
 
-  - **(b)** A specific or general anti-avoidance tax law.
+  - **(b)** a specific or general anti-avoidance tax law.
 
 - **(7)** For the purposes of this Part and section 177C, an **abusive tax position** means a tax position that,—
 
   - **(a)** is an unacceptable tax position at the time at which the tax position is taken; and
 
-  - **(b)** Viewed objectively, the taxpayer takes—
+  - **(b)** viewed objectively, the taxpayer takes—
 
-    - **(i)** In respect, or as a consequence, of an arrangement that is entered into with a dominant purpose of avoiding tax, whether directly or indirectly; or
+    - **(i)** in respect, or as a consequence, of an arrangement that is entered into with a dominant purpose of avoiding tax, whether directly or indirectly; or
 
-    - **(ii)** Where the tax position does not relate to an arrangement described in subparagraph (i), with a dominant purpose of avoiding tax, whether directly or indirectly.
+    - **(ii)** where the tax position does not relate to an arrangement described in subparagraph (i), with a dominant purpose of avoiding tax, whether directly or indirectly.
 
 ## History
 

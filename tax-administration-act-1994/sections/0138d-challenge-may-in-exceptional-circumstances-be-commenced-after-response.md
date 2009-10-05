@@ -4,9 +4,9 @@
 
 - **(2)** For the purposes of subsection (1), an **exceptional circumstance** is an event or circumstance beyond the control of a disputant that provides the disputant with a reasonable justification for not commencing a challenge to a disputable decision within the response period; but an act or omission of an agent of a disputant is not an exceptional circumstance unless the act or omission was caused by an event or circumstance beyond the control of the agent—
 
-  - **(a)** That could not have been anticipated; and
+  - **(a)** that could not have been anticipated; and
 
-  - **(b)** The effect of which could not have been avoided by compliance with accepted standards of business organisation and professional conduct.
+  - **(b)** the effect of which could not have been avoided by compliance with accepted standards of business organisation and professional conduct.
 
 ## History
 

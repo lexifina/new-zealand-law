@@ -2,9 +2,9 @@
 
 Except in objection proceedings under Part 8 or a challenge under Part 8A,—
 
-- **(a)** No disputable decision may be disputed in a court or in any proceedings on any ground whatsoever; and
+- **(a)** no disputable decision may be disputed in a court or in any proceedings on any ground whatsoever; and
 
-- **(b)** Every disputable decision and, where relevant, all of its particulars are deemed to be, and are to be taken as being, correct in all respects.
+- **(b)** every disputable decision and, where relevant, all of its particulars are deemed to be, and are to be taken as being, correct in all respects.
 
 ## History
 

@@ -14,4 +14,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the words in writing.
+- Section 19(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

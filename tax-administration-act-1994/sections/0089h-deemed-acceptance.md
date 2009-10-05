@@ -6,15 +6,15 @@
 
 - **(3)** Where—
 
-  - **(a)** A disputant does not, within the response period for replying to a notice from the Commissioner rejecting an adjustment proposed by the disputant, reject in writing all or part of the Commissioner's notice, the disputant is deemed to accept the matters specified in the Commissioner's notice; or
+  - **(a)** a disputant does not, within the response period for replying to a notice from the Commissioner rejecting an adjustment proposed by the disputant, reject in writing all or part of the Commissioner's notice, the disputant is deemed to accept the matters specified in the Commissioner's notice; or
 
-  - **(b)** The disputant accepts all or part of the Commissioner's notice in writing,—
+  - **(b)** the disputant accepts all or part of the Commissioner's notice in writing,—
 
   then, in those circumstances,—
 
-  - **(c)** Section 89I applies as if the matters contained in the Commissioner's notice were an adjustment or adjustments proposed by the Commissioner; and
+  - **(c)** section 89I applies as if the matters contained in the Commissioner's notice were an adjustment or adjustments proposed by the Commissioner; and
 
-  - **(d)** The Commissioner's notice is deemed, for the purposes of section 89K, to be a notice of proposed adjustment.
+  - **(d)** the Commissioner's notice is deemed, for the purposes of section 89K, to be a notice of proposed adjustment.
 
 ## History
 

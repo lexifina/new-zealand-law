@@ -4,9 +4,9 @@
 
 - **(2)** The onus of proof in civil proceedings—
 
-  - **(a)** Relating to evasion or similar act to which section 141E applies or to obstruction rests with the Commissioner:
+  - **(a)** relating to evasion or similar act to which section 141E applies or to obstruction rests with the Commissioner:
 
-  - **(b)** Relating to any other matter or thing rests with the taxpayer.
+  - **(b)** relating to any other matter or thing rests with the taxpayer.
 
 - **(3)** The standard of proof in criminal proceedings relating to the imposition of penalties is beyond reasonable doubt.
 

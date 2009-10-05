@@ -2,13 +2,13 @@
 
 - **(1)** A shortfall penalty is due and payable—
 
-  - **(a)** If the tax shortfall is an amount of unpaid tax—
+  - **(a)** if the tax shortfall is an amount of unpaid tax—
 
-    - **(i)** For which no new due date is set, on such date as the Commissioner notifies the taxpayer to be the due date for payment of the penalty (which date shall be not less than 30 days after the date on which the Commissioner issues the taxpayer with a notice of assessment for the penalty); or
+    - **(i)** for which no new due date is set, on such date as the Commissioner notifies the taxpayer to be the due date for payment of the penalty (which date shall be not less than 30 days after the date on which the Commissioner issues the taxpayer with a notice of assessment for the penalty); or
 
-    - **(ii)** Which has a new due date set under section 142A, on the due date for payment of the unpaid tax:
+    - **(ii)** which has a new due date set under section 142A, on the due date for payment of the unpaid tax:
 
-  - **(b)** In all other cases, on the date the Commissioner notifies the taxpayer to be the due date for payment of the penalty.
+  - **(b)** in all other cases, on the date the Commissioner notifies the taxpayer to be the due date for payment of the penalty.
 
 - **(2)** Subsection (1)(a) does not apply for a shortfall penalty assessed under section 141A if section 141A(5) determines the time at which liability for the shortfall penalty is treated as arising.
 

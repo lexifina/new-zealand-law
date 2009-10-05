@@ -2,9 +2,9 @@
 
 Where any company—
 
-- **(a)** Has made an election under section OE 3 of the Income Tax Act 2007 after the end of the tax year after the end of the imputation year in respect of which the election is made; and
+- **(a)** has made an election under section OE 3 of the Income Tax Act 2007 after the end of the tax year after the end of the imputation year in respect of which the election is made; and
 
-- **(b)** Has furnished to the Commissioner before the election was made an annual ICA return for that year in the prescribed form which does not include the information prescribed in section 69(1)(e),—
+- **(b)** has furnished to the Commissioner before the election was made an annual ICA return for that year in the prescribed form which does not include the information prescribed in section 69(1)(e),—
 
 the company shall immediately after the making of that election furnish an amended annual ICA return for that tax year including that information.
 

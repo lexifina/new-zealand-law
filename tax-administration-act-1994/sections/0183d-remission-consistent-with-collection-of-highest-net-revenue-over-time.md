@@ -2,11 +2,11 @@
 
 - **(1)** The Commissioner may remit—
 
-  - **(a)** A late filing penalty; and
+  - **(a)** a late filing penalty; and
 
-  - **(aa)** A non-electronic filing penalty; and
+  - **(aa)** a non-electronic filing penalty; and
 
-  - **(b)** A late payment penalty; and
+  - **(b)** a late payment penalty; and
 
   - **(bb)** a shortfall penalty imposed by section 141AA; and
 
@@ -14,7 +14,7 @@
 
   - **(bd)** a penalty for not paying employer monthly schedule amount imposed by section 141ED; and
 
-  - **(c)** Interest under Part 7—
+  - **(c)** interest under Part 7—
 
   payable by a taxpayer if the Commissioner is satisfied that the remission is consistent with the Commissioner's duty to collect over time the highest net revenue that is practicable within the law.
 

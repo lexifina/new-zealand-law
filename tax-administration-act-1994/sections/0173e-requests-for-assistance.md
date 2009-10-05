@@ -4,15 +4,15 @@
 
 - **(2)** A request for assistance must be accompanied by—
 
-  - **(a)** Written particulars of—
+  - **(a)** written particulars of—
 
-    - **(i)** The amount of unpaid tax to which the request for assistance in recovery relates; and
+    - **(i)** the amount of unpaid tax to which the request for assistance in recovery relates; and
 
-    - **(ii)** The extent, if any, to which the requesting party considers the unpaid tax is contested; and
+    - **(ii)** the extent, if any, to which the requesting party considers the unpaid tax is contested; and
 
-  - **(b)** A declaration made by the applicant's competent authority that the unpaid tax is a tax prescribed in the agreement and that any other conditions in the tax recovery agreement concerning the making of a request have been complied with; and
+  - **(b)** a declaration made by the applicant's competent authority that the unpaid tax is a tax prescribed in the agreement and that any other conditions in the tax recovery agreement concerning the making of a request have been complied with; and
 
-  - **(c)** A certified or notarized copy of the instrument that allows enforcement of the unpaid tax in the state of the applicant.
+  - **(c)** a certified or notarized copy of the instrument that allows enforcement of the unpaid tax in the state of the applicant.
 
 ## History
 

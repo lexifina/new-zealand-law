@@ -2,17 +2,17 @@
 
 - **(1)** On hearing a challenge, a hearing authority may—
 
-  - **(a)** Confirm or cancel or vary an assessment, or reduce the amount of an assessment, or increase the amount of an assessment to the extent to which the Commissioner was able to make an assessment of an increased amount at the time the Commissioner made the assessment to which the challenge relates; or
+  - **(a)** confirm or cancel or vary an assessment, or reduce the amount of an assessment, or increase the amount of an assessment to the extent to which the Commissioner was able to make an assessment of an increased amount at the time the Commissioner made the assessment to which the challenge relates; or
 
-  - **(b)** Make an assessment which the Commissioner was able to make at the time the Commissioner made the assessment to which the challenge relates, or direct the Commissioner to make such an assessment.
+  - **(b)** make an assessment which the Commissioner was able to make at the time the Commissioner made the assessment to which the challenge relates, or direct the Commissioner to make such an assessment.
 
 - **(1B)** If a taxpayer brings a challenge and proves, on the balance of probabilities, that the amount of an assessment is excessive by a specific amount, a hearing authority must reduce the taxpayer's assessment by the specific amount.
 
 - **(2)** If the challenge relates to a disputable decision that is not an assessment, the hearing authority—
 
-  - **(a)** Must not make or alter the disputable decision; and
+  - **(a)** must not make or alter the disputable decision; and
 
-  - **(b)** May direct the Commissioner to alter the disputable decision to the extent necessary to conform to the decision of the hearing authority with the effect the hearing authority specifies.
+  - **(b)** may direct the Commissioner to alter the disputable decision to the extent necessary to conform to the decision of the hearing authority with the effect the hearing authority specifies.
 
 - **(3)** Subject to subsection (4), the Commissioner must make or amend an assessment or other disputable decision in such a way that it conforms to the hearing authority's determination.
 
@@ -20,9 +20,9 @@
 
 - **(5)** The time bars in sections 108, 108A, and 108B do not apply with respect to—
 
-  - **(a)** A determination of a hearing authority made under subsection (1)(a) or subsection (1B) of this section or an amendment made by the Commissioner to an assessment for the purpose of conforming to such a determination; or
+  - **(a)** a determination of a hearing authority made under subsection (1)(a) or subsection (1B) of this section or an amendment made by the Commissioner to an assessment for the purpose of conforming to such a determination; or
 
-  - **(b)** An assessment made by a hearing authority under subsection (1)(b) of this section or the Commissioner under subsection (3) of this section.
+  - **(b)** an assessment made by a hearing authority under subsection (1)(b) of this section or the Commissioner under subsection (3) of this section.
 
 ## History
 

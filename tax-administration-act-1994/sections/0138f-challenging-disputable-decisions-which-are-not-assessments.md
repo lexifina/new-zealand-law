@@ -4,9 +4,9 @@
 
 - **(2)** Subsection (1) does not apply if—
 
-  - **(a)** The disputant has issued a notice of proposed adjustment in respect of the disputable decision; and
+  - **(a)** the disputant has issued a notice of proposed adjustment in respect of the disputable decision; and
 
-  - **(b)** The disputant's grounds for challenging the assessment are the same grounds, or substantially the same as the grounds, that were specified in the notice of proposed adjustment.
+  - **(b)** the disputant's grounds for challenging the assessment are the same grounds, or substantially the same as the grounds, that were specified in the notice of proposed adjustment.
 
 - **(3)** In subsection (1), a **disputable decision** does not include an assessment.
 

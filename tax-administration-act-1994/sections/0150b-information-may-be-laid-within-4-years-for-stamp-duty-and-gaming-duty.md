@@ -2,9 +2,9 @@
 
 - **(1)** An information for an offence against—
 
-  - **(a)** This Act (other than an offence against any of sections 143A(1)(b), 143B(1)(b), 143C(1), 143D(1), 143E(1), 143F(1), 143H(1), and 147(1)); or
+  - **(a)** this Act (other than an offence against any of sections 143A(1)(b), 143B(1)(b), 143C(1), 143D(1), 143E(1), 143F(1), 143H(1), and 147(1)); or
 
-  - **(b)** Any regulation made under the Gaming Duties Act 1971—
+  - **(b)** any regulation made under the Gaming Duties Act 1971—
 
   may be laid at any time within 4 years after the date on which the offence was committed.
 

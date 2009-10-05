@@ -1,25 +1,10 @@
 # Section 102: Assessment of FDP
 
-- **(1)** The Commissioner may, in respect of any company chargeable with FDP under section RG 3 of the Income Tax Act 2007, make an assessment of—
-
-  - **(a)** The amount of any foreign dividend in respect of which FDP is in the judgment of the Commissioner payable; and
-
-  - **(b)** Any amount that in the judgment of the Commissioner is to be taken into account in determining the amount of FDP payable in respect of any such dividend; and
-
-  - **(c)** The amount of FDP that is in the judgment of the Commissioner payable in respect of any such dividend,—
-
-  and the company shall be liable to pay the amount of FDP so assessed except so far as the company establishes in proceedings challenging the assessment that the assessment is excessive or that the company is not chargeable with the FDP.
-
-- **(2)** Sections 109, 111, and 113 shall apply with respect to every assessment under this section as if—
-
-  - **(a)** In those sections, the term **taxpayer** included a company chargeable with FDP; and
-
-  - **(b)** In section 113, the term **tax already assessed** included any FDP or other amount already assessed under this section.
-
-- **(3)** An assessment made under this section shall be subject to challenge in the same manner as an assessment of income tax imposed under section BB 1 of the Income Tax Act 2007, and Part 8A of this Act shall apply accordingly.
+*[repealed]*
 
 ## History
 
+- Section 102: repealed (with effect on 30 June 2009), on 6 October 2009, by section 655(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 102 heading: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 102(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) was amended, as from 1 October 1996, by section 25(1) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) by substituting the words in proceedings challenging the assessment for the words on objection. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.

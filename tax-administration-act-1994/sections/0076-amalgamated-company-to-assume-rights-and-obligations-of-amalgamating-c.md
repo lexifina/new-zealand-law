@@ -2,9 +2,9 @@
 
 Where any amalgamating company ceases to exist on an amalgamation, the amalgamated company shall, in accordance with section 209G of the Companies Act 1955 or section 225 of the Companies Act 1993,—
 
-- **(a)** Comply with all obligations of and meet all liabilities of, and be entitled to all rights, powers and privileges of, the amalgamating company under the Inland Revenue Acts with respect to the tax year in which the amalgamation occurs and all preceding tax years; and
+- **(a)** comply with all obligations of and meet all liabilities of, and be entitled to all rights, powers and privileges of, the amalgamating company under the Inland Revenue Acts with respect to the tax year in which the amalgamation occurs and all preceding tax years; and
 
-- **(b)** In particular but without limitation, make a return of income in respect of the amalgamating company and the tax year in which the amalgamation takes place.
+- **(b)** in particular but without limitation, make a return of income in respect of the amalgamating company and the tax year in which the amalgamation takes place.
 
 ## History
 

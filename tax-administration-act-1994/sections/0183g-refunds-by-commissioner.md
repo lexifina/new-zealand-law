@@ -2,15 +2,15 @@
 
 If—
 
-- **(a)** An amount of interest or a civil penalty payable by a taxpayer is remitted, or a liability to pay the amount is cancelled, by the Commissioner under a tax law; and
+- **(a)** an amount of interest or a civil penalty payable by a taxpayer is remitted, or a liability to pay the amount is cancelled, by the Commissioner under a tax law; and
 
-- **(b)** The taxpayer has already paid the amount,—
+- **(b)** the taxpayer has already paid the amount,—
 
 the Commissioner will—
 
-- **(c)** Refund the amount to the taxpayer; or
+- **(c)** refund the amount to the taxpayer; or
 
-- **(d)** Apply the amount towards meeting another tax liability.
+- **(d)** apply the amount towards meeting another tax liability.
 
 ## History
 

@@ -2,13 +2,15 @@
 
 - **(1)** The amount of interest payable—
 
-  - **(a)** By a taxpayer on unpaid tax; or
+  - **(a)** by a taxpayer on unpaid tax; or
 
-  - **(b)** By the Commissioner on overpaid tax,—
+  - **(b)** by the Commissioner on overpaid tax,—
 
   is calculated for each day in the interest period in accordance with the following formula:
 
-  t X r / 365
+|  |  | t × r |  |  |
+| --- | --- | --- | --- | --- |
+| 365 |  |  |  |  |
 
   where—
 
@@ -16,13 +18,13 @@
 
   - **(r)** is the Commissioner's paying rate or the taxpayer's paying rate applying on the day.
 
-- **(2)** The amount of interest payable in an interest period, is the sum of the amounts calculated under subsection (1) for each day in the interest period.
+- **(2)** the amount of interest payable in an interest period, is the sum of the amounts calculated under subsection (1) for each day in the interest period.
 
-- **(3)** The amount of interest outstanding at any time in an interest period is—
+- **(3)** the amount of interest outstanding at any time in an interest period is—
 
-  - **(a)** The sum of the amounts calculated under subsection (1) for each day in the interest period that falls before that time; less
+  - **(a)** the sum of the amounts calculated under subsection (1) for each day in the interest period that falls before that time; less
 
-  - **(b)** Any interest that has been paid by that time.
+  - **(b)** any interest that has been paid by that time.
 
 - **(4)** This section is subject to section 120EA.
 

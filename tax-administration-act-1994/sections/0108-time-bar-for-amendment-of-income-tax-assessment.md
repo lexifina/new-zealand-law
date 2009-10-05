@@ -14,17 +14,21 @@
 
   - **(a)** a taxpayer furnishes an income tax return for the 2008–09 or a later tax year; and
 
-  - **(b)** 2 years have passed from the end of the tax year in which the taxpayer provides the tax return; and
+  - **(b)** 2 years have passed from the latest date to provide a return of income for the relevant tax year and, for a member of an internal software development group to which section 68E applies, the latest date means the latest date for any member of the group; and
 
-  - **(c)** the taxpayer has not issued a notice of proposed adjustment to the Commissioner for an amount of research and development tax credit for the relevant tax year within the relevant response period.
+  - **(c)** the taxpayer—
+
+    - **(i)** has not issued a notice of proposed adjustment to the Commissioner for an amount of a tax credit for research and development expenditure for the relevant tax year within the relevant response period; and
+
+    - **(ii)** has not asked for an assessment to be amended under section 113, having provided a detailed research and development statement under section 68D or 68E, as applicable, within the time limit referred to in paragraph (b).
 
 - **(1B)**
 
 - **(2)** If the Commissioner is of the opinion that a tax return provided by a taxpayer—
 
-  - **(a)** Is fraudulent or wilfully misleading; or
+  - **(a)** is fraudulent or wilfully misleading; or
 
-  - **(b)** Does not mention income which is of a particular nature or was derived from a particular source, and in respect of which a tax return is required to be provided,—
+  - **(b)** does not mention income which is of a particular nature or was derived from a particular source, and in respect of which a tax return is required to be provided,—
 
   the Commissioner may amend the assessment at any time so as to increase its amount.
 
@@ -48,8 +52,10 @@
 - Subsection (1A) was inserted by section 28(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to income statements issued as from the 1999-2000 income year.
 - Subsection (1A) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year in both places they appear.
 - Section 108 first subsection (1B): inserted, on 19 December 2007, by section 232(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 108(1B)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 659(1)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 108 first subsection (1B)(b): amended (with effect from 19 December 2007), on 15 December 2008, by section 27 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 108 first subsection (1B)(b): amended, on 19 December 2007, by section 232(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 108(1B)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 659(2)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Second subsection (1B) was inserted, by section 213(2) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
 - Second subsection (1B) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
 - Second subsection (1B) was repealed, as from 1 October 2005, by section 144(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 tax year.

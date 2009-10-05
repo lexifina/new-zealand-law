@@ -4,9 +4,9 @@
 
 - **(2)** A statement by the Commissioner that—
 
-  - **(a)** A return of income is deemed to be furnished; or
+  - **(a)** a return of income is deemed to be furnished; or
 
-  - **(b)** A return of income is deemed to have been signed by a taxpayer; or
+  - **(b)** a return of income is deemed to have been signed by a taxpayer; or
 
   - **(c)** an assessment is deemed to have been made—
 
@@ -14,13 +14,13 @@
 
 - **(3)** A matter referred to in subsection (2) may not be called into question in any challenge or other proceedings on the basis that—
 
-  - **(a)** A return of income has not been furnished; or
+  - **(a)** a return of income has not been furnished; or
 
-  - **(b)** A taxpayer has not furnished a return of income; or
+  - **(b)** a taxpayer has not furnished a return of income; or
 
-  - **(c)** A taxpayer has not signed a return of income; or
+  - **(c)** a taxpayer has not signed a return of income; or
 
-  - **(d)** The assessment is not final.
+  - **(d)** the assessment is not final.
 
 - **(4)** A matter required to be done or provided within the time limit for furnishing a return of income is deemed to be required to be done or provided within the time limit for responding to an income statement.
 

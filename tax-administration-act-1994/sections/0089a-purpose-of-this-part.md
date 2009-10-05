@@ -2,17 +2,17 @@
 
 - **(1)** The purpose of this Part is to establish procedures that will—
 
-  - **(a)** Improve the accuracy of disputable decisions made by the Commissioner under certain of the Inland Revenue Acts; and
+  - **(a)** improve the accuracy of disputable decisions made by the Commissioner under certain of the Inland Revenue Acts; and
 
-  - **(b)** Reduce the likelihood of disputes arising between the Commissioner and taxpayers by encouraging open and full communication—
+  - **(b)** reduce the likelihood of disputes arising between the Commissioner and taxpayers by encouraging open and full communication—
 
-    - **(i)** To the Commissioner, of all information necessary for making accurate disputable decisions; and
+    - **(i)** to the Commissioner, of all information necessary for making accurate disputable decisions; and
 
-    - **(ii)** To the taxpayers, of the basis for disputable decisions to be made by the Commissioner; and
+    - **(ii)** to the taxpayers, of the basis for disputable decisions to be made by the Commissioner; and
 
-  - **(c)** Promote the early identification of the basis for any dispute concerning a disputable decision; and
+  - **(c)** promote the early identification of the basis for any dispute concerning a disputable decision; and
 
-  - **(d)** Promote the prompt and efficient resolution of any dispute concerning a disputable decision by requiring the issues and evidence to be considered by the Commissioner and a disputant before the disputant commences proceedings.
+  - **(d)** promote the prompt and efficient resolution of any dispute concerning a disputable decision by requiring the issues and evidence to be considered by the Commissioner and a disputant before the disputant commences proceedings.
 
 - **(2)** This Part does not apply with respect to any tax returns or notices of assessments that are, or become, subject to objection proceedings under Part 8.
 

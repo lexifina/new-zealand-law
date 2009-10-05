@@ -2,13 +2,13 @@
 
 - **(1)** An employee, agent, or officer of a body corporate commits an offence against this Act if—
 
-  - **(a)** The body corporate commits an offence against this Act (the **principal offence**); and
+  - **(a)** the body corporate commits an offence against this Act (the **principal offence**); and
 
-  - **(b)** The principal offence—
+  - **(b)** the principal offence—
 
-    - **(i)** Was caused by an act done or carried out by, or by an omission of, or through knowledge attributable to, the employee, agent, or officer; or
+    - **(i)** was caused by an act done or carried out by, or by an omission of, or through knowledge attributable to, the employee, agent, or officer; or
 
-    - **(ii)** Is evasion committed by the employee, agent, or officer.
+    - **(ii)** is evasion committed by the employee, agent, or officer.
 
 - **(2)** An employee, agent, or officer who does or carries out the act or omission, or has the knowledge or intent referred to in subsection (1), is liable on conviction for up to the same maximum fine or term of imprisonment, or both, that could apply to an individual, if an individual had committed the principal offence.
 

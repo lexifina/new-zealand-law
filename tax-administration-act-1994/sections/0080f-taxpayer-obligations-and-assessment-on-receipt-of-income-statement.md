@@ -18,11 +18,11 @@
 
 - **(6A)** Subsection (6) does not apply if—
 
-  - **(a)** The taxpayer receives an income statement due to incorrect information held by the Commissioner; and
+  - **(a)** the taxpayer receives an income statement due to incorrect information held by the Commissioner; and
 
   - **(b)** Section 33A(1) applies to the taxpayer; and
 
-  - **(c)** The taxpayer has not requested an income statement.
+  - **(c)** the taxpayer has not requested an income statement.
 
 - **(7)** If the Commissioner does not accept as correct all the information given by the person under subsection (1), the Commissioner may issue to the person a further income statement or an assessment that includes those particulars in section 80E that the Commissioner accepts as being applicable to the person.
 

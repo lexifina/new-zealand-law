@@ -6,39 +6,39 @@
 
 - **(3)** The Commissioner may decline to make a private ruling if—
 
-  - **(a)** The Commissioner considers that the correctness of the ruling would depend on which assumptions were made about a future event or other matter; or
+  - **(a)** the Commissioner considers that the correctness of the ruling would depend on which assumptions were made about a future event or other matter; or
 
-  - **(b)** The matter on which the ruling is sought is subject to an objection, challenge, or appeal, whether in relation to the applicant or any other person; or
+  - **(b)** the matter on which the ruling is sought is subject to an objection, challenge, or appeal, whether in relation to the applicant or any other person; or
 
-  - **(c)** The applicant has outstanding debts relating to earlier binding ruling applications.
+  - **(c)** the applicant has outstanding debts relating to earlier binding ruling applications.
 
 - **(4)** The Commissioner may not make a private ruling if—
 
-  - **(a)** The application for the ruling would require the Commissioner to determine questions of fact; or
+  - **(a)** the application for the ruling would require the Commissioner to determine questions of fact; or
 
-  - **(b)** At the time the application is made or at any time before the ruling is issued, the Commissioner considers that the person to whom the ruling is to apply is not seriously contemplating the arrangement for which the ruling is sought; or
+  - **(b)** at the time the application is made or at any time before the ruling is issued, the Commissioner considers that the person to whom the ruling is to apply is not seriously contemplating the arrangement for which the ruling is sought; or
 
-  - **(c)** The application is frivolous or vexatious; or
+  - **(c)** the application is frivolous or vexatious; or
 
-  - **(d)** The matter on which the ruling is sought—
+  - **(d)** the matter on which the ruling is sought—
 
-    - **(i)** Concerns a tax (excluding provisional tax), duty, or levy that is due and payable, unless the application is received before the tax (excluding provisional tax), duty, or levy is due and payable; or
+    - **(i)** concerns a tax (excluding provisional tax), duty, or levy that is due and payable, unless the application is received before the tax (excluding provisional tax), duty, or levy is due and payable; or
 
-    - **(ii)** Is being dealt with, or in the Commissioner's opinion should be dealt with, by one or both competent authorities of the parties to a double tax agreement; or
+    - **(ii)** is being dealt with, or in the Commissioner's opinion should be dealt with, by one or both competent authorities of the parties to a double tax agreement; or
 
-  - **(e)** A private ruling already exists on how the relevant taxation law applies to the person and the arrangement, and the proposed ruling would apply to a period or a tax year to which the existing ruling applies; or
+  - **(e)** a private ruling already exists on how the relevant taxation law applies to the person and the arrangement, and the proposed ruling would apply to a period or a tax year to which the existing ruling applies; or
 
-  - **(f)** An assessment relating to the person, the arrangement, and a period or a tax year to which the proposed ruling would apply has been made, unless the application is received by the Commissioner before the date an assessment is made; or
+  - **(f)** an assessment relating to the person, the arrangement, and a period or a tax year to which the proposed ruling would apply has been made, unless the application is received by the Commissioner before the date an assessment is made; or
 
-  - **(g)** The Commissioner is auditing or investigating how the taxation law applies to the person and to the arrangement for a period or a tax year to which the proposed ruling would apply; or
+  - **(g)** the Commissioner is auditing or investigating how the taxation law applies to the person and to the arrangement for a period or a tax year to which the proposed ruling would apply; or
 
-  - **(ga)** The application relates to an arrangement that is the subject of a notice of proposed adjustment; or
+  - **(ga)** the application relates to an arrangement that is the subject of a notice of proposed adjustment; or
 
-  - **(h)** In the Commissioner's opinion the applicant has not provided sufficient information in relation to the application after the Commissioner has requested further information; or
+  - **(h)** in the Commissioner's opinion the applicant has not provided sufficient information in relation to the application after the Commissioner has requested further information; or
 
-  - **(i)** In the Commissioner's opinion it would be unreasonable to make a ruling in view of the resources available to the Commissioner; or
+  - **(i)** in the Commissioner's opinion it would be unreasonable to make a ruling in view of the resources available to the Commissioner; or
 
-  - **(j)** The application for the ruling would require the Commissioner to form an opinion as to a generally accepted accounting practice or to form an opinion as to a commercially acceptable practice.
+  - **(j)** the application for the ruling would require the Commissioner to form an opinion as to a generally accepted accounting practice or to form an opinion as to a commercially acceptable practice.
 
 - **(4A)** Subsection (4)(a) does not apply if the application for the ruling relates to how either sections GC 6 to GC 14 or YD 5 of the Income Tax Act 2007 applies, or would apply, to the person applying for the ruling and to the arrangement, whether a single or a recurring arrangement, for which the ruling is sought.
 

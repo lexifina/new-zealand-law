@@ -2,11 +2,11 @@
 
 Every controlled petroleum mining entity shall furnish to the Commissioner, with its annual return, the following information with respect to disposals to which section CX 42 or DT 13 of the Income Tax Act 2007 applies that are made during the relevant income year:
 
-- **(a)** The date of the disposal; and
+- **(a)** the date of the disposal; and
 
-- **(b)** The number of shares, or the proportion of the trust represented by the trust interest, comprised in the disposal; and
+- **(b)** the number of shares, or the proportion of the trust represented by the trust interest, comprised in the disposal; and
 
-- **(c)** The name and address of the person disposing of and the person acquiring the shares or trust interest.
+- **(c)** the name and address of the person disposing of and the person acquiring the shares or trust interest.
 
 ## History
 

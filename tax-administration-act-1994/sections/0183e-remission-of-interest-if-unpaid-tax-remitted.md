@@ -2,9 +2,9 @@
 
 The Commissioner shall remit interest if—
 
-- **(a)** An amount of tax payable by a taxpayer is remitted by the Commissioner under a tax law; and
+- **(a)** an amount of tax payable by a taxpayer is remitted by the Commissioner under a tax law; and
 
-- **(b)** The taxpayer is liable for the interest under Part 7 in respect of the remitted tax.
+- **(b)** the taxpayer is liable for the interest under Part 7 in respect of the remitted tax.
 
 ## History
 

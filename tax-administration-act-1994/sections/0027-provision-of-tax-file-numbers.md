@@ -4,9 +4,9 @@
 
 - **(2)** Every non-exempt person who—
 
-  - **(a)** Enters into any acquisition or disposition of the type specified in paragraphs (b) and (c) of section 53(1); or
+  - **(a)** enters into any acquisition or disposition of the type specified in paragraphs (b) and (c) of section 53(1); or
 
-  - **(b)** Receives a redemption payment of the type specified in paragraphs (b) and (d) of section 53(1),—
+  - **(b)** receives a redemption payment of the type specified in paragraphs (b) and (d) of section 53(1),—
 
   and who has a tax file number shall, within 10 working days of receiving a request, by notice, from the exempt person, provide the exempt person with the non-exempt person's tax file number.
 

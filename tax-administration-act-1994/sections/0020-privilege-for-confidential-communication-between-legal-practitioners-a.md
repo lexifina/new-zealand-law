@@ -2,17 +2,17 @@
 
 - **(1)** Subject to subsections (2) and (3), any information or book or document shall, for the purposes of sections 16 to 19, 143(1)(b), 143A(1)(b), 143B(1)(b), and 143F, be privileged from disclosure, if—
 
-  - **(a)** It is a confidential communication, whether oral or written, passing between—
+  - **(a)** it is a confidential communication, whether oral or written, passing between—
 
-    - **(i)** A legal practitioner in the practitioner's professional capacity and another legal practitioner in such capacity; or
+    - **(i)** a legal practitioner in the practitioner's professional capacity and another legal practitioner in such capacity; or
 
-    - **(ii)** A legal practitioner in the practitioner's professional capacity and the practitioner's client,—
+    - **(ii)** a legal practitioner in the practitioner's professional capacity and the practitioner's client,—
 
   whether made directly or indirectly through an agent of either; and
 
-  - **(b)** It is made or brought into existence for the purpose of obtaining or giving legal advice or assistance; and
+  - **(b)** it is made or brought into existence for the purpose of obtaining or giving legal advice or assistance; and
 
-  - **(c)** It is not made or brought into existence for the purpose of committing or furthering the commission of some illegal or wrongful act.
+  - **(c)** it is not made or brought into existence for the purpose of committing or furthering the commission of some illegal or wrongful act.
 
 - **(2)** Where the information or book or document consists wholly or partly of, or relates wholly or partly to, the receipts, payments, income, expenditure, or financial transactions of a specified person (whether a legal practitioner, the practitioner's client, or any other person), it shall not be privileged from disclosure if it is contained in, or comprises the whole or part of, any book, account, statement, or other record prepared or kept by the legal practitioner in connection with a trust account of the legal practitioner within the meaning of section 6 of the Lawyers and Conveyancers Act 2006.
 
@@ -29,8 +29,11 @@
 
 ## History
 
-- Subsections (1) and (4) were amended by section 8 Tax Administration Amendment Act (No 2) 1996 (1996 No 56) by substituting the expression 143(1)(b), 143A(1)(b), 143B(1)(b), and 143F for the expression 200, 213, and 214. *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Section 20(1): amended by section 8 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 20(2): amended by section 8 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 20(3): amended by section 8 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 20(4): amended by section 8 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 20(2): amended, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 20(3): amended, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Subsection (5) was amended, as from 1 April 1995, by section 3 Tax Administration Amendment Act (No 3) 1995 (1995 No 77) by substituting the expression section 18 for the expression section 15.
+- Section 20(5): amended, on 1 April 1995, by section 3 of the Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
 - Section 20(7): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).

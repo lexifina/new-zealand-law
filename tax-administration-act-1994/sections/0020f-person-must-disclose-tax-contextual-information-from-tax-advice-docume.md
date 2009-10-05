@@ -14,7 +14,9 @@
 
   - **(c)** if the requirement to disclose information is under section 17A or section 18, by the date on which the Court requires the production of information:
 
-  - **(d)** if the requirement to disclose information is under section 19, by the date on which the Commissioner requires the production of information.
+  - **(d)** if the requirement to disclose information is under section 19, by the date on which the Commissioner requires the production of information:
+
+  - **(e)** if the requirement to disclose information is under a discovery obligation, by the date by which the discovery obligation requires the disclosure of information.
 
 - **(3)** **Tax contextual information** for a tax advice document for a person is—
 
@@ -42,7 +44,7 @@
 
   - **(c)** is in the prescribed form.
 
-- **(5)** The Commissioner may apply to a District Court Judge for an order that a tax advisor be barred from making statutory declarations under this section, if the tax advisor is convicted of an offence under—
+- **(5)** The Commissioner may apply to a District Court Judge, or to a court or Taxation Review Authority in relation to a tax advisor making a statutory declaration considered in proceedings before the court or Authority, that a tax advisor be barred from making statutory declarations under this section, if the tax advisor is convicted of an offence under—
 
   - **(a)** section 111 of the Crimes Act 1961:
 
@@ -54,7 +56,13 @@
 
   - **(e)** section 143H.
 
+- **(6)** An application under subsection (5) may be made in the course of proceedings before a court or Taxation Review Authority.
+
 ## History
 
-- Sections 20B to 20G were inserted, as from 21 June 2005, by section 122(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application to a requirement to disclose information for which notice of the requirement is given after 21 June 2005.
-- Subsection (2)(a) was amended, as from 18 December 2006, by section 175 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting the words section 16 or under section 16 and either of sections 16B and 16C for the words 1 or both of sections 16 and 16B.
+- Section 20F: inserted, on 21 June 2005, by section 122(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 20F(2)(a): amended, on 18 December 2006, by section 175 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 20F(2)(d): amended, on 6 October 2009, by section 603(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 20F(2)(e): added, on 6 October 2009, by section 603(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 20F(5): amended, on 6 October 2009, by section 603(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 20F(6): added, on 6 October 2009, by section 603(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

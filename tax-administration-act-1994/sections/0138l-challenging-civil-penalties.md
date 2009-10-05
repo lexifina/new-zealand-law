@@ -2,21 +2,21 @@
 
 - **(1)** A taxpayer assessed by the Commissioner for a civil penalty—
 
-  - **(a)** May challenge the penalty in the same way as a taxpayer may challenge the assessment of tax to which the penalty relates; and
+  - **(a)** may challenge the penalty in the same way as a taxpayer may challenge the assessment of tax to which the penalty relates; and
 
-  - **(b)** Has the same rights and obligations, in relation to proceedings concerning the penalty, as a person has in relation to proceedings concerning the tax.
+  - **(b)** has the same rights and obligations, in relation to proceedings concerning the penalty, as a person has in relation to proceedings concerning the tax.
 
 - **(2)** Notwithstanding subsection (1), a taxpayer has no right to challenge—
 
-  - **(a)** A civil penalty imposed for—
+  - **(a)** a civil penalty imposed for—
 
-    - **(i)** The late provision of a tax return; or
+    - **(i)** the late provision of a tax return; or
 
     - **(ii)** The late payment of tax; or
 
   - **(ab)** a civil penalty imposed under section 215 of the KiwiSaver Act 2006; or
 
-  - **(b)** The percentage applicable to the civil penalty:
+  - **(b)** the percentage applicable to the civil penalty:
 
 ## History
 

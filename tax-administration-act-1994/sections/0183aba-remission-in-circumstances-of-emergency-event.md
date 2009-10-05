@@ -1,29 +1,44 @@
-# Section 183ABA: Remission in circumstances of qualifying event
+# Section 183ABA: Remission in circumstances of emergency event
 
-- **(1)** This section applies when the Commissioner considers a taxpayer is significantly affected by a qualifying event as defined in section YA 1 of the Income Tax Act 2007.
+- **(1)** This section applies for a taxpayer if—
 
-- **(2)** If this section applies and an affected taxpayer has been charged with interest under Part 7, the affected taxpayer may request the Commissioner to remit the interest charged.
+  - **(a)** an emergency event physically prevents the taxpayer from making a payment required by a tax law on or before the due date for the payment; and
 
-- **(3)** The Commissioner may remit the interest referred to in subsection (2) if the Commissioner is satisfied that—
+  - **(b)** the taxpayer is charged with interest under Part 7 for failing to make the payment by the due date; and
 
-  - **(a)** the effect on the taxpayer of the occurrence of the qualifying event makes it equitable that the interest be remitted; and
+  - **(c)** the taxpayer is a member of a class of persons to whom a remission under this section is available, if such a class of persons is described in the Order in Council declaring the emergency event.
 
-  - **(b)** the taxpayer applied for the remission as soon as practicable.
+- **(2)** The taxpayer may ask the Commissioner to remit the interest.
 
-- **(3A)** If this section applies and a civil penalty has been imposed under section 215 of the KiwiSaver Act 2006, the affected person may request the Commissioner to remit the penalty imposed.
+- **(3)** The Commissioner may remit the interest if the Commissioner is satisfied that—
 
-- **(3B)** The Commissioner may remit the penalty referred to in subsection (3A) if the Commissioner is satisfied that—
+  - **(a)** it is equitable that the interest be remitted; and
 
-  - **(a)** the effect on the person of the occurrence of the qualifying event makes it equitable that the penalty be remitted; and
+  - **(b)** the taxpayer asked for the relief as soon as practicable; and
 
-  - **(b)** the person applied for the remission as soon as practicable.
+  - **(c)** the taxpayer made the payment as soon as practicable.
 
-- **(4)** For the purposes of this section , the Governor-General may, from time to time, by Order in Council declare an event in respect of which a state of emergency has been declared under Part 4 of the Civil Defence Emergency Management Act 2002 to be a qualifying event.
+- **(4)** The Governor-General may from time to time by Order in Council—
 
-- **(5)** An Order in Council made under subsection (4) may relate to an event that occurred after the commencement of this Act and before the commencement of the Order in Council.
+  - **(a)** declare an event that meets the requirements of paragraphs (a) and (b) of the definition of *emergency* in section 4 of the Civil Defence Emergency Management Act 2002, to be an emergency event:
+
+  - **(b)** describe a class or classes of persons to whom a remission under this section is available in relation to the emergency event.
+
+- **(5)** An Order in Council (the *Order*) made under subsection (4) or this subsection—
+
+  - **(a)** may relate to an event that occurred after the commencement of this Act and before the commencement of the Order:
+
+  - **(b)** expires, if not renewed under paragraph (c), after—
+
+    - **(i)** the period given in the Order, if such a period is given; or
+
+    - **(ii)** if no such period is given, 6 months from the promulgation of the Order:
+
+  - **(c)** may be renewed or replaced from time to time by an Order in Council made before or after the date on which the Order would otherwise expire.
 
 ## History
 
+- Section 183ABA: substituted, on 6 October 2009, by section 698 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 183ABA was inserted by section 8(1) Taxation (Disaster Relief) Act 2004 (2004 No 4). *See* section 8(2) of that Act as to subsections (1) to (3) coming into force as from 1 February 2004. See section 8(3) of that Act as to subsections (4) and (5) coming into force as from 17 March 2004.
 - Section 183ABA(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) was amended, as from 1 April 2005, by section 153(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994 with application as from the 2005–06 income year.

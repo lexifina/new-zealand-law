@@ -16,13 +16,17 @@
 
   - **(f)** a trustee of a family trust of which the taxpayer is a beneficiary; or
 
-  - **(g)** another taxpayer not listed in paragraphs (a) to (f).
+  - **(fb)** a tax pooling intermediary's tax pooling account; or
+
+  - **(g)** another taxpayer not listed in paragraphs (a) to (fb).
 
 - **(3)** A taxpayer, being a trustee of a family trust, may request a transfer to a beneficiary of the trust.
 
 - **(4)** The taxpayer may choose the date on which all or part of the excess is transferred, being—
 
   - **(a)** if subsection (2)(a) to (2)(f) or subsection (3) applies, a date allowed by section 173L:
+
+  - **(ab)** if subsection (2)(fb) applies, a date that occurs on or after the date of the request:
 
   - **(b)** if subsection (2)(g) applies, the later of the following dates:
 
@@ -55,6 +59,9 @@
 ## History
 
 - Part 10B (comprising sections 173K to 173U) was inserted by section 91(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32). *See* section 91(2) of that Act as to its application.
+- Section 173M(2)(fb): inserted, on 6 October 2009, by section 692(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 173M(2)(g): substituted, on 6 October 2009, by section 692(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 173M(4)(ab): inserted, on 6 October 2009, by section 692(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsection (5) family trust: paragraph (b) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section CW 34 or CW 35 of the Income Tax Act 2004 for the words section CB 4(1)(c) or CB 4(1)(e) of the Income Tax Act 1994.
 - Subsection (5) relative: this definition was amended, as from 26 April 2005, by section 3(1) Tax Administration Amendment Act 2005 (2005 No 22) by substituting the words marriage, civil union or de facto relationship, for the word marriage.
 - Section 173M(5)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

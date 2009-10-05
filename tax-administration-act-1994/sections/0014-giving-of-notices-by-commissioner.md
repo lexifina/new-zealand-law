@@ -36,8 +36,8 @@
 
 ## History
 
-- Subsection (1)(bb) was inserted, as from 1 April 1995, by section 104(1) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Subsection (1)(d) was amended, as from 1 April 1995, by section 104(2) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words business; or for the word business.
-- Subsection (1)(e) was inserted, as from 1 April 1995, by section 104(2) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 14 was substituted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
-- Subsection (9) was substituted, as from 1 April 2005, by section 170 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 14(1)(bb): inserted, on 1 April 1995, by section 104(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 14(1)(d): amended, on 1 April 1995, by section 104(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 14(1)(e): inserted, on 1 April 1995, by section 104(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 14: substituted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 14(9): substituted, on 1 April 2005, by section 170 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

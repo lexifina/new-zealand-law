@@ -2,7 +2,7 @@
 
 - **(1)** A public ruling on a taxation law applies to a person and an arrangement—
 
-  - **(a)** If the taxation law is expressly referred to in the ruling; and
+  - **(a)** if the taxation law is expressly referred to in the ruling; and
 
   - **(b)** for an arrangement that is specified in the ruling; and
 

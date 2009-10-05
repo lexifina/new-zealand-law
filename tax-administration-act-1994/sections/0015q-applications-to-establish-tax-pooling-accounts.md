@@ -1,4 +1,4 @@
-# Section 15S: Applications to establish tax pooling accounts
+# Section 15Q: Applications to establish tax pooling accounts
 
 - **(1)** In order to establish and maintain a tax pooling account, an intermediary must—
 
@@ -8,8 +8,8 @@
 
   - **(c)** record the balance in the tax pooling account contributed by each taxpayer.
 
-- **(2)** A tax pooling account continues until it is wound up under section 15V.
+- **(2)** A tax pooling account continues until it is wound up under section 15T.
 
 ## History
 
-- Section 15S: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 15Q: substituted, on 6 October 2009, by section 598(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

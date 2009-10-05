@@ -24,7 +24,7 @@
 
 - **(3)** The Commissioner must not transfer an amount on date A if, as a result, the taxpayer would be liable to pay interest on unpaid tax under Part 7 or would have a late payment penalty imposed under Part 9 in respect of their provisional tax payments for the tax year on a date (**date B**) that falls after date A, unless the taxpayer requests a transfer back to their account so as to prevent interest or a late payment penalty being imposed on date B in respect of their provisional tax payments.
 
-- **(4)** The amount that may be transferred under subsection (2) may not be more than the net provisional tax paid for a tax year less the residual income tax for the year.
+- **(4)** The amount that may be transferred under subsection may not be more than the net provisional tax paid for a tax year less the residual income tax for the year.
 
 ## History
 

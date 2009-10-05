@@ -6,9 +6,9 @@
 
 - **(3)** The Commissioner may from time to time specify—
 
-  - **(a)** The type of information required for adequate disclosure; and
+  - **(a)** the type of information required for adequate disclosure; and
 
-  - **(b)** The form in which the information must be provided.
+  - **(b)** the form in which the information must be provided.
 
 ## History
 

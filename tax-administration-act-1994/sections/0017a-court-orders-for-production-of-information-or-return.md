@@ -36,13 +36,13 @@
 
 - **(8)** If and to the extent that the District Court is satisfied that the information—
 
-  - **(a)** Is likely to be relevant for a purpose relating to the administration or enforcement of—
+  - **(a)** is likely to be relevant for a purpose relating to the administration or enforcement of—
 
-    - **(i)** A tax law; or
+    - **(i)** a tax law; or
 
-    - **(ii)** A matter arising from or connected with another function lawfully conferred on the Commissioner; and
+    - **(ii)** a matter arising from or connected with another function lawfully conferred on the Commissioner; and
 
-  - **(b)** Is not the subject of legal professional privilege (within the meaning of section 20 or otherwise at law),—
+  - **(b)** is not the subject of legal professional privilege (within the meaning of section 20 or otherwise at law),—
 
   the District Court may order the person named in the application to produce the information or any part of that information for review by the Commissioner.
 
@@ -58,15 +58,15 @@
 
 - **(12)** No person is excused from producing information that is the subject of a Court order—
 
-  - **(a)** On the ground that production of the information could or might prove a breach of a tax obligation or subject the taxpayer to a fine, penalty, or conviction; or
+  - **(a)** on the ground that production of the information could or might prove a breach of a tax obligation or subject the taxpayer to a fine, penalty, or conviction; or
 
-  - **(b)** On the ground that another privilege could otherwise be claimed by the taxpayer in relation to production of the information in proceedings in a court.
+  - **(b)** on the ground that another privilege could otherwise be claimed by the taxpayer in relation to production of the information in proceedings in a court.
 
 - **(13)** Information produced to the Commissioner for review as a result of a Court order under this section—
 
-  - **(a)** May be removed and retained by the Commissioner for so long as is necessary to undertake a full review:
+  - **(a)** may be removed and retained by the Commissioner for so long as is necessary to undertake a full review:
 
-  - **(b)** May be copied by the Commissioner, without liability for a fee or payment.
+  - **(b)** may be copied by the Commissioner, without liability for a fee or payment.
 
 - **(14)** A person who is required to produce information for review under this section must, if the information is not kept in written form, make the necessary arrangements to ensure that the information can be viewed and copied.
 
@@ -78,6 +78,7 @@
 
 ## History
 
-- Section 17A was inserted, as from 1 October 1996, by section 7(1) Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Subsection (7)(b)(ii) was amended, as from 21 June 2005, by section 121 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the expression law); and for the expression law).
-- Subsection (7)(b)(iii) and (iv) was inserted, as from 21 June 2005, by section 121 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 17A: inserted, on 1 October 1996, by section 7(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 17A(7)(b)(ii): amended, on 21 June 2005, by section 121 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 17A(7)(b)(iii): inserted, on 21 June 2005, by section 121 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 17A(7)(b)(iv): inserted, on 21 June 2005, by section 121 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).

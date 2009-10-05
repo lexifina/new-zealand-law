@@ -35,48 +35,61 @@
 
 ### Part 2A: Taxpayer's tax obligations
 
-> Part 2A (comprising sections 15A and 15B) was inserted by section 6 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997 *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+> Part 2A: inserted by section 6 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
 - [Section 15A: Purpose of this Part](sections/0015a-purpose-of-this-part.md)
 - [Section 15B: Taxpayer's tax obligations](sections/0015b-taxpayer-s-tax-obligations.md)
 
 ### Part 2B: Intermediaries for PAYE, provisional tax, and resident passive income
 
-> Part 2B: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Part 2B: substituted (with effect on 1 April 2008), on 6 October 2009, by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 6 October 2009, by section 598(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed (with effect on 1 April 2008), on 6 October 2009, by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed (with effect on 1 April 2008), on 6 October 2009, by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 
 *PAYE intermediaries*
 
-- [Section 15F: PAYE intermediaries and listed PAYE intermediaries](sections/0015f-paye-intermediaries-and-listed-paye-intermediaries.md)
-- [Section 15G: Application for approval as PAYE intermediary](sections/0015g-application-for-approval-as-paye-intermediary.md)
-- [Section 15H: Revocation of approval](sections/0015h-revocation-of-approval.md)
-- [Section 15I: Fitness of applicants](sections/0015i-fitness-of-applicants.md)
-- [Section 15J: Application for approval as listed PAYE intermediary](sections/0015j-application-for-approval-as-listed-paye-intermediary.md)
-- [Section 15K: Grounds for revocation of listing](sections/0015k-grounds-for-revocation-of-listing.md)
-- [Section 15L: Procedure for revocation of listing](sections/0015l-procedure-for-revocation-of-listing.md)
-- [Section 15M: Employers’ arrangements with PAYE intermediaries](sections/0015m-employers-arrangements-with-paye-intermediaries.md)
-- [Section 15N: Privacy requirements](sections/0015n-privacy-requirements.md)
-- [Section 15O: Amended monthly schedules](sections/0015o-amended-monthly-schedules.md)
-- [Section 15P: Subsidy claim forms](sections/0015p-subsidy-claim-forms.md)
+- [Section 15C: PAYE intermediaries and listed PAYE intermediaries](sections/0015c-paye-intermediaries-and-listed-paye-intermediaries.md)
+- [Section 15D: Application for approval as PAYE intermediary](sections/0015d-application-for-approval-as-paye-intermediary.md)
+- [Section 15E: Revocation of approval](sections/0015e-revocation-of-approval.md)
+- [Section 15F: Fitness of applicants](sections/0015f-fitness-of-applicants.md)
+- [Section 15G: Application for approval as listed PAYE intermediary](sections/0015g-application-for-approval-as-listed-paye-intermediary.md)
+- [Section 15H: Grounds for revocation of listing](sections/0015h-grounds-for-revocation-of-listing.md)
+- [Section 15I: Procedure for revocation of listing](sections/0015i-procedure-for-revocation-of-listing.md)
+- [Section 15J: Employers’ arrangements with PAYE intermediaries](sections/0015j-employers-arrangements-with-paye-intermediaries.md)
+- [Section 15K: Privacy requirements](sections/0015k-privacy-requirements.md)
+- [Section 15L: Amended monthly schedules](sections/0015l-amended-monthly-schedules.md)
+- [Section 15M: Subsidy claim forms](sections/0015m-subsidy-claim-forms.md)
+
+**RWT proxies**
+
+- [Section 15N: RWT proxies](sections/0015n-rwt-proxies.md)
+
+**Tax pooling intermediaries**
+
+- [Section 15O: Establishing tax pooling accounts](sections/0015o-establishing-tax-pooling-accounts.md)
+- [Section 15P: Role of Commissioner](sections/0015p-role-of-commissioner.md)
 
 *Tax pooling intermediaries*
 
-- [Section 15Q: Establishing tax pooling accounts](sections/0015q-establishing-tax-pooling-accounts.md)
-- [Section 15R: Role of Commissioner](sections/0015r-role-of-commissioner.md)
-- [Section 15S: Applications to establish tax pooling accounts](sections/0015s-applications-to-establish-tax-pooling-accounts.md)
-- [Section 15T: Fitness of applicants](sections/0015t-fitness-of-applicants.md)
-- [Section 15U: Requirements for applications to establish tax pooling accounts](sections/0015u-requirements-for-applications-to-establish-tax-pooling-accounts.md)
-- [Section 15V: Winding up tax pooling accounts](sections/0015v-winding-up-tax-pooling-accounts.md)
+- [Section 15Q: Applications to establish tax pooling accounts](sections/0015q-applications-to-establish-tax-pooling-accounts.md)
+- [Section 15R: Fitness of applicants](sections/0015r-fitness-of-applicants.md)
+- [Section 15S: Requirements for applications to establish tax pooling accounts](sections/0015s-requirements-for-applications-to-establish-tax-pooling-accounts.md)
+- [Section 15T: Winding up tax pooling accounts](sections/0015t-winding-up-tax-pooling-accounts.md)
+- [Section 15U: Requirements for applications to establish tax pooling accounts](sections/0015u-requirements-for-applications-to-establish-tax-pooling-accounts.md) *(repealed)*
+- [Section 15V: Winding up tax pooling accounts](sections/0015v-winding-up-tax-pooling-accounts.md) *(repealed)*
 
 *RWT proxies*
 
-- [Section 15W: RWT proxies](sections/0015w-rwt-proxies.md)
+- [Section 15W: RWT proxies](sections/0015w-rwt-proxies.md) *(repealed)*
 
 ### Part 3: Information, record-keeping, and returns
 
@@ -88,7 +101,7 @@
 
 > Heading: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 617(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Heading: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
@@ -181,7 +194,7 @@
 
 *Foreign dividends*
 
-- [Section 32N: Information requirements when payments for foreign dividends reduced](sections/0032n-information-requirements-when-payments-for-foreign-dividends-reduced.md)
+- [Section 32N: Information requirements when payments for foreign dividends reduced](sections/0032n-information-requirements-when-payments-for-foreign-dividends-reduced.md) *(repealed)*
 
 *Returns, etc*
 
@@ -209,7 +222,7 @@
 - [Section 40: General requirements for returns](sections/0040-general-requirements-for-returns.md)
 - [Section 41: Annual returns by persons who receive family assistance credit](sections/0041-annual-returns-by-persons-who-receive-family-assistance-credit.md)
 - [Section 41A: Returns by persons with tax credits for housekeeping payments and charitable or other public benefit gifts](sections/0041a-returns-by-persons-with-tax-credits-for-housekeeping-payments-and-char.md)
-- [Section 41B: Return by person claiming rebate on redundancy payment](sections/0041b-return-by-person-claiming-rebate-on-redundancy-payment.md)
+- [Section 41B: Return by person applying for tax credit on redundancy payment](sections/0041b-return-by-person-applying-for-tax-credit-on-redundancy-payment.md)
 - [Section 42: Returns by joint venturers, partners, and partnerships](sections/0042-returns-by-joint-venturers-partners-and-partnerships.md)
 - [Section 43: Income tax returns and assessments by executors or administrators](sections/0043-income-tax-returns-and-assessments-by-executors-or-administrators.md)
 - [Section 43A: Non-active companies may be excused from filing returns](sections/0043a-non-active-companies-may-be-excused-from-filing-returns.md)
@@ -258,7 +271,8 @@
 - [Section 68B: Distribution statement required when Maori authority makes distribution](sections/0068b-distribution-statement-required-when-maori-authority-makes-distributio.md)
 - [Section 68C: Tax credit relating to KiwiSaver and complying superannuation fund members: member credit form](sections/0068c-tax-credit-relating-to-kiwisaver-and-complying-superannuation-fund-mem.md)
 - [Section 68D: Statements in relation to research and development tax credits: single persons](sections/0068d-statements-in-relation-to-research-and-development-tax-credits-single.md)
-- [Section 68E: Statements in relation to research and development tax credits: internal software development groups and partnerships](sections/0068e-statements-in-relation-to-research-and-development-tax-credits-interna.md)
+- [Section 68E: Statements in relation to research and development tax credits: internal software development groups](sections/0068e-statements-in-relation-to-research-and-development-tax-credits-interna.md)
+- [Section 68F: Requirements for statements in relation to research and development tax credits](sections/0068f-requirements-for-statements-in-relation-to-research-and-development-ta.md)
 - [Section 69: Annual ICA return](sections/0069-annual-ica-return.md)
 - [Section 69B: Annual Maori authority credit account return required by Maori authority](sections/0069b-annual-maori-authority-credit-account-return-required-by-maori-authori.md)
 - [Section 70: Annual ICA return to be furnished if: required by Commissioner; requirement for imputation credit account ceases; or balance retrospectively reduced to debit or to less than refund](sections/0070-annual-ica-return-to-be-furnished-if-required-by-commissioner-requirem.md)
@@ -278,8 +292,8 @@
 - [Section 78B: Applications for tax credits](sections/0078b-applications-for-tax-credits.md)
 - [Section 78C: Disclosure when changes occur](sections/0078c-disclosure-when-changes-occur.md)
 - [Section 78D: Evidential requirements for tax credits](sections/0078d-evidential-requirements-for-tax-credits.md)
-- [Section 78E: Information for underlying foreign credits](sections/0078e-information-for-underlying-foreign-credits.md)
-- [Section 78F: Time for providing information in relation to underlying foreign credits](sections/0078f-time-for-providing-information-in-relation-to-underlying-foreign-credi.md)
+- [Section 78E: Information for underlying foreign credits](sections/0078e-information-for-underlying-foreign-credits.md) *(repealed)*
+- [Section 78F: Time for providing information in relation to underlying foreign credits](sections/0078f-time-for-providing-information-in-relation-to-underlying-foreign-credi.md) *(repealed)*
 - [Section 79: Other annual returns](sections/0079-other-annual-returns.md)
 - [Section 80: Commissioner may require other returns to be made](sections/0080-commissioner-may-require-other-returns-to-be-made.md)
 
@@ -330,6 +344,7 @@
 - [Section 80KJ: Delay in providing notice of entitlement](sections/0080kj-delay-in-providing-notice-of-entitlement.md)
 - [Section 80KK: Payment by instalment of family tax credit (without abatement)](sections/0080kk-payment-by-instalment-of-family-tax-credit-without-abatement.md)
 - [Section 80KL: Payment of instalments into accounts](sections/0080kl-payment-of-instalments-into-accounts.md)
+- [Section 80KLB: Recovery of excess tax credits](sections/0080klb-recovery-of-excess-tax-credits.md)
 - [Section 80KM: Summary of instalments paid](sections/0080km-summary-of-instalments-paid.md)
 
 *Payments of tax credit by chief executive*
@@ -362,7 +377,7 @@
 - [Section 85C: Use and supply of information supplied for purposes of section 85B](sections/0085c-use-and-supply-of-information-supplied-for-purposes-of-section-85b.md)
 - [Section 85D: Ministry of Education to provide information as to study status of student loan borrowers](sections/0085d-ministry-of-education-to-provide-information-as-to-study-status-of-stu.md) *(repealed)*
 - [Section 85E: Disclosure of information for assessment of levies](sections/0085e-disclosure-of-information-for-assessment-of-levies.md)
-- [Section 85F: Disclosure of information for verification of large budget screen production grant entitlement](sections/0085f-disclosure-of-information-for-verification-of-large-budget-screen-prod.md)
+- [Section 85F: Disclosure of information for verification of government screen production payment entitlement](sections/0085f-disclosure-of-information-for-verification-of-government-screen-produc.md)
 - [Section 85G: Disclosure of information in relation to Working for Families tax credits](sections/0085g-disclosure-of-information-in-relation-to-working-for-families-tax-cred.md)
 - [Section 85GB: Government Actuary to provide information to Commissioner for purpose of administration of KiwiSaver Act 2006](sections/0085gb-government-actuary-to-provide-information-to-commissioner-for-purpose.md)
 - [Section 85GC: Use of information supplied under section 85GB](sections/0085gc-use-of-information-supplied-under-section-85gb.md)
@@ -381,6 +396,7 @@
 > Part 4A (comprising sections 89A to 89M) was inserted, as from 1 October 1996, by section 11 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 
 - [Section 89A: Purpose of this Part](sections/0089a-purpose-of-this-part.md)
+- [Section 89AB: Response periods](sections/0089ab-response-periods.md)
 
 *Notices of proposed adjustment*
 
@@ -414,6 +430,10 @@
 > This heading was inserted, as from 21 June 2005, by section 140 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 
 > This heading was inserted, as from 1 April 2007, by section 193 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+> Heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 652 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 6 October 2009, by section 653 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 - [Section 90: Determinations in relation to financial arrangements](sections/0090-determinations-in-relation-to-financial-arrangements.md)
 - [Section 90AA: Application of determinations made under section 90](sections/0090aa-application-of-determinations-made-under-section-90.md)
@@ -455,6 +475,14 @@
 *Determinations relating to calculation of FIF income using fair dividend rate method*
 
 - [Section 91AAO: Determination on type of interest in FIF and use of fair dividend rate method](sections/0091aao-determination-on-type-of-interest-in-fif-and-use-of-fair-dividend-rate.md)
+
+**Determinations relating to non-attributing active CFCs**
+
+- [Section 91AAQ: Determination on insurer as non-attributing active CFC](sections/0091aaq-determination-on-insurer-as-non-attributing-active-cfc.md)
+
+**Determinations relating to relocation payments**
+
+- [Section 91AAR: Determination relating to eligible relocation expenses](sections/0091aar-determination-relating-to-eligible-relocation-expenses.md)
 
 ### Part 5A: Binding rulings
 
@@ -547,10 +575,10 @@
 - [Section 100: Assessment of NRWT](sections/0100-assessment-of-nrwt.md)
 - [Section 101: Assessment of further income tax](sections/0101-assessment-of-further-income-tax.md)
 - [Section 101B: Assessment of imputation additional tax](sections/0101b-assessment-of-imputation-additional-tax.md)
-- [Section 102: Assessment of FDP](sections/0102-assessment-of-fdp.md)
-- [Section 103: Assessment of further FDP](sections/0103-assessment-of-further-fdp.md)
-- [Section 103A: Assessment of FDP relating to conduit tax relief](sections/0103a-assessment-of-fdp-relating-to-conduit-tax-relief.md)
-- [Section 104: Assessment of FDP penalty tax](sections/0104-assessment-of-fdp-penalty-tax.md)
+- [Section 102: Assessment of FDP](sections/0102-assessment-of-fdp.md) *(repealed)*
+- [Section 103: Assessment of further FDP](sections/0103-assessment-of-further-fdp.md) *(repealed)*
+- [Section 103A: Assessment of FDP relating to conduit tax relief](sections/0103a-assessment-of-fdp-relating-to-conduit-tax-relief.md) *(repealed)*
+- [Section 104: Assessment of FDP penalty tax](sections/0104-assessment-of-fdp-penalty-tax.md) *(repealed)*
 - [Section 104B: Determination of credits and debits in memorandum accounts](sections/0104b-determination-of-credits-and-debits-in-memorandum-accounts.md)
 - [Section 105: Assessments and determinations made by electronic means](sections/0105-assessments-and-determinations-made-by-electronic-means.md)
 - [Section 106: Assessment where default made in furnishing returns](sections/0106-assessment-where-default-made-in-furnishing-returns.md)
@@ -615,7 +643,7 @@
 - [Section 120P: Spreading tax liability or apportioning income back over earlier income years](sections/0120p-spreading-tax-liability-or-apportioning-income-back-over-earlier-incom.md)
 - [Section 120PA: Applying tax credit for supplementary dividend to earlier income year](sections/0120pa-applying-tax-credit-for-supplementary-dividend-to-earlier-income-year.md)
 - [Section 120Q: Due date for underestimation penalty tax](sections/0120q-due-date-for-underestimation-penalty-tax.md)
-- [Section 120R: Special provision for FDP](sections/0120r-special-provision-for-fdp.md)
+- [Section 120R: Special provision for FDP](sections/0120r-special-provision-for-fdp.md) *(repealed)*
 - [Section 120S: Amount in nature of interest to be added to fringe benefit tax paid on annual or income year basis](sections/0120s-amount-in-nature-of-interest-to-be-added-to-fringe-benefit-tax-paid-on.md) *(repealed)*
 - [Section 120T: Interest on deferrable tax](sections/0120t-interest-on-deferrable-tax.md)
 - [Section 120U: Bond provided for obligation to withhold or deduct amount of tax](sections/0120u-bond-provided-for-obligation-to-withhold-or-deduct-amount-of-tax.md)
@@ -685,9 +713,9 @@
 - [Section 140: Where another person withholds RWT](sections/0140-where-another-person-withholds-rwt.md)
 - [Section 140A: Underestimation penalty where income tax underestimated as at final instalment date](sections/0140a-underestimation-penalty-where-income-tax-underestimated-as-at-final-in.md) *(repealed)*
 - [Section 140B: Imputation penalty tax payable where end of year debit balance](sections/0140b-imputation-penalty-tax-payable-where-end-of-year-debit-balance.md)
-- [Section 140BB: Imputation penalty tax payable in some circumstances](sections/0140bb-imputation-penalty-tax-payable-in-some-circumstances.md)
-- [Section 140C: FDP penalty tax payable where end of year debit balance](sections/0140c-fdp-penalty-tax-payable-where-end-of-year-debit-balance.md)
-- [Section 140CA: FDP penalty tax payable in some circumstances](sections/0140ca-fdp-penalty-tax-payable-in-some-circumstances.md)
+- [Section 140BB: Transitional imputation penalty tax payable in some circumstances](sections/0140bb-transitional-imputation-penalty-tax-payable-in-some-circumstances.md)
+- [Section 140C: FDP penalty tax payable where end of year debit balance](sections/0140c-fdp-penalty-tax-payable-where-end-of-year-debit-balance.md) *(repealed)*
+- [Section 140CA: Transitional FDP penalty tax payable in some circumstances](sections/0140ca-transitional-fdp-penalty-tax-payable-in-some-circumstances.md) *(repealed)*
 - [Section 140CB: Maori authority distribution penalty tax payable where end of year debit balance](sections/0140cb-maori-authority-distribution-penalty-tax-payable-where-end-of-year-deb.md)
 - [Section 140D: Application of other provisions of Act to imputation penalty tax and dividend withholding payment penalty tax](sections/0140d-application-of-other-provisions-of-act-to-imputation-penalty-tax-and-d.md) *(repealed)*
 - [Section 140DB: Application of other provisions of Act to Maori authority distribution penalty tax](sections/0140db-application-of-other-provisions-of-act-to-maori-authority-distribution.md) *(repealed)*
@@ -721,7 +749,7 @@
 - [Section 142B: Due date for shortfall penalties](sections/0142b-due-date-for-shortfall-penalties.md)
 - [Section 142C: Due date for payments by officers](sections/0142c-due-date-for-payments-by-officers.md)
 - [Section 142D: Due date for repayment of excess refund or credit of tax](sections/0142d-due-date-for-repayment-of-excess-refund-or-credit-of-tax.md)
-- [Section 142E: Due dates for payment of imputation penalty tax, FDP penalty tax, and underestimation penalty tax](sections/0142e-due-dates-for-payment-of-imputation-penalty-tax-fdp-penalty-tax-and-un.md)
+- [Section 142E: Due dates for payment of imputation penalty tax](sections/0142e-due-dates-for-payment-of-imputation-penalty-tax.md)
 - [Section 142F: Due date for payment of deferrable tax](sections/0142f-due-date-for-payment-of-deferrable-tax.md)
 - [Section 142G: Due date for payment of non-electronic filing penalty](sections/0142g-due-date-for-payment-of-non-electronic-filing-penalty.md)
 
@@ -853,14 +881,14 @@
 - [Section 178: Remission of additional tax imposed on underestimation](sections/0178-remission-of-additional-tax-imposed-on-underestimation.md) *(repealed)*
 - [Section 179: Relief from additional tax or incremental tax](sections/0179-relief-from-additional-tax-or-incremental-tax.md) *(repealed)*
 - [Section 180: Remissions and refunds of imputation penalty tax](sections/0180-remissions-and-refunds-of-imputation-penalty-tax.md)
-- [Section 181: Remissions and refunds of FDP penalty tax](sections/0181-remissions-and-refunds-of-fdp-penalty-tax.md)
+- [Section 181: Remissions and refunds of FDP penalty tax](sections/0181-remissions-and-refunds-of-fdp-penalty-tax.md) *(repealed)*
 - [Section 181B: Remissions and refunds of Maori authority distribution penalty tax](sections/0181b-remissions-and-refunds-of-maori-authority-distribution-penalty-tax.md)
 - [Section 181C: Remission of late payment penalties and interest incurred due to obligation to pay further income tax](sections/0181c-remission-of-late-payment-penalties-and-interest-incurred-due-to-oblig.md)
 - [Section 181D: Remission of late payment penalties and interest incurred due to obligation by Maori authority to pay further income tax](sections/0181d-remission-of-late-payment-penalties-and-interest-incurred-due-to-oblig.md)
 - [Section 182: Relief from additional tax incurred due to default in payment of tax](sections/0182-relief-from-additional-tax-incurred-due-to-default-in-payment-of-tax.md) *(repealed)*
-- [Section 183: Obligation to pay tax on foreign investment income able to be suspended](sections/0183-obligation-to-pay-tax-on-foreign-investment-income-able-to-be-suspende.md)
+- [Section 183: Obligation to pay tax on foreign investment income able to be suspended](sections/0183-obligation-to-pay-tax-on-foreign-investment-income-able-to-be-suspende.md) *(repealed)*
 - [Section 183A: Remission for reasonable cause](sections/0183a-remission-for-reasonable-cause.md)
-- [Section 183ABA: Remission in circumstances of qualifying event](sections/0183aba-remission-in-circumstances-of-qualifying-event.md)
+- [Section 183ABA: Remission in circumstances of emergency event](sections/0183aba-remission-in-circumstances-of-emergency-event.md)
 - [Section 183AB: Cancellation of late payment penalties imposed before 1 April 2002](sections/0183ab-cancellation-of-late-payment-penalties-imposed-before-1-april-2002.md)
 - [Section 183B: Cancellation of late payment penalties under instalment arrangement](sections/0183b-cancellation-of-late-payment-penalties-under-instalment-arrangement.md) *(repealed)*
 - [Section 183C: Cancellation of interest](sections/0183c-cancellation-of-interest.md)
@@ -881,7 +909,7 @@
 
 ### Part 12: Offences and penalties
 
-> Part 12 (comprising sections 186 to 223) was repealed by section 64 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+> Part 12 (comprising sections 186 to 223): repealed, by section 64 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
 
 *Penal tax*

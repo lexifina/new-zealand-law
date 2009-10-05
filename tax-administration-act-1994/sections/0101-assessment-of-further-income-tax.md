@@ -4,9 +4,9 @@
 
 - **(2)** Sections 109, 111, and 113 shall apply, so far as may be, with respect to every assessment made under this section as if—
 
-  - **(a)** In those sections, the term **taxpayer** included a company which is chargeable with further income tax; and
+  - **(a)** in those sections, the term **taxpayer** included a company which is chargeable with further income tax; and
 
-  - **(b)** In section 113, the term **tax already assessed** included the further income tax already assessed under this section.
+  - **(b)** in section 113, the term **tax already assessed** included the further income tax already assessed under this section.
 
 - **(3)** An assessment made under this section shall be subject to challenge in the same manner as an assessment of income tax and Part 8A of this Act shall apply, so far as may be, to a challenge to an assessment made under this section as if the terms **income tax** and **tax** in that Part included the further income tax for which a company may be chargeable under sections OB 65 to OB 67 of the Income Tax Act 2007.
 

@@ -1,6 +1,6 @@
-# Section 15I: Fitness of applicants
+# Section 15F: Fitness of applicants
 
-- **(1)** This section applies for the purposes of section 15G to the following:
+- **(1)** This section applies for the purposes of section 15D to the following:
 
   - **(a)** an applicant who is a natural person or a corporation sole:
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 15I: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 15F: substituted (with effect on 1 April 2008), on 6 October 2009, by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

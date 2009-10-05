@@ -2,9 +2,9 @@
 
 Despite any other provision of this Act or the Income Tax Act 2007, the Commissioner may write off tax, refrain from making an assessment of tax, refrain from collecting tax or refrain from refunding tax if—
 
-- **(a)** The balance of the tax payable is not more than $20; or
+- **(a)** the balance of the tax payable is not more than $20; or
 
-- **(b)** The tax paid, withheld, or deducted is $5 or less than the amount of the tax for which the taxpayer is liable.
+- **(b)** the tax paid, withheld, or deducted is $5 or less than the amount of the tax for which the taxpayer is liable.
 
 ## History
 

@@ -16,7 +16,9 @@
 
 - **(3)** For the purposes of subsection (1)(b), the circumstances are as follows:
 
-  - **(a)** an economic rate already applies to the item; or
+  - **(a)** an economic rate, other than a default rate, already applies to the item; or
+
+  - **(ab)** if a default rate applies to the item, the provisional rate would differ from the default rate by an amount that is less than 50% of the amount by which the next highest or lowest rate, as applicable, set out in schedule 12 of the Income Tax Act 2007 is more or less than the default rate; or
 
   - **(b)** the Commissioner is in the process of determining an economic rate applicable to the item for the income year to which the application relates and intends to set it within 6 months of the Commissioner's receiving the person's application for a provisional rate; or
 
@@ -26,3 +28,5 @@
 
 - Sections 91AAD to 91AAM were inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
 - Section 91AAH(2)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 91AAH(3)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 648(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAH(3)(ab): inserted (with effect on 1 April 2008), on 6 October 2009, by section 648(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

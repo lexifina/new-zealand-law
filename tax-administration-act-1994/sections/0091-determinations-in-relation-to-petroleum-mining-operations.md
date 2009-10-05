@@ -2,35 +2,35 @@
 
 - **(1)** For the purposes of the Income Tax Act 2007, if a question arises as to—
 
-  - **(a)** In any case where the holder of a petroleum permit disposes of the permit, the proportion of the permit disposed of; or
+  - **(a)** in any case where the holder of a petroleum permit disposes of the permit, the proportion of the permit disposed of; or
 
-  - **(b)** In any case where a petroleum permit is disposed of together with petroleum mining assets, the consideration and the deductions to be attributed to—
+  - **(b)** in any case where a petroleum permit is disposed of together with petroleum mining assets, the consideration and the deductions to be attributed to—
 
-    - **(i)** The permit; and
+    - **(i)** the permit; and
 
     - **(ii)** any asset of the kind described in section CT 7(1)(b) or (c) of the Income Tax Act 2007; or.
 
-  - **(c)** Whether, and if so when, a permit has been relinquished; or
+  - **(c)** whether, and if so when, a permit has been relinquished; or
 
-  - **(d)** The year or date of first commercial production for a permit area in which a petroleum miner holds an interest; or
+  - **(d)** the year or date of first commercial production for a permit area in which a petroleum miner holds an interest; or
 
-  - **(e)** Whether any expenditure incurred before 16 December 1991 on an exploratory well contributed to defining the scope, character, or size of any deposit of petroleum; or
+  - **(e)** whether any expenditure incurred before 16 December 1991 on an exploratory well contributed to defining the scope, character, or size of any deposit of petroleum; or
 
-  - **(f)** In the case where petroleum mining operations are carried on outside New Zealand, the foreign equivalent of—
+  - **(f)** in the case where petroleum mining operations are carried on outside New Zealand, the foreign equivalent of—
 
-    - **(i)** A prospecting permit; or
+    - **(i)** a prospecting permit; or
 
-    - **(ii)** A mining permit; or
+    - **(ii)** a mining permit; or
 
-    - **(iii)** The extension of a mining permit; or
+    - **(iii)** the extension of a mining permit; or
 
-    - **(iv)** The relinquishment of a permit,—
+    - **(iv)** the relinquishment of a permit,—
 
   that question shall be determined, for the purposes of ascertaining the income of the petroleum miner for any year,—
 
-  - **(g)** By agreement between the petroleum miner or petroleum miners affected and the Commissioner; or
+  - **(g)** by agreement between the petroleum miner or petroleum miners affected and the Commissioner; or
 
-  - **(h)** In the absence of such agreement, by the Commissioner after consulting, if the Commissioner considers it necessary, with any organisation or person having relevant expertise or information.
+  - **(h)** in the absence of such agreement, by the Commissioner after consulting, if the Commissioner considers it necessary, with any organisation or person having relevant expertise or information.
 
 - **(1B)** For the purposes of subsection (1)(f), the Crown Minerals Act 1991 is used to determine by analogy the equivalents in the context of the relevant foreign regime for the licensing and conduct of petroleum mining operations of—
 
@@ -44,9 +44,9 @@
 
 - **(3)** Where the Commissioner makes a determination under subsection (1) or subsection (2),—
 
-  - **(a)** The determination shall be subject to such terms and conditions as are agreed or as the Commissioner may specify; and
+  - **(a)** the determination shall be subject to such terms and conditions as are agreed or as the Commissioner may specify; and
 
-  - **(b)** The Commissioner shall give notice of the determination and any terms and conditions to the petroleum miner in respect of whom the determination is made within a reasonable period of time.
+  - **(b)** the Commissioner shall give notice of the determination and any terms and conditions to the petroleum miner in respect of whom the determination is made within a reasonable period of time.
 
 - **(4)**
 

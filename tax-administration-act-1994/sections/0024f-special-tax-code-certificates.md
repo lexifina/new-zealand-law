@@ -14,8 +14,11 @@
 
 - **(5)** An employee’s entitlement under subparts MA to MF and MZ of the Income Tax Act 2007 is not taken into account in setting a tax code for a special tax code certificate.
 
+- **(5B)** This section does not apply to an employee who is a non-resident seasonal worker.
+
 - **(6)** The Commissioner may cancel a special tax code certificate at any time, and on notification of the cancellation, the employee must return the certificate to the Commissioner within a period of 7 days.
 
 ## History
 
 - Section 24F: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 24F(5B): inserted (with effect on 1 April 2009), on 6 October 2009, by section 608(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

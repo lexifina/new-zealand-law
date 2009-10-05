@@ -2,9 +2,9 @@
 
 - **(1)** Where a disputant—
 
-  - **(a)** Issues a notice of proposed adjustment under section 89D or 89DA and the amount in dispute is $30,000 or less; or
+  - **(a)** issues a notice of proposed adjustment under section 89D or 89DA and the amount in dispute is $30,000 or less; or
 
-  - **(b)** Rejects a notice of proposed adjustment issued by the Commissioner under section 89B and the amount in dispute is $30,000 or less,—
+  - **(b)** rejects a notice of proposed adjustment issued by the Commissioner under section 89B and the amount in dispute is $30,000 or less,—
 
   the disputant may elect, in the disputant's notice of proposed adjustment or notice of rejection, that any unresolved dispute arising from the notice of proposed adjustment is to be heard by a Taxation Review Authority acting in its small claims jurisdiction.
 

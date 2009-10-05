@@ -11,27 +11,27 @@
 
 - **(4)** If the Commissioner withdraws a product ruling—
 
-  - **(a)** The ruling does not apply to an arrangement entered into after the date of withdrawal; but
+  - **(a)** the ruling does not apply to an arrangement entered into after the date of withdrawal; but
 
-  - **(b)** The ruling continues to apply, for the remainder of the period or tax year specified in the ruling, to any arrangement to which it previously applied that was entered into before the date of withdrawal; and
+  - **(b)** the ruling continues to apply, for the remainder of the period or tax year specified in the ruling, to any arrangement to which it previously applied that was entered into before the date of withdrawal; and
 
-  - **(c)** A status ruling that has been made on the product ruling continues to apply, for the remainder of the period or tax year specified in the product ruling, if the arrangement to which it previously applied was entered into before the date of withdrawal.
+  - **(c)** a status ruling that has been made on the product ruling continues to apply, for the remainder of the period or tax year specified in the product ruling, if the arrangement to which it previously applied was entered into before the date of withdrawal.
 
 - **(5)** A notice of withdrawal must specify—
 
-  - **(a)** That it is a withdrawal of a product ruling under this section; and
+  - **(a)** that it is a withdrawal of a product ruling under this section; and
 
-  - **(b)** The ruling that is being withdrawn; and
+  - **(b)** the ruling that is being withdrawn; and
 
-  - **(c)** The original period or tax year for which the ruling applied; and
+  - **(c)** the original period or tax year for which the ruling applied; and
 
-  - **(ca)** Any status ruling that applied to the product ruling; and
+  - **(ca)** any status ruling that applied to the product ruling; and
 
-  - **(cb)** That the status ruling is also being withdrawn; and
+  - **(cb)** that the status ruling is also being withdrawn; and
 
-  - **(d)** The date of the withdrawal.
+  - **(d)** the date of the withdrawal.
 
-  Anything that does not contain these statements is not a notice of withdrawal of a product ruling.
+  anything that does not contain these statements is not a notice of withdrawal of a product ruling.
 
 - **(6)** The Commissioner shall also give notice of the withdrawal to the person who applied for the product ruling.
 

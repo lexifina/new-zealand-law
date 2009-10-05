@@ -2,7 +2,7 @@
 
 - **(1)** If the Commissioner—
 
-  - **(a)** Issues a notice of assessment to a taxpayer; and
+  - **(a)** issues a notice of assessment to a taxpayer, and
 
   - **(b)** Has not previously issued a notice of proposed adjustment to the taxpayer in respect of the assessment, whether or not in breach of section 89C,—
 
@@ -18,11 +18,13 @@
 
 - **(2D)** For the purpose of subsection (2C), section 16(6) of the Goods and Services Tax Act 1985 does not apply.
 
+- **(2E)** If the Commissioner makes an assessment of an amount of research and development credit, a taxpayer who has not provided a statement under section 68D or 68E in relation to an assessment period may dispute the assessment only by providing a statement for the period within the time allowed under section 68D or 68E, as applicable.
+
 - **(3)** If the Commissioner—
 
-  - **(a)** Issues a notice of disputable decision that is not a notice of assessment; and
+  - **(a)** issues a notice of disputable decision that is not a notice of assessment; and
 
-  - **(b)** The notice of disputable decision affects the taxpayer,—
+  - **(b)** the notice of disputable decision affects the taxpayer,—
 
   the taxpayer, or any other person who has the standing under a tax law to do so on behalf of the taxpayer, may issue a notice of proposed adjustment in respect of the disputable decision.
 
@@ -39,4 +41,5 @@
 - Subsection (2C) was inserted, as from 21 December 2004, by section 96(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application for GST return periods that begin on or after 1 April 2005.
 - Subsection (2D) was inserted, as from 3 April 2006, by section 233 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (2D) was amended, as from 31 March 2007, by section 191(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting section 16(6) for section 16(3) with application for taxable periods ending on or after 31 March 2007.
+- Section 89D(2E): added (with effect on 1 April 2008), on 6 October 2009, by section 643(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsection (4) was repealed, as from 21 December 2004, by section 96(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application for GST return periods that begin on or after 1 April 2005.

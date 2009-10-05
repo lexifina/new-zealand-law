@@ -4,9 +4,9 @@
 
 - **(2)** A tax recovery agreement has effect—
 
-  - **(a)** Even if a provision in the agreement is inconsistent with a provision in this Act or in any other enactment; and
+  - **(a)** even if a provision in the agreement is inconsistent with a provision in this Act or in any other enactment; and
 
-  - **(b)** Subject to this Part.
+  - **(b)** subject to this Part.
 
 ## History
 

@@ -4,13 +4,13 @@ Where a CTR company attaches a CTR credit to a dividend under section OD 20 of t
 
 - **(a)**
 
-- **(b)** The amount of the CTR additional dividend paid under section LQ 5 of the Income Tax Act 2007:
+- **(b)** the amount of the CTR additional dividend paid under section LQ 5 of the Income Tax Act 2007:
 
-- **(c)** The aggregate of—
+- **(c)** the aggregate of—
 
-  - **(i)** The dividend paid to the shareholder; and
+  - **(i)** the dividend paid to the shareholder; and
 
-  - **(ii)** The CTR additional dividend paid to the shareholder.
+  - **(ii)** the CTR additional dividend paid to the shareholder.
 
 ## History
 

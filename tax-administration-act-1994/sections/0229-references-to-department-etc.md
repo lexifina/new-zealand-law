@@ -12,13 +12,13 @@
 
 - **(6)** All references in any enactment, regulation, rule, order, agreement, instrument, notice, or other document to—
 
-  - **(a)** A Superintendent appointed under section 3 of the Land and Income Tax Amendment Act 1944; or
+  - **(a)** a Superintendent appointed under section 3 of the Land and Income Tax Amendment Act 1944; or
 
-  - **(b)** A District Commissioner of Taxes; or
+  - **(b)** a District Commissioner of Taxes; or
 
-  - **(c)** An Assistant Commissioner of Stamp Duties; or
+  - **(c)** an Assistant Commissioner of Stamp Duties; or
 
-  - **(d)** A District Commissioner of Stamp Duties—
+  - **(d)** a District Commissioner of Stamp Duties—
 
   shall, unless the context otherwise requires, be deemed to be references to an officer of the Department.
 

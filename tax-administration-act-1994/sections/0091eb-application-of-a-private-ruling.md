@@ -2,19 +2,19 @@
 
 - **(1)** A private ruling on a taxation law applies to a person in relation to an arrangement—
 
-  - **(a)** Only if the taxation law is expressly referred to in the ruling; and
+  - **(a)** only if the taxation law is expressly referred to in the ruling; and
 
-  - **(b)** Only for the period or tax year for which the ruling applies.
+  - **(b)** only for the period or tax year for which the ruling applies.
 
 - **(2)** A private ruling does not apply to a person in relation to an arrangement if—
 
-  - **(a)** The arrangement is materially different from the arrangement identified in the ruling; or
+  - **(a)** the arrangement is materially different from the arrangement identified in the ruling; or
 
-  - **(b)** There was a material omission or misrepresentation in, or in connection with, the application for the ruling; or
+  - **(b)** there was a material omission or misrepresentation in, or in connection with, the application for the ruling; or
 
-  - **(c)** The Commissioner makes an assumption about a future event or another matter that is material to the ruling, and the assumption subsequently proves to be incorrect; or
+  - **(c)** the Commissioner makes an assumption about a future event or another matter that is material to the ruling, and the assumption subsequently proves to be incorrect; or
 
-  - **(d)** The Commissioner stipulates a condition that is not satisfied.
+  - **(d)** the Commissioner stipulates a condition that is not satisfied.
 
 ## History
 

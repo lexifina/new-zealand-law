@@ -12,19 +12,19 @@
 
   - **(a)** New Zealand superannuation; or
 
-  - **(b)** A veteran's pension; or
+  - **(b)** a veteran's pension; or
 
-  - **(c)** An income-tested benefit; or
+  - **(c)** an income-tested benefit; or
 
-  - **(d)** Weekly compensation or compensation for loss of potential earning capacity payable under the Accident Rehabilitation and Compensation Insurance Act 1992; or
+  - **(d)** weekly compensation or compensation for loss of potential earning capacity payable under the Accident Rehabilitation and Compensation Insurance Act 1992; or
 
-  - **(da)** All payments of weekly compensation made by the Accident Compensation Corporation under the Accident Insurance Act 1998; or
+  - **(da)** all payments of weekly compensation made by the Accident Compensation Corporation under the Accident Insurance Act 1998; or
 
-  - **(db)** Payments of compensation for loss of earnings or loss of potential earning capacity in so far as the payments relate to a work-related personal injury and are made by the Accident Compensation Corporation under a policy of personal accident or sickness insurance to which section 188(1)(a) of the Accident Insurance Act 1998 applies; or
+  - **(db)** payments of compensation for loss of earnings or loss of potential earning capacity in so far as the payments relate to a work-related personal injury and are made by the Accident Compensation Corporation under a policy of personal accident or sickness insurance to which section 188(1)(a) of the Accident Insurance Act 1998 applies; or
 
-  - **(e)** An allowance paid under regulations made under section 303 of the Education Act 1989; or
+  - **(e)** an allowance paid under regulations made under section 303 of the Education Act 1989; or
 
-  - **(f)** A credit of tax paid under subparts MA to MF and MZ of the Income Tax Act 2007.
+  - **(f)** a credit of tax paid under subparts MA to MF and MZ of the Income Tax Act 2007.
 
 - **(5A)** The employer must furnish the Commissioner with the consolidated employer monthly schedule on or before 5 April 2000.
 
@@ -32,15 +32,15 @@
 
 - **(6)** Nothing in the employer monthly schedule requires information in relation to—
 
-  - **(a)** Any period referred to in subsection (2) where no person commences or ceases in that period to be an employee of the employer; or
+  - **(a)** any period referred to in subsection (2) where no person commences or ceases in that period to be an employee of the employer; or
 
-  - **(b)** The commencement or cessation of—
+  - **(b)** the commencement or cessation of—
 
-    - **(i)** Any class or description of employment; or
+    - **(i)** any class or description of employment; or
 
-    - **(ii)** The employment of any class or description of employee; or
+    - **(ii)** the employment of any class or description of employee; or
 
-    - **(iii)** The employment of employees by any class or description of employer,—
+    - **(iii)** the employment of employees by any class or description of employer,—
 
     specified by the Commissioner as not requiring to be included in a certificate under this section; or
 

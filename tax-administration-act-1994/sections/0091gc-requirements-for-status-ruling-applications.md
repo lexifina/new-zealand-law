@@ -2,15 +2,15 @@
 
 - **(1)** An application for a status ruling must be made in the form prescribed by the Commissioner and must—
 
-  - **(a)** Identify the applicant; and
+  - **(a)** identify the applicant; and
 
-  - **(b)** Identify the private or product ruling on which the status ruling is sought; and
+  - **(b)** identify the private or product ruling on which the status ruling is sought; and
 
-  - **(c)** State the taxation laws that are stated as applying in the private or product ruling that have been amended or repealed; and
+  - **(c)** state the taxation laws that are stated as applying in the private or product ruling that have been amended or repealed; and
 
-  - **(d)** State any propositions of law that are relevant to the issues raised in the application; and
+  - **(d)** state any propositions of law that are relevant to the issues raised in the application; and
 
-  - **(e)** Provide a draft ruling.
+  - **(e)** provide a draft ruling.
 
 - **(2)** If the Commissioner considers that it would be unreasonable to require the applicant to comply with any of the requirements in subsection (1)(d) or (1)(e), the Commissioner may waive those requirements.
 

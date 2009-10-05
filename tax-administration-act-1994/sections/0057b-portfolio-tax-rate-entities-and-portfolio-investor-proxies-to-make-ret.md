@@ -22,13 +22,11 @@
 
     - **(ii)** by the end of the month beginning from the end of the tax year.
 
-- **(7)** A person who is required to perform responsibilities under subsection (3)(a) for a portfolio investor exit period must perform the responsibilities by the day that is—
+- **(3B)** A person who is required to perform responsibilities under subsection (3)(a) for a portfolio investor exit period must perform them by the day that is—
 
-  - **(a)** the end of the 1-month period beginning from the end of the portfolio investor exit period, if paragraphs (b) and (c) do not apply; or
+  - **(a)** the end of the 1-month period beginning from the end of the portfolio investor exit period, if paragraph (b) does not apply; or
 
-  - **(b)** the 15 January following the end of the portfolio investor exit period, if the portfolio investor exit period ends in November; or
-
-  - **(c)** the end of the month beginning from the end of the month in which the portfolio investor exit period ends, if the day given by paragraph (a) does not exist.
+  - **(b)** the 15 January following the end of the portfolio investor exit period, if the portfolio investor exit period ends in November.
 
 - **(4)** The responsibilities of a person for each period are to—
 
@@ -62,7 +60,7 @@
 
     - **(ii)** the person is a portfolio tax rate entity or portfolio investor proxy at the end of that corresponding income year; or
 
-  - **(c)** by the end of the second month following the month in which the entity ceases to be a portfolio tax rate entity or portfolio investor proxy, if the person ceases to be a portfolio tax rate entity or portfolio investor proxy in the corresponding year.
+  - **(c)** by the end of the third month following the month in which the entity ceases to be a portfolio tax rate entity or portfolio investor proxy, if the person ceases to be a portfolio tax rate entity or portfolio investor proxy in the corresponding year.
 
 - **(7)** A person who is a portfolio tax rate entity or portfolio investor proxy and makes a payment of income tax under section HL 25 of the Income Tax Act 2007 for a period in an income year that is not included in a return required by subsection (3) must file a tax return for the period—
 
@@ -88,11 +86,13 @@
 - Section 57B(2): amended, on 1 April 2008, by section 207(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 57B(3): amended, on 1 April 2008, by section 207(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 57B(3)(a)(ii): substituted (with effect from 1 October 2007), on 19 December 2007, by section 207(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 57B(3B) subsection number and section: substituted (with effect on 1 October 2007), on 6 October 2009, by section 625(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 57B first subsection (7): inserted (with effect from 1 October 2007), on 19 December 2007, by section 207(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 57B(4)(a)(ii): repealed, on 1 October 2007, by section 55(1) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 57B(4)(b): amended (with effect from 1 October 2007), on 19 December 2007, by section 207(8) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 57B(6)(a): substituted, on 1 October 2007, by section 55(2) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 57B(6)(b): substituted, on 1 October 2007, by section 55(2) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 57B(6)(c): added, on 1 October 2007, by section 55(2) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 57B(6)(c): amended (with effect on 1 October 2007), on 6 October 2009, by section 625(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 57B second subsection (7): added (with effect from 1 October 2007), on 19 December 2007, by section 207(9) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 57B second subsection (7): amended, on 1 April 2008, by section 207(10) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

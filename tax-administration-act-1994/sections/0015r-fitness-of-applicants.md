@@ -1,6 +1,6 @@
-# Section 15T: Fitness of applicants
+# Section 15R: Fitness of applicants
 
-- **(1)** This section applies for the purposes of section 15S to—
+- **(1)** This section applies for the purposes of section 15Q to—
 
   - **(a)** an applicant who is a natural person; and
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 15T: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 15R: substituted, on 6 October 2009, by section 598(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

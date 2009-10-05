@@ -2,9 +2,9 @@
 
 The purpose of this Part is to—
 
-- **(a)** Provide taxpayers with certainty about the way the Commissioner will apply taxation laws; and
+- **(a)** provide taxpayers with certainty about the way the Commissioner will apply taxation laws; and
 
-- **(b)** Help them to meet their obligations under those laws,—
+- **(b)** help them to meet their obligations under those laws,—
 
 by enabling the Commissioner to issue rulings that will bind the Commissioner on the application of those laws.
 The Part also recognises the importance of collecting the taxes imposed by Parliament and the need for full and accurate disclosure by taxpayers who seek to obtain binding rulings.

@@ -44,13 +44,13 @@
 
   - **(a)** In any case where the Commissioner has requested such information not less than 20 working days before the date upon which that person is required to furnish a statement under subsection (1), with that statement; or
 
-  - **(b)** In any other case, within 20 working days of the request from the Commissioner.
+  - **(b)** in any other case, within 20 working days of the request from the Commissioner.
 
 - **(4)** Notwithstanding any provisions of this section, where any person in any month of any year—
 
-  - **(a)** Ceases to carry on any taxable activity in relation to which that person (not being a person who continues to hold an RWT exemption certificate issued to that person notwithstanding the cessation in carrying on a taxable activity) has been required to withhold RWT from payments made to any other person; or
+  - **(a)** ceases to carry on any taxable activity in relation to which that person (not being a person who continues to hold an RWT exemption certificate issued to that person notwithstanding the cessation in carrying on a taxable activity) has been required to withhold RWT from payments made to any other person; or
 
-  - **(b)** Ceases to carry on any such business in New Zealand,—
+  - **(b)** ceases to carry on any such business in New Zealand,—
 
   that person shall provide to the Commissioner the information required to be provided by virtue of the application of this section as if the end of that month were the end of that year.
 

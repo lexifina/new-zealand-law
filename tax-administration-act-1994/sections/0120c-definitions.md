@@ -6,15 +6,15 @@
 
   **Date interest starts**, subject to sections 120N and 120O,—
 
-  - **(a)** For unpaid tax means—
+  - **(a)** for unpaid tax means—
 
-    - **(i)** If a taxpayer pays too little tax by a due date—
+    - **(i)** if a taxpayer pays too little tax by a due date—
 
-      - **(A)** The day after the due date for payment of the tax; or
+      - **(A)** the day after the due date for payment of the tax; or
 
-      - **(B)** Where the due date is a new due date or, in the case of GST, a later due date for payment of the tax, the day after the original due date for payment of the tax:
+      - **(B)** where the due date is a new due date or, in the case of GST, a later due date for payment of the tax, the day after the original due date for payment of the tax:
 
-    - **(ii)** If the Commissioner refunds or applies tax which should be kept and taken into account in respect of satisfying a taxpayer's tax liability at a due date, the day after the day the Commissioner refunds or applies the tax; and
+    - **(ii)** if the Commissioner refunds or applies tax which should be kept and taken into account in respect of satisfying a taxpayer's tax liability at a due date, the day after the day the Commissioner refunds or applies the tax; and
 
     - **(iii)** for a provisional taxpayer to whom section 120KE(7) applies, the day after whichever dates of instalments B, D, and F for their corresponding income year occur 30 days after their last ratio instalment date; and
 
@@ -22,13 +22,13 @@
 
     - **(i)** if a taxpayer pays too much tax by or after a due date and subparagraph (iv) does not apply—
 
-      - **(A)** The day after the later of the due date for payment of the tax and the date the payment is made; or
+      - **(A)** the day after the later of the due date for payment of the tax and the date the payment is made; or
 
-      - **(B)** Where the due date is a new due date, the day after the later of the original due date for payment of the tax and the date on which the payment is made; and
+      - **(B)** where the due date is a new due date, the day after the later of the original due date for payment of the tax and the date on which the payment is made; and
 
-    - **(ii)** If a tax return is also to be provided in respect of the tax, the day after the tax return is provided; and
+    - **(ii)** if a tax return is also to be provided in respect of the tax, the day after the tax return is provided; and
 
-    - **(iii)** For a taxpayer to whom section 80D applies, the date on which the initial income statement is issued; and
+    - **(iii)** for a taxpayer to whom section 80D applies, the date on which the initial income statement is issued; and
 
     - **(iv)** for a provisional taxpayer other than one to whom section 120KE(1) or (3) applies, the first day of the income year; and
 
@@ -38,17 +38,17 @@
 
       - **(B)** the day after their last ratio instalment date; and
 
-  - **(c)** For a GST refund, means the latest of the following days:
+  - **(c)** for a GST refund, means the latest of the following days:
 
-    - **(i)** The day after the earlier of—
+    - **(i)** the day after the earlier of—
 
-      - **(A)** The 15th working day after the taxpayer provides a tax return for the return period to which the GST refund relates; and
+      - **(A)** the 15th working day after the taxpayer provides a tax return for the return period to which the GST refund relates; and
 
-      - **(B)** The original due date for payment of output GST in respect of that return period; and
+      - **(B)** the original due date for payment of output GST in respect of that return period; and
 
-    - **(ii)** The day after the day on which the tax return is provided; and
+    - **(ii)** the day after the day on which the tax return is provided; and
 
-    - **(iii)** The day after the date on which the payment is made; and
+    - **(iii)** the day after the date on which the payment is made; and
 
   - **(d)** for overpaid tax, being FBT for the final quarter of a tax year, means the later of 31 May next following the end of the final quarter and the date on which the return for the final quarter is filed; and
 
@@ -64,13 +64,13 @@
 
   **Interest period**—
 
-  - **(a)** For unpaid tax, means the period beginning on the date interest starts and ending on the date the tax is paid or credited as paid (both dates inclusive):
+  - **(a)** for unpaid tax, means the period beginning on the date interest starts and ending on the date the tax is paid or credited as paid (both dates inclusive):
 
-  - **(b)** For overpaid tax, means the period (both dates inclusive) beginning on the date interest starts and ending on the earlier of—
+  - **(b)** for overpaid tax, means the period (both dates inclusive) beginning on the date interest starts and ending on the earlier of—
 
-    - **(i)** The date the tax is refunded by the Commissioner; and
+    - **(i)** the date the tax is refunded by the Commissioner; and
 
-    - **(ii)** The date the tax is applied by the Commissioner towards meeting another tax liability; and
+    - **(ii)** the date the tax is applied by the Commissioner towards meeting another tax liability; and
 
     - **(iii)**
 
@@ -84,17 +84,17 @@
 
 > Interest period: paragraph (b)(iii) of this definition was to be amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994. However, this subpara had already been repealed with application as from the 2004–05 tax year, see above.
 
-  **tax paid** means—
+  **tax paid**, at a time, means—
 
-  - **(a)** at any time, the amount of tax—
+  - **(a)** an amount of tax that—
 
-    - **(i)** paid or credited by that time in respect of a tax liability; and
+    - **(i)** is paid or credited by the time for a tax liability; and
 
-    - **(ii)** that has not been refunded or applied by the Commissioner in meeting another tax liability:
+    - **(ii)** has not been refunded or applied by the Commissioner to satisfy another tax liability:
 
-  - **(b)** an amount credited to an intermediary's tax pooling account in accordance with sections RP 17 to RP 21 of the Income Tax Act 2007:
+  - **(b)** an amount credited by the time to a tax pooling account under sections RP 17 to RP 21 of the Income Tax Act 2007:
 
-  - **(c)** an amount credited or transferred to a taxpayer's account from a tax pooling account in accordance with sections RP 17 to RP 21 of the Income Tax Act 2007.
+  - **(c)** an amount credited or transferred by the time to a taxpayer's account with the Commissioner from a tax pooling account under sections RP 17 to RP 21 of that Act
 
   **Tax payable**, at any time, means the amount of tax payable in respect of a tax liability by that time, determined in accordance with the tax laws; and includes an amount of tax that must be withheld or deducted under a tax law and paid to the Commissioner
 
@@ -102,9 +102,9 @@
 
 - **(2)** For the purposes of this Part, where, at any time,—
 
-  - **(a)** The tax paid by a taxpayer exceeds the tax payable, the excess is **overpaid tax**; and
+  - **(a)** the tax paid by a taxpayer exceeds the tax payable, the excess is **overpaid tax**; and
 
-  - **(b)** The tax payable by a taxpayer exceeds the tax paid, the excess is **unpaid tax**.
+  - **(b)** the tax payable by a taxpayer exceeds the tax paid, the excess is **unpaid tax**.
 
 - **(3)** In the definition of **tax paid**, paragraph (a)(i) includes tax paid in excess that is applied under either section MZ 5 or section MZ 6 of the Income Tax Act 2004.
 
@@ -133,6 +133,7 @@
 - Date interest starts: paragraph (f) of this definition was substituted, as from 21 June 2005, by section 195 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 120C(1) *date interest starts* paragraph (f)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 120C(1) *date interest starts* paragraph (f)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 120C(1) *tax paid*: substituted, on 6 October 2009, by section 662 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - tax paid: this definition was substituted, as from 1 April 2003, by section 109(3) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 120C(1) *tax paid* paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 120C(1) *tax paid* paragraph (c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

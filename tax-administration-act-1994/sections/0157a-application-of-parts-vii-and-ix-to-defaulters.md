@@ -2,7 +2,7 @@
 
 - **(1)** A person, not being an employer, who—
 
-  - **(a)** Receives a notice requiring the person to deduct or extract an amount from payments to a taxpayer from the Commissioner under—
+  - **(a)** receives a notice requiring the person to deduct or extract an amount from payments to a taxpayer from the Commissioner under—
 
     - **(i)** Section 157 of this Act; or
 
@@ -12,15 +12,15 @@
 
     - **(iv)** Section 46 of the Student Loan Scheme Act 1992; or
 
-    - **(v)** Another tax law specifying obligations in relation to withholdings or deductions of tax that operates by incorporating, or by reference to, section 157 of this Act; and
+    - **(v)** another tax law specifying obligations in relation to withholdings or deductions of tax that operates by incorporating, or by reference to, section 157 of this Act; and
 
-  - **(b)** Fails to comply with the Commissioner's notice,—
+  - **(b)** fails to comply with the Commissioner's notice,—
 
   is liable to prosecution for an offence under Part 9 of this Act but is not liable—
 
-  - **(c)** To pay interest on the amount of unpaid tax under Part 7; or
+  - **(c)** to pay interest on the amount of unpaid tax under Part 7; or
 
-  - **(d)** To pay a civil penalty under Part 9.
+  - **(d)** to pay a civil penalty under Part 9.
 
 - **(2)** Subsection (1) overrides all other provisions of this Act.
 

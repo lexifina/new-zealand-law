@@ -2,11 +2,11 @@
 
 - **(1)** A challenge to a disputable decision made by the Commissioner under—
 
-  - **(a)** The Student Loan Scheme Act 1992, or any provision of this Act that applies in relation to an employer's obligation under the Student Loan Scheme Act 1992; and
+  - **(a)** the Student Loan Scheme Act 1992, or any provision of this Act that applies in relation to an employer's obligation under the Student Loan Scheme Act 1992; and
 
-  - **(b)** The Child Support Act 1991, or any provision of this Act that applies in relation to an employer's obligation under the Child Support Act 1991; and
+  - **(b)** the Child Support Act 1991, or any provision of this Act that applies in relation to an employer's obligation under the Child Support Act 1991; and
 
-  - **(c)** Any other tax law, where that tax law or another tax law specifies that the disputable decision is to be determined by a Taxation Review Authority,—
+  - **(c)** any other tax law, where that tax law or another tax law specifies that the disputable decision is to be determined by a Taxation Review Authority,—
 
   is to be commenced, heard, and finally determined by a Taxation Review Authority.
 

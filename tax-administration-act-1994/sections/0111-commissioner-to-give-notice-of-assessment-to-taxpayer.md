@@ -4,15 +4,15 @@
 
   Provided that where—
 
-  - **(a)** The taxpayer has, in the taxpayer's return to which the assessment relates, calculated the amount on which tax is payable or the amount of the tax; or
+  - **(a)** the taxpayer has, in the taxpayer's return to which the assessment relates, calculated the amount on which tax is payable or the amount of the tax; or
 
-  - **(b)** The assessment has been made on default by the taxpayer in furnishing any return for the year to which the assessment relates; or
+  - **(b)** the assessment has been made on default by the taxpayer in furnishing any return for the year to which the assessment relates; or
 
-  - **(ba)** The assessment is made after a failure by the taxpayer to comply with the taxpayer's obligations under section 80F; or
+  - **(ba)** the assessment is made after a failure by the taxpayer to comply with the taxpayer's obligations under section 80F; or
 
-  - **(bb)** An assessment is deemed to be made under Part 3A; or
+  - **(bb)** an assessment is deemed to be made under Part 3A; or
 
-  - **(c)** The Commissioner causes a separate statement in relation to the assessment to be given to the taxpayer setting forth the amount on which tax is payable and the amount of the tax,—
+  - **(c)** the Commissioner causes a separate statement in relation to the assessment to be given to the taxpayer setting forth the amount on which tax is payable and the amount of the tax,—
 
   it shall not be necessary to set forth in the notice of the assessment any particulars other than particulars as to the amount of tax to be paid by the taxpayer or the amount of tax to be refunded.
 

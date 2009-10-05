@@ -2,15 +2,15 @@
 
 - **(1)** A shortfall penalty payable by a taxpayer under any of sections 141A to 141EB may be reduced if, in the Commissioner's opinion, the taxpayer makes a full voluntary disclosure to the Commissioner of all the details of the tax shortfall, either—
 
-  - **(a)** Before the taxpayer is first notified of a pending tax audit or investigation (referred to in this section as **pre-notification disclosure**); or
+  - **(a)** before the taxpayer is first notified of a pending tax audit or investigation (referred to in this section as **pre-notification disclosure**); or
 
-  - **(b)** After the taxpayer is notified of a pending tax audit or investigation, but before the Commissioner starts the audit or investigation (referred to in this section as **post-notification disclosure**).
+  - **(b)** after the taxpayer is notified of a pending tax audit or investigation, but before the Commissioner starts the audit or investigation (referred to in this section as **post-notification disclosure**).
 
 - **(2)** The Commissioner may from time to time—
 
-  - **(a)** Specify the information required for a full voluntary disclosure; and
+  - **(a)** specify the information required for a full voluntary disclosure; and
 
-  - **(b)** The form in which it must be provided.
+  - **(b)** the form in which it must be provided.
 
 - **(3)** The level by which the shortfall penalty is reduced—
 
@@ -26,27 +26,27 @@
 
   - **(a)** The taxpayer; or
 
-  - **(b)** An officer of the taxpayer; or
+  - **(b)** an officer of the taxpayer; or
 
-  - **(c)** A shareholder of the taxpayer, if the taxpayer is a close company; or
+  - **(c)** a shareholder of the taxpayer, if the taxpayer is a close company; or
 
-  - **(d)** A tax adviser acting for the taxpayer; or
+  - **(d)** a tax adviser acting for the taxpayer; or
 
-  - **(e)** A partner in partnership with the taxpayer; or
+  - **(e)** a partner in partnership with the taxpayer; or
 
-  - **(f)** A person acting for or on behalf of or as a fiduciary of the taxpayer,—
+  - **(f)** a person acting for or on behalf of or as a fiduciary of the taxpayer,—
 
   is notified of the pending tax audit or investigation, or that the tax audit or investigation has started.
 
 - **(5)** An audit or investigation starts at the earlier of—
 
-  - **(a)** The end of the first interview an officer of the Department has with the taxpayer or the taxpayer's representative after the taxpayer receives the notice referred to in subsection (4); and
+  - **(a)** the end of the first interview an officer of the Department has with the taxpayer or the taxpayer's representative after the taxpayer receives the notice referred to in subsection (4); and
 
-  - **(b)** The time when—
+  - **(b)** the time when—
 
-    - **(i)** An officer of the Department inspects information (including books or records) of the taxpayer after the taxpayer receives the notice referred to in subsection (4); and
+    - **(i)** an officer of the Department inspects information (including books or records) of the taxpayer after the taxpayer receives the notice referred to in subsection (4); and
 
-    - **(ii)** The taxpayer is notified of the inspection.
+    - **(ii)** the taxpayer is notified of the inspection.
 
 ## History
 

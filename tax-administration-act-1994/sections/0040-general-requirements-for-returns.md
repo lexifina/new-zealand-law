@@ -2,15 +2,15 @@
 
 - **(1)** A return required to be furnished in writing must be—
 
-  - **(a)** Signed; and
+  - **(a)** signed; and
 
-  - **(b)** Contain all the information and be accompanied by all the documents required under any of the Inland Revenue Acts.
+  - **(b)** contain all the information and be accompanied by all the documents required under any of the Inland Revenue Acts.
 
 - **(2)** A return furnished by electronic means must be—
 
-  - **(a)** Transmitted in an electronic format prescribed under either sections 36, 36A or 36B; and
+  - **(a)** transmitted in an electronic format prescribed under either sections 36, 36A or 36B; and
 
-  - **(b)** Contain all the information and be accompanied by all the documents required under any of the Inland Revenue Acts.
+  - **(b)** contain all the information and be accompanied by all the documents required under any of the Inland Revenue Acts.
 
 - **(3)** A return that is subject to this section is treated as being furnished on the date it is received at an office of the department.
 

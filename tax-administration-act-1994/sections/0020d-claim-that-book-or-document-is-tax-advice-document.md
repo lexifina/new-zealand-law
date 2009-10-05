@@ -38,11 +38,15 @@
 
   - **(c)** if the requirement to disclose information is under section 17A or section 18, by the date on which the Court requires the production of information:
 
-  - **(d)** if the requirement to disclose information is under section 19, by the date on which the Commissioner requires the production of information.
+  - **(d)** if the requirement to disclose information is under section 19, by the date on which the Commissioner requires the production of information:
+
+  - **(e)** if the requirement to disclose information is under a discovery obligation, by the date by which the discovery obligation requires the disclosure of information.
 
 - **(5)** If a tax advisor acting on behalf of a person claims that a book or document is a tax advice document for the person, the claim must include written confirmation from the tax advisor that the tax advisor is authorised to act on behalf of the person for the purposes of sections 20C to 20G.
 
 ## History
 
-- Sections 20B to 20G were inserted, as from 21 June 2005, by section 122(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application to a requirement to disclose information for which notice of the requirement is given after 21 June 2005.
-- Subsection (4)(a) was amended, as from 18 December 2006, by section 174 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting the words section 16 or under section 16 and either of sections 16B and 16C for the words 1 or both of sections 16 and 16B.
+- Section 20D: inserted, on 21 June 2005, by section 122(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 20D(4)(a): amended, on 18 December 2006, by section 174 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 20D(4)(d): amended, on 6 October 2009, by section 602(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 20D(4)(e): added, on 6 October 2009, by section 602(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -2,13 +2,13 @@
 
 - **(1)** Any person (in this section called the **payer**) who in any year is required to withhold RWT for an amount of resident passive income paid to or derived (as applicable) by any other person (in this section called the **recipient**) shall in such form and at such time as the Commissioner may require, provide the Commissioner with the following information in relation to each recipient:
 
-  - **(a)** The full name and last known address of the recipient:
+  - **(a)** the full name and last known address of the recipient:
 
   - **(b)** the total resident passive income of the recipient in the tax year for which RWT was required to be withheld by the payer:
 
-  - **(c)** The tax file number (if any) of the recipient:
+  - **(c)** the tax file number (if any) of the recipient:
 
-  - **(d)** Such further information as the Commissioner may require.
+  - **(d)** such further information as the Commissioner may require.
 
 - **(2)** The Commissioner may exempt any person or persons from any or all of the requirements to furnish information to the Commissioner under this section, and in the case of any such exemption this section shall apply subject to that exemption.
 

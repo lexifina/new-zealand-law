@@ -2,13 +2,13 @@
 
 - **(1)** This section applies to a book or document that is—
 
-  - **(a)** included in a request for information in relation to a person; and
+  - **(a)** included in a request for, or discovery obligation for disclosure of, information in relation to a person; and
 
   - **(b)** possibly eligible to be a tax advice document for the person.
 
 - **(2)** The book or document must be treated as being a tax advice document for the person—
 
-  - **(a)** from the time of the request for information:
+  - **(a)** from the time of the request for, or discovery obligation for disclosure of, information:
 
   - **(b)** until the earlier of—
 
@@ -18,7 +18,11 @@
 
 - **(3)** If the person makes a claim under section 20D that the book or document is a tax advice document for the person, the book or document must be treated as being a tax advice document for the person from the time of the claim until—
 
-  - **(a)** the District Court rules that the book or document is not a tax advice document for the person:
+  - **(a)** the book or document is ruled not to be a tax advice document for the person by—
+
+    - **(i)** the District Court:
+
+    - **(ii)** a court or Taxation Review Authority, if the claim is made in response to a discovery obligation in proceedings before the court or Authority:
 
   - **(b)** the person agrees in writing that the book or document is not eligible to be a tax advice document for the person:
 
@@ -34,4 +38,7 @@
 
 ## History
 
-- Sections 20B to 20G were inserted, as from 21 June 2005, by section 122(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application to a requirement to disclose information for which notice of the requirement is given after 21 June 2005.
+- Section 20C: inserted, on 21 June 2005, by section 122(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 20C(1)(a): amended, on 6 October 2009, by section 601(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 20C(2)(a): substituted, on 6 October 2009, by section 601(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 20C(3)(a): substituted, on 6 October 2009, by section 601(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

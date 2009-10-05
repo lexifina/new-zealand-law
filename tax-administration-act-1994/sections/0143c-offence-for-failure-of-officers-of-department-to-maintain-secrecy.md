@@ -4,11 +4,11 @@
 
 - **(2)** A person who is convicted of an offence under subsection (1) is liable to—
 
-  - **(a)** Imprisonment for a term not exceeding 6 months; or
+  - **(a)** imprisonment for a term not exceeding 6 months; or
 
-  - **(b)** A fine not exceeding $15,000; or
+  - **(b)** a fine not exceeding $15,000; or
 
-  - **(c)** Both.
+  - **(c)** both.
 
 ## History
 

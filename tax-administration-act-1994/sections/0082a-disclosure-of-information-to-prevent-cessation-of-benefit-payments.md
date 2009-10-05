@@ -24,9 +24,9 @@
 
   **Information about a beneficiary** means information that—
 
-  - **(a)** Identifies the beneficiary; and
+  - **(a)** identifies the beneficiary; and
 
-  - **(b)** Identifies the benefit that the beneficiary is receiving, has received, or for which the beneficiary has applied:
+  - **(b)** identifies the benefit that the beneficiary is receiving, has received, or for which the beneficiary has applied:
 
 - **(9)** A secrecy obligation or other restriction imposed does not prevent the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 or an authorised officer of that department from receiving information disclosed by the Commissioner.
 

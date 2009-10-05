@@ -2,15 +2,15 @@
 
 - **(1)** A trustee to whom either section EW 44 or EZ 39 of the Income Tax Act 2007 applies must keep, in English, records of—
 
-  - **(a)** The amounts of debt forgiven by creditors; and
+  - **(a)** the amounts of debt forgiven by creditors; and
 
-  - **(b)** Amounts distributed to the trust's beneficiaries.
+  - **(b)** amounts distributed to the trust's beneficiaries.
 
 - **(2)** A trustee required to retain records must—
 
-  - **(a)** Take all reasonable precautions for the safe custody of those records; and
+  - **(a)** take all reasonable precautions for the safe custody of those records; and
 
-  - **(b)** Retain those records for as long as the trust exists.
+  - **(b)** retain those records for as long as the trust exists.
 
 ## History
 

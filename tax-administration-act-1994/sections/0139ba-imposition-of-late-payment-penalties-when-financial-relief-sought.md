@@ -8,7 +8,7 @@
 
   - **(a)** the date that the Commissioner makes a decision not to give financial relief; and
 
-  - **(b)** the last day of the response period allowed by section 177(3) if the taxpayer does not provide the information sought or respond to a counter offer.
+  - **(b)** the last day of the response period allowed by section 177(4) if the taxpayer does not provide the information sought or respond to a counter offer.
 
 - **(4)** If an instalment arrangement is entered into, an incremental late payment penalty is not to be added if, for a month during which the tax to pay remains unpaid, the taxpayer complies with all of their obligations under the arrangement.
 
@@ -21,3 +21,4 @@
 - Section 139BA was inserted by section 89(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 1 December 2002.
 - Section 139BA(1): amended, on 1 April 2008, by section 244(1)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139BA(1): amended, on 1 April 2008, by section 244(1)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 139BA(3)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 673(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

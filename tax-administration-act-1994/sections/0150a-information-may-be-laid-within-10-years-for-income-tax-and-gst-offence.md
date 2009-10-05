@@ -2,9 +2,9 @@
 
 - **(1)** An information for an offence against—
 
-  - **(a)** This Act (other than an offence against any of sections 143A(1)(b), 143B(1)(b), 143C(1), 143D(1), 143E(1), 143F(1), 143H(1), and 147(1)); or
+  - **(a)** this Act (other than an offence against any of sections 143A(1)(b), 143B(1)(b), 143C(1), 143D(1), 143E(1), 143F(1), 143H(1), and 147(1)); or
 
-  - **(b)** Any regulation made under section 225 of this Act or under the Income Tax Act 2007 or the Goods and Services Tax Act 1985—
+  - **(b)** any regulation made under section 225 of this Act or under the Income Tax Act 2007 or the Goods and Services Tax Act 1985—
 
   may be laid at any time within 10 years after the termination of the year in which the offence was committed.
 

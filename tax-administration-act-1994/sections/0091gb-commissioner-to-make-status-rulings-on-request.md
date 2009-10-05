@@ -6,11 +6,11 @@
 
 - **(3)** The Commissioner may not make a status ruling if—
 
-  - **(a)** The application is frivolous or vexatious; or
+  - **(a)** the application is frivolous or vexatious; or
 
-  - **(b)** The Commissioner considers that the correctness of the private or product ruling would depend on which assumptions were made about a future event or other matter; or
+  - **(b)** the Commissioner considers that the correctness of the private or product ruling would depend on which assumptions were made about a future event or other matter; or
 
-  - **(c)** The Commissioner considers that it would be unreasonable to make a ruling in view of the resources available to the Commissioner.
+  - **(c)** the Commissioner considers that it would be unreasonable to make a ruling in view of the resources available to the Commissioner.
 
 ## History
 

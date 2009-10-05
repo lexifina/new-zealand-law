@@ -2,11 +2,11 @@
 
 Where an FDPA company attaches an FDP credit to a dividend, the company shall include in the company dividend statement required by section 67 the following information:
 
-- **(a)** The total amount of the FDP credits attached in respect of the dividend:
+- **(a)** the total amount of the FDP credits attached in respect of the dividend:
 
-- **(b)** The FDP ratio of the dividend:
+- **(b)** the FDP ratio of the dividend:
 
-- **(c)** Where any imputation credit has also been attached to the dividend, the combined imputation and FDP ratio of the dividend.
+- **(c)** where any imputation credit has also been attached to the dividend, the combined imputation and FDP ratio of the dividend.
 
 ## History
 

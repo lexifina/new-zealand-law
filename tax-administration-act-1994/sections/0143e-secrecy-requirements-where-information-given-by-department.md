@@ -2,17 +2,17 @@
 
 - **(1)** A person commits an offence against this Act if the person—
 
-  - **(a)** Knowingly fails to comply with section 87(1)(a) before acquiring or obtaining access to any restricted information; or
+  - **(a)** knowingly fails to comply with section 87(1)(a) before acquiring or obtaining access to any restricted information; or
 
-  - **(b)** Having certified in the manner prescribed by section 87(3), knowingly communicates any restricted information in contravention of section 87(1)(b).
+  - **(b)** having certified in the manner prescribed by section 87(3), knowingly communicates any restricted information in contravention of section 87(1)(b).
 
 - **(2)** A person who is convicted of an offence against subsection (1) is liable to—
 
-  - **(a)** Imprisonment for a term not exceeding 6 months; or
+  - **(a)** imprisonment for a term not exceeding 6 months; or
 
-  - **(b)** A fine not exceeding $15,000; or
+  - **(b)** a fine not exceeding $15,000; or
 
-  - **(c)** Both.
+  - **(c)** both.
 
 ## History
 

@@ -1,6 +1,6 @@
 # Schedule: Inland Revenue Acts
 
-*Made under Section 3*
+*Made under s 3*
 
 Estate and Gift Duties Act 1968.
 

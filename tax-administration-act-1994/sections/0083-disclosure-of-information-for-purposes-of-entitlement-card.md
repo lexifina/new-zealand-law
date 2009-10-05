@@ -2,29 +2,29 @@
 
 - **(1)** The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the department for the time being responsible for the administration of the Social Security Act 1964—
 
-  - **(a)** For the purpose of enabling the chief executive of that department to issue entitlement cards; and
+  - **(a)** for the purpose of enabling the chief executive of that department to issue entitlement cards; and
 
-  - **(b)** For the purpose of verifying the entitlement or eligibility of any cardholder to or for an entitlement card.
+  - **(b)** for the purpose of verifying the entitlement or eligibility of any cardholder to or for an entitlement card.
 
 - **(2)** For the purpose of subsection (1)(a), on request, by notice, from the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964, the Commissioner may, at any time, supply to any authorised officer of the department all or any of the following information that is held by the Department in relation to a WFF tax credit for the year commencing on 1 April 1990 or any subsequent year:
 
   - **(a)** The names and addresses of persons in receipt of that credit of tax; and
 
-  - **(b)** The tax file number of each person in receipt of that credit of tax; and
+  - **(b)** the tax file number of each person in receipt of that credit of tax; and
 
-  - **(c)** The number of children to which that credit of tax relates; and
+  - **(c)** the number of children to which that credit of tax relates; and
 
-  - **(d)** Whether that credit of tax is a full credit or a partial credit; and
+  - **(d)** whether that credit of tax is a full credit or a partial credit; and
 
-  - **(e)** The expected net income of the qualifying person, or the combined expected net income of the qualifying person and the person with whom the qualifying person lives in a marriage, civil union, or de facto relationship, which is used to determine that credit of tax; and
+  - **(e)** the expected net income of the qualifying person, or the combined expected net income of the qualifying person and the person with whom the qualifying person lives in a marriage, civil union, or de facto relationship, which is used to determine that credit of tax; and
 
-  - **(f)** The net income of the qualifying person, or the combined net income of the qualifying person and the person with whom the qualifying person lives in a marriage, civil union, or de facto relationship, which is used to determine that credit of tax; and
+  - **(f)** the net income of the qualifying person, or the combined net income of the qualifying person and the person with whom the qualifying person lives in a marriage, civil union, or de facto relationship, which is used to determine that credit of tax; and
 
-  - **(g)** The amounts of all credits of tax by instalments payable to the qualifying person, or the combined amounts of all credits of tax by instalments payable to the qualifying person and the person with whom the qualifying person lives in a marriage, civil union, or de facto relationship; and
+  - **(g)** the amounts of all credits of tax by instalments payable to the qualifying person, or the combined amounts of all credits of tax by instalments payable to the qualifying person and the person with whom the qualifying person lives in a marriage, civil union, or de facto relationship; and
 
-  - **(h)** The amounts of the credits of tax for the income year that are payable to the qualifying person, or the combined amounts of the credits of tax for the income year that are payable to the qualifying person and the person with whom the qualifying person lives in a marriage, civil union, or de facto relationship; and
+  - **(h)** the amounts of the credits of tax for the income year that are payable to the qualifying person, or the combined amounts of the credits of tax for the income year that are payable to the qualifying person and the person with whom the qualifying person lives in a marriage, civil union, or de facto relationship; and
 
-  - **(i)** The birth date of each child to which that credit of tax relates.
+  - **(i)** the birth date of each child to which that credit of tax relates.
 
 - **(3)** For the purpose of subsection (1)(b), any officer or employee or agent of the department for the time being responsible for the administration of the Social Security Act 1964 authorised in that behalf by the chief executive of that department may from time to time supply to the Commissioner any cardholder information held by that Department.
 

@@ -1,4 +1,4 @@
-# Section 15M: Employers’ arrangements with PAYE intermediaries
+# Section 15J: Employers’ arrangements with PAYE intermediaries
 
 - **(1)** An employer who wishes to enter an arrangement with a PAYE intermediary must notify the Commissioner of the proposed arrangement, providing—
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 15M: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 15J: substituted (with effect on 1 April 2008), on 6 October 2009, by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

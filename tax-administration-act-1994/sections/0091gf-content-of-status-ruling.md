@@ -2,11 +2,11 @@
 
 A status ruling must identify the private or product ruling on which it is a ruling and state—
 
-- **(a)** That it is a status ruling made under section 91GA; and
+- **(a)** that it is a status ruling made under section 91GA; and
 
-- **(b)** Whether the amendment or repeal of a taxation law has changed the way that the law applies in the ruling.
+- **(b)** whether the amendment or repeal of a taxation law has changed the way that the law applies in the ruling.
 
-Anything that does not contain these statements is not a status ruling.
+anything that does not contain these statements is not a status ruling.
 
 ## History
 

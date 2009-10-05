@@ -2,11 +2,11 @@
 
 - **(1)** This Part applies to a natural person who derives income from employment, or receives interest and dividends, and who—
 
-  - **(a)** Is a person to whom section 33A(5) applies; or
+  - **(a)** is a person to whom section 33A(5) applies; or
 
-  - **(b)** Is a person exempted under section 33A from the requirement to furnish an annual return of income or to be issued an income statement and who asks the Commissioner to issue an income statement under section 80C(4); or
+  - **(b)** is a person exempted under section 33A from the requirement to furnish an annual return of income or to be issued an income statement and who asks the Commissioner to issue an income statement under section 80C(4); or
 
-  - **(c)** Is a person exempted under section 33A from the requirement to furnish an annual return of income and is a person to whom an income statement is not required to be issued but who has been issued an income statement under section 80D(2).
+  - **(c)** is a person exempted under section 33A from the requirement to furnish an annual return of income and is a person to whom an income statement is not required to be issued but who has been issued an income statement under section 80D(2).
 
 - **(2)** This Part applies to the 1999-2000 and subsequent tax years.
 

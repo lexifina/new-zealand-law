@@ -28,7 +28,7 @@
 
 - **(3)** For the purposes of this section, a taxpayer's total tax figure is—
 
-  - **(a)** The amount of tax paid or payable by the taxpayer in respect of the return period for which the taxpayer takes the taxpayer's tax position before, in the case of income tax, any group offset election or subvention payment; or
+  - **(a)** the amount of tax paid or payable by the taxpayer in respect of the return period for which the taxpayer takes the taxpayer's tax position before, in the case of income tax, any group offset election or subvention payment; or
 
   - **(b)** where the taxpayer has no tax to pay in respect of the return period, an amount equal to the product of—
 
@@ -50,21 +50,21 @@
 
 - **(7)** The matters that must be considered in determining whether the taxpayer has taken an unacceptable tax position include—
 
-  - **(a)** The actual or potential application to the tax position of all the tax laws that are relevant (including specific or general anti-avoidance provisions); and
+  - **(a)** the actual or potential application to the tax position of all the tax laws that are relevant (including specific or general anti-avoidance provisions); and
 
-  - **(b)** Decisions of a court or a Taxation Review Authority on the interpretation of tax laws that are relevant (unless the decision was issued up to one month before the taxpayer takes the taxpayer's tax position).
+  - **(b)** decisions of a court or a Taxation Review Authority on the interpretation of tax laws that are relevant (unless the decision was issued up to one month before the taxpayer takes the taxpayer's tax position).
 
-- **(8)** For the purpose of determining whether the resulting tax shortfall is in excess of the amounts specified in subsection (2)(b),—
+- **(8)** For the purpose of determining whether the resulting tax shortfall is in excess of the amounts specified in subsection (2),—
 
-  - **(a)** A tax return provided by—
+  - **(a)** a tax return provided by—
 
-    - **(i)** A partnership; or
+    - **(i)** a partnership; or
 
-    - **(ii)** Any other group of persons that derive or incur amounts jointly or that are assessed together,—
+    - **(ii)** any other group of persons that derive or incur amounts jointly or that are assessed together,—
 
     is to be treated as if it were a tax return of every taxpayer who is a partner in the partnership or person in such group; and
 
-  - **(b)** The tax rate in a return period applying to a partnership is deemed to be the same as the basic rate of income tax for companies for the relevant period.
+  - **(b)** the tax rate in a return period applying to a partnership is deemed to be the same as the basic rate of income tax for companies for the relevant period.
 
 - **(9)** The amounts or the percentage specified in subsection (2) may be varied from time to time by the Governor-General by Order in Council.
 
@@ -89,5 +89,6 @@
 - Subsection (5) was amended, as from 21 June 2005, by section 147(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the words tax position for the words interpretation of a tax law.
 - Subsection (6) was substituted, as from 21 June 2005, by section 147(2) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Subsection (7) (that part before paragraph (a)) was substituted by section 125(5) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
+- Section 141B(8): amended (with effect on 1 April 2008), on 6 October 2009, by section 680(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsection (8)(a)(ii) was substituted by section 475(3) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
 - Subsection (8)(b) was substituted by section 475(4) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.

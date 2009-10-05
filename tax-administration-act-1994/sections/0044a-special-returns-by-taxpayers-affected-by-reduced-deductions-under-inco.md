@@ -2,19 +2,19 @@
 
 - **(1)** A taxpayer who has made a return of income for a tax year must file a special return for that tax year in the form required by the Commissioner if the taxpayer's taxable income or net loss for the tax year is affected by—
 
-  - **(a)** A reduction under section DT 2(3) of the taxpayer's deduction under section DT 2(2) of the Income Tax Act 2007; or
+  - **(a)** a reduction under section DT 2(3) of the taxpayer's deduction under section DT 2(2) of the Income Tax Act 2007; or
 
-  - **(b)** A reduction under section DS 3 of the taxpayer's deduction under section DS 1 or DS 2 of the Income Tax Act 2007; or
+  - **(b)** a reduction under section DS 3 of the taxpayer's deduction under section DS 1 or DS 2 of the Income Tax Act 2007; or
 
-  - **(c)** A reduction under section DT 2(3) of another taxpayer's deduction under section DT 2(2) of the Income Tax Act 2007; or
+  - **(c)** a reduction under section DT 2(3) of another taxpayer's deduction under section DT 2(2) of the Income Tax Act 2007; or
 
-  - **(d)** A reduction under section DS 3 of another taxpayer's deduction under section DS 1 or DS 2 of the Income Tax Act 2007.
+  - **(d)** a reduction under section DS 3 of another taxpayer's deduction under section DS 1 or DS 2 of the Income Tax Act 2007.
 
 - **(2)** A taxpayer who has derived consideration that gives rise to a reduction under section DT 2(3) or DS 3 of the Income Tax Act 2007 and any other taxpayer affected by that reduction must file a special return—
 
-  - **(a)** For the tax year in which the consideration is derived; and
+  - **(a)** for the tax year in which the consideration is derived; and
 
-  - **(b)** By the date that the taxpayer's return of income for that tax year would be due.
+  - **(b)** by the date that the taxpayer's return of income for that tax year would be due.
 
 ## History
 

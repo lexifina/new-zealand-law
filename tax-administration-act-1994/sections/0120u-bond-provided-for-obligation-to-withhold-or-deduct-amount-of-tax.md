@@ -2,9 +2,9 @@
 
 If—
 
-- **(a)** Under a tax law, a taxpayer provides the Commissioner with a bond or other security so that the taxpayer is not required to withhold or deduct an amount of tax from a payment made to any person; and
+- **(a)** under a tax law, a taxpayer provides the Commissioner with a bond or other security so that the taxpayer is not required to withhold or deduct an amount of tax from a payment made to any person; and
 
-- **(b)** The Commissioner subsequently determines that the payment was liable to have an amount of tax withheld or deducted,—
+- **(b)** the Commissioner subsequently determines that the payment was liable to have an amount of tax withheld or deducted,—
 
 the due date for the purpose of the definition of **date interest starts** for withholding or deducting the amount of tax is the date on which the amount withheld or deducted would have been payable to the Commissioner, if a bond or other security had not been provided.
 

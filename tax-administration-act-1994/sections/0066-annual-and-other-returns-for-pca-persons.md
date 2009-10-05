@@ -4,11 +4,11 @@
 
 - **(2)** The annual return shall show—
 
-  - **(a)** The opening and closing balances of the account for the income year:
+  - **(a)** the opening and closing balances of the account for the income year:
 
-  - **(b)** The amount and source of all credits and debits that have arisen during the income year in accordance with sections OJ 12 to OJ 18 of the Income Tax Act 2007:
+  - **(b)** the amount and source of all credits and debits that have arisen during the income year in accordance with sections OJ 12 to OJ 18 of the Income Tax Act 2007:
 
-  - **(c)** Such further information as may be prescribed or as may be required by the Commissioner.
+  - **(c)** such further information as may be prescribed or as may be required by the Commissioner.
 
 - **(3)** Every person liable to furnish an annual return under this section in respect of any income year shall furnish the return not later than the time allowed in accordance with section 37 for the furnishing of a return of income in respect of the income year.
 
@@ -18,9 +18,9 @@
 
 - **(6)** A return referred to in subsection (4) or subsection (5) shall, except as the Commissioner may otherwise specify, contain the information referred to in subsection (2) as if the references in that subsection to an income year were,—
 
-  - **(a)** In the case of a return required to be furnished under subsection (4), references to the period specified by the Commissioner:
+  - **(a)** in the case of a return required to be furnished under subsection (4), references to the period specified by the Commissioner:
 
-  - **(b)** In the case of a return furnished under subsection (5), references to the period referred to in that subsection.
+  - **(b)** in the case of a return furnished under subsection (5), references to the period referred to in that subsection.
 
 ## History
 

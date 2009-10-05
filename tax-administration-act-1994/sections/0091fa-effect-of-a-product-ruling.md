@@ -2,9 +2,9 @@
 
 - **(1)** Notwithstanding anything in any other Act, if—
 
-  - **(a)** A product ruling on a taxation law applies to an arrangement; and
+  - **(a)** a product ruling on a taxation law applies to an arrangement; and
 
-  - **(b)** A person who enters into the arrangement applies the taxation law in the way stated in the ruling,—
+  - **(b)** a person who enters into the arrangement applies the taxation law in the way stated in the ruling,—
 
   the Commissioner must apply the taxation law in relation to the arrangement in accordance with the ruling.
 

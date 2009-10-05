@@ -1,0 +1,7 @@
+# Section 15K: Privacy requirements
+
+The PAYE intermediary must operate and maintain systems to protect the personal information and payment details that they acquire in running the systems.
+
+## History
+
+- Section 15K: substituted (with effect on 1 April 2008), on 6 October 2009, by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

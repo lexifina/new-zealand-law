@@ -8,17 +8,17 @@
 
 - **(2)** All the partners in a partnership, and all the persons in any other group of persons that derive or incur amounts jointly or that are assessed together, are liable individually and collectively for a shortfall penalty imposed by the Commissioner—
 
-  - **(a)** In respect of a tax position taken; or
+  - **(a)** in respect of a tax position taken; or
 
-  - **(b)** As a consequence of how or the way in which a tax position is taken,—
+  - **(b)** as a consequence of how or the way in which a tax position is taken,—
 
   by the partnership or the other group of persons, as the case may be.
 
 - **(3)** For the purposes of subsection (2),—
 
-  - **(a)** Where a shortfall penalty is imposed in respect of a partnership, the part of that penalty imposed on each partner shall be in proportion to the partner's share or interest in the partnership; and
+  - **(a)** where a shortfall penalty is imposed in respect of a partnership, the part of that penalty imposed on each partner shall be in proportion to the partner's share or interest in the partnership; and
 
-  - **(b)** Where a shortfall penalty is imposed in respect of a group of persons (other than a partnership), that penalty shall be imposed in such proportions as the Commissioner determines on any one or more of the persons in that group.
+  - **(b)** where a shortfall penalty is imposed in respect of a group of persons (other than a partnership), that penalty shall be imposed in such proportions as the Commissioner determines on any one or more of the persons in that group.
 
 ## History
 

@@ -2,37 +2,37 @@
 
 - **(1)** For the purposes of the old financial arrangements rules, the Commissioner may determine the following matters:
 
-  - **(a)** How the yield to maturity method is to be applied to any financial arrangement or class of financial arrangement for the purposes of section EZ 35(2) (except the proviso) of the Income Tax Act 2007:
+  - **(a)** how the yield to maturity method is to be applied to any financial arrangement or class of financial arrangement for the purposes of section EZ 35(2) (except the proviso) of the Income Tax Act 2007:
 
-  - **(b)** How the straight-line method is to be applied to any financial arrangement or class of financial arrangement for the purposes of section EZ 35(3) of that Act:
+  - **(b)** how the straight-line method is to be applied to any financial arrangement or class of financial arrangement for the purposes of section EZ 35(3) of that Act:
 
-  - **(c)** The method for determining income deemed to be derived or expenditure deemed to be incurred in relation to any financial arrangement or class of financial arrangement for the purposes of section EZ 35(6) (except the proviso) of that Act that results in the allocation to each income year of an amount that has regard to the tenor of section EZ 35(2) of that Act:
+  - **(c)** the method for determining income deemed to be derived or expenditure deemed to be incurred in relation to any financial arrangement or class of financial arrangement for the purposes of section EZ 35(6) (except the proviso) of that Act that results in the allocation to each income year of an amount that has regard to the tenor of section EZ 35(2) of that Act:
 
-  - **(d)** The method or methods that may be applied in determining income deemed to be derived or expenditure deemed to be incurred in relation to any financial arrangement or arrangements, or class or classes of financial arrangements, for the purposes of the provisos to subsections (2) and (6)(a) of section EZ 35 of that Act (which financial arrangements may be specified or differentiated by the Commissioner by reference to the type of financial arrangement, any characteristics of such arrangements, the purpose or purposes for which any such arrangement was originally acquired or issued, or otherwise):
+  - **(d)** the method or methods that may be applied in determining income deemed to be derived or expenditure deemed to be incurred in relation to any financial arrangement or arrangements, or class or classes of financial arrangements, for the purposes of the provisos to subsections (2) and (6)(a) of section EZ 35 of that Act (which financial arrangements may be specified or differentiated by the Commissioner by reference to the type of financial arrangement, any characteristics of such arrangements, the purpose or purposes for which any such arrangement was originally acquired or issued, or otherwise):
 
-  - **(e)** The market, the method or methods, and the source of information used to determine market values that may be used for the purposes of section EZ 35(7) of that Act:
+  - **(e)** the market, the method or methods, and the source of information used to determine market values that may be used for the purposes of section EZ 35(7) of that Act:
 
-  - **(f)** Whether or not, and in what circumstances, a method or methods may qualify for allowance by the Commissioner under section EZ 35(8) of that Act, and the circumstances or conditions under which a change in any such method may qualify for approval by the Commissioner:
+  - **(f)** whether or not, and in what circumstances, a method or methods may qualify for allowance by the Commissioner under section EZ 35(8) of that Act, and the circumstances or conditions under which a change in any such method may qualify for approval by the Commissioner:
 
-  - **(g)** Where an excepted financial arrangement is part of a financial arrangement, the method for determining the part of—
+  - **(g)** where an excepted financial arrangement is part of a financial arrangement, the method for determining the part of—
 
-    - **(i)** The income, gain or loss, or expenditure:
+    - **(i)** the income, gain or loss, or expenditure:
 
-    - **(ii)** The acquisition price:
+    - **(ii)** the acquisition price:
 
-    - **(iii)** The consideration receivable by the holder or payable by the issuer,—
+    - **(iii)** the consideration receivable by the holder or payable by the issuer,—
 
     that is attributable to the excepted financial arrangement:
 
-  - **(h)** The method for determining the discounted value of amounts payable for—
+  - **(h)** the method for determining the discounted value of amounts payable for—
 
-    - **(i)** Goods or services under trade credits; or
+    - **(i)** goods or services under trade credits; or
 
-    - **(ii)** Property that is acquired or sold under agreements for the sale and purchase of property or specified options:
+    - **(ii)** property that is acquired or sold under agreements for the sale and purchase of property or specified options:
 
-  - **(i)** The method for determining the discounted value of hire purchase payments payable under any hire purchase agreement:
+  - **(i)** the method for determining the discounted value of hire purchase payments payable under any hire purchase agreement:
 
-  - **(j)** The method for determining under sections FM 18 to FM 20 of that Act the consideration to be taken into account under section EZ 38 of that Act in the case of a disposition of a financial arrangement between members of the same consolidated group of companies:
+  - **(j)** the method for determining under sections FM 18 to FM 20 of that Act the consideration to be taken into account under section EZ 38 of that Act in the case of a disposition of a financial arrangement between members of the same consolidated group of companies:
 
   - **(k)**
 

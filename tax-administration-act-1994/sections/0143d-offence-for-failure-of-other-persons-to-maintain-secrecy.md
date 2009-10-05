@@ -2,9 +2,9 @@
 
 - **(1)** If a person—
 
-  - **(a)** To whom section 86 applies, being an employer or the principal of an agent, knowingly or negligently allows; or
+  - **(a)** to whom section 86 applies, being an employer or the principal of an agent, knowingly or negligently allows; or
 
-  - **(b)** Who is a director, manager, secretary, member, or principal officer of that employer or principal, or a person purporting to act in any of those capacities, knowingly allows—
+  - **(b)** who is a director, manager, secretary, member, or principal officer of that employer or principal, or a person purporting to act in any of those capacities, knowingly allows—
 
   an officer, employee, or agent of that employer or principal to acquire, have access to, or be given any of the information referred to in section 86(5) before the officer, employee, or agent has given a certificate to the effect and in the manner prescribed in section 86, that employer or principal or, as the case may be, the director, manager, secretary, member, or principal officer, or person purporting to act in any of those capacities, commits an offence against this Act.
 
@@ -14,11 +14,11 @@
 
 - **(4)** A person who is convicted of an offence against subsection (3) is liable to—
 
-  - **(a)** Imprisonment for a term not exceeding 6 months; or
+  - **(a)** imprisonment for a term not exceeding 6 months; or
 
-  - **(b)** A fine not exceeding $15,000; or
+  - **(b)** a fine not exceeding $15,000; or
 
-  - **(c)** Both.
+  - **(c)** both.
 
 - **(5)** Subsections (3) and (4) do not apply to an offence against subsection (1).
 

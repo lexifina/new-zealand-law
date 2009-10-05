@@ -2,9 +2,9 @@
 
 Every authorised savings institution shall, not later than 15 May in each year,—
 
-- **(a)** Furnish to the Commissioner a certificate in the prescribed form in respect of each special home ownership account operated by a person under Part 2 of the Home Ownership Savings Act 1974 operated with that institution, showing the name and address of the person operating the account, the number of the account or other particulars sufficient to identify it, the balance in that account at the end of the preceding tax year and at the end of the income year immediately preceding that tax year, and such other information or particulars as may be prescribed in the form; and
+- **(a)** furnish to the Commissioner a certificate in the prescribed form in respect of each special home ownership account operated by a person under Part 2 of the Home Ownership Savings Act 1974 operated with that institution, showing the name and address of the person operating the account, the number of the account or other particulars sufficient to identify it, the balance in that account at the end of the preceding tax year and at the end of the income year immediately preceding that tax year, and such other information or particulars as may be prescribed in the form; and
 
-- **(b)** Deliver to each person operating a special home ownership account operated by a person under Part 2 of the Home Ownership Savings Act 1974 with that institution a copy of the certificate referred to in paragraph (a).
+- **(b)** deliver to each person operating a special home ownership account operated by a person under Part 2 of the Home Ownership Savings Act 1974 with that institution a copy of the certificate referred to in paragraph (a).
 
 ## History
 

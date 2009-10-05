@@ -6,11 +6,11 @@
 
   - **(b)** contact a person in order to invite the person to—
 
-    - **(i)** apply for a credit of tax under sections MD 1, or MD 1 and ME 1 of that Act; or
+    - **(i)** apply for a credit of tax under section MD 1, or sections MD 1 and ME 1, of the Income Tax Act 2007; or
 
     - **(ii)** provide additional information so that the Commissioner may calculate the credit of tax:
 
-  - **(c)** withdraw or replace a certificate of entitlement under section 80KH of that Act.
+  - **(c)** withdraw or replace a certificate of entitlement under section 80KH.
 
 - **(2)** For the purpose of subsection (1), any authorised officer may from time to time supply to the Commissioner all or any beneficiary information that is held by the department currently responsible for administering the Social Security Act 1964 in relation to a beneficiary and a spouse (if any) of the beneficiary.
 
@@ -43,7 +43,9 @@
 - Section 85G(1)(a): amended, on 1 April 2008, by section 224(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 85G(1)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 85G(1)(a): amended (with effect from 1 April 2007), on 19 December 2007, by section 224(1)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 85G(1)(b)(i): amended (with effect on 1 April 2008), on 6 October 2009, by section 640(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 85G(1)(b)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 85G(1)(c): amended (with effect on 1 April 2008), on 6 October 2009, by section 640(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 85G(1)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 85G(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 85G(4)(a): amended, on 1 April 2008, by section 224(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

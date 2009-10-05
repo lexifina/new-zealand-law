@@ -1,0 +1,75 @@
+# Section 91AAQ: Determination on insurer as non-attributing active CFC
+
+- **(1)** A person may apply in writing to the Commissioner for a determination that, for the purposes of section EX 21B of the Income Tax Act 2007,—
+
+  - **(a)** a CFC is a non-attributing active CFC, if the CFC satisfies subsection (2); or
+
+  - **(b)** the members of a group of CFCs are non-attributing active CFCs, if the members satisfy subsection (3).
+
+- **(2)** A CFC satisfies this subsection if—
+
+  - **(a)** the CFC is controlled by a company resident in New Zealand that—
+
+    - **(i)** has a business of insurance registered and rated under the Insurance Companies (Ratings and Inspection) Act 1994:
+
+    - **(ii)** is in the same group of companies as a company resident in New Zealand that has a business of insurance registered and rated under that Act; and
+
+  - **(b)** the CFC has, in a country or territory outside New Zealand, a business of insurance that is registered under the laws of the country or territory relating to the business of insurance; and
+
+  - **(c)** the CFC or a company in the group of companies to which the CFC belongs, before and after 30 June 2009,—
+
+    - **(i)** was controlled by a New Zealand resident; and
+
+    - **(ii)** had the business in the country or territory.
+
+- **(3)** A group of CFCs satisfies this subsection if—
+
+  - **(a)** the group is a group of companies that, before and after 30 June 2009,––
+
+    - **(i)** was controlled by a New Zealand resident; and
+
+    - **(ii)** had, in a country or territory outside New Zealand, a business of insurance that is registered under the laws of the country or territory relating to the business of insurance; and
+
+  - **(b)** each CFC is––
+
+    - **(i)** controlled by a company resident in New Zealand that has a business of insurance registered and rated under the Insurance Companies (Ratings and Inspection) Act 1994 or that is in the same group of companies as such a company; and
+
+    - **(ii)** is incorporated in the same country or territory as the other CFCs; and
+
+    - **(iii)** is subject to the laws of the country or territory; and
+
+    - **(iv)** is liable in the country or territory to income tax on its income; and
+
+    - **(v)** derives its income mainly from the country or territory; and
+
+    - **(vi)** has a main business that is insurance or is related to insurance.
+
+- **(4)** In deciding whether or not to grant an application, the Commissioner must consider whether the business of the CFC or group of CFCs—
+
+  - **(a)** is carried on with the main purpose of producing a commercial return on the capital of the CFC or group; and
+
+  - **(b)** produces all or nearly all of the income of the CFC or group from—
+
+    - **(i)** premiums from insurance contracts, other than reinsurance contracts, covering risks arising in the country or territory in which the business of the CFC or group is located:
+
+    - **(ii)** proceeds from investment assets having a total value commensurate with the value of those insurance contracts.
+
+- **(5)** For the purposes of subsection (4), the Commissioner may take into account the following:
+
+  - **(a)** the nature and extent of the activities undertaken by the CFC or group in the business of insurance:
+
+  - **(b)** the nature and extent of the risks arising in the country or territory that are assumed by the CFC or group in the business:
+
+  - **(c)** the nature and value of the assets used by the CFC or group in the business compared with the nature and extent of the risks assumed by the CFC or group in the business:
+
+  - **(d)** the nature and amount of deductions that the company controlling the CFC or group has for expenditure or loss incurred in giving support in relation to the business compared with the nature and amount of the assessable income that the company has from the CFC or group in relation to the business.
+
+- **(6)** A determination may be made for income years specified in the determination.
+
+- **(7)** A determination may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination.
+
+- **(8)** A determination must be published in the *Gazette* within 30 days of the making of the determination.
+
+## History
+
+- Section 91AAQ: inserted (with effect on 30 June 2009), on 6 October 2009, by section 652 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

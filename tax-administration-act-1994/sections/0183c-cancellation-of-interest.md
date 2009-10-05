@@ -2,25 +2,25 @@
 
 - **(1)** Subject to subsection (3), a taxpayer's liability to pay interest under Part 7 is cancelled for the period from the date of a notice of assessment until the due date specified in the notice if—
 
-  - **(a)** The Commissioner issues the taxpayer with a notice of assessment; and
+  - **(a)** the Commissioner issues the taxpayer with a notice of assessment; and
 
-  - **(b)** The tax assessed in the notice, together with any interest payable under Part 7 in respect of the period before the date of the notice, is paid to the Commissioner by the due date for payment specified in the notice.
+  - **(b)** the tax assessed in the notice, together with any interest payable under Part 7 in respect of the period before the date of the notice, is paid to the Commissioner by the due date for payment specified in the notice.
 
 - **(2)**
 
 - **(3)** Where—
 
-  - **(a)** The Commissioner issues a notice of assessment to a taxpayer before the original due date for payment of the tax to which the assessment relates; and
+  - **(a)** the Commissioner issues a notice of assessment to a taxpayer before the original due date for payment of the tax to which the assessment relates; and
 
-  - **(b)** The tax assessed in the notice, together with any interest payable under Part 7 in respect of the period before the date of the notice, is paid to the Commissioner on or before the 30th day after the date on which the notice of assessment is issued—
+  - **(b)** the tax assessed in the notice, together with any interest payable under Part 7 in respect of the period before the date of the notice, is paid to the Commissioner on or before the 30th day after the date on which the notice of assessment is issued—
 
   the Commissioner shall cancel the taxpayer's liability to pay interest under Part 7 for the period commencing on the day after the date on which the notice of assessment is issued and ending with the day on which payment is made, or the due date of the tax, whichever occurs first.
 
 - **(4)** Where—
 
-  - **(a)** The Commissioner issues a statement of account to a taxpayer after the original due date for payment of tax to which the statement of account relates; and
+  - **(a)** the Commissioner issues a statement of account to a taxpayer after the original due date for payment of tax to which the statement of account relates; and
 
-  - **(b)** The tax referred to in the statement of account, together with any interest payable under Part 7 in respect of the period before the date of the statement of account, is paid to the Commissioner on or before the 30th day after the date on which the statement of account is issued, or the due date of the tax, whichever occurs first,—
+  - **(b)** the tax referred to in the statement of account, together with any interest payable under Part 7 in respect of the period before the date of the statement of account, is paid to the Commissioner on or before the 30th day after the date on which the statement of account is issued, or the due date of the tax, whichever occurs first,—
 
   the Commissioner shall cancel the taxpayer's liability to pay interest under Part 7 for the period commencing on the day after the date on which the statement of account is issued and ending with the day on which payment is made.
 

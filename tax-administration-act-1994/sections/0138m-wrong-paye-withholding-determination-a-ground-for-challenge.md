@@ -2,9 +2,9 @@
 
 A disputant may—
 
-- **(a)** Dispute a notice of proposed adjustment; or
+- **(a)** dispute a notice of proposed adjustment; or
 
-- **(b)** Challenge an assessment—
+- **(b)** challenge an assessment—
 
 that is issued by the Commissioner in relation to an amount of tax withheld on the basis of a determination under section RD 3(5) of the Income Tax Act 2007, on the ground that the determination is wrong, whether in fact or in law.
 

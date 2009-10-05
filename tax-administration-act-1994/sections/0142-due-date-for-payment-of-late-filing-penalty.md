@@ -6,7 +6,7 @@
 
   - **(b)**
 
-  - **(c)** For the reconciliation statement that is required by regulation 3 of the Accident Rehabilitation and Compensation Corporation Insurance (Earnings Definitions) Regulations 1992or regulation 15 of the Accident Insurance (Premium Payment Procedures) Regulations 1999 or any successor to that regulation made under the Injury Prevention, Rehabilitation, and Compensation Act 2001, the date by which the employer is required to furnish the reconciliation statement; or
+  - **(c)** for the reconciliation statement that is required by regulation 3 of the Accident Rehabilitation and Compensation Corporation Insurance (Earnings Definitions) Regulations 1992or regulation 15 of the Accident Insurance (Premium Payment Procedures) Regulations 1999 or any successor to that regulation made under the Injury Prevention, Rehabilitation, and Compensation Act 2001, the date by which the employer is required to furnish the reconciliation statement; or
 
   - **(d)** for an annual ICA return required to be furnished under section 69(1) and (2)(a) by an Australian ICA company that is not required to furnish a return of income for a tax year, the date by which the company is required to furnish the annual ICA return.
 
@@ -14,9 +14,9 @@
 
 - **(1A)** The due date for the payment of a late filing penalty in respect of an employer monthly schedule is—
 
-  - **(a)** The 5th day of the month next following the month in which the employer was required to furnish the employer monthly schedule for an employer to which section RD 22(2)(b) of the Income Tax Act 2007 applies; and
+  - **(a)** the 5th day of the month next following the month in which the employer was required to furnish the employer monthly schedule for an employer to which section RD 22(2)(b) of the Income Tax Act 2007 applies; and
 
-  - **(b)** The 20th day of the month next following the month in which the employer was required to furnish the employer monthly schedule for an employer to which section RD 22(3) or (4) of that Act applies.
+  - **(b)** the 20th day of the month next following the month in which the employer was required to furnish the employer monthly schedule for an employer to which section RD 22(3) or (4) of that Act applies.
 
 - **(1B)** The due date for the payment of a late filing penalty for a return required by sections 16 to 18 of the Goods and Services Tax Act 1985 for a taxable period is—
 

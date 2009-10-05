@@ -2,17 +2,17 @@
 
 - **(1)** A taxpayer is liable to pay a shortfall penalty if, in taking a tax position, the taxpayer—
 
-  - **(a)** Evades the assessment or payment of tax by the taxpayer or another person under a tax law; or
+  - **(a)** evades the assessment or payment of tax by the taxpayer or another person under a tax law; or
 
-  - **(b)** Knowingly applies or permits the application of the amount of a deduction or withholding of tax made or deemed to be made under a tax law for any purpose other than in payment to the Commissioner; or
+  - **(b)** knowingly applies or permits the application of the amount of a deduction or withholding of tax made or deemed to be made under a tax law for any purpose other than in payment to the Commissioner; or
 
-  - **(c)** Knowingly does not make a deduction or withholding of tax required to be made by a tax law; or
+  - **(c)** knowingly does not make a deduction or withholding of tax required to be made by a tax law; or
 
-  - **(d)** Obtains a refund or payment of tax, knowing that the taxpayer is not lawfully entitled to the refund or payment under a tax law; or
+  - **(d)** obtains a refund or payment of tax, knowing that the taxpayer is not lawfully entitled to the refund or payment under a tax law; or
 
   - **(da)** attempts to obtain a refund or payment of tax, knowing that the taxpayer is not lawfully entitled to the refund or payment under a tax law; or
 
-  - **(e)** Enables another person to obtain a refund or payment of tax, knowing that the other person is not lawfully entitled to the refund or payment under a tax law; or
+  - **(e)** enables another person to obtain a refund or payment of tax, knowing that the other person is not lawfully entitled to the refund or payment under a tax law; or
 
   - **(f)** attempts to enable another person to obtain a refund or payment of tax, knowing that the other person is not lawfully entitled to the refund or payment under a tax law—
 

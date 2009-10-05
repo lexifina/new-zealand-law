@@ -4,19 +4,19 @@
 
 - **(2)** The information is—
 
-  - **(a)** The amount of a natural person's annual gross income for the tax year that the Commissioner considers was derived from employment, or interest, or dividends; and
+  - **(a)** the amount of a natural person's annual gross income for the tax year that the Commissioner considers was derived from employment, or interest, or dividends; and
 
-  - **(b)** The sources of the annual gross income for the tax year in paragraph (a); and
+  - **(b)** the sources of the annual gross income for the tax year in paragraph (a); and
 
-  - **(c)** The amounts of the tax withheld for PAYE income payments and other income made in relation to the annual gross income for the tax year; and
+  - **(c)** the amounts of the tax withheld for PAYE income payments and other income made in relation to the annual gross income for the tax year; and
 
-  - **(d)** The amount of earner premium or earner levy deducted in respect of the person; and
+  - **(d)** the amount of earner premium or earner levy deducted in respect of the person; and
 
-  - **(e)** A calculation of the income tax liability of the person, including any tax payable or refund due; and
+  - **(e)** a calculation of the income tax liability of the person, including any tax payable or refund due; and
 
-  - **(ea)** For a person to whom a notice of entitlement has been given under section 80KD, particulars relating to Working for Families tax credits; and
+  - **(ea)** for a person to whom a notice of entitlement has been given under section 80KD, particulars relating to Working for Families tax credits; and
 
-  - **(f)** Any further particulars the Commissioner considers necessary.
+  - **(f)** any further particulars the Commissioner considers necessary.
 
 - **(3)** Information required under subsection (2)(ea) may be placed on a separate form and still remain part of the income statement.
 

@@ -2,17 +2,17 @@
 
 - **(1)** The Commissioner may at any time determine the amount that, in the opinion of the Commissioner, ought to be the provisional tax payable by a person for a tax year (being an amount greater than the amount that would otherwise be payable) where—
 
-  - **(a)** The person defaults in furnishing the annual return of income required to be furnished for the immediately preceding tax year; or
+  - **(a)** the person defaults in furnishing the annual return of income required to be furnished for the immediately preceding tax year; or
 
-  - **(b)** The Commissioner is not satisfied with a return made by the person for any of the 2 immediately preceding tax years; or
+  - **(b)** the Commissioner is not satisfied with a return made by the person for any of the 2 immediately preceding tax years; or
 
-  - **(c)** The Commissioner has reason to believe that the person, although the person has not furnished a return, is a provisional taxpayer; or
+  - **(c)** the Commissioner has reason to believe that the person, although the person has not furnished a return, is a provisional taxpayer; or
 
-  - **(d)** The Commissioner considers that any estimate of residual income tax furnished by a taxpayer pursuant to section RC 7 of the Income Tax Act 2007 was not fair and reasonable—
+  - **(d)** the Commissioner considers that any estimate of residual income tax furnished by a taxpayer pursuant to section RC 7 of the Income Tax Act 2007 was not fair and reasonable—
 
-    - **(i)** At the time the estimate was furnished; or
+    - **(i)** at the time the estimate was furnished; or
 
-    - **(ii)** On any instalment date; or
+    - **(ii)** on any instalment date; or
 
   - **(e)** the person is required, under sections RC 7 and RC 18(5) of that Act, to estimate their residual income tax for a tax year, and fails to provide an estimation or re-estimation to the Commissioner.
 
@@ -20,17 +20,17 @@
 
   - **(a)**
 
-  - **(b)** The Commissioner considers, by reason of any of sections HD 29(3), LJ 1, LK 1, and LK 6 of the Income Tax Act 2007, or by reason of any double tax agreement, that the provisional tax that would be payable by the person is excessive,
+  - **(b)** the Commissioner considers, by reason of any of sections HD 29(3), LJ 1, LK 1, and LK 6 of the Income Tax Act 2007, or by reason of any double tax agreement, that the provisional tax that would be payable by the person is excessive,
 
 - **(3)** An amount of provisional tax determined by the Commissioner under subsection (1) shall not exceed the amount of provisional tax that would be payable if the taxpayer had not estimated.
 
 - **(4)** Where the Commissioner determines an amount under subsection (1) or subsection (2), the Commissioner must give the taxpayer notice accordingly and, where the provisional tax payable by the taxpayer is increased under the determination,—
 
-  - **(a)** Subject to paragraph (b), the amount of the consequent shortfall shall be due and payable by the taxpayer on such day as is specified in the notice, being a day not less than 30 days after the issuing of the notice; or
+  - **(a)** subject to paragraph (b), the amount of the consequent shortfall shall be due and payable by the taxpayer on such day as is specified in the notice, being a day not less than 30 days after the issuing of the notice; or
 
-  - **(b)** Where the notice specifies that an estimate furnished by the taxpayer was not fair and reasonable, the consequent shortfall for any instalment date for which the estimate had effect, or would but for the determination have effect, shall be treated as being or having been due and payable by the taxpayer on that instalment date, except to the extent superseded by any further estimate or determination.
+  - **(b)** where the notice specifies that an estimate furnished by the taxpayer was not fair and reasonable, the consequent shortfall for any instalment date for which the estimate had effect, or would but for the determination have effect, shall be treated as being or having been due and payable by the taxpayer on that instalment date, except to the extent superseded by any further estimate or determination.
 
-- **(5)** The amount of any provisional tax determined by the Commissioner in accordance with this section shall be open to objection under Part 8 or may be challenged under Part 8A.
+- **(5)** The amount of any provisional tax determined by the Commissioner in accordance with this section shall be open to objection under Part Part 8 or may be challenged under 8A.
 
 ## History
 

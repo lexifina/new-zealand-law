@@ -8,9 +8,9 @@
 
 - **(4)** For the purpose of subsection (3), where the Commissioner has information relating to the debtor, the Commissioner may supply to an authorised officer of the department for the time being responsible for the administration of the Social Security Act 1964 all or any of the following information that is held by the Commissioner in relation to that debtor:
 
-  - **(a)** The street address of the debtor; and
+  - **(a)** the street address of the debtor; and
 
-  - **(b)** The name and street address of the last known employer of the debtor.
+  - **(b)** the name and street address of the last known employer of the debtor.
 
 - **(5)** The provisions of this section shall apply notwithstanding any other provision of this Act.
 
@@ -20,11 +20,11 @@
 
   **Debtor** means—
 
-  - **(a)** Any person in respect of whom liable parent contributions assessed under the Social Security Act 1964 remain unpaid; or
+  - **(a)** any person in respect of whom liable parent contributions assessed under the Social Security Act 1964 remain unpaid; or
 
-  - **(b)** Any person who is not currently receiving a benefit and from whom any amount of money may be recovered under section 86 or section 125 of that Act; or
+  - **(b)** any person who is not currently receiving a benefit and from whom any amount of money may be recovered under section 86 or section 125 of that Act; or
 
-  - **(c)** Any person liable to pay any maintenance under the Family Proceedings Act 1980 that remains unpaid and that may be enforced against the person pursuant to section 259 of the Child Support Act 1991:
+  - **(c)** any person liable to pay any maintenance under the Family Proceedings Act 1980 that remains unpaid and that may be enforced against the person pursuant to section 259 of the Child Support Act 1991:
 
   - **(d)** a person who is not currently receiving a student allowance and from whom a debt relating to an allowance (as defined in section 302 of the Education Act 1989) is recoverable under section 307B of that Act
 

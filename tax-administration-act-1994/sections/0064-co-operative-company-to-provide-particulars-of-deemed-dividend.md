@@ -2,9 +2,9 @@
 
 A co-operative company that makes an election in relation to a notional distribution under section OB 79 of the Income Tax Act 2007 shall—
 
-- **(a)** Furnish, with the return furnished under section 33 of this Act for the income year in which the determination is made, particulars of the dividend deemed to have been paid; and
+- **(a)** furnish, with the return furnished under section 33 of this Act for the income year in which the determination is made, particulars of the dividend deemed to have been paid; and
 
-- **(b)** Retain such particulars as will enable the Commissioner to determine whether any subsequent distribution in respect of the deemed dividend is excluded from being a dividend under section CD 33(2) of the Income Tax Act 2007.
+- **(b)** retain such particulars as will enable the Commissioner to determine whether any subsequent distribution in respect of the deemed dividend is excluded from being a dividend under section CD 33(2) of the Income Tax Act 2007.
 
 ## History
 

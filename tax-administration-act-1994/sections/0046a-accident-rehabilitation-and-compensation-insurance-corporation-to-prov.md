@@ -4,13 +4,13 @@
 
 - **(2)** For the purpose of this section, the Corporation or any authorised officer of the Corporation shall, on request, on notice, of the Commissioner, provide the following information:
 
-  - **(a)** The name and address of a person who has been in continuous receipt of weekly compensation for the continuation period or longer; and
+  - **(a)** the name and address of a person who has been in continuous receipt of weekly compensation for the continuation period or longer; and
 
-  - **(b)** The tax file number of the person; and
+  - **(b)** the tax file number of the person; and
 
-  - **(c)** The date of birth of the person; and
+  - **(c)** the date of birth of the person; and
 
-  - **(d)** The dates of the periods where the person has received weekly compensation for a continuous period of 3 months or more.
+  - **(d)** the dates of the periods where the person has received weekly compensation for a continuous period of 3 months or more.
 
 - **(3)** Where the Commissioner receives information from the Corporation, the Commissioner may cause a comparison of the information to be made with the information held by the Commissioner which relates to that person in order to assess the entitlement of that person, or of the person with whom that person lives in a marriage, civil union, or de facto relationship, to the child tax credit.
 
@@ -22,9 +22,9 @@
 
   **Continuation period**, in relation to a person receiving weekly compensation, means the period beginning on the first day of the person's eligibility for weekly compensation and ending on the earlier of—
 
-  - **(a)** The day having the same date as the first day of the person's continuous period of eligibility for weekly compensation and occurring in the third calendar month after that first day; and
+  - **(a)** the day having the same date as the first day of the person's continuous period of eligibility for weekly compensation and occurring in the third calendar month after that first day; and
 
-  - **(b)** The last day of the third calendar month after the first day of the person's continuous period of eligibility for weekly compensation:
+  - **(b)** the last day of the third calendar month after the first day of the person's continuous period of eligibility for weekly compensation:
 
   **Corporation** means the Accident Rehabilitation and Compensation Insurance Corporation or the Accident Compensation Corporation
 

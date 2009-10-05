@@ -8,4 +8,4 @@ An information holder who is required to disclose information in relation to a p
 
 ## History
 
-- Sections 20B to 20G were inserted, as from 21 June 2005, by section 122(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application to a requirement to disclose information for which notice of the requirement is given after 21 June 2005.
+- Section 20E: inserted, on 21 June 2005, by section 122(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).

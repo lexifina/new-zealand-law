@@ -16,6 +16,10 @@
 
   - **(eb)** a portfolio investment entity:
 
+  - **(ec)** the trustee of the Niue International Trust Fund:
+
+  - **(ed)** the trustee of the Tokelau International Trust Fund:
+
   - **(f)** a person whose main business is—
 
     - **(i)** borrowing money or accepting deposits, or receiving credit or selling a credit instrument; and
@@ -34,7 +38,7 @@
 
     - **(i)** who has met their obligation to file a return of income under the Inland Revenue Acts within the time allowed; and
 
-    - **(ii)** whose annual gross income for the tax year in which they last filed a return of income is more than $2,000,000:
+    - **(ii)** whose annual gross income for the tax year for which they last filed a return of income is more than $2,000,000:
 
   - **(j)** a person in an accounting year who reasonably believes their annual gross income for the tax year that corresponds to the next accounting year will be more than $2,000,000:
 
@@ -57,5 +61,8 @@
 ## History
 
 - Section 32E: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 32E(2)(ec): inserted, on 6 October 2009, by section 616(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 32E(2)(ed): inserted, on 6 October 2009, by section 616(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 32E(2)(i)(ii): substituted (with effect on 1 April 2008), on 6 October 2009, by section 616(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 32E(2)(kb): inserted, on 1 July 2008, by section 55 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 32E(2)(kc): inserted, on 1 July 2008, by section 55 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

@@ -21,9 +21,9 @@
 
 - **(5)** A notice of withdrawal must specify—
 
-  - **(a)** That it is a withdrawal of a public ruling under this section; and
+  - **(a)** that it is a withdrawal of a public ruling under this section; and
 
-  - **(b)** The ruling that is being withdrawn; and
+  - **(b)** the ruling that is being withdrawn; and
 
   - **(c)** either—
 
@@ -31,7 +31,7 @@
 
     - **(ii)** in the case of a ruling issued for an indefinite period, the original date or tax year from which the ruling applied; and
 
-  - **(d)** The date of the withdrawal.
+  - **(d)** the date of the withdrawal.
 
   Anything that does not contain these statements is not a notice of withdrawal of a public ruling.
 

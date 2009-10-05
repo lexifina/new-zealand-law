@@ -2,9 +2,9 @@
 
 - **(1)** A nominated company for a consolidated imputation group must, subject to subsection (2), comply in respect of the group with sections 69 and 70 as if—
 
-  - **(a)** The group were a single company; and
+  - **(a)** the group were a single company; and
 
-  - **(b)** The reference in section 70(2) to that company ceasing to be an ICA company were a reference to the consolidated imputation group—
+  - **(b)** the reference in section 70(2) to that company ceasing to be an ICA company were a reference to the consolidated imputation group—
 
     - **(i)** ceasing to be a consolidated imputation group; or
 
@@ -14,7 +14,7 @@
 
     ; and
 
-  - **(c)** Each reference in those sections to a provision of this Act or of the Income Tax Act 2007 were, where appropriate, a reference to the equivalent provision applicable to a consolidated imputation group.
+  - **(c)** each reference in those sections to a provision of this Act or of the Income Tax Act 2007 were, where appropriate, a reference to the equivalent provision applicable to a consolidated imputation group.
 
 - **(2)** The nominated company for a resident imputation subgroup is not required to furnish an annual ICA return under section 69 in respect of the group for a tax year if the group has no liability to make a payment under section OP 6 of the Income Tax Act 2007 for the tax year.
 

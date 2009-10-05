@@ -4,11 +4,11 @@
 
 - **(2)** A disputant is not liable to pay—
 
-  - **(a)** The deferrable tax relating to any tax in dispute; or
+  - **(a)** the deferrable tax relating to any tax in dispute; or
 
-  - **(b)** A shortfall penalty, where the penalty is payable in respect of any tax in dispute; or
+  - **(b)** a shortfall penalty, where the penalty is payable in respect of any tax in dispute; or
 
-  - **(c)** The interest accruing under Part 7 on that deferrable tax or that shortfall penalty—
+  - **(c)** the interest accruing under Part 7 on that deferrable tax or that shortfall penalty—
 
   until the due date for payment of that deferrable tax.
 

@@ -1,4 +1,4 @@
-# Section 15R: Role of Commissioner
+# Section 15P: Role of Commissioner
 
 - **(1)** The Commissioner is not required to oversee or audit the operation of a tax pooling account.
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 15R: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 15P: substituted, on 6 October 2009, by section 598(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

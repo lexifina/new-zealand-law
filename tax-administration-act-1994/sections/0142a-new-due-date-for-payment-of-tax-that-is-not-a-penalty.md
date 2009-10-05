@@ -10,7 +10,7 @@
 
     - **(ii)** made less than 30 days before, or on or after, the due date for the tax for which the taxpayer is liable immediately before the increased assessment.
 
-- **((1B))**
+- **(1B)**
 
 - **(2)** The Commissioner must—
 
@@ -24,11 +24,13 @@
 
 - **(3)** Subsection (2) does not apply—
 
-  - **(a)** To any provisional tax that remains unpaid on an instalment date; or
+  - **(a)** to any provisional tax that remains unpaid on an instalment date; or
 
-  - **(b)** If the Commissioner has notified the taxpayer before the due date for the payment of the tax that subsection (2) will not apply in respect of the tax as calculated by the taxpayer, or in respect of an amount of tax estimated by the taxpayer; or
+  - **(ab)** if the assessment referred to in subsection (1)(a) is a default assessment; or
 
-  - **(c)** If the Commissioner considers that setting a new due date may prejudice the Commissioner's ability to recover the tax or increased tax.
+  - **(b)** if the Commissioner has notified the taxpayer before the due date for the payment of the tax that subsection (2) will not apply in respect of the tax as calculated by the taxpayer, or in respect of an amount of tax estimated by the taxpayer; or
+
+  - **(c)** if the Commissioner considers that setting a new due date may prejudice the Commissioner's ability to recover the tax or increased tax.
 
 - **(4)**
 
@@ -46,6 +48,7 @@
 - Section 142A(2): substituted, on 1 April 2008, by section 261(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2) was amended, by section 228(2) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by substituting the word assessment for the word reassessment, with application as from the 2002-03 income year.
 - Section 142A(3): amended, on 1 April 2008, by section 261(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 142A(3)(ab): inserted, on 6 October 2009, by section 685 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 142A(3)(b): amended, on 1 April 2008, by section 261(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 142A(4): repealed, on 1 April 2008, by section 261(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (4) was amended, by section 228(3) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by omitting the words or reassessment, with application as from the 2002-03 income year.

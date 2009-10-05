@@ -2,9 +2,9 @@
 
 - **(1)** This section applies to a person to whom—
 
-  - **(a)** An income statement is required to be issued and who considers that the income statement correctly summarises the particulars listed in section 80E(2) that apply to that person:
+  - **(a)** an income statement is required to be issued and who considers that the income statement correctly summarises the particulars listed in section 80E(2) that apply to that person:
 
-  - **(b)** An income statement is issued and who does not inform the Commissioner of the reasons why the person considers that the income statement is incorrect.
+  - **(b)** an income statement is issued and who does not inform the Commissioner of the reasons why the person considers that the income statement is incorrect.
 
 - **(2)** Except in section 37, an income statement issued to a person to whom subsection (1) applies is deemed to be a return of income furnished by the person under section 33 and to contain a notice of assessment signed by the person.
 

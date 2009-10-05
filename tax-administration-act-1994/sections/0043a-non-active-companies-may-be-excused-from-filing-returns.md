@@ -2,41 +2,41 @@
 
 - **(1)** A company is not required to furnish a return of income in respect of any tax year if the company—
 
-  - **(a)** Is a non-active company throughout that tax year; and
+  - **(a)** is a non-active company throughout that tax year; and
 
-  - **(b)** Has made and furnished to the Commissioner, in a form approved by the Commissioner,—
+  - **(b)** has made and furnished to the Commissioner, in a form approved by the Commissioner,—
 
-    - **(i)** A declaration that it is a non-active company, and that it will inform the Commissioner if it ceases to be a non-active company; and
+    - **(i)** a declaration that it is a non-active company, and that it will inform the Commissioner if it ceases to be a non-active company; and
 
-    - **(ii)** A statement of such other matters as the Commissioner may require; and
+    - **(ii)** a statement of such other matters as the Commissioner may require; and
 
-  - **(c)** Has not since the making of the declaration ceased to be a non-active company.
+  - **(c)** has not since the making of the declaration ceased to be a non-active company.
 
 - **(2)** For the purposes of this section, a company is a non-active company for a tax year if, throughout that tax year, the company—
 
-  - **(a)** Has not derived or been deemed to have derived any income; and
+  - **(a)** has not derived or been deemed to have derived any income; and
 
-  - **(b)** Has no deductions; and
+  - **(b)** has no deductions; and
 
-  - **(c)** Has not disposed of or been deemed to have disposed of any assets; and
+  - **(c)** has not disposed of or been deemed to have disposed of any assets; and
 
-  - **(d)** Has not been a party to or perpetuated or continued with any transactions which, during the tax year,—
+  - **(d)** has not been a party to or perpetuated or continued with any transactions which, during the tax year,—
 
-    - **(i)** Give rise to income in any person's hands; or
+    - **(i)** give rise to income in any person's hands; or
 
-    - **(ii)** Give rise to fringe benefits to any employee or to any former employee; or
+    - **(ii)** give rise to fringe benefits to any employee or to any former employee; or
 
     - **(iib)**
 
-    - **(iii)** Give rise to a debit in the company's imputation credit account or FDP account.
+    - **(iii)** give rise to a debit in the company's imputation credit account or FDP account.
 
 - **(3)** In determining whether a company complies with the requirements of subsection (2), no account shall be taken of any—
 
-  - **(a)** Statutory company filing fees or associated accounting or other costs; or
+  - **(a)** statutory company filing fees or associated accounting or other costs; or
 
-  - **(b)** Bank charges or other minimal administration costs totalling not more than $50 in the tax year; or
+  - **(b)** bank charges or other minimal administration costs totalling not more than $50 in the tax year; or
 
-  - **(c)** Interest earned on any bank account during the tax year, to the extent that the total interest does not exceed the total of any charges or costs incurred by the company to which paragraph (b) of this subsection applies.
+  - **(c)** interest earned on any bank account during the tax year, to the extent that the total interest does not exceed the total of any charges or costs incurred by the company to which paragraph (b) of this subsection applies.
 
 - **(4)** A company that is resident in New Zealand with a standard balance date need not furnish an imputation return for any tax year during which it is a non-active company.
 
@@ -44,15 +44,15 @@
 
 - **(6)** Where at any time any paragraph of subsection (2) ceases to apply to a company that has made a declaration under this section, the company must—
 
-  - **(a)** Inform the Commissioner that it has ceased to be a non-active company; and
+  - **(a)** inform the Commissioner that it has ceased to be a non-active company; and
 
-  - **(b)** Provide the Commissioner with a statement, in a form approved by the Commissioner, as to—
+  - **(b)** provide the Commissioner with a statement, in a form approved by the Commissioner, as to—
 
-    - **(i)** Whether or not the company had any loss balance to be carried forward or set off against the net income of the company or any other person, or any credit balance in its imputation credit account or FDP account, at the start of the tax year that began its period of non-activity; and
+    - **(i)** whether or not the company had any loss balance to be carried forward or set off against the net income of the company or any other person, or any credit balance in its imputation credit account or FDP account, at the start of the tax year that began its period of non-activity; and
 
-    - **(ii)** Whether or not there has been any change of ownership in the company since that time, whether direct or indirect; and
+    - **(ii)** whether or not there has been any change of ownership in the company since that time, whether direct or indirect; and
 
-    - **(iii)** Whether or not the application of any of the continuity provisions would preclude the carrying forward, offsetting, or other utilisation of any tax loss or loss balance or credit balance of the company referred to in subparagraph (i).
+    - **(iii)** whether or not the application of any of the continuity provisions would preclude the carrying forward, offsetting, or other utilisation of any tax loss or loss balance or credit balance of the company referred to in subparagraph (i).
 
 - **(7)** Notwithstanding subsections (1), (4), and (5), a non-active company shall furnish a return of income or an annual ICA return if required by the Commissioner to do so.
 

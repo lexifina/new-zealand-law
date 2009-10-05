@@ -1,6 +1,10 @@
 # Section 120OE: Interest paid on deposits in tax pooling accounts
 
-- **(1)** Interest paid by the Commissioner on an amount deposited in a tax pooling intermediary’s tax pooling account accrues to the benefit of the intermediary from the date of the deposit.
+- **(1)** Interest paid by the Commissioner on an amount deposited in a tax pooling intermediary's tax pooling account accrues to the benefit of the intermediary from the date of the deposit to, as applicable,—
+
+  - **(a)** the date the amount is refunded; or
+
+  - **(b)** the date of a transfer under section RP 19 of the Income Tax Act 2007.
 
 - **(2)** The interest referred to in subsection (1) is payable to the intermediary on the date the amount is credited to another account with the Commissioner, or on the date the amount is refunded to the intermediary.
 
@@ -17,3 +21,4 @@
 ## History
 
 - Section 120OE: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 120OE(1): substituted, on 6 October 2009, by section 667 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -4,41 +4,41 @@
 
   - **(a)** Any person (in this section and section 27(1) called the **exempt person**) holds at any time during that year an RWT exemption certificate; and
 
-  - **(b)** The exempt person, during that year,—
+  - **(b)** the exempt person, during that year,—
 
-    - **(i)** Acquires a financial arrangement from, or disposes of a financial arrangement to, any other person; or
+    - **(i)** acquires a financial arrangement from, or disposes of a financial arrangement to, any other person; or
 
-    - **(ii)** Makes a redemption payment to any other person in respect of a financial arrangement,—
+    - **(ii)** makes a redemption payment to any other person in respect of a financial arrangement,—
 
     and that other person was not either—
 
-    - **(iii)** A party to the financial arrangement; or
+    - **(iii)** a party to the financial arrangement; or
 
-    - **(iv)** A person holding at the time of acquisition, disposition, or redemption, as the case may be, an RWT exemption certificate; and
+    - **(iv)** a person holding at the time of acquisition, disposition, or redemption, as the case may be, an RWT exemption certificate; and
 
-  - **(c)** The financial arrangement is one in relation to which interest is payable, which interest, if derived by the exempt person, would have been subject to RWT had the exempt person not held an RWT exemption certificate; and
+  - **(c)** the financial arrangement is one in relation to which interest is payable, which interest, if derived by the exempt person, would have been subject to RWT had the exempt person not held an RWT exemption certificate; and
 
-  - **(d)** In the case of a redemption payment, the redemption payment is a payment from which RWT has not been withheld under section RE 6 of the Income Tax Act 2007,—
+  - **(d)** in the case of a redemption payment, the redemption payment is a payment from which RWT has not been withheld under section RE 6 of the Income Tax Act 2007,—
 
   the exempt person shall, in the return of income which that person is required under this Act to furnish in relation to that year, provide the Commissioner with the following information, in relation to each such other person (in this section and section 27(1) called the **non-exempt person**) and each such acquisition, disposition, or redemption payment made during that year:
 
-  - **(e)** The full name and last known address of the non-exempt person:
+  - **(e)** the full name and last known address of the non-exempt person:
 
-  - **(f)** The date of the acquisition, disposition, or redemption:
+  - **(f)** the date of the acquisition, disposition, or redemption:
 
-  - **(g)** The consideration paid or received by the exempt person in respect of the acquisition, disposition, or redemption, exclusive of any fees:
+  - **(g)** the consideration paid or received by the exempt person in respect of the acquisition, disposition, or redemption, exclusive of any fees:
 
-  - **(h)** The tax file number (if any) of the non-exempt person:
+  - **(h)** the tax file number (if any) of the non-exempt person:
 
-  - **(i)** Such further information as the Commissioner may prescribe.
+  - **(i)** such further information as the Commissioner may prescribe.
 
 - **(2)** For the purposes of subsection (1), except where the Commissioner otherwise requires, the information specified in paragraphs (f) to (i) of that subsection may, with respect to each such non-exempt person and that year, be provided in the form of—
 
-  - **(a)** Summary totals in relation to all such acquisitions:
+  - **(a)** summary totals in relation to all such acquisitions:
 
-  - **(b)** Summary totals in relation to all such dispositions:
+  - **(b)** summary totals in relation to all such dispositions:
 
-  - **(c)** Summary totals in relation to all such redemptions.
+  - **(c)** summary totals in relation to all such redemptions.
 
 - **(3)** Where any exempt person is not required under this Act to furnish a return of income in relation to any tax year during which is made an acquisition or disposition to which subsection (1) applies, that exempt person shall furnish to the Commissioner the information described in subsection (1) in such form as the Commissioner may prescribe and within 2 months after the end of that tax year.
 

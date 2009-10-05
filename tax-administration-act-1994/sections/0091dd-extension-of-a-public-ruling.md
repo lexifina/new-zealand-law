@@ -4,11 +4,11 @@
 
 - **(2)** A notice of extension must state—
 
-  - **(a)** That it is an extension of a public ruling under this section; and
+  - **(a)** that it is an extension of a public ruling under this section; and
 
-  - **(b)** The original period or tax year for which the ruling applied; and
+  - **(b)** the original period or tax year for which the ruling applied; and
 
-  - **(c)** The new period or tax year for which the ruling applies.
+  - **(c)** the new period or tax year for which the ruling applies.
 
 ## History
 

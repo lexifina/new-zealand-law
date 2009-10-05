@@ -2,15 +2,15 @@
 
 Where an FDPA company attaches an FDP credit to a dividend under section OC 27 of the Income Tax Act 2007, the company shall include in the shareholder dividend statement required to be given in accordance with section 29 of this Act, the following information:
 
-- **(a)** The amount of the FDP credit:
+- **(a)** the amount of the FDP credit:
 
-- **(b)** The aggregate of—
+- **(b)** the aggregate of—
 
-  - **(i)** The dividend paid to the shareholder; and
+  - **(i)** the dividend paid to the shareholder; and
 
-  - **(ii)** The sum of the imputation credit and the FDP credit:
+  - **(ii)** the sum of the imputation credit and the FDP credit:
 
-- **(c)** The aggregate of the imputation credit and the FDP credit.
+- **(c)** the aggregate of the imputation credit and the FDP credit.
 
 ## History
 

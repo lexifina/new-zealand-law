@@ -8,9 +8,9 @@
 
 - **(4)** In this section and in sections 150A, 150B, and 152, references—
 
-  - **(a)** To an offence against section 143A(1)(b) or section 143H(1) means an offence relating to any of sections 6 to 12, 16 to 20, 35, 40, 81 to 87, 105, 147, 150C, 224(1), and 227 of this Act; and
+  - **(a)** to an offence against section 143A(1)(b) or section 143H(1) means an offence relating to any of sections 6 to 12, 16 to 20, 35, 40, 81 to 87, 105, 147, 150C, 224(1), and 227 of this Act; and
 
-  - **(b)** To an offence against section 147(1) means an offence relating to any of sections 16 to 19, 35, and 40 of this Act,—
+  - **(b)** to an offence against section 147(1) means an offence relating to any of sections 16 to 19, 35, and 40 of this Act,—
 
   and references to sections 143A(1)(b), 143H(1), and 147(1), are to be construed accordingly.
 

@@ -30,6 +30,8 @@
 
     - **(ii)** having insufficient funds available to pay the unpaid amount:
 
+  - **(ab)** during the period, the taxpayer is negotiating an instalment arrangement with the Commissioner to pay the unpaid amount:
+
   - **(b)** the taxpayer—
 
     - **(i)** agrees with the Commissioner, before the penalty date under subsection (4) for the due amount, to an instalment arrangement (the **instalment arrangement**), of the same type as an instalment arrangement referred to in section 177B, to pay the unpaid amount; and
@@ -62,6 +64,10 @@
 
     - **(ii)** paragraph (b) does not apply.
 
+- **(5B)** For the purposes of subsection (5), if the returned amount is varied or corrected by the taxpayer or the Commissioner in the period that starts on the date when the employer monthly schedule is provided to the Commissioner and ends on the day before the penalty date, the amount of the penalty that relates to the unpaid amount is based on the varied or corrected amount.
+
+- **(5C)** An amount paid by the taxpayer or applied by the Commissioner on account of the taxpayer in relation to the taxpayer's liability to pay unpaid tax and a penalty under this section must first be applied towards payment of the penalty.
+
 - **(6)** A taxpayer may be liable to pay more than 1 penalty for not paying employer monthly schedule amount arising from an employer monthly schedule.
 
 - **(7)** The maximum amount of penalties under this section that may be imposed is 150% of the returned amount that is unpaid when the first penalty is imposed under this section.
@@ -71,3 +77,6 @@
 ## History
 
 - Section 141ED: inserted, on 1 April 2008, by section 255(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 141ED(3)(ab): inserted (with effect on 1 April 2008), on 6 October 2009, by section 683(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 141ED(5B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 683(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 141ED(5C): inserted (with effect on 1 April 2008), on 6 October 2009, by section 683(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

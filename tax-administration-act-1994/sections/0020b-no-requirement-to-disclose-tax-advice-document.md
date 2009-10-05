@@ -1,6 +1,6 @@
 # Section 20B: No requirement to disclose tax advice document
 
-- **(1)** A person (called in this section and sections 20C to 20G an *information holder*) who is required under 1 or more of sections 16 to 19 to disclose information in relation to the information holder or another person is not required to disclose a book or document that is a tax advice document for the person to whom the information relates.
+- **(1)** A person (called in this section and sections 20C to 20G an *information holder*) who is required under 1 or more of sections 16 to 19 or under a discovery obligation to disclose information in relation to the information holder or another person is not required to disclose a book or document that is a tax advice document for the person to whom the information relates.
 
 - **(2)** A book or document is eligible to be a **tax advice document** for a person if the book or document—
 
@@ -40,4 +40,5 @@
 
 ## History
 
-- Sections 20B to 20G were inserted, as from 21 June 2005, by section 122(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application to a requirement to disclose information for which notice of the requirement is given after 21 June 2005.
+- Section 20B: inserted, on 21 June 2005, by section 122(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 20B(1): amended, on 6 October 2009, by section 600(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

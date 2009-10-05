@@ -1,75 +1,10 @@
 # Section 183: Obligation to pay tax on foreign investment income able to be suspended
 
-- **(1)** Where any natural person—
-
-  - **(a)** has in a foreign investment fund an attributing interest (referred to in this section as the **investment interest**) acquired by that person—
-
-    - **(i)** Before the person first became a resident of New Zealand; or
-
-    - **(ii)** Before 8pm New Zealand Standard Time on 2 July 1992; and
-
-  - **(b)** Derives in any tax year foreign investment fund income in respect of the investment interest; and
-
-  - **(c)** Has an income tax liability for the tax year; and
-
-  - **(d)** Either the person—
-
-    - **(i)** Cannot realise the investment interest in the tax year; or
-
-    - **(ii)** Would, if the person realised the investment interest in the tax year, be subject to a significant economic loss with respect to the investment interest, being a loss that would not arise but for that realisation; and
-
-  - **(e)** The taxable income of the person for the tax year, less the aggregate of—
-
-    - **(i)** The income tax payable by the person under the Income Tax Act 2007 (but for this subsection) with respect to the taxable income; and
-
-    - **(ii)** The foreign investment fund income,—
-
-    is less than $20,000; and
-
-  - **(f)** The person elects, by notice to the Commissioner in such form as the Commissioner may allow, to have this section apply with respect to the tax year,—
-
-  the obligation of the person to pay and the right of the Commissioner to receive and recover—
-
-  - **(g)** An amount of tax payable by the person with respect to the tax year, being the amount calculated in accordance with the following formula:
-
-    a X (b / c)
-
-    where—
-
-    - **(a)** is the amount of income tax payable by the person with respect to the tax year; and
-
-    - **(b)** is the foreign investment fund income; and
-
-    - **(c)** is the annual gross income of the person for the tax year; and
-
-  - **(h)** Any interest imposed in relation to the tax under Part 7,—
-
-  shall be suspended until the earliest of—
-
-  - **(i)** The date upon which the person disposes of the investment interest; or
-
-  - **(j)** The date upon which the investment interest ceases to exist; or
-
-  - **(k)** The date upon which the person is able to realise the investment interest without significant economic loss being caused by such realisation,—
-
-  except when and to the extent to which a payment in money or money's worth is made to (or dealt with in the interest of or on behalf of) the person in respect of the investment interest.
-
-- **(2)** Part 7 shall apply to such suspended amount of tax as if—
-
-  - **(a)** It were deferrable tax; and
-
-  - **(b)** The period of deferral were the period that—
-
-    - **(i)** Commences on the later of—
-
-      - **(A)** the date of the first notice of assessment with respect to that tax; or
-
-      - **(B)** The day that immediately succeeds the due date for payment of the tax; and
-
-    - **(ii)** Ends at the expiry of the day on which the suspension ends (as specified in subsection (1)).
+*[repealed]*
 
 ## History
 
+- Section 183: repealed, on 6 October 2009, by section 696 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsection (1)(a) was amended, as from 1 April 2005, by section 152(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the words has in a foreign investment fund an attributing interest for the words has in a fund an interest with application as from the 2005–06 income year.
 - Subsection (1)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
 - Subsection (1)(c) was substituted by section 481(1) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.

@@ -10,11 +10,11 @@
 
   - **(ab)**
 
-  - **(b)** The person's terminal tax date for the tax year to which the income statement relates; or
+  - **(b)** the person's terminal tax date for the tax year to which the income statement relates; or
 
-  - **(c)** The 30th day after the date of issue of an income statement if the statement shows an amount of tax is overpaid and that amount does not exceed the amount specified in section RM 5 of the Income Tax Act 2007; or
+  - **(c)** the 30th day after the date of issue of an income statement if the statement shows an amount of tax is overpaid and that amount does not exceed the amount specified in section RM 5 of the Income Tax Act 2007; or
 
-  - **(d)** The date on which the person requests a refund of tax under section RM 5 of the Income Tax Act 2007.
+  - **(d)** the date on which the person requests a refund of tax under section RM 5 of the Income Tax Act 2007.
 
 - **(4)** An assessment under subsection (1) is treated as being made on the date that is 2 months after the date an income statement is issued if the income statement is issued not more than 2 months before the person's terminal tax date.
 

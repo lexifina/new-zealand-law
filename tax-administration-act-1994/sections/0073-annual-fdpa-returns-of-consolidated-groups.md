@@ -2,9 +2,9 @@
 
 The nominated company for a consolidated group shall, in respect of that consolidated group, comply with sections 71 and 72 as if—
 
-- **(a)** The group were a single company; and
+- **(a)** the group were a single company; and
 
-- **(b)** Each reference in those sections to a provision of this Act or of the Income Tax Act 2007 were, where appropriate, a reference to the equivalent provision applicable to consolidated groups.
+- **(b)** each reference in those sections to a provision of this Act or of the Income Tax Act 2007 were, where appropriate, a reference to the equivalent provision applicable to consolidated groups.
 
 ## History
 

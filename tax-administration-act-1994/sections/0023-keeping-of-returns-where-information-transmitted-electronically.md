@@ -4,15 +4,15 @@
 
   - **(a)** 7 years after the end of the income year to which the return relates; or
 
-  - **(b)** Such greater period as the Commissioner requires under section 22 in relation to any other records of the taxpayer, where the Commissioner gives the taxpayer notice of a further retention period under subsection (5) of that section.
+  - **(b)** such greater period as the Commissioner requires under section 22 in relation to any other records of the taxpayer, where the Commissioner gives the taxpayer notice of a further retention period under subsection (5) of that section.
 
 - **(2)** This section does not require the retention of any return—
 
-  - **(a)** In respect of which the Commissioner has given notice that retention is not required; or
+  - **(a)** in respect of which the Commissioner has given notice that retention is not required; or
 
-  - **(b)** Of a company that has been liquidated; or
+  - **(b)** of a company that has been liquidated; or
 
-  - **(c)** That is an employer monthly schedule.
+  - **(c)** that is an employer monthly schedule.
 
 ## History
 

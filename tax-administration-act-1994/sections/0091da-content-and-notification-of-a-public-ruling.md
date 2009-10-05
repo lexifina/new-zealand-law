@@ -2,13 +2,13 @@
 
 - **(1)** A public ruling must state—
 
-  - **(a)** That it is a public ruling made under section 91D; and
+  - **(a)** that it is a public ruling made under section 91D; and
 
-  - **(b)** The taxation law or laws on which it is a ruling; and
+  - **(b)** the taxation law or laws on which it is a ruling; and
 
-  - **(c)** The arrangement to which the ruling applies; and
+  - **(c)** the arrangement to which the ruling applies; and
 
-  - **(d)** How the taxation law or laws apply to the arrangement; and
+  - **(d)** how the taxation law or laws apply to the arrangement; and
 
   - **(e)** either—
 

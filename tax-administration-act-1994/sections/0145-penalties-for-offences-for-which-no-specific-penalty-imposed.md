@@ -2,9 +2,9 @@
 
 A person who is convicted of an offence against this Act or any other Inland Revenue Act for which no penalty is prescribed is liable—
 
-- **(a)** The first time the person is convicted of that type of offence, to a fine not exceeding $15,000; and
+- **(a)** the first time the person is convicted of that type of offence, to a fine not exceeding $15,000; and
 
-- **(b)** On every other occasion the person is convicted of the same type of offence, to a fine not exceeding $25,000.
+- **(b)** on every other occasion the person is convicted of the same type of offence, to a fine not exceeding $25,000.
 
 ## History
 

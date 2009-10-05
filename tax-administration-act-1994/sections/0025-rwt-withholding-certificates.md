@@ -12,9 +12,9 @@
 
 - **(2)** Every person (in this section referred to as the **payer**) who is required to prepare an RWT withholding certificate in respect of any amount of resident passive income paid to or derived (as applicable) by any other person (in this section referred to as the **recipient**) shall, at the discretion of the payer, either—
 
-  - **(a)** Prepare the RWT withholding certificate with respect to all such amounts of resident passive income of that type (being either interest or dividends) paid to or derived (as applicable) by the recipient during the relevant tax year; or
+  - **(a)** prepare the RWT withholding certificate with respect to all such amounts of resident passive income of that type (being either interest or dividends) paid to or derived (as applicable) by the recipient during the relevant tax year; or
 
-  - **(b)** Prepare the RWT withholding certificate with respect to each such amount of resident passive income of that type paid to or derived (as applicable) by the recipient,—
+  - **(b)** prepare the RWT withholding certificate with respect to each such amount of resident passive income of that type paid to or derived (as applicable) by the recipient,—
 
   and in either case shall provide the tax deduction certificate to the recipient not later than the 20 May that follows the end of the relevant year.
 
@@ -22,9 +22,9 @@
 
 - **(4)** Notwithstanding subsection (2), where any person (not being a person who continues to hold an RWT exemption certificate issued to that person notwithstanding the cessation in carrying on a taxable activity) in any month—
 
-  - **(a)** Ceases to carry on any taxable activity in respect of which that person has been required to withhold RWT; or
+  - **(a)** ceases to carry on any taxable activity in respect of which that person has been required to withhold RWT; or
 
-  - **(b)** Ceases to carry on any such taxable activity in New Zealand,—
+  - **(b)** ceases to carry on any such taxable activity in New Zealand,—
 
   that person shall prepare and provide to the recipients an RWT withholding certificate required to be prepared by that person with respect to that taxable activity not later than the 20th of the following month.
 
@@ -46,7 +46,7 @@
 
 - **(7)** No person shall be required to prepare and provide an RWT withholding certificate relating to any interest from which the person has in a tax year withheld RWT where—
 
-  - **(a)** All resident passive income is interest paid by the person under a financial arrangement, and the interest is not more than $50 in that tax year; or
+  - **(a)** all resident passive income is interest paid by the person under a financial arrangement, and the interest is not more than $50 in that tax year; or
 
   - **(b)** the RWT withheld was from resident passive income that is interest, and the amount was required to be withheld by the person under section RE 7 or RE 8 of the Income Tax Act 2007, and the total amount of the resident passive income, being interest, paid by the person in that tax year to the recipient of the interest is no more than $50,—
 
@@ -58,13 +58,13 @@
 
 - **(10)** For the purposes of this section, an RWT withholding certificate shall be deemed to have been provided to a recipient where the certificate—
 
-  - **(a)** Is given to the recipient personally; or
+  - **(a)** is given to the recipient personally; or
 
-  - **(b)** Is sent by post addressed to the recipient at the recipient's last known place of abode or business; or
+  - **(b)** is sent by post addressed to the recipient at the recipient's last known place of abode or business; or
 
-  - **(c)** Is given personally to any other person authorised to act on behalf of the recipient; or
+  - **(c)** is given personally to any other person authorised to act on behalf of the recipient; or
 
-  - **(d)** Is sent by post addressed to that other person at that other person's last known place of abode or business; or
+  - **(d)** is sent by post addressed to that other person at that other person's last known place of abode or business; or
 
   - **(e)** is sent electronically to the recipient or to a person authorised to act on behalf of the recipient and the recipient or the authorised person agree to receiving the certificate this way.
 

@@ -2,9 +2,9 @@
 
 - **(1)** Notwithstanding anything in any other Act, if—
 
-  - **(a)** A public ruling on a taxation law applies to a person in relation to an arrangement; and
+  - **(a)** a public ruling on a taxation law applies to a person in relation to an arrangement; and
 
-  - **(b)** The person applies the taxation law in the way stated in the ruling,—
+  - **(b)** the person applies the taxation law in the way stated in the ruling,—
 
   the Commissioner must apply the taxation law in relation to the person and the arrangement in accordance with the ruling.
 

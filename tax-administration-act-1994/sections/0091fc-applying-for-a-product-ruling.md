@@ -2,9 +2,9 @@
 
 - **(1)** A person, in their own right or on behalf of a person who is yet to come into legal existence, may apply to the Commissioner for a product ruling on how a taxation law applies, or would apply—
 
-  - **(a)** To an arrangement; or
+  - **(a)** to an arrangement; or
 
-  - **(b)** To the consumer of the product that is the subject of the ruling, and to the arrangement.
+  - **(b)** to the consumer of the product that is the subject of the ruling, and to the arrangement.
 
 - **(1A)** A person making an application under subsection (1) or a prospective person, as the case may be, must intend to be a party to the proposed arrangement.
 
@@ -12,9 +12,9 @@
 
 - **(2)** An application for a product ruling—
 
-  - **(a)** Must be made in the form prescribed by the Commissioner; and
+  - **(a)** must be made in the form prescribed by the Commissioner; and
 
-  - **(b)** Must comply with the disclosure requirements of section 91FD.
+  - **(b)** must comply with the disclosure requirements of section 91FD.
 
 - **(3)** An applicant for a product ruling may at any time withdraw the application by notice to the Commissioner.
 

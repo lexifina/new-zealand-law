@@ -6,11 +6,11 @@
 
 - **(3)** For the purposes of this section, the Commissioner may—
 
-  - **(a)** Give consent under this section upon such terms and conditions as the Commissioner thinks fit:
+  - **(a)** give consent under this section upon such terms and conditions as the Commissioner thinks fit:
 
-  - **(b)** Vary those terms and conditions and revoke any such consent at any time:
+  - **(b)** vary those terms and conditions and revoke any such consent at any time:
 
-  - **(c)** Prescribe forms for the purposes of this section.
+  - **(c)** prescribe forms for the purposes of this section.
 
 ## History
 

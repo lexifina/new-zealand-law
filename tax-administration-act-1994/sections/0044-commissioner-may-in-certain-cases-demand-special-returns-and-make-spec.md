@@ -2,17 +2,17 @@
 
 - **(1)** This section applies to the following persons:
 
-  - **(a)** An agent:
+  - **(a)** an agent:
 
-  - **(b)** A non-resident trader:
+  - **(b)** a non-resident trader:
 
-  - **(c)** A person who is believed by the Commissioner to be about to leave New Zealand or to be about to discontinue the carrying on of business in New Zealand:
+  - **(c)** a person who is believed by the Commissioner to be about to leave New Zealand or to be about to discontinue the carrying on of business in New Zealand:
 
-  - **(d)** A person who has ceased to carry on business in New Zealand or to derive income:
+  - **(d)** a person who has ceased to carry on business in New Zealand or to derive income:
 
-  - **(e)** The executors or administrators of a deceased taxpayer in respect of taxable income of the taxpayer for the taxpayer's lifetime:
+  - **(e)** the executors or administrators of a deceased taxpayer in respect of taxable income of the taxpayer for the taxpayer's lifetime:
 
-  - **(f)** A person who has become bankrupt, or a company which is in the course of being liquidated.
+  - **(f)** a person who has become bankrupt, or a company which is in the course of being liquidated.
 
 - **(2)** The Commissioner may, if the Commissioner thinks fit, at any time during the tax year or in any subsequent year, and either before or after the passing of the annual taxing Act or the due date of tax, require any person to whom this section applies to make a return in relation to a specified transaction or transactions from which income has been derived, or any specified period in which income has been derived, and may assess the person for income tax accordingly, or, when default is made in making any such return, or the Commissioner is dissatisfied with the return, then on such sum as the Commissioner thinks reasonable, and shall give notice of the assessment to the person so assessed.
 

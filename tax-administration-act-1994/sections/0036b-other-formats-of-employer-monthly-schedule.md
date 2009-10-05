@@ -4,13 +4,13 @@
 
 - **(2)** For the purpose of subsection (1), an employer's accounting system is incapable of providing the employer monthly schedule in a prescribed electronic format if the Commissioner considers the cost likely to be incurred by the employer in furnishing it is material, having regard to—
 
-  - **(a)** The likely costs incurred by other employers in providing an employer monthly schedule in a prescribed electronic format; and
+  - **(a)** the likely costs incurred by other employers in providing an employer monthly schedule in a prescribed electronic format; and
 
-  - **(b)** The additional administrative costs that are likely to be incurred by the Commissioner in processing an employer monthly schedule that is not provided in a prescribed electronic format; and
+  - **(b)** the additional administrative costs that are likely to be incurred by the Commissioner in processing an employer monthly schedule that is not provided in a prescribed electronic format; and
 
-  - **(c)** Whether in the preceding tax year, the employer employed, on average, 50 or fewer employees on each day in the year; or
+  - **(c)** whether in the preceding tax year, the employer employed, on average, 50 or fewer employees on each day in the year; or
 
-  - **(d)** If the employer was not an employer in the preceding tax year, whether the employer employs, on average, 50 or fewer employees on each day in the current tax year:
+  - **(d)** if the employer was not an employer in the preceding tax year, whether the employer employs, on average, 50 or fewer employees on each day in the current tax year:
 
 - **(3)** For the purpose of subsection (2)(c) and (d), if during a tax year an employer ceases one business and commences a new business or operates 2 or more businesses simultaneously, the number of employees of the employer is calculated as the total of the employees in all the businesses.
 
@@ -18,9 +18,9 @@
 
 - **(5)** In subsection (2), the average number of employees must be calculated on the basis—
 
-  - **(a)** That an employee for part of a day is employed for the whole of that day; and
+  - **(a)** that an employee for part of a day is employed for the whole of that day; and
 
-  - **(b)** Of the number of employees employed on each day of the tax year, or part tax year if section 36B(2)(d) applies.
+  - **(b)** of the number of employees employed on each day of the tax year, or part tax year if section 36B(2)(d) applies.
 
 - **(6)** An authorisation under section 36B(1) is valid until the Commissioner gives notice cancelling it.
 
@@ -28,15 +28,15 @@
 
   - **(a)** 1 April following the year in which cancellation is notified; or
 
-  - **(b)** Six months after the date cancellation is notified.
+  - **(b)** six months after the date cancellation is notified.
 
 - **(8)** If the Commissioner is satisfied that the number of employees of an employer did not or will not exceed the number provided in subsection (2)(c) or (d), an employer does not have to make the calculation under subsection (2)(c) or (d).
 
 - **(9)** If an employer is authorised not to furnish an employer monthly schedule electronically and employed an average of more than 50 employees but not more than 100 employees in the 1999-2000 tax year,—
 
-  - **(a)** Subsection (7) does not apply; and
+  - **(a)** subsection (7) does not apply; and
 
-  - **(b)** The authorisation under this section expires on the last day of the 1999-2000 tax year.
+  - **(b)** the authorisation under this section expires on the last day of the 1999-2000 tax year.
 
 ## History
 

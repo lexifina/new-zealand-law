@@ -4,9 +4,9 @@
 
   - **(a)**
 
-  - **(b)** In the case of any taxpayer with a late balance date, not later than the 7th of the month which is the 4th month after the end of the taxpayer's corresponding income year:
+  - **(b)** in the case of any taxpayer with a late balance date, not later than the 7th of the month which is the 4th month after the end of the taxpayer's corresponding income year:
 
-  - **(c)** In all other cases, not later than 7 July in each year.
+  - **(c)** in all other cases, not later than 7 July in each year.
 
 - **(2)** The Commissioner shall give public notice of the days by which the returns are required to be furnished by publishing the notice in such manner as the Commissioner thinks fit; but the omission to give any such notice shall not affect the liability of any person to furnish any return within the time prescribed by this section in that behalf.
 
@@ -14,29 +14,29 @@
 
 - **(4)** Subject to subsection (5), the Commissioner may extend a tax agent's time for furnishing a return of income for any taxpayer to a date the Commissioner thinks proper in the circumstances, if the Commissioner is satisfied that—
 
-  - **(a)** The tax agent is unable to furnish the return of income on or before the date set by subsection (1); or
+  - **(a)** the tax agent is unable to furnish the return of income on or before the date set by subsection (1); or
 
-  - **(b)** It would be unreasonable, having regard to the circumstances of the tax agent preparing the return, to require the return to be furnished on or before the date set by subsection (1).
+  - **(b)** it would be unreasonable, having regard to the circumstances of the tax agent preparing the return, to require the return to be furnished on or before the date set by subsection (1).
 
 - **(4A)** If a tax agent has not furnished for a tax year the required number of tax returns by the dates specified by the Commissioner, the Commissioner may:
 
-  - **(a)** Refuse to grant an extension of time under subsection (4) for furnishing one or more tax returns that are linked to the tax agent; and
+  - **(a)** refuse to grant an extension of time under subsection (4) for furnishing one or more tax returns that are linked to the tax agent; and
 
-  - **(b)** Cancel any existing extension of time arrangement granted under subsection (4) for the tax years for which the tax agent has not furnished the required number of tax returns by the dates specified by the Commissioner; and
+  - **(b)** cancel any existing extension of time arrangement granted under subsection (4) for the tax years for which the tax agent has not furnished the required number of tax returns by the dates specified by the Commissioner; and
 
-  - **(c)** Cancel any existing extension of time arrangement granted under subsection (4) for one or more returns, but not necessarily all returns, for the tax years for which the tax agent has not furnished the required number of tax returns by the dates specified by the Commissioner.
+  - **(c)** cancel any existing extension of time arrangement granted under subsection (4) for one or more returns, but not necessarily all returns, for the tax years for which the tax agent has not furnished the required number of tax returns by the dates specified by the Commissioner.
 
 - **(4B)** If the Commissioner extends under subsection (4) the time for a person listed as a tax agent to furnish a return of income for a taxpayer and the person ceases to be a tax agent before the extension of time would have expired, the Commissioner must extend the taxpayer's time for furnishing the return to a date of 31 March on or after the date that would have applied if the person had continued to be a tax agent.
 
 - **(5)** For the purposes of subsections (3) and (4),—
 
-  - **(a)** Where the return required to be furnished by any taxpayer is a return for a year ending on 31 March, the time for furnishing that return shall not be extended or further extended to a time later than the 31 March that immediately succeeds that 31 March:
+  - **(a)** where the return required to be furnished by any taxpayer is a return for a year ending on 31 March, the time for furnishing that return shall not be extended or further extended to a time later than the 31 March that immediately succeeds that 31 March:
 
-  - **(b)** Where the return required to be furnished by any taxpayer is, by consent of the Commissioner under section 38, a return for a year ending with the date of the annual balance of the accounts of the taxpayer, the time for furnishing that return shall,—
+  - **(b)** where the return required to be furnished by any taxpayer is, by consent of the Commissioner under section 38, a return for a year ending with the date of the annual balance of the accounts of the taxpayer, the time for furnishing that return shall,—
 
-    - **(i)** Where that date is between 30 September and the next succeeding 31 March, not be extended or further extended to a time later than the 31 March next succeeding the 31 March that immediately succeeds that date:
+    - **(i)** where that date is between 30 September and the next succeeding 31 March, not be extended or further extended to a time later than the 31 March next succeeding the 31 March that immediately succeeds that date:
 
-    - **(ii)** Where that date is between 31 March and the next succeeding 1 October, not be extended or further extended to a time later than the 31 March that immediately succeeds that date.
+    - **(ii)** where that date is between 31 March and the next succeeding 1 October, not be extended or further extended to a time later than the 31 March that immediately succeeds that date.
 
 - **(6)**
 

@@ -8,13 +8,13 @@
 
   - **(c)**
 
-  - **(d)** Being a bank licensed under section 81 of the Stamp and Cheque Duties Act 1971, fails to comply with a provision of that section or of any licence granted under that section; or
+  - **(d)** being a bank licensed under section 81 of the Stamp and Cheque Duties Act 1971, fails to comply with a provision of that section or of any licence granted under that section; or
 
-  - **(e)** Being a printer licensed under section 82 of the Stamp and Cheque Duties Act 1971, fails to comply with a provision of that section or of a licence granted under that section; or
+  - **(e)** being a printer licensed under section 82 of the Stamp and Cheque Duties Act 1971, fails to comply with a provision of that section or of a licence granted under that section; or
 
-  - **(f)** Fails to comply with a provision of section 84 of the Stamp and Cheque Duties Act 1971; or
+  - **(f)** fails to comply with a provision of section 84 of the Stamp and Cheque Duties Act 1971; or
 
-  - **(g)** Being licensed under section 83 of the Stamp and Cheque Duties Act 1971, or being a printer authorised under that section, fails to comply with a provision of that section, or of a licence or authority granted under that section; or
+  - **(g)** being licensed under section 83 of the Stamp and Cheque Duties Act 1971, or being a printer authorised under that section, fails to comply with a provision of that section, or of a licence or authority granted under that section; or
 
   - **(h)**
 
@@ -26,7 +26,7 @@
 
   - **(a)**
 
-  - **(b)** Without first being licensed or authorised under Part 6 of the Stamp and Cheque Duties Act 1971 to do so, prints on a bill of exchange or bill of exchange form an inscription indicating that the cheque duty for the bill or form has been paid.
+  - **(b)** without first being licensed or authorised under Part 6 of the Stamp and Cheque Duties Act 1971 to do so, prints on a bill of exchange or bill of exchange form an inscription indicating that the cheque duty for the bill or form has been paid.
 
 - **(3)**
 

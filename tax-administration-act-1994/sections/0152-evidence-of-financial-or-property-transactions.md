@@ -8,15 +8,15 @@
 
 - **(4)** Where the original of a record is in the custody or control of the record holder, a copy of the record or of an entry in the record shall be admissible in evidence under this section, if it is first proved—
 
-  - **(a)** That the record is in the custody or control of the record holder; which proof may be given, either orally or by affidavit, by the record holder or by any of the record holder's officers or employees or by such other person as the Court thinks fit; and
+  - **(a)** that the record is in the custody or control of the record holder; which proof may be given, either orally or by affidavit, by the record holder or by any of the record holder's officers or employees or by such other person as the Court thinks fit; and
 
-  - **(b)** That the copy has been examined with the original record or entry, as the case may be, and is a correct copy; which proof shall be given, either orally or by affidavit, by some person who has examined the copy with the original record.
+  - **(b)** that the copy has been examined with the original record or entry, as the case may be, and is a correct copy; which proof shall be given, either orally or by affidavit, by some person who has examined the copy with the original record.
 
 - **(5)** Where the original of a record is not in the custody or control of the record holder, but a copy (whether a counterpart, a carbon copy, or other copy) purporting to be a copy of the original record and appearing to have been made in the regular course of business is in the custody or control of the record holder, that purported copy or a copy of it or of any entry in it shall be admissible in evidence under this section, if it is first proved—
 
-  - **(a)** That the original of the record is not in the custody or control of the record holder, and that the purported copy of the original record is in the custody or control of the record holder and in the belief of the witness or deponent, as the case may be, would have been made in the regular course of business at or about the same time as the original record would have been made; which proof may be given, either orally or by affidavit, by the record holder or by any of the record holder's officers or employees or by such other person as the Court thinks fit; and
+  - **(a)** that the original of the record is not in the custody or control of the record holder, and that the purported copy of the original record is in the custody or control of the record holder and in the belief of the witness or deponent, as the case may be, would have been made in the regular course of business at or about the same time as the original record would have been made; which proof may be given, either orally or by affidavit, by the record holder or by any of the record holder's officers or employees or by such other person as the Court thinks fit; and
 
-  - **(b)** That, in the case of a copy of the purported copy of the original record or a copy of an entry in that purported copy, the copy has been examined with the purported copy or the entry in it, as the case may be, and is a correct copy; which proof shall be given, either orally or by affidavit, by some person who has examined the copy with the purported copy.
+  - **(b)** that, in the case of a copy of the purported copy of the original record or a copy of an entry in that purported copy, the copy has been examined with the purported copy or the entry in it, as the case may be, and is a correct copy; which proof shall be given, either orally or by affidavit, by some person who has examined the copy with the purported copy.
 
 - **(6)** An affidavit for the purposes of this section may be sworn before a person authorised to take affidavits.
 
@@ -28,9 +28,9 @@
 
 - **(10)** In any specified proceedings, the following provisions of this subsection shall apply for the purposes of section 5 of the Evidence Amendment Act 1952 (which relates to proof of photographic copies of documents), namely:
 
-  - **(a)** Every record holder is to be deemed to be an authorised person, whether or not the record holder is already an authorised person as defined in section 3 of that Act:
+  - **(a)** every record holder is to be deemed to be an authorised person, whether or not the record holder is already an authorised person as defined in section 3 of that Act:
 
-  - **(b)** Every record to which this section relates, and every copy purporting to be a copy of an original record that would have been admissible in evidence in accordance with subsection (5) if it were available for that purpose and proof had been given as provided in that subsection or, where applicable, in subsection (8), shall be deemed to be a document to which section 5 of the Evidence Amendment Act 1952 applies.
+  - **(b)** every record to which this section relates, and every copy purporting to be a copy of an original record that would have been admissible in evidence in accordance with subsection (5) if it were available for that purpose and proof had been given as provided in that subsection or, where applicable, in subsection (8), shall be deemed to be a document to which section 5 of the Evidence Amendment Act 1952 applies.
 
 - **(11)** Where, in any specified proceedings, the Commissioner intends to tender in evidence under this section a record or copy of a record or entry in a record or in a copy of a record, the Commissioner shall give to the other party or parties, as the case may be, notice of that intention not less than 7 days before the hearing, specifying the record or copy or entry intended to be tendered in evidence.
 
@@ -44,11 +44,11 @@
 
 - **(16)** This section applies with respect to the following:
 
-  - **(a)** All records and copies of records to which this section relates, whether the records or copies came into existence before or after the date of the passing of this Act:
+  - **(a)** all records and copies of records to which this section relates, whether the records or copies came into existence before or after the date of the passing of this Act:
 
-  - **(b)** All proceedings for offences against any of the Inland Revenue Acts, or any former Inland Revenue Act which continues to apply by virtue of a provision of an Inland Revenue Act, and all proceedings in the course of which the Commissioner has the burden of proving any such offence commenced whether before or after the date of the passing of this Act (such proceedings collectively referred to in this section as **specified proceedings**):
+  - **(b)** all proceedings for offences against any of the Inland Revenue Acts, or any former Inland Revenue Act which continues to apply by virtue of a provision of an Inland Revenue Act, and all proceedings in the course of which the Commissioner has the burden of proving any such offence commenced whether before or after the date of the passing of this Act (such proceedings collectively referred to in this section as **specified proceedings**):
 
-  - **(c)** All offences alleged to have been committed against any of the Inland Revenue Acts, or any former Inland Revenue Act which continues to apply by virtue of a provision of an Inland Revenue Act, whether before or after the date of the passing of this Act.
+  - **(c)** all offences alleged to have been committed against any of the Inland Revenue Acts, or any former Inland Revenue Act which continues to apply by virtue of a provision of an Inland Revenue Act, whether before or after the date of the passing of this Act.
 
 - **(17)** This section does not apply in relation to offences against any of sections 143A(1)(b), 143B(1)(b), 143C(1), 143D(1), 143E(1), 143F(1), 143H(1), and 147(1).
 
@@ -56,27 +56,27 @@
 
   **Business** means—
 
-  - **(a)** In respect of offences that do not relate to GST, a business, profession, trade, manufacture, occupation, or calling of any kind; and includes the activities of a Department of State or of an organisation or society:
+  - **(a)** in respect of offences that do not relate to GST, a business, profession, trade, manufacture, occupation, or calling of any kind; and includes the activities of a Department of State or of an organisation or society:
 
-  - **(b)** In respect of offences that relate to GST, a taxable activity as defined in section 6 of the Goods and Services Tax Act 1985:
+  - **(b)** in respect of offences that relate to GST, a taxable activity as defined in section 6 of the Goods and Services Tax Act 1985:
 
   **Record** means—
 
-  - **(a)** A book of account or accounting record recording receipts, payments, sales, purchases, income, expenditure, or other financial or property transactions, dealings, or matters:
+  - **(a)** a book of account or accounting record recording receipts, payments, sales, purchases, income, expenditure, or other financial or property transactions, dealings, or matters:
 
-  - **(b)** A voucher, invoice, receipt, or other document or paper recording receipts, payments, sales, purchases, income, expenditure, or other financial or property transactions, dealings, or matters, or verifying, explaining, or relating to any entry in any such book of account or accounting record:
+  - **(b)** a voucher, invoice, receipt, or other document or paper recording receipts, payments, sales, purchases, income, expenditure, or other financial or property transactions, dealings, or matters, or verifying, explaining, or relating to any entry in any such book of account or accounting record:
 
-  - **(c)** A wages book or wages record:
+  - **(c)** a wages book or wages record:
 
   **Record holder**, in relation to a record or to a copy of a record, means—
 
-  - **(a)** The person carrying on the business in the regular course of which the record or the copy of the record was made:
+  - **(a)** the person carrying on the business in the regular course of which the record or the copy of the record was made:
 
-  - **(b)** A person carrying on a business and having the custody or control of the record or of the copy of the record, being a record or copy that was made in the regular course of a business of which the first-mentioned business is wholly or in part the successor:
+  - **(b)** a person carrying on a business and having the custody or control of the record or of the copy of the record, being a record or copy that was made in the regular course of a business of which the first-mentioned business is wholly or in part the successor:
 
-  - **(c)** A person carrying on a business and having the custody or control of the record or of the copy of the record, being a record or copy that was made in the regular course of that business by any predecessor of that person in carrying on that business or part of that business:
+  - **(c)** a person carrying on a business and having the custody or control of the record or of the copy of the record, being a record or copy that was made in the regular course of that business by any predecessor of that person in carrying on that business or part of that business:
 
-  - **(d)** A person having the custody or control of the record or of the copy of the record, being a record or copy that was made in the regular course of a business that has terminated.
+  - **(d)** a person having the custody or control of the record or of the copy of the record, being a record or copy that was made in the regular course of a business that has terminated.
 
 ## History
 

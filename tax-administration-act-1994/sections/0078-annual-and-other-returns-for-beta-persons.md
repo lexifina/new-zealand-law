@@ -18,9 +18,9 @@
 
 - **(6)** A return required to be furnished under subsection (4) or subsection (5) shall, except as the Commissioner may otherwise specify, contain the information referred to in subsection (2) as if the references in that subsection to an income year were,—
 
-  - **(a)** In the case of a return required to be furnished under subsection (4), references to the period specified by the Commissioner:
+  - **(a)** in the case of a return required to be furnished under subsection (4), references to the period specified by the Commissioner:
 
-  - **(b)** In the case of a return required to be furnished under subsection (5), references to the period referred to in that subsection.
+  - **(b)** in the case of a return required to be furnished under subsection (5), references to the period referred to in that subsection.
 
 ## History
 

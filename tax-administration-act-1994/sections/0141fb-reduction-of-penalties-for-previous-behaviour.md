@@ -76,7 +76,7 @@
 
   - **(b)** 4 years, if the period is not given by paragraph (a).
 
-- **(5)** For the purpose of subsections (1) and (2), a shortfall penalty that relates to a tax shortfall arising from a tax position taken by a taxpayer is determined as if the taxpayer were not liable for a shortfall penalty that relates to a tax shortfall arising from another tax position taken by the taxpayer, if—
+- **(5)** For the purpose of subsections (1 and (2), a shortfall penalty that relates to a tax shortfall arising from a tax position taken by a taxpayer is determined as if the taxpayer were not liable for a shortfall penalty that relates to a tax shortfall arising from another tax position taken by the taxpayer, if—
 
   - **(a)** the Commissioner becomes aware of both tax shortfalls as a consequence of a single investigation or voluntary disclosure; and
 

@@ -2,13 +2,13 @@
 
 - **(1)** The purpose of this Part is—
 
-  - **(a)** In appropriate circumstances—
+  - **(a)** in appropriate circumstances—
 
-    - **(i)** To compensate the Commissioner for the loss of use of money through taxpayers paying too little tax; and
+    - **(i)** to compensate the Commissioner for the loss of use of money through taxpayers paying too little tax; and
 
-    - **(ii)** To compensate taxpayers for the loss of use of money through their paying too much tax; and
+    - **(ii)** to compensate taxpayers for the loss of use of money through their paying too much tax; and
 
-  - **(b)** To encourage taxpayers to pay the correct amount of tax on time.
+  - **(b)** to encourage taxpayers to pay the correct amount of tax on time.
 
 - **(2)** Interest payable under this Part is not a penalty.
 

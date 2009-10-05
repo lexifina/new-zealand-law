@@ -4,17 +4,17 @@
 
 - **(2)** The Commissioner may issue one notice of proposed adjustment in relation to more than one return period, if, in the Commissioner's opinion,—
 
-  - **(a)** The adjustments proposed to each tax return or assessment for the return periods relate exclusively to the same issues or arrangements; or
+  - **(a)** the adjustments proposed to each tax return or assessment for the return periods relate exclusively to the same issues or arrangements; or
 
-  - **(b)** The adjustments proposed to each tax return or assessment for the return periods relate substantially to the same issues, and the issue of one notice is likely to expedite the issue of the assessments for all of the returns.
+  - **(b)** the adjustments proposed to each tax return or assessment for the return periods relate substantially to the same issues, and the issue of one notice is likely to expedite the issue of the assessments for all of the returns.
 
 - **(3)** The Commissioner may issue a notice of proposed adjustment in relation to more than one return period, more than one issue, and more than one tax type.
 
 - **(4)** The Commissioner may not issue a notice of proposed adjustment—
 
-  - **(a)** If the proposed adjustment is already the subject of a challenge; or
+  - **(a)** if the proposed adjustment is already the subject of a challenge; or
 
-  - **(b)** After the expiry of the time bar that, under—
+  - **(b)** after the expiry of the time bar that, under—
 
     - **(i)** Sections 108 and 108B; or
 

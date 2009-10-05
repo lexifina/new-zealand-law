@@ -10,25 +10,25 @@
 
     - **(iii)** issuing a statement of position; and
 
-  - **(b)** The disputant sends to the Commissioner—
+  - **(b)** the disputant sends to the Commissioner—
 
-    - **(i)** A notice—
+    - **(i)** a notice—
 
-      - **(A)** Rejecting an adjustment proposed by the Commissioner in the notice of proposed adjustment referred to in paragraph (a)(i); and
+      - **(A)** rejecting an adjustment proposed by the Commissioner in the notice of proposed adjustment referred to in paragraph (a)(i); and
 
-      - **(B)** Specifying the matters required by section 89G; or
+      - **(B)** specifying the matters required by section 89G; or
 
-    - **(ii)** A notice of proposed adjustment—
+    - **(ii)** a notice of proposed adjustment—
 
-      - **(A)** In respect of a disputable decision referred to in paragraph (a)(ii); and
+      - **(A)** in respect of a disputable decision referred to in paragraph (a)(ii); and
 
-      - **(B)** Specifying the matters required by section 89F; or,—
+      - **(B)** specifying the matters required by section 89F; or,—
 
     - **(iii)** a statement of position
 
-  - **(c)** The disputant's rejection of the Commissioner's notice of proposed adjustment; or
+  - **(c)** the disputant's rejection of the Commissioner's notice of proposed adjustment; or
 
-  - **(d)** The disputant's notice of proposed adjustment—
+  - **(d)** the disputant's notice of proposed adjustment—
 
   - **(e)** the disputant's statement of position
 

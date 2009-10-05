@@ -6,7 +6,7 @@
 
 - **(3)** The production by the Commissioner of any document purporting to be—
 
-  - **(a)** A prescribed form or an extract from a prescribed form or a copy of any such form or extract; or
+  - **(a)** a prescribed form or an extract from a prescribed form or a copy of any such form or extract; or
 
   - **(b)**
 

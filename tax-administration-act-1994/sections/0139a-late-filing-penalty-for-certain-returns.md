@@ -20,19 +20,19 @@
 
 - **(3)** The late filing penalty for an annual tax return for a taxpayer with net income—
 
-  - **(a)** Below $100,000, is $50;
+  - **(a)** below $100,000, is $50;
 
-  - **(b)** Between $100,000 and $1,000,000 (both figures inclusive), is $250;
+  - **(b)** between $100,000 and $1,000,000 (both figures inclusive), is $250;
 
-  - **(c)** Above $1,000,000, is $500.
+  - **(c)** above $1,000,000, is $500.
 
 - **(4)** The late filing penalty for annual ICA return or reconciliation statement or employer monthly schedule is $250.
 
 - **(5)** Except in the case of a late filing penalty resulting from an employer monthly schedule or from a tax return required under sections 16 to 18 of the Goods and Services Tax Act 1985, the Commissioner must, not less than 30 days before imposing a late filing penalty,—
 
-  - **(a)** Send notice to a taxpayer that a late filing penalty may be imposed if a return specified in the notice is not filed; or
+  - **(a)** send notice to a taxpayer that a late filing penalty may be imposed if a return specified in the notice is not filed; or
 
-  - **(b)** Publicly notify that a late filing penalty may be imposed on taxpayers who omit to file the required return.
+  - **(b)** publicly notify that a late filing penalty may be imposed on taxpayers who omit to file the required return.
 
 - **(6)** In the case of a late filing penalty for failing to file an employer monthly schedule by the due date, the Commissioner must—
 

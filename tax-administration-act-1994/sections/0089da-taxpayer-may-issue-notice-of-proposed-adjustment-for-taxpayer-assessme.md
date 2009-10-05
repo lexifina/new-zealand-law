@@ -4,9 +4,12 @@
 
 - **(2)** A notice of proposed adjustment under this section is not effective unless it is issued within the response period for the notice.
 
+- **(3)** A taxpayer who makes an assessment of an amount of research and development credit but does not provide a statement under section 68D or 68E in relation to the tax year referred to in subsection (1), may dispute the assessment only by providing a statement for the tax year within the time allowed under section 68D or 68E, as applicable.
+
 ## History
 
 - Section 89DA was inserted, by section 204(1) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
 - Subsection (1) was amended, as from 21 December 2004, by section 97(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words or a GST return period after the words income year with application to notices issued in relation to GST return periods that begin on or after 1 April 2005.
 - Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
 - Subsection (2) was substituted, as from 21 December 2004, by section 97(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application to notices issued in relation to GST return periods that begin on or after 1 April 2005.
+- Section 89DA(3): added (with effect on 1 April 2008), on 6 October 2009, by section 644(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

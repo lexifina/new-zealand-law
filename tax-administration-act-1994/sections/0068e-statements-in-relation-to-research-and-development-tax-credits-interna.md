@@ -1,29 +1,22 @@
-# Section 68E: Statements in relation to research and development tax credits: internal software development groups and partnerships
+# Section 68E: Statements in relation to research and development tax credits: internal software development groups
 
-- **(1)** This section applies to—
+- **(1)** The nominated member of an internal software development group must furnish, in the electronic format prescribed by the Commissioner, a statement relating to the research and development tax credits that the members of the group have under section LH 2 of the Income Tax Act 2007 for a tax year.
 
-  - **(a)** an internal software development group:
-
-  - **(b)** a partnership that chooses to apply this section.
-
-- **(2)** The nominated member of an internal software development group or the partnership must furnish, in the electronic format prescribed by the Commissioner, a statement in relation to research and development tax credits under section LH 2 of the Income Tax Act 2007 that the members of the internal software development group or partners of the partnership claim for a tax year.
-
-- **(3)** The statement described in subsection (2) must be furnished to the Commissioner no later than—
+- **(2)** The statement described in subsection (1) must be furnished to the Commissioner no later than—
 
   - **(a)** the day that is—
 
-    - **(i)** 30 days after the latest day for any member of the internal software group or for the partnership to furnish a return of income or joint return of income for the relevant tax year under section 37; or
+    - **(i)** 30 days after the latest day for a member of the group to furnish a return of income or joint return of income under section 37 for the relevant tax year; or
 
-    - **(ii)** such later day that the Commissioner may allow, if the Commissioner considers that a failure to meet the requirements of subparagraph (i) is a result of simple oversight; or
+    - **(ii)** a later day allowed by the Commissioner, if the Commissioner considers that a failure to meet the requirements of subparagraph (i) is a result of simple oversight; or
 
-  - **(b)** the day that is 2 years after the latest day for any member of the internal software group or for the partnership to furnish a return of income or joint return of income for the relevant tax year under section 37, if—
+  - **(b)** the day that is 2 years after the latest day for a member of the group to furnish a return of income under section 37 for the relevant tax year if—
 
-    - **(i)** that tax year is the 2008–09 or 2009–10 tax year; and
+    - **(i)** the tax year is the 2008–09 tax year; and
 
-    - **(ii)** no member or partner has claimed, in a return of income for that tax year, research and development tax credits under section LH 2 of the Income Tax Act 2007.
-
-- **(4)** A member of an internal software development group and a partner in a partnership are treated as complying with this section for purposes of section LH 2(1)(d) of the Income Tax Act 2007 before the last day for furnishing a statement under subsection (3).
+    - **(ii)** no member has an amount of a research and development tax credit under section LH 2 in a return of income for that tax year.
 
 ## History
 
+- Section 68E: substituted (with effect on 1 April 2008), on 6 October 2009, by section 632(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 68E: inserted, on 19 December 2007, by section 209(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

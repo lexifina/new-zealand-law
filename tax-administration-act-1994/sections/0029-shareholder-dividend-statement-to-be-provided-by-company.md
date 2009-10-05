@@ -2,25 +2,25 @@
 
 - **(1)** A company that pays to a shareholder a dividend (not being a dividend treated as interest) from which RWT has been withheld, or a dividend with an imputation credit, an FDP credit, or a CTR credit attached must give to the shareholder a shareholder dividend statement in a form approved by the Commissioner, showing—
 
-  - **(a)** The name of the company:
+  - **(a)** the name of the company:
 
-  - **(b)** The date of payment of the dividend:
+  - **(b)** the date of payment of the dividend:
 
-  - **(c)** The name and address of the shareholder to whom the dividend is paid:
+  - **(c)** the name and address of the shareholder to whom the dividend is paid:
 
   - **(d)** the amount of RWT withheld, if any:
 
   - **(e)** the amount of NRWT withheld, if any:
 
-  - **(f)** The amount of the dividend paid to the shareholder:
+  - **(f)** the amount of the dividend paid to the shareholder:
 
-  - **(g)** The amount of any imputation credit attached to that dividend:
+  - **(g)** the amount of any imputation credit attached to that dividend:
 
-  - **(h)** The aggregate of the amount of the dividend and the amount of any imputation credit attached to that dividend:
+  - **(h)** the aggregate of the amount of the dividend and the amount of any imputation credit attached to that dividend:
 
-  - **(i)** Where an FDP credit is attached to the dividend, the information required to be included in the shareholder dividend statement in accordance with section 30:
+  - **(i)** where an FDP credit is attached to the dividend, the information required to be included in the shareholder dividend statement in accordance with section 30:
 
-  - **(ia)** When a CTR credit is attached to the dividend, the information required to be included in the shareholder dividend statement in accordance with section 30A:
+  - **(ia)** when a CTR credit is attached to the dividend, the information required to be included in the shareholder dividend statement in accordance with section 30A:
 
   - **(ib)** the amount, if any, of the dividend paid to a retirement savings scheme as a retirement scheme contribution for the shareholder:
 
@@ -30,7 +30,7 @@
 
   - **(ie)** the amount, if any, of imputation credit remaining after the company has used an imputation credit in satisfying a liability for RSCT:
 
-  - **(j)** Such other information as may be required by the Commissioner.
+  - **(j)** such other information as may be required by the Commissioner.
 
 - **(1B)** An Australian ICA company must use, in a shareholder dividend statement, the term *New Zealand imputation credit* to describe the quantity referred to in subsection (1)(g).
 
@@ -42,13 +42,13 @@
 
 - **(2)** A shareholder dividend statement shall be deemed to have been given to a shareholder where the statement—
 
-  - **(a)** Is given to the shareholder personally; or
+  - **(a)** is given to the shareholder personally; or
 
-  - **(b)** Is sent by post addressed to the shareholder's usual or last known place of abode or business; or
+  - **(b)** is sent by post addressed to the shareholder's usual or last known place of abode or business; or
 
-  - **(c)** Is given personally to any person authorised to act on behalf of the shareholder; or
+  - **(c)** is given personally to any person authorised to act on behalf of the shareholder; or
 
-  - **(d)** Is sent by post addressed to that other person at that other person's last known place of abode or business.
+  - **(d)** is sent by post addressed to that other person at that other person's last known place of abode or business.
 
 ## History
 

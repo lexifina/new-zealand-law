@@ -14,11 +14,11 @@
 
 - **(2)** Every NRWT withholding certificate shall include the following information:
 
-  - **(a)** The full name, relevant address, and tax file number of the person withholding or paying the NRWT:
+  - **(a)** the full name, relevant address, and tax file number of the person withholding or paying the NRWT:
 
-  - **(b)** The full name, last known address, and tax file number of the recipient of the payment (except where, after making reasonable inquiries, the payer is unable to obtain such details of the recipient):
+  - **(b)** the full name, last known address, and tax file number of the recipient of the payment (except where, after making reasonable inquiries, the payer is unable to obtain such details of the recipient):
 
-  - **(c)** The country code of the recipient:
+  - **(c)** the country code of the recipient:
 
   - **(d)** the year in which the NRWT to which the certificate relates was withheld:
 
@@ -28,17 +28,17 @@
 
   - **(g)** the amount of NRWT paid:
 
-  - **(h)** The payer's signature and date of signing:
+  - **(h)** the payer's signature and date of signing:
 
-  - **(i)** Such further information as may be required by the Commissioner.
+  - **(i)** such further information as may be required by the Commissioner.
 
 - **(3)** Every annual reconciliation statement shall include such information as the Commissioner may require, whether particularly or in any class or classes of case.
 
 - **(4)** Where in any month a person—
 
-  - **(a)** Ceases to carry on any taxable activity in respect of which the person has been required to withhold NRWT; or
+  - **(a)** ceases to carry on any taxable activity in respect of which the person has been required to withhold NRWT; or
 
-  - **(b)** Ceases to carry on any such taxable activity in New Zealand,—
+  - **(b)** ceases to carry on any such taxable activity in New Zealand,—
 
   the person must furnish to the Commissioner any NRWT withholding certificates required to be prepared by the person with respect to the taxable activity, and an annual reconciliation statement, as if the end of that month were the end of a year.
 

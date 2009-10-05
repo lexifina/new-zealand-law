@@ -2,9 +2,9 @@
 
 An employer must furnish the particulars required to be included in an employer monthly schedule on the form supplied by the Commissioner if the employer—
 
-- **(a)** Is not required to furnish an employer monthly schedule in a prescribed electronic format; and
+- **(a)** is not required to furnish an employer monthly schedule in a prescribed electronic format; and
 
-- **(b)** Has not elected to do so under section 36E.
+- **(b)** has not elected to do so under section36E.
 
 ## History
 

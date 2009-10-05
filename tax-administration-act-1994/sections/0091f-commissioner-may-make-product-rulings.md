@@ -2,39 +2,39 @@
 
 - **(1)** The Commissioner may make a product ruling on how any taxation law applies to a particular arrangement if—
 
-  - **(a)** The Commissioner receives an application for a product ruling on the arrangement; and
+  - **(a)** the Commissioner receives an application for a product ruling on the arrangement; and
 
-  - **(b)** The Commissioner is satisfied that a private ruling cannot be made because it is not practicable to identify the taxpayers who may enter into the arrangement; and
+  - **(b)** the Commissioner is satisfied that a private ruling cannot be made because it is not practicable to identify the taxpayers who may enter into the arrangement; and
 
-  - **(c)** The characteristics of the taxpayers who may enter into the arrangement would not affect the content of the ruling.
+  - **(c)** the characteristics of the taxpayers who may enter into the arrangement would not affect the content of the ruling.
 
 - **(2)** The Commissioner may make a product ruling on how a taxation law applies to the arrangement described in an application whether or not reference was made to that taxation law in the application.
 
 - **(3)** The Commissioner may decline to make a product ruling if—
 
-  - **(a)** The Commissioner considers that the correctness of the ruling would depend on which assumptions were made about a future event or other matter; or
+  - **(a)** the Commissioner considers that the correctness of the ruling would depend on which assumptions were made about a future event or other matter; or
 
-  - **(b)** The matter on which the ruling is sought is subject to an objection, challenge, or appeal, whether in relation to the applicant or any other person; or
+  - **(b)** the matter on which the ruling is sought is subject to an objection, challenge, or appeal, whether in relation to the applicant or any other person; or
 
-  - **(c)** The applicant has outstanding debts relating to earlier binding ruling applications.
+  - **(c)** the applicant has outstanding debts relating to earlier binding ruling applications.
 
 - **(4)** The Commissioner may not make a product ruling if—
 
-  - **(a)** The application for the ruling would require the Commissioner to determine questions of fact; or
+  - **(a)** the application for the ruling would require the Commissioner to determine questions of fact; or
 
-  - **(b)** At the time the application is made or at any time before the ruling is issued, the Commissioner considers that the person to whom the ruling is to apply is not seriously contemplating the arrangement for which the ruling is sought; or
+  - **(b)** at the time the application is made or at any time before the ruling is issued, the Commissioner considers that the person to whom the ruling is to apply is not seriously contemplating the arrangement for which the ruling is sought; or
 
-  - **(c)** The application is frivolous or vexatious; or
+  - **(c)** the application is frivolous or vexatious; or
 
-  - **(d)** The matter on which the ruling is sought is being dealt with, or in the Commissioner's opinion should be dealt with, by one or both competent authorities of the parties to a double tax agreement; or
+  - **(d)** the matter on which the ruling is sought is being dealt with, or in the Commissioner's opinion should be dealt with, by one or both competent authorities of the parties to a double tax agreement; or
 
-  - **(e)** A product ruling already exists on how the taxation law applies to the arrangement, and the proposed ruling would apply to a period or tax year to which the existing ruling applies; or
+  - **(e)** a product ruling already exists on how the taxation law applies to the arrangement, and the proposed ruling would apply to a period or tax year to which the existing ruling applies; or
 
-  - **(f)** In the Commissioner's opinion the applicant has not provided sufficient information in relation to the application after the Commissioner has requested further information; or
+  - **(f)** in the Commissioner's opinion the applicant has not provided sufficient information in relation to the application after the Commissioner has requested further information; or
 
-  - **(g)** In the Commissioner's opinion it would be unreasonable to make a ruling in view of the resources available to the Commissioner; or
+  - **(g)** in the Commissioner's opinion it would be unreasonable to make a ruling in view of the resources available to the Commissioner; or
 
-  - **(h)** The application for the ruling would require the Commissioner to form an opinion as to a generally accepted accounting practice or to form an opinion as to a commercially acceptable practice.
+  - **(h)** the application for the ruling would require the Commissioner to form an opinion as to a generally accepted accounting practice or to form an opinion as to a commercially acceptable practice.
 
 ## History
 

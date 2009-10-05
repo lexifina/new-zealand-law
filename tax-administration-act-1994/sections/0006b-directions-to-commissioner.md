@@ -6,12 +6,12 @@
 
 - **(3)** Every order made under subsection (1) shall as soon as practicable after it is made—
 
-  - **(a)** Be published in the *Gazette*; and
+  - **(a)** be published in the *Gazette*; and
 
-  - **(b)** Be laid before the House of Representatives together with any accompanying statement of the reasons for the order and any advice of the Commissioner in relation to it.
+  - **(b)** be laid before the House of Representatives together with any accompanying statement of the reasons for the order and any advice of the Commissioner in relation to it.
 
 - **(4)** An order made under subsection (1) becomes binding on the Commissioner on the 7th day after the date on which it is made.
 
 ## History
 
-- Section 6 was substituted, and sections 6A and 6B were inserted, as from 10 April 1995, by section 4 Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 6B: inserted, on 10 April 1995, by section 4 of the Tax Administration Amendment Act 1995 (1995 No 24).

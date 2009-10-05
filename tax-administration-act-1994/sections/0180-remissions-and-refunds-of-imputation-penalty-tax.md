@@ -2,11 +2,11 @@
 
 - **(1)** The Commissioner shall remit any imputation penalty tax imposed under section 140B to the extent that the Commissioner is satisfied that—
 
-  - **(a)** Liability for the imputation penalty tax arose by virtue of a debit arising to the company's imputation credit account under section OB 54 of the Income Tax Act 2007 in relation to an arrangement to obtain a tax advantage, and it is established subsequently that, in relation to any such debit, a credit arises to the imputation credit account in accordance with section OB 25 of that Act; or
+  - **(a)** liability for the imputation penalty tax arose by virtue of a debit arising to the company's imputation credit account under section OB 54 of the Income Tax Act 2007 in relation to an arrangement to obtain a tax advantage, and it is established subsequently that, in relation to any such debit, a credit arises to the imputation credit account in accordance with section OB 25 of that Act; or
 
-  - **(b)** Liability for the imputation penalty tax arose by virtue of a refund of income tax having been sent but not having been received by the company, or not having been known by the company to have been received, before the end of the tax year.
+  - **(b)** liability for the imputation penalty tax arose by virtue of a refund of income tax having been sent but not having been received by the company, or not having been known by the company to have been received, before the end of the tax year.
 
-  - **(c)** Liability for the imputation penalty tax arose by virtue of a debit arising under any of sections OB 33, OB 38, OP 31, OP 36, and OZ 3 of the Income Tax Act 2007, and the taxpayer did not become aware of the arising of the debit in sufficient time to allow it to remove the debit balance before the end of the year.
+  - **(c)** liability for the imputation penalty tax arose by virtue of a debit arising under any of sections OB 33, OB 38, OP 31, OP 36, and OZ 3 of the Income Tax Act 2007, and the taxpayer did not become aware of the arising of the debit in sufficient time to allow it to remove the debit balance before the end of the year.
 
 - **(2)** Where the Commissioner remits any imputation penalty tax under this section, the Commissioner shall also remit any late payment penalty imposed under section 139B to the extent that the Commissioner is satisfied that the penalty was imposed in respect of the imputation penalty tax so remitted.
 

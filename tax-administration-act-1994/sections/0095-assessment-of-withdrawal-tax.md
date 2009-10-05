@@ -4,9 +4,9 @@
 
 - **(2)** Sections 109 to 111, 113, and 114 shall apply, so far as may be, with respect to every assessment made under this section as if—
 
-  - **(a)** The term **tax already assessed** used in section 113 included withdrawal tax already assessed under this section; and
+  - **(a)** the term **tax already assessed** used in section 113 included withdrawal tax already assessed under this section; and
 
-  - **(b)** The term **taxpayer** used in sections 109, 111, and 113 included a person who is chargeable with withdrawal tax.
+  - **(b)** the term **taxpayer** used in sections 109, 111, and 113 included a person who is chargeable with withdrawal tax.
 
 - **(3)** An assessment made under this section shall be subject to challenge in the same manner as an assessment of income tax imposed under section BB 1 of the Income Tax Act 2007, and Part 8A of this Act shall apply accordingly.
 

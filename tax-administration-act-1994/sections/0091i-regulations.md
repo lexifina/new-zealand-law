@@ -4,13 +4,13 @@
 
 - **(2)** Any such regulations may—
 
-  - **(a)** Specify the persons by whom any fees are payable:
+  - **(a)** specify the persons by whom any fees are payable:
 
-  - **(b)** Prescribe specific fees for specific work or services:
+  - **(b)** prescribe specific fees for specific work or services:
 
-  - **(c)** Prescribe a scale of fees or a rate based on the time involved in carrying out the work or services:
+  - **(c)** prescribe a scale of fees or a rate based on the time involved in carrying out the work or services:
 
-  - **(d)** Allow the Commissioner to waive, in whole or in part, any fees that are payable.
+  - **(d)** allow the Commissioner to waive, in whole or in part, any fees that are payable.
 
 ## History
 

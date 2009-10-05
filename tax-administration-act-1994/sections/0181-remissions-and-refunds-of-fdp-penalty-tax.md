@@ -1,19 +1,10 @@
 # Section 181: Remissions and refunds of FDP penalty tax
 
-- **(1)** The Commissioner shall remit any FDP penalty tax imposed under section 140C to the extent that the Commissioner is satisfied that—
-
-  - **(a)** Liability for the FDP penalty tax arose by virtue of a debit arising to the company's FDP account under section OC 25 of the Income Tax Act 2007 in relation to an arrangement to obtain a tax advantage, and it is established subsequently that, in relation to any such debit, a credit arises to the FDP account in accordance with section OC 12 of that Act; or
-
-  - **(b)** Liability for the FDP penalty tax arose by virtue of a refund of FDP having been sent but not having been received by the company, or not having been known by the company to have been received, before the end of the tax year; or
-
-  - **(c)** Liability for the FDP penalty tax arose by virtue of a debit arising under any of sections OC 15 and OP 67 of the Income Tax Act 2007, and the taxpayer did not become aware of the arising of the debit in sufficient time to allow it to remove the debit balance before the end of the year.
-
-- **(2)** Where the Commissioner remits any FDP penalty tax under this section, the Commissioner shall also remit any late payment penalty imposed under section 139B to the extent that the Commissioner is satisfied that the penalty was imposed in respect of the FDP penalty tax so remitted.
-
-- **(3)** Where the Commissioner remits any FDP penalty tax under subsection (1)(a), the Commissioner shall also remit any late payment penalty imposed under section 139B to the extent that the Commissioner is satisfied that the penalty was imposed in respect of the amount of further FDP that gave rise to the imposition of the FDP penalty tax so remitted.
+*[repealed]*
 
 ## History
 
+- Section 181: repealed (with effect on 30 June 2009), on 6 October 2009, by section 695(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 181 heading: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 181(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) was amended, as from 17 August 1995, by section 12 Tax Administration Act (No 3) 1995 (1995 No 77 by inserting the expression ; or to the end of subsection (1)(b) and inserting subsection (1)(c).

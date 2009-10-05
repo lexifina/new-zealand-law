@@ -4,9 +4,9 @@
 
 - **(2)** Sections 109, 111, and 113 shall apply, so far as may be, with respect to every assessment made under subsection (1) of this section as if—
 
-  - **(a)** In those sections, the term **taxpayer** included a person who is chargeable with ESCT; and
+  - **(a)** in those sections, the term **taxpayer** included a person who is chargeable with ESCT; and
 
-  - **(b)** In section 113, the term **tax already assessed** included ESCT already assessed under subsection (1) of this section.
+  - **(b)** in section 113, the term **tax already assessed** included ESCT already assessed under subsection (1) of this section.
 
 - **(3)** An assessment made under this section shall be subject to challenge in the same manner as an assessment of income tax imposed under section BB 1 of the Income Tax Act 2007, and Part 8A of this Act shall apply accordingly.
 

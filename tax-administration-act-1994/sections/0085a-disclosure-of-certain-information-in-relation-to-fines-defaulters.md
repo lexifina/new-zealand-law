@@ -8,9 +8,9 @@
 
 - **(4)** If the Commissioner has information relating to the fines defaulter, the Commissioner may supply to an authorised officer of the Department for Courts all or any of the following information that is held by the Commissioner in relation to that fines defaulter:
 
-  - **(a)** The last known address of the fines defaulter; and
+  - **(a)** the last known address of the fines defaulter; and
 
-  - **(b)** If applicable, the date when that address was most recently changed; and
+  - **(b)** if applicable, the date when that address was most recently changed; and
 
   - **(c)** the telephone number of the fines defaulter; and
 

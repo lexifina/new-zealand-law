@@ -4,9 +4,9 @@
 
 - **(2)** A certificate under subsection (1) may include the following:
 
-  - **(a)** That the request is made under section 173E:
+  - **(a)** that the request is made under section 173E:
 
-  - **(b)** That the request complies with this Part.
+  - **(b)** that the request complies with this Part.
 
 - **(3)** In all proceedings concerning an act of the Commissioner to which section 173F(1) refers, a certificate purporting to be given under subsection (1) is, in the absence of proof to the contrary, sufficient evidence of the matters certified by the certificate.
 

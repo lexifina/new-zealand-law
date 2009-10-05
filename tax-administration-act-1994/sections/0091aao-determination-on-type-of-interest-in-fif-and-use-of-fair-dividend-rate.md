@@ -1,6 +1,6 @@
 # Section 91AAO: Determination on type of interest in FIF and use of fair dividend rate method
 
-- **(1)** For the purposes of section EX 40 of the Income Tax Act 2004, the Commissioner may determine that a type of financial arrangement or excepted financial arrangement is—
+- **(1)** For the purposes of section EX 46 of the Income Tax Act 2007, the Commissioner may determine that a type of financial arrangement or excepted financial arrangement is—
 
   - **(a)** a type of attributing interest in a FIF for which a person may use the fair dividend rate method to calculate FIF income from the interest; or
 
@@ -12,7 +12,7 @@
 
   - **(b)** the extent to which the assets of a FIF—
 
-    - **(i)** are loans, fixed-rate shares as defined in section LL 9 of the Income Tax Act 2007, or arrangements with a fixed economic return:
+    - **(i)** are loans, fixed-return foreign equity as defined in section YA 1 of the Income Tax Act 2007, or arrangements with a fixed economic return:
 
     - **(ii)** are denominated in New Zealand dollars:
 
@@ -26,6 +26,10 @@
 
 - **(3B)** A determination does not apply for a person and an income year beginning before the date of the determination unless the person chooses that the determination apply for the income year.
 
+- **(3C)** Subsection (3D) applies to a portfolio tax rate entity that makes payments of tax under section HL 22 of the Income Tax Act 2007.
+
+- **(3D)** A determination does not apply for the portfolio tax rate entity for a quarter beginning before the date of the determination unless the PIE chooses that the determination apply for the quarter.
+
 - **(4)** A determination may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination.
 
 - **(5)** The Commissioner must:
@@ -37,8 +41,12 @@
 ## History
 
 - Section 91AAO was inserted, as from 1 April 2007, by section 193 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 91AAO(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 651(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 91AAO(2): substituted (with effect from 1 April 2007), on 19 December 2007, by section 228(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 91AAO(2)(b)(i): substituted (with effect on 30 June 2009), on 6 October 2009, by section 651(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 91AAO(2)(b)(i): substituted, on 1 April 2008, by section 228(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91AAO(3): substituted (with effect from 1 April 2007), on 19 December 2007, by section 228(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91AAO(3B): inserted (with effect from 1 April 2007), on 19 December 2007, by section 228(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 91AAO(3C): inserted (with effect on 1 April 2008), on 6 October 2009, by section 651(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAO(3D): inserted (with effect on 1 April 2008), on 6 October 2009, by section 651(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 91AAO(5): substituted (with effect from 1 April 2007), on 19 December 2007, by section 228(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

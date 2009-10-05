@@ -2,9 +2,9 @@
 
 The Governor-General may from time to time, by Order in Council,—
 
-- **(a)** Specify the criteria and other requirements by and against which interest rates will be set or reset and notified for the purposes of this Part:
+- **(a)** specify the criteria and other requirements by and against which interest rates will be set or reset and notified for the purposes of this Part:
 
-- **(b)** Set the Commissioner's paying rate and taxpayer's paying rate.
+- **(b)** set the Commissioner's paying rate and taxpayer's paying rate.
 
 ## History
 

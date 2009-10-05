@@ -2,17 +2,17 @@
 
 - **(1)** All money payable by the Commissioner—
 
-  - **(a)** By way of refund under this Act or the Income Tax Act 2007 or the Goods and Services Tax Act 1985; or
+  - **(a)** by way of refund under this Act or the Income Tax Act 2007 or the Goods and Services Tax Act 1985; or
 
-  - **(b)** Under sections LA 6 and LF 8 of the Income Tax Act 2007 by way of a refund of FDP credit; or
+  - **(b)** under sections LA 6 and LF 8 of the Income Tax Act 2007 by way of a refund of FDP credit; or
 
-  - **(c)** By way of interest under this Act; or
+  - **(c)** by way of interest under this Act; or
 
   - **(d)**
 
-  - **(e)** By way of credits of tax under subparts MA to MF and MZ of the Income Tax Act 2007; or
+  - **(e)** by way of credits of tax under subparts MA to MF and MZ of the Income Tax Act 2007; or
 
-  - **(f)** In accordance with section RM 8 of that Act; or
+  - **(f)** in accordance with section RM 8 of that Act; or
 
   - **(g)** in accordance with section RP 4 of that Act—
 

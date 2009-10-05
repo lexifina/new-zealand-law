@@ -1,8 +1,8 @@
-# Section 15J: Application for approval as listed PAYE intermediary
+# Section 15G: Application for approval as listed PAYE intermediary
 
 - **(1)** In order to become a listed PAYE intermediary, a PAYE intermediary must—
 
-  - **(a)** meet the requirements of section 15G; and
+  - **(a)** meet the requirements of section 15D; and
 
   - **(b)** have completed and filed the returns of income required from them; and
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 15J: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 15G: substituted (with effect on 1 April 2008), on 6 October 2009, by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

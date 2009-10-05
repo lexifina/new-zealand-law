@@ -6,9 +6,9 @@
 
 - **(3)** Sections 109, 111, and 113 shall apply with respect to every assessment under this section as if—
 
-  - **(a)** In those sections, the term **taxpayer** included a company chargeable with imputation penalty tax; and
+  - **(a)** in those sections, the term **taxpayer** included a company chargeable with imputation penalty tax; and
 
-  - **(b)** In section 113, the term **tax already assessed** included any imputation penalty tax already assessed under this section.
+  - **(b)** in section 113, the term **tax already assessed** included any imputation penalty tax already assessed under this section.
 
 - **(4)** An assessment made under this section shall be subject to challenge in the same manner as an assessment of income tax imposed under section BB 1 of the Income Tax Act 2007, and Part 8A of this Act shall apply accordingly.
 

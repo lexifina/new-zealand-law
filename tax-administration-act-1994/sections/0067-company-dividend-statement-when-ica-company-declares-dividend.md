@@ -2,19 +2,19 @@
 
 - **(1)** An ICA company that declares any dividend shall, at the time it declares the dividend, complete and retain a company dividend statement in a form approved by the Commissioner showing—
 
-  - **(a)** The number of shares in respect of which the dividend is declared or, in the case of a dividend that is a bonus issue, the number of shares included in the bonus issue:
+  - **(a)** the number of shares in respect of which the dividend is declared or, in the case of a dividend that is a bonus issue, the number of shares included in the bonus issue:
 
-  - **(b)** The date the dividend is declared and the date of payment of the dividend:
+  - **(b)** the date the dividend is declared and the date of payment of the dividend:
 
-  - **(c)** The total amount paid as dividends in respect of the shares or, in the case of a dividend that is a bonus issue, the amount of the bonus issue as determined in accordance with section CD 7 or CD 8 of the Income Tax Act 2007:
+  - **(c)** the total amount paid as dividends in respect of the shares or, in the case of a dividend that is a bonus issue, the amount of the bonus issue as determined in accordance with section CD 7 or CD 8 of the Income Tax Act 2007:
 
-  - **(d)** The total amount of the imputation credits attached in respect of the dividend (which amount shall be shown as a nil amount where no credits are attached):
+  - **(d)** the total amount of the imputation credits attached in respect of the dividend (which amount shall be shown as a nil amount where no credits are attached):
 
-  - **(e)** The imputation ratio of the dividend:
+  - **(e)** the imputation ratio of the dividend:
 
   - **(eb)** if the dividend was paid in Australian currency by an Australian ICA company, the exchange rate between the New Zealand dollar and the Australian dollar that was used to calculate the imputation ratio:
 
-  - **(f)** Such further information as may be required by the Commissioner.
+  - **(f)** such further information as may be required by the Commissioner.
 
 - **(2)** Every company to which this section applies shall, not later than the time allowed in accordance with section 37 for the furnishing of a return of income in respect of an income year, furnish to the Commissioner any company dividend statement required to be completed in the tax year.
 

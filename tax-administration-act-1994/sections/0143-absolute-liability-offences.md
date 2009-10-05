@@ -2,13 +2,13 @@
 
 - **(1)** A person commits an offence against this Act if the person—
 
-  - **(a)** Does not keep the books and documents required to be kept by a tax law; or
+  - **(a)** does not keep the books and documents required to be kept by a tax law; or
 
-  - **(b)** Does not provide information (including tax returns and tax forms) to the Commissioner or any other person when required to do so by a tax law; or
+  - **(b)** does not provide information (including tax returns and tax forms) to the Commissioner or any other person when required to do so by a tax law; or
 
   - **(ba)** does not provide a tax invoice as required by section 24 of the Goods and Services Tax Act 1985; or.
 
-  - **(c)** Does not apply for registration as required under section 51 of the Goods and Services Tax Act 1985.
+  - **(c)** does not apply for registration as required under section 51 of the Goods and Services Tax Act 1985.
 
 - **(1B)** No person who is a resident foreign trustee may be convicted of an offence against subsection (1)(a) for not keeping books and documents required to be kept under section 22 if the person proves that—
 
@@ -30,11 +30,11 @@
 
 - **(3)** A person who is convicted of an offence against subsection (1) is liable—
 
-  - **(a)** The first time the person is convicted in relation to a particular type of offence, to a fine not exceeding $4,000:
+  - **(a)** the first time the person is convicted in relation to a particular type of offence, to a fine not exceeding $4,000:
 
-  - **(b)** The second time the person is convicted of the same type of offence, to a fine not exceeding $8,000:
+  - **(b)** the second time the person is convicted of the same type of offence, to a fine not exceeding $8,000:
 
-  - **(c)** On every other occasion the person is convicted of the same type of offence, to a fine not exceeding $12,000.
+  - **(c)** on every other occasion the person is convicted of the same type of offence, to a fine not exceeding $12,000.
 
 - **(4)** In this section and in sections 143A and 143B, **tax return** includes an income statement.
 
