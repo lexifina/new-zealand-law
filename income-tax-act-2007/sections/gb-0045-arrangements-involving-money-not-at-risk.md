@@ -40,7 +40,7 @@
 
   - **(e)** shares in a listed company that in total represent a direct voting interest of 10% or less in the listed company:
 
-  - **(f)** a share and an option that are acquired or created with an intention that the share or option will produce income that is employment income of a participant under section CE 1(d) (Amounts derived in connection with employment):
+  - **(f)** a share and an option that are acquired or created with an intention that the share or option will produce income that is employment income of a participant under section CE 1(1)(d) (Amounts derived in connection with employment):
 
   - **(g)** a share in a foreign company, if the proceeds of a disposal of the share would not be assessable income of the holder other than under the FIF rules
 
@@ -57,3 +57,7 @@
   **relevant balance date** means the balance date, or the latest balance date, of the participant and affected associates that ends the assessment period.
 
 *Defined in this Act: acceptable property, affected associate, arrangement, arrangement property, assessable income, assessment period, deduction, direct voting interest, dispose, employment income, FIF rules, foreign company, income, income year, LAQC, limited-recourse amount, limited-recourse loan, relevant balance date, share, shareholder, tax loss component*
+
+## History
+
+- Section GB 45(3) *acceptable property*: amended (with effect on 1 April 2008), on 6 October 2009, by section 241 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

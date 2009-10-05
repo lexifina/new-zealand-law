@@ -15,7 +15,7 @@
 
   - **(a)** the credit continues to exist to the extent to which it is not reduced by a later CTR debit; and
 
-  - **(b)** since the credit date for the credit, the percentage of the company’s shareholders who are resident in New Zealand does not increase by 34% or more; and
+  - **(b)** since the credit date for the credit, the percentage of the company’s shareholders who are resident in New Zealand does not increase by 34 percentage points or more; and
 
   - **(c)** an amount that is the CTR debit under subsection (1) arises for an amount of the credit that still exists when the requirement of paragraph (b) is not met.
 
@@ -48,3 +48,7 @@
 - **(5)** The debit date is the day on which the shareholding threshold is first reached or passed.
 
 *Defined in this Act: amount, arrangement, company, CTR account, CTR company, CTR credit, CTR debit, direct market value circumstance, direct market value interest, direct voting interest, dividend, liquidation, resident in New Zealand, share, shareholder, shares of the same class, tax year*
+
+## History
+
+- Section OD 16(3)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 427(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

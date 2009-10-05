@@ -18,7 +18,7 @@ A person’s rights in a FIF in an income year are not an attributing interest i
 
 - **(f)** the person acquires the shares under a share purchase agreement; and
 
-- **(g)** the share purchase agreement includes a restriction on the disposal of the shares that affects for the income year the value of the benefit to the person under the agreement; and
+- **(g)** the share purchase agreement includes a restriction on the disposal of the shares; and
 
 - **(h)** at the beginning of the year, the period of the restriction—
 
@@ -30,4 +30,5 @@ A person’s rights in a FIF in an income year are not an attributing interest i
 
 ## History
 
+- Section EX 38(g): substituted (with effect on 1 April 2008), on 6 October 2009, by section 172 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 38(g): substituted, on 1 April 2008, by section 390 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

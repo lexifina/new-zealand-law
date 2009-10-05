@@ -7,11 +7,11 @@
 
 ### Credits
 
-- **(2)** Credits to the account may include a credit for an amount of income tax attributable to foreign attributed income.
+- **(2)**
 
 ### Debits
 
-- **(3)** Debits to the account may include a debit for an amount of a foreign dividend payment (FDP) paid on a dividend derived from a controlled foreign company (CFC).
+- **(3)**
 
 ### Consolidated groups
 
@@ -33,5 +33,9 @@
 
 ## History
 
+- Section OE 2(2) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 432(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OE 2(2): repealed (with effect on 30 June 2009), on 6 October 2009, by section 432(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OE 2(3) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 432(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OE 2(3): repealed (with effect on 30 June 2009), on 6 October 2009, by section 432(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OE 2(7) heading: added, on 1 April 2008, by section 507 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OE 2(7): added, on 1 April 2008, by section 507 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

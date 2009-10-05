@@ -24,7 +24,7 @@
 
     - **(i)** that is not taken into account in calculating the group’s funding debt for the tax year corresponding to the income year; and
 
-    - **(ii)** that is made by a non-resident who is not a member of the New Zealand banking group or associated with a member of the group under the parts of subpart YB (Associated persons and nominees) that apply for the purposes of the whole Act, excluding the 1973, 1988, and 1990 version provisions; and
+    - **(ii)** that is made by a non-resident who is not a member of the New Zealand banking group or associated with a member of the group under the parts of subpart YB (Associated persons and nominees) that apply for the purposes of the whole Act (excluding the 1973, 1988, and 1990 version provisions) or the 1988 version provisions; and
 
     - **(iii)** that is made to a member of the group; and
 
@@ -38,13 +38,23 @@
 
 ### Fixed-rate shares
 
-- **(4)** **Adjustment 1** is the financial value of fixed-rate shares that are—
+- **(4)** *Adjustment 1* is the financial value of fixed-rate foreign equities or fixed-rate shares that are—
 
   - **(a)** issued by a member of the group on or after 1 January 2005, or before that date if the measurement period starts on or after 1 January 2010; and
 
   - **(b)** owned by a person resident in New Zealand; and
 
   - **(c)** included in equity value under subsection (3).
+
+### Stapled debt securities
+
+- **(4B)** *Adjustment 1A* is the financial value of stapled debt securities that are—
+
+  - **(a)** owned by a person resident in New Zealand; and
+
+  - **(b)** included in equity value under subsection (3); and
+
+  - **(c)** stapled to shares other than shares of a company that is a proportional-stapling company.
 
 ### Tax debts
 
@@ -64,9 +74,9 @@
 
   - **(a)** the goodwill of a business that is not a banking, financing, leasing, or life insurance business—
 
-    - **(i)** acquired from a person who, at the time of acquisition, is not associated under subpart YB with a member of the group; or
+    - **(i)** acquired from a person who, at the time of acquisition, is not associated with a member of the group under the parts of subpart YB that apply for the purposes of the whole Act (excluding the 1973, 1988, and 1990 version provisions) or the 1988 version provisions; or
 
-    - **(ii)** relating to an entity that is acquired from a person who is not associated under subpart YB with a member of the group:
+    - **(ii)** relating to an entity that is acquired from a person who is not associated with a member of the group under the parts of subpart YB that apply for the purposes of the whole Act (excluding the 1973, 1988, and 1990 version provisions) or the 1988 version provisions:
 
   - **(b)** a film or film right:
 
@@ -74,7 +84,7 @@
 
 ### Capital gains
 
-- **(8)** **Adjustment 5** is the total amount of capital gain arising for the 2004–05 income year or a later income year from a transfer of an intangible asset between a member of the group and a person who is associated under subpart YB with a member of the group.
+- **(8)** *Adjustment 5* is the total amount of capital gain arising for the 2004–05 income year or a later income year from a transfer of an intangible asset between a member of the group and a person who is associated with a member of the group under the parts of subpart YB that apply for the purposes of the whole Act (excluding the 1973, 1988, and 1990 version provisions) or the 1988 version provisions.
 
 ### Asset revaluation reserves
 
@@ -142,4 +152,17 @@
 
 - **(15)** For the purposes of this section, if a component of an item described in adjustments 1 to 10 is a component of 1 or more other adjustment items, the value of the component is counted once only at its highest value.
 
-*Defined in this Act: 1973 version provisions, 1988 version provisions, 1990 version provisions, amount, associated person, business, company, comparative value method, cost method, CTR credit, deduction, deemed rate of return method, depreciable property, direct voting interest, dividend, fair dividend rate method, FIF, FIF income, FIF loss, film, film right, financial arrangement, financial value, fixed establishment, fixed-rate share, grey list company, group funding debt, income year, interest, loan, loss balance, measurement period, New Zealand, New Zealand banking group, New Zealand net equity, non-resident, non-resident company, notional offshore investment amount, pay, recognised exchange, reporting bank, resident in New Zealand, revenue account property, share, shareholder, tax, tax loss*
+*Defined in this Act: 1973 version provisions, 1988 version provisions, 1990 version provisions, amount, associated person, business, company, comparative value method, cost method, CTR credit, deduction, deemed rate of return method, depreciable property, direct voting interest, dividend, fair dividend rate method, FIF, FIF income, FIF loss, film, film right, financial arrangement, financial value, fixed establishment, fixed-rate share, grey list company, group funding debt, income year, interest, loan, loss balance, measurement period, New Zealand, New Zealand banking group, New Zealand net equity, non-resident, non-resident company, notional offshore investment amount, pay, proportional-stapling company, recognised exchange, reporting bank, resident in New Zealand, revenue account property, share, shareholder, stapled, stapled debt security, tax, tax loss*
+
+## History
+
+- Section FE 21(3)(d)(ii): substituted (with effect on 1 April 2008), on 6 October 2009, by section 218(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 21(4): amended (with effect on 30 June 2009), on 6 October 2009, by section 218(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 21(4B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 218(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 21(4B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 218(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 21(7)(a)(i): substituted (with effect on 1 April 2008), on 6 October 2009, by section 218(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 21(7)(a)(ii): substituted (with effect on 1 April 2008), on 6 October 2009, by section 218(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 21(8): substituted (with effect on 1 April 2008), on 6 October 2009, by section 218(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 21 list of defined terms *proportional-stapling company*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 218(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 21 list of defined terms *stapled*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 218(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 21 list of defined terms *stapled debt security*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 218(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

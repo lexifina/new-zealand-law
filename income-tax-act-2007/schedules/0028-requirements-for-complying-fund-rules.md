@@ -64,7 +64,7 @@
 
 ### Minimum contributions
 
-- **(7)** The sixth requirement is that the rules require, as a minimum, the same contribution to be made for an employee as that provided by section 66, ignoring the 8% and 4% contribution rates.
+- **(7)** The sixth requirement is that the rules require, as a minimum, contributions to be deducted for an employee at the rate of 2% of gross *salary or wages* (as defined in section 4 of the KiwiSaver Act 2006).
 
 ### Funding benefits
 
@@ -74,7 +74,9 @@
 
 - **(9)** The eighth requirement is that the rules commit an employee to continue to be a member unless otherwise provided by clauses 1 to 8.
 
-> Schedule 28 item 7: amended, on 1 April 2009, by section 57 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+> Schedule 28: amended (with effect on 1 April 2009), on 6 October 2009, by section 587 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 28: amended, on 1 April 2009, by section 57 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 ## History
 

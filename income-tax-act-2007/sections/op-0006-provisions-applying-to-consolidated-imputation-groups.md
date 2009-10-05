@@ -12,7 +12,11 @@
 
 - **(2)** The provisions are—
 
-  - **(a)** sections OB 65 and OB 66 (which relate to further income tax); and
+  - **(a)** section OB 61 (ICA benchmark dividend rules); and
+
+  - **(ab)** sections OB 65 and OB 66 (which relate to further income tax); and
+
+  - **(ac)** sections OB 71 and OB 72 (which relate to imputation additional tax); and
 
   - **(b)** sections 97, 101, 139B, 140B, 140D, and 180 of the Tax Administration Act 1994.
 
@@ -20,4 +24,58 @@
 
 - **(3)** Sections FM 4 and FM 5 (which relate to the liabilities of group companies) override subsection (1)(b).
 
-*Defined in this Act: company, consolidated imputation group, further income tax, imputation credit account, imputation penalty tax, pay*
+### Tax advantage arrangements and determinations
+
+- **(4)** Sections GB 35 and GB 36 (which relate to tax advantage arrangements), LE 1(5) (Tax credits for imputation credits), OA 2(5) (Memorandum accounts), and sections 90AF and 104B of the Tax Administration Act 1994 apply, modified as necessary, in a case that involves accounts of a consolidated imputation group as if—
+
+  - **(a)** the group were a single company; and
+
+  - **(b)** references to the provisions of this Act or the Tax Administration Act 1994 were references to the equivalent provisions applicable to the equivalent accounts.
+
+### Refunds for overpaid amounts
+
+- **(5)** Sections RM 13 to RM 17, RM 32, and RZ 6 (which relate to limits on refunds) apply, modified as necessary, in relation to income tax paid by a consolidated imputation group as if—
+
+  - **(a)** the group were a single company; and
+
+  - **(b)** a reference to that company when it stops being an ICA company were a reference to the consolidated group when it stops being a consolidated imputation group; and
+
+  - **(c)** references to the provisions of this Act or the Tax Administration Act 1994 were references to the equivalent provisions applicable to the equivalent accounts.
+
+### Limits on refunds
+
+- **(6)** Despite subsection (5), sections RM 13 to RM 17, RM 32, and RZ 6 do not apply to limit a refund payable to a company that is part of a consolidated imputation group in relation to income tax paid individually by the company to the extent to which those sections would not have limited the refund if it had been a refund payable to the group in relation to income tax paid by the group.
+  However, if an amount is refunded and would not have been payable but for this subsection, section RM 15(1) (Changes in credit balances) applies as if the refund were made in relation to income tax paid by the group.
+
+### Applying for refunds
+
+- **(7)** If a company that is part of an imputation group is entitled to a refund under sections RM 2 or RM 4 to RM 6 (which relate to refunds for overpaid income tax), the company must apply for a refund by notifying the Commissioner.
+  Sections RM 13 to RM 17, RM 32, and RZ 6 apply to the entitlement as if—
+
+  - **(a)** the imputation credit account of the group were the imputation credit account of the company:
+
+  - **(b)** a credit in the imputation credit account for the purposes of those sections were reduced by the amount of a refund to a company that is part of the group.
+
+*Defined in this Act: Commissioner, company, consolidated group, consolidated imputation group, further income tax, ICA company, imputation additional tax, imputation credit account, imputation group, imputation penalty tax, income tax, notify, pay, tax*
+
+## History
+
+- Section OP 6(2)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 446(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(2)(ab): inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(2)(ac): inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(4) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(4): added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(5) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(5): added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(6) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(6): added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(7): added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6 list of defined terms *Commissioner*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6 list of defined terms *consolidated group*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6 list of defined terms *ICA company*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6 list of defined terms *imputation additional tax*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6 list of defined terms *imputation group*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6 list of defined terms *income tax*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6 list of defined terms *notify*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6 list of defined terms *tax*: added (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

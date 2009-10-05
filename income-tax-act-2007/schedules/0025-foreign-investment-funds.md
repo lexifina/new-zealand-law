@@ -1,9 +1,15 @@
 # Schedule 25: Foreign investment funds
 
-*Made under ss CQ 5, DN 6, EX 28, EX 29, EX 35, EX 36–EX 38, EX 46*
+*Made under ss CQ 5, DN 6, EX 28, EX 29, EX 31, EX 32, EX 35–EX 39, EX 46, EZ 32*
 
-### A: Entities treated as foreign investment funds
+### Part A: Entities treated as foreign investment funds
 
-### B: Foreign entities to which grey list exemption does not apply
+### Part B: Foreign entities to which the FIF exemptions do not apply
 
-### C: Foreign entities for which accounting profits method may not be used
+> Schedule 25 Part B heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 585(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+### Part C: Foreign entities for which accounting profits method may not be used
+
+## History
+
+- Schedule 25 heading: amended (with effect on 1 April 2008), on 6 October 2009, by section 585(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

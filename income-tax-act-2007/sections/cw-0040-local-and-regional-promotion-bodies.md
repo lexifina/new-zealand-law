@@ -24,4 +24,8 @@
 
 - **(3)** An amount of income that the trustees of Cornwall Park, Auckland, derive from the property of the trust is exempt income.
 
-*Defined in this Act: amount, associated person, charitable purpose, council-controlled organisation, exempt income, income, local authority, trustee*
+*Defined in this Act: amount, charitable purpose, council-controlled organisation, exempt income, income, local authority, trustee*
+
+## History
+
+- Section CW 40 list of defined terms *associated person*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 47 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -1,15 +1,7 @@
 # Section GB 39: FDP arrangements: general
 
-### When this section applies
+*[repealed]*
 
-- **(1)** This section applies if both of the following requirements are met:
+## History
 
-  - **(a)** 2 or more persons enter into an arrangement:
-
-  - **(b)** a purpose of the arrangement is to defeat the intent and application of any of the FDP rules.
-
-### Payment treated as subject to rules
-
-- **(2)** For the purposes of the FDP rules, the Commissioner may treat a payment that is subject to the arrangement as a foreign dividend.
-
-*Defined in this Act: arrangement, Commissioner, FDP rules, foreign dividend*
+- Section GB 39: repealed (with effect on 30 June 2009), on 6 October 2009, by section 240(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

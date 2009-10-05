@@ -20,6 +20,10 @@
 
 ### Credit account continuity provisions: excluded fixed return securities counted
 
-- **(4)** This section is overridden by section YC 19.
+- **(4)** This section is overridden by section YC 20.
 
 *Defined in this Act: company, excluded fixed rate security, excluded option, pre-1991 budget security, share*
+
+## History
+
+- Section YC 6(4): amended (with effect on 1 April 2008), on 6 October 2009, by section 568(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

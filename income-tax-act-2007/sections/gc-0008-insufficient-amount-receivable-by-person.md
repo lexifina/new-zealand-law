@@ -6,7 +6,7 @@
 
   - **(a)** the calculation of their income tax liability for a tax year:
 
-  - **(b)** the determination of their obligation to withhold under subpart RG (Payments for foreign dividends (FDP)) from the amount:
+  - **(b)**
 
   - **(c)** the determination of the obligation of another person to withhold under Part R (General collection rules) from the amount.
 
@@ -29,3 +29,7 @@
   - **(b)** the amount is a dividend receivable on a fixed-rate share.
 
 *Defined in this Act: amount, arrangement, deduction, dividend, fixed establishment, fixed-rate share, income tax liability, interest, resident in New Zealand, royalty, tax year, taxpayer, transfer pricing arrangement*
+
+## History
+
+- Section GC 8(1)(b): repealed (with effect on 30 June 2009), on 6 October 2009, by section 246(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

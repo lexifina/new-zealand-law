@@ -7,10 +7,14 @@
 
 ### Date of transfer of estate of deceased person
 
-- **(2)** For property referred to in section FC 1(1)(b), the disposal and acquisition is treated as occurring immediately before the death of the person.
+- **(2)** For property referred to in section FC 1(1)(a), the disposal and acquisition is treated as occurring immediately before the death of the person.
 
 ### Exceptions to general rule
 
 - **(3)** Sections FC 3 to FC 6 override this subsection.
 
 *Defined in this Act: dispose, market value*
+
+## History
+
+- Section FC 2(2): substituted (with effect on 1 April 2008), on 6 October 2009, by section 204 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -16,4 +16,20 @@
 
   - **(b)** the amount estimated is treated as if it were the amount incurred during the period to which the estimate relates.
 
-*Defined in this Act: amount, deduction, employee, employer, employment limitation, exempt income, expenditure on account of an employee, pay*
+### Depreciation loss included
+
+- **(4)** In this section, expenditure includes an amount of depreciation loss.
+
+### Relationship with sections CW 17B and CW 17C
+
+- **(5)** This section does not apply to an amount referred to in section CW 17B (Relocation payments) or CW 17C (Payments for overtime meals and certain other allowances).
+
+*Defined in this Act: amount, deduction, depreciation loss, employee, employer, employment limitation, exempt income, expenditure on account of an employee, pay*
+
+## History
+
+- Section CW 17(4) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 44(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CW 17(4): added (with effect on 1 April 2008), on 6 October 2009, by section 44(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CW 17(5) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 44(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CW 17(5): added (with effect on 1 April 2008), on 6 October 2009, by section 44(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CW 17 list of defined terms *depreciation loss*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 44(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

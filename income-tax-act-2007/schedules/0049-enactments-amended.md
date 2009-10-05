@@ -452,8 +452,6 @@ Section 193(9)(c): section OB 2(2) of the Income Tax Act 2004 is replaced by sec
 
 Section 204(1)(b): loss attributing qualifying company (as defined in section OB 1 of the Income Tax Act 2004) is replaced by **loss-attributing qualifying company** (as defined in section YA 1 of the Income Tax Act 2007).
 
-Section 204(1)(b): section HG 16 of the Income Tax Act 2004 is replaced by section HA 24 to HA 27 of that Act.
-
 Section 221(3): section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
 Section 236(2):
@@ -469,7 +467,7 @@ Schedule 4, clause 1, words before paragraph (a): the PAYE rules of the Income T
 
 Schedule 4, clause 1(a): source deduction payment (or, as the case may require, salary or wages) is replaced by PAYE income payment (or, as the case may require, salary or wages under section RD 5 of the Income Tax Act 2007).
 
-Schedule 4, clause 1(c): a tax deduction, which tax deduction is replaced by an amount of tax, amount of tax.
+Schedule 4, clause 1(c): a tax deduction, which tax deduction is replaced by an amount of tax, which amount.
 
 Schedule 4, clause 1(db): section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
@@ -1425,3 +1423,8 @@ Regulation 2, definition of *subvention payment*: section IG 1 of the Income Tax
 > Schedule 49 *Injury Prevention, Rehabilitation, and Compensation (Self-Employed Work Account Levies) Regulations 2006*: item repealed, on 1 April 2008, by section 560 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Schedule 49 *Injury Prevention, Rehabilitation, and Compensation (Work Account Levies) Regulations 2007*: item inserted, on 1 April 2008, by section 560 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+## History
+
+- Schedule 49: amended (with effect on 1 April 2008), on 6 October 2009, by section 590(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Schedule 49: amended (with effect on 1 April 2008), on 6 October 2009, by section 590(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

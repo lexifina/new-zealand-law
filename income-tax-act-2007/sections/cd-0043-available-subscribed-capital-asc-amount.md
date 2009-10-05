@@ -74,7 +74,7 @@
 
     - **(iii)** to the extent to which the dividend is not fully credited; or
 
-  - **(b)** an amount received by the company that is mainly attributable, directly or indirectly, to the company paying a dividend at a time when the company is a controlled foreign company to another controlled foreign company (regardless of whether either company is a grey list company).
+  - **(b)** an amount received by the company if the amount is mainly attributable, directly or indirectly, to the payment by the company of a dividend to a controlled foreign company at a time when the company is also a controlled foreign company, regardless of whether either company is a grey list company or non-attributing Australian CFC.
 
 ### Subscriptions amount: share-for-share exchanges
 
@@ -210,8 +210,11 @@
 
   - **(b)** the issue of shares was not in consideration for the acquisition, directly or indirectly, of shares in another company.
 
-*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, associated person, available subscribed capital, bonus issue, bonus issue in lieu, cancellation, common market value interest, common voting interest, company, controlled foreign company, dividend, exempt income, FDP, FDP credit, FDP ratio, fully credited, grey list company, group investment fund, imputation credit, imputation ratio, Maori authority, New Zealand, on-market cancellation, pay, qualifying share premium, share, shareholder, shares of the same class, slice rule, superannuation fund, tax year, taxable bonus issue, taxable income*
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, associated person, available subscribed capital, bonus issue, bonus issue in lieu, cancellation, common market value interest, common voting interest, company, consideration, controlled foreign company, dividend, exempt income, FDP, FDP credit, FDP ratio, fully credited, grey list company, group investment fund, imputation credit, imputation ratio, Maori authority, New Zealand, non-attributing Australian CFC, on-market cancellation, pay, qualifying share premium, share, shareholder, shares of the same class, slice rule, superannuation fund, tax year, taxable bonus issue, taxable income*
 
 ## History
 
+- Section CD 43(8)(b): substituted (with effect on 30 June 2009), on 6 October 2009, by section 20(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 43(27)(b): amended, on 1 April 2008, by section 316 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CD 43 list of defined terms *consideration*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 20(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 43 list of defined terms *non-attributing Australian CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 20(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -2,17 +2,21 @@
 
 ### When company eligible
 
-- **(1)** A company is eligible to be part of a consolidated group at a particular time if, at the time,—
+- **(1)** A company is eligible to form, join, and continue as part of a consolidated group at a particular time if, at the time,—
 
   - **(a)** it is resident in New Zealand; and
 
   - **(b)** it is not a foreign company; and
 
-  - **(c)** it is not a company that derives only exempt income (except income under sections CW 9 to CW 11 (which relate to exempt income from equity)); and
+  - **(c)** it is not a company that derives only exempt income, except exempt income under sections CW 9 to CW 11 (which relate to income from equity); and
 
-  - **(d)** when subsection (2), (3), or (4) applies, it meets the relevant conditions; and
+  - **(d)** it is incorporated in New Zealand or carrying on a business in New Zealand through a fixed establishment; and
 
-  - **(e)** subsections (5) and (6) do not apply to it.
+  - **(e)** it is not, by the law of another country or territory, liable to income tax in that country or territory through domicile, residence, or place of incorporation; and
+
+  - **(f)** when subsection (2) or (4) applies, it meets the relevant conditions; and
+
+  - **(g)** subsections (5) and (6) do not apply to it.
 
 ### Restriction when company of certain type
 
@@ -24,11 +28,11 @@
 
 ### Grandparented consolidated companies
 
-- **(3)** Despite subsection (1), if a company that is part of a consolidated group is a grandparented consolidated company, it must—
+- **(3)** The requirements of subsection (1)(d) and (e) do not apply to determine whether a grandparented consolidated company—
 
-  - **(a)** be incorporated in New Zealand or be carrying on a business in New Zealand through a fixed establishment; and
+  - **(a)** is eligible to form or join a consolidated group:
 
-  - **(b)** not, by the law of another country, be liable to income tax in that country or territory through domicile, residence, or place of incorporation.
+  - **(b)** continues as part of the consolidated group.
 
 ### Non-standard balance date
 
@@ -46,4 +50,10 @@
 
   - **(b)** have rights attaching to them extinguished or altered directly or indirectly by any means.
 
-*Defined in this Act: arrangement, business, company, consolidated group, consolidation rules, exempt income, fixed establishment, foreign company, grandparented consolidated company, income, LAQC, mining company, New Zealand, non-standard balance date, qualifying company, resident in New Zealand, share*
+*Defined in this Act: arrangement, business, company, consolidated group, consolidation rules, exempt income, fixed establishment, foreign company, grandparented consolidated company, income, income tax, LAQC, mining company, New Zealand, non-standard balance date, qualifying company, resident in New Zealand, share*
+
+## History
+
+- Section FM 31(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 232(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FM 31(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 232(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FM 31 list of defined terms *income tax*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 232(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -2,7 +2,7 @@
 
 ### Third requirement
 
-- **(1)** The third requirement for an entitlement to an in-work tax credit is that the person or child referred to in section MD 4 meets the residence requirements of subsections (2) and (3).
+- **(1)** The third requirement for an entitlement to an in-work tax credit is that the person or child referred to in section MD 4 meet the residence requirements of subsections (2) and (3), as applicable.
 
 ### When person meets residence requirements
 
@@ -20,6 +20,7 @@
 
 ## History
 
-- Section MD 7(1): amended, on 1 April 2008, by section 472(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 7(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 359(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MD 7(1): amended, on 1 April 2008, by section 472(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 7 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 472(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 7 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 472(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -34,7 +34,11 @@
 
     - **(ii)** the amount of the distribution that is fully credited for FDP as described in section RF 9(4).
 
-*Defined in this Act: amount, distribution, excluded income, income, income year, investor, New Zealand resident, portfolio investment entity, portfolio investor allocated income, portfolio listed company, portfolio rate, portfolio tax rate entity, prescribed investment rate, return of income, zero-rated investor*
+### When trustees choose 19.5% portfolio investor rate
+
+- **(4)** Subsection (1) does not apply in relation to portfolio investor allocated income derived by a trustee who has chosen a portfolio investor rate of 19.5%.
+
+*Defined in this Act: amount, distribution, excluded income, income, income year, investor, New Zealand resident, portfolio investment entity, portfolio investor allocated income, portfolio listed company, portfolio tax rate entity, prescribed investment rate, return of income, zero-rated investor*
 
 ## History
 
@@ -43,4 +47,6 @@
 - Section CX 56(2): amended, on 1 April 2008, by section 336(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CX 56(3): amended, on 1 April 2008, by section 336(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CX 56(3)(a)(i): substituted, on 1 April 2008, by section 336(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CX 56(4) heading: added (with effect on 1 April 2009), on 6 October 2009, by section 64 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CX 56(4): added (with effect on 1 April 2009), on 6 October 2009, by section 64 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CX 56 list of defined terms *dividend*: substituted, on 1 April 2008, by section 336(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -12,6 +12,8 @@
 
     - **(ii)** is treated by the person or its issuer, all or in part, as an equity instrument under IFRSs; or
 
+    - **(iib)** is, under NZIAS 17 and in the person's financial statements, classified as an operating lease; or
+
     - **(iii)** is an agreement for the sale and purchase of property or services.
 
 ### Methods
@@ -37,8 +39,10 @@
 
 - **(3)** For the purposes of this section, equity instrument has the same meaning as in NZIAS 32.
 
-*Defined in this Act: agreement for the sale and purchase of property or services, amount, Commissioner, equity instrument, excepted financial arrangement, financial arrangement, financial arrangements rules, IFRS, income year, issue*
+*Defined in this Act: agreement for the sale and purchase of property or services, amount, Commissioner, equity instrument, excepted financial arrangement, financial arrangement, financial arrangements rules, IFRS, income year, issue, NZIAS 17*
 
 ## History
 
 - Section EW 15I: inserted, on 1 April 2008, by section 366 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 15I(1)(b)(iib): inserted (with effect on 1 April 2008), on 6 October 2009, by section 140(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15I list of defined terms *NZIAS 17*: added (with effect on 1 April 2008), on 6 October 2009, by section 140(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

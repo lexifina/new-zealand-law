@@ -18,7 +18,7 @@
 
   - **(d)** a determination method or an alternative, to which sections EW 20 and EW 23 are relevant; or
 
-  - **(e)**
+  - **(e)** a financial reporting method, to which sections EW 21 and EW 23 are relevant; or
 
   - **(f)** a default method, to which section EW 22 is relevant.
 
@@ -35,4 +35,4 @@
 ## History
 
 - Section EW 14(2)(aa): inserted, on 1 April 2008, by section 364(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 14(2)(e): repealed, on 1 April 2008, by section 364(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 14(2)(e): substituted (with effect on 1 April 2008), on 6 October 2009, by section 133 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

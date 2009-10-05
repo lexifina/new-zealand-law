@@ -42,10 +42,16 @@
 
 ### Exclusion
 
-- **(6)** This section does not apply to a large budget screen production grant.
+- **(6)**
 
 ### Link with subpart DA
 
 - **(7)** This section overrides the general permission.
 
-*Defined in this Act: amount, assessment, business, Commissioner, deduction, depreciable property, depreciation loss, general permission, grant-related suspensory loan, large budget screen production grant, local authority, pay, public authority, time bar*
+*Defined in this Act: amount, assessment, business, Commissioner, deduction, depreciable property, depreciation loss, general permission, grant-related suspensory loan, local authority, pay, public authority, time bar*
+
+## History
+
+- Section DF 1(6) heading: repealed (with effect on 1 October 2009), on 6 October 2009, pursuant to section 87(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DF 1(6): repealed (with effect on 1 October 2009), on 6 October 2009, by section 87(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DF 1 list of defined terms *large budget screen production grant*: repealed (with effect on 1 October 2009), on 6 October 2009, by section 87(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

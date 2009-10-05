@@ -16,9 +16,9 @@
 
   - **(c)** section OP 12, row 7 (dividend derived with imputation credit):
 
-  - **(d)** section OP 13, row 8 (dividend derived with FDP credit):
+  - **(d)** section OP 13, row 8 (dividend derived with FDP credit).
 
-  - **(e)** section OP 14, row 9 (payment of FDP).
+  - **(e)**
 
 ### Debits only in the group account
 
@@ -55,3 +55,5 @@
 ## History
 
 - Section OP 5(2)(bb): inserted, on 1 April 2008, by section 513 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OP 5(2)(d): amended (with effect on 1 April 2009), on 6 October 2009, by section 445(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 5(2)(e): repealed (with effect on 1 April 2009), on 6 October 2009, by section 445(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

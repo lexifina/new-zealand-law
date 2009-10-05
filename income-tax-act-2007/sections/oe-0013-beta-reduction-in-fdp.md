@@ -1,27 +1,7 @@
 # Section OE 13: BETA reduction in FDP
 
-### Election
+*[repealed]*
 
-- **(1)** A BETA company may choose to use some or all of a credit balance in the company’s branch equivalent tax account to reduce an FDP liability of—
+## History
 
-  - **(a)** the company; or
-
-  - **(b)** another company that is part of the same group of companies when the dividend giving rise to the liability is derived.
-
-### Debit
-
-- **(2)** The amount of the reduction is a debit arising in the company’s branch equivalent tax account.
-
-### Table reference
-
-- **(3)** The branch equivalent tax debit in subsection (2) is referred to in table O8: branch equivalent tax debits, row 3 (reduction of FDP).
-
-### Manner of election
-
-- **(4)** The company makes the election by recording the amount of the credit balance that is used as a debit in the account.
-
-### Debit date
-
-- **(5)** The debit date is the due date for the payment of FDP.
-
-*Defined in this Act: BETA company, branch equivalent tax account, branch equivalent tax debit, company, dividend, FDP, group of companies, pay*
+- Section OE 13: repealed (with effect on 30 June 2009), on 6 October 2009, by section 433(1) the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

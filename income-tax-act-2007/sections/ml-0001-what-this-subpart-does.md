@@ -20,14 +20,17 @@
 
   - **(b)** paid—
 
-    - **(i)** to a director of a company by the company or a person associated with the company under the 1988 version provisions:
+    - **(i)** to a director of a company by the company or a person associated with the company:
 
-    - **(ii)** to a person by a person associated with them under the 1988 version provisions:
+    - **(ii)** to a person by a person associated with them:
 
-    - **(iii)** by a person to an employee who has been paid a redundancy payment by a person associated with the person under the 1988 version provisions.
+    - **(iii)** by a person to an employee who has been paid a redundancy payment by a person associated with the person.
 
 *Defined in this Act: 1988 version provisions, associated person, company, director, employee, employment, pay, tax credit*
 
 ## History
 
 - Section ML 1: inserted, on 1 April 2008, by section 490 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 110).
+- Section ML 1(2)(b)(i): substituted (with effect on 1 April 2008), on 6 October 2009, by section 369 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ML 1(2)(b)(ii): substituted (with effect on 1 April 2008), on 6 October 2009, by section 369 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ML 1(2)(b)(iii): substituted (with effect on 1 April 2008), on 6 October 2009, by section 369 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

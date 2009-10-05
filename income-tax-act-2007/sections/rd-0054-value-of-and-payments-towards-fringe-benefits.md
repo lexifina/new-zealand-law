@@ -22,3 +22,7 @@
   - **(b)** a payment to acquire or improve an asset if receiving or using the asset does not constitute a fringe benefit.
 
 *Defined in this Act: amount, associated person, employee, employment-related loan, fringe benefit, pay*
+
+## History
+
+- Section RD 54 compare note: amended (with effect on 1 April 2008), on 6 October 2009, by section 516 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

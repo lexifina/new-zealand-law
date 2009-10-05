@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when, in an income year of a person,—
+- **(1)** This section applies when in an income year of a person—
 
   - **(a)** the person carries on a business of—
 
@@ -18,19 +18,19 @@
 
     - **(vi)** cropping; and
 
-  - **(b)** the person is paid a new start grant for the business for an event that is a qualifying event; and
+  - **(b)** the person is paid a new start grant for the business for an event that is declared to be an emergency event; and
 
   - **(c)** the person incurs a liability to make a payment under a financial arrangement—
 
     - **(i)** in carrying on the business; and
 
-    - **(ii)** before the declaration of the state of emergency that relates to the qualifying event; and
+    - **(ii)** before the declaration of the emergency event; and
 
-  - **(d)** the liability referred to in paragraph (c)(i) is forgiven or otherwise remitted—
+  - **(d)** the liability is forgiven or otherwise remitted—
 
     - **(i)** as a prerequisite for the payment of the new start grant; and
 
-    - **(ii)** before the date that is 18 months after the end of the state of emergency; and
+    - **(ii)** before the date that is 18 months after the end of the period for which the declaration applies; and
 
   - **(e)** in the absence of this section, the amount of the remitted liability would be income of the person.
 
@@ -86,4 +86,10 @@
 
 - **(5)** The Commissioner must give the associated person notice of a determination under subsection (4)(d).
 
-*Defined in this Act: associated person, business, Commissioner, deduction, diminished value, income, income year, loss balance, notice, pay, qualifying event, tax loss*
+*Defined in this Act: associated person, business, Commissioner, deduction, diminished value, emergency event, income, income year, loss balance, notice, pay, tax loss*
+
+## History
+
+- Section EW 46(1): substituted, on 6 October 2009, by section 148(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 46 list of defined terms *emergency event*: inserted, on 6 October 2009, by section 148(2)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 46 list of defined terms *qualifying event*: repealed, on 6 October 2009, by section 148(2)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

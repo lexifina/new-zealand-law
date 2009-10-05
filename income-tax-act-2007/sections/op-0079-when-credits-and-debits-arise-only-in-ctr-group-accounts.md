@@ -6,14 +6,7 @@
 
 ### Particular credits
 
-- **(2)** The credit referred to in subsection (1) is a credit under the following sections and described in the following rows of table O5:
-  CTR credits
-
-  - **(a)** section OD 5 (CTRA tax credit for conduit tax relief), row 2 (tax credit for conduit tax relief):
-
-  - **(b)** section OD 7 (CTRA dividend derived with CTR credit), row 4 (dividend derived with CTR credit):
-
-  - **(c)** section OD 8 (CTRA reduction of FDP), row 5 (reduction of FDP).
+- **(2)** The credit referred to in subsection (1) is a credit under section OD 7, described in table O5, row 4.
 
 ### Debits only in the group accounts
 
@@ -31,3 +24,7 @@
   - **(c)** section OD 17 (CTRA breach of CTR ratio), row 9 (breach of CTR ratio).
 
 *Defined in this Act: company, CTR account, CTR credit, CTR debit, CTR ratio, consolidated group*
+
+## History
+
+- Section OP 79(2): substituted (with effect on 30 June 2009), on 6 October 2009, by section 471(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

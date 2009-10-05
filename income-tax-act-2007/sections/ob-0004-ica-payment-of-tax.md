@@ -21,9 +21,9 @@
 
   - **(d)** income tax paid under sections LA 2 and LE 1 (which relate to tax credits for imputation credits and their use) by crediting an imputation credit; or
 
-  - **(e)** income tax paid under sections LA 2 and LF 1 (which relate to tax credits for FDP credits and their use) by crediting a foreign dividend payment (FDP) credit; or
+  - **(e)** income tax paid under subpart LA and section LF 1 (which relate to tax credits for FDP credits and their use) by crediting a foreign dividend payment (FDP) credit; or
 
-  - **(eb)** income tax paid by a tax credit under LA 2 and LH 2 (which relate to tax credits for research and development and their use); or
+  - **(eb)** income tax paid by a tax credit under subpart LA and section LH 2 (which relate to tax credits for research development and their use); or
 
   - **(f)** income tax paid by a tax credit under subpart LP (Tax credits for supplementary dividends); or
 
@@ -45,4 +45,6 @@
 
 ## History
 
+- Section OB 4(3)(e): substituted (with effect on 1 April 2008), on 6 October 2009, by section 381(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 4(3)(eb): substituted (with effect on 1 April 2008), on 6 October 2009, by section 381(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4(3)(eb): inserted, on 1 April 2008, by section 494 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

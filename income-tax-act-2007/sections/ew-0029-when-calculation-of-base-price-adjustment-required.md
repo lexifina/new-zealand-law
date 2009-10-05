@@ -55,12 +55,18 @@
 
 ### Changing from fair value method
 
-- **(13)** A party to the financial arrangement who changes from the fair value method to another method must calculate a base price adjustment at the date of the change.
+- **(13)** A party to a financial arrangement must calculate a base price adjustment, at the date of a change for the financial arrangement, where that change involves a change—
 
-*Defined in this Act: amount, associated person, business, consideration, fair value method, financial arrangement, fixed establishment, legal defeasance, maturity, New Zealand, New Zealand resident, pay*
+  - **(a)** from the fair value method and the financial arrangement is not subject to a creditor workout:
+
+  - **(b)** from the market value method to a method for IFRS under section EW 15B.
+
+*Defined in this Act: amount, associated person, business, consideration, creditor workout, fair value method, financial arrangement, fixed establishment, legal defeasance, maturity, New Zealand, New Zealand resident, pay*
 
 ## History
 
 - Section EW 29(13) heading: added, on 1 April 2008, by section 378(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 29(13): substituted (with effect on 1 April 2008), on 6 October 2009, by section 146(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 29(13): added, on 1 April 2008, by section 378(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 29 list of defined terms *creditor workout*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 146(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 29 list of defined terms *fair value method*: added, on 1 April 2008, by section 378(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

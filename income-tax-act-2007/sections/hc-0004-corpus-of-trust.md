@@ -23,8 +23,14 @@
 
   - **(a)** it would be income of the settlor; or
 
-  - **(b)** it would be a dividend liable to a foreign dividend payment (FDP) under section RG 2 (Foreign dividends); or
+  - **(b)**
 
-  - **(c)** it would fall under paragraph (a) or (b) if the settlor were resident in New Zealand at the time of the settlement.
+  - **(c)** it would fall under paragraph (a) if the settlor were resident in New Zealand at the time of the settlement.
 
-*Defined in this Act: amount, beneficiary income, corpus, deduction, distribution, dividend, FDP, income, resident in New Zealand, settlement, settlor, taxable distribution, trust rules, trustee*
+*Defined in this Act: amount, beneficiary income, corpus, deduction, distribution, dividend, income, resident in New Zealand, settlement, settlor, taxable distribution, trust rules, trustee*
+
+## History
+
+- Section HC 4(5)(b): repealed (with effect on 30 June 2009), on 6 October 2009, by section 260(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 4(5)(c): substituted (with effect on 30 June 2009), on 6 October 2009, by section 260(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 4 list of defined terms *FDP*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 260(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

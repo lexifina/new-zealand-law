@@ -15,7 +15,11 @@
 
   - **(b)** **previous payments** is the total amount of consideration paid or payable to the exiting partner for other disposals of some or all of their partner’s interests (the **other interests**) that have occurred in the year before the disposal of the current interests:
 
-  - **(c)** **gross tax value** is the value for the purposes of this Act of the current interest and other interests at the time the relevant interest is disposed of, treating any interest that has no value for the purposes of this Act as having a value equal to its accounting book value at the time it is disposed of:
+  - **(c)** **gross tax value** is the total of––
+
+    - **(i)** the value under this Act of the current interests and other interests at the time the relevant interest is disposed of, to the extent to which the interests are revenue account property or depreciable property, or financial arrangments:
+
+    - **(ii)** the market value of the current interests and other interests at the time the relevant interest is disposed of, to the extent to which the interests are not revenue account property or depreciable property or financial arrangements:
 
   - **(d)** **liabilities** is the amount of liabilities under generally accepted accounting practice at the time the relevant interest is disposed of, calculated by reference to the exiting partner’s partnership share for the relevant interest.
 
@@ -38,14 +42,19 @@
 
 ### Exclusion by election
 
-- **(7)** This section does not apply for the partners of a small partnership if they choose that it does not apply, by the small partnership furnishing a joint return of income that ignores sections HG 5 to HG 9.
+- **(7)** This section does not apply for the partners of a small partnership if section HG 3(2) applies.
 
 ### Relationship with section HG 4
 
 - **(8)** Section HG 4 overrides this section.
 
-*Defined in this Act: deduction, dispose, entering partner, excluded income, income tax liability, partner, partner’s interests, partnership, partnership share, return of income, year*
+*Defined in this Act: deduction, depreciable property, dispose, entering partner, excluded income, financial arrangement, income tax liability, partner, partner’s interests, partnership, partnership share, return of income, revenue account property, year*
 
 ## History
 
 - Section HG 5: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section HG 5(2)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 271(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HG 5(7): amended (with effect on 1 April 2008), on 6 October 2009, by section 271(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HG 5 list of defined terms *depreciable property*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 271(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HG 5 list of defined terms *financial arrangement*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 271(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HG 5 list of defined terms *revenue account property*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 271(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

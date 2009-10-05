@@ -14,8 +14,39 @@
 
   - **(e)** if allowed under generally accepted accounting practice, a combination of the financial statement values and net current values.
 
+### CFC investments excluded
+
+- **(1B)** If the excess debt entity or another member of the New Zealand group has an investment in a CFC in which the entity or member has an income interest, the value of the total group assets calculated and measured under this section does not include the value of the investment, except––
+
+  - **(a)** to the extent to which—
+
+    - **(i)** the value of the investment represents the outstanding balances of financial arrangements to which section FE 13 applies:
+
+    - **(ii)** the CFC derives income with a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable:
+
+  - **(b)** that the value of the total group assets is treated as being $1 if the value would otherwise be zero as a result of this subsection.
+
+### When member not resident
+
+- **(1C)** If the excess debt entity or another member of a New Zealand group is not resident in New Zealand, the assets of the entity or member are included in the calculation and measurement of total group assets under this section only to the extent to which the assets are for the entity or member to—
+
+  - **(a)** carry on business in New Zealand through a fixed establishment in New Zealand:
+
+  - **(b)** derive income that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable.
+
 ### Generally accepted accounting practice
 
 - **(2)** The amount of total group assets must be calculated under generally accepted accounting practice, with the exception of the values referred to in subsection (1)(c) or (d).
 
-*Defined in this Act: adjusted tax value, amount, excess debt entity, finance lease, generally accepted accounting practice, income tax liability, income year, lease, market value, natural person, New Zealand, personal property lease asset, specified lease, trading stock*
+*Defined in this Act: adjusted tax value, amount, CFC, double tax agreement, excess debt entity, finance lease, generally accepted accounting practice, income interest, income tax liability, income year, lease, market value, natural person, New Zealand, personal property lease asset, source in New Zealand, specified lease, trading stock*
+
+## History
+
+- Section FE 16(1B) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 216(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 16(1B): inserted (with effect on 30 June 2009), on 6 October 2009, by section 216(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 16(1C) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 216(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 16(1C): inserted (with effect on 30 June 2009), on 6 October 2009, by section 216(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 16 list of defined terms *CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 216(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 16 list of defined terms *double tax agreement*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 216(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 16 list of defined terms *income interest*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 216(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 16 list of defined terms *source in New Zealand*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 216(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a qualifying company pays a dividend that is treated either as a fully imputed distribution under section HA 15 or as exempt income under section HA 16.
+- **(1)** This section applies when a qualifying company pays a dividend that is treated either as a fully imputed distribution under section HA 15 or as exempt income under sections HA 14 and HA 16.
 
 ### Credit accounts
 
@@ -25,4 +25,9 @@
 
 - **(5)** In addition to the information required in a shareholder dividend statement, if a shareholder asks the company to include in the statement the amount of a non-cash dividend that the company has paid them in the tax year, the company must provide the information.
 
-*Defined in this Act: amount, assessable income, company dividend statement, dividend, exempt income, FDP account, FDP credit, imputation credit, imputation credit account, non-cash dividend, pay, qualifying company, shareholder, shareholder dividend statement, tax year*
+*Defined in this Act: amount, assessable income, company dividend statement, dividend, exempt income, FDP account, FDP credit, fully imputed, imputation credit, imputation credit account, non-cash dividend, pay, qualifying company, shareholder, shareholder dividend statement, tax year*
+
+## History
+
+- Section HA 19(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 258(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HA 19 list of defined terms *fully imputed*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 258(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

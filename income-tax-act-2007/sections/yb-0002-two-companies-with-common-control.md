@@ -27,7 +27,7 @@
 
 ### Exception for certain government entities
 
-- **(6)** This section does not apply to make a company an associated person of another company if the first company is—
+- **(6)** Subsection (3) does not apply to make a company an associated person of another company if the first company is—
 
   - **(a)** a state enterprise:
 
@@ -54,3 +54,7 @@
   - **(b)** the 1988 version provisions (which are the international tax rules and other miscellaneous rules).
 
 *Defined in this Act: 1973 version provisions, 1988 version provisions, associated person, attributed repatriation, company, control, Crown Research Institute, dividend, group of companies, group of persons, international tax rules, market value circumstance, market value interest, non-resident, relative, state enterprise, voting interest*
+
+## History
+
+- Section YB 2(6): amended (with effect on 1 April 2008), on 6 October 2009, by section 560 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

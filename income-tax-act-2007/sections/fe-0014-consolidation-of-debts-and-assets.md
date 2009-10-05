@@ -4,17 +4,17 @@
 
 - **(1)** For an excess debt entity that is a company, the debt percentage of a New Zealand group is calculated under generally accepted accounting practice for the consolidation of companies for the purposes of eliminating intra-group balances by consolidating the debts and assets of the members of the entity’s New Zealand group.
 
-### Trustee calculation
+### Natural persons' and trustees' calculation
 
-- **(2)** For an excess debt entity that is a trustee, the debt percentage of a New Zealand group is calculated under generally accepted accounting practice for the consolidation of companies for the purposes of eliminating intra-group balances by consolidating the debts and assets for the group that is made up of—
-
-  - **(a)** the entity; and
-
-  - **(b)** all associated persons resident in New Zealand or carrying on a business in New Zealand through a fixed establishment in New Zealand.
+- **(2)** For a natural person and an excess debt entity that is a trustee, the debt percentage of a New Zealand group is calculated under generally accepted accounting practice for the consolidation of companies for the purposes of eliminating intra-group balances by consolidating the debts and assets for the group.
 
 ### When member not resident
 
-- **(3)** If a member of a New Zealand group is not resident in New Zealand, the assets and debts of the member are included in a consolidation only to the extent to which the group member is carrying on business in New Zealand through a fixed establishment in New Zealand.
+- **(3)** If a member of a New Zealand group is not resident in New Zealand, the assets and debts of the member are included in a consolidation only to the extent to which the assets and debts are for the group member to—
+
+  - **(a)** carry on business in New Zealand through a fixed establishment in New Zealand:
+
+  - **(b)** derive income that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable.
 
 ### Treatment of specified leases and particular interest expenditure
 
@@ -30,4 +30,13 @@
 
     - **(ii)** section DV 10(1)(a) or (b) (Building societies).
 
-*Defined in this Act: amount, associated person, business, company, deduction, excess debt entity, financial arrangement, fixed establishment, generally accepted accounting practice, interest, issuer, lessee, New Zealand, resident in New Zealand, specified lease, total group assets, total group debt, trustee*
+*Defined in this Act: amount, associated person, business, company, deduction, double tax agreement, excess debt entity, financial arrangement, fixed establishment, generally accepted accounting practice, interest, issuer, lessee, New Zealand, resident in New Zealand, source in New Zealand, specified lease, total group assets, total group debt, trustee*
+
+## History
+
+- Section FE 14(2) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 214(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 14(2): substituted (with effect on 30 June 2009), on 6 October 2009, by section 214(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 14(3) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 214(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 14(3): substituted (with effect on 30 June 2009), on 6 October 2009, by section 214(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 14 list of defined terms *double tax agreement*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 214(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 14 list of defined terms *source in New Zealand*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 214(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

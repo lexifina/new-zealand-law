@@ -26,4 +26,13 @@
 
 - **(4)** The debit date is the day the amount is applied.
 
+### Relationship with section OK 14B
+
+- **(5)** This section does not apply to an amount that gives rise to a debit under section OK 14B.
+
 *Defined in this Act: amount, income tax, income tax liability, income year, Inland Revenue Acts, Maori authority, Maori authority debit, pay, provisional tax, shareholder, tax year*
+
+## History
+
+- Section OK 13(5) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 442(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OK 13(5): added (with effect on 1 April 2008), on 6 October 2009, by section 442(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

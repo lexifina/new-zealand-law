@@ -18,8 +18,12 @@ The **imputation rules** means the following:
 
 - **(h)** sections RM 13 to RM 17, RM 32, and RZ 6 (which relate to limits on refunds):
 
-- **(i)** section YA 2(2)(d) (Meaning of income tax varied):
+- **(i)** section YA 2(7)(b) (Meaning of income tax varied):
 
 - **(j)** sections 29, 64, 67, 69, 70, 78D, 97, 101, 139B, 140B, 140D(1) and (2), and 180 of the Tax Administration Act 1994.
 
 *Defined in this Act: imputation rules*
+
+## History
+
+- Section FN 2(i): amended (with effect on 1 April 2008), on 6 October 2009, by section 233 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

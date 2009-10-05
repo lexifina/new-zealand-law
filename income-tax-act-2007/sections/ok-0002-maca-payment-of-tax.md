@@ -20,7 +20,7 @@
 
   - **(c)** income tax paid by a credit under section LE 1 (Tax credits for imputation credits); or
 
-  - **(cb)** income tax paid by a tax credit under sections LA 2 and LH 2 (which relate to tax credits for research and development and their use); or
+  - **(cb)** income tax paid by a tax credit under subpart LA (Tax credits and other credits) and section LH 2 (Tax credits relating to expenditure on research and development); or
 
   - **(d)** further income tax applied under section OK 23 to pay income tax or provisional tax.
 
@@ -32,4 +32,5 @@
 
 ## History
 
+- Section OK 2(3)(cb): substituted (with effect on 1 April 2008), on 6 October 2009, by section 440(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OK 2(3)(cb): inserted, on 1 April 2008, by section 510 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

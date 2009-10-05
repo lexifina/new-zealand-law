@@ -38,10 +38,26 @@
 
 ### Special concession for transitional residents
 
-- **(9)** Subsection (10) applies if a person would have become a transitional resident under section HR 8 (Transitional residents) on a particular day (the **notional date**) in the absence of the rule in subsection (2).
+- **(9)**
 
 ### No application for preceding 12 months
 
-- **(10)** Subsection (2) does not apply to the person for the period of 12 months ending before the notional date.
+- **(10)**
 
-*Defined in this Act: company, New Zealand resident, transitional resident*
+### Treatment of non-resident seasonal workers
+
+- **(11)** Despite subsection (3), a non-resident seasonal worker is treated for the duration of their employment under the recognised seasonal employment scheme as a non-resident.
+
+*Defined in this Act: company, New Zealand resident, non-resident seasonal worker, recognised seasonal employment scheme*
+
+## History
+
+- Section YD 1(9) heading: repealed (with effect on 1 April 2008), on 6 October 2009, pursuant to section 571(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YD 1(9): repealed (with effect on 1 April 2008), on 6 October 2009, by section 571(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YD 1(10) heading: repealed (with effect on 1 April 2008), on 6 October 2009, pursuant to section 571(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YD 1(10): repealed (with effect on 1 April 2008), on 6 October 2009, by section 571(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YD 1(11) heading: added (with effect on 1 April 2009), on 6 October 2009, by section 571(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YD 1(11): added (with effect on 1 April 2009), on 6 October 2009, by section 571(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YD 1 list of defined terms *transitional resident*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 571(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YD 1 list of defined terms *non-resident seasonal worker*: added (with effect on 1 April 2009), on 6 October 2009, by section 571(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YD 1 list of defined terms *recognised seasonal employment scheme*: added (with effect on 1 April 2009), on 6 October 2009, by section 571(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

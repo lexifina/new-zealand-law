@@ -21,7 +21,7 @@
 
 - **(4)** This section does not apply—
 
-  - **(a)** if the total amount of beneficiary income that the minor derives from the trust in the income year is less than $1,000; or
+  - **(a)** if the total amount of beneficiary income that the minor derives from the trust in the income year is $1,000 or less; or
 
   - **(b)** to beneficiary income derived—
 
@@ -40,3 +40,7 @@
 - **(5)** This section overrides sections HC 5, HC 18 to HC 20, HC 22, HC 23, and HC 32.
 
 *Defined in this Act: amount, beneficiary income, excluded income, group investment fund, income year, Maori authority, minor, pay, resident in New Zealand, return of income, settlement, trustee, trustee income*
+
+## History
+
+- Section HC 35(4)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 266(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

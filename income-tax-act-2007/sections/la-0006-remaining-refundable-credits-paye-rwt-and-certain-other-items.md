@@ -16,7 +16,9 @@
 
   - **(db)** subpart LH (Tax credits for expenditure on research and development), although modified by section LH 2(6) (Tax credits relating to expenditure on research and development):
 
-  - **(e)** subpart LO (Tax credits for Maori authority credits).
+  - **(e)** subpart LO (Tax credits for Maori authority credits):
+
+  - **(f)** section LS 1 (Tax credits for portfolio tax rate entities and investors).
 
 ### Use of credits
 
@@ -42,4 +44,6 @@
 
 - Section LA 6(1)(cb): inserted, on 1 April 2008, by section 433(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LA 6(1)(db): inserted, on 1 April 2008, by section 433(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LA 6(1)(e): amended (with effect on 1 April 2008), on 6 October 2009, by section 308(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LA 6(1)(f): added (with effect on 1 April 2008), on 6 October 2009, by section 308(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LA 6 compare note: amended, on 1 April 2008, by section 433(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

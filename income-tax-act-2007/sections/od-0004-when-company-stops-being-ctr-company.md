@@ -14,7 +14,7 @@
 
 ### When company’s status ends
 
-- **(3)** The company ends its status as a CTR company from the first day of the tax year after the tax year in which the election referred to in subsection (1)(a) is made but only if the company—
+- **(3)** The company stops being a CTR company on the day after the day on which the election referred to in subsection (1)(a) is made but only if the company—
 
   - **(a)** files an annual imputation credit account (ICA) return for the year of election in the time allowed by section 69 of the Tax Administration Act 1994; and
 
@@ -25,3 +25,7 @@
 - **(4)** The company must continue to maintain its CTR account to the end of the year of election.
 
 *Defined in this Act: annual ICA return, company, CTR account, CTR company, FDPA company, further FDP, tax year*
+
+## History
+
+- Section OD 4(3): amended (with effect on 30 June 2009), on 6 October 2009, by section 423(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

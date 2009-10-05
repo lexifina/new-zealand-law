@@ -41,3 +41,4 @@ In this subpart,—
 ## History
 
 - Section LH 17: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LH 17 compare note: repealed (with effect on 1 April 2008), on 6 October 2009, by section 329 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

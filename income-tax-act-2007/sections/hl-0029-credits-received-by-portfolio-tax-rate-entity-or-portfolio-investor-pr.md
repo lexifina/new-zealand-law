@@ -44,7 +44,7 @@
 
     - **(i)** the investor is a zero-rated portfolio investor:
 
-    - **(ii)** the investor is not a zero-rated portfolio investor and the entity makes payments of tax under section HL 21 and the portfolio calculation period includes part of a portfolio investor exit period:
+    - **(ii)** the investor is not a zero-rated portfolio investor and the entity makes payments of tax under section HL 22 and the portfolio calculation period includes part of a portfolio investor exit period:
 
   - **(b)** subsections (10) and (11) apply to the credits if paragraph—
 
@@ -52,7 +52,7 @@
 
 ### Zero-rated portfolio investors and certain investors having portfolio investor exit period: credit
 
-- **(7)** The investor is treated as receiving for the allocated credits, for the tax year corresponding to the investor's income year,—
+- **(7)** The investor is treated as receiving for the allocated credits, for the tax year corresponding to the investor's income year or, in the case of an investor having a portfolio investor exit period, for the quarter to which the portfolio investor exit period relates,—
 
   - **(a)** a credit against income tax payable by the investor of the amount given by subsection (8) if—
 
@@ -92,7 +92,7 @@
 
   - **(a)** the portfolio calculation period and portfolio calculation periods—
 
-    - **(i)** late in the tax year, if the entity pays tax under section HL 22; or
+    - **(i)** later in the tax year, if the entity pays tax under section HL 22; or
 
     - **(ii)** earlier or later in the tax year, if the entity pays tax under section HL 24; and
 
@@ -138,12 +138,15 @@
 
 - Section HL 29(6) heading: substituted, on 1 April 2008, by section 430(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 29(6): substituted, on 1 April 2008, by section 430(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 29(6)(a)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 290(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HL 29(7) heading: substituted, on 1 April 2008, by section 430(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 29(7): substituted, on 1 April 2008, by section 430(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 29(7): amended (with effect on 1 April 2008), on 6 October 2009, by section 290(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HL 29(8) heading: substituted, on 1 April 2008, by section 430(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 29(8)(b)(ii): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 29(9) heading: repealed, on 1 April 2008, by section 430(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 29(9): repealed, on 1 April 2008, by section 430(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 29(11)(a)(i): amended (with effect on 1 April 2008), on 6 October 2009, by section 290(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HL 29(11)(a)(ii): amended, on 1 April 2008, by section 430(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 29(11)(b): substituted, on 1 April 2008, by section 430(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 29(13)(a)(ii): amended, on 1 April 2008, by section 430(7)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

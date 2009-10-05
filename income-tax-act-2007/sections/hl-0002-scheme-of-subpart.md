@@ -16,7 +16,7 @@
 
   - **(b)** portfolio listed company if the entity is—
 
-    - **(i)** a company listed on a recognised exchange in New Zealand; and
+    - **(i)** a company listed on a recognised exchange in New Zealand or an unlisted company choosing to become a portfolio listed company under section HL 12; and
 
     - **(ii)** eligible under section HL 3(3) to make an election; or
 
@@ -31,6 +31,10 @@
     - **(i)** a separate identifiable fund, forming part of a life insurer, holding investments subject to life insurance policies under which benefits are directly linked to the value of the investments held in the fund; and
 
     - **(ii)** eligible under section HL 3(7) to make an election.
+
+### Portfolio listed company choosing to be portfolio tax rate entity
+
+- **(2B)** An entity that chooses to become a portfolio listed company as described in subsection (2)(b) may choose to become a portfolio tax rate entity as described in subsection (2)(a).
 
 ### Becoming a portfolio investment entity
 
@@ -114,6 +118,9 @@
 
 - Section HL 2(2) heading: substituted, on 1 April 2008, by section 410(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 2(2): substituted, on 1 April 2008, by section 410(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 2(2)(b)(i): substituted (with effect on 1 April 2009), on 6 October 2009, by section 278(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HL 2(2B) heading: inserted (with effect on 1 April 2009), on 6 October 2009, by section 278(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HL 2(2B): inserted (with effect on 1 April 2009), on 6 October 2009, by section 278(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HL 2(7)(c)(ii): amended, on 1 April 2008, by section 410(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 2(7)(d): added, on 1 April 2008, by section 410(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 2(7)(e): added, on 1 April 2008, by section 410(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a person has an income interest of 10% or more in a CFC for an accounting period under sections EX 8 to EX 17; and
+  - **(a)** a person has an income interest of 10% or more in a CFC for an accounting period under sections EX 14 to EX 17; and
 
   - **(b)** because section EX 21(33) applies, FIF income and FIF loss is not taken into account in calculating the branch equivalent income or loss of the CFC for the period for the person.
 
@@ -36,12 +36,20 @@
 
 - **(5)** Despite subsection (4), the CFC’s FIF income or loss does not include any amount actuarially determined to be attributable to policyholders in the CFC or another company as a result of applying section EX 21(25) and (26) to the CFC.
 
-### Unqualified grey list CFCs
+### Non-attributing Australian CFCs
 
-- **(6)** This section applies whether or not the CFC is an unqualified grey list CFC under section EX 22 for the period.
+- **(6)** This section applies whether or not the CFC is a non-attributing Australian CFC under section EX 22 for the period.
 
 ### Disclosure restrictions on grey list CFCs
 
-- **(7)** No FIF income or loss arises under this section to the extent to which section EZ 31 (Disclosure restrictions on grey list CFCs before 2011–12) applies.
+- **(7)**
 
 *Defined in this Act: accounting period, amount, attributing interest, branch equivalent income, calculation method, CFC, company, FIF, FIF income, FIF loss, FIF rules, grey list, income interest, income year, loss*
+
+## History
+
+- Section EX 58(1)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 180(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 58(6) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 180(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 58(6): substituted (with effect on 30 June 2009), on 6 October 2009, by section 180(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 58(7) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 180(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 58(7): repealed (with effect on 30 June 2009), on 6 October 2009, by section 180(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

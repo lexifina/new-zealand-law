@@ -10,7 +10,7 @@
 
   - **(a)** a payment of gross salary or wages paid by an employer:
 
-  - **(b)** an amount of employer’s superannuation contribution paid by an employer:
+  - **(b)** an amount of employer's superannuation cash contribution paid by an employer:
 
   - **(c)** an amount of tax for a payment of salary or wages required under the PAYE rules and ESCT rules, or made under section RP 12:
 
@@ -24,11 +24,11 @@
 
   - **(a)** a payment of net salary or wages to an employee:
 
-  - **(b)** an amount of employer’s superannuation contribution paid by an employer:
+  - **(b)** an amount of employer's superannuation cash contribution paid by an employer:
 
   - **(c)** an amount of tax for a payment of salary or wages withheld under section RP 12:
 
-  - **(d)** a payment that an employer would be required to make but for the arrangement with the PAYE intermediary, in relation to an amount of tax for a payment of salary or wages to an employee or an employer’s superannuation contribution made on behalf of an employee:
+  - **(d)** a payment that an employer would be required to make but for the arrangement with the PAYE intermediary, in relation to an amount of tax for a payment of salary or wages to an employee or an employer's superannuation cash contribution made on behalf of an employee:
 
   - **(e)** interest on the amount of the funds in the trust account.
 
@@ -40,4 +40,12 @@
 
 - **(5)** Interest earned in the trust account of a PAYE intermediary by a payment that relates to an employee is held beneficially by the PAYE intermediary.
 
-*Defined in this Act: amount, amount of tax, Commissioner, employee, employer, employer’s superannuation contribution, ESCT rules, gross, interest, pay, PAYE intermediary, PAYE rules, salary or wages*
+*Defined in this Act: amount, amount of tax, Commissioner, employee, employer, employer's superannuation cash contribution, ESCT rules, gross, interest, pay, PAYE intermediary, PAYE rules, salary or wages*
+
+## History
+
+- Section RP 6(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 544(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RP 6(3)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 544(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RP 6(3)(d): amended (with effect on 1 April 2008), on 6 October 2009, by section 544(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RP 6 list of defined terms *employer's superannuation cash contribution*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 544(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RP 6 list of defined terms *employer's superannuation contribution*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 544(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

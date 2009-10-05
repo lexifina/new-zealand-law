@@ -10,7 +10,7 @@
 
     - **(i)** a bonus, commission, gratuity, overtime pay, or other pay of any kind; and
 
-    - **(ii)** a payment described in subsections (2) to (7); and
+    - **(ii)** a payment described in subsections (2) to (8); and
 
     - **(iii)** an accident compensation earnings-related payment; and
 
@@ -24,7 +24,7 @@
 
     - **(iv)** an amount of income described in section RD 3(3) and (4):
 
-    - **(v)** an employer’s superannuation contribution:
+    - **(v)** an employer's superannuation contribution other than a contribution referred to in subsection (8):
 
     - **(vi)** a payment excluded by regulations made under this Act; and
 
@@ -54,7 +54,7 @@
 
 - **(6)** A payment of the following benefits or grants is included in salary or wages
 
-  - **(a)** an amount of income under section CF 1 (Benefits, pensions, compensation, and government grants):
+  - **(a)** a gratuitous payment as described in paragraph (a) of the definition of **pension** in section CF 1(2) (Benefits, pensions, compensation, and government grants):
 
   - **(b)** a payment of—
 
@@ -72,9 +72,26 @@
 
 - **(7)** A parental leave payment made under Part 7A of the Parental Leave and Employment Protection Act 1987 is included in salary or wages.
 
-*Defined in this Act: accident compensation earnings-related payment, amount, de facto partner, employer’s superannuation contribution, employment, exempt income, expenditure on account of an employee, extra pay, income, income-tested benefit, living alone payment, New Zealand superannuation, pay, salary or wages, schedular payment, veteran’s pension*
+### Accommodation benefits
+
+- **(8)** A benefit treated as income under section CE 1(1)(c) (Amounts derived in connection with employment) is included in salary or wages.
+
+### Cash contributions
+
+- **(9)** An amount of an employer's superannuation cash contribution that an employee chooses to have treated as salary or wages under section RD 68 is included in salary or wages.
+
+*Defined in this Act: accident compensation earnings-related payment, accommodation, amount, de facto partner, employer's superannuation cash contribution, employer’s superannuation contribution, employment, exempt income, expenditure on account of an employee, extra pay, income, income-tested benefit, living alone payment, New Zealand superannuation, pay, salary or wages, schedular payment, veteran’s pension*
 
 ## History
 
+- Section RD 5(1)(b)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 504(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 5(1)(c)(v): substituted (with effect on 1 April 2008), on 6 October 2009, by section 504(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5(1)(c)(vi): amended, on 1 April 2008, by section 133 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section RD 5(1)(d): added, on 1 April 2008, by section 133 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section RD 5(6)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 504(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 5(8) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 504(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 5(8): added (with effect on 1 April 2008), on 6 October 2009, by section 504(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 5(9) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 504(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 5(9): added (with effect on 1 April 2008), on 6 October 2009, by section 504(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 5 list of defined terms *accommodation*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 504(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 5 list of defined terms *employer's superannuation cash contribution*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 504(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

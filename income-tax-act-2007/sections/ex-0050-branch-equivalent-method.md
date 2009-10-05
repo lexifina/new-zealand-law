@@ -13,7 +13,7 @@
 ### Branch equivalent income or loss
 
 - **(3)** **Branch equivalent income or loss** is the branch equivalent income or loss of the FIF for the accounting period.
-  This is calculated by applying section EX 21 of the CFC rules—
+  This is calculated by applying section EX 21 of the CFC rules as that provision reads ignoring section 161(1) to (6), (9) to (14), (16), and (17) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009—
 
   - **(a)** as if the FIF were a CFC and the person were calculating their attributed CFC income or loss; and
 
@@ -91,4 +91,5 @@
 
 ## History
 
+- Section EX 50(3): amended (with effect on 30 June 2009), on 6 October 2009, by section 175(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 50(5)(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -8,8 +8,13 @@ A person must pay the following types of income or ancillary tax under the relev
 
 - **(c)** further income tax under Part O (Memorandum accounts):
 
-- **(d)** further FDP under Part O:
+- **(d)**
 
 - **(e)** withdrawal tax under Part R (General collection rules).
 
-*Defined in this Act: ancillary tax, further FDP, further income tax, income tax, non-complying trust, pay, qualifying company election tax, taxable distribution, withdrawal tax*
+*Defined in this Act: ancillary tax, further income tax, income tax, non-complying trust, pay, qualifying company election tax, taxable distribution, withdrawal tax*
+
+## History
+
+- Section BF 1(d): repealed (with effect on 30 June 2009), on 6 October 2009, by section 6(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section BF 1 list of defined terms *further FDP*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 6(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

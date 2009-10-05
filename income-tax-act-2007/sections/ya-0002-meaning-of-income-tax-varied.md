@@ -47,7 +47,7 @@
 
 ### UFTC rules
 
-- **(6)** The term **income tax** includes capital gains tax and branch repatriation tax in subpart LL (Underlying foreign tax credits (UFTC)), except for the definition of **fixed-rate share** in section LL 9 (Some definitions) and the definition of **after-income tax earnings**.
+- **(6)**
 
 ### FDP, imputation, and BETA rules
 
@@ -60,3 +60,8 @@
   - **(c)** subpart OE (Branch equivalent tax accounts (BETA)).
 
 *Defined in this Act: after-income tax earnings, ancillary tax, BETA, double tax agreement, excluded ancillary tax, FDP rules, fixed-rate share, imputation rules, income tax, NRWT, PAYE, provisional tax, RWT, tax, tax avoidance, taxable income*
+
+## History
+
+- Section YA 2(6) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 558(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 2(6): repealed (with effect on 30 June 2009), on 6 October 2009, by section 558(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

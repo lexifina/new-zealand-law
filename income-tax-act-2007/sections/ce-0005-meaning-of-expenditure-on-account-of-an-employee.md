@@ -17,6 +17,8 @@
 
   - **(b)** an allowance for additional transport costs under section CW 18 (Allowance for additional transport costs):
 
+  - **(bb)** an amount paid under section CW 17B (Relocation payments) or section CW 17C (Payments for overtime meals and certain other allowances):
+
   - **(c)** expenses that an employee pays in connection with their employment or service to the extent to which the expenditure is their employer’s liability, if the employee undertakes to discharge the liability in consideration of the making of the payment by the employer:
 
   - **(d)** expenditure on an employment-related loan to which the fringe benefit tax (FBT) rules apply:
@@ -38,3 +40,7 @@
   - **(j)** a premium for income protection insurance that an employer is liable to pay or make a contribution towards for the benefit of an employee.
 
 *Defined in this Act: additional transport costs, associated person, close company, contribution, dividend, employee, employer, employer’s superannuation contribution, employment-related loan, expenditure on account of an employee, FBT rules, life insurance policy, pay, premium, superannuation category 1 scheme, superannuation category 2 scheme, superannuation category 3 scheme, trustee*
+
+## History
+
+- Section CE 5(3)(bb): inserted (with effect on 1 April 2008), on 6 October 2009, by section 25 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

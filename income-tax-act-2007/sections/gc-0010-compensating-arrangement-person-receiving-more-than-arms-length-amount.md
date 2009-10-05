@@ -26,8 +26,12 @@
 
   - **(a)** the calculation of their income tax liability for a tax year:
 
-  - **(b)** the determination of their obligation to withhold under subpart RG (Payments for foreign dividends (FDP)) from the amount:
+  - **(b)**
 
   - **(c)** the determination of the obligation of another person to withhold under Part R (General collection rules) from the amount.
 
 *Defined in this Act: amount, arrangement, income tax liability, supply, tax year, transfer pricing arrangement*
+
+## History
+
+- Section GC 10(2)(b): repealed (with effect on 30 June 2009), on 6 October 2009, by section 247(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

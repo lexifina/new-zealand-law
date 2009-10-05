@@ -22,24 +22,31 @@
 
   - **(a)** the imputation rules:
 
-  - **(b)** the foreign dividend payment (FDP) rules:
+  - **(b)**
 
-  - **(c)** sections FM 8(3)(c), FM 24 to FM 30, GB 38, GB 40, OP 3 to OP 77, (which relate to dividends and consolidated groups):
+  - **(c)** sections FM 8(3)(c), FM 27 to FM 30, GB 38, GB 40, and OP 3 to OP 50 (which relate to dividends and consolidated groups):
 
   - **(d)** subpart OE (Branch equivalent tax accounts (BETA)):
 
-  - **(e)** sections 73 and 74 of the Tax Administration Act 1994.
+  - **(e)** section 74 of the Tax Administration Act 1994.
 
 ### International tax rules
 
 - **(4)** The international tax rules apply, modified as necessary, as if the consolidated group were a single company.
 
-### Balances of imputation credit and FDP accounts
+### Balance of imputation credit account
 
-- **(5)** Sections OA 3 (General rules for maintaining memorandum accounts), and YA 2(2)(e) (Meaning of income tax varied) apply for the purposes of sections FM 24 to FM 30, GB 38, subpart OP, and sections 73 and 74 of the Tax Administration Act 1994, as if the references to—
+- **(5)** Sections OA 3 (General rules for maintaining memorandum accounts) and YA 2(7) (Meaning of income tax varied) apply for the purposes of section GB 38, subpart OP, and section 74 of the Tax Administration Act 1994 as if the references to the imputation rules were references to sections OP 3 to OP 50.
 
-  - **(a)** the imputation rules were references to sections OP 3 to OP 50:
+*Defined in this Act: amount, assessable income, assessment, attributed CFC net loss, company, consolidated group, consolidation rules, dividend, FIF net loss, imputation credit account, imputation rules, income, income tax, international tax rules, loss balance, net income, pay, share, tax, tax credit, tax loss, tax loss component, taxable income*
 
-  - **(b)** the FDP rules were references to sections FM 24 to FM 30, and OP 51 to OP 77.
+## History
 
-*Defined in this Act: amount, assessable income, assessment, attributed CFC net loss, company, consolidated group, consolidation rules, dividend, FDP account, FDP rules, FIF net loss, imputation credit account, imputation rules, income, income tax, international tax rules, loss balance, net income, pay, share, tax, tax credit, tax loss, tax loss component, taxable income*
+- Section FM 6(3)(b): repealed (with effect on 30 June 2009), on 6 October 2009, by section 230(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FM 6(3)(c): substituted (with effect on 30 June 2009), on 6 October 2009, by section 230(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FM 6(3)(e): substituted (with effect on 30 June 2009), on 6 October 2009, by section 230(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FM 6(5) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 230(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FM 6(5): substituted (with effect on 30 June 2009), on 6 October 2009, by section 230(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FM 6(5): amended (with effect on 1 April 2008), on 6 October 2009, by section 230(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FM 6 list of defined terms *FDP account*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 230(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FM 6 list of defined terms *FDP rules*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 230(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

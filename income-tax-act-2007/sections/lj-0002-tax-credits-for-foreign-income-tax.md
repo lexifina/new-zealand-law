@@ -7,7 +7,7 @@
 
 ### Limitation on amount of credit
 
-- **(2)** The amount of the person’s credit in subsection (1) must not be more than the person’s notional income tax liability calculated under section LJ 5(5).
+- **(2)** The amount of the person's credit in subsection (1) must not be more than the amount of New Zealand tax payable by the person in relation to the segment calculated under section LJ 5(2), modified as necessary under section LJ 5(4).
 
 ### Amount adjusted
 
@@ -22,4 +22,26 @@
 
 - **(5)** For a portfolio tax rate entity and an investor in a portfolio tax rate entity, the amount of a tax credit is limited to the extent allowed under subpart HL (Portfolio investment entities).
 
-*Defined in this Act: amount, assessable income, foreign income tax, income tax liability, investor, net income, New Zealand, New Zealand tax, pay, portfolio tax rate entity, segment of foreign-sourced income, tax year*
+### When subsection (7) applies
+
+- **(6)** Subsection (7) applies to a person who derives an amount from an attributing interest in a FIF when the amount is treated as not being income under section EX 59(2) (Codes: comparative value method, deemed rate of return method, fair dividend rate method, and cost method).
+
+### Tax credit
+
+- **(7)** The person has a tax credit under this subpart for foreign income tax paid on or withheld in relation to the amount.
+  The calculation of the maximum amount of the tax credit is made under section LJ 5(2), modified so that the item *segment* in the formula is the amount of FIF income from the attributing interest that the person derives in the period referred to in section EX 59(2).
+
+*Defined in this Act: amount, assessable income, attributing interest, FIF, FIF income, foreign income tax, income, income tax liability, investor, net income, New Zealand, New Zealand tax, pay, portfolio tax rate entity, segment of foreign-sourced income, tax credit, tax year*
+
+## History
+
+- Section LJ 2(2): substituted (with effect on 1 April 2008), on 6 October 2009, by section 336(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 2(6) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 336(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 2(6): added (with effect on 1 April 2008), on 6 October 2009, by section 336(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 2(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 336(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 2(7): added (with effect on 1 April 2008), on 6 October 2009, by section 336(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 2 list of defined terms *attributing interest*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 336(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 2 list of defined terms *FIF*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 336(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 2 list of defined terms *FIF income*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 336(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 2 list of defined terms *income*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 336(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 2 list of defined terms *tax credit*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 336(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

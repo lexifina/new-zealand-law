@@ -1176,7 +1176,8 @@ Notes
 | EZ 49 | EZ 52 |
 | *PART F* |  |
 | *Subpart FB* |  |
-| FB 2(1), (2) | YD 5 |
+| FB 2(1), (1A) | YD 5 |
+| FB 2(2) | YD 4 |
 | FB 3 | CB 2 |
 | FB 4 | EB 24(1)–(4) |
 | FB 4A | DB 29 |
@@ -1446,8 +1447,8 @@ Notes
 | GC 14E | GB 27 |
 | GC 14F | GB 30 |
 | GC 14G | GB 49 |
-| GC 15(1)–(3) | GB 32 |
-| GC 15(3), (4) | CX 18 |
+| GC 15 | GB 32 |
+| GC 15(3), (4) | CX 18, RD 54 |
 | GC 16 | schedule 5, clause 4 |
 | GC 16(b) | GB 31 |
 | GC 17 | GB 31 |
@@ -1587,7 +1588,8 @@ Notes
 | HG 17(1)(a) | HA 24 |
 | HG 18 | HA 11 |
 | *Subpart HH* |  |
-| HH 1(1)–(4), (8), (10) | HC 28 |
+| HH 1(1) | YB 21 |
+| HH 1(2)–(4), (8), (10) | HC 28 |
 | HH 1(5), (6) | HC 13 |
 | HH 1(7) | CV 13, HC 7(3) |
 | HH 1(8), (9) | HC 1(2)(a), (b), (5) |
@@ -1843,7 +1845,7 @@ Notes
 | KC 5(1)(aa)–(cp), (4) | LD 3 |
 | KC 5(1)(ae)–(cp) | schedule 32 |
 | *Subpart KD* |  |
-| KD A1 | MC 1(2) |
+| KD A1 | omitted |
 | KD 1(1)(a), (b), (e)(vii), (i), (3) | MB 1 |
 | KD 1(1)(e)(i)–(vi) | omitted |
 | KD 1(1)(f), (2) | MB 3 |
@@ -1875,7 +1877,7 @@ Notes
 | KD 2AAA(2) | MD 10 |
 | KD 2AAAB | MZ 1(2) |
 | KD 2AB | MD 11 |
-| KD 3(1) | MC 4–MC 6 |
+| KD 3(1) *qualifying person* | MC 3–MC 6 |
 | KD 3(1) *employment* | ME 2(1), (2) |
 | KD 3(2) | LB 4 |
 | KD 3(2)–(5) | ME 1 |
@@ -2751,7 +2753,7 @@ Notes
 | NC 21 | RA 21 |
 | NC 21(f)–(h) | RD 8 |
 | *Subpart ND* |  |
-| ND 1 | RA 5(b), RA 10 |
+| ND 1 | RA 5(1)(b), RA 10 |
 | ND 1(1)–(3) | RD 26 |
 | ND 1(2)(a) | RD 59 |
 | ND 1(2)(b), (4) | RD 58 |
@@ -2833,7 +2835,7 @@ Notes
 | NE 2AA | RD 69 |
 | NE 2B | RD 69 |
 | NE 3B | RD 66(7)(d), (8)–(11), (13) |
-| NE 3 | RA 5(c), RD 66(3)–(7), (13) |
+| NE 3 | RA 5(1)(c), RD 66(3)–(7), (13) |
 | NE 4 | RA 15 |
 | NE 5 | RA 10, RD 70 |
 | NE 6 | RA 9, RD 71 |
@@ -2906,7 +2908,10 @@ Notes
 | NG 1(1) | omitted |
 | NG 1(2)–(4) | RF 2 |
 | NG 2(1)(a) | RF 8 |
-| NG 2(1)(ab), (b)(ib), (c) | RF 12 |
+| NG 2(1)(b)(i), (ib) | RF 12 |
+| NG 2(1)(ab) | RF 12B |
+| NG 2(1)(b)(iii) | RF 12C |
+| NG 2(1)(b)(ii) | RF 10(5B) |
 | NG 2(1)(c) | RF 7 |
 | NG 2(2) | RF 14 |
 | NG 2(3), (4) | RF 9 |
@@ -3064,12 +3069,12 @@ Notes
 | OD 4(1), (2) | YC 3 |
 | OD 4(3)(a) | YC 5 |
 | OD 4(3)(c) | YC 6 |
-| OD 4(4) | YC 4(4)–(8) |
-| OD 4(5A)–(5C) | YC 12 |
+| OD 4(3)(d), (4) | YC 4(4)–(8) |
 | OD 5(1) | YC 7 |
 | OD 5(2) | YC 8 |
 | OD 5(3), (4) | YC 9 |
 | OD 5(5) | YC 10 |
+| OD 5(5A)–(5C) | YC 12 |
 | OD 5(6) | YC 11 |
 | OD 5(6A)–(6F) | YC 13 |
 | OD 5(7) | YC 14 |
@@ -3162,6 +3167,42 @@ Notes
 | Income Tax (Withholding Payments) Regulations 1979, reg 12 | RD 20 |
 | Income Tax (Withholding Payments) Regulations 1979, reg 12A | TAA 24O |
 | Income Tax (Withholding Payments) Regulations 1979 , schedule | schedule 4 |
+
+> Schedule 52 Part A: amended, on 1 April 2008, by section 593(1)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part A: amended, on 1 April 2008, by section 593(1)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part A: amended, on 1 April 2008, by section 593(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part A: amended, on 1 April 2008, by section 593(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part A: amended, on 1 April 2008, by section 593(4)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part A: amended, on 1 April 2008, by section 593(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part A: amended, on 1 April 2008, by section 593(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part A: amended, on 1 April 2008, by section 593(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part A: amended, on 1 April 2008, by section 593(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part A: amended, on 1 April 2008, by section 593(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part A: amended, on 1 April 2008, by section 593(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part A: amended, on 1 April 2008, by section 593(10)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part A: amended, on 1 April 2008, by section 593(10)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part A: amended, on 1 April 2008, by section 593(10)(c) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part A: amended, on 1 April 2008, by section 593(10)(d) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part A: amended, on 1 April 2008, by section 593(11) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part A: amended, on 1 April 2008, by section 593(12) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part A: amended, on 1 April 2008, by section 593(13) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ### B: Income Tax Act 2007: corresponding provisions in Income Tax Act 2004 and other legislation or regulation
 
@@ -4602,7 +4643,7 @@ Notes
 | GB 29 | GC 14D |
 | GB 30 | GC 14F |
 | GB 31 | GC 16(b), GC 17 |
-| GB 32 | GC 15(1)–(3) |
+| GB 32 | GC 15 |
 | GB 33 | GC 6 |
 | GB 34 | GC 21 |
 | GB 35 | GC 22(1), (2) |
@@ -4836,7 +4877,7 @@ Notes
 | IC 4 | IG 1(3) |
 | IC 5 | IG 2(2) |
 | IC 6 | IG 1(1), (2), IG 2(2)(c), (4)(d)(ii), (5)(c)(ii) |
-| IC 7 | IG 2(d), (11) |
+| IC 7 | IG 2(2)(d), (11) |
 | IC 8 | IG 2(2)(f), (g) |
 | IC 9 | IG 2(g), (3) |
 | IC 10 | IG 2(c), (e) |
@@ -5046,12 +5087,12 @@ Notes
 | MB 4 | KD 1(1)(g) |
 | MB 5 | KD 1(1)(h) |
 | *Subpart MC* |  |
-| MC 1 | KD A1, KD 1A |
+| MC 1 | KD 1A |
 | MC 2 | new |
 | MC 3 | KD 2AA(4), KD 3(1), OB 1 *qualifying person* (a)(i) |
 | MC 4 | KD 2AA(4), KD 3(1), OB 1 *qualifying person* (a)(ii) |
 | MC 5 | KD 3(1), OB 1 *qualifying person* (a)(iii) |
-| MC 6 | KD 3(1) |
+| MC 6 | KD 3(1) *qualifying person* |
 | MC 7 | KD 3A(2)–(4) |
 | MC 8 | OB 1 *eligible period* |
 | MC 9 | KD 2AA(7)–(10), KD 3A(5)–(9) |
@@ -5123,7 +5164,7 @@ Notes
 | OB 4 | ME 4(1)(a), (1C), (2)(a) |
 | OB 5 | ME 4(1)(ac), (2)(ac) |
 | OB 6 | ME 4(1)(ad), (2)(ad) |
-| 0B 7 | ME 4(1)(c), (2)(a) |
+| OB 7 | ME 4(1)(c), (2)(a) |
 | OB 8 | ME 4(1)(i), (2)(g) |
 | OB 9 | ME 4(1)(d), (2)(c) |
 | OB 10 | ME 4(1)(e), (2)(c) |
@@ -5587,7 +5628,7 @@ Notes
 | RD 51 | ND 5(1), (2), ND 7, ND 7A |
 | RD 52 | ND 5A |
 | RD 53 | ND 6 |
-| RD 54 | ND 1S |
+| RD 54 | GC 15(3), (4), ND 1S |
 | RD 55 | ND 1T |
 | RD 56 | ND 1U |
 | RD 57 | ND 1V |
@@ -5647,9 +5688,11 @@ Notes
 | RF 7 | NG 2(1)(c) |
 | RF 8 | NG 2(1)(a) |
 | RF 9 | NG 2(3), (4), OB 1 *fully conduit tax relief credited* |
-| RF 10 | NG 9 |
+| RF 10 | NG 2(1)(b)(ii), NG 9 |
 | RF 11 | NG 14 |
-| RF 12 | NG 2(1)(ab), (b)(ib), (c) |
+| RF 12 | NG 2(1)(b)(i), (ib), (iii) |
+| RF 12B | NG 2(1)(ab) |
+| RF 12C | NG 2(1)(b)(iii) |
 | RF 13 | NG 11(1)–(3) |
 | RF 14 | NG 2(2) |
 | RF 15 | NG 10 |
@@ -5765,12 +5808,12 @@ Notes
 | YB 18 | OD 8(3)(j) |
 | YB 19 | OD 8(1)(h) |
 | YB 20 | OD 8(1), (3), (4) |
-| YB 21 | OD 9 |
+| YB 21 | HH 1(1), OD 9 |
 | *Subpart YC* |  |
 | YC 1 | OD 1 |
 | YC 2 | OD 3(1), (2) |
 | YC 3 | OD 4(1), (2) |
-| YC 4 | OD 3(3)(d), OD 4(4) |
+| YC 4 | OD 3(3)(d), OD 4(3)(d), (4) |
 | YC 5 | OD 3(3)(a), OD 4(3)(a) |
 | YC 6 | OD 3(3)(c), OD 4(3)(c) |
 | YC 7 | OD 5(1) |
@@ -5778,7 +5821,7 @@ Notes
 | YC 9 | OD 5(3), (4) |
 | YC 10 | OD 5(5) |
 | YC 11 | OD 5(6) |
-| YC 12 | OD 4(5A)–(5C) |
+| YC 12 | OD 5(5A)–(5C) |
 | YC 13 | OD 5(6A)–(6F) |
 | YC 14 | OD 5(7) |
 | YC 15 | OD 5(8) |
@@ -5791,8 +5834,8 @@ Notes
 | YD 1 | OE 1 |
 | YD 2 | GC 9(6), OE 2(1), (1B) |
 | YD 3 | OE 2(2)–(6) |
-| YD 4 | OE 4(1) |
-| YD 5 | FB 2 |
+| YD 4 | FB 2(2) |
+| YD 5 | FB 2(1A) |
 | YD 6 | FC 18, FC 19 |
 | YD 7 | FC 21 |
 | YD 8 | FC 13, FC 14(1) |
@@ -5840,6 +5883,34 @@ Notes
 | Schedule 50 | schedule 22 |
 | Schedule 51 | schedule 22A |
 | Schedule 52 | schedule 23 |
+
+> Schedule 52 Part B: amended, on 1 April 2008, by section 593(14) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part B: amended, on 1 April 2008, by section 593(15) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part B: amended, on 1 April 2008, by section 593(16) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part B: amended, on 1 April 2008, by section 593(17) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part B: amended, on 1 April 2008, by section 593(18) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part B: amended, on 1 April 2008, by section 593(19) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part B: amended, on 1 April 2008, by section 593(20) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part B: amended, on 1 April 2008, by section 593(21)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part B: amended, on 1 April 2008, by section 593(21)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part B: amended, on 1 April 2008, by section 593(22) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part B: amended, on 1 April 2008, by section 593(23) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part B: amended, on 1 April 2008, by section 593(24) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part B: amended, on 1 April 2008, by section 593(25) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 52 Part B: amended, on 1 April 2008, by section 593(26) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ### C: New TAA provisions
 

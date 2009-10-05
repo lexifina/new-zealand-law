@@ -24,6 +24,28 @@
 
   - **(b)** the weighted average cost method.
 
+### Certain emissions units not pooled with other types of emissions unit
+
+- **(5B)** No emissions unit described in 1 of the following paragraphs may be pooled for the purposes of subsection (5) with an emissions unit described in another of the paragraphs:
+
+  - **(a)** pre-1990 forest land emissions units relating to pre-1990 forest land, if the holder of the units would derive income, other than exempt income and excluded income, from a disposal of the land without timber:
+
+  - **(b)** post-1989 forest land emissions units:
+
+  - **(c)** replacement forest land emissions units:
+
+  - **(d)** pre-1990 forest land emissions units relating to pre-1990 forest land, if the holder of the units would derive no income other than exempt income and excluded income from a disposal of the land without timber:
+
+  - **(e)** emissions units issued for no consideration—
+
+    - **(i)** to which section ED 1B applies; and
+
+    - **(ii)** that have not been assigned a cost under section ED 1B(3)(a).
+
+### Exceptions: types of emissions units pooled with other types
+
+- **(5C)** Despite subsection (5B), emissions units described in paragraphs (a) to (c) of that subsection may be pooled for the purposes of subsection (5).
+
 ### Persons complying with generally accepted accounting practice
 
 - **(6)** A person who complies with generally accepted accounting practice must comply with the consistency and disclosure requirements of NZIAS 8 or an equivalent standard issued in its place.
@@ -42,13 +64,25 @@
 
   - **(c)** must keep sufficient details of any such change, and the reasons for it, under section 22 of the Tax Administration Act 1994.
 
+### Valuation of emissions units issued for zero price
+
+- **(7B)** Despite subsection (1),—
+
+  - **(a)** an emissions unit transferred under section 64, or Part 4 subpart 2, of the Climate Change Response Act 2002 for no payment of a price has a value of zero during the period beginning with the day of the transfer and ending before the end of the income year in which the transfer occurs:
+
+  - **(b)** a forest land emissions unit has a value of zero at the end of each income year:
+
+  - **(c)** a replacement forest land emissions unit has a value of zero at the end of each income year:
+
+  - **(d)** an emissions unit to which section ED 1B applies has the value at the end of each income year that is given by that section.
+
 ### Worthless arrangements
 
 - **(8)** If an excepted financial arrangement has no present or likely future market value and has been written off as worthless, its closing value is zero.
 
 ### Closing value for replacement ETS unit
 
-- **(8B)** A replacement ETS unit has a closing value of zero for each income year.
+- **(8B)**
 
 ### Use of value
 
@@ -58,12 +92,29 @@
 
   - **(b)** the opening value of the excepted financial arrangement for the next income year for the purposes of section DB 49 (Adjustment for opening values of trading stock, livestock, and excepted financial arrangements).
 
-*Defined in this Act: excepted financial arrangement, generally accepted accounting practice, identical share, income tax liability, income year, NZIAS 8, original share, replacement ETS unit, revenue account property, share-lending arrangement, share-lending right, share supplier, share user*
+*Defined in this Act: emissions unit, excepted financial arrangement, excluded income, exempt income, forest land emissions unit, generally accepted accounting practice, identical share, income tax liability, income year, NZIAS 8, original share, post-1989 forest land emissions unit, pre-1990 forest land, pre-1990 forest land emissions unit, replacement forest land emissions unit, revenue account property, share-lending arrangement, share-lending right, share supplier, share user*
 
 ## History
 
+- Section ED 1(5B) heading: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ED 1(5B): inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ED 1(5C) heading: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ED 1(5C): inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1(6): amended, on 1 April 2008, by section 355(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section ED 1(7B) heading: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ED 1(7B): inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ED 1(8B) heading: repealed (with effect on 1 January 2009), on 6 October 2009, pursuant to section 115(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ED 1(8B): repealed (with effect on 1 January 2009), on 6 October 2009, by section 115(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1(8B) heading: inserted, on 26 September 2008, by section 73(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section ED 1(8B): inserted, on 26 September 2008, by section 73(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section ED 1 list of defined terms *emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ED 1 list of defined terms *excluded income*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ED 1 list of defined terms *exempt income*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ED 1 list of defined terms *forest land emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1 list of defined terms *NZIAS 8*: amended, on 1 April 2008, by section 355(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section ED 1 list of defined terms *post-1989 forest land emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ED 1 list of defined terms *pre-1990 forest land*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ED 1 list of defined terms *pre-1990 forest land emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ED 1 list of defined terms *replacement ETS unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 115(4)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1 list of defined terms *replacement ETS unit*: inserted, on 26 September 2008, by section 73(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section ED 1 list of defined terms *replacement forest land emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

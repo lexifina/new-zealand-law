@@ -8,20 +8,27 @@
 
 - **(2)** This section does not apply when a person other than a company incorporates a company to obtain a reduction in an amount of tax for a schedular payment.
 
-### Amount of tax
+### Additional amount of tax
 
-- **(3)** The person must withhold the amount of tax for the schedular payment of an amount determined as follows:
+- **(3)** The person must withhold, in addition to the amount calculated under section RD 10(3), an amount of tax for the schedular payment determined as follows:
 
-  - **(a)** 5% of the amount of the schedular payment in addition to an amount calculated under section RD 10(3) if—
+  - **(a)** 5% of the amount of the schedular payment if—
 
     - **(i)** the person receiving the payment is a company that is a non-resident contractor; and
 
-    - **(ii)** the non-resident contractor receives the payment other than as a result of a choice that is made for purposes that include a purpose of defeating the intent and application of paragraph (c); and
+    - **(ii)** the non-resident contractor receives the payment other than as a result of a choice that is made for the purposes that include a purpose of defeating the intent and application of paragraph (b):
 
-    - **(iii)** paragraph (b) does not apply:
+  - **(b)** 15% of the amount of the schedular payment in all other cases.
 
-  - **(b)** zero, if the schedular payment is made to a non-resident entertainer:
+### Non-application to non-resident entertainers
 
-  - **(c)** 15% of the amount of the schedular payment if paragraphs (a) and (b) do not apply.
+- **(4)** This section does not apply if the schedular payment is made to a non-resident entertainer.
 
 *Defined in this Act: amount, amount of tax, company, non-resident contractor, non-resident entertainer, notify, pay, schedular payment*
+
+## History
+
+- Section RD 18(3) heading: substituted (with effect on 1 April 2008) on 6 October 2009, by section 512(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 18(3): substituted (with effect on 1 April 2008) on 6 October 2009, by section 512(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 18(4) heading: added (with effect on 1 April 2008) on 6 October 2009, by section 512(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 18(4): added (with effect on 1 April 2008) on 6 October 2009, by section 512(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

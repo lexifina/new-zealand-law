@@ -1,15 +1,7 @@
 # Section OE 16: BETA final balance
 
-### Debit
+*[repealed]*
 
-- **(1)** A BETA company has a branch equivalent tax debit for a credit balance in the branch equivalent tax account when the company stops being resident in New Zealand.
+## History
 
-### Table reference
-
-- **(2)** The branch equivalent tax debit in subsection (1) is referred to in table O8: branch equivalent tax debits, row 6 (final balance).
-
-### Debit date
-
-- **(3)** The debit date is the day the company stops being resident in New Zealand.
-
-*Defined in this Act: BETA company, branch equivalent tax account, branch equivalent tax debit, resident in New Zealand*
+- Section OE 16: repealed (with effect on 30 June 2009), on 6 October 2009, by section 434(1) the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

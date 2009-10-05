@@ -1,0 +1,300 @@
+# Section EX 21: Attributable CFC amount and net attributable CFC income or loss: calculation rules
+
+### Calculation rules for CFC
+
+- **(1)** The rules in this section apply for the purposes of—
+
+  - **(a)** calculating the attributable CFC amount for a CFC under section EX 20B:
+
+  - **(b)** calculating the net attributable CFC income or loss for a CFC under section EX 20C:
+
+  - **(c)** determining under section EX 21D whether a CFC is a non-attributing active CFC.
+
+### Calculation rules for test group of CFCs
+
+- **(1B)** For the purpose of determining under section EX 21D whether a member of a group of CFCs is a non-attributing active CFC,—
+
+  - **(a)** the consolidated annual gross income of the group is calculated under the rules in this section; and
+
+  - **(b)** the consolidated attributable CFC amount of the group is calculated under the rules in this section.
+
+### CFC treated as New Zealand resident
+
+- **(2)** The rules in this Act are applied as if the CFC were always a New Zealand resident.
+
+### Modifications to rules
+
+- **(3)** However, the rules in the Act are modified for the purposes of the calculation by the following subsections.
+
+### Conversion to New Zealand dollars
+
+- **(4)** The taxpayer must choose—
+
+  - **(a)** for all the calculations to be done in New Zealand dollars; or
+
+  - **(b)** for all the calculations to be done in the currency of the CFC’s financial accounts; and if the CFC has no financial accounts, the currency used is that of the CFC’s country of residence, the result being then converted into New Zealand dollars at the average of the close of trading spot exchange rates for the 15th day of each complete month that falls in the period.
+
+### Consent for change of currency
+
+- **(5)** Having chosen a currency, the taxpayer must use the same currency for calculating attributable CFC amount and net attributable CFC income or loss attributable to the CFC for each later consecutive accounting period, unless the Commissioner allows the taxpayer to choose again.
+
+### Change for commercial purpose
+
+- **(6)** The Commissioner may consent to a change under subsection (5) only if satisfied that—
+
+  - **(a)** the taxpayer’s main purpose in changing is a commercial one, and for this purpose, the reducing of tax is not a commercial purpose; and
+
+  - **(b)** the change does not have an effect of defeating the intent and application of subpart CQ (Attributed income from foreign equity) or DN (Attributed losses from foreign equity) or this subpart.
+
+### New Zealand currency for financial arrangements
+
+- **(7)** Despite subsections (4) to (6), New Zealand currency calculations must be used to calculate that part of the attributable CFC amount and net attributable CFC income or loss arising from financial arrangements if—
+
+  - **(a)** the total value of financial arrangements to which the CFC is a party is more than $1,000,000 at any time during the relevant accounting period, applying section EW 17(2)(b) (Straight-line method) to measure the values; or
+
+  - **(b)** the CFC’s total net foreign exchange loss attributable to financial arrangements, calculated under subsections (4) to (6) for the accounting period, is more than $100,000.
+
+### Limit to subsection (7)
+
+- **(8)** Subsection (7) does not apply to a financial arrangement if—
+
+  - **(a)** it is a variable principal debt instrument; and
+
+  - **(b)** all the rights and obligations of all the parties to the financial arrangement are expressed in the currency chosen under subsection (4)(b); and
+
+  - **(c)** no other party to the financial arrangement is associated with the CFC; and
+
+  - **(d)** no person enters into the financial arrangement under an arrangement that has a purpose of defeating the application of subsection (7).
+
+### Opening cost base: tangible assets: first period
+
+- **(9)** If the taxpayer had no attributed CFC income or loss from the CFC for the previous accounting period, the taxpayer must choose whether to measure the cost base at the start of an accounting period of premises, plant, machinery, equipment, and trading stock of the CFC at—
+
+  - **(a)** historical cost minus any accumulated amounts of depreciation loss, or another value used by the CFC as the starting value for the period for income tax calculations in the country in which the CFC is resident, but only if the value is below market value; or
+
+  - **(b)** the starting value that would be used under this Act if the CFC had always been a New Zealand resident.
+
+### Opening cost base: tangible assets: later periods
+
+- **(10)** If the taxpayer had attributed CFC income or loss from the CFC for the previous period, the cost base at the start of an accounting period of premises, plant, machinery, equipment, and trading stock of the CFC is the closing value at the end of the previous period used to calculate the income or loss.
+
+### Opening cost base: financial arrangements: first period
+
+- **(11)** If the taxpayer had no attributed CFC income or loss from the CFC for the previous accounting period, the taxpayer must choose to calculate the consideration under the financial arrangements rules for a financial arrangement at the start of an accounting period, at—
+
+  - **(a)** the market value of the financial arrangement; or
+
+  - **(b)** the absolute value calculated using the formula—
+
+> consideration paid to the CFC + expenditure - consideration paid by the CFC - income.
+
+### Definition of items in formula
+
+- **(12)** In the formula,—
+
+  - **(a)** **consideration paid to the CFC** is the consideration paid to the CFC for all periods before the accounting period:
+
+  - **(b)** **expenditure** is expenditure that would have been incurred under the financial arrangements rules for all periods before the accounting period if the CFC had been resident in New Zealand:
+
+  - **(c)** **consideration paid by the CFC** is the consideration paid by the CFC for all periods before the accounting period:
+
+  - **(d)** **income** is income that would have been derived under the financial arrangements rules for all periods before the accounting period if the CFC had been resident in New Zealand.
+
+### Provisions that do not apply
+
+- **(13)** The following provisions do not apply:
+
+  - **(a)** the consolidation rules:
+
+  - **(b)** section CB 27 (Income equalisation schemes) and subparts DQ (Income equalisation schemes and environmental restoration accounts schemes) and EH (Income equalisation schemes):
+
+  - **(c)** sections CD 45 to CD 52 (which relate to the CFC attributed repatriation calculation rules) or subpart CQ (Attributed income from foreign equity) or DN (Attributed losses from foreign equity) or this subpart to the extent to which any of the sections or subparts would result in attributed CFC income, attributed CFC loss, or attributed repatriation for the CFC:
+
+  - **(d)** section CW 8 (Money lent to government of New Zealand):
+
+  - **(db)** section CW 9 (Dividend derived from foreign company):
+
+  - **(dc)** section CW 10 (Dividend within New Zealand wholly-owned group:
+
+  - **(e)** section CW 40(1) (Local and regional promotion bodies):
+
+  - **(f)** sections DO 1 (Enhancements to land, except trees) and DO 2 (Erosion and shelter plantings):
+
+  - **(g)** sections EW 9 (Persons to whom financial arrangements rules apply) and EW 11(b) (What financial arrangements rules do not apply to):
+
+  - **(h)** subpart FE (Interest apportionment on thin capitalisation):
+
+  - **(i)** section GB 5 (Arrangements involving trust beneficiaries):
+
+  - **(j)** sections IA 2 to IA 9, subpart IC, and sections IP 3 to IP 7, IZ 4, and IZ 5 (which relate to the use of tax losses).
+
+### Business treated as if carried on in New Zealand
+
+- **(14)** The following provisions apply as if the CFC’s business activities were carried on in New Zealand:
+
+  - **(a)** sections CT 1 to CT 3, CT 5 to CT 7, CX 42, CX 43, CZ 8, DT 1 to DT 15, DT 17 to DT 19, and IS 5 (which relate to petroleum mining):
+
+  - **(b)** sections DO 4 to DO 7, DO 12, DP 1 to DP 3, DP 8, and DP 11 (which relate to farming, aquacultural, and forestry expenditure):
+
+  - **(c)** section EZ 16 (Amount of depreciation loss for plant or machinery additional to section EZ 15 amount):
+
+  - **(d)** the definitions in subpart YA (General definitions) that specifically apply for the purposes of those sections.
+
+### Transfer pricing rules
+
+- **(15)** Sections GC 6 to GC 14 (which relate to transfer pricing arrangements between associated persons) apply only to a transaction that has a purpose or effect of defeating any of the jurisdictional ring-fencing rules for CFC losses and tax credits in—
+
+  - **(a)** section DN 4 (Ring-fencing cap on deduction):
+
+  - **(b)** section IQ 2 (Ring-fencing cap on attributed CFC net losses):
+
+  - **(c)** section IQ 4 (Group companies using attributed CFC net losses):
+
+  - **(d)** sections LK 1 to LK 7 (which relate to foreign tax credits and CFCs).
+
+  Also, when sections GC 6 to GC 14 are applied, the associated persons include persons associated under the parts of subpart YB (Associated persons and nominees) that apply for the purposes of the whole Act (excluding the 1973, 1988, and 1990 version provisions) or the 1988 version provisions.
+
+### Dividends
+
+- **(16)** Dividends that are not part of the CFC's attributable CFC amount are exempt income of the CFC.
+
+### Dividends: exempt income
+
+- **(17)**
+
+### Benefits from money advanced
+
+- **(18)** When section CC 7 (Consideration other than in money) is applied, the borrower is treated as if it carries on a business in New Zealand.
+
+### No tainting by association
+
+- **(19)** Sections CB 9 to CB 13 (which relate to the disposal of land) and CV 1 (Group companies) do not apply to treat an amount derived by the CFC as income merely because of the activities of a person associated with the CFC if the associate is a non-resident.
+
+### Crown acquisition of land
+
+- **(20)** The reference in section EI 8(1) (Disposal of land to the Crown) to the Crown includes any relevant government outside New Zealand.
+
+### Amount of depreciation loss recovered
+
+- **(21)** When sections EE 48 to EE 52 (which relate to disposals and similar events) are applied, the CFC is treated as having had a deduction for an amount of depreciation loss, and to have an adjusted tax value accordingly, if an amount of depreciation loss has been deducted when calculating the CFC’s branch equivalent income or loss for any period and the attributed CFC income or loss of any person.
+
+### GST and value-added taxes
+
+- **(22)** When sections CX 1 (Goods and Services Tax), DB 2 (Goods and Services Tax), EE 45 (Consideration for purposes of section EE 44), EE 54 (Cost:
+  GST), and EZ 17 (Additional amount of depreciation loss: between 16 December 1991 and 1 April 1994) are applied, references to output tax, input tax, or goods and services tax (GST) payable include a reference to the equivalent item arising under the value-added tax or other tax rules of a country or territory outside New Zealand if the rules have a similar intent and application to the New Zealand GST rules.
+
+### Government grants to businesses
+
+- **(23)** When section DF 1 (Government grants to businesses) is applied, a reference to the New Zealand government includes a government outside New Zealand but, to the extent to which section DF 1 still does not apply to a grant or subsidy to the CFC from a government, the grant or subsidy is income of the CFC.
+
+### Subvention payments
+
+- **(24)** If an amount is paid as consideration for the transfer of tax losses,—
+
+  - **(a)** it is income if derived by the CFC; and
+
+  - **(b)** it is a deduction if—
+
+    - **(i)** paid by the CFC to a person who is resident in the same country as the CFC and not a non-attributing active CFC; and
+
+    - **(ii)** deductible under the taxation law of that country.
+
+### Life insurers
+
+- **(25)** Subsection (26) applies if—
+
+  - **(a)** the CFC itself carries on the business of providing life insurance; or
+
+  - **(b)** shares in the CFC are held, directly or indirectly, by a foreign company (the **parent company**, in subsection (26)) that carries on the business of providing life insurance and those shares have to be taken into account under sections EX 8 to EX 13 to calculate the taxpayer’s income interest in the CFC.
+
+### Policyholders
+
+- **(26)** If the test in subsection (25) is met, the life insurance rules do not apply and the net attributable CFC income or loss of the CFC is the amount actuarially determined to be the part of the CFC’s net attributable CFC income or loss to which shareholders, and not policyholders in either the CFC or the parent company, are entitled.
+
+### When subsection (26) does not apply
+
+- **(27)** Despite subsection (25), subsection (26) does not apply if the Commissioner—
+
+  - **(a)** considers that the amount calculated is not a reasonable reflection of the part attributable to shareholders; or
+
+  - **(b)** has requested and not received sufficient information to enable the actuarial calculation to be reviewed.
+
+### Mineral mining activities
+
+- **(28)** Sections BC 7, CU 1 to CU 29, CX 44 to CX 46, CZ 2, CZ 4, DU 1 to DU 12, DZ 12, IS 1 to IS 4 (which relate to mineral mining) apply, with any necessary modifications, if the CFC carries on activities outside New Zealand that are substantially the same as the mineral mining activities to which those sections apply.
+
+### Petroleum mining activities
+
+- **(29)** Sections CT 1 to CT 3, CT 5, CX 42, CX 43, CZ 8, DT 1 to DT 15, DT 17 to DT 19, and IS 5 (which relate to petroleum mining) apply, with any necessary modifications, if the CFC carries on petroleum mining activities outside New Zealand that are substantially the same as the petroleum mining activities to which those sections apply.
+
+### Finance leases and specified leases
+
+- **(30)** A lease entered into by the CFC before the start of the first accounting period in which the CFC is a CFC is neither a finance lease (subject to the financial arrangements rules and sections FA 6 to FA 11 , which relate to finance leases), nor a specified lease (subject to sections FZ 2 to FZ 4, which relate to leases).
+
+### When subsection (30) does not apply
+
+- **(31)** Subsection (30) does not apply if another party to the lease is either a CFC or a New Zealand resident.
+
+### Taxable distributions from non-complying trust
+
+- **(32)** If the CFC gets a taxable distribution from a non-complying trust—
+
+  - **(a)** section HC 22 (Use of tax losses to reduce taxable distributions from non-complying trusts) does not apply; and
+
+  - **(b)** the taxable distribution is not taken into account in calculating the CFC’s net attributable CFC income or loss; and
+
+  - **(c)** section EX 19 applies.
+
+### CFCs with interest in FIFs
+
+- **(33)** If the CFC has rights in a FIF,—
+
+  - **(a)** the rights are not prevented from being an attributing interest of the CFC in a FIF merely because the notional New Zealand residence of the CFC under subsection (2) causes section EX 34 to apply; and
+
+  - **(b)** the CFC’s FIF income or loss is not taken into account in calculating the net attributable CFC income; and
+
+  - **(c)** section EX 58 applies.
+
+### Transitional treatment of cross-border reinsurance
+
+- **(34)** Section CZ 12 (General insurance with risk period straddling 1 July 1993) applies as if the reference to New Zealand were a reference to the CFC’s country of residence.
+
+### Disclosure restrictions on grey list CFCs
+
+- **(35)**
+
+*Defined in this Act: 1973 version provisions, 1988 version provisions, 1990 version provisions, absolute value, accounting period, adjusted tax value, amount, annual gross income, arrangement, associated person, attributable CFC amount, attributed CFC income, attributed CFC loss, attributed repatriation, attributing interest, branch equivalent loss, business, CFC, close of trading spot exchange rate, Commissioner, consideration, consolidation rules, deduction, depreciation loss, dividend, exempt income, FIF, FIF income, finance lease, financial arrangement, financial arrangements rules, foreign company, GST, GST payable, income, income interest, income tax, income year, input tax, lease, life insurance, life insurance rules, loss, mineral, net attributable CFC income, net attributable CFC loss, net income, net loss, New Zealand, New Zealand resident, non-attributing active CFC, non-complying trust, non-resident, output tax, pay, petroleum, resident in New Zealand, share, shareholder, specified lease, tax, taxable distribution, trading stock, variable principal debt instrument*
+
+## History
+
+- Section EX 21 heading: amended (with effect on 30 June 2009), on 6 October 2009, by section 161(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(1) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 161(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(1): substituted (with effect on 30 June 2009), on 6 October 2009, by section 161(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(1B) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(1B): inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(2): substituted (with effect on 30 June 2009), on 6 October 2009, by section 161(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(5): amended (with effect on 30 June 2009), on 6 October 2009, by section 161(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(7): amended (with effect on 30 June 2009), on 6 October 2009, by section 161(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(13)(db): inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(13)(dc): inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(15): amended (with effect on 1 April 2008), on 6 October 2009, by section 161(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(16) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 161(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(16): substituted (with effect on 30 June 2009), on 6 October 2009, by section 161(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(17) heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 161(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(17): repealed (with effect on 30 June 2009), on 6 October 2009, by section 161(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(24)(b): substituted (with effect on 30 June 2009), on 6 October 2009, by section 161(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(26): amended (with effect on 30 June 2009), on 6 October 2009, by section 161(11)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(26): amended (with effect on 30 June 2009), on 6 October 2009, by section 161(11)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(32)(b): amended (with effect on 30 June 2009), on 6 October 2009, by section 161(12) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(33)(b): amended (with effect on 30 June 2009), on 6 October 2009, by section 161(13) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(35) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 161(14) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(35): repealed (with effect on 30 June 2009), on 6 October 2009, by section 161(14) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21 list of defined terms *1973 version provisions*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 161(15) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21 list of defined terms *1988 version provisions*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 161(15) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21 list of defined terms *1990 version provisions*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 161(15) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21 list of defined terms *annual gross income*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(16)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21 list of defined terms *attributable CFC amount*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(16)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21 list of defined terms *branch equivalent income*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 161(16)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21 list of defined terms *net attributable CFC income*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(16)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21 list of defined terms *net attributable CFC loss*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(16)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21 list of defined terms *non-attributing active CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(16)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

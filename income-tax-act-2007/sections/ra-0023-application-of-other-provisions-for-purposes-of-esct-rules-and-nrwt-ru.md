@@ -12,6 +12,13 @@
 
 ### Exclusion
 
-- **(2)** Sections 121 and 122 of the Tax Administration Act 1994 do not apply to an amount of tax for an employer’s superannuation contribution.
+- **(2)**
 
-*Defined in this Act: amount of tax, employer, employer’s superannuation contribution, ESCT, ESCT rules, NRWT, NRWT rules, pay, PAYE rules, tax withheld*
+*Defined in this Act: amount of tax, employer, ESCT, ESCT rules, NRWT, NRWT rules, pay, PAYE rules, tax withheld*
+
+## History
+
+- Section RA 23(2) heading: repealed (with effect on 1 April 2008), on 6 October 2009, pursuant to section 495(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 23(2): repealed (with effect on 1 April 2008), on 6 October 2009, by section 495(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 23(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 495(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 23 list of defined terms *employer's superannuation contribution*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 495(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

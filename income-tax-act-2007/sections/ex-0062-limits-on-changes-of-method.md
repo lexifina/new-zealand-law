@@ -2,7 +2,7 @@
 
 ### No change unless allowed
 
-- **(1)** Once a person uses a particular calculation method to calculate FIF income or loss for an attributing interest in a FIF for a particular period, they must use the same method for interests in the FIF for the next period unless they are allowed to change under subsections (2) to (8).
+- **(1)** Once a person uses a particular calculation method to calculate FIF income or loss for an attributing interest in a FIF for a particular period, they must use the same method for interests in the FIF for the next period unless they are allowed to change under subsections (2) to (9).
 
 ### Change on practical grounds
 
@@ -90,11 +90,25 @@
 
   - **(d)** is not a superannuation scheme.
 
-*Defined in this Act: accounting period, accounting profits method, attributing interest, branch equivalent method, calculation method, Commissioner, comparative value method, complying trust, cost method, deemed rate of return method, exempt income, fair dividend rate method, FIF, FIF income, income tax liability, income year, loss, market value, notice, settlor, superannuation scheme, trustee*
+### Change to fair dividend rate method in return for 2008–09, 2009–10 tax year
+
+- **(9)** A person may change to the fair dividend rate method from the branch equivalent method or the accounting profits method in the person's return of income for—
+
+  - **(a)** the 2008–09 tax year, if the person has not furnished a return for that tax year before the date on which the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 receives the Royal assent; or
+
+  - **(b)** the 2009–10 tax year, if the person has furnished a return for the 2008–09 tax year before the date on which that Act receives the Royal assent.
+
+*Defined in this Act: accounting period, accounting profits method, attributing interest, branch equivalent method, calculation method, Commissioner, comparative value method, complying trust, cost method, deemed rate of return method, exempt income, fair dividend rate method, FIF, FIF income, income tax liability, income year, loss, market value, notice, return, return of income, settlor, superannuation scheme, tax year, trustee*
 
 ## History
 
+- Section EX 62(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 182(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 62(8)(a): substituted, on 1 April 2008, by section 398 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 62(8)(b): substituted, on 1 April 2008, by section 398 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 62(8)(c): substituted, on 1 April 2008, by section 398 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 62(8)(d): substituted, on 1 April 2008, by section 398 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 62(9) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 182(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 62(9): added (with effect on 1 April 2008), on 6 October 2009, by section 182(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 62 list of defined terms *return*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 182(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 62 list of defined terms *return of income*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 182(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 62 list of defined terms *tax year*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 182(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

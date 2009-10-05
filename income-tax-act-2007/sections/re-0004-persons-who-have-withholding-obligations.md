@@ -48,7 +48,7 @@
 
 ### Conversion rates: credit
 
-- **(6)** For the purposes of subsection (5), in the calculation of the amount of RWT to be credited against income tax or treated as FDP, the amount must be converted to New Zealand currency at the option of the person deriving the resident passive income either at—
+- **(6)** For the purposes of subsection (5), in the calculation of the amount of RWT to be credited against income tax, the amount must be converted to New Zealand currency at the option of the person deriving the resident passive income at either—
 
   - **(a)** the close of trading spot exchange rate on the day the RWT is paid; or
 
@@ -62,4 +62,9 @@
 
   - **(b)** a conversion rate applying under section OB 60(6) (Imputation credits attached to dividends) if the resident passive income is a dividend and the person required to withhold RWT under subsection (5) is an Australian ICA company that chooses to use that rate.
 
-*Defined in this Act: amount, Australian ICA company, close of trading spot exchange rate, Commissioner, company, dividend, FDP, fixed establishment, income tax, interest, money lent, New Zealand, pay, replacement payment, resident in New Zealand, resident passive income, RWT, RWT exemption certificate, share, share-lending arrangement, taxable activity, taxable Maori authority distribution, trustee, working day*
+*Defined in this Act: amount, Australian ICA company, close of trading spot exchange rate, Commissioner, company, dividend, fixed establishment, income tax, interest, money lent, New Zealand, pay, replacement payment, resident in New Zealand, resident passive income, RWT, RWT exemption certificate, share, share-lending arrangement, taxable activity, taxable Maori authority distribution, trustee, working day*
+
+## History
+
+- Section RE 4(6): amended (with effect on 30 June 2009), on 6 October 2009, by section 527(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RE 4 list of defined terms *FDP*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 527(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

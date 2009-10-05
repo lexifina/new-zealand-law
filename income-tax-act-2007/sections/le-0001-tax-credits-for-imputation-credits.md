@@ -3,11 +3,16 @@
 ### Amount of credit
 
 - **(1)** A person whose assessable income for an income year includes an imputation credit has a tax credit for the tax year corresponding to the income year of an amount equal to the sum of the amount of the imputation credit and any credit carried forward from an earlier tax year.
+  Section OZ 11 (Tax credits for imputation credits and FDP credits) may apply to modify this section.
+
+### Portfolio tax rate entities and their investors
+
+- **(1B)** An investor in a portfolio tax rate entity who is allocated an imputation credit under section HL 29(7)(b) (Credits received by portfolio tax rate entity or portfolio investor proxy) has a tax credit for the tax year of an amount equal to the amount of the imputation credit.
 
 ### Exclusion
 
 - **(2)** For a returning share transfer, a share user does not have a tax credit for an imputation credit attached to a dividend derived in a period in which they hold a share acquired under the transfer.
-  However, a person providing a share under a returning share transfer is allowed a tax credit for the amount of an imputation credit recorded in the credit transfer notice, *see*section LE 7.
+  However, a person providing a share under a returning share transfer is allowed a tax credit for the amount of an imputation credit recorded in the credit transfer notice, *see* section LE 7.
 
 ### When amount altered
 
@@ -15,7 +20,7 @@
 
 ### Portfolio tax rate entities and investors in entities
 
-- **(4)** For a portfolio tax rate entity and an investor in a portfolio tax rate entity, the amount of a tax credit is limited to the extent allowed under subpart HL (Portfolio investment entities).
+- **(4)**
 
 ### FIF income
 
@@ -35,6 +40,11 @@
 
 ## History
 
+- Section LE 1(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 324(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LE 1(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 324(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LE 1(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 324(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LE 1(4) heading: repealed (with effect on 1 April 2008), on 6 October 2009, pursuant to section 324(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LE 1(4): repealed (with effect on 1 April 2008), on 6 October 2009, by section 324(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(4B) heading: inserted, on 1 April 2008, by section 441(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LE 1(4B): inserted, on 1 April 2008, by section 441(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LE 1 list of defined terms *attributing interest*: inserted, on 1 April 2008, by section 441(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

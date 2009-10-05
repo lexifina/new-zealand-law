@@ -22,4 +22,8 @@
 
 > dividend payment × 0.3.
 
-*Defined in this Act: amount of tax, CTR additional dividend, dividend, FDP, fully credited for conduit tax relief, investment society dividend, non-resident passive income, pay, supplementary dividend*
+*Defined in this Act: amount of tax, CTR additional dividend, dividend, FDP, fully credited for conduit tax relief, fully imputed, investment society dividend, non-resident passive income, pay, supplementary dividend*
+
+## History
+
+- Section RF 8 list of defined terms *fully imputed*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 532 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

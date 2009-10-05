@@ -44,7 +44,7 @@
 
 - **(6)** For the purposes of subsection (4), the structural features of the taxation and imputation systems that would allow a company that does not issue shares on terms subject to section CD 22(4) (Returns of capital: off-market share cancellations) to fully impute a distribution made on the liquidation of the company, include the tax effects of—
 
-  - **(a)** non-taxable gains and losses, including exempt income but excluding a dividend subject to sections RG 2 and RG 3 (which relate to foreign dividends and liability for FDP); and
+  - **(a)** non-taxable gains and losses, including exempt income; and
 
   - **(b)** imputation credits lost because shareholder continuity is lost; and
 
@@ -61,3 +61,7 @@
   - **(b)** a calculation under this section must be undertaken in a manner consistent with the preparation of financial statements and unit pricing calculations, based on an orderly realisation of assets in the ordinary course of business and demonstrable market valuations.
 
 *Defined in this Act: amount, available subscribed capital, business, category A income, company, dividend, exempt income, financial statements, foreign tax, group investment fund, imputation credit, imputation credit account, imputation ratio, liquidation, pay, public unit trust, share, shareholder, slice rule*
+
+## History
+
+- Section OZ 5(6)(a): substituted (with effect on 30 June 2009), on 6 October 2009, by section 485(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

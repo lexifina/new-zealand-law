@@ -8,19 +8,19 @@
 
 - **(2)** Section CS 1 applies to a withdrawal of the employer-sourced superannuation savings for a member’s benefit only if—
 
-  - **(a)** the employer increases the level of the employer’s superannuation contributions on and after 1 April 2000, as compared with the level in the last pay period ending before 1 April 2000; and
+  - **(a)** the employer increases the level of the employer's superannuation cash contributions on and after 1 April 2000, as compared with the level in the last pay period ending before 1 April 2000; and
 
   - **(b)** the employer does not come within any of subsection (3)(a) to (c).
 
 ### Increase not treated as such
 
-- **(3)** An employer who increases the level of employer’s superannuation contributions is treated as not doing so—
+- **(3)** An employer who increases the level of employer's superannuation cash contributions is treated as not doing so—
 
-  - **(a)** to the extent to which the employer increases the level by making additional employer’s superannuation contributions for the member’s benefit to compensate for underpaying employer’s superannuation contributions for the member’s benefit; or
+  - **(a)** to the extent to which the employer increases the level by making additional employer's superannuation cash contributions for the member’s benefit to compensate for underpaying employer's superannuation cash contributions for the member’s benefit; or
 
   - **(b)** if the increase is required by a trust deed or a contract, or an amendment to a trust deed or a contract, and the requirement existed before 1 April 2000; or
 
-  - **(c)** if the level of employer’s superannuation contributions does not change as a percentage of salary as between the level on and after 1 April 2000 and the level in the last pay period ending before 1 April 2000.
+  - **(c)** if the level of employer's superannuation cash contributions does not change as a percentage of salary as between the level on and after 1 April 2000 and the level in the last pay period ending before 1 April 2000.
 
 ### Superannuation fund administration costs
 
@@ -60,15 +60,22 @@
 
   - **(a)** the amount that is in the superannuation fund is calculated according to market value:
 
-  - **(b)** an amount in a superannuation fund includes employer’s superannuation contributions received after the fund’s balance date that precedes 1 April 2000 or 31 March 2000, as applicable, if the contributions relate to a pay period ending on or before the fund’s balance date or 31 March 2000, as applicable.
+  - **(b)** an amount in a superannuation fund includes employer's superannuation cash contributions received after the fund’s balance date that precedes 1 April 2000 or 31 March 2000, as applicable, if the contributions relate to a pay period ending on or before the fund’s balance date or 31 March 2000, as applicable.
 
 ### Application of Tax Administration Act 1994
 
 - **(11)** Section 32C of the Tax Administration Act 1994 applies when this section applies.
 
-*Defined in this Act: amount, employer, employer-sourced superannuation savings, employer’s superannuation contribution, KiwiSaver scheme, life insurance, member, member’s contribution, pay, pay period, premium, superannuation fund, trustee, withdrawal*
+*Defined in this Act: amount, employer, employer-sourced superannuation savings, employer’s superannuation cash contribution, KiwiSaver scheme, life insurance, member, member’s contribution, pay, pay period, premium, superannuation fund, trustee, withdrawal*
 
 ## History
 
+- Section CS 2(2)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 36(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CS 2(3): amended (with effect on 1 April 2008), on 6 October 2009, by section 36(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CS 2(3)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 36(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CS 2(3)(c): amended (with effect on 1 April 2008), on 6 October 2009, by section 36(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CS 2(10)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 36(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CS 2(5) heading: repealed, on 1 April 2008, pursuant to section 325 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CS 2(5): repealed, on 1 April 2008, by section 325 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CS 2 list of defined terms *employer's superannuation cash contribution*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 36(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CS 2 list of defined terms *employer's superannuation contribution*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 36(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

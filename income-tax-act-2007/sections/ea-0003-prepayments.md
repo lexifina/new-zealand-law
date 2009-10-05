@@ -56,10 +56,14 @@
 
 ### Allowances reimbursing employees
 
-- **(7)** In the case of expenditure subject to sections CW 17 (Expenditure on account, and reimbursement, of employees) and CW 18 (Allowance for additional transport costs), this section applies on the basis that the relevant services were performed in the income year in which the employee’s expenditure is expected to occur.
+- **(7)** In the case of expenditure subject to sections CW 17, CW 17B, CW 17C, and CW 18 (which relate to expenditure, reimbursement, and allowances of employees), this section applies on the basis that the relevant services were performed in the income year in which the employee’s expenditure is expected to occur.
 
 ### Commissioner’s discretionary relief
 
 - **(8)** The Commissioner may excuse a person from complying with this section under section 91AAC of the Tax Administration Act 1994.
 
 *Defined in this Act: amount, Commissioner, deduction, employee, film, film right, goods, income, income year, pay, revenue account property, services*
+
+## History
+
+- Section EA 3(7): amended (with effect on 1 April 2008), on 6 October 2009, by section 111 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

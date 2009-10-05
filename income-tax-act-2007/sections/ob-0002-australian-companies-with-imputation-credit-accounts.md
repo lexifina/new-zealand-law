@@ -1,8 +1,8 @@
 # Section OB 2: Australian companies with imputation credit accounts
 
-### When this section applies
+### Company resident in Australia
 
-- **(1)** This section applies when a company that is resident in both New Zealand and Australia chooses under section OB 1(3) to be an Australian ICA company.
+- **(1)** A company that is resident in Australia may choose to establish and maintain an imputation credit account.
 
 ### Ineligibility
 
@@ -68,9 +68,12 @@
 
 - **(9)** A company that stops being an Australian ICA company for a tax year must nevertheless satisfy all obligations that the company had as an Australian ICA company.
 
-*Defined in this Act: Australian ICA company, Commissioner, company, dividend, double tax agreement, imputation credit account, imputation rules, income, New Zealand, notice, notify, pay, resident in Australia, resident in New Zealand, tax year, wholly-owned group of companies*
+*Defined in this Act: Australian ICA company, Commissioner, company, dividend, double tax agreement, imputation credit account, imputation rules, income, New Zealand, notice, notify, pay, resident in Australia, tax year, wholly-owned group of companies*
 
 ## History
 
+- Section OB 2(1) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 379(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 2(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 379(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 2(2)(a)(i): amended, on 1 April 2008, by section 493(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 2(2)(a)(ii): substituted, on 1 April 2008, by section 493(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 2 list of defined terms *resident in New Zealand*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 379(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

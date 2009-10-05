@@ -2,7 +2,7 @@
 
 ### Requirements for person
 
-- **(1)** For the purposes of section MK 1(1), the requirements for the person at the time the tax credit is calculated are the following:
+- **(1)** For the purposes of section MK 1(1), the requirements for the person for the year described in section MK 1(3) are the following:
 
   - **(a)** they must be 18 years or older; and
 
@@ -25,6 +25,7 @@
 ## History
 
 - Section MK 2(1) heading: substituted, on 1 April 2008, by section 127(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 2(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 367 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MK 2(1): amended, on 1 April 2008, by section 127(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section MK 2(1)(b): substituted, on 1 April 2008, by section 127(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section MK 2 *creditable membership*: inserted, on 1 April 2008, by section 127(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

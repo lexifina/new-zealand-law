@@ -34,6 +34,13 @@
 
 ### Associated persons
 
-- **(5)** For the purposes of subsection (3), a shareholder in a loss-attributing qualifying company and the company are associated persons, in addition to the associated persons described in subpart YB (Associated persons and nominees).
+- **(5)** For the purposes of subsection (3), a shareholder in a loss-attributing qualifying company and the company are associated persons, in addition to the associated persons described in the provisions of subpart YB (Associated persons and nominees) that apply for the purposes of the whole Act (excluding the 1973, 1988, and 1990 version provisions) or in the 1988 version provisions.
 
-*Defined in this Act: amount, arrangement, associated person, deduction, film income, film reimbursement scheme, film right, income, loss-attributing qualifying company, shareholder*
+*Defined in this Act: 1973 version provisions, 1988 version provisions, 1990 version provisions, amount, arrangement, associated person, deduction, film income, film reimbursement scheme, film right, income, loss-attributing qualifying company, shareholder*
+
+## History
+
+- Section DS 4(5): substituted (with effect on 1 April 2008), on 6 October 2009, by section 96(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DS 4 list of defined terms *1973 version provisions*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 96(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DS 4 list of defined terms *1988 version provisions*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 96(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DS 4 list of defined terms *1990 version provisions*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 96(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

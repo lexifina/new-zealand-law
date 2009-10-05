@@ -41,4 +41,13 @@
 
 - **(6)** The debit date is the day the refund is made.
 
+### Relationship with section OB 37
+
+- **(7)** This section does not apply to an amount that gives rise to a debit under section OB 37.
+
 *Defined in this Act: amount, company, ICA company, imputation debit, income tax, pay, shareholder, supplementary dividend, tax year*
+
+## History
+
+- Section OB 32(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 388(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 32(7): added (with effect on 1 April 2008), on 6 October 2009, by section 388(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

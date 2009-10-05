@@ -1,39 +1,7 @@
 # Section EJ 19: Meaning of offshore development
 
-### Meaning
+*[repealed]*
 
-- **(1)** In section EJ 12, **offshore development** means a place to which both the following apply:
+## History
 
-  - **(a)** 1 or more of the activities described in subsection (2) is carried out there; and
-
-  - **(b)** the major part of the facilities for extracting, producing, treating, processing, and separating petroleum are situated in the sea or in an area of foreshore on the seaward side of the mean high-water mark.
-
-### Activities: inclusions
-
-- **(2)** The activities are those carried out in connection with—
-
-  - **(a)** developing a permit area for producing petroleum:
-
-  - **(b)** producing petroleum:
-
-  - **(c)** processing, storing, or transmitting petroleum before its dispatch to a buyer, consumer, processor, refinery, or user:
-
-  - **(d)** removal or restoration operations.
-
-### Activities: exclusions
-
-- **(3)** The activities do not include further treatment to which all the following apply:
-
-  - **(a)** it occurs after the well stream has been separated and stabilised into crude oil, condensate, or natural gas; and
-
-  - **(b)** it is done—
-
-    - **(i)** by liquefaction or compression; or
-
-    - **(ii)** for the extraction of constituent products; or
-
-    - **(iii)** for the production of derivative products; and
-
-  - **(c)** it is not treatment at the production facilities.
-
-*Defined in this Act: offshore development, permit area, petroleum, removal or restoration operations*
+- Section EJ 19: repealed (with effect on 1 April 2008), on 6 October 2009, by section 131(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

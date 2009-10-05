@@ -6,7 +6,7 @@
 
   - **(a)** the person holds rights in 1 of the categories of rights described in subsections (2) to (4); and
 
-  - **(b)** none of the exemptions in sections EX 32 to EX 37 applies to those rights.
+  - **(b)** none of the exemptions in sections EX 31 to EX 43 applies to those rights.
 
 ### Category 1: direct income interest in foreign company
 
@@ -25,3 +25,7 @@
 - **(5)** The second and third categories include rights that are contingent or discretionary.
 
 *Defined in this Act: attributing interest, direct income interest, FIF, foreign company, foreign superannuation scheme, life insurance policy*
+
+## History
+
+- Section EX 29(1)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 166 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

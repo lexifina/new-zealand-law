@@ -6,8 +6,8 @@
 | --- | --- | --- |
 | Part A |  |  |
 | Farming |  |  |
-| 1 | unless clause 2 applies of the land for farming or agriculture, including cultivation and grassing | 6 |
-| 2 | regrassing and fertilising all types of pasture in the course of a significant capital activity that relates to a type of pasture with an estimated useful life of more than 1 year | 6 |
+| 1 | unless clause 2 applies, preparation of the land for farming or agriculture, including cultivation and grassing | 6 |
+| 2 | regrassing and fertilising all types of pasture in the course of a significant capital activity that relates to a type of pasture with an estimated useful life of more than 1 year | 45 |
 | 3 | draining of swamp or low-lying lands | 6 |
 | 4 | construction of access roads or tracks to or on the land | 6 |
 | 5 | construction of dams, stopbanks, irrigation or stream diversion channels, or other improvements for the purpose of conserving or conveying water for use on the land or for preventing or combating soil erosion, other than planting or maintaining trees, whether or not on the land, for the purpose of providing shelter to the land | 6 |
@@ -62,3 +62,7 @@
 | 10 | construction of aeroplane landing strips to facilitate aerial topdressing or disease control work or firefighting on the land | 6 |
 | 11 | construction on the land of fences, including the purchase of wire or wire netting for the purpose of making new or existing fences rabbit-proof | 12 |
 | 12 | erection on the land of electric power lines or telephone lines | 12 |
+
+> Schedule 20: amended (with effect on 1 April 2008), on 6 October 2009, by section 582(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 20: amended (with effect on 1 April 2008), on 6 October 2009, by section 582(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

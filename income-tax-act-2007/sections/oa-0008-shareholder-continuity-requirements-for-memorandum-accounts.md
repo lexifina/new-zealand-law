@@ -7,15 +7,24 @@
 ### Shareholder continuity requirement
 
 - **(2)** An amount that is a credit in the account may be carried forward from a credit date to a later time only if the company or consolidated group that has the credit maintains a 66% continuity of shareholding under subsection (7) from the credit date to the later time.
-  Subsections (4) and (5) override this subsection.
+  Subsections (3B) to (5) override this subsection.
 
 ### Continuity
 
 - **(3)** A credit is treated as continuing to exist to the extent to which it is not reduced by an earlier or later debit arising in the account.
 
-### Exclusions: ASC accounts and policyholder credit accounts
+### Exclusions: qualifying companies
 
-- **(4)** Subsection (2) does not apply to an ASC account or a policyholder credit account.
+- **(3B)** Subsection (2) does not apply to a qualifying company.
+  But, if section HA 11(1) (When requirements no longer met) applies to the company,—
+
+  - **(a)** an adjustment must be made under section HA 18 (Treatment of dividends when qualifying company status ends) to the company's imputation credit account and FDP account, as applicable; and
+
+  - **(b)** the shareholder continuity requirements apply to the company from the day on which the status as a qualifying company ends.
+
+### Exclusion: ASC accounts
+
+- **(4)** Subsection (2) does not apply to a person who maintains an ASC account.
 
 ### Modification: CTR accounts
 
@@ -64,4 +73,13 @@
 
     - **(iii)** applying any relevant terminating modifications set out in section OZ 4 (Terminating modifications to debits for loss of shareholder continuity) for a credit arising before 1 April 1992.
 
-*Defined in this Act: amount, ASC account, branch equivalent tax account, company, CTR account, consolidated group, FDP account, group of persons, imputation credit account, Maori authority credit account, market value circumstance, market value interest, memorandum account, minimum market value interest, minimum voting interest, policyholder credit account, shareholder, tax year, voting interest*
+*Defined in this Act: amount, ASC account, branch equivalent tax account, company, CTR account, consolidated group, FDP account, group of persons, imputation credit account, Maori authority credit account, market value circumstance, market value interest, memorandum account, minimum market value interest, minimum voting interest, shareholder, tax year, voting interest*
+
+## History
+
+- Section OA 8(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 376(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 8(3B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 376(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 8(3B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 376(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 8(4) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 376(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 8(4): substituted (with effect on 1 April 2008), on 6 October 2009, by section 376(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 8 list of defined terms *policyholder credit account*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 376(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -33,34 +33,36 @@
 
 - **(5)** **Starting adjusted tax value** is—
 
-  - **(a)** the pool’s adjusted tax value at the start of the income year; or
+  - **(a)** the pool's adjusted tax value at the start of the income year, increased as applicable by the amount referred to in section EE 22(2)(b); or
 
   - **(b)** zero, if the pool did not exist at the start of the income year.
 
-  A variation to **starting adjusted tax value** is in section EE 22(2)(b).
-
 ### Ending adjusted tax value
 
-- **(6)** **Ending adjusted tax value** is the pool’s adjusted tax value at the end of the income year before the deduction of an amount of depreciation loss for the pool for the income year.
+- **(6)** **Ending adjusted tax value** is the pool's adjusted tax value at the end of the income year before the deduction of an amount of depreciation loss for the pool for the income year.
+  The value is, as applicable,—
 
-### Months: income year of normal length or shorter
+  - **(a)** increased by the amounts referred to in section EE 22(1) and (2)(a):
 
-- **(7)** **Months**, for a person whose income year contains 365 days or fewer, or 366 days or fewer in a leap year, is the lesser of the following:
+  - **(b)** decreased by the amount referred to in section EE 22(3).
 
-  - **(a)** 12; and
+### Months
 
-  - **(b)** the number of whole or part months in the income year in which—
-
-    - **(i)** the person owns the item; and
-
-    - **(ii)** the person uses the item or has it available for use for any purpose.
+- **(7)** **Months**, for a person, is the number of whole or part months in their income year, and the number may be more or less than 12.
 
 ### Months: income year of longer than normal length
 
-- **(8)** **Months**, for a person whose income year contains more than 365 days, or more than 366 days in a leap year, is the number of whole or part months in the income year in which—
-
-  - **(a)** the person owns the item; and
-
-  - **(b)** the person uses the item or has it available for use for any purpose.
+- **(8)**
 
 *Defined in this Act: adjusted tax value, amount, deduction, depreciable property, depreciation loss, diminishing value rate, income year, own, pool*
+
+## History
+
+- Section EE 21(5) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 117(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EE 21(5): substituted (with effect on 1 April 2008), on 6 October 2009, by section 117(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EE 21(6) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 117(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EE 21(6): substituted (with effect on 1 April 2008), on 6 October 2009, by section 117(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EE 21(7) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 117(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EE 21(7): substituted (with effect on 1 April 2008), on 6 October 2009, by section 117(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EE 21(8) heading: repealed (with effect on 1 April 2008), on 6 October 2009, by section 117(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EE 21(8): repealed (with effect on 1 April 2008), on 6 October 2009, by section 117(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

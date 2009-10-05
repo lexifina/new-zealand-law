@@ -16,7 +16,7 @@
 
 - **(3)** Section IQ 2 applies to the attributed CFC net loss, but is supplemented as follows:
 
-  - **(a)** the amount of the tax loss that company A may make available to another group company (**company B**) in the tax year to subtract from their net income for the tax year must be no more than the total of—
+  - **(a)** the amount of the tax loss that company A may make available to another group company (*company B*) in the tax year may not be greater than the amount that company B would require as attributed CFC net loss from the same income year or income years to produce a reduction in company B's net income for the tax year equal to the total of—
 
     - **(i)** the amount of attributed CFC income that company B derives in the tax year from a CFC resident in the country in which the loss arose; and
 
@@ -31,3 +31,7 @@
   - **(c)** if company A cannot use some of the amount referred to in paragraph (a) in the tax year because company B’s net income is insufficient, the surplus is no longer available to company A as an attributed CFC net loss, but becomes, for company B, a tax loss component under section IA 2(4) (Tax losses).
 
 *Defined in this Act: amount, attributed CFC income, attributed CFC net loss, branch equivalent method, CFC, company, deduction, FIF, FIF income, group of companies, net income, net loss, tax loss, tax loss component, tax year, wholly-owned group of companies*
+
+## History
+
+- Section IQ 4(3)(a): amended (with effect on 30 June 2009), on 6 October 2009, by section 305(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

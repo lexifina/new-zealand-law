@@ -47,3 +47,4 @@
 - Section MC 1 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 458(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 1 list of defined terms *minimum family tax credit*: inserted, on 1 April 2008, by section 458(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 1 list of defined terms *WFF tax credit*: inserted, on 1 April 2008, by section 458(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 1 compare note: amended (with effect on 1 April 2008), on 6 October 2009, by section 353 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

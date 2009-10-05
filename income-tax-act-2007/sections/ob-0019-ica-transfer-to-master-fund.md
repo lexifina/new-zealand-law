@@ -2,7 +2,7 @@
 
 ### Credit
 
-- **(1)** An ICA company has an imputation credit for the transfer of an amount to a master fund.
+- **(1)** An ICA company that is a master fund has an imputation credit for the transfer of an amount of expenditure under sections DV 5 to DV 7 (which relate to the transfer of expenditure to master funds).
   The amount is calculated using the formula—
 
 > expenditure transferred × tax rate.
@@ -27,4 +27,5 @@
 
 ## History
 
+- Section OB 19(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 387(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 19(2)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

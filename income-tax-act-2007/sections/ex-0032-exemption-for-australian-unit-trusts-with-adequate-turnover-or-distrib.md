@@ -82,7 +82,7 @@
 
   - **(c)** **opening equity** is the amount by which, at the beginning of the trust's year, the market value of the unit trust's assets is more than the market value of the unit trust's liabilities:
 
-  - **(d)** **contributions** is the total amount of contributions by investors by the unit trust during the trust's year.
+  - **(d)** **contributions** is the total amount of contributions by investors to the unit trust during the trust's year.
 
 ### Currency
 
@@ -93,3 +93,4 @@
 ## History
 
 - Section EX 32: substituted, on 1 April 2008, by section 386 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 32(9)(d): amended (with effect on 1 April 2008), on 6 October 2009, by section 169(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

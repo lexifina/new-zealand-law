@@ -6,7 +6,7 @@
 
   - **(a)** a company (**company A**) stops being part of a wholly-owned group of companies because of a change in the ultimate owner of the company; and
 
-  - **(b)** the company has a debit balance in its imputation credit account; and
+  - **(b)**
 
   - **(c)** the loss balance carried forward from the previous tax year for companies in the group is more than $1,000,000.
 
@@ -23,7 +23,7 @@
 
 - **(4)** Company A may choose to use the amount of the excess entitlement described in subsection (5) as follows:
 
-  - **(a)** company A may choose to treat company B as having paid provisional tax or income tax but only to the extent to which the amount is no more than the excess entitlement:
+  - **(a)** company A may choose to treat company B as having paid provisional tax or income tax but only to the extent to which the amount is no more than the excess tax payment for company A when company A has an excess entitlement:
 
   - **(b)** company A may choose to use the amount of the excess entitlement under subsection (2) against the liability for imputation additional tax but only to the extent to which the amount is no more than the amount referred to in paragraph (a).
 
@@ -39,7 +39,7 @@
 
   - **(b)** the total of the amounts referred to in paragraph (a)(i) and (ii) if no credit balance exists at the time; or
 
-  - **(c)** the excess of the credit balance over the total of the amounts referred to in paragraph (a)(i) and (ii), if paragraph (b) does not apply.
+  - **(c)** the excess of the total of the amounts referred to in paragraph (a)(i) and (ii) over the credit balance, if paragraph (b) does not apply.
 
 ### Due date
 
@@ -57,5 +57,13 @@
 ### Form of election
 
 - **(9)** An election under this section must follow the form of an election under section OB 13(5).
+  However, if subsections (3) or (4) apply to transfer a debit or treat an amount of tax as having been paid, company A must also provide a notice of agreement from company B in relation to the amount of excess tax payment.
 
 *Defined in this Act: amount, Commissioner, company, excess tax payment, imputation additional tax, imputation credit account, income tax, income tax liability, pay, provisional tax, tax loss, tax pooling account, tax year, ultimate owner, wholly-owned group of companies*
+
+## History
+
+- Section OB 71(1)(b): repealed (with effect on 1 April 2008), on 6 October 2009, by section 398(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 71(4)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 398(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 71(5)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 398(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 71(9): amended (with effect on 1 April 2008), on 6 October 2009, by section 398(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -28,7 +28,9 @@
 
     - **(i)** paragraphs (a) and (ab) do not apply; and
 
-    - **(ii)** the person acquires the interest in the 2005–06 or 2006–07 income year; or
+    - **(ii)** the person acquires the interest in the 2005–06 or 2006–07 income year; and
+
+    - **(iii)** the interest was not an attributing interest for the income year before the relevant income year; or.
 
   - **(b)** the amount of an independent valuation of the market value of the interest at the start of the relevant income year, if paragraphs (a), (ab) and (ac) do not apply and the person holds the interest at the start of the relevant income year, and—
 
@@ -46,17 +48,23 @@
 
 - **(4)** The formula referred to in subsection (3)(c) is—
 
-> preceding opening + FIF income.
+|  | 1.05 × preceding opening. |  |
+| --- | --- | --- |
 
 ### Opening value formula: shareholding increase
 
 - **(5)** The formula referred to in subsection (3)(d) is—
 
-> preceding opening + FIF income + (increase × average cost).
+|  | 1.05 × preceding opening + (increase × average cost). |  |
+| --- | --- | --- |
 
 ### Opening value formula: shareholding decrease
 
 - **(6)** The formula referred to in subsection (3)(e) is—
+
+|  | opening shareholding | × 1.05 × preceding opening. |  |
+| --- | --- | --- | --- |
+| preceding shareholding |  |  |  |
 
 ### Definition of items in formulas
 
@@ -68,7 +76,7 @@
 
 ### FIF income
 
-- **(9)** **FIF income** is the FIF income under subsection (1) for the attributing interest for the income year before the relevant income year.
+- **(9)**
 
 ### Increase
 
@@ -103,7 +111,8 @@
 
 - **(15)** **Quick sale adjustment** is calculated using the formula—
 
-> peak holding differential × average cost.
+|  | 0.05 × peak holding differential × average cost. |  |
+| --- | --- | --- |
 
 ### Definition of items in formula
 
@@ -133,10 +142,12 @@
 
 - **(19)** In this section, **shareholding** means the number of shares or units in an attributing interest.
 
-*Defined in this Act: amount, attributing interest, close of trading spot exchange rate, cost method, FIF, FIF income, FIF loss, income year, market value, New Zealand, share reorganisation, unit valuation period*
+*Defined in this Act: amount, attributing interest, cost method, FIF, FIF income, FIF loss, income year, market value, New Zealand, share reorganisation, unit valuation period*
 
 ## History
 
+- Section EX 56(3)(ac)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 179(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 56(3)(ac)(iii): added (with effect on 1 April 2008), on 6 October 2009, by section 179(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 56(3)(ab): inserted, on 1 April 2008, by section 396(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 56(3)(ac): inserted, on 1 April 2008, by section 396(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 56(3)(b): amended, on 1 April 2008, by section 396(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -144,5 +155,12 @@
 - Section EX 56(3)(c): amended, on 1 April 2008, by section 396(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 56(3)(d): amended, on 1 April 2008, by section 396(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 56(3)(e): amended, on 1 April 2008, by section 396(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 56(4) formula: substituted (with effect on 1 April 2008), on 6 October 2009, by section 179(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 56(5) formula: substituted (with effect on 1 April 2008), on 6 October 2009, by section 179(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 56(6) formula: substituted (with effect on 1 April 2008), on 6 October 2009, by section 179(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 56(9) heading: repealed (with effect on 1 April 2008), on 6 October 2009, pursuant to section 179(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 56(9): repealed (with effect on 1 April 2008), on 6 October 2009, by section 179(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 56(11)(a): amended, on 1 April 2008, by section 396(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 56(15) formula: substituted (with effect on 1 April 2008), on 6 October 2009, by section 179(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 56(18)(a): amended, on 1 April 2008, by section 396(8) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 56 list of defined terms *close of trading spot exchange rate*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 179(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

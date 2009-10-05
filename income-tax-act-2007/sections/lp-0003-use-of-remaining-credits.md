@@ -22,10 +22,14 @@
 
 ### Notifying Commissioner
 
-- **(5)** The company makes a choice under subsection (3) by notifying the Commissioner in their return of income for the income year that corresponds to the tax year.
+- **(5)** The company makes a choice under subsection (2) or (3) by notifying the Commissioner in their return of income for the income year that corresponds to the tax year.
 
 ### When companies in same group
 
 - **(6)** For the purposes of subsections (2) and (3), the company and company B must be part of the same wholly-owned group of companies for the whole of the relevant income year or, if 1 of the companies exists for only part of the year, for the whole of the period of the income year when both companies are in existence.
 
 *Defined in this Act: amount, Commissioner, company, corresponding income year, income year, notify, return of income, tax credit, tax year, wholly-owned group of companies*
+
+## History
+
+- Section LP 3(5): amended (with effect on 1 April 2008), on 6 October 2009, by section 344(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

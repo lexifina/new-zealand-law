@@ -14,17 +14,21 @@
 
 ### Resident person in group with registered bank
 
-- **(3)** A resident person is included in the banking group if the person is part of the same group of companies as the registered bank, and the following conditions under generally accepted accounting practice are met:
+- **(3)** A resident person is included in the banking group if—
 
-  - **(a)** for a resident registered bank with no non-resident ultimate parent, the consolidated group accounts include both the person and the registered bank, or would include both but for relevant materiality thresholds; or
+  - **(a)** the person is part of the same group of companies as the registered bank:
 
-  - **(b)** for a non-resident registered bank with no non-resident ultimate parent, the consolidated group accounts would include the person and the registered bank if the registered bank were resident in New Zealand and the relevant materiality thresholds were met.
+  - **(b)** the following conditions under generally accepted accounting practice are met:
+
+    - **(i)** for a resident registered bank with no non-resident ultimate parent, the consolidated group accounts include both the person and the registered bank, or would include both but for relevant materiality thresholds; or
+
+    - **(ii)** for a non-resident registered bank with no non-resident ultimate parent, the consolidated group accounts would include the person and the registered bank if the bank were resident in New Zealand and the relevant materiality thresholds were met.
 
 ### Resident in group with non-resident ultimate parent
 
 - **(4)** A resident is included in the banking group if—
 
-  - **(a)** the person is part of the same group of companies as a non-resident ultimate parent; and
+  - **(a)** the person is part of the same group of companies as a non-resident ultimate parent:
 
   - **(b)** under generally accepted accounting practice, the consolidated group accounts would include the person and the ultimate parent if the ultimate parent were resident in New Zealand and the relevant materiality thresholds were met.
 
@@ -32,7 +36,7 @@
 
 - **(5)** A fixed establishment in New Zealand of a non-resident is included in the banking group separately from the non-resident if—
 
-  - **(a)** the fixed establishment is part of the same group of companies as a non-resident registered bank with no non-resident ultimate parent; and
+  - **(a)** the fixed establishment is part of the same group of companies as a non-resident registered bank with no non-resident ultimate parent:
 
   - **(b)** under generally accepted accounting practice, the consolidated group accounts would include the fixed establishment and the registered bank if the registered bank were resident in New Zealand and the relevant materiality thresholds were met.
 
@@ -40,8 +44,15 @@
 
 - **(6)** A fixed establishment in New Zealand of a non-resident is included in the banking group separately from the non-resident if—
 
-  - **(a)** the fixed establishment is part of the same group of companies as a non-resident ultimate parent; and
+  - **(a)** the fixed establishment is part of the same group of companies as a non-resident ultimate parent:
 
   - **(b)** under generally accepted accounting practice, the consolidated group accounts would include the fixed establishment and the ultimate parent if the ultimate parent were resident in New Zealand and the relevant materiality thresholds were met.
 
 *Defined in this Act: fixed establishment, generally accepted accounting practice, group of companies, New Zealand, New Zealand banking group, non-resident, registered bank, resident in New Zealand, ultimate parent*
+
+## History
+
+- Section FE 36(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 227(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 36(4)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 227(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 36(5)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 227(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 36(6)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 227(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

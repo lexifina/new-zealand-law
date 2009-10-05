@@ -6,12 +6,7 @@
 
 ### Particular credits
 
-- **(2)** The credit referred to in subsection (1) is a credit under the following sections and described in the following rows of table O21:
-  FDP credits of consolidated FDP groups:
-
-  - **(a)** section OP 56, row 2 (payment of FDP):
-
-  - **(b)** section OP 58, row 4 (dividend derived with FDP credit).
+- **(2)** The credit referred to in subsection (1) is a credit under section OP 58, described in table O21, row 4.
 
 ### Debits only in group accounts
 
@@ -31,3 +26,7 @@
   - **(d)** section OP 72, row 10 (breach of FDP ratio).
 
 *Defined in this Act: company, consolidated FDP group, FDP account*
+
+## History
+
+- Section OP 54(2): substituted (with effect on 30 June 2009), on 6 October 2009, by section 461(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

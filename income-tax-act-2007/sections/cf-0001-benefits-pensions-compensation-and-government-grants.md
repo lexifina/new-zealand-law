@@ -46,9 +46,11 @@
 
   - **(e)** a payment under a policy of personal accident or sickness insurance under section 188(1)(a) of the Accident Insurance Act 1998, as it was immediately before its repeal by section 7 of the Accident Insurance Amendment Act 2000, of compensation for loss of earnings or loss of potential earning capacity as it relates to work-related personal injury:
 
-  - **(f)** a payment under the Injury Prevention, Rehabilitation, and Compensation Act 2001 by the Corporation of weekly compensation that is not recovered or recoverable under section 248 of that Act:
+  - **(f)** a payment under the Injury Prevention, Rehabilitation, and Compensation Act 2001 paid by the Corporation as defined in that Act, of weekly compensation that is not recovered or recoverable under section 248 of that Act:
 
-  - **(g)** a personal service rehabilitation payment for a person under the Injury Prevention, Rehabilitation, and Compensation Act 2001.
+  - **(g)** a payment under section 81(1)(b) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 paid by the Corporation as defined in that Act, for attendant care as defined in schedule 1, clause 12 of that Act:
+
+  - **(h)** a personal service rehabilitation payment for a person under the Injury Prevention, Rehabilitation, and Compensation Act 2001
 
   **education grant** means a basic grant or an independent circumstances grant under regulations made under section 303 of the Education Act 1989
 
@@ -62,5 +64,8 @@
 
 ## History
 
-- Section CF 1(2)(g): substituted, on 1 July 2008, by section 320(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CF 1(2)(f) *accident compensation payment*: substituted (with effect on 1 April 2008), on 6 October 2009, by section 26 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CF 1(2)(g) *accident compensation payment*: substituted (with effect on 1 April 2008), on 6 October 2009, by section 26 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CF 1(2)(g) *accident compensation payment*: substituted, on 1 July 2008, by section 320(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CF 1(2)(h) *accident compensation payment*: added (with effect on 1 April 2008), on 6 October 2009, by section 26 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CF 1 list of defined terms *personal service rehabilitation payment*: inserted, on 1 July 2008, by section 320(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

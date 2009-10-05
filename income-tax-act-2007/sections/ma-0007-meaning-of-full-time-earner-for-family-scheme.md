@@ -10,11 +10,11 @@
 
 ### Modifications to weekly employment
 
-- **(2)** For the purposes of subsection (1)(a),—
+- **(2)** For the purposes of subsection (1),—
 
   - **(a)** a person who is employed in a pay period that is longer than 1 week is treated as undertaking the employment activities to a uniform daily extent for the period:
 
-  - **(b)** a person who is employed becomes incapacitated as described in subsection (3) and is unable to undertake employment in a week in which but for the incapacity they would be employed for the number of hours set out in subsection (1)(a) to (c) or to the extent described in subsection (1)(d) is treated as having been employed for the hours referred to:
+  - **(b)** a person who is employed becomes incapacitated as described in subsection (3) and is unable to undertake employment in a week in which but for the incapacity they would be employed for the number of hours set out in subsection (1)(a) and (b) is treated as having been employed for the hours referred to:
 
   - **(c)** a person who is taking parental leave under the Parental Leave and Employment Protection Act 1987 for which a parental leave payment under Part 7A of that Act is payable, is treated as employed in the week for the number of hours for which they would have worked but for the period of parental leave.
 
@@ -22,4 +22,10 @@
 
 - **(3)** The incapacity referred to in subsection (2)(b) is an incapacity due to personal injury by accident for which an accident compensation earnings-related payment has been, is being, or will be paid.
 
-*Defined in this Act: accident compensation earnings-related payment, civil union partner, de facto partner, pay, pay period, spouse*
+*Defined in this Act: accident compensation earnings-related payment, civil union partner, de facto partner, employment, pay, pay period, spouse*
+
+## History
+
+- Section MA 7(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 349(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MA 7(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 349(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MA 7 list of defined terms *employment*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 349(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

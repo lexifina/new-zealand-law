@@ -73,6 +73,8 @@
 
 > Heading: added, on 1 April 2008, by section 5(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
+> Heading: substituted (with effect on 1 January 2009), on 6 October 2009, by section 10 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 > Heading: added, on 26 September 2008, by section 68 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 
@@ -136,7 +138,7 @@
 *Farming, forestry, or fishing*
 
 - [Section CB 27: Income equalisation schemes](sections/cb-0027-income-equalisation-schemes.md)
-- [Section CB 27B: Entering partners’ livestock income](sections/cb-0027b-entering-partners-livestock-income.md)
+- [Section CB 27B: Entering partners’ livestock income](sections/cb-0027b-entering-partners-livestock-income.md) *(repealed)*
 
 *Environmental restoration*
 
@@ -167,9 +169,9 @@
 
 - [Section CB 35: Amounts of income for partners](sections/cb-0035-amounts-of-income-for-partners.md)
 
-*Emissions trading scheme*
+*Emissions units under Climate Change Response Act 2002*
 
-- [Section CB 36: Disposal of ETS units](sections/cb-0036-disposal-of-ets-units.md)
+- [Section CB 36: Disposal of emissions units](sections/cb-0036-disposal-of-emissions-units.md)
 
 #### Subpart CC: Income from holding property (excluding equity)
 
@@ -187,6 +189,7 @@
 - [Section CC 6: Prizes received under Building Societies Act 1965](sections/cc-0006-prizes-received-under-building-societies-act-1965.md)
 - [Section CC 7: Consideration other than in money](sections/cc-0007-consideration-other-than-in-money.md)
 - [Section CC 8: Use of money interest payable by Commissioner](sections/cc-0008-use-of-money-interest-payable-by-commissioner.md)
+- [Section CC 8B: Certain commercial bills: non-resident holders](sections/cc-0008b-certain-commercial-bills-non-resident-holders.md)
 
 *Royalties*
 
@@ -203,6 +206,8 @@
 - [Section CC 13: Amounts paid in income years after hire purchase agreement ends](sections/cc-0013-amounts-paid-in-income-years-after-hire-purchase-agreement-ends.md)
 
 #### Subpart CD: Income from equity
+
+> Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 22(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 
 *Income*
@@ -230,7 +235,7 @@
 - [Section CD 18: Dividend reduced if foreign tax paid on company’s income](sections/cd-0018-dividend-reduced-if-foreign-tax-paid-on-companys-income.md)
 - [Section CD 19: Foreign tax credits and refunds linked to dividends](sections/cd-0019-foreign-tax-credits-and-refunds-linked-to-dividends.md)
 - [Section CD 20: Benefits of shareholder-employees or directors](sections/cd-0020-benefits-of-shareholder-employees-or-directors.md)
-- [Section CD 21: Attributed repatriations from controlled foreign companies](sections/cd-0021-attributed-repatriations-from-controlled-foreign-companies.md)
+- [Section CD 21: Attributed repatriations from controlled foreign companies](sections/cd-0021-attributed-repatriations-from-controlled-foreign-companies.md) *(repealed)*
 
 *What is not a dividend?*
 
@@ -263,14 +268,14 @@
 
 *Attributed repatriation calculation rules*
 
-- [Section CD 45: When does a person have attributed repatriation from a controlled foreign company?](sections/cd-0045-when-does-a-person-have-attributed-repatriation-from-a-controlled-fore.md)
-- [Section CD 46: New Zealand repatriation amount](sections/cd-0046-new-zealand-repatriation-amount.md)
-- [Section CD 47: New Zealand property amount](sections/cd-0047-new-zealand-property-amount.md)
-- [Section CD 48: Cost of tangible property](sections/cd-0048-cost-of-tangible-property.md)
-- [Section CD 49: Cost of associated party equity](sections/cd-0049-cost-of-associated-party-equity.md)
-- [Section CD 50: Outstanding balances of financial arrangements](sections/cd-0050-outstanding-balances-of-financial-arrangements.md)
-- [Section CD 51: Property transfers between associated persons](sections/cd-0051-property-transfers-between-associated-persons.md)
-- [Section CD 52: Unrepatriated income balance](sections/cd-0052-unrepatriated-income-balance.md)
+- [Section CD 45: When does a person have attributed repatriation from a controlled foreign company?](sections/cd-0045-when-does-a-person-have-attributed-repatriation-from-a-controlled-fore.md) *(repealed)*
+- [Section CD 46: New Zealand repatriation amount](sections/cd-0046-new-zealand-repatriation-amount.md) *(repealed)*
+- [Section CD 47: New Zealand property amount](sections/cd-0047-new-zealand-property-amount.md) *(repealed)*
+- [Section CD 48: Cost of tangible property](sections/cd-0048-cost-of-tangible-property.md) *(repealed)*
+- [Section CD 49: Cost of associated party equity](sections/cd-0049-cost-of-associated-party-equity.md) *(repealed)*
+- [Section CD 50: Outstanding balances of financial arrangements](sections/cd-0050-outstanding-balances-of-financial-arrangements.md) *(repealed)*
+- [Section CD 51: Property transfers between associated persons](sections/cd-0051-property-transfers-between-associated-persons.md) *(repealed)*
+- [Section CD 52: Unrepatriated income balance](sections/cd-0052-unrepatriated-income-balance.md) *(repealed)*
 
 *Prevention of double taxation*
 
@@ -359,6 +364,12 @@
 - [Section CH 9: Interest apportionment: excess debt entity](sections/ch-0009-interest-apportionment-excess-debt-entity.md)
 - [Section CH 10: Interest apportionment: reporting bank](sections/ch-0010-interest-apportionment-reporting-bank.md)
 
+#### Subpart CO: Income from voluntary activities
+
+> Subpart CO: inserted (with effect on 1 April 2009), on 6 October 2009, by section 27(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+- [Section CO 1: Income from voluntary activities](sections/co-0001-income-from-voluntary-activities.md)
+
 #### Subpart CP: Income from portfolio investment entities
 
 - [Section CP 1: Portfolio investor allocated income](sections/cp-0001-portfolio-investor-allocated-income.md)
@@ -377,13 +388,16 @@
 - [Section CQ 4: Foreign investment fund income](sections/cq-0004-foreign-investment-fund-income.md)
 - [Section CQ 5: When FIF income arises](sections/cq-0005-when-fif-income-arises.md)
 - [Section CQ 6: Calculation of FIF income](sections/cq-0006-calculation-of-fif-income.md)
-- [Section CQ 7: Treatment of attributing interests subject to returning share transfer](sections/cq-0007-treatment-of-attributing-interests-subject-to-returning-share-transfer.md)
+- [Section CQ 7: Treatment of attributing interests subject to returning share transfer](sections/cq-0007-treatment-of-attributing-interests-subject-to-returning-share-transfer.md) *(repealed)*
 
-#### Subpart CR: Income from life insurance
+#### Subpart CR: Income from insurance
+
+> Subpart CR heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 32 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 - [Section CR 1: Income of life insurer](sections/cr-0001-income-of-life-insurer.md)
 - [Section CR 2: Amount of income of life insurer](sections/cr-0002-amount-of-income-of-life-insurer.md)
 - [Section CR 3: Income of non-resident general insurer](sections/cr-0003-income-of-non-resident-general-insurer.md)
+- [Section CR 4: Income for general insurance outstanding claims reserve](sections/cr-0004-income-for-general-insurance-outstanding-claims-reserve.md)
 
 #### Subpart CS: Superannuation funds
 
@@ -491,7 +505,7 @@
 - [Section CV 7: Australian wine producer rebate](sections/cv-0007-australian-wine-producer-rebate.md)
 - [Section CV 8: Regulations: Australian wine producer rebate](sections/cv-0008-regulations-australian-wine-producer-rebate.md)
 - [Section CV 9: Supplementary dividend holding companies](sections/cv-0009-supplementary-dividend-holding-companies.md)
-- [Section CV 10: Foreign dividend payment account companies or conduit tax relief companies](sections/cv-0010-foreign-dividend-payment-account-companies-or-conduit-tax-relief-compa.md)
+- [Section CV 10: Foreign dividend payment account companies or conduit tax relief companies](sections/cv-0010-foreign-dividend-payment-account-companies-or-conduit-tax-relief-compa.md) *(repealed)*
 - [Section CV 11: Maori authorities](sections/cv-0011-maori-authorities.md)
 - [Section CV 12: Trustees: amounts received after person’s death](sections/cv-0012-trustees-amounts-received-after-persons-death.md)
 - [Section CV 13: Amounts derived from trusts](sections/cv-0013-amounts-derived-from-trusts.md)
@@ -510,7 +524,7 @@
 - [Section CW 1: Forestry companies established by the Crown, Maori owners, and holding companies buying land with standing timber from founders](sections/cw-0001-forestry-companies-established-by-the-crown-maori-owners-and-holding-c.md)
 - [Section CW 2: Forestry encouragement agreements](sections/cw-0002-forestry-encouragement-agreements.md)
 - [Section CW 3: Forestry companies and Maori investment companies](sections/cw-0003-forestry-companies-and-maori-investment-companies.md)
-- [Section CW 3B: Pre-1990 forest land units: emissions trading scheme](sections/cw-0003b-pre-1990-forest-land-units-emissions-trading-scheme.md)
+- [Section CW 3B: Pre-1990 forest land units: emissions trading scheme](sections/cw-0003b-pre-1990-forest-land-units-emissions-trading-scheme.md) *(repealed)*
 
 *Income from holding property (excluding equity)*
 
@@ -522,7 +536,7 @@
 
 *Income from equity*
 
-- [Section CW 9: Dividend derived by company from overseas](sections/cw-0009-dividend-derived-by-company-from-overseas.md)
+- [Section CW 9: Dividend derived from foreign company](sections/cw-0009-dividend-derived-from-foreign-company.md)
 - [Section CW 10: Dividend within New Zealand wholly-owned group](sections/cw-0010-dividend-within-new-zealand-wholly-owned-group.md)
 - [Section CW 11: Dividend of conduit tax relief holding company](sections/cw-0011-dividend-of-conduit-tax-relief-holding-company.md)
 - [Section CW 12: Proceeds of share disposal by qualifying foreign equity investor](sections/cw-0012-proceeds-of-share-disposal-by-qualifying-foreign-equity-investor.md)
@@ -534,6 +548,8 @@
 
 - [Section CW 16: Income of Governor-General](sections/cw-0016-income-of-governor-general.md)
 - [Section CW 17: Expenditure on account, and reimbursement, of employees](sections/cw-0017-expenditure-on-account-and-reimbursement-of-employees.md)
+- [Section CW 17B: Relocation payments](sections/cw-0017b-relocation-payments.md)
+- [Section CW 17C: Payments for overtime meals and certain other allowances](sections/cw-0017c-payments-for-overtime-meals-and-certain-other-allowances.md)
 - [Section CW 18: Allowance for additional transport costs](sections/cw-0018-allowance-for-additional-transport-costs.md)
 - [Section CW 19: Amounts derived during short-term visits](sections/cw-0019-amounts-derived-during-short-term-visits.md)
 - [Section CW 20: Amounts derived by visiting entertainers including sportspersons](sections/cw-0020-amounts-derived-by-visiting-entertainers-including-sportspersons.md)
@@ -559,7 +575,7 @@
 - [Section CW 34: Compensation payments](sections/cw-0034-compensation-payments.md)
 - [Section CW 35: Personal service rehabilitation payments](sections/cw-0035-personal-service-rehabilitation-payments.md)
 - [Section CW 36: Scholarships and bursaries](sections/cw-0036-scholarships-and-bursaries.md)
-- [Section CW 37: Film production grants](sections/cw-0037-film-production-grants.md)
+- [Section CW 37: Film production grants](sections/cw-0037-film-production-grants.md) *(repealed)*
 
 *Income of certain entities*
 
@@ -597,10 +613,17 @@
 - [Section CW 60: Stake money](sections/cw-0060-stake-money.md)
 - [Section CW 61: Providing standard-cost household service](sections/cw-0061-providing-standard-cost-household-service.md)
 - [Section CW 62: Interest paid under the KiwiSaver Act 2006](sections/cw-0062-interest-paid-under-the-kiwisaver-act-2006.md)
+- [Section CW 62B: Voluntary activities](sections/cw-0062b-voluntary-activities.md)
 - [Section CW 63: Avoidance arrangements](sections/cw-0063-avoidance-arrangements.md)
 - [Section CW 64: Exemption under other Acts](sections/cw-0064-exemption-under-other-acts.md)
 
 #### Subpart CX: Excluded income
+
+> Heading: inserted (with effect on 1 October 2009), on 6 October 2009, by section 59 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 60(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted (with effect on 26 September 2008), on 6 October 2009, by section 61 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Heading: added, on 1 April 2008, by section 9(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
@@ -682,7 +705,15 @@
 
 - [Section CX 47: Government grants to businesses](sections/cx-0047-government-grants-to-businesses.md)
 - [Section CX 48: Amounts remitted as condition of new start grant](sections/cx-0048-amounts-remitted-as-condition-of-new-start-grant.md)
-- [Section CX 48B: Issue of post-1989 forest land units](sections/cx-0048b-issue-of-post-1989-forest-land-units.md)
+- [Section CX 48B: Issue of post-1989 forest land units](sections/cx-0048b-issue-of-post-1989-forest-land-units.md) *(repealed)*
+
+**Government funding of film and television**
+
+- [Section CX 48C: Government funding additional to government screen production payments](sections/cx-0048c-government-funding-additional-to-government-screen-production-payments.md)
+
+**Research and development**
+
+- [Section CX 48D: Tax credits for expenditure on research and development](sections/cx-0048d-tax-credits-for-expenditure-on-research-and-development.md)
 
 *Superannuation and savings*
 
@@ -693,6 +724,10 @@
 *Farming, forestry, or fishing*
 
 - [Section CX 51: Income equalisation schemes](sections/cx-0051-income-equalisation-schemes.md)
+
+**Emissions units under Climate Change Response Act 2002**
+
+- [Section CX 51B: Disposal of pre-1990 forest land emissions units](sections/cx-0051b-disposal-of-pre-1990-forest-land-emissions-units.md)
 
 *Environmental restoration*
 
@@ -768,6 +803,8 @@
 
 > Heading: inserted, on 1 April 2008, by section 341 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
+> Heading: substituted (with effect on 1 January 2009), on 6 October 2009, by section 80 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 > Heading: added, on 26 September 2008, by section 71 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 > Heading: added, on 1 April 2009, by section 4 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
@@ -788,6 +825,7 @@
 - [Section DB 8: Interest: money borrowed to acquire shares in group companies](sections/db-0008-interest-money-borrowed-to-acquire-shares-in-group-companies.md)
 - [Section DB 9: Interest incurred on money borrowed to acquire shares in qualifying companies](sections/db-0009-interest-incurred-on-money-borrowed-to-acquire-shares-in-qualifying-co.md)
 - [Section DB 10: Interest or expenditure connected to profit-related or substituting debentures](sections/db-0010-interest-or-expenditure-connected-to-profit-related-or-substituting-de.md)
+- [Section DB 10B: Interest or expenditure connected to stapled debt security](sections/db-0010b-interest-or-expenditure-connected-to-stapled-debt-security.md)
 
 *Financial arrangements adjustments*
 
@@ -893,9 +931,10 @@
 - [Section DB 58: Adjustment for avoidance arrangements](sections/db-0058-adjustment-for-avoidance-arrangements.md)
 - [Section DB 59: Market value substituted](sections/db-0059-market-value-substituted.md)
 
-*Emissions trading scheme*
+**Emissions units and liabilities under Climate Change Response Act 2002**
 
-- [Section DB 60: Acquisition of ETS units](sections/db-0060-acquisition-of-ets-units.md)
+- [Section DB 60: Acquisition of emissions units](sections/db-0060-acquisition-of-emissions-units.md)
+- [Section DB 60B: Liabilities for emissions](sections/db-0060b-liabilities-for-emissions.md)
 - [Section DB 61: Surrender of pre-1990 forest land units for post-1989 forest land emissions](sections/db-0061-surrender-of-pre-1990-forest-land-units-for-post-1989-forest-land-emis.md)
 
 *Legal expenses*
@@ -961,12 +1000,15 @@
 
 - [Section DE 12: Mileage rate method](sections/de-0012-mileage-rate-method.md)
 
-#### Subpart DF: Government grants and compensation
+#### Subpart DF: Government grants, funding, and compensation
+
+> Subpart DF heading: amended (with effect on 1 October 2009), on 6 October 2009, by section 86 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 - [Section DF 1: Government grants to businesses](sections/df-0001-government-grants-to-businesses.md)
 - [Section DF 2: Repayment of grant-related suspensory loans](sections/df-0002-repayment-of-grant-related-suspensory-loans.md)
 - [Section DF 3: Identifying expenditure for purposes of sections DF 1 and DF 2](sections/df-0003-identifying-expenditure-for-purposes-of-sections-df-1-and-df-2.md)
 - [Section DF 4: Payments for social rehabilitation](sections/df-0004-payments-for-social-rehabilitation.md)
+- [Section DF 5: Government funding additional to government screen production payments](sections/df-0005-government-funding-additional-to-government-screen-production-payments.md)
 
 #### Subpart DN: Attributed losses from foreign equity
 
@@ -1001,7 +1043,7 @@
 - [Section DO 9: Meaning of replaced area fraction](sections/do-0009-meaning-of-replaced-area-fraction.md)
 - [Section DO 10: Farming or horticulture expenditure of lessor or sublessor](sections/do-0010-farming-or-horticulture-expenditure-of-lessor-or-sublessor.md)
 - [Section DO 11: Improvement destroyed or made useless](sections/do-0011-improvement-destroyed-or-made-useless.md)
-- [Section DO 11B: Entering partners’ livestock deduction](sections/do-0011b-entering-partners-livestock-deduction.md)
+- [Section DO 11B: Entering partners’ livestock deduction](sections/do-0011b-entering-partners-livestock-deduction.md) *(repealed)*
 
 *Aquaculture*
 
@@ -1048,6 +1090,7 @@
 
 *Petroleum exploration expenditure*
 
+- [Section DT 1A: Ring-fenced allocations](sections/dt-0001a-ring-fenced-allocations.md)
 - [Section DT 1: Petroleum exploration expenditure](sections/dt-0001-petroleum-exploration-expenditure.md)
 - [Section DT 2: Arrangement for petroleum exploration expenditure and sale of property](sections/dt-0002-arrangement-for-petroleum-exploration-expenditure-and-sale-of-property.md)
 - [Section DT 3: Acquisition of privileges and permits](sections/dt-0003-acquisition-of-privileges-and-permits.md)
@@ -1104,6 +1147,7 @@
 - [Section DV 2: Transfer of expenditure to master fund](sections/dv-0002-transfer-of-expenditure-to-master-fund.md)
 - [Section DV 3: Formula for calculating maximum deduction](sections/dv-0003-formula-for-calculating-maximum-deduction.md)
 - [Section DV 4: Carry forward of expenditure](sections/dv-0004-carry-forward-of-expenditure.md)
+- [Section DV 4B: Carry forward of expenditure by member funds investing in portfolio investment entities](sections/dv-0004b-carry-forward-of-expenditure-by-member-funds-investing-in-portfolio-in.md)
 
 *Other entities*
 
@@ -1132,11 +1176,12 @@
 - [Section DW 1: Airport operators](sections/dw-0001-airport-operators.md)
 - [Section DW 2: Bloodstock racing](sections/dw-0002-bloodstock-racing.md)
 - [Section DW 3: Non-resident general insurers, shippers, and film renters](sections/dw-0003-non-resident-general-insurers-shippers-and-film-renters.md)
+- [Section DW 4: Deduction for general insurance outstanding claims reserve](sections/dw-0004-deduction-for-general-insurance-outstanding-claims-reserve.md)
 
 #### Subpart DX: Other expenditure
 
 - [Section DX 1: Testamentary annuities](sections/dx-0001-testamentary-annuities.md)
-- [Section DX 2: Tax credits: conduit financing arrangements](sections/dx-0002-tax-credits-conduit-financing-arrangements.md)
+- [Section DX 2: Tax credits: conduit financing arrangements](sections/dx-0002-tax-credits-conduit-financing-arrangements.md) *(repealed)*
 - [Section DX 3: Tax credits: supplementary dividend holding companies](sections/dx-0003-tax-credits-supplementary-dividend-holding-companies.md)
 
 #### Subpart DZ: Terminating provisions
@@ -1214,6 +1259,8 @@
 
 #### Subpart EC: Valuation of livestock
 
+> Heading: inserted (with effect on 1 April 2009), on 6 October 2009, by section 114(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 
 *Introductory provisions*
 
@@ -1256,6 +1303,10 @@
 - [Section EC 25: Cost price, replacement price, or market value](sections/ec-0025-cost-price-replacement-price-or-market-value.md)
 - [Section EC 26: Bailee’s treatment of livestock](sections/ec-0026-bailees-treatment-of-livestock.md)
 
+*Partnerships: cost price and national standard cost scheme*
+
+- [Section EC 26B: Entering partners' cost base](sections/ec-0026b-entering-partners-cost-base.md)
+
 *Definitions*
 
 - [Section EC 27: Some definitions](sections/ec-0027-some-definitions.md)
@@ -1293,6 +1344,7 @@
 #### Subpart ED: Valuation of excepted financial arrangements
 
 - [Section ED 1: Valuation of excepted financial arrangements](sections/ed-0001-valuation-of-excepted-financial-arrangements.md)
+- [Section ED 1B: Valuation of emissions units issued for zero price](sections/ed-0001b-valuation-of-emissions-units-issued-for-zero-price.md)
 - [Section ED 2: Transfers of certain excepted financial arrangements within wholly-owned groups](sections/ed-0002-transfers-of-certain-excepted-financial-arrangements-within-wholly-own.md)
 
 #### Subpart EE: Depreciation
@@ -1646,8 +1698,11 @@
 
 *Petroleum mining*
 
-- [Section EJ 12: Petroleum development expenditure](sections/ej-0012-petroleum-development-expenditure.md)
+- [Section EJ 12: Petroleum development expenditure: default allocation rule](sections/ej-0012-petroleum-development-expenditure-default-allocation-rule.md)
+- [Section EJ 12B: Petroleum development expenditure: reserve depletion method](sections/ej-0012b-petroleum-development-expenditure-reserve-depletion-method.md)
 - [Section EJ 13: Relinquishing petroleum mining permit](sections/ej-0013-relinquishing-petroleum-mining-permit.md)
+- [Section EJ 13B: Dry well drilled](sections/ej-0013b-dry-well-drilled.md)
+- [Section EJ 13C: Well not producing](sections/ej-0013c-well-not-producing.md)
 - [Section EJ 14: Spreading deduction backwards](sections/ej-0014-spreading-deduction-backwards.md)
 - [Section EJ 15: Disposal of petroleum mining asset](sections/ej-0015-disposal-of-petroleum-mining-asset.md)
 - [Section EJ 16: Disposal of petroleum mining asset to associate](sections/ej-0016-disposal-of-petroleum-mining-asset-to-associate.md)
@@ -1656,8 +1711,8 @@
 
 *Definitions*
 
-- [Section EJ 19: Meaning of offshore development](sections/ej-0019-meaning-of-offshore-development.md)
-- [Section EJ 20: Meaning of onshore development](sections/ej-0020-meaning-of-onshore-development.md)
+- [Section EJ 19: Meaning of offshore development](sections/ej-0019-meaning-of-offshore-development.md) *(repealed)*
+- [Section EJ 20: Meaning of petroleum mining development](sections/ej-0020-meaning-of-petroleum-mining-development.md)
 
 *Superannuation contributions*
 
@@ -1736,7 +1791,7 @@
 - [Section EW 18: Market valuation method](sections/ew-0018-market-valuation-method.md)
 - [Section EW 19: Choice among some spreading methods](sections/ew-0019-choice-among-some-spreading-methods.md)
 - [Section EW 20: Determination method or alternative](sections/ew-0020-determination-method-or-alternative.md)
-- [Section EW 21: Financial reporting method](sections/ew-0021-financial-reporting-method.md) *(repealed)*
+- [Section EW 21: Financial reporting method](sections/ew-0021-financial-reporting-method.md)
 - [Section EW 22: Default method](sections/ew-0022-default-method.md)
 - [Section EW 23: Failure to use method for financial reporting purposes](sections/ew-0023-failure-to-use-method-for-financial-reporting-purposes.md)
 - [Section EW 24: Consistency of use of spreading method](sections/ew-0024-consistency-of-use-of-spreading-method.md)
@@ -1817,6 +1872,16 @@
 
 #### Subpart EX: Controlled foreign company and foreign investment fund rules
 
+> Heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 156(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 160 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 162(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 162(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 163(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 
 *Controlled foreign company (CFC) rules*
 
@@ -1852,18 +1917,36 @@
 
 *Calculation of attributed CFC income or loss*
 
+- [Section EX 18A: Scheme for finding person's attributed CFC income or loss](sections/ex-0018a-scheme-for-finding-person-s-attributed-cfc-income-or-loss.md)
 - [Section EX 18: Formula for calculating attributed CFC income or loss](sections/ex-0018-formula-for-calculating-attributed-cfc-income-or-loss.md)
 - [Section EX 19: Taxable distribution from non-complying trust](sections/ex-0019-taxable-distribution-from-non-complying-trust.md)
 - [Section EX 20: Reduction in attributed CFC loss](sections/ex-0020-reduction-in-attributed-cfc-loss.md)
 
+*Attributable CFC amount and net attributable CFC income or loss*
+
+- [Section EX 20B: Attributable CFC amount](sections/ex-0020b-attributable-cfc-amount.md)
+- [Section EX 20C: Net attributable CFC income or loss](sections/ex-0020c-net-attributable-cfc-income-or-loss.md)
+- [Section EX 20D: Adjustment of fraction for excessively debt funded CFC](sections/ex-0020d-adjustment-of-fraction-for-excessively-debt-funded-cfc.md)
+- [Section EX 20E: Relative debt-asset ratio for CFC](sections/ex-0020e-relative-debt-asset-ratio-for-cfc.md)
+
 *Calculation of branch equivalent income or loss*
 
-- [Section EX 21: Branch equivalent income or loss: calculation rules](sections/ex-0021-branch-equivalent-income-or-loss-calculation-rules.md)
+- [Section EX 21: Attributable CFC amount and net attributable CFC income or loss: calculation rules](sections/ex-0021-attributable-cfc-amount-and-net-attributable-cfc-income-or-loss-calcul.md)
 
-*Grey list exemption*
+*Non-attributing active CFCs*
 
-- [Section EX 22: Unqualified grey list CFCs](sections/ex-0022-unqualified-grey-list-cfcs.md)
-- [Section EX 23: Tax concession grey list CFCs](sections/ex-0023-tax-concession-grey-list-cfcs.md)
+- [Section EX 21B: Non-attributing active CFCs](sections/ex-0021b-non-attributing-active-cfcs.md)
+
+*Tests for non-attributing active CFCs*
+
+- [Section EX 21C: Applicable accounting standards for section EX 21E](sections/ex-0021c-applicable-accounting-standards-for-section-ex-21e.md)
+- [Section EX 21D: Non-attributing active CFC: default test](sections/ex-0021d-non-attributing-active-cfc-default-test.md)
+- [Section EX 21E: Non-attributing active CFC: test based on accounting standard](sections/ex-0021e-non-attributing-active-cfc-test-based-on-accounting-standard.md)
+
+*Non-attributing Australian CFCs*
+
+- [Section EX 22: Non-attributing Australian CFCs](sections/ex-0022-non-attributing-australian-cfcs.md)
+- [Section EX 23: Tax concession grey list CFCs](sections/ex-0023-tax-concession-grey-list-cfcs.md) *(repealed)*
 
 *Change of residence of companies*
 
@@ -1912,7 +1995,7 @@
 - [Section EX 44: Six calculation methods](sections/ex-0044-six-calculation-methods.md)
 - [Section EX 45: Exclusion of amounts of death benefit](sections/ex-0045-exclusion-of-amounts-of-death-benefit.md)
 - [Section EX 46: Limits on choice of calculation methods](sections/ex-0046-limits-on-choice-of-calculation-methods.md)
-- [Section EX 47: Method required for share treated as debt](sections/ex-0047-method-required-for-share-treated-as-debt.md)
+- [Section EX 47: Method required for certain non-ordinary shares](sections/ex-0047-method-required-for-certain-non-ordinary-shares.md)
 - [Section EX 48: Default calculation method](sections/ex-0048-default-calculation-method.md)
 - [Section EX 49: Accounting profits method](sections/ex-0049-accounting-profits-method.md)
 - [Section EX 50: Branch equivalent method](sections/ex-0050-branch-equivalent-method.md)
@@ -1941,6 +2024,7 @@
 - [Section EX 64: Migration of persons holding FIF interests](sections/ex-0064-migration-of-persons-holding-fif-interests.md)
 - [Section EX 65: Changes in application of FIF exemptions](sections/ex-0065-changes-in-application-of-fif-exemptions.md)
 - [Section EX 66: Entities emigrating from New Zealand](sections/ex-0066-entities-emigrating-from-new-zealand.md)
+- [Section EX 66B: Entities ceasing to be FIFs](sections/ex-0066b-entities-ceasing-to-be-fifs.md)
 - [Section EX 67: FIF rules first applying to interest on or after 1 April 2007](sections/ex-0067-fif-rules-first-applying-to-interest-on-or-after-1-april-2007.md)
 
 *Measurement of cost*
@@ -2094,9 +2178,9 @@
 
 *Controlled foreign company and foreign investment fund rules*
 
-- [Section EZ 31: Disclosure restrictions on grey list CFCs before 2011–12](sections/ez-0031-disclosure-restrictions-on-grey-list-cfcs-before-201112.md)
+- [Section EZ 31: Disclosure restrictions on grey list CFCs before 2011–12](sections/ez-0031-disclosure-restrictions-on-grey-list-cfcs-before-201112.md) *(repealed)*
 - [Section EZ 32: Terminating exemption for grey list FIF investing in Australasian listed equities](sections/ez-0032-terminating-exemption-for-grey-list-fif-investing-in-australasian-list.md)
-- [Section EZ 32B: Transitional rule for IFRS reporting](sections/ez-0032b-transitional-rule-for-ifrs-reporting.md)
+- [Section EZ 32B: Transitional rule for IFRS reporting](sections/ez-0032b-transitional-rule-for-ifrs-reporting.md) *(repealed)*
 
 *Old financial arrangements rules*
 
@@ -2120,6 +2204,7 @@
 - [Section EZ 50: Rules for non-market transactions](sections/ez-0050-rules-for-non-market-transactions.md)
 - [Section EZ 51: Transitional adjustment when changing to financial arrangements rules](sections/ez-0051-transitional-adjustment-when-changing-to-financial-arrangements-rules.md)
 - [Section EZ 52: References to new rules include old rules](sections/ez-0052-references-to-new-rules-include-old-rules.md)
+- [Section EZ 52B: Consistency of use of IFRS method: *Determination G3* change allowed](sections/ez-0052b-consistency-of-use-of-ifrs-method-determination-g3-change-allowed.md)
 
 ### Part F: Recharacterisation of certain transactions
 
@@ -2134,6 +2219,7 @@
 *Debentures and shares*
 
 - [Section FA 2: Recharacterisation of certain debentures](sections/fa-0002-recharacterisation-of-certain-debentures.md)
+- [Section FA 2B: Stapled debt securities](sections/fa-0002b-stapled-debt-securities.md)
 - [Section FA 3: Recharacterisation of certain dividends: recovery of cost of shares held on revenue account](sections/fa-0003-recharacterisation-of-certain-dividends-recovery-of-cost-of-shares-hel.md)
 - [Section FA 4: Recharacterisation of shareholder’s base: company repurchasing share](sections/fa-0004-recharacterisation-of-shareholders-base-company-repurchasing-share.md)
 
@@ -2256,12 +2342,14 @@
 - [Section FE 26: Identifying New Zealand parent](sections/fe-0026-identifying-new-zealand-parent.md)
 - [Section FE 27: Establishing companies under parent’s control](sections/fe-0027-establishing-companies-under-parents-control.md)
 - [Section FE 28: Identifying members of New Zealand group](sections/fe-0028-identifying-members-of-new-zealand-group.md)
-- [Section FE 29: Holding companies](sections/fe-0029-holding-companies.md)
+- [Section FE 29: Combining New Zealand groups owned by natural persons and trustees](sections/fe-0029-combining-new-zealand-groups-owned-by-natural-persons-and-trustees.md)
 - [Section FE 30: Ownership interests in companies outside New Zealand group](sections/fe-0030-ownership-interests-in-companies-outside-new-zealand-group.md)
 
 *Worldwide group*
 
-- [Section FE 31: Worldwide group for corporate excess debt entity](sections/fe-0031-worldwide-group-for-corporate-excess-debt-entity.md)
+- [Section FE 31: Worldwide group for corporate excess debt entity if not excess debt outbound company](sections/fe-0031-worldwide-group-for-corporate-excess-debt-entity-if-not-excess-debt-ou.md)
+- [Section FE 31B: Worldwide group for excess debt outbound companies](sections/fe-0031b-worldwide-group-for-excess-debt-outbound-companies.md)
+- [Section FE 31C: CFCs in worldwide group for natural persons or trustees described in section FE 2(1)(g)](sections/fe-0031c-cfcs-in-worldwide-group-for-natural-persons-or-trustees-described-in-s.md)
 - [Section FE 32: Joint venture parties](sections/fe-0032-joint-venture-parties.md)
 
 *New Zealand banking group*
@@ -2281,26 +2369,34 @@
 
 #### Subpart FF: Interest apportionment for conduit investment
 
+> Subpart FF: repealed (with effect on 30 June 2009), on 6 October 2009, by section 228(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 228(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 228(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 228(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 
 *Introductory provisions*
 
-- [Section FF 1: What this subpart does](sections/ff-0001-what-this-subpart-does.md)
-- [Section FF 2: When interest apportionment rule applies](sections/ff-0002-when-interest-apportionment-rule-applies.md)
-- [Section FF 3: Steps required to determine treatment of excessive interest expenditure](sections/ff-0003-steps-required-to-determine-treatment-of-excessive-interest-expenditur.md)
+- [Section FF 1: What this subpart does](sections/ff-0001-what-this-subpart-does.md) *(repealed)*
+- [Section FF 2: When interest apportionment rule applies](sections/ff-0002-when-interest-apportionment-rule-applies.md) *(repealed)*
+- [Section FF 3: Steps required to determine treatment of excessive interest expenditure](sections/ff-0003-steps-required-to-determine-treatment-of-excessive-interest-expenditur.md) *(repealed)*
 
 *Interest apportionment rule*
 
-- [Section FF 4: Threshold for application of interest apportionment rule](sections/ff-0004-threshold-for-application-of-interest-apportionment-rule.md)
-- [Section FF 5: Determination of excess amount of interest expenditure of group](sections/ff-0005-determination-of-excess-amount-of-interest-expenditure-of-group.md)
-- [Section FF 6: Conduit tax relief](sections/ff-0006-conduit-tax-relief.md)
-- [Section FF 7: Surplus to foreign dividends](sections/ff-0007-surplus-to-foreign-dividends.md)
+- [Section FF 4: Threshold for application of interest apportionment rule](sections/ff-0004-threshold-for-application-of-interest-apportionment-rule.md) *(repealed)*
+- [Section FF 5: Determination of excess amount of interest expenditure of group](sections/ff-0005-determination-of-excess-amount-of-interest-expenditure-of-group.md) *(repealed)*
+- [Section FF 6: Conduit tax relief](sections/ff-0006-conduit-tax-relief.md) *(repealed)*
+- [Section FF 7: Surplus to foreign dividends](sections/ff-0007-surplus-to-foreign-dividends.md) *(repealed)*
 
 *Membership and debt percentages of foreign groups*
 
-- [Section FF 8: Identifying members of foreign groups](sections/ff-0008-identifying-members-of-foreign-groups.md)
-- [Section FF 9: Calculating debt percentage of New Zealand foreign groups](sections/ff-0009-calculating-debt-percentage-of-new-zealand-foreign-groups.md)
-- [Section FF 10: Calculating debt percentage of consolidated foreign groups](sections/ff-0010-calculating-debt-percentage-of-consolidated-foreign-groups.md)
-- [Section FF 11: Changes in foreign group membership](sections/ff-0011-changes-in-foreign-group-membership.md)
+- [Section FF 8: Identifying members of foreign groups](sections/ff-0008-identifying-members-of-foreign-groups.md) *(repealed)*
+- [Section FF 9: Calculating debt percentage of New Zealand foreign groups](sections/ff-0009-calculating-debt-percentage-of-new-zealand-foreign-groups.md) *(repealed)*
+- [Section FF 10: Calculating debt percentage of consolidated foreign groups](sections/ff-0010-calculating-debt-percentage-of-consolidated-foreign-groups.md) *(repealed)*
+- [Section FF 11: Changes in foreign group membership](sections/ff-0011-changes-in-foreign-group-membership.md) *(repealed)*
 
 #### Subpart FL: Emigration of resident companies
 
@@ -2308,6 +2404,8 @@
 - [Section FL 2: Treatment of emigrating companies and their shareholders](sections/fl-0002-treatment-of-emigrating-companies-and-their-shareholders.md)
 
 #### Subpart FM: Consolidated groups of companies
+
+> Heading: repealed (with effect on 1 April 2009), on 6 October 2009, pursuant to section 231(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 
 *Introductory provisions*
@@ -2347,9 +2445,9 @@
 
 *Treatment of foreign dividends*
 
-- [Section FM 24: General treatment of foreign dividends](sections/fm-0024-general-treatment-of-foreign-dividends.md)
-- [Section FM 25: Reduction in payments for foreign dividends](sections/fm-0025-reduction-in-payments-for-foreign-dividends.md)
-- [Section FM 26: Using tax losses to pay FDP](sections/fm-0026-using-tax-losses-to-pay-fdp.md)
+- [Section FM 24: General treatment of foreign dividends](sections/fm-0024-general-treatment-of-foreign-dividends.md) *(repealed)*
+- [Section FM 25: Reduction in payments for foreign dividends](sections/fm-0025-reduction-in-payments-for-foreign-dividends.md) *(repealed)*
+- [Section FM 26: Using tax losses to pay FDP](sections/fm-0026-using-tax-losses-to-pay-fdp.md) *(repealed)*
 - [Section FM 27: Refunds of FDP](sections/fm-0027-refunds-of-fdp.md)
 - [Section FM 28: Refund when consolidated group has loss](sections/fm-0028-refund-when-consolidated-group-has-loss.md)
 - [Section FM 29: Treatment of credit balance in consolidated group’s FDP account](sections/fm-0029-treatment-of-credit-balance-in-consolidated-groups-fdp-account.md)
@@ -2502,6 +2600,8 @@
 - [Section GB 13: When combination of changes reduces income](sections/gb-0013-when-combination-of-changes-reduces-income.md)
 - [Section GB 14: When combination of changes increases loss](sections/gb-0014-when-combination-of-changes-increases-loss.md)
 - [Section GB 15: CFC income or loss: arrangements related to quarterly measurement](sections/gb-0015-cfc-income-or-loss-arrangements-related-to-quarterly-measurement.md)
+- [Section GB 15B: Supplies affecting default test for non-attributing active CFC](sections/gb-0015b-supplies-affecting-default-test-for-non-attributing-active-cfc.md)
+- [Section GB 15C: Arrangements related to accounting test for non-attributing active CFC](sections/gb-0015c-arrangements-related-to-accounting-test-for-non-attributing-active-cfc.md)
 
 *Arrangements involving foreign investment funds*
 
@@ -2564,7 +2664,7 @@
 
 *Arrangements involving foreign dividends*
 
-- [Section GB 39: FDP arrangements: general](sections/gb-0039-fdp-arrangements-general.md)
+- [Section GB 39: FDP arrangements: general](sections/gb-0039-fdp-arrangements-general.md) *(repealed)*
 - [Section GB 40: BETA arrangements for carrying amounts forward](sections/gb-0040-beta-arrangements-for-carrying-amounts-forward.md)
 - [Section GB 41: FDPA arrangements for carrying amounts forward](sections/gb-0041-fdpa-arrangements-for-carrying-amounts-forward.md)
 
@@ -2601,7 +2701,7 @@
 - [Section GC 2: Disposals of timber rights or standing timber](sections/gc-0002-disposals-of-timber-rights-or-standing-timber.md)
 - [Section GC 3: Disposals by life insurers](sections/gc-0003-disposals-by-life-insurers.md)
 - [Section GC 4: Disposals and acquisitions of FIF attributing interests](sections/gc-0004-disposals-and-acquisitions-of-fif-attributing-interests.md)
-- [Section GC 4B: Disposals of ETS units at below market value](sections/gc-0004b-disposals-of-ets-units-at-below-market-value.md)
+- [Section GC 4B: Disposals of ETS units at below market value](sections/gc-0004b-disposals-of-ets-units-at-below-market-value.md) *(repealed)*
 
 *Leases*
 
@@ -2615,13 +2715,14 @@
 - [Section GC 9: Compensating arrangement: person paying less than arm’s length amount](sections/gc-0009-compensating-arrangement-person-paying-less-than-arms-length-amount.md)
 - [Section GC 10: Compensating arrangement: person receiving more than arm’s length amount](sections/gc-0010-compensating-arrangement-person-receiving-more-than-arms-length-amount.md)
 - [Section GC 11: Requests for matching treatment](sections/gc-0011-requests-for-matching-treatment.md)
-- [Section GC 12: Effect on person’s withholding obligations](sections/gc-0012-effect-on-persons-withholding-obligations.md)
+- [Section GC 12: Effect on person's withholding obligations](sections/gc-0012-effect-on-person-s-withholding-obligations.md)
 - [Section GC 13: Calculation of arm’s length amounts](sections/gc-0013-calculation-of-arms-length-amounts.md)
 - [Section GC 14: Definitions for sections GC 6 to GC 13](sections/gc-0014-definitions-for-sections-gc-6-to-gc-13.md)
 
 #### Subpart GZ: Terminating provisions
 
 - [Section GZ 1: Limitation on section GB 20: petroleum mining arrangements](sections/gz-0001-limitation-on-section-gb-20-petroleum-mining-arrangements.md)
+- [Section GZ 2: Arrangements involving cancellation of conduit tax relief credits](sections/gz-0002-arrangements-involving-cancellation-of-conduit-tax-relief-credits.md)
 
 ### Part H: Taxation of certain entities
 
@@ -2642,6 +2743,7 @@
 - [Section HA 6: Corporate requirements](sections/ha-0006-corporate-requirements.md)
 - [Section HA 7: Shareholding requirements](sections/ha-0007-shareholding-requirements.md)
 - [Section HA 8: Shareholders’ personal liability](sections/ha-0008-shareholders-personal-liability.md)
+- [Section HA 8B: No CFC income interests or FIF direct income interests of 10% or more](sections/ha-0008b-no-cfc-income-interests-or-fif-direct-income-interests-of-10-or-more.md)
 - [Section HA 9: Limit on foreign non-dividend income](sections/ha-0009-limit-on-foreign-non-dividend-income.md)
 - [Section HA 10: Nature of LAQC shares](sections/ha-0010-nature-of-laqc-shares.md)
 - [Section HA 11: When requirements no longer met](sections/ha-0011-when-requirements-no-longer-met.md)
@@ -2652,7 +2754,7 @@
 - [Section HA 13: Qualifying companies’ distributions](sections/ha-0013-qualifying-companies-distributions.md)
 - [Section HA 14: Dividends paid by qualifying companies](sections/ha-0014-dividends-paid-by-qualifying-companies.md)
 - [Section HA 15: Fully imputed distributions](sections/ha-0015-fully-imputed-distributions.md)
-- [Section HA 16: Exempt income](sections/ha-0016-exempt-income.md)
+- [Section HA 16: Dividends paid by qualifying companies to trustee shareholders](sections/ha-0016-dividends-paid-by-qualifying-companies-to-trustee-shareholders.md)
 - [Section HA 17: Dividends derived by qualifying companies](sections/ha-0017-dividends-derived-by-qualifying-companies.md)
 - [Section HA 18: Treatment of dividends when qualifying company status ends](sections/ha-0018-treatment-of-dividends-when-qualifying-company-status-ends.md)
 - [Section HA 19: Credit accounts and dividend statements](sections/ha-0019-credit-accounts-and-dividend-statements.md)
@@ -2865,7 +2967,7 @@
 - [Section HG 6: Disposal of trading stock](sections/hg-0006-disposal-of-trading-stock.md)
 - [Section HG 7: Disposal of depreciable property](sections/hg-0007-disposal-of-depreciable-property.md)
 - [Section HG 8: Disposal of financial arrangements and certain excepted financial arrangements](sections/hg-0008-disposal-of-financial-arrangements-and-certain-excepted-financial-arra.md)
-- [Section HG 9: Disposal of short-term agreements for the sale and purchase of property or services](sections/hg-0009-disposal-of-short-term-agreements-for-the-sale-and-purchase-of-propert.md)
+- [Section HG 9: Disposal of short-term agreements for sale and purchase](sections/hg-0009-disposal-of-short-term-agreements-for-sale-and-purchase.md)
 - [Section HG 10: Disposal of livestock](sections/hg-0010-disposal-of-livestock.md)
 - [Section HG 11: Limitation on deductions by partners in limited partnerships](sections/hg-0011-limitation-on-deductions-by-partners-in-limited-partnerships.md)
 - [Section HG 12: Limitation on deductions by partners in limited partnerships: carry-forward](sections/hg-0012-limitation-on-deductions-by-partners-in-limited-partnerships-carry-for.md)
@@ -2943,6 +3045,8 @@
 
 #### Subpart HR: Other entities
 
+> Heading: added (with effect on 1 April 2008), on 6 October 2009, by section 294(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 
 *Partnerships and joint ventures*
 
@@ -2963,6 +3067,11 @@
 *Transitional residents*
 
 - [Section HR 8: Transitional residents](sections/hr-0008-transitional-residents.md)
+
+*RMBS special purpose vehicles*
+
+- [Section HR 9: RMBS special purpose vehicles are transparent](sections/hr-0009-rmbs-special-purpose-vehicles-are-transparent.md)
+- [Section HR 10: What happens when vehicle stops being RMBS special purpose vehicle?](sections/hr-0010-what-happens-when-vehicle-stops-being-rmbs-special-purpose-vehicle.md)
 
 #### Subpart HZ: Terminating provisions
 
@@ -3007,6 +3116,7 @@
 - [Section IC 10: When companies have different balance dates](sections/ic-0010-when-companies-have-different-balance-dates.md)
 - [Section IC 11: Reduction of amounts used by companies](sections/ic-0011-reduction-of-amounts-used-by-companies.md)
 - [Section IC 12: Bad debts or decline in value of shares](sections/ic-0012-bad-debts-or-decline-in-value-of-shares.md)
+- [Section IC 13: Variation of requirements for development companies in Niue](sections/ic-0013-variation-of-requirements-for-development-companies-in-niue.md)
 
 #### Subpart ID: Use of tax losses by consolidated groups
 
@@ -3050,6 +3160,7 @@
 
 - [Section IQ 1: General treatment](sections/iq-0001-general-treatment.md)
 - [Section IQ 2: Ring-fencing cap on attributed CFC net losses](sections/iq-0002-ring-fencing-cap-on-attributed-cfc-net-losses.md)
+- [Section IQ 2B: Attributed CFC net loss from tax year before first affected year](sections/iq-0002b-attributed-cfc-net-loss-from-tax-year-before-first-affected-year.md)
 - [Section IQ 3: Ring-fencing cap on FIF net losses](sections/iq-0003-ring-fencing-cap-on-fif-net-losses.md)
 - [Section IQ 4: Group companies using attributed CFC net losses](sections/iq-0004-group-companies-using-attributed-cfc-net-losses.md)
 - [Section IQ 5: Group companies using FIF net losses](sections/iq-0005-group-companies-using-fif-net-losses.md)
@@ -3100,7 +3211,7 @@
 - [Section LA 4: When total tax credit more than income tax liability](sections/la-0004-when-total-tax-credit-more-than-income-tax-liability.md)
 - [Section LA 5: Treatment of remaining credits](sections/la-0005-treatment-of-remaining-credits.md)
 - [Section LA 6: Remaining refundable credits: PAYE, RWT, and certain other items](sections/la-0006-remaining-refundable-credits-paye-rwt-and-certain-other-items.md)
-- [Section LA 7: Remaining refundable credits: tax credits for families](sections/la-0007-remaining-refundable-credits-tax-credits-for-families.md)
+- [Section LA 7: Remaining refundable credits: tax credits under social policy schemes](sections/la-0007-remaining-refundable-credits-tax-credits-under-social-policy-schemes.md)
 - [Section LA 8: Remaining refundable credits: non-resident withholding tax](sections/la-0008-remaining-refundable-credits-non-resident-withholding-tax.md)
 - [Section LA 9: Use of tax credits](sections/la-0009-use-of-tax-credits.md)
 - [Section LA 10: Meaning of tax credit](sections/la-0010-meaning-of-tax-credit.md)
@@ -3211,6 +3322,7 @@
 - [Section LH 12: Internal software development: associated internal software developer with different income year](sections/lh-0012-internal-software-development-associated-internal-software-developer-w.md) *(repealed)*
 - [Section LH 13: Internal software development: limit](sections/lh-0013-internal-software-development-limit.md) *(repealed)*
 - [Section LH 14: Treatment of depreciation loss for certain depreciable property](sections/lh-0014-treatment-of-depreciation-loss-for-certain-depreciable-property.md) *(repealed)*
+- [Section LH 14B: Recovery of overpaid tax credit](sections/lh-0014b-recovery-of-overpaid-tax-credit.md)
 - [Section LH 15: Listed research providers](sections/lh-0015-listed-research-providers.md) *(repealed)*
 - [Section LH 16: Industry research co-operatives](sections/lh-0016-industry-research-co-operatives.md) *(repealed)*
 - [Section LH 17: Some definitions](sections/lh-0017-some-definitions.md)
@@ -3223,7 +3335,8 @@
 - [Section LJ 4: Meaning of segment of foreign-sourced income](sections/lj-0004-meaning-of-segment-of-foreign-sourced-income.md)
 - [Section LJ 5: Calculation of New Zealand tax](sections/lj-0005-calculation-of-new-zealand-tax.md)
 - [Section LJ 6: Taxable distributions and NRWT rules](sections/lj-0006-taxable-distributions-and-nrwt-rules.md)
-- [Section LJ 7: Repaid foreign tax](sections/lj-0007-repaid-foreign-tax.md)
+- [Section LJ 7: Repaid foreign tax: effect on income tax liability](sections/lj-0007-repaid-foreign-tax-effect-on-income-tax-liability.md)
+- [Section LJ 8: Repaid foreign tax: effect on FDP liability](sections/lj-0008-repaid-foreign-tax-effect-on-fdp-liability.md)
 
 #### Subpart LK: Tax credits relating to attributed controlled foreign company income
 
@@ -3238,6 +3351,7 @@
 
 - [Section LK 4: Use of remaining credits](sections/lk-0004-use-of-remaining-credits.md)
 - [Section LK 5: Companies’ credits carried forward](sections/lk-0005-companies-credits-carried-forward.md)
+- [Section LK 5B: Credits from tax year before first affected year](sections/lk-0005b-credits-from-tax-year-before-first-affected-year.md)
 - [Section LK 6: Use of credits by group companies](sections/lk-0006-use-of-credits-by-group-companies.md)
 
 *Treatment of taxable distributions*
@@ -3260,15 +3374,17 @@
 
 #### Subpart LL: Underlying foreign tax credits (UFTC)
 
-- [Section LL 1: What this subpart does](sections/ll-0001-what-this-subpart-does.md)
-- [Section LL 2: Tax credits for underlying foreign tax](sections/ll-0002-tax-credits-for-underlying-foreign-tax.md)
-- [Section LL 3: Meaning of grey list dividend](sections/ll-0003-meaning-of-grey-list-dividend.md)
-- [Section LL 4: Tracking accounts](sections/ll-0004-tracking-accounts.md)
-- [Section LL 5: Meaning of foreign dividend company net earnings](sections/ll-0005-meaning-of-foreign-dividend-company-net-earnings.md)
-- [Section LL 6: Foreign dividend company lower tier UFTCs](sections/ll-0006-foreign-dividend-company-lower-tier-uftcs.md)
-- [Section LL 7: Conduit financing arrangements](sections/ll-0007-conduit-financing-arrangements.md)
-- [Section LL 8: Currency conversion](sections/ll-0008-currency-conversion.md)
-- [Section LL 9: Some definitions](sections/ll-0009-some-definitions.md)
+> Subpart LL: repealed (with effect on 30 June 2009), on 6 October 2009, by section 343(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+- [Section LL 1: What this subpart does](sections/ll-0001-what-this-subpart-does.md) *(repealed)*
+- [Section LL 2: Tax credits for underlying foreign tax](sections/ll-0002-tax-credits-for-underlying-foreign-tax.md) *(repealed)*
+- [Section LL 3: Meaning of grey list dividend](sections/ll-0003-meaning-of-grey-list-dividend.md) *(repealed)*
+- [Section LL 4: Tracking accounts](sections/ll-0004-tracking-accounts.md) *(repealed)*
+- [Section LL 5: Meaning of foreign dividend company net earnings](sections/ll-0005-meaning-of-foreign-dividend-company-net-earnings.md) *(repealed)*
+- [Section LL 6: Foreign dividend company lower tier UFTCs](sections/ll-0006-foreign-dividend-company-lower-tier-uftcs.md) *(repealed)*
+- [Section LL 7: Conduit financing arrangements](sections/ll-0007-conduit-financing-arrangements.md) *(repealed)*
+- [Section LL 8: Currency conversion](sections/ll-0008-currency-conversion.md) *(repealed)*
+- [Section LL 9: Some definitions](sections/ll-0009-some-definitions.md) *(repealed)*
 
 #### Subpart LO: Tax credits for Maori authority credits
 
@@ -3303,10 +3419,10 @@
 
 #### Subpart LQ: Tax credits of conduit tax relief companies
 
-- [Section LQ 1: Tax credits of CTR companies](sections/lq-0001-tax-credits-of-ctr-companies.md)
-- [Section LQ 2: Limitation on amount of credit](sections/lq-0002-limitation-on-amount-of-credit.md)
-- [Section LQ 3: Determining percentage of non-resident shareholders](sections/lq-0003-determining-percentage-of-non-resident-shareholders.md)
-- [Section LQ 4: Date for determining percentage of non-resident shareholders](sections/lq-0004-date-for-determining-percentage-of-non-resident-shareholders.md)
+- [Section LQ 1: Tax credits of CTR companies](sections/lq-0001-tax-credits-of-ctr-companies.md) *(repealed)*
+- [Section LQ 2: Limitation on amount of credit](sections/lq-0002-limitation-on-amount-of-credit.md) *(repealed)*
+- [Section LQ 3: Determining percentage of non-resident shareholders](sections/lq-0003-determining-percentage-of-non-resident-shareholders.md) *(repealed)*
+- [Section LQ 4: Date for determining percentage of non-resident shareholders](sections/lq-0004-date-for-determining-percentage-of-non-resident-shareholders.md) *(repealed)*
 - [Section LQ 5: CTR additional dividends](sections/lq-0005-ctr-additional-dividends.md)
 
 #### Subpart LR: Tax credits for policyholder income
@@ -3443,7 +3559,7 @@
 - [Section MF 4B: Calculation of instalments: 1 April 2008 to 30 September 2008](sections/mf-0004b-calculation-of-instalments-1-april-2008-to-30-september-2008.md)
 - [Section MF 4C: Calculation of instalments: 1 October 2008 to 31 March 2009](sections/mf-0004c-calculation-of-instalments-1-october-2008-to-31-march-2009.md)
 - [Section MF 5: Recovery of overpaid tax credit](sections/mf-0005-recovery-of-overpaid-tax-credit.md)
-- [Section MF 6: Overpayment of tax credit](sections/mf-0006-overpayment-of-tax-credit.md)
+- [Section MF 6: Overpayment or underpayment of tax credit](sections/mf-0006-overpayment-or-underpayment-of-tax-credit.md)
 - [Section MF 7: Orders in Council](sections/mf-0007-orders-in-council.md)
 
 #### Subpart MK: Tax credits for KiwiSaver schemes and complying superannuation funds
@@ -3487,6 +3603,7 @@
 
 - [Section MZ 1: Entitlement to child tax credit](sections/mz-0001-entitlement-to-child-tax-credit.md)
 - [Section MZ 2: Calculation of child tax credit](sections/mz-0002-calculation-of-child-tax-credit.md)
+- [Section MZ 3: Exclusions from determination of family scheme income](sections/mz-0003-exclusions-from-determination-of-family-scheme-income.md)
 
 ### Part O: Memorandum accounts
 
@@ -3525,7 +3642,7 @@
 
 - [Section OA 10: When credits or debits due to amalgamating company but not recorded](sections/oa-0010-when-credits-or-debits-due-to-amalgamating-company-but-not-recorded.md)
 - [Section OA 11: FDP account on resident’s restricted amalgamation](sections/oa-0011-fdp-account-on-residents-restricted-amalgamation.md)
-- [Section OA 12: CTR account on resident’s restricted amalgamation](sections/oa-0012-ctr-account-on-residents-restricted-amalgamation.md)
+- [Section OA 12: CTR account on resident’s restricted amalgamation](sections/oa-0012-ctr-account-on-residents-restricted-amalgamation.md) *(repealed)*
 - [Section OA 13: Policyholder credit account on resident’s restricted amalgamation](sections/oa-0013-policyholder-credit-account-on-residents-restricted-amalgamation.md)
 
 *Amalgamation of companies in consolidated groups*
@@ -3540,6 +3657,10 @@
 - [Section OA 18: Calculation of maximum permitted ratios](sections/oa-0018-calculation-of-maximum-permitted-ratios.md)
 
 #### Subpart OB: Imputation credit accounts (ICA)
+
+> Table O2 row 9: substituted (with effect on 1 April 2008), on 6 October 2009, by section 400(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O2 row 12: repealed (with effect on 30 June 2009), on 6 October 2009, by section 400(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 
 *Introductory provisions*
@@ -3558,8 +3679,9 @@
 - [Section OB 7C: ICA expenditure on research and development](sections/ob-0007c-ica-expenditure-on-research-and-development.md)
 - [Section OB 8: ICA resident withholding tax withheld](sections/ob-0008-ica-resident-withholding-tax-withheld.md)
 - [Section OB 9: ICA dividend derived with imputation credit](sections/ob-0009-ica-dividend-derived-with-imputation-credit.md)
+- [Section OB 9B: ICA company allocated imputation credit with income from PTRE](sections/ob-0009b-ica-company-allocated-imputation-credit-with-income-from-ptre.md)
 - [Section OB 10: ICA dividend derived with FDP credit](sections/ob-0010-ica-dividend-derived-with-fdp-credit.md)
-- [Section OB 11: ICA payment of FDP](sections/ob-0011-ica-payment-of-fdp.md)
+- [Section OB 11: ICA payment of FDP](sections/ob-0011-ica-payment-of-fdp.md) *(repealed)*
 - [Section OB 12: ICA transfer from FDP account](sections/ob-0012-ica-transfer-from-fdp-account.md)
 - [Section OB 13: ICA transfer of debit balance on leaving wholly-owned group](sections/ob-0013-ica-transfer-of-debit-balance-on-leaving-wholly-owned-group.md)
 - [Section OB 14: ICA payment of tax on leaving wholly-owned group](sections/ob-0014-ica-payment-of-tax-on-leaving-wholly-owned-group.md)
@@ -3590,7 +3712,7 @@
 - [Section OB 36: ICA refund of FDP](sections/ob-0036-ica-refund-of-fdp.md)
 - [Section OB 37: ICA refund of tax credit](sections/ob-0037-ica-refund-of-tax-credit.md)
 - [Section OB 38: ICA overpayment of FDP](sections/ob-0038-ica-overpayment-of-fdp.md)
-- [Section OB 39: ICA transfer for net foreign attributed income](sections/ob-0039-ica-transfer-for-net-foreign-attributed-income.md)
+- [Section OB 39: ICA transfer for net foreign attributed income](sections/ob-0039-ica-transfer-for-net-foreign-attributed-income.md) *(repealed)*
 - [Section OB 40: ICA attribution for personal services](sections/ob-0040-ica-attribution-for-personal-services.md)
 - [Section OB 41: ICA debit for loss of shareholder continuity](sections/ob-0041-ica-debit-for-loss-of-shareholder-continuity.md)
 - [Section OB 42: ICA on-market cancellation](sections/ob-0042-ica-on-market-cancellation.md)
@@ -3652,6 +3774,20 @@
 
 #### Subpart OC: Foreign dividend payment accounts (FDPA)
 
+> Heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 412 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O3 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by section 419(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O3 row 3: repealed (with effect on 30 June 2009), on 6 October 2009, by section 419(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O3 row 5: repealed (with effect on 30 June 2009), on 6 October 2009, by section 419(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O3 row 6: repealed (with effect on 30 June 2009), on 6 October 2009, by section 419(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O3 row 7: repealed (with effect on 30 June 2009), on 6 October 2009, by section 419(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O4 row 5: substituted (with effect on 1 April 2008), on 6 October 2009, by section 420(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 
 *Introductory provisions*
 
@@ -3663,11 +3799,11 @@
 
 *FDP credits*
 
-- [Section OC 6: FDPA payment of FDP](sections/oc-0006-fdpa-payment-of-fdp.md)
+- [Section OC 6: FDPA payment of FDP](sections/oc-0006-fdpa-payment-of-fdp.md) *(repealed)*
 - [Section OC 7: FDPA dividend derived with FDP credit](sections/oc-0007-fdpa-dividend-derived-with-fdp-credit.md)
-- [Section OC 8: FDPA payment of FDP for transfer from CTR account](sections/oc-0008-fdpa-payment-of-fdp-for-transfer-from-ctr-account.md)
-- [Section OC 9: FDPA transfer for net foreign attributed income](sections/oc-0009-fdpa-transfer-for-net-foreign-attributed-income.md)
-- [Section OC 10: FDPA payment of FDP for conduit debit balance](sections/oc-0010-fdpa-payment-of-fdp-for-conduit-debit-balance.md)
+- [Section OC 8: FDPA payment of FDP for transfer from CTR account](sections/oc-0008-fdpa-payment-of-fdp-for-transfer-from-ctr-account.md) *(repealed)*
+- [Section OC 9: FDPA transfer for net foreign attributed income](sections/oc-0009-fdpa-transfer-for-net-foreign-attributed-income.md) *(repealed)*
+- [Section OC 10: FDPA payment of FDP for conduit debit balance](sections/oc-0010-fdpa-payment-of-fdp-for-conduit-debit-balance.md) *(repealed)*
 - [Section OC 11: FDPA credit transfer to company](sections/oc-0011-fdpa-credit-transfer-to-company.md)
 - [Section OC 12: FDPA reversal of tax advantage arrangement](sections/oc-0012-fdpa-reversal-of-tax-advantage-arrangement.md)
 
@@ -3694,13 +3830,13 @@
 - [Section OC 28: FDPA benchmark dividend rules](sections/oc-0028-fdpa-benchmark-dividend-rules.md)
 - [Section OC 29: FDP credits and imputation credits attached to dividends](sections/oc-0029-fdp-credits-and-imputation-credits-attached-to-dividends.md)
 
-*Further FDP*
+*Further income tax*
 
-- [Section OC 30: Payment of further FDP for closing debit balance](sections/oc-0030-payment-of-further-fdp-for-closing-debit-balance.md)
-- [Section OC 31: Payment of further FDP when company no longer New Zealand resident](sections/oc-0031-payment-of-further-fdp-when-company-no-longer-new-zealand-resident.md)
-- [Section OC 32: Reduction of further FDP](sections/oc-0032-reduction-of-further-fdp.md)
-- [Section OC 33: FDP paid satisfying liability for further FDP](sections/oc-0033-fdp-paid-satisfying-liability-for-further-fdp.md)
-- [Section OC 34: Further FDP paid satisfying liability for FDP](sections/oc-0034-further-fdp-paid-satisfying-liability-for-fdp.md)
+- [Section OC 30: Payment of further income tax for closing debit balance](sections/oc-0030-payment-of-further-income-tax-for-closing-debit-balance.md)
+- [Section OC 31: Payment of further income tax when company no longer New Zealand resident](sections/oc-0031-payment-of-further-income-tax-when-company-no-longer-new-zealand-resid.md)
+- [Section OC 32: Reduction of further income tax](sections/oc-0032-reduction-of-further-income-tax.md)
+- [Section OC 33: Income tax paid satisfying liability for further income tax](sections/oc-0033-income-tax-paid-satisfying-liability-for-further-income-tax.md)
+- [Section OC 34: Further income tax paid satisfying liability for income tax](sections/oc-0034-further-income-tax-paid-satisfying-liability-for-income-tax.md)
 
 *Some definitions*
 
@@ -3718,6 +3854,14 @@
 
 #### Subpart OD: Conduit tax relief accounts (CTRA)
 
+> Table O5 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by section 430(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O5 row 5: repealed (with effect on 30 June 2009), on 6 October 2009, by section 430(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O6 row 2: amended (with effect on 1 April 2008), on 6 October 2009, by section 431(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O6 row 3: repealed (with effect on 30 June 2009), on 6 October 2009, by section 431(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 
 *Introductory provisions*
 
@@ -3728,16 +3872,16 @@
 
 *CTR credits*
 
-- [Section OD 5: CTRA tax credit for conduit tax relief](sections/od-0005-ctra-tax-credit-for-conduit-tax-relief.md)
+- [Section OD 5: CTRA tax credit for conduit tax relief](sections/od-0005-ctra-tax-credit-for-conduit-tax-relief.md) *(repealed)*
 - [Section OD 6: CTRA transfer from FDP account](sections/od-0006-ctra-transfer-from-fdp-account.md)
 - [Section OD 7: CTRA dividend derived with CTR credit](sections/od-0007-ctra-dividend-derived-with-ctr-credit.md)
-- [Section OD 8: CTRA reduction of FDP](sections/od-0008-ctra-reduction-of-fdp.md)
+- [Section OD 8: CTRA reduction of FDP](sections/od-0008-ctra-reduction-of-fdp.md) *(repealed)*
 - [Section OD 9: CTRA reversal of tax advantage arrangement](sections/od-0009-ctra-reversal-of-tax-advantage-arrangement.md)
 
 *CTR debits*
 
 - [Section OD 10: CTRA payment of dividend](sections/od-0010-ctra-payment-of-dividend.md)
-- [Section OD 11: CTRA transfer to FDP account](sections/od-0011-ctra-transfer-to-fdp-account.md)
+- [Section OD 11: CTRA transfer to FDP account](sections/od-0011-ctra-transfer-to-fdp-account.md) *(repealed)*
 - [Section OD 12: CTRA transfer to group account](sections/od-0012-ctra-transfer-to-group-account.md)
 - [Section OD 13: CTRA adjustment for conduit tax relief](sections/od-0013-ctra-adjustment-for-conduit-tax-relief.md)
 - [Section OD 14: CTRA break in shareholding chain for group company](sections/od-0014-ctra-break-in-shareholding-chain-for-group-company.md)
@@ -3755,8 +3899,8 @@
 
 *Payment of FDP and refunds*
 
-- [Section OD 23: FDP payable for CTR debits](sections/od-0023-fdp-payable-for-ctr-debits.md)
-- [Section OD 24: FDP payable on resident’s restricted amalgamation](sections/od-0024-fdp-payable-on-residents-restricted-amalgamation.md)
+- [Section OD 23: FDP payable for CTR debits](sections/od-0023-fdp-payable-for-ctr-debits.md) *(repealed)*
+- [Section OD 24: FDP payable on resident’s restricted amalgamation](sections/od-0024-fdp-payable-on-residents-restricted-amalgamation.md) *(repealed)*
 - [Section OD 25: Refunds on transfers to CTR account](sections/od-0025-refunds-on-transfers-to-ctr-account.md)
 
 *Table O5: conduit tax relief credits*
@@ -3766,6 +3910,12 @@
 
 
 #### Subpart OE: Branch equivalent tax accounts (BETA)
+
+> Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 433(1) the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O7 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by section 436(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O8: repealed (with effect on 30 June 2009), on 6 October 2009, by section 437(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 
 *Introductory provision*
@@ -3793,11 +3943,15 @@
 
 *Branch equivalent tax debits*
 
-- [Section OE 12: BETA payment of FDP](sections/oe-0012-beta-payment-of-fdp.md)
-- [Section OE 13: BETA reduction in FDP](sections/oe-0013-beta-reduction-in-fdp.md)
-- [Section OE 14: BETA refund of income tax](sections/oe-0014-beta-refund-of-income-tax.md)
-- [Section OE 15: BETA debit for loss of shareholder continuity](sections/oe-0015-beta-debit-for-loss-of-shareholder-continuity.md)
-- [Section OE 16: BETA final balance](sections/oe-0016-beta-final-balance.md)
+- [Section OE 12: BETA payment of FDP](sections/oe-0012-beta-payment-of-fdp.md) *(repealed)*
+- [Section OE 13: BETA reduction in FDP](sections/oe-0013-beta-reduction-in-fdp.md) *(repealed)*
+- [Section OE 14: BETA refund of income tax](sections/oe-0014-beta-refund-of-income-tax.md) *(repealed)*
+- [Section OE 15: BETA debit for loss of shareholder continuity](sections/oe-0015-beta-debit-for-loss-of-shareholder-continuity.md) *(repealed)*
+- [Section OE 16: BETA final balance](sections/oe-0016-beta-final-balance.md) *(repealed)*
+
+**Debit if credit balance at beginning of first affected income year**
+
+- [Section OE 16B: Company with credit balance at beginning of first affected income year](sections/oe-0016b-company-with-credit-balance-at-beginning-of-first-affected-income-year.md)
 
 *Persons with branch equivalent tax accounts*
 
@@ -3914,6 +4068,8 @@
 
 #### Subpart OK: Maori authority credit accounts (MACA)
 
+> Table O18 row 6B: inserted (with effect on 1 April 2008), on 6 October 2009, by section 444(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 
 *Introductory provision*
 
@@ -3938,6 +4094,7 @@
 - [Section OK 12: MACA refund of income tax](sections/ok-0012-maca-refund-of-income-tax.md)
 - [Section OK 13: MACA payment of other taxes](sections/ok-0013-maca-payment-of-other-taxes.md)
 - [Section OK 14: MACA refund of FDP](sections/ok-0014-maca-refund-of-fdp.md)
+- [Section OK 14B: MACA refund of tax credit](sections/ok-0014b-maca-refund-of-tax-credit.md)
 - [Section OK 15: MACA debit for loss of shareholder continuity](sections/ok-0015-maca-debit-for-loss-of-shareholder-continuity.md)
 - [Section OK 16: MACA breach of Maori authority credit ratio](sections/ok-0016-maca-breach-of-maori-authority-credit-ratio.md)
 - [Section OK 17: MACA tax advantage arrangement](sections/ok-0017-maca-tax-advantage-arrangement.md)
@@ -3962,6 +4119,36 @@
 
 
 #### Subpart OP: Memorandum accounts of consolidated groups
+
+> Table O20 row 9: substituted (with effect on 1 April 2008), on 6 October 2009, by section 460(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O20 row 12: repealed (with effect on 30 June 2009), on 6 October 2009, by section 460(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O20 row 18: amended (with effect on 1 April 2008), on 6 October 2009, by section 460(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O21 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by section 468(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O21 row 3: repealed (with effect on 30 June 2009), on 6 October 2009, by section 468(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O21 row 7: repealed (with effect on 30 June 2009), on 6 October 2009, by section 468(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O21 row 8: repealed (with effect on 30 June 2009), on 6 October 2009, by section 468(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O22 row 8: repealed (with effect on 30 June 2009), on 6 October 2009, by section 469(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O23 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by section 476(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O23 row 3: repealed (with effect on 30 June 2009), on 6 October 2009, by section 476(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O24 row 3: repealed (with effect on 30 June 2009), on 6 October 2009, by section 477(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 479(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 480(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O25 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by section 481(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O26: repealed (with effect on 30 June 2009), on 6 October 2009, by section 482(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 
 *Introductory provisions*
@@ -3989,7 +4176,7 @@
 - [Section OP 11B: Consolidated ICA expenditure on research and development](sections/op-0011b-consolidated-ica-expenditure-on-research-and-development.md)
 - [Section OP 12: Consolidated ICA dividend derived with imputation credit](sections/op-0012-consolidated-ica-dividend-derived-with-imputation-credit.md)
 - [Section OP 13: Consolidated ICA dividend derived with FDP credit](sections/op-0013-consolidated-ica-dividend-derived-with-fdp-credit.md)
-- [Section OP 14: Consolidated ICA payment of FDP](sections/op-0014-consolidated-ica-payment-of-fdp.md)
+- [Section OP 14: Consolidated ICA payment of FDP](sections/op-0014-consolidated-ica-payment-of-fdp.md) *(repealed)*
 - [Section OP 15: Consolidated ICA replacement payment to company under share-lending arrangement](sections/op-0015-consolidated-ica-replacement-payment-to-company-under-share-lending-ar.md)
 - [Section OP 16: Consolidated ICA credit transfer to company](sections/op-0016-consolidated-ica-credit-transfer-to-company.md)
 - [Section OP 17: Consolidated ICA resident withholding tax withheld](sections/op-0017-consolidated-ica-resident-withholding-tax-withheld.md)
@@ -4016,7 +4203,7 @@
 - [Section OP 35: Consolidated ICA refund of tax credit](sections/op-0035-consolidated-ica-refund-of-tax-credit.md)
 - [Section OP 36: Consolidated ICA overpayment of FDP](sections/op-0036-consolidated-ica-overpayment-of-fdp.md)
 - [Section OP 37: Consolidated ICA group company’s debit](sections/op-0037-consolidated-ica-group-companys-debit.md)
-- [Section OP 38: Consolidated ICA transfer for net foreign attributed income](sections/op-0038-consolidated-ica-transfer-for-net-foreign-attributed-income.md)
+- [Section OP 38: Consolidated ICA transfer for net foreign attributed income](sections/op-0038-consolidated-ica-transfer-for-net-foreign-attributed-income.md) *(repealed)*
 - [Section OP 39: Consolidated ICA replacement payment by company under share-lending arrangement](sections/op-0039-consolidated-ica-replacement-payment-by-company-under-share-lending-ar.md)
 - [Section OP 40: Consolidated ICA returning share transfer](sections/op-0040-consolidated-ica-returning-share-transfer.md)
 - [Section OP 41: Consolidated ICA credit transfer by company](sections/op-0041-consolidated-ica-credit-transfer-by-company.md)
@@ -4049,13 +4236,13 @@
 
 *FDP credits of consolidated FDP groups*
 
-- [Section OP 56: Consolidated FDPA payment of FDP](sections/op-0056-consolidated-fdpa-payment-of-fdp.md)
-- [Section OP 57: Consolidated FDPA payment of further FDP](sections/op-0057-consolidated-fdpa-payment-of-further-fdp.md)
+- [Section OP 56: Consolidated FDPA payment of FDP](sections/op-0056-consolidated-fdpa-payment-of-fdp.md) *(repealed)*
+- [Section OP 57: Consolidated FDPA payment of further FDP](sections/op-0057-consolidated-fdpa-payment-of-further-fdp.md) *(repealed)*
 - [Section OP 58: Consolidated FDPA dividend derived with FDP credit](sections/op-0058-consolidated-fdpa-dividend-derived-with-fdp-credit.md)
 - [Section OP 59: Consolidated FDPA group company’s credit](sections/op-0059-consolidated-fdpa-group-companys-credit.md)
 - [Section OP 60: Consolidated FDPA credit transfer to company](sections/op-0060-consolidated-fdpa-credit-transfer-to-company.md)
-- [Section OP 61: Consolidated FDPA transfer from group’s CTR account](sections/op-0061-consolidated-fdpa-transfer-from-groups-ctr-account.md)
-- [Section OP 62: Consolidated FDPA transfer for net foreign attributed income](sections/op-0062-consolidated-fdpa-transfer-for-net-foreign-attributed-income.md)
+- [Section OP 61: Consolidated FDPA transfer from group’s CTR account](sections/op-0061-consolidated-fdpa-transfer-from-groups-ctr-account.md) *(repealed)*
+- [Section OP 62: Consolidated FDPA transfer for net foreign attributed income](sections/op-0062-consolidated-fdpa-transfer-for-net-foreign-attributed-income.md) *(repealed)*
 - [Section OP 63: Consolidated FDPA reversal of tax advantage arrangement](sections/op-0063-consolidated-fdpa-reversal-of-tax-advantage-arrangement.md)
 
 *FDP debits of consolidated FDP groups*
@@ -4092,8 +4279,8 @@
 
 *CTR credits of consolidated groups*
 
-- [Section OP 81: Consolidated CTRA tax credit for conduit tax relief](sections/op-0081-consolidated-ctra-tax-credit-for-conduit-tax-relief.md)
-- [Section OP 82: Consolidated CTRA reduction of FDP](sections/op-0082-consolidated-ctra-reduction-of-fdp.md)
+- [Section OP 81: Consolidated CTRA tax credit for conduit tax relief](sections/op-0081-consolidated-ctra-tax-credit-for-conduit-tax-relief.md) *(repealed)*
+- [Section OP 82: Consolidated CTRA reduction of FDP](sections/op-0082-consolidated-ctra-reduction-of-fdp.md) *(repealed)*
 - [Section OP 83: Consolidated CTRA dividend derived with CTR credit](sections/op-0083-consolidated-ctra-dividend-derived-with-ctr-credit.md)
 - [Section OP 84: Consolidated CTRA group company’s credit](sections/op-0084-consolidated-ctra-group-companys-credit.md)
 - [Section OP 85: Consolidated CTRA transfer from group’s FDP account](sections/op-0085-consolidated-ctra-transfer-from-groups-fdp-account.md)
@@ -4102,7 +4289,7 @@
 *CTR debits of consolidated groups*
 
 - [Section OP 87: Consolidated CTRA payment of dividend](sections/op-0087-consolidated-ctra-payment-of-dividend.md)
-- [Section OP 88: Consolidated CTRA transfer to group’s FDP account](sections/op-0088-consolidated-ctra-transfer-to-groups-fdp-account.md)
+- [Section OP 88: Consolidated CTRA transfer to group’s FDP account](sections/op-0088-consolidated-ctra-transfer-to-groups-fdp-account.md) *(repealed)*
 - [Section OP 89: Consolidated CTRA adjustment for conduit tax relief](sections/op-0089-consolidated-ctra-adjustment-for-conduit-tax-relief.md)
 - [Section OP 90: Consolidated CTRA group company’s debit](sections/op-0090-consolidated-ctra-group-companys-debit.md)
 - [Section OP 91: Consolidated CTRA increase in resident shareholding](sections/op-0091-consolidated-ctra-increase-in-resident-shareholding.md)
@@ -4112,13 +4299,13 @@
 
 *Consolidated groups’ FDP payments and refunds*
 
-- [Section OP 95: FDP payable for credits and debits in group’s CTR account](sections/op-0095-fdp-payable-for-credits-and-debits-in-groups-ctr-account.md)
+- [Section OP 95: FDP payable for credits and debits in group’s CTR account](sections/op-0095-fdp-payable-for-credits-and-debits-in-groups-ctr-account.md) *(repealed)*
 - [Section OP 96: Refund on transfer from group’s FDP account](sections/op-0096-refund-on-transfer-from-groups-fdp-account.md)
 
 *Table O23 : conduit tax relief credits of consolidated groups*
 
 
-*Table O23 : conduit tax relief debits of consolidated groups*
+*Table O24 : conduit tax relief debits of consolidated groups*
 
 
 *Consolidated groups and branch equivalent tax accounts*
@@ -4128,7 +4315,7 @@
 
 - [Section OP 97: Branch equivalent tax accounts of consolidated BETA groups](sections/op-0097-branch-equivalent-tax-accounts-of-consolidated-beta-groups.md)
 - [Section OP 98: Choosing to stop being consolidated BETA group](sections/op-0098-choosing-to-stop-being-consolidated-beta-group.md)
-- [Section OP 99: When credits and debits arise only in branch equivalent tax group accounts](sections/op-0099-when-credits-and-debits-arise-only-in-branch-equivalent-tax-group-acco.md)
+- [Section OP 99: When credits and debits arise only in branch equivalent tax group accounts](sections/op-0099-when-credits-and-debits-arise-only-in-branch-equivalent-tax-group-acco.md) *(repealed)*
 
 *Branch equivalent tax credits of consolidated BETA groups*
 
@@ -4140,10 +4327,14 @@
 
 *Branch equivalent tax debits of consolidated BETA groups*
 
-- [Section OP 105: Consolidated BETA payment of FDP](sections/op-0105-consolidated-beta-payment-of-fdp.md)
-- [Section OP 106: Consolidated BETA reduction of FDP](sections/op-0106-consolidated-beta-reduction-of-fdp.md)
-- [Section OP 107: Consolidated BETA refund of income tax](sections/op-0107-consolidated-beta-refund-of-income-tax.md)
-- [Section OP 108: Consolidated BETA debit for loss of shareholder continuity](sections/op-0108-consolidated-beta-debit-for-loss-of-shareholder-continuity.md)
+- [Section OP 105: Consolidated BETA payment of FDP](sections/op-0105-consolidated-beta-payment-of-fdp.md) *(repealed)*
+- [Section OP 106: Consolidated BETA reduction of FDP](sections/op-0106-consolidated-beta-reduction-of-fdp.md) *(repealed)*
+- [Section OP 107: Consolidated BETA refund of income tax](sections/op-0107-consolidated-beta-refund-of-income-tax.md) *(repealed)*
+- [Section OP 108: Consolidated BETA debit for loss of shareholder continuity](sections/op-0108-consolidated-beta-debit-for-loss-of-shareholder-continuity.md) *(repealed)*
+
+**Debit if credit balance at beginning of first affected income year**
+
+- [Section OP 108B: Consolidated BETA group with credit balance at beginning of first affected income year](sections/op-0108b-consolidated-beta-group-with-credit-balance-at-beginning-of-first-affe.md)
 
 *Table O25 : branch equivalent tax credits of consolidated BETA groups*
 
@@ -4252,6 +4443,8 @@
 
 #### Subpart RC: Provisional tax
 
+> Heading: repealed, on 6 October 2009, pursuant to section 501 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 
 *Introductory provisions*
 
@@ -4317,7 +4510,7 @@
 
 *Disaster relief*
 
-- [Section RC 36: Persons affected by adverse events](sections/rc-0036-persons-affected-by-adverse-events.md)
+- [Section RC 36: Persons affected by adverse events](sections/rc-0036-persons-affected-by-adverse-events.md) *(repealed)*
 
 *Early-payment discounts*
 
@@ -4370,7 +4563,7 @@
 *Paying amounts of tax*
 
 - [Section RD 21: When amounts of tax not withheld or payment insufficient](sections/rd-0021-when-amounts-of-tax-not-withheld-or-payment-insufficient.md)
-- [Section RD 22: PAYE income payment forms for amounts of tax paid to Commissioner](sections/rd-0022-paye-income-payment-forms-for-amounts-of-tax-paid-to-commissioner.md)
+- [Section RD 22: Returns for amounts of tax paid to Commissioner](sections/rd-0022-returns-for-amounts-of-tax-paid-to-commissioner.md)
 - [Section RD 23: Bonds given by employers of certain non-resident employees](sections/rd-0023-bonds-given-by-employers-of-certain-non-resident-employees.md)
 - [Section RD 24: Exemption certificates for non-resident contractors](sections/rd-0024-exemption-certificates-for-non-resident-contractors.md)
 
@@ -4437,14 +4630,14 @@
 *Introductory provisions*
 
 - [Section RD 64: ESCT rules and their application](sections/rd-0064-esct-rules-and-their-application.md)
-- [Section RD 65: Employer’s superannuation contributions](sections/rd-0065-employers-superannuation-contributions.md)
+- [Section RD 65: Employer's superannuation cash contributions](sections/rd-0065-employer-s-superannuation-cash-contributions.md)
 - [Section RD 66: Complying fund rules](sections/rd-0066-complying-fund-rules.md)
 
 *Calculating amounts of tax*
 
-- [Section RD 67: Calculating amounts of tax for employer’s superannuation contribution](sections/rd-0067-calculating-amounts-of-tax-for-employers-superannuation-contribution.md)
+- [Section RD 67: Calculating amounts of tax for employer's superannuation cash contributions](sections/rd-0067-calculating-amounts-of-tax-for-employer-s-superannuation-cash-contribu.md)
 - [Section RD 68: Choosing to have amount treated as salary or wages](sections/rd-0068-choosing-to-have-amount-treated-as-salary-or-wages.md)
-- [Section RD 69: Choosing different rates for employer’s superannuation contributions](sections/rd-0069-choosing-different-rates-for-employers-superannuation-contributions.md)
+- [Section RD 69: Choosing different rates for employer's superannuation cash contributions](sections/rd-0069-choosing-different-rates-for-employer-s-superannuation-cash-contributi.md)
 - [Section RD 70: Calculating amounts of tax on failure to withhold](sections/rd-0070-calculating-amounts-of-tax-on-failure-to-withhold.md)
 - [Section RD 71: Amounts of tax treated as paid to and received by superannuation funds](sections/rd-0071-amounts-of-tax-treated-as-paid-to-and-received-by-superannuation-funds.md)
 
@@ -4522,7 +4715,9 @@
 - [Section RF 9: When dividends fully imputed or fully credited](sections/rf-0009-when-dividends-fully-imputed-or-fully-credited.md)
 - [Section RF 10: Non-cash dividends](sections/rf-0010-non-cash-dividends.md)
 - [Section RF 11: Dividends paid to companies under control of non-residents](sections/rf-0011-dividends-paid-to-companies-under-control-of-non-residents.md)
-- [Section RF 12: Certain amounts of interest](sections/rf-0012-certain-amounts-of-interest.md)
+- [Section RF 12: Interest paid by approved issuers or transitional residents](sections/rf-0012-interest-paid-by-approved-issuers-or-transitional-residents.md)
+- [Section RF 12B: Interest derived jointly with residents](sections/rf-0012b-interest-derived-jointly-with-residents.md)
+- [Section RF 12C: Amount derived from non-resident life insurer becoming resident](sections/rf-0012c-amount-derived-from-non-resident-life-insurer-becoming-resident.md)
 
 *Paying amounts of tax*
 
@@ -4533,25 +4728,35 @@
 
 #### Subpart RG: Payments for foreign dividends (FDP)
 
+> Subpart RG: repealed (with effect on 30 June 2009), on 6 October 2009, by section 540(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 540(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 540(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 540(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 540(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 
 *Introductory provisions*
 
-- [Section RG 1: FDP rules and their application](sections/rg-0001-fdp-rules-and-their-application.md)
-- [Section RG 2: Foreign dividends](sections/rg-0002-foreign-dividends.md)
+- [Section RG 1: FDP rules and their application](sections/rg-0001-fdp-rules-and-their-application.md) *(repealed)*
+- [Section RG 2: Foreign dividends](sections/rg-0002-foreign-dividends.md) *(repealed)*
 
 *Obligation to make payments*
 
-- [Section RG 3: Obligation to pay FDP](sections/rg-0003-obligation-to-pay-fdp.md)
+- [Section RG 3: Obligation to pay FDP](sections/rg-0003-obligation-to-pay-fdp.md) *(repealed)*
 
 *Calculation of payments*
 
-- [Section RG 4: Calculating amount of FDP](sections/rg-0004-calculating-amount-of-fdp.md)
+- [Section RG 4: Calculating amount of FDP](sections/rg-0004-calculating-amount-of-fdp.md) *(repealed)*
 
 *Adjustments to payments*
 
 - [Section RG 5: Credit balance in branch equivalent tax account](sections/rg-0005-credit-balance-in-branch-equivalent-tax-account.md)
-- [Section RG 6: Using loss balances](sections/rg-0006-using-loss-balances.md)
-- [Section RG 7: Reduction of payments for conduit tax relief](sections/rg-0007-reduction-of-payments-for-conduit-tax-relief.md)
+- [Section RG 6: Using loss balances](sections/rg-0006-using-loss-balances.md) *(repealed)*
+- [Section RG 7: Reduction of payments for conduit tax relief](sections/rg-0007-reduction-of-payments-for-conduit-tax-relief.md) *(repealed)*
 
 #### Subpart RH: Withholding tax on retirement scheme contributions
 
@@ -4659,7 +4864,7 @@
 - [Section RP 8: Information required from employers](sections/rp-0008-information-required-from-employers.md)
 - [Section RP 9: Authorised transfers from accounts](sections/rp-0009-authorised-transfers-from-accounts.md)
 - [Section RP 10: When transfers from accounts not authorised](sections/rp-0010-when-transfers-from-accounts-not-authorised.md)
-- [Section RP 11: Employer’s superannuation contributions](sections/rp-0011-employers-superannuation-contributions.md)
+- [Section RP 11: Employer's superannuation cash contributions](sections/rp-0011-employer-s-superannuation-cash-contributions.md)
 - [Section RP 12: When payments made directly to employees](sections/rp-0012-when-payments-made-directly-to-employees.md)
 
 *PAYE intermediaries’ responsibilities*
@@ -4672,6 +4877,7 @@
 *Tax pooling intermediaries*
 
 - [Section RP 17: Tax pooling intermediaries](sections/rp-0017-tax-pooling-intermediaries.md)
+- [Section RP 17B: Tax pooling accounts and their use](sections/rp-0017b-tax-pooling-accounts-and-their-use.md)
 - [Section RP 18: Deposits in tax pooling accounts](sections/rp-0018-deposits-in-tax-pooling-accounts.md)
 - [Section RP 19: Transfers from tax pooling accounts](sections/rp-0019-transfers-from-tax-pooling-accounts.md)
 - [Section RP 20: Refusals to transfer amounts](sections/rp-0020-refusals-to-transfer-amounts.md)
@@ -4700,6 +4906,7 @@
 - [Section RZ 8: Payment and rate of withdrawal tax](sections/rz-0008-payment-and-rate-of-withdrawal-tax.md)
 - [Section RZ 9: Relief in certain cases](sections/rz-0009-relief-in-certain-cases.md)
 - [Section RZ 10: Recovery of amounts payable to Commissioner](sections/rz-0010-recovery-of-amounts-payable-to-commissioner.md)
+- [Section RZ 11: Refunds for life insurers](sections/rz-0011-refunds-for-life-insurers.md)
 
 ### Part Y: Definitions and related matters
 
@@ -4708,7 +4915,7 @@
 
 - [Section YA 1: Definitions](sections/ya-0001-definitions.md)
 - [Section YA 2: Meaning of income tax varied](sections/ya-0002-meaning-of-income-tax-varied.md)
-- [Section YA 3: Treatment of qualifying company election tax, FBT, FDP penalty tax, imputation penalty tax, and withdrawal tax](sections/ya-0003-treatment-of-qualifying-company-election-tax-fbt-fdp-penalty-tax-imput.md)
+- [Section YA 3: Treatment of qualifying company election tax, FBT, FDP penalty tax, imputation penalty tax, and withdrawal tax](sections/ya-0003-treatment-of-qualifying-company-election-tax-fbt-fdp-penalty-tax-imput.md) *(repealed)*
 
 *Table Y1 Associated person rules*
 
@@ -4772,6 +4979,7 @@
 - [Section YC 16: Disregarding market value changes](sections/yc-0016-disregarding-market-value-changes.md)
 - [Section YC 17: Demutualisation of insurers](sections/yc-0017-demutualisation-of-insurers.md)
 - [Section YC 18: Reverse takeovers](sections/yc-0018-reverse-takeovers.md)
+- [Section YC 18B: Corporate reorganisations not affecting economic ownership](sections/yc-0018b-corporate-reorganisations-not-affecting-economic-ownership.md)
 - [Section YC 19: Legislative conversion of foreign company of proprietors](sections/yc-0019-legislative-conversion-of-foreign-company-of-proprietors.md)
 - [Section YC 20: Credit account continuity provisions: excluded fixed rate securities](sections/yc-0020-credit-account-continuity-provisions-excluded-fixed-rate-securities.md)
 
@@ -4809,6 +5017,7 @@
 #### Subpart YZ: Terminating provisions
 
 - [Section YZ 1: Source rule for interest](sections/yz-0001-source-rule-for-interest.md)
+- [Section YZ 2: Saving of effect of section 394L(4A) of Income Tax Act 1976](sections/yz-0002-saving-of-effect-of-section-394l-4a-of-income-tax-act-1976.md)
 
 ### Part Z: Repeals, amendments, and savings
 

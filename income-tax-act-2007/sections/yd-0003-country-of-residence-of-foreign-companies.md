@@ -30,7 +30,7 @@
 
   - **(a)** it is incorporated:
 
-  - **(b)** it has its head:
+  - **(b)** it has its head office:
 
   - **(c)** it has its centre of management:
 
@@ -45,3 +45,7 @@
 - **(6)** The Commissioner must determine the country of residence if no 1 country of residence is identified under subsection (5).
 
 *Defined in this Act: accounting period, Commissioner, company, director, foreign company, international tax rules*
+
+## History
+
+- Section YD 3(4)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 572(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

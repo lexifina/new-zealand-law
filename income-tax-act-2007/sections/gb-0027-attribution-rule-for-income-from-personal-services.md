@@ -20,7 +20,7 @@
 
   - **(b)** 80% or more of the associated entity’s income from personal services during the income year is derived through services personally performed by the working person, a relative of the working person, or a combination of them; and
 
-  - **(c)** the working person’s net income for the income year, assuming section GB 29 applies in relation to the associated entity and working person, is more than $60,000; and
+  - **(c)** the working person’s net income for the income year, assuming section GB 29 applies in relation to the associated entity and working person, is more than $70,000; and
 
   - **(d)** substantial business assets are not a necessary part of the business structure that is used to derive the total income referred to in paragraph (a).
 
@@ -34,7 +34,13 @@
 
   - **(c)** to the extent to which the services personally performed by the working person are essential support for a product supplied by the associated entity:
 
-  - **(d)** if the total amount to be attributed to the working person, for the associated entity and the income year, is less than $5,000, unless this paragraph applies to prevent income being attributed to the working person for the income year in relation to another associated entity.
+  - **(d)** if the total amount to be attributed to the working person, for the associated entity and the income year, is less than $5,000, unless this paragraph applies to prevent income being attributed to the working person for the income year in relation to another associated entity:
+
+  - **(e)** if the associated entity is a CFC and the amount—
+
+    - **(i)** is an attributable CFC amount for the CFC under section EX 20B(3)(h) (Attributable CFC amount):
+
+    - **(ii)** gives rise to attributed CFC income under section CQ 2(2B) (When attributed CFC income arises) or attributed CFC loss under section DN 2(2) (When attributed CFC loss arises).
 
 ### Treatment of certain dividends
 
@@ -46,14 +52,21 @@
 
   - **(c)** chooses to have the dividend treated as if it were paid by a qualifying company.
 
-*Defined in this Act: amount, associated person, business, company, dividend, income, income year, net income, non-resident, qualifying company, relative, tax year, trustee*
+*Defined in this Act: amount, associated person, attributable CFC amount, attributed CFC income, attributed CFC loss, business, CFC, company, dividend, income, income year, net income, non-resident, qualifying company, relative, tax year, trustee*
 
 ## History
 
+- Section GB 27(2)(c): amended (with effect on 1 April 2008), on 6 October 2009, by section 238(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 27(3)(d): amended (with effect on 30 June 2009), on 6 October 2009, by section 238(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 27(3)(e): added (with effect on 30 June 2009), on 6 October 2009, by section 238(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 27(4) heading: added, on 1 April 2008, by section 407(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section GB 27(4): added, on 1 April 2008, by section 407(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section GB 27 list of defined terms *amount*: inserted, on 1 April 2008, by section 407(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section GB 27 list of defined terms *attributable CFC amount*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 238(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 27 list of defined terms *attributed CFC income*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 238(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 27 list of defined terms *attributed CFC loss*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 238(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 27 list of defined terms *business*: inserted, on 1 April 2008, by section 407(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section GB 27 list of defined terms *CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 238(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 27 list of defined terms *company*: inserted, on 1 April 2008, by section 407(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section GB 27 list of defined terms *dividend*: inserted, on 1 April 2008, by section 407(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section GB 27 list of defined terms *qualifying company*: inserted, on 1 April 2008, by section 407(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

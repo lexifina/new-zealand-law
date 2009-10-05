@@ -6,13 +6,12 @@
 
 ### CTR account
 
-- **(2)** A CTR company must maintain a CTR account for a tax year.
+- **(2)** A CTR company must maintain a CTR account for a tax year as set out in section OD 3(2).
   The account is a record of CTR credits and CTR debits that arise in the account during the tax year.
 
 ### Credits
 
-- **(3)** Credits to the account include the amount of a tax credit calculated under section LQ 1 or LQ 2 (which relate to tax credits for conduit tax relief) in relation to the income tax imposed on foreign attributed income and the proportion that non-resident shareholders have to total shareholders.
-  Section RG 7 (Reduction of payments for conduit tax relief) applies to reduce the amount of foreign dividend payment (FDP) payable for a foreign dividend.
+- **(3)**
 
 ### Debits
 
@@ -34,5 +33,8 @@
 
 ## History
 
+- Section OD 1(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 421(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OD 1(3) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 421(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OD 1(3): repealed (with effect on 30 June 2009), on 6 October 2009, by section 421(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OD 1(7) heading: added, on 1 April 2008, by section 505 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OD 1(7): added, on 1 April 2008, by section 505 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

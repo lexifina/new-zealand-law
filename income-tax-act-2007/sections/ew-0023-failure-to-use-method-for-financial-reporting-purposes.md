@@ -2,11 +2,11 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person would be allowed to use a method but for the fact that the person does not comply with whichever is relevant of sections EW 16(2)(d), EW 18(1)(f), and EW 20(2)(f).
+- **(1)** This section applies when a person would be allowed to use a method but for the fact that the person does not comply with whichever is relevant of sections EW 16(2)(d), EW 18(1)(f), EW 20(2)(f) and EW 21(f).
 
 ### Person treated as complying
 
-- **(2)** The person is treated as complying with whichever is relevant of sections EW 16(2)(d), EW 18(1)(f), and EW 20(2)(f) if the method that the person uses for each financial arrangement—
+- **(2)** The person is treated as complying with whichever is relevant of sections EW 16(2)(d), EW 18(1)(f), EW 20(2)(f) and EW 21(f) if the method that the person uses for each financial arrangement—
 
   - **(a)** is used for the financial arrangement, and each financial arrangement that is the same as, or similar to, the arrangements, for every income year over its term for the purposes of the financial arrangements rules; and
 
@@ -28,7 +28,9 @@
 
 ## History
 
+- Section EW 23(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 143(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 23(1): amended, on 1 April 2008, by section 374(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 23(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 143(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 23(2): amended, on 1 April 2008, by section 374(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 23(4) heading: added, on 1 April 2008, by section 374(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 23(4): added, on 1 April 2008, by section 374(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

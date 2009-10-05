@@ -14,7 +14,7 @@
 
 ### When treated as assessable income
 
-- **(3)** An amount that would in the absence of section EX 59 (Codes: comparative value method, deemed rate of return method, fair dividend rate method, and cost method) be assessable income of a person in relation to an attributing interest in a foreign investment fund (FIF) for a period is treated as if it were assessable income for the purposes of determining the person’s entitlement to a credit under section LJ 2 based on the amount of income to be taken into account in determining item segment in the formula in LJ 5(2).
+- **(3)**
 
 ### Source of dividends
 
@@ -24,4 +24,15 @@
 
 - **(5)** This subpart and sections BH 1 (Double tax agreements) and CD 19(1) (Foreign tax credits and refunds linked to dividends) and section 88 of the Tax Administration Act 1994 as far as they are applicable, and modified as necessary, apply for the purposes of section LJ 2, as if that section were a double tax agreement.
 
+### Relationship with section YD 5
+
+- **(6)** Section YD 5 (Apportionment of income derived partly in New Zealand) applies to determine how an amount is apportioned to sources outside New Zealand.
+
 *Defined in this Act: amount, assessable income, attributing interest, company, derived from New Zealand, dividend, double tax agreement, FIF, foreign income tax, foreign investment fund, foreign-sourced amount, foreign tax, income, pay, resident in New Zealand, tax credit*
+
+## History
+
+- Section LJ 1(3) heading: repealed (with effect on 1 April 2008), on 6 October 2009, pursuant to section 335(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 1(3): repealed (with effect on 1 April 2008), on 6 October 2009, by section 335(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 1(6) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 335(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 1(6): added (with effect on 1 April 2008), on 6 October 2009, by section 335(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

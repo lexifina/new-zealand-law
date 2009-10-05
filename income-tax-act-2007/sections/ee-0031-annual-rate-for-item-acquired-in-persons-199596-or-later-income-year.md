@@ -8,9 +8,9 @@
 
 - **(2)** The rate is 1 of the following:
 
-  - **(a)** the item’s economic rate, for an item not described in either paragraph (b) or (c):
+  - **(a)** the item's economic rate, special rate, or provisional rate, for an item not described in either paragraph (b) or (c):
 
-  - **(b)** the item’s economic rate multiplied by 1.2, for an item that—
+  - **(b)** the item's economic rate, special rate, or provisional rate, multiplied by 1.2, for an item that—
 
     - **(i)** has not been used or held for use in New Zealand as an item of depreciable property before the date on which the person acquires it; and
 
@@ -23,3 +23,8 @@
   - **(c)** a diminishing value rate of 15% or a straight-line rate of 10%, for an international aircraft.
 
 *Defined in this Act: acquire, annual rate, depreciable property, diminishing value rate, economic rate, excluded depreciable property, fixed life intangible property, income year, international aircraft, New Zealand, straight-line rate*
+
+## History
+
+- Section EE 31(2)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 119(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EE 31(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 119(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

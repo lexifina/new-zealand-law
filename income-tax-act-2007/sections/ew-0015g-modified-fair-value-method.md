@@ -8,21 +8,64 @@
 
   - **(b)** the financial arrangement is denominated in a currency other than New Zealand dollars or is a derivative instrument; and
 
-  - **(c)** the financial arrangement is not treated under IFRSs as a hedge of a financial arrangement (**financial arrangement A**), and—
+  - **(c)** the financial arrangement––
 
-    - **(i)** section EW 15D applies or has applied to financial arrangement A; and
+    - **(i)** is not treated under IFRSs by the person as a hedge; or
 
-    - **(ii)** the method used for financial arrangement A is or was the fair value method or a method that accounts for gains and losses related to the hedge; and
+    - **(ii)** is treated under IFRSs by the person as a hedge of other financial arrangements, for each of which the person does not use the fair value method; and
 
-  - **(d)** the person and all companies in a group of companies to which the person belongs have chosen to use the fair value method by notifying the Commissioner at the time of filing a return of income.
+  - **(d)** the person and all companies in a group of companies to which the person belongs have chosen to use the modified fair value method and have notified the Commissioner at the time of filing a return of income.
+
+### Exception for some group members and financial arrangements
+
+- **(1B)** A person who is a member of a group of companies and has notified an election under subsection (1)(d) is not required under this section to use the modified fair value method for a financial arrangement if—
+
+  - **(a)** the person does not have a business of a substantially similar nature to a business of another company in the group; and
+
+  - **(b)** the financial arrangement is with other parties, of which—
+
+    - **(i)** none are associated with the person or a member of the group; or
+
+    - **(ii)** all are associated with the person and use the method used by the person for the arrangement; and
+
+  - **(c)** subsection (3) does not require the person to use the modified fair value for the financial arrangement.
 
 ### Method chosen
 
-- **(2)** The person must use a method that is the fair value method under IFRSs.
-  However an amount allocated to equity reserves under IFRSs must not be allocated to an income year.
+- **(2)** The person must use the fair value method, modified so that the following are not required to be allocated to an income year:
 
-*Defined in this Act: amount, business, Commissioner, company, derivative instrument, fair value method, financial arrangement, group of companies, IFRS, notify, return of income*
+  - **(a)** an amount allocated by the person to equity reserves under IFRSs for the financial arrangement:
+
+  - **(b)** an amount not allocated by the person to equity reserves under IFRSs for the financial arrangement, if—
+
+    - **(i)** the person and another person (the *other person*) are members of the same wholly-owned group; and
+
+    - **(ii)** the person and the other person are members of the same group consolidated under IFRSs; and
+
+    - **(iii)** the financial arrangement is related to an arrangement (the *other arrangement*) of the other person; and
+
+    - **(iv)** the other person does not use the fair value method for the other arrangement; and
+
+    - **(v)** the group consolidated under IFRSs makes an allocation, to equity reserves under IFRSs, corresponding to the amount.
+
+### Some financial arrangements with amounts allocated to equity reserves
+
+- **(3)** A person who is a member of a wholly-owned group and of a group consolidated under IFRSs (the *consolidated group*) must use the modified fair value method for a financial arrangement if—
+
+  - **(a)** the person or the consolidated group allocates an amount to equity reserves under IFRSs for the financial arrangement; and
+
+  - **(b)** a member of the consolidated group, under subsection (2)(b), does not allocate to the income year an amount for a financial arrangement.
+
+*Defined in this Act: amount, business, Commissioner, company, derivative instrument, fair value method, financial arrangement, group of companies, IFRS, notify, return of income, wholly-owned group*
 
 ## History
 
 - Section EW 15G: inserted, on 1 April 2008, by section 366 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 15G(1)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 138(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15G(1)(d): substituted (with effect on 1 April 2008), on 6 October 2009, by section 138(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15G(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 138(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15G(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 138(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15G(2): substituted (with effect on 1 April 2008), on 6 October 2009, by section 138(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15G(3) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 138(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15G(3): added (with effect on 1 April 2008), on 6 October 2009, by section 138(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15G list of defined terms *wholly-owned group*: added (with effect on 1 April 2008), on 6 October 2009, by section 138(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

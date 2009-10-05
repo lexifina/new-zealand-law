@@ -52,6 +52,12 @@ If an employee has notified their employer that the employee’s tax code is ST 
 
 If an employee has notified their employer that the employee’s tax code is CAE or EDW under section 24B(3) of the Tax Administration Act 1994, the basic tax rate amount for a payment for employment as a casual agricultural worker or an election day worker (as applicable) is set by applying the rate of 0.21 for each dollar of the payment.
 
+## 8: NSW tax code
+
+If an employee has notified their employer that the employee's tax code is NSW under section 24B(3) of the Tax Administration Act 1994, the basic tax rate amount for a payment for employment as a non-resident seasonal worker is set by applying the rate of 0.15 for each dollar of the payment.
+
+> Schedule 2 Part A clause 8: added, on 6 October 2009, by section 578 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 ### Part B: Extra pays
 
 | *Row* | *Condition* | *Payment rate* |

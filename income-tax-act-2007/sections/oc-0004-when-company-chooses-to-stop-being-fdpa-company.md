@@ -14,6 +14,10 @@
 
   - **(a)** files an annual FDPA return for the year of election in the time allowed by section 71 of the Tax Administration Act 1994; and
 
-  - **(b)** pays further FDP, if any, under section OC 30 or OC 31 for the year of election.
+  - **(b)** pays any further income tax payable under section OC 30 or OC 31 for the year of election.
 
 *Defined in this Act: amount, annual FDPA return, FDP, FDPA company, further FDP, pay, tax year*
+
+## History
+
+- Section OC 4(3)(b): substituted (with effect on 30 June 2009), on 6 October 2009, by section 403(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

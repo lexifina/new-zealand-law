@@ -1,39 +1,53 @@
 # Section FE 28: Identifying members of New Zealand group
 
-### New Zealand parent’s group
+### New Zealand parent's group
 
-- **(1)** A New Zealand group is made up of—
+- **(1)** A New Zealand group is made up of an excess debt entity, the entity's New Zealand parent, and a company—
 
-  - **(a)** an excess debt entity; and
+  - **(a)** that is—
 
-  - **(b)** the entity’s New Zealand parent; and
+    - **(i)** resident in New Zealand:
 
-  - **(c)** a company that is—
+    - **(ii)** carrying on a business in New Zealand through a fixed establishment in New Zealand:
 
-    - **(i)** resident in New Zealand or carrying on a business in New Zealand through a fixed establishment in New Zealand:
+    - **(iii)** deriving income that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable; and
 
-    - **(ii)** identified under section FE 27 as under the control of the New Zealand parent:
+  - **(b)** that is identified under section FE 27 as being under the control of the New Zealand parent; and
 
-    - **(iii)** not a member of the New Zealand banking group of a registered bank:
+  - **(c)** that is not a member of the New Zealand banking group of a registered bank.
 
-  - **(d)** a CTR holding company as described in section FE 29.
+### Special rule for some entity's group
 
-### Entity’s group
+- **(2)** Despite subsection (1), if the excess debt entity is not an excess debt outbound company and is not a company identified under section FE 27 as being under the control of the New Zealand parent because the threshold is not met, the New Zealand group is made up of the entity and a company—
 
-- **(2)** Despite subsection (1), if the excess debt entity is not a company identified under section FE 27 as under the control of the New Zealand parent because the threshold is not met, the New Zealand group is made up only of—
+  - **(a)** that is—
 
-  - **(a)** the entity; and
+    - **(i)** resident in New Zealand:
 
-  - **(b)** any company that is resident in New Zealand or carrying on a business in New Zealand through a fixed establishment in New Zealand, and that—
+    - **(ii)** carrying on a business in New Zealand through a fixed establishment in New Zealand:
 
-    - **(i)** would be, under section FE 27 under the control of the entity, if the entity is treated as the New Zealand parent; or
+    - **(iii)** deriving income that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable; and
 
-    - **(ii)** would be, under section FE 27 under the control of another company (**company A**) if the entity is identified as under the control of company A, and company A is included in the New Zealand group and treated as the New Zealand parent; or
+  - **(b)** that is a company that—
 
-    - **(iii)** would be, under section FE 27 under the control of company A included in the entity’s New Zealand group under subparagraph (ii), if company A is treated as the New Zealand parent; or
+    - **(i)** would be identified under section FE 27 as being under the control of the entity if the entity were treated as the New Zealand parent; or
 
-    - **(iv)** is not a member of the New Zealand banking group of a registered bank; and
+    - **(ii)** if the entity is identified under section FE 27 as being under the control of another company (*company A*), would be identified under section FE 27 as under the control of company A if company A were included in the New Zealand group and treated as the New Zealand parent; or
 
-  - **(c)** a CTR holding company as described in section FE 29.
+    - **(iii)** would be identified under section FE 27 as under the control of a company (*company B*) included in the entity's New Zealand group under subparagraph (ii), if company B were treated as the New Zealand parent; or
 
-*Defined in this Act: business, company, control, CTR holding company, excess debt entity, fixed establishment, New Zealand, New Zealand banking group, registered bank, resident in New Zealand*
+    - **(iv)** is not a member of the New Zealand banking group of a registered bank.
+
+### Another special rule for some other entity’s group
+
+- **(3)** Despite subsection (1), if the excess debt entity is an excess debt outbound company and is not a company identified under section FE 27 as being under the control of the New Zealand parent because the threshold is not met, the entity is included in the New Zealand group for the New Zealand parent if—
+
+  - **(a)** the entity is a company that meets the requirements of subsection (1)(a) and (c); and
+
+  - **(b)** a member of the New Zealand group has a 50% or more ownership interest in the entity.
+
+*Defined in this Act: business, company, control, double tax agreement, excess debt entity, excess debt outbound company, fixed establishment, New Zealand, New Zealand banking group, registered bank, resident in New Zealand, source in New Zealand*
+
+## History
+
+- Section FE 28: substituted (with effect on 30 June 2009), on 6 October 2009, by section 221(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

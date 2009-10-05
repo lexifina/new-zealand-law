@@ -8,13 +8,25 @@
 
   - **(b)** the financial arrangement is denominated in a currency other than New Zealand dollars or is a derivative instrument; and
 
-  - **(c)** the financial arrangement is not treated under IFRSs as a hedge of a financial arrangement (**financial arrangement A**), and—
+  - **(c)** the financial arrangement––
 
-    - **(i)** section EW 15D applies or has applied to financial arrangement A; and
+    - **(i)** is not treated under IFRSs by the person as a hedge; or
 
-    - **(ii)** the method used for financial arrangement A is or was the fair value method or a method that accounts for gains and losses related to the hedge; and
+    - **(ii)** is treated under IFRSs by the person as a hedge of other financial arrangements, for each of which the person does not use the fair value method; and
 
-  - **(d)** the person and all companies in a group of companies to which the person belongs have chosen to use the expected value method by notifying the Commissioner at the time of filing a return of income.
+  - **(d)** the person and all companies in a group of companies to which the person belongs have chosen to use the expected value method and have notified the Commissioner at the time of filing a return of income.
+
+### Exception for some group members and financial arrangements
+
+- **(1B)** A person who is a member of a group of companies and has notified an election under subsection (1)(d) is not required under this section to use the expected value method for a financial arrangement if—
+
+  - **(a)** the person does not have a business of a substantially similar nature to a business of another company in the group; and
+
+  - **(b)** the financial arrangement is with other parties, of which—
+
+    - **(i)** none are associated with the person or a member of the group; or
+
+    - **(ii)** all are associated with the person and use the method used by the person for the arrangement.
 
 ### Method chosen
 
@@ -26,10 +38,17 @@
 
 ### Meaning of derivative instrument
 
-- **(3)** For the purposes of this section and section EW 15G, **derivative instrument** has the same meaning as in NZIAS 39.
+- **(3)**
 
-*Defined in this Act: amount, business, Commissioner, company, derivative instrument, financial arrangement, financial arrangements rules, group of companies, IFRS, notify, return of income*
+*Defined in this Act: amount, associated person, business, Commissioner, company, derivative instrument, financial arrangement, financial arrangements rules, group of companies, IFRS, notify, return of income*
 
 ## History
 
 - Section EW 15F: inserted, on 1 April 2008, by section 366 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 15F(1)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 137(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15F(1)(d): substituted (with effect on 1 April 2008), on 6 October 2009, by section 137(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15F(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 137(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15F(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 137(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15F(3) heading: repealed (with effect on 1 October 2008), on 6 October 2009, pursuant to section 137(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15F(3): repealed (with effect on 1 October 2008), on 6 October 2009, by section 137(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15F list of defined terms *associated person*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 137(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

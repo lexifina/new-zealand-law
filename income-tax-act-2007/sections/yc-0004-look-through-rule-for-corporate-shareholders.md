@@ -38,3 +38,7 @@
 - **(8)** The direct market value interest of the person in the first company is equal to the direct voting interest of the person in the first company.
 
 *Defined in this Act: company, direct market value circumstance, direct market value interest, direct voting interest, director, market value interest, voting interest*
+
+## History
+
+- Section YC 4 compare note: amended (with effect on 1 April 2008), on 6 October 2009, by section 567 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

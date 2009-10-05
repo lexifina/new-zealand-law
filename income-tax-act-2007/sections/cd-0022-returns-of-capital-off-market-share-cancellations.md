@@ -93,7 +93,7 @@
 
     - **(ii)** issued under 1 of New Zealand’s Acts relating to co-operative companies; or
 
-    - **(iii)** subject to section FA 2 (Recharacterisation of certain debentures) and FZ 1 (Treatment of interest payable under debentures issued before certain date); or
+    - **(iii)** subject to section FA 2 (Recharacterisation of certain debentures) and FZ 1 (Treatment of interest payable under debentures issued before certain date) or section FA 2B(2) (Stapled debt securities); or
 
     - **(iv)** a unit in a unit trust that is not a widely-held trust; and
 
@@ -120,3 +120,7 @@
   **unlisted trust** means a unit trust or group investment fund, the units or interests in which are not quoted on the official list of a recognised exchange.
 
 *Defined in this Act: amount, associated person, available subscribed capital, cancellation, Commissioner, company, co-operative company, counted associate, direct market value interest, direct voting interest, dividend, fifteen percent capital reduction, fifteen percent interest reduction, fixed-rate share, group investment fund, liquidation, market value circumstance, New Zealand, non-participating redeemable share, notice, off-market cancellation, ordering rule, participating share, pay, pro rata cancellation, protective right, recognised exchange, relative, resident in New Zealand, share, shareholder, shareholder decision-making right, slice rule, taxable bonus issue, ten percent capital reduction, trustee, unit trust, unlisted trust, unlisted widely-held trust, widely-held trust*
+
+## History
+
+- Section CD 22(9) *non-participating redeemable share* paragraph (b)(iii): amended (with effect on 1 April 2008), on 6 October 2009, by section 15(1)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

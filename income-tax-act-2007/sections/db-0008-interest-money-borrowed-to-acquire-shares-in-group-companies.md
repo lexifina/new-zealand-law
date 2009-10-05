@@ -26,7 +26,7 @@
 
 ### Conduit financing arrangements
 
-- **(7)** Section LL 7 (Conduit financing arrangements) may apply to limit a deduction under this section.
+- **(7)**
 
 ### Link with subpart DA
 
@@ -34,3 +34,8 @@
   The other general limitations still apply.
 
 *Defined in this Act: company, consolidated group, deduction, exempt income limitation, general limitation, general permission, group of companies, income year, interest, resident’s restricted amalgamation, share, supplement, withholding tax limitation*
+
+## History
+
+- Section DB 8(7) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 71(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DB 8(7): repealed (with effect on 30 June 2009), on 6 October 2009, by section 71(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

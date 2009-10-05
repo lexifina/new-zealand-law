@@ -46,12 +46,18 @@
 
 - **(6)** In this section, **ownership interest**, for a company means—
 
-  - **(a)** a voting interest in the company as determined under section YC 4(2), if paragraph (b) does not apply:
+  - **(a)** a voting interest in the company as determined under section YC 4(2):
 
-  - **(b)** a market value interest in the company as determined under section YC 4(5), if a market value circumstance exists for the company.
+  - **(b)** a market value interest in the company as determined under section YC 4(5).
 
 ### Limited application to changeovers before 3 April 2006
 
 - **(7)** Subsections (2) and (3) apply for a person for a changeover occurring before 3 April 2006 only if, before that date, the person files a return of income on the basis that the requirements of a continuity provision are satisfied in relation to the company and the changeover.
 
-*Defined in this Act: amalgamation, company, continuity provisions, limited attribution company, market value circumstance, market value interest, ownership interest, return of income, voting interest*
+*Defined in this Act: amalgamation, company, continuity provisions, limited attribution company, market value interest, ownership interest, return of income, voting interest*
+
+## History
+
+- Section YC 18(6)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 569(1)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YC 18(6)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 569(1)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YC 18 list of defined terms *market value circumstance*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 569(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -18,7 +18,23 @@
 
     - **(ii)** control of the company by any other means:
 
-  - **(d)** the trustee of a non-complying trust settled by a non-resident if the value of the settlements made by them, including the value of all settlements made by a person associated with them, are 50% or more of the value of the settlements made on the trust.
+  - **(d)** the trustee of a non-complying trust settled by a non-resident if the value of the settlements made by them, including the value of all settlements made by a person associated with them, are 50% or more of the value of the settlements made on the trust:
+
+  - **(e)** a company that is resident in New Zealand and has an income interest in a CFC:
+
+  - **(f)** a company that is resident in New Zealand and has—
+
+    - **(i)** an ownership interest in a company described in paragraph (e) of 50% or more:
+
+    - **(ii)** control of a company described in paragraph (e) by any other means:
+
+  - **(g)** a natural person, or a trustee of a trust settled by a New Zealand resident, if the natural person or trustee is resident in New Zealand and has––
+
+    - **(i)** an income interest in a CFC:
+
+    - **(ii)** an ownership interest in a company described in paragraph (e) or (f) of 50% or more:
+
+    - **(iii)** control of a company described in paragraph (e) or (f) by any other means.
 
 ### Ownership interests
 
@@ -32,4 +48,13 @@
 
 - **(4)** For the purposes of subsection (1)(b)(ii), a non-resident who does not have a direct or an indirect ownership interest in a company and a relative resident in New Zealand are not associated persons in relation to the company.
 
-*Defined in this Act: associated person, company, control, income year, interest, New Zealand, non-complying trust, non-resident, non-resident company, relative, resident in New Zealand, settlement, trustee*
+*Defined in this Act: associated person, CFC, company, control, income interest, income year, interest, New Zealand, non-complying trust, non-resident, non-resident company, relative, resident in New Zealand, settlement, trustee*
+
+## History
+
+- Section FE 2(1)(d): amended (with effect on 30 June 2009), on 6 October 2009, by section 207(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 2(1)(e): added (with effect on 30 June 2009), on 6 October 2009, by section 207(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 2(1)(f): added (with effect on 30 June 2009), on 6 October 2009, by section 207(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 2(1)(g): added (with effect on 30 June 2009), on 6 October 2009, by section 207(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 2 list of defined terms *CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 207(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 2 list of defined terms *income interest*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 207(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

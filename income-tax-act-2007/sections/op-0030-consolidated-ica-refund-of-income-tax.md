@@ -18,4 +18,13 @@
 
 - **(4)** The debit date is the day the refund is made.
 
+### Relationship with section OP 35
+
+- **(5)** This section does not apply to an amount that gives rise to a debit under section OP 35.
+
 *Defined in this Act: amount, consolidated imputation group, imputation debit, income tax, pay, provisional tax*
+
+## History
+
+- Section OP 30(5) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 452(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 30(5): added (with effect on 1 April 2008), on 6 October 2009, by section 452(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

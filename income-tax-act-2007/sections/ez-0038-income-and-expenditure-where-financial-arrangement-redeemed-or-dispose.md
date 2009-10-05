@@ -88,7 +88,7 @@
 
     - **(ii)** under any of the Inland Revenue Acts (and whether the relief arises through remission, waiver, or cancellation); or
 
-    - **(iii)** under a social assistance suspensory loan by virtue of that person satisfying the conditions referred to in section EZ 41(8)(c)(ii); and
+    - **(iii)** under a social assistance suspensory loan by virtue of that person satisfying the conditions referred to in subsection (8)(c)(ii); and
 
   - **(b)** that amount would, but for this subsection, be taken into account in determining the income derived by or expenditure incurred by that person under the old financial arrangements rules,—
 
@@ -127,3 +127,7 @@
     - **(iv)** the financial arrangement is a debt that is sold at a discount to a person associated with the debtor under the circumstances described in section EZ 41; and
 
   - **(e)** where a person ceases to be a New Zealand resident any financial arrangement in relation to which that person is an issuer or a holder is deemed, in relation to the person, to have been transferred for its market value at that date.
+
+## History
+
+- Section EZ 38(6)(a)(iii): amended (with effect on 1 April 2008), on 6 October 2009, by section 197(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

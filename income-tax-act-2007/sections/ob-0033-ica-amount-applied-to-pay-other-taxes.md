@@ -2,7 +2,11 @@
 
 ### Debit
 
-- **(1)** An ICA company has an imputation debit for an amount of overpaid income tax applied to pay an amount due under the Inland Revenue Acts. subsection (3) overrides this subsection.
+- **(1)** An ICA company has an imputation debit for—
+
+  - **(a)** an amount of overpaid income tax applied to pay an amount due under the Inland Revenue Acts:
+
+  - **(b)** an increased amount of tax as described in section RP 17B(3) (Tax pooling accounts and their use) applied to pay an amount due under the Inland Revenue Acts other than income tax.
 
 ### Table reference
 
@@ -20,4 +24,14 @@
 
 - **(4)** The debit date is the day the amount is applied.
 
+### Relationship with section OB 37
+
+- **(5)** This section does not apply to an amount that gives rise to a debit under section OB 37.
+
 *Defined in this Act: amount, ICA company, imputation debit, income tax, Inland Revenue Acts, pay, provisional tax, shareholder*
+
+## History
+
+- Section OB 33(1): substituted, on 6 October 2009, by section 389(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 33(5) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 389(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 33(5): added (with effect on 1 April 2008), on 6 October 2009, by section 389(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

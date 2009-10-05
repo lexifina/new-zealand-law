@@ -24,23 +24,15 @@
 
 ### Non-taxable dividends
 
-- **(3)** Subsection (2) does not apply to the extent to which—
-
-  - **(a)** the dividend is exempt income of the person under sections CW 9 to CW 11 (which relate to income from equity); and
-
-  - **(b)** section RG 3 (Obligation to pay FDP) does not require the person to withhold FDP from the dividend.
+- **(3)** Subsection (2) does not apply to the extent to which the dividend is exempt income of the person under sections CW 9 to CW 11 (which relate to income from equity).
 
 ### Subsection (3)(b): formula
 
-- **(4)** For the purposes of subsection (3)(b), the extent to which a person is required to withhold FDP is calculated using the formula—
+- **(4)**
 
 ### Definition of items in formula
 
-- **(5)** In the formula,—
-
-  - **(a)** **FDP withheld** is any FDP that must be withheld from the dividend under section RG 4 (Calculating amount of FDP):
-
-  - **(b)** **tax rate** is the basic rate of income tax for companies set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits), that applies for the tax year in which the dividend is paid.
+- **(5)**
 
 ### Relationship of dividend exclusions to other provisions
 
@@ -50,9 +42,17 @@
 
 - **(7)** This section is overridden by section FA 3 (Recharacterisation of certain dividends: recovery of cost of shares held on revenue account).
 
-*Defined in this Act: amount, cancellation, company, dividend, exempt income, FDP, FDP credit, imputation credit, income, income tax, share, tax year*
+*Defined in this Act: amount, cancellation, company, dividend, exempt income, imputation credit, income, income tax, share, tax year*
 
 ## History
 
+- Section CD 53(3) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 23(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 53(3): substituted (with effect on 30 June 2009), on 6 October 2009, by section 23(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 53(4) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 23(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 53(4): repealed (with effect on 30 June 2009), on 6 October 2009, by section 23(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 53(5) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 23(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 53(5): repealed (with effect on 30 June 2009), on 6 October 2009, by section 23(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 53(5)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CD 53(5)(b): amended, on 1 April 2008, by section 318 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CD 53 list of defined terms *FDP*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 23(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 53 list of defined terms *FDP credit*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 23(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

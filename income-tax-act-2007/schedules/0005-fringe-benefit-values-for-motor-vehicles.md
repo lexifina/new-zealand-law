@@ -36,7 +36,9 @@ In this schedule, a motor vehicle’s tax value in a quarter, tax year, or incom
 
 - **(b)** the cost price of the vehicle, if the vehicle is acquired after the beginning of the tax year or income year, and paragraph (c) does not apply; or
 
-- **(c)** determined under clause 4 if, in the period of 2 years before a person (**person A**) acquired the vehicle and provided it to the employee, the vehicle is owned by person A or by a person (**person B**) associated with them.
+- **(c)** determined under clause 4 if, in the period of 2 years before the vehicle's acquisition by the person (*person A*) providing it to the employee, the vehicle is owned by person A or by a person (*person B*) associated with them.
+
+> Schedule 5 clause 3(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 580(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ## 4
 

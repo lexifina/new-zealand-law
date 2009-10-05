@@ -6,7 +6,7 @@
 
 ### Associated persons
 
-- **(2)** A person is treated as being associated with another person if the person would be treated as being associated under the parts of subpart YB (Associated persons and nominees) that apply for the purposes of the whole Act, excluding the 1973, 1988, and 1990 version provisions, at the time the services are personally performed by the working person.
+- **(2)** A person is treated as being associated with another person if the person would be treated as associated under the parts of subpart YB (Associated persons and nominees) that apply for the purposes of the whole Act (excluding the 1973, 1988, and 1990 version provisions) or the 1988 provisions, at the time the services are personally performed by the working person.
 
 ### Non-associated buyers
 
@@ -57,3 +57,7 @@
   - **(b)** the proportion that the expenditure incurred in relation to the property, for which a deduction is denied to the associated entity, bears to all expenditure incurred by the associated entity in relation to the property in the income year, if the property is not subject to the FBT rules.
 
 *Defined in this Act: 1973 version provisions, 1988 version provisions, 1990 version provisions, annual gross income, associated person, consideration, cost price, deduction, depreciable property, FBT rules, finance lease, fringe benefit, fringe benefit tax, hire purchase agreement, income, income year, public authority, relative, specified lease, substantial business asset*
+
+## History
+
+- Section GB 28(2): substituted (with effect on 1 April 2008), on 6 October 2009, by section 239(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

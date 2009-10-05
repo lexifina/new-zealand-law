@@ -10,7 +10,7 @@
 
 ### Withholding rate
 
-- **(3)** The person making the payment must withhold RWT for the payment at the relevant rate set out in schedule 1, part D, clause 5 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for a payment made on or after the date of notification.
+- **(3)** The person making the payment must withhold RWT for the payment at the relevant rate set out in schedule 1, part D, clause 4 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for a payment made on or after the date of notification.
 
 ### Consequence of failure to notify
 
@@ -20,4 +20,5 @@
 
 ## History
 
+- Section RE 11(3): amended (with effect on 1 April 2008), on 6 October 2009, by section 529(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RE 11(3): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

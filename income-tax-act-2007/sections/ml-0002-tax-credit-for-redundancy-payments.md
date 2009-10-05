@@ -1,13 +1,21 @@
 # Section ML 2: Tax credit for redundancy payments
 
-A person who derives a redundancy payment for loss of employment has a tax credit for a tax year of an amount equal to the lesser of—
+### Tax credit
 
-- **(a)** $3600:
+- **(1)** A person who derives a redundancy payment has a tax credit of an amount equal to 6 cents for every complete dollar of total redundancy payments derived by them.
+  It does not matter whether—
 
-- **(b)** an amount of 6 cents for every complete dollar of the total amount of the redundancy payment derived by the person.
+  - **(a)** a redundancy payment is paid in a lump sum or by instalment:
 
-*Defined in this Act: amount, employment, pay, tax credit, tax year*
+  - **(b)** the total redundancy payments relate to 1 or more occasions of redundancy of the person.
+
+### Maximum amount
+
+- **(2)** Despite subsection (1), the maximum credit that the person has for each occasion of redundancy is $3,600.
+
+*Defined in this Act: amount, redundancy payment, tax credit*
 
 ## History
 
-- Section ML 2: inserted, on 1 April 2008, by section 490 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 110).
+- Section ML 2: substituted (with effect on 1 April 2008), on 6 October 2009, by section 370 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ML 2: inserted, on 1 April 2008, by section 490 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 110).

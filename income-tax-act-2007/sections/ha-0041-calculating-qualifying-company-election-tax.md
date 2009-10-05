@@ -26,9 +26,9 @@
 
   - **(b)** the balance in the company’s FDP account:
 
-  - **(c)** an amount of income tax payable for an earlier income year but not paid before the relevant date, less refunds due for the earlier income year but paid after the relevant date:
+  - **(c)** an amount of income tax payable for an earlier income year but not paid before the relevant date, less refunds due for the earlier income year but paid after the relevant date.
 
-  - **(d)** FDP payable for a dividend received before the relevant date but not paid before the date, less refunds made or due after that date for a dividend received before that date.
+  - **(d)**
 
 ### Assessable income
 
@@ -50,10 +50,14 @@
 
   - **(b)** a refund of income tax due is the amount that would, when paid, give rise to a debit to the company’s imputation credit account under section OB 30 to OB 59 (which relate to imputation debits):
 
-  - **(c)** if the company pays income tax or FDP with a purpose or intention of reducing the amount of election tax, the amount of credit in the imputation credit account or FDP account is reduced by the amount of the credit arising from the company’s action, unless that purpose is merely incidental.
+  - **(c)** if the company pays income tax with a purpose or intention of reducing the amount of election tax, the amount of credit in the imputation credit account is reduced by the amount of the credit arising from the company's action, unless that purpose is merely incidental.
 
-*Defined in this Act: amount, assessable income, company, deduction, dividend, FDP, FDP account, FDP credit, imputation credit, imputation credit account, income tax, income year, liquidation, pay, qualifying company, qualifying company election tax, shareholder*
+*Defined in this Act: amount, assessable income, company, deduction, dividend, FDP account, FDP credit, imputation credit, imputation credit account, income tax, income year, liquidation, pay, qualifying company, qualifying company election tax, shareholder*
 
 ## History
 
+- Section HA 41(4)(c): amended (with effect on 30 June 2009), on 6 October 2009, by section 259(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HA 41(4)(d): repealed (with effect on 30 June 2009), on 6 October 2009, by section 259(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HA 41(6): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HA 41(8)(c): substituted (with effect on 30 June 2009), on 6 October 2009, by section 259(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HA 41 list of defined terms *FDP*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 259(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

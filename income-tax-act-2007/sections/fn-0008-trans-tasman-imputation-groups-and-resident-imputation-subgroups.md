@@ -6,12 +6,16 @@
 
 ### Resident imputation subgroup
 
-- **(2)** One or more companies in a trans-Tasman imputation group may form a resident imputation subgroup that is associated with the trans-Tasman imputation group.
-  The election is made by notifying the Commissioner.
-  The subgroup consists of the companies in the imputation group that are not Australian ICA companies.
+- **(2)** A company in a trans-Tasman imputation group that is not an Australian ICA company is treated as a resident imputation subgroup of the trans-Tasman imputation group and is associated with that group.
 
-### Formation and continuation of subgroups
+### Single company
 
-- **(3)** A resident imputation subgroup may be formed and continue to exist with 1 group company.
+- **(3)** A resident imputation subgroup continues while a company in the trans-Tasman imputation group that is not an Australian ICA company remains in existence.
 
 *Defined in this Act: Australian ICA company, Commissioner, company, imputation group, notify, resident imputation subgroup, trans-Tasman imputation group*
+
+## History
+
+- Section FN 8(2): substituted (with effect on 1 April 2008), on 6 October 2009, by section 234(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FN 8(3) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 234(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FN 8(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 234(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

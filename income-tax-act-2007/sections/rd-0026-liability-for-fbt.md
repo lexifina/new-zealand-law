@@ -8,13 +8,13 @@
 
 - **(2)** An employer must choose 1 of the following options for the payment of FBT:
 
-  - **(a)** the single rate option, *see*section RD 58; or
+  - **(a)** the single rate option, *see* section RD 58; or
 
-  - **(b)** the alternate rate option, *see*section RD 59; or
+  - **(b)** the alternate rate option, *see* section RD 59; or
 
-  - **(c)** if eligible, the close company option, *see*section RD 60; or
+  - **(c)** if eligible, the close company option, *see* section RD 60; or
 
-  - **(d)** if eligible, the small business option, *see*section RD 61.
+  - **(d)** if eligible, the small business option, *see* section RD 61.
 
 ### Election
 

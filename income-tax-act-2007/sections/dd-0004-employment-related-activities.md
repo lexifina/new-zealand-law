@@ -16,12 +16,18 @@
 - **(2)** The limitation rule does not apply to a deduction for expenditure on light refreshments at a conference or educational course or similar event, nor to food or drink consumed at such an event lasting for at least 4 consecutive hours, excluding meal times.
   However, the limitation rule applies if the event is mainly for the purpose of entertainment.
 
-### Expenditure on employees’ meals
+### Relocation expenses, employees' meals, and sustenance allowances
 
 - **(3)** The limitation rule does not apply to a deduction for expenditure on—
 
-  - **(a)** a reasonable amount of food or drink provided as a meal allowance, or the reimbursement of the cost of the food and drink, when an employee works overtime, if the allowance or reimbursement is exempt income under section CW 17 (Expenditure on account, and reimbursement, of employees):
+  - **(a)** an amount that is exempt income of an employee under sections CW 17B and CW 17C (which relate to relocation expenses, expenditure on overtime meals, and sustenance allowances):
 
   - **(b)** a light meal consumed as part of the employee’s employment duties in an area of the person’s business premises that at the time is reserved for senior employees and their guests to use and is not open to all the person’s employees working in the premises.
 
-*Defined in this Act: business, business contacts, business premises, deduction, employee, exempt income, limitation rule*
+*Defined in this Act: amount, business, business contacts, business premises, deduction, employee, exempt income, limitation rule*
+
+## History
+
+- Section DD 4(3) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 84(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DD 4(3)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 84(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DD 4 list of defined terms *amount*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 84(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

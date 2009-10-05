@@ -1,5 +1,7 @@
 # Section FF 11: Changes in foreign group membership
 
-A temporary change in membership of a conduit company’s foreign group is disregarded in making the calculations in section FF 7 if a purpose or effect of the change is to defeat the intent and application of the section.
+*[repealed]*
 
-*Defined in this Act: conduit company, foreign group*
+## History
+
+- Section FF 11: repealed (with effect on 30 June 2009), on 6 October 2009, by section 228(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

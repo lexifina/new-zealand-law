@@ -6,7 +6,7 @@
 
 ### Dividends other than those having the nature of interest
 
-- **(2)** To the extent to which the resident passive income consists of a dividend other than a dividend treated as interest, an amount of tax that must be withheld under section RE 3 is treated as an amount to which the RWT rules apply and not as an amount to which the FDP rules apply.
+- **(2)** To the extent to which the resident passive income consists of a dividend other than a dividend treated as interest, an amount of tax that must be withheld under section RE 3 is treated as an amount to which the RWT rules apply.
 
 ### Non-cash dividends
 
@@ -16,4 +16,9 @@
 
 - **(4)** This section does not override the obligation of the person who pays the resident passive income to the agent or trustee to withhold RWT for the payment under section RE 4.
 
-*Defined in this Act: amount, amount of tax, Commissioner, dividend, dividend treated as interest, FDP rules, non-cash dividend, pay, resident passive income, RWT, RWT rules, trustee*
+*Defined in this Act: amount, amount of tax, Commissioner, dividend, dividend treated as interest, non-cash dividend, pay, resident passive income, RWT, RWT rules, trustee*
+
+## History
+
+- Section RE 9(2): substituted (with effect on 30 June 2009), on 6 October 2009, by section 528(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RE 9 list of defined terms *FDP rules*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 528(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

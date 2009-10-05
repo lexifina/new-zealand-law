@@ -6,7 +6,7 @@
 
   - **(a)** the kind of depreciable property is not fixed life intangible property, or excluded depreciable property, for which an economic rate cannot be set; and
 
-  - **(b)** the estimated residual market value for the item is more than 13.5%; and
+  - **(b)** the estimated residual market value for the item is more than 13.5% of cost; and
 
   - **(c)** the items are—
 
@@ -55,3 +55,7 @@
   - **(c)** **estimated useful life** is defined in section EE 63.
 
 *Defined in this Act: Commissioner, depreciable property, diminishing value rate, economic rate, estimated residual market value, estimated useful life, excluded depreciable property, fixed life intangible property*
+
+## History
+
+- Section EE 30(1)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 118 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -1,25 +1,7 @@
 # Section EX 23: Tax concession grey list CFCs
 
-### Criteria
+*[repealed]*
 
-- **(1)** A CFC is a tax concession grey list CFC for an accounting period if—
+## History
 
-  - **(a)** at all times in the accounting period it is a grey list company; and
-
-  - **(b)** the CFC’s liability for income tax has been reduced by applying any of the concessions listed in schedule 24, part B (International tax rules: grey list countries).
-
-### Attribution using country’s tax rules
-
-- **(2)** In the case of a tax concession grey list CFC,—
-
-  - **(a)** section EX 21 does not apply for the accounting period; and
-
-  - **(b)** when section EX 18 is applied, the amount of branch equivalent income or loss for the period is equal to the net income or net loss calculated under the income tax law of the CFC’s country of residence but—
-
-    - **(i)** excluding any allowance for carrying forward prior period losses; and
-
-    - **(ii)** adjusted to exclude the benefit of concessions listed in schedule 24, part B; and
-
-    - **(iii)** converted to New Zealand dollars under section EX 21(4)(b).
-
-*Defined in this Act: accounting period, amount, branch equivalent income, CFC, grey list, grey list company, income tax, loss, net income, net loss, New Zealand*
+- Section EX 23: repealed (with effect on 30 June 2009), on 6 October 2009, by section 164(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

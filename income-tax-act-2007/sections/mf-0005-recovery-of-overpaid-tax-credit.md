@@ -6,11 +6,8 @@
 
 ### Recovery of overpayment
 
-- **(2)** The Commissioner may recover the excess as if it were income tax payable by—
-
-  - **(a)** the person; or
-
-  - **(b)** the person and their spouse, civil union partner, or de facto partner if they are jointly and severally liable for payment of the excess.
+- **(2)** The Commissioner may recover the excess as if it were income tax payable by the person.
+  However, if, throughout the tax year, the person is in a relationship with a spouse, civil union partner, or de facto partner, the person and that spouse or partner are jointly and severally liable for the payment of the excess.
 
 ### Shortfall penalties
 
@@ -27,3 +24,4 @@
 ## History
 
 - Section MF 5(1): amended, on 1 April 2008, by section 487 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 5(2): substituted (with effect on 1 April 2008), on 6 October 2009, by section 364(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

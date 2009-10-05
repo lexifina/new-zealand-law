@@ -14,7 +14,9 @@
 
     - **(i)** would have been incurred both in connection with their employment and for the benefit of the employer in travelling between home and work; and
 
-    - **(ii)** would have been attributable to any 1 or more of the factors set out in section CW 18(3) (Allowance for additional transport costs).
+    - **(ii)** would have been attributable to any 1 or more of the factors set out in section CW 18(3) (Allowance for additional transport costs); or
+
+    - **(c)** an amount that, if it had been paid, would have been exempt income under section CW 17B (Relocation payments).
 
 ### Temporary change in workplace
 
@@ -29,3 +31,8 @@
   - **(d)** has a value that is no more than the amount that would be provided under the allowance described in subsection (1)(b).
 
 *Defined in this Act: employee, employer, employment, exempt income, fringe benefit, pay, relative*
+
+## History
+
+- Section CX 19(1)(b)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 53 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CX 19(1)(c): added (with effect on 1 April 2008), on 6 October 2009, by section 53 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

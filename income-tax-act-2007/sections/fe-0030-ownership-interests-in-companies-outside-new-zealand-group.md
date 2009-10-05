@@ -6,9 +6,15 @@
 
   - **(a)** a New Zealand group is in existence; and
 
-  - **(b)** a particular excess debt entity (**company A**) is outside the group; and
+  - **(b)** a particular excess debt entity (*company A*) that is not an excess debt outbound company is outside the group; and
 
-  - **(c)** company A is resident in New Zealand or carrying on business in New Zealand through a fixed establishment in New Zealand; and
+  - **(c)** company A is—
+
+    - **(i)** resident in New Zealand:
+
+    - **(ii)** carrying on business in New Zealand through a fixed establishment in New Zealand:
+
+    - **(iii)** deriving income that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable; and
 
   - **(d)** a single non-resident has ownership interests of 50% or more in both—
 
@@ -26,7 +32,13 @@
 
   - **(a)** another company (**company B**) that is outside the group has a direct ownership in company A; and
 
-  - **(b)** company B is resident in New Zealand, or is carrying on business in New Zealand through a fixed establishment in New Zealand; and
+  - **(b)** company B is—
+
+    - **(i)** resident in New Zealand:
+
+    - **(ii)** carrying on business in New Zealand through a fixed establishment in New Zealand:
+
+    - **(iii)** deriving income that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable; and
 
   - **(c)** either—
 
@@ -34,4 +46,13 @@
 
     - **(ii)** the single non-resident has ownership interests of 50% or more in company B.
 
-*Defined in this Act: business, company, control, excess debt entity, fixed establishment, New Zealand, non-resident, resident in New Zealand*
+*Defined in this Act: business, company, control, double tax agreement, excess debt entity, excess debt outbound company, fixed establishment, New Zealand, non-resident, resident in New Zealand, source in New Zealand*
+
+## History
+
+- Section FE 30(1)(b): substituted (with effect on 30 June 2009), on 6 October 2009, by section 223(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 30(1)(c): substituted (with effect on 30 June 2009), on 6 October 2009, by section 223(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 30(3)(b): substituted (with effect on 30 June 2009), on 6 October 2009, by section 223(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 30 list of defined terms *double tax agreement*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 223(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 30 list of defined terms *excess debt outbound company*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 223(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 30 list of defined terms *source in New Zealand*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 223(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

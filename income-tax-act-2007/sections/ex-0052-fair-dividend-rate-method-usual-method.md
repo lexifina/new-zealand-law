@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when a person—
 
-  - **(a)** calculates FIF income or loss from an attributing interest in a FIF for an income year under the fair dividend rate method; and
+  - **(a)** calculates FIF income from an attributing interest in a FIF for an income year under the fair dividend rate method; and
 
   - **(b)** is neither—
 
@@ -14,7 +14,7 @@
 
 ### FIF income
 
-- **(2)** The person’s total FIF income from their attributing interests in the FIF for the income year is calculated using the formula in subsection (3).
+- **(2)** The person's total FIF income for the income year from the attributing interests in FIFs (the *FDR interests*) for which the person uses the fair dividend rate method is calculated using the formula in subsection (3).
 
 ### FIF income formula
 
@@ -28,24 +28,35 @@
 
 ### Opening value
 
-- **(5)** **Opening value** is the total of the market values of the attributing interests in the FIF that—
+- **(5)** *Opening value* is the total of the market values of the FDR interests that—
 
   - **(a)** the person holds at the start of the income year; and
 
   - **(b)** are not, at the beginning of the income year, included in a direct income interest of 10% or more in a grey list company.
 
+### Exclusion for certain managed funds
+
+- **(5B)** Subsection (5)(b) does not apply if—
+
+  - **(a)** the person is a portfolio investment entity, an entity eligible to be a portfolio investment entity, or a life insurance company; and
+
+  - **(b)** the FIF is a foreign investment vehicle.
+
 ### When quick sale adjustment required
 
-- **(6)** The quick sale adjustment is required only if, in the income year, the person disposes of or reduces their attributing interest in the FIF after acquiring it or increasing it.
-  The quick sale adjustment is zero in any other case.
+- **(6)** The quick sale adjustment is required, and is not zero, only if the person, in the income year,—
+
+  - **(a)** acquires or increases an FDR interest to which this section applies; and
+
+  - **(b)** later disposes of or reduces the FDR interest.
 
 ### Quick sale adjustment
 
 - **(7)** **Quick sale adjustment** is the lesser of—
 
-  - **(a)** the amount (the **peak holding method amount**) calculated using the formula in subsection (8):
+  - **(a)** the total of the amounts (the *peak holding method amount*) calculated for each FDR interest using the formula in subsection (8):
 
-  - **(b)** the total of the amounts (the **quick sale gain amount**) calculated using the formula in subsection (12), but the total cannot be less than zero.
+  - **(b)** the total of the amounts (the *quick sale gain amount*) calculated for each FDR interest using the formula in subsection (12), treating a negative total as being zero.
 
 ### Peak holding method amount formula
 
@@ -87,11 +98,11 @@
 
 - **(13)** In the formula in subsection (12),—
 
-  - **(a)** **gain** is the total amount that the person derives during the income year from holding or disposing of the acquisition or increase:
+  - **(a)** **gain** is the total amount that the person derives from holding or disposing of the acquisition or increase:
 
   - **(b)** **interest** is the amount of the shareholding acquisition or increase:
 
-  - **(c)** **average cost** is the total amount of expenditure that the person incurs during the year in acquiring or increasing the attributing interest in the FIF divided by the total for the income year of the shareholding increase in the interest for each acquisition or increase.
+  - **(c)** **average cost** is the total amount of expenditure that the person incurs in acquiring or increasing the attributing interest in the FIF divided by the total for the income year of the shareholding increase in the interest for each acquisition or increase.
 
 ### LIFO for identifying attributing interests disposed of
 
@@ -101,21 +112,44 @@
 
 - **(14B)** For the purposes of subsection (7), if the person is treated as disposing of or acquiring an attributing interest in an income year under section EX 63(5) or EX 67, the disposal or acquisition is ignored.
 
+### Treatment of attributing interests subject to returning share transfer
+
+- **(14C)** If an attributing interest in a FIF is an original share subject to a returning share transfer, for the purposes of a person using the fair dividend rate method to calculate FIF income, the attributing interest is treated as held by the share supplier.
+
 ### Meaning of shareholding
 
 - **(15)** In this section, **shareholding** means the number of shares or units in an attributing interest.
 
-*Defined in this Act: amount, attributing interest, fair dividend rate method, FIF, FIF income, income year, investor, market value, shareholding, share reorganisation*
+*Defined in this Act: amount, attributing interest, fair dividend rate method, FIF, FIF income, foreign investment vehicle, income year, investor, life insurance, market value, original share, portfolio investment entity, returning share transfer, share, shareholding, share reorganisation, share supplier*
 
 ## History
 
+- Section EX 52(1)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 177(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(1)(b): substituted, on 1 April 2008, by section 394(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 52(2): substituted (with effect on 1 April 2008), on 6 October 2009, by section 177(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52(5): amended (with effect on 1 April 2008), on 6 October 2009, by section 177(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(5): amended, on 1 April 2008, by section 394(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 52(5)(a): added, on 1 April 2008, by section 394(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 52(5)(b): added, on 1 April 2008, by section 394(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 52(5B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52(5B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52(6): substituted (with effect on 1 April 2008), on 6 October 2009, by section 177(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52(7)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 177(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52(7)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 177(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(11)(a): amended, on 1 April 2008, by section 394(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 52(12) formula: amended, on 1 April 2008, by section 394(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 52(13)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 177(8)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(13)(b): substituted, on 1 April 2008, by section 394(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 52(13)(c): added, on 1 April 2008, by section 394(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 52(13)(c): amended (with effect on 1 April 2008), on 6 October 2009, by section 177(8)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(14B) heading: inserted, on 1 April 2008, by section 394(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 52(14B): inserted, on 1 April 2008, by section 394(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 52(14C) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52(14C): inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52 list of defined terms *foreign investment vehicle*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52 list of defined terms *life insurance*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52 list of defined terms *original share*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52 list of defined terms *portfolio investment entity*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52 list of defined terms *returning share transfer*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52 list of defined terms *share*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52 list of defined terms *share supplier*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

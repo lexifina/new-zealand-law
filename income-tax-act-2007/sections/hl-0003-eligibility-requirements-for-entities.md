@@ -51,6 +51,7 @@
 ### Business requirement
 
 - **(9)** The business requirement is that the entity must not carry on a business of life insurance.
+  This requirement does not apply to a portfolio investment-linked life fund.
 
 ### Residence requirement
 
@@ -62,10 +63,12 @@
 
 ### Entity history requirement
 
-- **(11)** The entity history requirement is that the entity must not, before the day on which the election to be a portfolio investment entity is to be effective, have ceased to be a portfolio investment entity under section HL 14(1), unless the cessation occurred more than 5 years before the day on which the election is effective.
+- **(11)** The entity history requirement is that the entity must not, before the day on which the election to be a portfolio investment entity is to be effective, have ceased to be a portfolio investment entity under section HL 15(1), unless the cessation occurred more than 5 years before the day on which the election is effective.
 
 *Defined in this Act: company, double tax agreement, group investment fund, life insurance, portfolio defined benefit fund, portfolio investment entity, portfolio listed company, portfolio tax rate entity, resident in New Zealand, superannuation fund*
 
 ## History
 
 - Section HL 3: substituted, on 1 April 2008, by section 411 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 3(9): substituted (with effect on 1 April 2009), on 6 October 2009, by section 279(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HL 3(11): amended (with effect on 1 April 2009), on 6 October 2009, by section 279(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

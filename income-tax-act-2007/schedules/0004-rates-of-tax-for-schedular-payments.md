@@ -152,7 +152,9 @@ In this part,—
 
 - **(d)** work or services connected with installing fibrous plaster, wallboard, insulating material, interior tiles, interior lining, floor tiles, carpet, linoleum, or floor coverings.
 
-### Part F: Payments in relation to media, advertising, and entertainment
+### Part F: Payments for activities related to sports, media, entertainment, and public speaking
+
+> Schedule 2 Part F heading: amended (with effect on 1 April 2008), on 6 October 2009, by section 579(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ## 1
 
@@ -168,7 +170,7 @@ A payment of a modelling fee has a 0.20 rate of tax for each dollar of the payme
 
 ## 4
 
-A payment for services connected with a non-resident entertainer providing or performing schedular entertainment activities has a 0.20 rate of tax for each dollar of the payment, if the payment is—
+A payment for services connected with a non-resident entertainer providing or performing a Part F activity has a 0.20 rate of tax for each dollar of the payment, if the payment is—
 
 - **(a)** to the non-resident entertainer:
 
@@ -176,9 +178,11 @@ A payment for services connected with a non-resident entertainer providing or pe
 
 - **(c)** to a person acting on behalf of the non-resident entertainer.
 
+> Schedule 2 Part F clause 4: amended (with effect on 1 April 2008), on 6 October 2009, by section 579(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 ## 5
 
-A payment for services connected with a New Zealand resident providing or performing schedular entertainment activities has a 0.20 rate for each dollar of the payment, if clause 6 does not apply to the payment and it is—
+A payment for services connected with a New Zealand resident providing or performing a Part F activity has a 0.20 rate for each dollar of the payment, if clause 6 does not apply to the payment and it is—
 
 - **(a)** to the New Zealand resident:
 
@@ -186,15 +190,19 @@ A payment for services connected with a New Zealand resident providing or perfor
 
 - **(c)** to a person acting on behalf of the resident.
 
+> Schedule 2 Part F clause 5: amended (with effect on 1 April 2008), on 6 October 2009, by section 579(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 ## 6
 
-A payment for services connected with a New Zealand resident providing or performing schedular entertainment activities has a 0.15 rate for each dollar of the payment, if the payment relates to shares of riding or driving fees and it is—
+A payment for services connected with a New Zealand resident providing or performing a Part F activity has a 0.15 rate for each dollar of the payment, if the payment relates to shares of riding or driving fees and it is—
 
 - **(a)** to the New Zealand resident, and the resident is an apprentice jockey or an apprentice driver:
 
 - **(b)** to an agent of the apprentice jockey or apprentice driver:
 
 - **(c)** to a person acting on behalf of the apprentice jockey or apprentice driver.
+
+> Schedule 2 Part F clause 6: amended (with effect on 1 April 2008), on 6 October 2009, by section 579(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ## 7
 
@@ -212,9 +220,31 @@ In this part,—
 
 **modelling fee** means fees or remuneration that relate to modelling, including a personal attendance for any promotional purpose, for photography, for supplying personal photographs, or for supplying personal endorsements or statements
 
+**Part F activity** means an activity or performance—
+
+- **(a)** connected with—
+
+  - **(i)** a sporting event or competition:
+
+  - **(ii)** making speeches or giving lectures or talks for any purpose:
+
+  - **(iii)** acting, singing, playing music, dancing, or entertaining generally, for any purpose and whether alone or not; and
+
+- **(b)** undertaken by a person who meets the requirements of any of the following paragraphs:
+
+  - **(i)** they are not fully or partly sponsored under a cultural programme of an overseas government or the Government of New Zealand:
+
+  - **(ii)** they are not an official representative of a body that administers a game or sport in an overseas country:
+
+  - **(iii)** they are not undertaking an activity or performance under a programme of a foundation, trust, or organisation outside New Zealand which exists for the promotion of a cultural activity and is not carried on for individual profit of the member or shareholder:
+
+  - **(iv)** if they are an employee, officer, or principal of a company, firm, or other person, includes the company, firm, or other person
+
 **promotional appearance fee** means fees or remuneration that relate to a personal attendance for exhibiting or demonstrating goods
 
-**schedular entertainment activities** means activities or performances that meet the requirements of paragraphs (b) and (c) of the definition of **non-resident entertainer** in section YA 1.
+> Schedule 2 Part F clause 7 *Part F activity*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 579(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 2 Part F clause 7 *schedular entertainment activities*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 579(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ### Part G: Sales commission
 

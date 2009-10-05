@@ -10,7 +10,7 @@
 
   - **(c)** the member stops contributing to the superannuation fund; and
 
-  - **(d)** the member’s employer stops making employer’s superannuation contributions to the superannuation fund for the member’s benefit; and
+  - **(d)** the member’s employer stops making employer's superannuation cash contributions to the superannuation fund for the member’s benefit; and
 
   - **(e)** the member gives a notice as described in subsection (2) to the trustees of the superannuation fund.
 
@@ -28,4 +28,10 @@
 
 - **(3)** A member who makes a withdrawal after giving notice as required by subsection (2) is not required to give notice for each later withdrawal if their intention has not changed.
 
-*Defined in this Act: employer, employer’s superannuation contribution, member, notice, pay, superannuation fund, trustee, withdrawal*
+*Defined in this Act: employer, employer's superannuation cash contributions, member, notice, pay, superannuation fund, trustee, withdrawal*
+
+## History
+
+- Section CS 6(1)(d): amended (with effect on 1 April 2008), on 6 October 2009, by section 37(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CS 6 list of defined terms *employer's superannuation cash contributions*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 37(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CS 6 list of defined terms *employer's superannuation contributions*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 37(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

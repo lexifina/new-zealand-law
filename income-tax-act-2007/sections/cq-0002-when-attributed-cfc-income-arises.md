@@ -16,11 +16,15 @@
 
   - **(f)** either—
 
-    - **(i)** the CFC has branch equivalent income for the accounting period under section EX 21 (Branch equivalent income or loss: calculation rules); or
+    - **(i)** the CFC has net attributable CFC income for the accounting period under section EX 20C (Net attributable CFC income or loss); or
 
     - **(ii)** the special rule in section EX 19 (Taxable distribution from non-complying trust) applies because the CFC gets a distribution from a non-complying trust; and
 
-  - **(g)** the CFC is not an unqualified grey list CFC for the accounting period, under section EX 22 (Unqualified grey list CFCs).
+  - **(g)**
+
+  - **(h)** the CFC is not a non-attributing active CFC for the accounting period, under section EX 21B (Non-attributing active CFCs); and
+
+  - **(i)** the CFC is not a non-attributing Australian CFC for the accounting period, under section EX 22 (Non-attributing Australian CFCs).
 
 ### Special rule: branch equivalent FIF with taxable distribution
 
@@ -32,12 +36,36 @@
 
   - **(c)** the FIF receives a taxable distribution from a non-complying trust.
 
+### Special rule: attributed CFC amount from personal services
+
+- **(2B)** If a person and a non-attributing active CFC or non-attributing Australian CFC meet the requirements of subsection (1)(a) to (e) and the CFC derives income from personal services that is an attributable CFC amount under section EX 20B(3)(h) (Attributable CFC amount), the person has **attributed CFC income** from the CFC equal to the product of—
+
+  - **(a)** the person's income interest in the CFC:
+
+  - **(b)** the amount by which the CFC's income from personal services exceeds the expenditure incurred by the CFC in deriving the income from personal services.
+
 ### Treated as derived while person New Zealand resident
 
 - **(3)** Attributed CFC income of a person who has stopped being a New Zealand resident is treated as being derived while the person was a New Zealand resident.
 
 ### Dividend income can arise
 
-- **(4)** A person with an income interest of 10% or more in a CFC can also have dividend income under section CD 21 (Attributed repatriations from controlled foreign companies) to the extent to which any attributed repatriation is calculated for the person and the CFC under sections CD 45 to CD 52 (which relate to CFC attributed repatriation calculation rules).
+- **(4)**
 
-*Defined in this Act: accounting period, attributed CFC income, attributed repatriation, attributing interest, branch equivalent income, branch equivalent method, CFC, distribution, dividend, FIF, FIF income, foreign company, grey list, income, income interest, income year, New Zealand resident, non-complying trust, taxable distribution, transitional resident*
+*Defined in this Act: accounting period, attributable CFC amount, attributed CFC income, attributed repatriation, attributing interest, branch equivalent method, CFC, distribution, dividend, FIF, FIF income, foreign company, grey list, income, income interest, income year, net attributable CFC income, New Zealand resident, non-attributing active CFC, non-attributing Australian CFC, non-complying trust, taxable distribution, transitional resident*
+
+## History
+
+- Section CQ 2(1)(f)(i): substituted (with effect on 30 June 2009), on 6 October 2009, by section 29(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CQ 2(1)(g): repealed (with effect on 30 June 2009), on 6 October 2009, by section 29(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CQ 2(1)(h): added (with effect on 30 June 2009), on 6 October 2009, by section 29(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CQ 2(1)(i): added (with effect on 30 June 2009), on 6 October 2009, by section 29(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CQ 2(2B) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 29(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CQ 2(2B): inserted (with effect on 30 June 2009), on 6 October 2009, by section 29(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CQ 2(4) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 29(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CQ 2(4): repealed (with effect on 30 June 2009), on 6 October 2009, by section 29(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CQ 2 list of defined terms *attributable CFC amount*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 29(5)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CQ 2 list of defined terms *branch equivalent income*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 29(5)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CQ 2 list of defined terms *net attributable CFC income*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 29(5)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CQ 2 list of defined terms *non-attributing active CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 29(5)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CQ 2 list of defined terms *non-attributing Australian CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 29(5)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

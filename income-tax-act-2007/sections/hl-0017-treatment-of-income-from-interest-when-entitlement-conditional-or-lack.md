@@ -24,9 +24,15 @@
 
     - **(ii)** the vesting period does not exceed 5 years, if subparagraph (i) does not apply.
 
+### Relationship with section CS 1
+
+- **(3)** For the purposes of subsection (1), if a superannuation fund that has chosen to become a portfolio tax rate entity derives income under section CS 1 (Withdrawals), the income is treated as income in which no investor has a portfolio investor interest.
+
 *Defined in this Act: income, investor, portfolio investor class, portfolio investor interest, portfolio tax rate entity, superannuation fund*
 
 ## History
 
 - Section HL 17(2)(e): substituted, on 1 April 2008, by section 423 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 17(2)(f): added, on 1 April 2008, by section 423 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 17(3) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 288(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HL 17(3): added (with effect on 1 April 2008), on 6 October 2009, by section 288(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

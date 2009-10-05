@@ -10,6 +10,10 @@
 
   - **(a)** file an annual FDPA return for the tax year in which the company becomes non-resident; and
 
-  - **(b)** pay any further FDP payable under sections OC 30 to OC 34 for the tax year.
+  - **(b)** pays any further income tax payable under sections OC 30 to OC 34 for the tax year.
 
 *Defined in this Act: annual FDPA return, emigrating company, FDPA company, further FDP, non-resident, pay, tax year, time of emigration*
+
+## History
+
+- Section OC 5(2)(b): substituted (with effect on 30 June 2009), on 6 October 2009, by section 404(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

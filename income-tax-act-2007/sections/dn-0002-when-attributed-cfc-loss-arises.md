@@ -1,19 +1,48 @@
 # Section DN 2: When attributed CFC loss arises
 
-A person has an **attributed CFC loss** from a foreign company in an income year if—
+### General rule
 
-- **(a)** the foreign company is a CFC at any time during 1 of its accounting periods, under sections EX 1 to EX 7 (which relate to the definition of a controlled foreign company); and
+- **(1)** A person has an **attributed CFC loss** from a foreign company in an income year if—
 
-- **(b)** the accounting period ends during the income year; and
+  - **(a)** the foreign company is a CFC at any time during 1 of its accounting periods, under sections EX 1 to EX 7 (which relate to the definition of a controlled foreign company); and
 
-- **(c)** the person has an income interest in the foreign company for the accounting period, under sections EX 8 to EX 13 (which relate to calculating a person’s income interest); and
+  - **(b)** the accounting period ends during the income year; and
 
-- **(d)** at any time in the accounting period, the person is a New Zealand resident who is not a transitional resident; and
+  - **(c)** the person has an income interest in the foreign company for the accounting period, under sections EX 8 to EX 13 (which relate to calculating a person’s income interest); and
 
-- **(e)** the person’s income interest is 10% or more for the accounting period, under sections EX 14 to EX 17 (which relate to the 10% threshold); and
+  - **(d)** at any time in the accounting period, the person is a New Zealand resident who is not a transitional resident; and
 
-- **(f)** the CFC has a branch equivalent loss for the accounting period, under section EX 21 (Branch equivalent income or loss: calculation rules); and
+  - **(e)** the person’s income interest is 10% or more for the accounting period, under sections EX 14 to EX 17 (which relate to the 10% threshold); and
 
-- **(g)** the CFC is not an unqualified grey list CFC for the accounting period, under section EX 22 (Unqualified grey list CFCs).
+  - **(f)** the CFC has a net attributable CFC loss for the accounting period under section EX 20C (Net attributable CFC income or loss); and
 
-*Defined in this Act: accounting period, attributed CFC loss, branch equivalent loss, CFC, foreign company, grey list, income interest, income year, New Zealand resident, transitional resident*
+  - **(g)**
+
+  - **(h)** the CFC is not a non-attributing active CFC for the accounting period, under section EX 21B (Non-attributing active CFCs); and
+
+  - **(i)** the CFC is not a non-attributing Australian CFC for the accounting period, under section EX 22 (Non-attributing Australian CFCs).
+
+### Special rule: Attributable CFC amount from personal services
+
+- **(2)** If a person and a non-attributing active CFC or non-attributing Australian CFC meet the requirements of subsection (1)(a) to (e) and the CFC derives income from personal services that is an attributable CFC amount under section EX 20B(3)(h) (Attributable CFC amount), the person has **attributed CFC loss** from the CFC equal to the product of—
+
+  - **(a)** the person's income interest in the CFC:
+
+  - **(b)** the amount by which the CFC's expenditure incurred in deriving the income from personal services exceeds the income from personal services.
+
+*Defined in this Act: accounting period, attributable CFC amount, attributed CFC loss, CFC, foreign company, grey list, income interest, income year, net attributable CFC loss, New Zealand resident, non-attributing active CFC, non-attributing Australian CFC, transitional resident*
+
+## History
+
+- Section DN 2(1) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 90(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 2(1)(f): substituted (with effect on 30 June 2009), on 6 October 2009, by section 90(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 2(1)(g): repealed (with effect on 30 June 2009), on 6 October 2009, by section 90(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 2(1)(h): added (with effect on 30 June 2009), on 6 October 2009, by section 90(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 2(1)(i): added (with effect on 30 June 2009), on 6 October 2009, by section 90(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 2(2) heading: added (with effect on 30 June 2009), on 6 October 2009, by section 90(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 2(2): added (with effect on 30 June 2009), on 6 October 2009, by section 90(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 2 list of defined terms *attributable CFC amount*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 90(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 2 list of defined terms *branch equivalent loss*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 90(4)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 2 list of defined terms *net attributable CFC loss*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 90(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 2 list of defined terms *non-attributing active CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 90(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 2 list of defined terms *non-attributing Australian CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 90(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

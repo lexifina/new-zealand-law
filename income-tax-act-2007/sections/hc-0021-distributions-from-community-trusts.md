@@ -22,6 +22,10 @@
 
 ### Income
 
-- **(3)** Despite sections HC 15 and HC 20, the amount is income of the person under section CV 14 (Distributions from community trusts) if the person receives the amount as beneficiary of the trust.
+- **(3)** Despite sections HC 15 and HC 20, the amount is income of the person under section CV 14 (Distributions from community trusts).
 
 *Defined in this Act: amount, beneficiary income, charitable purpose, community trust, company, corpus, distribution, dividend, income, income year, pay, settlement, trustee, trustee income*
+
+## History
+
+- Section HC 21(3): amended (with effect on 1 April 2008), on 6 October 2009, by section 263(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

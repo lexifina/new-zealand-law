@@ -16,11 +16,13 @@
 
   - **(a)** when the period for which the payment is made is shorter than a month, by the 5th day after the relevant end date:
 
-  - **(b)** when the period for which the payment is made is a month or a period that is longer than a month, by the 20th day after the relevant end date:
+  - **(b)** when the period for which the payment is made is a month or a period that is longer than a month but not a period referred to in paragraph (c) or (d), by the 20th day of the month after the relevant end date:
 
-  - **(c)** when the period for which the payment is made is a tax year or income year or both, or the last quarter of a year, by 31 May:
+  - **(c)** when the period for which the payment is made is a tax year or income year or both, by 31 May:
 
-  - **(d)** for a close company that pays FBT on a tax year basis, by terminal tax date.
+  - **(cb)** despite subsection (3)(c), for FBT payable for the last quarter of a tax year, by 31 May:
+
+  - **(d)** for a close company that pays FBT on an income year basis, by terminal tax date.
 
 ### Relevant end dates
 
@@ -34,7 +36,7 @@
 
   - **(b)** for PAYE, RWT, NRWT, and RSCT payable monthly under section RD 4(1)(a), RE 21(2) and (7), RF 13(3), or RH 2(2) (which set out the basis for payment of PAYE, RWT, NRWT, and RSCT), as applicable, the last day of a month:
 
-  - **(c)** for FBT and FDP payable quarterly under sections RD 58 to RD 59 and RD 62, or RG 3 (which set out the basis for payment of FBT and FDP), as applicable, the last day of a quarter:
+  - **(c)** for FBT payable quarterly under sections RD 58, RD 59, and RD 62 (which set out the basis for payment of FBT), the last day of a quarter:
 
   - **(d)** for RWT and NRWT payable by instalment under section RE 21(3) or RF 13(2) (which set out the basis for payment of RWT and NRWT)—
 
@@ -70,12 +72,19 @@
 
 - **(7)** The Commissioner may extend the time for payment of NRWT.
 
-*Defined in this Act: amount of tax, assessment, close company, Commissioner, end date, ESCT, FBT, FDP, first payment period, income year, non-resident passive income, NRWT, pay, PAYE, quarter, resident passive income, retirement scheme contribution, RWT, second payment period, tax year, terminal tax*
+*Defined in this Act: amount of tax, assessment, close company, Commissioner, end date, ESCT, FBT, first payment period, income year, non-resident passive income, NRWT, pay, PAYE, quarter, resident passive income, retirement scheme contribution, RWT, second payment period, tax year, terminal tax*
 
 ## History
 
 - Section RA 15(1)(b): amended, on 1 April 2008, by section 524(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RA 15(1)(c): added, on 1 April 2008, by section 524(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RA 15(2)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 492(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 15(2)(c): substituted (with effect on 1 April 2009), on 6 October 2009, by section 492(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 15(2)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 492(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 15(2)(cb): inserted (with effect on 1 April 2009), on 6 October 2009, by section 492(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 15(2)(d): substituted (with effect on 1 April 2008), on 6 October 2009, by section 492(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 15(3)(b): substituted, on 1 April 2008, by section 524(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RA 15(3)(c): substituted (with effect on 30 June 2009), on 6 October 2009, by section 492(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 15 list of defined terms *FDP*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 492(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 15 list of defined terms *retirement scheme contribution*: inserted, on 1 April 2008, by section 524(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RA 15 compare note: amended, on 1 April 2008, by section 524(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

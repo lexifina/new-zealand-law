@@ -32,8 +32,14 @@
 
 - **(4)** A portfolio tax rate entity may offer an investor a choice of the method of adjustment.
 
+### Extending time limits
+
+- **(5)** On application by a portfolio tax rate entity, the Commissioner may extend a time limit imposed under subsection (3)(a) if it is reasonable in the circumstances.
+
 *Defined in this Act: company, investor, portfolio calculation period, portfolio entity tax liability, portfolio investor class, portfolio investor interest, portfolio investor rate, portfolio tax rate entity, recognised exchange, tax credit, tax year, unit trust*
 
 ## History
 
 - Section HL 7(3): substituted, on 1 April 2008, by section 415 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 7(5) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 283 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HL 7(5): added (with effect on 1 April 2008), on 6 October 2009, by section 283 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

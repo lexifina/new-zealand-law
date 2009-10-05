@@ -19,7 +19,7 @@
 
   - **(a)** the portfolio tax rate entity owns 100% of the voting interests in the other companies; and
 
-  - **(b)** the other companies in the group are portfolio land companies.
+  - **(b)** the other companies in the group are either portfolio tax rate entities or portfolio land companies.
 
 ### Measuring common voting interests
 
@@ -35,6 +35,7 @@
 
 ## History
 
-- Section IC 3(2B) heading: inserted, on 1 April 2008, by section 432(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section IC 3(2B) heading: inserted, on 1 April 2008, by section 432(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section IC 3(2B): inserted, on 1 April 2008, by section 432(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section IC 3(2B)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 298(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IC 3 list of defined terms *portfolio land company*: inserted, on 1 April 2008, by section 432(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

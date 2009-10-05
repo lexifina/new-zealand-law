@@ -10,6 +10,19 @@
 
 ### Foreign dividends
 
-- **(3)** A company that receives a foreign dividend must pay FDP for the dividend to the Commissioner under subpart RG (Payments for foreign dividends (FDP)) by the due date.
+- **(3)**
 
-*Defined in this Act: Commissioner, company, FDP, foreign dividend, non-resident passive income, NRWT, pay, resident passive income, RWT*
+### Timing for payments of passive income
+
+- **(4)** An amount of tax withheld under subsections (1) and (2) must be withheld at the time the person makes the payment.
+
+*Defined in this Act: Commissioner, company, non-resident passive income, NRWT, pay, resident passive income, RWT*
+
+## History
+
+- Section RA 6(3) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 490(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 6(3): repealed (with effect on 30 June 2009), on 6 October 2009, by section 490(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 6(4) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 490(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 6(4): inserted (with effect on 1 April 2008), on 6 October 2009, by section 490(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 6 list of defined terms *FDP*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 490(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 6 list of defined terms *foreign dividend*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 490(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

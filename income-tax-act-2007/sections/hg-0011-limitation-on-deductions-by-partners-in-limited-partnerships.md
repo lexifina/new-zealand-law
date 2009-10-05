@@ -61,7 +61,7 @@
 
   - **(a)** expenditure or loss in previous income years, to the extent to which the expenditure or loss is incurred by virtue of section HG 2 in the partner deriving income by virtue of section HG 2, excluding any deductions denied in those previous years under this section:
 
-  - **(b)** capital loss amounts under section CD 44(9) that the partner would have by virtue of section HG 2 in the income year and previous income years under section HG 2, if the partner is treated as a company for the purposes of section CD 44(9), unless the loss is accounted for under paragraph (a):
+  - **(b)** capital loss amounts under section CD 44(9) that the partner would have by virtue of section HG 2 in the income year and previous income years, if the partner is treated as a company for the purposes of section CD 44(9), unless the loss is accounted for under paragraph (a):
 
   - **(c)** deductions that the partner is allowed in previous income year in relation to assessable income described in subsection (7)(c), if the deduction is not accounted for under subsection (6) or paragraphs (a) or (b) of this section.
 
@@ -106,3 +106,4 @@
 ## History
 
 - Section HG 11: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section HG 11(8)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 277 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

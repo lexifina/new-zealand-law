@@ -14,17 +14,21 @@
 
     - **(i)** a non-resident has a direct ownership interest in the entity of 50% or more, as determined under section FE 39; and
 
-    - **(ii)** no single non-resident carrying on business in New Zealand through a fixed establishment in New Zealand has an ownership interest in the entity of 50% or more.
+    - **(ii)** no single non-resident who is carrying on business in New Zealand through a fixed establishment in New Zealand or who derives income that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable has an ownership interest in the entity of 50% or more; or
 
-### Top tier New Zealand resident company
+  - **(c)** the entity is an excess debt outbound company and no single company resident in New Zealand has an ownership interest in the entity of 50% or more.
 
-- **(3)** If subsection (2) does not apply, the excess debt entity’s New Zealand parent is the company (**company A**) that meets all the following requirements:
+### Top tier New Zealand resident company if not excess debt outbound company
+
+- **(3)** If subsection (2) does not apply, and the excess debt entity is not an excess debt outbound company, the entity’s New Zealand parent is the company (*company A*) that meets all the following requirements:
 
   - **(a)** company A is either—
 
     - **(i)** resident in New Zealand; or
 
-    - **(ii)** not resident in New Zealand but carrying on business in New Zealand through a fixed establishment in New Zealand; and
+    - **(ii)** not resident in New Zealand but carrying on business in New Zealand through a fixed establishment in New Zealand; or
+
+    - **(iii)** not resident in New Zealand but deriving income that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable; and
 
   - **(b)** company A has an ownership interest in the entity; and
 
@@ -42,13 +46,27 @@
 
     - **(i)** resident in New Zealand; or
 
-    - **(ii)** not resident in New Zealand but carrying on business in New Zealand through a fixed establishment in New Zealand; and
+    - **(ii)** not resident in New Zealand but carrying on business in New Zealand through a fixed establishment in New Zealand; or
+
+    - **(iii)** not resident in New Zealand but deriving income that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable; and
 
   - **(b)** company B has an ownership interest in the entity; and
 
   - **(c)** if company B is resident in New Zealand, a non-resident who has control of the entity by any means, has control of company B by any means; and
 
   - **(d)** no company that meets the requirements of paragraphs (a) to (c) has a direct ownership interest in company B.
+
+### Top tier New Zealand resident company for excess debt outbound company
+
+- **(4B)** If subsection (2) does not apply, and the excess debt entity is an excess debt outbound company, the entity’s New Zealand parent is the company (*company C*) that meets all the following requirements:
+
+  - **(a)** company C—
+
+    - **(i)** is resident in New Zealand; and
+
+    - **(ii)** has an ownership interest of 50% or more in the entity; and
+
+  - **(b)** no company that meets the requirements of paragraph (a)(i) and (ii) has a direct ownership interest in company C.
 
 ### Tie-breaker
 
@@ -60,10 +78,29 @@
 
 ### Entity as parent
 
-- **(6)** If subsection (2) does not apply, and no company meets the requirements of subsection (3) or (4), the excess debt entity is treated as the New Zealand parent.
+- **(6)** If subsection (2) does not apply, and no company meets the requirements of subsection (3), (4), or (4B), the excess debt entity is treated as the New Zealand parent.
 
 ### Determining ownership interests in subsections (3) and (4)
 
-- **(7)** In subsections (3) and (4), ownership interests are determined under sections FE 38 to FE 41, but for the purpose of identifying a New Zealand parent, the ownership interests of an associated person are ignored.
+- **(7)** In subsections (3) to (4B), ownership interests are determined under sections FE 38 to FE 41, but for the purpose of identifying a New Zealand parent, the ownership interests of an associated person are ignored.
 
-*Defined in this Act: associated person, business, company, control, excess debt entity, fixed establishment, interest, New Zealand, non-resident, non-resident company, resident in New Zealand*
+*Defined in this Act: associated person, business, company, control, double tax agreement, excess debt entity, excess debt outbound company, fixed establishment, interest, New Zealand, non-resident, non-resident company, resident in New Zealand, source in New Zealand*
+
+## History
+
+- Section FE 26(2)(b)(ii): substituted (with effect on 30 June 2009), on 6 October 2009, by section 220(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 26(2)(b)(ii): amended (with effect on 30 June 2009), on 6 October 2009, by section 220(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 26(2)(c): added (with effect on 30 June 2009), on 6 October 2009, by section 220(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 26(3) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 220(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 26(3): amended (with effect on 30 June 2009), on 6 October 2009, by section 220(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 26(3)(a)(ii): amended (with effect on 30 June 2009), on 6 October 2009, by section 220(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 26(3)(a)(iii): added (with effect on 30 June 2009), on 6 October 2009, by section 220(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 26(4)(a)(ii): amended (with effect on 30 June 2009), on 6 October 2009, by section 220(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 26(4)(a)(iii): added (with effect on 30 June 2009), on 6 October 2009, by section 220(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 26(4B) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 220(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 26(4B): inserted (with effect on 30 June 2009), on 6 October 2009, by section 220(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 26(6): substituted (with effect on 30 June 2009), on 6 October 2009, by section 220(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 26(7): substituted (with effect on 30 June 2009), on 6 October 2009, by section 220(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 26 list of defined terms *double tax agreement*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 220(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 26 list of defined terms *excess debt outbound company*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 220(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 26 list of defined terms *source in New Zealand*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 220(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

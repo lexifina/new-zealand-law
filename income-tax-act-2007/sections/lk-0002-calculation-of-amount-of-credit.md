@@ -12,8 +12,12 @@
 
   - **(a)** **section EX 18 income interest** is the income interest of the person used to calculate attributed CFC income under section EX 18 (Formula for calculating attributed CFC income or loss) for the accounting period corresponding to the tax year:
 
-  - **(b)** **tax paid** is the amount of income tax or foreign income tax paid or payable by the CFC in relation to the person’s attributed CFC income for the accounting period corresponding to the tax year, including an amount withheld by another person and paid or payable on behalf of the CFC:
+  - **(b)** **tax paid** is the amount of income tax or foreign income tax paid or payable by the CFC for the accounting period corresponding to the tax year, including an amount withheld by another person and paid or payable on behalf of the CFC:
 
   - **(c)** **excluded foreign tax** is an amount of foreign income tax paid in a country or territory listed in schedule 27 (Countries and types of income with unrecognised tax) to the extent to which the foreign income tax is paid on the types of income listed in the schedule.
 
 *Defined in this Act: accounting period, amount, attributed CFC income, CFC, foreign income tax, income interest, income tax, pay, tax credit, tax year*
+
+## History
+
+- Section LK 2(2)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 341(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

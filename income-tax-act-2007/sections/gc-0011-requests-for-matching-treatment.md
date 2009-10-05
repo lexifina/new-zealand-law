@@ -18,6 +18,14 @@
 
   - **(a)** excluding the determination of the extent to which the other party has derived or been paid a dividend; and
 
-  - **(b)** including, when the other party is a CFC, the calculation of branch equivalent income or branch equivalent loss in relation to the other party, and the resultant calculation of the attributed CFC income or an attributed CFC loss or attributed CFC net loss of a person.
+  - **(b)** including, when the other party is a CFC, the calculation of net attributable CFC income or net attributable CFC loss in relation to the other party, and the resultant calculation of the attributed CFC income or an attributed CFC loss or attributed CFC net loss of a person.
 
-*Defined in this Act: amount, arrangement, assessment, attributed CFC income, attributed CFC loss, attributed CFC net loss, branch equivalent income, branch equivalent loss, CFC, Commissioner, dividend, double tax agreement, income interest, taxpayer, transfer pricing arrangement*
+*Defined in this Act: amount, arrangement, assessment, attributed CFC income, attributed CFC loss, attributed CFC net loss, CFC, Commissioner, dividend, double tax agreement, income interest, net attributable CFC income, net attributable CFC loss, taxpayer, transfer pricing arrangement*
+
+## History
+
+- Section GC 11(2)(b): substituted (with effect on 30 June 2009), on 6 October 2009, by section 248(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GC 11 list of defined terms *branch equivalent income*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 248(2)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GC 11 list of defined terms *branch equivalent loss*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 248(2)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GC 11 list of defined terms *net attributable CFC income*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 248(2)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GC 11 list of defined terms *net attributable CFC loss*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 248(2)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

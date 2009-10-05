@@ -6,7 +6,7 @@
 
   - **(a)** to apportion certain interest expenditure between income derived from New Zealand and other income for a New Zealand taxpayer who—
 
-    - **(i)** is controlled by a single non-resident; and
+    - **(i)** is controlled by a single non-resident, or is a New Zealand resident (an *outbound entity*) with an income interest in a CFC, or a New Zealand resident that controls an outbound entity; and
 
     - **(ii)** has a disproportionately high level of debt funding in relation to their worldwide interest expenditure; and
 
@@ -30,4 +30,10 @@
 
   - **(g)** how to measure ownership interests in companies for the purposes of this subpart.
 
-*Defined in this Act: control, income, income derived from New Zealand, interest, New Zealand, New Zealand banking group, non-resident, reporting bank, taxpayer*
+*Defined in this Act: CFC, control, income, income derived from New Zealand, income interest, interest, New Zealand, New Zealand banking group, non-resident, reporting bank, taxpayer*
+
+## History
+
+- Section FE 1(1)(a)(i): substituted (with effect on 30 June 2009), on 6 October 2009, by section 206(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 1 list of defined terms *CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 206(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 1 list of defined terms *income interest*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 206(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

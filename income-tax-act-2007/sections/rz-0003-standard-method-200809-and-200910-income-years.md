@@ -31,5 +31,6 @@
 - Section RZ 3: substituted, on 1 April 2009, by section 20 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section RZ 3(1): amended, on 1 April 2008, by section 547(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RZ 3(1)(a): amended, on 1 April 2008, by section 547(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RZ 3(3): amended (with effect on 1 April 2008), on 6 October 2009, by section 554(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RZ 3 list of defined terms *new tax rate person*: inserted, on 1 April 2008, by section 547(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RZ 3 compare note: amended, on 1 April 2008, by section 547(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

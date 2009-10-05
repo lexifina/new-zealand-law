@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when an employer provides a fringe benefit to an employee who is not a shareholder-employee in a tax year if, for the preceding tax year,—
 
-  - **(a)** the gross amounts of tax for both PAYE income payments and employer’s superannuation contributions for the tax year were no more than $500,000; or
+  - **(a)** the gross amounts of tax for both PAYE income payments and employer's superannuation cash contributions withheld under section RA 5(1)(a) and (c) (Tax obligations for employment-related taxes) for the tax year were no more than $500,000; or
 
   - **(b)** the employer did not employ any employees.
 
@@ -35,11 +35,15 @@
 
 ### More than 1 business
 
-- **(6)** If an employer ceases business and starts a new business, or operates 2 or more businesses at the same time, the total of all amounts of tax referred to in subsection (1) must be aggregated.
+- **(6)** If an employer ceases business and starts a new business, or operates 2 or more businesses at the same time, the total of all amounts of tax withheld under section RA 5(1)(a) and (c) must be aggregated.
 
-*Defined in this Act: amount of tax, business, Commissioner, employee, employer, employer’s superannuation contribution, FBT, fringe benefit, gross, pay, PAYE income payment, quarter, shareholder-employee, tax year*
+*Defined in this Act: amount of tax, business, Commissioner, employee, employer, employer's superannuation cash contribution, employer’s superannuation contribution, FBT, fringe benefit, gross, pay, PAYE income payment, quarter, shareholder-employee, tax year*
 
 ## History
 
+- Section RD 61(1)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 518(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 61(1)(a): amended (with effect on 1 April 2009), on 6 October 2009, by section 518(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 61(1)(a): amended, on 1 April 2009, by section 19 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section RD 61(3)(a): amended, on 1 April 2009, by section 9(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 61(6): amended (with effect on 1 April 2008), on 6 October 2009, by section 518(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 61 list of defined terms *employer's superannuation cash contribution*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 518(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

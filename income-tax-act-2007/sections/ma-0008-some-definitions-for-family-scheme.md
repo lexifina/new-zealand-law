@@ -54,7 +54,7 @@ In subparts MB to MF and MZ,—
 
 **WFF tax credit** means a tax credit under either section MD 1 (Abating WFF tax credit) or ME 1 (Minimum family tax credit)
 
-*Defined in this Act: abating WFF tax credit, accident compensation earnings-related payment, amount, child tax credit, Commissioner, entitlement period, family tax credit, full-time earner, income-tested benefit, in-work payment, minimum family tax credit, net income, New Zealand, New Zealand superannuation, parental tax credit, relationship period, resident in New Zealand, tax credit, tax year, veteran's pension, WFF tax credit*
+*Defined in this Act: abating WFF tax credit, accident compensation earnings-related payment, amount, child tax credit, Commissioner, entitlement period, family tax credit, income-tested benefit, in-work payment, minimum family tax credit, net income, New Zealand, New Zealand superannuation, parental tax credit, relationship period, resident in New Zealand, tax credit, tax year, veteran's pension, WFF tax credit*
 
 ## History
 
@@ -72,6 +72,7 @@ In subparts MB to MF and MZ,—
 - Section MA 8 *parental tax credit*: amended, on 1 April 2008, by section 455(1)(k) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 *WFF tax credit*: added, on 1 April 2008, by section 455(1)(l) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 list of defined terms *abating WFF tax credit*: inserted, on 1 April 2008, by section 455(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 list of defined terms *full-time earner*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 350 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MA 8 list of defined terms *minimum family tax credit*: inserted, on 1 April 2008, by section 455(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 list of defined terms *WFF tax credit*: inserted, on 1 April 2008, by section 455(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 list of defined terms *family assistance credit*: repealed, on 1 April 2008, by section 455(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -6,7 +6,7 @@
 
   - **(a)** for an item of depreciable property, the amount calculated using the formula in section EE 56:
 
-  - **(b)** for a pool, the total of the adjusted tax values of the items in the pool.
+  - **(b)** for a pool, the total adjusted tax value determined under section EE 21.
 
 ### Exception
 
@@ -16,5 +16,6 @@
 
 ## History
 
+- Section EE 55(1)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 120(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EE 55(2) heading: inserted, on 1 April 2008, by section 357 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EE 55(2): inserted, on 1 April 2008, by section 357 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -2,12 +2,26 @@
 
 ### Debit
 
-- **(1)** A consolidated imputation group has an imputation debit for the amount of a refund under section LA 6(2)(e) (Remaining refundable credits:
-  PAYE, RWT, and certain other items) that relates to a dividend derived by a group company at a time when—
+- **(1)** A consolidated imputation group has an imputation debit for—
 
-  - **(a)** the group company is part of a consolidated group without an FDP account; or
+  - **(a)** the amount of a transfer under section LA 6(2)(d) (Remaining refundable credits:
+    PAYE, RWT, and certain other items) to the extent to which the transfer does not lead to a refund of income tax:
 
-  - **(b)** the group company does not have an FDP account and is not part of a consolidated group.
+  - **(b)** the amount of a refund under section LA 6(2)(e):
+
+  - **(c)** an amount used under section LH 2(6) (Tax credits relating to expenditure on research and development) to pay an amount payable under an Inland Revenue Act to the extent to which the use does not lead to a refund of income tax.
+
+### Exclusion
+
+- **(1B)** Despite subsection (1), a consolidated imputation group does not have an imputation debit to the extent to which—
+
+  - **(a)** the amount transferred, refunded, or used is a tax credit for a payment of FDP relating to a dividend derived by a group company; and
+
+  - **(b)** the dividend was derived when the company—
+
+    - **(i)** had an FDP account and was not part of a consolidated group; or
+
+    - **(ii)** was part of a consolidated group with an FDP account.
 
 ### Table reference
 
@@ -15,6 +29,21 @@
 
 ### Debit date
 
-- **(3)** The debit date is the day the refund is made.
+- **(3)** The debit date is—
 
-*Defined in this Act: amount, company, consolidated group, consolidated imputation group, dividend, FDP account, imputation debit*
+  - **(a)** for a debit referred to in subsection (1)(a), the day the amount is transferred:
+
+  - **(b)** for a debit referred to in subsection (1)(b), the day the amount is refunded:
+
+  - **(c)** for a debit referred to in subsection (1)(c), the day the amount is applied.
+
+*Defined in this Act: amount, company, consolidated group, consolidated imputation group, dividend, FDP, FDP account, imputation debit, pay, tax credit*
+
+## History
+
+- Section OP 35(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 455(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 35(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 455(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 35(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 455(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 35 list of defined terms *FDP*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 455(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 35 list of defined terms *pay*: added (with effect on 1 April 2008), on 6 October 2009, by section 455(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 35 list of defined terms *tax credit*: added (with effect on 1 April 2008), on 6 October 2009, by section 455(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -40,7 +40,7 @@
 
 ### Control over business
 
-- **(5)** For the purposes of subsection (1)(b) for an income year, a person is treated as having some control over the business, and as being able to direct or divert amounts from the business to their own benefit or advantage if, in the tax year,—
+- **(5)** For the purposes of subsection (1)(c) for an income year, a person is treated as having some control over the business, and as being able to direct or divert amounts from the business to their own benefit or advantage if, in the tax year,—
 
   - **(a)** they are, in any way, whether directly or indirectly, able to determine, or materially influence the determination of,—
 
@@ -68,7 +68,7 @@
 
 ### No control
 
-- **(7)** For the purposes of subsection (1)(b), a person is not treated as having some control over the business merely because—
+- **(7)** For the purposes of subsection (1)(c), a person is not treated as having some control over the business merely because—
 
   - **(a)** they provide professional services to the trust or company by which the business is carried on; and
 
@@ -84,7 +84,7 @@
 
 ### Benefit or advantage
 
-- **(8)** For the purposes of subsection (1)(b), a benefit or advantage to a person—
+- **(8)** For the purposes of subsection (1)(c), a benefit or advantage to a person—
 
   - **(a)** may or may not be something that is convertible into money:
 
@@ -114,12 +114,16 @@
 
 ### Non-exempt business income
 
-- **(9)** If an amount derived from the carrying on of a business by or for a trust is not exempt income because of a failure to comply with subsection (1)(b), the amount is trustee income.
+- **(9)** If an amount derived from the carrying on of a business by or for a trust is not exempt income because of a failure to comply with subsection (1)(c), the amount is trustee income.
 
-*Defined in this Act: amount, associated person, business, charitable purpose, company, council-controlled organisation, director, exempt income, income, income year, interest, local authority, money lent, New Zealand, pay, shareholder, statutory trustee company, trustee, trustee income*
+*Defined in this Act: amount, associated person, business, charitable purpose, company, council-controlled organisation, director, exempt income, income, income year, interest, local authority, money lent, New Zealand, pay, shareholder, statutory trustee company, tax charity, trustee, trustee income*
 
 ## History
 
 - Section CW 42(1)(b): amended, on 1 July 2008, by section 21(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section CW 42(2): substituted, on 1 April 2008, by section 332 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 42(5): amended (with effect on 1 April 2008), on 6 October 2009, by section 48 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CW 42(7): amended (with effect on 1 April 2008), on 6 October 2009, by section 48 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CW 42(8): amended (with effect on 1 April 2008), on 6 October 2009, by section 48 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CW 42(9): amended (with effect on 1 April 2008), on 6 October 2009, by section 48 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CW 42 list of defined terms *tax charity*: inserted, on 1 July 2008, by section 21(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

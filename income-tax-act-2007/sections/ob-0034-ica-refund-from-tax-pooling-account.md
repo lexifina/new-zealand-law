@@ -16,8 +16,29 @@
 
 - **(3)** The imputation debit in subsection (2) is referred to in table O2: imputation debits, row 6 (refund from tax pooling account).
 
-### Debit date
+### Debit date for companies other than qualifying companies
 
-- **(4)** The debit date is the day the refund is made.
+- **(4)** The debit date for a company that is not a qualifying company is the date found by applying the following paragraphs in order:
 
-*Defined in this Act: amount, ICA company, imputation credit, imputation debit, intermediary, pay*
+  - **(a)** the last day of the previous tax year to the extent of the amount of the debit that is no more than the credit balance in the imputation credit account on that date:
+
+  - **(b)** the day the refund or transfer is made to the extent of the remaining amount of the debit that is no more than the credit balance in the imputation credit account on the day of refund or transfer:
+
+  - **(c)** the last day of the previous tax year for the remainder of the debit.
+
+### Debit date for qualifying companies
+
+- **(5)** The debit date for a qualifying company is the day the refund or transfer is made.
+
+*Defined in this Act: amount, company, ICA company, imputation credit, imputation credit account, imputation debit, intermediary, pay, qualifying company, tax year*
+
+## History
+
+- Section OB 34(4) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 390(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 34(4): substituted (with effect on 1 April 2008), on 6 October 2009, by section 390(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 34(5) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 390(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 34(5): added (with effect on 1 April 2008), on 6 October 2009, by section 390(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 34 list of defined terms *company*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 390(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 34 list of defined terms *imputation credit account*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 390(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 34 list of defined terms *qualifying company*: added (with effect on 1 April 2008), on 6 October 2009, by section 390(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 34 list of defined terms *tax year*: added (with effect on 1 April 2008), on 6 October 2009, by section 390(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

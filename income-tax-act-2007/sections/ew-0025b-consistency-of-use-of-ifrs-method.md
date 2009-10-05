@@ -19,10 +19,24 @@
 ### Spreading method adjustment
 
 - **(3)** For the purposes of subsection (2), section EW 26(3), (4), and EW 27 apply as if the change in method were a change under section EW 26(2).
-  However, those sections do not apply if the change is from the fair value method, in which case section EW 29(13) applies.
+  However, those sections do not apply if the change is—
 
-*Defined in this Act: fair value method, financial arrangement, IFRS, income year*
+  - **(a)** from the fair value method; and
+
+  - **(b)** in respect of a financial arrangement that is not subject to a creditor workout.
+
+### Modification
+
+- **(4)** Section EZ 52B (Consistency of use of IFRS method: *Determination G3* change allowed) modifies subsection (2).
+
+*Defined in this Act: creditor workout, fair value method, financial arrangement, IFRS, income year*
 
 ## History
 
 - Section EW 25B: inserted, on 1 April 2008, by section 376 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 25B(3): amended (with effect on 1 April 2008), on 6 October 2009, by section 144(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 25B(3)(a): added (with effect on 1 April 2008), on 6 October 2009, by section 144(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 25B(3)(b): added (with effect on 1 April 2008), on 6 October 2009, by section 144(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 25B(4) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 144(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 25B(4): added (with effect on 1 April 2008), on 6 October 2009, by section 144(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 25B list of defined terms *creditor workout*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 144(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -30,7 +30,8 @@
 
 ### Consideration
 
-- **(7)** **Consideration** is all consideration that has been paid, and all consideration that is or will be payable, to the person for or under the financial arrangement, ignoring non-contingent fees, minus all consideration that has been paid, and all consideration that is or will be payable, by the person for or under the financial arrangement, ignoring—
+- **(7)** **Consideration** is all consideration that has been paid, and all consideration that is or will be payable, to the person for or under the financial arrangement, minus all consideration that has been paid, and all consideration that is or will be payable, by the person for or under the financial arrangement.
+  For the purposes of this subsection, the following are ignored:
 
   - **(a)** non-contingent fees, if the relevant method is not the IFRS financial reporting method in section EW 15D:
 
@@ -44,7 +45,7 @@
 
 - **(9)** **Income** is—
 
-  - **(a)** income, under section CC 3, derived by the person under the financial arrangement in earlier income years; and
+  - **(a)** income derived by the person under the financial arrangement in earlier income years; and
 
   - **(b)** dividends derived by the person from the release of the obligation to repay the amount lent; and
 
@@ -66,8 +67,11 @@
 
 ## History
 
+- Section EW 31(7): amended (with effect on 1 April 2008), on 6 October 2009, by section 147(1)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 31(7): amended (with effect on 1 April 2008), on 6 October 2009, by section 147(1)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 31(7): amended, on 1 April 2008, by section 379(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 31(7)(a): added, on 1 April 2008, by section 379(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 31(7)(b): added, on 1 April 2008, by section 379(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 31(9)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 147(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 31 list of defined terms *IFRS*: inserted, on 1 April 2008, by section 379(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 31 list of defined terms *non-integral fee*: inserted, on 1 April 2008, by section 379(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

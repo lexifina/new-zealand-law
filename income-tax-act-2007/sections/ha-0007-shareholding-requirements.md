@@ -29,4 +29,14 @@
 
     - **(ii)** the group who derived beneficiary income from dividends from the qualifying company in the period between the first day of the 1991–92 income year and the time of counting.
 
-*Defined in this Act: beneficiary income, company, dividend, income year, non-cash dividend, qualifying company, relative, share, shareholder, taxable bonus issue, trustee*
+### Shareholder continuity requirements
+
+- **(4)** For the application of shareholder continuity requirements to the memorandum accounts of qualifying companies, *see* section OA 8(3B) (Shareholder continuity requirements).
+
+*Defined in this Act: beneficiary income, company, dividend, income year, memorandum account, non-cash dividend, qualifying company, relative, share, shareholder, taxable bonus issue, trustee*
+
+## History
+
+- Section HA 7(4) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 251(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HA 7(4): added (with effect on 1 April 2008), on 6 October 2009, by section 251(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HA 7 list of defined terms *memorandum account*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 251(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

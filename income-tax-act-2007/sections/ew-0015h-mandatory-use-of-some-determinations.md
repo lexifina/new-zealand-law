@@ -14,7 +14,8 @@
     Optional convertible notes denominated in New Zealand dollars:*
 
   - **(d)** *Determination G29:
-    Agreements for sale and purchase of property denominated in foreign currency: exchange rate to determine the acquisition price and method for spreading income and expenditure:*
+    Agreements for sale and purchase of property denominated in foreign currency: exchange rate to determine the acquisition price and method for spreading income and**expenditure*.
+    However, when applying *Determination G29*, *Determination G9C*, and not *Determination G9A*, must be used:
 
   - **(e)** a method other than those set out in paragraphs (a) to (d) if the alternative—
 
@@ -33,3 +34,4 @@
 ## History
 
 - Section EW 15H: inserted, on 1 April 2008, by section 366 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 15H(1)(d): amended (with effect on 1 April 2009), on 6 October 2009, by section 139(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

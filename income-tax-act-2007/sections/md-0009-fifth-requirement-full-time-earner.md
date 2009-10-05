@@ -12,21 +12,35 @@
 
 - **(2)** The income referred to in subsection (1)(a) is—
 
-  - **(a)** a PAYE income payment that is not excluded under subsection (3); or
+  - **(a)** a PAYE income payment that is—
+
+    - **(i)** not excluded under subsection (3), although it does not matter if the person also derives income of the type described in subsection (3); and
+
+    - **(ii)** not a benefit or allowance described in section MD 8; or
 
   - **(b)** income to which section RD 3(2) to (4) (PAYE income payments) applies; or
 
-  - **(c)** income from a business carried on for profit.
+  - **(c)** income from a business carried on for profit; or
+
+  - **(d)** an amount paid or benefit provided—
+
+    - **(i)** by a person (the *claimant*), who receives a personal service rehabilitation payment from which an amount of tax has been withheld at the rate specified in schedule 4, part I (Rates of tax for schedular payments) or under section RD 18 (Schedular payments without notification); and
+
+    - **(ii)** to another person for providing to the claimant a key aspect of social rehabilitation referred to in paragraph (c) of the definition of **personal service rehabilitation payment** in section YA 1 (Definitions).
 
 ### Exclusions from income
 
 - **(3)** The following PAYE income payments are excluded from income under subsection (2):
 
-  - **(a)** a PAYE income payment described in section RD 5(1)(b)(iii), (6)(c), and (7) (Salary or wages), being payments such as benefits, pensions, compensation, and government grants:
+  - **(a)** a payment referred to in paragraphs (a) to (c) of the definition of **accident compensation earnings-related payment**:
 
-  - **(b)** a schedular payment that is a contract payment for a contract activity or service of a non-resident contractor:
+  - **(b)** a PAYE income payment referred to in section RD 5(6)(a) (Salary or wages), other than a parental leave payment referred to in section CF 1 (Benefits, pensions, compensation, and government grants):
 
-  - **(c)** an amount paid as a result of incapacity, suffered before 1 January 2006, due to personal injury by accident within the meaning of section 26 of the Injury Prevention, Rehabilitation, and Compensation Act 2001.
+  - **(c)** a PAYE income payment referred to in section RD 5(6)(b)(ii), (iii), or (iv):
+
+  - **(d)** a schedular payment that is a contract payment for a contract activity or service of a non-resident contractor:
+
+  - **(e)** an amount paid as a result of incapacity, suffered before 1 January 2006, due to personal injury by accident within the meaning of section 26 of the Injury Prevention, Rehabilitation, and Compensation Act 2001.
 
 ### Compensation payments for personal injury
 
@@ -50,5 +64,9 @@
 ## History
 
 - Section MD 9(1): amended, on 1 April 2008, by section 474(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 9(2): substituted (with effect on 1 April 2008), on 6 October 2009, by section 360(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MD 9(2)(c): amended (with effect on 1 July 2008), on 6 October 2009, by section 360(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MD 9(2)(d): added (with effect on 1 July 2008), on 6 October 2009, by section 360(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MD 9(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 360(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 9 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 474(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 9 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 474(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

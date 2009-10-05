@@ -25,11 +25,11 @@
 ### Attributed CFC net losses
 
 - **(5)** The general rules do not apply to an attributed CFC net loss except a surplus under section IQ 2(3) (Ring-fencing cap on attributed CFC net losses).
-  The provisions that deal with this net loss are sections IQ 2, IQ 4, and IQ 6 to IQ 9 (which relate to foreign losses).
+  The provisions that deal with this net loss, other than the surplus amount, are sections IQ 2, IQ 4, and IQ 6 to IQ 9 (which relate to foreign losses).
 
 ### FIF net losses
 
-- **(6)** The general rules do not apply to a FIF net loss except a surplus under section IQ 3 (Ring-fencing cap on FIF net losses).
+- **(6)** The general rules do not apply to a FIF net loss except a surplus under section IQ 3(3) (Ring-fencing cap on FIF net losses).
   The provisions that deal with this net loss are sections IQ 3, IQ 5, and IQ 6 to IQ 9.
 
 ### Mining net losses
@@ -51,3 +51,8 @@
 - **(10)** The general rules do not apply to a portfolio tax rate entity’s net loss that does not pay tax under section HL 23 (Payments of tax by portfolio tax rate entity choosing to pay provisional tax).
 
 *Defined in this Act: amount, associated person, attributed CFC net loss, FIF net loss, LAQC, life insurer, loss-attributing qualifying company, mining company, mining permit area, net loss, new start grant, non-resident mining operator, pay, permit area, petroleum mining company, policyholder net loss, portfolio tax rate entity, resident mining operator, tax, tax loss component*
+
+## History
+
+- Section IA 7(5): amended (with effect on 1 April 2008), on 6 October 2009, by section 296(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7(6): amended (with effect on 1 April 2008), on 6 October 2009, by section 296(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

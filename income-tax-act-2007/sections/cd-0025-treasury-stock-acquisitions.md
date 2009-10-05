@@ -32,7 +32,11 @@
 
 ### Reduction of available subscribed capital
 
-- **(4)** If subsection (2) applies, then, with effect from the cancellation or the first anniversary, depending on which first causes subsection (2) to apply, the available subscribed capital of the class of the share is reduced by the available subscribed capital per share calculated under the ordering rule as at the date of the cancellation or first anniversary.
+- **(4)** If subsection (2) applies, then, with effect from the cancellation or the first anniversary, depending on which first causes subsection (2) to apply, the available subscribed capital of the class of the share is reduced by the lesser of—
+
+  - **(a)** the amount paid to the shareholder on the acquisition; and
+
+  - **(b)** the available subscribed capital per share calculated under the ordering rule and, in the case of the first anniversary, calculated as if the share and any other shares to which this subsection applies on that date were cancelled on that date.
 
 ### Imputation credit account debit
 
@@ -43,3 +47,7 @@
 - **(6)** No imputation penalty tax is imposed under section 140B of the Tax Administration Act 1994 (nor any late payment penalty imposed under that Act in relation to the imputation penalty tax) if it would not have arisen had subsection (5) applied only with effect from the date of cancellation or first anniversary, depending on which first causes subsection (2) to apply.
 
 *Defined in this Act: agent, amount, arrangement, associated person, available subscribed capital, cancellation, company, co-operative company, dividend, imputation credit account, imputation penalty tax, New Zealand, on-market cancellation, ordering rule, pay, pro rata cancellation, recognised exchange, share, shareholder*
+
+## History
+
+- Section CD 25(4): substituted (with effect on 1 April 2008), on 6 October 2009, by section 16(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

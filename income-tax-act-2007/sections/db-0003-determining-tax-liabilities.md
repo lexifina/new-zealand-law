@@ -38,7 +38,12 @@
 
 ### Link with subpart DA
 
-- **(4)** This section supplements the general permission and overrides the private limitation and the employment limitation.
+- **(4)** This section supplements the general permission and overrides the capital limitation, the private limitation, and the employment limitation.
   The other general limitations still apply.
 
-*Defined in this Act: amount, assessment, business, deduction, employment limitation, general limitation, general permission, GST, GST payable, income tax liability, Inland Revenue Acts, pay, private limitation, return of income, supplement, tax year, taxable activity, taxable period*
+*Defined in this Act: amount, assessment, business, capital limitation, deduction, employment limitation, general limitation, general permission, GST, GST payable, income tax liability, Inland Revenue Acts, pay, private limitation, return of income, supplement, tax year, taxable activity, taxable period*
+
+## History
+
+- Section DB 3(4): substituted (with effect on 1 April 2008), on 6 October 2009, by section 68(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DB 3(4) list of defined terms *capital limitation*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 68(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

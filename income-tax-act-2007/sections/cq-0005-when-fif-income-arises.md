@@ -62,9 +62,9 @@
 
   - **(b)** the tests in subsection (1)(a), (b), (c), and (f) are applied on the basis that references in subsection (1)(a), (b), (c), and (f) to any time in the year are read as references to any time in the relevant accounting period.
 
-### Special rule: CFC with FIF interest
+### FIF income from CFC with FIF interest
 
-- **(3)** A person with an income interest of 10% or more in a CFC can also have **FIF income** in an income year under the special rule in section EX 58 (Additional FIF income or loss if CFC owns FIF), which applies when the CFC has an attributing interest in a FIF, whether or not the CFC is an unqualified grey list CFC under section EX 22 (Unqualified grey list CFCs).
+- **(3)** **FIF income** also includes an additional amount that a person with an income interest of 10% or more in a CFC has in an income year under section EX 58 (Additional FIF income or loss if CFC owns FIF), whether or not the CFC is a non-attributing Australian CFC under section EX 22 (Non-attributing Australian CFCs).
 
 ### Treated as derived while person New Zealand resident
 
@@ -90,7 +90,7 @@
 
   - **(d)** the settlor of the trust is the Accident Compensation Corporation.
 
-*Defined in this Act: accounting period, accounting profits method, amount, associated person, attributing interest, branch equivalent method, calculation method, CFC, FIF, FIF income, foreign company, foreign superannuation scheme, grey list, grey list company, income, income interest, income year, life insurance policy, New Zealand resident, non-resident, relative, shareholder, transitional resident, trustee, unit trust*
+*Defined in this Act: accounting period, accounting profits method, amount, associated person, attributing interest, branch equivalent method, calculation method, CFC, FIF, FIF income, foreign company, foreign superannuation scheme, grey list, grey list company, income, income interest, income year, life insurance policy, New Zealand resident, non-attributing Australian CFC, non-resident, relative, shareholder, transitional resident, trustee, unit trust*
 
 ## History
 
@@ -98,3 +98,6 @@
 - Section CQ 5(1)(e): amended, on 1 April 2008, by section 322(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CQ 5(1B) heading: inserted, on 1 April 2008, by section 322(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CQ 5(1B): inserted, on 1 April 2008, by section 322(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CQ 5(3) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 30(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CQ 5(3): substituted (with effect on 30 June 2009), on 6 October 2009, by section 30(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CQ 5 list of defined terms *non-attributing Australian CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 30(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

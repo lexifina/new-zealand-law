@@ -8,7 +8,7 @@
 
   - **(b)** either—
 
-    - **(i)** the rights become an attributing interest in a FIF because 1 of the exemptions in sections EX 34 to EX 43 ceases to apply; or
+    - **(i)** the rights become an attributing interest in a FIF because 1 of the exemptions in sections EX 31 to EX 43 ceases to apply; or
 
     - **(ii)** the person starts having FIF income or loss from the rights because they incur a cost on an attributing interest in a FIF and exceed the $50,000 threshold in sections CQ 5(1)(d) or (e) (When FIF income arises) and DN 6(1)(d) or (e) (When FIF loss arises).
 
@@ -44,7 +44,7 @@
 
   - **(b)** either—
 
-    - **(i)** the interest ceases to be an attributing interest in a FIF because 1 of the exemptions in sections EX 34 to EX 43 starts to apply; or
+    - **(i)** the interest ceases to be an attributing interest in a FIF because 1 of the exemptions in sections EX 31 to EX 43 starts to apply; or
 
     - **(ii)** the person ceases having FIF income or loss from the interest because they dispose of an attributing interest in a FIF and fall below the $50,000 threshold in sections CQ 5(1)(d) or (e) and DN 6(1)(d) or (e).
 
@@ -73,3 +73,8 @@
   - **(c)** **days in period** is the number of days in the period.
 
 *Defined in this Act: accounting period, accounting profits method, amount, attributing interest, branch equivalent method, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, FIF income, loss, market value, pay*
+
+## History
+
+- Section EX 65(1)(b)(i): amended (with effect on 1 April 2008), on 6 October 2009, by section 183(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 65(5)(b)(i): amended (with effect on 1 April 2008), on 6 October 2009, by section 183(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

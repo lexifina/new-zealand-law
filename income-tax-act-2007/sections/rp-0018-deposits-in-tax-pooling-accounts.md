@@ -12,7 +12,15 @@
 
   - **(b)** credited to another person’s tax account with the Commissioner:
 
-  - **(c)** refunded to the person.
+  - **(c)** refunded to the person:
+
+  - **(d)** transferred at the person's request to another intermediary:
+
+  - **(e)** transferred at the intermediary's request to another intermediary.
+
+### Effective date
+
+- **(2B)** For the purposes of this section and sections RP 17B and RP 19, a deposit that is transferred between intermediaries under subsection (2)(d) or (e) retains its pre-transfer date.
 
 ### Notification required
 
@@ -26,18 +34,22 @@
 
     - **(ii)** the amount of the person’s contribution.
 
-### Commissioner’s notification
+### Confirming receipt of deposit and details
 
-- **(4)** On receiving the deposit and details described in subsection (3), the Commissioner must notify the intermediary of—
-
-  - **(a)** the account in which the deposit is paid; and
-
-  - **(b)** the names of all persons who are connected with the deposit; and
-
-  - **(c)** the amount of each person’s deposit.
+- **(4)** On receiving the deposit and details described in subsection (3), the Commissioner must provide confirmation of receipt.
 
 ### Refunding deposit
 
 - **(5)** If the details described in subsection (3) are not provided within 5 working days after a deposit is made, the Commissioner must refund the deposit.
 
 *Defined in this Act: amount, Commissioner, intermediary, notify, pay, tax account with the Commissioner, tax file number, tax pooling account, working day*
+
+## History
+
+- Section RP 18(2)(c): amended, on 6 October 2009, by section 552(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RP 18(2)(d): added, on 6 October 2009, by section 552(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RP 18(2)(e): added, on 6 October 2009, by section 552(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RP 18(2B) heading: inserted, on 6 October 2009, by section 552(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RP 18(2B): inserted, on 6 October 2009, by section 552(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RP 18(4) heading: substituted, on 6 October 2009, by section 552(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RP 18(4): substituted, on 6 October 2009, by section 552(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -62,9 +62,9 @@
 
   - **(b)** the tests in subsection (1)(a), (b), (c), and (f) are applied on the basis that references in subsection (1)(a), (b), (c), and (f) to any time in the income year are read as references to any time in the relevant accounting period.
 
-### Special rule: CFC with FIF interest
+### FIF loss from CFC with FIF interest
 
-- **(3)** A person with an income interest of 10% or more in a CFC can also have a FIF loss in an income year under the special rule in section EX 58 (Additional FIF income or loss if CFC owns FIF), which applies when a CFC has an attributing interest in a FIF, whether or not the CFC is an unqualified grey list CFC under section EX 22 (Unqualified grey list CFCs).
+- **(3)** **FIF loss** also includes an amount of additional FIF loss that a person with an income interest of 10% or more in a CFC has in an income year under section EX 58 (Additional FIF income or loss if CFC owns FIF), whether or not the CFC is a non-attributing Australian CFC under section EX 22 (Non-attributing Australian CFCs).
 
 ### Requirements for trustees
 
@@ -86,7 +86,7 @@
 
   - **(d)** the settlor of the trust is the Accident Compensation Corporation.
 
-*Defined in this Act: accounting period, accounting profits method, amount, attributing interest, branch equivalent method, calculation method, CFC, FIF, FIF loss, foreign company, foreign superannuation scheme, grey list, grey list company, income interest, income year, life insurance policy, New Zealand resident, non-resident, relative, share, shareholder, transitional resident, trustee, unit trust*
+*Defined in this Act: accounting period, accounting profits method, amount, attributing interest, branch equivalent method, calculation method, CFC, FIF, FIF loss, foreign company, foreign superannuation scheme, grey list, grey list company, income interest, income year, life insurance policy, New Zealand resident, non-attributing Australian CFC, non-resident, relative, share, shareholder, transitional resident, trustee, unit trust*
 
 ## History
 
@@ -94,3 +94,6 @@
 - Section DN 6(1)(e): amended, on 1 April 2008, by section 344(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DN 6(1B) heading: inserted, on 1 April 2008, by section 344(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DN 6(1B): inserted, on 1 April 2008, by section 344(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 6(3) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 91(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DB 6(3): substituted (with effect on 30 June 2009), on 6 October 2009, by section 91(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DB 6 list of defined terms *non-attributing Australian CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 91(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

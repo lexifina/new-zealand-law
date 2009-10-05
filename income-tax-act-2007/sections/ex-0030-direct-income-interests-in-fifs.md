@@ -36,7 +36,7 @@
 
   - **(b)** the person’s entitlement is unchanged during the period; and
 
-  - **(c)** a payment of interest on a debenture subject to section FA 2 (Recharacterisation of certain debentures) is a distribution of income.
+  - **(c)** a payment of interest on a debenture subject to section FA 2 (Recharacterisation of certain debentures) or FA 2B (Stapled debt securities) is a distribution of income.
 
 ### Meaning of company
 
@@ -47,3 +47,7 @@
 - **(8)** In this section, if a partnership holds any rights, each partner is treated as holding a share of those rights in proportion to the partner’s interest in the partnership.
 
 *Defined in this Act: accounting period, available subscribed capital, company, debentures, direct income interest, FIF, foreign company, income, interest, pay, share, shareholder decision-making right, slice rule*
+
+## History
+
+- Section EX 30(6)(c): amended (with effect on 1 April 2008), on 6 October 2009, by section 167 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

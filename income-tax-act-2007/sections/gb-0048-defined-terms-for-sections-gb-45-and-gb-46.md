@@ -6,7 +6,7 @@
 
   - **(a)** 1 person is an LAQC and the other person is a shareholder in the LAQC; or
 
-  - **(b)** the persons are associated under the parts of subpart YB (Associated persons and nominees) that apply for the purposes of the whole Act, excluding the 1973, 1988, and 1990 version provisions.
+  - **(b)** the persons are associated under the parts of subpart YB (Associated persons and nominees) that apply for the purposes of the whole Act (excluding the 1973, 1988, and 1990 version provisions) or the 1988 version provisions.
 
 ### Limited-recourse amount
 
@@ -37,3 +37,7 @@
   - **(e)** if the lender is an associated person of the borrower under subpart YB, the lender obtains the money under an arrangement that meets the requirements of paragraphs (a) to (c).
 
 *Defined in this Act: 1973 version provisions, 1988 version provisions, 1990 version provisions, affected associate, arrangement, associated person, excepted financial arrangement, financial arrangement, fixed establishment, LAQC, limited-recourse amount, limited-recourse loan, listed company, money, resident in New Zealand*
+
+## History
+
+- Section GB 48(1)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 242(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

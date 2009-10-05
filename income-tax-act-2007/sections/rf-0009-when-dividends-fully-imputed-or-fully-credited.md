@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of section RF 8(1)(d) to (f) to determine the extent to which a dividend is fully imputed or fully credited for FDP or conduit tax relief.
+- **(1)** This section applies for the purposes of sections RF 8 and RF 10 to determine the extent to which a dividend is fully imputed or fully credited for FDP or conduit tax relief.
 
 ### Fully imputed
 
@@ -42,4 +42,5 @@
 
 ## History
 
+- Section RF 9(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 533(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 9(3)(c) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

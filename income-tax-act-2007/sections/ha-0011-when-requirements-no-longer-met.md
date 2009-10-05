@@ -20,11 +20,19 @@
 
 ### Distribution of dividends
 
-- **(5)** Despite subsection (1), a company’s status as a qualifying company is not ended merely because it does not comply with section HA 7(2) if—
+- **(5)** Despite subsection (1), a company's status as a qualifying company is not ended merely because it does not comply with section HA 7(2) when—
 
-  - **(a)** the dividends available to be distributed are beneficiary income; and
+  - **(a)** all dividends that can, under general law, be distributed by the trustee are beneficiary income of a beneficiary other than—
 
-  - **(b)** some dividends derived by the trustee from the company have vested or have been distributed as beneficiary income.
+    - **(i)** a trustee beneficiary; or
+
+    - **(ii)** a beneficiary that is a company other than a qualifying company; and
+
+  - **(b)** some of the dividends derived by the trustee from the qualifying company have vested or have been distributed as beneficiary income of a beneficiary other than—
+
+    - **(i)** a trustee beneficiary; or
+
+    - **(ii)** a beneficiary that is a company other than a qualifying company.
 
 ### Deferring date
 
@@ -55,3 +63,7 @@
   - **(c)** the kinds of transactions that the company made during the periods of time described in paragraphs (a) and (b).
 
 *Defined in this Act: amount, beneficiary income, Commissioner, company, dividend, foreign non-dividend income, income year, LAQC, qualifying company, trustee*
+
+## History
+
+- Section HA 11(5): substituted (with effect on 1 April 2008), on 6 October 2009, by section 254(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

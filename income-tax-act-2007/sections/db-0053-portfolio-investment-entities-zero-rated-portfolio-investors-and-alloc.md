@@ -2,13 +2,15 @@
 
 ### When this section applies
 
-- **(1)** This section applies when—
+- **(1)** This section applies in relation to an investor in a portfolio investor class of a portfolio tax rate entity when—
 
-  - **(a)** an investor in a portfolio investment class of a portfolio tax rate entity that pays tax under section HL 22 (Payments of tax by portfolio tax rate entity making no election) exits from the entity during a portfolio calculation period; and
+  - **(a)** either—
 
-  - **(b)** the investor is a zero-rated portfolio investor for the period; and
+    - **(i)** the entity pays tax under section HL 22 (Payments of tax by portfolio tax rate entity making no election) and the investor exits from the entity during a portfolio calculation period; or
 
-  - **(c)** the period includes a portfolio allocation period for which the investor is allocated an amount of portfolio investor allocated loss under subpart HL (Portfolio investment entities).
+    - **(ii)** the investor is a zero-rated portfolio investor for the period; and
+
+  - **(b)** the period includes a portfolio allocation period for which the investor is allocated an amount of portfolio investor allocated loss under subpart HL (Portfolio investment entities).
 
 ### Deduction
 
@@ -27,6 +29,7 @@
 
 ## History
 
+- Section DB 53(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 76(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 53(2)(a): amended, on 1 April 2008, by section 342(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DB 53(2)(a): amended, on 1 April 2008, by section 342(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DB 53 compare note: amended, on 1 April 2008, by section 342(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

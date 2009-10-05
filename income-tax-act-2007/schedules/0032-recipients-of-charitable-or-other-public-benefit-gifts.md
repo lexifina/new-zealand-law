@@ -16,8 +16,6 @@ Bangladesh Flood Appeal Trust
 
 Books for Africa
 
-Bright Hope International Trust
-
 Caritas Aotearoa-New Zealand
 
 Channel 2 Cyclone Aid for Samoa
@@ -44,7 +42,11 @@ Cyclone Val Relief Fund
 
 DIPS’N Charitable Trust (International)
 
+Educational Aid for International Development Trust Board
+
 Four Sherpa Trust
+
+Global Hope
 
 Greater Mekong Subregion Tertiary Education Consortium Trust
 
@@ -58,9 +60,15 @@ Hope Foundation Development Trust
 
 Hope International Charitable Trust
 
+Ingwavuma Orphan Trust Fund of New Zealand
+
 International Christian Aid (ICA)
 
 Karunai Illam Trust
+
+Kyrgyzstan New Zealand Rural Trust
+
+L Women of Africa Fund
 
 Limbs 4 All Charitable Trust
 
@@ -88,6 +96,8 @@ Operation Restore Hope Charitable Trust
 
 Operation Vanuatu Charitable Trust
 
+Partners Relief and Development NZ
+
 Plan New Zealand
 
 Raphael (The Ryder-Cheshire Foundations of New Zealand)
@@ -104,7 +114,13 @@ St Stanislas Charitable Trust of New Zealand
 
 Surf Aid International Incorporated
 
+Tender Trust
+
+The Band Aid Box
+
 The Commonwealth Foundation
+
+The Destitute Children's Home, Pokhara, Charitable Trust
 
 The Evangelical Alliance Relief Fund (TEAR Fund)
 
@@ -122,11 +138,11 @@ The New Zealand Rotary Clubs Charitable Trust
 
 The New Zealand Society for the Intellectually Handicapped (Incorporated)
 
-The World Swim for Malaria Foundation (New Zealand)
-
 The Norman Kirk Memorial Trust Fund
 
 The Pacific Leprosy Foundation
+
+The Palestine Children's Relief Fund Charitable Trust
 
 The Red Cross Society Incorporated
 
@@ -142,7 +158,13 @@ The Volunteer Service Abroad (Incorporated)
 
 The Winston Churchill Memorial Trust
 
+The World Swim for Malaria Foundation (New Zealand)
+
 Together for Uganda
+
+Triyog Himalaya Trust
+
+UNHCR (United Nations High Commissioner for Refugees)
 
 Valehead Community Health Centre Trust
 
@@ -153,6 +175,10 @@ Waterharvest Trust
 World Vision of New Zealand (Incorporated)
 
 Zonta International District 16 (New Zealand) Charitable Trust
+
+> Schedule 32: amended, on 6 October 2009, by section 589(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 32: amended, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Schedule 32 *Childfund New Zealand Limited*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 

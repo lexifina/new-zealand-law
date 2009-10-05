@@ -12,7 +12,7 @@
 
 ### Main credit
 
-- **(3)** An FDPA company has an FDP credit for an amount of FDP paid under subpart RG (Payments for foreign dividends (FDP)) when the company derives a dividend from a non-resident company.
+- **(3)**
 
 ### Main debit
 
@@ -35,3 +35,8 @@
 - **(8)** If a company does not choose to become an FDPA company, a payment of FDP on a dividend derived from a non-resident company is accounted for under the imputation rules under section OB 11 (ICA payment of FDP).
 
 *Defined in this Act: amount, assessable income, company, dividend, exempt income, FDP account, FDP credit, FDP debit, FDPA company, imputation rules, income, non-resident company, pay, portfolio tax rate entity, resident in New Zealand, shareholder, tax year*
+
+## History
+
+- Section OC 1(3) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 401(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OC 1(3): repealed (with effect on 30 June 2009), on 6 October 2009, by section 401(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

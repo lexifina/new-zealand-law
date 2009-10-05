@@ -22,7 +22,7 @@
 
 ### Opening value
 
-- **(5)** **Opening value** is the market value of the person’s interest in the FIF at the end of the previous income year.
+- **(5)** **Opening value** is the market value of the person's interest in the FIF at the end of the previous income year, calculated using the exchange rate applying under section EX 57 for that previous year.
   The value is zero if the person did not hold the interest then or was then applying another calculation method to it.
 
 ### Costs
@@ -37,20 +37,25 @@
 
     - **(ii)** paid by the person in the income year.
 
-### Rule for losses from portfolio shareholdings
+### Losses from some attributing interests not subject to rule
 
-- **(7)** Subsection (8) applies to a person who calculates under subsection (1) an amount of FIF loss for an attributing interest in a FIF (the **portfolio interest**) that—
+- **(7)** Subsection (8) applies to a person who calculates under subsection (1) an amount of FIF loss for an attributing interest in a FIF (the *affected interest*) that is neither of the following:
 
-  - **(a)** is a direct income interest in a foreign company of less than 10% at a time in the relevant income year; and
+  - **(a)** a direct income interest in a foreign company equal to or more than 10% at all times in the relevant income year:
 
-  - **(b)** is not a share treated under section EX 46(10) as debt.
+  - **(b)** a non-ordinary share described in section EX 46(10).
 
-### No total FIF loss from portfolio interests
+### No total FIF loss from other attributing interests
 
-- **(8)** If, in the absence of this subsection, the person would have under subsection (1) a total FIF loss for the income year from all the person’s portfolio interests, the FIF loss for the income year for the person from the portfolio interest is reduced to the extent necessary so that the total FIF loss from the portfolio interest is zero.
+- **(8)** If, in the absence of this subsection, the person would have under subsection (1) a total FIF loss for the income year from all the person's affected interests, the FIF loss for the income year for the person from each affected interest is reduced to the extent necessary for the total FIF loss from the affected interests to be zero.
 
 *Defined in this Act: amount, attributing interest, calculation method, comparative value method, direct income interest, FIF, FIF income, FIF loss, foreign company, foreign withholding tax, income year, loss, market value, pay, tax*
 
 ## History
 
 - Section EX 51(4): amended, on 1 April 2008, by section 393 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 51(5): substituted (with effect on 1 April 2008), on 6 October 2009, by section 176(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 51(7) heading: substituted (with effect on 1 April 2009), on 6 October 2009, by section 176(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 51(7): substituted (with effect on 1 April 2009), on 6 October 2009, by section 176(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 51(8) heading: substituted (with effect on 1 April 2009), on 6 October 2009, by section 176(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 51(8): substituted (with effect on 1 April 2009), on 6 October 2009, by section 176(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

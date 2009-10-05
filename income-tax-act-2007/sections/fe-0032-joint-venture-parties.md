@@ -1,23 +1,29 @@
 # Section FE 32: Joint venture parties
 
-### When this section applies
+### What this section applies to
 
-- **(1)** This section applies, despite section FE 31, when—
+- **(1)** This section applies to a company (the *joint venture company*) in a worldwide group under section FE 31 or FE 31B if—
 
-  - **(a)** ownership interests of 50% are held by each of 2 joint venture parties in a company (**company A**) that is included in a worldwide group; and
+  - **(a)** a person (the *excluded joint venturer*) holds an ownership interest equal to 50% in the joint venture company; and
 
-  - **(b)** a person holds an ownership interest equal to 50% in company A and—
+  - **(b)** 1 other person (the *included joint venturer*) in the worldwide group holds an ownership interest equal to 50% in the joint venture company; and
 
-    - **(i)** the person has an interest in a joint venture party referred to in paragraph (a); or
+  - **(c)** but for the application of this section, the worldwide group includes every person who holds both an ownership interest equal to 50% in the joint venture company and––
 
-    - **(ii)** a joint venture party referred to in paragraph (a) has an interest in the person.
+    - **(i)** who has an ownership interest in the included joint venturer; or
 
-### Exclusion of 1 joint venture partner
+    - **(ii)** in whom the included joint venture company has an ownership interest.
 
-- **(2)** An excess debt entity may choose to exclude company A from its worldwide group for an income year.
+### Exclusion of excluded joint venturer
+
+- **(2)** The joint venture company may choose to exclude the excluded joint venturer from its worldwide group for an income year, despite sections FE 31 and FE 31B.
 
 ### Ownership interests
 
 - **(3)** For the purposes of this section, ownership interests are determined under sections FE 38 to FE 41.
 
 *Defined in this Act: company, excess debt entity, income year*
+
+## History
+
+- Section FE 32: substituted (with effect on 30 June 2009), on 6 October 2009, by section 226(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

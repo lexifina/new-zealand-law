@@ -12,7 +12,7 @@
 
 - **(2)** Subsection (1) does not apply to a debenture if—
 
-  - **(a)** it is a profit-related debenture to which section FA 2 (Recharacterisation of certain debentures) applies; or
+  - **(a)** it is a profit-related debenture or substituting debenture to which section FA 2 (Recharacterisation of certain debentures) applies or a stapled debt security to which section FA 2B (Stapled debt securities) applies; or
 
   - **(b)** it is issued to a New Zealand resident, and the company provides the Commissioner with a certified list containing particulars of the debentures, the name and details of each person to whom a debenture has been issued, and details of the interest payments before an assessment is made in a tax year of the debenture holder.
 
@@ -34,4 +34,9 @@
 
 - **(6)** For the purposes of subsection (1), it does not matter whether the debenture is charged on the company’s property, nor whether a debenture holder is an absentee.
 
-*Defined in this Act: absentee, agent, assessment, Commissioner, company, debenture, debenture holder, income, income tax, interest, New Zealand resident, notify, pay, profit-related debenture, tax, tax year, taxable income*
+*Defined in this Act: absentee, agent, assessment, Commissioner, company, debenture, debenture holder, income, income tax, interest, New Zealand resident, notify, pay, profit-related debenture, stapled debt security, tax, tax year, taxable income*
+
+## History
+
+- Section HD 14(2)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 268(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HD 14 list of defined terms *stapled debt security*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 268(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -26,7 +26,7 @@
 
     - **(i)** the first company has a voting interest in the associated company; or
 
-    - **(ii)** the first company is associated with a company (the **parent company**) that has a voting interest in the associated company and that could have received the transfer of value without it being assessable income, non-resident passive income, or a gain subject to FDP for the parent company; and
+    - **(ii)** the first company is associated with a company (the *parent company*) that has a voting interest in the associated company and that could have received the transfer of value without the transfer being assessable income or non-resident passive income; and
 
   - **(b)** the associated company does not have a voting interest in the first company; and
 
@@ -58,4 +58,9 @@
 
   - **(c)** a zero voting interest is not a voting interest and a zero market value interest is not a market value interest.
 
-*Defined in this Act: amount, assessable income, associated person, company, dividend, FDP, income year, loan, market value circumstance, market value interest, non-resident passive income, shareholder, tax year, transfer of value, trustee, voting interest*
+*Defined in this Act: amount, assessable income, associated person, company, dividend, income year, loan, market value circumstance, market value interest, non-resident passive income, shareholder, tax year, transfer of value, trustee, voting interest*
+
+## History
+
+- Section CD 27(3)(a)(ii): substituted (with effect on 30 June 2009), on 6 October 2009, by section 17(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 27 list of defined terms *FDP*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 17(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

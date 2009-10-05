@@ -2,15 +2,15 @@
 
 ### When this section applies
 
-- **(1)** This section applies in the circumstances described in section FC 1(1)(a) or (b) when property is transferred on a person’s death to a person exempt under section CW 43 (Charitable bequests) or to a close relative of the deceased person when—
+- **(1)** This section applies in the circumstances described in section FC 1(1)(b) when tax-base property is transferred on a person's death when the only beneficiaries of the deceased person are—
 
-  - **(a)** all beneficiaries of the deceased person are close relatives; or
+  - **(a)** a close relative of the deceased person:
 
-  - **(b)** the only beneficiaries of all the tax-base property of the deceased person are close relatives.
+  - **(b)** a person exempt under section CW 43 (Charitable bequests).
 
 ### Treated as transfer under settlement of relationship property
 
-- **(2)** The transfer, including any intervening transfer to an executor or administrator, is treated as a transfer of property on a settlement of relationship property for the purposes of subpart FB (Transfers of relationship property) if the following requirements are met:
+- **(2)** The transfer is treated as a transfer of property on a settlement of relationship property for the purposes of subpart FB (Transfers of relationship property) if the following requirements are met:
 
   - **(a)** no life interest in the property is created; and
 
@@ -22,4 +22,12 @@
 
     - **(ii)** by the trustee’s legal obligations.
 
-*Defined in this Act: close relative, net income, settlement of relationship property, tax base property, trustee*
+*Defined in this Act: close relative, net income, settlement of relationship property, tax-base property, trustee*
+
+## History
+
+- Section FC 4(1): substituted, on 6 October 2009, by section 205(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FC 4(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 205(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FC 4(2): amended, on 6 October 2009, by section 205(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FC 4 list of defined terms *tax base property*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 205(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FC 4 list of defined terms *tax-base property*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 205(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

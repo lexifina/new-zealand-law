@@ -58,6 +58,10 @@
 
     - **(iv)** FDP credits:
 
-  - **(c)** **rate** is the rate of tax for companies set out in schedule 1, part A, clause 5 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits).
+  - **(c)** **rate** is the rate of tax for companies set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits).
 
 *Defined in this Act: amount, FDP credit, imputation credit, loss balance, Maori authority credit, net income, portfolio allocation period, portfolio class net income, portfolio entity formation loss, portfolio entity investment, portfolio investment entity, portfolio investor class, portfolio tax rate entity, RWT, tax credit*
+
+## History
+
+- Section HL 30(7)(c): amended (with effect on 1 April 2008), on 6 October 2009, by section 291 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

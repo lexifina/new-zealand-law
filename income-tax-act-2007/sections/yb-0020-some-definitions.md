@@ -20,7 +20,7 @@
 
   - **(c)** section DS 4 (Meaning of film reimbursement scheme):
 
-  - **(d)** section DT 4 (Acquisition of exploratory material):
+  - **(d)** section DT 2 (Arrangement for petroleum exploration expenditure and sale of property):
 
   - **(e)** section EC 10(4)(b) (Restrictions on use of cost price method):
 
@@ -74,5 +74,6 @@
 
 ## History
 
+- Section YB 20(2)(d): substituted (with effect on 1 April 2008), on 6 October 2009, by section 562 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YB 20(2)(ob): repealed, on 1 April 2009, by section 21(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YB 20(2)(sb): inserted, on 1 April 2008, by section 553(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

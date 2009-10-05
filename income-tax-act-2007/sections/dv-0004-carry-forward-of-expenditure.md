@@ -10,6 +10,10 @@
 
   - **(c)** the member superannuation fund has funds invested in the master superannuation fund at the time referred to in section DV 2(1)(b) and while its election under section DV 2(3) continues and while it deals with the surplus expenditure under this section.
 
+### What this section does not apply to
+
+- **(1B)** This section does not apply to a transfer of expenditure to a master superannuation fund that is a portfolio tax rate entity.
+
 ### KiwiSaver schemes
 
 - **(2)** For the avoidance of doubt, section 144 of the KiwiSaver Act 2006 applies to a registered superannuation scheme that converts to a KiwiSaver scheme for the purpose of determining if subsection (1)(c) applies.
@@ -63,4 +67,10 @@
 
   - **(b)** subsection (7) overrides the general permission.
 
-*Defined in this Act: amount, assessable income, capital limitation, deduction, general limitation, general permission, income, income year, KiwiSaver scheme, superannuation fund, superannuation scheme, supplement*
+*Defined in this Act: amount, assessable income, capital limitation, deduction, general limitation, general permission, income, income year, KiwiSaver scheme, portfolio tax rate entity, superannuation fund, superannuation scheme, supplement*
+
+## History
+
+- Section DV 4(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 103(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 4(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 103(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 4 list of defined terms *portfolio tax rate entity*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 103(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

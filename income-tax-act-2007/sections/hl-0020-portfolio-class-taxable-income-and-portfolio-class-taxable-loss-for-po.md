@@ -20,7 +20,7 @@
 
 - **(3)** The amount calculated under this subsection for the portfolio investor class and the portfolio allocation period is calculated using the formula—
 
-> class net income − class net loss × other loss used.
+> class net income – class net loss – other loss used.
 
 ### Definition of items in formulas
 
@@ -47,3 +47,7 @@
   - **(b)** the total amount of the class net income referred to in subsection (5).
 
 *Defined in this Act: amount, portfolio allocation period, portfolio class land loss, portfolio class net income, portfolio class net loss, portfolio class taxable income, portfolio class taxable loss, portfolio entity formation loss, portfolio investor class, portfolio investor interest, tax year*
+
+## History
+
+- Section HL 20(3) formula: substituted (with effect on 1 April 2008), on 6 October 2009, by section 289 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

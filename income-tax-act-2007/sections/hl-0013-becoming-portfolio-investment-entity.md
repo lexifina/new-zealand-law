@@ -6,7 +6,7 @@
 
   - **(a)** the entity cancels the election:
 
-  - **(b)** the entity, if treated as becoming a portfolio investment entity when the election would be effective, would cease under section HL 4 to be eligible.
+  - **(b)** the entity, if treated as becoming a portfolio investment entity when the election would be effective, would cease under section HL 4 to be eligible through a failure to meet 1 or more of the requirements in section HL 6, HL 9, or HL 10 in each quarter of the 12-month period.
 
 ### Income year for entity
 
@@ -42,6 +42,7 @@
 
 ## History
 
+- Section HL 13(1)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 287 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HL 13(3)(a): amended, on 1 April 2008, by section 421(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 13(3B) heading: inserted, on 1 April 2008, by section 421(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 13(3B): inserted, on 1 April 2008, by section 421(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -26,7 +26,7 @@
 
     - **(ii)** income treated under subpart EW (Financial arrangements rules) as being derived by the entity:
 
-    - **(iii)** income under a lease of land:
+    - **(iii)** an amount of income from a lease of land, but this subparagraph does not apply if the lessee under the lease is associated with the entity deriving the amount:
 
     - **(iv)** proceeds from the disposal of property referred to in subsection (1)(a) to (d):
 
@@ -90,6 +90,7 @@
 
 - Section HL 10(1): amended, on 1 April 2008, by section 418(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 10(2)(b)(ib): inserted, on 1 April 2008, by section 418(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 10(2)(b)(iii): substituted (with effect on 1 April 2008), on 6 October 2009, by section 285 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HL 10(2)(b)(iii): substituted, on 1 April 2008, by section 418(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 10(2)(b)(iv): amended, on 1 April 2008, by section 418(2)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 10(4): amended, on 1 April 2008, by section 418(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a qualifying company with an imputation credit account or foreign dividend payment (FDP) account pays a dividend other than to a person resident in New Zealand.
+- **(1)** This section applies when a qualifying company with an imputation credit account or foreign dividend payment (FDP) account pays a dividend.
   However, this section does not apply to a non-cash dividend other than a taxable bonus issue.
 
 ### Calculating amount of fully imputed distribution
@@ -55,15 +55,18 @@
 
 - **(8)** An imputation credit or an FDP credit may not be attached to a dividend by a qualifying company except under this section.
 
-### Relationship with section HA 16
+### Relationship with sections HA 14 and HA 16
 
-- **(9)** If part of the dividend is exempt income under section HA 16, an imputation credit or FDP credit is treated as attached to the part that is not exempt income.
+- **(9)** If part of the dividend is exempt income under sections HA 14 and HA 16, an imputation credit or FDP credit is treated as attached to the part that is not exempt income.
 
 *Defined in this Act: amount, dividend, exempt income, FDP, FDP account, FDP credit, FDP rules, FDPA company, ICA company, imputation credit, imputation credit account, imputation rules, income tax, income year, non-cash dividend, pay, qualifying company, resident in New Zealand, shareholder, taxable bonus issue, tax year*
 
 ## History
 
+- Section HA 15(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 256(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HA 15(3)(c): amended, on 1 April 2008, by section 409(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HA 15(3)(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HA 15(4)(a): amended, on 1 April 2008, by section 409(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HA 15(5)(a): amended, on 1 April 2008, by section 409(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HA 15(9) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 256(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HA 15(9): substituted (with effect on 1 April 2008), on 6 October 2009, by section 256(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

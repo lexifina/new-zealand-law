@@ -42,10 +42,11 @@
 
   - **(d)** any other matters that the Commissioner considers relevant.
 
-*Defined in this Act: business, civil union partner, close company, Commissioner, contract activity or service, contract payment, de facto partner, employment, minimum family tax credit, major shareholder, non-resident contractor, pay, pay period, PAYE income payment, schedular payment, spouse*
+*Defined in this Act: business, civil union partner, close company, Commissioner, contract activity or service, contract payment, de facto partner, employment, full-time earner, minimum family tax credit, major shareholder, non-resident contractor, pay, pay period, PAYE income payment, schedular payment, spouse*
 
 ## History
 
 - Section ME 2(1): amended, on 1 April 2008, by section 481(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 2 list of defined terms *family tax credit*: repealed, on 1 April 2008, by section 481(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section ME 2 list of defined terms *full-time earner*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 362 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ME 2 list of defined terms *minimum family tax credit*: inserted, on 1 April 2008, by section 481(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

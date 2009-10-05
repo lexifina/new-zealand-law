@@ -42,9 +42,9 @@
 
   - **(c)** an employer of members of the fund, to the extent of the employer’s contingent interest in a fund surplus.
 
-### Significant employer contributions required
+### Significant employer superannuation contributions required
 
-- **(7)** At all times in the income year, each employer is required by the trust deed or Act constituting the fund to make or is making, or having made on their behalf, contributions to provide to a significant extent the fund benefits, except to the extent to which subsection (10) applies.
+- **(7)** At all times in the income year, each employer is required by the trust deed or Act constituting the fund to make or is making, or having made on their behalf, superannuation contributions to provide to a significant extent the fund benefits, except to the extent to which subsection (10) applies.
 
 ### No avoidance effect
 
@@ -62,9 +62,9 @@
 
   - **(b)** the fund is one referred to in subsection (5)(c) (which refers to funds related to the National Provident Fund).
 
-### Limited contributions disregarded for subsection (7)
+### Limited superannuation contributions disregarded for subsection (7)
 
-- **(11)** For the purposes of subsection (7), contributions that are merely nominal or that only meet the costs of administration and investment management are disregarded.
+- **(11)** For the purposes of subsection (7), superannuation contributions that are merely nominal or that only meet the costs of administration and investment management are disregarded.
 
 ### Notice by Government Actuary
 
@@ -86,4 +86,12 @@
 
   - **(b)** a relative or dependent of an employee, in the case of benefits arising from the employee’s or former employee’s membership in the fund.
 
-*Defined in this Act: associated, company, employee, employer, income year, life insurance, life insurance rules, related by employment, relative, superannuation fund, superannuation scheme, trustee*
+*Defined in this Act: associated, company, employee, employer, income year, life insurance, life insurance rules, related by employment, relative, superannuation contribution, superannuation fund, superannuation scheme, trustee*
+
+## History
+
+- Section EY 11(7) heading: amended (with effect on 1 April 2008), on 6 October 2009, by section 188(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 11(7): amended (with effect on 1 April 2008), on 6 October 2009, by section 188(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 11(11) heading: amended (with effect on 1 April 2008), on 6 October 2009, by section 188(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 11(11): amended (with effect on 1 April 2008), on 6 October 2009, by section 188(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 11 list of defined terms *superannuation contribution*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 188(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

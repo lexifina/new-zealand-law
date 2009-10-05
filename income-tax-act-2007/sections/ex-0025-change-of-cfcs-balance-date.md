@@ -24,11 +24,16 @@
 
   - **(c)** whether the change is sought to achieve consistent balance dates in a group of companies:
 
-  - **(d)** whether the change would postpone liability to income tax on attributed CFC income or on attributed repatriation or to a foreign dividend payment (FDP) on attributed repatriation.
+  - **(d)** whether the change would postpone liability to income tax on attributed CFC income or on attributed repatriation.
 
 ### No transitional deferral
 
 - **(4)** If the new accounting year ends in a later income year than the year the old accounting year ends in, and that fact would result in an amount of attributed CFC income or attributed repatriation being derived in the later income year, the amount is not deferred to the later income year and instead is treated as derived in the previous income year.
   However, this subsection applies only once, in the year of the transition.
 
-*Defined in this Act: accounting year, amount, attributed CFC income, attributed repatriation, business, CFC, Commissioner, FDP, group of companies, income interest, income tax, income year, loss*
+*Defined in this Act: accounting year, amount, attributed CFC income, attributed repatriation, business, CFC, Commissioner, group of companies, income interest, income tax, income year, loss*
+
+## History
+
+- Section EX 25(3)(d): substituted (with effect on 30 June 2009), on 6 October 2009, by section 165(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 25 list of defined terms *FDP*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 165(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -18,8 +18,9 @@
   Subsection (2) overrides the general permission.
   The other general limitations still apply.
 
-*Defined in this Act: capital limitation, deduction, general limitation, general permission, portfolio investment entity, revenue account property*
+*Defined in this Act: capital limitation, deduction, general limitation, general permission, revenue account property*
 
 ## History
 
 - Section DB 23(2)(a): substituted, on 1 April 2008, by section 337(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 23 list of defined terms *portfolio investment entity*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 73(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

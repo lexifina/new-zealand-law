@@ -18,7 +18,7 @@
 
   - **(a)** **amount paid** is the amount paid by the person for a key aspect of social rehabilitation provided to them for the income year, to the extent to which the amount is less than the amount of personal service rehabilitation payment paid to them for the income year after taking into account any amount of tax withheld:
 
-  - **(b)** **tax rate** is the rate of tax applying to the personal service rehabilitation payment under schedule 4, part H, clause 1 (Rates of tax for schedular payments).
+  - **(b)** **tax rate** is the rate of tax applying to the personal service rehabilitation payment under schedule 4, part I, clause 1 (Rates of tax for schedular payments).
 
 ### Link with subpart DA
 
@@ -30,3 +30,4 @@
 ## History
 
 - Section DF 4: substituted, on 1 July 2008, by section 343 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DF 4(3)(b): amended (with effect on 1 July 2008), on 6 October 2009, by section 88 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

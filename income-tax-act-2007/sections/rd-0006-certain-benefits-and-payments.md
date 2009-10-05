@@ -4,9 +4,9 @@
 
 - **(1)** This section applies when an employee receives—
 
-  - **(a)** a benefit under section CE 1(c) (Amounts derived in connection with employment) made in connection with their employment; or
+  - **(a)** an accommodation benefit treated as income under section CE 1(1)(c) (Amounts derived in connection with employment); or
 
-  - **(b)** a benefit in kind that is included in their salary or wages; or
+  - **(b)** another benefit in kind that is included in their salary or wages; or
 
   - **(c)** 1 or more of the following payments:
 
@@ -34,4 +34,10 @@
 
   - **(b)** for all other benefits, when the last amount of salary or wages for the pay period is paid.
 
-*Defined in this Act: employee, employment, pay, pay period, salary or wages*
+*Defined in this Act: accommodation, employee, employment, pay, pay period, salary or wages*
+
+## History
+
+- Section RD 6(1)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 505(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 6(1)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 505(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 6 list of defined terms *accommodation*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 505(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
