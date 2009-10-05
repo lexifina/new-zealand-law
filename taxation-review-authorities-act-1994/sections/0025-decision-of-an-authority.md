@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 25 was substituted by section 11 Taxation Review Authorities Amendment Act 1996 (1996 No 57) with application as from 1 October 1996.
+- Section 25: substituted, on 26 July 1996 (applying on and after 1 October 1996), by section 11 of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).

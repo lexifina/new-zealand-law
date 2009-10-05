@@ -4,4 +4,4 @@ The decision of the High Court on any case on appeal under section 26 or section
 
 ## History
 
-- Section 28 was amended by section 14 Taxation Review Authorities Amendment Act 1996 (1996 No 57) by inserting, after the expression section 26, the expression or section 26A with application as from 1 October 1996.
+- Section 28: amended, on 26 July 1996 (applying on and after 1 October 1996), by section 14 of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).

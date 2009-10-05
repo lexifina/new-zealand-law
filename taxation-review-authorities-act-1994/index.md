@@ -26,19 +26,19 @@
 - [Section 13A: General jurisdiction of Authorities](sections/0013a-general-jurisdiction-of-authorities.md)
 - [Section 13B: Small claims jurisdiction of Authorities](sections/0013b-small-claims-jurisdiction-of-authorities.md)
 - [Section 14: Seal](sections/0014-seal.md)
-- [Section 15: An Authority to be a Commission of Inquiry](sections/0015-an-authority-to-be-a-commission-of-inquiry.md)
+- [Section 15: An Authority to be a commission of inquiry](sections/0015-an-authority-to-be-a-commission-of-inquiry.md)
 
 ### Part 3: Proceedings before Authorities
 
-- [Section 16: Hearing of objections by an Authority](sections/0016-hearing-of-objections-by-an-authority.md)
+- [Section 16: Hearing of proceedings](sections/0016-hearing-of-proceedings.md)
 - [Section 17: Evidence in proceedings before an Authority](sections/0017-evidence-in-proceedings-before-an-authority.md)
 - [Section 18: Grounds of objection and burden of proof](sections/0018-grounds-of-objection-and-burden-of-proof.md)
 - [Section 19: Sittings of an Authority](sections/0019-sittings-of-an-authority.md)
 - [Section 20: Power to proceed if either party fails to attend](sections/0020-power-to-proceed-if-either-party-fails-to-attend.md)
-- [Section 21: Authority may dismiss frivolous or vexatious objections](sections/0021-authority-may-dismiss-frivolous-or-vexatious-objections.md)
+- [Section 21: Authority may dismiss frivolous or vexatious proceedings](sections/0021-authority-may-dismiss-frivolous-or-vexatious-proceedings.md)
 - [Section 22: Power to order costs in certain cases](sections/0022-power-to-order-costs-in-certain-cases.md)
 - [Section 22B: Power to order costs for filing fees](sections/0022b-power-to-order-costs-for-filing-fees.md)
-- [Section 23: Proceedings not to abate by reason of death of objector](sections/0023-proceedings-not-to-abate-by-reason-of-death-of-objector.md)
+- [Section 23: Proceedings not to abate by reason of death](sections/0023-proceedings-not-to-abate-by-reason-of-death.md)
 - [Section 24: Stating case for High Court](sections/0024-stating-case-for-high-court.md)
 - [Section 25: Decision of an Authority](sections/0025-decision-of-an-authority.md)
 

@@ -2,14 +2,14 @@
 
 Every Authority established under section 5 has a general jurisdiction—
 
-- **(a)** To hear and determine objections that this Act and the Taxation Administration Act 1994 authorise the Authority to hear and determine; and
+- **(a)** to hear and determine objections that this Act and the Taxation Administration Act 1994 authorise the Authority to hear and determine; and
 
-- **(b)** To hear and determine challenges—
+- **(b)** to hear and determine challenges—
 
-  - **(i)** That this Act and the Taxation Administration Act 1994 authorise the Authority to hear and determine; and
+  - **(i)** that this Act and the Taxation Administration Act 1994 authorise the Authority to hear and determine; and
 
-  - **(ii)** That are not heard in the small claims jurisdiction of an Authority established under section 13B.
+  - **(ii)** that are not heard in the small claims jurisdiction of an Authority established under section 13B.
 
 ## History
 
-- Sections 13A and 13B were inserted by section 3 Taxation Review Authorities Amendment Act 1996 (1996 No 57) with application as from 1 October 1996.
+- Section 13A: inserted, on 26 July 1996 (applying on and after 1 October 1996), by section 3 of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
