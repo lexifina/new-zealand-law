@@ -1,0 +1,43 @@
+# Section 588: New schedule 29—Portfolio investment entities: listed investors
+
+After schedule 28, the following is inserted:
+
+### *“*Schedule 29: Portfolio investment entities: listed investors
+
+*Made under ss HM 21, HM 22*
+
+### A
+
+- **(1)** A PIE or an entity that qualifies for PIE status.
+
+- **(2)** A foreign PIE equivalent.
+
+- **(3)** A life insurer.
+
+- **(4)** The New Zealand Superannuation Fund.
+
+- **(5)** The Accident Compensation Corporation, or a Crown entity subsidiary of the Corporation.
+
+- **(6)** The Earthquake Commission.
+
+- **(7)** Auckland Regional Holdings.
+
+- **(8)** A boutique investor class, treating interests combined under section HM 16 as held by 1 person.
+
+### B
+
+- **(1)** A superannuation fund established under the proposal for the restructuring of the National Provident Fund required by the National Provident Fund Restructuring Act 1990.
+
+- **(2)** The fund established by the Government Superannuation Fund Act 1956.
+
+- **(3)** A public unit trust.
+
+- **(4)** A community trust.
+
+- **(5)** A superannuation fund that—
+
+  - **(i)** was in existence before 17 May 2006; and
+
+  - **(ii)** would, if treated as a unit trust, meet the requirements of 1 or more of paragraphs (a) and (c) to (e) of the definition of **public unit trust**; and
+
+  - **(iii)** has no investor, other than its manager or trustee, who can control its investment decisions.
