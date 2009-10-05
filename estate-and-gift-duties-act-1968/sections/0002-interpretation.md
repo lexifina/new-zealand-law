@@ -29,8 +29,6 @@
 
 > Deceased serviceman: this definition was repealed, as from 24 May 1999, by section 4 Estate Duty Repeal Act 1999 (1999 No 64). *See* section 14 of that Act as to the repealed provisions of section 2, Parts 1 to 3, and Schedule 1 of this Act continuing to apply to the estate of any person who died before 17 December 1992.
 
-  **Dutiable gift** means a dutiable gift within the meaning of section 63 of this Act
-
   **Emergency force**
 
 > Emergency force: this definition was repealed, as from 24 May 1999, by section 4 Estate Duty Repeal Act 1999 (1999 No 64). *See* section 14 of that Act as to the repealed provisions of section 2, Parts 1 to 3, and Schedule 1 of this Act continuing to apply to the estate of any person who died before 17 December 1992.
@@ -167,6 +165,30 @@
 
 > Dutiable estate: this definition was repealed, as from 24 May 1999, by section 4 Estate Duty Repeal Act 1999 (1999 No 64). *See* section 14 of that Act as to the repealed provisions of section 2, Parts 1 to 3, and Schedule 1 of this Act continuing to apply to the estate of any person who died before 17 December 1992.
 
+  **dutiable gift** means a dutiable gift within the meaning of section 63 of this Act
+
+  **general power of appointment** includes—
+
+  - **(a)** any power or authority created on or before the 31st day of March 1967 that—
+
+    - **(i)** is conferred by the will of any person dying on or before that date, or is conferred by any settlement *inter vivos* executed on or before that date, or is created in any other manner on or before that date; and
+
+    - **(ii)** enables, or would enable if the holder were of full capacity, the holder of the power or authority to appoint or dispose of any property, or to charge any sum of money upon any property, as the holder thinks fit for the holder's own benefit; and
+
+    - **(iii)** is exercisable by instrument *inter vivos* or by will; and
+
+    - **(iv)** is not a power or authority exercisable by a person in a fiduciary capacity under a disposition not made by the person, or exercisable by a mortgagee:
+
+  - **(b)** any power or authority created on or after the 1st day of April 1967 that—
+
+    - **(i)** is conferred by the will of any person dying on or after that date, or is conferred by any settlement *inter vivos* executed on or after that date, or is created in any other manner on or after that date; and
+
+    - **(ii)** enables, or would enable if the holder were of full capacity, the holder of the power or authority to obtain or appoint or dispose of any property, or to charge any sum of money upon any property, as the holder thinks fit for the holder's own benefit; and
+
+    - **(iii)** is exercisable orally or by instrument *inter vivos* or by will or otherwise; and
+
+    - **(iv)** is not a power or authority exercisable by a person in a fiduciary capacity under a disposition not made by the person, or exercisable by a mortgagee
+
   **Final balance**
 
 > Final balance: this definition was repealed, as from 24 May 1999, by section 4 Estate Duty Repeal Act 1999 (1999 No 64). *See* section 14 of that Act as to the repealed provisions of section 2, Parts 1 to 3, and Schedule 1 of this Act continuing to apply to the estate of any person who died before 17 December 1992.
@@ -225,6 +247,7 @@
 
 ## History
 
+- Section 2(2) *general power of appointment*: inserted, on 6 October 2009, by section 857 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsection (3)(b) was amended, as from 26 April 2005, by section 3(1) Estate and Gift Duties Amendment Act 2005 (2005 No 8) by substituting marriage or civil union for marriage.
 - Subsection (3)(b) was amended, as from 26 April 2005, by section 3(1) Estate and Gift Duties Amendment Act 2005 (2005 No 8) by substituting in a marriage or civil union with the other or with for married to the other or to.
 - Subsection (3)(b) was amended, as from 1 April 2007, by section 3(2) Estate and Gift Duties Amendment Act 2005 (2005 No 8) by substituting , civil union or de facto relationship for or civil union in both places it occurs.
