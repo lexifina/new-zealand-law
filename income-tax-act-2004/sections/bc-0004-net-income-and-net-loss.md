@@ -19,3 +19,5 @@
   - **(a)** subtract the net loss from their net income for a future tax year; or
 
   - **(b)** make the net loss available to another person to subtract from that other person's net income for that or a future tax year.
+
+*Defined in this Act: annual gross income, annual total deduction, net income, net loss, tax year*

@@ -12,3 +12,5 @@
 ### Setting mileage rates
 
 - **(3)** For the purposes of this section, the Commissioner must from time to time set and publish a mileage rate.
+
+*Defined in this Act: amount, business, business purposes, business use, Commissioner, deduction, income year, motor vehicle*

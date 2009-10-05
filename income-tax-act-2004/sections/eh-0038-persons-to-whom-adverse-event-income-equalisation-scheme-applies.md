@@ -12,4 +12,4 @@
 
 - **(2)** In the adverse event income equalisation scheme, **person** means a person described in subsection (1).
 
-*Defined in this Act: self-assessed adverse event*
+*Defined in this Act: adverse event income equalisation scheme, business, New Zealand, person, self-assessed adverse event, tax year*

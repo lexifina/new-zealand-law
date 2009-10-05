@@ -68,4 +68,4 @@
 
   - **(b)** must account for the amount in the same way in each relevant income year.
 
-*Defined in this Act: shareholder-employee*
+*Defined in this Act: amount, arrangement, associated person, business, deduction, employee, employment income, income, income year, return of income, shareholder-employee, time of the sale*

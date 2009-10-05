@@ -44,3 +44,5 @@
 
 - **(6)** This section supplements the general permission.
   The general limitations still apply.
+
+*Defined in this Act: actuary, amount, Commissioner, deduction, general limitation, general permission, generally accepted accounting practice, supplement, tax year*

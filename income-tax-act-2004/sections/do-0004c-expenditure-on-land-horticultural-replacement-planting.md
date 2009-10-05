@@ -77,6 +77,8 @@
 - **(11)** This section overrides the general permission and the capital limitation.
   The other general limitations still apply.
 
+*Defined in this Act: assessable income, business, capital limitation, deduction, diminished value, general limitation, general permission, income year, listed horticultural plant, planting, replaced area fraction, replacement plant, return of income*
+
 ## History
 
 - Section DO 4C was inserted, as from 1 October 2005, by section 183 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

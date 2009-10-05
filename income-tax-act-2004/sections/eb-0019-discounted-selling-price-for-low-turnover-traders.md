@@ -34,6 +34,8 @@
 
   - **(b)** include all costs that sections EB 16 to EB 18 require to be included.
 
+*Defined in this Act: closing stock, cost, financial statements, income year, low-turnover trader, NZIAS 2, trading stock, turnover*
+
 ## History
 
 - Section EB 19(4)(a): amended (with effect from 1 April 2007), on 19 December 2007, by section 46(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

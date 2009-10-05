@@ -27,3 +27,5 @@
 ### Later withdrawals
 
 - **(3)** A member who makes a withdrawal after giving notice as required by subsection (2) is not required to give notice for each later withdrawal if their intention has not changed.
+
+*Defined in this Act: employer, member, notice, specified superannuation contribution, superannuation fund, trustee, withdrawal*

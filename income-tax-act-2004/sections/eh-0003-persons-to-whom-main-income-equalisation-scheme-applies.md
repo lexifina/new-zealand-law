@@ -17,3 +17,5 @@
 ### Meaning of person for main income equalisation scheme
 
 - **(2)** In the main income equalisation scheme, person means a farmer, fisher, or forester.
+
+*Defined in this Act: business, company, farmer, fisher, fishing business, forester, income from forestry, main income equalisation scheme, Maori authority, New Zealand, person, public authority*

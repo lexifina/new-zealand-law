@@ -40,6 +40,8 @@
 
   - **(b)** provisional tax allocated to company B by company A is treated as provisional tax paid by company B and not by company A.
 
+*Defined in this Act: amount, Commissioner, company, notice, notify, pay, provisional tax, provisional tax rules, residual income tax, return of income, tax year, wholly-owned group of companies*
+
 ## History
 
 - Section MB 33: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

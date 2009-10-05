@@ -10,7 +10,7 @@ An amount of income derived in an income year by a natural person from providing
 
   - **(ii)** in calculating the person's income tax liability for the income year, elects to include in the taxpayer's annual total deduction no amount that, in the absence of this paragraph, would be a deduction incurred by the taxpayer in providing the standard-cost household service.
 
-*Defined in this Act: standard-cost household service*
+*Defined in this Act: amount, annual total deduction, exempt income, income, income tax liability, income year, standard-cost household service*
 
 ## History
 

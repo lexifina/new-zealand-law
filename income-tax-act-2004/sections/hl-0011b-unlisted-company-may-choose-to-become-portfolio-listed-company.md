@@ -4,7 +4,7 @@
 
 - **(1)** A company that is not listed on a recognised exchange in New Zealand may choose under section HL 11 to become a portfolio investment entity that is a portfolio listed company if the company—
 
-  - **(a)** has 100 shareholders; and
+  - **(a)** has at least 100 shareholders; and
 
   - **(b)** has resolved to become a company listed on a recognised exchange in New Zealand if it were to obtain the required consents; and
 
@@ -16,7 +16,10 @@
 
 - **(2)** A company that makes an election under subsection (1) ceases to be a portfolio listed company from the last day of the period of 2 years from when the election is effective, if the company is not listed on a recognised exchange in New Zealand on that day.
 
+*Defined in this Act: company, portfolio investment entity, portfolio listed company, qualifying unit trust, recognised exchange, unit trust, widely-held company*
+
 ## History
 
 - Section HL 11B: inserted, on 1 October 2007, by section 21 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 11B(1)(a): substituted (with effect on 1 October 2007), on 6 October 2009, by section 815 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HL 11B(1)(a): substituted (with effect from 1 October 2007), on 19 December 2007, by section 115 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

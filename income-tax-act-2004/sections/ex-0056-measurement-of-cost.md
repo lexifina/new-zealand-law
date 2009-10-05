@@ -20,11 +20,7 @@ When this section applies
 
 ### Definition of items in formula
 
-- **(2B)** In the formula,—
-
-  - **(a)** **total cost** is the total cost of all attributing interests in the FIF, of the same class as the attributing interest, acquired by the person in the income year:
-
-  - **(b)** **number of interests** is the number of the attributing interests referred to in paragraph (a).
+- **(2B)**
 
 ### Share splits or similar
 
@@ -56,7 +52,7 @@ When this section applies
 
 - **(8)** The cost of the interest does not include any expenditure under the financial arrangements rules or interest on money borrowed to acquire it, or other holding costs, incurred after its acquisition.
 
-*Defined in this Act: non-taxable bonus issue*
+*Defined in this Act: accounting period, attributing interest, amount, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, financial arrangements rules, income, income year, interest, life insurance, life insurance policy, market value, non-taxable bonus issue, premium, share*
 
 ## History
 
@@ -68,5 +64,7 @@ When this section applies
 - Section EX 56(2) heading: substituted (with effect from 1 April 2007), on 19 December 2007, by section 97 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 56(2): substituted (with effect from 1 April 2007), on 19 December 2007, by section 97 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2) and the preceding heading were substituted, as from 1 April 2007, by section 80(4) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 80(7) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
+- Section EX 56(2B) heading: repealed (with effect on 1 April 2007), on 6 October 2009, pursuant to section 800 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 56(2B): repealed (with effect on 1 April 2007), on 6 October 2009, by section 800 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsection (2B) and the preceding heading were inserted, as from 1 April 2007, by section 80(4) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 80(7) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
 - The list of defined terms was amended, as from 1 April 2007, by section 80(5) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by inserting cost method and fair dividend rate method.

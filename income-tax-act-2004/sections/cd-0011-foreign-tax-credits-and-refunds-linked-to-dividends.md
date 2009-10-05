@@ -11,3 +11,5 @@
   - **(a)** the company paying the dividend was entitled to deduct the tax from the dividend; and
 
   - **(b)** the person was not personally liable to pay the tax.
+
+*Defined in this Act: amount, company, dividend, double tax agreement, income tax, New Zealand, pay, tax*

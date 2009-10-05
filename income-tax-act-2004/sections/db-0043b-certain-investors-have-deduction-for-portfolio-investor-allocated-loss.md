@@ -20,6 +20,8 @@
 
   - **(b)** the portfolio tax rate entity makes payments of tax under section HL 23 (Payments of tax by portfolio tax rate entity choosing to make payments when investor leaves) and the investor's income year includes the end of the tax year in which the portfolio calculation period occurs.
 
+*Defined in this Act: deduction, income year, investor, portfolio allocation period, portfolio calculation period, portfolio investor allocated loss, portfolio investor class, portfolio tax rate entity, tax, tax year, zero-rated portfolio entity*
+
 ## History
 
 - Section DB 43B: substituted, on 1 October 2007, by section 11 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

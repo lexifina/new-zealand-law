@@ -13,3 +13,5 @@
   - **(b)** give the notice within the time within which the company must file a return of income for the income year in which the loss, destruction, or damage occurred; and
 
   - **(c)** start the replacement or repair by the end of the second income year after the income year in which the loss, destruction, or damage occurred.
+
+*Defined in this Act: asset, Commissioner, income year, mining company, notice, return of income*

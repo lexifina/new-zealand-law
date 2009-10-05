@@ -16,3 +16,5 @@
 
 - **(4)** This section supplements the general permission and overrides the capital limitation and the private limitation.
   The other general limitations still apply.
+
+*Defined in this Act: amount, capital limitation, deduction, general limitation, general permission, income, income year, private limitation, property, restitution, supplement*

@@ -37,3 +37,5 @@
 ### Link with subpart DA
 
 - **(5)** Subsections (1) to (3) override the general permission.
+
+*Defined in this Act: acquire, amount, deduction, depreciation loss, general permission, income, income from mining, mining company, mining development expenditure, mining exploration expenditure*

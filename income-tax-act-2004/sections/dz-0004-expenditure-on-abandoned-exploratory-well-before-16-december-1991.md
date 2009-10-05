@@ -24,3 +24,5 @@
 
 - **(4)** This section overrides the capital limitation.
   The general permission must still be satisfied and the other general limitations still apply.
+
+*Defined in this Act: capital limitation, commercial production, deduction, exploratory well, general limitation, general permission, income year, mining licence, petroleum miner, petroleum mining operations, seal and abandonment*

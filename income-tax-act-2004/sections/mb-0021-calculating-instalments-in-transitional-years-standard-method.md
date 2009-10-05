@@ -44,6 +44,8 @@
 
   - **(d)** **tax previously due** is the amount for the preceding tax year of provisional tax that is due and payable before the instalment date.
 
+*Defined in this Act: amount, instalment date, pay, provisional tax, provisional taxpayer, tax year, transitional year*
+
 ## History
 
 - Section MB 21: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

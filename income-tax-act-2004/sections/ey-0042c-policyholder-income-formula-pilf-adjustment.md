@@ -64,6 +64,8 @@
 
     - **(ii)** dividends and distributions for the shares, other than distributions from a portfolio tax rate entity to which section CX 44D(2) applies.
 
+*Defined in this Act: amount, attributing interest, deduction, dividend, excluded income, fair dividend rate method, FIF, FIF income, FIF loss, income, portfolio investment-linked life fund, portfolio tax rate entity, share*
+
 ## History
 
 - Section EY 42C: inserted (with effect from 1 October 2007), on 19 December 2007, by section 99(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

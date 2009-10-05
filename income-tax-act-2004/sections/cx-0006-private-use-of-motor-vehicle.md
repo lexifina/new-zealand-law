@@ -30,7 +30,7 @@
 
 - **(5)** For the purposes of subsections (3) and (4), the whole of the day on which a motor vehicle is used as described in the applicable subsection is treated as a day on which the vehicle is not available for private use.
 
-*Defined in this Act: work-related vehicle*
+*Defined in this Act: emergency call, employee, fringe benefit, lease, motor vehicle, private use, work-related vehicle*
 
 ## History
 

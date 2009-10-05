@@ -42,4 +42,4 @@
 
   - **(d)** **value** means the opening value of the number at the start, determined without applying section EC 16(2) (Valuation under herd scheme).
 
-*Defined in this Act: self-assessed adverse event*
+*Defined in this Act: adverse event income equalisation account, adverse event maximum deposit, amount, deduction, deposit, income, net income, person, self-assessed adverse event, tax year*

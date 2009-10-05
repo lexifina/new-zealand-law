@@ -15,3 +15,5 @@
 ### Market value of amounts
 
 - **(2)** The amount in the superannuation fund at the time it becomes a superannuation scheme is calculated according to market value.
+
+*Defined in this Act: amount, foreign superannuation scheme, superannuation fund, superannuation scheme, withdrawal*

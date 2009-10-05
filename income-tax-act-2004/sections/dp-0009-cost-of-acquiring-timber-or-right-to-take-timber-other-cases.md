@@ -15,3 +15,5 @@
   - **(c)** the price realised under section GD 1 (Sale of trading stock for inadequate consideration); or
 
   - **(d)** the price realised under section GD 2 (Distribution of trading stock to shareholders of company).
+
+*Defined in this Act: amount, dispose, income, right to take timber, standing timber, timber*

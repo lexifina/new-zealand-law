@@ -18,9 +18,9 @@
 
     - **(i)** exploratory material; or
 
-    - **(ii)** a prospecting permit for petroleum; or
+    - **(ii)** a petroleum permit; or
 
-    - **(iii)** an exploration permit for petroleum.
+    - **(iii)** material or a permit that relates to petroleum mining operations undertaken outside New Zealand, and that material or permit are substantially the same as those described in subparagraphs (i) or (ii), with necessary modifications made to this subpart and the Crown Minerals Act 1991.
 
 ### Amount of deduction
 
@@ -54,6 +54,10 @@
 
 - **(5)** When an adjustment under subsection (3) is being made, deductions are treated as denied in the same order in time as they would have been allowed under section DT 1(1).
 
+### Meaning of associated person
+
+- **(5B)** In this section, associated person has the meaning given in section OD 7 or OD 8(3) (which relate to the meaning of associated person).
+
 ### Application of Tax Administration Act 1994
 
 - **(6)** Section 44A of the Tax Administration Act 1994 applies to a person to whom this section applies.
@@ -70,3 +74,12 @@
 
 - **(9)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
+
+*Defined in this Act: amount, arrangement, assessment, associated person, Commissioner, consideration, deduction, dispose, exploration permit, exploratory material, income year, petroleum, petroleum exploration expenditure, prospecting permit, supplement, time bar*
+
+## History
+
+- Section DT 2(1)(c)(ii): substituted (with effect on 1 December 2007), on 6 October 2009, by section 764(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DT 2(1)(c)(iii): substituted (with effect on 1 December 2007), on 6 October 2009, by section 764(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DT 2(5B) heading: inserted (with effect on 1 April 2005), on 6 October 2009, by section 764(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DT 2(5B): inserted (with effect on 1 April 2005), on 6 October 2009, by section 764(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -31,3 +31,5 @@
 ### Purchase price when trustee buys shares
 
 - **(5)** If the trustee buys the shares when the period of restriction ends, the scheme must provide for the purchase price to be no more than the price paid for the shares by the employee.
+
+*Defined in this Act: Commissioner, company, employee, normal retiring age, period of restriction, share, share purchase scheme, trustee*

@@ -20,6 +20,8 @@
 
 - **(4)** If the Commissioner is satisfied that the person will use the refund for either or both of the purposes, the Commissioner must refund to them the amount applied for, regardless of the length of time it has been in the account.
 
+*Defined in this Act: amount, business, Commissioner, date the deposit ends, deposit, person, thinning operations income equalisation account*
+
 ## History
 
 - Subsection (3)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

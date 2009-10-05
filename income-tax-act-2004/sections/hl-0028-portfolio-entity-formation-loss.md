@@ -64,6 +64,8 @@
 
   - **(c)** **rate** is the rate of tax for companies given by schedule 1, part A, clause 5 (Basic rates of income tax and specified superannuation contribution withholding tax).
 
+*Defined in this Act: amount, net income, net loss, portfolio allocation period, portfolio class net income, portfolio entity formation loss, portfolio investment entity, portfolio tax rate entity*
+
 ## History
 
 - Section HL 28: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

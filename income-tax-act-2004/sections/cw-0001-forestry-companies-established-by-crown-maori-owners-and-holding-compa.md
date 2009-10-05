@@ -20,6 +20,8 @@
 
 - **(4)** Section DP 8 (Cost of acquiring timber: forestry business on land bought from Crown, Maori owners, or holding company) deals with the cost to the forestry company of acquiring the timber.
 
+*Defined in this Act: amount, exempt income, forestry company, holding company, Maori incorporation, Maori owners, standing timber, trustee*
+
 ## History
 
 - Subsection (2)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

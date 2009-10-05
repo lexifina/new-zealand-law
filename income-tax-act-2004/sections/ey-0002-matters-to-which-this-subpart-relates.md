@@ -16,7 +16,7 @@ The matters to which this subpart relates are—
 
 - **(g)** non-resident life insurers (sections EY 47 and EY 48).
 
-*Defined in this Act: non-resident*
+*Defined in this Act: actuarial reserves, claim, deduction, discontinuance profit, income, life insurance, life insurance policy, life insurer, life reinsurance, life reinsurance policy, life reinsurer, mortality profit, non-resident, premium loading, property*
 
 ## History
 

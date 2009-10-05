@@ -46,7 +46,7 @@
 
 - **(6)** In this section, remaining deduction means, for an income year, the amount of the deduction for expenditure incurred before the end of the income year that has not been allocated to a previous income year.
 
-*Defined in this Act: film income*
+*Defined in this Act: amount, completed, deduction, feature film, film, film income, film right, income year, remaining deduction*
 
 ## History
 

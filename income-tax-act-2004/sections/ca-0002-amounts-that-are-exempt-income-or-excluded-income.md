@@ -16,4 +16,4 @@
 
   - **(b)** it is not their non-residents' foreign-sourced income.
 
-*Defined in this Act: non-residents' foreign-sourced income*
+*Defined in this Act: amount, excluded income, exempt income, non-residents' foreign-sourced income*

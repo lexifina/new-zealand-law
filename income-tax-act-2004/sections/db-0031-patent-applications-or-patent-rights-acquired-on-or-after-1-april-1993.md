@@ -27,6 +27,8 @@
 - **(5)** This section overrides the capital limitation.
   The general permission must still be satisfied and the other general limitations still apply.
 
+*Defined in this Act: amount, capital limitation, deduction, depreciation loss, general limitation, general permission, patent rights*
+
 ## History
 
 - The heading to section DB 31 was amended, as from 21 June 2005, by section 17(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting Patent applications or patent rights for Patent rights with application for patent applications lodged for the first time on or after 21 June 2005.

@@ -62,6 +62,8 @@
 
   - **(b)** in subsections (2) to (6), any incidental expenditure on matters such as hireage of crockery, glassware, or utensils, waiting staff, and music or other entertainment provided in association with the specified kind of entertainment.
 
+*Defined in this Act: amount, business, business premises, deduction, depreciation loss, expenditure, limitation rule*
+
 ## History
 
 - Subsection (2)(a)(i) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.

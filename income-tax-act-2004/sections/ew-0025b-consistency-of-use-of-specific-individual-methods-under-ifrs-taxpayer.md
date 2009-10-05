@@ -25,6 +25,8 @@
 - **(4)** Despite subsection (3) of this section, sections EW 26(3), (4), and EW 27 are not treated as applying as described, if the old specific individual method changed from is the fair value method under the IFRS method described in section EW 15C.
   Instead, section EW 29(13) applies.
 
+*Defined in this Act: fair value method, financial arrangement, IFRS, IFRS taxpayer method, income year*
+
 ## History
 
 - Section EW 25B: inserted (with effect from 1 April 2007), on 19 December 2007, by section 70(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -74,13 +74,13 @@
 
   - **(c)** the person has held shares in the grey list company at all times after a time when the shares were not listed on a recognised exchange; and
 
-  - **(d)** at all times in the year, the grey list company holds more than 50% of the voting interests in a company (the **resident company**) that, for 12 months or more, has—
+  - **(d)** at all times in the year, the grey list company holds more than 50% of the voting interests in a company (the *resident company*) resident in New Zealand that, for 12 months or more, has—
 
     - **(i)** carried on a business in New Zealand; and
 
     - **(ii)** had in New Zealand more than 50% of the resident company's assets and employees; and
 
-  - **(e)** the year begins less than 10 years after the grey list company first owned the resident company; and
+  - **(e)** the year begins less than 10 years after the grey list company first held more than 50% of the voting interests in the resident company; and
 
   - **(f)** the resident company through a fixed establishment in New Zealand—
 
@@ -122,6 +122,8 @@
 
 - **(6)** Subsections (1) to (5) do not apply if the rights of the person are those described in section EX 30(3) or (4).
 
+*Defined in this Act: attributing interest, company, direct income interest, employee, employer, FIF, fixed establishment, grey list company, group investment fund, income tax, income year, interest, life insurer, New Zealand resident, non-resident, portfolio investment entity, recognised exchange, resident, share, share purchase agreement, superannuation scheme, unit trust, voting interest, year*
+
 ## History
 
 - Subsection (1) (excluding the heading) was substituted, as from 1 April 2006, by section 92(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2006–07 tax year.
@@ -133,9 +135,12 @@
 - Section EX 33(3)(g)(ii): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 33(4)(c): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 33(4)(d): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 33(4)(d): amended (with effect on 1 April 2007), on 6 October 2009, by section 793(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 33(4)(e): amended (with effect on 1 April 2007), on 6 October 2009, by section 793(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 33(4)(f)(i): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 33(4)(f)(ii): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 33(4B) heading: inserted (with effect from 1 April 2007), on 19 December 2007, by section 80(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 33(4B): inserted (with effect from 1 April 2007), on 19 December 2007, by section 80(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 33(5)(f): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(8) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 33 list of defined terms *non-resident*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 80(9) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 33 list of defined terms *voting interest*: amended (with effect on 1 April 2007), on 6 October 2009, by section 793(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

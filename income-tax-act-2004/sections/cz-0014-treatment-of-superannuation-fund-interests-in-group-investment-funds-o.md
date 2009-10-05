@@ -16,6 +16,8 @@
 
   - **(b)** section CD 14(2) applies to the interest on and after 1 April 1999.
 
+*Defined in this Act: dividend, group investment fund, interest, superannuation fund, trustee*
+
 ## History
 
 - Subsection (3)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

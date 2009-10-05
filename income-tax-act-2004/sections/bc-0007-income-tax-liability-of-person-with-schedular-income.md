@@ -15,3 +15,5 @@
 ### Multiple schedular income
 
 - **(3)** If a person has more than 1 kind of schedular income for a tax year, their schedular income tax liability for the year is the total of the amounts calculated for each kind of schedular income.
+
+*Defined in this Act: amount, income, income tax liability, schedular income, schedular income tax liability, tax year*

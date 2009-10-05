@@ -2,7 +2,7 @@
 
 An amount of share-lending collateral derived by a person under a share-lending arrangement is excluded income of the person.
 
-*Defined in this Act: share-lending arrangement, share-lending collateral*
+*Defined in this Act: amount, excluded income, share-lending arrangement, share-lending collateral*
 
 ## History
 

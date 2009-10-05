@@ -19,3 +19,5 @@
 ### Formula
 
 - **(4)** The formula for calculating branch equivalent income or loss under subsection (3)(b) is—
+
+*Defined in this Act: accounting period, attributed CFC income, branch equivalent income, CFC, company, foreign company, loss, New Zealand*

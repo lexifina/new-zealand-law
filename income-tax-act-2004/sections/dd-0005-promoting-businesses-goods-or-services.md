@@ -30,6 +30,8 @@
 
 - **(4)** The limitation rule does not apply to a deduction for expenditure on entertainment that a person provides to a person who is reviewing the entertainment for a book, magazine, paper, or other medium of communication.
 
+*Defined in this Act: associated person, business, business contacts, deduction, employee, limitation rule*
+
 ## History
 
 - Subsections (1)(b)(i) and (ii), (2)(a) were amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.

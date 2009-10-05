@@ -24,6 +24,8 @@
 
 - **(3)** Section DB 20 (Amount from major development or division and not already in income) deals with a deduction for the value of the land.
 
+*Defined in this Act: amount, business, deduction, dispose, income, land*
+
 ## History
 
 - Section CB 11(2) heading: substituted (with effect from 1 April 2005), on 19 December 2007, by section 7(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -50,6 +50,8 @@
 
 - **(4)** This section is overridden by section FC 21 (Amounts derived by non-residents from renting films).
 
+*Defined in this Act: amount, film, income*
+
 ## History
 
 - Subsection (2)(a) to (e) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.

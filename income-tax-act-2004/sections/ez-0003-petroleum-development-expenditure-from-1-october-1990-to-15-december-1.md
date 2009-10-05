@@ -23,3 +23,5 @@
 ### Disposal of part of asset
 
 - **(4)** For the purposes of this section, references to the disposal of an asset apply equally to the disposal of part of an asset.
+
+*Defined in this Act: amount, commercial production, controlled foreign company, deduction, dispose, income year, New Zealand, petroleum, petroleum miner, petroleum mining operations*

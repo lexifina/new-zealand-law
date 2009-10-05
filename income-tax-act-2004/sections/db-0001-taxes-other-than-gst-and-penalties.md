@@ -40,7 +40,7 @@
 
 - **(3)** This section overrides the general permission.
 
-*Defined in this Act: fringe benefit tax*
+*Defined in this Act: dividend withholding payment, dividend withholding payment penalty tax, fringe benefit tax, further dividend withholding payment, further income tax, GST, imputation penalty tax, income tax, New Zealand, qualifying company election tax, specified superannuation contribution withholding tax, tax*
 
 ## History
 

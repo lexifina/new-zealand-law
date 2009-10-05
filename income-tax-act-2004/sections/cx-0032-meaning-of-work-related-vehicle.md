@@ -24,4 +24,4 @@
 
   - **(b)** other travel in the course of their employment during which the travel arises incidentally to the business use.
 
-*Defined in this Act: work-related vehicle*
+*Defined in this Act: business use, employee, employer, employment, motor vehicle, motorcar, work-related vehicle*

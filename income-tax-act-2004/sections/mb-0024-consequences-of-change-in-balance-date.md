@@ -53,6 +53,8 @@
 > Amounts payable on the instalment dates are calculated under s MB 22.
 > First instalment due 15 January: $15,000 x 4/14 = $4,285 Second instalment due 7 May: $15,000 x 8/14 - $4,285 = $4,286 Final instalment due 28 June: $15,000 – $8,571 = $6,429.
 
+*Defined in this Act: amount, balance date, Commissioner, GST ratio, income year, instalment date, notify, pay, provisional tax, provisional taxpayer, residual income tax, tax year, taxable period*
+
 ## History
 
 - Section MB 24: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

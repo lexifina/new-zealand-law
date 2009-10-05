@@ -28,6 +28,8 @@
 
   **wine** has the meaning given in section 31-1 of A New Tax System (Wine Equalisation Tax) Act 1999 (Aust), as amended from time to time, and regulations made under that Act.
 
+*Defined in this Act: amount, Australian financial year, Australian wine producer rebate, Inland Revenue Acts, New Zealand resident, wine*
+
 ## History
 
 - Sections CV 3 and CV 4 were inserted, as from 21 December 2005, by section 4 Taxation (Urgent Measures) Act 2005 (2005 No 121).

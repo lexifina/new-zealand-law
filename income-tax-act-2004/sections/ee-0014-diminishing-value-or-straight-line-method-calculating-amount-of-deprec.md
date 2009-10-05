@@ -8,4 +8,4 @@
 
 - **(2)** The amount of depreciation loss that the person has for an income year for an item of petroleum-related depreciable property is the lesser of the amounts dealt with in sections EE 15 and EE 17.
 
-*Defined in this Act: petroleum-related depreciable property*
+*Defined in this Act: amount, depreciable property, depreciation loss, income year, petroleum-related depreciable property*

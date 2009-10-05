@@ -17,3 +17,5 @@
 ### Link with subpart DA
 
 - **(3)** This section overrides the general permission.
+
+*Defined in this Act: associated person, deduction, general permission, loss, security arrangement*

@@ -28,6 +28,8 @@
 
   - **(b)** the overpayment or amount applied or refunded is, from the date of action taken by the Commissioner, treated as not being provisional tax paid for the tax year.
 
+*Defined in this Act: amount, Commissioner, instalment date, pay, provisional tax, provisional taxpayer, residual income tax, tax, tax year*
+
 ## History
 
 - Section MB 36: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

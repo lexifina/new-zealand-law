@@ -7,3 +7,5 @@ A person in the following circumstances is entitled to a rebate of income tax:
 - **(b)** because of the refund, the person's income tax liability for the tax year is increased; and
 
 - **(c)** the amount by which the person's income tax liability for the tax year is increased because of the refund (**extra tax**) is more than the total of the amounts by which the person's income tax liability for a previous tax year or years was decreased because of the subtraction of the deposit or deposits or parts of deposits from which the refund comes (**tax saving**).
+
+*Defined in this Act: amount, deposit, income, income tax, income tax liability, person, tax year*

@@ -13,4 +13,4 @@
 - **(3)** If the person chooses to use the diminishing value method, they must give notice to the Commissioner that they are using the method at the time of filing their return of income for the first income year in which the value of the high-priced livestock is determined under section EC 34.
   The person cannot revoke their election to use the diminishing value method for the livestock.
 
-*Defined in this Act: high-priced livestock*
+*Defined in this Act: Commissioner, high-priced livestock, income year, notice, return of income*

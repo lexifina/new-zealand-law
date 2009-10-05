@@ -86,6 +86,8 @@
 
 - **(5)** The Commissioner must give to the associated person written notice of a determination under subsection (4)(d).
 
+*Defined in this Act: business, capital limitation, deduction, diminished value, general limitation, general permission, income, income year, qualifying event*
+
 ## History
 
 - Section CX 41B was inserted, as from 1 October 2005, by section 176 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

@@ -31,3 +31,5 @@
   - **(a)** their rights under the arrangement are the subject of an absolute assignment; and
 
   - **(b)** some or all of the consideration for the assignment is deferred.
+
+*Defined in this Act: business, cash basis person, consideration, financial arrangement, fixed establishment, income year, legal defeasance, money, New Zealand, New Zealand resident*

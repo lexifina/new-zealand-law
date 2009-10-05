@@ -19,6 +19,8 @@
 
 - **(3)** The matters that may be included in the determination are set out in section 91AAD of the Tax Administration Act 1994.
 
+*Defined in this Act: Commissioner, income year, national standard cost scheme, specified livestock*
+
 ## History
 
 - Subsection (2)(a) and (b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

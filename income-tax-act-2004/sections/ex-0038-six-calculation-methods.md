@@ -20,6 +20,8 @@
 
 - **(2)** The person must choose which calculation method applies by completing their return of income accordingly, but the choice is limited by sections EX 40, EX 40B, EX 41, and EX 50.
 
+*Defined in this Act: accounting profits method, amount, branch equivalent method, calculation method, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF income, loss, return of income*
+
 ## History
 
 - The heading to section EX 38 was substituted, as from 1 April 2007, by section 64(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 64(5) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.

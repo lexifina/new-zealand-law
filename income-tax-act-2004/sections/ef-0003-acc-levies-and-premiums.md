@@ -62,6 +62,8 @@
 
   - **(i)** a base premium under sections 466 to 470 of the Accident Insurance Act 1998.
 
+*Defined in this Act: ACC levy or premium, Commissioner, deduction, employer, income year, time bar*
+
 ## History
 
 - Section EF 3(3): amended, on 1 October 2007, by section 77(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

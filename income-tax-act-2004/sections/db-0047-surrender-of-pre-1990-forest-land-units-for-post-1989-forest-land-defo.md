@@ -8,7 +8,7 @@
 
 - **(2)** The person is treated as having disposed of the pre-1990 forest land unit to an unrelated person and as having then reacquired it, in each case, immediately before the surrender and for an amount equal to the unit’s market value at the time.
 
-*Defined in this Act: post-1989 forest land, pre-1990 forest land unit, surrender*
+*Defined in this Act: amount, post-1989 forest land, pre-1990 forest land unit, surrender*
 
 ## History
 

@@ -19,3 +19,5 @@
 ### Income: disposal amount
 
 - **(5)** An amount that a life insurer derives from disposing of any property of their life insurance business is income of the life insurer.
+
+*Defined in this Act: amount, business, discontinuance profit, income, income year, life insurance, life insurer, mortality profit, policyholder income, premium loading, property*

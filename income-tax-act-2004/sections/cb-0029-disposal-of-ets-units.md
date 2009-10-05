@@ -38,7 +38,7 @@
 
 - **(8)** Section GD 16 (Disposals of ETS units at below market value) may apply to treat a disposal (other than a surrender) as being for market value.
 
-*Defined in this Act: convert, ETS unit, forest land unit, Kyoto unit, New Zealand unit, pre-1990 forest land unit, post-1989 forest land unit, pre-1990 forest land, surrender*
+*Defined in this Act: amount, convert, ETS unit, excluded income, exempt income, forest land unit, income, Kyoto unit, New Zealand unit, pre-1990 forest land unit, post-1989 forest land unit, pre-1990 forest land, surrender*
 
 ## History
 

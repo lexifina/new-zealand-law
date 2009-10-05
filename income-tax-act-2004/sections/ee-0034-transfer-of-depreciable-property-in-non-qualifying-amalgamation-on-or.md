@@ -46,7 +46,7 @@
 
   - **(b)** if the amalgamated company uses a depreciation method for the item different from the method that the amalgamating company used for it, the annual rate that the amalgamated company applies to it must not be more than a rate equivalent to the rate that the amalgamating company applied to it, as determined by schedule 10 (Straight-line equivalents of diminishing value rates of depreciation).
 
-*Defined in this Act: depreciation method*
+*Defined in this Act: acquire, amalgamated company, amalgamating company, amalgamation, amount, annual rate, assessable income, business, Commissioner, depreciable intangible property, depreciation loss, depreciation method, fixed life intangible property, income, matrimonial agreement, property, qualifying amalgamation, relationship agreement*
 
 ## History
 

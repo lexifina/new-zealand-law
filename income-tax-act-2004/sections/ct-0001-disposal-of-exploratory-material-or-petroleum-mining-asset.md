@@ -11,3 +11,5 @@
 ### Relationship with section CX 37
 
 - **(3)** This section is overridden by section CX 37 (Farm-out arrangements for petroleum mining).
+
+*Defined in this Act: consideration, dispose, exploratory material, income, petroleum miner, petroleum mining asset*

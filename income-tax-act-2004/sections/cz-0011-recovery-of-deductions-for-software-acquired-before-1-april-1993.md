@@ -19,6 +19,8 @@
 - **(3)** Sections EE 37 to EE 44 (which relate to disposals and similar events) apply to the item.
   Section EZ 19 (Adjusted tax value for software acquired before 1 April 1993) deals with the adjusted tax value of the item.
 
+*Defined in this Act: adjusted tax value, amount, income*
+
 ## History
 
 - Subsection (1)(a) and (b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

@@ -64,6 +64,8 @@
 
 - **(3)** An exemption under subsection (1) or (2) does not apply for a person for an income year (the **initial year**), and for income years after the initial year, if the person completes a return of income for the initial year on the basis that the exemption does not apply for the person and the initial year.
 
+*Defined in this Act: attributing interest, company, FIF, grey list, grey list company, income, income tax, income year, New Zealand resident, recognised exchange, resident, resident in Australia, share, shareholder, voting interest, year*
+
 ## History
 
 - Sections EX 33B to EX 33D were inserted, as from 1 April 2007, by section 61(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 61(2) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.

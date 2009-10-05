@@ -27,6 +27,8 @@
 - **(5)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
 
+*Defined in this Act: amount, business, capital limitation, deduction, depreciation loss, financial arrangement, general limitation, general permission, income year, life insurance, life insurer, property, share, supplement*
+
 ## History
 
 - Subsection (4) was amended, as from 1 April 2005, by section 57(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the expression section EY 46(3) for the expression section EY 46(6) with application as from the income year corresponding to the 2005–06 tax year.

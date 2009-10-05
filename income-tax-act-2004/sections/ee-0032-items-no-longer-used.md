@@ -48,6 +48,8 @@
 
 - **(5)** The item's adjusted tax value at the end of the income year is zero.
 
+*Defined in this Act: adjusted tax value, amount, assessable income, associated person, business, depreciable property, depreciation loss, dispose, income year, pool method*
+
 ## History
 
 - Subsection (1) was substituted, as from 1 October 2005, by section 30 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.

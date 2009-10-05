@@ -9,4 +9,4 @@
 
 - **(2)** Section EB 11(2) to (4) apply to a low-turnover trader.
 
-*Defined in this Act: low-turnover trader*
+*Defined in this Act: closing stock, cost, income year, low-turnover trader*

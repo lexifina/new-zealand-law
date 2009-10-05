@@ -54,4 +54,4 @@
 
 ### Section 113A rate
 
-*Defined in this Act: straight-line rate*
+*Defined in this Act: Commissioner, diminishing value rate, income year, return of income, standard balance date, straight-line rate, tax year*

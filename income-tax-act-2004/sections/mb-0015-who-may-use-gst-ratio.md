@@ -83,6 +83,8 @@
 
 - **(11)** In this section, a reference to a preceding tax year includes a reference to a tax year earlier than the preceding tax year if that earlier tax year is used for the purposes of calculating a GST ratio.
 
+*Defined in this Act: amount, assessment, business, corresponding income year, GST ratio, income tax liability, instalment period, pay, provisional tax, provisional taxpayer, registered person, residual income tax, tax year, taxable activity, taxable period, taxable supply*
+
 ## History
 
 - Section MB 15: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

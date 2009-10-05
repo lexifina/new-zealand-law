@@ -32,6 +32,8 @@
 
 - **(6)** **Tax already paid** is any amount of retirement scheme contribution withholding tax for the contribution that has already been paid.
 
+*Defined in this Act: Commissioner*
+
 ## History
 
 - Section NEB 4: inserted (with effect from 1 April 2007), on 19 December 2007, by section 178 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

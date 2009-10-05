@@ -11,3 +11,5 @@
 ### Mortality profit formula
 
 - **(3)** Section EY 27 sets out the mortality profit formula that a life insurer uses, as the first step in calculating the life insurer's mortality profit for an income year, to calculate an amount for a life insured under a life insurance policy.
+
+*Defined in this Act: business, income year, life insurance, life insurance policy, life insured, life insurer, mortality profit, mortality profit formula*

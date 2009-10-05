@@ -97,7 +97,7 @@
 
     - **(ii)** issued under 1 of New Zealand's Acts relating to co-operative companies; or
 
-    - **(iii)** subject to section FC 1 (Floating rate of interest on debentures) or FC 2 (Interest on debentures issued in substitution for shares); or
+    - **(iii)** subject to section FC 1 (Floating rate of interest on debentures) or FC 2 (Interest on debentures issued in substitution for shares) or section FC 2B(2) (Stapled debt securities); or
 
     - **(iv)** a unit in a unit trust that is not a widely-held trust; and
 
@@ -123,9 +123,10 @@
 
   **unlisted trust** means a unit trust or group investment fund, the units or interests in which are not quoted on the official list of a recognised exchange.
 
-*Defined in this Act: co-operative company, non-participating redeemable share, off-market cancellation, shareholder decision-making rights, unlisted widely-held trust, widely-held trust*
+*Defined in this Act: amount, associated person, available subscribed capital, cancellation, Commissioner, company, co-operative company, counted associate, direct market value interest, direct voting interest, dividend, fifteen percent capital reduction, fifteen percent interest reduction, fixed rate share, group investment fund, liquidation, market value circumstance, New Zealand, non-participating redeemable share, notice, off-market cancellation, ordering rule, participating share, pay, pro rata cancellation, protective right, recognised exchange, relative, resident in New Zealand, share, shareholder, shareholder decision-making rights, slice rule, ten percent capital reduction, trustee, unit trust, unlisted trust, unlisted widely-held trust, widely-held trust*
 
 ## History
 
 - Subsection (3)(a) to (d) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for ; or.
 - Subsection (5) (excluding the heading) was substituted, as from 1 October 2005, by section 9 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
+- Section CD 14(9) *non-participating redeemable share* paragraph (b)(iii): amended (with effect on 25 February 2008), on 6 October 2009, by section 737 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -16,4 +16,4 @@
 
 - **(4)** This section applies despite any limitations in the definitions of *new asset*, *New Zealand-new asset*, *qualifying capital value*, *qualifying improvement*, and *qualifying asset* as to the identity of the person for whom an asset or item or improvement will be treated as a qualifying asset or qualifying improvement.
 
-*Defined in this Act: New Zealand-new asset, wholly-owned group of companies*
+*Defined in this Act: amount, company, depreciation loss, dispose, income year, new asset, New Zealand-new asset, qualifying capital value, qualifying improvement, qualifying asset, wholly-owned group of companies*

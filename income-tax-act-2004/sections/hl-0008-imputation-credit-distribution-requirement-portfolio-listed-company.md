@@ -8,6 +8,8 @@
 
 - **(2)** The imputation credit distribution requirement is that when the entity makes a distribution to the members of a portfolio investor class, the distribution must be fully credited for the purposes of section CD 32 (Available subscribed capital amount) to the extent permitted by the imputation credits that the directors of the entity determine are available.
 
+*Defined in this Act: director, imputation credit, portfolio investment entity, portfolio investor class, portfolio listed company*
+
 ## History
 
 - Section HL 8: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

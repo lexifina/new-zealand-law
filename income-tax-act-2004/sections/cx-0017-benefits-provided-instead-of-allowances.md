@@ -14,7 +14,9 @@
 
     - **(i)** would have been incurred both in connection with their employment and for the benefit of the employer in travelling between home and work; and
 
-    - **(ii)** would have been attributable to any 1 or more of the factors set out in section CW 14(3) (Allowance for additional transport costs).
+    - **(ii)** would have been attributable to any 1 or more of the factors set out in section CW 14(3) (Allowance for additional transport costs); or
+
+  - **(c)** an amount that, if it had been paid, would have been exempt income under section CW 13B (Relocation payments).
 
 ### Temporary change in workplace
 
@@ -28,8 +30,12 @@
 
   - **(d)** has a value that is no more than the amount that would be provided under the allowance described in subsection (1)(b).
 
+*Defined in this Act: employee, employer, employment, exempt income, fringe benefit, relative*
+
 ## History
 
 - The heading to subsection (1) was inserted, as from 1 April 2006, by section 31(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3). *See* section 31(3) of that Act as to the application of this amendment for a person and a period beginning as from 1 April 2006 for which the person or the person's employer is required to forward a return to the Commissioner under subpart ND (Fringe benefit tax).
+- Section CX 17(1)(b)(ii): amended (with effect on 1 April 2005), on 6 October 2009, by section 749 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CX 17(1)(c): added (with effect on 1 April 2005), on 6 October 2009, by section 749 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsection (2) was inserted, as from 1 April 2006, by section 31(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3). *See* section 31(3) of that Act as to the application of this amendment for a person and a period beginning as from 1 April 2006 for which the person or the person's employer is required to forward a return to the Commissioner under subpart ND (Fringe benefit tax).
 - The list of defined terms was amended, as from 1 April 2006, by section 31(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by adding the expression , relative. *See* section 31(3) of that Act as to the application of this amendment for a person and a period beginning as from 1 April 2006 for which the person or the person's employer is required to forward a return to the Commissioner under subpart ND (Fringe benefit tax).

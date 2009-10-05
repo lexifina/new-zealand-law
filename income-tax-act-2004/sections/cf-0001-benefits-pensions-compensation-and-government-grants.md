@@ -46,9 +46,9 @@
 
   - **(e)** a payment under a policy of personal accident or sickness insurance under section 188(1)(a) of the Accident Insurance Act 1998 (as it was immediately before its repeal by section 7 of the Accident Insurance Amendment Act 2000) of compensation for loss of earnings or loss of potential earning capacity as it relates to workrelated personal injury:
 
-  - **(f)** a payment under the Injury Prevention, Rehabilitation, and Compensation Act 2001 by the Corporation of weekly compensation that is not recovered or recoverable under section 248 of that Act:
+  - **(f)** a payment under the Injury Prevention, Rehabilitation, and Compensation Act 2001 paid by the Corporation as defined in that Act, of weekly compensation that is not recovered or recoverable under section 248 of that Act:
 
-  - **(g)** a personal service rehabilitation payment for a claimant under the Injury Prevention, Rehabilitation, and Compensation Act 2001.
+  - **(g)** a payment under section 81(1)(b) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 paid by the Corporation as defined in that Act, for attendant care as defined in schedule 1, clause 12 of that Act.
 
   **education grant** means a basic grant or an independent circumstances grant under regulations made under section 303 of the Education Act 1989
 
@@ -62,12 +62,12 @@
 
 > pension: this definition was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner in each place it occurs.
 
-*Defined in this Act: chief executive of the department currently responsible for administering the Social Security Act 1964, income-tested benefit, veteran's pension*
+*Defined in this Act: accident compensation payment, amount, chief executive of the department currently responsible for administering the Social Security Act 1964, education grant, income, income-tested benefit, living alone payment, New Zealand superannuation, pension, personal service rehabilitation payment, veteran's pension, year*
 
 ## History
 
 - Subsection (1)(a) to (g) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
 - accident compensation payment: paragraphs (a), (b), (d), and (e) of this definition were amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
-- Section CF 1(2) *accident compensation payment* paragraph (f): amended, on 1 July 2008, by section 15(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CF 1(2) *accident compensation payment* paragraph (g): added, on 1 July 2008, by section 15(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CF 1(2) *accident compensation payment* paragraph (f): substituted (with effect on 1 April 2005), on 6 October 2009, by section 743 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CF 1(2) *accident compensation payment* paragraph (g): substituted (with effect on 1 April 2005), on 6 October 2009, by section 743 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CF 1 list of defined terms *personal service rehabilitation payment*: inserted, on 1 July 2008, by section 15(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

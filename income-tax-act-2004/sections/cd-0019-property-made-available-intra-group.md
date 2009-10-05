@@ -58,7 +58,7 @@
 
   - **(c)** a zero voting interest is not a voting interest and a zero market value interest is not a market value interest.
 
-*Defined in this Act: non-resident withholding income*
+*Defined in this Act: amount, assessable income, associated person, company, dividend, dividend withholding payment, loan, market value circumstance, market value interest, non-resident withholding income, shareholder, tax year, transfer of value, trustee, voting interest*
 
 ## History
 

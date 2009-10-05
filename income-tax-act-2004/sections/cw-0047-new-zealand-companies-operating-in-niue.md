@@ -50,3 +50,5 @@
   - **(a)** has been or will be entered upon wholly or mainly for the purpose of developing Niue; or
 
   - **(b)** is or will be important in the development of Niue.
+
+*Defined in this Act: amount, attributed CFC income, business, company, controlled foreign company, dividend, exempt income, FIF, FIF rules, foreign company, income, New Zealand company, resident in New Zealand, settlor, source in New Zealand, tax year, trustee*

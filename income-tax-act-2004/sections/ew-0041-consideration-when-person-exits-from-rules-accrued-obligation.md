@@ -22,6 +22,8 @@
 
 - **(2)** The person is treated as having been relieved of the accrued obligation immediately before the situation arose and as having paid the market value that a contract to assume the obligation had at that time.
 
+*Defined in this Act: accrued obligation, business, consideration, excepted financial arrangement, financial arrangement, fixed establishment, New Zealand, resident in New Zealand*
+
 ## History
 
 - Subsection (1)(b)(i) was repealed, as from 1 October 2005, by section 46 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.

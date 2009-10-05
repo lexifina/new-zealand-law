@@ -26,7 +26,7 @@
 
 - **(5)** No additional attributed CFC income arises under this section to the extent to which section EZ 29 (Disclosure restrictions on grey list CFCs before 2011–12) applies.
 
-*Defined in this Act: non-qualifying trust*
+*Defined in this Act: accounting period, amount, attributed CFC income, branch equivalent income, CFC, income interest, income tax, loss, non-qualifying trust, taxable distribution*
 
 ## History
 

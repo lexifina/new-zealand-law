@@ -62,7 +62,7 @@
 
   - **(d)** for an item to which section EZ 21(1) (Base value and total deductions in section EE 47: before 1 April 1995) applies, the end of the 1992-93 income year.
 
-*Defined in this Act: depreciation method*
+*Defined in this Act: acquire, adjusted tax value, amount, assessable income, associated person, business, deduction, depreciation loss, depreciation method, diminishing value method, geothermal well, income year*
 
 ## History
 

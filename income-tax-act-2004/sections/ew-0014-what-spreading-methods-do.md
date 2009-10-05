@@ -18,7 +18,7 @@
 
   - **(d)** a determination method or an alternative, to which sections EW 20 and EW 23 are relevant; or
 
-  - **(e)**
+  - **(e)** a financial reporting method, to which sections EW 21 and EW 23 are relevant; or
 
   - **(f)** a default method, to which section EW 22 is relevant.
 
@@ -30,8 +30,11 @@
 
   - **(b)** expenditure incurred by the person in the income year.
 
+*Defined in this Act: amount, financial arrangement, IFRS taxpayer method, income, income year, spreading method*
+
 ## History
 
 - Section EW 14(2)(aa): inserted (with effect from 1 April 2007), on 19 December 2007, by section 58(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 14(2)(e): substituted (with effect on 1 April 2007), on 6 October 2009, by section 779(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 14(2)(e): repealed (with effect from 1 April 2007), on 19 December 2007, by section 58(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 14 list of defined terms *IFRS taxpayer method*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 58(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

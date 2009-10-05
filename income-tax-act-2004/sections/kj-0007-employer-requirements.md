@@ -18,6 +18,8 @@ For the purposes of section KJ 6(1), the requirements are that the employer—
 
 - **(d)** meets 1 of the requirements in section 6(2) of that Act.
 
+*Defined in this Act: amount, employee, employer, employer monthly schedule, remittance certificate*
+
 ## History
 
 - Section KJ 7: added, on 1 April 2008, by section 10 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

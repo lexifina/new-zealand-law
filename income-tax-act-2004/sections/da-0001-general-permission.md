@@ -23,3 +23,5 @@
 ### General permission
 
 - **(2)** Subsection (1) is called the general permission.
+
+*Defined in this Act: amount, assessable income, business, deduction, depreciation loss, excluded income, general permission, loss*

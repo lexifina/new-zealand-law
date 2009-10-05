@@ -15,3 +15,21 @@
   - **(a)** the employer may make, for a relevant period, a reasonable estimate of the amount of expenditure likely to be incurred by the employee or a group of employees for which reimbursement is payable; and
 
   - **(b)** the amount estimated is treated as if it were the amount incurred during the period to which the estimate relates.
+
+### Relationship with sections CW 13B and CW 13C
+
+- **(4)** This section does not apply to an amount referred to in section CW 13B (Relocation payments) or section CW 13C (Payments for overtime meals).
+
+### Depreciation loss included
+
+- **(5)** In this section, expenditure includes an amount of depreciation loss.
+
+*Defined in this Act: amount, deduction, depreciation loss, employee, employer, employment limitation, exempt income, expenditure on account of an employee*
+
+## History
+
+- Section CW 13(4) heading: added (with effect on 1 April 2005), on 6 October 2009, by section 746(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CW 13(4): added (with effect on 1 April 2005), on 6 October 2009, by section 746(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CW 13(5) heading: added (with effect on 1 April 2005), on 6 October 2009, by section 746(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CW 13(5): added (with effect on 1 April 2005), on 6 October 2009, by section 746(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CW 13 list of defined terms *depreciation loss*: inserted (with effect on 1 April 2005), on 6 October 2009, by section 746(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -11,3 +11,5 @@
 ### Refunds from Commissioner
 
 - **(2)** The Commissioner must refund the amount of surplus rebates under section KD 4 (Allowance of credit of tax in end of year assessment).
+
+*Defined in this Act: adjusted income tax liability, amount, Commissioner, refundable rebate, tax year*

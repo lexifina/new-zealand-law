@@ -20,6 +20,8 @@
 
   - **(b)** the amount described in section CB 23(3) (Disposal of land with standing timber).
 
+*Defined in this Act: business, forestry company, holding company, Maori incorporation, Maori owners, standing timber, trustee*
+
 ## History
 
 - Subsection (2)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

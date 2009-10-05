@@ -17,6 +17,8 @@
 
   - **(b)** an allowance for additional transport costs under section CW 14 (Allowance for additional transport costs):
 
+  - **(bb)** an amount paid under section CW 13B (Relocation payments) or section CW 13C (Payments for overtime meals):
+
   - **(c)** expenses that an employee pays in connection with their employment or service to the extent to which the expenditure is their employer's liability, if the employee undertakes to discharge the liability in consideration of the making of the payment by the employer:
 
   - **(d)** expenditure on an employment-related loan to which the FBT rules apply:
@@ -37,13 +39,14 @@
 
   - **(j)** a premium for income protection insurance that an employer is liable to pay or make a contribution towards for the benefit of an employee.
 
-*Defined in this Act: employer's superannuation contribution, employment-related loan*
+*Defined in this Act: additional transport costs, associated person, close company, contribution, dividend, employee, employer, employer's superannuation contribution, employment-related loan, expenditure on account of an employee, FBT rules, life insurance policy, premium, superannuation category 1 scheme, superannuation category 2 scheme, superannuation category 3 scheme, trustee*
 
 ## History
 
 - Subsection (2) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse.
 - Subsection (2) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner.
 - Subsection (3)(a) to (h) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Section CE 5(3)(bb): inserted (with effect on 1 April 2005), on 6 October 2009, by section 742 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsection (3)(f) before subpara (i) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse.
 - Subsection (3)(f) before subpara (i) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner.
 - Subsection (3)(f)(ii) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse in both places it occurs.

@@ -37,3 +37,5 @@
 ### Expenditure (old method)
 
 - **(8)** Expenditure (old method) is expenditure incurred by the person under the financial arrangement in previous income years.
+
+*Defined in this Act: amount, financial arrangement, income, income year, spreading method*

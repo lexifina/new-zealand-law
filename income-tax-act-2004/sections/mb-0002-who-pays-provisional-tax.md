@@ -22,6 +22,8 @@
 
 - **(3)** A person has no obligation to pay provisional tax for a tax year if their residual income tax for the preceding tax year is $2,500 or less.
 
+*Defined in this Act: company, fixed establishment, New Zealand, non-resident, provisional taxpayer, resident in New Zealand, residual income tax, tax year*
+
 ## History
 
 - Section MB 2: substituted, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

@@ -16,6 +16,8 @@
 
 - **(2)** A person may, despite subsection (1), account under sections DO 4B and DO 4C for listed horticultural plants as 1 planting for an income year and later income years if the person has had no deduction under section DO 4C for both of the 2 income years preceding the income year.
 
+*Defined in this Act: deduction, income year, listed horticultural plant, planting, replacement plant*
+
 ## History
 
 - Section DO 4D was inserted, as from 1 October 2005, by section 183 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

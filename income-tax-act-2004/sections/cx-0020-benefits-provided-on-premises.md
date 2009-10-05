@@ -26,7 +26,7 @@
 
   - **(c)** do not include premises occupied by an employee of the person for residential purposes.
 
-*Defined in this Act: employer's premises*
+*Defined in this Act: company, employee, employer, employer's premises, fringe benefit, group of companies, lease*
 
 ## History
 

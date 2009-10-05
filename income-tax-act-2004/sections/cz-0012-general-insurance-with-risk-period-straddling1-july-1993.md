@@ -17,3 +17,5 @@
 ### Timing
 
 - **(3)** The income is allocated to the income year in which the event giving rise to the claim occurs.
+
+*Defined in this Act: amount, business, company, general insurance, income, income year, New Zealand, pay, reinsurance contract*

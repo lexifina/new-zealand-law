@@ -19,3 +19,5 @@
 ### Section EE 51(2)(c)
 
 - **(4)** For the purposes of section EE 51(2)(c) (Total deductions in section EE 47), the provision is section 117(5) of the Income Tax Act 1976.
+
+*Defined in this Act: amount, income year*

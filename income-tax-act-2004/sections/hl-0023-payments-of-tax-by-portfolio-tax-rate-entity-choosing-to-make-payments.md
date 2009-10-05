@@ -48,6 +48,8 @@
 
   - **(b)** by the date by which the entity is required to choose a portfolio allocation period and portfolio calculation period for the tax year.
 
+*Defined in this Act: Commissioner, income tax, interest, investor, notice, portfolio allocation period, portfolio calculation period, portfolio entity tax liability, portfolio investor class, portfolio investor exit period, portfolio tax rate entity, provisional tax, tax year*
+
 ## History
 
 - Section HL 23: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

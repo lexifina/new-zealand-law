@@ -52,6 +52,8 @@
 
 - **(10)** The ninth event is described in section EZ 20(2) (Sections EE 38 and EE 40: permanent removal: allowance before 1 April 1995).
 
+*Defined in this Act: amount, assessable income, business, deduction, depreciation loss, geothermal energy proving period, geothermal well, improvement, income year, lessee, New Zealand, own, property*
+
 ## History
 
 - Subsection (5B) was inserted, as from 17 May 2006, by section 45(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application to a geothermal well for the 2006–07 and later income years, if the well is completed or acquired on or after 1 April 2003.

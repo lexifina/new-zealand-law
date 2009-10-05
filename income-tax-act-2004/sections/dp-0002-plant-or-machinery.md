@@ -28,3 +28,5 @@
 
 - **(4)** This section overrides the capital limitation.
   The general permission must still be satisfied and the other general limitations still apply.
+
+*Defined in this Act: acquire, amount, business, capital limitation, deduction, depreciation loss, general limitation, general permission, New Zealand*

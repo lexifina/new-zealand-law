@@ -12,6 +12,8 @@
 
 - **(2)** The investor has a deduction under section DB 43B(1) (Zero-rated portfolio investor and portfolio investor allocated loss) in the income year including the end of the portfolio tax rate entity's income year of an amount equal to the total amount of portfolio investor allocated loss under section HL 24 for the period.
 
+*Defined in this Act: amount, deduction, income tax, income year, investor, portfolio investor allocated loss, portfolio investor exit period, portfolio tax rate entity, tax year, zero-rated portfolio investor*
+
 ## History
 
 - Section HL 25: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

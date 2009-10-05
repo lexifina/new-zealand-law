@@ -40,6 +40,8 @@
 
   - **(c)** the date of receipt.
 
+*Defined in this Act: Commissioner, company, notice, portfolio investment entity, quarter, recognised exchange, tax year*
+
 ## History
 
 - Section HL 11: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

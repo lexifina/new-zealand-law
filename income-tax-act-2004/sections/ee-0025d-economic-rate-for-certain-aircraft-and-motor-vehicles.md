@@ -30,7 +30,7 @@
 
   - **(d)** is a minibus.
 
-*Defined in this Act: straight-line rate*
+*Defined in this Act: diminishing value rate, economic rate, international aircraft, minibus, straight-line rate*
 
 ## History
 

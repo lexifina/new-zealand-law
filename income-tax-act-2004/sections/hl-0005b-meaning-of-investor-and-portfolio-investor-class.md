@@ -34,6 +34,8 @@
 
   - **(b)** the excess in difference between the investment proportion for the investor and the average value for the group arises from differences between the portfolio investor rates of members of the group.
 
+*Defined in this Act: investor, portfolio entity investment, portfolio investment entity, portfolio investor class, portfolio investor interest*
+
 ## History
 
 - Section HL 5B: inserted (with effect from 1 October 2007), on 19 December 2007, by section 109 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

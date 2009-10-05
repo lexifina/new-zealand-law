@@ -34,6 +34,8 @@
 
 - **(7)** This section does not apply if the agreement, option, or lease has lapsed or does not proceed.
 
+*Defined in this Act: agreement for the sale and purchase of property or services, amount, Commissioner, consideration, finance lease, financial arrangement, hire purchase agreement, property, right, specified option*
+
 ## History
 
 - Subsection (1) was amended, as from 1 April 2005, by section 58 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting property or services for property and services.

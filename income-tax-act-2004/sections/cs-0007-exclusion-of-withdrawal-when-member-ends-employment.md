@@ -94,7 +94,7 @@
 
 - **(7)** Section CS 10 describes a case in which a member is treated as not ending their employment for the purposes of this section.
 
-*Defined in this Act: employer's contributions to superannuation savings*
+*Defined in this Act: amount, employer, employer's contributions to superannuation savings, member, pay period, specified superannuation contribution, superannuation fund, tax year, withdrawal*
 
 ## History
 

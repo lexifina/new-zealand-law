@@ -20,4 +20,4 @@
 
   - **(d)** a land improvement that is excluded depreciable property of a kind for which no deduction for depreciation was allowed under section 108 of the Income Tax Act 1976.
 
-*Defined in this Act: petroleum-related depreciable property*
+*Defined in this Act: amount, deduction, depreciable property, depreciation loss, excluded depreciable property, own, petroleum-related depreciable property, pool, property*

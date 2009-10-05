@@ -26,6 +26,8 @@
 
     - **(iii)** the deemed rate of return method, if subparagraph (i) does not apply and it is not practical to use the comparative value method.
 
+*Defined in this Act: accounting profits method, attributing interest, calculation method, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF income, loss*
+
 ## History
 
 - Subection (1)(b) was amended, as from 1 April 2007, by section 67(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81 by inserting , EX 40B, after EX 40.

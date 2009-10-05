@@ -25,3 +25,5 @@
 ### Relationship with subpart ND
 
 - **(4)** Subpart ND (Fringe benefit tax) deals with the calculation of the taxable value of fringe benefits.
+
+*Defined in this Act: arrangement, employee, employer, employment, fringe benefit, unclassified benefit*

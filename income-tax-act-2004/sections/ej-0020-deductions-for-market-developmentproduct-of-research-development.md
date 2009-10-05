@@ -16,6 +16,8 @@
 
   - **(b)** in the way required by section EJ 21.
 
+*Defined in this Act: assessable income, deduction, development, income year, research*
+
 ## History
 
 - Sections EJ 20 and EJ 21 were inserted, as from 1 October 2005, by section 81(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.

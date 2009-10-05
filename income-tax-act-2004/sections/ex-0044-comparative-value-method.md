@@ -22,8 +22,8 @@
 
 ### Opening value
 
-- **(5)** Opening value is the market value of the person's interest in the FIF at the end of the previous income year.
-  (The value is zero if the person did not hold the interest then or was then applying another calculation method to it.)
+- **(5)** **Opening value** is the market value of the person's interest in the FIF at the end of the previous income year, calculated using the exchange rate applying under subsection (7) for that previous year.
+  The value is zero if the person did not hold the interest then or was then applying another calculation method to it.
 
 ### Costs
 
@@ -57,9 +57,12 @@
 
   - **(b)** all foreign currency amounts in the income year be converted into New Zealand dollars at the average of the close of trading spot exchange rates for the 15th day of each month that falls in the income year.
 
+*Defined in this Act: amount, attributing interest, calculation method, close of trading spot exchange rate, comparative value method, direct income interest, FIF, FIF income, FIF loss, foreign withholding tax, income year, loss, market value, New Zealand, tax*
+
 ## History
 
 - Section EX 44(4): amended (with effect from 1 April 2007), on 19 December 2007, by section 87(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 44(5): substituted (with effect on 1 April 2007), on 6 October 2009, by section 795 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsection (6) was amended, as from 1 April 2006, by section 97(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the definition of costs with application as from the income year corresponding to the 2006–07 tax year.
 - Subsections (6B) and (6C) were inserted, as from 1 April 2007, by section 69(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 69(4) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
 - Section EX 44(6B)(b): substituted (with effect from 1 April 2007), on 19 December 2007, by section 87(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

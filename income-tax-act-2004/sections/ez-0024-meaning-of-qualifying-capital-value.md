@@ -49,4 +49,4 @@
 
 - **(10)** Improvement's depreciation is the amount of depreciation loss for which the person has been allowed a deduction for the qualifying capital value of the improvement in previous income years, not including an amount of depreciation loss calculated using the straight-line method.
 
-*Defined in this Act: straight-line method*
+*Defined in this Act: acquire, amount, depreciation loss, income year, qualifying capital value, qualifying improvement, qualifying asset, straight-line method*

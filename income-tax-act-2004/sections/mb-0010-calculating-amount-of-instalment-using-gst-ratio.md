@@ -18,6 +18,8 @@
 
 - **(4)** Section MZ 11 (Calculating provisional tax instalments: sections MB 7 and MB 10) modifies this section.
 
+*Defined in this Act: amount, GST, GST ratio, instalment period, pay, provisional tax, provisional taxpayer, tax year, taxable period, taxable supply*
+
 ## History
 
 - Section MB 10: substituted, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

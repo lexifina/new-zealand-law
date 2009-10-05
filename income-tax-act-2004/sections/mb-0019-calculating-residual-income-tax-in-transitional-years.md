@@ -18,6 +18,8 @@
 
   residual income tax days in current year days in transitional year
 
+*Defined in this Act: amount, first business day, new provisional taxpayer, residual income tax, tax year, taxpayer, transitional year*
+
 ## History
 
 - Section MB 19: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

@@ -18,8 +18,9 @@
 
     - **(ii)** a debit arising to the account where the closing balance is a debit balance.
 
-- **(3)** Section MZ 21 modifies this section.
+- **(3)**
 
 ## History
 
+- Section MF 3(3): repealed (with effect on 1 October 2007), on 6 October 2009, by section 829 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MF 3(3): added (with effect from 1 October 2007), on 19 December 2007, by section 163 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

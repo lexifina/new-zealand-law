@@ -22,6 +22,8 @@
 
 - **(3)**
 
+*Defined in this Act: imputation credit, income tax, investor, portfolio class net income, portfolio investor allocated loss, portfolio investor exit period, portfolio tax rate entity, tax year, zero-rated portfolio investor*
+
 ## History
 
 - Section KI 1: inserted, on 1 October 2007, by section 112 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

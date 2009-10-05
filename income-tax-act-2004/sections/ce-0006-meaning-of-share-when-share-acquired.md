@@ -12,6 +12,8 @@
 
   - **(b)** if shares or rights are acquired or transferred under an agreement by a trustee for the benefit of an employee to whom section CE 2 applies, the employee is treated as having acquired or transferred the shares or rights.
 
+*Defined in this Act: convertible note, employee, share, trustee*
+
 ## History
 
 - The heading to section CE 6 was amended, as from 1 April 2005, by section 6 Taxation (Savings Investment and Miscellaneous Provisions Act 2006 (2006 No 81) by adding : when share acquired.

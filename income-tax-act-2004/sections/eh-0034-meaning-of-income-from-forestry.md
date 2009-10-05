@@ -22,6 +22,8 @@
 
   - **(b)** the timber the subject of the sale is standing or cut or fallen timber in its natural state grown on the land.
 
+*Defined in this Act: income, income from forestry, New Zealand, own, person, timber*
+
 ## History
 
 - Subsection (2)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

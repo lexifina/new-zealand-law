@@ -44,6 +44,8 @@
 
 - **(7)** No FIF income or loss arises under this section to the extent to which section EZ 29 (Disclosure restrictions on grey list CFCs before 2011-12) applies.
 
+*Defined in this Act: accounting period, amount, attributing interest, branch equivalent income, calculation method, CFC, company, FIF, FIF income, FIF loss, FIF rules, grey list, income interest, income year, loss*
+
 ## History
 
 - Subsection (4)(c) was substituted, as from 1 April 2007, by section 73(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 73(2) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.

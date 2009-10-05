@@ -30,6 +30,8 @@
 
   - **(f)** the change in the market value of the interest over the period.
 
+*Defined in this Act: amount, assessment, attributed CFC income, attributed repatriation, attributing interest, branch equivalent income, CFC, Commissioner, control interest, FIF, FIF income, income interest, loss, market value, shareholder*
+
 ## History
 
 - Subsection (1)(a) and (b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

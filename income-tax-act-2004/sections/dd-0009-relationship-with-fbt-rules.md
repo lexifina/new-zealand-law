@@ -7,6 +7,8 @@ However, the FBT rules, as applied by section CX 25 (Entertainment), override se
 
 - **(b)** does not receive or use the benefit in the course of their employment duties.
 
+*Defined in this Act: employee, FBT rules*
+
 ## History
 
 - Paragraph (a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.

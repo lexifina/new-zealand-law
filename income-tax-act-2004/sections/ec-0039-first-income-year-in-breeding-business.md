@@ -28,6 +28,8 @@
 
 - **(4)** The reduction that applies is determined under section EC 41, EC 42, EZ 4B, or EZ 4C.
 
+*Defined in this Act: bloodstock, broodmare, business, cost price, income year, year*
+
 ## History
 
 - Subsection (4) was amended, as from 1 August 2006, by section 61 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting section EC 41, EC 42, EZ 4B, or EZ 4C for section EC 41 or EC 42.

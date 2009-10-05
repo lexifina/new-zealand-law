@@ -27,3 +27,5 @@
 ### Relationship with section HF 1
 
 - **(5)** Section HF 1 (Profits of mutual associations in respect of transactions with members) does not apply to the business of providing life insurance of the association, body, or trustee.
+
+*Defined in this Act: business, full reinsurance, income year, life insurance, life insurance policy, life insurer, trustee*

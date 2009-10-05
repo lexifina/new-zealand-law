@@ -29,3 +29,5 @@
     - **(iii)** the construction was not completed before 1 April 1994; or
 
     - **(iv)** the improvement was not first used by the person before 1 April 1994.
+
+*Defined in this Act: income year, qualifying improvement*

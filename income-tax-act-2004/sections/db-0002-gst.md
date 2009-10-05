@@ -40,6 +40,8 @@
   - **(b)** subsection (2) supplements the general permission.
     The general limitations still apply.
 
+*Defined in this Act: amount, Commissioner, deduction, depreciable property, depreciation loss, general limitation, general permission, goods, GST, GST payable, income, input tax, output tax, registered person, services, supplement, taxable supply*
+
 ## History
 
 - Subsection (5)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; and.

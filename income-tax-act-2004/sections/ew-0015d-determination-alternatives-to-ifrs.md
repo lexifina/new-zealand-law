@@ -10,15 +10,15 @@
 
   - **(c)** the terms of the relevant method, as modified by subsection (3), allow the person to use it for the financial arrangement; and
 
-  - **(d)** the financial arrangement is not treated under IFRSs as a hedge of a financial arrangement (*financial arrangement A*), and—
+  - **(d)** the financial arrangement––
 
-    - **(i)** section EW 15C applies or has applied to financial arrangement A; and
+    - **(i)** is not treated under IFRSs by the person as a hedge; or
 
-    - **(ii)** the method used for financial arrangement A is or was the fair value method or a method that accounts for gains and losses related to the hedge.
+    - **(ii)** is treated under IFRSs by the person as a hedge of other financial arrangements, for each of which the person does not use the fair value method.
 
 ### Determination alternatives to IFRS
 
-- **(2)** The person must use 1 of the following methods for the financial arrangement, as modified by subsection (3):
+- **(2)** The person must use 1 of the following methods for the financial arrangement, as modified by subsection (3) or (4):
 
   - **(a)** *Determination G9C:
     Financial arrangements that are denominated in a currency other than New Zealand dollars: an expected value approach* or a determination that succeeds it:
@@ -55,6 +55,10 @@
 
     - **(iv)** the election is for *Determination G9C* or *Determination G14B*.
 
+*Defined in this Act: amount, Commissioner, fair value method, financial arrangement, financial arrangements rules, forward contract, group of companies, IFRS*
+
 ## History
 
 - Section EW 15D: inserted (with effect from 1 April 2007), on 19 December 2007, by section 60(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 15D(1)(d): substituted (with effect on 1 April 2007), on 6 October 2009, by section 782(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15D(2): amended (with effect on 1 April 2007), on 6 October 2009, by section 782(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

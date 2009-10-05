@@ -11,3 +11,5 @@
 ### Company stops mining
 
 - **(3)** A mining company that stops being a mining company before the end of the income year to which the income is allocated is treated as if it were still a mining company in the income year.
+
+*Defined in this Act: amount, deduction, income from mining, income year, mining company*

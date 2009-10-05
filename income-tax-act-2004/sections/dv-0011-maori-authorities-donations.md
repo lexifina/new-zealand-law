@@ -17,6 +17,8 @@
 - **(3)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
 
+*Defined in this Act: amount, capital limitation, deduction, general limitation, general permission, Maori authority, net income, supplement, tax year*
+
 ## History
 
 - Subsection (1)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; and.

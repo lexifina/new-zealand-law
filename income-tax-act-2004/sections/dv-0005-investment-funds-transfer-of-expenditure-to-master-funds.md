@@ -73,6 +73,8 @@
 
   - **(b)** subsection (9) overrides the general permission.
 
+*Defined in this Act: amount, available net loss, capital limitation, category A income, Commissioner, deduction, financial arrangement, general limitation, general permission, group investment fund, master fund, net loss, qualifying unit trust, return of income, revenue account property, superannuation fund, supplement, tax year*
+
 ## History
 
 - Subsection (10)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; and.

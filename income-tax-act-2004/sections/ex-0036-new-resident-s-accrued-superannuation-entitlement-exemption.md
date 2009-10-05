@@ -82,6 +82,8 @@
 
 - **(9)** When the person has obtained the rights by their being assigned under a matrimonial agreement, the exemption in this section applies if the assignor spouse would have been entitled to it.
 
+*Defined in this Act: amount, associated person, attributing interest, employer, FIF, foreign superannuation scheme, income, income from employment, market value, matrimonial agreement, New Zealand resident, superannuation scheme*
+
 ## History
 
 - The heading to section EX 36 was amended, as from 1 October 2005, by section 95(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting New resident's for Immigrant's with application for: a person who becomes a New Zealand resident as from 1 April 2006; and as from the income year corresponding to the 2005–06 tax year. *See* section 95(5) and (6) of that Act as to the application of this amendment.

@@ -19,3 +19,5 @@
   - **(a)** this section applies to the part of the land that the lessor ceases to own; and
 
   - **(b)** section EI 4 applies to the part of the land that the lessor continues to own.
+
+*Defined in this Act: amount, income, income year, own, tax year*

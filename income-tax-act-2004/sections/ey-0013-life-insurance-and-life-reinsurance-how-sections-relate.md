@@ -11,3 +11,5 @@
 ### Life insurance term usually includes life reinsurance term
 
 - **(3)** A reference in this Act to any of the terms defined in sections EY 8 to EY 10 includes the equivalent term in sections EY 11 and EY 12—for example, life insurer includes life reinsurer — unless the context requires otherwise.
+
+*Defined in this Act: life insurance, life insurer, life reinsurance, life reinsurer*

@@ -11,3 +11,5 @@
 ### Timing of deduction
 
 - **(3)** The life insurer is allowed the deduction in the income year.
+
+*Defined in this Act: amount, deduction, income year, life insurer, mortality profit formula*

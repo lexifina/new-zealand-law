@@ -13,3 +13,9 @@
 - **(2)** Section HK 12 does not apply with respect to any such debenture or to the interest paid or payable under it.
 
 - **(3)** This section does not apply if, under the terms of the debenture, the rate of interest payable is determined by a fixed relationship to banking rates or general commercial rates or (in the case of debentures issued after the time specified in subsection (1)(b)) economic, commodity, industrial, or financial indices.
+
+- **(4)** This section does not apply to a debenture treated as a share under section FC 2B.
+
+## History
+
+- Section FC 1(4): added (with effect on 25 February 2008), on 6 October 2009, by section 803 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

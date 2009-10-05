@@ -40,6 +40,8 @@
 
 - **(3)** Subsection (1)(a), (c), and (d) are overridden by section EE 26B.
 
+*Defined in this Act: depreciable property, economic rate, estimated residual market value, excluded depreciable property, fixed life intangible property*
+
 ## History
 
 - Subsection (2)(b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting 91AAF for 91AD.

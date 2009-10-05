@@ -7,3 +7,5 @@
 ### Closing value
 
 - **(2)** The closing value of the livestock is the cost of the livestock calculated under the determination made by the Commissioner under section EC 24.
+
+*Defined in this Act: Commissioner, national standard cost scheme, specified livestock*

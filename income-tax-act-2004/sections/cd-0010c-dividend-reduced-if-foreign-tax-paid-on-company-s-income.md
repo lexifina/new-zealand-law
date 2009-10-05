@@ -26,7 +26,7 @@
 
   - **(b)** **earlier reductions** is the total amount of reductions under this section that, by the time that the person derives the dividend, have affected other dividends derived by the person from the company.
 
-*Defined in this Act: FIF income or loss*
+*Defined in this Act: branch equivalent method, Commissioner, company, controlled foreign company, dividend, FIF income or loss, foreign company, foreign investment fund, income, income tax*
 
 ## History
 

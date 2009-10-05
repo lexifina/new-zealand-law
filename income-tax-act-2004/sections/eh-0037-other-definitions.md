@@ -47,3 +47,5 @@ In the main income equalisation scheme,—
 - **(b)** the period from the end of the accounting year that corresponds to the tax year to the date 1 month after the date by which the person must, under section 37 of the Tax Administration Act 1994, file their return of income for the accounting year that corresponds to the tax year.
 
 > specified period: this definition was amended, as from 1 April 2005, by section 38 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting accounting year that corresponds to the tax year for tax year in the 3 places in paragraphs (a) and (b) in which it appears with application as from the 2005–06 income year.
+
+*Defined in this Act: business, Commissioner, date the deposit ends, deposit, fishing business, interest, liquidation, main deposit, main income equalisation account, main income equalisation scheme, person, return of income, specified period, tax year, year*

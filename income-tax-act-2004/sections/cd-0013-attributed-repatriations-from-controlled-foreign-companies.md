@@ -19,3 +19,5 @@
 ### New Zealand residents
 
 - **(4)** The dividend of a person who has ceased to be a New Zealand resident is treated as being derived while the person is a New Zealand resident.
+
+*Defined in this Act: accounting period, amount, attributed repatriation, CFC, company, dividend, exempt income, income interest, New Zealand resident, pay*

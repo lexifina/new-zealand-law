@@ -20,6 +20,8 @@
 
   - **(c)** the date from which the expenditure or the activity is excluded from being research or development.
 
+*Defined in this Act: development, reporting standard, research, tax year*
+
 ## History
 
 - Section DB 27(1) heading: substituted (with effect from 1 April 2007), on 19 December 2007, by section 32(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

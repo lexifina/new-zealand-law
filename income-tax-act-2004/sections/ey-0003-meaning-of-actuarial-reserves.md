@@ -7,3 +7,5 @@
 ### Link between actuarial reserves and life insurer
 
 - **(2)** Actuarial reserves, for a life insurer at any time, means the life insurer's actuarial reserves at that time.
+
+*Defined in this Act: actuarial reserves, life insurer*

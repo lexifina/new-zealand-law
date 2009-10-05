@@ -17,3 +17,5 @@
 ### Income
 
 - **(3)** The amount that the person derives from disposing of the standing timber is income of the person.
+
+*Defined in this Act: amount, dispose, income, standing timber*

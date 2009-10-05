@@ -11,3 +11,5 @@
   - **(a)** it ceases to be an excepted financial arrangement for the person; and
 
   - **(b)** the person becomes a party to a financial arrangement.
+
+*Defined in this Act: excepted financial arrangement, financial arrangement*

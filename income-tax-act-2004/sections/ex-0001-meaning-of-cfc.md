@@ -34,6 +34,8 @@
 
 - **(2)** If any of the tests in subsection (1) is met at any time in a foreign company's accounting period and the exception in subsection (1B) does not apply at that time, the company is treated as a CFC for the whole of the accounting period.
 
+*Defined in this Act: accounting period, associated person, CFC, company, control, control interest, control interest category, foreign company, New Zealand resident, shareholder decision-making rights*
+
 ## History
 
 - Subsection (1)(a) and (b)(iii) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

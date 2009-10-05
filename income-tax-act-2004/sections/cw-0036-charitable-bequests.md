@@ -26,6 +26,8 @@
 
 - **(6)** This section does not apply to an amount of income derived after the end of the income year that follows the income year in which the deceased died if, at the time that the amount of income is derived, the trustee or trustees of the trust, the society, or the institution is not, or are not, registered as a charitable entity.
 
+*Defined in this Act: amount, business, distribution, exempt income, income, New Zealand*
+
 ## History
 
 - Section CW 36(4) heading: added, on 1 July 2008, by section 67 of the Charities Act 2005 (2005 No 39).

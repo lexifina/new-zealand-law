@@ -23,6 +23,8 @@
 - **(3)** This section overrides the general permission and the capital limitation.
   The other general limitations still apply.
 
+*Defined in this Act: business, capital limitation, deduction, diminished value, general limitation, general permission, income, income year, *
+
 ## History
 
 - Section DO 5B was inserted, as from 1 October 2005, by section 185 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application as from income years corresponding to the 2005–06 tax year.

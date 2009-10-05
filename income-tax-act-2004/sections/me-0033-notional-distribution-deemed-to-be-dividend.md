@@ -16,8 +16,9 @@
 
   - **(b)** retain such particulars as will enable the Commissioner to determine whether any subsequent distribution in respect of the deemed dividend is not a dividend under section CD 18(3) or CD 24(1).
 
-- **(4)** Section MZ 20 modifies subsection (1).
+- **(4)** .
 
 ## History
 
+- Section ME 33(4): repealed (with effect on 1 October 2007), on 6 October 2009, by section 826 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ME 33(4): added (with effect from 1 October 2007), on 19 December 2007, by section 160 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

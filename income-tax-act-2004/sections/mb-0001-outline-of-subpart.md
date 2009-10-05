@@ -24,6 +24,8 @@
 
 - **(3)** In this subpart, a reference to an instalment classified by the letters A to H is a reference to a date in the table in schedule 13, part A (Months for payment of provisional tax and terminal tax) on which an instalment of provisional tax (A to F) or terminal tax (G and H) is payable by a provisional taxpayer for an income year that corresponds to a tax year.
 
+*Defined in this Act: amount, income tax, income year, instalment date, pay, provisional tax, provisional tax rules, provisional taxpayer, shortfall penalty, tax year, terminal tax, transitional year*
+
 ## History
 
 - Section MB 1: inserted, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

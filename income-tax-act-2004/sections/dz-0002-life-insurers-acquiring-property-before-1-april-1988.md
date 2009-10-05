@@ -48,3 +48,5 @@
 
 - **(4)** This section overrides the capital limitation.
   The general permission must still be satisfied and the other general limitations still apply.
+
+*Defined in this Act: amount, business, capital limitation, deduction, depreciation loss, financial arrangements rules, general limitation, general permission, income year, life insurance, Life Insurance Fund, life insurance policy, life insurer, old financial arrangements rules, property, superannuation category 1 scheme, superannuation fund, superannuation policy, superannuation scheme*

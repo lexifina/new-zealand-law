@@ -24,6 +24,8 @@
 
   - **(c)** terms used specifically in the thinning operations income equalisation scheme are defined in sections EH 80 and EH 81.
 
+*Defined in this Act: adverse event income equalisation scheme, Commissioner, deposit, income, main income equalisation scheme, person, tax year, thinning operations income equalisation scheme*
+
 ## History
 
 - Subsection (2)(a) and (b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

@@ -30,6 +30,8 @@
 
 - **(4)** The amount payable on a final instalment date is the amount of provisional tax determined under section MB 4(5) less the amount of any instalment previously due and payable.
 
+*Defined in this Act: amount, instalment date, pay, provisional tax, provisional taxpayer, transitional year*
+
 ## History
 
 - Section MB 22: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

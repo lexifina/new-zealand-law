@@ -23,3 +23,5 @@
 ### Contingent rights
 
 - **(5)** The second and third categories include rights that are contingent or discretionary.
+
+*Defined in this Act: attributing interest, direct income interest, FIF, foreign company, foreign superannuation scheme, life insurance policy*

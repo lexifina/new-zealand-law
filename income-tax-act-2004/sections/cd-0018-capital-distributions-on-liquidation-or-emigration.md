@@ -24,6 +24,8 @@
 
 - **(4)** An amount that is not a dividend as a result of subsection (3) is nevertheless treated as a return of capital for the purposes of the capital limitation.
 
+*Defined in this Act: amount, available capital distribution amount, available subscribed capital, capital limitation, company, dividend, emigrating company, levy, liquidation, ordering rule, pay, share, shareholder, statutory producer board*
+
 ## History
 
 - The heading to section CD 18 was amended, as from 3 April 2006, by section 9(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting or emigration after liquidation with application as from the income year corresponding to the 2005–06 tax year.

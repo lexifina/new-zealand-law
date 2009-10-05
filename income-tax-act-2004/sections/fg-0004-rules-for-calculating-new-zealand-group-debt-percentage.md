@@ -6,7 +6,11 @@
 
   - **(a)** the financial arrangement provides funds to the taxpayer (or another group member); and
 
-  - **(b)** the financial arrangement gives rise to an amount for which the taxpayer (or another group member) would be allowed a deduction, other than an amount that arises only from movement in currency exchange rates.
+  - **(b)** the financial arrangement—
+
+    - **(i)** gives rise to an amount for which the taxpayer, or another group member, would be allowed a deduction, other than an amount that arises only from movement in currency exchange rates:
+
+    - **(ii)** is a stapled debt security that is held by a person resident in New Zealand and is stapled to shares other than shares of a company that is a proportional-stapling company.
 
 - **(3)** **Total assets for the income year** means the aggregate on the relevant date chosen under subsection (5) of all assets of the taxpayer (or another group member), which (subject to the following subsections) must be measured, by any combination, elected by the taxpayer, of—
 
@@ -176,6 +180,7 @@
 
 ## History
 
+- Section FG 4(2)(b): substituted (with effect on 25 February 2008), on 6 October 2009, by section 806 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsection (12)(b) was amended, as from 1 July 2005, by section 56(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting New Zealand parent; and for New Zealand parent. with application as from the 2005–06 income year.
 - Subsection (12)(c) was inserted, as from 1 July 2005, by section 56(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 - Subsection (14)(b)(iii) was amended, as from 1 July 2005, by section 56(2) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting New Zealand parent; and for New Zealand parent. with application as from the 2005–06 income year.

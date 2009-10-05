@@ -8,6 +8,8 @@
 
 - **(2)** The amount of the dividend is the value of the money or property in which a beneficial interest would have vested in the unit holder if the bonus issue had not been made.
 
+*Defined in this Act: bonus issue, dividend, foreign company, unit holder, unit trust*
+
 ## History
 
 - Section CD 7C was inserted, as from 1 October 2005, by section 168 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

@@ -12,4 +12,4 @@
 
 - **(3)** If a filing taxpayer has schedular income, their income tax liability calculation is modified by section BC 7.
 
-*Defined in this Act: non-filing taxpayer*
+*Defined in this Act: amount, annual gross income, filing taxpayer, income, income tax liability, non-filing taxpayer, schedular income, tax, tax year*

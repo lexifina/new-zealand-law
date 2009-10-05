@@ -14,6 +14,8 @@
 
   - **(c)** section 141EA.
 
+*Defined in this Act: amount, GST ratio, pay, provisional taxpayer, residual income tax, shortfall penalty, tax year, terminal tax date*
+
 ## History
 
 - Section MB 28: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

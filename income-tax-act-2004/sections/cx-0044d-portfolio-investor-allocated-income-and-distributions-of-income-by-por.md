@@ -34,6 +34,8 @@
 
     - **(ii)** the amount of the distribution that is fully dividend withholding payment credited, as that term is defined in section NG 2(4).
 
+*Defined in this Act: amount, distribution, excluded income, income, income year, investor, New Zealand resident, portfolio investment entity, portfolio investor allocated income, portfolio investor exit period, portfolio investor rate, portfolio listed company, portfolio tax rate entity, prescribed investor rate, return of income, zero-rated portfolio investor*
+
 ## History
 
 - Section CX 44D: inserted, on 1 October 2007, by section 15 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

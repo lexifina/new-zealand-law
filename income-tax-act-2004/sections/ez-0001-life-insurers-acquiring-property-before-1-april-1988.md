@@ -45,3 +45,5 @@
 ### Timing of deduction
 
 - **(10)** The life insurer is allowed the deduction in the income year in which they dispose of the property.
+
+*Defined in this Act: amount, deduction, financial arrangement, income year, Life Insurance Fund, life insurance policy, life insurer, property, specified base cost for 1983 income year property, superannuation policy*

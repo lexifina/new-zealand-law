@@ -7,3 +7,5 @@
 ### Application of sections CU 17 to CU 19
 
 - **(2)** The sections apply, as far as applicable, to such a loan as if section 45 of the Income Tax Amendment Act 1979 were the only provision of it that had been enacted.
+
+*Defined in this Act: company, mineral*

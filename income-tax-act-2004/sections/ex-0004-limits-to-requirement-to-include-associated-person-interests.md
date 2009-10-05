@@ -8,4 +8,4 @@
 
 - **(2)** Despite section EX 3(b) and (d), for the purposes of determining whether a foreign company is a CFC, a direct control interest or indirect control interest may be counted only once.
 
-*Defined in this Act: non-resident*
+*Defined in this Act: associated person, CFC, control interest, direct control interest, foreign company, New Zealand resident, non-resident, relative*

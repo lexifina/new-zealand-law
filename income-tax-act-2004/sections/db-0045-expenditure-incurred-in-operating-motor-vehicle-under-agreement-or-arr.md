@@ -9,6 +9,8 @@
 - **(2)** This section overrides the private limitation and exempt income limitation.
   The general permission must still be satisfied and the other general limitations still apply.
 
+*Defined in this Act: arrangement, deduction, depreciation loss, exempt income limitation, FBT rules, general limitation, general permission, lease, loss, motor vehicle*
+
 ## History
 
 - Section DB 45 was inserted, as from 1 April 2006, by section 45(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for expenditure incurred as from 1 April 2006.

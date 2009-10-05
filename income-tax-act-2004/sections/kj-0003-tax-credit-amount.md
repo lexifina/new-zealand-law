@@ -32,6 +32,8 @@
 
   - **(b)** **included days** are the number of days in the member credit year on which the person meets the requirements in section KJ 2.
 
+*Defined in this Act: amount, complying superannuation fund, KiwiSaver scheme, member credit contributions, member credit year, salary or wages*
+
 ## History
 
 - Section KJ 3: substituted (with effect from 1 July 2007), on 19 December 2007, by section 7 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

@@ -19,6 +19,8 @@
 - **(3)** This section overrides the capital limitation.
   The general permission and other general limitations still apply.
 
+*Defined in this Act: accounting year, capital limitation, deduction, general limitation, general permission, income year*
+
 ## History
 
 - Section DB 13B was inserted, as from 1 October 2005, by section 178 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

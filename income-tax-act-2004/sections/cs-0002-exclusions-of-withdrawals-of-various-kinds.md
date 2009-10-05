@@ -66,7 +66,7 @@
 
 - **(10)** Section 32C of the Tax Administration Act 1994 applies when this section applies.
 
-*Defined in this Act: employer's contributions to superannuation savings, member's contribution*
+*Defined in this Act: amount, employer, employer's contributions to superannuation savings, life insurance, member, member's contribution, pay, pay period, premium, specified superannuation contribution, superannuation fund, trustee, withdrawal*
 
 ## History
 

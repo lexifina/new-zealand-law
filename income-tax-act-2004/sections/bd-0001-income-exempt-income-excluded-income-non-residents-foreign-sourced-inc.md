@@ -36,7 +36,7 @@
 
   - **(c)** their non-residents' foreign-sourced income.
 
-*Defined in this Act: foreign-sourced amount, non-resident, non-residents' foreign-sourced income*
+*Defined in this Act: amount, annual gross income, assessable income, excluded income, exempt income, foreign-sourced amount, income, non-resident, non-residents' foreign-sourced income*
 
 ## History
 

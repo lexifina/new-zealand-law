@@ -31,3 +31,5 @@
   **accrual accounting method** means a method of accounting that is regarded as accrual accounting under generally accepted accounting practice
 
   **cash accounting method** means a method of accounting by which the income tax liability of a person is calculated by reference to cash receipts or outgoings.
+
+*Defined in this Act: accrual accounting method, amount, cash accounting method, deduction, generally accepted accounting practice, income, income tax liability, income year*

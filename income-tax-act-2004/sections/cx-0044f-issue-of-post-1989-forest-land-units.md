@@ -8,7 +8,7 @@
 
 - **(2)** An amount of income derived by the person from the issue is excluded income, if the person is treated as deriving an amount of income from the issue.
 
-*Defined in this Act: post-1989 forest land unit*
+*Defined in this Act: amount, excluded income, income, post-1989 forest land unit*
 
 ## History
 

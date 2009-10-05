@@ -26,7 +26,7 @@
 
   - **(b)** an overseas pension to the extent to which it is subject to an arrangement under section 70(3) of the Social Security Act 1964 but not to the extent of the equivalent amount of New Zealand superannuation, veteran's pension, or income-tested benefit paid under section 70(3)(b) of the Act.
 
-*Defined in this Act: income-tested benefit, portable veteran's pension, veteran's pension*
+*Defined in this Act: amount, exempt income, income-tested benefit, New Zealand superannuation, overseas pension, portable New Zealand superannuation, portable veteran's pension, veteran's pension*
 
 ## History
 

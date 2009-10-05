@@ -31,6 +31,8 @@
 > Ms Orange is ordinarily liable to pay provisional tax in 3 instalments aligned with her GST payment dates (s MB 8(2)).
 > However, because her first business day falls in the period that starts on 21 December (30 days before instalment D) and ends on 31 March, Ms Orange has 1 payment of provisional tax for the year, due on 7 May.
 
+*Defined in this Act: amount, corresponding income year, first business day, GST, new provisional taxpayer, pay, provisional tax, residual income tax, return of income, tax year, taxpayer*
+
 ## History
 
 - Section MB 14: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

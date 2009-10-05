@@ -21,3 +21,5 @@
   - **(b)** any other deduction that the company has been allowed for the cost of the asset; and
 
   - **(c)** any other matters that the Commissioner considers relevant.
+
+*Defined in this Act: amount, Commissioner, deduction, depreciation loss, income, income from mining, income year, mining company*

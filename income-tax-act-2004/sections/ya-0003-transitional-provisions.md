@@ -27,3 +27,5 @@
   - **(a)** a new law specified in schedule 22A (Identified policy changes); or
 
   - **(b)** a new law that is amended after the commencement of this Act, with effect from the date on which the amendment comes into force.
+
+*Defined in this Act: commencement of this Act, taxation law*

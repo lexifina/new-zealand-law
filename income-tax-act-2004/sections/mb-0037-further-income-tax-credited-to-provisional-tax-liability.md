@@ -17,6 +17,8 @@
 
   - **(b)** to the extent of the amount of further income tax, to later instalments in the order in which they are due and payable.
 
+*Defined in this Act: amount, company, further income tax, pay, provisional tax*
+
 ## History
 
 - Section MB 37: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

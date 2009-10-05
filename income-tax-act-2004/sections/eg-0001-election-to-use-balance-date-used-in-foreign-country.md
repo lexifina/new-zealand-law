@@ -91,3 +91,5 @@
   **foreign expenditure** means expenditure that is incurred in deriving foreign source income
 
   **foreign source income** means income that is not derived from New Zealand and that is not exempt income.
+
+*Defined in this Act: annual income tax balance date, assessable income, attributed CFC income, attributing interest, Commissioner, company, deduction, derived from New Zealand, dividend, exempt income, FIF income, financial arrangements rules, foreign expenditure, foreign source income, income, income year, net income, resident in New Zealand, return of income, tax year*

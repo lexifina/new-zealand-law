@@ -36,6 +36,8 @@
 
   - **(b)** that the Chief of Defence Force delineates for that mission.
 
+*Defined in this Act: amount, exempt income, income, New Zealand, operational allowance, operational area*
+
 ## History
 
 - Section CW 19 was substituted, as from 18 March 2007, by section 11 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

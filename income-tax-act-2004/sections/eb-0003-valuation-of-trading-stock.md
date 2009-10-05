@@ -15,3 +15,5 @@
 ### Excepted financial arrangements valued at cost
 
 - **(3)** Despite anything in this subpart, the value of any trading stock that is an excepted financial arrangement must be determined under subpart ED (Valuation of excepted financial arrangements).
+
+*Defined in this Act: business, excepted financial arrangement, income year, trading stock*

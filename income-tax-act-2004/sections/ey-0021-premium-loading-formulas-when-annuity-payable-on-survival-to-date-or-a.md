@@ -18,3 +18,5 @@
   - **(b)** on the assumption that the life insured survived to the date or age; and
 
   - **(c)** using the same assumptions and bases of calculation as are used to calculate the life insurer's actuarial reserves for the income year.
+
+*Defined in this Act: actuarial reserves, income year, life insurance policy, life insured, life insurer, pay, payment, premium loading formula*

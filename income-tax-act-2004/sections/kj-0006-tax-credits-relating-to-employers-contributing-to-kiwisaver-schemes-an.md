@@ -20,6 +20,8 @@
 - **(4)** For the purposes of this section and sections KJ 7 to KJ 12, a private domestic worker who is an employer under paragraph (c) of the definition of *employer* in section 4 of the KiwiSaver Act 2006 is treated as making payments of salary or wages to themselves in the capacity of employee.
   Consequently, the private domestic worker may be both employer and employee, for the purposes of this section and sections KJ 7 to KJ 12.
 
+*Defined in this Act: amount, complying superannuation fund, employee, employer, KiwiSaver scheme, PAYE period, private domestic worker*
+
 ## History
 
 - Section KJ 6: added, on 1 April 2008, by section 10 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

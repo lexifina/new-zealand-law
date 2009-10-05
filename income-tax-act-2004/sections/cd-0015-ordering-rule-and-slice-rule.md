@@ -31,3 +31,5 @@
   - **(a)** the company is not resident in New Zealand; and
 
   - **(b)** the relevant shareholder cannot obtain sufficient information to calculate the actual available subscribed capital per share using the relevant rule.
+
+*Defined in this Act: available subscribed capital, cancellation, foreign company, ordering rule, resident in New Zealand, share, shareholder, shares of the same class, slice rule*

@@ -27,3 +27,5 @@
   - **(a)** the new law applies to the arrangement or to the person and the arrangement; or
 
   - **(b)** this subsection applies to the arrangement or to the person and the arrangement.
+
+*Defined in this Act: arrangement, binding ruling, commencement of this Act, Commissioner, taxation law*

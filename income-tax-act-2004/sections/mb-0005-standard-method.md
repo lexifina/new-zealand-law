@@ -33,6 +33,8 @@
 - **(6)** Residual income tax in transitional years is calculated under section MB 19.
   For consolidated groups of companies, the calculation is made under section MB 30.
 
+*Defined in this Act: amount, assessment, Commissioner, consolidated group, corresponding income year, income tax liability, instalment date, notice, pay, provisional tax, residual income tax, return of income, tax year, taxpayer, transitional year*
+
 ## History
 
 - Section MB 5: substituted, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

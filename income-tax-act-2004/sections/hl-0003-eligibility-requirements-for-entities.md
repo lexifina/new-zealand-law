@@ -64,6 +64,8 @@
 
 - **(11)** The entity history requirement is that the entity must not, before the day on which the election to be a portfolio investment entity is to be effective, have ceased to be a portfolio investment entity under section HL 14(1), unless the cessation occurred more than 5 years before the day on which the election is effective.
 
+*Defined in this Act: company, double tax agreement, group investment fund, life insurance, portfolio defined benefit fund, portfolio investment entity, portfolio listed company, portfolio tax rate entity, resident in New Zealand, superannuation fund*
+
 ## History
 
 - Section HL 3: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

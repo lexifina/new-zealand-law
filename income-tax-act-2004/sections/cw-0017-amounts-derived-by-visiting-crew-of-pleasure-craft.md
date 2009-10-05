@@ -30,4 +30,4 @@
 
   **pleasure craft** is defined in section 2 of the Maritime Transport Act 1994.
 
-*Defined in this Act: non-resident, non-resident crew member*
+*Defined in this Act: amount, controlled foreign company, exempt income, income, New Zealand, non-resident, non-resident crew member, pleasure craft, resident in New Zealand, year*

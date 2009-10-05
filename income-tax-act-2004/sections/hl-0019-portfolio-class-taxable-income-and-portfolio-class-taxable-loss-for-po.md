@@ -46,6 +46,8 @@
 
   - **(b)** the total amount of the class net income referred to in subsection (5).
 
+*Defined in this Act: amount, portfolio allocation period, portfolio class land loss, portfolio class net income, portfolio class net loss, portfolio class taxable income, portfolio class taxable loss, portfolio entity formation loss, portfolio investor class, portfolio investor interest, tax year*
+
 ## History
 
 - Section HL 19: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

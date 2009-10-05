@@ -22,7 +22,7 @@
 
 - **(2)** The person is treated as having acquired the accrued entitlement immediately after the situation arose and as having paid the market value that the accrued entitlement had at that time.
 
-*Defined in this Act: non-resident, *
+*Defined in this Act: accrued entitlement, business, consideration, excepted financial arrangement, financial arrangement, fixed establishment, New Zealand, New Zealand resident, non-resident, , transitional resident*
 
 ## History
 

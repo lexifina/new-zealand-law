@@ -6,6 +6,8 @@
 
 - **(2)** This section supplements the general permission and overrides all the general limitations.
 
+*Defined in this Act: amount, deduction, general limitation, general permission, supplement*
+
 ## History
 
 - Section DB 9B was inserted, as from 1 April 2005, by section 40(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.

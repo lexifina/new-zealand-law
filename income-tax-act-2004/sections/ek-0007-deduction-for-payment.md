@@ -32,6 +32,8 @@
 
 - **(6)** The person is allowed the deduction for the income year for which the payment is made.
 
+*Defined in this Act: Commissioner, deduction, environmental restoration account, income tax, income year, maximum payment, tax year, taxable income*
+
 ## History
 
 - Subpart EK (sections EK 1 to EK 23) was inserted, as from 1 October 2005, by section 42(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application for expenditure incurred by a person in an income year starting on or after 10 June 2005.

@@ -26,6 +26,8 @@
 
 - **(3)** The amount of the dividend is the amount chosen by the company.
 
+*Defined in this Act: amount, bonus issue, bonus issue in lieu, Commissioner, company, dividend, notice*
+
 ## History
 
 - Subsection (1) (excluding the heading) was substituted, as from 1 October 2005, by section 8(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application for an issue of shares made on or after 16 November 2004.

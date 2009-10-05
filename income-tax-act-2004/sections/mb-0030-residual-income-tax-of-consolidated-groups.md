@@ -13,6 +13,8 @@
 
 - **(3)** If the company is a member of a group for part of the tax year, this section applies only to instalments of provisional tax payable after the date on which the company becomes a member.
 
+*Defined in this Act: amount, company, consolidated group, pay, provisional tax, provisional tax rules, residual income tax, tax year*
+
 ## History
 
 - Section MB 30: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

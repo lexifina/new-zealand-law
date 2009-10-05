@@ -22,9 +22,7 @@
 
 ### Measurement of available subscribed capital
 
-- **(4)** When the direct income interest in the category in subsection
-
-- **(1)** (a) is calculated, the percentage is the total of the available subscribed capital per share calculated under the slice rule of the shares held as a percentage of the total available subscribed capital per share calculated under the slice rule of all shares in the company.
+- **(4)** When the direct income interest in the category in subsection (1)(a) is calculated, the percentage is the total of the available subscribed capital per share calculated under the slice rule of the shares held as a percentage of the total available subscribed capital per share calculated under the slice rule of all shares in the company.
 
 ### Varying decision-making rights
 
@@ -38,14 +36,15 @@
 
   - **(b)** the person's entitlement is unchanged during the period; and
 
-  - **(c)** a payment of interest on a debenture subject to section FC 1 (Floating rate of interest on debentures) or FC 2 (Interest on debentures issued in substitution for shares) is a distribution of income.
+  - **(c)** a payment of interest on a debenture subject to section FC 1 (Floating rate of interest on debentures) or FC 2 (Interest on debentures issued in substitution for shares) or FC 2B (Stapled debt securities) is a distribution of income.
 
 ### Meaning of company
 
 - **(7)** In this section, and in defined terms referred to in this section, company includes an entity listed in schedule 4, part A (Foreign investment funds).
 
-*Defined in this Act: shareholder decision-making rights*
+*Defined in this Act: accounting period, available subscribed capital, company, debentures, direct income interest, FIF, foreign company, income, interest, payment, share, shareholder decision-making rights, slice rule*
 
 ## History
 
 - Subsection (1)(a) to (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Section EX 31(6)(c): amended (with effect on 25 February 2008), on 6 October 2009, by section 792 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

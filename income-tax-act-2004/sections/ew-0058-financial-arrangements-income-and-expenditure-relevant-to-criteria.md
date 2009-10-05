@@ -48,3 +48,5 @@
   - **(c)** the value of the arrangement, if expenditure is incurred under it; and
 
   - **(d)** expenditure incurred under the arrangement.
+
+*Defined in this Act: beneficiary income, financial arrangement, financial arrangements rules, income, old financial arrangements rules, return of income, trust rules, trustee, trustee income*

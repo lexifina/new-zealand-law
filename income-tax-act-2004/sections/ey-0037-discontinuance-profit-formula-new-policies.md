@@ -20,3 +20,5 @@
 - **(4)** Termination payment is the claim payable by the life insurer when the life insurance policy terminates.
   It may be zero.
   A variation to termination payment is in section EY 39(3).
+
+*Defined in this Act: claim, discontinuance profit formula, life insurance policy, life insurer, pay, premium*

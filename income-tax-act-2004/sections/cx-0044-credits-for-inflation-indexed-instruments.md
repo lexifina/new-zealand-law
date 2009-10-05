@@ -13,3 +13,5 @@
 ### Excluded income
 
 - **(2)** The credit is excluded income of the lender.
+
+*Defined in this Act: amount, excluded income, money lent, New Zealand, pay*

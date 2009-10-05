@@ -22,9 +22,9 @@
 
 - **(3)** The deduction is no more than the lesser of—
 
-  - **(a)** 50% of the amount that, if this section did not exist, would be the net income of the holding company in the tax year in which the amount is written off; and
+  - **(a)** 50% of the amount that, if this section did not exist, would be the net income of the holding company in the income year in which the amount is written off; and
 
-    - **(b)** the prescribed proportion of all the mining exploration expenditure and mining development expenditure incurred by the mining company in the tax year in which the amount is written off, reduced by all the deductions the holding company is allowed under this section in all tax years before the tax year in which the amount is written off.
+  - **(b)** the prescribed proportion of the total amount of mining exploration expenditure and mining development expenditure incurred by the mining company before the end of the income year in which the amount referred to in subsection (1) is written off, reduced by the total amount of deductions the holding company is allowed under this section in all income years before the income year in which that amount is written off.
 
 ### Timing of deduction
 
@@ -38,3 +38,10 @@
 
 - **(6)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
+
+*Defined in this Act: amount, capital limitation, deduction, general limitation, general permission, holding company, interest, loan, mining company, mining development expenditure, mining exploration expenditure, net income, prescribed proportion, reinvestment profit, supplement, tax, tax year*
+
+## History
+
+- Section DU 12(3)(a): amended (with effect on 1 April 2005), on 6 October 2009, by section 767(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DU 12(3)(b): substituted (with effect on 1 April 2005), on 6 October 2009, by section 767(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

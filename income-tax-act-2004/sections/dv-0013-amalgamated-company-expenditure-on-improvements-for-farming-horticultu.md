@@ -19,6 +19,8 @@
 - **(3)** This section supplements the general permission.
   The general limitations still apply.
 
+*Defined in this Act: amalgamated company, amalgamating company, business, deduction, general limitation, general permission, qualifying amalgamation, supplement*
+
 ## History
 
 - The heading was amended, as from 1 October 2005, by section 188(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the word horticultural, after the word farming,.

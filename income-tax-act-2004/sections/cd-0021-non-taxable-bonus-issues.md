@@ -2,4 +2,4 @@
 
 A non-taxable bonus issue is not a dividend.
 
-*Defined in this Act: non-taxable bonus issue*
+*Defined in this Act: dividend, non-taxable bonus issue*

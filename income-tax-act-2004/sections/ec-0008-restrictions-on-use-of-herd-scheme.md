@@ -7,3 +7,5 @@
 ### Herd scheme: second restriction on use of other method
 
 - **(2)** A person who values livestock of a particular type under the herd scheme must value all male breeding stock of that type under the herd scheme in an income year if, in the income year, they also value any livestock of that type under the national standard cost scheme or under the cost price method.
+
+*Defined in this Act: class, cost price, herd scheme, income year, national standard cost scheme, type*

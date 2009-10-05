@@ -50,7 +50,7 @@
 
 - **(6)** The election applies for distributions in the income year referred to in subsection (5) and for distributions in later income years.
 
-*Defined in this Act: co-operative company, foreign-sourced amount*
+*Defined in this Act: company, co-operative company, foreign-sourced amount, resident in New Zealand, shareholder*
 
 ## History
 

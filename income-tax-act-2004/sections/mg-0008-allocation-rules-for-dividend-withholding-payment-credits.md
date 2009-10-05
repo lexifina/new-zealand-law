@@ -40,10 +40,11 @@
 
 - **(8)** Nothing in this section applies to a dividend that is the subject of a determination made by a statutory producer board or a cooperative company in accordance with section ME 30 or ME 35.
 
-- **(9)** Sections MZ 13 and MZ 14 modify this section.
+- **(9)**
 
 ## History
 
 - Section MG 8(1) item a: amended (with effect from 1 October 2007), on 19 December 2007, by section 168(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsections (5) to (7) were repealed, as from 1 October 2005, by section 241 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section MG 8(9): repealed (with effect on 1 October 2007), on 6 October 2009, by section 833 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MG 8(9): added (with effect from 1 October 2007), on 19 December 2007, by section 168(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

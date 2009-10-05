@@ -32,6 +32,8 @@
 
   - **(b)** the actual age in years, if the broodmare is 7 years of age or less at the end of the income year.
 
+*Defined in this Act: broodmare, cost price, income year, year*
+
 ## History
 
 - Sections EZ 4B and EZ 4C were inserted, as from 1 August 2006, by section 101 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

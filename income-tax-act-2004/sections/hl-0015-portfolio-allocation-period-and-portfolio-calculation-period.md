@@ -42,6 +42,8 @@
 
     - **(ii)** chooses the portfolio calculation period by giving a notice to the Commissioner when the entity makes the election under section HL 22.
 
+*Defined in this Act: Commissioner, notice, portfolio allocation period, portfolio calculation period, portfolio tax rate entity, quarter, tax year*
+
 ## History
 
 - Section HL 15: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

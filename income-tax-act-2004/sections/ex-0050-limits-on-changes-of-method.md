@@ -90,6 +90,8 @@
 
   - **(d)** is not a superannuation scheme.
 
+*Defined in this Act: accounting period, accounting profits method, attributing interest, branch equivalent method, calculation method, Commissioner, comparative value method, cost method, deemed rate of return method, exempt income, fair dividend rate method, FIF, FIF income, income tax liability, income year, loss, market value, notice, qualifying trust, settlor, superannuation scheme, trustee*
+
 ## History
 
 - Section EX 50(1): amended (with effect from 1 April 2007), on 19 December 2007, by section 94(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

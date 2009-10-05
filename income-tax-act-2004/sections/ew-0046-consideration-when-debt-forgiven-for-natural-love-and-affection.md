@@ -38,6 +38,8 @@
 
 - **(4)** The debtor is treated as having paid the debt on the date on which the creditor forgives it.
 
+*Defined in this Act: amount, consideration, income*
+
 ## History
 
 - Subsection (2)(b)(i) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

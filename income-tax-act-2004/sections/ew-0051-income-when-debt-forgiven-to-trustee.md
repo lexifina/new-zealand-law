@@ -73,3 +73,5 @@
 ### Application of Tax Administration Act 1994
 
 - **(7)** Section 22B of the Tax Administration Act 1994 applies to a trustee to whom this section applies.
+
+*Defined in this Act: amount, beneficiary income, distribution, income, income year, trustee*

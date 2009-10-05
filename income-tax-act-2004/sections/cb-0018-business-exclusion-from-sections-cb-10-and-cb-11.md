@@ -8,6 +8,8 @@ Sections CB 10 and CB 11 do not apply if—
 
 - **(c)** the business does not consist of the undertaking or scheme.
 
+*Defined in this Act: business, land*
+
 ## History
 
 - Section CB 18 heading: amended (with effect from 1 April 2005), on 19 December 2007, by section 9(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

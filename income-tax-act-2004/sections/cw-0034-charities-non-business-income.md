@@ -24,7 +24,7 @@
 
   - **(b)** a local authority from a council-controlled organisation, other than from a council-controlled organisation operating a hospital as a charitable activity on behalf of the local authority.
 
-*Defined in this Act: council-controlled organisation*
+*Defined in this Act: amount, business, charitable purpose, council-controlled organisation, exempt income, income, local authority, trustee*
 
 ## History
 

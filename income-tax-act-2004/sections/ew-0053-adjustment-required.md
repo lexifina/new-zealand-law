@@ -43,3 +43,5 @@
 ### Second step
 
 - **(6)** The second step the person takes is to calculate the income tax liability for each income year using the income or expenditure calculated under subsections (4) and (5) in substitution for the income or expenditure previously calculated for the financial arrangement for each income year.
+
+*Defined in this Act: amount, associated person, Commissioner, consideration, financial arrangement, financial arrangements rules, income, income tax liability, income year, prescribed*

@@ -20,4 +20,4 @@
 
 - **(5)** A person who has an obligation under subpart BF (Other obligations) must satisfy it under that subpart.
 
-*Defined in this Act: non-filing taxpayer*
+*Defined in this Act: income tax liability, non-filing taxpayer, provisional tax rules, provisional tax, provisional taxpayer, return of income, tax year*

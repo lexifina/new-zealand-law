@@ -12,6 +12,8 @@
 
 - **(2)** If an amalgamating company ceases to exist on an amalgamation, subsection (1) applies from the time of the amalgamation as if retirement scheme contribution withholding tax deductions payable by the amalgamating company in the year preceding the year in which the amalgamation takes place were payable by the amalgamated company.
 
+*Defined in this Act: Commissioner, imputation credit, Maori authority credit, notice, tax file number*
+
 ## History
 
 - Section NEB 3: inserted (with effect from 1 April 2007), on 19 December 2007, by section 178 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

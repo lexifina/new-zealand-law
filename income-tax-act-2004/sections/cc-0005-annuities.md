@@ -11,3 +11,5 @@
 ### Relationship with sections CW 4 and CW 24
 
 - **(3)** This section is overridden by sections CW 4 (Annuities under life insurance policies) and CW 24 (Annuities from Crown Bank Accounts).
+
+*Defined in this Act: income*

@@ -40,6 +40,8 @@
   - **(b)** subsections (3) and (3B) override the capital limitation.
     The general permission must still be satisfied and the other general limitations still apply.
 
+*Defined in this Act: amount, arrangement, associated person, business, capital limitation, deduction, employee, employment income, general limitation, general permission, income year, supplement, time of the sale*
+
 ## History
 
 - Section DC 9(2)(a): amended (with effect from 1 April 2005), on 19 December 2007, by section 35(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

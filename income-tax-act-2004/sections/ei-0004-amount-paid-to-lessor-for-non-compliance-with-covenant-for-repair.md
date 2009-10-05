@@ -25,3 +25,5 @@
 ### Relationship with sections CC 2 and EI 5
 
 - **(6)** This section overrides section CC 2(2) (Non-compliance with covenant for repair) and is overridden by section EI 5.
+
+*Defined in this Act: amount, Commissioner, income, income year, notice, return of income*

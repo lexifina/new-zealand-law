@@ -69,6 +69,8 @@
 
   - **(b)** subsection (9) overrides the general permission.
 
+*Defined in this Act: amount, assessable income, capital limitation, Commissioner, deduction, exempt income limitation, general limitation, general permission, income year, notice, return of income, superannuation fund, supplement*
+
 ## History
 
 - Subsection (10)(a)(i) to (iii) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; and.

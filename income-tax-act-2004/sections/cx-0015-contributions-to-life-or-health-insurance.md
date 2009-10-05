@@ -56,6 +56,8 @@
 
   - **(b)** disease or sickness of the employee, their spouse, civil union partner or de facto partner, or their child.
 
+*Defined in this Act: contribution, employee, employer, friendly society, fringe benefit, life insurance, specified insurance premium, year*
+
 ## History
 
 - Subsection (3) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse.

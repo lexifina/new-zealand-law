@@ -22,6 +22,8 @@
 
   - **(c)** the balance of the tax amount remaining owing after the payments made under paragraphs (a) and (b), in the second tax year following the tax year in which the entity becomes a portfolio investment entity.
 
+*Defined in this Act: income tax, income year, interest, portfolio investment entity, provisional tax, tax year*
+
 ## History
 
 - Section HL 13: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

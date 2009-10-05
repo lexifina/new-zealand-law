@@ -28,6 +28,8 @@
 
 - **(4)** An amount equal to the employer's liability under this section is treated as a tax credit to be used under section KJ 9(2)(a).
 
+*Defined in this Act: amount, Commissioner, employer, PAYE period, tax deduction*
+
 ## History
 
 - Section KJ 10: added, on 1 April 2008, by section 10 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

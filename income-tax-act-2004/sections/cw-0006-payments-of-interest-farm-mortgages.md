@@ -27,3 +27,5 @@
 ### Relationship with section KE 1
 
 - **(3)** A person who derives interest that is exempt income under this section is not entitled to a rebate for the interest under section KE 1 (Rebate for interest on home vendor mortgages).
+
+*Defined in this Act: absentee, Commissioner, company, exempt income, income tax, interest, Maori authority, mortgage, notice, public authority, trustee*

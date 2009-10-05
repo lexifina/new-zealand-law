@@ -19,3 +19,5 @@
 ### Relationship with sections IE 3 and IG 4
 
 - **(3)** Any excess not able to be deducted because of subsection (1) is an attributed CFC net loss able to be used under section IE 3 (Attributed CFC net losses) or IG 4 (Group of companies attributed CFC net losses).
+
+*Defined in this Act: accounting period, amount, attributed CFC income, attributed CFC loss, attributed CFC net loss, branch equivalent method, CFC, deduction, FIF, FIF income, FIF loss, income year*

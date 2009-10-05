@@ -32,6 +32,8 @@
 
   - **(d)** a liability is cancelled to the extent to which it is irrecoverable or unenforceable through lapse of time.
 
+*Defined in this Act: amount, deduction, dividend, income, income year, New Zealand*
+
 ## History
 
 - Subsection (4)(a) to (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for ; or.

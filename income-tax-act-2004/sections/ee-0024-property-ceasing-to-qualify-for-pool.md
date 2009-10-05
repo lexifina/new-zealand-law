@@ -5,3 +5,5 @@ If a person starts using an item of property included in a pool in such a way as
 - **(a)** they disposed of it for its market value; and
 
 - **(b)** they immediately reacquired it for its market value.
+
+*Defined in this Act: acquire, dispose, pool, property*

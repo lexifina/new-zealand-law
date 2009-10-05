@@ -11,3 +11,5 @@
 ### Closing sum assured
 
 - **(3)** In using the mortality profit formula, the life insurer must reduce closing sum assured by the claim receivable by the life insurer under the life reinsurance policy for the contingency against which the life insured is covered under the life insurance policy.
+
+*Defined in this Act: claim, life insurance policy, life insured, life insurer, life reinsurance policy, mortality profit formula, partial reinsurance*

@@ -10,6 +10,8 @@ A New Zealand resident's control interest in a foreign company at any time is th
 
 - **(d)** any indirect control interests in the company held by persons associated with the New Zealand resident.
 
+*Defined in this Act: associated person, control interest, control interest category, direct control interest, foreign company, New Zealand resident*
+
 ## History
 
 - Paragraphs (a) to (c) were amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

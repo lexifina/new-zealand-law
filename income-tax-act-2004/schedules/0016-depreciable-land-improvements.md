@@ -19,3 +19,6 @@
 | 14 | tanks |
 | 15 | tunnels |
 | 16 | wharves |
+| 17 | pipes |
+
+> Schedule 16 item 17: added (with effect on 1 April 2005), on 6 October 2009, by section 845(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -22,6 +22,8 @@
 
   - **(c)** is not a fringe benefit under section CX 9.
 
+*Defined in this Act: business, charitable organisation, employee, employment, fringe benefit*
+
 ## History
 
 - The heading to subsection (1) was inserted, as from 1 April 2006, by section 35(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3). *See* section 35(2) of that Act as to the application of this amendment for a person and a period beginning as from 1 April 2006 for which the person or the person's employer is required to forward a return to the Commissioner under subpart ND (Fringe benefit tax).

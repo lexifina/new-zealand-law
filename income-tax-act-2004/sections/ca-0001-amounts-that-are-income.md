@@ -7,3 +7,5 @@
 ### Ordinary meaning
 
 - **(2)** An amount is also income of a person if it is their income under ordinary concepts.
+
+*Defined in this Act: amount, income*

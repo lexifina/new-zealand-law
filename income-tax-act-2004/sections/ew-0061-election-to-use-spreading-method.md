@@ -27,3 +27,5 @@
 ### Effect of revocation
 
 - **(6)** The revocation applies to all financial arrangements the person enters into after the income year in which the notice is given.
+
+*Defined in this Act: cash basis person, Commissioner, financial arrangement, income year, notice, return of income, spreading method*

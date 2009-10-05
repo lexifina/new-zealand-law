@@ -8,6 +8,8 @@
 
 - **(2)** Section KJ 5 provides some rules for the tax credit.
 
+*Defined in this Act: amount, Commissioner, complying superannuation fund, KiwiSaver scheme, member credit year*
+
 ## History
 
 - Subpart KJ (sections KJ 1 to KJ 5) was inserted, as from 1 July 2007, by section 39 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

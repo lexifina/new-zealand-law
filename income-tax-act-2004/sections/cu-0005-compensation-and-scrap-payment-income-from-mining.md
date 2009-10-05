@@ -15,3 +15,5 @@
 ### Relationship with sections CU 6 to CU 8
 
 - **(3)** This section is overridden by sections CU 6 to CU 8.
+
+*Defined in this Act: amount, asset, income from mining, income year, mining company*

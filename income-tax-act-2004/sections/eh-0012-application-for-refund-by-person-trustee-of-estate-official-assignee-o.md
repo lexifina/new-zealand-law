@@ -22,6 +22,8 @@
 
   - **(c)** state the amount applied for.
 
+*Defined in this Act: amount, Commissioner, liquidation, main income equalisation account, person, trustee*
+
 ## History
 
 - Subsection (1)(a) to (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

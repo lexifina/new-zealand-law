@@ -38,6 +38,8 @@
 
   - **(d)** whether the payment is an instalment of the purchase price of personal property.
 
+*Defined in this Act: income, royalty, standing timber*
+
 ## History
 
 - Subsection (2)(a) was amended, as from 1 October 2005, by section 7 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting patent, plant variety rights, for the expression patent, with application as from the 2005–06 income year.

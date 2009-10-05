@@ -17,3 +17,5 @@
 ### Termination payment
 
 - **(3)** In using the discontinuance profit formula (new policies), the life insurer must reduce termination payment by the claim receivable by the life insurer under the life reinsurance policy for the termination of the life insurance policy.
+
+*Defined in this Act: amount, claim, discontinuance profit formula, income year, life insurance policy, life insurer, life reinsurance policy, partial reinsurance, pay, payment, premium*

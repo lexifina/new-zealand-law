@@ -11,3 +11,5 @@
 ### Income or expenditure under remaining excepted financial arrangements
 
 - **(3)** If an excepted financial arrangement described in any of section EW 5(16) to (23) is part of a financial arrangement, an amount solely attributable to the excepted financial arrangement is an amount taken into account under the financial arrangements rules.
+
+*Defined in this Act: amount, excepted financial arrangement, financial arrangement, financial arrangements rules, income*

@@ -8,6 +8,8 @@ A person who becomes an investor in a portfolio tax rate entity may be treated b
 
 - **(c)** the entity acquires sufficient portfolio entity investments to qualify the investor as a member of the class as soon after the investor's acquisition of the interests as is practicable.
 
+*Defined in this Act: investor, portfolio investor class, portfolio investor interest*
+
 ## History
 
 - Section HL 17: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

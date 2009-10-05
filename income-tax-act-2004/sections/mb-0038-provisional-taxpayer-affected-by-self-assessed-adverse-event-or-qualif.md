@@ -25,6 +25,8 @@
 
 - **(4)** If a revised estimate is accepted under subsection (3), it is treated as the estimate applying on the date of instalment F.
 
+*Defined in this Act: Commissioner, provisional tax, provisional taxpayer, qualifying event*
+
 ## History
 
 - Section MB 38: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

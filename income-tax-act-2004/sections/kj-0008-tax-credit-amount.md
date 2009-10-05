@@ -14,6 +14,8 @@
 
 - **(2)** In the formula, **weeks in PAYE period** is the number of weeks (with fractions of a week expressed as a decimal) in the PAYE period that the employee meets the requirements of section KJ 7(a), including weeks in the PAYE period that the employer does not pay an amount of employer contribution.
 
+*Defined in this Act: amount, employee, employer, PAYE period*
+
 ## History
 
 - Section KJ 8: added, on 1 April 2008, by section 10 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

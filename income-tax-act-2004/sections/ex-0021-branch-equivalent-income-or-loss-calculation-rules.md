@@ -246,7 +246,7 @@
 
 - **(35)** A CFC has no amount of branch equivalent income or loss under this section for an accounting period to the extent to which section EZ 29 (Disclosure restrictions on grey list CFCs before 2011–12) applies.
 
-*Defined in this Act: non-qualifying trust, non-resident*
+*Defined in this Act: absolute value, accounting period, adjusted tax value, amount, arrangement, associated person, attributed CFC income, attributed CFC loss, attributed repatriation, attributing interest, branch equivalent income, branch equivalent loss, business, CFC, close of trading spot exchange rate, Commissioner, consideration, consolidation rules, deduction, depreciation loss, dividend, exempt income, FIF, FIF income, finance lease, financial arrangement, financial arrangements rules, foreign company, GST, GST payable, income, income interest, income tax, income year, input tax, lease, life insurance, life insurance rules, loss, mineral, net income, net loss, New Zealand, New Zealand resident, non-qualifying trust, non-resident, output tax, petroleum, resident in New Zealand, share, shareholder, specified lease, tax, taxable distribution, trading stock, variable principal debt instrument*
 
 ## History
 

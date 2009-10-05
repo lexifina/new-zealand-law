@@ -11,3 +11,5 @@
 ### Shared ownership
 
 - **(2)** When more than 1 person owns an item of depreciable property, **own** means the interest that the person has in the item.
+
+*Defined in this Act: depreciable property, own*

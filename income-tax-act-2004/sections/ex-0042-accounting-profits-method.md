@@ -64,7 +64,7 @@
 
 - **(10)** Subsection (8) also applies if the amount of FIF loss is more than any corresponding economic loss suffered by the person, whether because of the application of the rules for calculating the person's income interest or any other reason.
 
-*Defined in this Act: non-resident*
+*Defined in this Act: accounting period, accounting profits method, amount, attributing interest, CFC, close of trading spot exchange rate, FIF, FIF income, FIF loss, income interest, income year, loss, New Zealand, non-resident, quarter, return of income, tax, tax year*
 
 ## History
 

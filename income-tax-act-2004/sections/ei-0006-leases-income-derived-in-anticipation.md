@@ -22,6 +22,8 @@ When this section applies
 
 - **(4)** If the Commissioner cancels the allocation, the income allocated to the income year in which the cancellation occurs and to future income years is allocated to the income year before the income year in which the cancellation occurs.
 
+*Defined in this Act: Commissioner, income, income year, lease, notice, tax year*
+
 ## History
 
 - Subsection (3)(a) and (b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

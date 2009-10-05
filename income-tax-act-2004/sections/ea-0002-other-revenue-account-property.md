@@ -26,6 +26,8 @@
 
   - **(b)** the income year in which the property ceases to exist.
 
+*Defined in this Act: deduction, excepted financial arrangement, film, film right, financial arrangement, income year, lease, petroleum development expenditure, petroleum exploration expenditure, revenue account property, specified lease, trading stock*
+
 ## History
 
 - Subsection (1)(a) to (f) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

@@ -27,6 +27,8 @@
 - **(5)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
 
+*Defined in this Act: amount, capital limitation, deduction, dispose, general limitation, general permission, generally accepted accounting practice, income, income year, supplement, timber, trading stock*
+
 ## History
 
 - Subsection (1)(b) was substituted, as from 1 October 2005, by section 20(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application for expenditure incurred by a person in an income year starting on or after 10 June 2005.

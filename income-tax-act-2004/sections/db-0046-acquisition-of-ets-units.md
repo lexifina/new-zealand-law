@@ -32,7 +32,7 @@
   - **(c)** subsection (4)(b) supplements the general permission and overrides the capital limitation.
     The other general limitations still apply.
 
-*Defined in this Act: convert, ETS unit, forest land unit, Kyoto unit, New Zealand unit*
+*Defined in this Act: capital limitation, convert, ETS unit, forest land unit, general limitation, general permission, Kyoto unit, loss, New Zealand unit*
 
 ## History
 

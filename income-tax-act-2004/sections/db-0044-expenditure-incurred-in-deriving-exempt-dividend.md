@@ -23,7 +23,7 @@
 - **(3)** This section overrides the exempt income limitation.
   The general permission must still be satisfied and the other general limitations still apply.
 
-*Defined in this Act: non-resident*
+*Defined in this Act: company, conduit tax relief company, deduction, dividend, exempt income, exempt income limitation, general limitation, general permission, non-resident, shareholder*
 
 ## History
 

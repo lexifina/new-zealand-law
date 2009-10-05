@@ -46,4 +46,4 @@
 
   - **(d)** **herd value** is the herd value of livestock for a class.
 
-*Defined in this Act: high-priced livestock*
+*Defined in this Act: class, herd livestock, herd scheme, herd value, herd value ratio, high-priced livestock, income year, livestock on the Chatham Islands, national average market value, notice, specified livestock, type*

@@ -64,6 +64,8 @@
 
   - **(d)** in relation to money lent, by a person, on or after 23 January 1985, money that is expressed to be repayable in a currency other than New Zealand currency.
 
+*Defined in this Act: amount, business, deduction, exchange variation, financial arrangement, financial arrangements rules, income, loan, money lent, New Zealand*
+
 ## History
 
 - Subsection (5)(a)(iii), (b)(ii) and (c)(ii) relating to the definition loan was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

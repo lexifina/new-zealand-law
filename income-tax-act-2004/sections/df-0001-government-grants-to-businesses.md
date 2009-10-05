@@ -48,7 +48,7 @@
 
 - **(7)** This section overrides the general permission.
 
-*Defined in this Act: grant-related suspensory loan*
+*Defined in this Act: amount, assessment, business, Commissioner, deduction, depreciable property, depreciation loss, general permission, grant-related suspensory loan, large budget screen production grant, local authority, public authority, time bar*
 
 ## History
 

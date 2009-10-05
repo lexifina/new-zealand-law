@@ -40,4 +40,4 @@
 
     - **(iv)** a relative of a person described in any of subparagraphs (i) to (iii).
 
-*Defined in this Act: sickness, accident, or death benefit fund*
+*Defined in this Act: amount, business, Commissioner, exempt income, life insurance, relative, sickness, accident, or death benefit fund, trustee*

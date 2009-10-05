@@ -23,3 +23,5 @@
 ### Relationship with sections IE 1, IF 1, and IH 1
 
 - **(5)** Expenditure or loss of a resident mining operator for which it would be allowed a deduction in an income year if subsection (3) did not exist is a net loss of the operator in the income year for the purposes of sections IE 1 (Net losses may be offset against future net income), IF 1 (Net losses may be offset against future net income), and IH 1 (Losses of mining companies and petroleum miners).
+
+*Defined in this Act: amount, associated mining operations, deduction, income, income year, loss, mining company, mining operations, mining outgoing excess, net loss, prescribed amount, resident mining operator*

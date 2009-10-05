@@ -7,3 +7,5 @@
 ### Exclusion
 
 - **(2)** This section does not apply if the contribution is a specified superannuation contribution.
+
+*Defined in this Act: contribution, employee, employer, fringe benefit, specified superannuation contribution, superannuation scheme*

@@ -40,7 +40,7 @@
 
 - **(4)** A person with an income interest of 10% or more in a CFC can also have dividend income under section CD 13 (Attributed repatriations from controlled foreign companies) to the extent to which any attributed repatriation is calculated for the person and the CFC under sections CD 34 to CD 41 (which relate to CFC attributed repatriation calculation rules).
 
-*Defined in this Act: non-qualifying trust*
+*Defined in this Act: accounting period, attributed CFC income, attributed repatriation, attributing interest, branch equivalent income, branch equivalent method, CFC, distribution, dividend, FIF, FIF income, foreign company, grey list, income, income interest, income year, New Zealand resident, non-qualifying trust, taxable distribution, transitional resident*
 
 ## History
 

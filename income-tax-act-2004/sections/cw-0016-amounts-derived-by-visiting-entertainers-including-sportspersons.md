@@ -42,4 +42,4 @@
 
   - **(c)** a sporting event or sporting competition of any nature.
 
-*Defined in this Act: non-resident, non-resident entertainer*
+*Defined in this Act: amount, company, employer, exempt income, income, New Zealand, non-resident, non-resident entertainer*

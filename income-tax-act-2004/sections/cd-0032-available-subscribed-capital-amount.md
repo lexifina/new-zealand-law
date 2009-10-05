@@ -210,10 +210,11 @@
 
   - **(b)** the issue of shares was not in consideration for the acquisition, directly or indirectly, of shares in another company.
 
-*Defined in this Act: on-market cancellation*
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, associated person, available subscribed capital, bonus issue, bonus issue in lieu, cancellation, common market value interest, common voting interest, company, consideration, controlled foreign company, dividend, dividend withholding payment, dividend withholding payment credit, dividend withholding payment ratio, exempt income, fully credited, grey list, group investment fund, imputation credit, imputation ratio, Maori authority, New Zealand, on-market cancellation, pay, qualifying share premium, share, shareholder, shares of the same class, slice rule, superannuation fund, tax year, taxable bonus issue, taxable income*
 
 ## History
 
 - Subsection (15) (excluding the heading) was substituted, as from 1 April 2005, by section 11(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
 - Subsection (15B) was inserted, as from 3 April 2006, by section 11(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
 - Section CD 32(26)(b): amended (with effect from 1 October 2007), on 19 December 2007, by section 12 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CD 32 list of defined terms *consideration*: inserted (with effect on 25 February 2008), on 6 October 2009, by section 740 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -16,6 +16,8 @@
 
   - **(b)** the 15 January following the end of the portfolio calculation period, if the portfolio calculation period ends in November.
 
+*Defined in this Act: Commissioner, income tax, investor, portfolio entity tax liability, portfolio investor interest, portfolio tax rate entity, tax year*
+
 ## History
 
 - Section HL 23B: inserted, on 1 October 2007, by section 30 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

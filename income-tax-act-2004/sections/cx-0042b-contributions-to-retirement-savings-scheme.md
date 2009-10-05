@@ -22,6 +22,8 @@
 
   - **(c)** is a non-resident and the retirement scheme contribution is non-resident withholding income.
 
+*Defined in this Act: excluded income, income year, non-resident, non-resident withholding income, return of income*
+
 ## History
 
 - Section CX 42B: inserted (with effect from 1 April 2007), on 19 December 2007, by section 27 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

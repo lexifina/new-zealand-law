@@ -7,3 +7,5 @@
 ### Timing of deduction
 
 - **(2)** The person must allocate every amount allowed as a deduction for a cost of timber to the income years to which the income is allocated under section EI 1 (Spreading backward of income from timber), and in the same proportions as it is allocated.
+
+*Defined in this Act: amount, deduction, income, income year*

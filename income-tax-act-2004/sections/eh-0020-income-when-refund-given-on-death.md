@@ -7,3 +7,5 @@
 ### When year of income may be different
 
 - **(2)** However, section EH 21 or EH 22 applies instead of subsection (1) if the circumstances described in section EH 21(1) or EH 22(1) apply in the person's case.
+
+*Defined in this Act: income, person*

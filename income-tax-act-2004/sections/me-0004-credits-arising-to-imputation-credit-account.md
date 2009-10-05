@@ -66,6 +66,8 @@
 
   - **(ed)** the amount of imputation credit shown in a credit transfer notice that the company is issued with during the imputation year:
 
+  - **(ee)** the amount of any imputation credit allocated under section HL 27(7)(b) to the company by a portfolio tax rate entity during the imputation year:
+
   - **(f)** subject to subsection (3), the amount of any dividend withholding payment paid by the company during the imputation year at a time when the company is not a dividend withholding payment account company:
 
   - **(g)** any amount forming all or part of an end of year credit balance in the company's dividend withholding payment account that the company elects in accordance with section MG 11 to be a credit to the company's imputation credit account:
@@ -134,6 +136,8 @@
 
   - **(cd)** in the case of the credit referred to in subsection (1)(ed), on the date the credit transfer notice is issued:
 
+  - **(ce)** in the case of a credit referred to in subsection (1)(ee), on the date the credit is allocated:
+
   - **(d)** in the case of a credit referred to in subsection (1)(f), on the date the dividend withholding payment is paid:
 
   - **(e)** in the case of a credit referred to in subsection (1)(g), on the date that the amount of the credit arises as a debit to the company's dividend withholding payment account under section MG 5(2)(c):
@@ -163,6 +167,8 @@
 - Section ME 4(1)(ae): inserted (with effect from 17 May 2007), on 19 December 2007, by section 156(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1)(cb) to (cd) was inserted, as from 1 October 2005, by section 75(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 - Subsection (1)(eb) to (ed) was inserted, as from 1 July 2006, by section 142(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section ME 4(1)(ee): inserted (with effect on 1 October 2007), on 6 October 2009, by section 823(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ME 4(2)(ae): inserted (with effect from 17 May 2007), on 19 December 2007, by section 156(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2)(bb) to (bd) was inserted, as from 1 October 2005, by section 75(2) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 - Subsection (2)(cc) and (cd) was inserted, as from 1 July 2006, by section 142(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section ME 4(2)(ce): inserted (with effect on 1 October 2007), on 6 October 2009, by section 823(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

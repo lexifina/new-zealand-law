@@ -7,3 +7,5 @@
 ### Whether or not person owns land
 
 - **(2)** Subsection (1) applies whether or not the person owns the land from which the minerals are taken.
+
+*Defined in this Act: amount, dispose, income, mineral, own*

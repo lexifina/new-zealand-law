@@ -18,6 +18,8 @@ An amount that a person derives from disposing of land is income of the person i
 
 - **(f)** any person associated with the person makes an election under paragraph (d) for all land that the associated person acquires and uses as a landfill.
 
+*Defined in this Act: associated person, Commissioner, dispose*
+
 ## History
 
 - Section CB 6B was inserted, as from 1 October 2005, by section 4 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.

@@ -21,3 +21,5 @@
   - **(a)** it existed at the end of the 1992-93 income year; and
 
   - **(b)** the Commissioner allowed it to be accounted for in that income year using the standard value method, the replacement value method, or the annual revaluation method.
+
+*Defined in this Act: Commissioner, depreciable property, excluded depreciable property, income year, New Zealand, property, qualifying improvement, qualifying asset, trading stock*

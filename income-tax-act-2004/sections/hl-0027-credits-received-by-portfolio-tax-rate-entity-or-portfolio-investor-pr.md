@@ -52,7 +52,7 @@
 
 ### Zero-rated portfolio investors and certain investors having portfolio investor exit period: credit
 
-- **(7)** The investor is treated as receiving for the allocated credits, for the tax year corresponding to the investor's income year,—
+- **(7)** The investor is treated as receiving for the allocated credits, for the tax year corresponding to the investor's income year or, in the case of an investor having a portfolio investor exit period, for the quarter to which the portfolio investor exit period relates,—
 
   - **(a)** a credit against income tax payable by the investor of the amount given by subsection (8) if—
 
@@ -132,6 +132,8 @@
 
   - **(b)** a rebate of tax under section KI 1 (Rebate for portfolio tax rate entity relating to certain investors), for the entity and the portfolio calculation period, of the amount of the credits that is not used under paragraph (a).
 
+*Defined in this Act: amount, income tax, investor, net income, portfolio allocation period, portfolio class fraction, portfolio entity investment, portfolio investment entity, portfolio investor allocated income, portfolio investor class, portfolio investor exit period, portfolio investor interest fraction, portfolio investor proxy, tax year, zero-rated portfolio investor*
+
 ## History
 
 - Section HL 27: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -142,6 +144,7 @@
 - Section HL 27(6)(a): substituted, on 1 October 2007, by section 33(3) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 27(7) heading: substituted (with effect from 1 October 2007), on 19 December 2007, by section 125(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 27(7): substituted (with effect from 1 October 2007), on 19 December 2007, by section 125(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 27(7): amended (with effect on 1 October 2007), on 6 October 2009, by section 817 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HL 27(7): amended, on 1 October 2007, by section 33(4) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 27(7)(a): substituted, on 1 October 2007, by section 33(5) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 27(7)(b): amended, on 1 October 2007, by section 33(6) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

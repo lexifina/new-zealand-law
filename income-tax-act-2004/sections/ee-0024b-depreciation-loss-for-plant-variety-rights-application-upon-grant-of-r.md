@@ -24,7 +24,7 @@
 
   - **(c)** **depreciation months** means the total of the number of months of ownership under paragraph (b) and the number of months in the term for which the plant variety rights are granted in relation to the plant variety rights application.
 
-*Defined in this Act: depreciation*
+*Defined in this Act: amount, deduction, depreciation, income year, plant variety rights*
 
 ## History
 

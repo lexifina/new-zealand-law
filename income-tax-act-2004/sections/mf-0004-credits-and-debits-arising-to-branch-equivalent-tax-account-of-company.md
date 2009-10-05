@@ -106,9 +106,10 @@
 
   - **(f)** in the case of any credit arising after 16 December 1988 and before 1 April 1992 (not being a credit cancelled out before 1 April 1992 by a subsequent debit), the credit is deemed first to arise in the company's branch equivalent tax account on 1 April 1992, but a debit is deemed to arise in accordance with subsection (3)(d) in respect of that credit at any time if and to the extent that, at that specified time, that credit still exists and a debit would have arisen in respect of that credit in accordance with section 394ZZP(3)(d) of the Income Tax Act 1976 as that paragraph applied before its repeal and replacement by section 60 of the Income Tax Amendment Act (No 2) 1992, had that paragraph continued to apply but with the figure 75 omitted and the figure 66 substituted.
 
-- **(7)** Section MZ 21 modifies the amounts of credits, debits, and balances arising under this section.
+- **(7)**
 
 ## History
 
 - Subsection (2)(a) was amended, as from 1 October 2005, by section 236 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by omitting or paragraph (b).
+- Section MF 4(7): repealed (with effect on 19 December 2007), on 6 October 2009, by section 830 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MF 4(7): added (with effect from 1 October 2007), on 19 December 2007, by section 164 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

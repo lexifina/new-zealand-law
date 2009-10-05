@@ -38,7 +38,7 @@
 
   - **(c)** the company does not choose to treat the distribution as a dividend under section ME 35 (Co-operative company may make annual determination to attach imputation credit to certain distributions).
 
-*Defined in this Act: co-operative company*
+*Defined in this Act: arrangement, associated person, company, co-operative company, deduction, share, shareholder, statutory producer board, transfer of value, trustee*
 
 ## History
 

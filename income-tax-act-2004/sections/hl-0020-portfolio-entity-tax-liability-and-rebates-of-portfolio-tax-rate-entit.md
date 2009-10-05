@@ -74,6 +74,8 @@
 
 - **(12)** **Rebates** is the amount of rebates of fees paid or credited by the entity to the account of the investor as a member of the portfolio investor class on the day in the portfolio allocation period.
 
+*Defined in this Act: amount, investor, portfolio allocation period, portfolio class taxable income, portfolio investor class, portfolio investor interest fraction, portfolio investor rate, portfolio tax rate entity, tax year*
+
 ## History
 
 - Section HL 20: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

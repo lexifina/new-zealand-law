@@ -50,7 +50,7 @@
 
   - **(c)** the dividends to be treated as having been derived by the employee; and
 
-  - **(d)** the employee to be prohibited from putting any dividends towards the repayment of any sum that the employee owes to the company or to the trustee; and
+  - **(d)** the trustee to be prohibited from applying a dividend to the repayment of any sum owing to the company or to the trustee; and
 
   - **(e)** the employee to be prohibited from charging or disposing of their rights or interests in the shares.
 
@@ -69,3 +69,9 @@
   - **(a)** an employee to be able to withdraw from the scheme on giving 3 months' notice to the trustee; and
 
   - **(b)** the employee to be treated for the purposes of the scheme as if they ended their employment with the company on the date the notice takes effect, with the effect that section DC 13(4) and (5) then apply.
+
+*Defined in this Act: amount, Commissioner, company, dividend, employee, interest, notice, period of restriction, share, share purchase scheme, trustee, year*
+
+## History
+
+- Section DC 12(5)(d): substituted (with effect on 1 April 2005), on 6 October 2009, by section 759(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

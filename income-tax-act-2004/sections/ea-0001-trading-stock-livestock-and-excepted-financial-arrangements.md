@@ -30,7 +30,7 @@
 
   - **(c)** section ED 1 (Valuation of excepted financial arrangements).
 
-*Defined in this Act: share-lending right*
+*Defined in this Act: deduction, excepted financial arrangement, income, income year, original share, revenue account property, share-lending right, share supplier, trading stock*
 
 ## History
 

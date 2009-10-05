@@ -31,3 +31,5 @@
 ### Amounts available only for refunds
 
 - **(5)** The only payments that may be made from a person's adverse event income equalisation account are refunds under any of sections EH 43, EH 46, EH 48, EH 50, EH 54, and EH 56.
+
+*Defined in this Act: adverse event income equalisation account, amount, Commissioner, deposit, interest, liquidation, pay, person*

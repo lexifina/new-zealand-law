@@ -18,9 +18,10 @@
 
   - **(c)** is the combined imputation and dividend withholding payment ratio calculated in accordance with the formula stated in subsection (1).
 
-- **(3)** Section MZ 13 modifies this section.
+- **(3)**
 
 ## History
 
 - Section MG 10(1) item a: amended (with effect from 1 October 2007), on 19 December 2007, by section 169(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MG 10(3): repealed (with effect on 1 October 2007), on 6 October 2009, by section 834 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MG 10(3): added (with effect from 1 October 2007), on 19 December 2007, by section 169(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -34,6 +34,8 @@
 
 - **(6)** **Class tax loss** is the amount of the portfolio class taxable loss under section HL 19 of the portfolio investor class for the portfolio allocation period.
 
+*Defined in this Act: amount, portfolio allocation period, portfolio class taxable income, portfolio class taxable loss, portfolio investor class, portfolio investor interest fraction, tax year*
+
 ## History
 
 - Section HL 29: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

@@ -32,6 +32,8 @@
 
 - **(4)** For the purposes of this subpart, a person who owns a geothermal well is, for the geothermal energy proving period, treated as acquiring the well as property that declines in value and is to be available for use in carrying on a business for the purpose of deriving assessable income.
 
+*Defined in this Act: assessable income, business, depreciable intangible property, depreciable property, property, geothermal energy proving period, geothermal well*
+
 ## History
 
 - Subsection (1) was amended, as from 17 May 2006, by section 29(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting Subsections (2) to (4) for Subsections (2) and (3) with application to a geothermal well for the 2006–07 and later income years, if the well is completed or acquired on or after 1 April 2003.

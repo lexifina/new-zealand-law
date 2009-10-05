@@ -7,3 +7,5 @@
 ### Exempt income: additional dividend
 
 - **(2)** If a conduit tax relief holding company derives a conduit tax relief additional dividend, the conduit tax relief additional dividend is exempt income.
+
+*Defined in this Act: conduit tax relief additional dividend, conduit tax relief credit, conduit tax relief holding company, dividend, exempt income, fully conduit tax relief credited*

@@ -19,6 +19,8 @@
 - **(3)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
 
+*Defined in this Act: capital limitation, deduction, general limitation, general permission, income year, supplement*
+
 ## History
 
 - Subsection (1)(a) was substituted, as from 1 April 2005, by section 23(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.

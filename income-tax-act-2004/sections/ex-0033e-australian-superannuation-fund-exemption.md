@@ -14,7 +14,7 @@ A person's rights in a FIF are not an attributing interest if—
 
   - **(iv)** an Australian retirement savings account.
 
-*Defined in this Act: 1114*
+*Defined in this Act: attributing interest, Australian approved deposit fund, Australian exempt public sector superannuation scheme, Australian regulated superannuation fund, Australian retirement savings account, 1114, foreign superannuation scheme*
 
 ## History
 

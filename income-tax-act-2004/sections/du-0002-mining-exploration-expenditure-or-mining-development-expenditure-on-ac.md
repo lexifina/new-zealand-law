@@ -50,6 +50,8 @@
 
 - **(6)** The consideration for the acquisition is the amount that the mining company and the person specify in the notice.
 
+*Defined in this Act: amount, associated mining operations, associated person, Commissioner, income year, mining company, mining development expenditure, mining exploration expenditure, mining operations, notice, return of income*
+
 ## History
 
 - Subsection (2)(a) to (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; and.

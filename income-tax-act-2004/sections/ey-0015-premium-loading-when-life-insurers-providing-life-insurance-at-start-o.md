@@ -14,6 +14,8 @@
 
   - **(c)** third, add together the totals reached under paragraph (b).
 
+*Defined in this Act: amount, business, income year, life insurance, life insurance policy, life insured, life insurer, premium loading, premium loading formula*
+
 ## History
 
 - Subsection (2)(a) and (b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

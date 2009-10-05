@@ -24,6 +24,8 @@
 
     - **(ii)** is excluded from it if it is described in section EZ 21(2)(b) (Base value and total deductions in section EE 47: before 1 April 1995).
 
+*Defined in this Act: amount, deduction, depreciation loss*
+
 ## History
 
 - Subsection (3)(a) to (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

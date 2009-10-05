@@ -52,6 +52,8 @@
 
     - **(iii)** not a company in which the CFC holds at the time shares that are excluded from the New Zealand repatriation amount measurement by section CD 38(1).
 
+*Defined in this Act: accounting period, associated person, business, CFC, company, deduction, depreciation loss, New Zealand, New Zealand repatriation amount, New Zealand resident, share, trading stock*
+
 ## History
 
 - Subsection (1)(a) to (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for ; and.

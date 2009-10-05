@@ -21,6 +21,8 @@
 - **(4)** This section overrides the capital limitation.
   The general permission must still be satisfied and the other general limitations still apply.
 
+*Defined in this Act: capital limitation, deduction, employee, employer, general limitation, general permission, income year, superannuation scheme*
+
 ## History
 
 - Section DC 6(1B) heading: inserted, on 1 April 2008, by section 5 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

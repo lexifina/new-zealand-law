@@ -23,3 +23,5 @@
 ### Non-representative logbook
 
 - **(4)** If subsection (2)(b) applies, the Commissioner may direct that the further logbook applies for the logbook term to which the first logbook applied.
+
+*Defined in this Act: business purposes, business use, Commissioner, income year, logbook term, motor vehicle*

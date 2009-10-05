@@ -14,7 +14,7 @@
 
   - **(c)** at the time, the person is a non-resident or transitional resident.
 
-*Defined in this Act: non-resident*
+*Defined in this Act: attributing interest, FIF, income year, New Zealand resident, non-resident, transitional resident*
 
 ## History
 

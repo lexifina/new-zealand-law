@@ -45,4 +45,4 @@
 - **(7)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
 
-*Defined in this Act: farm-out arrangement, licence-specific assets, permit-specific asset*
+*Defined in this Act: amount, capital limitation, deduction, excess expenditure, exploratory well expenditure, farm-out arrangement, general limitation, general permission, income year, licence-specific assets, permit-specific asset, petroleum, petroleum development expenditure, petroleum exploration expenditure, petroleum mining operations, petroleum permit, prospecting licence, prospecting permit, residual expenditure, supplement, transferee, transferor*

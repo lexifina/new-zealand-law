@@ -76,6 +76,8 @@
 
 - **(8)** The Governor-General may from time to time by Order in Council make regulations amending schedule 7 to vary the categories of improvements and percentages of diminished value of those improvements allowed as a deduction.
 
+*Defined in this Act: amount, business, capital limitation, deduction, diminished value, general limitation, general permission, income, income year, New Zealand, own*
+
 ## History
 
 - Subsection (1)(b) was amended, as from 1 October 2005, by section 182(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting land; and for the word land. with application as from income years corresponding to the 2005–06 tax year.

@@ -93,6 +93,8 @@
 - **(9)** This section supplements the general permission and overrides the private limitation.
   The other general limitations still apply.
 
+*Defined in this Act: adjusted tax value, amount, business use, deduction, depreciation loss, general limitation, general permission, income year, motor vehicle, own, private limitation, supplement*
+
 ## History
 
 - Subsection (1)(a) was amended, as from 3 April 2006, by section 46 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting : for ; or.

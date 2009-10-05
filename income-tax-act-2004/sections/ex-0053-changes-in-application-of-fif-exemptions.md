@@ -72,6 +72,8 @@
 
   - **(c)** days in period is the number of days in the period.
 
+*Defined in this Act: accounting period, accounting profits method, amount, attributing interest, branch equivalent method, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, FIF income, loss, market value*
+
 ## History
 
 - Subsection (1) was amended, as from 1 April 2005, by section 78(1)(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting Subsections (2) to (4) for Subsections (2) and (3) with application as from the 2005-06 income year.

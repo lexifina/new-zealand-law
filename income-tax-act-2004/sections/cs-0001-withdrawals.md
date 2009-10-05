@@ -58,7 +58,7 @@
 
 - **(8)** Sections 32A to 32C of the Tax Administration Act 1994 apply when this section applies.
 
-*Defined in this Act: employer's contributions to superannuation savings*
+*Defined in this Act: amount, employer, employer's contributions to superannuation savings, foreign superannuation scheme, income, income tax, member, specified superannuation contribution, superannuation fund, tax year, taxable income, trustee, withdrawal*
 
 ## History
 

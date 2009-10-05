@@ -18,6 +18,8 @@
 
   - **(c)** as an item of export from New Zealand.
 
+*Defined in this Act: mineral, Minister, New Zealand*
+
 ## History
 
 - Subsection (1)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

@@ -29,6 +29,8 @@
 
 - **(6)** A taxpayer who is significantly affected by a self-assessed adverse event may make an estimate of their provisional tax under section MB 38, and that section overrides this section.
 
+*Defined in this Act: amount, Commissioner, corresponding income year, GST ratio, income year, instalment date, pay, provisional tax, provisional taxpayer, ratio instalment date, residual income tax, self-assessed adverse event, tax year, taxpayer*
+
 ## History
 
 - Section MB 6: substituted, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

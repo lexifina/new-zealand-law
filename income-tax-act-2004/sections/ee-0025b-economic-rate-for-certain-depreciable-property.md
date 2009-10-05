@@ -38,6 +38,8 @@
 
 - **(6)** In the formula, **estimated useful life** is the estimated useful life of the item expressed in years.
 
+*Defined in this Act: Commissioner, depreciable property, diminishing value rate, economic rate, estimated useful life, excluded depreciable property, fixed life intangible property*
+
 ## History
 
 - Sections EE 25B to EE 25E were inserted, as from 3 April 2006, by section 70(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.

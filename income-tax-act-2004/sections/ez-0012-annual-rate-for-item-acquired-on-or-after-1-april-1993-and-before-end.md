@@ -11,3 +11,5 @@
   - **(a)** the item's economic rate; or
 
   - **(b)** the pre-1993 depreciation rate described in section EZ 13, if the person chooses it under that section.
+
+*Defined in this Act: annual rate, depreciable property, economic rate, excluded depreciable property, fixed life intangible property, income year*

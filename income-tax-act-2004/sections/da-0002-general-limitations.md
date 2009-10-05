@@ -34,4 +34,4 @@
 
 - **(7)** Each of the general limitations in this section overrides the general permission.
 
-*Defined in this Act: non-residents' foreign-sourced income, non-residents' foreign-sourced income limitation*
+*Defined in this Act: amount, capital limitation, deduction, employment limitation, exempt income, exempt income limitation, general limitation, general permission, income from employment, loss, non-residents' foreign-sourced income, non-residents' foreign-sourced income limitation, private limitation, schedular income subject to final withholding, withholding tax limitation*

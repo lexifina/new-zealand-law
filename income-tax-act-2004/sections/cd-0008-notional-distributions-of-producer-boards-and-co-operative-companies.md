@@ -20,4 +20,4 @@
 
 - **(5)** Section CD 24 means that a payment that corresponds to a notional distribution may not be a dividend.
 
-*Defined in this Act: co-operative company*
+*Defined in this Act: amount, co-operative company, dividend, imputation credit, statutory producer board*

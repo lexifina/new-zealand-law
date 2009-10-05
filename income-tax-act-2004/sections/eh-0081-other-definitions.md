@@ -31,3 +31,5 @@ In the thinning operations income equalisation scheme,—
 **thinning operations deposit** means a payment made to the Commissioner under section EH 66(1)
 
 **thinning operations income equalisation account**, for a person, means the account that the Commissioner keeps in the person's name under section EH 67.
+
+*Defined in this Act: Commissioner, date the deposit ends, interest, liquidation, person, return of income, specified period, tax year, thinning operations, thinning operations deposit, thinning operations income equalisation account, thinning operations income equalisation scheme*

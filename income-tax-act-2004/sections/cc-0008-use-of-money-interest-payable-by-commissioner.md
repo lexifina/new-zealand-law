@@ -11,3 +11,5 @@
 ### Relationship with financial arrangements rules
 
 - **(3)** Interest to which this section applies is disregarded for the purposes of the financial arrangements rules.
+
+*Defined in this Act: Commissioner, financial arrangements rules, income, interest, pay*

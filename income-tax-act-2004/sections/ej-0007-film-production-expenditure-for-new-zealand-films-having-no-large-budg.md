@@ -16,6 +16,8 @@
 
 - **(3)** A deduction for film production expenditure incurred after the film is completed is allocated to the income year in which it is incurred.
 
+*Defined in this Act: completed, deduction, film, film production expenditure, income year, New Zealand*
+
 ## History
 
 - Section EJ 7 heading: substituted (with effect from 1 April 2005), on 19 December 2007, by section 56(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

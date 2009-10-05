@@ -42,4 +42,4 @@
 
 - **(7)** This section does not apply to a deduction for expenditure excluded under section DZ 11 (Film reimbursement scheme on or before 30 June 2001).
 
-*Defined in this Act: film income, film reimbursement scheme*
+*Defined in this Act: amount, assessment, Commissioner, deduction, film income, film reimbursement scheme, time bar*

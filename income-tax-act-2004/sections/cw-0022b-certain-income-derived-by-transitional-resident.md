@@ -6,7 +6,7 @@ Income derived by a person who is a transitional resident is exempt income if th
 
 - **(b)** income from a supply of services.
 
-*Defined in this Act: foreign-sourced amount*
+*Defined in this Act: employment income, exempt income, foreign-sourced amount, income, transitional resident*
 
 ## History
 

@@ -20,6 +20,8 @@
 
 - **(4)** Subsection (3) does not apply to interest, dividends, or an allowance under subsection (2)(b).
 
+*Defined in this Act: dividend, employee, employer, employment, exempt income, expenditure on account of an employee, fringe benefit, interest, life insurance policy, premium*
+
 ## History
 
 - Subsection (2)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

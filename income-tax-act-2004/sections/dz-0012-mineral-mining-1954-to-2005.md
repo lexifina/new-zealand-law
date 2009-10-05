@@ -45,4 +45,4 @@
 
 - **(4)** For the purposes of section DU 12(5) (Amount written off by holding company), if the holding company that made the loan was a mining holding company and made the loan wholly or partly out of payments that it received and for which any person was allowed a deduction under section 159 of the Income Tax Act 1976, the part of the amount calculated under section DU 12(3) that arises from those payments is reduced by one-third.
 
-*Defined in this Act: non-resident mining operator*
+*Defined in this Act: company, deduction, holding company, mining company, mining holding company, non-resident mining operator, resident mining operator*

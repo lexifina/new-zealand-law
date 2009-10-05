@@ -174,6 +174,7 @@
 - [Section CC 6: Prizes received under Building Societies Act 1965](sections/cc-0006-prizes-received-under-building-societies-act-1965.md)
 - [Section CC 7: Consideration other than in money](sections/cc-0007-consideration-other-than-in-money.md)
 - [Section CC 8: Use of money interest payable by Commissioner](sections/cc-0008-use-of-money-interest-payable-by-commissioner.md)
+- [Section CC 8B: Certain commercial bills: non-resident holders](sections/cc-0008b-certain-commercial-bills-non-resident-holders.md)
 
 *Royalties*
 
@@ -349,6 +350,7 @@
 
 - [Section CR 1: Income of life insurer](sections/cr-0001-income-of-life-insurer.md)
 - [Section CR 2: Amount of income of life insurer](sections/cr-0002-amount-of-income-of-life-insurer.md)
+- [Section CR 3: Income for general insurance outstanding claims reserve](sections/cr-0003-income-for-general-insurance-outstanding-claims-reserve.md)
 
 #### Subpart CS: Superannuation funds
 
@@ -460,7 +462,7 @@
 - [Section CW 1: Forestry companies established by Crown, Maori owners, and holding companies buying land with standing timber from founders](sections/cw-0001-forestry-companies-established-by-crown-maori-owners-and-holding-compa.md)
 - [Section CW 2: Forestry encouragement agreements](sections/cw-0002-forestry-encouragement-agreements.md)
 - [Section CW 3: Forestry companies and Maori investment companies](sections/cw-0003-forestry-companies-and-maori-investment-companies.md)
-- [Section CW 3B: Pre-1990 forest land units: emissions trading scheme](sections/cw-0003b-pre-1990-forest-land-units-emissions-trading-scheme.md)
+- [Section CW 3B: Pre-1990 forest land units: emissions trading scheme](sections/cw-0003b-pre-1990-forest-land-units-emissions-trading-scheme.md) *(repealed)*
 
 *Income from holding property (excluding equity)*
 
@@ -482,6 +484,8 @@
 
 - [Section CW 12: Income of Governor-General](sections/cw-0012-income-of-governor-general.md)
 - [Section CW 13: Expenditure on account, and reimbursement, of employees](sections/cw-0013-expenditure-on-account-and-reimbursement-of-employees.md)
+- [Section CW 13B: Relocation payments](sections/cw-0013b-relocation-payments.md)
+- [Section CW 13C: Payments for overtime meals and certain other allowances](sections/cw-0013c-payments-for-overtime-meals-and-certain-other-allowances.md)
 - [Section CW 14: Allowance for additional transport costs](sections/cw-0014-allowance-for-additional-transport-costs.md)
 - [Section CW 15: Amounts derived during short-term visits](sections/cw-0015-amounts-derived-during-short-term-visits.md)
 - [Section CW 16: Amounts derived by visiting entertainers (including sportspersons)](sections/cw-0016-amounts-derived-by-visiting-entertainers-including-sportspersons.md)
@@ -561,6 +565,8 @@
 > This heading was inserted, as from 1 July 2006, by section 39 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 > Heading: inserted, on 1 October 2007, by section 15 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+> Heading: inserted (with effect on 26 September 2008), on 6 October 2009, by section 752 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 
 *Goods and services tax*
@@ -670,7 +676,11 @@
 - [Section CX 44C: Proceeds from disposal of certain shares by portfolio investment entities or New Zealand Superannuation Fund](sections/cx-0044c-proceeds-from-disposal-of-certain-shares-by-portfolio-investment-entit.md)
 - [Section CX 44D: Portfolio investor allocated income and distributions of income by portfolio investment entities](sections/cx-0044d-portfolio-investor-allocated-income-and-distributions-of-income-by-por.md)
 - [Section CX 44E: Rebates of certain fees by portfolio tax rate entities](sections/cx-0044e-rebates-of-certain-fees-by-portfolio-tax-rate-entities.md)
+
+**Emissions units under Climate Change Response Act 2002**
+
 - [Section CX 44F: Issue of post-1989 forest land units](sections/cx-0044f-issue-of-post-1989-forest-land-units.md)
+- [Section CX 44G: Disposal of pre-1990 forest land units](sections/cx-0044g-disposal-of-pre-1990-forest-land-units.md)
 
 *Income excluded under Parts F to I*
 
@@ -739,6 +749,7 @@
 - [Section DB 6: Interest: not capital expenditure](sections/db-0006-interest-not-capital-expenditure.md)
 - [Section DB 7: Interest: most companies need no nexus with income](sections/db-0007-interest-most-companies-need-no-nexus-with-income.md)
 - [Section DB 8: Interest: money borrowed to acquire shares in group companies](sections/db-0008-interest-money-borrowed-to-acquire-shares-in-group-companies.md)
+- [Section DB 8B: Interest or expenditure connected to stapled debt security](sections/db-0008b-interest-or-expenditure-connected-to-stapled-debt-security.md)
 
 *Financial arrangements adjustments*
 
@@ -832,6 +843,7 @@
 *Emissions trading scheme*
 
 - [Section DB 46: Acquisition of ETS units](sections/db-0046-acquisition-of-ets-units.md)
+- [Section DB 46B: Liabilities for emissions](sections/db-0046b-liabilities-for-emissions.md)
 - [Section DB 47: Surrender of pre-1990 forest land units for post-1989 forest land deforestation](sections/db-0047-surrender-of-pre-1990-forest-land-units-for-post-1989-forest-land-defo.md)
 
 #### Subpart DC: Employee or contractor expenditure
@@ -982,6 +994,7 @@
 
 *Petroleum exploration expenditure*
 
+- [Section DT 1A: Ring-fenced allocations](sections/dt-0001a-ring-fenced-allocations.md)
 - [Section DT 1: Petroleum exploration expenditure](sections/dt-0001-petroleum-exploration-expenditure.md)
 - [Section DT 2: Arrangement for petroleum exploration expenditure and sale of property](sections/dt-0002-arrangement-for-petroleum-exploration-expenditure-and-sale-of-property.md)
 - [Section DT 3: Acquisition of licences and permits](sections/dt-0003-acquisition-of-licences-and-permits.md)
@@ -1054,6 +1067,7 @@
 
 - [Section DW 1: Airport operators](sections/dw-0001-airport-operators.md)
 - [Section DW 2: Bloodstock racing](sections/dw-0002-bloodstock-racing.md)
+- [Section DW 3: Deduction for general insurance outstanding claims reserve](sections/dw-0003-deduction-for-general-insurance-outstanding-claims-reserve.md)
 
 #### Subpart DX: Other expenditure
 
@@ -1574,8 +1588,11 @@
 
 *Petroleum mining*
 
-- [Section EJ 11: Petroleum development expenditure](sections/ej-0011-petroleum-development-expenditure.md)
+- [Section EJ 11: Petroleum development expenditure: default allocation rule](sections/ej-0011-petroleum-development-expenditure-default-allocation-rule.md)
+- [Section EJ 11B: Petroleum development expenditure: reserve depletion method](sections/ej-0011b-petroleum-development-expenditure-reserve-depletion-method.md)
 - [Section EJ 12: Relinquishing petroleum permit](sections/ej-0012-relinquishing-petroleum-permit.md)
+- [Section EJ 12B: Dry well drilled](sections/ej-0012b-dry-well-drilled.md)
+- [Section EJ 12C: Well not producing](sections/ej-0012c-well-not-producing.md)
 - [Section EJ 13: Disposal of petroleum mining asset](sections/ej-0013-disposal-of-petroleum-mining-asset.md)
 - [Section EJ 14: Disposal of petroleum mining asset to associate](sections/ej-0014-disposal-of-petroleum-mining-asset-to-associate.md)
 - [Section EJ 15: Partnership interests and disposal of part of asset](sections/ej-0015-partnership-interests-and-disposal-of-part-of-asset.md)
@@ -1583,8 +1600,8 @@
 
 *Definitions*
 
-- [Section EJ 17: Meaning of offshore development](sections/ej-0017-meaning-of-offshore-development.md)
-- [Section EJ 18: Meaning of onshore development](sections/ej-0018-meaning-of-onshore-development.md)
+- [Section EJ 17: Meaning of offshore development](sections/ej-0017-meaning-of-offshore-development.md) *(repealed)*
+- [Section EJ 18: Meaning of petroleum mining development](sections/ej-0018-meaning-of-petroleum-mining-development.md)
 
 *Superannuation contributions*
 
@@ -1665,7 +1682,7 @@
 - [Section EW 18: Market valuation method](sections/ew-0018-market-valuation-method.md)
 - [Section EW 19: Choice among YTM or alternative, SL, and MV spreading methods](sections/ew-0019-choice-among-ytm-or-alternative-sl-and-mv-spreading-methods.md)
 - [Section EW 20: Determination method or alternative](sections/ew-0020-determination-method-or-alternative.md)
-- [Section EW 21: Financial reporting method](sections/ew-0021-financial-reporting-method.md) *(repealed)*
+- [Section EW 21: Financial reporting method](sections/ew-0021-financial-reporting-method.md)
 - [Section EW 22: Default method](sections/ew-0022-default-method.md)
 - [Section EW 23: Failure to use method for financial reporting purposes](sections/ew-0023-failure-to-use-method-for-financial-reporting-purposes.md)
 - [Section EW 24: Consistency of use of spreading method](sections/ew-0024-consistency-of-use-of-spreading-method.md)
@@ -2054,6 +2071,8 @@
 - [Section EZ 48: Transitional adjustment when changing to financial arrangements rules](sections/ez-0048-transitional-adjustment-when-changing-to-financial-arrangements-rules.md)
 - [Section EZ 49: References to new rules include old rules](sections/ez-0049-references-to-new-rules-include-old-rules.md)
 - [Section EZ 50: Transitional rule for IFRS financial reporting method](sections/ez-0050-transitional-rule-for-ifrs-financial-reporting-method.md)
+- [Section EZ 51: Transitional rule for financial reporting method](sections/ez-0051-transitional-rule-for-financial-reporting-method.md)
+- [Section EZ 52: Transitional rule for changes from the fair value method](sections/ez-0052-transitional-rule-for-changes-from-the-fair-value-method.md)
 
 ### Part F: Apportionment and recharacterised transactions
 
@@ -2075,6 +2094,7 @@
 
 - [Section FC 1: Floating rate of interest on debentures](sections/fc-0001-floating-rate-of-interest-on-debentures.md)
 - [Section FC 2: Interest on debentures issued in substitution for shares](sections/fc-0002-interest-on-debentures-issued-in-substitution-for-shares.md)
+- [Section FC 2B: Stapled debt securities](sections/fc-0002b-stapled-debt-securities.md)
 
 *Shares*
 
@@ -2282,7 +2302,7 @@
 - [Section GC 14C: Definitions for use in section GC 14B](sections/gc-0014c-definitions-for-use-in-section-gc-14b.md)
 - [Section GC 14D: Attribution rule: calculation](sections/gc-0014d-attribution-rule-calculation.md)
 - [Section GC 14E: Attribution rule: exception](sections/gc-0014e-attribution-rule-exception.md)
-- [Section GC 14EB: Treatment of dividends as if from qualifying company](sections/gc-0014eb-treatment-of-dividends-as-if-from-qualifying-company.md)
+- [Section GC 14EB: Treatment of dividends as if from qualifying company](sections/gc-0014eb-treatment-of-dividends-as-if-from-qualifying-company.md) *(repealed)*
 - [Section GC 14F: Arrangement to avoid application of restrictive covenant rule](sections/gc-0014f-arrangement-to-avoid-application-of-restrictive-covenant-rule.md)
 - [Section GC 14G: Arrangement to avoid application of rules for returning share transfers](sections/gc-0014g-arrangement-to-avoid-application-of-rules-for-returning-share-transfer.md)
 

@@ -29,3 +29,5 @@
 ### Link with subpart DA
 
 - **(5)** This section supplements the general permission and overrides all the general limitations.
+
+*Defined in this Act: deduction, general limitation, general permission, loss, security payment, supplement*

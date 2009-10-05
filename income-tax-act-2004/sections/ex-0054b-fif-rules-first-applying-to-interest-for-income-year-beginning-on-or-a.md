@@ -38,6 +38,8 @@
 
   - **(b)** is not liable to pay any penalty or interest for which the entity would otherwise be liable for an inaccuracy in an estimate, or shortfall in the payment, of provisional tax to the extent that the inaccuracy or shortfall arises because of the disposals.
 
+*Defined in this Act: attributing interest, FIF, FIF income, income year, loss, portfolio calculation period, revenue account property*
+
 ## History
 
 - Section EX 54B was inserted, as from 1 April 2007, by section 79(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 79(2) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.

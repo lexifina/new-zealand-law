@@ -21,3 +21,5 @@
 ### Relationship with sections CD 28 to CD 31
 
 - **(3)** This section is overridden by sections CD 28 to CD 31.
+
+*Defined in this Act: amount, company, dividend, shareholder, transfer of value*

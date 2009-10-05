@@ -33,3 +33,5 @@
 ### Meaning of rolling average value
 
 - **(5)** In this section, **rolling average value**, for an income year and a class of specified livestock, means one-third of the sum of the national average market values set for that income year and each of the 2 previous income years for livestock of that class.
+
+*Defined in this Act: class, income year, lease, national average market value, rolling average value, specified livestock*

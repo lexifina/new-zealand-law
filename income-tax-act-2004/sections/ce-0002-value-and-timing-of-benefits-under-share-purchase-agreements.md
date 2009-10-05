@@ -46,7 +46,7 @@
 
   - **(b)** by an amount given by the following formula:
 
-*Defined in this Act: non-resident*
+*Defined in this Act: amount, associated person, employee, employer, non-resident, share, share purchase agreement, share purchase scheme, tax year, transitional resident*
 
 ## History
 

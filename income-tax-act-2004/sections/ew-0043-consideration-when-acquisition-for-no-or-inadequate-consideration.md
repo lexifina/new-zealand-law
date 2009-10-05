@@ -15,3 +15,5 @@
 ### Consideration is market value
 
 - **(2)** The person is treated as having paid the market value that the entitlement had on the date of the acquisition.
+
+*Defined in this Act: consideration, financial arrangement*

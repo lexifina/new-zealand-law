@@ -8,3 +8,5 @@
 
 - **(2)** The Commissioner must refund the deposit to the person.
   Section EH 28 overrides this subsection.
+
+*Defined in this Act: Commissioner, deposit, main income equalisation account, person, tax year, year*

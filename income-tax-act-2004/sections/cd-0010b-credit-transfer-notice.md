@@ -20,7 +20,7 @@
 
 - **(4)** In this section, **imputation credit** includes a dividend with-holding payment credit.
 
-*Defined in this Act: share-lending arrangement*
+*Defined in this Act: amount, credit transfer notice, dividend, dividend withholding payment credit, imputation credit, original share, share-lending arrangement, share supplier, share user.*
 
 ## History
 

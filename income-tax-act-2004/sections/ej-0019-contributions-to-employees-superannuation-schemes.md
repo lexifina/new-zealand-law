@@ -11,3 +11,5 @@
 ### Election
 
 - **(3)** The employer must make the election before filing a return of income for the income year or within a longer time if the Commissioner agrees.
+
+*Defined in this Act: amount, Commissioner, deduction, employee, employer, income year, return of income, superannuation contribution, superannuation scheme*

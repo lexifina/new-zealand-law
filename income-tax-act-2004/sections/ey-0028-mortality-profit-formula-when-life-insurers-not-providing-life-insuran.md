@@ -15,3 +15,5 @@
 ### Opening actuarial reserves
 
 - **(4)** In using the mortality profit formula, the life insurer treats the reference in opening actuarial reserves to the start of the income year as a reference to the end of the income year.
+
+*Defined in this Act: business, income year, life insurance, life insurance policy, life insurer, mortality profit formula*

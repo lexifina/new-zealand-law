@@ -22,4 +22,4 @@
 
   - **(c)** third, any surplus refundable credits they have are refunded by the Commissioner under Parts M (Tax payments) and N (Withholding taxes and taxes on income of others).
 
-*Defined in this Act: non-refundable credit*
+*Defined in this Act: Commissioner, convertible credit, income tax, income tax liability, non-refundable credit, refundable credit, supplementary dividend, surplus refundable credits, tax, tax year*

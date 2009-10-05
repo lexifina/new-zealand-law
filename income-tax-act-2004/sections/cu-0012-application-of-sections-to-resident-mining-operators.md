@@ -11,3 +11,5 @@
   - **(a)** section CU 4(1)(b)(ii) applies as described in section DZ 12(1)(b) (Mineral mining: 1954 to 2005); and
 
   - **(b)** section CU 11(1)(a)(ii) applies as described in section DZ 12(2)(b) (Mineral mining: 1954 to 2005).
+
+*Defined in this Act: mining company, resident mining operator*

@@ -22,6 +22,8 @@
 
   - **(b)** a fund provider (*provider B*) who is not described in subsection (1), if the fund provider described in subsection (1) requests the payment to provider B because the person is transferring or has transferred to provider B.
 
+*Defined in this Act: amount, Commissioner, complying superannuation fund, KiwiSaver scheme, member credit contributions, member credit year*
+
 ## History
 
 - Subpart KJ (sections KJ 1 to KJ 5) was inserted, as from 1 July 2007, by section 39 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

@@ -38,6 +38,8 @@
 
   - **(b)** the dividend, if paragraph (a) does not apply.
 
+*Defined in this Act: amount, company, dividend, imputation credit account, income, portfolio investment entity, share*
+
 ## History
 
 - Section CB 4B: substituted (with effect from 1 October 2007), on 19 December 2007, by section 5 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

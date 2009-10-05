@@ -108,6 +108,8 @@
 
   - **(b)** must perform the obligations imposed by the section relating to a portfolio investor interest held by the entity for an investor.
 
+*Defined in this Act: amount, deduction, income, income tax, income year, investor, portfolio allocation period, portfolio calculation period, portfolio class taxable income, portfolio investment entity, portfolio investor allocated income, portfolio investor allocated loss, portfolio investor class, portfolio investor interest, portfolio investor interest fraction, portfolio investor proxy, portfolio investor rate, portfolio tax rate entity, tax, tax year*
+
 ## History
 
 - Section HL 2: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

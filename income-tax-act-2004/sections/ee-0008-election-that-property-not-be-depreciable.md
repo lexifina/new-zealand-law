@@ -47,3 +47,5 @@
   - **(a)** the income year in which they acquire the property; and
 
   - **(b)** all intervening income years until the year in which they make the election.
+
+*Defined in this Act: acquire, amount, Commissioner, deduction, depreciable property, depreciation loss, dispose, income year, notice, property, return of income*

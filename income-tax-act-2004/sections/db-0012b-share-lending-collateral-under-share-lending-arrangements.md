@@ -12,7 +12,7 @@
 
   - **(b)** sections DB 17 to DB 19.
 
-*Defined in this Act: share-lending arrangement, share-lending collateral*
+*Defined in this Act: amount, deduction, general permission, share-lending arrangement, share-lending collateral*
 
 ## History
 

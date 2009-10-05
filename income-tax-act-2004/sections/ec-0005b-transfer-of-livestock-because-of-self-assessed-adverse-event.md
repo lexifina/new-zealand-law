@@ -24,7 +24,7 @@
 
   - **(b)** the value of the consideration provided by the recipient, otherwise.
 
-*Defined in this Act: self-assessed adverse event*
+*Defined in this Act: market value, self-assessed adverse event*
 
 ## History
 

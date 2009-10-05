@@ -34,6 +34,8 @@
 
 - **(5)** If an attributing interest in a FIF is an original share subject to a returning share transfer, for the purposes of a person using the fair dividend rate method to calculate FIF income or loss, the attributing interest is treated as being held by the share supplier.
 
+*Defined in this Act: amount, attributing interest, fair dividend rate method, FIF, FIF income, FIF loss, income year, investor, loss, unit trust*
+
 ## History
 
 - Sections EX 44B to EX 44E were inserted, as from 1 April 2007, by section 70(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 70(2) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.

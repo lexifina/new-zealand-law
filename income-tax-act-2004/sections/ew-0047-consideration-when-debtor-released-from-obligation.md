@@ -32,6 +32,8 @@
 
 - **(4)** The person is treated as having paid the amount owing on the date on which they are released from the obligation to pay it.
 
+*Defined in this Act: amount, consideration, financial arrangement, Inland Revenue Acts, New Zealand*
+
 ## History
 
 - Section EW 47(1)(b)(i): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

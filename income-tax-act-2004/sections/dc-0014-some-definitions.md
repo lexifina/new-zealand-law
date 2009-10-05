@@ -53,3 +53,5 @@
 ### Different period
 
 - **(4)** If the employee buys or subscribes for the shares at market value, and the rules of the scheme provide a period of restriction, that period applies, but it must be no shorter than the period of repayment of a loan made under the scheme for the purpose, and must be no longer than the period described in subsection (3) that would apply if this subsection did not exist.
+
+*Defined in this Act: associated person, company, director, employee, employing company, group of companies, group of persons, local authority, normal retiring age, period of restriction, public authority, share, share purchase scheme, trustee, year*

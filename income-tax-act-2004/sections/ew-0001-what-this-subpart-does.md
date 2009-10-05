@@ -23,3 +23,5 @@
   - **(b)** to require the parties to a financial arrangement to disregard any distinction between capital and revenue amounts; and
 
   - **(c)** to require a party to a financial arrangement to calculate a base price adjustment when the rights and obligations of the party under the arrangement cease.
+
+*Defined in this Act: amount, financial arrangement, financial arrangements rules, income*

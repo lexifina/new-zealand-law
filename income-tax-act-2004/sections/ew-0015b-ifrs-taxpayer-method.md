@@ -8,6 +8,14 @@
 
 - **(2)** The person must use the IFRS taxpayer method, described in this section and in sections EW 15C to EW 15E.
 
+### Functional currency
+
+- **(2B)** The IFRS taxpayer method must be applied using New Zealand dollars, even if another currency may be used as the functional currency under IFRSs.
+
+### Financial statements
+
+- **(2C)** Unless the context otherwise requires, references to IFRSs in the IFRS taxpayer method are references to the IFRS rules used to prepare the person's financial statements.
+
 ### Compulsory use of some determinations
 
 - **(3)** The person must use 1 of the following methods for the financial arrangement, if the terms of the relevant method allow,—
@@ -43,6 +51,8 @@
     - **(i)** includes an excepted financial arrangement:
 
     - **(ii)** is treated by the person or the issuer of the financial arrangement as an equity instrument in whole or in part under IFRSs:
+
+    - **(iib)** is, under NZIAS 17 and in the person's financial statements, classified as an operating lease:
 
     - **(iii)** is an agreement for the sale and purchase of property or services; and
 
@@ -83,6 +93,14 @@
 
 - **(7)** In this section, **equity instrument** has the same meaning as in NZIAS 32.
 
+*Defined in this Act: equity instrument, financial arrangement, financial arrangements rules, financial statements, IFRS, IFRS taxpayer method, income year, NZIAS 17, NZIAS 32*
+
 ## History
 
 - Section EW 15B: inserted (with effect from 1 April 2007), on 19 December 2007, by section 60(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 15B(2B) heading: inserted (with effect on 1 April 2007), on 6 October 2009, by section 780(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15B(2B): inserted (with effect on 1 April 2007), on 6 October 2009, by section 780(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15B(2C) heading: inserted (with effect on 1 April 2007), on 6 October 2009, by section 780(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15B(2C): inserted (with effect on 1 April 2007), on 6 October 2009, by section 780(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15B(4)(b)(iib): inserted (with effect on 1 April 2007), on 6 October 2009, by section 780(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15B list of defined terms *NZIAS 17*: inserted (with effect on 1 April 2007), on 6 October 2009, by section 780(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

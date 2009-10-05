@@ -22,6 +22,8 @@ The following property is not *depreciable property*:
 
 - **(j)** property for whose cost a person is allowed a deduction under a provision of this Act outside this subpart or under a provision of an earlier Act, except for an asset to which section DU 6(4) (Depreciation) applies.
 
+*Defined in this Act: deduction, depreciable property, dispose, excepted financial arrangement, financial arrangement, own, property, trading stock*
+
 ## History
 
 - Paragraphs (a) to (i) were amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

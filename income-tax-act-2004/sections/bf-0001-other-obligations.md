@@ -12,7 +12,7 @@ A person must pay the following under the relevant Part:
 
 - **(e)** further dividend withholding payments under Part M (Tax payments).
 
-*Defined in this Act: non-qualifying trust*
+*Defined in this Act: further dividend withholding payment, further income tax, income tax, non-qualifying trust, qualifying company election tax, taxable distribution, withdrawal tax*
 
 ## History
 

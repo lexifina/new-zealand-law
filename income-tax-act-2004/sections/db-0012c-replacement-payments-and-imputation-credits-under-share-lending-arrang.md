@@ -6,7 +6,7 @@ A person is allowed a deduction for—
 
 - **(b)** the amount of imputation credit attached under sections ME 6B and NF 8B (which relate to imputation credits) to the replacement payment.
 
-*Defined in this Act: share-lending arrangement*
+*Defined in this Act: amount, deduction, imputation credit, replacement payment, share-lending arrangement*
 
 ## History
 

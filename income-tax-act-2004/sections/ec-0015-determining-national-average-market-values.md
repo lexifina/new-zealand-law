@@ -7,3 +7,5 @@
 ### Application to income year
 
 - **(2)** The value applies to the income year for which it is determined, whether the income year started before, on, or after the date on which the determination is made.
+
+*Defined in this Act: class, Commissioner, income year, national average market value, specified livestock*

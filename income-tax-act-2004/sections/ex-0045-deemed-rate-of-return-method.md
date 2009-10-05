@@ -130,6 +130,8 @@
 
   - **(b)** for all such foreign currency amounts in the year to be converted into New Zealand dollars at the average of the close of trading spot exchange rates for the fifteenth day of each complete month that falls in the income year.
 
+*Defined in this Act: amount, attributing interest, calculation method, close of trading spot exchange rate, deemed rate of return method, FIF, FIF income, foreign withholding tax, income, income year, loss, market value, New Zealand, tax*
+
 ## History
 
 - Subsection (6)(b) was amended, as from 1 April 2006, by section 98(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the definition of costs with application as from the income year corresponding to the 2006–07 tax year.

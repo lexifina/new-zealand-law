@@ -18,6 +18,8 @@ For the purposes of section KJ 1(1), the requirements are that the person—
 
 - **(f)** where they meet the requirements of paragraph (e), they give the relevant fund provider evidence, in writing, of why and for what period in a member credit year they meet the relevant requirements of paragraph (e).
 
+*Defined in this Act: amount, complying superannuation fund, fund provider, KiwiSaver scheme, member credit contributions, member credit year*
+
 ## History
 
 - Subpart KJ (sections KJ 1 to KJ 5) was inserted, as from 1 July 2007, by section 39 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

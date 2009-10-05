@@ -13,3 +13,5 @@
   - **(b)** the adjusted tax value of each of the constituent pools at the end of the income year in which the pools are combined is zero; and
 
   - **(c)** each of the constituent pools ceases to exist.
+
+*Defined in this Act: adjusted tax value, income year, pool, pool method*

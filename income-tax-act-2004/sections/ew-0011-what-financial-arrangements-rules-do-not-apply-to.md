@@ -10,7 +10,7 @@ The financial arrangements rules do not apply to—
 
 - **(d)** interest payable to the Commissioner under Part 7 of the Tax Administration Act 1994 for an underpayment of income tax.
 
-*Defined in this Act: non-resident withholding income*
+*Defined in this Act: Commissioner, financial arrangements rules, income tax, interest, non-resident withholding income, pay, resident withholding income*
 
 ## History
 

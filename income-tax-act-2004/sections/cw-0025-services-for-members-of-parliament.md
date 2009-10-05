@@ -14,6 +14,8 @@ Travel, accommodation, attendance, and communication services, as defined in sec
 
   - **(ii)** a member of the family of a person described in subparagraph (i).
 
+*Defined in this Act: exempt income*
+
 ## History
 
 - Paragraphs (a)(i) and (b)(i) were amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

@@ -25,3 +25,5 @@
 ### Link with subpart DA
 
 - **(4)** This section overrides the general permission.
+
+*Defined in this Act: amount, arrangement, associated person, deduction, general permission, income, mining licence, petroleum miner, petroleum mining operations, prospecting licence*

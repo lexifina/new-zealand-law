@@ -50,6 +50,8 @@
 
 - **(3)** Subsection (1) is overridden by the exclusions for residential property in section CB 16 and for farm land in section CB 20.
 
+*Defined in this Act: amount, dispose, income, land, year*
+
 ## History
 
 - Subsection (2)(a) to (k) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.

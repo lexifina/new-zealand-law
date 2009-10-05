@@ -29,6 +29,8 @@
 - **(4)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
 
+*Defined in this Act: amount, business, capital limitation, deduction, estate, general limitation, general permission, interest, land, share, supplement*
+
 ## History
 
 - Subsection (3) before paragraph (a) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse.

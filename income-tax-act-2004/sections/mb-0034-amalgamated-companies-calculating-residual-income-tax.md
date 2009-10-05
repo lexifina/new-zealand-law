@@ -12,6 +12,8 @@
 
 - **(3)** Subsection (2) does not apply for the purposes of the provisional tax rules in relation to instalments of provisional tax payable before the amalgamation.
 
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, company, pay, provisional tax, provisional tax rules, residual income tax, tax year*
+
 ## History
 
 - Section MB 34: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

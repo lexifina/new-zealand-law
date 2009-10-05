@@ -40,7 +40,7 @@
 
   - **(d)** expenditure is excluded from them if it is expenditure for which a person would have been allowed a deduction under any other subpart if this Act had applied or the corresponding provision of the Income Tax Act 1994 if that Act had applied.
 
-*Defined in this Act: petroleum-related depreciable property*
+*Defined in this Act: acquire, amount, associated person, deduction, depreciation loss, own, petroleum-related depreciable property*
 
 ## History
 

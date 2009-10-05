@@ -8,6 +8,8 @@
 
 - **(2)** An amount that is or would be derived under the policy is income of the person.
 
+*Defined in this Act: amount, employee, employer, income, pay*
+
 ## History
 
 - Section CE 11 was inserted, as from 1 April 2006, by section 17 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

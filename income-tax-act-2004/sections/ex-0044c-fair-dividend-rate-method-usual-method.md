@@ -24,6 +24,14 @@
 
   - **(c)** that are not, at the beginning of the income year, included in a direct income interest of 10% or more in a grey list company.
 
+### Exclusion for certain managed funds
+
+- **(4B)** Subsection (4)(c) does not apply if—
+
+  - **(a)** the person is a portfolio investment entity, an entity eligible to be a portfolio investment entity, or a life insurance company; and
+
+  - **(b)** the FIF is a foreign investment vehicle.
+
 ### Quick sale adjustment
 
 - **(5)** Quick sale adjustment is—
@@ -110,11 +118,15 @@
 
 - **(13)** If a person is treated under section EX 51(5) or EX 54B as disposing of or acquiring a share in an income year, the disposal or acquisition is ignored for the purposes of subsection (5).
 
+*Defined in this Act: amount, attributing interest, company, fair dividend rate method, FIF, FIF income, foreign investment vehicle, income year, investor, life insurance, market value, portfolio investment entity, share reorganisation*
+
 ## History
 
 - Sections EX 44B to EX 44E were inserted, as from 1 April 2007, by section 70(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 70(2) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
 - Section EX 44C(4)(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 89(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 44C(4)(c): added (with effect from 1 April 2007), on 19 December 2007, by section 89(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 44C(4B) heading: inserted (with effect on 1 April 2007), on 6 October 2009, by section 796(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 44C(4B): inserted (with effect on 1 April 2007), on 6 October 2009, by section 796(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 44C(5)(b)(ii): substituted (with effect from 1 April 2007), on 19 December 2007, by section 89(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 44C(10)(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 89(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 44C(10B) heading: inserted (with effect from 1 April 2007), on 19 December 2007, by section 89(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -125,3 +137,7 @@
 - Section EX 44C(11)(a): amended (with effect from 1 April 2007), on 19 December 2007, by section 89(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 44C(13) heading: added (with effect from 1 April 2007), on 19 December 2007, by section 89(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 44C(13): added (with effect from 1 April 2007), on 19 December 2007, by section 89(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 44C list of defined terms *company*: inserted (with effect on 1 April 2007), on 6 October 2009, by section 796(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 44C list of defined terms *foreign investment vehicle*: inserted (with effect on 1 April 2007), on 6 October 2009, by section 796(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 44C list of defined terms *life insurance*: inserted (with effect on 1 April 2007), on 6 October 2009, by section 796(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 44C list of defined terms *portfolio investment entity*: inserted (with effect on 1 April 2007), on 6 October 2009, by section 796(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

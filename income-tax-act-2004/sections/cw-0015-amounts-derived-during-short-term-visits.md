@@ -24,4 +24,4 @@
 
   - **(b)** athletes, boxers, wrestlers, and other professional sportspersons.
 
-*Defined in this Act: non-resident*
+*Defined in this Act: amount, exempt income, income, income tax, New Zealand, non-resident, public entertainer, resident in New Zealand, tax year*

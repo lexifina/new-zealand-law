@@ -15,3 +15,5 @@
 ### Timing of deduction
 
 - **(3)** The person is allowed the deduction in the tax year.
+
+*Defined in this Act: amount, deduction, deposit, person, tax year, thinning operations maximum deposit*

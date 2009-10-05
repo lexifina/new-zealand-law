@@ -29,3 +29,5 @@
 ### Acquired property: treated as existing for whole accounting period
 
 - **(4)** The property is treated as if it were held by the CFC at the start of the accounting period of the CFC in which it is in fact acquired.
+
+*Defined in this Act: accounting period, arrangement, associated person, attributed repatriation, CFC, financial arrangement, New Zealand, New Zealand resident*

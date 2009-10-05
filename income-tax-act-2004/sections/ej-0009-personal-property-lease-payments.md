@@ -27,3 +27,5 @@
   - **(b)** term of the lease is defined in section OB 1 (Definitions):
 
   - **(c)** total of payments means the total amount of the personal property lease payments.
+
+*Defined in this Act: finance lease, income year, lease, lessee, personal property lease asset, personal property lease payment, specified lease, term of the lease*

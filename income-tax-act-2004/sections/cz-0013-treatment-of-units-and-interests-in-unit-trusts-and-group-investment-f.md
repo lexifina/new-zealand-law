@@ -11,3 +11,5 @@
 ### Exclusion
 
 - **(3)** This section does not apply to a unit or interest if the manager or trustee of the unit trust or group investment fund so chooses, by giving notice to the Commissioner before 1 April 1996, in which case the relevant unit or interest is treated, on and from 1 April 1996, as having been issued on terms that its redemption would be subject to the slice rule.
+
+*Defined in this Act: Commissioner, group investment fund, notice, shares of the same class, slice rule, trustee, unit trust*

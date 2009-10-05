@@ -75,6 +75,8 @@
 
 - **(8)** The consideration that a person derives from the event referred to in section EE 40(10) is described in section EZ 20(1) (Sections EE 38 and EE 40: permanent removal: allowance before 1 April 1995).
 
+*Defined in this Act: amount, consideration, deduction, depreciation loss, dispose, GST, GST charged, matrimonial agreement, New Zealand, registered person, services, taxable supply*
+
 ## History
 
 - Subsection (1)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

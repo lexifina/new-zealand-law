@@ -19,3 +19,5 @@
 ### Result negative
 
 - **(5)** If the adjusted income tax liability is zero or negative, the filing taxpayer's income tax liability for the tax year is zero.
+
+*Defined in this Act: adjusted income tax liability, allowable rebates, amount, applicable basic tax rate, filing taxpayer, income tax liability, tax year, taxable income, unadjusted income tax liability*

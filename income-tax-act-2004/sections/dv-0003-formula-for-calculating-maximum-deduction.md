@@ -18,4 +18,4 @@
 
 - **(4)** **Non-resident withholding income** is the total of any amounts of non-resident withholding income of any of the kinds to which section NG 4 (Non-resident withholding tax to be minimum tax in certain cases) applies derived by the master superannuation fund in the tax year in which the expenditure is incurred.
 
-*Defined in this Act: non-resident withholding income*
+*Defined in this Act: amount, deduction, non-resident withholding income, superannuation fund, tax year, taxable income*

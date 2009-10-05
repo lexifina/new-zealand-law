@@ -31,3 +31,5 @@
 ### No longer reinvestment profit
 
 - **(7)** The amount referred to in subsection (2) and the reinvestment profit referred to in subsection (5) cease to be reinvestment profit.
+
+*Defined in this Act: amount, company, income, income year, mining purposes, prescribed period, reinvestment profit*

@@ -11,3 +11,5 @@
 ### No amount of depreciation loss
 
 - **(2)** Person A does not have an amount of depreciation loss for the item.
+
+*Defined in this Act: acquire, amount, associated person, deduction, depreciable intangible property, depreciable property, depreciation loss*

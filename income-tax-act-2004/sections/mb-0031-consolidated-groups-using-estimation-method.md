@@ -16,6 +16,8 @@
 
 - **(4)** If a company stops being a member of the consolidated group in the following tax year, the company's estimate applies only to instalments of provisional tax payable after the date on which it stopped being a member.
 
+*Defined in this Act: company, consolidated group, corresponding income year, pay, provisional tax rules, provisional taxpayer, residual income tax, tax year*
+
 ## History
 
 - Section MB 31: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

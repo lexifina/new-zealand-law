@@ -46,6 +46,8 @@
 
 - **(6)** An election under subsection (4) may be made by a deceased's personal representative.
 
+*Defined in this Act: business, Commissioner, deduction, income year, New Zealand, notice, return of income*
+
 ## History
 
 - Subsection (5)(a) to (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

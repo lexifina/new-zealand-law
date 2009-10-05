@@ -16,6 +16,8 @@
 
   - **(b)** any provision of any of the income equalisation schemes referred to in section EH 1(2).
 
+*Defined in this Act: amount, business, deposit, income, person, tax year, thinning operations, thinning operations income equalisation account, thinning operations maximum deposit*
+
 ## History
 
 - Subsection (3)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

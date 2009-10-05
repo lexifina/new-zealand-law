@@ -14,6 +14,8 @@ An amount of income derived in an income year by a natural person as a withdrawa
 
   - **(iv)** an Australian retirement savings account.
 
+*Defined in this Act: Australian approved deposit fund, Australian exempt public sector superannuation scheme, Australian regulated superannuation fund, Australian retirement savings account, exempt income, foreign superannuation scheme, income, income year*
+
 ## History
 
 - Section CW 23B was inserted, as from 1 April 2005, by section 12(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2006–07 income year.

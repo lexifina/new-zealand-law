@@ -8,4 +8,4 @@
 
 - **(2)** In subsection (1), **excess expenditure**, **farm-out arrangement**, and **transferor** have the same meanings as in section 214D of the Income Tax Act 1976 immediately before its repeal by section 15 of the Income Tax Amendment Act (No 5) 1992.
 
-*Defined in this Act: farm-out arrangement*
+*Defined in this Act: excess expenditure, excluded income, farm-out arrangement, transferor*

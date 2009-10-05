@@ -16,6 +16,8 @@
 
 - **(3)** This section overrides the general permission.
 
+*Defined in this Act: deduction, general permission, investor, portfolio calculation period, portfolio entity tax liability, portfolio investment entity, portfolio investor class*
+
 ## History
 
 - Section DB 43C: inserted, on 1 October 2007, by section 12 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

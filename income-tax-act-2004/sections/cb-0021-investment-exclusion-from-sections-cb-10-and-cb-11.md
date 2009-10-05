@@ -6,6 +6,8 @@ Sections CB 10 and CB 11 do not apply if—
 
 - **(b)** the development, division, or improvement is for use in, and for the purposes of, the person's deriving from the land income of the kind described in section CC 1 (Land).
 
+*Defined in this Act: income, land*
+
 ## History
 
 - Section CB 21 heading: amended (with effect from 1 April 2005), on 19 December 2007, by section 10(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

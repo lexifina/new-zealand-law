@@ -49,6 +49,8 @@
 
 - **(5)** For the purposes of subsection (1)(a), the amount that a life insurer is liable to pay may be zero.
 
+*Defined in this Act: actuarial reserves, amount, business, claim, interest, life insurance, life insurance policy, life insurance rules, life insured, life insurer, pay, payment, premium*
+
 ## History
 
 - Subsection (1)(a) and (b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

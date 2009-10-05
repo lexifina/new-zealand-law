@@ -2,7 +2,7 @@
 
 - **(1)** The **New Zealand net equity** of the New Zealand banking group of a registered bank for a measurement day is given by the following formula:
 
-> EQV – FRS – EID – UPB – INTG – CGA – REV – TXB – CEFA – NAFA – EOI – NOIA – AEQ – AEQI
+> EQV – FRS – SDS – EID – UPB – INTG – CGA – REV – TXB – CEFA – NAFA – EOI – NOIA – AEQ – AEQI
 
   where—
 
@@ -47,6 +47,14 @@
       - **(i)** on or after 1 January 2005:
 
       - **(ii)** before 1 January 2005, if the measurement period begins on or after 1 January 2010
+
+  - **(SDS)** is the financial value for the measurement day of stapled debt securities, each of which is—
+
+    - **(a)** owned by a person resident in New Zealand; and
+
+    - **(b)** included in the value of item *EQV*; and
+
+    - **(c)** stapled to shares other than shares of a company that is a proportional-stapling company
 
   - **(EID)** is the financial value for the measurement day of financial arrangements, each of which—
 
@@ -191,4 +199,6 @@
 ## History
 
 - Sections FG 8B to FG 8J were inserted, as from 1 October 2005, by section 58 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
+- Section FG 8G(1) formula: amended (with effect on 25 February 2008), on 6 October 2009, by section 807(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FG 8G(1) formula item SDS: inserted (with effect on 25 February 2008), on 6 October 2009, by section 807(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsection (1) the definition of item EOI paragraph (b) was amended, as from 1 April 2007, by section 89(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting comparative value method, the deemed rate of return method, the fair dividend rate method, or the cost method for comparative value method or the deemed rate of return method. *See* section 89(2) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.

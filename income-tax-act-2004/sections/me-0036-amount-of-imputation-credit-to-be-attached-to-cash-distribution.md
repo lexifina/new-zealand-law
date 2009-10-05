@@ -22,8 +22,9 @@
 
   - **(e)** is the aggregate of all imputation credits attached in respect of the cash distribution.
 
-- **(3)** Section MZ 20 modifies subsection (1).
+- **(3)** .
 
 ## History
 
+- Section ME 36(3): repealed (with effect on 1 October 2007), on 6 October 2009, by section 827 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ME 36(3): added (with effect from 1 October 2007), on 19 December 2007, by section 161 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

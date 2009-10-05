@@ -30,11 +30,11 @@
 
 - **(4B)** An election made for a consolidated group under section MF 10(3) by any company described in section MF 10(3)(a) to (c) for an income year is invalid to the extent to which the total of all those elections is greater than an amount calculated for the consolidated group for the year using the formula in section MF 8(2)(a) (but treating item *e* as zero).
 
-- **(4C)** An election made for a company (the **first company**) by any consolidated group under section MF 10(4) for an income year is invalid to the extent to which the total of all those elections and any other elections for the first company under section MF 5(4) for the year is greater than an amount calculated for the first company for the year using the formula in section MF 4(1)(a) (but treating item *e* as zero).
+- **(4C)** An election made for a company (the **first company**) by any consolidated group under section MF 10(4) for an income year is invalid to the extent to which the total of all those elections and any other elections for the first company under section MF 5(4) for the year is greater than an amount calculated for the first company for the year using the formula in section MF 4(1)(a) (but treating the item *e* as zero).
 
 - **(4D)** An amount of election that is invalid under subsections (4B) or (4C)—
 
-  - **(a)** is not recorded as a credit in the branch equivalent tax account of the company or consolidated group, as the case may be, that makes the election:
+  - **(a)** is not recorded as a credit in the branch equivalent tax account of the company or the consolidated group, as the case may be, that makes the election:
 
   - **(b)** is not an amount of debit balance for which the election is made:
 
@@ -66,6 +66,12 @@
 
 - Subsection (2) was repealed, as from 1 October 2005, by section 239(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Subsection (6) was substituted, as from 1 October 2005, by section 239(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section MF 10(4B): substituted (with effect on 1 April 2005), on 6 October 2009, by section 832(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MF 10(4B): repealed (with effect on 1 April 2005), on 6 October 2009, by section 832(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MF 10(4B): inserted (with effect from 1 April 2005), on 19 December 2007, by section 167(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 10(4C): substituted (with effect on 1 April 2005), on 6 October 2009, by section 832(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MF 10(4C): repealed (with effect on 1 April 2005), on 6 October 2009, by section 832(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MF 10(4C): inserted (with effect from 1 April 2005), on 19 December 2007, by section 167(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 10(4D): substituted (with effect on 1 April 2005), on 6 October 2009, by section 832(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MF 10(4D): repealed (with effect on 1 April 2005), on 6 October 2009, by section 832(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MF 10(4D): inserted (with effect from 1 April 2005), on 19 December 2007, by section 167(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

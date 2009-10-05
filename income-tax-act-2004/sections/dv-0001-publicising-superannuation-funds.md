@@ -18,3 +18,5 @@
 
 - **(3)** This section supplements the general permission and overrides the capital limitation and the exempt income limitation.
   The other general limitations still apply.
+
+*Defined in this Act: assessable income, capital limitation, deduction, exempt income limitation, general limitation, general permission, superannuation fund, supplement*

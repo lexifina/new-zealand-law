@@ -35,3 +35,5 @@
 ### Relationship with section CX 40
 
 - **(6)** This section is overridden by section CX 40 (Repayment of loans made from reinvestment profit).
+
+*Defined in this Act: amount, company, income, income year, mining company, mining holding company, reinvestment profit*

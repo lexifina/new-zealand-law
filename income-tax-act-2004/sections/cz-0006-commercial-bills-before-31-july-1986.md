@@ -11,7 +11,7 @@
 
 - **(3)**
 
-*Defined in this Act: commercial bill*
+*Defined in this Act: amount, commercial bill, income, matrimonial agreement*
 
 ## History
 

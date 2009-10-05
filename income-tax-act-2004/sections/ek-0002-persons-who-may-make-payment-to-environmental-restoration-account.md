@@ -22,6 +22,8 @@ A person may make a payment to the Commissioner for entry in the person's enviro
 
   - **(iii)** given by the accountant a standard audit opinion, without qualifications on matters relating to the effect of this subpart.
 
+*Defined in this Act: business, Commissioner, environmental restoration account, income year, revenue account property*
+
 ## History
 
 - Subpart EK (sections EK 1 to EK 23) was inserted, as from 1 October 2005, by section 42(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application for expenditure incurred by a person in an income year starting on or after 10 June 2005.

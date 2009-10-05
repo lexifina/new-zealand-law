@@ -11,3 +11,5 @@
 ### Whether or not person owns land
 
 - **(2)** Subsection (1) applies whether or not the person owns the land on which the timber is situated.
+
+*Defined in this Act: amount, dispose, income, own, right to take timber*

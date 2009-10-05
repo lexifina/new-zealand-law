@@ -24,6 +24,8 @@
 
   - **(b)** part of an asset that a mining company acquires by incurring expenditure in repairing the asset is part of the asset that was damaged.
 
+*Defined in this Act: asset, income from mining, mining company, mining development expenditure, mining exploration expenditure*
+
 ## History
 
 - Subsection (1)(a)(i) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.

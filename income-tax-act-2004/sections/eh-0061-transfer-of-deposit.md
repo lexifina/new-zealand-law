@@ -20,6 +20,8 @@
 
 - **(4)** A transferred deposit ceases to be a deposit in the person's adverse event income equalisation account.
 
+*Defined in this Act: adverse event income equalisation account, amount, deduction, deposit, interest, main income equalisation account, pay, person, year*
+
 ## History
 
 - Subsection (2)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

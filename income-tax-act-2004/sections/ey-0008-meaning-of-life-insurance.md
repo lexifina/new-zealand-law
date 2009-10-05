@@ -48,6 +48,8 @@
 
     - **(iii)** any other allocation from the profits of the superannuation fund attributable to contributions made by or for the beneficiary.
 
+*Defined in this Act: arrangement, business, life insurance, life insurer, pay, payment, superannuation contribution, superannuation fund*
+
 ## History
 
 - Subsection (3)(b) was substituted, as from 1 April 2005, by section 82(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 82(2) and (3) of that Act for the application of this amendment for a person for the 2005–06 and later income years. Subsection (3) of that Act provides that if subsection (1) of that Act does not apply for a person for an income year because of subsection (2), the law that would apply if subsection (1) did not come into force applies for the person for the income year.

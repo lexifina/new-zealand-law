@@ -30,6 +30,8 @@
 
 - **(5)** The transfer under subsection (4) is treated as taking place at the time of the original transfer under subsection (2).
 
+*Defined in this Act: Commissioner, environmental restoration account*
+
 ## History
 
 - Subpart EK (sections EK 1 to EK 23) was inserted, as from 1 October 2005, by section 42(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application for expenditure incurred by a person in an income year starting on or after 10 June 2005.

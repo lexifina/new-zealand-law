@@ -46,6 +46,8 @@
 
 - **(8)** A provisional taxpayer, who carries on a business of providing life insurance and who is liable for income tax under the life insurance rules, must at the time they determine their provisional tax liability provide the Commissioner with details of the calculation of that liability, in particular, the extent to which the amount of that provisional tax relates to the policyholder base.
 
+*Defined in this Act: amount, business, Commissioner, corresponding income year, GST ratio, instalment date, life insurance, life insurance rules, notify, pay, policyholder base, provisional tax, provisional taxpayer, qualifying event, residual income tax, return of income, tax year, taxpayer*
+
 ## History
 
 - Section MB 4: substituted, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

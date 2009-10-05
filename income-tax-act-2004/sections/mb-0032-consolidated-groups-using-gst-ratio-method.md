@@ -20,6 +20,8 @@ Sections MB 7, MB 8(5), MB 10, and MB 15 to MB 18 apply to a consolidated group 
 
 - **(d)** section MB 15(3) and section MB 17(4) or (5), as applicable, apply to a company that leaves a consolidated group at some time in a tax year.
 
+*Defined in this Act: consolidated group, corresponding income year, GST ratio, pay, provisional tax, residual income tax, tax year, taxable supply*
+
 ## History
 
 - Section MB 32: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

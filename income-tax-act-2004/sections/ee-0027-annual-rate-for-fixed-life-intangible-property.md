@@ -26,6 +26,8 @@
 
 - **(4)** The rate given by the formula is expressed as a decimal and rounded to 2 decimal places, with numbers at the midpoint or greater being rounded up and other numbers being rounded down.
 
+*Defined in this Act: acquire, annual rate, excluded depreciable property, fixed life intangible property, income year, legal life*
+
 ## History
 
 - Subsection (1) was amended, as from 1 October 2005, by section 27 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting , not including— for (not including an item of excluded depreciable property, for which a rate is set in section EZ 14 (Annual rate for excluded depreciable property: 1992-93 tax year)). with application as from the 2005–06 income year.

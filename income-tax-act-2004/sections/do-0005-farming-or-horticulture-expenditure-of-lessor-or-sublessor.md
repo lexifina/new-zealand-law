@@ -18,6 +18,8 @@
 
 - **(2)** Section DO 1 or DO 2 or DO 4 or DO 4B or DO 4C, whichever is applicable to the person, applies as if the person were personally carrying on a farming or agricultural business on the land at the time they incur the expenditure or are allowed the deduction.
 
+*Defined in this Act: business, deduction, estate, lease, leasehold estate, New Zealand, own, term of the lease*
+
 ## History
 
 - The heading was amended, as from 1 October 2005, by section 184(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words or horticulture after the word Farming.

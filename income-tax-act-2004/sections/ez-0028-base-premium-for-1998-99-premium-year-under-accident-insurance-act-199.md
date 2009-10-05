@@ -13,4 +13,4 @@
 
 - **(3)** In this section, base premium for the 1998-99 premium year, discount payment date, and monthly instalment plan have the meanings given to them in the Accident Insurance (Payment of Base Premiums) Regulations 1999.
 
-*Defined in this Act: base premium for the 1998-99 premium year*
+*Defined in this Act: amount, base premium for the 1998-99 premium year, discount payment date, interest, monthly instalment plan, tax year*

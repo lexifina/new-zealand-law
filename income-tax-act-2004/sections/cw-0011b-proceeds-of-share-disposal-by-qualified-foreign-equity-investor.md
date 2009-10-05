@@ -170,6 +170,8 @@
 
   - **(b)** withdraw the approval of a territory for the purpose of this section.
 
+*Defined in this Act: amount, business, company, dividend, double tax agreement, exempt income, foreign exempt entity, foreign exempt partnership, foreign exempt person, income, insurance, interest, land, payment, personal property lease payment, qualifying foreign equity investor, recognised exchange, resident in New Zealand, royalty, share, tax*
+
 ## History
 
 - Section CW 11B was inserted, as from 1 October 2005, by section 174 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

@@ -28,6 +28,8 @@
 
   - **(c)** the damage is caused other than as a result of the action or failure to act of the person, an agent of the person, or an associated person.
 
+*Defined in this Act: acquire, adjusted tax value, amount, consideration, deduction, depreciation loss, depreciation recovery income, dispose, income, income year, *
+
 ## History
 
 - Subsection (2) was amended, as from 1 October 2005, by section 193(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting This subsection does not apply if the item is a building unless the item has been destroyed or rendered useless for the purpose of deriving income as a result of an event that is a qualifying event for the purpose of paragraph (a) or (b) of the definition of that term. for This subsection does not apply if the item is a building. with application as from the 2005–06 income year.

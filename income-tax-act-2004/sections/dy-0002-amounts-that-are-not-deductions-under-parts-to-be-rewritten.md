@@ -7,3 +7,5 @@
 ### General permission
 
 - **(2)** A provision in any of Parts F to I may, without expressly stating so, override the general permission or any provision that supplements the general permission.
+
+*Defined in this Act: amount, deduction, general permission, loss, supplement*

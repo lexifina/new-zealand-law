@@ -11,3 +11,5 @@
 ### Exempt income: Veterinary Council
 
 - **(2)** An amount of income derived by the Veterinary Council of New Zealand is exempt income.
+
+*Defined in this Act: amount, associated person, exempt income, income, New Zealand*

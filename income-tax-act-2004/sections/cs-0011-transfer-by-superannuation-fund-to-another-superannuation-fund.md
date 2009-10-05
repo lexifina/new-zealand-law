@@ -20,4 +20,4 @@
 
 - **(4)** If the trustees of the superannuation fund do not give notice to the defined benefit fund of the nature of the amounts to which section CS 2(1) or (8) apply, section CS 1 applies to the amount transferred when it is withdrawn from the defined benefit fund unless the application of section CS 1 is excluded by any of sections CS 2 to CS 9.
 
-*Defined in this Act: employer's contributions to superannuation savings*
+*Defined in this Act: amount, defined benefit fund, employer, employer's contributions to superannuation savings, member, notice, notify, superannuation fund, trustee*

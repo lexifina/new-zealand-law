@@ -6,6 +6,8 @@
 
 - **(2)** If a person makes an election under subsection (1) affecting an amount of an excess of deductions over aggregate output tax (**elected amount**) and the Commissioner makes an amended assessment reducing the amount of the excess to less than the elected amount, the person's payment of provisional tax arising from the GST refund is the amount of the excess after the reassessment.
 
+*Defined in this Act: amount, Commissioner, GST, instalment date, pay, provisional tax, provisional taxpayer, taxable period*
+
 ## History
 
 - Section MB 11: substituted, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

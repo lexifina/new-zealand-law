@@ -33,3 +33,5 @@
 ### Previous expenditure
 
 - **(6)** Previous expenditure is expenditure incurred by the person under the financial arrangement in previous income years.
+
+*Defined in this Act: amount, cash basis person, financial arrangement, income, income year, spreading method*

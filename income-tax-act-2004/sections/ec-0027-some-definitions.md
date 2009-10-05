@@ -12,4 +12,4 @@ In this subpart,—
 
 - **(c)** the term of the bailment or lease ends on or before the end of the income year following the income year in which the arrangement is made.
 
-*Defined in this Act: long-term bailment, short-term bailment*
+*Defined in this Act: arrangement, income year, lease, long-term bailment, short-term bailment*

@@ -8,6 +8,8 @@ Income derived by a person, as timed and quantified under any of the following p
 
 - **(c)** sections EH 74, EH 76, and EH 78 (which relate to the thinning operations income equalisation scheme).
 
+*Defined in this Act: adverse event income equalisation scheme, income, main income equalisation scheme, person, thinning operations income equalisation scheme*
+
 ## History
 
 - Paragraphs (a) and (b) were amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.

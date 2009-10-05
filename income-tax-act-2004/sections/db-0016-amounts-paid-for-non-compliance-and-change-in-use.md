@@ -39,6 +39,8 @@
 - **(4)** This section supplements the general permission.
   The general limitations still apply.
 
+*Defined in this Act: amount, assessable income, deduction, general limitation, general permission, own, supplement, tax year*
+
 ## History
 
 - Subsection (1)(b)(iv) was substituted, as from 1 October 2005, by section 15(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application for expenditure incurred by a person in an income year starting on or after 10 June 2005.

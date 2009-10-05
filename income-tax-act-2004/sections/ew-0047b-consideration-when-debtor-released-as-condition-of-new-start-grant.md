@@ -86,6 +86,8 @@
 
 - **(5)** The Commissioner must give to the associated person a written notice of a determination under subsection (4)(d).
 
+*Defined in this Act: business, deduction, diminished value, income, income year, qualifying event.*
+
 ## History
 
 - Section EW 47B was inserted, as from 1 October 2005, by section 194 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

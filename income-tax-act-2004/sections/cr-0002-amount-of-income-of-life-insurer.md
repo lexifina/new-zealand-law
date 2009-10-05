@@ -19,3 +19,5 @@
 ### Disposal of property
 
 - **(5)** The amount of income that a life insurer derives from disposing of any property of their life insurance business is quantified under section EY 45 (Income from disposal of property).
+
+*Defined in this Act: amount, business, discontinuance profit, income, income year, life insurance, life insurer, mortality profit, policyholder income, premium loading, property*

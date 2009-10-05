@@ -26,6 +26,8 @@
 
     - **(ii)** on the last day of the quarter following the quarter referred to in subparagraph (i).
 
+*Defined in this Act: foreign investment vehicle, portfolio investment entity, portfolio investor class, quarter, resident in New Zealand, superannuation scheme*
+
 ## History
 
 - Section HL 5: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

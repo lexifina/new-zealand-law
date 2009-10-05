@@ -72,6 +72,8 @@
 - **(9)** This section overrides the capital limitation.
   The general permission must still be satisfied and the other general limitations still apply.
 
+*Defined in this Act: amount, capital limitation, deduction, depreciable intangible property, depreciation loss, development, general limitation, general permission, income, income year, reporting standard, research, return of income, revenue account property, *
+
 ## History
 
 - Section DB 26(2): amended (with effect from 1 April 2007), on 19 December 2007, by section 31(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

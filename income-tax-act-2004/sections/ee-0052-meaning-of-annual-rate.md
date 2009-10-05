@@ -59,6 +59,8 @@
 
 - **(7)** This section is subject to section FC 8I(8) (Adjustment required for certain operating leases entered before 20 June 2007).
 
+*Defined in this Act: acquire, annual rate, depreciable property, excluded depreciable property, fixed life intangible property, income year, international aircraft, own*
+
 ## History
 
 - Subsections (4B) to (4E) were inserted, as from 1 October 2005, by section 35 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.

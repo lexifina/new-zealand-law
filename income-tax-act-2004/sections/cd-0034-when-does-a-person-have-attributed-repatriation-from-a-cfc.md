@@ -28,6 +28,8 @@
 
   - **(d)** **days in accounting period** is the number of days in the accounting period.
 
+*Defined in this Act: accounting period, amount, attributed repatriation, CFC, income interest, New Zealand repatriation amount, New Zealand resident, transitional resident*
+
 ## History
 
 - Section CD 34(1)(b): amended (with effect from 1 April 2005), on 19 December 2007, by section 13(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

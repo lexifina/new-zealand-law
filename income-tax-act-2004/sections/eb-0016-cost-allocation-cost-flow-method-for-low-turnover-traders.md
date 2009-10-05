@@ -2,4 +2,4 @@
 
 Section EB 7(1) to (5) apply to a low-turnover trader.
 
-*Defined in this Act: low-turnover trader*
+*Defined in this Act: cost, low-turnover trader*

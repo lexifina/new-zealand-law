@@ -46,6 +46,8 @@
 
   - **(c)** it is not treatment at the production facilities.
 
+*Defined in this Act: land, permit area, petroleum, petroleum miner, petroleum mining asset, petroleum permit, removal or restoration operations*
+
 ## History
 
 - Subsection (1)(a) and (b)(ii) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

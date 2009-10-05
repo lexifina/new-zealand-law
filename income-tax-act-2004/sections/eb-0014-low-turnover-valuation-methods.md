@@ -10,4 +10,4 @@
 
 - **(d)** market selling value for low-turnover traders.
 
-*Defined in this Act: low-turnover trader*
+*Defined in this Act: cost, low-turnover trader*

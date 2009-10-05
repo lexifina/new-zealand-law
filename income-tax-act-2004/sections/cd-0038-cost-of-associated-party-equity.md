@@ -24,4 +24,4 @@
 
 - **(2)** If any shares or options are not denominated in New Zealand dollars, the cost is calculated by converting the amount in the relevant foreign currency at the rate of exchange applying on the date the shares or options were acquired.
 
-*Defined in this Act: wholly-owned group of companies*
+*Defined in this Act: associated person, business, CFC, company, New Zealand, New Zealand resident, New Zealand repatriation amount, share, wholly-owned group of companies*

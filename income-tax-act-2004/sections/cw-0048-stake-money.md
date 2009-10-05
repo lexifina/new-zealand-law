@@ -5,3 +5,5 @@ Stake or prize money for a dog race, horse race, or trotting race is exempt inco
 - **(a)** it is paid by a club that is licensed to use the totalisator under the Racing Act 2003; or
 
 - **(b)** the race is held outside New Zealand.
+
+*Defined in this Act: exempt income, New Zealand*

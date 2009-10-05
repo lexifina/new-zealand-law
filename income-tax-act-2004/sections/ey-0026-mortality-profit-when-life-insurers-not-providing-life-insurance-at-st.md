@@ -17,6 +17,8 @@
   - **(d)** fourth, if the result is positive, take it as the mortality profit.
     If the result is negative, sections EY 32 and EY 33 apply.
 
+*Defined in this Act: amount, business, income year, life insurance, life insurance policy, life insured, life insurer, mortality profit, mortality profit formula*
+
 ## History
 
 - Subsection (2)(a) to (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

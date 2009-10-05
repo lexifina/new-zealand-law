@@ -11,7 +11,7 @@
 
   - **(a)** it is attributable to the asset; and
 
-  - **(b)** it has been allocated under section EJ 11 to the income year in which the miner disposes of the asset and to 1 or more later income years.
+  - **(b)** it has not been allocated under section EJ 11 or EJ 11B to the income year in which the miner disposes of the asset or to an earlier income year.
 
 ### Allocation to more than 1 year
 
@@ -24,3 +24,9 @@
 ### Relationship with section EJ 14
 
 - **(4)** This section is overridden by section EJ 14.
+
+*Defined in this Act: amount, deduction, dispose, income, income year, petroleum miner, petroleum mining asset*
+
+## History
+
+- Section EJ 13(2)(b): substituted (with effect on 1April 2008), on 6 October 2009, by section 777(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

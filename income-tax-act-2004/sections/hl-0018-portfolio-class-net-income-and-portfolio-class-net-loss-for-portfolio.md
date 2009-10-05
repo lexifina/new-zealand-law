@@ -40,6 +40,8 @@
 
     - **(iii)** allocated by the entity to the portfolio allocation period.
 
+*Defined in this Act: amount, assessable income, deduction, portfolio allocation period, portfolio class fraction, portfolio class net loss, portfolio entity investment, portfolio investment entity, portfolio investor class*
+
 ## History
 
 - Section HL 18: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

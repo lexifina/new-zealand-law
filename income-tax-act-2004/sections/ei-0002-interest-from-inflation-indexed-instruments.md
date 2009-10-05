@@ -36,6 +36,8 @@
 
   - **(c)** the increase represents a recovery of a decrease in the amount payable over a previous income year of the lender.
 
+*Defined in this Act: amount, income year, interest, money lent, New Zealand, pay*
+
 ## History
 
 - Subsection (3)(a) and (b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

@@ -24,4 +24,4 @@
 
   - **(b)** making the deposit during the month after the end of the tax year.
 
-*Defined in this Act: self-assessed adverse event*
+*Defined in this Act: adverse event deposit, adverse event income equalisation account, adverse event maximum deposit, Commissioner, deposit, person, self-assessed adverse event, tax year*

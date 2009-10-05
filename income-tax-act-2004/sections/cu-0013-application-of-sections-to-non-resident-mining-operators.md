@@ -12,4 +12,4 @@
 
   - **(b)** section CU 11(1)(a)(ii) applies as described in section DZ 12(2)(b) (Mineral mining: 1954 to 2005).
 
-*Defined in this Act: non-resident mining operator*
+*Defined in this Act: associated mining operations, income from mining, mining company, mining operations, mining venture, non-resident mining operator*

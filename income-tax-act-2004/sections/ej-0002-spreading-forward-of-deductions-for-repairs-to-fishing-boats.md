@@ -41,3 +41,5 @@
   - **(a)** means a boat registered as a fishing boat under Part 4 of the Fisheries Act 1983; and
 
   - **(b)** includes a small boat belonging to any boat that is so registered fishing business means a business of catching or taking fish, including crustaceans and shellfish, for the purposes of sale.
+
+*Defined in this Act: amount, business, deduction, fishing boat, fishing business, income year, New Zealand, tax year*

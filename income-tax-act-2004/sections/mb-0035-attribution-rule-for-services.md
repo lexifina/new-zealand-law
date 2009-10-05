@@ -44,6 +44,8 @@
 
   - **(c)** provisional tax allocated to person B by person C is treated as provisional tax paid by person B and not by person C.
 
+*Defined in this Act: amount, Commissioner, notice, notify, pay, provisional tax, provisional tax rules, residual income tax, return of income, tax year*
+
 ## History
 
 - Section MB 35: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

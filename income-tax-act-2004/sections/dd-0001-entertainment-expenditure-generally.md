@@ -15,3 +15,5 @@
 ### Link with subpart DA
 
 - **(4)** This section overrides the general permission.
+
+*Defined in this Act: amount, business, deduction, general permission, income, limitation rule*

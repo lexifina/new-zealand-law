@@ -32,6 +32,8 @@
 
 - **(6)** Subsection (1) also applies to the repayment of an amount treated as a dividend under section 4(1)(b) of the Income Tax Act 1976 (as it applied before 1 April 1992 to give the Commissioner a discretion to treat loans as dividends), as if the amount repaid were a released amount that is repaid.
 
+*Defined in this Act: amount, assessment, close company, Commissioner, company, dividend, notice, pay, shareholder, tax*
+
 ## History
 
 - Subsection (3) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression 113B for 113A.

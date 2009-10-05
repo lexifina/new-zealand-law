@@ -6,4 +6,4 @@ The limitation rule does not apply to a deduction for expenditure on entertainme
 
 - **(b)** a fringe benefit to which fringe benefit tax applies.
 
-*Defined in this Act: fringe benefit tax*
+*Defined in this Act: deduction, fringe benefit, fringe benefit tax, income, limitation rule*

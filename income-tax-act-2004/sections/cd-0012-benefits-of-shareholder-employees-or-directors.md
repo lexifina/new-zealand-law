@@ -26,4 +26,4 @@
 
 - **(4)** In this section, **non-executive director** means a person whose only services to the company as an employee are the formal statutory obligations.
 
-*Defined in this Act: non-executive director*
+*Defined in this Act: company, director, dividend, employee, fringe benefit, non-executive director, shareholder, unclassified benefit*

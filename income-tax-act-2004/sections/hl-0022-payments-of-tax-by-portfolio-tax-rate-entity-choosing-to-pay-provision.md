@@ -20,6 +20,8 @@
 
   - **(b)** by the date by which the entity is required to choose a portfolio allocation period and portfolio calculation period for the tax year.
 
+*Defined in this Act: Commissioner, notice, portfolio allocation period, portfolio calculation period, portfolio tax rate entity, provisional tax, tax year, year*
+
 ## History
 
 - Section HL 22: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

@@ -62,8 +62,9 @@
 
 - **(12)** If a trustee derives the dividend and is required under the terms of the trust to distribute it as beneficiary income to a beneficiary, the distribution by the trustee of the supplementary dividend to the same beneficiary is not to be treated as contravening any term of the trust.
 
-- **(13)** Section MZ 17 (Credits for non-resident investors) modifies subsections (2), (9) and (10).
+- **(13)**
 
 ## History
 
+- Section LE 2(13): repealed (with effect on 1 October 2007), on 6 October 2009, by section 821 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 2(13): added (with effect from 1 October 2007), on 19 December 2007, by section 141 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

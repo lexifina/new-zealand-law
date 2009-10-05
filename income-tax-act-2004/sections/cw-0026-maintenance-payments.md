@@ -6,6 +6,8 @@ The following are exempt income:
 
 - **(b)** a payment in the nature of maintenance out of money belonging to a person's spouse, civil union partner, de facto partner, former spouse, former civil union partner or former de facto partner.
 
+*Defined in this Act: exempt income*
+
 ## History
 
 - Paragraph (a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

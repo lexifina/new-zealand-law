@@ -49,3 +49,5 @@
 ### Relationship with section FC 3
 
 - **(7)** This section is overridden by section FC 3 (Share dealing).
+
+*Defined in this Act: amount, cancellation, company, dividend, dividend withholding payment, dividend withholding payment credit, exempt income, imputation credit, income, income tax, share, tax year*

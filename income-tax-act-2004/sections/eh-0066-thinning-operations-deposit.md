@@ -37,3 +37,5 @@
 ### Limit on making deposit
 
 - **(5)** If a refund has been made to a person for a tax year under section EH 73 or EH 75, the person may later make a deposit for the tax year only if the Commissioner is satisfied, before the deposit is made, that all the refund has been used to expand or develop the person's business.
+
+*Defined in this Act: business, Commissioner, deposit, income, notice, person, specified period, tax year, thinning operations, thinning operations deposit, thinning operations income equalisation account, thinning operations maximum deposit*

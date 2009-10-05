@@ -24,6 +24,8 @@
 
 - **(2)** This section overrides section OE 2 (Determination of residence of company).
 
+*Defined in this Act: CFC, grey list, income tax*
+
 ## History
 
 - Subsection (1)(a) to (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

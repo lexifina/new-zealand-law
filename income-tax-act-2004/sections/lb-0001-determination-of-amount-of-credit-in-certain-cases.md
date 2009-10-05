@@ -8,11 +8,11 @@
 
   - **(b)** in the case of a partner of a partnership, the amount of the imputation credit or dividend withholding payment credit calculated, in relation to the partner, in accordance with the formula stated in subsection (4):
 
-  - **(c)** in the case of an imputation credit attached to a dividend that has an imputation ratio greater than the ratio calculated in accordance with the formula stated in section ME 8(1), so much of the imputation credit as would arise if the imputation ratio of the dividend were the ratio so calculated (section MZ 15 (Determination of credit: modifying maximum ratios) modifies this paragraph):
+  - **(c)** in the case of an imputation credit attached to a dividend that has an imputation ratio greater than the ratio calculated in accordance with the formula stated in section ME 8(1), so much of the imputation credit as would arise if the imputation ratio of the dividend were the ratio so calculated:
 
-  - **(d)** in the case of a dividend withholding payment credit attached to a dividend with a dividend withholding payment ratio greater than the ratio calculated in accordance with the formula stated in section MG 8(1), so much of the dividend withholding payment credit as would arise if the dividend withholding payment ratio of the dividend were the ratio so calculated (section MZ 15 modifies this paragraph):
+  - **(d)** in the case of a dividend withholding payment credit attached to a dividend with a dividend withholding payment ratio greater than the ratio calculated in accordance with the formula stated in section MG 8(1), so much of the dividend withholding payment credit as would arise if the dividend withholding payment ratio of the dividend were the ratio so calculated:
 
-  - **(e)** in the case of a dividend with a combined imputation and dividend withholding payment ratio greater than the ratio calculated in accordance with the formula stated in section MG 10(1), so much of the dividend withholding payment credit and the imputation credit as remain after any reduction of the dividend withholding payment credit or the imputation credit in accordance with subsection (5) (section MZ 15 modifies this paragraph):
+  - **(e)** in the case of a dividend with a combined imputation and dividend withholding payment ratio greater than the ratio calculated in accordance with the formula stated in section MG 8(1), so much of the dividend withholding payment credit and the imputation credit as remain after any reduction of the dividend withholding payment credit or the imputation credit in accordance with subsection (5):
 
   - **(ea)** in the case of a Maori authority credit attached to a distribution that has a base ratio greater than the ratio permitted by section MK 7, so much of the Maori authority credit that would arise if the base ratio of the distribution were the ratio permitted by section MK 7:
 
@@ -80,7 +80,10 @@
 
 ## History
 
+- Section LB 1(1)(c): substituted (with effect on 1 October 2007), on 6 October 2009, by section 818 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LB 1(1)(c): amended (with effect from 1 October 2007), on 19 December 2007, by section 134(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LB 1(1)(d): amended (with effect from 1 October 2007), on 19 December 2007, by section 134(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LB 1(1)(c): amended (with effect from 1 October 2007), on 19 December 2007, by section 134(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LB 1(1)(d): substituted (with effect on 1 October 2007), on 6 October 2009, by section 818 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LB 1(1)(d): amended (with effect from 1 October 2007), on 19 December 2007, by section 134(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LB 1(1)(e): substituted (with effect on 1 October 2007), on 6 October 2009, by section 818 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsection (1)(hb) was inserted, as from 1 October 2005, by section 68 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.

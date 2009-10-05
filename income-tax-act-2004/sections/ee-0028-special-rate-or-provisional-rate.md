@@ -16,6 +16,8 @@
 
 - **(4)** This section is subject to section FC 8I(8) (Adjustment required for certain operating leases entered before 20 June 2007).
 
+*Defined in this Act: depreciable property, excluded depreciable property, fixed life intangible property, provisional rate, special rate.*
+
 ## History
 
 - Section EE 28 was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting 91AAG to 91AAJ for 91AE to 91AH.

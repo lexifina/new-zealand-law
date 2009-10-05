@@ -86,7 +86,7 @@
 
   - **(d)** the trust is of the estate of a deceased person and the income year begins on or before the day that is 5 years after the person's death.
 
-*Defined in this Act: non-resident*
+*Defined in this Act: accounting period, accounting profits method, amount, attributing interest, branch equivalent method, calculation method, CFC, FIF, FIF loss, foreign company, foreign superannuation scheme, grey list, income interest, income year, life insurance policy, New Zealand resident, non-resident, transitional resident, trustee*
 
 ## History
 

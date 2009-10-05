@@ -11,3 +11,5 @@
 ### Whether or not constructive trust
 
 - **(3)** Subsection (1) applies whether or not the person holds the property as a trustee under a constructive trust.
+
+*Defined in this Act: amount, claim of right, income, income year, possession, property, trustee*

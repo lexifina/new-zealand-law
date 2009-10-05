@@ -32,6 +32,8 @@
 
 - **(5)** The only payments that may be made from a person's main income equalisation account are refunds under any of sections EH 8, EH 10, EH 13, EH 15, EH 17, EH 19, EH 23, and EH 25.
 
+*Defined in this Act: amount, Commissioner, deposit, interest, liquidation, main income equalisation account, pay, person*
+
 ## History
 
 - Subsection (4) was amended, as from 1 October 2005, by section 36 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting Despite section FI 3 (Date on which disposal and resulting acquisition treated as occurring), amounts for Amounts with application as from the 2005–06 income year.

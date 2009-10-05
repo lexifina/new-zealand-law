@@ -48,6 +48,8 @@
 
   - **(c)** each month falling between the first and final months must be included in determining the length of the transitional year.
 
+*Defined in this Act: amount, final instalment, first business day, new provisional taxpayer, pay, provisional tax, tax year, transitional year*
+
 ## History
 
 - Section MB 20: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

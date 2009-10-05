@@ -26,6 +26,8 @@
 
 - **(6)** This section is overridden by section EZ 4C.
 
+*Defined in this Act: bloodstock, broodmare, cost price, income year, stallion, year*
+
 ## History
 
 - Subsections (2) and (3) were repealed, as from 1 August 2006, by section 64(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

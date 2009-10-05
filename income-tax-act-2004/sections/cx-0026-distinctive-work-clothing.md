@@ -17,3 +17,5 @@
   - **(b)** is worn in the course, or as an incident, of employment; and
 
   - **(c)** is not clothing that employees would normally wear for private purposes.
+
+*Defined in this Act: distinctive work clothing, employee, employer, employment, fringe benefit*

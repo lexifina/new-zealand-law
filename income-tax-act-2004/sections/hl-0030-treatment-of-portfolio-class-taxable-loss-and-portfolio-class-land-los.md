@@ -20,6 +20,8 @@
 
   - **(b)** for which the class has a portfolio class taxable loss of more than zero.
 
+*Defined in this Act: land, net income, net loss, portfolio class investment value, portfolio class land loss, portfolio class taxable income, portfolio class taxable loss, portfolio entity investment, portfolio investment entity, portfolio investor class, portfolio land company, tax year*
+
 ## History
 
 - Section HL 30: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

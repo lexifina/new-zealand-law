@@ -23,6 +23,8 @@
 - **(2)** This section overrides the capital limitation.
   The general permission must still be satisfied and the other general limitations still apply.
 
+*Defined in this Act: business, capital limitation, deduction, general limitation, general permission, New Zealand*
+
 ## History
 
 - Subsection (1)(a) to (e) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.

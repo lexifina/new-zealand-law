@@ -79,6 +79,8 @@
 
 - **(11)** A provisional taxpayer may pay an instalment of provisional tax under section MB 12 at any time.
 
+*Defined in this Act: amount, corresponding income year, GST, GST ratio, income year, instalment date, interest instalment date, new provisional taxpayer, pay, provisional tax, provisional taxpayer, ratio instalment date, residual income tax, return of income, tax year, taxable activity, taxable period, taxpayer, transitional year*
+
 ### Table MB 8: Categories for payment of provisional tax
 
 | *Categories: ordinary* | *Variables* | *Method* | *Instalments* | *Instalment dates* | *Calculation* | *Interest, penalties* |

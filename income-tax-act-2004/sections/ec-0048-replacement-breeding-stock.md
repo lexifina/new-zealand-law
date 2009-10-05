@@ -57,6 +57,8 @@
 - **(8)** An application under subsection (2) must be made in writing within the relevant time limits described in subsections (6) and (7).
   The application must relate only to replacement breeding stock bought before the application is made.
 
+*Defined in this Act: amount, bloodstock, business, Commissioner, income, income year*
+
 ## History
 
 - Subsection (1)(a)(ii) was amended, as from 1 April 2005, by section 65(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting buys for applies the proceeds in buying with application as from the income year corresponding to the 2005–06 tax year.

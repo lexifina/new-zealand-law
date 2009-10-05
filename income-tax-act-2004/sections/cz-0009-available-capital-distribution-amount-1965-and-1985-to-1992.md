@@ -21,3 +21,5 @@
   - **(a)** the amount has been excluded by section 4(3) of the Land and Income Tax Act 1954 from treatment as a dividend; or
 
   - **(b)** the issue has been excluded by section 3(3) of the Income Tax Act 1976 from treatment as a bonus issue.
+
+*Defined in this Act: amount, bonus issue, company, dividend, trading stock*

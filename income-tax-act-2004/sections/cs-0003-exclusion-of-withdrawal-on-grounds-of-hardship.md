@@ -21,3 +21,5 @@
   - **(f)** the cost of palliative care for a member or a member's dependant; or
 
   - **(g)** the cost of a funeral for a deceased member or a member's deceased dependant.
+
+*Defined in this Act: member, mortgage, significant financial hardship, withdrawal*

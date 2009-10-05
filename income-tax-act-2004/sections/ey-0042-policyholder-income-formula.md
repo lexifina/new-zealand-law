@@ -72,6 +72,8 @@
 
 - **(10)** A negative result from using the policyholder income formula is policyholder net loss for the income year, and is dealt with under sections II 1 (Policyholder net losses) and II 2 (Policyholder net loss for tax year preceding 1990-91).
 
+*Defined in this Act: actuarial reserves, claim, discontinuance profit, income year, life insurer, mortality profit, pay, policyholder income, policyholder income formula, policyholder net loss, premium, premium loading, tax*
+
 ## History
 
 - Section EY 42(1) heading: substituted (with effect from 1 October 2007), on 19 December 2007, by section 98(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

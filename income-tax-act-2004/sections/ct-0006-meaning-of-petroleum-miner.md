@@ -22,6 +22,8 @@
 
 - **(4)**
 
+*Defined in this Act: consideration, permit area, petroleum, petroleum miner, petroleum mining operations, petroleum permit*
+
 ## History
 
 - Section CT 6(1): substituted (with effect from 1 April 2005), on 19 December 2007, by section 18(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

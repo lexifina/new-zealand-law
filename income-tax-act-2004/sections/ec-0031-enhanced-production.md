@@ -24,7 +24,7 @@
 
   - **(c)** for other income years, its standard value.
 
-*Defined in this Act: non-specified livestock*
+*Defined in this Act: cost price, income, income year, non-specified livestock, standard value*
 
 ## History
 

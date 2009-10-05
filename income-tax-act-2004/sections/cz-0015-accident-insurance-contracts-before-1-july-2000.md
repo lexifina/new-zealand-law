@@ -5,3 +5,5 @@ A premium or contribution referred to in section CX 15(2) (Contributions to life
 - **(a)** a premium or contribution paid for an accident insurance contract, as defined in section 13 of the Accident Insurance Act 1998, that was in force before 1 July 2000; or
 
 - **(b)** a premium or contribution paid for a contract to which section 188(1)(a) of the Act applied, to the extent to which it related to cover and entitlements for workrelated personal injury, that was in force before 1 July 2000.
+
+*Defined in this Act: contribution*

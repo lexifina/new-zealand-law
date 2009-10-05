@@ -42,6 +42,8 @@
 
   - **(c)** received by the Commissioner, for the purposes of section 74 of that Act.
 
+*Defined in this Act: amount, Commissioner, employer, PAYE period, tax deduction*
+
 ## History
 
 - Section KJ 9: added, on 1 April 2008, by section 10 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

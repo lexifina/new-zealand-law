@@ -23,3 +23,5 @@
     - **(i)** the lessor is treated as not owning the fixture or improvement, unless the lessor incurs a cost relating to it at the end of the period; and
 
     - **(ii)** a person to whom the lessor disposes of the land during the period is treated as not owning the fixture or improvement.
+
+*Defined in this Act: improvement, lessee, lessor, own*

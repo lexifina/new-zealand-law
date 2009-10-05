@@ -35,6 +35,8 @@
 
 - **(6)** The price of the licence right is treated as being zero for the purposes of subpart EE (Depreciation).
 
+*Defined in this Act: amount, associated person, Commissioner, depreciation loss, matrimonial agreement*
+
 ## History
 
 - Subsection (2)(a) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting relationship agreement for matrimonial agreement.

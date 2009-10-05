@@ -16,6 +16,8 @@
 
 - **(3)** This section does not prevent FIF income or loss arising under section EX 46, if an unqualified grey list CFC has an interest in a FIF.
 
+*Defined in this Act: accounting period, attributed CFC income, attributed CFC loss, CFC, FIF, FIF income, grey list, income tax, loss*
+
 ## History
 
 - Subsection (2) was amended, as from 1 April 2005, by section 60(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting CQ 2(1)(g) for CQ 2(g) with application as from the 2005-06 income year.

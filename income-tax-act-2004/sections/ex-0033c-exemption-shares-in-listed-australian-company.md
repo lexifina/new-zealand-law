@@ -32,6 +32,8 @@
 
   - **(e)** at all times in the income year when the person holds a right in the company, be required under the Income Tax Assessment Act 1997 (Aust) and Income Tax Assessment Act 1936 (Aust) to maintain a franking account.
 
+*Defined in this Act: attributing interest, company, double tax agreement, FIF, income year, resident in Australia, share, year*
+
 ## History
 
 - Sections EX 33B to EX 33D were inserted, as from 1 April 2007, by section 61(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 61(2) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.

@@ -30,4 +30,4 @@
 
   - **(b)** the person chose to treat the rights as an interest in a foreign investment fund for the 1996-97 and later income years by complying with the requirements in section CG 15(4) of the Income Tax Act 1994.
 
-*Defined in this Act: non-resident*
+*Defined in this Act: attributing interest, FIF, foreign investment fund, income year, matrimonial agreement, New Zealand resident, non-resident, resident in New Zealand, superannuation fund, year*

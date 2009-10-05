@@ -50,6 +50,8 @@
 
 - **(6)** If an amount in a foreign currency is incurred on an interest during an affected period, the person must use the method for converting the amount to New Zealand currency chosen under section EX 44C, EX 44D, or EX 45B by the person for the income year of the affected period.
 
+*Defined in this Act: amount, attributing interest, FIF, income year*
+
 ## History
 
 - Sections EX 44B to EX 44E were inserted, as from 1 April 2007, by section 70(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 70(2) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.

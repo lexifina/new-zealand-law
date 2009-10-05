@@ -25,3 +25,5 @@
   - **(h)** section GD 8 (Superannuation schemes); and
 
   - **(i)** subpart II (Losses: life insurers).
+
+*Defined in this Act: life insurance rules*

@@ -22,6 +22,14 @@
 
   - **(c)** that are not, at the beginning of the income year, included in a direct income interest of 10% or more in a grey list company.
 
+### Exclusion for certain managed funds
+
+- **(4B)** Subsection (4)(c) does not apply if—
+
+  - **(a)** the person is a portfolio investment entity, an entity eligible to be a portfolio investment entity, or a life insurance company; and
+
+  - **(b)** the FIF is a foreign investment vehicle.
+
 ### Period
 
 - **(5)** **Period** is the number of days in the unit valuation period.
@@ -118,6 +126,8 @@
 
 - **(15)** If a person is treated under section EX 54B as disposing of or acquiring a share in an income year, the disposal or acquisition is ignored for the purposes of subsection (7).
 
+*Defined in this Act: amount, attributing interest, company, close of trading spot exchange rate, company, fair dividend rate method, FIF, FIF income, foreign investment vehicle, income year, life insurance, market value, portfolio investment entity*
+
 ## History
 
 - Sections EX 44B to EX 44E were inserted, as from 1 April 2007, by section 70(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 70(2) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
@@ -126,6 +136,8 @@
 - Section EX 44D(1): substituted (with effect from 1 April 2007), on 19 December 2007, by section 90(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 44D(4)(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 90(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 44D(4)(c): added (with effect from 1 April 2007), on 19 December 2007, by section 90(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 44D(4B) heading: inserted (with effect on 1 April 2007), on 6 October 2009, by section 797(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 44D(4B): inserted (with effect on 1 April 2007), on 6 October 2009, by section 797(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 44D(7)(c)(ii): substituted (with effect from 1 April 2007), on 19 December 2007, by section 90(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 44D(12)(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 90(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 44D(12B) heading: inserted (with effect from 1 April 2007), on 19 December 2007, by section 90(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -136,3 +148,7 @@
 - Section EX 44D(13)(a): amended (with effect from 1 April 2007), on 19 December 2007, by section 90(8) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 44D(15) heading: added (with effect from 1 April 2007), on 19 December 2007, by section 90(9) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 44D(15): added (with effect from 1 April 2007), on 19 December 2007, by section 90(9) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 44D list of defined terms *company*: inserted (with effect on 1 April 2007), on 6 October 2009, by section 797(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 44D list of defined terms *foreign investment vehicle*: inserted (with effect on 1 April 2007), on 6 October 2009, by section 797(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 44D list of defined terms *life insurance*: inserted (with effect on 1 April 2007), on 6 October 2009, by section 797(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 44D list of defined terms *portfolio investment entity*: inserted (with effect on 1 April 2007), on 6 October 2009, by section 797(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

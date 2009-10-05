@@ -15,3 +15,5 @@
 ### Excluded annuities
 
 - **(3)** An annuity that is excluded income of a superannuation fund under section CX 34 (Superannuation fund deriving amount from life insurance policy) is not also exempt income of the fund under this section.
+
+*Defined in this Act: excluded income, exempt income, life insurance policy, life insurer, New Zealand, offered or entered into in New Zealand, resident in New Zealand, superannuation fund*

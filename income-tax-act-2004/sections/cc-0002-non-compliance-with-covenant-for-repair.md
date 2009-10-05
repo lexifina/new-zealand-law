@@ -19,3 +19,5 @@
 ### Relationship with sections EI 4 and EI 5
 
 - **(4)** Subsection (3) is overridden by sections EI 4 (Amount paid to lessor for non-compliance with covenant for repair) and EI 5 (Amount paid for non-compliance: when lessor ceases to own land).
+
+*Defined in this Act: amount, income, income year, lease, repairs*

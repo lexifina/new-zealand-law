@@ -16,6 +16,8 @@ A person has an *attributed CFC loss* from a foreign company in an income year i
 
 - **(g)** the CFC is not an unqualified grey list CFC for the accounting period, under section EX 22 (Unqualified grey list CFCs).
 
+*Defined in this Act: accounting period, attributed CFC loss, branch equivalent loss, CFC, foreign company, grey list, income interest, income year, New Zealand resident, transitional resident*
+
 ## History
 
 - Paragraph (d) was substituted, as from 1 October 2005, by section 50(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for: a person who becomes a transitional resident as from 1 April 2006; and as from the income year corresponding to the 2005–06 tax year. *See* section 50(3) and (4) of that Act as to the application of this amendment.

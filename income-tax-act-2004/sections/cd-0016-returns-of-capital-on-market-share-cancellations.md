@@ -18,7 +18,7 @@
 
   - **(b)** gives rise to an imputation credit account debit under section ME 5(1)(c) and (2)(c) (Debits arising to imputation credit account).
 
-*Defined in this Act: on-market cancellation*
+*Defined in this Act: amount, available subscribed capital, company, dividend, imputation credit account, on-market cancellation, ordering rule, pay, share*
 
 ## History
 

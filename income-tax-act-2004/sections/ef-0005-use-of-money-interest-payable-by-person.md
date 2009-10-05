@@ -27,3 +27,5 @@
 ### Amended assessment in same year
 
 - **(5)** For the purposes of subsection (4), if the Commissioner amends the person's assessment more than once in a tax year, only the last amended assessment is taken into account.
+
+*Defined in this Act: assessment, Commissioner, deduction, income tax liability, interest, income year, liquidation, notice, pay, tax year*

@@ -32,3 +32,5 @@
 
 - **(4)** If the person disposes of part of the interest, this section applies to the part disposed of and the part retained as if they were separate interests.
   If this means that an apportionment is necessary, it must be done on the basis of the respective market values at the time the part interest is disposed of.
+
+*Defined in this Act: amount, attributing interest, comparative value method, deemed rate of return method, FIF, FIF income, FIF loss, income, market value*

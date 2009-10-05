@@ -23,3 +23,5 @@
   - **(c)** the person has been denied a deduction for the interest; and
 
   - **(d)** the person is relieved from some or all of their liability to pay the interest.
+
+*Defined in this Act: amount, deduction, exempt income, income, interest*

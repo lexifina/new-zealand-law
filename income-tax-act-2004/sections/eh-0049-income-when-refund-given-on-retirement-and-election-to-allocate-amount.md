@@ -24,6 +24,8 @@
 
   - **(b)** a further time allowed by the Commissioner in a case or class of cases.
 
+*Defined in this Act: amount, Commissioner, deposit, income, notice, person, return of income, tax year*
+
 ## History
 
 - Subsection (4)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

@@ -24,7 +24,7 @@
 
 - **(4)** A transfer of an excepted financial arrangement to which this section applies does not give rise to a dividend.
 
-*Defined in this Act: wholly-owned group of companies*
+*Defined in this Act: company, dividend, excepted financial arrangement, resident in New Zealand, revenue account property, wholly-owned group of companies*
 
 ## History
 

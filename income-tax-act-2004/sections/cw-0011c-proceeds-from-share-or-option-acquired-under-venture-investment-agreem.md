@@ -72,7 +72,7 @@
 
     - **(ii)** more than 50% in number of the company's employees.
 
-*Defined in this Act: non-resident*
+*Defined in this Act: employee, income, interest, non-resident, resident in New Zealand, share, venture investment agreement, Venture Investment Fund*
 
 ## History
 

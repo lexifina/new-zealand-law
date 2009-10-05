@@ -58,6 +58,8 @@
 
     - **(ii)** a provision that supplements the general permission must be satisfied.
 
+*Defined in this Act: capital limitation, completed, deduction, film, film production expenditure, film right, general limitation, general permission, large budget screen production grant, New Zealand, supplement*
+
 ## History
 
 - Subsection (1)(b)(i) and (ii) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.

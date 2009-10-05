@@ -12,6 +12,8 @@
 
 - **(2)** The dividend withholding payment rules apply to the dividend.
 
+*Defined in this Act: company, dividend, dividend withholding payment rules, exempt income, foreign company, resident in New Zealand*
+
 ## History
 
 - Section CW 9(1): substituted, on 1 October 2007, by section 10(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

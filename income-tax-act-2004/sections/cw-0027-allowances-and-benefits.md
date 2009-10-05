@@ -30,7 +30,7 @@
 
 - **(2)** In this section, **disabled workshop payment** means a payment to a disabled person for undertaking therapeutic activities in a sheltered workshop, as defined in the Disabled Persons Employment Promotion Act 1960, or in a similar workshop, if the average amount paid in a tax year is $50 or less per week.
 
-*Defined in this Act: income-tested benefit*
+*Defined in this Act: amount, disabled workshop payment, exempt income, income, income-tested benefit, tax year, trustee*
 
 ## History
 

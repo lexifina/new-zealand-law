@@ -11,3 +11,5 @@
 ### Link with subpart DA
 
 - **(3)** This section overrides the general permission.
+
+*Defined in this Act: controlled petroleum mining entity, deduction, dispose, share*

@@ -35,6 +35,8 @@
 
   - **(b)** the value of the products on hand at the end of the income year if the specified minerals from which they came had been valued for the purposes of subpart EB (Valuation of trading stock (including dealer's livestock)) in the state in which they resulted from the mining operations or the combination of mining operations and associated mining operations.
 
+*Defined in this Act: amount, associated mining operations, Commissioner, income, income from mining, income year, mining company, mining operations, specified mineral*
+
 ## History
 
 - Subsection (3)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

@@ -11,3 +11,5 @@
 ### Later income years
 
 - **(3)** If the person applies subsection (2), the closing value of the bloodstock in later income years is its market value in the applicable income year.
+
+*Defined in this Act: bloodstock, income year*

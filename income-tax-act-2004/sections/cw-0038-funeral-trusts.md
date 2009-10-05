@@ -18,6 +18,8 @@ Interest or a dividend derived by a trustee in trust for a fund is exempt income
 
 - **(e)** the fund is approved by the Commissioner.
 
+*Defined in this Act: Commissioner, dividend, employee, employer, exempt income, interest, trustee*
+
 ## History
 
 - Paragraph (a)(i) and (ii) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

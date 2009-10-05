@@ -27,6 +27,8 @@
 
   - **(e)** the proximity of the land to any other land being used or developed for uses other than farming or agricultural uses.
 
+*Defined in this Act: business, dispose, land*
+
 ## History
 
 - Subsection (1)(b) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse.

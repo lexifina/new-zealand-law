@@ -40,6 +40,8 @@
 
 - **(4)** The rate calculated using the formula is expressed as a decimal and rounded to 2 decimal places, with numbers at the midpoint or greater being rounded up and other numbers being rounded down.
 
+*Defined in this Act: acquire, deduction, depreciation loss, income year, legal life*
+
 ## History
 
 - Sections EE 27B to EE27E were inserted, as from 1 October 2005, by section 28 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.

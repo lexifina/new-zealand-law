@@ -21,3 +21,5 @@
   - **(a)** it does not exist at the start of the income year; and
 
   - **(b)** it terminates in the income year for a reason other than the life insured's death or the life insured's survival to the relevant date or age specified in the policy.
+
+*Defined in this Act: claim, discontinuance profit, discontinuance profit formula, income year, life insurance, life insurance policy, life insured, life insurer, pay*

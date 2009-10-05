@@ -44,6 +44,8 @@
 
 - **(6)** The amount of a transfer under this section is income, under section CB 24B (Environmental restoration accounts), derived by the person on the day before the day on which the amount of the transfer is determined under subsection (4).
 
+*Defined in this Act: amount, Commissioner, environmental restoration account, income, liquidation*
+
 ## History
 
 - Subpart EK (sections EK 1 to EK 23) was inserted, as from 1 October 2005, by section 42(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application for expenditure incurred by a person in an income year starting on or after 10 June 2005.

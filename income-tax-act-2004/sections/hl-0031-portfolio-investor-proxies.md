@@ -48,6 +48,8 @@
 
   - **(f)** provide to each portfolio investment entity in which the portfolio investor proxy holds portfolio investor interests for investors in a portfolio investor class, information concerning the investors and the portfolio investor interests that may be relevant to whether the portfolio investment entity meets the eligibility requirements for the entity.
 
+*Defined in this Act: Commissioner, income, income tax, investor, loss, notice, portfolio allocation period, portfolio investment entity, portfolio investor allocated income, portfolio investor allocated loss, portfolio investor class, portfolio investor interest, portfolio investor proxy, portfolio investor rate, tax year*
+
 ## History
 
 - Section HL 31: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

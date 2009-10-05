@@ -13,7 +13,7 @@
 - **(3)** This section supplements the general permission.
   The general limitations still apply.
 
-*Defined in this Act: commercial bill*
+*Defined in this Act: amount, commercial bill, deduction, general limitation, general permission, income, matrimonial agreement, supplement*
 
 ## History
 

@@ -58,6 +58,8 @@
 
   - **(f)** **rebates** is the amount of rebates of fees paid by the entity and derived by the investor as a member of the portfolio investor class on the day in the portfolio allocation period.
 
+*Defined in this Act: amount, investor, portfolio allocation period, portfolio class taxable income, portfolio class taxable loss, portfolio investment entity, portfolio investor allocated income, portfolio investor allocated loss, portfolio investor class, portfolio investor interest fraction, portfolio investor proxy, tax year*
+
 ## History
 
 - Section HL 24: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

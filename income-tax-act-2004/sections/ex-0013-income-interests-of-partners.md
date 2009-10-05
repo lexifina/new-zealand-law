@@ -7,3 +7,5 @@
 ### Partners' proportions
 
 - **(2)** When income interests in the CFC are calculated, each partner is treated as holding a share of anything held by the partnership, in proportion to the partner's interest in the partnership.
+
+*Defined in this Act: CFC, income interest*

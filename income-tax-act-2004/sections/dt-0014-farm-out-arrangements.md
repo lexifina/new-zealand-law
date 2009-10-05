@@ -21,4 +21,4 @@
 - **(5)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
 
-*Defined in this Act: farm-in expenditure, farm-in party, farm-out arrangement*
+*Defined in this Act: capital limitation, deduction, exploratory well expenditure, farm-in expenditure, farm-in party, farm-out arrangement, general limitation, general permission, petroleum development expenditure, prospecting expenditure, supplement*

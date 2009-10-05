@@ -40,7 +40,7 @@
 
 - **(3)** A qualifying company that is an imputation credit account company is, with respect to any dividend (not being a non-cash dividend other than a taxable bonus issue) paid during any imputation year while that company is a qualifying company, deemed to have attached an imputation credit to that dividend equal to the lesser of—
 
-  - **(a)** the maximum imputation credit which may be attached to that dividend by virtue of section ME 8(1) (section MZ 19 modifies this paragraph); and
+  - **(a)** the maximum imputation credit which may be attached to that dividend by virtue of section ME 8(1); and
 
   - **(b)** an amount calculated in accordance with the following formula:
 
@@ -54,8 +54,7 @@
 
 - **(4)** A qualifying company that is a dividend withholding payment account company is, with respect to any dividend (not being a non-cash dividend other than a taxable bonus issue) paid during any imputation year while that company is a qualifying company, deemed to have attached a dividend withholding payment credit to that dividend equal to the lesser of—
 
-  - **(a)** the maximum dividend withholding payment credit which may be attached to that dividend by virtue of sections MG 8(1) and MG 10(1) (after taking into account for the purposes of section MG 10(1) any imputation credit attached to that dividend under subsection (3).
-    Section MZ 19 modifies this paragraph); and
+  - **(a)** the maximum dividend withholding payment credit which may be attached to that dividend by virtue of sections MG 8(1) and MG 10(1) (after taking into account for the purposes of section MG 10(1) any imputation credit attached to that dividend under subsection (3)); and
 
   - **(b)** an amount calculated in accordance with the following formula:
 
@@ -105,5 +104,7 @@
 
 ## History
 
+- Section HG 13(3)(a): substituted (with effect on 1 October 2007), on 6 October 2009, by section 809(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HG 13(3)(a): amended (with effect from 1 October 2007), on 19 December 2007, by section 105(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HG 13(4)(a): substituted (with effect on 1 October 2007), on 6 October 2009, by section 809(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HG 13(4)(a): amended (with effect from 1 October 2007), on 19 December 2007, by section 105(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

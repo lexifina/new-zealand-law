@@ -50,6 +50,8 @@
 
 - **(6)** This section overrides the general permission.
 
+*Defined in this Act: amount, benefit, bribe, business, deduction, foreign country, foreign public official, general permission, New Zealand, public official, routine government action*
+
 ## History
 
 - The heading to subsection (1) was substituted, as from 1 April 2005, by section 20(1)(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year.

@@ -29,6 +29,8 @@
 - **(4)** This section overrides the capital limitation.
   The general permission must still be satisfied and other general limitations still apply.
 
+*Defined in this Act: amount, balloted loan right, building society, capital limitation, deduction, general limitation, general permission, income year, terminating share, withdrawable share*
+
 ## History
 
 - Subsection (1)(a) (b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; and.

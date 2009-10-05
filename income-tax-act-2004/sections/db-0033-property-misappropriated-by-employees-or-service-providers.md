@@ -36,3 +36,5 @@
 
 - **(5)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
+
+*Defined in this Act: associated person, business, capital limitation, Commissioner, company, deduction, employee, general limitation, general permission, income year, relative, supplement, trustee*

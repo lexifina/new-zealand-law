@@ -57,6 +57,8 @@
 
   - **(c)** section 120KE(5) to (7) (Provisional tax and rules on use of money interest) of the Tax Administration Act 1994 applies to determine whether and when use of money interest is payable in relation to instalments under the new determination method.
 
+*Defined in this Act: amount, balance date, Commissioner, corresponding income year, GST ratio, income year, instalment date, notify, pay, provisional tax, provisional taxpayer, residual income tax, tax year, taxable period*
+
 ## History
 
 - Section MB 17: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

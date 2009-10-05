@@ -29,6 +29,8 @@
 > The first business day falls in the period that starts on 29 July (30 days before instalment B) and ends on 21 December (30 days before instalment D).
 > Mr Red has 2 payments of provisional tax for the year, due on 15 January and 7 May second payment
 
+*Defined in this Act: amount, corresponding income year, first business day, new provisional taxpayer, pay, residual income tax, return of income, tax year, taxpayer*
+
 ## History
 
 - Section MB 13: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

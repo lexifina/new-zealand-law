@@ -39,3 +39,5 @@
 ### Sale of part of business
 
 - **(5)** For the purposes of subsection (3), the sale of a business includes the sale of part of a business, if the part can be operated separately.
+
+*Defined in this Act: amount, associated person, business, company, employee, income, share*

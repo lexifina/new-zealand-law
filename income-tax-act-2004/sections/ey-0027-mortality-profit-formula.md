@@ -45,3 +45,5 @@
 ### Closing sum assured if subsections (6) and (7) do not apply
 
 - **(8)** If subsections (6) and (7) do not apply, closing sum assured is the same as opening actuarial reserves.
+
+*Defined in this Act: actuarial reserves, amount, claim, income year, life insured, life insurer, mortality profit formula, pay*

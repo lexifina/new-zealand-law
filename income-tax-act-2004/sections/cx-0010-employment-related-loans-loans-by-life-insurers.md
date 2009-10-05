@@ -30,7 +30,7 @@
 
     - **(ii)** a person with whom the life insurer has entered into an arrangement relating to the making of the loan.
 
-*Defined in this Act: employment-related loan*
+*Defined in this Act: arrangement, associated person, employee, employer, employment-related loan, FBT rules, fringe benefit, interest, life insurance policy, life insurer, offered or entered into in New Zealand*
 
 ## History
 

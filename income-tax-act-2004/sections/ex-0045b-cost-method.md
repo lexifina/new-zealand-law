@@ -36,7 +36,9 @@
 
     - **(i)** paragraphs (a) and (ab) do not apply; and
 
-    - **(ii)** the person acquires the interest in the 2005–06 or 2006–07 income year; or
+    - **(ii)** the person acquires the interest in the 2005–06 or 2006–07 income year; and
+
+    - **(iii)** the interest was not an attributing interest for the income year before the relevant income year; or
 
   - **(b)** the amount of an independent valuation of the market value of the interest at the beginning of the relevant income year, if paragraphs (a), (ab), and (ac) do not apply and the person holds the interest at the beginning of the relevant income year and—
 
@@ -134,11 +136,15 @@
 
   - **(b)** all foreign currency amounts in the income year be converted into New Zealand dollars at the average of the close of trading spot exchange rates for the 15th day of each month that falls in the income year.
 
+*Defined in this Act: amount, attributing interest, calculation method, close of trading spot exchange rate, dividend, FIF, FIF income, foreign withholding tax, income year, loss, New Zealand, tax*
+
 ## History
 
 - Section EX 45B was inserted, as from 1 April 2007, by section 72(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 72(2) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
 - Section EX 45B(4)(ab): inserted (with effect from 1 April 2007), on 19 December 2007, by section 92(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 45B(4)(ac): inserted (with effect from 1 April 2007), on 19 December 2007, by section 92(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 45B(4)(ac)(ii): amended (with effect on 1 April 2007), on 6 October 2009, by section 798(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 45B(4)(ac)(iii): inserted (with effect on 1 April 2007), on 6 October 2009, by section 798(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 45B(4)(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 92(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 45B(4)(b)(i): amended (with effect from 1 April 2007), on 19 December 2007, by section 92(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 45B(4)(c): amended (with effect from 1 April 2007), on 19 December 2007, by section 92(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -149,3 +155,4 @@
 - Section EX 45B(11)(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 92(9) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 45B(12)(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 92(10) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 45B(12)(c): amended (with effect from 1 April 2007), on 19 December 2007, by section 92(11) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 45B list of defined terms *attributing interest*: amended (with effect on 1 April 2007), on 6 October 2009, by section 798(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

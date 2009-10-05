@@ -28,6 +28,8 @@
 
   - **(c)** receives on the investment in the entity an economic return resembling the return that the investor would receive after payment of tax liabilities if personally making investments similar to those made by the entity in which the investor has an interest.
 
+*Defined in this Act: investor, portfolio investment entity, portfolio investor rate, portfolio tax rate entity, tax*
+
 ## History
 
 - Section HL 1: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

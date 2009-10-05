@@ -8,6 +8,8 @@
 
 - **(2)** Despite subsection (1), the income interest of an associate is not counted if the associate is a CFC.
 
+*Defined in this Act: accounting period, associated person, CFC, income interest*
+
 ## History
 
 - Section EX 15(1): substituted (with effect from 1 April 2005), on 19 December 2007, by section 77(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -27,6 +27,8 @@
 - **(3)** This section overrides the general permission and the capital limitation.
   The other general limitations still apply.
 
+*Defined in this Act: business, capital limitation, deduction, diminished value, general limitation, general permission, income, income year*
+
 ## History
 
 - Section DO 7 was inserted, as from 3 April 2006, by section 55 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

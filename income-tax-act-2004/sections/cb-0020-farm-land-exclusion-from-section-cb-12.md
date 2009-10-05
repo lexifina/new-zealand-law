@@ -12,6 +12,8 @@
 
 - **(2)** For the purposes of subsection (1)(b), person B's purposes in acquiring the land are ascertained from circumstances of the disposal arising after person A acquired the land and other relevant matters, not including the factors described in section CB 12(1).
 
+*Defined in this Act: business, dispose, land*
+
 ## History
 
 - Subsection (1)(a) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse in both places it appears.

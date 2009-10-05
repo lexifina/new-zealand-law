@@ -22,7 +22,7 @@
 
 - **(3)** This section applies, with any necessary modifications, to an asset of the kind referred to in paragraph (i) of item a of the formula in section 31(3) of the Land and Income Tax Amendment Act (No 2) 1972 that a resident mining operator acquires or that a non-resident mining operator acquires.
 
-*Defined in this Act: non-resident mining operator*
+*Defined in this Act: income, income from mining, mining company, non-resident mining operator, resident mining operator, tax year*
 
 ## History
 

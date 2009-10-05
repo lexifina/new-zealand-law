@@ -32,7 +32,7 @@
 
   - **(b)** if the shareholder is an imputation credit account company or dividend withholding payment account company, the imputation credit account or dividend withholding payment account of the shareholder.
 
-*Defined in this Act: non-resident withholding tax*
+*Defined in this Act: assessment, Commissioner, company, dividend, dividend withholding payment, dividend withholding payment account, dividend withholding payment account company, dividend withholding payment credit, dividend withholding payment penalty tax, imputation credit, imputation credit account, imputation credit account company, income tax, non-resident withholding tax, notice, resident withholding tax, shareholder*
 
 ## History
 

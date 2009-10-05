@@ -31,4 +31,4 @@
 - **(5)** This subsection applies if, in a later income year (year A), the person values any specified livestock of the same type as the animal under the herd scheme and, in the next year, values the animal under the herd scheme.
   The animal is treated as if it were valued under the herd scheme at the end of year A.
 
-*Defined in this Act: high-priced livestock*
+*Defined in this Act: class, cost price, herd scheme, high-priced livestock, income year, national average market value, national standard cost scheme, specified livestock, type, year*

@@ -13,3 +13,5 @@
 ### Value of herd livestock
 
 - **(2)** The value of herd livestock that is disposed of is either the herd value of the livestock for the previous income year or, if the person has adopted a herd value ratio, the herd value multiplied by the ratio applying in the previous income year.
+
+*Defined in this Act: herd livestock, herd value, herd value ratio, income year, national average market value, return of income*

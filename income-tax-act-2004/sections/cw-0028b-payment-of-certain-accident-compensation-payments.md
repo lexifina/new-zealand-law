@@ -6,6 +6,8 @@ The amount paid to a person (the **claimant**) for an income year as a personal 
 
 - **(b)** the amount paid by the claimant for a key aspect of social rehabilitation for the income year is equal to or more than the amount of personal service rehabilitation payments, after any deduction of tax under this Act, paid to the claimant for the year.
 
+*Defined in this Act: exempt income, income year, payment, personal service rehabilitation payment*
+
 ## History
 
 - Section CW 28B: inserted, on 1 July 2008, by section 21 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

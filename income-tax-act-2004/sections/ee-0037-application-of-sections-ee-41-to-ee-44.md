@@ -22,6 +22,8 @@
 
   - **(c)** when a person's geothermal well becomes unavailable for use under section EE 6(4) because the geothermal energy proving period has ended.
 
+*Defined in this Act: arrangement, consideration, dispose, geothermal energy proving period, geothermal well, property*
+
 ## History
 
 - Subsection (2) was substituted, as from 1 October 2005, by section 43(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application to a patent application for the 2005–06 and later income years; and with application to a geothermal well for the 2006–07 and later income years, if the well is completed or acquired on or after 1 April 2003. *See* section 43(3) and (4) of that Act for the application.

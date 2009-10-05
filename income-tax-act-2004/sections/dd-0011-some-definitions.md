@@ -23,3 +23,5 @@ In this subpart,—
 - **(b)** does not include premises or a workplace established mainly for the purpose of enjoying entertainment.
 
 > business premises: paragraph (a) of this definition was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; and.
+
+*Defined in this Act: associated person, business, business contacts, business premises, shareholder*

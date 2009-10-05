@@ -24,6 +24,8 @@
 
     - **(ii)** the vesting period does not exceed 5 years, if subparagraph (i) does not apply.
 
+*Defined in this Act: income, investor, portfolio investor class, portfolio investor interest, portfolio tax rate entity, superannuation fund*
+
 ## History
 
 - Section HL 16: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

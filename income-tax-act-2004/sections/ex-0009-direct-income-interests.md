@@ -36,10 +36,11 @@
 
   - **(b)** the person's entitlement is unchanged during the period; and
 
-  - **(c)** a payment of interest on a debenture subject to section FC 1 (Floating rate of interest on debentures) or FC 2 (Interest on debentures issued in substitution for shares) is a distribution of income.
+  - **(c)** a payment of interest on a debenture subject to section FC 1 (Floating rate of interest on debentures) or FC 2 (Interest on debentures issued in substitution for shares) or FC 2B (Stapled debt securities) is a distribution of income.
 
-*Defined in this Act: shareholder decision-making rights*
+*Defined in this Act: accounting period, available subscribed capital, CFC, debentures, direct income interest, foreign company, income, interest, payment, share, shareholder decision-making rights, slice rule*
 
 ## History
 
 - Subsection (1)(a) to (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Section EX 9(6)(c): amended (with effect on 25 February 2008), on 6 October 2009, by section 791 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

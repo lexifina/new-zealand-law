@@ -29,6 +29,8 @@
 
   - **(d)** a day that a person specifies.
 
+*Defined in this Act: business use, Commissioner, income year, logbook term, motor vehicle, year*
+
 ## History
 
 - Subsections (2)(a) to (c) and (3)(a) to (c) were amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.

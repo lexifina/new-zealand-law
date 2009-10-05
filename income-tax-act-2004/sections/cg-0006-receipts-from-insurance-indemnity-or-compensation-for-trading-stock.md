@@ -20,6 +20,8 @@
 
 - **(3)** The income is allocated to the income year in which the amount is received.
 
+*Defined in this Act: amount, business, deduction, depreciation loss, income, income year, tax year, trading stock*
+
 ## History
 
 - Subsection (1)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

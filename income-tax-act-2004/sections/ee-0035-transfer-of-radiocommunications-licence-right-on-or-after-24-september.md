@@ -11,3 +11,5 @@
 ### Cost of licence right
 
 - **(3)** For the purposes of determining the amount of depreciation loss that the associated person has, the cost of the licence right to the associated person is treated as zero.
+
+*Defined in this Act: amount, associated person, depreciation loss*

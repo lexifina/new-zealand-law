@@ -46,6 +46,8 @@
 
   - **(h)** an ETS unit.
 
+*Defined in this Act: business, depreciable property, excepted financial arrangement, financial arrangement, hire purchase agreement, land, lessor, life insurer, trading stock*
+
 ## History
 
 - Subsection (2)(a)(i) and (ii) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

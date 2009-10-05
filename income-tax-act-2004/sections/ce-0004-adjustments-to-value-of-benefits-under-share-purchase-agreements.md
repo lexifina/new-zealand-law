@@ -7,3 +7,5 @@ The Commissioner may at any time adjust the previously determined value of a ben
 - **(b)** further consideration is required for the shares; or
 
 - **(c)** the shares are reacquired either without consideration or for a consideration no more than that paid by the employee.
+
+*Defined in this Act: Commissioner, employee, share, share purchase agreement*

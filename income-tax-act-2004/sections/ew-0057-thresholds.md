@@ -59,6 +59,8 @@
 
   - **(c)** an alternative method approved by the Commissioner.
 
+*Defined in this Act: absolute value, amount, cash basis person, Commissioner, financial arrangement, fixed principal financial arrangement, income, income year, old financial arrangements rules, spreading method, variable principal debt instrument*
+
 ## History
 
 - Subsection (2)(a) and (b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

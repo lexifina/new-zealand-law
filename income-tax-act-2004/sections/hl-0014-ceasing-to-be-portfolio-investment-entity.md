@@ -24,6 +24,8 @@
 
   - **(b)** acquiring the shares referred to in paragraph (a) from the other person for an amount of consideration equal to the amount referred to in paragraph (a).
 
+*Defined in this Act: amount, portfolio investment entity, quarter, share*
+
 ## History
 
 - Section HL 14: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

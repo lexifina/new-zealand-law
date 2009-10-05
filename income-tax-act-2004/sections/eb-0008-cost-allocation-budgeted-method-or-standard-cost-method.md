@@ -20,4 +20,4 @@
 
 - **(2)** If any difference arises between the estimated costs of production included in the financial statements of the business for the income year and the actual costs of production, the person must apportion the difference between the cost of trading stock sold during the income year and the closing stock.
 
-*Defined in this Act: low-turnover trader*
+*Defined in this Act: business, closing stock, cost, financial statements, income year, low-turnover trader, trading stock*

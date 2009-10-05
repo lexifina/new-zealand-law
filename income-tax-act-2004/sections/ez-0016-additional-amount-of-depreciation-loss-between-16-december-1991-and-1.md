@@ -24,3 +24,5 @@
   - **(a)** the amount of depreciation loss that the person has under subpart EE (Depreciation) and section EZ 15 for the asset or item and for the income year; and
 
   - **(b)** the amount of depreciation loss that the person would have had under subpart EE (Depreciation) and section EZ 15 for the asset or item and the income year had its value been equal to its qualifying capital value.
+
+*Defined in this Act: acquire, amount, depreciation loss, income year, qualifying capital value, qualifying improvement, qualifying asset*

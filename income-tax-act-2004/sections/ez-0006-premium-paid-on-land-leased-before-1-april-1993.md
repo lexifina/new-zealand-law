@@ -20,3 +20,5 @@
 ### Meaning of term of the lease
 
 - **(5)** In this section, **term of the lease**, for a lease of indefinite duration, means the minimum period it has to run.
+
+*Defined in this Act: amount, deduction, income year, lease, premium, tax year, term of the lease*

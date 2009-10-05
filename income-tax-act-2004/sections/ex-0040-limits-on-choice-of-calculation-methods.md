@@ -168,6 +168,8 @@
 
   - **(b)** use of the fair dividend rate method is allowed but is not practical because the person cannot determine the market value of the attributing interest at the start of the income year except by an independent valuation.
 
+*Defined in this Act: accounting period, accounting profits method, attributing interest, branch equivalent method, calculation method, Commissioner, company, comparative value method, cost method, deemed rate of return method, direct income interest, exempt income, fair dividend rate method, FIF, FIF income, generally accepted accounting practice, income, income year, loss, market value, qualifying trust, recognised exchange, superannuation scheme, shareholder, tax, trustee*
+
 ## History
 
 - Subsection (4)(b)(i) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

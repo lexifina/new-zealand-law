@@ -24,4 +24,4 @@
 
 - **(5)** The cost price method is not available to a person to value a type of specified livestock in an income year if they have made specified livestock available to another person under a profit-sharing arrangement and, in the income year, the other person (or another person has also made livestock of the type available under the profit-sharing arrangement) values any livestock of the type under the national standard cost scheme.
 
-*Defined in this Act: long-term bailment, profit-sharing arrangement, short-term bailment*
+*Defined in this Act: associated person, Commissioner, cost price, income year, lease, long-term bailment, national standard cost scheme, profit-sharing arrangement, short-term bailment, specified livestock, type*

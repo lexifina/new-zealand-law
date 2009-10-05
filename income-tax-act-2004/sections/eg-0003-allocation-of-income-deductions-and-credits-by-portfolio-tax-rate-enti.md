@@ -24,6 +24,8 @@
 
 - **(3)** A credit received by a portfolio tax rate entity is allocated to the portfolio allocation period under subsection (2) of the income to which the credit relates.
 
+*Defined in this Act: deduction, income, income tax, investor, portfolio allocation period, portfolio investor class, portfolio tax rate entity, tax year*
+
 ## History
 
 - Section EG 3: added, on 1 October 2007, by section 51 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

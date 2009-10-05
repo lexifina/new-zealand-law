@@ -166,7 +166,7 @@
 
 - **(18)** In this section, **capital property** means property of the company that is not revenue account property.
 
-*Defined in this Act: non-taxable bonus issue*
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, available capital distribution amount, available subscribed capital, bonus issue, capital property, close company, company, dividend, income, liquidation, nominee, non-taxable bonus issue, ordering rule, pay, related person, relative, resident in New Zealand, revenue account property, share, shareholder, tax year, trustee*
 
 ## History
 

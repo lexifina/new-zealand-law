@@ -30,6 +30,8 @@
 
 - **(5)** The only payments that may be made from a person's thinning operations income equalisation account are refunds under any of sections EH 70, EH 73, EH 75, and EH 77.
 
+*Defined in this Act: amount, Commissioner, deposit, interest, liquidation, pay, person, thinning operations income equalisation account*
+
 ## History
 
 - Subsection (4) was amended, as from 1 October 2005, by section 40 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting Despite section FI 3 (Date on which disposal and resulting acquisition treated as occurring), amounts for Amounts with application as from the 2005–06 income year.

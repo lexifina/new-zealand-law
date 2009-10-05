@@ -29,6 +29,8 @@
 - **(5)** This section supplements the general permission and overrides the capital limitation and private limitation for the amount described in subsection (2).
   The other general limitations still apply.
 
+*Defined in this Act: assessable income, capital limitation, general limitation, general permission, income year, payment, personal service rehabilitation payment, private limitation*
+
 ## History
 
 - Section DF 4: added, on 1 July 2008, by section 37 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

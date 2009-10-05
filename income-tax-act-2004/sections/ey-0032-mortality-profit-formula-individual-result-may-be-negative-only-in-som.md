@@ -20,3 +20,5 @@
 ### Exclusion: annuity being paid
 
 - **(4)** The third exception is when, and to the extent to which, the benefit under the policy is an annuity that is being paid at some time in the income year.
+
+*Defined in this Act: claim, income year, life insurance policy, life insured, life insurer, mortality profit formula, pay*

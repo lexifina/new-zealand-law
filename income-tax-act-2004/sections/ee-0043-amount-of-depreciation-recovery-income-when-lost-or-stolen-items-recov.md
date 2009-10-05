@@ -25,3 +25,5 @@
   - **(a)** the income year in which the item is lost or stolen, if the person chooses that year; or
 
   - **(b)** the income year in which the item is recovered, in any other case.
+
+*Defined in this Act: adjusted tax value, amount, deduction, depreciation loss, depreciation recovery income, income year, own, property*

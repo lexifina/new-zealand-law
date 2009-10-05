@@ -28,6 +28,8 @@
 
 - **(4)** In the determination of the value of the supply of the asset under subsection (1)(b)(i), the amount must be rounded to a whole percentage number.
 
+*Defined in this Act: amount, base amount, business, Commissioner, GST ratio, income year, instalment date, notify, provisional taxpayer, revenue account property, taxable period, taxable supply*
+
 ## History
 
 - Section MB 18: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

@@ -40,6 +40,8 @@
 
 - **(4)** If a change occurs to the balance date or cycle of taxable periods of a provisional taxpayer, the calculation of the amount of an instalment is made under this section, applying the updated figures to the items in the formula.
 
+*Defined in this Act: amount, balance date, new provisional taxpayer, pay, provisional tax, provisional taxpayer, residual income tax, return of income, tax year, taxable period*
+
 ## History
 
 - Section MB 9: substituted, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

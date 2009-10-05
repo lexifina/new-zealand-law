@@ -20,6 +20,8 @@
 
 - **(2)** The income is excluded income of the portfolio investment entity or the New Zealand Superannuation Fund.
 
+*Defined in this Act: amount, arrangement, company, dividend, double tax agreement, excluded income, income, non-participating redeemable share, portfolio investment entity, resident, resident in Australia, resident in New Zealand, share*
+
 ## History
 
 - Section CX 44C: inserted, on 1 October 2007, by section 15 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

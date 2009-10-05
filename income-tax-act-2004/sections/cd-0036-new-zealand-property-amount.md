@@ -31,3 +31,5 @@
 ### Specific calculation rules in sections CD 37 to CD 40
 
 - **(4)** There are specific calculation rules in sections CD 37 to CD 40, which apply, despite anything in this section, when the amount of New Zealand property is being calculated.
+
+*Defined in this Act: amount, associated person, CFC, company, financial arrangement, New Zealand, New Zealand resident, resident in New Zealand, share*

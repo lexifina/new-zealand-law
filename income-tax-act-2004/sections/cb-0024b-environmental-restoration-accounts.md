@@ -44,6 +44,8 @@
 
   - **(b)** the total deduction for the expenditure that the person would have had under section DB 37 for the period referred to in paragraph (a), if the period of the resource consent at the time of the grant had been 35 years.
 
+*Defined in this Act: corresponding income year, environmental restoration account, income, income tax, taxable income, tax year.*
+
 ## History
 
 - Section CB 24B was inserted, as from 1 October 2005, by section 5 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.

@@ -34,7 +34,7 @@
 
 - **(5)** For the purposes of subsection (3), a shareholder in a loss attributing qualifying company and the company are associated persons, in addition to the associated persons described in section OD 7 (Defining when 2 persons are associated persons) or OD 8(3) (Further definitions of associated persons).
 
-*Defined in this Act: film income, film reimbursement scheme*
+*Defined in this Act: amount, arrangement, associated person, deduction, film income, film reimbursement scheme, film right, income, loss attributing qualifying company, shareholder*
 
 ## History
 

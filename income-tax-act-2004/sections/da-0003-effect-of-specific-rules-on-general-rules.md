@@ -28,3 +28,5 @@
 ### Part E
 
 - **(6)** No provision in Part E (Timing and quantifying rules) supplements the general permission or overrides the general permission or a general limitation.
+
+*Defined in this Act: deduction, general limitation, general permission, supplement*

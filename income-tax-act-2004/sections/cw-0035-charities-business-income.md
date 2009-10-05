@@ -117,7 +117,7 @@
 
 - **(9)** If an amount derived from the carrying on of a business by or for a trust is not exempt income because of a failure to comply with subsection (1)(b), the amount is trustee income.
 
-*Defined in this Act: council-controlled organisation*
+*Defined in this Act: amount, associated person, business, charitable purpose, company, council-controlled organisation, director, exempt income, income, interest, local authority, money lent, New Zealand, shareholder, tax year, trustee, trustee company, trustee income*
 
 ## History
 

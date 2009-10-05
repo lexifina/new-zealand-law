@@ -52,6 +52,8 @@
 
   - **(c)** received for the disposal and paid for the reacquisition an amount equal to the market value of the interest at the time of the disposal.
 
+*Defined in this Act: accounting period, accounting profits method, amount, attributing interest, branch equivalent method, calculation method, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, FIF income, income year, loss, market value*
+
 ## History
 
 - Subsection (1)(a) and (b) was substituted, as from 1 April 2007, by section 76(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 76(4) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.

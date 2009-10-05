@@ -27,3 +27,5 @@
 ### Exclusions
 
 - **(2)** Subsection (1) is overridden by the exclusions for residential land in section CB 14 and for business premises in section CB 17.
+
+*Defined in this Act: amount, associated person, business, dispose, improvements, income, land*

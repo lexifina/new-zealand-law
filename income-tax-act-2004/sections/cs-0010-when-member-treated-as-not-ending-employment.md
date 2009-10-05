@@ -19,3 +19,5 @@
     - **(i)** a branch or division of employer A; or
 
     - **(ii)** associated with employer A.
+
+*Defined in this Act: associated person, employer, member*

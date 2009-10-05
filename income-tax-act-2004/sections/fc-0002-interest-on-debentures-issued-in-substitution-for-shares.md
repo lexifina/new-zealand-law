@@ -8,8 +8,14 @@
 
 - **(4)** This section does not apply with respect to any debenture that is a convertible note.
 
+- **(4B)** This section does not apply to a debenture treated as a share under section FC 2B.
+
 - **(5)** In this section,—
 
   **amount of the debenture** means, in respect of any debenture, the principal sum expressed to be secured by or owing under that debenture
 
   **shareholder** includes, in respect of any company, a person by whom or on whose behalf shares in the company have at any time been held.
+
+## History
+
+- Section FC 2(4B): inserted (with effect on 25 February 2008), on 6 October 2009, by section 804 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

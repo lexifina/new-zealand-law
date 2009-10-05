@@ -31,6 +31,8 @@
 - **(4)** If the new accounting year ends in a later income year than the year the old accounting year ends in, and that fact would result in an amount of attributed CFC income or attributed repatriation being derived in the later income year, the amount is not deferred to the later income year and instead is treated as derived in the previous income year.
   However, this subsection applies only once, in the year of the transition.
 
+*Defined in this Act: accounting year, amount, attributed CFC income, attributed repatriation, business, CFC, Commissioner, dividend withholding payment, group of companies, income interest, income tax, income year, loss*
+
 ## History
 
 - Subsection (3)(a) to (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

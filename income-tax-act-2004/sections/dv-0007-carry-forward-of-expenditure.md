@@ -7,3 +7,5 @@
 ### Expenditure as available net loss
 
 - **(2)** If the member fund carries forward expenditure in a tax year, the member fund may treat some or all of the expenditure as an available net loss.
+
+*Defined in this Act: available net loss, master fund, tax year*

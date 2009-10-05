@@ -27,6 +27,8 @@
 - **(5)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
 
+*Defined in this Act: capital limitation, deduction, general limitation, general permission, income year, pay, supplement.*
+
 ## History
 
 - Section DQ 4 was inserted, as from 1 October 2005, by section 22(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application for expenditure incurred by a person in an income year starting on or after 10 June 2005.

@@ -54,10 +54,14 @@
 
 ### Link with subpart DA
 
-- **(4)** This section supplements the general permission and overrides the private limitation and the employment limitation.
+- **(4)** This section supplements the general permission and overrides the capital limitation, the private limitation, and the employment limitation.
   The other general limitations still apply.
+
+*Defined in this Act: amount, assessment, business, capital limitation, deduction, employment limitation, general limitation, general permission, GST, GST payable, income tax liability, Inland Revenue Acts, private limitation, return of income, supplement, tax year, taxable activity, taxable period*
 
 ## History
 
 - Subsection (1)(a) to (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; and.
 - Subsection (2)(a) to (d) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.
+- Section DB 3(4): substituted (with effect on 1 April 2005), on 6 October 2009, by section 754(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DB 3 list of defined terms *capital limitation*: inserted (with effect on 1 April 2005), on 6 October 2009, by section 754(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

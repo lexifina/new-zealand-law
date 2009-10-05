@@ -12,4 +12,4 @@
 
   - **(b)** whose only significant assets are residential properties available for use by specific shareholders and funds reserved for meeting the company's costs.
 
-*Defined in this Act: flat-owning company*
+*Defined in this Act: company, dividend, flat-owning company, New Zealand, shareholder*

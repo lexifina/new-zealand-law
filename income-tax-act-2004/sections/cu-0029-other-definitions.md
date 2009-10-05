@@ -95,3 +95,5 @@ In this Act,—
 - **(a)** is excluded income of a company under any of sections CX 38 to CX 40 (which relate to mineral mining) or under a corresponding provision of an earlier Act; and
 
 - **(b)** has not ceased to be reinvestment profit under section CU 15(7).
+
+*Defined in this Act: amount, associated mining operations, company, excluded income, holding company, initial treatment, lease, loan, mining company, mining development expenditure, mining exploration expenditure, mining holding company, mining operations, mining share, mining venture, New Zealand, New Zealand company, petroleum mining company, resident in New Zealand, share, specified mineral, tax year*

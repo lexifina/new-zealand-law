@@ -16,4 +16,4 @@
 
 - **(4)** The value of bloodstock is determined under sections EC 38 to EC 48.
 
-*Defined in this Act: high-priced livestock, non-specified livestock*
+*Defined in this Act: bloodstock, high-priced livestock, non-specified livestock, specified livestock*

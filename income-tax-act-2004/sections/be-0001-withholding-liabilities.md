@@ -28,7 +28,7 @@
 
 - **(6)** A person who receives dividends must make dividend withholding payments under the dividend withholding payment rules.
 
-*Defined in this Act: fringe benefit tax, non-resident withholding income*
+*Defined in this Act: amount, dividend, dividend withholding payment, dividend withholding payment rules, FBT rules, fringe benefit, fringe benefit tax, non-resident withholding income, NRWT rules, PAYE rules, payment, resident withholding income, RWT rules, source deduction payment, specified superannuation contribution, specified superannuation contribution withholding tax, SSCWT rules, superannuation fund*
 
 ## History
 

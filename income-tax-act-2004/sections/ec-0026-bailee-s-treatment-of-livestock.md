@@ -34,3 +34,5 @@
 
 - **(4)** If the result of applying the formula in subsection (2) is positive, person A is treated as the owner of any surplus livestock.
   If the result is negative, person A must adjust the total number described in subsection (2) by treating it as a negative number.
+
+*Defined in this Act: class, income year, lease, specified livestock*

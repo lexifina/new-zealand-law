@@ -25,3 +25,5 @@
 ### Other person treated as owner
 
 - **(3)** The other person is treated as owning the fixture or improvement from the time at which they pay the lessee for it.
+
+*Defined in this Act: amount, deduction, depreciation loss, dispose, improvement, lease, lessee, own, term of the lease*

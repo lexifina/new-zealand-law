@@ -17,6 +17,8 @@
 
   - **(b)** will, after its return to New Zealand, be used in or for the purpose of a business in New Zealand.
 
+*Defined in this Act: business, GST, matrimonial agreement, New Zealand, taxable supply*
+
 ## History
 
 - Subsection (1)(b) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting relationship agreement for matrimonial agreement.

@@ -6,4 +6,4 @@ An employer's superannuation contribution is excluded income of—
 
 - **(b)** the trustees of the superannuation scheme to whom the contribution is made.
 
-*Defined in this Act: employer's superannuation contribution*
+*Defined in this Act: employee, employer's superannuation contribution, excluded income, superannuation scheme, trustee*

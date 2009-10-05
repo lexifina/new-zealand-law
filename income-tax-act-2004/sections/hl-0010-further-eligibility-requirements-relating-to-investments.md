@@ -26,7 +26,7 @@
 
     - **(ii)** income treated under subpart EW (Financial arrangements rules) as being derived by the entity:
 
-    - **(iii)** income under a lease of land:
+    - **(iii)** an amount of income from a lease of land, but this subparagraph does not apply if the lessee under the lease is associated with the entity deriving the amount:
 
     - **(iv)** proceeds from the disposal of property referred to in subsection (1)(a) to (d):
 
@@ -86,12 +86,15 @@
 
     - **(ii)** shares in a company that is a unit trust that have a market value of more than 20% of the total market value of all shares in the company.
 
+*Defined in this Act: amount, company, dividend, excepted financial arrangement, FIF income, financial arrangement, foreign investment vehicle, futures contract, income, interest, investor, portfolio class fraction, portfolio class investment value, portfolio entity investment, portfolio investment entity, portfolio investor class, portfolio land company, share*
+
 ## History
 
 - Section HL 10: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section HL 10(1): amended (with effect from 1 October 2007), on 19 December 2007, by section 113(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 10(2): amended, on 1 October 2007, by section 20(1) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 10(2)(b)(ib): inserted (with effect from 1 October 2007), on 19 December 2007, by section 113(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 10(2)(b)(iii): substituted (with effect on 1 October 2007), on 6 October 2009, by section 814 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HL 10(2)(b)(iii): substituted (with effect from 1 October 2007), on 19 December 2007, by section 113(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 10(2)(b)(iv): amended (with effect from 1 October 2007), on 19 December 2007, by section 113(2)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 10(2)(b)(v): amended, on 1 October 2007, by section 20(2) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

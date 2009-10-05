@@ -36,10 +36,11 @@
 
 - **(6)** Nothing in subsections (2) to (4) applies to an imputation credit account company in relation to a dividend to which the imputation credit account company is not allowed to attach an imputation credit.
 
-- **(7)** Sections MZ 13 and MZ 14 modify this section.
+- **(7)**
 
 ## History
 
 - Section ME 8(1): amended (with effect from 1 October 2007), on 19 December 2007, by section 157(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (6) was inserted, as from 21 July 2005, by section 146 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section ME 8(7): repealed (with effect on 1 October 2007), on 6 October 2009, by section 824 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ME 8(7): added (with effect from 1 October 2007), on 19 December 2007, by section 157(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

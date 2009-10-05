@@ -82,6 +82,8 @@
 
   - **(c)** the second financial arrangement was entered into with a purpose of ensuring that subsections (11) and (12) apply.
 
+*Defined in this Act: accounting period, amount, associated person, attributed repatriation, branch equivalent income, CFC, Commissioner, dividend, dividend withholding payment, dividend withholding payment penalty tax, financial arrangement, financial arrangements rules, income interest, income tax, interest, loss, maturity, New Zealand, New Zealand repatriation amount, pay, year*
+
 ## History
 
 - Subsection (12)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression 113C for 113B.

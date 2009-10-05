@@ -28,7 +28,7 @@
 
 - **(6)** A person has the amount of depreciation loss calculated under section FB 7(9) (Depreciation: partial income-producing use) for a disposal or event to which the subsection applies.
 
-*Defined in this Act: petroleum-related depreciable property*
+*Defined in this Act: adjusted tax value, amount, business, depreciable property, depreciation loss, dispose, income year, petroleum-related depreciable property*
 
 ## History
 

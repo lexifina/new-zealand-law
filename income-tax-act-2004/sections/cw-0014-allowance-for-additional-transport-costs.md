@@ -39,6 +39,8 @@
 
   - **(c)** except in special circumstances, the costs of travelling any distance over 70 kilometres in 1 day are not taken into account in calculating additional transport costs.
 
+*Defined in this Act: additional transport costs, amount, employee, employer, exempt income*
+
 ## History
 
 - Subsection (3)(a) to (e) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

@@ -21,3 +21,5 @@
 ### Increase in specified sums
 
 - **(3)** The Governor-General may make an Order in Council increasing a sum specified in any of section EW 57(1) to (3).
+
+*Defined in this Act: cash basis person, financial arrangement, income, income year, trustee*

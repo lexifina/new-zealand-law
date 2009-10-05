@@ -18,6 +18,8 @@
 
 - **(3)** The income is allocated to the income year in which the amount is calculated.
 
+*Defined in this Act: amount, income, income year, taxable supply*
+
 ## History
 
 - Subsection (2)(a) and (b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

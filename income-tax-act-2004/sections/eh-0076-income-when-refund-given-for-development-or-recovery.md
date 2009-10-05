@@ -15,3 +15,5 @@
 ### Different year of income
 
 - **(3)** The refund is income, under section CB 24 (Income equalisation schemes), derived in the tax year to which the specified period or the longer period relates.
+
+*Defined in this Act: Commissioner, income, person, specified period, tax year*

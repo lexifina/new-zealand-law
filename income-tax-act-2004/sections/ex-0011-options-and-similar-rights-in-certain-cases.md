@@ -30,6 +30,8 @@
 
 - **(5)** If each requirement for this section to apply is met, the person's income interest is calculated as if the option holder had exercised the option.
 
+*Defined in this Act: accounting period, associated person, CFC, income, income interest, indirect income interest, New Zealand resident*
+
 ## History
 
 - Subsection (3)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

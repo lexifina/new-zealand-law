@@ -24,3 +24,5 @@
 
 - **(6)** This section supplements the general permission and overrides the capital limitation, the exempt income limitation, and the withholding tax limitation.
   The other general limitations still apply.
+
+*Defined in this Act: company, deduction, exempt income limitation, general limitation, general permission, group of companies, interest, qualifying amalgamation, share, supplement, tax year, withholding tax limitation*
