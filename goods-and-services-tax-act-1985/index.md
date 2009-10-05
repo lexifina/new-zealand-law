@@ -28,6 +28,7 @@
 - [Section 11A: Zero-rating of services](sections/0011a-zero-rating-of-services.md)
 - [Section 11AB: Zero-rating of telecommunications services](sections/0011ab-zero-rating-of-telecommunications-services.md)
 - [Section 11B: Zero-rating of some supplies by territorial authorities, some supplies involving contributions to local authorities](sections/0011b-zero-rating-of-some-supplies-by-territorial-authorities-some-supplies.md)
+- [Section 11C: Treatment of supplies by operators of loyalty programmes](sections/0011c-treatment-of-supplies-by-operators-of-loyalty-programmes.md)
 - [Section 12: Imposition of goods and services tax on imports](sections/0012-imposition-of-goods-and-services-tax-on-imports.md)
 - [Section 13: Imposition of goods and services tax on goods liable to excise duty and supplied at *in bond* prices](sections/0013-imposition-of-goods-and-services-tax-on-goods-liable-to-excise-duty-an.md) *(repealed)*
 - [Section 14: Exempt supplies](sections/0014-exempt-supplies.md)

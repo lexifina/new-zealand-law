@@ -70,6 +70,15 @@
 
   - **(c)** the date on which payment is received
 
+- **(9)** Despite subsection (1), an operator of a loyalty programme who meets the requirements of section 11C may treat a supply of services in a loyalty transaction as taking place at the time at which the loyalty points are redeemed for reward.
+  But this subsection does not apply to a token, stamp, or voucher to which section 5(11D) to (11H) applies.
+
+- **(10)** For the purposes of subsection (9), in a case where the operator is not resident in New Zealand but the supply of services is treated under section 8(4B) as made in New Zealand, the purchaser referred to in section 11C may treat the supply as taking place at the time at which the loyalty points are redeemed for reward if—
+
+  - **(a)** the operator meets the first and second requirements set out in section 11C; and
+
+  - **(b)** the purchaser meets the third requirement imposed on the operator under section 11C.
+
 ## History
 
 - Subsection (1) was amended, as from 24 March 1988, by section 6(1) Goods and Services Tax Amendment Act 1988 (1988 No 7) by inserting the words or the recipient.
@@ -93,3 +102,5 @@
 - Subsection (7) was inserted, as from 1 July 1989, by section 86 Public Finance Act 1989 (1989 No 44).
 - Subsection (7) was amended, as from 10 April 1995, by section 4 Goods and Services Tax Amendment Act 1995 (1995 No 22) by omitting the words paragraph (b) of.
 - Subsection (8) was inserted by section 88(3) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 10 October 2000.
+- Section 9(9): added, on 6 October 2009, by section 707 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 9(10): added, on 6 October 2009, by section 707 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

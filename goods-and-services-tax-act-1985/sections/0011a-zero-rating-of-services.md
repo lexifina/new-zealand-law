@@ -92,13 +92,19 @@
 
     - **(ii)** not less than 75% of the total value of the supplies referred to in subparagraph (i) consists of taxable supplies that are not charged with tax at the rate of 0% under this paragraph or under paragraph (q); or
 
-  - **(s)** the services are a New Zealand unit, and the supply is the transfer of the emissions unit under section 64 of the Climate Change Response Act 2002 or under Part 4, subpart 2 of that Act; or
+  - **(s)** the services are an emissions unit and the supply is the transfer of the emissions unit under—
+
+    - **(i)** section 64 of the Climate Change Response Act 2002:
+
+    - **(ii)** Part 4, subpart 2 of that Act:
+
+    - **(iii)** a covenant entered under the Forests (Permanent Forest Sink) Regulations 2007; or
 
   - **(t)** the services are an emissions unit, and the supply is the surrender of the emissions unit under section 63 of the Climate Change Response Act 2002; or
 
   - **(u)** the services are supplied as consideration for a supply that is chargeable at the rate of 0% under paragraph (s) or (t); or
 
-  - **(v)** the services are an emissions unit, and the supply is the sale or other disposal of the emissions unit.
+  - **(v)** the services are an emissions unit and the supply is a sale or other disposal of the emissions unit, other than a transfer of the emissions unit from the Crown without payment of a price.
 
 - **(1B)** Subsection (1)(j) does not apply to a supply of services that is treated by section 8(4B) as being made in New Zealand unless the nature of the services is such that the services can be physically received at no time and place other than the time and place at which the services are physically performed.
 
@@ -141,9 +147,10 @@
 - Section 11A(1)(r): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(r) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Section 11A(1)(r)(ii): amended, on 1 January 2009, by section 80(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 11A(1)(s): added, on 1 January 2009, by section 80(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 11A(1)(s): substituted, on 6 October 2009, by section 710(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11A(1)(t): added, on 1 January 2009, by section 80(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 11A(1)(u): added, on 1 January 2009, by section 80(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 11A(1)(v): substituted, on 6 October 2009, by section 710(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11A(1)(v): added, on 1 January 2009, by section 80(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Subsection (1B) was inserted, as from 1 January 2005 by section 149(6) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122). *See* clause 2 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004 (SR 2004/226).
 - Subsection (1B) was substituted, as from 1 January 2005, by section 145(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

@@ -96,6 +96,24 @@
 
   - **(b)** the goods have been or will be reimported into New Zealand by the supplier.
 
+- **(3B)** Subsection (3)(a) does not apply to a supply of goods if the recipient gives the registered person at or before the time of the supply an undertaking in writing that neither the recipient nor an associated person will cause the goods to be reimported into New Zealand in a condition that is substantially the same as the condition the goods were in when the supply was charged with tax under subsection (1)(a) to (1)(l).
+
+- **(3C)** Despite subsection (3B), a registered person is treated as having supplied goods in the course or furtherance of a taxable activity and must be charged with tax at the rate specified in section 8 if—
+
+  - **(a)** the supply of the goods by the registered person was charged with tax under subsection (1)(a) to (l); and
+
+  - **(b)** the goods are imported into New Zealand; and
+
+  - **(c)** the goods are reacquired by the registered person in substantially the same condition as the condition the goods were in when the supply was charged with tax under subsection (1)(a) to (l); and
+
+  - **(d)** the registered person deducted under section 20(3) input tax as defined in section 3A(1)(c) in relation to the original supply of the goods under subsection (1)(a) to (l).
+
+- **(3D)** Subsection (3C)—
+
+  - **(a)** applies at the time the goods are reacquired by the registered person:
+
+  - **(b)** does not apply if tax is paid under section 12 on the importation of the goods into New Zealand.
+
 - **(4)** If subsection (1)(d), (e), or (eb) applies and the person required to export the goods does not do so within 28 days beginning on the day of the time of supply or a longer period that the Commissioner has allowed under subsection (5), the supply of the goods must be charged with tax at the rate specified in section 8 despite subsection (1)(d), (e), and (eb) but subject to subsection (1)(a), (1)(b) and subsection (5).
 
 - **(5)** The Commissioner may extend the 28-day period before a supply of goods is charged with tax at the rate specified in section 8 if the Commissioner has determined, after the supplier has applied in writing, that—
@@ -199,6 +217,9 @@
 - Subsections (2A) and (2B) were inserted by section 80(2) Taxation (Remedial Matters) Act 1999 (1999 No 98) with application as from 20 May 1999.
 - Subsection (3) was inserted, as from 3 December 1985, by section 9(9) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Subsection (3) was repealed, as from 1 October 1989, by section 116(4) Transit New Zealand Act 1989 (1989 No 75).
+- Section 11(3B): inserted, on 6 October 2009, by section 709 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 11(3C): inserted, on 6 October 2009, by section 709 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 11(3D): inserted, on 6 October 2009, by section 709 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsections (4) and (5) were inserted, as from 3 December 1985, by section 9(10) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 11 was substituted, by section 90(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 10 October 2000.
 - Section 11(1)(eb): inserted (with effect from 17 May 2007), on 19 December 2007, by section 273(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -64,7 +64,7 @@
 
 - **(3E)** The value of a supply of services that is treated by section 8(4B) as being made in New Zealand is the amount that, before the addition of the tax charged, is equal to the amount of the consideration for the supply.
 
-- **(4)** Where any supply of goods is a supply which would, but for section 11(3), be charged with tax at the rate of zero percent, the consideration in money for that supply shall be deemed to be an amount equal to the purchase price of those goods to the supplier:
+- **(4)** Where any supply of goods is a supply which would, but for section 11(3) or (3C), be charged with tax at the rate of zero percent, the consideration in money for that supply shall be deemed to be an amount equal to the purchase price of those goods to the supplier:
 
   Provided that in any case where the deduction of input tax referred to in that proviso has been made by any other person (where that supplier and that other person are associated persons), the consideration in money for that supply shall be deemed to be an amount equal to the purchase price of those goods to that other person:
 
@@ -183,6 +183,7 @@
 - Section 10(3D)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(3D)(b)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (4) was substituted, as from 3 December 1985, by section 8(4) Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 10(4): amended, on 6 October 2009, by section 708 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No  34).
 - Subsection (4) was amended by section 89(3) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression section 11(3) for the words the proviso to section 11(1) of this Act, with application as from 10 October 2000.
 - Subsection (4) first proviso was amended, as from 1 April 1993, by section 4 Goods and Services Tax Amendment Act 1993 (1993 No 10) by omitting the words the greater of the purchase price of those goods to that supplier and the.
 - Subsection (5) was amended, as from 3 December 1985, by section 8(5)(a) Goods and Services Tax Amendment Act 1986 (1986 No 43) by substituting the words any taxable supply of goods and services is made for the words goods and services are supplied

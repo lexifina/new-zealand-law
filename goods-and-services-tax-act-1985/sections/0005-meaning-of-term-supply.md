@@ -168,7 +168,7 @@
 
   the amount recovered is deemed to be consideration received for a supply of services performed in the course of that insurer's taxable activity, and a supply of services is deemed to be performed on the day of the insurer's receipt of the amount.
 
-- **(14)** If a supply is charged with tax under section 8, but section 11, 11A, 11AB or 11B requires part of the supply to be charged at the rate of 0%, that part of the supply is treated as being a separate supply.
+- **(14)** If a supply is charged with a tax under section 8, but section 11, 11A, 11AB, 11B, or 11C requires part of the supply to be charged at the rate of 0%, that part of the supply is treated as being a separate supply.
 
 - **(14B)** If part of a supply of an equity security or participatory security is the supply of a right to receive supplies of goods and services that are not exempt supplies, the supply of the right is treated as being a supply of goods and services made for a consideration.
 
@@ -295,8 +295,7 @@
 - Subsection (13A) was substituted, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118).
 - Subsection (13B) was inserted by section 52(1) Taxation (Remedial Provisions) Act 1996 (1996 No 159) with application to supplies made as from 1 October 1986. *See* section 52(2) and (3) of that Act as to its application.
 - Subsection (13B)(b) was substituted by section 86(8) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
-- Subsection (14) was substituted by section 86(9) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by omitting the word indemnity, with application as from 10 October 2000.
-- Subsection (14) was amended, as from 1 July 2003, by section 153 Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the expression , 11AB after the expression 11A.
+- Section 5(14): substituted, on 6 October 2009, by section 705 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsection (14B) was inserted, as from 3 April 2006, by section 285(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for supplies of financial services made as from 3 April 2006.
 - Subsections (15) and (16) were inserted by section 3(1) Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75). *See* section 3(2) of that Act as to the application of this amendment to any supplies made as from 11 August 1995, and section 3(3) of that Act as to the application of this amendment with respect to a supply made to a registered person under an unconditional contract entered into before the 11th day of August 1995.
 - Subsection (17) was amended by section 86(10) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words section 21F for the words section 21(5) of this Act, with application as from 10 October 2000.

@@ -118,13 +118,7 @@
 
   **Dwelling** means any building, premises, structure, or other place, or any part thereof, used predominantly as a place of residence or abode of any individual, together with any appurtenances belonging thereto and enjoyed with it; but does not include a commercial dwelling
 
-  **emissions unit** means—
-
-  - **(a)** a New Zealand unit:
-
-  - **(b)** a Kyoto unit as defined in section 4(1) of the Climate Change Response Act 2002:
-
-  - **(c)** an approved overseas unit as defined in section 4(1) of the Climate Change Response Act 2002
+  **emissions unit** means a unit as defined in section 4(1) of the Climate Change Response Act 2002
 
   **Exempt supply** means a supply that is exempt from tax pursuant to section 14 of this Act
 
@@ -234,6 +228,8 @@
 
 > Local authority: paragraph (b)(vii) was inserted, as from 1 July 2004, by section 47 Local Government (Auckland) Amendment Act 2004 (2004 No 57).
 
+  **loyalty programme** means a consumer incentive scheme under which a customer can obtain loyalty points that are redeemable for goods or services
+
   **Member** includes a partner, a joint venturer, a trustee, or a member of an unincorporated body
 
 > Member: this definition was inserted by section 82(5) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
@@ -261,8 +257,6 @@
 > New fine metal: this definition was inserted, as from 3 December 1985, by section 2(9) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 
   **New Zealand** means New Zealand as defined in section YA 1 of the Income Tax Act 2007
-
-  **New Zealand unit** means a New Zealand unit as defined in section 4(1) of the Climate Change Response Act 2002
 
   **Non-profit body** means any society, association, or organisation, whether incorporated or not,—
 
@@ -308,11 +302,7 @@
 
   **provisional tax** means provisional tax as defined in section YA 1 of the Income Tax Act 2007
 
-  **Public authority** means all instruments of the Crown in respect of the Government of New Zealand, whether departments, Crown entities, State enterprises, or other instruments; and includes offices of Parliament; but does not include the Governor-General, members of the Executive Council, Ministers of the Crown, or members of Parliament
-
-> Public authority: this definition was amended, as from 1 July 1991, by section 2(3) Goods and Services Tax Amendment Act 1991 (1991 No 11) by inserting the words ; and includes officers of Parliament.
-
-> Public authority: this definition was amended, as from 10 April 1995, by section 2(2)(a) Goods and Services Tax Amendment Act 1995 (1995 No 22) by substituting the words Crown entities, State enterprises for the words corporations, agencies.
+  **Public authority** means all instruments of the Crown in respect of the Government of New Zealand, whether departments, Crown entities, State enterprises, or other instruments; and includes offices of Parliament, the Parliamentary Service, and the Office of the Clerk of the House of Representatives; but does not include the Governor-General, members of the Executive Council, Ministers of the Crown, or members of Parliament
 
   **Recipient**, in relation to any supply of goods and services, means the person receiving the supply
 
@@ -462,6 +452,7 @@
 
 - Section 2(1) *balance date*: substituted, on 1 October 2007, by section 283(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *company*: amended, on 1 April 2008, by section 30 of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section 2(1) *emissions unit*: substituted (with effect on 1 January 2009), on 6 October 2009, by section 704(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) *emissions unit*: inserted, on 1 January 2009, by section 78 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - hire purchase agreement: this definition was inserted, as from 1 April 2005, by section 139 Credit Contracts and Consumer Finance Act 2003 (2003 No 52). *See* sections 141 to 143 of that Act as to the transitional provisions.
 - Section 2(1) *hire purchase agreement*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -469,12 +460,18 @@
 - hire purchase agreement: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words paragraph (g) for the words paragraph (b)(iii).
 - Section 2(1) *income year*: inserted, on 1 October 2007, by section 283(5) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *income year*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) *loyalty programme*: inserted, on 6 October 2009, by section 704(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No  4).
 - Section 2(1) *New Zealand*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - New Zealand: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - New Zealand: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section OB 1 of the Income Tax Act 1994 for the words section 2 of the Income Tax Act 1976.
+- Section 2(1) *New Zealand unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 704(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) *New Zealand unit*: inserted, on 1 January 2009, by section 78 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 2(1) *provisional tax*: inserted, on 1 October 2007, by section 283(6) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *provisional tax*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) *public authority*: amended (with effect on 1 August 1988), on 6 October 2009, by section 704(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 2(1) *public authority*: amended (with effect on 1 October 1986), on 6 October 2009, by section 704(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Public authority: this definition was amended, as from 1 July 1991, by section 2(3) Goods and Services Tax Amendment Act 1991 (1991 No 11) by inserting the words ; and includes officers of Parliament.
+- Public authority: this definition was amended, as from 10 April 1995, by section 2(2)(a) Goods and Services Tax Amendment Act 1995 (1995 No 22) by substituting the words Crown entities, State enterprises for the words corporations, agencies.
 - Section 2(1) *resident*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Resident: the proviso was substituted, as from 3 December 1985, by section 2(6) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Resident: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words sections OE 1 and OE 2(1) of the Income Tax Act 1994 for the words section 241 of the Income Tax Act 1976.
