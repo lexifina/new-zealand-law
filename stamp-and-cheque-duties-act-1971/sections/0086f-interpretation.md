@@ -12,7 +12,7 @@ In this Part of this Act, unless the context otherwise requires,—
 
 **Money lent** has the meaning assigned to that term by section YA 1 of the Income Tax Act 2007; and **money lending** has a corresponding meaning
 
-**paid** and **payment** each has the meaning corresponding to paragraph (c) of the definition of *pay* in section YA 1 of the Income Tax Act 2007.
+**paid** and **payment** each has the meaning corresponding to paragraph (a) of the definition of *pay* in section YA 1 of the Income Tax Act 2007
 
 **Registered security** means at any time any transaction involving money lent to an approved issuer that is—
 
@@ -32,6 +32,8 @@ In this Part of this Act, unless the context otherwise requires,—
 - Section 86F *money lent*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Money lent: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section OB 1 of the Income Tax Act 1994 for the words section 2 of the Income Tax Act 1976.
 - Money lent: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 86F *paid* and *payment*: amended (with effect on 1 April 2008), on 6 October 2009, by section 858(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 86F *paid* and *payment*: amended (with effect on 1 April 2005), on 6 October 2009, by section 858(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 86F *paid* and *payment*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Paid: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words paragraph (e) of the definition of *paid* in section OB 1 of the Income Tax Act 1994 for the words section 309(1) of the Income Tax Act 1976.
 - Paid: this definition was substituted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
