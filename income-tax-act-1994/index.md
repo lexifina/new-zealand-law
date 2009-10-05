@@ -32,7 +32,23 @@
 
 > Section CB 9(k): added, on 19 December 2007, by section 283(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
+> Section CB 12(1)(b): amended (with effect on 1 October 2001), on 6 October 2009, by section 847(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Section CB 12(1)(c): added (with effect on 1 October 2001), on 6 October 2009, by section 847(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Section CB 12(1B): inserted (with effect on 1 October 2001), on 6 October 2009, by section 847(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Section CB 12(1C): inserted (with effect on 1 October 2001), on 6 October 2009, by section 847(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Section CB 12(1D): inserted (with effect on 1 October 2001), on 6 October 2009, by section 847(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 > Section CG 15(2B): inserted (with effect from 1 April 1995), on 19 December 2007, by section 284(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Section CI 1(o)(vb): inserted (with effect on 1 October 2001), on 6 October 2009, by section 848(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Section EF 1(5A): amended (with effect on 1 October 2001), on 6 October 2009, by section 849 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Section EG 10(1)(b): substituted (with effect on 1 April 1995), on 6 October 2009, by section 850(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Section ME 1(2)(i): amended (with effect from 1 April 2002), on 19 December 2007, by section 285 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -40,14 +56,28 @@
 
 > Section MF 5(5C): inserted (with effect from 1 April 1997), on 19 December 2007, by section 286(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Section MF 10(4B): inserted (with effect from 1 April 1997), on 19 December 2007, by section 287(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Section MF 10(4B): substituted (with effect on 1 April 1997), on 6 October 2009, by section 851(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Section MF 10(4C): inserted (with effect from 1 April 1997), on 19 December 2007, by section 287(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Section MF 10(4C): substituted (with effect on 1 April 1997), on 6 October 2009, by section 851(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Section MF 10(4D): inserted (with effect from 1 April 1997), on 19 December 2007, by section 287(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Section MF 10(4D): substituted (with effect on 1 April 1997), on 6 October 2009, by section 851(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Section OB 1 *expenditure on account of an employee* paragraph (e): added (with effect on 1 October 2001), on 6 October 2009, by section 852(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Section OB 1 *monetary remuneration* paragraph (a): amended (with effect on 1 October 2001), on 6 October 2009, by section 852(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Section OB 1 *Niue International Trust Fund*: inserted, on 19 December 2007, by section 288(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Section OB 1 *overtime*: inserted (with effect on 1 October 2001), on 6 October 2009, by section 852(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Section OB 1 *taxable bonus issue* paragraph (b): substituted (with effect from 16 November 2004), on 19 December 2007, by section 288(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Section OB 1 *Tokelau International Trust Fund*: inserted, on 19 December 2007, by section 288(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Section OB 1 *work-related relocation*: inserted (with effect on 1 October 2001), on 6 October 2009, by section 852(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 6A Part B clause 3(ab): inserted (with effect on 1 October 2001), on 6 October 2009, by section 853 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 6A Part B clause 3(ac): inserted (with effect on 1 October 2001), on 6 October 2009, by section 853 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 16 item 17: added (with effect on 1 October 2001), on 6 October 2009, by section 854(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
