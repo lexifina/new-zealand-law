@@ -12,7 +12,7 @@
 
   - **(b)** 8% of the employee’s gross salary or wages if the employee gives his or her employer a notice requiring contributions to be deducted at that rate.
 
-- **(2)** Despite subsection (1), the employee may change their contribution rate from their current contribution rate described in subsection (1) to another rate in that subsection (*new rate*) by giving notice to their employer of the new rate.
+- **(2)** Despite subsection (1), the employee may choose a contribution rate of 2%, 4%, or 8% of their gross salary or wages by giving notice to their employer of the rate they choose.
 
 - **(3)** The new rate applies to the next payment of salary or wages that is calculated after the employer receives that notice.
 
@@ -22,4 +22,4 @@
 
 - Section 64(1)(a): substituted, on 1 April 2009, by section 43(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 64(1)(ab): inserted, on 1 April 2009, by section 43(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 64(2): substituted, on 1 April 2009, by section 43(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 64(2): substituted (with effect on 1 April 2009), on 6 October 2009, by section 721 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

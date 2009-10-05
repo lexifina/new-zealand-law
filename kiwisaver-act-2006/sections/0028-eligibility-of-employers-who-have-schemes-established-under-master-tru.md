@@ -10,5 +10,5 @@ An employer who provides access to a superannuation scheme for its employees tha
 
 ## History
 
-- Section 28(b): amended (with effect from 1 July 2007), on 19 December 2007, by section 37 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 28(c): added (with effect from 1 July 2007), on 19 December 2007, by section 37 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 28(b): amended (with effect on 1 July 2007), on 19 December 2007, by section 37 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 28(c): added (with effect on 1 July 2007), on 19 December 2007, by section 37 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

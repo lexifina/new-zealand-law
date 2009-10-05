@@ -14,7 +14,7 @@
 
   - **(c)** if the employee is not required to have tax deductions made from his or her salary or wages under the PAYE rules:
 
-  - **(d)** if amounts are withheld for an employee under the PAYE rules solely because section OE 1(5) of the Income Tax Act 2004 applies to them.
+  - **(d)** if amounts are withheld for an employee under the PAYE rules solely because section YD 1(7) of the Income Tax Act 2007 applies to them.
 
 - **(2)** Despite sections 10 to 13, the automatic enrolment rules do not apply if the employee is already a member of a KiwiSaver scheme.
 
@@ -24,3 +24,4 @@
 - Section 14(1)(b): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 14(1)(c): amended, on 21 May 2007, by section 60 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 14(1)(d): added, on 21 May 2007, by section 60 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 14(1)(d): amended (with effect on 1 April 2008), on 6 October 2009, by section 717 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

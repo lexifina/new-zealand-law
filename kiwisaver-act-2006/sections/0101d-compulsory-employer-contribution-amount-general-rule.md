@@ -32,7 +32,9 @@
 
       - **(A)** employed by the employer before 1 April 2008, and the employer makes or has agreed with the employee before 1 April 2008 to make or credit the contributions to the contributions scheme or a prior scheme for the contributions scheme; or
 
-      - **(B)** covered by a collective agreement that is in force before 17 May 2007 and expires after 1 April 2008 under which the employer is required to make or credit the contributions to the contributions scheme or a prior scheme for the contributions scheme; and
+      - **(B)** covered by a collective agreement that is in force before 17 May 2007 and expires after 1 April 2008 under which the employer is required to make or credit the contributions to the contributions scheme or a prior scheme for the contributions scheme; or
+
+      - **(C)** one that has had contributions paid or credited to the contributions scheme or a prior scheme for the contributions scheme by a previous employer, and those contributions met the requirements described in paragraph (b)(i) to (iii); and
 
     - **(iv)** the contributions scheme provides that the contributions vest completely in the employee in a period starting on or after the employee first becomes a member of the contributions scheme and ending no more than 5 years later:
 
@@ -56,7 +58,7 @@
 
   - **(a)** **member’s contribution** is the amount of the employee’s contribution for the period to which the payment of gross salary or wages relates:
 
-  - **(b)** **vesting percentage** is the percentage of the employee’s total contributions to be added to those contributions 5 years after the employee first becomes a member of the registered superannuation scheme.
+  - **(b)** **vesting percentage** is the percentage (inclusive of amounts payable under the ESCT rules) of the employee's total contributions to be added to those contributions 5 years after the employee first becomes a member of the registered superannuation scheme.
 
 ## History
 
@@ -64,4 +66,7 @@
 - Section 101D(4)(b): substituted, on 1 April 2009, by section 48 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 101D(4)(c): repealed, on 1 April 2009, by section 48 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 101D(4)(d): repealed, on 1 April 2009, by section 48 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 101D(5)(b)(iii)(B): amended (with effect on 1 April 2008), on 6 October 2009, by section 726(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 101D(5)(b)(iii)(C): added (with effect on 1 April 2008), on 6 October 2009, by section 726(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 101D(5)(c)(i): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).
+- Section 101D(8)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 726(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -8,7 +8,9 @@
 
     - **(ii)** to transfer to the scheme the member’s accumulation in relation to other superannuation schemes (to the extent that transfers are available from those other superannuation schemes); and
 
-  - **(b)** the scheme must be a registered superannuation scheme; and
+  - **(b)** the scheme must be a registered superannuation scheme that is registered on or before the day after the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 receives the Royal assent; and
+
+  - **(bb)** the relevant participation agreement must be entered into by the employer before the day after the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 receives the Royal assent; and
 
   - **(c)** the trust deed of the scheme must have the effect that each member who satisfies the scheme’s requirements for a withdrawal benefit, and who elects to withdraw from membership of the scheme, may transfer the member’s accumulation to another registered superannuation scheme or KiwiSaver scheme (to the extent that transfers are available to those other schemes); and
 
@@ -29,5 +31,9 @@
   - **(a)** who are not employed in temporary employment (as described in section 12); and
 
   - **(b)** to whom the automatic enrolment rules would apply, but for the application of this section.
+
+> Section 25(1)(b): substituted, on 6 October 2009, by section 718 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Section 25(1)(bb): inserted, on 6 October 2009, by section 718 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Section 25(3) *permanent employees*: substituted, on 21 May 2007, by section 61 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

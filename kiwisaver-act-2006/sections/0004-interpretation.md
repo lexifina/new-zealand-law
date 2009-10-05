@@ -28,7 +28,7 @@
 
   - **(a)** the contribution made by the Crown under section 226:
 
-  - **(b)** the amount of tax credit under section KJ 1 of the Income Tax Act 2004 that is treated as a Crown contribution for a member under section KJ 5(2) of that Act
+  - **(b)** the amount of tax credit under section MK 1 of the Income Tax Act 2007 that is treated as a Crown contribution for a member under section MK 5 of that Act
 
   **deduction rate** means the rate at which deductions must be made under section 66 or 66A, as the case may be
 
@@ -208,7 +208,7 @@
 
   **pay period** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-  **PAYE period** has the same meaning as in paragraph (a) of the definition of payment period in section MK 10 of the Income Tax Act 2007
+  **PAYE period** means, as applicable, a first payment period as defined in the Income Tax Act 2007, a second payment period as defined in that Act, or a month in which PAYE is withheld in relation to an employee
 
   **PAYE rules** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -291,9 +291,11 @@
 - Section 4(1) *complying superannuation fund*: inserted, on 1 July 2007, by section 221 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 4(1) *complying superannuation fund*: amended, on 1 April 2008, pursuant to section ZA 1(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *Crown contribution*: substituted, on 1 July 2007, by section 58 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 4(1) *Crown contribution* paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by section 715(2)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 4(1) *Crown contribution* paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by section 715(2)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) *deduction rate*: substituted, on 1 April 2008, by section 27(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *defined benefit scheme member*: inserted, on 1 April 2008, by section 27(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *employer*: substituted (with effect from 1 July 2007), on 19 December 2007, by section 27(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *employer*: substituted (with effect on 1 July 2007), on 19 December 2007, by section 27(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *employer* paragraph (b): amended, on 1 April 2008, by section 27(5)(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *employer* paragraph (c): amended, on 1 April 2008, by section 27(5)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *employer contribution*: inserted, on 1 April 2008, by section 27(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -305,16 +307,16 @@
 - Section 4(1) *independent trustee* paragraph (a)(ii): substituted, on 19 December 2007, by section 27(8)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *independent trustee* paragraph (a)(iii): repealed, on 19 December 2007, by section 27(8)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *independent trustee* paragraph (a)(viii): amended, on 19 December 2007, by section 27(8)(c) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *independent trustee* paragraph (b): amended (with effect from 1 July 2007), on 19 December 2007, by section 27(8)(d) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *independent trustee* paragraph (b): amended (with effect on 1 July 2007), on 19 December 2007, by section 27(8)(d) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *KiwiSaver scheme*: amended, on 1 April 2008, by section 27(9) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *pay period*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 4(1) *PAYE period*: substituted, on 1 April 2008, by section 27(10) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *PAYE period*: substituted (with effect on 1 April 2009), on 6 October 2009, by section 715(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) *PAYE rules*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *private domestic worker*: substituted, on 1 April 2008, by section 27(12) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *remittance certificate*: substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *salary or wages*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *salary or wages* paragraph (a): substituted, on 1 April 2008, by section 27(13)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *salary or wages* paragraph (a)(ib): inserted (with effect from 1 April 2008), on 29 May 2008, by section 58(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 4(1) *salary or wages* paragraph (a)(ib): inserted (with effect on 1 April 2008), on 29 May 2008, by section 58(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 4(1) *salary or wages* paragraph (b): substituted, on 1 April 2008, by section 27(13)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *SSCWT rules*: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *tax file number*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

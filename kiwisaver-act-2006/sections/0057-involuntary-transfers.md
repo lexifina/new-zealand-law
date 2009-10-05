@@ -8,7 +8,7 @@
 
   - **(c)** the Commissioner has received a notice in respect of a member of a KiwiSaver scheme under section 210(2); or
 
-  - **(d)** the Commissioner has received notice in accordance with paragraph (h) of the definition of complying fund rules in section OB 1 of the Income Tax Act 2004.
+  - **(d)** the Commissioner has received notice in accordance with clauses 4(a) and 5(a) in schedule 28 of the Income Tax Act 2007.
 
 - **(2)** However, this section does not apply if section 9BAA of the Superannuation Schemes Act 1989 applies.
 
@@ -27,4 +27,5 @@
 - Section 57(1): amended, on 1 July 2007, by section 226(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 57(1)(c): amended, on 1 July 2007, by section 226(b) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 57(1)(d): added, on 1 July 2007, by section 226(c) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 57(3): amended (with effect from 1 July 2007), on 19 December 2007, by section 46 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 57(1)(d): amended (with effect on 1 April 2008), on 6 October 2009, by section 719 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 57(3): amended (with effect on 1 July 2007), on 19 December 2007, by section 46 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

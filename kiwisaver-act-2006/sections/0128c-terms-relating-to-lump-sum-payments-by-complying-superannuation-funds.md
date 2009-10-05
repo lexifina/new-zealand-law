@@ -1,6 +1,6 @@
 # Section 128C: Terms relating to lump sum payments by complying superannuation funds
 
-- **(1)** Terms necessary for giving effect to paragraph (cc) of the definition of *complying fund rules* in section YA 1 of the Income Tax Act 2007 are implied into a trust deed that establishes a complying superannuation fund in relation to the complying superannuation fund.
+- **(1)** Terms necessary for giving effect to clause 2(c) in schedule 28 of the Income Tax Act 2007 are implied into a trust deed that establishes a complying superannuation fund in relation to the complying superannuation fund.
 
 - **(2)** The terms—
 
@@ -11,3 +11,4 @@
 ## History
 
 - Section 128C: inserted, on 1 April 2008, by section 75 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 128C(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 730 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

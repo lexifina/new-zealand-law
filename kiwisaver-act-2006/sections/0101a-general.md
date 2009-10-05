@@ -4,6 +4,8 @@
 
 - **(2)** Section 101B provides rules relevant to parties to an employment relationship, and how they bargain in respect of compulsory employer contributions and associated matters.
 
+- **(2B)** Despite subsection (1), an employer does not have to pay a compulsory employer contribution as provided in sections 101FB and 101FC.
+
 - **(3)** Section 101G provides rules relevant to providers who receive compulsory employer contributions directly or from the Commissioner.
 
 - **(4)** The rest of this subpart provides rules relating to compulsory employer contributions to complying superannuation funds.
@@ -15,3 +17,4 @@
 ## History
 
 - Section 101A: inserted, on 1 April 2008, by section 65 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 101A(2B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 725 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

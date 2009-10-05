@@ -22,6 +22,6 @@
 
 ## History
 
-- Section 18(1)(b)(iv): amended (with effect from 1 July 2007), on 19 December 2007, by section 35(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 18(1)(b)(v): added (with effect from 1 July 2007), on 19 December 2007, by section 35(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 18(2): amended (with effect from 1 July 2007), on 19 December 2007, by section 35(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 18(1)(b)(iv): amended (with effect on 1 July 2007), on 19 December 2007, by section 35(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 18(1)(b)(v): added (with effect on 1 July 2007), on 19 December 2007, by section 35(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 18(2): amended (with effect on 1 July 2007), on 19 December 2007, by section 35(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

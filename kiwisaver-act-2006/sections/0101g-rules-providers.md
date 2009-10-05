@@ -4,9 +4,14 @@
 
 - **(2)** The contribution vests in the member immediately after it is paid to the provider, despite any provision to the contrary.
 
-- **(3)** If a member of a KiwiSaver scheme or complying superannuation fund will be entitled within 2 months to withdraw an amount from the fund or scheme under clause 4(3) of the KiwiSaver scheme rules (which relates to lock-in of funds) or a rule the same as that clause, the provider must send a notice to the Commissioner stating the date on which the member will be entitled to withdraw.
+- **(3)** If a member of a KiwiSaver scheme will be entitled within 2 months to withdraw an amount from the fund or scheme under clause 4(3) of the KiwiSaver scheme rules (which relates to lock-in of funds), the provider must send a notice to the Commissioner stating the date on which the member will be entitled to withdraw.
   The Commissioner may notify the member’s employer of the date, for the purposes of the employer applying this subpart.
+
+- **(4)** If a member of a complying superannuation fund will be entitled within 2 months to withdraw an amount from the fund under a rule the same as clause 4(3) of the KiwiSaver scheme rules, the provider must send a notice to the member's employer stating the date on which the member will be entitled to withdraw.
 
 ## History
 
 - Section 101G: inserted, on 1 April 2008, by section 65 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 101G(3): amended, on 6 October 2009, by section 728(1)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 101G(3): amended, on 6 October 2009, by section 728(1)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 101G(4): added, on 6 October 2009, by section 728(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

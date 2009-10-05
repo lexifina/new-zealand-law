@@ -1,6 +1,6 @@
 # Section 226: Crown contribution
 
-- **(1)** The Crown must pay a contribution to the first KiwiSaver scheme of which a person (*A*) is a member.
+- **(1)** The Crown must pay 1 contribution to the first KiwiSaver scheme of which a person (*A*) is a member.
 
 - **(1A)** The contribution must be paid as soon as practicable after the date provided by subsection (1B) or (1C).
 
@@ -18,13 +18,15 @@
 
 - **(3)** The amount of the contribution that must be paid by the Crown is $1,000 or such other amount as may be prescribed by the Governor-General by Order in Council.
 
-- **(4)** A person who ceases being a member of any KiwiSaver scheme and subsequently becomes a member of a KiwiSaver scheme is not entitled to be paid a contribution under this section again.
+- **(4)** If A ceases being a member of the first KiwiSaver scheme of which they are a member because the Commissioner accepts an opt-out notice outside the time limit in section 16 or because A's enrolment is invalid, and the amount of the contribution under this section was never paid, then the next KiwiSaver scheme of which A is a member is treated as their first one, for the purposes of this section and entitlement to the contribution.
 
 ## History
 
-- Section 226(1): substituted (with effect from 1 July 2007), on 19 December 2007, by section 98(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 226(1A): inserted (with effect from 1 July 2007), on 19 December 2007, by section 98(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 226(1B): inserted (with effect from 1 July 2007), on 19 December 2007, by section 98(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(1): substituted (with effect on 1 July 2007), on 19 December 2007, by section 98(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(1): amended (with effect on 1 July 2007), on 6 October 2009, by section 731(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 226(1A): inserted (with effect on 1 July 2007), on 19 December 2007, by section 98(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(1B): inserted (with effect on 1 July 2007), on 19 December 2007, by section 98(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 226(1C): inserted, on 19 December 2007, by section 98(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 226(2): amended (with effect from 1 July 2007), on 19 December 2007, by section 98(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(2): amended (with effect on 1 July 2007), on 19 December 2007, by section 98(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 226(2B): inserted, on 19 December 2007, by section 98(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(4): substituted (with effect on 1 July 2007), on 6 October 2009, by section 731(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

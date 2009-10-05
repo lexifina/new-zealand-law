@@ -28,7 +28,7 @@
 - [Section 10: Who automatic enrolment rules apply to](sections/0010-who-automatic-enrolment-rules-apply-to.md)
 - [Section 11: Meaning of new employment and secondee](sections/0011-meaning-of-new-employment-and-secondee.md)
 - [Section 12: Temporary employment](sections/0012-temporary-employment.md)
-- [Section 13: Employment in schools](sections/0013-employment-in-schools.md)
+- [Section 13: Employment in schools](sections/0013-employment-in-schools.md) *(repealed)*
 - [Section 14: Other situations when automatic enrolment rules do not apply](sections/0014-other-situations-when-automatic-enrolment-rules-do-not-apply.md)
 - [Section 15: Effect of automatic enrolment](sections/0015-effect-of-automatic-enrolment.md)
 - [Section 16: Time limit for opting out](sections/0016-time-limit-for-opting-out.md)
@@ -120,7 +120,7 @@
 
 #### Subpart 4: Initial and confirmed back-dated validation of invalid membership
 
-> Subpart 4: added (with effect from 1 July 2007), on 19 December 2007, by section 47 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Subpart 4: added (with effect on 1 July 2007), on 19 December 2007, by section 47 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 - [Section 59A: When this subpart applies](sections/0059a-when-this-subpart-applies.md)
 - [Section 59B: Initial back-dated validation](sections/0059b-initial-back-dated-validation.md)
@@ -209,6 +209,8 @@
 - [Section 101D: Compulsory employer contribution amount: general rule](sections/0101d-compulsory-employer-contribution-amount-general-rule.md)
 - [Section 101E: Payment: allocation between schemes and funds](sections/0101e-payment-allocation-between-schemes-and-funds.md)
 - [Section 101F: Payment rules: employers](sections/0101f-payment-rules-employers.md)
+- [Section 101FB: Grace periods: employers](sections/0101fb-grace-periods-employers.md)
+- [Section 101FC: De minimis: other contributions and hybrid schemes amount](sections/0101fc-de-minimis-other-contributions-and-hybrid-schemes-amount.md)
 - [Section 101G: Rules: providers](sections/0101g-rules-providers.md)
 
 *Complying superannuation funds*

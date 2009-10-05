@@ -4,6 +4,11 @@
 
 - **(2)** Interest must be paid with the refund.
 
-- **(3)** However, no interest is payable if the amount of the interest in respect of that refund is less than $5.
+- **(3)**
 
-- **(4)** The Governor-General may, by Order in Council, increase the amount in subsection (3).
+- **(4)**
+
+## History
+
+- Section 89(3): repealed, on 6 October 2009, by section 723 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 89(4): repealed, on 6 October 2009, by section 723 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

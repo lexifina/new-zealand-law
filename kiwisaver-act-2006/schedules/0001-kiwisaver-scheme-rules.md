@@ -94,13 +94,11 @@ A trustee may reasonably require a member who applies to make a permitted withdr
 
 ## 8: Withdrawal for purpose of purchase of first home
 
-- **(1)** This clause applies to a member if,—
+- **(1)** This clause applies to a member if the member has not made a withdrawal under this clause before (whether or not from the member's current KiwiSaver scheme or from a KiwiSaver scheme to which the person previously belonged) and,––
 
-  - **(a)** in the case of a member in respect of whom the Commissioner has received contributions, at least 3 years have expired after the Commissioner received the first contribution in respect of the person (whether or not a contribution in relation to the scheme of which the member is currently a member); and
+  - **(a)** at least 3 years have expired after the Commissioner received the first contribution in respect of the person (whether or not a contribution in relation to the scheme of which the member is currently a member); or
 
-  - **(b)** in the case of any other member, the person has been a member of 1 or more KiwiSaver schemes for a period of 3 years or more; and
-
-  - **(c)** in the case of any member, the member has not made a withdrawal under this clause before (whether or not from the member’s current KiwiSaver scheme or from a KiwiSaver scheme to which the person previously belonged).
+  - **(b)** the person has been a member of 1 or more KiwiSaver schemes for a period of 3 years or more.
 
 - **(2)** Every amount of contribution that is deducted from salary or wages under this Act is treated, for the purpose of subclause (1)(a), as received by the Commissioner on the 15th day of the month in which the deduction is made.
 
@@ -148,11 +146,19 @@ A trustee may reasonably require a member who applies to make a permitted withdr
 
 - **(8)** This clause is subject to the terms of any participation agreement that restricts or prevents the withdrawal of employer vested contributions that are not compulsory employer contributions in relation to the member.
 
+> Schedule 1 clause 8(1): substituted, on 6 October 2009, by section 733(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 > Schedule 1 clause 8(8): amended, on 1 April 2008, by section 102(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
-## 9: Withdrawal by member’s personal representative
+## 9: Withdrawal on death
 
-If a member dies, the trustees must, on application by the member’s personal representative, pay to that person an amount that is equal to the value of the member’s accumulation at the date on which the application is accepted as part of the member’s estate.
+If a member dies, the trustees must,––
+
+- **(a)** on application by the member's personal representative, pay to that person an amount that is equal to the value of the member's accumulation at the date on which the application is accepted as part of the member's estate; or
+
+- **(b)** if the requirements of section 65 of the Administration Act 1969 are met, pay to the relevant person any sum authorised by that section, subject to that Act.
+
+> Schedule 1 clause 9: substituted (with effect on 1 July 2007), on 6 October 2009, by section 733(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ## 10: Withdrawal in cases of significant financial hardship
 
@@ -220,7 +226,7 @@ If a member dies, the trustees must, on application by the member’s personal r
 
 ## 14: Withdrawal or transfer to foreign scheme in cases of permanent emigration
 
-- **(1)** A member may, on application to the trustees, and no earlier than 1 year after the member’s permanent emigration from New Zealand, withdraw an amount equal to the value of the member’s accumulation less the amount of the Crown contribution arising from a tax credit under section KJ 1 of the Income Tax Act 2004 (disregarding any positive or negative returns for the purposes of calculating that amount of Crown contribution) on the date of withdrawal.
+- **(1)** A member may, on application to the trustees, and no earlier than 1 year after the member’s permanent emigration from New Zealand, withdraw an amount equal to the value of the member’s accumulation less the amount of the Crown contribution arising from a tax credit under section MK 1 of the Income Tax Act 2007 (disregarding any positive or negative returns for the purposes of calculating that amount of Crown contribution) on the date of withdrawal.
 
 - **(2)** A member may, on application to the trustees, at any time after the member’s permanent emigration from New Zealand, have the trustees transfer the member’s accumulation less the amount of Crown contribution arising from a tax credit under section MK 1 of the Income Tax Act 2007 (disregarding any positive or negative returns for the purposes of calculating that amount of Crown contribution) to a foreign superannuation scheme authorised for that purpose under regulations made under section 228.
 
@@ -236,11 +242,13 @@ If a member dies, the trustees must, on application by the member’s personal r
 
 - **(4)** The trustees may require that any other documents, things, or information produced in an application under subclause (1) or (2) be verified by oath, statutory declaration, or otherwise.
 
+> Schedule 1 clause 14(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 733(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 > Schedule 1 clause 14(1): amended, on 1 July 2007, by section 69(2) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 
 > Schedule 1 clause 14(2): amended, on 1 April 2008, by section 102(9) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
-> Schedule 1 clause 14(2): amended (with effect from 1 July 2007), on 19 December 2007, by section 102(8) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 14(2): amended (with effect on 1 July 2007), on 19 December 2007, by section 102(8) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 ## 15: Contributions holiday
 
@@ -256,10 +264,18 @@ A employee member may, at any time, take a contributions holiday in accordance w
 
 ## 17: Crown contributions: tax credits
 
-Despite rules 4 to 14, the amount of the Crown contribution arising from a tax credit under section KJ 1 of the Income Tax Act 2004 (disregarding any positive or negative returns for the purposes of calculating that amount of Crown contribution) may not be withdrawn—
+Despite rules 4 to 14, the amount of the Crown contribution arising from a tax credit under section MK 1 of the Income Tax Act 2007 (disregarding any positive or negative returns for the purposes of calculating that amount of Crown contribution) may not be withdrawn—
 
-- **(a)** before the member gives the fund provider (as that term is defined in the Income Tax Act 2004) a statutory declaration stating the periods for which the person has their principal place of residence in New Zealand; and
+- **(a)** before the member, the personal representative, or the relevant person under section 65 of the Administration Act 1969 (as the case may be) gives the **fund provider** (as defined in the Income Tax Act 2007) a statutory declaration stating, to the best of their knowledge, the periods for which the member has their principal place of residence in New Zealand; and
 
-- **(b)** to the extent to which the fund provider has notice that their claim for a tax credit is wrong, because the number of included days under section KJ 3 of the Income Tax Act 2004 is wrong.
+- **(b)** to the extent to which the fund provider has notice that their claim for a tax credit is wrong, because they have got the time for which the member meets the requirements of section MK 2 of the Income Tax Act 2007 wrong.
 
 > Schedule 1 clause 17: added, on 1 July 2007, by section 69(3) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+
+> Schedule 1 clause 17: amended (with effect on 1 April 2008), on 6 October 2009, by section 733(5)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 1 clause 17(a): substituted (with effect on 1 July 2007), on 6 October 2009, by section 733(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 1 clause 17(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 733(5)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 1 clause 17(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 733(5)(c) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

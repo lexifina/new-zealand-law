@@ -24,11 +24,13 @@
 
   - **(h)** the provider, and not the Commissioner, is responsible for paying the amount diverted under the mortgage diversion facility:
 
-  - **(i)** the amount diverted from a person’s KiwiSaver scheme and complying superannuation funds is a fixed dollar amount, and is capped at not more than the total of—
+  - **(i)** the amount diverted from a person’s KiwiSaver scheme and complying superannuation funds is capped at not more than the total of—
 
     - **(i)** half of the total contributions deducted for or contributed by the person, received by their KiwiSaver scheme provider; and
 
     - **(ii)** half of the person’s contributions to their complying superannuation funds, but limited to 4% of their annual gross base salary or wages for each complying superannuation fund:
+
+  - **(ia)** an amount may not be diverted if it was received by the relevant provider before the provider has received from the person a request to divert amounts under the mortgage diversion facility:
 
   - **(j)** employer contributions may not be diverted:
 
@@ -62,3 +64,5 @@
 - Section 229(3)(eb): inserted, on 1 June 2009, by section 5 of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
 - Section 229(2)(f): amended, on 19 December 2007, by section 99(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 229(2)(i): substituted, on 19 December 2007, by section 99(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 229(2)(i): amended (with effect on 1 July 2008), on 6 October 2009, by section 732(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 229(2)(ia): inserted (with effect on 1 July 2008), on 6 October 2009, by section 732(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
