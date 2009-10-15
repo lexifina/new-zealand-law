@@ -1,0 +1,27 @@
+# Section 132: Powers
+
+- **(1)** An AML/CFT supervisor has all the powers necessary to carry out its functions under this Act.
+
+- **(2)** Without limiting the power conferred by subsection (1), an AML/CFT supervisor may,—
+
+  - **(a)** on notice, require production of, or access to, all records, documents, or information relevant to its supervision and monitoring of reporting entities for compliance with this Act; and
+
+  - **(b)** conduct on-site inspections in accordance with section 133; and
+
+  - **(c)** provide guidance to the reporting entities it supervises by—
+
+    - **(i)** producing guidelines; and
+
+    - **(ii)** preparing codes of practice in accordance with section 63; and
+
+    - **(iii)** providing feedback on reporting entities' compliance with obligations under this Act and regulations; and
+
+    - **(iv)** undertaking any other activities necessary for assisting reporting entities to understand their obligations under this Act and regulations, including how best to achieve compliance with those obligations; and
+
+  - **(d)** co-operate and share information in accordance with sections 46, 48, and 137 to 140 by communicating or making arrangements to communicate information obtained by the AML/CFT supervisor in the performance of its functions and the exercise of its powers under this Act; and
+
+  - **(e)** in accordance with this Act and any other enactment, initiate and act on requests from any overseas counterparts; and
+
+  - **(f)** approve the formation of, and addition of members to, designated business groups.
+
+- **(3)** An AML/CFT supervisor may only use the powers conferred on it under this Act and regulations for the purposes of this Act.

@@ -1,0 +1,15 @@
+# Section 137: Power to use information obtained as AML/CFT supervisor in other capacity and vice versa
+
+- **(1)** This section applies to information other than personal information.
+
+- **(2)** The Reserve Bank may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under the Reserve Bank of New Zealand Act 1989 for the purpose of exercising its powers or performing its functions and duties under this Act as an AML/CFT supervisor.
+
+- **(3)** The Reserve Bank may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under this Act as an AML/CFT supervisor for the purpose of exercising its powers or performing its functions and duties under the Reserve Bank of New Zealand Act 1989.
+
+- **(4)** The Securities Commission may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under the Securities Act 1978, the Securities Markets Act 1988, and the Financial Advisers Act 2008 for the purpose of exercising its powers or performing its functions and duties under this Act as an AML/CFT supervisor.
+
+- **(5)** The Securities Commission may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under this Act as an AML/CFT supervisor for the purpose of exercising its powers or performing its functions and duties under the Securities Act 1978, the Securities Markets Act 1988, and the Financial Advisers Act 2008.
+
+- **(6)** The Department of Internal Affairs may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under the Gambling Act 2003 for the purpose of exercising its powers or performing its functions and duties under this Act as an AML/CFT supervisor.
+
+- **(7)** The Department of Internal Affairs may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under this Act as an AML/CFT supervisor for the purpose of exercising its powers or performing its functions and duties under the Gambling Act 2003.

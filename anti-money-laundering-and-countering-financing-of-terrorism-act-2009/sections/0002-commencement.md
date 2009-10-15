@@ -1,0 +1,11 @@
+# Section 2: Commencement
+
+- **(1)** Parts 1 and 4 (except section 162) come into force on the day after the date that this Act receives the Royal assent.
+
+- **(2)** Sections 68 to 71, 106 to 115, and 163 come into force 12 months after the date on which this Act receives the Royal assent.
+
+- **(3)** Except as provided in subsection (5), the rest of this Act comes into force on a date to be appointed by the Governor-General by Order in Council.
+
+- **(4)** One or more Orders in Council may be made appointing different dates for the commencement of different provisions.
+
+- **(5)** However, section 162 may not be brought into force unless every provision of Part 2 has been brought into force.

@@ -1,0 +1,25 @@
+# Section 90: Pecuniary penalties for civil liability act
+
+- **(1)** On the application of the relevant AML/CFT supervisor, the High Court may order a person to pay a pecuniary penalty to the Crown, or to any other person specified by the court, if the court is satisfied that that person has engaged in conduct that constituted a civil liability act.
+
+- **(2)** For a civil liability act specified in section 78(b), (c), (d), or (g), the maximum amount of a pecuniary penalty under this Act is,—
+
+  - **(a)** in the case of an individual, $100,000; and
+
+  - **(b)** in the case of a body corporate, $1 million.
+
+- **(3)** For a civil liability act specified in section 78(a), (e), or (f), the maximum amount of a pecuniary penalty under this Act is,—
+
+  - **(a)** in the case of an individual, $200,000; and
+
+  - **(b)** in the case of a body corporate, $2 million.
+
+- **(4)** In determining an appropriate pecuniary penalty, the court must have regard to all relevant matters, including—
+
+  - **(a)** the nature and extent of the civil liability act; and
+
+  - **(b)** the likelihood, nature, and extent of any damage to the integrity or reputation of New Zealand’s financial system because of the civil liability act; and
+
+  - **(c)** the circumstances in which the civil liability act occurred; and
+
+  - **(d)** whether the person has previously been found by the court in proceedings under this Act to have engaged in any similar conduct.

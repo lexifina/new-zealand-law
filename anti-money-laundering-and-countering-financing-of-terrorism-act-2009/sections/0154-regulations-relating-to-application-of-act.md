@@ -1,0 +1,55 @@
+# Section 154: Regulations relating to application of Act
+
+- **(1)** The Governor-General may, by Order in Council on the recommendation of the Minister, make regulations for the following purposes:
+
+  - **(a)** exempting or providing for the exemption of any transaction, product, or service or class of transactions, products, or services from all or any of the provisions of this Act:
+
+  - **(b)** excluding certain relationships or banking services from the application of section 29 (which relates to correspondent banking relationships):
+
+  - **(c)** exempting a reporting entity from its obligation to obtain some or all of the information set out in section 27(1) in relation to a specified transfer or transaction:
+
+  - **(d)** exempting certain movements of cash from the application of subpart 6 of Part 2:
+
+  - **(e)** prescribing threshold values for the purposes of sections 68 and 69 and the person or class of persons, transaction or class of transactions, financial activity or class of financial activities to which that threshold value applies:
+
+  - **(f)** declaring an account or arrangement to be, or not to be, a facility and the circumstances and conditions in which an account or arrangement is to be, or not to be, a facility for the purposes of this Act:
+
+  - **(g)** declaring a person or class of persons to be, or not to be, a reporting entity and the circumstances and conditions in which a person or class of persons is to be, or not to be, a reporting entity for the purposes of this Act:
+
+  - **(h)** declaring a transaction or class of transactions to be, or not to be, an occasional transaction and the circumstances and conditions in which a transaction or class of transactions is to be, or not to be, an occasional transaction for the purposes of this Act:
+
+  - **(i)** declaring a transfer or transaction or a class of transfers or transactions not to be a wire transfer and the circumstances and conditions in which a transfer or transaction or class of transfers or transactions is not a wire transfer for the purposes of this Act:
+
+  - **(j)** declaring a person or class of persons to be, or not to be, a customer and the circumstances and conditions in which a person or class of persons is to be, or not to be, a customer for the purposes of this Act:
+
+  - **(k)** declaring an entity or class of entities (whether domestic or overseas) to be a member of a specified designated business group:
+
+  - **(l)** declaring a person or class of persons to be, or not to be, a financial institution for the purposes of this Act.
+
+- **(2)** The Minister must, before making any recommendation, have regard to—
+
+  - **(a)** the purposes of this Act and the Financial Transactions Reporting Act 1996; and
+
+  - **(b)** the risk of money laundering and the financing of terrorism; and
+
+  - **(c)** the impact on the prevention, detection, investigation, and prosecution of offences; and
+
+  - **(d)** the level of regulatory burden on a reporting entity; and
+
+  - **(e)** whether the making of the regulation would create an unfair advantage for a reporting entity or would disadvantage other reporting entities; and
+
+  - **(f)** the overall impact that making the regulation would have on the integrity of, and compliance with, the AML/CFT regulatory regime.
+
+- **(3)** The Minister must also, before making any recommendation,—
+
+  - **(a)** do everything reasonably possible on the Minister's part to advise all persons who in the Minister's opinion will be affected by any regulations made in accordance with the recommendation, or representatives of those persons, of the proposed terms of the recommendation and of the reasons for it; and
+
+  - **(b)** give such persons or their representatives a reasonable opportunity to consider the recommendation and to make submissions on it to the Minister, and the Minister must consider those submissions; and
+
+  - **(c)** give notice in the *Gazette*, not less than 28 days before making the recommendation, of the Minister's intention to make the recommendation and state in the notice the matters to which the recommendation relates; and
+
+  - **(d)** make copies of the recommendation available for inspection by any person who so requests before any regulations are made in accordance with the recommendation.
+
+- **(4)** Failure to comply with subsection (3) does not affect the validity of any regulations made under this section.
+
+- **(5)** Any regulations made under this section expire on the day that is 5 years after the date on which regulations come into force.

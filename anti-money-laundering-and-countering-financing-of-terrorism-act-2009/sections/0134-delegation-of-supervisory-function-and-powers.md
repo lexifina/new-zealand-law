@@ -1,0 +1,23 @@
+# Section 134: Delegation of supervisory function and powers
+
+- **(1)** An AML/CFT supervisor may delegate the following function and powers to a person who, by reason of his or her training or experience, is suitably qualified to perform that function and exercise those powers:
+
+  - **(a)** its function under section 131(d) of investigating the reporting entities it supervises:
+
+  - **(b)** its powers under section 132(2)(a) and (b), for the purpose only of performing the function of investigation under section 131(b).
+
+- **(2)** A delegation under subsection (1)—
+
+  - **(a)** must be made by the chief executive of the AML/CFT supervisor in writing; and
+
+  - **(b)** may be made subject to any restrictions and conditions that the AML/CFT supervisor thinks fit; and
+
+  - **(c)** may be revoked at any time by written notice to the delegate.
+
+- **(3)** A person to whom a function or power of the AML/CFT supervisor is delegated under this section—
+
+  - **(a)** may, unless the delegation provides otherwise, perform the function or exercise the power in the same manner, and with the same effect, as if the delegate were the AML/CFT supervisor; and
+
+  - **(b)** must disclose to the AML/CFT supervisor and manage appropriately any conflict of interest that might arise in relation to the performance of the function or exercise of the power; and
+
+  - **(c)** must not disclose any information obtained under subsection (1) other than to the AML/CFT supervisor.
