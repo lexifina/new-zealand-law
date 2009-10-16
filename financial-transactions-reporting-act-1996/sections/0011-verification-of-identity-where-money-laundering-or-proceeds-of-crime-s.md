@@ -2,13 +2,13 @@
 
 - **(1)** Without limiting any other provision of this Part of this Act, where—
 
-  - **(a)** Any person conducts any transaction through a financial institution (whether or not the transaction involves cash); and
+  - **(a)** any person conducts any transaction through a financial institution (whether or not the transaction involves cash); and
 
-  - **(b)** The financial institution has reasonable grounds to suspect—
+  - **(b)** the financial institution has reasonable grounds to suspect—
 
-    - **(i)** That the transaction is or may be relevant to the investigation or prosecution of any person for a money laundering offence; or
+    - **(i)** that the transaction is or may be relevant to the investigation or prosecution of any person for a money laundering offence; or
 
-    - **(ii)** That the transaction is or may be relevant to the enforcement of the Proceeds of Crime Act 1991,—
+    - **(ii)** that the transaction is or may be relevant to the enforcement of the Proceeds of Crime Act 1991,—
 
   that financial institution shall verify the identity of that person.
 

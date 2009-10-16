@@ -4,4 +4,4 @@ If it is necessary for a member of the Police to stop a vehicle for the purpose 
 
 ## History
 
-- Section 46A was inserted, as from 1 January 1998, by section 25 Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- Section 46A: inserted, on 1 January 1998, by section 25 of the Crimes Amendment Act (No 2) 1997 (1997 No 93).

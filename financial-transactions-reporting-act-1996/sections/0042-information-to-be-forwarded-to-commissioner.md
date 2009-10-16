@@ -10,7 +10,7 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27) by substituting the words a Customs officer for the words an officer of Customs.
-- Subsection (2) was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27) by substituting the words a Customs officer for the words an officer of Customs.
-- Subsection (3) was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27) by substituting the words Chief Executive of the New Zealand Customs Service for the words Comptroller of Customs.
-- Subsection (4) was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27) by substituting the words Chief Executive of the New Zealand Customs Service for the words Comptroller of Customs, and by substituting the words a Customs officer for the words an officer of Customs.
+- Section 42(1): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 42(2): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 42(3): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 42(4): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).

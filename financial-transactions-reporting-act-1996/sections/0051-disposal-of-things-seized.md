@@ -12,10 +12,10 @@
 
 - **(5)** Where any person is convicted in any proceedings for an offence relating to anything in respect of which a search warrant has been issued enabling seizure, and any order is made under this section, the operation of the order shall be suspended,—
 
-  - **(a)** In any case until the expiration of the time prescribed by the Summary Proceedings Act 1957 or, as the case may require, the time prescribed by the Crimes Act 1961 for the filing of notice of appeal or an application for leave to appeal; and
+  - **(a)** in any case until the expiration of the time prescribed by the Summary Proceedings Act 1957 or, as the case may require, the time prescribed by the Crimes Act 1961 for the filing of notice of appeal or an application for leave to appeal; and
 
-  - **(b)** Where notice of appeal is filed within the time so prescribed, until the determination of the appeal; and
+  - **(b)** where notice of appeal is filed within the time so prescribed, until the determination of the appeal; and
 
-  - **(c)** Where application for leave to appeal is filed within the time so prescribed, until the application is determined and, where leave to appeal is granted, until the determination of the appeal.
+  - **(c)** where application for leave to appeal is filed within the time so prescribed, until the application is determined and, where leave to appeal is granted, until the determination of the appeal.
 
 - **(6)** Where the operation of any such order is suspended until the determination of the appeal, the court determining the appeal may, by order, cancel or vary the order.

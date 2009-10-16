@@ -8,12 +8,12 @@
 
 - **(4)** Every search warrant shall contain the following particulars:
 
-  - **(a)** The place or thing that may be searched pursuant to the warrant:
+  - **(a)** the place or thing that may be searched pursuant to the warrant:
 
-  - **(b)** The offence or offences in respect of which the warrant is issued:
+  - **(b)** the offence or offences in respect of which the warrant is issued:
 
-  - **(c)** A description of the articles or things that are authorised to be seized:
+  - **(c)** a description of the articles or things that are authorised to be seized:
 
-  - **(d)** The period during which the warrant may be executed, being a period not exceeding 14 days from the date of issue:
+  - **(d)** the period during which the warrant may be executed, being a period not exceeding 14 days from the date of issue:
 
-  - **(e)** Any conditions specified pursuant to subsection (3) of this section.
+  - **(e)** any conditions specified pursuant to subsection (3) of this section.

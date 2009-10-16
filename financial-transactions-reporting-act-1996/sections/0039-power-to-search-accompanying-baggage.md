@@ -2,15 +2,15 @@
 
 - **(1)** If any Customs officer has reasonable cause to suspect—
 
-  - **(a)** That there is, in any baggage that is accompanying any person who arrives in New Zealand from another country or who is leaving New Zealand, any cash; and
+  - **(a)** that there is, in any baggage that is accompanying any person who arrives in New Zealand from another country or who is leaving New Zealand, any cash; and
 
-  - **(b)** That a cash report is required to be made in respect of that cash; and
+  - **(b)** that a cash report is required to be made in respect of that cash; and
 
-  - **(c)** Either—
+  - **(c)** either—
 
-    - **(i)** That a cash report has not been made in respect of that cash; or
+    - **(i)** that a cash report has not been made in respect of that cash; or
 
-    - **(ii)** That a cash report made in respect of that cash is incomplete, incorrect, false, or misleading in any material respect,—
+    - **(ii)** that a cash report made in respect of that cash is incomplete, incorrect, false, or misleading in any material respect,—
 
   that Customs officer may detain that person and search that baggage, and may for that purpose open any package carried by that person.
 
@@ -18,5 +18,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27) by substituting the words Customs officer for the words officer of Customs in both places where they appeared.
-- Subsection (2) was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27) by substituting the words a Customs officer for the words an officer of Customs.
+- Section 39(1): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 39(2): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).

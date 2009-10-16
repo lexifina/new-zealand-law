@@ -14,11 +14,11 @@ The name, address, date of birth, and occupation (or, where appropriate, busines
 
 Where a facility with a financial institution is involved in the transaction,
 
-- **(a)** The type and identifying number of the facility:
+- **(a)** the type and identifying number of the facility:
 
-- **(b)** The name, address, date of birth, and occupation of the person in whose name the facility is operated:
+- **(b)** the name, address, date of birth, and occupation of the person in whose name the facility is operated:
 
-- **(c)** The names of the signatories to the facility.
+- **(c)** the names of the signatories to the facility.
 
 ## 4
 
@@ -54,4 +54,4 @@ If applicable, the branch name, address, and telephone number of the financial i
 
 ## History
 
-- The Schedule was substituted, as from 3 June 1998, by section 9 Financial Transactions Reporting Amendment Act 1998 (1998 No 46).
+- Schedule: substituted, on 3 June 1998, by section 9 of the Financial Transactions Reporting Amendment Act 1998 (1998 No 46).

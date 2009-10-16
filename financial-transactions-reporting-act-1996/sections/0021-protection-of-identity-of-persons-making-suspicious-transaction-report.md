@@ -2,31 +2,33 @@
 
 - **(1)** This section applies in respect of the following information:
 
-  - **(a)** Any suspicious transaction report:
+  - **(a)** any suspicious transaction report:
 
-  - **(b)** Any information the disclosure of which will identify, or is reasonably likely to identify, any person—
+  - **(b)** any information the disclosure of which will identify, or is reasonably likely to identify, any person—
 
-    - **(i)** As a person who, in his or her capacity as an officer, employee, or agent of a financial institution, has handled a transaction in respect of which a suspicious transaction report was made; or
+    - **(i)** as a person who, in his or her capacity as an officer, employee, or agent of a financial institution, has handled a transaction in respect of which a suspicious transaction report was made; or
 
-    - **(ii)** As a person who has prepared a suspicious transaction report; or
+    - **(ii)** as a person who has prepared a suspicious transaction report; or
 
-    - **(iii)** As a person who has made a suspicious transaction report.
+    - **(iii)** as a person who has made a suspicious transaction report.
 
-  - **(c)** Any information that discloses or is reasonably likely to disclose the existence of a suspicious transaction report.
+  - **(c)** any information that discloses or is reasonably likely to disclose the existence of a suspicious transaction report.
 
 - **(2)** No Police employee shall disclose any information to which this section applies except for one or more of the following purposes:
 
-  - **(a)** The detection, investigation, and prosecution of—
+  - **(a)** the detection, investigation, and prosecution of—
 
-    - **(i)** Money laundering offences; and
+    - **(i)** money laundering offences; and
 
-    - **(ii)** Any serious offence (within the meaning of section 243 of the Crimes Act 1961), in any case where any property (being property that is suspected of being connected with any money laundering transaction) is suspected of being the proceeds of that serious offence:
+    - **(ii)** any serious offence (within the meaning of section 243 of the Crimes Act 1961), in any case where any property (being property that is suspected of being connected with any money laundering transaction) is suspected of being the proceeds of that serious offence:
 
-  - **(b)** The enforcement of the Proceeds of Crime Act 1991:
+  - **(ab)** the enforcement of the Terrorism Suppression Act 2002:
 
-  - **(c)** The detection, investigation, and prosecution of any serious offence (within the meaning of the Proceeds of Crime Act 1991), in any case where that offence may reasonably give rise to, or form the basis of, any proceedings under that Act:
+  - **(b)** the enforcement of the Proceeds of Crime Act 1991:
 
-  - **(d)** The administration of the Mutual Assistance in Criminal Matters Act 1992.
+  - **(c)** the detection, investigation, and prosecution of any serious offence (within the meaning of the Proceeds of Crime Act 1991), in any case where that offence may reasonably give rise to, or form the basis of, any proceedings under that Act:
+
+  - **(d)** the administration of the Mutual Assistance in Criminal Matters Act 1992.
 
 - **(3)** No person may disclose, in any judicial proceeding (within the meaning of section 108 of the Crimes Act 1961), any information to which this section applies, unless the Judge or, as the case requires, the person presiding at the proceeding is satisfied that the disclosure of the information is necessary in the interests of justice.
 
@@ -34,7 +36,8 @@
 
 ## History
 
-- Subsection (1)(c) was inserted, as from 3 June 1998, by section 4(1) Financial Transactions Reporting Amendment Act 1998 (1998 No 46).
+- Section 21(1)(c): inserted, on 3 June 1998, by section 4(1) of the Financial Transactions Reporting Amendment Act 1998 (1998 No 46).
 - Section 21(2): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Subsection (2)(a)(ii) was amended, as from 1 October 2003, by section 34 Crimes Amendment Act 2003 (2003 No 39) by substituting the expression section 243 for the expression section 257A.
-- Subsection (3) was amended, as from 3 June 1998, by section 4(2) Financial Transactions Reporting Amendment Act 1998 (1998 No 46) by substituting the word may for the words shall be required to.
+- Section 21(2)(a)(ii): amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 21(2)(ab): inserted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 21(3): amended, on 3 June 1998, by section 4(2) of the Financial Transactions Reporting Amendment Act 1998 (1998 No 46).
