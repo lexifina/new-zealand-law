@@ -48,7 +48,7 @@
 
     - **(vi)** photographs, films, negatives, tapes, or any other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
 
-  **financial institution** has the same meaning as in section 3 of the Financial Transactions Reporting Act 1996
+  **financial institution** means either a person within the meaning of financial institution as defined in section 3 of the Financial Transactions Reporting Act 1996 or as defined in section 5 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
   **foreign country** has the same meaning as in section 2(1) of the Mutual Assistance in Criminal Matters Act 1992
 
@@ -165,3 +165,7 @@
   - **(a)** directly or indirectly by person A; and
 
   - **(b)** by another person at the request or direction of person A.
+
+## History
+
+- Section 5(1) *financial institution*: substituted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
