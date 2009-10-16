@@ -1,6 +1,6 @@
 # Section 42: Notification of revocation, expiry, or invalidity of designations
 
-- **(1)** If a designation under this Act expires or is revoked or is found to be or to have been invalid, under section 34 or section 35 or by virtue of any judicial review (whether under Part I of the Judicature Amendment Act 1972 or otherwise) or other proceedings before a court, the Prime Minister must—
+- **(1)** If a designation under this Act expires or is revoked or is found to be or to have been invalid, under section 34 or section 35 or by virtue of any judicial review (whether under Part 1 of the Judicature Amendment Act 1972 or otherwise) or other proceedings before a court, the Prime Minister must—
 
   - **(a)** ensure that notice of the revocation or expiry or invalidity is published in the *Gazette* as soon as practicable; and
 

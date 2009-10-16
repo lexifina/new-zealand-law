@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 8(2): repealed, on 20 November 2007, by section 7 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Subsection (2A) was inserted, as from 22 June 2005, by section 4 Terrorism Suppression Amendment Act 2005 (2005 No 83).
+- Section 8(2): repealed, on 20 November 2007, by section 7 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 8(2A): inserted, on 22 June 2005, by section 4 of the Terrorism Suppression Amendment Act 2005 (2005 No 83).

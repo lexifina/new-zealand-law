@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 48(1): amended, on 20 November 2007, by section 27 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 48(1): amended, on 20 November 2007, by section 27 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

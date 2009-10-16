@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 12(1)(a): substituted, on 20 November 2007, by section 10 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 12(1)(a): substituted, on 20 November 2007, by section 10 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

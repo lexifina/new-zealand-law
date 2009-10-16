@@ -2,7 +2,7 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **act** against a specified terrorism convention means an act—
+  **act against a specified terrorism convention** means an act—
 
   - **(a)** that constitutes an offence as defined in a specified terrorism convention; and
 
@@ -10,7 +10,7 @@
 
   **Al-Qaida** means the Al-Qaida organisation
 
-  **Al-Qaida and the Taliban Sanctions Resolutions** means Resolution 1267 (1999) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 15 October 1999 and its successor resolutions, including Resolution 1333 (2000) of 19 December 2000 and Resolution 1390 (2002) of 16 January 2002
+  **Al-Qaida and the Taliban Sanctions Resolutions** means Resolution 1267 (1999) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 15 October 1999 and its successor resolutions, including Resolution 1333 (2000) of 19 December 2000 and Resolution 1390 (2002) of 16 January 2002
 
   **Al-Qaida entity**, for a measure that is set out, or referred to, in 1 or more Al-Qaida and the Taliban Sanctions Resolutions, and that is provided for in this Act, means Al-Qaida, or an entity that is not Al-Qaida but is designated, by or under those resolutions, as an entity that is—
 
@@ -18,9 +18,9 @@
 
   - **(b)** an entity to which that measure is to be applied
 
-  **Anti-terrorism Resolution** means Resolution 1373 (2001) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 28 September 2001, a copy of which is set out in Schedule 4
+  **Anti-terrorism Resolution** means Resolution 1373 (2001) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 28 September 2001, a copy of which is set out in Schedule 4
 
-  **Bombings Convention** means the International Convention for the Suppression of Terrorist Bombings, adopted by the General Assembly of the United Nations at New York on 15 December 1997, a copy of the English text of which is set out in Schedule 1
+  **Bombings Convention** means the International Convention for the Suppression of Terrorist Bombings, adopted by the General Assembly of the United Nations at New York on 15 December 1997, a copy of the English text of which is set out in Schedule 1
 
   **carried out**, in relation to a terrorist act, has the meaning given to it in section 25(1)
 
@@ -40,9 +40,7 @@
 
   - **(b)** that is a United Nations listed terrorist entity
 
-  **duly authorised military device** means an explosive article, including, but not restricted to, a shell, bomb, projectile, mine, missile, rocket, shaped charge, grenade, and perforator, manufactured exclusively for lawful military or police purposes and approved for those purposes by the Environmental Risk Management Authority
-
-> duly authorised military device: this definition was inserted, as from 18 January 2004, by section 4(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
+  **duly authorised military device** means an explosive article, including, but not restricted to, a shell, bomb, projectile, mine, missile, rocket, shaped charge, grenade, and perforator, manufactured exclusively for lawful military or Police purposes and approved for those purposes by the Environmental Risk Management Authority
 
   **entity** means a person, group, trust, partnership, or fund, or an unincorporated association or organisation
 
@@ -56,17 +54,15 @@
 
     - **(ii)** radiation or radioactive material
 
-  **facility and financial institution** have the meanings referred to in section 44(5)
+  **facility** and **financial institution** have the meanings referred to in section 44(5)
 
-  **Financing Convention** means the International Convention for the Suppression of the Financing of Terrorism, adopted by the General Assembly of the United Nations at New York on 9 December 1999, a copy of the English text of which is set out in Schedule 2
+  **Financing Convention** means the International Convention for the Suppression of the Financing of Terrorism, adopted by the General Assembly of the United Nations at New York on 9 December 1999, a copy of the English text of which is set out in Schedule 2
 
   **financing of terrorism**—
 
   - **(a)** means an offence against section 8(1) or (2A); but
 
   - **(b)** despite paragraph (a), in sections 18, 68, and 69, means an offence of that kind involving a terrorist act of a kind referred to in section 5(1)(b) or (c)
-
-> financing of terrorism: paragraph (a) of this definition was amended, as from 22 June 2005, by section 3 Terrorism Suppression Amendment Act 2005 (2005 No 83) by substituting the expression section 8(1) or (2A) for the expression section 8(1).
 
   **funds**—
 
@@ -90,8 +86,6 @@
 
   **manufacture** means any process, including reprocessing, that produces plastic explosives
 
-> manufacture: this definition was inserted, as from 18 January 2004, by section 4(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
-
   **nuclear facility** means—
 
   - **(a)** a nuclear reactor, including a reactor installed in or on any vessel, vehicle, aircraft, or space object for use as an energy source in order to propel the vessel, vehicle, aircraft, or space object or for any other purpose; or
@@ -104,17 +98,11 @@
 
   **nuclear material** has the same meaning as in Article 1(a) of the Nuclear Material Convention
 
-> nuclear material: this definition was inserted, as from 18 January 2004, by section 4(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
-
-  **Nuclear Material Convention** means the Convention on the Physical Protection of Nuclear Material, done at New York and Vienna on 3 March 1980, a copy of the English text of which is set out in Schedule 2A
-
-> Nuclear Material Convention: this definition was inserted, as from 18 January 2004, by section 4(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
+  **Nuclear Material Convention** means the Convention on the Physical Protection of Nuclear Material, done at New York and Vienna on 3 March 1980, a copy of the English text of which is set out in Schedule 2A
 
   **nuclear material offence** means an offence against section 13C
 
-> nuclear material offence: this definition was inserted, as from 18 January 2004, by section 4(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
-
-  **Nuclear Terrorism Convention** means the Convention for the Suppression of Acts of Nuclear Terrorism, adopted by the General Assembly of the United Nations in New York on 13 April 2005, a copy of the English text of which is set out in Schedule 2C
+  **Nuclear Terrorism Convention** means the Convention for the Suppression of Acts of Nuclear Terrorism, adopted by the General Assembly of the United Nations in New York on 13 April 2005, a copy of the English text of which is set out in Schedule 2C
 
   **nuclear terrorism offence** means an offence against section 13E
 
@@ -122,7 +110,7 @@
 
   **ordinarily resident in New Zealand** has the meaning given to it in subsection (2)
 
-  **place of public use** —
+  **place of public use**—
 
   - **(a)** means those parts of any building, land, street, waterway, or other location that are accessible or open to members of the public (whether continuously, periodically, or occasionally, and whether for free or on payment of a charge, and whether any owner or occupier of the place is lawfully entitled to exclude or eject any person from the place); and
 
@@ -130,11 +118,7 @@
 
   **plastic explosives** means explosive products, including explosives in flexible or elastic sheet form, formulated with 1 or more high explosives that, in their pure form, have a vapour pressure less than 10-4 Pa at a temperature of 25°C; and are formulated with a binder material and are, as a mixture, malleable or flexible at room temperature
 
-> plastic explosives: this definition was inserted, as from 18 January 2004, by section 4(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
-
-  **Plastic Explosives Convention** means the Convention on the Marking of Plastic Explosives for the Purpose of Detection, done at Montreal on 1 March 1991, a copy of the English text of which is set out in Schedule 2B
-
-> Plastic Explosives Convention: this definition was inserted, as from 18 January 2004, by section 4(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
+  **Plastic Explosives Convention** means the Convention on the Marking of Plastic Explosives for the Purpose of Detection, done at Montreal on 1 March 1991, a copy of the English text of which is set out in Schedule 2B
 
   **privileged communication** has the meaning given to it in section 45
 
@@ -156,8 +140,6 @@
 
   **radioactive material** has the same meaning as in section 2(1) of the Radiation Protection Act 1965
 
-> radioactive material: this definition was inserted, as from 18 January 2004, by section 4(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
-
   **relevant date** has the meaning given to it in section 69(4)
 
   **relevant place, facility, or system** has the meaning given to it in section 7(2)
@@ -166,11 +148,11 @@
 
   **relevant States Parties** has the meaning given to it in section 63(2)
 
-  **Resolution 1267** means Resolution 1267 (1999) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 15 October 1999, a copy of the English text of which is set out in Schedule 4A
+  **Resolution 1267** means Resolution 1267 (1999) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 15 October 1999, a copy of the English text of which is set out in Schedule 4A
 
-  **Resolution 1333** means Resolution 1333 (2000) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 19 December 2000, a copy of the English text of which is set out in Schedule 4B
+  **Resolution 1333** means Resolution 1333 (2000) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 19 December 2000, a copy of the English text of which is set out in Schedule 4B
 
-  **Resolution 1390** means Resolution 1390 (2002) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 16 January 2002, a copy of the English text of which is set out in Schedule 4C
+  **Resolution 1390** means Resolution 1390 (2002) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 16 January 2002, a copy of the English text of which is set out in Schedule 4C
 
   **specified agency** means—
 
@@ -180,7 +162,7 @@
 
   **specified terrorism convention** means any treaty specified in Schedule 3
 
-  **State or government facility** means any conveyance (for example, an aircraft, train, ship, ferry, truck, bus, taxi, or car) or facility (whether permanent or temporary) used or occupied by any of the following persons in connection with their official duties
+  **State or government facility** means any conveyance (for example, an aircraft, train, ship, ferry, truck, bus, taxi, or car) or facility (whether permanent or temporary) used or occupied by any of the following persons in connection with their official duties:
 
   - **(a)** representatives of a State:
 
@@ -216,7 +198,7 @@
 
   **terrorist bombing** means an offence against section 7(1)
 
-  **transaction** has the meaning referred to in section 44(5).
+  **transaction** has the meaning referred to in section 44(5)
 
   **United Nations listed terrorist entity** means an entity that is—
 
@@ -230,9 +212,7 @@
 
   **unmarked**, in relation to a plastic explosive, means that has not had introduced into it at manufacture, in accordance with the technical annex to the Plastic Explosives Convention, a detection agent listed in Part 2 of that annex.
 
-> unmarked: this definition was inserted, as from 18 January 2004, by section 4(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
-
-- **(2)** For the purposes of this Act, a person must be treated as being ordinarily resident in New Zealand if—
+- **(2)** For the purposes of this Act, a person must be treated as being **ordinarily resident in New Zealand** if—
 
   - **(a)** the person's home is in New Zealand; or
 
@@ -244,19 +224,29 @@
 
 ## History
 
-- Section 4(1) *Al-Qaida*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 4(1) *Al-Qaida and the Taliban Sanctions Resolutions*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 4(1) *Al-Qaida entity*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 4(1) *deal with*: substituted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 4(1) *designated terrorist entity*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 4(1) *nuclear facility*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 4(1) *Nuclear Terrorism Convention*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 4(1) *nuclear terrorism offence*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 4(1) *radioactive device*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 4(1) *Resolution 1267*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 4(1) *Resolution 1333*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 4(1) *Resolution 1390*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 4(1) *Taliban*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 4(1) *Taliban entity*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 4(1) *United Nations listed terrorist entity*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Subsection (3) was inserted, as from 18 January 2004, by section 4(2) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
+- Section 4(1) *Al-Qaida*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) *Al-Qaida and the Taliban Sanctions Resolutions*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) *Al-Qaida entity*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) *deal with*: substituted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) *designated terrorist entity*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) *duly authorised military device*: inserted, on 18 January 2004, by section 4(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 4(1) *financing of terrorism* paragraph (a): amended, on 22 June 2005, by section 3 of the Terrorism Suppression Amendment Act 2005 (2005 No 83).
+- Section 4(1) *manufacture*: inserted, on 18 January 2004, by section 4(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 4(1) *nuclear facility*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) *nuclear material*: inserted, on 18 January 2004, by section 4(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 4(1) *Nuclear Material Convention*: inserted, on 18 January 2004, by section 4(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 4(1) *nuclear material offence*: inserted, on 18 January 2004, by section 4(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 4(1) *Nuclear Terrorism Convention*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) *nuclear terrorism offence*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) *plastic explosives*: inserted, on 18 January 2004, by section 4(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 4(1) *Plastic Explosives Convention*: inserted, on 18 January 2004, by section 4(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 4(1) *radioactive device*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) *radioactive material*: inserted, on 18 January 2004, by section 4(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 4(1) *Resolution 1267*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) *Resolution 1333*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) *Resolution 1390*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) *Taliban*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) *Taliban entity*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) *United Nations listed terrorist entity*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) *unmarked*: added, on 18 January 2004, by section 4(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 4(3): added, on 18 January 2004, by section 4(2) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).

@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (3) was amended, as from 12 December 2003 by section 14 Terrorism Suppression Amendment Act 2003 (2003 No 106) by adding the words or section 47G. *See* clause 3(2) Terrorism Suppression Amendment Act Commencement Order 2003 (SR 2003/317).
+- Section 67(3): amended, on 12 December 2003, by section 14 of the Terrorism Suppression Amendment Act 2003 (2003 No 106).

@@ -8,7 +8,7 @@
 
   - **(a)** within 6 months after the date on which the order under section 55 is made; or
 
-  - **(b)** within any further time the Court allows on an application for that purpose made before or after the end of that 6-month period.
+  - **(b)** within any further time the court allows on an application for that purpose made before or after the end of that 6-month period.
 
 - **(4)** No entity who is the subject of the designation concerned may make an application under this section.
 

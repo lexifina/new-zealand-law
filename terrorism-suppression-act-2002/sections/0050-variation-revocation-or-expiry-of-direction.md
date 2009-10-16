@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 50(3)(ab): inserted, on 20 November 2007, by section 28 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 50(3)(ab): inserted, on 20 November 2007, by section 28 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

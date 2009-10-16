@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 41: repealed, on 20 November 2007, by section 23 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 41: repealed, on 20 November 2007, by section 23 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

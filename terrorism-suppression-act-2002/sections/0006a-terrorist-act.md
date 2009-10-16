@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 6A: inserted, on 20 November 2007, by section 6 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 6A: inserted, on 20 November 2007, by section 6 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

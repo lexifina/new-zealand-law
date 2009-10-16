@@ -16,17 +16,17 @@
 
 ### Part 2: Suppression of terrorism
 
-> Heading: inserted, on 20 November 2007, by section 6 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+> Heading: inserted, on 20 November 2007, by section 6 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
-> This heading was inserted, as from 18 January 2004, by section 5 Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
+> Heading: inserted, on 18 January 2004, by section 5 of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
-> This heading was inserted, as from 17 February 2004, by section 5 Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 5 Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
+> Heading: inserted, on 18 January 2004, by section 5 of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
-> This heading was inserted, as from 18 January 2004, by section 5 Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
+> Heading: inserted, on 18 January 2004, by section 5 of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
-> Heading: inserted, on 20 November 2007, by section 13 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+> Heading: inserted, on 20 November 2007, by section 13 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
-> This heading was inserted, as from 12 December 2003 by section 9(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 3(2) Terrorism Suppression Amendment Act Commencement Order 2003 (SR 2003/317).
+> Heading: inserted, on 12 December 2003, by section 9(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
 
 *Terrorist act*
@@ -150,6 +150,9 @@
 - [Section 49: Notice of direction](sections/0049-notice-of-direction.md)
 - [Section 50: Variation, revocation, or expiry of direction](sections/0050-variation-revocation-or-expiry-of-direction.md)
 - [Section 51: Further provisions on management of property subject to section 9](sections/0051-further-provisions-on-management-of-property-subject-to-section-9.md)
+
+*Relief for third parties if property is subject to section 9 or application for forfeiture, or is forfeited*
+
 - [Section 52: Third parties may apply for relief](sections/0052-third-parties-may-apply-for-relief.md)
 - [Section 53: Limits on applications under section 52(3)](sections/0053-limits-on-applications-under-section-52-3.md)
 - [Section 54: Court may grant relief to third party](sections/0054-court-may-grant-relief-to-third-party.md)
@@ -166,7 +169,7 @@
 
 ### Part 3: Miscellaneous provisions
 
-> Heading: repealed, on 20 November 2007, by section 38 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+> Heading: repealed, on 20 November 2007, by section 38 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
 
 *Evidence that States are, or are not, Parties to Conventions*
@@ -227,14 +230,14 @@
 
 ### Schedules
 
-- [Schedule 1](schedules/0001.md)
+- [Schedule 1: International Convention for the Suppression of Terrorist Bombings](schedules/0001-international-convention-for-the-suppression-of-terrorist-bombings.md)
 - [Schedule 2: International Convention for the Suppression of the Financing of Terrorism](schedules/0002-international-convention-for-the-suppression-of-the-financing-of-terro.md)
-- [Schedule 2A: CONVENTION ON THE PHYSICAL PROTECTION OF NUCLEAR MATERIAL AND NUCLEAR FACILITIES](schedules/0002a-convention-on-the-physical-protection-of-nuclear-material-and-nuclear.md)
+- [Schedule 2A: Convention on the Physical Protection of Nuclear Material and Nuclear Facilities](schedules/0002a-convention-on-the-physical-protection-of-nuclear-material-and-nuclear.md)
 - [Schedule 2B: Convention on the Marking of Plastic Explosives for the Purpose of Detection](schedules/0002b-convention-on-the-marking-of-plastic-explosives-for-the-purpose-of-det.md)
 - [Schedule 2C: Nuclear Terrorism Convention](schedules/0002c-nuclear-terrorism-convention.md)
-- [Schedule 3: Specified terrorism conventions](schedules/0003-specified-terrorism-conventions.md)
+- [Schedule 3: Specified terrorism conventions](schedules/0003-specified-terrorism-conventions/index.md)
 - [Schedule 4: United Nations Security Council Resolution 1373 (2001)](schedules/0004-united-nations-security-council-resolution-1373-2001.md)
 - [Schedule 4A: United Nations Security Council Resolution 1267 (1999)](schedules/0004a-united-nations-security-council-resolution-1267-1999.md)
 - [Schedule 4B: United Nations Security Council Resolution 1333 (2000)](schedules/0004b-united-nations-security-council-resolution-1333-2000.md)
 - [Schedule 4C: United Nations Security Council Resolution 1390 (2002)](schedules/0004c-united-nations-security-council-resolution-1390-2002.md)
-- [Schedule 5: Details to be included in suspicious property reports](schedules/0005-details-to-be-included-in-suspicious-property-reports.md)
+- [Schedule 5: Details to be included in suspicious property reports](schedules/0005-details-to-be-included-in-suspicious-property-reports/index.md)

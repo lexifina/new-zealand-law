@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 29A was inserted, as from 17 November 2003 by section 8 Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 3(1) Terrorism Suppression Amendment Act Commencement Order 2003 (SR 2003/317).
+- Section 29A: inserted, on 17 November 2003, by section 8 of the Terrorism Suppression Amendment Act 2003 (2003 No 106).

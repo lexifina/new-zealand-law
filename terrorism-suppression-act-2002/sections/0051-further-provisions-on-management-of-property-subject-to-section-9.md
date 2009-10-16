@@ -15,5 +15,3 @@ The following sections of the Proceeds of Crime Act 1991 apply, with the followi
 - **(f)** section 63, except subsection (1)(b)(i) (which section relates to costs recoverable by the Official Assignee, and any regulations made under that Act for the purposes of that section apply, with all necessary modifications, accordingly):
 
 - **(g)** sections 86 and 87 (which relate to the Official Assignee making and revoking delegations, except that the delegations must relate only to functions, duties, and powers of the Official Assignee under this Act).
-
-Relief for third parties if property is subject to section 9 or application for forfeiture, or is forfeited

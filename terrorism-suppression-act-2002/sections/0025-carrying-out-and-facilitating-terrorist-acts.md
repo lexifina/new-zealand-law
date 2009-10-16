@@ -1,6 +1,6 @@
 # Section 25: Carrying out and facilitating terrorist acts
 
-- **(1)** For the purposes of this Act, a terrorist act is carried out if any 1 or more of the following occurs:
+- **(1)** For the purposes of this Act, a terrorist act is **carried out** if any 1 or more of the following occurs:
 
   - **(a)** planning or other preparations to carry out the act, whether it is actually carried out or not:
 

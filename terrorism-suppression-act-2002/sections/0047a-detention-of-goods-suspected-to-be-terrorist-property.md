@@ -6,6 +6,8 @@
 
     - **(i)** the Customs and Excise Act 1996; or
 
+    - **(ia)** subpart 6 of Part 2 and sections 114 and 115 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009; or
+
     - **(ii)** Part 5 of the Financial Transactions Reporting Act 1996 (which relates to reporting of imports and exports of cash); and
 
   - **(b)** the goods are in New Zealand and he or she is satisfied that they either—
@@ -34,6 +36,7 @@
 
 ## History
 
-- Sections 47A to 47G were inserted, as from 12 December 2003 by section 9(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 3(2) Terrorism Suppression Amendment Act Commencement Order 2003 (SR 2003/317).
-- Section 47A(1)(c)(ii): amended, on 20 November 2007, by section 25(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 47A(1)(d)(ii): substituted, on 20 November 2007, by section 25(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 47A: inserted, on 12 December 2003, by section 9(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 47A(1)(a)(ia): inserted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 47A(1)(c)(ii): amended, on 20 November 2007, by section 25(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 47A(1)(d)(ii): substituted, on 20 November 2007, by section 25(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

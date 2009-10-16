@@ -16,5 +16,5 @@ A notice under section 21(d)(i) or section 23(f)(i) (to notify the designated en
 
 ## History
 
-- Section 26(ba): inserted, on 20 November 2007, by section 17(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 26(c): amended, on 20 November 2007, by section 17(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 26(ba): inserted, on 20 November 2007, by section 17(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 26(c): amended, on 20 November 2007, by section 17(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

@@ -12,7 +12,7 @@ A designation under section 22—
 
 - **(b)** if it is made in respect of an entity who is the subject of a designation made under section 20 and that has not yet expired or been revoked, revokes that designation under section 20:
 
-- **(c)** may be made in respect of an entity who was earlier the subject of a designation made under section 22 and that has expired or been revoked (the earlier designation) only if it is based on information that became available after the expiry or revocation of the earlier designation and is significantly different from the information on which the earlier designation was based:
+- **(c)** may be made in respect of an entity who was earlier the subject of a designation made under section 22 and that has expired or been revoked (the **earlier designation**) only if it is based on information that became available after the expiry or revocation of the earlier designation and is significantly different from the information on which the earlier designation was based:
 
 - **(d)** takes effect on being made, and must be made in writing signed by the Prime Minister:
 
@@ -30,9 +30,9 @@ A designation under section 22—
 
 - **(g)**
 
-- **(h)** operates until it expires or is revoked but, if it is made the subject of any judicial review (whether under Part I of the Judicature Amendment Act 1972 or otherwise) or other proceedings before a court and is not sooner revoked under section 34, continues to operate until those proceedings are withdrawn or finally determined.
+- **(h)** operates until it expires or is revoked but, if it is made the subject of any judicial review (whether under Part 1 of the Judicature Amendment Act 1972 or otherwise) or other proceedings before a court and is not sooner revoked under section 34, continues to operate until those proceedings are withdrawn or finally determined.
 
 ## History
 
-- Section 23(g): repealed, on 20 November 2007, by section 16(a) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 23(h): amended, on 20 November 2007, by section 16(b) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 23(g): repealed, on 20 November 2007, by section 16(a) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 23(h): amended, on 20 November 2007, by section 16(b) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

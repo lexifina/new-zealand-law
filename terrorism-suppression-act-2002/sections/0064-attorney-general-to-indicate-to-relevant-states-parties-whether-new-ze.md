@@ -8,4 +8,4 @@ When an investigation has been undertaken under New Zealand law of the facts con
 
 ## History
 
-- Section 64: substituted, on 20 November 2007, by section 35 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 64: substituted, on 20 November 2007, by section 35 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 43 heading: amended, on 20 November 2007, by section 24(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 43(1)(a): amended, on 20 November 2007, by section 24(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 43 heading: amended, on 20 November 2007, by section 24(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 43(1)(a): amended, on 20 November 2007, by section 24(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

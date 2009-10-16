@@ -4,5 +4,5 @@ A certificate that appears to be signed by, or on behalf of, the Secretary of Fo
 
 ## History
 
-- Section 62: amended, on 20 November 2007, by section 33 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 62 was amended, as from 18 January 2004, by section 10 Terrorism Suppression Amendment Act 2003 (2003 No 106) by substituting the words Bombings Convention, the Financing Convention, the Nuclear Material Convention, or the Plastic Explosives Convention for the words Bombings Convention or, as the case requires, under the Financing Convention. *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
+- Section 62: amended, on 20 November 2007, by section 33 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 62: amended, on 18 January 2004, by section 10 of the Terrorism Suppression Amendment Act 2003 (2003 No 106).

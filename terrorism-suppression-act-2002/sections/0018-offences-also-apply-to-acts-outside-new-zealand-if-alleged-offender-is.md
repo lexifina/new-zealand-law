@@ -4,5 +4,5 @@ Even if the acts alleged to constitute the offence occurred wholly outside New Z
 
 ## History
 
-- Section 18 was substituted, as from 18 January 2004, by section 7 Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
-- Section 18: amended, on 20 November 2007, by section 15 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 18: substituted, on 18 January 2004, by section 7 of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 18: amended, on 20 November 2007, by section 15 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

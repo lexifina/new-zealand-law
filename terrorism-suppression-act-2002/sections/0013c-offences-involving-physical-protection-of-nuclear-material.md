@@ -20,7 +20,7 @@
 
     - **(i)** death, injury, or disease to any person; or
 
-    - **(ii)** substantial damage to any property; or
+    - **(ii)** substantial damage to any property or to the environment; or
 
   - **(f)** with intent to compel any person, international organisation, or State to do, or refrain from doing, any act, threatens to steal nuclear material; or
 
@@ -30,7 +30,8 @@
 
 ## History
 
-- Sections 13C and 13D were inserted, as from 18 January 2004, by section 5 Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
-- Section 13C(1)(a)(iii): added, on 20 November 2007, by section 12(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 13C(1)(f): amended, on 20 November 2007, by section 12(3) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 13C(1)(g): added, on 20 November 2007, by section 12(3) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 13C: inserted, on 18 January 2004, by section 5 of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 13C(1)(a)(iii): added, on 20 November 2007, by section 12(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 13C(1)(e)(ii): amended, on 20 November 2007, by section 12(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 13C(1)(f): amended, on 20 November 2007, by section 12(3) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 13C(1)(g): added, on 20 November 2007, by section 12(3) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

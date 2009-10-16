@@ -2,15 +2,39 @@
 
 *Made under s 4(1)*
 
-*Resolution 1267 (1999)**Adopted by the Security Council at its 4051st meeting on 15 October 1999**The Security Council,**Reaffirming* its previous resolutions, in particular resolutions 1189 (1998) of 13 August 1998, 1193 (1998) of 28 August 1998 and 1214 (1998) of 8 December 1998, and the statements of its President on the situation in Afghanistan,*Reaffirming* its strong commitment to the sovereignty, independence, territorial integrity and national unity of Afghanistan, and its respect for Afghanistan's cultural and historical heritage,*Reiterating* its deep concern over the continuing violations of international humanitarian law and of human rights, particularly discrimination against women and girls, and over the significant rise in the illicit production of opium, and stressing that the capture by the Taliban of the Consulate-General of the Islamic Republic of Iran and the murder of Iranian diplomats and a journalist in Mazar-e-Sharif constituted flagrant violations of established international law,*Recalling* the relevant international counter-terrorism conventions and in particular the obligations of parties to those conventions to extradite or prosecute terrorists,*Strongly condemning* the continuing use of Afghan territory, especially areas controlled by the Taliban, for the sheltering and training of terrorists and planning of terrorist acts, and reaffirming its conviction that the suppression of international terrorism is essential for the maintenance of international peace and security,*Deploring* the fact that the Taliban continues to provide safe haven to Usama bin Laden and to allow him and others associated with him to operate a network of terrorist training camps from Taliban-controlled territory and to use Afghanistan as a base from which to sponsor international terrorist operations,*Noting* the indictment of Usama bin Laden and his associates by the United States of America for, inter alia, the 7 August 1998 bombings of the United States embassies in Nairobi, Kenya, and Dar es Salaam, Tanzania and for conspiring to kill American nationals outside the United States, and noting also the request of the United States of America to the Taliban to surrender them for trial (S/1999/1021),*Determining* that the failure of the Taliban authorities to respond to the demands in paragraph 13 of resolution 1214 (1998) constitutes a threat to international peace and security,*Stressing* its determination to ensure respect for its resolutions,*Acting* under Chapter VII of the Charter of the United Nations,
+### Resolution 1267 (1999)
+
+### Adopted by the Security Council at its 4051st meeting on 15 October 1999
+
+*The Security Council,*
+
+*Reaffirming* its previous resolutions, in particular resolutions 1189 (1998) of 13 August 1998, 1193 (1998) of 28 August 1998 and 1214 (1998) of 8 December 1998, and the statements of its President on the situation in Afghanistan,
+
+*Reaffirming* its strong commitment to the sovereignty, independence, territorial integrity and national unity of Afghanistan, and its respect for Afghanistan's cultural and historical heritage,
+
+*Reiterating* its deep concern over the continuing violations of international humanitarian law and of human rights, particularly discrimination against women and girls, and over the significant rise in the illicit production of opium, and stressing that the capture by the Taliban of the Consulate-General of the Islamic Republic of Iran and the murder of Iranian diplomats and a journalist in Mazar-e-Sharif constituted flagrant violations of established international law,
+
+*Recalling* the relevant international counter-terrorism conventions and in particular the obligations of parties to those conventions to extradite or prosecute terrorists,
+
+*Strongly condemning* the continuing use of Afghan territory, especially areas controlled by the Taliban, for the sheltering and training of terrorists and planning of terrorist acts, and reaffirming its conviction that the suppression of international terrorism is essential for the maintenance of international peace and security,
+
+*Deploring* the fact that the Taliban continues to provide safe haven to Usama bin Laden and to allow him and others associated with him to operate a network of terrorist training camps from Taliban-controlled territory and to use Afghanistan as a base from which to sponsor international terrorist operations,
+
+*Noting* the indictment of Usama bin Laden and his associates by the United States of America for, *inter alia*, the 7 August 1998 bombings of the United States embassies in Nairobi, Kenya, and Dar es Salaam, Tanzania and for conspiring to kill American nationals outside the United States, and noting also the request of the United States of America to the Taliban to surrender them for trial (S/1999/1021),
+
+*Determining* that the failure of the Taliban authorities to respond to the demands in paragraph 13 of resolution 1214 (1998) constitutes a threat to international peace and security,
+
+*Stressing* its determination to ensure respect for its resolutions,
+
+*Acting* under Chapter VII of the Charter of the United Nations,
 
 - **(1.)** *Insists* that the Afghan faction known as the Taliban, which also calls itself the Islamic Emirate of Afghanistan, comply promptly with its previous resolutions and in particular cease the provision of sanctuary and training for international terrorists and their organizations, take appropriate effective measures to ensure that the territory under its control is not used for terrorist installations and camps, or for the preparation or organization of terrorist acts against other States or their citizens, and cooperate with efforts to bring indicted terrorists to justice;
 
 - **(2.)** *Demands* that the Taliban turn over Usama bin Laden without further delay to appropriate authorities in a country where he has been indicted, or to appropriate authorities in a country where he will be returned to such a country, or to appropriate authorities in a country where he will be arrested and effectively brought to justice;
 
-- **(3.)** *Decides* that on 14 November 1999 all States shall impose the measures set out in paragraph 4 below, unless the Council has previously decided, on the basis of a report of the Secretary-General, that the Taliban has fully complied with the obligation set out in paragraph 2 above;
+- **(3.)** *Decides* that on 14 November 1999 all States shall impose the measures set out in paragraph 4 below, unless the Council has previously decided, on the basis of a report of the Secretary-General, that the Taliban has fully complied with the obligation set out in paragraph 2 above;
 
-- **(4.)** *Decides* further that, in order to enforce paragraph 2 above, all States shall:
+- **(4.)** *Decides further* that, in order to enforce paragraph 2 above, all States shall:
 
   - **(a)** Deny permission for any aircraft to take off from or land in their territory if it is owned, leased or operated by or on behalf of the Taliban as designated by the Committee established by paragraph 6 below, unless the particular flight has been approved in advance by the Committee on the grounds of humanitarian need, including religious obligation such as the performance of the Hajj;
 
@@ -56,4 +80,4 @@
 
 ## History
 
-- Schedule 4A: inserted, on 20 November 2007, by section 43 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Schedule 4A: inserted, on 20 November 2007, by section 43 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

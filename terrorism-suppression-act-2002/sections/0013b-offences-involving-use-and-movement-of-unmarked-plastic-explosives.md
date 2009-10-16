@@ -8,7 +8,7 @@
 
 - **(2)** Subsection (1) does not apply in respect of unmarked plastic explosives (not being explosives to which subsection (3) applies) that were lawfully manufactured in, or imported into New Zealand before the commencement of this section and that may, subject to the Hazardous Substances and New Organisms Act 1996, be transported or possessed by—
 
-  - **(a)** a person who performs military or police functions during the period that begins with the entry into force of this section and ends 15 years later; or
+  - **(a)** a person who performs military or Police functions during the period that begins with the entry into force of this section and ends 15 years later; or
 
   - **(b)** any other person during the period that begins with the entry into force of this section and ends 3 years later.
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 13B was inserted, as from 17 February 2004, by section 5 Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 5 Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
+- Section 13B: inserted, on 17 February 2004, by section 5 of the Terrorism Suppression Amendment Act 2003 (2003 No 106).

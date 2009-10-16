@@ -2,7 +2,7 @@
 
 The following sections of the Proceeds of Crime Act 1991 apply, with the following (and all other necessary) modifications, to the making, effect, operation, and discharge of an order under section 55, as if the order were a forfeiture order under section 15(1) of that Act:
 
-- **(a)** section 15(3)(a) and (4) to (7) (which relate to the terms of the order and to any directions that are necessary and convenient for giving effect to it, including the issue of warrants authorising officers of Court to enter and search any place or thing and to seize any document required to effect the transfer of the property):
+- **(a)** section 15(3)(a) and (4) to (7) (which relate to the terms of the order and to any directions that are necessary and convenient for giving effect to it, including the issue of warrants authorising officers of court to enter and search any place or thing and to seize any document required to effect the transfer of the property):
 
 - **(b)** section 16 (which relates to the effect of the order, except that the reference in subsection (4)(b) to the Minister must be read as a reference to the Attorney-General, and references in subsections (5) and (6) to the making of a forfeiture order or the entering of a person's conviction must be read as references to the making of an order under section 55 and to the making of an order under section 35(2)):
 

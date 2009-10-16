@@ -16,6 +16,6 @@
 
 ## History
 
-- Section 10 heading: amended, on 20 November 2007, by section 9(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 10(1): amended, on 20 November 2007, by section 9(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 10(2): repealed, on 20 November 2007, by section 9(3) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 10 heading: amended, on 20 November 2007, by section 9(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 10(1): amended, on 20 November 2007, by section 9(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 10(2): repealed, on 20 November 2007, by section 9(3) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

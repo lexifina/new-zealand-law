@@ -3,3 +3,7 @@
 - **(1)** Except as provided in subsection (2), this Act comes into force on the day after the date on which it receives the Royal assent.
 
 - **(2)** Sections 18, 63 to 66, 68, 69, 76, 79, and 80 come into force on a date appointed by Order in Council.
+
+## History
+
+- Section 2(2): sections 18, 63–66, 68, 69, 76, 79, and 80 brought into force, on 5 December 2002, by the Terrorism Suppression Act Commencement Order 2002 (SR 2002/353).

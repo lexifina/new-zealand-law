@@ -2,7 +2,31 @@
 
 *Made under s 4(1)*
 
-*Resolution 1390 (2002)**Adopted by the Security Council at its 4452nd meeting, on 16 January 2002**The Security Council*,*Recalling* its resolutions 1267 (1999) of 15 October 1999, 1333 (2000) of 19 December 2000 and 1363 (2001) of 30 July 2001,*Reaffirming* its previous resolutions on Afghanistan, in particular resolutions 1378 (2001) of 14 November 2001 and 1383 (2001) of 6 December 2001,*Reaffirming* also its resolutions 1368 (2001) of 12 September 2001 and 1373 (2001) of 28 September 2001, and *reiterating* its support for international efforts to root out terrorism, in accordance with the Charter of the United Nations,*Reaffirming* its unequivocal condemnation of the terrorist attacks which took place in New York, Washington and Pennsylvania on 11 September 2001, expressing its determination to prevent all such acts, *noting* the continued activities of Usama bin Laden and the Al Qaida network in supporting international terrorism, and expressing its determination to root out this network,*Noting* the indictments of Usama bin Laden and his associates by the United States of America for, inter alia, the 7 August 1998 bombings of the United States embassies in Nairobi, Kenya and Dar es Salaam, Tanzania,*Determining* that the Taliban have failed to respond to the demands in paragraph 13 of resolution 1214 (1998) of 8 December 1998, paragraph 2 of resolution 1267 (1999) and paragraphs 1, 2 and 3 of resolution 1333 (2000),*Condemning* the Taliban for allowing Afghanistan to be used as a base for terrorists training and activities, including the export of terrorism by the Al-Qaida network and other terrorist groups as well as for using foreign mercenaries in hostile actions in the territory of Afghanistan,*Condemning* the Al-Qaida network and other associated terrorist groups, for the multiple criminal, terrorist acts, aimed at causing the deaths of numerous innocent civilians, and the destruction of property,*Reaffirming* further that acts of international terrorism constitute a threat to international peace and security,*Acting* under Chapter VII of the Charter of the United Nations,
+### Resolution 1390 (2002)
+
+### Adopted by the Security Council at its 4452nd meeting, on 16 January 2002
+
+*The Security Council*,
+
+*Recalling* its resolutions 1267 (1999) of 15 October 1999, 1333 (2000) of 19 December 2000 and 1363 (2001) of 30 July 2001,
+
+*Reaffirming* its previous resolutions on Afghanistan, in particular resolutions 1378 (2001) of 14 November 2001 and 1383 (2001) of 6 December 2001,
+
+*Reaffirming* also its resolutions 1368 (2001) of 12 September 2001 and 1373 (2001) of 28 September 2001, and *reiterating* its support for international efforts to root out terrorism, in accordance with the Charter of the United Nations,
+
+*Reaffirming* its unequivocal condemnation of the terrorist attacks which took place in New York, Washington and Pennsylvania on 11 September 2001, expressing its determination to prevent all such acts, *noting* the continued activities of Usama bin Laden and the Al-Qaida network in supporting international terrorism, and expressing its determination to root out this network,
+
+*Noting* the indictments of Usama bin Laden and his associates by the United States of America for, inter alia, the 7 August 1998 bombings of the United States embassies in Nairobi, Kenya and Dar es Salaam, Tanzania,
+
+*Determining* that the Taliban have failed to respond to the demands in paragraph 13 of resolution 1214 (1998) of 8 December 1998, paragraph 2 of resolution 1267 (1999) and paragraphs 1, 2 and 3 of resolution 1333 (2000),
+
+*Condemning* the Taliban for allowing Afghanistan to be used as a base for terrorists training and activities, including the export of terrorism by the Al-Qaida network and other terrorist groups as well as for using foreign mercenaries in hostile actions in the territory of Afghanistan,
+
+*Condemning* the Al-Qaida network and other associated terrorist groups, for the multiple criminal, terrorist acts, aimed at causing the deaths of numerous innocent civilians, and the destruction of property,
+
+*Reaffirming* further that acts of international terrorism constitute a threat to international peace and security,
+
+*Acting* under Chapter VII of the Charter of the United Nations,
 
 - **(1.)** *Decides* to continue the measures imposed by paragraph 8 (c) of resolution 1333 (2000) and *takes note* of the continued application of the measures imposed by paragraph 4 (b) of resolution 1267 (1999), in accordance with paragraph 2 below, and *decides* to terminate the measures imposed in paragraph 4 (a) of resolution 1267 (1999);
 
@@ -38,12 +62,12 @@
 
 - **(8.)** *Urges* all States to take immediate steps to enforce and strengthen through legislative enactments or administrative measures, where appropriate, the measures imposed under domestic laws or regulations against their nationals and other individuals or entities operating on their territory, to prevent and punish violations of the measures referred to in paragraph 2 of this resolution, and to inform the Committee of the adoption of such measures, and *invites* States to report the results of all related investigations or enforcement actions to the Committee unless to do so would compromise the investigation or enforcement actions;
 
-- **(9.)** *Requests* the Secretary-General to assign the Monitoring Group established pursuant to paragraph 4 (a) of resolution 1363 (2001), whose mandate expires on 19 January 2002, to monitor, for a period of 12 months, the implementation of the measures referred to in paragraph 2 of this resolution;
+- **(9.)** *Requests* the Secretary-General to assign the Monitoring Group established pursuant to paragraph 4 (a) of resolution 1363 (2001), whose mandate expires on 19 January 2002, to monitor, for a period of 12 months, the implementation of the measures referred to in paragraph 2 of this resolution;
 
-- **(10.)** *Requests* the Monitoring Group to report to the Committee by 31 March 2002 and thereafter every 4 months;
+- **(10.)** *Requests* the Monitoring Group to report to the Committee by 31 March 2002 and thereafter every 4 months;
 
 - **(11.)** *Decides* to remain actively seized of the matter.
 
 ## History
 
-- Schedule 4C: inserted, on 20 November 2007, by section 43 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Schedule 4C: inserted, on 20 November 2007, by section 43 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

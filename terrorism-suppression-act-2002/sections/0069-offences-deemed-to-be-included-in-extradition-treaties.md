@@ -6,7 +6,7 @@
 
   - **(b)** the Financing Convention; or
 
-  - **(c)** the Nuclear Material Convention, or
+  - **(c)** the Nuclear Material Convention; or
 
   - **(d)** the Nuclear Terrorism Convention.
 
@@ -16,7 +16,7 @@
 
 - **(4)** In this section, **relevant date**,—
 
-  - **(a)** in relation to terrorist bombing or financing of terrorism, means 5 December 2002; and
+  - **(a)** in relation to terrorist bombing or financing of terrorism, means 5 December 2002; and
 
   - **(b)** in relation to a nuclear material offence, the date on which this section enters into force in relation to that offence; and
 
@@ -24,12 +24,12 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 18 January 2004, by section 15(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
-- Section 69(1): amended, on 20 November 2007, by section 37(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 69(1)(c): amended, on 20 November 2007, by section 37(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 69(1)(d): added, on 20 November 2007, by section 37(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Subsection (3) was substituted, as from 18 January 2004, by section 15(2) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
-- Section 69(3): amended, on 20 November 2007, by section 37(3) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Subsection (4) was substituted, as from 18 January 2004, by section 15(3) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
-- Section 69(4)(b): amended, on 20 November 2007, by section 37(4) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 69(4)(c): added, on 20 November 2007, by section 37(4) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 69(1): substituted, on 18 January 2004, by section 15(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 69(1): amended, on 20 November 2007, by section 37(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 69(1)(c): amended, on 20 November 2007, by section 37(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 69(1)(d): added, on 20 November 2007, by section 37(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 69(3): substituted, on 18 January 2004, by section 15(2) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 69(3): amended, on 20 November 2007, by section 37(3) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 69(4): substituted, on 18 January 2004, by section 15(3) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 69(4)(b): amended, on 20 November 2007, by section 37(4) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 69(4)(c): added, on 20 November 2007, by section 37(4) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

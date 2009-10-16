@@ -8,7 +8,7 @@
 
     - **(ii)** a lawyer in his or her professional capacity and his or her client,—
 
-  whether made directly or indirectly through an agent of either; and
+    whether made directly or indirectly through an agent of either; and
 
   - **(b)** it is made or brought into existence for the purpose of obtaining or giving legal advice or assistance; and
 
@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 45(2): amended, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section 45(3): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 45(2): amended, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 45(3): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).

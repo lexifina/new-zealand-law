@@ -6,9 +6,9 @@
 
   - **(b)** property derived or generated from property of the kind referred to in paragraph (a).
 
-- **(2)** However, an order of that kind may only be made if the Court considers it appropriate that the specified property not remain subject to the prohibition in section 9, but be forfeited to the Crown.
+- **(2)** However, an order of that kind may only be made if the court considers it appropriate that the specified property not remain subject to the prohibition in section 9, but be forfeited to the Crown.
 
-- **(3)** In considering whether to make an order under this section in respect of particular property, the Court may have regard to—
+- **(3)** In considering whether to make an order under this section in respect of particular property, the court may have regard to—
 
   - **(a)** any undue hardship that is reasonably likely to be caused to any person by the operation of such an order:
 
@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 55(1)(a): amended, on 20 November 2007, by section 30(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 55(2): substituted, on 20 November 2007, by section 30(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 55(1)(a): amended, on 20 November 2007, by section 30(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 55(2): substituted, on 20 November 2007, by section 30(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

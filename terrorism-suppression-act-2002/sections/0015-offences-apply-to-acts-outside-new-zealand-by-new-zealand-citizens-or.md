@@ -22,4 +22,4 @@ Proceedings may be brought in a New Zealand court for any offence against this A
 
 ## History
 
-- Section 15 was amended, as from 12 December 2003, by section 9(2) Terrorism Suppression Amendment Act 2003 (2003 No 106) by inserting the words or section 47G after the expression section 47. *See* clause 3(2) Terrorism Suppression Amendment Act Commencement Order 2003 (SR 2003/317).
+- Section 15: amended, on 12 December 2003, by section 9(2) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).

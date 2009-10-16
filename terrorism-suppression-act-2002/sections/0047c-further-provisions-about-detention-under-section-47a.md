@@ -16,6 +16,8 @@
 
   - **(a)** Customs and Excise Act 1996:
 
+  - **(ab)** Anti-Money Laundering and Countering Financing of Terrorism Act 2009:
+
   - **(b)** Financial Transactions Reporting Act 1996:
 
   - **(c)** Mutual Assistance in Criminal Matters Act 1992:
@@ -24,4 +26,5 @@
 
 ## History
 
-- Sections 47A to 47G were inserted, as from 12 December 2003 by section 9(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 3(2) Terrorism Suppression Amendment Act Commencement Order 2003 (SR 2003/317).
+- Section 47C: inserted, on 12 December 2003, by section 9(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 47C(5)(ab): inserted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).

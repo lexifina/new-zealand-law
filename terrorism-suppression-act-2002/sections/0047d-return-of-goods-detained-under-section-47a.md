@@ -1,6 +1,6 @@
 # Section 47D: Return of goods detained under section 47A
 
-- **(1)** In this section, investigation period, in relation to goods seized and detained under section 47A,—
+- **(1)** In this section, **investigation period**, in relation to goods seized and detained under section 47A,—
 
   - **(a)** means the period of 7 days after the date on which the goods were seized and detained; and
 
@@ -24,5 +24,5 @@
 
 ## History
 
-- Sections 47A to 47G were inserted, as from 12 December 2003 by section 9(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 3(2) Terrorism Suppression Amendment Act Commencement Order 2003 (SR 2003/317).
-- Section 47D(3)(b): amended, on 20 November 2007, by section 26 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 47D: inserted, on 12 December 2003, by section 9(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 47D(3)(b): amended, on 20 November 2007, by section 26 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

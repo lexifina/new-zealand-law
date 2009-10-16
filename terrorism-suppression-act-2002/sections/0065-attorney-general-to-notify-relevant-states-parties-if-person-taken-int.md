@@ -8,4 +8,4 @@ If the measures taken under New Zealand law to ensure the person's presence for 
 
 ## History
 
-- Section 65: substituted, on 20 November 2007, by section 36 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 65: substituted, on 20 November 2007, by section 36 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

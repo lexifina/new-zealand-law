@@ -1,6 +1,6 @@
 # Section 47E: Extension of 7-day period in section 47D(1)(a)
 
-- **(1)** The 7-day period in section 47D(1)(a) may be extended (once only) by order of the High Court for a reasonable period up to a further 14 days if, on an application for the purpose made before the expiry of that 7-day period, that Court is satisfied—
+- **(1)** The 7-day period in section 47D(1)(a) may be extended (once only) by order of the High Court for a reasonable period up to a further 14 days if, on an application for the purpose made before the expiry of that 7-day period, that court is satisfied—
 
   - **(a)** that the good cause to suspect required by section 47A(1)(c) or (d) exists; and
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Sections 47A to 47G were inserted, as from 12 December 2003 by section 9(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 3(2) Terrorism Suppression Amendment Act Commencement Order 2003 (SR 2003/317).
+- Section 47E: inserted, on 12 December 2003, by section 9(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).

@@ -2,7 +2,7 @@
 
 - **(1)** A person commits an offence who, without lawful justification or reasonable excuse, deals with any property knowing that the property is—
 
-  - **(a)** property owned or controlled, directly or indirectly, a designated terrorist entity; or
+  - **(a)** property owned or controlled, directly or indirectly, by a designated terrorist entity; or
 
   - **(b)** property derived or generated from any property of the kind specified in paragraph (a).
 
@@ -22,12 +22,12 @@
 
 - **(5)**
 
-- **(6)** A reference in the definition of *deal with* in section 4 to the transfer of property that is a security includes a reference to a transfer of the security by way of loan, mortgage, pledge, or bailment, whether in respect of a legal or an equitable interest.
+- **(6)** A reference in the definition of deal with in section 4 to the transfer of property that is a security includes a reference to a transfer of the security by way of loan, mortgage, pledge, or bailment, whether in respect of a legal or an equitable interest.
 
 ## History
 
-- Section 9 heading: amended, on 20 November 2007, by section 8(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 9(1)(a): amended, on 20 November 2007, by section 8(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 9(2): substituted, on 20 November 2007, by section 8(3) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 9(5): repealed, on 20 November 2007, by section 8(4) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 9(6): amended, on 20 November 2007, by section 8(5) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 9 heading: amended, on 20 November 2007, by section 8(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 9(1)(a): amended, on 20 November 2007, by section 8(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 9(2): substituted, on 20 November 2007, by section 8(3) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 9(5): repealed, on 20 November 2007, by section 8(4) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 9(6): amended, on 20 November 2007, by section 8(5) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
