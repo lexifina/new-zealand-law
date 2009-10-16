@@ -80,6 +80,8 @@
 
   - **(b)** the enforcement or intended enforcement of the Proceeds of Crime Act 1991; or
 
+  - **(ba)** the enforcement or intended enforcement of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009; or
+
   - **(c)** the enforcement or intended enforcement of the Financial Transactions Reporting Act 1996.
 
 - **(7)** Subject to subsection (8), this section does not apply if—
@@ -101,3 +103,4 @@
 - Section 12B(1) *specified drug offence* paragraph (a): amended, on 22 June 2005, by section 11 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 12B(2): substituted, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 12B(3): substituted, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 12B(6)(ba): inserted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
