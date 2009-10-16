@@ -26,7 +26,7 @@
 
   **Document** has the same meaning as in section 2(1) of the Official Information Act 1982
 
-  **Financial institution** has the same meaning as in section 2(1) of the Proceeds of Crime Act
+  **financial institution** means either a person within the meaning of financial institution as defined in section 3 of the Financial Transactions Reporting Act 1996 or as defined in section 5 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
   **Foreign country** means any country other than New Zealand
 
@@ -162,4 +162,5 @@
 
 ## History
 
+- Section 2(1) *financial institution*: substituted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Subsection (6) was inserted, as from 18 June 2002, by section 3(3) Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
