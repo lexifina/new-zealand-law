@@ -343,7 +343,7 @@
 - Customs-approved secure package: this definition: inserted, on 2 July 2004, by section 3(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Customs seal: this definition: inserted, on 2 July 2004, by section 3(2) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - dangerous item: this definition: inserted, on 6 March 2007, by section 4(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- duty: paragraph (c) of this definition: amended, on 22 November 2006, by section 6(2) of the Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63).
+- duty: paragraph (c)of this definition: amended, on 22 November 2006, by section 6(2) of the Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63).
 - duty: paragraph (e) of this definition: inserted, on 1 July 2003, by section 13(1) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
 - Section 2(1) *duty* paragraph (f): added, on 1 October 2008, by section 4(1) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
 - electronic publication: this definition: inserted, on 9 October 2002, by section 3(1) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).

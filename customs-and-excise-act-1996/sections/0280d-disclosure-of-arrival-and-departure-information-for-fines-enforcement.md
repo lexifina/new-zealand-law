@@ -38,4 +38,4 @@
 
 ## History
 
-- Sections 280C to 280F: inserted, on 10 April 2006, by section 4 Customs and Excise Amendment Act 2006 (2006 No 7).
+- Section 280D: inserted, on 10 April 2006, by section 4of the Customs and Excise Amendment Act 2006 (2006 No 7).

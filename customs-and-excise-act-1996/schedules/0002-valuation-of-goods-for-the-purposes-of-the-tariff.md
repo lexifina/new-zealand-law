@@ -20,7 +20,7 @@
 
     - **(i)** clause 6, were exported from any country; and
 
-    - **(ii)** clause 7, were produced in and exported from the country in and from which the goods being valued were produced and exported:
+    - **(ii)** clause 7, were produced in and exported from the country in and from which the goods being valued were produced and exported
 
   **identical goods** means imported goods that—
 

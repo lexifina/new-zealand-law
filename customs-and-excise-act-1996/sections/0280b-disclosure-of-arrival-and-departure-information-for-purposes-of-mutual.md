@@ -38,4 +38,4 @@
 
 ## History
 
-- Sections 280A and 280B: inserted, on 27 April 2002, by section 8 Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
+- Section 280B: inserted, on 27 April 2002, by section 8 Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).

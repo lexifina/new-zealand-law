@@ -8,4 +8,4 @@ Section 38D or section 38E applies to a person only if the person—
 
 ## History
 
-- Part 3A (sections 38A to 38Q): inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Part 3A: inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).

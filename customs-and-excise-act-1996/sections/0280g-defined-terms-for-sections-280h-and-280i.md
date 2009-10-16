@@ -14,4 +14,4 @@ In sections 280H and 280I, unless the context otherwise requires,—
 
 ## History
 
-- Sections 280G to 280I: inserted, on 28 March 2007, by section 41 Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 280G: inserted, on 28 March 2007, by section 41of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

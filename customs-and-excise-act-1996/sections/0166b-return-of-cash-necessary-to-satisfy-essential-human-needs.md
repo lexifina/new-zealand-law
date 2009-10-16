@@ -12,4 +12,4 @@
 
 ## History
 
-- Sections 166A to 166F: inserted, on 2 July 2004, by section 35 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 166B: inserted, on 2 July 2004, by section 35 of the Customs and Excise Amendment Act 2004 (2004 No 55).

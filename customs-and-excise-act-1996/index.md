@@ -18,13 +18,13 @@
 
 ### Part 2: Customs places, Customs controlled areas, and Customs-approved areas for storing exports
 
-> The heading to Part 2: amended, on 2 July 2004, by section 4 Customs and Excise Amendment Act 2004 (2004 No 55).
+> Part 2 heading: amended, on 2 July 2004, by section 4 Customs and Excise Amendment Act 2004 (2004 No 55).
 
-> This heading: inserted, on 2 July 2004, by section 5of the Customs and Excise Amendment Act 2004 (2004 No 55).
+> Heading: inserted, on 2 July 2004, by section 5of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
-> This heading: inserted, on 2 July 2004, by section 6 Customs and Excise Amendment Act 2004 (2004 No 55).
+> Heading: inserted, on 2 July 2004, by section 6 Customs and Excise Amendment Act 2004 (2004 No 55).
 
-> This heading: inserted, on 2 July 2004, by section 8 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+> Heading: inserted, on 2 July 2004, by section 8 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 
 *Customs places*
@@ -57,7 +57,7 @@
 
 ### Part 3: Arrival and departure of goods, persons, and craft
 
-> This heading: inserted, on 6 March 2007, by section 6 of the Customs and Excise Amendment Act 2007 (2007 No 9).
+> Headinginserted, on 6 March 2007, by section 6 of the Customs and Excise Amendment Act 2007 (2007 No 9).
 
 - [Section 20: Goods subject to control of Customs](sections/0020-goods-subject-to-control-of-customs.md)
 
@@ -100,7 +100,7 @@
 
 ### Part 3A: Customs access to and use of information about border-crossing goods, persons, and craft
 
-> Part 3A (sections 38A to 38Q): inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+> Part 3A: inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 
 *Preliminary provisions*
@@ -140,9 +140,9 @@
 
 ### Part 4: Entry and accounting for goods
 
-> This heading: inserted, on 2 July 2004, by section 19 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+> Heading: inserted, on 2 July 2004, by section 19 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
-> This heading: inserted, on 2 July 2004, by section 19 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+> Heading: inserted, on 2 July 2004, by section 19 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 
 *Importation of goods*
@@ -377,7 +377,7 @@
 
 ### Part 13: Offences and penalties
 
-> This heading: amended, on 6 March 2007, by section 32 of the Customs and Excise Amendment Act 2007 (2007 No 9).
+> Heading: amended, on 6 March 2007, by section 32 of the Customs and Excise Amendment Act 2007 (2007 No 9).
 
 
 *Offences in relation to Customs*

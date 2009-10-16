@@ -4,11 +4,11 @@
 
 ### Age of Majority Act 1970 (1970 No 137)
 
-So much of Schedule 1 as relates to the Customs Act 1966.
+*Amendment(s) incorporated in the Act(s).*
 
 ### Constitution Act 1986 (1986 No 114)
 
-So much of Schedule 1 as relates to the Customs Act 1966.
+*Amendment(s) incorporated in the Act(s).*
 
 ### Customs Act 1966 (1966 No 19)
 
@@ -106,42 +106,42 @@ So much of Schedule 1 as relates to the Customs Act 1966.
 
 ### Dumping and Countervailing Duties Act 1988 (1988 No 158)
 
-Section 20.
+*Amendment(s) incorporated in the Act(s).*
 
 ### Finance Act 1989 (1989 No 13)
 
-Section 17.
+*Amendment(s) incorporated in the Act(s).*
 
 ### Goods and Services Tax Amendment Act 1986 (1986 No 43)
 
-Section 10.
+*Amendment(s) incorporated in the Act(s).*
 
 ### Goods and Services Tax Amendment Act 1988 (1988 No 7)
 
-Section 9.
+*Amendment(s) incorporated in the Act(s).*
 
 ### Goods and Services Tax Amendment Act 1989 (1989 No 8)
 
-Section 4.
+*Amendment(s) incorporated in the Act(s).*
 
 ### Official Information Amendment Act 1987 (1987 No 8)
 
-So much of Schedule 3 as relates to the Customs Act 1966.
+*Amendment(s) incorporated in the Act(s).*
 
 ### Public Finance Act 1989 (1989 No 44)
 
-So much of Schedule 1 as relates to the Customs Act 1966.
+*Amendment(s) incorporated in the Act(s).*
 
 ### State-Owned Enterprises Amendment Act 1987 (1987 No 117)
 
-So much of Schedule 1 as relates to the Customs Act 1966.
+*Amendment(s) incorporated in the Act(s).*
 
 ### State Sector Act 1988 (1988 No 20)
 
-So much of Schedule 5 as relates to the Customs Act 1966.
+*Amendment(s) incorporated in the Act(s).*
 
 ### Tariff Act 1988 (1988 No 155)
 
-So much of Schedule 2 as relates to the Customs Act 1966.
+*Amendment(s) incorporated in the Act(s).*
 
 ### Tariff Amendment Act 1989 (1989 No 48)

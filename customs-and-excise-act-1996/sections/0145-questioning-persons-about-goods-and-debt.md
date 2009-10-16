@@ -30,5 +30,5 @@
 
 ## History
 
-- The heading to section 145: amended, on 2 July 2004, by section 25 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 145 heading: amended, on 2 July 2004, by section 25 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 145(2): substituted, on 9 October 2002, by section 10 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).

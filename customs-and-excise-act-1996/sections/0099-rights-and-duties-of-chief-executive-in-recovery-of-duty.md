@@ -78,4 +78,4 @@
 
 ## History
 
-- Section 99(2)(b): amended, on 26 April 1999, by section 18 of the Companies Amendment Act 1999 (1999 No 19).
+- Section 99(2)(b): amended, on 26 April 1999, by section 19 of the Companies Amendment Act 1999 (1999 No 19).

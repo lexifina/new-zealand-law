@@ -20,4 +20,4 @@
 
 ## History
 
-- The heading to section 18: amended, on 2 July 2004, by section 7 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 18 heading: amended, on 2 July 2004, by section 7 of the Customs and Excise Amendment Act 2004 (2004 No 55).

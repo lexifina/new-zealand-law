@@ -20,5 +20,5 @@
 
 ## History
 
-- The heading to section 132: substituted, on 2 July 2004, by section 21(1) of the Customs and Excise Amendment Act 2004 (2004 No 55) .
-- Subsection (2): substituted, on 2 July 2004, by section 21(2) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 132 heading: substituted, on 2 July 2004, by section 21(1) of the Customs and Excise Amendment Act 2004 (2004 No 55) .
+- Section 132(2): substituted, on 2 July 2004, by section 21(2) of the Customs and Excise Amendment Act 2004 (2004 No 55).

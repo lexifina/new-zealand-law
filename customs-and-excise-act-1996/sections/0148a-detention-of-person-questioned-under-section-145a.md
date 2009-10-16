@@ -46,4 +46,4 @@
 
 ## History
 
-- Sections 148A and 148B: inserted, on 2 July 2004, by section 30 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 148A: inserted, on 2 July 2004, by section 30 of the Customs and Excise Amendment Act 2004 (2004 No 55).

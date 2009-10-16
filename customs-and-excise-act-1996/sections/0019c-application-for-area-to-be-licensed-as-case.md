@@ -14,4 +14,4 @@
 
 ## History
 
-- Sections 19A to 19H: inserted, on 2 July 2004, by section 8 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 19C : inserted, on 2 July 2004, by section 8 of the Customs and Excise Amendment Act 2004 (2004 No 55).

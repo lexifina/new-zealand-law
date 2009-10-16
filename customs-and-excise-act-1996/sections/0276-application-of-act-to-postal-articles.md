@@ -4,7 +4,7 @@
 
 - **(2)** In this section,—
 
-  - **(a)** the term **postal article** means any letter, parcel, packet, or other article whatever received or transmitted by or through a postal operator; and includes any such articles imported by air courier companies:
+  - **(a)** the term **postal article** means any letter, parcel, packet, or other article whatever received or transmitted by or through a postal operator; and includes any such articles imported by air courier companies
 
   - **(b)** the term **postal operator** means a postal operator within the meaning of the Postal Services Act 1998.
 

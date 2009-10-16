@@ -28,8 +28,8 @@ In this Part, unless the context otherwise requires,—
 
 - **(d)** an operator of a business that handles, packs, stores, or transports goods that are to be transported from New Zealand to a point outside New Zealand:
 
-- **(e)** any persons, or classes of persons, involved in any other way in the carriage, handling, or transportation of goods, or persons, or both, from New Zealand to a point outside New Zealand, or from a point outside New Zealand to New Zealand, for commercial purposes, being persons or classes of persons prescribed for the purposes of this paragraph
+- **(e)** any persons, or classes of persons, involved in any other way in the carriage, handling, or transportation of goods, or persons, or both, from New Zealand to a point outside New Zealand, or from a point outside New Zealand to New Zealand, for commercial purposes, being persons or classes of persons prescribed for the purposes of this paragraph.
 
 ## History
 
-- Part 3A (sections 38A to 38Q): inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Part 3A: inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).

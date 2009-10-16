@@ -64,8 +64,8 @@
 
     - **(i)** the arrival of a craft in New Zealand; or
 
-    - **(ii)** the departure of a craft from New Zealand
+    - **(ii)** the departure of a craft from New Zealand.
 
 ## History
 
-- Sections 32A to 32C: inserted, on 6 March 2007, by section 6 of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 32C: inserted, on 6 March 2007, by section 6 of the Customs and Excise Amendment Act 2007 (2007 No 9).

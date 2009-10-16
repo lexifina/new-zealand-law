@@ -91,7 +91,7 @@
 
 > Schedule 3: amended, on 15 May 1998, by section 2(1) of the Customs and Excise Amendment Act 1998 (1998 No 18).
 
-> Schedule 3: amended, on 1 June 1998, by clause 2 of the Excise and Excise-Equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 1997.
+> Schedule 3: amended, on 1 June 1998, by clause 2 of the Excise and Excise-Equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 1997(SR 1997/73).
 
 > Schedule 3: amended, on 1 December 1998, by clause 2 of the Excise and Excise-Equivalent Duties (Tobacco Products Indexation) Amendment Order 1998 (SR 1998/337).
 

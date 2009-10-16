@@ -20,4 +20,4 @@
 
 ## History
 
-- Subsection (1)(d): amended, on 1 October 1996, by section 4 of the Customs and Excise Amendment Act 1996 (1996 No 80).
+- Section 140(1)(d): amended, on 1 October 1996, by section 4 of the Customs and Excise Amendment Act 1996 (1996 No 80).

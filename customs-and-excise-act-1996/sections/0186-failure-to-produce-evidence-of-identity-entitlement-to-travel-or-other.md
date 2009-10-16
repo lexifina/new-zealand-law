@@ -6,5 +6,5 @@
 
 ## History
 
-- The heading to section 186: amended, on 2 July 2004, by section 36(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- section 186(1): amended, on 2 July 2004, by section 36(2) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 186 heading: amended, on 2 July 2004, by section 36(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 186(1): amended, on 2 July 2004, by section 36(2) of the Customs and Excise Amendment Act 2004 (2004 No 55).
