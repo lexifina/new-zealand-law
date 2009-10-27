@@ -259,7 +259,7 @@
 | The Distillation Act 1971 | 86 | Stealing spirits from distillery, etc |
 | The District Courts Act 1947 | 116A | False statement of service of documents |
 |  |  |  |
-| The Domestic Violence Act 1995 | 49(3) | Contravening protection order. |
+| The Domestic Violence Act 1995 | 49(2) | Contravening protection order. |
 | The Electoral Act 1993 | 215 | Personation |
 |  | 216 | Bribery |
 |  | 217 | Treating |
@@ -520,6 +520,8 @@
 > The reference to the District Courts Act 1947 was amended by section 2(3) District Courts Amendment Act 1979 (1979 No 125) by substituting the word District for the word Magistrates'.
 
 > The reference to the Domestic Violence Act 1995 was inserted, as from 1 July 1996, by section 6 Summary Proceedings Amendment Act (No 2) 1995 (1995 No 87). *See* clause 2 Summary Proceedings Amendment Act Commencement Order (No 2) 1996 (SR 1996/147).
+
+> Schedule 1 Part 2 Domestic Violence Act 1995: amended, on 28 October 2009, by section 7(2) of the Domestic Violence Amendment Act 2009 (2009 No 43).
 
 > The reference to the Electoral Act 1956 was substituted, as from 15 November 2000, by section 81 Referenda (Postal Voting) Act 2000 (2000 No 48) for the reference to the Electoral Act 1993.
 
