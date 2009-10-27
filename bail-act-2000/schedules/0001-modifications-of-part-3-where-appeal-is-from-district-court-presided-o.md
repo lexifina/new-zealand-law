@@ -102,4 +102,4 @@ Omit from subsection (3) the words High Court, and substitute the words District
 
 Insert, after the word Justice wherever it occurs, the words or Community Magistrate.
 
-> Schedule 1 *section 45* second item: amended, on 19 December 2002, by section 6 of the Bail Amendment Act 2002 (2002 No 57).
+> Schedule 1: amended, on 19 December 2002, by section 6 of the Bail Amendment Act 2002 (2002 No 57).

@@ -34,10 +34,11 @@
 
 - **(4)** When considering an application for bail, the court must take into account any views of a victim of an offence of a kind referred to in section 29 of the Victims' Rights Act 2002, or of a parent or legal guardian of a victim of that kind, conveyed in accordance with section 30 of that Act.
 
-- **(5)** In deciding, in relation to a defendant charged with an offence against section 49(1)(a) or (b) of the Domestic Violence Act 1995, whether or not to grant bail to the defendant or allow the defendant to go at large, the court's paramount consideration is the need to protect the victim of the alleged offence.
+- **(5)** In deciding, in relation to a defendant charged with an offence against section 49 of the Domestic Violence Act 1995, whether or not to grant bail to the defendant or allow the defendant to go at large, the court's paramount consideration is the need to protect the victim of the alleged offence.
 
 ## History
 
 - Section 8: substituted, on 1 October 2007, by section 4 of the Bail Amendment Act 2007 (2007 No 26).
 - Section 8(1)(a): amended, on 17 December 2008, by section 4(1) of the Bail Amendment Act 2008 (2008 No 107).
 - Section 8(3): repealed, on 17 December 2008, by section 4(2) of the Bail Amendment Act 2008 (2008 No 107).
+- Section 8(5): amended, on 28 October 2009, by section 5 of the Bail Amendment Act 2009 (2009 No 45).

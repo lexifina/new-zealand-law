@@ -4,4 +4,4 @@ A defendant commits an offence and is liable on summary conviction to a fine not
 
 ## History
 
-- Section 35(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 24: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
