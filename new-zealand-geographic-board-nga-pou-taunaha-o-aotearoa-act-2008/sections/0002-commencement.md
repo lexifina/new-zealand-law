@@ -4,4 +4,5 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 ## History
 
-- Section 2: sections 1–31 and 34–38 brought into force, on 1 November 2008, by the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act Commencement Order 2008 (SR 2008/301).
+- Section 2: sections 1–31 and 34–38 brought into force, on 1 November 2008, by the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act Commencement Order 2008 (SR 2008/301).
+- Section 2: sections 32 and 33 brought into force, on 1 November 2009, by the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act Commencement Order 2009 (SR 2009/196).
