@@ -19,4 +19,4 @@
 ## History
 
 - Section 324: added, on 25 June 1993, by section 25 of the Education Amendment Act 1993 (1993 No 51).
-- Section 324(2): added, on 19 December 1998, by section 57 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 324(2): added, on 19 December 1998, by section 57 of the Education Amendment Act (No 2) 1998 (1998 No 118).

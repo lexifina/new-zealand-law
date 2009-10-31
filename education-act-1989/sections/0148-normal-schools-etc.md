@@ -16,6 +16,6 @@
 
 ## History
 
-- Section 148: added, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
-- Section 148(1)(a): amended, on 19 December 1998, by section 35 of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 148(1)(b): amended, on 19 December 1998, by section 35 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 148: added, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
+- Section 148(1)(a): amended, on 19 December 1998, by section 35 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 148(1)(b): amended, on 19 December 1998, by section 35 of the Education Amendment Act (No 2) 1998 (1998 No 118).

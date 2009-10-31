@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 201A: inserted, on 1 January 2004, by section 18 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 201A(1)(a): substituted, on 1 January 2008, by section 28 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 201A: inserted, on 1 January 2004, by section 18 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 201A(1)(a): substituted, on 1 January 2008, by section 28 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

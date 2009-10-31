@@ -22,4 +22,4 @@
 
 ## History
 
-- Sections 328C: inserted, on 19 December 1998, by section 58 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Sections 328C: inserted, on 19 December 1998, by section 58 of the Education Amendment Act (No 2) 1998 (1998 No 118).

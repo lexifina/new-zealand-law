@@ -8,4 +8,4 @@ An institution (as defined in section 159(1)) must ensure that prospective stude
 
 ## History
 
-- Section 228A: inserted, on 19 December 1998, by section 42 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 228A: inserted, on 19 December 1998, by section 42 of the Education Amendment Act (No 2) 1998 (1998 No 118).

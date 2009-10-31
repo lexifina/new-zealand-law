@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 238A: repealed, on 1 January 2004, by section 26 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 238A: repealed, on 1 January 2004, by section 26 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

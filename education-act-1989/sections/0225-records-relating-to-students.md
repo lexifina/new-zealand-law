@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 225: added, on 1 January 1991, by section 38 of the Education Amendment Act 1990 (1990 No 60).
+- Section 225: added, on 1 January 1991, by section 38 of the Education Amendment Act 1990 (1990 No 60).

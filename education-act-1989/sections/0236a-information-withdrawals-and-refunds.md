@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 236A: inserted, on 1 January 1992, by section 27(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 236A: inserted, on 1 January 1992, by section 27(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 236A(1)(a)(i): amended, on 8 July 2000, by section 26(7) of the Education Amendment Act 2000 (2000 No 21).
 - Section 236A(1)(a)(i): amended, on 11 August 1998, by section 6 of the Education (Tertiary Students Association Voluntary Membership) Amendment Act 1998 (1998 No 90).

@@ -46,6 +46,6 @@
 - Section 258(6)(c): amended, on 25 June 1993, by section 17(1) of the Education Amendment Act 1993 (1993 No 51).
 - Section 258(8): substituted, on 25 October 2001, by section 53(3) of the Education Standards Act 2001 (2001 No 88).
 - Section 258(9): amended, on 25 October 2001, by section 53(4) of the Education Standards Act 2001 (2001 No 88).
-- Section 258(9A): inserted, on 1 January 2003, by section 35(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 258(9B): inserted, on 1 January 2003, by section 35(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 258(10): amended, on 1 January 2003, by section 35(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 258(9A): inserted, on 1 January 2003, by section 35(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 258(9B): inserted, on 1 January 2003, by section 35(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 258(10): amended, on 1 January 2003, by section 35(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

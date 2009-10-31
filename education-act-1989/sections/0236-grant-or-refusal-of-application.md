@@ -35,13 +35,13 @@
 ## History
 
 - Section 236: added, on 23 July 1990, by section 40 of the Education Amendment Act 1990 (1990 No 60).
-- Section 236(1): amended, on 1 January 2003, by section 22(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 236(1): amended, on 1 January 2003, by section 22(2)(b) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 236(1)(b): amended, on 1 January 2003, by section 22(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 236(1)(ba): inserted, on 1 January 1992, by section 26(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 236(1)(c): substituted, on 1 January 1992, by section 27(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 236(1)(d)(ii): amended, on 1 January 2003, by section 22(4) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 236(1)(d)(ii): amended, on 1 January 1992, by section 26(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 236(1)(d)(iv): added, on 1 January 2003, by section 22(5) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 236(1)(e): amended, on 1 January 2003, by section 22(2)(a) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 236(4): added, on 1 January 2003, by section 22(6) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 236(1): amended, on 1 January 2003, by section 22(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 236(1): amended, on 1 January 2003, by section 22(2)(b) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 236(1)(b): amended, on 1 January 2003, by section 22(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 236(1)(ba): inserted, on 1 January 1992, by section 26(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 236(1)(c): substituted, on 1 January 1992, by section 27(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 236(1)(d)(ii): amended, on 1 January 2003, by section 22(4) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 236(1)(d)(ii): amended, on 1 January 1992, by section 26(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 236(1)(d)(iv): added, on 1 January 2003, by section 22(5) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 236(1)(e): amended, on 1 January 2003, by section 22(2)(a) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 236(4): added, on 1 January 2003, by section 22(6) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

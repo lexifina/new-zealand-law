@@ -50,14 +50,14 @@
 
 ## History
 
-- Section 157: added, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
+- Section 157: added, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
 - Section 157(1): repealed, on 20 June 1991, by section 11(2) of the Education Amendment Act 1991 (1991 No 43).
 - Section 157(2)(aa): inserted, on 20 June 1991, by section 9(4) of the Education Amendment Act 1991 (1991 No 43).
 - Section 157(2)(ab): inserted, on 25 October 2001, by section 42 of the Education Standards Act 2001 (2001 No 88).
 - Section 157(2)(e): amended, on 20 June 1991, by section 10(2) of the Education Amendment Act 1991 (1991 No 43).
 - Section 157(3)(aa): inserted, on 20 June 1991, by section 9(5) of the Education Amendment Act 1991 (1991 No 43).
 - Section 157(3)(c): substituted, on 20 June 1991, by section 10(3) of the Education Amendment Act 1991 (1991 No 43).
-- Section 157(3)(f): substituted, on 1 January 1992, by section 23 of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 157(3)(f): substituted, on 1 January 1992, by section 23 of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 157(3)(fa): inserted, on 17 May 2006, by section 41 of the Education Amendment Act 2006 (2006 No 19).
-- Section 157(3)(g): added, on 1 January 1992, by section 23 of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 157(3)(g): added, on 1 January 1992, by section 23 of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 157(4): repealed, on 20 June 1991, by section 11(2) of the Education Amendment Act 1991 (1991 No 43).

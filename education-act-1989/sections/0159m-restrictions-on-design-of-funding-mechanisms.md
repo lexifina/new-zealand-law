@@ -16,4 +16,4 @@ In determining a design for a funding mechanism under section 159L, the Minister
 
 ## History
 
-- Section 159M: substituted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159M: substituted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

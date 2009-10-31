@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 236AA: inserted, on 1 January 2003, by section 23 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 236AA: inserted, on 1 January 2003, by section 23 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

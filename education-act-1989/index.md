@@ -27,9 +27,9 @@
 
 ### Part 2: Enrolment schemes, and suspension, expulsion, and exclusion of students
 
-> Heading: inserted, on 19 December 1998, by section 5 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+> Heading: inserted, on 19 December 1998, by section 5 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
-> Heading: inserted, on 12 July 1999, by section 7 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+> Heading: inserted, on 12 July 1999, by section 7 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
 - [Section 11: Limitations on enrolment at certain primary schools](sections/0011-limitations-on-enrolment-at-certain-primary-schools.md) *(repealed)*
 
@@ -330,11 +330,11 @@
 
 ### Part 10: Teacher registration
 
-> Heading: inserted, on 1 January 1997, by section 4 of the Education Amendment Act 1996 (1996 No 98).
+> Heading: inserted, on 1 January 1997, by section 4 of the Education Amendment Act 1996 (1996 No 98).
 
-> Heading: inserted, on 1 January 1997, by section 10(2) of the Education Amendment Act 1996 (1996 No 98).
+> Heading: inserted, on 1 January 1997, by section 10(2) of the Education Amendment Act 1996 (1996 No 98).
 
-> Heading: inserted, on 1 January 1997, by section 8 of the Education Amendment Act 1996 (1996 No 98).
+> Heading: inserted, on 1 January 1997, by section 8 of the Education Amendment Act 1996 (1996 No 98).
 
 > Heading: repealed, on 1 February 2002, by section 33 of the Education Standards Act 2001 (2001 No 88).
 
@@ -471,7 +471,7 @@
 
 ### Part 12: Establishment of schools
 
-> Part 12: added, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
+> Part 12: added, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
 
 - [Section 145: Interpretation](sections/0145-interpretation.md)
 - [Section 146: Minister may establish schools](sections/0146-minister-may-establish-schools.md)
@@ -504,7 +504,7 @@
 
 > Part 13: added, on 23 July 1990, by section 35 of the Education Amendment Act 1990 (1990 No 60).
 
-> Part 13 heading: substituted, on 1 January 2003, by section 5 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+> Part 13 heading: substituted, on 1 January 2003, by section 5 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
 - [Section 159AAA: Object of provisions relating to tertiary education](sections/0159aaa-object-of-provisions-relating-to-tertiary-education.md)
 - [Section 159: Interpretation](sections/0159-interpretation.md)
@@ -517,35 +517,35 @@
 
 ### Part 13A: Tertiary Education Commission
 
-> Part 13A: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+> Part 13A: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
-> Heading: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+> Heading: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
-> Heading: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+> Heading: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
-> Heading: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+> Heading: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
-> Heading: substituted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+> Heading: substituted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
-> Heading: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+> Heading: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
-> Heading: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+> Heading: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
-> Heading: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+> Heading: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
-> Heading: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+> Heading: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
-> Heading: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+> Heading: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
-> Heading: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+> Heading: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
-> Heading: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+> Heading: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
-> Heading: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+> Heading: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
-> Heading: repealed, on 1 January 2008, by section 21 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+> Heading: repealed, on 1 January 2008, by section 21 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
-> Heading: inserted, on 1 January 2008, by section 21 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+> Heading: inserted, on 1 January 2008, by section 21 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 
 *Preliminary provisions*
@@ -662,27 +662,27 @@
 
 > Part 15: added, on 23 July 1990, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 
-> Heading: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+> Heading: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 
 > Heading: added, on 23 July 1990, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 
-> Heading: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+> Heading: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 
-> Heading: repealed, on 1 January 2004, by section 15 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+> Heading: repealed, on 1 January 2004, by section 15 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
-> Heading: repealed, on 1 January 2008, by section 23 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+> Heading: repealed, on 1 January 2008, by section 23 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
-> Heading: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+> Heading: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 
 > Heading: inserted, on 25 October 2001, by section 47 of the Education Standards Act 2001 (2001 No 88).
 
-> Heading: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+> Heading: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 
-> Heading: repealed, on 1 January 2004, by section 17(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+> Heading: repealed, on 1 January 2004, by section 17(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
-> Heading: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+> Heading: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 
-> Heading: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+> Heading: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 
 
 *Councils*
@@ -790,7 +790,7 @@
 
 ### Part 16: Courses and students
 
-> Part 16: added, on 1 January 1991, by section 38 of the Education Amendment Act 1990 (1990 No 60).
+> Part 16: added, on 1 January 1991, by section 38 of the Education Amendment Act 1990 (1990 No 60).
 
 - [Section 223: Courses](sections/0223-courses.md)
 - [Section 224: Enrolment of students](sections/0224-enrolment-of-students.md)
@@ -921,7 +921,7 @@
 
 ### Part 21: Skill New Zealand
 
-> Part 21: repealed, on 1 January 2003, by section 41 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+> Part 21: repealed, on 1 January 2003, by section 41 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
 - [Section 269: Interpretation](sections/0269-interpretation.md) *(repealed)*
 - [Section 270: Agency continued for purposes of this Part](sections/0270-agency-continued-for-purposes-of-this-part.md) *(repealed)*
@@ -976,7 +976,7 @@
 
 ### Part 23: Tertiary Research Board
 
-> Part 23: repealed, on 1 January 2003, by section 45(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+> Part 23: repealed, on 1 January 2003, by section 45(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
 - [Section 287: Definitions](sections/0287-definitions.md) *(repealed)*
 - [Section 288: Establishment of Board](sections/0288-establishment-of-board.md) *(repealed)*
@@ -1100,7 +1100,7 @@
 
 ### Part 27: Recognition and funding of other services
 
-> Part 27: added, on 1 January 1992, by section 33 of the Education Amendment Act (No 4) 1991 (1991 No 136).
+> Part 27: added, on 1 January 1992, by section 33 of the Education Amendment Act (No 4) 1991 (1991 No 136).
 
 - [Section 320: Interpretation](sections/0320-interpretation.md)
 - [Section 321: Grants to educational bodies](sections/0321-grants-to-educational-bodies.md)
@@ -1110,7 +1110,7 @@
 
 > Part 28: added, on 25 June 1993, by section 25 of the Education Amendment Act 1993 (1993 No 51).
 
-> Heading: inserted, on 19 December 1998, by section 58 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+> Heading: inserted, on 19 December 1998, by section 58 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
 > Heading: inserted, on 25 October 2001, by section 63 of the Education Standards Act 2001 (2001 No 88).
 

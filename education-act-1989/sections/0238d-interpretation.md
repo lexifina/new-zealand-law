@@ -36,4 +36,4 @@ In this Part, unless the context otherwise requires,—
 - Section 238D *international student* paragraph (a): repealed, on 12 December 2002, by section 28 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 238D *provider* paragraph (c): amended, on 17 May 2006, by section 46(a) of the Education Amendment Act 2006 (2006 No 19).
 - Section 238D *provider* paragraph (d): added, on 17 May 2006, by section 46(b) of the Education Amendment Act 2006 (2006 No 19).
-- Section 238D *provider* paragraph (d): amended, on 1 January 2008, by section 34 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 238D *provider* paragraph (d): amended, on 1 January 2008, by section 34 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

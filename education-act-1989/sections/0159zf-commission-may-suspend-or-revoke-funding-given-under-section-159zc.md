@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 159ZF: substituted, on 1 January 2008, by section 21 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159ZF: substituted, on 1 January 2008, by section 21 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

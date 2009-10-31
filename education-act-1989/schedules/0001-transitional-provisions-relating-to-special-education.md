@@ -6,4 +6,4 @@
 
 ## History
 
-- Schedule 1: repealed, on 1 January 1990, by section 9(8).
+- Schedule 1: repealed, on 1 January 1990, by section 9(8).

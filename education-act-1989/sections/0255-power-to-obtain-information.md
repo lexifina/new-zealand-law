@@ -13,4 +13,4 @@
 ## History
 
 - Section 255: added, on 23 July 1990, by section 42 of the Education Amendment Act 1990 (1990 No 60).
-- Section 255(1AA): inserted, on 1 January 2008, by section 36 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 255(1AA): inserted, on 1 January 2008, by section 36 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

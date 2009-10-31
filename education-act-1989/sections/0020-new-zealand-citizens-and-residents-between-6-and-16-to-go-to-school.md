@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 20 heading: amended, on 1 January 1993, by section 5 of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 20(1): amended, on 1 January 1993, by section 5(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 20 heading: amended, on 1 January 1993, by section 5 of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 20(1): amended, on 1 January 1993, by section 5(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).

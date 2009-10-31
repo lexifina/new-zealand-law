@@ -70,7 +70,7 @@ satisfactorily completed by the person during the 5 years before that time
 
 ## History
 
-- Section 120 *authorisation*: inserted, on 1 January 1997, by section 10(1) of the Education Amendment Act 1996 (1996 No 98).
+- Section 120 *authorisation*: inserted, on 1 January 1997, by section 10(1) of the Education Amendment Act 1996 (1996 No 98).
 - Section 120 *early childhood education and care service*: inserted, on 1 February 2002, by section 25(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 *early childhood education and care service* paragraph (a): substituted, on 17 May 2006, by section 17(1) of the Education Amendment Act 2006 (2006 No 19).
 - Section 120 *early childhood education and care service* paragraph (b): substituted, on 17 May 2006, by section 17(1) of the Education Amendment Act 2006 (2006 No 19).
@@ -80,19 +80,19 @@ satisfactorily completed by the person during the 5 years before that time
 - Section 120 *free kindergarten*: inserted, on 1 February 2002, by section 25(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 *free kindergarten*: amended, on 1 December 2008, by section 57 of the Education Amendment Act 2006 (2006 No 19).
 - Section 120 *general education system*: substituted, on 1 February 2002, by section 25(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 120 *list of authorised people*: inserted, on 1 January 1997, by section 10(1) of the Education Amendment Act 1996 (1996 No 98).
-- Section 120 *Minister*: substituted, on 1 January 1992, by section 2(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 120 *list of authorised people*: inserted, on 1 January 1997, by section 10(1) of the Education Amendment Act 1996 (1996 No 98).
+- Section 120 *Minister*: substituted, on 1 January 1992, by section 2(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 120 *practising certificate*: amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 *professional leader*: inserted, on 1 February 2002, by section 25(3) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 *registered private school*: repealed, on 1 February 2002, by section 25(6) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 *Registration Board*: repealed, on 1 February 2002, by section 25(6) of the Education Standards Act 2001 (2001 No 88).
-- Section 120 *satisfactory recent teaching experience*: inserted, on 1 January 1997, by section 3(2) of the Education Amendment Act 1996 (1996 No 98).
+- Section 120 *satisfactory recent teaching experience*: inserted, on 1 January 1997, by section 3(2) of the Education Amendment Act 1996 (1996 No 98).
 - Section 120 *satisfactory recent teaching experience* paragraph (a): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 *satisfactory recent teaching experience* paragraph (b): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 *school authority*: repealed, on 1 February 2002, by section 25(6) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 *school board*: repealed, on 1 February 2002, by section 25(6) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 *State school*: repealed, on 1 February 2002, by section 25(6) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 *Teachers Council*: inserted, on 1 February 2002, by section 25(5) of the Education Standards Act 2001 (2001 No 88).
-- Section 120 *teaching position*: added, on 1 January 1997, by section 3(2) of the Education Amendment Act 1996 (1996 No 98).
+- Section 120 *teaching position*: added, on 1 January 1997, by section 3(2) of the Education Amendment Act 1996 (1996 No 98).
 - Section 120 *teaching position* paragraph (b): substituted, on 1 February 2002, by section 25(4) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 *teaching position* paragraph (c): added, on 1 February 2002, by section 25(4) of the Education Standards Act 2001 (2001 No 88).

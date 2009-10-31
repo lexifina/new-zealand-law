@@ -50,5 +50,5 @@
 
 ## History
 
-- Section 217: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 217: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 - Section 217(10): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

@@ -72,5 +72,5 @@
 
 ## History
 
-- Section 224: added, on 1 January 1991, by section 38 of the Education Amendment Act 1990 (1990 No 60).
+- Section 224: added, on 1 January 1991, by section 38 of the Education Amendment Act 1990 (1990 No 60).
 - Section 224(11): amended, on 1 July 1993, pursuant to section 9(2) of the Foreign Affairs Amendment Act 1993 (1993 No 48).

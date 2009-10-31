@@ -26,8 +26,8 @@
 
 ## History
 
-- Section 70 heading: substituted, on 19 December 1998, by section 22 of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 70(1): substituted, on 19 December 1998, by section 22(1) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 70(1A): inserted, on 19 December 1998, by section 22(1) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 70(5): substituted, on 19 December 1998, by section 22(2) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 70(6): added, on 19 December 1998, by section 22(2) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 70 heading: substituted, on 19 December 1998, by section 22 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 70(1): substituted, on 19 December 1998, by section 22(1) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 70(1A): inserted, on 19 December 1998, by section 22(1) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 70(5): substituted, on 19 December 1998, by section 22(2) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 70(6): added, on 19 December 1998, by section 22(2) of the Education Amendment Act (No 2) 1998 (1998 No 118).

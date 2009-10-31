@@ -8,5 +8,5 @@ Any information collected and held by the Commission, the Qualifications Authori
 
 ## History
 
-- Section 159AE: inserted, on 1 January 2003, by section 8 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 159AE: amended, on 1 January 2008, by section 11 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159AE: inserted, on 1 January 2003, by section 8 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159AE: amended, on 1 January 2008, by section 11 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

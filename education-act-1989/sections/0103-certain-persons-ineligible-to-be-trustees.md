@@ -55,7 +55,7 @@
 - Section 103(1)(dc): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 103(1)(dd): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 103(1)(de): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 103(1)(e)(ii): amended, on 1 January 1992, by section 19(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 103(1)(e)(ii): amended, on 1 January 1992, by section 19(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 103(2): repealed, on 8 July 2000, by section 17 of the Education Amendment Act 2000 (2000 No 21).
 - Section 103(2A): repealed, on 17 May 2006, by section 14(2) of the Education Amendment Act 2006 (2006 No 19).
 - Section 103(3): substituted, on 17 May 2006, by section 14(2) of the Education Amendment Act 2006 (2006 No 19).

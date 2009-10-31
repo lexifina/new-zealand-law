@@ -4,4 +4,4 @@ The Commission may, by notice in writing, exempt an organisation from complying 
 
 ## History
 
-- Section 159S: substituted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159S: substituted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

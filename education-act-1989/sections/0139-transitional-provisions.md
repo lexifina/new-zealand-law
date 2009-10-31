@@ -12,6 +12,6 @@
 
 ## History
 
-- Section 139(2): repealed, on 8 August 1991, by section 3(2)(a) of the Education Amendment Act (No 2) 1991 (1991 No 90).
-- Section 139(3): repealed, on 8 August 1991, by section 3(2)(a) of the Education Amendment Act (No 2) 1991 (1991 No 90).
-- Section 139(4): repealed, on 8 August 1991, by section 3(2)(a) of the Education Amendment Act (No 2) 1991 (1991 No 90).
+- Section 139(2): repealed, on 8 August 1991, by section 3(2)(a) of the Education Amendment Act (No 2) 1991 (1991 No 90).
+- Section 139(3): repealed, on 8 August 1991, by section 3(2)(a) of the Education Amendment Act (No 2) 1991 (1991 No 90).
+- Section 139(4): repealed, on 8 August 1991, by section 3(2)(a) of the Education Amendment Act (No 2) 1991 (1991 No 90).

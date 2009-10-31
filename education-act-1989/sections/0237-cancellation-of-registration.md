@@ -34,7 +34,7 @@
 
 ## History
 
-- Section 237: substituted, on 1 January 2003, by section 25 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 237: substituted, on 1 January 2003, by section 25 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 237(2): amended, on 20 September 2007, by section 5(1) of the Education Amendment Act 2007 (2007 No 52).
 - Section 237(2A): inserted, on 20 September 2007, by section 5(2) of the Education Amendment Act 2007 (2007 No 52).
 - Section 237(5): added, on 20 September 2007, by section 5(3) of the Education Amendment Act 2007 (2007 No 52).

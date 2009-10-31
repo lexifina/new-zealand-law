@@ -10,15 +10,15 @@
 
 - **(5)**
 
-- **(6)** The Service is the same body as the Service that existed under this section immediately before the commencement of section 49 of the Education Amendment Act (No 2) 1998.
+- **(6)** The Service is the same body as the Service that existed under this section immediately before the commencement of section 49 of the Education Amendment Act (No 2) 1998.
 
 ## History
 
-- Section 279: substituted, on 19 December 1998, by section 49(1) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 279 heading: substituted, on 1 January 2008, by section 37(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 279(1): amended, on 1 January 2008, by section 37(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 279: substituted, on 19 December 1998, by section 49(1) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 279 heading: substituted, on 1 January 2008, by section 37(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 279(1): amended, on 1 January 2008, by section 37(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 279(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 279(3): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 279(4): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 279(5): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 279(6): substituted, on 1 January 2008, by section 37(3) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 279(6): substituted, on 1 January 2008, by section 37(3) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

@@ -31,5 +31,5 @@
 - Section 259(3): amended, on 25 October 2001, by section 54(4) of the Education Standards Act 2001 (2001 No 88).
 - Section 259(5): substituted, on 25 October 2001, by section 54(5) of the Education Standards Act 2001 (2001 No 88).
 - Section 259(6): amended, on 25 October 2001, by section 54(6) of the Education Standards Act 2001 (2001 No 88).
-- Section 259(7): added, on 1 January 2003, by section 37 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 259(8): added, on 1 January 2003, by section 37 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 259(7): added, on 1 January 2003, by section 37 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 259(8): added, on 1 January 2003, by section 37 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

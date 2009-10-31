@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 25(4): repealed, on 1 January 1992, by section 6(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 25(4): repealed, on 1 January 1992, by section 6(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).

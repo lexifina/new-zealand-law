@@ -4,4 +4,4 @@ Every review officer who exercises any power under section 328C must, before exe
 
 ## History
 
-- Sections 328D: inserted, on 19 December 1998, by section 58 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Sections 328D: inserted, on 19 December 1998, by section 58 of the Education Amendment Act (No 2) 1998 (1998 No 118).

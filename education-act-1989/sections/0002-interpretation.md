@@ -102,28 +102,28 @@
 
 ## History
 
-- Section 2(1) *assisted student*: inserted, on 1 January 1990, by section 3(1) of the Education Amendment Act 1989 (1989 No 156).
-- Section 2(1) *composite school*: inserted, on 1 January 1990, by section 15(1) of the Education Amendment Act 1989 (1989 No 156).
-- Section 2(1) *correspondence school*: substituted, on 1 January 1990, by section 15(1) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) *assisted student*: inserted, on 1 January 1990, by section 3(1) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) *composite school*: inserted, on 1 January 1990, by section 15(1) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) *correspondence school*: substituted, on 1 January 1990, by section 15(1) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) *doctor*: substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *domestic student*: substituted, on 23 July 1990, by section 2(1) of the Education Amendment Act 1990 (1990 No 60).
-- Section 2(1) *domestic student* paragraph (b): substituted, on 1 January 2003, by section 4(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 2(1) *enrolment scheme*: substituted, on 19 December 1998, by section 2 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 2(1) *domestic student* paragraph (b): substituted, on 1 January 2003, by section 4(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 2(1) *enrolment scheme*: substituted, on 19 December 1998, by section 2 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 2(1) *enrolment scheme*: amended, on 8 July 2000, by section 26(1) of the Education Amendment Act 2000 (2000 No 21).
-- Section 2(1) *exempt student*: inserted, on 1 January 1990, by section 3(1) of the Education Amendment Act 1989 (1989 No 156).
-- Section 2(1) *exempt student* paragraph (b): amended, on 1 January 1992, by section 3(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 2(1) *exempt student*: inserted, on 1 January 1990, by section 3(1) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) *exempt student* paragraph (b): amended, on 1 January 1992, by section 3(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 2(1) *foreign student*: substituted, on 23 July 1990, by section 2(1) of the Education Amendment Act 1990 (1990 No 60).
 - Section 2(1) *hostel*: inserted, on 25 October 2001, by section 3 of the Education Standards Act 2001 (2001 No 88).
-- Section 2(1) *intermediate school*: inserted, on 1 January 1990, by section 15(1) of the Education Amendment Act 1989 (1989 No 156).
-- Section 2(1) *Minister*: substituted, on 1 January 1992, by section 2(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 2(1) *Ministry*: substituted, on 1 January 1992, by section 2(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 2(1) *intermediate school*: inserted, on 1 January 1990, by section 15(1) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) *Minister*: substituted, on 1 January 1992, by section 2(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 2(1) *Ministry*: substituted, on 1 January 1992, by section 2(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 2(1) *overcrowding*: inserted, on 20 June 1991, by section 6(1) of the Education Amendment Act 1991 (1991 No 43).
-- Section 2(1) *primary school*: substituted, on 1 January 1990, by section 15(1) of the Education Amendment Act 1989 (1989 No 156).
-- Section 2(1) *registered school*: substituted, on 1 January 1990, by section 9(2) of the Education Amendment Act 1989 (1989 No 156).
-- Section 2(1) *secondary school*: substituted, on 1 January 1990, by section 15(1) of the Education Amendment Act 1989 (1989 No 156).
-- Section 2(2): amended, on 1 January 1990, by section 15(2) of the Education Amendment Act 1989 (1989 No 156).
-- Section 2(3): added, on 1 January 1990, by section 3(2) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) *primary school*: substituted, on 1 January 1990, by section 15(1) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) *registered school*: substituted, on 1 January 1990, by section 9(2) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) *secondary school*: substituted, on 1 January 1990, by section 15(1) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(2): amended, on 1 January 1990, by section 15(2) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(3): added, on 1 January 1990, by section 3(2) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(3)(a): amended, on 1 July 1993, pursuant to section 9(2) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
-- Section 2(4): added, on 1 January 2003, by section 4(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 2(5): added, on 1 January 2003, by section 4(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 2(6): added, on 1 January 2003, by section 4(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 2(4): added, on 1 January 2003, by section 4(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 2(5): added, on 1 January 2003, by section 4(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 2(6): added, on 1 January 2003, by section 4(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

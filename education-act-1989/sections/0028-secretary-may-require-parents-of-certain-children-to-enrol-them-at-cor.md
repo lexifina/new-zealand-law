@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 28(2)(b): amended, on 1 January 1993, by section 5(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 28(2)(b): amended, on 1 January 1993, by section 5(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).

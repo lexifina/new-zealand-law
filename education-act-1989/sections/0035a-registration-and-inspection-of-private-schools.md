@@ -76,6 +76,6 @@
 
 ## History
 
-- Section 35A: inserted, on 1 January 1990, by section 9(1) of the Education Amendment Act 1989 (1989 No 156).
-- Section 35A(1) *efficient* paragraph (b): amended, on 19 December 1998, by section 12 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 35A: inserted, on 1 January 1990, by section 9(1) of the Education Amendment Act 1989 (1989 No 156).
+- Section 35A(1) *efficient* paragraph (b): amended, on 19 December 1998, by section 12 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 35A(14): added, on 23 July 1990, by section 11 of the Education Amendment Act 1990 (1990 No 60).

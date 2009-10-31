@@ -26,5 +26,5 @@
 
 ## History
 
-- Section 14: substituted, on 12 July 1999, by section 7 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 14: substituted, on 12 July 1999, by section 7 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 14(1)(b): amended, on 17 May 2006, by section 5 of the Education Amendment Act 2006 (2006 No 19).

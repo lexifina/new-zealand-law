@@ -91,6 +91,6 @@
 ## History
 
 - Section 292: added, on 23 July 1990, by section 46 of the Education Amendment Act 1990 (1990 No 60).
-- Section 292(4): substituted, on 1 January 2003, by section 46(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 292(5): substituted, on 1 January 2003, by section 46(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 292(8): amended, on 1 January 2003, by section 46(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 292(4): substituted, on 1 January 2003, by section 46(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 292(5): substituted, on 1 January 2003, by section 46(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 292(8): amended, on 1 January 2003, by section 46(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

@@ -10,4 +10,4 @@ unless there have been paid to the board the fees (if any) prescribed by the boa
 
 ## History
 
-- Section 7B: inserted, on 1 January 1990, by section 6 of the Education Amendment Act 1989 (1989 No 156).
+- Section 7B: inserted, on 1 January 1990, by section 6 of the Education Amendment Act 1989 (1989 No 156).

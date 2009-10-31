@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 77A: inserted, on 19 December 1998, by section 23 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 77A: inserted, on 19 December 1998, by section 23 of the Education Amendment Act (No 2) 1998 (1998 No 118).

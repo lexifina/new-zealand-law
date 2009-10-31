@@ -38,7 +38,7 @@
 
 ## History
 
-- Section 120B: inserted, on 1 January 1997, by section 4 of the Education Amendment Act 1996 (1996 No 98).
+- Section 120B: inserted, on 1 January 1997, by section 4 of the Education Amendment Act 1996 (1996 No 98).
 - Section 120B(1): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 120B(2): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 120B(3): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).

@@ -40,7 +40,7 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Education Amendment Act (No 2) 1976 (1976 No 70)
+### Education Amendment Act (No 2) 1976 (1976 No 70)
 
 ### Education Amendment Act 1977 (1977 No 91)
 
@@ -54,7 +54,7 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Education Amendment Act (No 2) 1982 (1982 No 155)
+### Education Amendment Act (No 2) 1982 (1982 No 155)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -62,7 +62,7 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Education Amendment Act (No 2) 1987 (1987 No 177)
+### Education Amendment Act (No 2) 1987 (1987 No 177)
 
 *Amendment(s) incorporated in the Act(s)*.
 

@@ -20,4 +20,4 @@ The principal of a State school—
 
 ## History
 
-- Section 25B: inserted, on 1 January 1992, by section 6(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 25B: inserted, on 1 January 1992, by section 6(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).

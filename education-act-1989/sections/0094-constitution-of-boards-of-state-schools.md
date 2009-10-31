@@ -26,5 +26,5 @@
 
 ## History
 
-- Section 94: substituted, on 1 January 1992, by section 13 of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 94: substituted, on 1 January 1992, by section 13 of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 94(1)(b): substituted, on 8 July 2000, by section 11 of the Education Amendment Act 2000 (2000 No 21).

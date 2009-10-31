@@ -288,8 +288,8 @@ The powers of a board are not affected by—
 
 - **(4)** Every notice under this clause shall have effect according to its tenor.
 
-> Schedule 6 clause 9 heading: amended, on 19 December 1998, by section 59 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+> Schedule 6 clause 9 heading: amended, on 19 December 1998, by section 59 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
-> Schedule 6 clause 9(3): substituted, on 19 December 1998, by section 59 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+> Schedule 6 clause 9(3): substituted, on 19 December 1998, by section 59 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
-> Schedule 6 clause 9(3A): inserted, on 19 December 1998, by section 59 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+> Schedule 6 clause 9(3A): inserted, on 19 December 1998, by section 59 of the Education Amendment Act (No 2) 1998 (1998 No 118).

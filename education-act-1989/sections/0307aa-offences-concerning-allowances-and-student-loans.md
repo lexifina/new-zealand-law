@@ -28,7 +28,7 @@
 
 ## History
 
-- Section 307AA: inserted, on 19 December 1998, by section 53 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 307AA: inserted, on 19 December 1998, by section 53 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 307AA heading: amended, on 1 November 1999, by section 7 of the Education Amendment Act 1999 (1999 No 107).
 - Section 307AA(2): amended, on 17 May 2006, by section 49 of the Education Amendment Act 2006 (2006 No 19).
 - Section 307AA(2): amended, on 1 November 1999, by section 7(1)(a) of the Education Amendment Act 1999 (1999 No 107).

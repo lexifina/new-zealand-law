@@ -29,4 +29,4 @@ The functions of the Committee are—
 ## History
 
 - Section 241: added, on 23 July 1990, by section 41 of the Education Amendment Act 1990 (1990 No 60).
-- Section 241(b): amended, on 1 January 2003, by section 32 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 241(b): amended, on 1 January 2003, by section 32 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

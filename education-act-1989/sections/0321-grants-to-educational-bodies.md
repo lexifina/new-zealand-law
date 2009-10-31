@@ -16,7 +16,7 @@
 
 ## History
 
-- Section 321: added, on 1 January 1992, by section 33 of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 321 heading: amended, on 1 January 2003, by section 43(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 321(1): substituted, on 1 January 2003, by section 43(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 321(2): substituted, on 1 January 2003, by section 43(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 321: added, on 1 January 1992, by section 33 of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 321 heading: amended, on 1 January 2003, by section 43(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 321(1): substituted, on 1 January 2003, by section 43(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 321(2): substituted, on 1 January 2003, by section 43(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

@@ -8,7 +8,7 @@ The management of any registered early childhood centre that is not an early chi
 
 ## History
 
-- Section 135A: inserted, on 1 January 1997, by section 12 of the Education Amendment Act 1996 (1996 No 98).
+- Section 135A: inserted, on 1 January 1997, by section 12 of the Education Amendment Act 1996 (1996 No 98).
 - Section 135A heading: amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 135A: amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 135A(b): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).

@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 30(1): amended, on 1 January 1993, by section 5(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 30(1): amended, on 1 January 1993, by section 5(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).

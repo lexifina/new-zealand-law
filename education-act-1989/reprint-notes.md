@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Education Act 1989.
-The reprint incorporates all the amendments to the Act as at 17 December 2008, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 November 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -39,9 +39,9 @@ For a detailed list of the editorial conventions, *see* http://www.pco.parliamen
 Section 17C of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in sections 17D and 17E of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice.
 Changes that would alter the effect of the legislation are not permitted.
 
-A new format of legislation was introduced on 1 January 2000.
+A new format of legislation was introduced on 1 January 2000.
 Changes to legislative drafting style have also been made since 1997, and are ongoing.
-To the extent permitted by section 17C of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+To the extent permitted by section 17C of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
 
 In outline, the editorial changes made in reprints under the authority of section 17C of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
 
@@ -57,7 +57,7 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 - **(•)** format of definitions (eg, the defined term now appears in bold type, without quotation marks)
 
-- **(•)** format of dates (eg, a date formerly expressed as the 1st day of January 1999 is now expressed as 1 January 1999)
+- **(•)** format of dates (eg, a date formerly expressed as the 1st day of January 1999 is now expressed as 1 January 1999)
 
 - **(•)** position of the date of assent (it now appears on the front page of each Act)
 
@@ -78,6 +78,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 - **(•)** format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
+
+Education (Extension of Application Period) Order 2009 (SR 2009/232): clause 3
 
 Education (National Standards) Amendment Act 2008
 
@@ -107,7 +109,7 @@ State-Owned Enterprises Amendment Act 2004 (2004 No 116): section 5
 
 Crown Entities Act 2004 (2004 No 115): section 200
 
-State Sector Amendment Act (No 2) 2004 (2004 No 114): section 18
+State Sector Amendment Act (No 2) 2004 (2004 No 114): section 18
 
 Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
 
@@ -155,7 +157,7 @@ Education (Te Aho Matua) Amendment Act 1999
 
 Stamp Duty Abolition Act 1999 (1999 No 61): section 7
 
-Education Amendment Act (No 2) 1998
+Education Amendment Act (No 2) 1998
 
 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): section 11
 
@@ -171,7 +173,7 @@ Income Tax Act 1994 (1994 No 164): section YB 1
 
 Education Amendment Act 1994 (1994 No 148)
 
-Education Amendment Act (No 2) 1993 (1993 No 77)
+Education Amendment Act (No 2) 1993 (1993 No 77)
 
 Education Amendment Act 1993
 
@@ -183,9 +185,9 @@ Education Amendment Act 1992 (1992 No 107)
 
 Building Act 1991 (1991 No 150): section 92(1)
 
-Education Amendment Act (No 4) 1991
+Education Amendment Act (No 4) 1991
 
-Education Amendment Act (No 2) 1991
+Education Amendment Act (No 2) 1991
 
 Judicature Amendment Act 1991 (1991 No 60): section 3(4)
 

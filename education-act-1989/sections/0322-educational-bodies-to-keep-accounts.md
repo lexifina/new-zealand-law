@@ -24,8 +24,8 @@
 
 ## History
 
-- Section 322: added, on 1 January 1992, by section 33 of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 322 heading: amended, on 1 January 2003, by section 44(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 322(2): substituted, on 1 January 2003, by section 44(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 322(3): repealed, on 1 January 2003, by section 44(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 322(4): repealed, on 1 January 2003, by section 44(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 322: added, on 1 January 1992, by section 33 of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 322 heading: amended, on 1 January 2003, by section 44(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 322(2): substituted, on 1 January 2003, by section 44(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 322(3): repealed, on 1 January 2003, by section 44(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 322(4): repealed, on 1 January 2003, by section 44(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

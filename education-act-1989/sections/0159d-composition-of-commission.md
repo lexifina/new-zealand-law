@@ -12,8 +12,8 @@
 
 ## History
 
-- Section 159D: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159D: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159D(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 159D(2): amended, on 1 January 2008, by section 13 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159D(2): amended, on 1 January 2008, by section 13 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159D(4): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 159D(5): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -17,8 +17,8 @@
 ## History
 
 - Section 195B: inserted, on 25 October 2001, by section 47 of the Education Standards Act 2001 (2001 No 88).
-- Section 195B(1): amended, on 1 January 2008, by section 25(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 195B(2): amended, on 1 January 2008, by section 25(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 195B(3): amended, on 1 January 2008, by section 25(3) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 195B(4): amended, on 1 January 2008, by section 25(4) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 195B(5): substituted, on 1 January 2008, by section 25(5) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 195B(1): amended, on 1 January 2008, by section 25(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 195B(2): amended, on 1 January 2008, by section 25(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 195B(3): amended, on 1 January 2008, by section 25(3) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 195B(4): amended, on 1 January 2008, by section 25(4) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 195B(5): substituted, on 1 January 2008, by section 25(5) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

@@ -24,8 +24,8 @@
 
 ## History
 
-- Section 94A: inserted, on 1 January 1992, by section 13 of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 94A(2): amended, on 19 December 1998, by section 26(a) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 94A: inserted, on 1 January 1992, by section 13 of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 94A(2): amended, on 19 December 1998, by section 26(a) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 94A(3)(a)(ii): amended, on 25 October 2001, by section 82(1) of the Education Standards Act 2001 (2001 No 88).
-- Section 94A(4): amended, on 19 December 1998, by section 26(b) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 94A(4): amended, on 19 December 1998, by section 26(b) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 94A(5)(b): amended, on 25 October 2001, by section 82(1) of the Education Standards Act 2001 (2001 No 88).

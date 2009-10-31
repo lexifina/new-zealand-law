@@ -58,7 +58,7 @@
 
 ## History
 
-- Section 94B: inserted, on 1 January 1992, by section 13 of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 94B: inserted, on 1 January 1992, by section 13 of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 94B(1)(g): repealed, on 8 July 2000, by section 12(1) of the Education Amendment Act 2000 (2000 No 21).
 - Section 94B(1)(h): repealed, on 8 July 2000, by section 12(2) of the Education Amendment Act 2000 (2000 No 21).
 - Section 94B(7): repealed, on 8 July 2000, by section 12(1) of the Education Amendment Act 2000 (2000 No 21).
