@@ -1,6 +1,6 @@
 # Section 33: Delegations
 
-- **(1)** The Commissioner may from time to time, by writing under the Commissioner's hand, generally or particularly or subject to conditions, delegate to such officer or officers or employee or employees of the Ministry for the time being designated under section 30(3) of this Act as the Commissioner thinks fit all or any of the powers conferred on the Commissioner by or under this Act or any other Act, including any powers delegated under any other Act, but not including any power to appoint technical advisors under section 32(4) of this Act or this present power of delegation.
+- **(1)** The Commissioner may from time to time, by writing under the Commissioner's hand, generally or particularly or subject to conditions, delegate to such officer or officers or employee or employees of the Ministry for the time being designated under section 30(3) as the Commissioner thinks fit all or any of the powers conferred on the Commissioner by or under this Act or any other Act, including any powers delegated under any other Act, but not including any power to appoint technical advisors under section 32(4) or this present power of delegation.
 
 - **(2)** Every delegation under this section shall be revocable, and no such delegation shall prevent the exercise of any power by the Commissioner.
 

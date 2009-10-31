@@ -57,8 +57,8 @@
 - [Section 38A: Orders in Council as to convention parties](sections/0038a-orders-in-council-as-to-convention-parties.md)
 - [Section 39: Transitional provisions](sections/0039-transitional-provisions.md)
 - [Section 40: Consequential amendment](sections/0040-consequential-amendment.md) *(repealed)*
-- [Section 41: Repealed and revocations](sections/0041-repealed-and-revocations.md) *(repealed)*
+- [Section 41: Repeals and revocations](sections/0041-repeals-and-revocations.md) *(repealed)*
 
 ### Schedules
 
-- [Schedule: Plants to which this Act applies](schedules/schedule-plants-to-which-this-act-applies.md) *(repealed)*
+- [Schedule: Plants to which Act applies](schedules/schedule-plants-to-which-act-applies.md) *(repealed)*

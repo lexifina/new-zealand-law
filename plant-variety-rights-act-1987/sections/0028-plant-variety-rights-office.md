@@ -8,4 +8,5 @@
 
 ## History
 
-- Subsections (1) and (2) were amended, as from 1 August 1990, by section 2(2) Plant Variety Rights Amendment Act 1990 (1990 No 82) by substituting the word Secretary for the word Director-General wherever that word occurred.
+- Sections 28(1): amended, on 1 August 1990, by section 2(2) of the Plant Variety Rights Amendment Act 1990 (1990 No 82).
+- Sections 28(2): amended, on 1 August 1990, by section 2(2) of the Plant Variety Rights Amendment Act 1990 (1990 No 82).

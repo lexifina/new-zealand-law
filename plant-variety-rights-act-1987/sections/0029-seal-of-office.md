@@ -2,15 +2,15 @@
 
 - **(1)** There shall be a seal of the Office, whose affixing to any document shall be authenticated by the signature of the Commissioner.
 
-- **(2)** Every Court and person acting judicially shall take judicial notice of—
+- **(2)** Every court and person acting judicially shall take judicial notice of—
 
-  - **(a)** The seal of the Office; and
+  - **(a)** the seal of the Office; and
 
-  - **(b)** The appointment and signature of the Commissioner and every Assistant Commissioner.
+  - **(b)** the appointment and signature of the Commissioner and every Assistant Commissioner.
 
 - **(3)** For the purposes of subsection (2),—
 
-  **Court** includes the Supreme Court, the Court of Appeal, the High Court, and any District Court
+  **court** includes the Supreme Court, the Court of Appeal, the High Court, and any District Court
 
   **District Court** includes—
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Subsection (3) was substituted, as from 1 August 2007, by section 216 Evidence Act 2006 (2006 No 69). *See* clause 2(2) Evidence Act 2006 Commencement Order 2007 (SR 2007/190).
+- Section 29(3): substituted, on 1 August 2007, by section 216 of the Evidence Act 2006 (2006 No 69).

@@ -4,9 +4,9 @@
 
 - **(2)** Except as otherwise provided in this Act, every grant shall be in force for a term (commencing on the day it is made)—
 
-  - **(a)** Of 23 years, or any longer period specified in that behalf by the Governor-General by Order in Council (made before, on, or after the day that grant is made, but before that grant expires), in the case of a woody plant or its rootstock; and
+  - **(a)** of 23 years, or any longer period specified in that behalf by the Governor-General by Order in Council (made before, on, or after the day that grant is made, but before that grant expires), in the case of a woody plant or its rootstock; and
 
-  - **(b)** Of 20 years in every other case;—
+  - **(b)** of 20 years in every other case;—
 
   and, unless sooner cancelled, shall then expire.
 

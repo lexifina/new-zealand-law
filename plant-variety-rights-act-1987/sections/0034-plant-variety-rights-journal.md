@@ -4,6 +4,6 @@
 
 - **(2)** The Commissioner shall publish in the Journal—
 
-  - **(a)** Notice of every decision of the Commissioner to make or decline to make a grant, and all prescribed particulars relating to applications and grants; and
+  - **(a)** notice of every decision of the Commissioner to make or decline to make a grant, and all prescribed particulars relating to applications and grants; and
 
-  - **(b)** Any other matters and information relating to plant varieties or plant variety rights whose publication appears to the Commissioner to be important or useful.
+  - **(b)** any other matters and information relating to plant varieties or plant variety rights whose publication appears to the Commissioner to be important or useful.
