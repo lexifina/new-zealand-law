@@ -4,9 +4,9 @@
 
 - **(2)** An Order in Council made under subsection (1) must,—
 
-  - **(a)** if made on or before 30 June in any year, expire on the close of 31 December of that year except so far as it is expressly confirmed by Act of Parliament passed during that year; and
+  - **(a)** if made on or before 30 June in any year, expire on the close of 31 December of that year except so far as it is expressly confirmed by Act of Parliament passed during that year; and
 
-  - **(b)** if made on or after 1 July in any year, expire on the close of 31 December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
+  - **(b)** if made on or after 1 July in any year, expire on the close of 31 December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
 
 - **(3)** If an Order in Council expires by virtue of subsection (2)(a) or (b), any fees and charges collected under that Order in Council in excess of the fees and charges otherwise payable must, except in so far as any other provision is made by an Act of Parliament, be refunded.
 

@@ -6,9 +6,9 @@
 
 - **(3)** The court may—
 
-  - **(a)** Direct that the suspension be removed, in which case that direction has effect as if it had been made under section 101 by the Agency; or
+  - **(a)** direct that the suspension be removed, in which case that direction has effect as if it had been made under section 101 by the Agency; or
 
-  - **(b)** Dismiss the appeal.
+  - **(b)** dismiss the appeal.
 
 ## History
 

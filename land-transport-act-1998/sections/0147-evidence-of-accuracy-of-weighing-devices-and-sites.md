@@ -4,23 +4,23 @@
 
 - **(2)** A certificate referred to in subsection (1) may be to the effect that,—
 
-  - **(a)** On a specified date, being a date not more than 12 months earlier than the date of the alleged offence, a weighing device referred to in the certificate was tested and found to be accurate by—
+  - **(a)** on a specified date, being a date not more than 12 months earlier than the date of the alleged offence, a weighing device referred to in the certificate was tested and found to be accurate by—
 
-    - **(i)** An Inspector of Weights and Measures; or
+    - **(i)** an Inspector of Weights and Measures; or
 
-    - **(ii)** An accredited person (within the meaning of the Weights and Measures Act 1987); or
+    - **(ii)** an accredited person (within the meaning of the Weights and Measures Act 1987); or
 
-    - **(iii)** An employee of a laboratory for the time being approved for the purpose by the Science Minister, by notice in the *Gazette*; or
+    - **(iii)** an employee of a laboratory for the time being approved for the purpose by the Science Minister, by notice in the *Gazette*; or
 
-    - **(iv)** Any other person who is approved for the purpose by the Minister, by notice in the *Gazette*; or
+    - **(iv)** any other person who is approved for the purpose by the Minister, by notice in the *Gazette*; or
 
-  - **(b)** On a specified date, being a date not more than 5 years earlier than the date of the alleged offence, a site referred to in the certificate was tested or surveyed, and found to be accurate, by—
+  - **(b)** on a specified date, being a date not more than 5 years earlier than the date of the alleged offence, a site referred to in the certificate was tested or surveyed, and found to be accurate, by—
 
-    - **(i)** An employee of the Agency; or
+    - **(i)** an employee of the Agency; or
 
-    - **(ii)** A sworn or non-sworn member of the Police; or
+    - **(ii)** a sworn or non-sworn member of the Police; or
 
-    - **(iii)** An employee or contractor of a laboratory for the time being approved for the purpose by the Science Minister, by notice in the *Gazette*.
+    - **(iii)** an employee or contractor of a laboratory for the time being approved for the purpose by the Science Minister, by notice in the *Gazette*.
 
 - **(3)** A notice given by the Science Minister or the Minister in the *Gazette* for the purposes of subsection (2) may be in like manner amended or revoked at any time.
 
@@ -32,9 +32,9 @@
 
 - **(7)** In proceedings for an offence against this Act or an offence against the Road User Charges Act 1977, evidence that—
 
-  - **(a)** A weighing device bore the stamp of a mark of verification under the Weights and Measures Act 1987 indicating that the weighing device had been so stamped; or
+  - **(a)** a weighing device bore the stamp of a mark of verification under the Weights and Measures Act 1987 indicating that the weighing device had been so stamped; or
 
-  - **(b)** At the time of the alleged offence, there was in force in respect of a weighing device a certificate of accuracy issued under the Weights and Measures Act 1987—
+  - **(b)** at the time of the alleged offence, there was in force in respect of a weighing device a certificate of accuracy issued under the Weights and Measures Act 1987—
 
   is, in the absence of evidence to the contrary, sufficient evidence that the weighing device was accurate on the date of the alleged offence.
 

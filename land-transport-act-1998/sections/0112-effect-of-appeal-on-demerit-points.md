@@ -2,11 +2,11 @@
 
 - **(1)** If a person appeals against a conviction for an offence to which section 88 applies (which section relates to offences attracting demerit points),—
 
-  - **(a)** No demerit points may be recorded in relation to the offence pending the determination of the appeal:
+  - **(a)** no demerit points may be recorded in relation to the offence pending the determination of the appeal:
 
-  - **(b)** A recording of demerit points made in relation to the offence before the filing of the notice of appeal and any disqualification imposed as a result is cancelled:
+  - **(b)** a recording of demerit points made in relation to the offence before the filing of the notice of appeal and any disqualification imposed as a result is cancelled:
 
-  - **(c)** If on the determination of the appeal the conviction is upheld, or if the appeal is abandoned or is dismissed for want of prosecution, demerit points must be recorded in relation to the offence.
+  - **(c)** if on the determination of the appeal the conviction is upheld, or if the appeal is abandoned or is dismissed for want of prosecution, demerit points must be recorded in relation to the offence.
 
 - **(2)** The Registrar of the court in which the appellant was convicted must notify the Agency of the filing of the notice of appeal and of the result of the determination of the appeal, or of the abandonment or dismissal of the appeal.
 

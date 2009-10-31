@@ -8,17 +8,17 @@
 
 - **(4)** An ordinary rule may—
 
-  - **(a)** Require or provide for a matter to be determined, undertaken, or approved by the Agency or any other person, and empower the Agency or any other person to impose requirements or conditions as to the performance of activities:
+  - **(a)** require or provide for a matter to be determined, undertaken, or approved by the Agency or any other person, and empower the Agency or any other person to impose requirements or conditions as to the performance of activities:
 
-  - **(b)** Specify standards, procedures, and requirements for the purposes of the rules:
+  - **(b)** specify standards, procedures, and requirements for the purposes of the rules:
 
-  - **(c)** Impose conditions, restrictions, and prohibitions:
+  - **(c)** impose conditions, restrictions, and prohibitions:
 
-  - **(d)** Specify the definitions, abbreviations, and units of measurement to apply within the land transport system:
+  - **(d)** specify the definitions, abbreviations, and units of measurement to apply within the land transport system:
 
-  - **(e)** Prescribe, or provide for the approval of, forms, documents, and records for the purposes of the rules:
+  - **(e)** prescribe, or provide for the approval of, forms, documents, and records for the purposes of the rules:
 
-  - **(f)** Make transitional and savings provisions for the purposes of implementing any rule; and for the purposes of determining the expiry date of licences under section 23(4).
+  - **(f)** make transitional and savings provisions for the purposes of implementing any rule; and for the purposes of determining the expiry date of licences under section 23(4).
 
 - **(5)** An ordinary rule may incorporate or apply, with any necessary modifications, a regulation or order or notice made or given under the Transport Act 1962 or Part 2 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986.
 

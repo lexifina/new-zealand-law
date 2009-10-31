@@ -2,11 +2,11 @@
 
 - **(1)** None of the following, namely,—
 
-  - **(a)** The Crown; or
+  - **(a)** the Crown; or
 
-  - **(b)** Any enforcement officer; or
+  - **(b)** any enforcement officer; or
 
-  - **(c)** Any employer of an enforcement officer who is not a member of the Police,—
+  - **(c)** any employer of an enforcement officer who is not a member of the Police,—
 
   is liable for any loss or damage to a vehicle or its load arising directly or indirectly from the stopping of the vehicle or the removal of any part of its load under a direction given under section 125 or section 126.
 

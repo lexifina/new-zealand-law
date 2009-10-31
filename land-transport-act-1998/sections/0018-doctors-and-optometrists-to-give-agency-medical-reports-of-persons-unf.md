@@ -2,13 +2,13 @@
 
 - **(1)** This section applies if a medical practitioner or optometrist, who has attended or been consulted in respect of a driver licence holder, considers that—
 
-  - **(a)** The mental or physical condition of the licence holder is such that, in the interests of public safety, the licence holder—
+  - **(a)** the mental or physical condition of the licence holder is such that, in the interests of public safety, the licence holder—
 
-    - **(i)** Should not be permitted to drive motor vehicles of a specified class or classes; or
+    - **(i)** should not be permitted to drive motor vehicles of a specified class or classes; or
 
-    - **(ii)** Should only be permitted to drive motor vehicles subject to such limitations as may be warranted by the mental or physical condition of the licence holder; and
+    - **(ii)** should only be permitted to drive motor vehicles subject to such limitations as may be warranted by the mental or physical condition of the licence holder; and
 
-  - **(b)** The licence holder is likely to drive a motor vehicle.
+  - **(b)** the licence holder is likely to drive a motor vehicle.
 
 - **(2)** If this section applies, the medical practitioner or optometrist must as soon as practicable give the Agency written notice of the opinion under subsection (1)(a) and the grounds on which it is based.
 

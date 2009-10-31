@@ -2,17 +2,17 @@
 
 - **(1)** A person whose driver licence has been suspended under section 95 may appeal to the Agency against the suspension on the grounds that—
 
-  - **(a)** The person was not the driver of the vehicle at the time of the act or omission to which that section applies; or
+  - **(a)** the person was not the driver of the vehicle at the time of the act or omission to which that section applies; or
 
-  - **(b)** The enforcement officer did not have reasonable grounds of belief as required by section 95 or did not give a notice that complied with subsection (2) of that section.
+  - **(b)** the enforcement officer did not have reasonable grounds of belief as required by section 95 or did not give a notice that complied with subsection (2) of that section.
 
 - **(2)** An appeal under this section must be set out in a statutory declaration.
 
 - **(3)** The Agency must, within 5 working days after an appeal under this section is lodged, either—
 
-  - **(a)** Remove the suspension immediately, if satisfied that a ground referred to in subsection (1) has been established; or
+  - **(a)** remove the suspension immediately, if satisfied that a ground referred to in subsection (1) has been established; or
 
-  - **(b)** Dismiss the appeal.
+  - **(b)** dismiss the appeal.
 
 - **(4)** If a suspension is removed under subsection (3)(a), the suspension ceases to have effect when that decision is made and the Agency must return the licence to the holder's last known place of residence or business or postal address, or to the holder at an office of the Agency.
 

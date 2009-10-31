@@ -2,15 +2,15 @@
 
 - **(1)** An owner whose motor vehicle has been seized and impounded under section 96 or section 96A may appeal to the Police against the seizure and impoundment on the grounds that—
 
-  - **(a)** The impounded vehicle was a stolen or converted vehicle at the time of the seizure and impoundment; or
+  - **(a)** the impounded vehicle was a stolen or converted vehicle at the time of the seizure and impoundment; or
 
-  - **(b)** The enforcement officer who seized the vehicle did not have reasonable grounds of belief as required by section 96 or section 96A or did not comply with the notice requirements in subsection (2) of those sections; or
+  - **(b)** the enforcement officer who seized the vehicle did not have reasonable grounds of belief as required by section 96 or section 96A or did not comply with the notice requirements in subsection (2) of those sections; or
 
-  - **(c)** The owner did not know and could not reasonably have been expected to know that the driver was not permitted to drive; or
+  - **(c)** the owner did not know and could not reasonably have been expected to know that the driver was not permitted to drive; or
 
-  - **(d)** The owner took all reasonable steps to prevent the driver from driving the vehicle; or
+  - **(d)** the owner took all reasonable steps to prevent the driver from driving the vehicle; or
 
-  - **(e)** The driver drove the vehicle in a serious medical emergency (which for the purpose of this paragraph includes carrying a person who is about to give birth); or
+  - **(e)** the driver drove the vehicle in a serious medical emergency (which for the purpose of this paragraph includes carrying a person who is about to give birth); or
 
   - **(f)** if section 96(1A) applies, the owner did not know and could not reasonably be expected to know that the operator of the vehicle would contravene section 22A(1) or (3) (whichever applies); or
 
@@ -34,9 +34,9 @@
 
 - **(4)** The authorised officer must consider and determine the appeal as soon as reasonably practicable, and,—
 
-  - **(a)** In the case of an appeal lodged on the ground set out in subsection (1)(a), determine the appeal not later than 2 working days after the day of lodgement:
+  - **(a)** in the case of an appeal lodged on the ground set out in subsection (1)(a), determine the appeal not later than 2 working days after the day of lodgement:
 
-  - **(b)** In any other case, determine the appeal not later than 5 working days after the day of lodgement.
+  - **(b)** in any other case, determine the appeal not later than 5 working days after the day of lodgement.
 
 - **(5)** The authorised officer may refuse to consider an appeal under this section if satisfied that the appeal is frivolous or vexatious, or that the appellant has provided insufficient information.
 

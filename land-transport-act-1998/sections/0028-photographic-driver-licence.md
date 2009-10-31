@@ -2,27 +2,27 @@
 
 - **(1)** A driver licence must be in the prescribed form and must have on it—
 
-  - **(a)** A photographic image of the holder; and
+  - **(a)** a photographic image of the holder; and
 
-  - **(b)** The holder's name and signature; and
+  - **(b)** the holder's name and signature; and
 
-  - **(c)** The holder's date of birth; and
+  - **(c)** the holder's date of birth; and
 
-  - **(d)** Unique identifiers to distinguish the licence and the holder from other driver licences and holders; and
+  - **(d)** unique identifiers to distinguish the licence and the holder from other driver licences and holders; and
 
-  - **(e)** The classes to which the licence applies; and
+  - **(e)** the classes to which the licence applies; and
 
-  - **(f)** The endorsements issued to the holder; and
+  - **(f)** the endorsements issued to the holder; and
 
-  - **(g)** The original date of issue of the licence; and
+  - **(g)** the original date of issue of the licence; and
 
-  - **(h)** The date on which the licence expires; and
+  - **(h)** the date on which the licence expires; and
 
-  - **(i)** Organ donor information (if applicable); and
+  - **(i)** organ donor information (if applicable); and
 
-  - **(j)** An indication of any condition the holder must comply with while driving a motor vehicle; and
+  - **(j)** an indication of any condition the holder must comply with while driving a motor vehicle; and
 
-  - **(k)** Such other features as may be specified in the rules for the purposes of verifying or protecting the integrity of the licence.
+  - **(k)** such other features as may be specified in the rules for the purposes of verifying or protecting the integrity of the licence.
 
 - **(2)** In addition, a driver licence may show the holder's address if the holder requests that those details be shown.
 

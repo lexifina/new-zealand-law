@@ -4,6 +4,6 @@
 
 - **(2)** If a person is convicted of an offence against subsection (1),—
 
-  - **(a)** The maximum penalty is a fine not exceeding $3,000; and
+  - **(a)** the maximum penalty is a fine not exceeding $3,000; and
 
-  - **(b)** The court may order the person to be disqualified from holding or obtaining a driver licence for such period as the court thinks fit.
+  - **(b)** the court may order the person to be disqualified from holding or obtaining a driver licence for such period as the court thinks fit.

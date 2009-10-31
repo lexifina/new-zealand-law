@@ -10,11 +10,11 @@
 
 - **(5)** A participant who holds a land transport document that authorises the provision of a service within the land transport system—
 
-  - **(a)** Must, if so required by the rules, establish and follow a safety management system that will ensure compliance with the relevant prescribed safety standards and the conditions attached to the document; and
+  - **(a)** must, if so required by the rules, establish and follow a safety management system that will ensure compliance with the relevant prescribed safety standards and the conditions attached to the document; and
 
-  - **(b)** Must provide training and supervision to all employees of the participant who are engaged in doing anything to which the document relates, so as to maintain compliance with the relevant prescribed safety standards and the conditions attached to the document and to promote safety; and
+  - **(b)** must provide training and supervision to all employees of the participant who are engaged in doing anything to which the document relates, so as to maintain compliance with the relevant prescribed safety standards and the conditions attached to the document and to promote safety; and
 
-  - **(c)** Must provide sufficient resources to ensure compliance with the relevant prescribed safety standards and the conditions attached to the document.
+  - **(c)** must provide sufficient resources to ensure compliance with the relevant prescribed safety standards and the conditions attached to the document.
 
 ## History
 

@@ -2,9 +2,9 @@
 
 - **(1)** An enforcement officer must seize and impound, or seize and authorise the impoundment of, a motor vehicle for 28 days if the officer believes on reasonable grounds that a person drove the vehicle on a road while—
 
-  - **(a)** The person was disqualified from holding or obtaining a driver licence authorising the person to drive that vehicle; or
+  - **(a)** the person was disqualified from holding or obtaining a driver licence authorising the person to drive that vehicle; or
 
-  - **(b)** The person's driver licence is for the time being suspended or was revoked; or
+  - **(b)** the person's driver licence is for the time being suspended or was revoked; or
 
   - **(c)** In the case of a person who was previously forbidden to drive because the person was an unlicensed driver or his or her driver licence had expired, the person did not hold a driver licence; or
 
@@ -40,27 +40,27 @@
 
 - **(2)** An enforcement officer who seizes and impounds (or authorises the impoundment of) a motor vehicle under this section must—
 
-  - **(a)** Complete a notice in the prescribed form, or in a form to the same effect, acknowledging the seizure and impoundment, and setting out (if the particulars are reasonably ascertainable)—
+  - **(a)** complete a notice in the prescribed form, or in a form to the same effect, acknowledging the seizure and impoundment, and setting out (if the particulars are reasonably ascertainable)—
 
-    - **(i)** The name and address of the driver; and
+    - **(i)** the name and address of the driver; and
 
-    - **(ii)** The year and make of the vehicle, and its registration plate details or vehicle identification number; and
+    - **(ii)** the year and make of the vehicle, and its registration plate details or vehicle identification number; and
 
     - **(iia)** if subsection (1A) applies, the date and time of the alleged offence; and
 
-    - **(iii)** The date and time of the seizure; and
+    - **(iii)** the date and time of the seizure; and
 
-    - **(iv)** The place where the vehicle is to be impounded; and
+    - **(iv)** the place where the vehicle is to be impounded; and
 
-    - **(v)** An outline of the person's rights of appeal under sections 102 and 110; and
+    - **(v)** an outline of the person's rights of appeal under sections 102 and 110; and
 
-  - **(b)** Give the driver a copy of the notice, unless the driver has left the scene; and
+  - **(b)** give the driver a copy of the notice, unless the driver has left the scene; and
 
-  - **(c)** Give the registered owner of the vehicle a copy of the notice, if the registered owner is present at the time of the seizure, or as soon as practicable send a copy to the registered owner by ordinary post to the registered owner's last known place of residence or business or postal address, or address as recorded on the Register of Motor Vehicles; and
+  - **(c)** give the registered owner of the vehicle a copy of the notice, if the registered owner is present at the time of the seizure, or as soon as practicable send a copy to the registered owner by ordinary post to the registered owner's last known place of residence or business or postal address, or address as recorded on the Register of Motor Vehicles; and
 
-  - **(d)** Cause a copy of the notice to be given to the storage provider who stores the motor vehicle; and
+  - **(d)** cause a copy of the notice to be given to the storage provider who stores the motor vehicle; and
 
-  - **(e)** Retain a copy of the notice for 12 months.
+  - **(e)** retain a copy of the notice for 12 months.
 
 - **(3)** The owner of an impounded vehicle has the rights of appeal provided in sections 102 and 110.
 
@@ -70,9 +70,9 @@
 
 - **(6)** A vehicle to which a notice under this section relates must be released to the owner if—
 
-  - **(a)** The Police have decided finally that proceedings will not be taken against the person who drove the vehicle in circumstances referred to in subsection (1) or operated the vehicle in circumstances referred to in subsection (1A), or such proceedings have been taken and the person is acquitted; and
+  - **(a)** the Police have decided finally that proceedings will not be taken against the person who drove the vehicle in circumstances referred to in subsection (1) or operated the vehicle in circumstances referred to in subsection (1A), or such proceedings have been taken and the person is acquitted; and
 
-  - **(b)** The vehicle has not already been released.
+  - **(b)** the vehicle has not already been released.
 
 - **(6A)** A vehicle to which a notice under this section relates must be released to the owner when the result of the blood test (if any) is notified to the person who drove the vehicle in circumstances referred to in subsection (1)(d) if—
 
@@ -84,11 +84,11 @@
 
 - **(8)** Nothing in subsection (1) applies to a person driving a vehicle if—
 
-  - **(a)** He or she has been ordered by a court to attend an approved course or programme; and
+  - **(a)** he or she has been ordered by a court to attend an approved course or programme; and
 
-  - **(b)** The driving occurs in the course of his or her attendance at that course or programme, either,—
+  - **(b)** the driving occurs in the course of his or her attendance at that course or programme, either,—
 
-    - **(i)** In the case of a motorcyclist, under the supervision of a person who holds a current certificate of approval as a driving instructor issued by the Agency under the regulations or the rules:
+    - **(i)** in the case of a motorcyclist, under the supervision of a person who holds a current certificate of approval as a driving instructor issued by the Agency under the regulations or the rules:
 
     - **(ii)** In any other case, while accompanied by a person who holds a certificate referred to in subparagraph (i).
 

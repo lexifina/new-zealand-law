@@ -8,9 +8,9 @@
 
 - **(4)** If, for reasons of safety, it is impracticable or inappropriate to notify an emergency rule in accordance with subsection (2),—
 
-  - **(a)** The Agency must notify such persons as the Agency considers appropriate or necessary in the circumstances and service of such notification may be effected by fax, telephone, or such other manner as the Agency considers appropriate or necessary in the circumstances; and
+  - **(a)** the Agency must notify such persons as the Agency considers appropriate or necessary in the circumstances and service of such notification may be effected by fax, telephone, or such other manner as the Agency considers appropriate or necessary in the circumstances; and
 
-  - **(b)** Subsection (2) does not apply.
+  - **(b)** subsection (2) does not apply.
 
 - **(5)** An emergency rule may be in force for a period not exceeding 90 days, and may be renewed once only for a further period not exceeding 90 days.
 

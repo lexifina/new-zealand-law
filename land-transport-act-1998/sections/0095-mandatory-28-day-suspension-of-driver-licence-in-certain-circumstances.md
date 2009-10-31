@@ -20,9 +20,9 @@
 
   - **(c)** driven a motor vehicle on a road at a speed exceeding—
 
-    - **(i)** the applicable permanent posted speed limit by more than 40 km an hour (which speed was detected by a means other than approved vehicle surveillance equipment); or
+    - **(i)** the applicable permanent posted speed limit by more than 40 km an hour (which speed was detected by a means other than approved vehicle surveillance equipment); or
 
-    - **(ii)** any other speed limit by more than 50 km an hour (which speed was detected by a means other than approved vehicle surveillance equipment).
+    - **(ii)** any other speed limit by more than 50 km an hour (which speed was detected by a means other than approved vehicle surveillance equipment).
 
 - **(1A)** If an enforcement officer believes on reasonable grounds that a person has undergone an evidential breath test and has been found to have a breath alcohol concentration exceeding 650 micrograms of alcohol per litre of breath,—
 
@@ -32,11 +32,11 @@
 
 - **(2)** A notice under this section must—
 
-  - **(a)** Be in a form prescribed by regulations made under this Act or in a form to the same effect; and
+  - **(a)** be in a form prescribed by regulations made under this Act or in a form to the same effect; and
 
-  - **(b)** Tell the person to whom it is given that his or her driver licence is suspended for 28 days; and
+  - **(b)** tell the person to whom it is given that his or her driver licence is suspended for 28 days; and
 
-  - **(c)** Require the person to immediately surrender his or her driver licence to the enforcement officer; and
+  - **(c)** require the person to immediately surrender his or her driver licence to the enforcement officer; and
 
   - **(d)** Outline the person's rights of appeal under sections 101 and 109.
 
@@ -48,17 +48,17 @@
 
 - **(6)** Subsection (1)(c) does not apply if the vehicle—
 
-  - **(a)** Was an ambulance fitted with a siren or bell, and at the time was being used on urgent ambulance service; or
+  - **(a)** was an ambulance fitted with a siren or bell, and at the time was being used on urgent ambulance service; or
 
-  - **(b)** Was conveying a member of the Police in the execution of urgent duty, if compliance with the speed limit would be likely to prevent or hinder the execution of that duty; or
+  - **(b)** was conveying a member of the Police in the execution of urgent duty, if compliance with the speed limit would be likely to prevent or hinder the execution of that duty; or
 
-  - **(c)** Was being used by a fire brigade for attendance at fires or other emergencies, and at the time was being used on urgent fire-brigade service.
+  - **(c)** was being used by a fire brigade for attendance at fires or other emergencies, and at the time was being used on urgent fire-brigade service.
 
 - **(7)** The suspension of a driver licence under subsection (1) ceases to have effect if—
 
-  - **(a)** The Police decide finally that proceedings will not be taken against the person for an offence arising out of circumstances referred to in subsection (1) or if such proceedings have been taken and the person is acquitted; and
+  - **(a)** the Police decide finally that proceedings will not be taken against the person for an offence arising out of circumstances referred to in subsection (1) or if such proceedings have been taken and the person is acquitted; and
 
-  - **(b)** The suspension has not already been removed.
+  - **(b)** the suspension has not already been removed.
 
 - **(8)** The suspension of a person's driver licence in the circumstances referred to in subsection (1A) ceases to have effect when the result of the blood test (if any) is notified to the person if—
 

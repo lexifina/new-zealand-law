@@ -2,21 +2,21 @@
 
 - **(1)** A person who is under examination, care, or treatment in a hospital or doctor's surgery must permit a blood specimen to be taken from the person by—
 
-  - **(a)** The medical practitioner who is in immediate charge of the examination, care, or treatment of the person; or
+  - **(a)** the medical practitioner who is in immediate charge of the examination, care, or treatment of the person; or
 
-  - **(b)** Another medical practitioner or a medical officer.
+  - **(b)** another medical practitioner or a medical officer.
 
 - **(2)** If a person under examination, care, or treatment in a hospital or doctor's surgery is unconscious, a blood specimen may be taken from the person under this section by—
 
-  - **(a)** The medical practitioner who is in immediate charge of the examination, care, or treatment of the person; or
+  - **(a)** the medical practitioner who is in immediate charge of the examination, care, or treatment of the person; or
 
-  - **(b)** Another medical practitioner or a medical officer.
+  - **(b)** another medical practitioner or a medical officer.
 
 - **(3)** The medical practitioner who is in immediate charge of the examination, care, or treatment of the person in a hospital or doctor's surgery—
 
-  - **(a)** May cause a blood specimen to be taken by another medical practitioner or a medical officer; and
+  - **(a)** may cause a blood specimen to be taken by another medical practitioner or a medical officer; and
 
-  - **(b)** Must either take a blood specimen or cause a blood specimen to be taken by another medical practitioner or a medical officer, if an enforcement officer requests him or her to do so,—
+  - **(b)** must either take a blood specimen or cause a blood specimen to be taken by another medical practitioner or a medical officer, if an enforcement officer requests him or her to do so,—
 
   whether or not the person has consented to the taking of the specimen and whether or not the person is capable of giving consent.
 
@@ -24,11 +24,15 @@
 
 - **(5)** Despite subsection (3)(b), a blood specimen may be taken under any provision of this section only if the medical practitioner—
 
-  - **(a)** Has reasonable grounds to suspect that the person is in the hospital or doctor's surgery as a result of an accident involving a motor vehicle; and
+  - **(a)** has reasonable grounds to suspect that the person is in the hospital or doctor's surgery as a result of—
 
-  - **(b)** Has examined the person and is satisfied that the taking of the blood specimen would not be prejudicial to the person's proper care or treatment; and
+    - **(i)** an accident or incident involving a motor vehicle:
 
-  - **(c)** Tells the person (unless the person is unconscious) that the blood specimen is being or was taken under this section for evidential purposes.
+    - **(ii)** an injury or a medical condition arising subsequent to an accident or incident involving a motor vehicle; and
+
+  - **(b)** has examined the person and is satisfied that the taking of the blood specimen would not be prejudicial to the person's proper care or treatment; and
+
+  - **(c)** tells the person (unless the person is unconscious) that the blood specimen is being or was taken under this section for evidential purposes.
 
 - **(6)** If a blood specimen is taken under this section from a person who is unconscious, the medical practitioner or medical officer who took the specimen must notify the person in writing as soon as practicable that the specimen was taken under this section for evidential purposes.
 
@@ -41,4 +45,5 @@
 - Subsections (1) to (5) were amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word registered wherever it occurred. *See* sections 178 to 227 of that Act as to the transitional provisions.
 - Subsection (5) was amended, as from 22 June 2005, by section 37(a) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words Despite subsection (3)(b), a for the word A in the first place that it appears. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
 - Subsection (5) was amended, as from 22 June 2005, by section 37(b) Land Transport Amendment Act 2005 (2005 No 77) by omitting the words (other than subsection (3)(b)). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 73(5)(a): substituted, on 1 November 2009, by section 17 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Subsection (7) was amended, as from 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting the words the Crown, a district health board for the words Health Funding Authority, a hospital and health service.

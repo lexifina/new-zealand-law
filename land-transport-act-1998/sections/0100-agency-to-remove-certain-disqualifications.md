@@ -2,11 +2,11 @@
 
 - **(1)** If an order has been made under section 65 in respect of a person (*the applicant*), the Agency must make an order removing the disqualification of the applicant from holding or obtaining a driver licence, if satisfied that—
 
-  - **(a)** The applicant is a fit person to hold a driver licence, having regard to—
+  - **(a)** the applicant is a fit person to hold a driver licence, having regard to—
 
-    - **(i)** A report which is from a medical practitioner attached to an Assessment Centre and which is made available to the Agency by the applicant or the Assessment Centre; and
+    - **(i)** a report which is from a medical practitioner attached to an Assessment Centre and which is made available to the Agency by the applicant or the Assessment Centre; and
 
-    - **(ii)** Any other evidence submitted by the applicant or otherwise available to the Agency relating to the medical condition of the applicant; and
+    - **(ii)** any other evidence submitted by the applicant or otherwise available to the Agency relating to the medical condition of the applicant; and
 
   - **(b)**
 

@@ -6,7 +6,7 @@
 
 - **(3)** Section 14 of the Summary Proceedings Act 1957 does not apply to a prosecution for—
 
-  - **(a)** An offence against section 32 involving driving while disqualified or contrary to the conditions of a licence or limited licence; or
+  - **(a)** an offence against section 32 involving driving while disqualified or contrary to the conditions of a licence or limited licence; or
 
   - **(b)** an offence against this Act concerning—
 

@@ -2,53 +2,53 @@
 
 Without limiting the general power to make rules under section 152, ordinary rules may—
 
-- **(a)** Provide for the identification, classification, registration, licensing, inspection, and audit of all or any of the following:
+- **(a)** provide for the identification, classification, registration, licensing, inspection, and audit of all or any of the following:
 
-  - **(i)** Vehicles:
+  - **(i)** vehicles:
 
-  - **(ii)** Road users:
+  - **(ii)** road users:
 
-  - **(iii)** Transport service operators:
+  - **(iii)** transport service operators:
 
-  - **(iv)** Transport services:
+  - **(iv)** transport services:
 
-  - **(v)** Land transport education, training, testing, and licensing organisations:
+  - **(v)** land transport education, training, testing, and licensing organisations:
 
-  - **(vi)** Vehicle inspectors and inspecting organisations:
+  - **(vi)** vehicle inspectors and inspecting organisations:
 
-  - **(vii)** Vehicle design and construction organisations:
+  - **(vii)** vehicle design and construction organisations:
 
   - **(viii)** Road controlling authorities:
 
-  - **(ix)** Any other person who provides services in the land transport system (other than the rail transport system), and any vehicles, land transport related services, facilities, and equipment operated in support of the land transport system (other than the rail transport system), or classes of such persons, vehicles, land transport related services, facilities, and equipment operated in support of the land transport system (other than the rail transport system):
+  - **(ix)** any other person who provides services in the land transport system (other than the rail transport system), and any vehicles, land transport related services, facilities, and equipment operated in support of the land transport system (other than the rail transport system), or classes of such persons, vehicles, land transport related services, facilities, and equipment operated in support of the land transport system (other than the rail transport system):
 
-- **(b)** Provide for the setting of standards, specifications, restrictions, registration, and licensing requirements for all or any of those persons or things specified in paragraph (a), including provisions that—
+- **(b)** provide for the setting of standards, specifications, restrictions, registration, and licensing requirements for all or any of those persons or things specified in paragraph (a), including provisions that—
 
-  - **(i)** Specify conditions, privileges, and limitations associated with licences or other forms of approval:
+  - **(i)** specify conditions, privileges, and limitations associated with licences or other forms of approval:
 
-  - **(ii)** Set standards for training systems and techniques, including recurrent training requirements:
+  - **(ii)** set standards for training systems and techniques, including recurrent training requirements:
 
-  - **(iii)** Set medical standards for personnel:
+  - **(iii)** set medical standards for personnel:
 
-  - **(iv)** Specify the information to be given by persons applying for licences and other authorities issued under or for the purposes of the rules, and specify the persons by and to whom the information must be given:
+  - **(iv)** specify the information to be given by persons applying for licences and other authorities issued under or for the purposes of the rules, and specify the persons by and to whom the information must be given:
 
-  - **(v)** Set out the requirements of systems and procedures to be used in the exercise of a power given to a person under a rule:
+  - **(v)** set out the requirements of systems and procedures to be used in the exercise of a power given to a person under a rule:
 
-  - **(vi)** Set out the responsibilities and required behaviour of transport service operators, including—
+  - **(vi)** set out the responsibilities and required behaviour of transport service operators, including—
 
-    - **(A)** The permissible driving hours of persons driving transport service vehicles, including the work time and rest time to be observed by drivers; and
+    - **(A)** the permissible driving hours of persons driving transport service vehicles, including the work time and rest time to be observed by drivers; and
 
-    - **(B)** The obligations and restrictions in respect of signs on vehicles; and
+    - **(B)** the obligations and restrictions in respect of signs on vehicles; and
 
-    - **(C)** The fixing and advertising of fares, complaints procedures, and the recording of complaints; and
+    - **(C)** the fixing and advertising of fares, complaints procedures, and the recording of complaints; and
 
-    - **(D)** The maintenance of a register of tows and hires; and
+    - **(D)** the maintenance of a register of tows and hires; and
 
-    - **(E)** The obligations of rental service operators; and
+    - **(E)** the obligations of rental service operators; and
 
-    - **(F)** Requirements concerning logbooks; and
+    - **(F)** requirements concerning logbooks; and
 
-    - **(G)** Requirements of a safety management system where required for the issue of land transport documents:
+    - **(G)** requirements of a safety management system where required for the issue of land transport documents:
 
   - **(vii)** set out categories of safety performance for transport service operators and approved taxi organisations and provide the means for assessing (and re-assessing) and publishing levels of safety performance in relation to those categories:
 
@@ -78,9 +78,9 @@ Without limiting the general power to make rules under section 152, ordinary rul
 
   - **(xx)** provide for the approval of qualifications and specify conditions for the safe use of traction engines.
 
-- **(c)** Provide for the appointment or approval of persons or organisations who are to carry out inspections, tests, certify things, issue licences or other documents, and provide other services under this Act:
+- **(c)** provide for the appointment or approval of persons or organisations who are to carry out inspections, tests, certify things, issue licences or other documents, and provide other services under this Act:
 
-- **(d)** Set out the procedure for appeals under this Act to a District Court or apply (with such modifications as may be specified in the rules) a procedure for appeals to a District Court under any other enactment.
+- **(d)** set out the procedure for appeals under this Act to a District Court or apply (with such modifications as may be specified in the rules) a procedure for appeals to a District Court under any other enactment.
 
 ## History
 

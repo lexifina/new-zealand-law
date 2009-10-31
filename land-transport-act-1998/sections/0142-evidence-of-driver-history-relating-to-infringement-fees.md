@@ -4,13 +4,13 @@
 
 - **(2)** The certificate referred to in subsection (1) must be to the effect that the employee or member—
 
-  - **(a)** Has checked the information stored in relation to driver history on such computer system as is for the time being maintained by the Police or the Agency or the Department for Courts for the purposes of storing law enforcement information; and
+  - **(a)** has checked the information stored in relation to driver history on such computer system as is for the time being maintained by the Police or the Agency or the Department for Courts for the purposes of storing law enforcement information; and
 
-  - **(b)** Either—
+  - **(b)** either—
 
-    - **(i)** Has found a record to the effect that an infringement fee has been paid by that person in respect of an infringement offence; or
+    - **(i)** has found a record to the effect that an infringement fee has been paid by that person in respect of an infringement offence; or
 
-    - **(ii)** Has found a record to the effect that a court has made an order in respect of an infringement offence or a minor offence.
+    - **(ii)** has found a record to the effect that a court has made an order in respect of an infringement offence or a minor offence.
 
 ## History
 

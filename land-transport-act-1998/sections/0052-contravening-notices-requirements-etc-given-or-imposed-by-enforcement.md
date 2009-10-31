@@ -4,13 +4,13 @@
 
   - **(aa)** is the driver of a vehicle that is stopped and fails to remain stopped in accordance with section 114(2A); or
 
-  - **(a)** Removes, obscures, or renders indistinguishable a notice affixed to a vehicle under section 115, unless new evidence of vehicle inspection has been obtained for the vehicle or (if the notice was given under section 96(1B)) the direction requiring the vehicle not to be driven on a road has been cancelled under section 102(3)(b) or section 110(3)(a)(ii) or, if section 115(2A) applies, the enforcement officer has been notified in writing that the vehicle complies with the regulations and the rules; or
+  - **(a)** removes, obscures, or renders indistinguishable a notice affixed to a vehicle under section 115, unless new evidence of vehicle inspection has been obtained for the vehicle or (if the notice was given under section 96(1B)) the direction requiring the vehicle not to be driven on a road has been cancelled under section 102(3)(b) or section 110(3)(a)(ii) or, if section 115(2A) applies, the enforcement officer has been notified in writing that the vehicle complies with the regulations and the rules; or
 
-  - **(b)** Drives a vehicle to which a notice under section 115 applies (other than when driving in compliance with a condition imposed under subsection (4) or subsection (5) of that section or under section 96(1D)) before new evidence of vehicle inspection has been obtained for, and is displayed on, the vehicle; or
+  - **(b)** drives a vehicle to which a notice under section 115 applies (other than when driving in compliance with a condition imposed under subsection (4) or subsection (5) of that section or under section 96(1D)) before new evidence of vehicle inspection has been obtained for, and is displayed on, the vehicle; or
 
-  - **(c)** Fails or refuses to comply with any lawful requirement, direction, notice, request, or prohibition given to or imposed on him or her under this Act by an enforcement officer or a dangerous goods enforcement officer; or
+  - **(c)** fails or refuses to comply with any lawful requirement, direction, notice, request, or prohibition given to or imposed on him or her under this Act by an enforcement officer or a dangerous goods enforcement officer; or
 
-  - **(d)** Whether or not he or she is the person to whom the direction was given, knowingly drives a heavy motor vehicle on a road in breach of a direction given by an enforcement officer under section 128.
+  - **(d)** whether or not he or she is the person to whom the direction was given, knowingly drives a heavy motor vehicle on a road in breach of a direction given by an enforcement officer under section 128.
 
 - **(2)** The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $10,000.
 

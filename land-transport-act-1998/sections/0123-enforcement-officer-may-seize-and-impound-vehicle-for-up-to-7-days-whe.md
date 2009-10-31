@@ -2,9 +2,9 @@
 
 - **(1)** An enforcement officer may seize and impound a motor vehicle for such period (which may not exceed 7 days) as is necessary to preserve evidence (or to enable a scientific examination of evidence) or to establish the cause of a serious traffic accident, if the officer believes on reasonable grounds that—
 
-  - **(a)** The vehicle has been involved in a serious traffic accident or a hit and run offence; or
+  - **(a)** the vehicle has been involved in a serious traffic accident or a hit and run offence; or
 
-  - **(b)** The driver has failed to stop in contravention of a signal or request made under section 114(1) or (2).
+  - **(b)** the driver has failed to stop in contravention of a signal or request made under section 114(1) or (2).
 
 - **(2)** Section 96(4) and section 97 (other than subsections (2) to (4)) (which set out requirements and rights relating to the seizure and impoundment of vehicles) apply, with any necessary modifications, to the seizure and impoundment of a vehicle under this section as if the vehicle were being seized under section 96.
 
@@ -12,6 +12,6 @@
 
 - **(4)** For the purposes of this section,—
 
-  **Hit and run offence** means an offence against this Act or the Crimes Act 1961 involving an event in which a person is struck by a motor vehicle and injured or killed as a result, where the driver fails to comply with his or her duties under section 22
+  **hit and run offence** means an offence against this Act or the Crimes Act 1961 involving an event in which a person is struck by a motor vehicle and injured or killed as a result, where the driver fails to comply with his or her duties under section 22
 
-  **Serious traffic accident** means an accident involving a vehicle that results in an injury to or the death of a person.
+  **serious traffic accident** means an accident involving a vehicle that results in an injury to or the death of a person.

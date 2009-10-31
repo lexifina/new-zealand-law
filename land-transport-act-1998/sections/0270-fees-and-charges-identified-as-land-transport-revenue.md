@@ -2,9 +2,9 @@
 
 - **(1)** This section applies to regulations made by Order in Council under section 269 that prescribe fees or charges that are identified as land transport revenue for the purposes of the Land Transport Management Act 2003 (**relevant regulations**).
 
-- **(2)** If relevant regulations are made on or before 30 June in any year, they expire on the close of 31 December of that year except so far as they are expressly confirmed by Act of Parliament passed during that year.
+- **(2)** If relevant regulations are made on or before 30 June in any year, they expire on the close of 31 December of that year except so far as they are expressly confirmed by Act of Parliament passed during that year.
 
-- **(3)** If relevant regulations are made on or after 1 July in any year, they expire on the close of 31 December in the following year except so far as they are expressly confirmed by Act of Parliament passed before the end of that following year.
+- **(3)** If relevant regulations are made on or after 1 July in any year, they expire on the close of 31 December in the following year except so far as they are expressly confirmed by Act of Parliament passed before the end of that following year.
 
 - **(4)** If relevant regulations expire by virtue of subsection (2) or (3), the fees or charges replaced or altered by those regulations are, from the expiry of those regulations and until the fees or charges are again replaced or altered, the same as they were immediately before those regulations came into force.
 

@@ -30,6 +30,7 @@
 *Responsibilities concerning use of alcohol or drugs*
 
 - [Section 11: Drivers not to exceed specified alcohol limits](sections/0011-drivers-not-to-exceed-specified-alcohol-limits.md)
+- [Section 11A: Persons may not drive or attempt to drive while impaired and their blood contains evidence of use of qualifying drug](sections/0011a-persons-may-not-drive-or-attempt-to-drive-while-impaired-and-their-blo.md)
 - [Section 12: Persons not to drive while under influence of alcohol or drugs](sections/0012-persons-not-to-drive-while-under-influence-of-alcohol-or-drugs.md)
 
 *Responsibilities of drivers and other road users concerning enforcement officers*
@@ -219,9 +220,10 @@
 
 - [Section 56: Contravention of specified breath or blood-alcohol limit](sections/0056-contravention-of-specified-breath-or-blood-alcohol-limit.md)
 - [Section 57: Contravention of specified breath or blood-alcohol limit by person younger than 20](sections/0057-contravention-of-specified-breath-or-blood-alcohol-limit-by-person-you.md)
+- [Section 57A: Driving while impaired and with blood that contains evidence of use of qualifying drug](sections/0057a-driving-while-impaired-and-with-blood-that-contains-evidence-of-use-of.md)
 - [Section 58: Contravention of section 12](sections/0058-contravention-of-section-12.md)
 - [Section 59: Failure or refusal to remain at specified place or to accompany enforcement officer](sections/0059-failure-or-refusal-to-remain-at-specified-place-or-to-accompany-enforc.md)
-- [Section 60: Failure or refusal to permit blood specimen to be taken](sections/0060-failure-or-refusal-to-permit-blood-specimen-to-be-taken.md)
+- [Section 60: Failure or refusal to permit blood specimen to be taken or to undergo compulsory impairment test](sections/0060-failure-or-refusal-to-permit-blood-specimen-to-be-taken-or-to-undergo.md)
 - [Section 61: Person in charge of motor vehicle causing injury or death](sections/0061-person-in-charge-of-motor-vehicle-causing-injury-or-death.md)
 - [Section 62: Causing injury or death in circumstances to which section 61 does not apply](sections/0062-causing-injury-or-death-in-circumstances-to-which-section-61-does-not.md)
 - [Section 63: Further penalty in certain cases where person driving vehicle used in transport service](sections/0063-further-penalty-in-certain-cases-where-person-driving-vehicle-used-in.md)
@@ -248,9 +250,11 @@
 - [Section 69: Who must undergo evidential breath test](sections/0069-who-must-undergo-evidential-breath-test.md)
 - [Section 70: Person may be required to undergo further evidential breath test if initial test fails to produce result](sections/0070-person-may-be-required-to-undergo-further-evidential-breath-test-if-in.md)
 - [Section 70A: Right to elect blood test](sections/0070a-right-to-elect-blood-test.md)
-- [Section 71: Meaning of *apparently younger than 20*](sections/0071-meaning-of-apparently-younger-than-20.md)
+- [Section 71: Meaning of apparently younger than 20](sections/0071-meaning-of-apparently-younger-than-20.md)
+- [Section 71A: Requirement to undergo compulsory impairment test](sections/0071a-requirement-to-undergo-compulsory-impairment-test.md)
 - [Section 72: Who must give blood specimen at places other than hospital or surgery](sections/0072-who-must-give-blood-specimen-at-places-other-than-hospital-or-surgery.md)
 - [Section 73: Who must give blood specimen in hospital or surgery](sections/0073-who-must-give-blood-specimen-in-hospital-or-surgery.md)
+- [Section 73A: Evidence of controlled drug in blood sample taken under section 72 or 73 may not be used as evidence of use of controlled drugs in prosecutions under Misuse of Drugs Act 1975](sections/0073a-evidence-of-controlled-drug-in-blood-sample-taken-under-section-72-or.md)
 - [Section 74: Procedure for dealing with blood specimens](sections/0074-procedure-for-dealing-with-blood-specimens.md)
 
 *Evidential provisions*
@@ -593,6 +597,7 @@
 
 - [Section 208: Appointment of enforcement officers and dangerous goods enforcement officers](sections/0208-appointment-of-enforcement-officers-and-dangerous-goods-enforcement-of.md)
 - [Section 209: Taking of blood specimens for statistical or research purposes](sections/0209-taking-of-blood-specimens-for-statistical-or-research-purposes.md)
+- [Section 209A: Analysing blood specimens for statistical or research purposes related to use of drugs or alcohol](sections/0209a-analysing-blood-specimens-for-statistical-or-research-purposes-related.md)
 - [Section 210: Service of notices](sections/0210-service-of-notices.md)
 - [Section 211: Commissioner to provide traffic accident reports](sections/0211-commissioner-to-provide-traffic-accident-reports.md)
 - [Section 211A: Payment of fees](sections/0211a-payment-of-fees.md)

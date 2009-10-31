@@ -8,11 +8,11 @@
 
     - **(ii)** without an appropriate driver licence; or
 
-  - **(b)** Drives a motor vehicle contrary to the conditions of his or her driver licence; or
+  - **(b)** drives a motor vehicle contrary to the conditions of his or her driver licence; or
 
-  - **(c)** Is the driver of a motor vehicle and fails to produce his or her driver licence for inspection without delay after being required to do so by an enforcement officer; or
+  - **(c)** is the driver of a motor vehicle and fails to produce his or her driver licence for inspection without delay after being required to do so by an enforcement officer; or
 
-  - **(d)** Fails to return his or her driver licence to the Agency, a person appointed by the Agency, or a member of the police when required to do so by subsection (2) or subsection (3) or subsection (4A) of section 30.
+  - **(d)** fails to return his or her driver licence to the Agency, a person appointed by the Agency, or a member of the police when required to do so by subsection (2) or subsection (3) or subsection (4A) of section 30.
 
 - **(2)** The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $1,000.
 

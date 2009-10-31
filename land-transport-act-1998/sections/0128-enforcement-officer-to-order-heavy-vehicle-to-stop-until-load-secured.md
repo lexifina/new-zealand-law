@@ -4,8 +4,8 @@
 
 - **(2)** The enforcement officer must also direct that—
 
-  - **(a)** The vehicle be kept stopped; or
+  - **(a)** the vehicle be kept stopped; or
 
-  - **(b)** The vehicle be moved to a place of safety approved by the officer and be kept stopped at that place—
+  - **(b)** the vehicle be moved to a place of safety approved by the officer and be kept stopped at that place—
 
   until the load or part of the load is secured and contained in such a manner that it cannot fall or escape from the vehicle, or is removed from the vehicle.

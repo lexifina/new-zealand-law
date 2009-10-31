@@ -2,9 +2,9 @@
 
 - **(1)** Without limiting the generality of section 167(1)(j), regulations may be made under that provision prescribing, or providing for the fixing of, fees and charges payable for all or any of the following purposes:
 
-  - **(a)** To provide funds for the establishment, maintenance, and operation of facilities, works, goods, and services under the Transport Act 1962, the Road User Charges Act 1977, Part 1 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Railways Act 2005, the Government Roading Powers Act 1989, the Land Transport Management Act 2003, this Act, or any other enactment relating to land transport:
+  - **(a)** to provide funds for the establishment, maintenance, and operation of facilities, works, goods, and services under the Transport Act 1962, the Road User Charges Act 1977, Part 1 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Railways Act 2005, the Government Roading Powers Act 1989, the Land Transport Management Act 2003, this Act, or any other enactment relating to land transport:
 
-  - **(b)** To meet, or assist in meeting, the costs and expenses incurred by the Agency or the Crown in the exercise of functions or powers, or in the performance of duties, or the provision of services under any enactment specified in paragraph (a) or any other enactment relating to land transport.
+  - **(b)** to meet, or assist in meeting, the costs and expenses incurred by the Agency or the Crown in the exercise of functions or powers, or in the performance of duties, or the provision of services under any enactment specified in paragraph (a) or any other enactment relating to land transport.
 
   - **(c)** to meet, or assist in meeting, the costs incurred by a regional council in processing notifications of the commencement, variation, or withdrawal of commercial public transport services under the Public Transport Management Act 2008.
 
@@ -14,19 +14,19 @@
 
 - **(4)** Any regulation under section 167(1)(j) may—
 
-  - **(a)** Specify the persons by whom, and to whom, any fees or charges, or both, are payable:
+  - **(a)** specify the persons by whom, and to whom, any fees or charges, or both, are payable:
 
-  - **(b)** Prescribe, or provide for the fixing of, additional fees or charges, or both, for services or work carried out outside normal working hours, at weekends, or on statutory holidays:
+  - **(b)** prescribe, or provide for the fixing of, additional fees or charges, or both, for services or work carried out outside normal working hours, at weekends, or on statutory holidays:
 
-  - **(c)** Prescribe, or provide for the fixing of, charges for reimbursement of travelling time, accommodation, and other expenses:
+  - **(c)** prescribe, or provide for the fixing of, charges for reimbursement of travelling time, accommodation, and other expenses:
 
-  - **(d)** Provide for the refund, waiver, or rebate or enabling the refund, waiver, or rebate, of any fee or charge, or both:
+  - **(d)** provide for the refund, waiver, or rebate or enabling the refund, waiver, or rebate, of any fee or charge, or both:
 
-  - **(e)** Fix, or empower the fixing of, a date by which any fee or charge is to be paid:
+  - **(e)** fix, or empower the fixing of, a date by which any fee or charge is to be paid:
 
-  - **(f)** Fix, or enable the fixing of, discounts for early payment of any fee or charge, and penalties for late payment:
+  - **(f)** fix, or enable the fixing of, discounts for early payment of any fee or charge, and penalties for late payment:
 
-  - **(g)** Prescribe any returns, and the conditions relating to such returns, to be made by persons by whom any fees, charges, or penalties are payable.
+  - **(g)** prescribe any returns, and the conditions relating to such returns, to be made by persons by whom any fees, charges, or penalties are payable.
 
 - **(5)**
 

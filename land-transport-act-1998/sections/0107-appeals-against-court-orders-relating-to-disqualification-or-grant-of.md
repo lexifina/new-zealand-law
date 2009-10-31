@@ -14,9 +14,9 @@
 
 - **(3)** A person who is disqualified by an order of the High Court from holding or obtaining a driver licence may, with the leave of the Court of Appeal, appeal to that court against a decision of the High Court—
 
-  - **(a)** Refusing to grant the person a limited licence; or
+  - **(a)** refusing to grant the person a limited licence; or
 
-  - **(b)** Refusing to remove the person's disqualification;—
+  - **(b)** refusing to remove the person's disqualification;—
 
   and the provisions of subsections (3) to (5) of section 379A of the Crimes Act 1961 apply with the necessary modifications, as if it were an appeal under that section.
 

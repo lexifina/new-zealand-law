@@ -4,39 +4,39 @@
 
 - **(2)** The national register must show for each driver licence the following information:
 
-  - **(a)** The holder's full name, address, date of birth, place of birth (if known to the Agency), and signature:
+  - **(a)** the holder's full name, address, date of birth, place of birth (if known to the Agency), and signature:
 
-  - **(b)** The number of the licence:
+  - **(b)** the number of the licence:
 
   - **(c)** the original date of issue of the licence and the date of issue of the current licence:
 
-  - **(d)** The date of expiry of the licence:
+  - **(d)** the date of expiry of the licence:
 
-  - **(e)** The class or classes of vehicles to which the licence applies:
+  - **(e)** the class or classes of vehicles to which the licence applies:
 
-  - **(f)** Endorsements applying to the licence:
+  - **(f)** endorsements applying to the licence:
 
-  - **(g)** Any conditions applying to the licence:
+  - **(g)** any conditions applying to the licence:
 
-  - **(h)** Information about any order of disqualification made against the holder of the licence under this Act or any former enactment:
+  - **(h)** information about any order of disqualification made against the holder of the licence under this Act or any former enactment:
 
-  - **(i)** Information about any court order under this Act or any former enactment authorising the issue of a limited licence to the holder (if the holder has been disqualified from holding or obtaining a driver licence):
+  - **(i)** information about any court order under this Act or any former enactment authorising the issue of a limited licence to the holder (if the holder has been disqualified from holding or obtaining a driver licence):
 
-  - **(j)** Information about any order removing a disqualification imposed on the holder under this Act or any former enactment:
+  - **(j)** information about any order removing a disqualification imposed on the holder under this Act or any former enactment:
 
-  - **(k)** Information about any suspension of any licence held by the holder or any disqualification from holding or obtaining a licence imposed on the holder under this Act or any former enactment:
+  - **(k)** information about any suspension of any licence held by the holder or any disqualification from holding or obtaining a licence imposed on the holder under this Act or any former enactment:
 
-  - **(l)** Information about any revocation or suspension of a driver licence entitling the holder to drive a transport service vehicle, or a prohibition placed on the holder from driving any such vehicle, under Part 4A:
+  - **(l)** information about any revocation or suspension of a driver licence entitling the holder to drive a transport service vehicle, or a prohibition placed on the holder from driving any such vehicle, under Part 4A:
 
-  - **(m)** Information about any order of disqualification made against the holder under section 83 of the Criminal Justice Act 1985 or section 124 of the Sentencing Act 2002:
+  - **(m)** information about any order of disqualification made against the holder under section 83 of the Criminal Justice Act 1985 or section 124 of the Sentencing Act 2002:
 
-  - **(n)** Information about any revocation or suspension under this Act or any former enactment of any driver licence held by the holder:
+  - **(n)** information about any revocation or suspension under this Act or any former enactment of any driver licence held by the holder:
 
-  - **(o)** Photographic images of the holder taken for the purposes of this Act:
+  - **(o)** photographic images of the holder taken for the purposes of this Act:
 
-  - **(p)** Information about demerit points recorded under this Act or any other enactment against the holder for any offence:
+  - **(p)** information about demerit points recorded under this Act or any other enactment against the holder for any offence:
 
-  - **(q)** Organ donor information about the holder.
+  - **(q)** organ donor information about the holder.
 
 - **(3)** The national register must also show information identifying whether a person is specifically forbidden to drive a motor vehicle or is disqualified from holding or obtaining a driver licence.
 
@@ -46,15 +46,15 @@
 
 - **(6)** A person who applies to the Agency and pays the prescribed fee (if any) is entitled to the following information stored in the national register in respect of a person named in the application:
 
-  - **(a)** Any information specified in paragraph (d) or paragraph (e) of subsection (2):
+  - **(a)** any information specified in paragraph (d) or paragraph (e) of subsection (2):
 
-  - **(b)** Any information specified in paragraphs (f) to (n) of subsection (2) that is current at the date of the application.
+  - **(b)** any information specified in paragraphs (f) to (n) of subsection (2) that is current at the date of the application.
 
 - **(7)** An application under any of subsections (4) to (6)—
 
-  - **(a)** May be made in writing or electronically or orally; and
+  - **(a)** may be made in writing or electronically or orally; and
 
-  - **(b)** Must describe the person named with sufficient particularity to enable the Agency to identify the person and the licences concerned.
+  - **(b)** must describe the person named with sufficient particularity to enable the Agency to identify the person and the licences concerned.
 
 - **(8)** Information requested under any of subsections (4) to (6) may be given in writing or electronically or orally.
 

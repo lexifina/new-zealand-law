@@ -2,11 +2,11 @@
 
 - **(1)** The following may be incorporated by reference into a rule made by the Minister or the Agency:
 
-  - **(a)** Standards, requirements, or recommended practices of another State or an international organisation:
+  - **(a)** standards, requirements, or recommended practices of another State or an international organisation:
 
-  - **(b)** Standards, requirements, or rules of the New Zealand Standards Association, or a body or organisation outside New Zealand that has functions corresponding to the functions of the New Zealand Standards Council:
+  - **(b)** standards, requirements, or rules of the New Zealand Standards Association, or a body or organisation outside New Zealand that has functions corresponding to the functions of the New Zealand Standards Council:
 
-  - **(c)** Any other written material or document that, in the opinion of the Minister, is too large or impractical to be printed as part of the rule.
+  - **(c)** any other written material or document that, in the opinion of the Minister, is too large or impractical to be printed as part of the rule.
 
 - **(2)** Material incorporated in a rule by reference under subsection (1) forms part of the rule for all purposes, and, if any of that material is amended or replaced by the person or organisation originating the material, the amendment or new version forms part of the rule unless the rules otherwise provide.
 

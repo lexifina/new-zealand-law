@@ -2,11 +2,11 @@
 
 - **(1)** A person may not drive a motor vehicle on a road—
 
-  - **(a)** Without an appropriate current driver licence; or
+  - **(a)** without an appropriate current driver licence; or
 
-  - **(b)** In contravention of the conditions of the person's driver licence; or
+  - **(b)** in contravention of the conditions of the person's driver licence; or
 
-  - **(c)** If the person is disqualified from holding or obtaining a driver licence, or the person's driver licence is suspended or has been revoked, or the driving is contrary to a limited licence.
+  - **(c)** if the person is disqualified from holding or obtaining a driver licence, or the person's driver licence is suspended or has been revoked, or the driving is contrary to a limited licence.
 
 - **(2)** A person may not hold or apply for a driver licence while he or she is disqualified under this Act or any other Act from holding or obtaining a driver licence.
 
@@ -16,21 +16,21 @@
 
 - **(5)** Nothing in subsection (1) or subsection (4) applies if the person driving—
 
-  - **(a)** Is driving an ambulance in an emergency, and—
+  - **(a)** is driving an ambulance in an emergency, and—
 
-    - **(i)** The emergency requires the licensed driver to perform other duties and it is impracticable for him or her to drive the ambulance, or the licensed driver is injured or otherwise unable to drive; and
+    - **(i)** the emergency requires the licensed driver to perform other duties and it is impracticable for him or her to drive the ambulance, or the licensed driver is injured or otherwise unable to drive; and
 
-    - **(ii)** Unless the licensed driver was unable to do so, the licensed driver has requested that person to drive in place of the licensed driver; or
+    - **(ii)** unless the licensed driver was unable to do so, the licensed driver has requested that person to drive in place of the licensed driver; or
 
-  - **(b)** Is a member of a fire brigade and drives a motor vehicle used by a fire brigade for attendance at emergencies, so long as the vehicle being used at the time is used on urgent fire brigade service and it is impracticable for an appropriately licensed person to drive the vehicle; or
+  - **(b)** is a member of a fire brigade and drives a motor vehicle used by a fire brigade for attendance at emergencies, so long as the vehicle being used at the time is used on urgent fire brigade service and it is impracticable for an appropriately licensed person to drive the vehicle; or
 
-  - **(c)** Is a Police employee and drives a motor vehicle in an emergency requiring Police attendance, and—
+  - **(c)** is a Police employee and drives a motor vehicle in an emergency requiring Police attendance, and—
 
-    - **(i)** The emergency is not reasonably foreseeable; and
+    - **(i)** the emergency is not reasonably foreseeable; and
 
-    - **(ii)** The driving is necessary in the interests of safety or public order; and
+    - **(ii)** the driving is necessary in the interests of safety or public order; and
 
-    - **(iii)** An appropriately licensed person is not readily available.
+    - **(iii)** an appropriately licensed person is not readily available.
 
 ## History
 

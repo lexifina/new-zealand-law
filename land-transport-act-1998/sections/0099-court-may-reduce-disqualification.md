@@ -12,7 +12,7 @@
 
     - **(iii)** section 36A(1)(a) or (c):
 
-    - **(iv)** section 36A(2):
+    - **(iv)** 3section 6A(2):
 
     - **(v)** section 39(1):
 
@@ -24,7 +24,7 @@
 
     - **(ix)** section 61(1) or (2):
 
-    - **(x)** section 62(1); and
+    - **(x)** section 62(1) or (1B); and
 
   - **(c)** has not been convicted in the previous 2 years or concurrently of an offence against section 171 of the Crimes Act 1961 (manslaughter) in which the manslaughter was the result of driving a motor vehicle; and
 
@@ -36,23 +36,23 @@
 
   - **(a)** reduce the disqualification as from such date as may be specified in the order or refuse the application; or
 
-  - **(b)** Treat the application as an application for an order under section 105 (for the grant of a limited licence) and make an order accordingly under that section.
+  - **(b)** treat the application as an application for an order under section 105 (for the grant of a limited licence) and make an order accordingly under that section.
 
 - **(3)** In having regard under subsection (2) to the conduct of the applicant subsequent to an order disqualifying the applicant from holding or obtaining a driver licence, the court must have regard to—
 
   - **(a)** whether or not the opportunity to attend a programme approved under section 99A was reasonably available to the applicant; and
 
-  - **(b)** Whether or not the applicant attended that approved programme; and
+  - **(b)** whether or not the applicant attended that approved programme; and
 
-  - **(c)** Any report of a person conducting such an approved programme on the conduct of the applicant, and on the applicant's awareness of the responsibilities of drivers and suitability to hold or obtain a driver licence; and
+  - **(c)** any report of a person conducting such an approved programme on the conduct of the applicant, and on the applicant's awareness of the responsibilities of drivers and suitability to hold or obtain a driver licence; and
 
-  - **(d)** Any report which relates to the medical condition of the applicant and which is from a medical practitioner attached to an Assessment Centre attended by the person other than under an order made under section 65.
+  - **(d)** any report which relates to the medical condition of the applicant and which is from a medical practitioner attached to an Assessment Centre attended by the person other than under an order made under section 65.
 
 - **(4)** If an application under this section is refused,—
 
-  - **(a)** The court may accept a further application in respect of the same order if satisfied that the application is supported by relevant evidence that was not available when the previous application was heard; but
+  - **(a)** the court may accept a further application in respect of the same order if satisfied that the application is supported by relevant evidence that was not available when the previous application was heard; but
 
-  - **(b)** Otherwise, a further application in respect of the same order may not be considered until at least 3 months after the date of that refusal.
+  - **(b)** otherwise, a further application in respect of the same order may not be considered until at least 3 months after the date of that refusal.
 
 - **(5)** If the disqualification was ordered by a District Court, every application under this section concerning that disqualification must be made to a District Court Judge.
 
@@ -64,6 +64,7 @@
 
 - The heading to section 99 was amended, as from 16 January 2006, by section 53(1) Land Transport Amendment Act 2005 (2005 No 77) by substituting the word reduce for the word remove. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
 - Subsection (1) was substituted, as from 16 January 2006, by section 53(2) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 99(1)(b)(x): amended, on 1 November 2009, by section 39(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Subsection (1A) was inserted, as from 16 January 2006, by section 53(2) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
 - Subsection (2)(a) was amended, as from 16 January 2006, by section 53(3) Land Transport Amendment Act 2005 (2005 No 77) by substituting the word reduce for the word remove. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
 - Subsection (3)(a) was substituted, as from 16 January 2006, by section 53(4) Land Transport Amendment Act 2005 (2005 No 77).

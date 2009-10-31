@@ -6,7 +6,7 @@
 
     - **(i)** is deemed to be expired and of no effect under section 29A(2); or
 
-    - **(ii)** expired during the period beginning on 22 June 2005 and ending on the close of 15 January 2006; and
+    - **(ii)** expired during the period beginning on 22 June 2005 and ending on the close of 15 January 2006; and
 
   - **(b)** the person has not, with respect to a conviction for an offence specified in paragraph (a) or paragraph (b) of the definition of specified serious offence in section 29A(4), been sentenced to imprisonment for a term exceeding 12 months.
 

@@ -6,9 +6,9 @@
 
 - **(3)** The Agency may—
 
-  - **(a)** Issue licences for a period not exceeding 11 years in cases provided for by the rules:
+  - **(a)** issue licences for a period not exceeding 11 years in cases provided for by the rules:
 
-  - **(b)** Extend, in accordance with the rules, the term of a driver licence by 1 further period not exceeding 12 months.
+  - **(b)** extend, in accordance with the rules, the term of a driver licence by 1 further period not exceeding 12 months.
 
 - **(4)** All driver licences in force immediately before this subsection comes into force continue in force and expire on a date to be determined in accordance with the rules, even though they may have been valid for more than 10 years when issued.
 

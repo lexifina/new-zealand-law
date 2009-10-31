@@ -6,9 +6,9 @@
 
 - **(3)** The following provisions apply to the tests and examinations:
 
-  - **(a)** The Agency must give the person who is to be tested or examined not less than 14 clear days' notice of the date, time, and place of each test and examination:
+  - **(a)** the Agency must give the person who is to be tested or examined not less than 14 clear days' notice of the date, time, and place of each test and examination:
 
-  - **(b)** The tests and examinations must be carried out under the supervision of the Agency.
+  - **(b)** the tests and examinations must be carried out under the supervision of the Agency.
 
 - **(4)** The driver licence of a person who fails to pass the prescribed tests and examinations is suspended until the person passes the tests and examinations, and, if a person fails without reasonable excuse to attend on the date and at the time and place specified in a notice given under subsection (3)(a), the person's licence is to be treated as having been suspended until the person presents himself or herself for the purpose of undergoing the prescribed tests and examinations.
 

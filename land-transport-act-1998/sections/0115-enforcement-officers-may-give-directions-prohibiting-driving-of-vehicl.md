@@ -22,15 +22,15 @@
 
 - **(3)** An enforcement officer who believes on reasonable grounds that a vehicle on a road is not in a safe condition to be driven on the road, may—
 
-  - **(a)** Affix or cause to be affixed to the vehicle a notice to that effect in a form approved by the Agency by notice in the *Gazette*; and
+  - **(a)** affix or cause to be affixed to the vehicle a notice to that effect in a form approved by the Agency by notice in the *Gazette*; and
 
-  - **(b)** Give the driver or owner of the vehicle a notice in a form approved by the Agency by notice in the *Gazette* stating that the vehicle must be removed from the road and may not be driven on a road until—
+  - **(b)** give the driver or owner of the vehicle a notice in a form approved by the Agency by notice in the *Gazette* stating that the vehicle must be removed from the road and may not be driven on a road until—
 
-    - **(i)** It has been inspected by a person authorised by the Agency; and
+    - **(i)** it has been inspected by a person authorised by the Agency; and
 
-    - **(ii)** The person is satisfied that the vehicle is in a safe condition for driving on the road; and
+    - **(ii)** the person is satisfied that the vehicle is in a safe condition for driving on the road; and
 
-    - **(iii)** New evidence of vehicle inspection has been issued for the vehicle by a person authorised by the Agency and is displayed on that vehicle.
+    - **(iii)** new evidence of vehicle inspection has been issued for the vehicle by a person authorised by the Agency and is displayed on that vehicle.
 
 - **(4)** A notice under subsection (1) may include a condition to the effect that the vehicle may continue to be driven to reach a specified place for repair or may continue to be driven for a given time or under limitations as to speed or route or otherwise.
 

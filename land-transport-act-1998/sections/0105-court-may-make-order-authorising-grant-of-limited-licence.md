@@ -4,43 +4,43 @@
 
 - **(2)** The court may make an order under this section if satisfied that—
 
-  - **(a)** The disqualification or suspension has resulted or will result in—
+  - **(a)** the disqualification or suspension has resulted or will result in—
 
-    - **(i)** Extreme hardship to the applicant (whether in relation to employment or otherwise); or
+    - **(i)** extreme hardship to the applicant (whether in relation to employment or otherwise); or
 
-    - **(ii)** Undue hardship to a person other than the applicant (whether in relation to employment or otherwise); and
+    - **(ii)** undue hardship to a person other than the applicant (whether in relation to employment or otherwise); and
 
-  - **(b)** An order under this section is not contrary to the interests of public safety.
+  - **(b)** an order under this section is not contrary to the interests of public safety.
 
 - **(3)** In making an order under this section, the court—
 
-  - **(a)** Must specify—
+  - **(a)** must specify—
 
-    - **(i)** The purpose for which the limited licence is issued; and
+    - **(i)** the purpose for which the limited licence is issued; and
 
-    - **(ii)** The particular vehicle or the type of vehicle which may be driven; and
+    - **(ii)** the particular vehicle or the type of vehicle which may be driven; and
 
-    - **(iii)** The days of the week and times at which that vehicle may be driven; and
+    - **(iii)** the days of the week and times at which that vehicle may be driven; and
 
-    - **(iv)** Such other matters as may be necessary to limit the order to alleviating the hardship which was alleged and proved; and
+    - **(iv)** such other matters as may be necessary to limit the order to alleviating the hardship which was alleged and proved; and
 
-  - **(b)** May specify in the order such other matters as the court thinks fit.
+  - **(b)** may specify in the order such other matters as the court thinks fit.
 
 - **(4)** If the application relates to a disqualification order made by a District Court, the application must be made to a District Court Judge exercising jurisdiction in the court by which the order was made.
 
 - **(5)** If an application under this section is refused,—
 
-  - **(a)** The court may accept a further application in respect of the same order if satisfied that the application is supported by relevant evidence that was not available when the previous application was heard; but
+  - **(a)** the court may accept a further application in respect of the same order if satisfied that the application is supported by relevant evidence that was not available when the previous application was heard; but
 
-  - **(b)** Otherwise, a further application in respect of the same order may not be considered until at least 3 months after the date of that refusal.
+  - **(b)** otherwise, a further application in respect of the same order may not be considered until at least 3 months after the date of that refusal.
 
 - **(6)** If the court makes an order under this section, the Agency must, despite anything in this Act to the contrary but otherwise subject to the provisions of this Act, issue to the person entitled to it a limited licence in accordance with the terms of the order.
 
 - **(7)** If the holder of a limited licence, or a person who is authorised to obtain a limited licence but has not become the holder of such a licence, is convicted of an offence for which an order of disqualification is imposed,—
 
-  - **(a)** The limited licence must be revoked or may not be issued (as the case may be) and the original order of disqualification is revived and has effect for the balance of the term for which it was originally imposed; and
+  - **(a)** the limited licence must be revoked or may not be issued (as the case may be) and the original order of disqualification is revived and has effect for the balance of the term for which it was originally imposed; and
 
-  - **(b)** Unless the court orders otherwise, the period of disqualification under the revived order of disqualification runs concurrently with the order of disqualification in respect of the second offence.
+  - **(b)** unless the court orders otherwise, the period of disqualification under the revived order of disqualification runs concurrently with the order of disqualification in respect of the second offence.
 
 - **(8)** The holder of a limited licence that is revoked under subsection (7) must immediately, and whether demand is made on the holder or not, surrender his or her licence to the court by which he or she is convicted or to an enforcement officer or at an office of the Agency.
 

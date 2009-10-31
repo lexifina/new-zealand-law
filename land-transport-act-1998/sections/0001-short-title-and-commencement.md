@@ -8,7 +8,7 @@
 
 - **(4)**
 
-- **(5)** The rest of this Act comes into force on 1 March 1999.
+- **(5)** The rest of this Act comes into force on 1 March 1999.
 
 ## History
 

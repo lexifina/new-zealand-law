@@ -2,17 +2,17 @@
 
 - **(1)** If an order has been made under section 65 and the person in respect of whom the order was made—
 
-  - **(a)** Has unsuccessfully applied to the Agency for an order under section 100; and
+  - **(a)** has unsuccessfully applied to the Agency for an order under section 100; and
 
-  - **(b)** Considers that the Agency should have made an order under that section,—
+  - **(b)** considers that the Agency should have made an order under that section,—
 
   that person may appeal to a District Court against the refusal of the Agency to make that order.
 
 - **(2)** In determining the appeal, the court may—
 
-  - **(a)** Direct the Agency to make an order under section 100; or
+  - **(a)** direct the Agency to make an order under section 100; or
 
-  - **(b)** Dismiss the appeal.
+  - **(b)** dismiss the appeal.
 
 ## History
 

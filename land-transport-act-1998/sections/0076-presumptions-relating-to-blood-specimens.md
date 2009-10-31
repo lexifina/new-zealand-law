@@ -2,9 +2,9 @@
 
 - **(1)** In proceedings for an offence against this Act it is to be presumed, in the absence of proof to the contrary, that,—
 
-  - **(a)** If a certificate referred to in section 75 names a person having the same name, address, and occupation as the defendant as the person from whom the specimen of blood was taken, the specimen was taken from the defendant:
+  - **(a)** if a certificate referred to in section 75 names a person having the same name, address, and occupation as the defendant as the person from whom the specimen of blood was taken, the specimen was taken from the defendant:
 
-  - **(b)** Every approved analyst who signed a certificate referred to in section 75(5) was duly authorised to sign it:
+  - **(b)** every approved analyst who signed a certificate referred to in section 75(5) was duly authorised to sign it:
 
   - **(c)** If the bottle in which a blood specimen (or part of a blood specimen) was placed was received by a medical practitioner or medical officer in a sealed blood specimen collecting kit, the bottle contained a substance (whether or not a combination or mixture of 2 or more substances) and that substance was a preservative and anti-coagulant.
 

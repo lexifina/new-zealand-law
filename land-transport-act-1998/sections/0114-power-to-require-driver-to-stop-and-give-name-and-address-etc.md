@@ -8,15 +8,15 @@
 
 - **(3)** An enforcement officer may require the driver of a vehicle that is stopped under this Act to—
 
-  - **(a)** Remain stopped for as long as is reasonably necessary for an enforcement officer to obtain the particulars referred to in paragraph (b), or to complete the exercise of any other power conferred on an enforcement officer by this Act; and
+  - **(a)** remain stopped for as long as is reasonably necessary for an enforcement officer to obtain the particulars referred to in paragraph (b), or to complete the exercise of any other power conferred on an enforcement officer by this Act; and
 
-  - **(b)** On demand by an enforcement officer,—
+  - **(b)** on demand by an enforcement officer,—
 
-    - **(i)** Give his or her name and address and date of birth, or such of those particulars as the enforcement officer may specify; and
+    - **(i)** give his or her name and address and date of birth, or such of those particulars as the enforcement officer may specify; and
 
-    - **(ii)** State whether or not he or she is the owner of the vehicle; and
+    - **(ii)** state whether or not he or she is the owner of the vehicle; and
 
-    - **(iii)** If the driver is not the owner of the vehicle, give the name and address of the owner or such particulars within the driver's knowledge as may lead to the identification of the owner.
+    - **(iii)** if the driver is not the owner of the vehicle, give the name and address of the owner or such particulars within the driver's knowledge as may lead to the identification of the owner.
 
 - **(4)** The driver of a vehicle that is stopped under subsection (2) is not obliged to remain stopped if the vehicle with flashing lights and siren does not itself stop in the near vicinity of the place where the driver has stopped.
 
@@ -24,9 +24,9 @@
 
 - **(6)** An enforcement officer may arrest a person without warrant if the officer has good cause to suspect the person of having—
 
-  - **(a)** Failed to comply with this section or a signal or request or requirement under this section; or
+  - **(a)** failed to comply with this section or a signal or request or requirement under this section; or
 
-  - **(b)** Given false or misleading information under this section.
+  - **(b)** given false or misleading information under this section.
 
 ## History
 

@@ -2,9 +2,9 @@
 
 - **(1)** If 50 or more demerit points have been recorded against a person, the Agency must, when reasonably practicable, send that person a notice in writing telling the person—
 
-  - **(a)** The number of demerit points recorded against that person; and
+  - **(a)** the number of demerit points recorded against that person; and
 
-  - **(b)** The consequences of further demerit points being recorded against that person.
+  - **(b)** the consequences of further demerit points being recorded against that person.
 
 - **(2)** No suspension imposed under section 90 in respect of a person's driver licence, or disqualification imposed under that section in respect of a person, is invalid merely because—
 

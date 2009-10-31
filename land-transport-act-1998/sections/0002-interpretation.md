@@ -2,47 +2,47 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **Accompany**, in relation to the accompanying of an enforcement officer to a place, includes remaining with an enforcement officer at a place whether or not a journey is involved
+  **accompany**, in relation to the accompanying of an enforcement officer to a place, includes remaining with an enforcement officer at a place whether or not a journey is involved
 
   **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-  **Alternative fuel system** means a fuel storage and conducting system that is used to provide liquid petroleum gas, compressed natural gas, or any other pressurised liquid or gaseous fuel (other than petrol or diesel) for the purpose of propulsion of a vehicle
+  **alternative fuel system** means a fuel storage and conducting system that is used to provide liquid petroleum gas, compressed natural gas, or any other pressurised liquid or gaseous fuel (other than petrol or diesel) for the purpose of propulsion of a vehicle
 
-  **Ambulance** means a motor vehicle designed and used principally for the carriage of sick or injured persons
+  **ambulance** means a motor vehicle designed and used principally for the carriage of sick or injured persons
 
-  **Apparently younger than 20** has the same meaning as it has in section 71
+  **apparently younger than 20** has the same meaning as it has in section 71
 
-  **Approved analyst** means—
+  **approved analyst** means—
 
-  - **(a)** A person who is designated by the Science Minister, by notice in the *Gazette*, as the analyst in charge of an approved laboratory; or
+  - **(a)** a person who is designated by the Science Minister, by notice in the *Gazette*, as the analyst in charge of an approved laboratory; or
 
-  - **(b)** A person who works in an approved laboratory and who is authorised, by the analyst in charge of that laboratory, to act as an approved analyst, either generally or in a particular case:
+  - **(b)** a person who works in an approved laboratory and who is authorised, by the analyst in charge of that laboratory, to act as an approved analyst, either generally or in a particular case:
 
-  **Approved health authority** means an institution approved by the Minister, with the agreement of the Minister of Health, for the purposes of section 209
+  **approved health authority** means an institution approved by the Minister, with the agreement of the Minister of Health, for the purposes of section 209
 
-  **Approved laboratory** means a laboratory approved by the Science Minister, by notice in the *Gazette*, for the purposes of analysing blood specimens taken for the purposes of this Act
+  **approved laboratory** means a laboratory approved by the Science Minister, by notice in the *Gazette*, for the purposes of analysing blood specimens taken for the purposes of this Act
 
   **approved taxi organisation** means a taxi organisation approved or deemed to be approved by the Agency under this Act, the regulations, or the rules
 
-  **Approved vehicle surveillance equipment** means vehicle surveillance equipment of a kind approved by the Minister of Police, by notice in the *Gazette*
+  **approved vehicle surveillance equipment** means vehicle surveillance equipment of a kind approved by the Minister of Police, by notice in the *Gazette*
 
-  **Assessment Centre** means an establishment for the time being approved as an Assessment Centre for the purposes of this Act by the chief executive of the Ministry of Health
+  **assessment centre** means an establishment for the time being approved as an assessment centre for the purposes of this Act by the chief executive of the Ministry of Health
 
-  **Axle** means 1 or more shafts, spindles, or bearings in the same vertical transverse plane by means of which, in conjunction with wheels mounted on those shafts, spindles, or bearings, a portion of the weight of the vehicle is transmitted to the roadway; and, except as the provisions of this Act or of the rules otherwise provide, the following provisions apply for the purposes of this Act and the regulations and rules
+  **axle** means 1 or more shafts, spindles, or bearings in the same vertical transverse plane by means of which, in conjunction with wheels mounted on those shafts, spindles, or bearings, a portion of the weight of the vehicle is transmitted to the roadway; and, except as the provisions of this Act or of the rules otherwise provide, the following provisions apply for the purposes of this Act and the regulations and rules
 
-  - **(a)** If 2 or more wheels of a motor vehicle are substantially in the same line transversely and some or all of them have separate axles, the axles of all those wheels are to be treated as 1 axle:
+  - **(a)** if 2 or more wheels of a motor vehicle are substantially in the same line transversely and some or all of them have separate axles, the axles of all those wheels are to be treated as 1 axle:
 
-  - **(b)** If the longitudinal centre line of an axle of a motor vehicle is less than 1 metre distant from the longitudinal centre line of another axle, the 2 axles are to be treated as 1 axle (*a dual axle*):
+  - **(b)** if the longitudinal centre line of an axle of a motor vehicle is less than 1 metre distant from the longitudinal centre line of another axle, the 2 axles are to be treated as 1 axle (*a dual axle*):
 
-  - **(c)** For the purposes of measuring the distance of a dual axle from any other axle, the measurement must be taken from the longitudinal centre line of that 1 of the 2 axles comprising the dual axle which is nearer to the axle from which the distance is to be measured:
+  - **(c)** for the purposes of measuring the distance of a dual axle from any other axle, the measurement must be taken from the longitudinal centre line of that 1 of the 2 axles comprising the dual axle which is nearer to the axle from which the distance is to be measured:
 
-  **Blood specimen** means a specimen of venous blood taken in accordance with normal medical procedures
+  **blood specimen** means a specimen of venous blood taken in accordance with normal medical procedures
 
-  **Blood specimen collecting kit** means a package having endorsed on it or affixed to it or included in it a label indicating that it is a blood specimen collecting kit and that it has been supplied by or on behalf of a laboratory for the time being approved by the Science Minister, by notice in the *Gazette*, for the purpose of supplying or causing to be supplied blood specimen collecting kits
+  **blood specimen collecting kit** means a package having endorsed on it or affixed to it or included in it a label indicating that it is a blood specimen collecting kit and that it has been supplied by or on behalf of a laboratory for the time being approved by the Science Minister, by notice in the *Gazette*, for the purpose of supplying or causing to be supplied blood specimen collecting kits
 
-  **Blood test** means the taking of a blood specimen for analysis
+  **blood test** means the analysis of a blood specimen
 
-  **Blood test fee** means the blood test fee prescribed by the Minister of Police, by notice in the *Gazette*, under section 67
+  **blood test fee** means the fee for the analysis of a blood specimen prescribed by the Minister of Police, by notice in the *Gazette*, under section 67
 
   **Board**
 
@@ -54,21 +54,23 @@
 
 > Board and Transfund: this definition was repealed, as from 1 December 2004, by section 3(1) Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.
 
-  **Breath screening device** means a device of a kind approved for the purpose of breath screening tests by the Minister of Police, by notice in the *Gazette*
+  **breath screening device** means a device of a kind approved for the purpose of breath screening tests by the Minister of Police, by notice in the *Gazette*
 
-  **Breath screening test** means a test carried out by means of a breath screening device in a manner prescribed in respect of that device by the Minister of Police, by notice in the *Gazette*
+  **breath screening test** means a test carried out by means of a breath screening device in a manner prescribed in respect of that device by the Minister of Police, by notice in the *Gazette*
 
-  **Carriage** includes haulage
+  **carriage** includes haulage
 
-  **certificate of compliance** means a certificate given under section 75A by a person authorised by the Science Minister.
+  **certificate of compliance** means a certificate given under section 75A by a person authorised by the Science Minister
 
 > certificate of compliance: this definition was inserted, as from 29 December 2001, by section 4(1) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 
-  **Certificate of loading** means a certificate of loading issued under the regulations or the rules
+  **certificate of loading** means a certificate of loading issued under the regulations or the rules
 
   **commercial public transport service** has the same meaning as in section 4 of the Public Transport Management Act 2008
 
   **Commissioner** means the Commissioner of Police
+
+  **compulsory impairment test** means a test, carried out in a manner prescribed by the Minister of Police by notice in the *Gazette*, to determine whether a person’s capacity to drive is impaired
 
   **Conclusive evidential breath-testing device**
 
@@ -90,21 +92,21 @@
 
   **cumulative work period** means a set of cumulative work days between continuous periods of rest time of at least 24 hours
 
-  **Dangerous goods** means goods declared by rules made under this Act to be dangerous goods
+  **dangerous goods** means goods declared by rules made under this Act to be dangerous goods
 
-  **Dangerous goods enforcement officer** means a person appointed by warrant under section 208
+  **dangerous goods enforcement officer** means a person appointed by warrant under section 208
 
-  **Design**, in relation to a motor vehicle, refers to the construction of the motor vehicle, and not its use or intended use; and **designed** has a corresponding meaning
+  **design**, in relation to a motor vehicle, refers to the construction of the motor vehicle, and not its use or intended use; and **designed** has a corresponding meaning
 
-  **Doctor's surgery** means a medical practitioner's surgery or any other place where a medical examination or medical care or treatment is carried out or given
+  **doctor's surgery** means a medical practitioner's surgery or any other place where a medical examination or medical care or treatment is carried out or given
 
 > Doctor's surgery: this definition was amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word registered. *See* sections 178 to 227 of that Act as to the transitional provisions.
 
-  **Drink** means alcoholic drink
+  **drink** means alcoholic drink
 
-  **Driver**, in relation to a vehicle, includes the rider of the motor cycle or moped or bicycle; and **drive** has a corresponding meaning
+  **driver**, in relation to a vehicle, includes the rider of the motor cycle or moped or bicycle; and *drive* has a corresponding meaning
 
-  **Driver licence** means a licence to drive that is issued or has effect under this Act; and includes an endorsement on a driver licence
+  **driver licence** means a licence to drive that is issued or has effect under this Act; and includes an endorsement on a driver licence
 
   **enforcement authority**, in relation to an infringement offence, means—
 
@@ -122,7 +124,7 @@
 
   - **(e)** a public road controlling authority that is an enforcement authority for the purposes of an Order in Council made under section 46 of the Land Transport Management Act 2003, in the case of an infringement offence that is a toll offence.
 
-  **Enforcement officer** means—
+  **enforcement officer** means—
 
   - **(a)** A sworn member of the Police:
 
@@ -130,31 +132,31 @@
 
   - **(c)** A person who is appointed to that office by warrant under section 208 or who holds that office by virtue of this Act:
 
-  **Evidence of vehicle inspection**, in relation to a vehicle, means any certificate, label, or document issued under this Act as evidence of the completion of the periodic vehicle inspection requirements in respect of that vehicle
+  **evidence of vehicle inspection**, in relation to a vehicle, means any certificate, label, or document issued under this Act as evidence of the completion of the periodic vehicle inspection requirements in respect of that vehicle
 
-  **Evidential breath test** means a test carried out by means of an evidential breath-testing device in a manner prescribed in respect of that device by the Minister of Police, by notice in the *Gazette*
+  **evidential breath test** means a test carried out by means of an evidential breath-testing device in a manner prescribed in respect of that device by the Minister of Police, by notice in the *Gazette*
 
-  **Evidential breath-testing device** means a device of a kind approved for the purpose of evidential breath tests by the Minister of Police, by notice in the *Gazette*
+  **evidential breath-testing device** means a device of a kind approved for the purpose of evidential breath tests by the Minister of Police, by notice in the *Gazette*
 
-  **Financial year**, in relation to the Agency, means the period of 12 months commencing on 1 July and ending with the close of 30 June
+  **financial year**, in relation to the Agency, means the period of 12 months commencing on 1 July and ending with the close of 30 June
 
-  **Fire brigade** includes—
+  **fire brigade** includes—
 
-  - **(a)** A volunteer fire brigade, a defence fire brigade, and an industrial fire brigade (as those terms are defined in section 2 of the Fire Service Act 1975); and
+  - **(a)** a volunteer fire brigade, a defence fire brigade, and an industrial fire brigade (as those terms are defined in section 2 of the Fire Service Act 1975); and
 
-  - **(b)** An airport fire brigade; and
+  - **(b)** an airport fire brigade; and
 
-  - **(c)** The employed firefighters or other members of any fire brigade referred to in this definition:
+  - **(c)** the employed firefighters or other members of any fire brigade referred to in this definition:
 
-  **Former enactment** means a provision of the Transport Act 1962, or of Part 2 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986, or of the Land Transport Act 1993, repealed by this Act
+  **former enactment** means a provision of the Transport Act 1962, or of Part 2 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986, or of the Land Transport Act 1993, repealed by this Act
 
-  **Goods** means all kinds of movable personal property; and includes articles sent by post, and animals
+  **goods** means all kinds of movable personal property; and includes articles sent by post, and animals
 
   **goods service**—
 
-  - **(a)** means the carriage of goods on any road, whether or not for hire or reward, by means of a motor vehicle whose gross laden weight is 6 000 kg or more; and
+  - **(a)** means the carriage of goods on any road, whether or not for hire or reward, by means of a motor vehicle whose gross laden weight is 6 000 kg or more; and
 
-  - **(b)** includes the letting on hire of a motor vehicle whose gross laden weight is 6 000 kg or more by a person who drives the vehicle or provides a driver for the vehicle, where the motor vehicle is used for the carriage of goods; but
+  - **(b)** includes the letting on hire of a motor vehicle whose gross laden weight is 6 000 kg or more by a person who drives the vehicle or provides a driver for the vehicle, where the motor vehicle is used for the carriage of goods; but
 
   - **(c)** does not include—
 
@@ -180,89 +182,93 @@
 
   - **(b)** does not include a vehicle specified as an exempt goods service vehicle in the regulations or the rules
 
-  **Gross laden weight**, in relation to a motor vehicle, means—
+  **gross laden weight**, in relation to a motor vehicle, means—
 
-  - **(a)** The greatest of the following weights:
+  - **(a)** the greatest of the following weights:
 
-    - **(i)** A weight specified (subsequent to the latest modification specified, if any) as the gross laden weight of the vehicle by the manufacturer of the vehicle:
+    - **(i)** a weight specified (subsequent to the latest modification specified, if any) as the gross laden weight of the vehicle by the manufacturer of the vehicle:
 
-    - **(ii)** A weight specified as the gross laden weight of the vehicle, or of a vehicle of that kind, by or under the regulations or the rules:
+    - **(ii)** a weight specified as the gross laden weight of the vehicle, or of a vehicle of that kind, by or under the regulations or the rules:
 
-    - **(iii)** The weight of the vehicle, together with the load that the vehicle is for the time being carrying, including equipment and accessories:
+    - **(iii)** the weight of the vehicle, together with the load that the vehicle is for the time being carrying, including equipment and accessories:
 
-  - **(b)** If evidence is adduced in respect of any but not all of the 3 weights referred to in paragraph (a), the greater of the weights, or (as the case may be) the only weight, in respect of which evidence is adduced:
+  - **(b)** if evidence is adduced in respect of any but not all of the 3 weights referred to in paragraph (a), the greater of the weights, or (as the case may be) the only weight, in respect of which evidence is adduced:
 
-  - **(c)** If evidence is not adduced in respect of any of the weights referred to in paragraph (a), the total of the unladen weight of the vehicle and the weight of the maximum load that the vehicle may safely carry:
+  - **(c)** if evidence is not adduced in respect of any of the weights referred to in paragraph (a), the total of the unladen weight of the vehicle and the weight of the maximum load that the vehicle may safely carry:
 
-  **Gross weight**, in relation to a vehicle or combination of vehicles, means the weight of the vehicle or of the vehicles comprising the combination, together with the load that the vehicle or (as the case may be) the vehicles are for the time being carrying, including equipment and accessories; and, for the purposes of this Act and of the regulations and the rules, and without limiting the methods by which the gross weight of a vehicle may be determined, the gross weight of a vehicle may be determined by adding the weight on its axles or groups of axles
+  **gross weight**, in relation to a vehicle or combination of vehicles, means the weight of the vehicle or of the vehicles comprising the combination, together with the load that the vehicle or (as the case may be) the vehicles are for the time being carrying, including equipment and accessories; and, for the purposes of this Act and of the regulations and the rules, and without limiting the methods by which the gross weight of a vehicle may be determined, the gross weight of a vehicle may be determined by adding the weight on its axles or groups of axles
 
-  **Heavy motor vehicle** means a motor vehicle (other than a motorcar that is not used, kept, or available for the carriage of passengers for hire or reward) having a gross laden weight exceeding 3500 kg
+  **health practitioner** has the same meaning as in section 5 of the Health Practitioners Competence Assurance Act 2003
 
-  **Hospital** means a licensed hospital as defined in section 2 of the Hospitals Act 1957
+  **heavy motor vehicle** means a motor vehicle (other than a motorcar that is not used, kept, or available for the carriage of passengers for hire or reward) having a gross laden weight exceeding 3 500 kg
 
-  **Image**, in relation to approved vehicle surveillance equipment, includes a photograph, an electronic form of information storage, and the display and transmission of any pictorial or digital information
+  **hospital** means a licensed hospital as defined in section 2 of the Hospitals Act 1957
 
-  **Infringement offence** means—
+  **image**, in relation to approved vehicle surveillance equipment, includes a photograph, an electronic form of information storage, and the display and transmission of any pictorial or digital information
 
-  - **(a)** A moving vehicle offence:
+  **infringement offence** means—
 
-  - **(b)** An overloading offence:
+  - **(a)** a moving vehicle offence:
+
+  - **(b)** an overloading offence:
 
   - **(ba)** an offence against this Act concerning logbooks that is committed by a transport service driver:
 
-  - **(c)** An infringement offence specified in Schedule 2 of the Transport Act 1962:
+  - **(c)** an infringement offence specified in Schedule 2 of the Transport Act 1962:
 
   - **(ca)** a toll offence:
 
-  - **(d)** Any other offence against this Act or any other enactment that is specified as an infringement offence against this Act (other than an offence that carries a penalty of imprisonment or mandatory disqualification from holding or obtaining a driver licence):
+  - **(d)** any other offence against this Act or any other enactment that is specified as an infringement offence against this Act (other than an offence that carries a penalty of imprisonment or mandatory disqualification from holding or obtaining a driver licence):
 
   **Invalid carriage**
 
 > Invalid carriage: this definition was repealed, as from 22 June 2005, by section 4(2) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
 
-  **Land transport** means transport on land by any means and the infrastructure facilitating such transport; and includes rail, surface-effect vehicles, and harbour ferries
+  **land transport** means transport on land by any means and the infrastructure facilitating such transport; and includes rail, surface-effect vehicles, and harbour ferries
 
-  **Land transport documents** means licences, permits, approvals, authorisations, exemptions, certificates, and similar documents issued under the Transport Act 1962, the Road User Charges Act 1977, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Government Roading Powers Act 1989, or this Act
+  **land transport documents** means licences, permits, approvals, authorisations, exemptions, certificates, and similar documents issued under the Transport Act 1962, the Road User Charges Act 1977, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Government Roading Powers Act 1989, or this Act
 
-  **Land Transport Register** includes—
+  **land transport register** includes—
 
-  - **(a)** Registers kept under this Act, the Railways Act 2005, ; and
+  - **(a)** registers kept under this Act, the Railways Act 2005, ; and
 
-  - **(b)** Other information and records relating to vehicle and operator licensing kept by the Agency:
+  - **(b)** other information and records relating to vehicle and operator licensing kept by the Agency:
 
   **large passenger service vehicle** means any passenger service vehicle that is designed or adapted to carry more than 12 persons (including the driver)
 
-  **Licensed** means,—
+  **licensed** means,—
 
-  - **(a)** In relation to a driver,—
+  - **(a)** in relation to a driver,—
 
-    - **(i)** Licensed by or under this Act to drive vehicles of a specified class or classes; or
+    - **(i)** licensed by or under this Act to drive vehicles of a specified class or classes; or
 
-    - **(ii)** Licensed for a specified purpose or to carry out a specified activity, including an authority conferred by an endorsement on a driver licence:
+    - **(ii)** licensed for a specified purpose or to carry out a specified activity, including an authority conferred by an endorsement on a driver licence:
 
-  - **(b)** In relation to a vehicle, licensed under Part 1 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986:
+  - **(b)** in relation to a vehicle, licensed under Part 1 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986:
 
   **light rail vehicle** has the same meaning as in section 4(1) of the Railways Act 2005
 
 > light rail vehicle: this definition was inserted, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37). *See* sections 105 to 111 of that Act as to the transitional provisions.
 
-  **Light rental service vehicle** means a rental service vehicle having a gross laden weight of not more than 3500 kg
+  **light rental service vehicle** means a rental service vehicle having a gross laden weight of not more than 3 500 kg
 
-  **Load**—
+  **load**—
 
-  - **(a)** Includes part of a load; and
+  - **(a)** includes part of a load; and
 
-  - **(b)** Includes covers, ropes, ties, blocks, tackles, barrows, or other equipment or object used in the securing or containing of loads on vehicles or the loading or unloading of vehicles, whether or not any other load is on the vehicle; but
+  - **(b)** includes covers, ropes, ties, blocks, tackles, barrows, or other equipment or object used in the securing or containing of loads on vehicles or the loading or unloading of vehicles, whether or not any other load is on the vehicle; but
 
-  - **(c)** Does not include animal wastes discharged from animals being carried on a vehicle at the time:
+  - **(c)** does not include animal wastes discharged from animals being carried on a vehicle at the time:
 
   **local authority** means any regional council or territorial authority within the meaning of the Local Government Act 2002
 
 > Local authority: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
-  **Logbook** means a logbook that is in a form approved by the Agency in accordance with the rules, and includes any alternative means approved under section 30ZG
+  **logbook** means a logbook that is in a form approved by the Agency in accordance with the rules, and includes any alternative means approved under section 30ZG
 
-  **Mass**, in relation to a vehicle, means the quantity of material contained in or on that vehicle that, when subjected to acceleration due to gravity, will exert downwards on a level surface a force that can be measured as the weight of the vehicle
+  **mass**, in relation to a vehicle, means the quantity of material contained in or on that vehicle that, when subjected to acceleration due to gravity, will exert downwards on a level surface a force that can be measured as the weight of the vehicle
+
+  **medical expenses** means the expenses incurred by a medical practitioner or medical officer in taking a blood specimen
 
   **medical officer** means—
 
@@ -286,7 +292,7 @@
 
 > medical practitioner: this definition was inserted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
 
-  **Member** means a person appointed as a member of the Agency
+  **member** means a person appointed as a member of the Agency
 
   **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act or the relevant Part or provision of this Act
 
@@ -302,41 +308,41 @@
 
     - **(i)** is designed and constructed (not merely adapted) for use by persons who require mobility assistance due to a physical or neurological impairment; and
 
-    - **(ii)** is powered solely by a motor that has a maximum power output not exceeding 1 500 W; or
+    - **(ii)** is powered solely by a motor that has a maximum power output not exceeding 1 500 W; or
 
   - **(b)** a vehicle that the Agency has declared under section 168A(1) to be a mobility device
 
-  **Motor vehicle**—
+  **motor vehicle**—
 
-  - **(a)** Means a vehicle drawn or propelled by mechanical power; and
+  - **(a)** means a vehicle drawn or propelled by mechanical power; and
 
-  - **(b)** Includes a trailer; but
+  - **(b)** includes a trailer; but
 
-  - **(c)** Does not include—
+  - **(c)** does not include—
 
-    - **(i)** A vehicle running on rails; or
+    - **(i)** a vehicle running on rails; or
 
     - **(ii)**
 
-    - **(iii)** A trailer (other than a trailer designed solely for the carriage of goods) that is designed and used exclusively as part of the armament of the New Zealand Defence Force; or
+    - **(iii)** a trailer (other than a trailer designed solely for the carriage of goods) that is designed and used exclusively as part of the armament of the New Zealand Defence Force; or
 
-    - **(iv)** A trailer running on 1 wheel and designed exclusively as a speed measuring device or for testing the wear of vehicle tyres; or
+    - **(iv)** a trailer running on 1 wheel and designed exclusively as a speed measuring device or for testing the wear of vehicle tyres; or
 
-    - **(v)** A vehicle designed for amusement purposes and used exclusively within a place of recreation, amusement, or entertainment to which the public does not have access with motor vehicles; or
+    - **(v)** a vehicle designed for amusement purposes and used exclusively within a place of recreation, amusement, or entertainment to which the public does not have access with motor vehicles; or
 
-    - **(vi)** A pedestrian-controlled machine; or
+    - **(vi)** a pedestrian-controlled machine; or
 
     - **(vii)** a vehicle that the Agency has declared under section 168A is not a motor vehicle; or
 
     - **(viii)** a mobility device
 
-  **Moving vehicle offence** means an offence detected by approved vehicle surveillance equipment that is—
+  **moving vehicle offence** means an offence detected by approved vehicle surveillance equipment that is—
 
-  - **(a)** A speeding offence; or
+  - **(a)** a speeding offence; or
 
-  - **(b)** An offence in respect of the failure to comply with the directions given by a traffic signal; or
+  - **(b)** an offence in respect of the failure to comply with the directions given by a traffic signal; or
 
-  - **(c)** Any offence against regulations made under this Act or the Transport (Vehicle and Driver Registration and Licensing) Act 1986, or against the Transport Act 1962 or any regulations or bylaws made under that Act, that is declared by regulations under this Act to be a moving vehicle offence for the purposes of this definition; or
+  - **(c)** any offence against regulations made under this Act or the Transport (Vehicle and Driver Registration and Licensing) Act 1986, or against the Transport Act 1962 or any regulations or bylaws made under that Act, that is declared by regulations under this Act to be a moving vehicle offence for the purposes of this definition; or
 
   - **(d)** a toll offence:
 
@@ -344,15 +350,15 @@
 
 > Moving vehicle offence: paragraph (d) of this definition was inserted, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
 
-  **Novice driver** has the meaning specified by the rules
+  **novice driver** has the meaning specified by the rules
 
   **nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
 
 > nurse: this definition was inserted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
 
-  **Offence against this Act** includes an offence against or prescribed by the regulations
+  **offence against this Act** includes an offence against or prescribed by the regulations
 
-  **Operate**, in relation to a vehicle, means to drive or use the vehicle on a road, or to cause or permit the vehicle to be on a road or to be driven on a road, whether or not the person is present with the vehicle; and **operator** has a corresponding meaning
+  **operate**, in relation to a vehicle, means to drive or use the vehicle on a road, or to cause or permit the vehicle to be on a road or to be driven on a road, whether or not the person is present with the vehicle; and **operator** has a corresponding meaning
 
   **optometrist** means a health practitioner who is, or is deemed to be, registered with the Optometrists and Dispensing Opticians Board continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of optometry.
 
@@ -364,19 +370,21 @@
 
   - **(b)** has the acquisition of income or assets by means of a continuing course of criminal conduct as one of its objects
 
-  **Outputs** means the goods and services that are produced by the Agency
+  **outputs** means the goods and services that are produced by the Agency
 
-  **Overloading offence** means an offence against any enactment that is specified as an overloading offence by the regulations
+  **overloading offence** means an offence against any enactment that is specified as an overloading offence by the regulations
 
-  **Owner**, in relation to a motor vehicle, means the person lawfully entitled to possession of the vehicle, except where—
+  **owner**, in relation to a motor vehicle, means the person lawfully entitled to possession of the vehicle, except where—
 
-  - **(a)** The motor vehicle is subject to a bailment that is for a period not exceeding 28 days; or
+  - **(a)** the motor vehicle is subject to a bailment that is for a period not exceeding 28 days; or
 
-  - **(b)** The motor vehicle is let on hire pursuant to the terms of a rental-service licence,—
+  - **(b)** the motor vehicle is let on hire pursuant to the terms of a rental-service licence,—
 
-  in which case **owner** means the person who, but for the bailment or letting on hire, would be lawfully entitled to possession of the motor vehicle; and **owned** and **ownership** have corresponding meanings
+  in which case **owner** means the person who, but for the bailment or letting on hire, would be lawfully entitled to possession of the motor vehicle; and *owned* and *ownership* have corresponding meanings
 
-  **Participant**, in relation to the land transport system, means a person who does anything for which a land transport document is required
+  **parking warden** means a person appointed to hold the office of parking warden under section 7(1) of the Transport Act 1962
+
+  **participant**, in relation to the land transport system, means a person who does anything for which a land transport document is required
 
   **passenger service**—
 
@@ -418,33 +426,119 @@
 
     - **(ii)** a vehicle specified as an exempt passenger service vehicle in the regulations or the rules
 
-  **Passive breath-testing device** means a passive breath-testing device of a kind approved by the Minister of Police, by notice in the *Gazette*
+  **passive breath-testing device** means a passive breath-testing device of a kind approved by the Minister of Police, by notice in the *Gazette*
 
   **Performance agreement**
 
 > Performance agreement: this definition was repealed, as from 1 December 2004, by section 3(1) Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.
 
-  **Positive evidential breath test** means an evidential breath test that indicates that the proportion of alcohol in the breath of the person who underwent the test,—
+  **positive evidential breath test** means an evidential breath test that indicates that the proportion of alcohol in the breath of the person who underwent the test,—
 
-  - **(a)** In any case, exceeds 400 micrograms of alcohol per litre of breath; or
+  - **(a)** in any case, exceeds 400 micrograms of alcohol per litre of breath; or
 
-  - **(b)** In the case of a person who is apparently younger than 20, exceeds 150 micrograms of alcohol per litre of breath;—
+  - **(b)** in the case of a person who is apparently younger than 20, exceeds 150 micrograms of alcohol per litre of breath;—
 
-  and **positive**, in relation to an evidential breath test, has a corresponding meaning
+  and *positive*, in relation to an evidential breath test, has a corresponding meaning
 
-  **Premises**, in sections 130 and 131, includes a vehicle, rail vehicle, carriage, box, or receptacle; but does not include a dwelling or Maori reservation constituted by or under the Maori Affairs Act 1953 or Part 17 of Te Ture Whenua Maori Act 1993
+  **premises**, in sections 130 and 131, includes a vehicle, rail vehicle, carriage, box, or receptacle; but does not include a dwelling or Maori reservation constituted by or under the Maori Affairs Act 1953 or Part 17 of Te Ture Whenua Maori Act 1993
 
 > Premises: this definition was amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by inserting the words rail vehicle, after the word vehicle,. *See* sections 105 to 111 of that Act as to the transitional provisions.
 
-  **Prescribed** means,—
+  **prescribed** means,—
 
-  - **(a)** In relation to a matter under this Act, prescribed by this Act or by regulations, rules, or notice made under this Act:
+  - **(a)** in relation to a matter under this Act, prescribed by this Act or by regulations, rules, or notice made under this Act:
 
-  - **(b)** In relation to a matter prescribed under any other enactment, prescribed in accordance with that enactment:
+  - **(b)** in relation to a matter prescribed under any other enactment, prescribed in accordance with that enactment:
 
-  **Private analyst** means a person qualified by academic or technical training in chemical or biochemical analysis; and includes a body corporate or organisation that employs such a person
+  **prescription medicine** has the same meaning as in section 3(3) of the Medicines Act 1981
 
-  **Proceedings**, in relation to an infringement offence, means proceedings under the Summary Proceedings Act 1957; and includes the issue of an infringement notice under section 139
+  **private analyst** means a person qualified by academic or technical training in chemical or biochemical analysis; and includes a body corporate or organisation that employs such a person
+
+  **proceedings**, in relation to an infringement offence, means proceedings under the Summary Proceedings Act 1957; and includes the issue of an infringement notice under section 139
+
+  **qualifying drug**—
+
+  - **(a)** means any substance, preparation, mixture, or article containing—
+
+    - **(i)** a controlled drug specified in Schedule 1 (except thalidomide), Schedule 2, or Part 1, 4, or 7 of Schedule 3 of the Misuse of Drugs Act 1975; and
+
+    - **(ii)** any of the following drugs:
+
+      - **(A)** Alprazolam:
+
+      - **(B)** Bromazepam:
+
+      - **(C)** Brotizolam:
+
+      - **(D)** Camazepam:
+
+      - **(E)** Chlordiazepoxide:
+
+      - **(F)** Clobazam:
+
+      - **(G)** Clonazepam:
+
+      - **(H)** Clotiazepam:
+
+      - **(I)** Cloxazolam:
+
+      - **(J)** Delorazepam:
+
+      - **(K)** Diazepam:
+
+      - **(L)** Estazolam:
+
+      - **(M)** Ethyl loflazepate:
+
+      - **(N)** Fludiazepam:
+
+      - **(O)** Flunitrazepam:
+
+      - **(P)** Flurazepam:
+
+      - **(Q)** Halazepam:
+
+      - **(R)** Haloxazolam:
+
+      - **(S)** Ketazolam:
+
+      - **(T)** Loprazolam:
+
+      - **(U)** Lorazepam:
+
+      - **(V)** Lormetazepam:
+
+      - **(W)** Medazepam:
+
+      - **(X)** Midazolam:
+
+      - **(Y)** Nimetazepam:
+
+      - **(Z)** Nitrazepam:
+
+      - **(ZA)** Nordazepam:
+
+      - **(ZB)** Oxazepam:
+
+      - **(ZC)** Oxazolam:
+
+      - **(ZD)** Pinazepam:
+
+      - **(ZE)** Prazepam:
+
+      - **(ZF)** Temazepam:
+
+      - **(ZG)** Tetrazepam:
+
+      - **(ZH)** Triazolam; and
+
+  - **(b)** includes—
+
+    - **(i)** any controlled drug analogue (within the meaning of controlled drug analogue in section 2(1) of the Misuse of Drugs Act 1975); and
+
+    - **(ii)** any prescription medicine; but
+
+  - **(c)** excludes any substance, preparation, mixture, or article specified in paragraph (a) or (b)(i) if it is excluded by regulations made under this Act
 
   **rail operator** has the same meaning as in section 4(1) of the Railways Act 2005
 
@@ -470,9 +564,9 @@
 
 > Regional council: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
-  **Register of Motor Vehicles** means a register kept under section 18 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986
+  **register of motor vehicles** means a register kept under section 18 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986
 
-  **Registered**, in relation to a vehicle, means registered under the Transport (Vehicle and Driver Registration and Licensing) Act 1986
+  **registered**, in relation to a vehicle, means registered under the Transport (Vehicle and Driver Registration and Licensing) Act 1986
 
   **Registered medical practitioner**
 
@@ -482,13 +576,13 @@
 
 > Registered optometrist: this definition was repealed, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
 
-  **The regulations** means regulations made under this Act and the regulations referred to in section 218
+  **the regulations** means regulations made under this Act and the regulations referred to in section 218
 
   **rental service** means the letting of a motor vehicle on hire for the carriage of passengers (including the driver) or of goods, or both, to a person who drives the vehicle or provides a driver for the vehicle; but does not include—
 
   - **(a)** the letting of a motor vehicle under a hire purchase agreement or a bailment that is for a period exceeding 6 months; or
 
-  - **(b)** the hiring of trailers with a gross laden weight not exceeding 3 500 kg; or
+  - **(b)** the hiring of trailers with a gross laden weight not exceeding 3 500 kg; or
 
   - **(c)** any service specified as an exempt rental service in the regulations or the rules
 
@@ -496,7 +590,7 @@
 
   **rental service vehicle** means a vehicle used or available for use in a rental service for letting on hire for the carriage of passengers or goods, or both, to a person who drives the vehicle or provides a driver for the vehicle; but does not include a vehicle specified as an exempt vehicle in this Act or the regulations or the rules
 
-  **Responsible clinician** has the same meaning as it has in section 2(1) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
+  **responsible clinician** has the same meaning as it has in section 2(1) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
   **rest time** means all time that—
 
@@ -506,31 +600,31 @@
 
   - **(c)** is not spent in a moving vehicle associated with work
 
-  **Road** includes—
+  **road** includes—
 
-  - **(a)** A street; and
+  - **(a)** a street; and
 
-  - **(b)** A motorway; and
+  - **(b)** a motorway; and
 
-  - **(c)** A beach; and
+  - **(c)** a beach; and
 
-  - **(d)** A place to which the public have access, whether as of right or not; and
+  - **(d)** a place to which the public have access, whether as of right or not; and
 
-  - **(e)** All bridges, culverts, ferries, and fords forming part of a road or street or motorway, or a place referred to in paragraph (d):
+  - **(e)** all bridges, culverts, ferries, and fords forming part of a road or street or motorway, or a place referred to in paragraph (d):
 
-  - **(f)** All sites at which vehicles may be weighed for the purposes of this Act or any other enactment:
+  - **(f)** all sites at which vehicles may be weighed for the purposes of this Act or any other enactment:
 
-  **Road controlling authority**, in relation to a road,—
+  **road controlling authority**, in relation to a road,—
 
-  - **(a)** Means the authority, body, or person having control of the road; and
+  - **(a)** means the authority, body, or person having control of the road; and
 
-  - **(b)** Includes a person acting under and within the terms of a delegation or authorisation given by the controlling authority:
+  - **(b)** includes a person acting under and within the terms of a delegation or authorisation given by the controlling authority:
 
-  **The rules** means the ordinary rules and emergency rules made under this Act and the rules referred to in section 220
+  **the rules** means the ordinary rules and emergency rules made under this Act and the rules referred to in section 220
 
   **Science Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Foundation for Research, Science, and Technology Act 1990
 
-  **Secretary** means the chief executive of the Ministry
+  **secretary** means the chief executive of the Ministry
 
   **service**, in Part 4A, includes—
 
@@ -542,7 +636,7 @@
 
 > Service charter: this definition was repealed, as from 1 December 2004, by section 3(1) Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.
 
-  **Site**, in section 147, means a site where a dynamic axle weigher is used
+  **site**, in section 147, means a site where a dynamic axle weigher is used
 
   **small passenger service vehicle** means any passenger service vehicle that is designed or adapted to carry 12 or fewer persons (including the driver)
 
@@ -550,11 +644,11 @@
 
 > special vehicle lane: this definition was inserted, as from 28 June 2006, by section 4(2) Land Transport Amendment Act (No 2) 2006 (2006 No 30).
 
-  **Speed limit** means a speed limit set by or under this Act, the Transport Act 1962, the Local Government Act 1974, the Government Roading Powers Act 1989, or the rules
+  **speed limit** means a speed limit set by or under this Act, the Transport Act 1962, the Local Government Act 1974, the Government Roading Powers Act 1989, or the rules
 
-  **Speeding offence** means an offence which consists solely of exceeding a speed limit
+  **speeding offence** means an offence which consists solely of exceeding a speed limit
 
-  **Storage provider** means a person who stores vehicles impounded under this Act
+  **storage provider** means a person who stores vehicles impounded under this Act
 
   **taxi** means a motor vehicle that is—
 
@@ -586,13 +680,13 @@
 
   - **(c)** is not designed for the carriage of goods or persons other than the driver and, if appropriate, other persons involved in its operation
 
-  **Traffic control device** includes any—
+  **traffic control device** includes any—
 
-  - **(a)** Sign, signal, or notice; or
+  - **(a)** sign, signal, or notice; or
 
-  - **(b)** Traffic calming device; or
+  - **(b)** traffic calming device; or
 
-  - **(c)** Marking or road surface treatment—
+  - **(c)** marking or road surface treatment—
 
   used on a road for the purpose of traffic control
 
@@ -644,37 +738,37 @@
 
   - **(i)** a traction engine
 
-  **Unladen weight**, in relation to a vehicle, means the weight of the vehicle together with the fuel in its fuel system (if any) and the equipment and accessories on it that are necessary for its operation for the purpose for which it was designed
+  **unladen weight**, in relation to a vehicle, means the weight of the vehicle together with the fuel in its fuel system (if any) and the equipment and accessories on it that are necessary for its operation for the purpose for which it was designed
 
   **unlicensed**, in relation to a driver, includes holding an expired licence
 
 > unlicensed: this definition was inserted, as from 22 June 2005, by section 4(4) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
 
-  **Vehicle**—
+  **vehicle**—
 
-  - **(a)** Means a contrivance equipped with wheels, tracks, or revolving runners on which it moves or is moved; and
+  - **(a)** means a contrivance equipped with wheels, tracks, or revolving runners on which it moves or is moved; and
 
-  - **(b)** Includes a hovercraft, a skateboard, in-line skates, and roller skates; but
+  - **(b)** includes a hovercraft, a skateboard, in-line skates, and roller skates; but
 
-  - **(c)** Does not include—
+  - **(c)** does not include—
 
-    - **(i)** A perambulator or pushchair:
+    - **(i)** a perambulator or pushchair:
 
-    - **(ii)** A shopping or sporting trundler not propelled by mechanical power:
+    - **(ii)** a shopping or sporting trundler not propelled by mechanical power:
 
-    - **(iii)** A wheelbarrow or hand-trolley:
+    - **(iii)** a wheelbarrow or hand-trolley:
 
     - **(iv)**
 
-    - **(v)** A pedestrian-controlled lawnmower:
+    - **(v)** a pedestrian-controlled lawnmower:
 
-    - **(vi)** A pedestrian-controlled agricultural machine not propelled by mechanical power:
+    - **(vi)** a pedestrian-controlled agricultural machine not propelled by mechanical power:
 
-    - **(vii)** An article of furniture:
+    - **(vii)** an article of furniture:
 
     - **(viii)** a wheelchair not propelled by mechanical power:
 
-    - **(ix)** Any other contrivance specified by the rules not to be a vehicle for the purposes of this definition:
+    - **(ix)** any other contrivance specified by the rules not to be a vehicle for the purposes of this definition:
 
     - **(x)** any rail vehicle:
 
@@ -726,11 +820,11 @@
 
   - **(b)** does not include any vehicle specified as an exempt vehicle recovery service vehicle in the regulations or the rules
 
-  **Weight**,—
+  **weight**,—
 
-  - **(a)** In relation to a wheel, an axle, a group of axles, or a vehicle, means the weight, or, as the case may be, the sum of the weights, recorded or displayed on a weighing device of a type approved for the purpose by the Minister of Police, by notice in the *Gazette*, and used in a manner prescribed by the Minister of Police, by notice in the *Gazette*:
+  - **(a)** in relation to a wheel, an axle, a group of axles, or a vehicle, means the weight, or, as the case may be, the sum of the weights, recorded or displayed on a weighing device of a type approved for the purpose by the Minister of Police, by notice in the *Gazette*, and used in a manner prescribed by the Minister of Police, by notice in the *Gazette*:
 
-  - **(b)** In relation to the load on a vehicle, means the gross weight of the vehicle less its unladen weight
+  - **(b)** in relation to the load on a vehicle, means the gross weight of the vehicle less its unladen weight
 
   **work time** means all time spent performing work-related duties, including, but not limited to,—
 
@@ -750,23 +844,23 @@
 
 - **(3)** A notice under subsection (1) that is given by the Minister of Police in the *Gazette* for the purposes of approving a kind of device or a test may—
 
-  - **(a)** Define an approved device as a device that bears or is associated by its manufacturer with such trade name or number or other expression, or any combination of those things, as may be specified in the notice:
+  - **(a)** define an approved device as a device that bears or is associated by its manufacturer with such trade name or number or other expression, or any combination of those things, as may be specified in the notice:
 
-  - **(b)** Provide for a test, or part of a test, to be carried out in accordance with instructions displayed or printed on or by a specified kind of device.
+  - **(b)** provide for a test, or part of a test, to be carried out in accordance with instructions displayed or printed on or by a specified kind of device.
 
 - **(4)** In the absence of proof to the contrary, a device is to be treated as bearing or being associated with a particular trade name or number or other expression if that name or number or other expression—
 
-  - **(a)** Appears on the device, whether on a label or otherwise, or is shown on a display panel on the device; or
+  - **(a)** appears on the device, whether on a label or otherwise, or is shown on a display panel on the device; or
 
-  - **(b)** Is printed out by the device on a card or on paper; or
+  - **(b)** is printed out by the device on a card or on paper; or
 
-  - **(c)** Appears on printed matter that—
+  - **(c)** appears on printed matter that—
 
-    - **(i)** Accompanies the device; and
+    - **(i)** accompanies the device; and
 
-    - **(ii)** Is associated with the device or is intended by the manufacturer of the device to be associated with the device; and
+    - **(ii)** is associated with the device or is intended by the manufacturer of the device to be associated with the device; and
 
-    - **(iii)** Is issued by or on behalf of the manufacturer.
+    - **(iii)** is issued by or on behalf of the manufacturer.
 
 ## History
 
@@ -774,8 +868,13 @@
 - Section 2(1) *approved taxi organisation*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *approved taxi organisation*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *Authority*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *blood test*: amended, on 1 November 2009, by section 5(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 2(1) *blood test fee*: amended, on 1 November 2009, by section 5(2) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *commercial public transport service*: inserted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 2(1) *compulsory impairment test*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *control*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *controlled drug*: repealed, on 1 November 2009, by section 4(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 2(1) *controlled drug*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *cumulative work day*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *cumulative work period*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *Director*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -786,6 +885,7 @@
 - Section 2(1) *goods service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *goods service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *goods service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *health practitioner*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *infringement offence* paragraph (ba): inserted, on 1 October 2007, by section 4(6) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Infringement offence: paragraph (ca) of this definition was inserted, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
 - Section 2(1) *land transport documents*: amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
@@ -796,6 +896,7 @@
 - Section 2(1) *large passenger service vehicle*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *logbook*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *logbook*: amended, on 1 October 2007, by section 4(8) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *medical expenses*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *member*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Member: this definition was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by omitting the words under section 184 of this Act.
 - mobility device: this definition was inserted, as from 22 June 2005, by section 4(4) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
@@ -807,9 +908,12 @@
 - Section 2(1) *national land transport strategy* or *strategy*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *organised criminal activity*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *outputs*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *parking warden*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *passenger service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *passenger service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *passenger service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *prescription medicine*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 2(1) *qualifying drug*: inserted, on 1 November 2009, by section 4(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) *regional land transport strategy*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *rental service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *rental service licence*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).

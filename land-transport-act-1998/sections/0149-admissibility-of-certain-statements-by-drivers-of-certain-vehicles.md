@@ -4,15 +4,15 @@
 
 - **(2)** A statement referred to in subsection (1) must be to the effect that the statement—
 
-  - **(a)** Was made by the driver of—
+  - **(a)** was made by the driver of—
 
-    - **(i)** A vehicle that is or ought to be used in a transport service (other than a rental service); or
+    - **(i)** a vehicle that is or ought to be used in a transport service (other than a rental service); or
 
-    - **(ii)** A heavy motor vehicle; and
+    - **(ii)** a heavy motor vehicle; and
 
-  - **(b)** Was made to an enforcement officer or to an employee of the Agency authorised for the purpose by the Agency; and
+  - **(b)** was made to an enforcement officer or to an employee of the Agency authorised for the purpose by the Agency; and
 
-  - **(c)** Relates to the identity of the employer of that driver or a matter that is or ought to be specified in a logbook.
+  - **(c)** relates to the identity of the employer of that driver or a matter that is or ought to be specified in a logbook.
 
 ## History
 

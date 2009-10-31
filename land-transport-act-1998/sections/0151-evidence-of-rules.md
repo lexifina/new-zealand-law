@@ -2,7 +2,7 @@
 
 Without limiting any other method of proof, the production in proceedings of a copy of—
 
-- **(a)** An ordinary rule purporting to have been made by the Minister under Part 11; or
+- **(a)** an ordinary rule purporting to have been made by the Minister under Part 11; or
 
 - **(b)** An emergency rule purporting to have been made by the Agency under section 162—
 

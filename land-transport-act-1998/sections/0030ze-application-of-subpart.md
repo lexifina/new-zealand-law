@@ -24,7 +24,7 @@
 
     - **(i)** requires a class 1 or class 2 licence (as specified in the rules); and
 
-    - **(ii)** is used within a 50 km radius of the vehicle's normal base of operation; and
+    - **(ii)** is used within a 50 km radius of the vehicle's normal base of operation; and
 
     - **(iii)** is not used for hire or reward.
 

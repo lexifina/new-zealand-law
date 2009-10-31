@@ -6,13 +6,13 @@
 
 - **(3)** A certificate referred to in subsection (2) must state that the member or employee has checked the register of driver licences kept by the Agency under section 199 and—
 
-  - **(a)** Has found no record showing that, on or before the date of the alleged offence, the person had ever held a driver licence; or
+  - **(a)** has found no record showing that, on or before the date of the alleged offence, the person had ever held a driver licence; or
 
-  - **(b)** Has found a record showing that the person has held a licence to drive a vehicle of the class referred to in the proceedings, and that, at the date of the alleged offence, the licence had expired; or
+  - **(b)** has found a record showing that the person has held a licence to drive a vehicle of the class referred to in the proceedings, and that, at the date of the alleged offence, the licence had expired; or
 
-  - **(c)** Has found a record showing that, at the date of the alleged offence, the person held a licence to drive a vehicle, but not a vehicle of the class referred to in the proceedings; or
+  - **(c)** has found a record showing that, at the date of the alleged offence, the person held a licence to drive a vehicle, but not a vehicle of the class referred to in the proceedings; or
 
-  - **(d)** Has found a record showing that the person held a licence to drive a vehicle, but not a vehicle of the class referred to in the proceedings, and that, at the date of the alleged offence, the licence had expired.
+  - **(d)** has found a record showing that the person held a licence to drive a vehicle, but not a vehicle of the class referred to in the proceedings, and that, at the date of the alleged offence, the licence had expired.
 
 ## History
 

@@ -10,7 +10,7 @@
 
     - **(iii)** the Public Transport Management Act 2008; or
 
-  - **(b)** A dangerous goods enforcement officer.
+  - **(b)** a dangerous goods enforcement officer.
 
 - **(2)** The Commissioner may, by warrant, appoint any sworn member of the Police to be a dangerous goods enforcement officer.
 
@@ -22,7 +22,7 @@
 
     - **(ii)** the Public Transport Management Act 2008; or
 
-  - **(b)** A dangerous goods enforcement officer.
+  - **(b)** a dangerous goods enforcement officer.
 
 - **(4)** Only persons who, in the opinion of the Commissioner or the Agency (as the case may be), are qualified by knowledge or experience to undertake enforcement of the functions specified in the warrant of appointment may be appointed under this section.
 

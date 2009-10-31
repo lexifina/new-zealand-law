@@ -4,11 +4,11 @@
 
 - **(2)** In making a rule, the Minister or the Agency (as the case may be) must have regard to, and give such weight as the Agency considers appropriate in each case to, the following:
 
-  - **(a)** The level of risk existing to land transport safety in each proposed activity or service:
+  - **(a)** the level of risk existing to land transport safety in each proposed activity or service:
 
-  - **(b)** The nature of the particular activity or service for which the rule is being established:
+  - **(b)** the nature of the particular activity or service for which the rule is being established:
 
-  - **(c)** The level of risk existing to land transport safety in New Zealand in general:
+  - **(c)** the level of risk existing to land transport safety in New Zealand in general:
 
   - **(d)** the need to maintain and improve land transport safety and security, including (but not limited to) personal security:
 
@@ -24,9 +24,9 @@
 
   - **(ea)** the costs of implementing measures for which the rule is being proposed:
 
-  - **(f)** The international circumstances in respect of land transport safety:
+  - **(f)** the international circumstances in respect of land transport safety:
 
-  - **(g)** Such other matters as the Minister (in the case of ordinary rules) or the Agency (in the case of emergency rules) considers appropriate in the circumstances.
+  - **(g)** such other matters as the Minister (in the case of ordinary rules) or the Agency (in the case of emergency rules) considers appropriate in the circumstances.
 
 ## History
 

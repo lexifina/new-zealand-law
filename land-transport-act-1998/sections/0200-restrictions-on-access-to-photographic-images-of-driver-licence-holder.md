@@ -4,9 +4,9 @@
 
 - **(2)** A member of the Police may, for the purpose of enforcing any enactment referred to in section 113(1), access any photographic image stored under section 28(5) on production to the Agency of—
 
-  - **(a)** Written consent to such access given by the individual to whom the image relates; or
+  - **(a)** written consent to such access given by the individual to whom the image relates; or
 
-  - **(b)** An appropriate warrant issued under section 198 of the Summary Proceedings Act 1957.
+  - **(b)** an appropriate warrant issued under section 198 of the Summary Proceedings Act 1957.
 
 - **(2A)** A person who is the next of kin of a deceased individual to whom a photographic image stored under section 28(5) relates may access the photographic image—
 

@@ -6,13 +6,13 @@
 
 - **(3)** In any proceedings for an offence against this Act concerning the carriage of dangerous goods, it is to be presumed, in the absence of evidence to the contrary, that,—
 
-  - **(a)** If any marks, labels, or placards on the vehicle or rail vehicle or the load indicated the presence of dangerous goods or other material or food or food containers, then such dangerous goods or other material or food or food containers were present on the vehicle or rail vehicle or in the load, and were—
+  - **(a)** if any marks, labels, or placards on the vehicle or rail vehicle or the load indicated the presence of dangerous goods or other material or food or food containers, then such dangerous goods or other material or food or food containers were present on the vehicle or rail vehicle or in the load, and were—
 
-    - **(i)** Of the nature indicated by the mark, label, or placard; and
+    - **(i)** of the nature indicated by the mark, label, or placard; and
 
-    - **(ii)** Of the quantity (if any) indicated by the mark, label, or placard:
+    - **(ii)** of the quantity (if any) indicated by the mark, label, or placard:
 
-  - **(b)** If the vehicle or rail vehicle or load on the vehicle or rail vehicle contained any dangerous goods or other material, or food or food containers, for which documentation was carried by the driver or inside or on the vehicle or rail vehicle, then such dangerous goods or other material, or food or food containers, were of the nature indicated and were of the quantity (if any) specified in that documentation.
+  - **(b)** if the vehicle or rail vehicle or load on the vehicle or rail vehicle contained any dangerous goods or other material, or food or food containers, for which documentation was carried by the driver or inside or on the vehicle or rail vehicle, then such dangerous goods or other material, or food or food containers, were of the nature indicated and were of the quantity (if any) specified in that documentation.
 
 - **(4)** With respect to subsection (3), the definition of *load* in section 2(1) must be read as if the references to a vehicle or vehicles in that definition were references to a rail vehicle or rail vehicles, as the case may be.
 

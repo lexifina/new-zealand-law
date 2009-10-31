@@ -2,19 +2,19 @@
 
 - **(1)** Every ordinary rule must—
 
-  - **(a)** Be signed by the Minister; and
+  - **(a)** be signed by the Minister; and
 
-  - **(b)** Contain a statement specifying the objective of the rule and the extent of any consultation under subsection (2); and
+  - **(b)** contain a statement specifying the objective of the rule and the extent of any consultation under subsection (2); and
 
-  - **(c)** Set out fully the requirements of the rule, except where certain information is incorporated in the rule by reference under section 165.
+  - **(c)** set out fully the requirements of the rule, except where certain information is incorporated in the rule by reference under section 165.
 
 - **(2)** Before making an ordinary rule, the Minister must—
 
-  - **(a)** Publish in the *Gazette*, and in the daily newspapers published in Auckland, Hamilton, Wellington, Christchurch, and Dunedin, respectively, a notice of his or her intention to make the rule; and
+  - **(a)** publish in the *Gazette*, and in the daily newspapers published in Auckland, Hamilton, Wellington, Christchurch, and Dunedin, respectively, a notice of his or her intention to make the rule; and
 
-  - **(b)** Give interested persons a reasonable time, which must be specified in the notice published under paragraph (a), to make submissions on the proposal; and
+  - **(b)** give interested persons a reasonable time, which must be specified in the notice published under paragraph (a), to make submissions on the proposal; and
 
-  - **(c)** Consult with such persons, representative groups within the land transport system or elsewhere, Government departments, and Crown entities as the Minister in each case considers appropriate.
+  - **(c)** consult with such persons, representative groups within the land transport system or elsewhere, Government departments, and Crown entities as the Minister in each case considers appropriate.
 
 - **(3)** Every ordinary rule must be notified in the *Gazette* and be made available by the Agency for purchase by members of the public at a reasonable price, and the notification must specify a place where the rule is available for inspection free of charge and for purchase.
 
