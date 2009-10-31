@@ -4,8 +4,8 @@
 
 - **(2)** Every person who commits an offence against subsection (1) is liable on summary conviction,—
 
-  - **(a)** In the case of an individual, to a fine not exceeding $1,000:
+  - **(a)** in the case of an individual, to a fine not exceeding $1,000:
 
-  - **(b)** In the case of a body corporate, to a fine not exceeding $5,000.
+  - **(b)** in the case of a body corporate, to a fine not exceeding $5,000.
 
 - **(3)** The breach of any order made under section 39(1)(c), or any evasion or attempted evasion of it, may be dealt with as contempt of court.

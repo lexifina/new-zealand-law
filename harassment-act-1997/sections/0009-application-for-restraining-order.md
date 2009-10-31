@@ -1,6 +1,6 @@
 # Section 9: Application for restraining order
 
-- **(1)** Subject to subsection (4), any person who is being or has been harassed by another person may apply to the Court for a restraining order in respect of that other person.
+- **(1)** Subject to subsection (4), any person who is being or has been harassed by another person may apply to the court for a restraining order in respect of that other person.
 
 - **(2)** If the person who is eligible to apply for a restraining order is a minor under 16 years of age, the application must be made by a representative in accordance with section 11(2).
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words minor under 16 years of age for the word child.
+- Section 9(2): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

@@ -8,5 +8,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 January 2004, by section 47 Supreme Court Act 2003 (2003 No 53) by omitting the words on a question of law arising. *See* sections 50 to 55 of that Act for the transitional and savings provisions.
-- Subsection (3) was repealed, as from 1 January 2004, by section 47 Supreme Court Act 2003 (2003 No 53). *See* sections 50 to 55 of that Act for the transitional and savings provisions.
+- Section 36(1): amended, on 1 January 2004, by section 47 of the Supreme Court Act 2003 (2003 No 53).
+- Section 36(3): repealed, on 1 January 2004, by section 47 of the Supreme Court Act 2003 (2003 No 53).

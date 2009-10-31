@@ -12,9 +12,9 @@
 *Interpretation*
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Meaning of *harassment*](sections/0003-meaning-of-harassment.md)
-- [Section 4: Meaning of *specified act*](sections/0004-meaning-of-specified-act.md)
-- [Section 5: Meaning of act *done to* person](sections/0005-meaning-of-act-done-to-person.md)
+- [Section 3: Meaning of harassment](sections/0003-meaning-of-harassment.md)
+- [Section 4: Meaning of specified act](sections/0004-meaning-of-specified-act.md)
+- [Section 5: Meaning of act done to person](sections/0005-meaning-of-act-done-to-person.md)
 
 *Object*
 

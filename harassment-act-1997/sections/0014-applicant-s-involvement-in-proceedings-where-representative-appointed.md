@@ -4,8 +4,8 @@
 
 - **(2)** If,—
 
-  - **(a)** A representative appointed under section 13 applies, on another person's behalf, for a restraining order; and
+  - **(a)** a representative appointed under section 13 applies, on another person's behalf, for a restraining order; and
 
-  - **(b)** At any time before the application is determined, the other person objects to the continuation of the proceedings,—
+  - **(b)** at any time before the application is determined, the other person objects to the continuation of the proceedings,—
 
-  then, unless the Court is satisfied that the objection is not freely made, no further steps may be taken in the proceedings.
+  then, unless the court is satisfied that the objection is not freely made, no further steps may be taken in the proceedings.
