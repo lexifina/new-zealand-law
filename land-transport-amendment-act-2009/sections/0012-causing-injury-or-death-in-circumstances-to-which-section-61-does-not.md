@@ -22,4 +22,8 @@
 
       - **(ii)** any prescription medicine.
 
-- **(2)** Section 62(2) is amended by inserting or (1A) after subsection (1),.
+- **(2)** Section 62(2) is amended by inserting or (1B) after subsection (1),.
+
+## History
+
+- Section 12(2): amended, on 1 November 2009, by section 39(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).

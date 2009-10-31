@@ -9,3 +9,7 @@
 - **(2)** Sections 4, 24, 27 to 31, 32(1), (4), (16), and (17), and 35(2) and (3) come into force on 29 June 2009.
 
 - **(3)** The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+## History
+
+- Section 2(1): sections 5–23, 25, and 26 brought into force, on 1 November 2009, by the Land Transport Amendment Act 2009 Commencement Order 2009 (SR 2009/263).
