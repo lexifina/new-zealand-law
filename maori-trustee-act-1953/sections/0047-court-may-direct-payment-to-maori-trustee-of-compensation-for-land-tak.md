@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 47 was repealed by section 6(4) of the Public Works Amendment Act 1962. *See* section 6(5) of that Act.
+- Section 47: repealed, on 1 April 1963, by section 6(4) of the Public Works Amendment Act 1962 (1962 No 41).

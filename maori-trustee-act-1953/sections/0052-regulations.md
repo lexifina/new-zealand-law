@@ -20,4 +20,4 @@ The Governor-General may, by Order in Council, on the recommendation of the Mini
 
 ## History
 
-- Section 52: substituted, on 1 July 2009, by section 14 of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 52: replaced, on 1 July 2009, by section 14 of the Māori Trustee Amendment Act 2009 (2009 No 12).

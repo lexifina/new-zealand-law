@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 4: substituted, on 1 July 2009, by section 5 of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 4: replaced, on 1 July 2009, by section 5 of the Māori Trustee Amendment Act 2009 (2009 No 12).

@@ -24,6 +24,6 @@
 
 ## History
 
-- Section 2 heading: substituted, on 1 July 2009, by section 4(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 2(2): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 2(3): added, on 1 July 2009, by section 4(2) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 2 heading: replaced, on 1 July 2009, by section 4(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 2(2): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 2(3): inserted, on 1 July 2009, by section 4(2) of the Māori Trustee Amendment Act 2009 (2009 No 12).

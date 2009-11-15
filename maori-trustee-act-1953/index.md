@@ -1,4 +1,4 @@
-# Maori Trustee Act 1953
+# Māori Trustee Act 1953
 
 - Act 1953 No 95
 
@@ -53,15 +53,15 @@
 - [Section 14A: Māori Trustee may recognise committee of beneficial owners](sections/0014a-maori-trustee-may-recognise-committee-of-beneficial-owners.md)
 - [Section 15: Māori Trustee may grant easements over land administered by him](sections/0015-maori-trustee-may-grant-easements-over-land-administered-by-him.md)
 - [Section 16: Māori Trustee may sell personal property](sections/0016-maori-trustee-may-sell-personal-property.md)
-- [Section 16A: Maori Trustee may sell personal property](sections/0016a-maori-trustee-may-sell-personal-property.md) *(repealed)*
+- [Section 16A: Payment of claims when assets insufficient](sections/0016a-payment-of-claims-when-assets-insufficient.md) *(repealed)*
 
 *Māori Trustee's Account*
 
 - [Section 17: Māori Trustee's Account](sections/0017-maori-trustee-s-account.md)
 - [Section 18: Branch accounts](sections/0018-branch-accounts.md) *(repealed)*
-- [Section 19: Cheques, etc, drawn on Maori Trustee's Account](sections/0019-cheques-etc-drawn-on-maori-trustee-s-account.md) *(repealed)*
-- [Section 20: Cheques, etc., drawn on branch account](sections/0020-cheques-etc-drawn-on-branch-account.md) *(repealed)*
-- [Section 21: Authority to sign cheques and other instruments](sections/0021-authority-to-sign-cheques-and-other-instruments.md) *(repealed)*
+- [Section 19: Cheques drawn on Maori Trustee's Account](sections/0019-cheques-drawn-on-maori-trustee-s-account.md) *(repealed)*
+- [Section 20: Cheques drawn on branch account](sections/0020-cheques-drawn-on-branch-account.md) *(repealed)*
+- [Section 21: Authority to sign cheques or other instruments](sections/0021-authority-to-sign-cheques-or-other-instruments.md) *(repealed)*
 - [Section 22: Other accounts](sections/0022-other-accounts.md)
 
 *Separate funds within Māori Trustee's Account*
@@ -70,7 +70,7 @@
 
 *Special investment accounts*
 
-- [Section 24: Māori Trustee may receive money for investment otherwise than in Common Fund](sections/0024-maori-trustee-may-receive-money-for-investment-otherwise-than-in-commo.md)
+- [Section 24: Māori Trustee may receive moneys for investment otherwise than in Common Fund](sections/0024-maori-trustee-may-receive-moneys-for-investment-otherwise-than-in-comm.md)
 - [Section 24A: Māori Trustee may borrow money](sections/0024a-maori-trustee-may-borrow-money.md)
 
 *Common Fund*
@@ -82,36 +82,36 @@
 - [Section 27: Guarantee of Common Fund](sections/0027-guarantee-of-common-fund.md)
 - [Section 28: Investment of Common Fund](sections/0028-investment-of-common-fund.md)
 - [Section 29: Margin of security](sections/0029-margin-of-security.md)
-- [Section 30: Unclaimed money in Common Fund](sections/0030-unclaimed-money-in-common-fund.md)
+- [Section 30: Unclaimed moneys in Common Fund](sections/0030-unclaimed-moneys-in-common-fund.md)
 - [Section 30A: Unclaimed agency money](sections/0030a-unclaimed-agency-money.md)
 
 *General Purposes Fund*
 
-- [Section 31: Investment of money in General Purposes Fund](sections/0031-investment-of-money-in-general-purposes-fund.md)
-- [Section 32: Special purposes for which money in General Purposes Fund may be used](sections/0032-special-purposes-for-which-money-in-general-purposes-fund-may-be-used.md)
+- [Section 31: Investment of moneys in General Purposes Fund](sections/0031-investment-of-moneys-in-general-purposes-fund.md)
+- [Section 32: Special purposes for which moneys in General Purposes Fund may be used](sections/0032-special-purposes-for-which-moneys-in-general-purposes-fund-may-be-used.md)
 - [Section 32A: Guarantees and indemnities](sections/0032a-guarantees-and-indemnities.md)
 - [Section 33: Authorising establishment and maintenance of Maori hostels out of General Purposes Fund](sections/0033-authorising-establishment-and-maintenance-of-maori-hostels-out-of-gene.md)
 - [Section 34: Assurance Fund](sections/0034-assurance-fund.md) *(repealed)*
 - [Section 35: Limited authority to make donations out of General Purposes Fund for philanthropic or other purposes](sections/0035-limited-authority-to-make-donations-out-of-general-purposes-fund-for-p.md) *(repealed)*
 - [Section 36: Acquisition, use, and disposal of buildings](sections/0036-acquisition-use-and-disposal-of-buildings.md)
-- [Section 37: Māori Trustee may provide housing accommodation for officers of Department](sections/0037-maori-trustee-may-provide-housing-accommodation-for-officers-of-depart.md)
+- [Section 37: Māori Trustee may provide housing accommodation for officers of department](sections/0037-maori-trustee-may-provide-housing-accommodation-for-officers-of-depart.md)
 - [Section 38: Māori Trustee may apply money in General Purposes Fund for purposes of property vested in or controlled by him](sections/0038-maori-trustee-may-apply-money-in-general-purposes-fund-for-purposes-of.md)
 - [Section 39: Māori Trustee may acquire land on behalf of Maoris](sections/0039-maori-trustee-may-acquire-land-on-behalf-of-maoris.md)
 - [Section 40: Māori Trustee may acquire land to provide sites for Maori dwellings](sections/0040-maori-trustee-may-acquire-land-to-provide-sites-for-maori-dwellings.md)
-- [Section 41: Contribution to Consolidated Account towards expenses of Maori Trust Office](sections/0041-contribution-to-consolidated-account-towards-expenses-of-maori-trust-o.md) *(repealed)*
+- [Section 41: Contribution to Crown Bank Account towards expenses of Maori Trust Office](sections/0041-contribution-to-crown-bank-account-towards-expenses-of-maori-trust-off.md) *(repealed)*
 - [Section 41A: Reserved and Vested Land Purchase Fund](sections/0041a-reserved-and-vested-land-purchase-fund.md) *(repealed)*
 - [Section 41B: Payments out of Purchase Fund](sections/0041b-payments-out-of-purchase-fund.md) *(repealed)*
 - [Section 41C: Maori Trustee may purchase interests in reserved land and vested land](sections/0041c-maori-trustee-may-purchase-interests-in-reserved-land-and-vested-land.md) *(repealed)*
 - [Section 41D: Maori Trustee may acquire uneconomic interests in reserved land and vested land](sections/0041d-maori-trustee-may-acquire-uneconomic-interests-in-reserved-land-and-ve.md) *(repealed)*
-- [Section 41E: Disposition on interests acquired](sections/0041e-disposition-on-interests-acquired.md) *(repealed)*
+- [Section 41E: Disposition of interests acquired](sections/0041e-disposition-of-interests-acquired.md) *(repealed)*
 - [Section 41F: Exemption from stamp duty](sections/0041f-exemption-from-stamp-duty.md) *(repealed)*
 
 *Miscellaneous provisions*
 
 - [Section 42: Māori Trustee may accept chattel security, etc](sections/0042-maori-trustee-may-accept-chattel-security-etc.md)
 - [Section 43: Assignment of rents to Māori Trustee](sections/0043-assignment-of-rents-to-maori-trustee.md)
-- [Section 44: Māori Trustee may apply money held by him on behalf of Maori in satisfaction of money payable to Māori Trustee by that Maori](sections/0044-maori-trustee-may-apply-money-held-by-him-on-behalf-of-maori-in-satisf.md)
-- [Section 45: Māori Trustee may accept payment and give discharge for money payable to Maoris](sections/0045-maori-trustee-may-accept-payment-and-give-discharge-for-money-payable.md)
+- [Section 44: Māori Trustee may apply moneys held by him on behalf of Maori in satisfaction of moneys payable to Māori Trustee by that Maori](sections/0044-maori-trustee-may-apply-moneys-held-by-him-on-behalf-of-maori-in-satis.md)
+- [Section 45: Māori Trustee may accept payment and give discharge for moneys payable to Maoris](sections/0045-maori-trustee-may-accept-payment-and-give-discharge-for-moneys-payable.md)
 - [Section 45A: Payment to Māori Trustee of proceeds of Maori land held for 6 years or more](sections/0045a-payment-to-maori-trustee-of-proceeds-of-maori-land-held-for-6-years-or.md)
 - [Section 46: Court may direct that rents in respect of Maori land be paid to Māori Trustee](sections/0046-court-may-direct-that-rents-in-respect-of-maori-land-be-paid-to-maori.md)
 - [Section 46A: Māori Trustee not obliged to act on orders for payment](sections/0046a-maori-trustee-not-obliged-to-act-on-orders-for-payment.md)
@@ -129,4 +129,4 @@
 
 ### Schedules
 
-- [Schedule: Enactments repealed](schedules/schedule-enactments-repealed.md)
+- [Schedule : Enactments repealed](schedules/9999-enactments-repealed.md)

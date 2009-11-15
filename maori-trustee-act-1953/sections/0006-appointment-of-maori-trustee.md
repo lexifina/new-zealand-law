@@ -8,7 +8,7 @@
 
   - **(a)** state the date on which the appointment takes effect, which must not be earlier than the date on which the notice is received; and
 
-  - **(b)** state the period for which the appointment is made, which must not exceed a period of 5 years; and
+  - **(b)** state the period for which the appointment is made, which must not exceed a period of 5 years; and
 
   - **(c)** be published by the Minister in the *Gazette* as soon as practicable after being given.
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 6: substituted, on 1 July 2009, by section 5 of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 6: replaced, on 1 July 2009, by section 5 of the Māori Trustee Amendment Act 2009 (2009 No 12).

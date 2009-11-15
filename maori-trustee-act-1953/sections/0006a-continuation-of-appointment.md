@@ -4,4 +4,4 @@ Despite section 6, the person holding office as the Maori Trustee immediately be
 
 ## History
 
-- Section 6A: inserted, on 1 July 2009, by section 5 of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 6A: inserted, on 1 July 2009, by section 5 of the Māori Trustee Amendment Act 2009 (2009 No 12).

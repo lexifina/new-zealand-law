@@ -4,4 +4,4 @@ In exercising the powers and performing the functions and duties of the Māori T
 
 ## History
 
-- Section 5: substituted, on 1 July 2009, by section 5 of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 5: replaced, on 1 July 2009, by section 5 of the Māori Trustee Amendment Act 2009 (2009 No 12).
