@@ -8,17 +8,17 @@
 
 - **(2)** Where, pursuant to subsection (1) of this section, the Director of Human Rights Proceedings appears in any proceedings of a kind described in that subsection, he or she shall, unless those proceedings are by way of appeal, have the right—
 
-  - **(a)** To call evidence on any matter (including evidence in rebuttal) that should be taken into account in the proceedings:
+  - **(a)** to call evidence on any matter (including evidence in rebuttal) that should be taken into account in the proceedings:
 
-  - **(b)** To examine, cross-examine, and re-examine witnesses,—
+  - **(b)** to examine, cross-examine, and re-examine witnesses,—
 
   but shall have no greater rights than parties to the proceedings in respect of the calling of evidence or evidence in rebuttal, or in respect of the examination, cross-examination, and re-examination of witnesses.
 
 - **(3)** Where, pursuant to subsection (1) of this section, the Director of Human Rights Proceedings, not being a party to any proceedings before the Tribunal, appears in those proceedings or in any proceedings in any court in relation to those proceedings, the Tribunal or the Court, as the case may be, may make such order as it thinks fit—
 
-  - **(a)** As to the payment by any party to the proceedings before the Tribunal or the Court of the costs incurred by the Director of Human Rights Proceedings in so doing; or
+  - **(a)** as to the payment by any party to the proceedings before the Tribunal or the Court of the costs incurred by the Director of Human Rights Proceedings in so doing; or
 
-  - **(b)** As to the payment by the Director of Human Rights Proceedings of any costs incurred by any of the parties to the proceedings before the Tribunal or the Court by reason of the appearance of the Director of Human Rights Proceedings.
+  - **(b)** as to the payment by the Director of Human Rights Proceedings of any costs incurred by any of the parties to the proceedings before the Tribunal or the Court by reason of the appearance of the Director of Human Rights Proceedings.
 
 - **(4)** Costs ordered to be paid by the Director of Human Rights Proceedings shall be paid by the Privacy Commissioner.
 
@@ -26,12 +26,18 @@
 
 - **(6)** Nothing in this section limits or affects—
 
-  - **(a)** Section 85(2) of this Act; or
+  - **(a)** section 85(2) of this Act; or
 
-  - **(b)** Any power of a court to award costs in any proceedings to which the Director of Human Rights Proceedings is a party.
+  - **(b)** any power of a court to award costs in any proceedings to which the Director of Human Rights Proceedings is a party.
 
 ## History
 
-- Section 86 was amended, as from 1 January 2002, by section 71(1) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words Human Rights for the word Complaints, in each place where it occurs.
-- Section 86 was further amended, as from 1 January 2002, by section 71(1) Human Rights Amendment Act 2001 (2001 No 96) by substituting the words Director of Human Rights Proceedings for the words Proceedings Commissioner in each place where they occur.
-- Subsection (1) was substituted, as from 1 January 2004, by section 48(1) Supreme Court Act 2003 (2003 No 53). *See* sections 50 to 55 of that Act for the transitional and savings provisions.
+- Section 86(1): substituted, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).
+- Section 86(2): amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 86(2): amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 86(3): amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 86(3)(a): amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 86(3)(b): amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 86(4): amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 86(5): amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 86(6)(b): amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).

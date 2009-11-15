@@ -6,9 +6,9 @@
 
 - **(3)** The Commissioner may, on complaint made to the Commissioner by any person or on the Commissioner's own initiative, investigate—
 
-  - **(a)** The actions of any agency that is responsible for administering any public register if it appears that the agency is not, in the administration of that register, complying with the information privacy principles, or the public register privacy principles, or both:
+  - **(a)** the actions of any agency that is responsible for administering any public register if it appears that the agency is not, in the administration of that register, complying with the information privacy principles, or the public register privacy principles, or both:
 
-  - **(b)** The actions of any person if it appears that the person is not complying with principle 2 of the public register privacy principles.
+  - **(b)** the actions of any person if it appears that the person is not complying with principle 2 of the public register privacy principles.
 
 - **(4)** On completing any inquiry conducted pursuant to subsection (3) of this section, the Commissioner shall report the Commissioner's findings to the chief administrative officer of the agency whose actions were the subject of the inquiry (or the person whose actions were the subject of the inquiry, in the case of an inquiry to which paragraph (b) of that subsection applies), and any such report may include recommendations on the need for, or desirability of, taking any administrative or other action to ensure adherence or greater adherence to the information privacy principles or the public register privacy principles, or both.
 

@@ -2,41 +2,41 @@
 
 - **(1)** Subject to section 36 of this Act, a public sector agency shall not require the payment, by or on behalf of any individual who wishes to make an information privacy request, of any charge in respect of—
 
-  - **(a)** The provision of assistance in accordance with section 38 of this Act; or
+  - **(a)** the provision of assistance in accordance with section 38 of this Act; or
 
-  - **(b)** The making of the request to that agency; or
+  - **(b)** the making of the request to that agency; or
 
-  - **(c)** The transfer of the request to any other agency; or
+  - **(c)** the transfer of the request to any other agency; or
 
-  - **(d)** The processing of the request, including deciding whether or not the request is to be granted and, if so, in what manner; or
+  - **(d)** the processing of the request, including deciding whether or not the request is to be granted and, if so, in what manner; or
 
-  - **(e)** The making available of information in compliance, in whole or in part, with the request; or
+  - **(e)** the making available of information in compliance, in whole or in part, with the request; or
 
-  - **(f)** In the case of a request made pursuant to subclause (1) of principle 7,—
+  - **(f)** in the case of a request made pursuant to subclause (1) of principle 7,—
 
-    - **(i)** The correction of any information in compliance, in whole or in part, with the request; or
+    - **(i)** the correction of any information in compliance, in whole or in part, with the request; or
 
-    - **(ii)** The attaching, to any information, of a statement of any correction sought but not made.
+    - **(ii)** the attaching, to any information, of a statement of any correction sought but not made.
 
 - **(2)** Subject to subsection (4) of this section, an agency that is not a public sector agency shall not require the payment, by or on behalf of any individual who wishes to make an information privacy request, of any charge in respect of—
 
-  - **(a)** The provision of assistance in accordance with section 38 of this Act; or
+  - **(a)** the provision of assistance in accordance with section 38 of this Act; or
 
-  - **(b)** The making of the request to that agency; or
+  - **(b)** the making of the request to that agency; or
 
-  - **(c)** The transfer of the request to any other agency; or
+  - **(c)** the transfer of the request to any other agency; or
 
-  - **(d)** The processing of the request, including deciding whether or not the request is to be granted and, if so, in what manner.
+  - **(d)** the processing of the request, including deciding whether or not the request is to be granted and, if so, in what manner.
 
 - **(3)** An agency that is not a public sector agency may require the payment, by or on behalf of any individual who wishes to make a request pursuant to subclause (1)(a) or subclause (1)(b) of principle 6 or pursuant to principle 7, of a charge in respect of—
 
-  - **(a)** The making available of information in compliance, in whole or in part, with the request; or
+  - **(a)** the making available of information in compliance, in whole or in part, with the request; or
 
-  - **(b)** In the case of a request made pursuant to subclause (1) of principle 7,—
+  - **(b)** in the case of a request made pursuant to subclause (1) of principle 7,—
 
-    - **(i)** The correction of any information in compliance, in whole or in part, with the request; or
+    - **(i)** the correction of any information in compliance, in whole or in part, with the request; or
 
-    - **(ii)** The attaching, to any information, of a statement of any correction sought but not made.
+    - **(ii)** the attaching, to any information, of a statement of any correction sought but not made.
 
 - **(4)** Where an agency that is not a public sector agency makes information available in compliance, in whole or in part, with an information privacy request, the agency may require the payment of a charge in respect of the provision of assistance, by that agency, in accordance with section 38 of this Act, in respect of that request.
 

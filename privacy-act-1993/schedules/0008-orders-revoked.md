@@ -2,9 +2,12 @@
 
 *Made under Section 129(3)*
 
-| Title | Statutory Regulations Serial Number |
-| --- | --- |
-| Section 1 of the Wanganui Computer Centre Act Commencement Order 1977 | 1977/8 |
-| The Wanganui Computer Centre Order 1981 | 1981/13 |
-| The Wanganui Computer Centre Order 1987 | 1987/403 |
-| The Wanganui Computer Centre Order 1992 | 1992/104 |
+### Wanganui Computer Centre Act Commencement Order 1977 (SR 1977/8)
+
+Section 1
+
+### Wanganui Computer Centre Order 1981 (SR 1981/13)
+
+### Wanganui Computer Centre Order 1987 (SR 1987/403)
+
+### Wanganui Computer Centre Order 1992 (SR 1992/104)

@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 72B was inserted, as from 2 July 1996, by section 32 Inspector-General of Intelligence and Security Act 1996 (1996 No 47).
+- Section 72B: inserted, on 2 July 1996, by section 32 of the Inspector-General of Intelligence and Security Act 1996 (1996 No 47).

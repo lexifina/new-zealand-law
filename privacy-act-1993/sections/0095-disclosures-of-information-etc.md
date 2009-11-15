@@ -6,16 +6,16 @@
 
 - **(3)** Where—
 
-  - **(a)** The Prime Minister certifies that the giving of any information, or the production of any document or thing, might prejudice—
+  - **(a)** the Prime Minister certifies that the giving of any information, or the production of any document or thing, might prejudice—
 
-    - **(i)** The security or defence of New Zealand, or the international relations of the Government of New Zealand; or
+    - **(i)** the security or defence of New Zealand, or the international relations of the Government of New Zealand; or
 
-    - **(ii)** Any interest protected by section 7 of the Official Information Act 1982 (which relates to the Cook Islands, Niue, Tokelau, and the Ross Dependency); or
+    - **(ii)** any interest protected by section 7 of the Official Information Act 1982 (which relates to the Cook Islands, Niue, Tokelau, and the Ross Dependency); or
 
-  - **(b)** The Attorney-General certifies that the giving of any information, or the production of any document or thing,—
+  - **(b)** the Attorney-General certifies that the giving of any information, or the production of any document or thing,—
 
-    - **(i)** Might prejudice the prevention, investigation, or detection of offences; or
+    - **(i)** might prejudice the prevention, investigation, or detection of offences; or
 
-    - **(ii)** Might involve the disclosure of proceedings of Cabinet, or any committee of Cabinet, relating to matters of a secret or confidential nature, and such disclosure would be injurious to the public interest,—
+    - **(ii)** might involve the disclosure of proceedings of Cabinet, or any committee of Cabinet, relating to matters of a secret or confidential nature, and such disclosure would be injurious to the public interest,—
 
   neither the Commissioner nor any employee of the Commissioner shall require the information to be given or, as the case may be, the document or thing to be produced.

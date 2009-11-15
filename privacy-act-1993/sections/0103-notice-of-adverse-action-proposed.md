@@ -2,19 +2,19 @@
 
 - **(1)** Subject to subsections (1A) to (2A) of this section and to section 180C(1) of the Corrections Act 2004, a specified agency shall not take adverse action against any individual on the basis (whether wholly or in part) of a discrepancy produced by an authorised information matching programme—
 
-  - **(a)** Unless that agency has given that individual written notice—
+  - **(a)** unless that agency has given that individual written notice—
 
-    - **(i)** Specifying particulars of the discrepancy and of the adverse action that it proposes to take; and
+    - **(i)** specifying particulars of the discrepancy and of the adverse action that it proposes to take; and
 
-    - **(ii)** Stating that the individual has 5 working days from the receipt of the notice in which to show cause why the action should not be taken; and
+    - **(ii)** stating that the individual has 5 working days from the receipt of the notice in which to show cause why the action should not be taken; and
 
   - **(b)** Until the expiration of those 5 working days.
 
 - **(1A)** Nothing in subsection (1) of this section shall prevent the department for the time being responsible for the administration of the Social Security Act 1964 from immediately suspending a sickness, training, unemployment, independent youth, or emergency benefit, or a job search allowance, paid to an individual where the discrepancy arises in respect of departure information supplied to that Department pursuant to section 280 of the Customs and Excise Act 1996, and where, before or immediately after the decision to suspend, the Department gives the individual written notice—
 
-  - **(a)** Specifying particulars of the discrepancy and the suspension of benefit, and any other adverse action the Department proposes to take; and
+  - **(a)** specifying particulars of the discrepancy and the suspension of benefit, and any other adverse action the Department proposes to take; and
 
-  - **(b)** Stating that the individual has 5 working days from the receipt of the notice to show cause why the benefit ought not to have been suspended or why the adverse action should not be taken, or both—
+  - **(b)** stating that the individual has 5 working days from the receipt of the notice to show cause why the benefit ought not to have been suspended or why the adverse action should not be taken, or both—
 
   and the adverse action shall not be taken until the expiration of those 5 working days.
 
@@ -46,11 +46,11 @@
 
 - **(3)** Every notice required to be given to any individual under subsection (1) or subsection (1A) or subsection (1B) of this section may be given by delivering it to that individual, and may be delivered—
 
-  - **(a)** Personally; or
+  - **(a)** personally; or
 
-  - **(b)** By leaving it at that individual's usual or last known place of residence or business or at the address specified by that individual in any application or other document received from that individual; or
+  - **(b)** by leaving it at that individual's usual or last known place of residence or business or at the address specified by that individual in any application or other document received from that individual; or
 
-  - **(c)** By posting it in a letter addressed to that individual at that place of residence or business or at that address.
+  - **(c)** by posting it in a letter addressed to that individual at that place of residence or business or at that address.
 
 - **(4)** If any such notice is sent to any individual by post, then in the absence of proof to the contrary, the notice shall be deemed to have been delivered to that individual on the fourth day after the day on which it was posted, and in proving the delivery it shall be sufficient to prove that the letter was properly addressed and posted.
 
@@ -75,18 +75,18 @@
 ## History
 
 - Section 103(1): amended, on 9 April 2008, by section 7(2) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
-- Subsection (1) was amended, as from 30 June 1993, by section 2 Privacy Amendment Act 1993 (1993 No 59) by substituting the expression subsections (1A) and (2) for the expression subsection (2).
-- Subsection (1) was amended, as from 1 April 2005, by section 24(1) Taxation (Working for Families) Act 2004 (2004 No 52) by substituting the words subsections (1A), (1B), and (2) for the words subsections (1A) and (2).
-- Subsection (1) was amended, as from 10 April 2006, by section 4(1) Privacy Amendment Act 2006 (2006 No 11) by substituting the words subsections (1A) to (2A) for the words subsections (1A), (1B), and (2).
-- Subsection (1A) was inserted, as from 30 June 1993, by section 2 Privacy Amendment Act 1993 (1993 No 59).
-- Subsection (1A) was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27), by substituting the words section 280 of the Customs and Excise Act 1996 for the words section 305B of the Customs Act 1966.
-- Subsection (1A) was amended, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96), by substituting the words department for the time being responsible for the administration of the Social Security Act 1964 for the words Department of Social Welfare.
-- Subsection (1B) was inserted, as from 1 April 2005, by section 24(2) Taxation (Working for Families) Act 2004 (2004 No 52).
+- Section 103(1): amended, on 10 April 2006, by section 4(1) of the Privacy Amendment Act 2006 (2006 No 11).
+- Section 103(1): amended, on 1 April 2005, by section 24(1) of the Taxation (Working for Families) Act 2004 (2004 No 52).
+- Section 103(1): amended, on 30 June 1993, by section 2 of the Privacy Amendment Act 1993 (1993 No 59).
+- Section 103(1A): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 103(1A): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 103(1A): inserted, on 30 June 1993, by section 2 of the Privacy Amendment Act 1993 (1993 No 59).
+- Section 103(1B): inserted, on 1 April 2005, by section 24(2) of the Taxation (Working for Families) Act 2004 (2004 No 52).
 - Section 103(1B): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 103(1C): inserted, on 8 August 2008, by section 297 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (2) was amended, as from 30 June 1993, by section 2 Privacy Amendment Act 1993 (1993 No 59) by inserting the expression or subsection (1A) after the expression subsection (1).
-- Subsection (2) was amended, as from 1 April 2005, by section 24(3) Taxation (Working for Families) Act 2004 (2004 No 52) by inserting the words or subsection (1B) after the expression subsection (1A).
-- Subsection (2A) was inserted, as from 10 April 2006, by section 4(2) Privacy Amendment Act 2006 (2006 No 11).
-- Subsection (3) was amended, as from 30 June 1993, by section 2 Privacy Amendment Act 1993 (1993 No 59) by inserting the expression or subsection (1A) after the expression subsection (1).
-- Subsection (3) was amended, as from 1 April 2005, by section 24(4) Taxation (Working for Families) Act 2004 (2004 No 52) by inserting the words or subsection (1B) after the expression subsection (1A) where they occur in the words preceding paragraph (a).
-- Subsection (5) was inserted, as from the 10 April 2006, by section 4(3) Privacy Amendment Act 2006 (2006 No 11).
+- Section 103(2): amended, on 1 April 2005, by section 24(3) of the Taxation (Working for Families) Act 2004 (2004 No 52).
+- Section 103(2): amended, on 30 June 1993, by section 2 of the Privacy Amendment Act 1993 (1993 No 59).
+- Section 103(2A): inserted, on 10 April 2006, by section 4(2) of the Privacy Amendment Act 2006 (2006 No 11).
+- Section 103(3): amended, on 1 April 2005, by section 24(4) of the Taxation (Working for Families) Act 2004 (2004 No 52).
+- Section 103(3): amended, on 30 June 1993, by section 2 of the Privacy Amendment Act 1993 (1993 No 59).
+- Section 103(5): inserted, on 10 April 2006, by section 4(3) of the Privacy Amendment Act 2006 (2006 No 11).

@@ -2,11 +2,11 @@
 
 - **(1)** Where any requirement to which section 92 of this Act applies is made to any agency, the agency may extend the time limit set out in subsection (2) of that section in respect of that requirement if—
 
-  - **(a)** The requirement relates to, or necessitates a search through, a large quantity of information or a large number of documents or things, and meeting the original time limit would unreasonably interfere with the operations of the agency; or
+  - **(a)** the requirement relates to, or necessitates a search through, a large quantity of information or a large number of documents or things, and meeting the original time limit would unreasonably interfere with the operations of the agency; or
 
-  - **(b)** Consultations necessary before the requirement can be complied with are such that the requirement cannot reasonably be complied with within the original time limit; or
+  - **(b)** consultations necessary before the requirement can be complied with are such that the requirement cannot reasonably be complied with within the original time limit; or
 
-  - **(c)** The complexity of the issues raised by the requirement are such that the requirement cannot reasonably be complied with within the original time limit.
+  - **(c)** the complexity of the issues raised by the requirement are such that the requirement cannot reasonably be complied with within the original time limit.
 
 - **(2)** Any extension under subsection (1) of this section shall be for a reasonable period of time having regard to the circumstances.
 
@@ -14,8 +14,8 @@
 
 - **(4)** The notice effecting the extension shall—
 
-  - **(a)** Specify the period of the extension; and
+  - **(a)** specify the period of the extension; and
 
-  - **(b)** Give the reasons for the extension; and
+  - **(b)** give the reasons for the extension; and
 
-  - **(c)** Contain such other information as is necessary.
+  - **(c)** contain such other information as is necessary.

@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 81 and the preceding heading Special Procedure Relating to Intelligence Organisations were substituted, as from 1 July 1996, by section 4 Privacy Amendment Act 1996 (1996 No 142).
+- Section 81: substituted, on 1 July 1996, by section 4 of the Privacy Amendment Act 1996 (1996 No 142).

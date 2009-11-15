@@ -2,14 +2,14 @@
 
 In this Part of this Act, unless the context otherwise requires,—
 
-**Accessing agency** means any public sector agency for the time being specified in Schedule 5 to this Act as an agency to which law enforcement information held by a holder agency is available
+**accessing agency** means any public sector agency for the time being specified in Schedule 5 to this Act as an agency to which law enforcement information held by a holder agency is available
 
-**Holder agency** means any public sector agency for the time being specified in Schedule 5 to this Act as an agency the records of which are available to an accessing agency or agencies
+**holder agency** means any public sector agency for the time being specified in Schedule 5 to this Act as an agency the records of which are available to an accessing agency or agencies
 
-**Law enforcement information** means any information that—
+**law enforcement information** means any information that—
 
-- **(a)** Is about an identifiable individual; and
+- **(a)** is about an identifiable individual; and
 
-- **(b)** Is specified in Schedule 5 to this Act:
+- **(b)** is specified in Schedule 5 to this Act:
 
-**Local authority** means a local authority or public body named or specified in Schedule 1 or Schedule 2 to the Local Government Official Information and Meetings Act 1987.
+**local authority** means a local authority or public body named or specified in Schedule 1 or Schedule 2 to the Local Government Official Information and Meetings Act 1987.

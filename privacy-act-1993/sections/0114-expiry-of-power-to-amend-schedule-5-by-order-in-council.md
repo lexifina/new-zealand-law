@@ -4,4 +4,4 @@ Section 113 of this Act shall expire on the 1st day of July 1997, but the expira
 
 ## History
 
-- Section 114 was amended, as from 3 September 1996, by section 6(2) Privacy Amendment Act 1996 (1996 No 142) by substituting the expression 1997 for the expression 1996.
+- Section 114: amended, on 3 September 1996, by section 6(2) of the Privacy Amendment Act 1996 (1996 No 142).

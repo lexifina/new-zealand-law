@@ -2,9 +2,9 @@
 
 - **(1)** Notwithstanding anything in section 100 of this Act, where—
 
-  - **(a)** A specified agency derives or receives information produced by an authorised information matching programme; and
+  - **(a)** a specified agency derives or receives information produced by an authorised information matching programme; and
 
-  - **(b)** As a result of deriving or receiving that information, the agency becomes aware of a discrepancy,—
+  - **(b)** as a result of deriving or receiving that information, the agency becomes aware of a discrepancy,—
 
   that agency shall destroy that information not later than the expiration of the period of 60 working days after the agency becomes aware of that discrepancy unless, before the expiration of that period, the agency has considered that information and made a decision to take adverse action against any individual on the basis of that discrepancy.
 

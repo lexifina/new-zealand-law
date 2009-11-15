@@ -99,7 +99,9 @@
 
 ### Part 8: Complaints
 
-> This heading was amended, as from 1 January 2002, by section 71(1) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words Human Rights for the word Complaints.
+> Heading: substituted, on 1 July 1996, by section 4 of the Privacy Amendment Act 1996 (1996 No 142).
+
+> Heading: amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
 
 
 *Interpretation*

@@ -4,14 +4,14 @@
 
 - **(2)** For the purposes of subsection (1) of this section, **direct marketing** means—
 
-  - **(a)** The offering of goods or services; or
+  - **(a)** the offering of goods or services; or
 
-  - **(b)** The advertising of the availability of goods or services; or
+  - **(b)** the advertising of the availability of goods or services; or
 
-  - **(c)** The solicitation of donations or contributions for charitable, cultural, philanthropic, recreational, political, or other purposes,—
+  - **(c)** the solicitation of donations or contributions for charitable, cultural, philanthropic, recreational, political, or other purposes,—
 
   by means of—
 
-  - **(d)** Information or goods sent to any person by mail, facsimile transmission, electronic mail, or other similar means of communication, where the information or goods are addressed to a specific person or specific persons by name; or
+  - **(d)** information or goods sent to any person by mail, facsimile transmission, electronic mail, or other similar means of communication, where the information or goods are addressed to a specific person or specific persons by name; or
 
-  - **(e)** Telephone calls made to specific persons by name.
+  - **(e)** telephone calls made to specific persons by name.

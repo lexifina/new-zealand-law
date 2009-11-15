@@ -2,53 +2,64 @@
 
 *Made under Section 129(2)*
 
-1976, No 19—The Wanganui Computer Centre Act 1976.
+### Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13)
 
-1977, No 83—The Wanganui Computer Centre Amendment Act 1977.
+Section 174
 
-1979, No 118—The Wanganui Computer Centre Amendment Act 1979.
+### Children, Young Persons, and Their Families Act 1989 (1989 No 24)
 
-1980, No 52—The Wanganui Computer Centre Amendment Act 1980.
-
-1980, No 96—The Transport Amendment Act 1980:
-Sections 17(2)(a) and 18(5).
-
-1983, No 122—The Wanganui Computer Centre Amendment Act 1983.
-
-1985, No 52—The Wanganui Computer Centre Amendment Act 1985.
-
-1985, No 120—The Criminal Justice Act 1985:
-So much of Schedule 1 as relates to the Wanganui Computer Centre Act 1976.
-
-1985, No 128—The Parliamentary Service Act 1985:
-Section 68.
-
-1986, No 10—The Wanganui Computer Centre Amendment Act 1986.
-
-1988, No 24—The Higher Salaries Commission Amendment Act 1988:
-So much of Schedule 2 as relates to the Wanganui Computer Centre Amendment Act 1986.
-
-1989, No 5—The Wanganui Computer Centre Amendment Act 1989.
-
-1989, No 24—The Children, Young Persons, and Their Families Act 1989:
 So much of Schedule 2 as relates to the Wanganui Computer Centre Act 1976.
 
-1989, No 138—The Police Amendment Act 1989:
-Section 19.
+### Criminal Justice Act 1985 (1985 No 120)
 
-1990, No 51—The Serious Fraud Office Act 1990:
-Section 56; the Schedule.
+So much of Schedule 1 as relates to the Wanganui Computer Centre Act 1976.
 
-1991, No 126—The Privacy Commissioner Act 1991.
+### Defamation Act 1992 (1992 No 105)
 
-1992, No 13—The Accident Rehabilitation and Compensation Insurance Act 1992:
-Section 174.
-
-1992, No 67—The Transport Amendment Act (No 2) 1992:
-Section 35.
-
-1992, No 105—The Defamation Act 1992:
 So much of Schedule 2 as relates to the Wanganui Computer Centre Act 1976; so much of Schedule 2 as relates to the Privacy Commissioner Act 1991; and so much of Schedule 3 as relates to the Wanganui Computer Centre Amendment Act 1980.
 
-1992, No 142—The Public Finance Amendment Act 1992:
+### Higher Salaries Commission Amendment Act 1988 (1988 No 24)
+
+So much of Schedule 2 as relates to the Wanganui Computer Centre Amendment Act 1986.
+
+### Parliamentary Service Act 1985 (1985 No 128)
+
+Section 68
+
+### Police Amendment Act 1989 (1989 No 138)
+
+Section 19
+
+### Privacy Commissioner Act 1991 (1991 No 126)
+
+### Public Finance Amendment Act 1992 (1992 No 142)
+
 So much of Schedule 2 as relates to the Privacy Commissioner Act 1991.
+
+### Serious Fraud Office Act 1990 (1990 No 51)
+
+Section 56; the Schedule.
+
+### Transport Amendment Act 1980 (1980 No 96)
+
+Sections 17(2)(a) and 18(5)
+
+### Transport Amendment Act (No 2) 1992 (1992 No 67)
+
+Section 35
+
+### Wanganui Computer Centre Act 1976 (1976 No 19)
+
+### Wanganui Computer Centre Amendment Act 1977 (1977 No 83)
+
+### Wanganui Computer Centre Amendment Act 1979 (1979 No 118)
+
+### Wanganui Computer Centre Amendment Act 1980 (1980 No 52)
+
+### Wanganui Computer Centre Amendment Act 1983 (1983 No 122)
+
+### Wanganui Computer Centre Amendment Act 1985 (1985 No 52)
+
+### Wanganui Computer Centre Amendment Act 1986 (1986 No 10)
+
+### Wanganui Computer Centre Amendment Act 1989 (1989 No 5)

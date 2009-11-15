@@ -2,8 +2,8 @@
 
 An information privacy request may be made only by an individual who is—
 
-- **(a)** A New Zealand citizen; or
+- **(a)** a New Zealand citizen; or
 
-- **(b)** A permanent resident of New Zealand; or
+- **(b)** a permanent resident of New Zealand; or
 
-- **(c)** An individual who is in New Zealand.
+- **(c)** an individual who is in New Zealand.

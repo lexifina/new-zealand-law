@@ -10,6 +10,6 @@
 
 - **(5)** Where the attendance of any person is required by the Commissioner under this section, the person shall be entitled to the same fees, allowances, and expenses as if the person were a witness in a court and, for the purpose,—
 
-  - **(a)** The provisions of any regulations in that behalf under the Summary Proceedings Act 1957 shall apply accordingly; and
+  - **(a)** the provisions of any regulations in that behalf under the Summary Proceedings Act 1957 shall apply accordingly; and
 
-  - **(b)** The Commissioner shall have the powers of a court under any such regulations to fix or disallow, in whole or in part, or to increase, any amounts payable under the regulations.
+  - **(b)** the Commissioner shall have the powers of a court under any such regulations to fix or disallow, in whole or in part, or to increase, any amounts payable under the regulations.

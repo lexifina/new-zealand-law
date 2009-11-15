@@ -26,27 +26,27 @@ Except as provided in any other enactment, unique identifiers shall not be used 
 
 - **(2)** The technical standards established by an agency in accordance with subclause (1) of this clause shall deal with the following matters:
 
-  - **(a)** The integrity of the information to be matched, with particular reference to—
+  - **(a)** the integrity of the information to be matched, with particular reference to—
 
-    - **(i)** Key terms and their definition; and
+    - **(i)** key terms and their definition; and
 
-    - **(ii)** Relevance, timeliness, and completeness:
+    - **(ii)** relevance, timeliness, and completeness:
 
-  - **(b)** The matching techniques to be used in the programme, with particular reference to—
+  - **(b)** the matching techniques to be used in the programme, with particular reference to—
 
-    - **(i)** The matching algorithm:
+    - **(i)** the matching algorithm:
 
-    - **(ii)** Any use of unique identifiers:
+    - **(ii)** any use of unique identifiers:
 
-    - **(iii)** The nature of the matters being sought to be identified by the matching process:
+    - **(iii)** the nature of the matters being sought to be identified by the matching process:
 
-    - **(iv)** The relevant information definitions:
+    - **(iv)** the relevant information definitions:
 
-    - **(v)** The procedure for recognising matches:
+    - **(v)** the procedure for recognising matches:
 
-  - **(c)** The controls being used to ensure the continued integrity of the programme, including the procedures that have been established to confirm the validity of matching results:
+  - **(c)** the controls being used to ensure the continued integrity of the programme, including the procedures that have been established to confirm the validity of matching results:
 
-  - **(d)** The security features included within the programme to minimise and audit access to personal information, including the means by which the information is to be transferred between agencies.
+  - **(d)** the security features included within the programme to minimise and audit access to personal information, including the means by which the information is to be transferred between agencies.
 
 - **(3)** The technical standards established in accordance with subclause (1) of this clause shall be incorporated in a written document (in this clause called a Technical Standards Report), and copies of the Technical Standards Report shall be held by all agencies that are involved in the authorised information matching programme.
 
@@ -74,9 +74,9 @@ Except as provided in any other enactment, unique identifiers shall not be used 
 
 - **(2)** Where—
 
-  - **(a)** Personal information is disclosed, pursuant to an information matching provision, to an agency for use in an authorised information matching programme; and
+  - **(a)** personal information is disclosed, pursuant to an information matching provision, to an agency for use in an authorised information matching programme; and
 
-  - **(b)** That information reveals a discrepancy,—
+  - **(b)** that information reveals a discrepancy,—
 
   that information shall be destroyed by that agency as soon as practicable after that information is no longer needed by that agency for the purposes of taking any adverse action against any individual.
 

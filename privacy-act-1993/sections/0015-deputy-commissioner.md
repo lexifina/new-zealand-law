@@ -14,6 +14,7 @@
 
 ## History
 
-- Subsections (1) and (2) were substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (3) was amended, as from 1 January 2002, by section 71(1) Human Rights Amendment Act 2001 (2001 No 96), by omitting the words (other than the function of being a member of the Human Rights Commission).
-- Subsection (5) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 15(1): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 15(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 15(3): amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 15(5): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

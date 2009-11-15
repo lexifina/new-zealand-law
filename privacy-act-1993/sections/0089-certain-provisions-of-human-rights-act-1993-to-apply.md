@@ -4,6 +4,5 @@
 
 ## History
 
-- Section 89 was inserted, as from 1 February 1994, by section 145 Human Rights Act 1993 (1993 No 82).
-- Section 89 was amended, as from 1 January 2002, by section 71(1) Human Rights Amendment Act 2001 (2001 No 96) by substituting the words 92Q to 92W for the words sections 89 to 92.
-- Section 89 was further amended, as from 1 January 2002, by section 71(1) Human Rights Amendment Act 2001 (2001 No 96) by substituting the words section 92B, or section 92E, or section 92H of that Act for the words section 83 of that Act.
+- Section 89: inserted, on 1 February 1994, by section 145 of the Human Rights Act 1993 (1993 No 82).
+- Section 89: amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
