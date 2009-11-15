@@ -1,0 +1,69 @@
+# Section 295: Information matching to locate person in serious default of payment of fine
+
+- **(1)** The purpose of this section is to facilitate the exchange of information between the Department and the department of State for the time being responsible for the enforcement of fines (the **responsible department**) to enable—
+
+  - **(a)** the responsible department to locate any person who is in serious default in the payment of any fine; and
+
+  - **(b)** appropriate fines enforcement action to be taken against that person.
+
+- **(2)** For the purpose of this section, an authorised officer may supply to the chief executive of the Department any identifying information about a person who is in serious default in the payment of a fine, and the chief executive of the Department may compare that information with any information held by the Department that relates to the person and, if the Department has immigration information about the person, the chief executive of the Department may supply to an authorised officer 1 or more of the following:
+
+  - **(a)** the person's full name:
+
+  - **(b)** the person's date of birth:
+
+  - **(c)** the person's gender:
+
+  - **(d)** the person's nationality:
+
+  - **(e)** the person's address:
+
+  - **(f)** the person's occupation:
+
+  - **(g)** the expiry date of any visa granted to the person (if applicable):
+
+  - **(h)** the date that the person is expected to return to New Zealand (if applicable).
+
+- **(3)** The chief executive of the Department and the chief executive of the responsible department may, for the purpose of this section, determine by agreement between them—
+
+  - **(a)** the frequency with which information may be supplied; and
+
+  - **(b)** the form in which information may be supplied; and
+
+  - **(c)** the method by which information may be supplied.
+
+- **(4)** In this section and section 296, unless the context otherwise requires,—
+
+  **authorised officer** means an officer, employee, or agent of the responsible department who is authorised by the chief executive of that department to supply information to or receive information from the chief executive of the Department in accordance with this section
+
+  **fine** means—
+
+  - **(a)** a fine within the meaning of section 79 of the Summary Proceedings Act 1957 or an amount of reparation:
+
+  - **(b)** a fine or other sum of money to which any of sections 19 to 19E of the Crimes Act 1961 applies:
+
+  - **(c)** a fine to which any of sections 43 to 46 of the Misuse of Drugs Amendment Act 1978 applies:
+
+  - **(d)** any levy payable under the Sentencing Act 2002
+
+  **fines enforcement action** includes the execution of a warrant to arrest a person in respect of the non-payment of the whole or any part of any fine
+
+  **identifying information** means personal information that identifies an individual, which may include the individual’s passport number
+
+  **reparation** means—
+
+  - **(a)** any amount that is required to be paid under a sentence of reparation; or
+
+  - **(b)** any amount that is required to be paid under any order of reparation as defined in section 145D of the Sentencing Act 2002
+
+  **serious default**, in relation to a person, means that—
+
+  - **(a)** the person owes—
+
+    - **(i)** an amount of $1,000 (or any other lesser amount that may be fixed by the Governor-General by Order in Council) or more in relation to 1 or more unpaid fines (other than an amount of reparation); or
+
+    - **(ii)** any amount of reparation; and
+
+  - **(b)** a warrant to arrest the person has been issued in respect of the non-payment of the whole, or of any part, of any amount referred to in paragraph (a); and
+
+  - **(c)** the warrant has not been withdrawn or executed.
