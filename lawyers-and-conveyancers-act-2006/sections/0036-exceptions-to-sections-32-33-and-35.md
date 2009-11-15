@@ -6,11 +6,13 @@
 
   - **(b)** no right of renewal is conferred on the tenant by the agreement.
 
-- **(2)** Sections 32, 33, and 35 do not prevent any real estate agent who holds a licence in force under the Real Estate Agents Act 1976—
+- **(2)** Sections 32, 33, and 35 do not prevent any person who holds a current licence under the Real Estate Agents Act 2008—
 
   - **(a)** from preparing any agreement for sale and purchase of land or any interest in land or of the goodwill of a business or of chattels; or
 
   - **(b)** from giving advice about legal rights and obligations that is incidental to the preparing of an agreement of the kind referred to in paragraph (a).
+
+- **(2A)** However, subsection (2) does not apply to a person who, under the Real Estate Agents Act 2008, holds a licence as a salesperson unless the person has had at least 6 months experience as such as a licensee.
 
 - **(3)** Sections 32, 33, and 35 do not prevent a patent attorney from drawing, preparing, or reviewing—
 
@@ -35,3 +37,8 @@
   - **(a)** from discharging any of his, her, or its duties, or exercising any of his, her, or its powers, under any enactment; or
 
   - **(b)** from doing any thing that is intended to facilitate, or is conducive or incidental to, the discharge of the functions conferred on the statutory officer or Crown organisation by any enactment.
+
+## History
+
+- Section 36(2): amended, on 16 November 2009, by section 173 of the Real Estate Agents Act 2008 (2008 No 66).
+- Section 36(2A): inserted, on 16 November 2009, by section 173 of the Real Estate Agents Act 2008 (2008 No 66).
