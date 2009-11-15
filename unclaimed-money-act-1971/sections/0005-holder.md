@@ -16,7 +16,7 @@
 
   - **(g)** Any auctioneer within the meaning of the Auctioneers Act 1928, whether or not a company, in respect of any balance of proceeds of any auction sale:
 
-  - **(h)** Any real estate agent within the meaning of the Real Estate Agents Act 1976, whether or not a company, in respect of money held in a trust account:
+  - **(h)** any agent within the meaning of the Real Estate Agents Act 2008, whether or not a company, in respect of money held in a trust account:
 
   - **(ha)** any conveyancing practitioner within the meaning of the Lawyers and Conveyancers Act 2006, in respect of money held in a trust account:
 
@@ -37,6 +37,7 @@
 ## History
 
 - The reference to the Government Life Insurance Corporation in subsection (1)(f) was substituted, as from 1 April 1987, for a reference to the Government Life Insurance Office pursuant to section 34(3) Government Life Insurance Corporation Act 1987 (1987 No 70). That Act was repealed, as from 20 August 1990, by section 31(1) Tower Corporation Act 1990 (1990 No 2 (Private)).
+- Section 5(1)(h): amended, on 16 November 2009, by section 173 of the Real Estate Agents Act 2008 (2008 No 66).
 - The reference to the Real Estate Agents Act 1976 in subsection (1)(h) was substituted, as from 1 April 1977, for a reference to the Real Estate Agents Act 1963 pursuant to section 125(a) Real Estate Agents Act 1976 (1976 No 9).
 - Section 5(1)(ha): inserted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Subsection (1)(j) was substituted, as from 1 October 1996, by section 23 Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
