@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Summary Proceedings Act 1957.
-It incorporates all the amendments to the Act as at 1 November 2009.
+It incorporates all the amendments to the Act as at 16 November 2009.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -35,6 +35,8 @@ Electoral Amendment Act 2009 (2009 No 1): section 16
 Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): section 56(2)
 
 Policing Act 2008 (2008 No 72): section 130(1)
+
+Real Estate Agents Act 2008 (2008 No 66): section 173
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
 

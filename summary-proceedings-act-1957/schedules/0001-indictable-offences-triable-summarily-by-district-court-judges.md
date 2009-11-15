@@ -370,7 +370,6 @@
 | The Prostitution Reform Act 2003 | 23 | Offence to breach prohibitions on use in prostitution of persons under 18 years |
 | The Protection of Personal and Property Rights Act 1988 | 45(3) | False statement |
 | The Public Service Investment Society Management Act (No 2) 1979 | 22 | Destroying or altering records |
-| The Real Estate Agents Act 1976 | 59 | Rendering false account |
 | The Referenda (Postal Voting) Act 2000 | 68(2) | Voting papers |
 | The Reserve Bank of New Zealand Act 1989 | 29 | Making or issuing of other bank notes or coins |
 |  | 176 | Offence against Act |
@@ -651,7 +650,7 @@
 
 > The reference to the Public Service Investment Society Management Act (No 2) 1979 (1979 No 9) was substituted for the previous reference (as inserted by section 16(3) of the Public Service Investment Society Management Act 1979) by section 22(3) of the first-mentioned Act.
 
-> The reference to section 59 Real Estate Agents Act 1976 (1976 No 9) was substituted for a reference to section 22 of the repealed Land Agents Act 1953.
+> Schedule 1 Part 2 Real Estate Agents Act 2008: repealed, on 16 November 2009, by section 173 of the Real Estate Agents Act 2008 (2008 No 66).
 
 > The reference to the Referenda (Postal Voting) Act 2000 was inserted, as from 15 November 2000, by section 81 of that Act.
 
