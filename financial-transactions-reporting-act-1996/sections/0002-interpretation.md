@@ -82,7 +82,7 @@
 
   **principal facility holder**, in relation to a facility provided by a financial institution, means the facility holder or facility holders whom that financial institution reasonably regards, for the time being, as principally responsible for the administration of that facility
 
-  **real estate agent** has the same meaning as it has in section 3 of the Real Estate Agents Act 1976
+  **real estate agent** has the same meaning as the definition of **agent** in section 4 of the Real Estate Agents Act 2008.
 
   **real estate transaction** means any matter that involves any work that, by virtue of sections 35 and 36(2) of the Lawyers and Conveyancers Act 2006, may be done only—
 
@@ -94,7 +94,7 @@
 
   - **(d)** by an incorporated conveyancing firm; or
 
-  - **(e)** by a real estate agent who holds a licence in force under the Real Estate Agents Act 1976
+  - **(e)** by a real estate agent who holds a licence in force under the Real Estate Agents Act 2008
 
   **search warrant** means a warrant issued under section 44 of this Act
 
@@ -151,5 +151,7 @@
 - Section 2(1) *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 2(1) *money laundering offence*: amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) *Officer of Customs*: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *real estate agent*: substituted, on 16 November 2009, by section 173 of the Real Estate Agents Act 2008 (2008 No 66).
 - Section 2(1) *real estate transaction*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 2(1) *real estate transaction* paragraph (e): amended, on 16 November 2009, by section 173 of the Real Estate Agents Act 2008 (2008 No 66).
 - Section 2(1) *transaction* paragraph (c)(ii): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).

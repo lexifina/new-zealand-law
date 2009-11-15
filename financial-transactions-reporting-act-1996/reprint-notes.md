@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Financial Transactions Reporting Act 1996.
-It incorporates all the amendments to the Act as at 17 October 2009.
+It incorporates all the amendments to the Act as at 16 November 2009.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order.
@@ -29,5 +29,7 @@ For more information about officialisation, please *see* Making online legislati
 Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): section 161(1) and (2)
 
 Policing Act 2008 (2008 No 72): section 130(1)
+
+Real Estate Agents Act 2008 (2008 No 66): section 173
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): section 348
