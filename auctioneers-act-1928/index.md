@@ -19,7 +19,7 @@
 - [Section 10: Notice of application for licence](sections/0010-notice-of-application-for-licence.md)
 - [Section 11: Hearing of application](sections/0011-hearing-of-application.md)
 - [Section 12: Evidence as to character and financial position](sections/0012-evidence-as-to-character-and-financial-position.md)
-- [Section 13: Applicant also applying for licence as real estate agent](sections/0013-applicant-also-applying-for-licence-as-real-estate-agent.md)
+- [Section 13: Applicant also applying for licence as real estate agent](sections/0013-applicant-also-applying-for-licence-as-real-estate-agent.md) *(repealed)*
 - [Section 14: Endorsements on licences](sections/0014-endorsements-on-licences.md)
 - [Section 15: Use of trade name](sections/0015-use-of-trade-name.md)
 - [Section 16: Renewal of licences](sections/0016-renewal-of-licences.md)
