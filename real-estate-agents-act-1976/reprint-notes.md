@@ -13,8 +13,8 @@
 ### 1: General
 
 This is an eprint of the Real Estate Agents Act 1976.
-It incorporates all the amendments to the Real Estate Agents Act 1976 as at 1 October 2008.
-The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+It incorporates all the amendments to the Act as at 16 November 2009.
+The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2: About this eprint
@@ -24,6 +24,8 @@ For more information about officialisation, please see Making online legislation
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
-Policing Act 2008 (2008 No 72): section 130(1)
+Policing Act 2008 (2008 No 72): section 130(1)
+
+Real Estate Agents Act 2008 (2008 No 66): section 157
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): sections 340 and 341
