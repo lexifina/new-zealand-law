@@ -35,7 +35,7 @@
 | Incorporated Societies Act 1908 | Section 33 |
 | Industrial and Provident Societies Act 1908 | Section 3D |
 | Industrial and Provident Societies Amendment Act 1952 |  |
-| Insolvency Act 2006 | Sections 62, 368 |
+| Insolvency Act 2006 | Sections 62, 354, 368 |
 | Land Transfer Act 1952 | Sections 33 and 50 |
 | Land Transfer Regulations 1966 | Regulation 5 |
 | Land Transport Act 1998 | Section 199 |
@@ -129,6 +129,8 @@
 > Schedule 2 Part 1 Insolvency Act 1967: repealed, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 
 > Schedule 2 Part 1 Insolvency Act 2006: inserted, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+
+> Schedule 2 Part 1 Insolvency Act 2006: amended, on 17 November 2009, by section 21(2) of the Insolvency Amendment Act 2009 (2009 No 52).
 
 > Schedule 2 Part 1 Land Transfer Regulations 1966: inserted, on 19 November 1998, by clause 2(2) of the Privacy (Second Schedule) Order 1998 (SR 1998/327).
 
