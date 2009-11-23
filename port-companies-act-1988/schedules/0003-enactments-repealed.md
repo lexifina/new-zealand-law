@@ -1,40 +1,45 @@
 # Schedule 3: Enactments repealed
 
-*Made under Section 44*
+*Made under s 44*
 
-1882, No 26 (Local)—The Bluff Harbour Foreshore Reclamation Act 1882.
+### Bluff Harbour Foreshore Reclamation Act 1882 (1882 No 26 (L))
 
-1897, No 13 (Local)—The Southland Harbour Board Empowering Act 1897.
+### Bluff Harbour Foreshore Reclamation and Leasing and Borrowing Act 1902 (1902 No 28 (L))
 
-1902, No 28 (Local)—The Bluff Harbour Foreshore Reclamation and Leasing and Borrowing Act 1902.
+### Bluff Harbour Improvements Act 1915 (1915 No 10 (L))
 
-1909, No 37 (Local)—The Southland Harbour Board Empowering Act 1909.
+### Bluff Harbour Improvement Act 1952 (1952 No 14 (L))
 
-1910, No 8 (Local)—The New Zealand Portland Cement Company (Limited) Reclamation and Empowering Act 1910.
+*Amendment(s) incorporated in the Act(s)*.
 
-1913, No 6 (Local)—The Southland Harbour Board Empowering Act 1913.
+### Bluff Harbour Reclamation and Leasing and Empowering Act 1929 (1929 No 7 (L))
 
-1915, No 10 (Local)—The Bluff Harbour Improvements Act 1915.
+*Amendment(s) incorporated in the Act(s)*.
 
-1929, No 7 (Local)—The Bluff Harbour Reclamation and Leasing and Empowering Act 1929:
-Sections 4 and 5 and Schedule 2.
+### Local Legislation Act 1931 (1931 No 43)
 
-1931, No 43—The Local Legislation Act 1931;
-Section 30
+*Amendment(s) incorporated in the Act(s)*.
 
-1949, No 3 (Local)—The Southland Harbour Board Empowering Act 1949.
+### New Zealand Portland Cement Company (Limited) Reclamation and Empowering Act 1910 (1910 No 8 (L))
 
-1952, No 14 (Local)—The Bluff Harbour Improvement Act 1952:
-Section 10.
+### Southland Harbour Board Act 1958 (1958 No 6 (L))
 
-1958, No 6 (Local)—The Southland Harbour Board Act 1958:
-Sections 5 to 7 and the Schedule.
+*Amendment(s) incorporated in the Act(s)*.
 
-1959, No 12 (Local)—The Timaru Harbour Board Loan and Empowering Act 1959:
-Section 15.
+### Southland Harbour Board Empowering Act 1897 (1897 No 13 (L))
 
-1961, No 4 (Local)—The Southland Harbour Board Empowering Act 1961.
+### Southland Harbour Board Empowering Act 1909 (1909 No 37 (L))
 
-1961, No 14 (Local)—The Southland Harbour Board Empowering Act (No 2) 1961.
+### Southland Harbour Board Empowering Act 1913 (1913 No 6 (L))
 
-1965, No 5 (Local)—The Southland Harbour Board Empowering Act 1965.
+### Southland Harbour Board Empowering Act 1949 (1949 No 3 (L))
+
+### Southland Harbour Board Empowering Act 1961 (1961 No 4 (L))
+
+### Southland Harbour Board Empowering Act (No 2) 1961 (1961 No 14 (L))
+
+### Southland Harbour Board Empowering Act 1965 (1965 No 5 (L))
+
+### Timaru Harbour Board Loan and Empowering Act 1959 (1959 No 12 (L))
+
+*Amendment(s) incorporated in the Act(s)*.

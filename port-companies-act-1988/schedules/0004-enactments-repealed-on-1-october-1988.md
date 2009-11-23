@@ -1,24 +1,31 @@
-# Schedule 4: Enactments repealed on 1 October 1988
+# Schedule 4: Enactments repealed on 1 October 1988
 
-*Made under Section 45*
+*Made under s 45*
 
-1955, No 5 (Local)—The Lyttelton Harbour Board Loan and Empowering Act 1955:
-Section 7.
+### Bay of Plenty Harbour Board Loan and Empowering Act 1959 (1959 No 16 (L))
 
-1956, No 4 (Local)—The Taranaki Harbours Board Empowering Amendment Act 1956:
-Section 4.
+*Amendment(s) incorporated in the Act(s)*.
 
-1958, No 6 (Local)—The Southland Harbour Board Act 1958:
-Section 8.
+### Lyttelton Harbour Board Loan and Empowering Act 1955 (1955 No 5 (L))
 
-1959, No 12 (Local)—The Timaru Harbour Board Loan and Empowering Act 1959:
-Section 15.
+*Amendment(s) incorporated in the Act(s)*.
 
-1959, No 16 (Local)—The Bay of Plenty Harbour Board Loan and Empowering Act 1959:
-Section 10.
+### Southland Harbour Board Act 1958 (1958 No 6 (L))
 
-1966, No 16 (Local)—The Timaru Harbour Board Loan and Empowering Act 1966:
-Sections 7 and 8.
+*Amendment(s) incorporated in the Act(s)*.
 
-1967, No 15 (Local)—The Wellington Harbour Board Loan and Empowering Act 1967:
-Section 12.
+### Taranaki Harbours Board Empowering Amendment Act 1956 (1956 No 4 (L))
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Timaru Harbour Board Loan and Empowering Act 1959 (1959 No 12 (L))
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Timaru Harbour Board Loan and Empowering Act 1966 (1966 No 16 (L))
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Wellington Harbour Board Loan and Empowering Act 1967 (1967 No 15 (L))
+
+*Amendment(s) incorporated in the Act(s)*.

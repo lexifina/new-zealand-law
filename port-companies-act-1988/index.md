@@ -6,7 +6,7 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 2A: Special provisions where more than one regional council or territorial authority succeeds Harbour Board](sections/0002a-special-provisions-where-more-than-one-regional-council-or-territorial.md)
+- [Section 2A: Special provisions where more than 1 regional council or territorial authority succeeds Harbour Board](sections/0002a-special-provisions-where-more-than-1-regional-council-or-territorial-a.md)
 - [Section 3: Act to bind Crown](sections/0003-act-to-bind-crown.md)
 
 ### Part 1: Port companies
@@ -54,17 +54,17 @@
 - [Section 36: Power of other persons to operate ports](sections/0036-power-of-other-persons-to-operate-ports.md)
 - [Section 37: Stamp duty exemption](sections/0037-stamp-duty-exemption.md)
 - [Section 38: Application of Income Tax Act 1976 and Goods and Services Tax Act 1985](sections/0038-application-of-income-tax-act-1976-and-goods-and-services-tax-act-1985.md)
-- [Section 39](sections/0039.md) *(repealed)*
+- [Section 39: Designations under district schemes](sections/0039-designations-under-district-schemes.md) *(repealed)*
 - [Section 40: Special provision in relation to Gisborne, Greymouth, and Wanganui Harbour Boards](sections/0040-special-provision-in-relation-to-gisborne-greymouth-and-wanganui-harbo.md)
 - [Section 41: Repeal of New Zealand Ports Authority Act 1968](sections/0041-repeal-of-new-zealand-ports-authority-act-1968.md)
 - [Section 42: Transitional provision in respect of applications before Ports Authority](sections/0042-transitional-provision-in-respect-of-applications-before-ports-authori.md)
-- [Section 43](sections/0043.md) *(repealed)*
+- [Section 43: Amendment to Ministry of Transport Act 1968](sections/0043-amendment-to-ministry-of-transport-act-1968.md) *(repealed)*
 - [Section 44: Repeals](sections/0044-repeals.md)
-- [Section 45: Repeals taking effect on 1 October 1988](sections/0045-repeals-taking-effect-on-1-october-1988.md)
+- [Section 45: Repeals taking effect on 1 October 1988](sections/0045-repeals-taking-effect-on-1-october-1988.md)
 
 ### Schedules
 
 - [Schedule 1: Specified Harbour Boards](schedules/0001-specified-harbour-boards.md)
 - [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)
 - [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)
-- [Schedule 4: Enactments repealed on 1 October 1988](schedules/0004-enactments-repealed-on-1-october-1988.md)
+- [Schedule 4: Enactments repealed on 1 October 1988](schedules/0004-enactments-repealed-on-1-october-1988.md)

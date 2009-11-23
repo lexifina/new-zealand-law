@@ -4,4 +4,4 @@ No amendment shall be made to the memorandum or articles or the constitution of 
 
 ## History
 
-- Section 4 was substituted, and section 4A inserted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 4: substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).

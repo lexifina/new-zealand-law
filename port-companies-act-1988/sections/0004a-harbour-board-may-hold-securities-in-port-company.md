@@ -4,4 +4,4 @@ In addition to the equity securities issued to the Harbour Board on the incorpor
 
 ## History
 
-- Section 4 was substituted, and section 4A inserted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 4A: inserted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).

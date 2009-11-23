@@ -2,6 +2,6 @@
 
 - **(1)** The New Zealand Ports Authority Act 1968 is hereby repealed.
 
-- **(2)** The enactments specified in Schedule 2 to this Act are hereby repealed.
+- **(2)** The enactments specified in Schedule 2 are hereby repealed.
 
-- **(3)** Every member of the New Zealand Ports Authority shall vacate office as from the commencement of the 1st day of May 1988; and no such member shall be entitled to any compensation in respect of loss of office.
+- **(3)** Every member of the New Zealand Ports Authority shall vacate office as from the commencement of 1 May 1988; and no such member shall be entitled to any compensation in respect of loss of office.

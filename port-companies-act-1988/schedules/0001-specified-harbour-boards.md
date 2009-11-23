@@ -1,27 +1,27 @@
 # Schedule 1: Specified Harbour Boards
 
-*Made under Section 2*
+*Made under s 2*
 
-Auckland Harbour Board.
+Auckland Harbour Board
 
-Bay of Plenty Harbour Board.
+Bay of Plenty Harbour Board
 
-Hawke's Bay Harbour Board.
+Hawke's Bay Harbour Board
 
-Lyttelton Harbour Board.
+Lyttelton Harbour Board
 
-Marlborough Harbour Board.
+Marlborough Harbour Board
 
-Nelson Harbour Board.
+Nelson Harbour Board
 
-Northland Harbour Board.
+Northland Harbour Board
 
-Otago Harbour Board.
+Otago Harbour Board
 
-Southland Harbour Board.
+Southland Harbour Board
 
-Taranaki Harbours Board.
+Taranaki Harbours Board
 
-Timaru Harbour Board.
+Timaru Harbour Board
 
-Wellington Harbour Board.
+Wellington Harbour Board

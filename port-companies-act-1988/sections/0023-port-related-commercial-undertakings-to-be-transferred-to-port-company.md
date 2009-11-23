@@ -1,6 +1,6 @@
 # Section 23: Port related commercial undertakings to be transferred to port company
 
-- **(1)** The port related commercial undertakings of each Harbour Board that are to be transferred to a port company in accordance with the port company plan shall be transferred as soon as practicable after the plan has been approved by the Minister under section 22 of this Act.
+- **(1)** The port related commercial undertakings of each Harbour Board that are to be transferred to a port company in accordance with the port company plan shall be transferred as soon as practicable after the plan has been approved by the Minister under section 22.
 
 - **(2)** Where the port company plan so provides, the Harbour Board may grant to the port company leases, licences, easements, permits, or rights of any kind in relation to the port related commercial undertakings of the Harbour Board for such consideration and on such terms and conditions as are provided for or contemplated by the port company plan.
 
