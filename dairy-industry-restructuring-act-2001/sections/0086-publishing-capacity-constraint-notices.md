@@ -1,6 +1,6 @@
 # Section 86: Publishing capacity constraint notices
 
-- **(1)** New co-op may publish a capacity constraint notice for a geographical area specified in the notice if, in new co-op's reasonable opinion, processing the expected increase in the volume of milk supplied to new co-op from that area in the next season cannot be reasonably managed.
+- **(1)** New co-op may publish a capacity constraint notice for a geographical area specified in the notice if, in new co-op’s reasonable opinion, processing the expected increase in the volume of milk supplied to new co-op from that area in the next season cannot be reasonably managed.
 
 - **(2)** A capacity constraint notice—
 

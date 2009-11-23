@@ -10,6 +10,6 @@ New co-op must ensure that redeemable preference shares issued by it under secti
 
 - **(d)** entitle the holder to accumulate unpaid dividends; and
 
-- **(e)** are convertible, at the holder's election, at not less than their face values, into co-operative shares that the holder is entitled to hold under new co-op's constitution at a time specified by new co-op, but not later than 3 years after their issue; and
+- **(e)** are convertible, at the holder’s election, at not less than their face values, into co-operative shares that the holder is entitled to hold under new co-op’s constitution at a time specified by new co-op, but not later than 3 years after their issue; and
 
-- **(f)** are redeemable, at the holder's election, for cash or capital notes (as determined by new co-op) at a time specified by new co-op, but not later than 3 years after their issue.
+- **(f)** are redeemable, at the holder’s election, for cash or capital notes (as determined by new co-op) at a time specified by new co-op, but not later than 3 years after their issue.

@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 23: substituted, on 15 December 2007, by section 7 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 23: substituted, on 15 December 2007, by section 7 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).

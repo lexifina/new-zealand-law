@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 27A: inserted, on 15 December 2007, by section 11 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 27A: inserted, on 15 December 2007, by section 11 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).

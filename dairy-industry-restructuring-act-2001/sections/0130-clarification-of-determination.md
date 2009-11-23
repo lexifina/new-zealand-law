@@ -6,4 +6,4 @@ The Commission may amend a determination to clarify it if—
 
 - **(b)** the clarification is either not material to any person affected by the determination or is agreed to by the parties to the determination; and
 
-- **(c)** No appeal of the determination is pending.
+- **(c)** no appeal of the determination is pending.

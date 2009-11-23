@@ -2,7 +2,7 @@
 
 - **(1)** If a body corporate commits an offence under section 31, every director, and every person concerned in the management of the body corporate, also commits an offence under that section if it is proved that—
 
-  - **(a)** the act or omission that constituted the offence took place with the director's or person's authority, permission, or consent; or
+  - **(a)** the act or omission that constituted the offence took place with the director’s or person’s authority, permission, or consent; or
 
   - **(b)** the director or person knew or should have known that the offence was to be or was being committed and failed to take all reasonable steps to prevent or stop it.
 

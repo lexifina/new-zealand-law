@@ -2,7 +2,7 @@
 
 - **(1)** All of the initial licences of the Board are revoked in the case of—
 
-  - **(a)** the Board's insolvency:
+  - **(a)** the Board’s insolvency:
 
   - **(b)** new co-op ceasing to control the Board.
 
@@ -14,4 +14,4 @@
 
 - **(5)** Before making a recommendation under subsection (4), the Minister must have regard to the purpose in section 21(1).
 
-- **(6)** Subsection (1) does not limit the Governor-General's power under subsection (4) to allocate new licences in respect of those rights to the Board or new co-op.
+- **(6)** Subsection (1) does not limit the Governor-General’s power under subsection (4) to allocate new licences in respect of those rights to the Board or new co-op.

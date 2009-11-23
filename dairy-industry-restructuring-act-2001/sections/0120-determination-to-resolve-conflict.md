@@ -2,7 +2,7 @@
 
 - **(1)** A person may apply to the Commission for a determination if the person has a dispute with new co-op about the application of this subpart or regulations made under section 115.
 
-- **(2)** Despite subsection (1), the Commission may reject an application, and return it to the applicant (and do no more in relation to the application), if, in the Commission's opinion,—
+- **(2)** Despite subsection (1), the Commission may reject an application, and return it to the applicant (and do no more in relation to the application), if, in the Commission’s opinion,—
 
   - **(a)** the dispute is not genuine or is vexatious or frivolous; or
 

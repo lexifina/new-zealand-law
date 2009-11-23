@@ -2,7 +2,7 @@
 
 - **(1)** Tatua or Westland may from time to time, by notice in writing to new co-op, require new co-op to supply it with the information specified in subsection (2) for produce—
 
-  - **(a)** supplied by the exiting company and exported by the Board (or its subsidiaries) in the 1999/2000 or 2000/2001 season or during the period beginning on 1 June 2001 and ending with the amalgamation date; or
+  - **(a)** supplied by the exiting company and exported by the Board (or its subsidiaries) in the 1999/2000 or 2000/2001 season or during the period beginning on 1 June 2001 and ending with the amalgamation date; or
 
   - **(b)** purchased from the exiting company by new co-op (or its subsidiaries) as required under section 113.
 

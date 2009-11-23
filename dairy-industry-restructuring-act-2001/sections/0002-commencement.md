@@ -19,3 +19,5 @@
 - **(3)** The rest of this Act comes into force on the amalgamation date.
 
 - **(4)** New co-op must publish the amalgamation date in the *Gazette* as soon as practicable after it is known.
+
+> Section 2(3): 16 October 2001 appointed as amalgamation date, published in *Gazette* 2001, p 3635.

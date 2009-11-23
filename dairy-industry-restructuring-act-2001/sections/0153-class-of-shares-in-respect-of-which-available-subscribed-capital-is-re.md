@@ -4,7 +4,7 @@
 
   - **(a)** under section 152(a) is deemed to be received in respect of the classes of shares of new co-op issued on or before the amalgamation date in the proportions nominated by new co-op; and
 
-  - **(b)** under section 152(b) is further deemed to be received in respect of the classes of shares of new co-op issued on or before the relevant 1 June in the proportions nominated by new co-op.
+  - **(b)** under section 152(b) is further deemed to be received in respect of the classes of shares of new co-op issued on or before the relevant 1 June in the proportions nominated by new co-op.
 
 - **(2)** A class of shares referred to in subsection (1)(a) or (b) may, for the purposes of that subsection, be substituted if necessary by any class of shares that may reasonably be regarded as the successor to all or part of the original class.
 

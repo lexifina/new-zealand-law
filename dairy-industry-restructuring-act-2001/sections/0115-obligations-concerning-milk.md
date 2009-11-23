@@ -28,6 +28,6 @@
 
   - **(g)** authorise new co-op to perform obligations imposed by the regulations through an associated person.
 
-- **(2)** Regulations made under subsection (1) must not require new co-op to supply a total amount of goods or services that exceeds, in the Minister's opinion, 5% of the amount of those goods or services produced by, or supplied to, new co-op, as the case may be.
+- **(2)** Regulations made under subsection (1) must not require new co-op to supply a total amount of goods or services that exceeds, in the Minister’s opinion, 5% of the amount of those goods or services produced by, or supplied to, new co-op, as the case may be.
 
 - **(3)** A regulation under this section is not invalid because it leaves a matter or thing to be decided by a person.

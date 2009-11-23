@@ -34,4 +34,4 @@
 
 ## History
 
-- Section 29B: inserted, on 15 December 2007, by section 14 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 29B: inserted, on 15 December 2007, by section 14 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).

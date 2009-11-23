@@ -8,13 +8,13 @@
 
 - **(2)** For the markets listed in subsection (1), in any quota year, holders of export licences for trade at the normal tariff may not use those export licences until the quota for the market is filled in that quota year.
 
-- **(3)** A quota is to be treated as filled when the competent authority has issued export certificates to all licence holders for at least 95% of each export licence holder's quantity of export licences.
+- **(3)** A quota is to be treated as filled when the competent authority has issued export certificates to all licence holders for at least 95% of each export licence holder’s quantity of export licences.
 
 - **(4)** The competent authority must publicly notify the industry when a quota is filled in accordance with subsection (3).
 
 - **(5)** When a quota is filled, the competent authority must, as soon as is reasonably practicable,—
 
-  - **(a)** publish a notice in the *Gazette* ; and
+  - **(a)** publish a notice in the *Gazette*; and
 
   - **(b)** notify the eligible participants in any manner that the competent authority considers effective and appropriate, including electronically.
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 29A: inserted, on 15 December 2007, by section 14 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 29A: inserted, on 15 December 2007, by section 14 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).

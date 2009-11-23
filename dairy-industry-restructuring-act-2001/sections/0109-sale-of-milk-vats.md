@@ -1,6 +1,6 @@
 # Section 109: Sale of milk vats
 
-- **(1)** A shareholding farmer who withdraws totally from new co-op may require new co-op to sell, and new co-op must sell, a milk vat situated on the withdrawing shareholding farmer's farm to—
+- **(1)** A shareholding farmer who withdraws totally from new co-op may require new co-op to sell, and new co-op must sell, a milk vat situated on the withdrawing shareholding farmer’s farm to—
 
   - **(a)** the shareholding farmer; or
 
@@ -18,7 +18,7 @@
 
   - **(c)** a valuer appointed under paragraph (a) or paragraph (b) acts as an expert:
 
-  - **(d)** the valuer's decision is binding on new co-op and the buyer, and is not appealable:
+  - **(d)** the valuer’s decision is binding on new co-op and the buyer, and is not appealable:
 
   - **(e)** the costs of valuing a milk vat and appointing a valuer must be shared equally by new co-op and the buyer.
 

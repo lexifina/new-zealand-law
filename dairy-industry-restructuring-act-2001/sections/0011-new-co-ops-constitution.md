@@ -1,4 +1,4 @@
-# Section 11: New co-op's constitution
+# Section 11: New co-op’s constitution
 
 - **(1)** New co-op and its shareholders are authorised to adopt and give effect to clauses that are identical to the clauses set out in Schedule 1 in the constitution of new co-op.
 

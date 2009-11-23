@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 31(2): added, on 15 December 2007, by section 15 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
-- Section 31(3): added, on 15 December 2007, by section 15 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 31(2): added, on 15 December 2007, by section 15 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 31(3): added, on 15 December 2007, by section 15 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).

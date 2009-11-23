@@ -10,4 +10,4 @@
 
     - **(ii)** approve the plan (as amended) by notice in writing to the LIC board, which notice must be accompanied by a copy of the plan as approved.
 
-- **(2)** Before making any amendments to a restructuring plan under this section, the Minister must advise the LIC board of the Minister's intention to do so, and must give the LIC board a reasonable opportunity to make submissions on the matter.
+- **(2)** Before making any amendments to a restructuring plan under this section, the Minister must advise the LIC board of the Minister’s intention to do so, and must give the LIC board a reasonable opportunity to make submissions on the matter.

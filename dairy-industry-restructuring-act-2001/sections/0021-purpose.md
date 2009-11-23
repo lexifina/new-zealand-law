@@ -6,9 +6,9 @@
 
   - **(b)** provide that the New Zealand dairy industry is the recipient of these benefits:
 
-  - **(c)** safeguard New Zealand's interests in respect of those tariff quotas:
+  - **(c)** safeguard New Zealand’s interests in respect of those tariff quotas:
 
-  - **(d)** ensure that the administrative and other arrangements made are consistent with New Zealand's international obligations.
+  - **(d)** ensure that the administrative and other arrangements made are consistent with New Zealand’s international obligations.
 
 - **(2)** The Crown owns the rights to secure the economic benefits deriving from the tariff quotas referred to in subsection (1).
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 21(3): amended, on 15 December 2007, by section 5 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 21(3): amended, on 15 December 2007, by section 5 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).

@@ -28,8 +28,8 @@
 
   - **(b)** have regard to the purpose in section 21(1).
 
-- **(9)** Subsection (1) does not limit the Minister's power under subsection (3) or (5), or the Governor-General's power under subsection (7), to allocate new licences in respect of those rights or quantities to the Board or new co-op.
+- **(9)** Subsection (1) does not limit the Minister’s power under subsection (3) or (5), or the Governor-General’s power under subsection (7), to allocate new licences in respect of those rights or quantities to the Board or new co-op.
 
 ## History
 
-- Section 26: substituted, on 15 December 2007, by section 10 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 26: substituted, on 15 December 2007, by section 10 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).

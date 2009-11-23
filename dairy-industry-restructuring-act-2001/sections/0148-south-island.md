@@ -6,12 +6,12 @@
 
 - **(3)** The Minister must, as soon as practicable, make a recommendation under subsection (1) or subsection (2) if the Minister is satisfied that—
 
-  - **(a)** independent processors collected at least 65 million kilograms of milksolids from dairy farmers in the South Island in a season; and
+  - **(a)** independent processors collected at least 65 million kilograms of milksolids from dairy farmers in the South Island in a season; and
 
-  - **(b)** 1 independent processor collected at least 25 million kilograms of milksolids from dairy farmers in the South Island outside the boundaries of the Westland Regional Council.
+  - **(b)** 1 independent processor collected at least 25 million kilograms of milksolids from dairy farmers in the South Island outside the boundaries of the Westland Regional Council.
 
 - **(4)** The Minister may not make a recommendation under subsection (1) or subsection (2) if the Minister is not satisfied that—
 
-  - **(a)** independent processors collected at least 65 million kilograms of milksolids from dairy farmers in the South Island in a season; and
+  - **(a)** independent processors collected at least 65 million kilograms of milksolids from dairy farmers in the South Island in a season; and
 
-  - **(b)** 1 independent processor collected at least 25 million kilograms of milksolids from dairy farmers in the South Island outside the boundaries of the Westland Regional Council.
+  - **(b)** 1 independent processor collected at least 25 million kilograms of milksolids from dairy farmers in the South Island outside the boundaries of the Westland Regional Council.

@@ -8,7 +8,7 @@ Export licences are allocated to eligible participants on the basis of the perce
 
 ## 2
 
-To be eligible to receive a share of export licences, participants must collect (or a participant's employees, contractors, or agents may collect) and acquire legal title in at least 0.1% of total milksolids collected from dairy farmers in New Zealand, based on—
+To be eligible to receive a share of export licences, participants must collect (or a participant’s employees, contractors, or agents may collect) and acquire legal title in at least 0.1% of total milksolids collected from dairy farmers in New Zealand, based on—
 
 - **(a)** the most representative data of total milksolids collected in New Zealand, in the latest year for which data is available prior to an allocation period; and
 
@@ -32,7 +32,7 @@ For the purposes of assessing the share of export licences, each participant mus
 
 ## 4
 
-Each eligible participant receives an export licence in a market only if that participant's share of export licences in that market equates to a volume of 20 tonnes or more of product.
+Each eligible participant receives an export licence in a market only if that participant’s share of export licences in that market equates to a volume of 20 tonnes or more of product.
 Any volume of export licences that is available as a result of this rule will be allocated pro rata to the remaining eligible participants.
 
 ## 5
@@ -45,4 +45,4 @@ An export licence is to be allocated for a period of 1 quota year.
 
 ## History
 
-- Schedule 5B: inserted, on 15 December 2007, by section 20 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Schedule 5B: inserted, on 15 December 2007, by section 20 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).

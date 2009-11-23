@@ -10,8 +10,9 @@
 
 - **(2)** The District Court Judge, Community Magistrate, Justice of the Peace, or Registrar may impose any reasonable conditions on the warrant that he or she thinks fit.
 
-- **(3)** A search warrant must be directed to a member of the police by name or to every member of the police or to the chief executive or to a person authorised by the chief executive by name, but, in any of these cases, the warrant may be executed by any member of the police.
+- **(3)** A search warrant must be directed to a constable by name or to every constable or to the chief executive or to a person authorised by the chief executive by name, but, in any of these cases, the warrant may be executed by any constable.
 
 ## History
 
-- Section 29I: inserted, on 15 December 2007, by section 14 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 29I: inserted, on 15 December 2007, by section 14 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 29I(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

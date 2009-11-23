@@ -1,6 +1,6 @@
 # Section 161: Application of Co-operative Companies Act 1996 to new co-op shares
 
-- **(1)** New co-op's constitution may include, in relation to any shares or class of shares, provisions that—
+- **(1)** New co-op’s constitution may include, in relation to any shares or class of shares, provisions that—
 
   - **(a)** entitle any shareholder to elect to surrender shares at a value determined in accordance with the constitution; or
 

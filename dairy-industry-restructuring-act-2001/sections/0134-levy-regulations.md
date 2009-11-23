@@ -26,7 +26,7 @@
 
   - **(c)** must calculate and deduct the total amount of application fees likely to be received.
 
-- **(5)** A levy may be calculated to include costs to the Commission from 1 July 2001, even though regulations imposing the levy may be made after that date.
+- **(5)** A levy may be calculated to include costs to the Commission from 1 July 2001, even though regulations imposing the levy may be made after that date.
 
 - **(6)** A levy may be calculated to recover estimated costs to the Commission in respect of a period after the expiry of this subpart.
 

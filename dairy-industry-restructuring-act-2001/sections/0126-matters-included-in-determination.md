@@ -2,7 +2,7 @@
 
 - **(1)** A determination by the Commission must—
 
-  - **(a)** state the Commission's decision on the matters in dispute; and
+  - **(a)** state the Commission’s decision on the matters in dispute; and
 
   - **(b)** state clearly whether a breach of this subpart or any regulations has occurred; and
 

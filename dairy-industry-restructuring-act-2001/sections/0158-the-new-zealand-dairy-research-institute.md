@@ -1,12 +1,12 @@
 # Section 158: The New Zealand Dairy Research Institute
 
-- **(1)** The charitable trust known as The New Zealand Dairy Research Institute (the **trust**)is terminated on the amalgamation date, and the property of the trust ceases on that date to be trust property.
+- **(1)** The charitable trust known as The New Zealand Dairy Research Institute (the **trust**) is terminated on the amalgamation date, and the property of the trust ceases on that date to be trust property.
 
 - **(2)** Despite the Charitable Trusts Act 1957 or any other Act or rule of law,—
 
   - **(a)** on the amalgamation date, the assets, rights, interests, obligations, and liabilities of the trust vest beneficially in the company that is on that date the trustee of the trust (the **Institute company**); and
 
-  - **(b)** the Institute company may, on or after the amalgamation date and without further authority than this section, alter or revoke its constitution in accordance with the Companies Act 1993, including for the purpose of removing the company's charitable purposes and the restrictions on its capacity, rights, powers, and privileges; and
+  - **(b)** the Institute company may, on or after the amalgamation date and without further authority than this section, alter or revoke its constitution in accordance with the Companies Act 1993, including for the purpose of removing the company’s charitable purposes and the restrictions on its capacity, rights, powers, and privileges; and
 
   - **(c)** proceedings that could have been commenced or continued by or against the trust before its termination may be commenced or continued by or against the Institute company; and
 

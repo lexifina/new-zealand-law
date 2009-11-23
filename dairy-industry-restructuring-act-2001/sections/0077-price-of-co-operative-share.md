@@ -6,4 +6,4 @@
 
 - **(3)** An amendment to the price set under subsection (1) takes effect on the day after the day it is published under section 80.
 
-- **(4)** New co-op must set a June price for a co-operative share to apply as at 1 June in each season.
+- **(4)** New co-op must set a June price for a co-operative share to apply as at 1 June in each season.

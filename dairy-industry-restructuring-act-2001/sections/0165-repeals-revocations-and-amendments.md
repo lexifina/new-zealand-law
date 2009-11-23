@@ -1,6 +1,6 @@
 # Section 165: Repeals, revocations, and amendments
 
-- **(1)** The Dairy Board Act 1961 (1961 No 5) is repealed on the conversion date.
+- **(1)** The Dairy Board Act 1961 (1961 No 5) is repealed on the conversion date.
 
 - **(2)** The orders specified in Schedule 6 are revoked on the amalgamation date.
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (3) was repealed, as from 1 April 1995, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Section 165(3): repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

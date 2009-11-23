@@ -16,4 +16,4 @@ For the purpose of determining and monitoring compliance with the rules set out 
 
 ## History
 
-- Section 29F: inserted, on 15 December 2007, by section 14 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 29F: inserted, on 15 December 2007, by section 14 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).

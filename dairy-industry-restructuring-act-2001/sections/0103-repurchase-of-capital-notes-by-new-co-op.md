@@ -10,7 +10,7 @@
 
 - **(2)** The person to whom the capital notes are issued may require new co-op, by written notice to new co-op, to acquire some or all of those capital notes at any time within 6 weeks after their date of issue.
 
-- **(3)** New co-op must repurchase capital notes under sub- section (2)—
+- **(3)** New co-op must repurchase capital notes under subsection (2)—
 
   - **(a)** by payment in cash; and
 

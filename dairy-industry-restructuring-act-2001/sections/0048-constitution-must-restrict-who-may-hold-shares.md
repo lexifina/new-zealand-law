@@ -6,7 +6,7 @@
 
   - **(b)** purchase products or services from LIC, as determined by LIC.
 
-- **(2)** The LIC board must ensure that the constitution in the restructuring plan requires a shareholder who is not, or has ceased to be, a transacting shareholder of LIC to surrender all or any of the shareholder's shares in LIC.
+- **(2)** The LIC board must ensure that the constitution in the restructuring plan requires a shareholder who is not, or has ceased to be, a transacting shareholder of LIC to surrender all or any of the shareholder’s shares in LIC.
 
 - **(3)** The provision in the constitution required by subsection (1) does not prevent—
 

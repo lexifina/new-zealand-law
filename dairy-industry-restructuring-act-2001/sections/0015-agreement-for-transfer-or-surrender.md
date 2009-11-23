@@ -6,4 +6,4 @@
 
   - **(b)** surrender those shares by agreement with the Board.
 
-- **(2)** This section does not apply after an exiting company has given a binding notice under clause 12.15 of the Board's constitution.
+- **(2)** This section does not apply after an exiting company has given a binding notice under clause 12.15 of the Board’s constitution.

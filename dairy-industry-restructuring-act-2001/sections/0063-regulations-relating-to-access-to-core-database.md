@@ -20,9 +20,9 @@
 
   - **(e)** if the panel is not satisfied that to do so is likely to be beneficial to the New Zealand dairy industry, enabling the panel to grant an application for access, or to make a determination regarding access, to data in the core database only if the panel is satisfied that to do so would not be harmful to the New Zealand dairy industry:
 
-  - **(f)** providing for matters concerning the panel's functions, powers, members (including their appointment, removal, duties, and protection from liability), procedures, employees, administration, operation, and reporting requirements:
+  - **(f)** providing for matters concerning the panel’s functions, powers, members (including their appointment, removal, duties, and protection from liability), procedures, employees, administration, operation, and reporting requirements:
 
-  - **(g)** allowing the panel to set terms and conditions (excluding LIC's charges) on which data in the core database may be made available including the form in which it must be made available and time limits for access:
+  - **(g)** allowing the panel to set terms and conditions (excluding LIC’s charges) on which data in the core database may be made available including the form in which it must be made available and time limits for access:
 
   - **(h)** requiring LIC to comply with decisions of the panel (subject to payment of any charge for access set by LIC):
 
