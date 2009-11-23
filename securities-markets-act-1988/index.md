@@ -262,9 +262,11 @@
 - [Section 35J: Notice under this subpart not to affect incorporation of public issuer or constitute notice of trust](sections/0035j-notice-under-this-subpart-not-to-affect-incorporation-of-public-issuer.md)
 - [Section 36: Regulations for purpose of this subpart](sections/0036-regulations-for-purpose-of-this-subpart.md) *(repealed)*
 
-### Part 2B: Securities exchanges
+### Part 2B: Registered exchanges
 
 > Part 2B (comprising sections 36A to 36ZX) was inserted, as from 1 December 2002, by section 20 Securities Markets Amendment Act 2002 (2002 No 44).
+
+> Part 2B heading: substituted, on 24 November 2009, by section 5 of the Securities Markets Amendment Act 2009 (2009 No 54).
 
 
 #### Subpart 1: Registration, conduct, and control of exchanges
@@ -280,7 +282,7 @@
 - [Section 36B: No operation of securities markets unless registered under this subpart (if restriction applies)](sections/0036b-no-operation-of-securities-markets-unless-registered-under-this-subpar.md)
 - [Section 36C: Power to apply and remove restriction on operating securities markets](sections/0036c-power-to-apply-and-remove-restriction-on-operating-securities-markets.md)
 - [Section 36D: Criteria and process for applying restriction on operating securities markets](sections/0036d-criteria-and-process-for-applying-restriction-on-operating-securities.md)
-- [Section 36E: Power to exempt securities markets from this Part](sections/0036e-power-to-exempt-securities-markets-from-this-part.md)
+- [Section 36E: Power to exempt securities markets and futures markets from this Part](sections/0036e-power-to-exempt-securities-markets-and-futures-markets-from-this-part.md)
 
 *Registration of exchanges*
 
@@ -288,7 +290,7 @@
 
 *Conduct rules of registered exchanges*
 
-- [Section 36G: Registered exchange must operate securities markets with conduct rules that include required matters and have effect](sections/0036g-registered-exchange-must-operate-securities-markets-with-conduct-rules.md)
+- [Section 36G: Registered exchange must operate securities and futures markets in accordance with conduct rules that include required matters and have effect](sections/0036g-registered-exchange-must-operate-securities-and-futures-markets-in-acc.md)
 - [Section 36H: Required matters for conduct rules](sections/0036h-required-matters-for-conduct-rules.md)
 - [Section 36I: When conduct rules have no effect](sections/0036i-when-conduct-rules-have-no-effect.md)
 - [Section 36J: Registered exchange must provide proposed new conduct rules and changes to Minister](sections/0036j-registered-exchange-must-provide-proposed-new-conduct-rules-and-change.md)
@@ -297,7 +299,7 @@
 - [Section 36M: Effect of disallowance](sections/0036m-effect-of-disallowance.md)
 - [Section 36N: Determination on whether or not to apply approval process to proposed conduct rules and changes](sections/0036n-determination-on-whether-or-not-to-apply-approval-process-to-proposed.md)
 - [Section 36O: Approval process for proposed conduct rules and changes](sections/0036o-approval-process-for-proposed-conduct-rules-and-changes.md)
-- [Section 36P: Registered exchange must not operate new securities market if proposed conduct rules or changes not approved](sections/0036p-registered-exchange-must-not-operate-new-securities-market-if-proposed.md)
+- [Section 36P: Registered exchange must not operate new market if proposed conduct rules or changes not approved](sections/0036p-registered-exchange-must-not-operate-new-market-if-proposed-conduct-ru.md)
 - [Section 36Q: Conduct rules must be available for public inspection](sections/0036q-conduct-rules-must-be-available-for-public-inspection.md)
 - [Section 36R: Application of Acts relating to regulations to conduct rules](sections/0036r-application-of-acts-relating-to-regulations-to-conduct-rules.md)
 

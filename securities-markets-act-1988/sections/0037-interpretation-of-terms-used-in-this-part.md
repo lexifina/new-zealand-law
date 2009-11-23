@@ -24,13 +24,15 @@
 
   - **(a)** a body corporate that is declared by the Commission to be an authorised futures exchange for the purposes of this Part:
 
+  - **(ab)** a body corporate that is a registered exchange in respect of securities markets and futures markets whose conduct rules for futures markets have effect under section 36I:
+
   - **(b)** a subsidiary of an authorised futures exchange if the subsidiary conducts a market or exchange in New Zealand for trading in futures contracts.
 
-> Authorised futures exchange: this definition was substituted, as from 1 December 2002, by section 21(1) Securities Markets Amendment Act 2002 (2002 No 44).
+  - **(c)** a subsidiary of a body corporate that is registered in respect of futures markets if the subsidiary's conduct rules for futures markets have effect under section 36I:
 
-  **Commodity** means any type of goods; and includes foreign currency and a financial instrument
+  **commodity** means any type of goods; and includes foreign currency, a financial instrument, and emissions units
 
-  **Dispose of**, in relation to a futures contract, includes—
+  **dispose of**, in relation to a futures contract, includes—
 
   - **(a)** In the case of a futures contract described in paragraph (d) of the definition of that term, assign and exercise:
 
@@ -38,7 +40,25 @@
 
   and **disposes** and **disposition** have corresponding meanings
 
-  **Futures contract** means—
+  **emissions units** means—
+
+  - **(a)** units as defined in section 4(1) of the Climate Change Response Act 2002; and
+
+  - **(b)** personal property that—
+
+    - **(i)** is created by, or in accordance with, any enactment (whether of New Zealand, another country, or any jurisdiction of any country), rule of law, contractual provision, or international treaty or protocol as—
+
+      - **(A)** one of a fixed number of units issued by reference to a specified amount of greenhouse gas; or
+
+      - **(B)** evidence of a specified amount of reductions, removals, avoidance, storage, sequestration, or any other form of mitigation of greenhouse gas emissions; and
+
+    - **(ii)** can be surrendered, retired, cancelled, or otherwise used to—
+
+      - **(A)** offset greenhouse gas emissions under, or otherwise comply with, any enactment (whether of New Zealand, another country, or any jurisdiction of any country), rule of law, contractual provision, or international treaty or protocol; or
+
+      - **(B)** enable a person who surrenders, retires, cancels, or otherwise uses it to claim an environmental benefit
+
+  **futures contract** means—
 
   - **(a)** An agreement under which one party agrees to deliver to another party at a specified future time a specified commodity or a quantity of a specified commodity at a price which is fixed when the agreement is made but under which it is contemplated or understood that the obligations of the parties may be satisfied by means other than actual delivery:
 
@@ -60,15 +80,17 @@
 
   - **(d)** An option or right to assume, at a specified price or value, or within a specified period, or by a specified date, rights and obligations under an agreement of a kind described in a preceding paragraph:
 
-  - **(e)** An agreement, option or right which is declared by the Commission, in accordance with this section, to be an agreement, option or right to which this Part of this Act applies:
+  - **(e)** An agreement, option or right which is declared by the Commission, in accordance with this section, to be an agreement, option or right to which this Act or any Part of this Act applies:
 
-  - **(f)** An agreement, option or right which is of a class of agreements, options or rights declared by the Commission, in accordance with this section, to be a class to which this Part of this Act applies:
+  - **(f)** An agreement, option or right which is of a class of agreements, options or rights declared by the Commission, in accordance with this section, to be a class to which this Act or any Part of this Act applies:
+
+  **greenhouse gas** has the meaning set out in section 31 of the Climate Change Response Act 2002
 
   **Registered bank** has the same meaning as in section 2 of the Reserve Bank of New Zealand Act 1989.
 
 > Registered bank: this definition was amended, as from 3 June 1998, by section 2(1)(d) Securities Amendment Act 1998 (1998 No 59) by substituting the expression 1989 for the expression 1964.
 
-- **(2)** For the purposes of this Part of this Act, none of the following agreements or contracts is a futures contract:
+- **(2)** For the purposes of this Act, none of the following agreements or contracts is a futures contract:
 
   - **(a)** A currency swap agreement to which a registered bank is a party:
 
@@ -112,9 +134,9 @@
 
 - **(7)** The Commission may, by notice in the *Gazette*, declare—
 
-  - **(a)** An agreement, option, or right to be an agreement, option, or right to which this Part of this Act applies:
+  - **(a)** An agreement, option, or right to be an agreement, option, or right to which this Act applies:
 
-  - **(b)** A class of agreements, options, or rights to be a class of agreements, options, or rights to which this Part of this Act applies.
+  - **(b)** A class of agreements, options, or rights to be a class of agreements, options, or rights to which this Act applies.
 
 - **(8)** The Commission may, on the terms and conditions (if any) that it thinks fit, by notice in the *Gazette*, declare a body corporate that conducts, or proposes to conduct, a market or exchange in New Zealand for trading in futures contracts to be an authorised futures exchange for the purposes of this Part of this Act.
 
@@ -126,7 +148,18 @@
 
 ## History
 
+- Authorised futures exchange: this definition was substituted, as from 1 December 2002, by section 21(1) Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 37(1) *authorised futures exchange* paragraph (ab): inserted, on 24 November 2009, by section 19(1) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 37(1) *authorised futures exchange* paragraph (c): added, on 24 November 2009, by section 19(2) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 37(1) *commodity*: amended, on 24 November 2009, by section 19(3) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 37(1) *emissions units*: inserted, on 24 November 2009, by section 19(6) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 37(1) *futures contract* paragraph (e): amended, on 24 November 2009, by section 19(4) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 37(1) *futures contract* paragraph (f): amended, on 24 November 2009, by section 19(5) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 37(1) *greenhouse gas*: inserted, on 24 November 2009, by section 19(6) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 37(2): amended, on 24 November 2009, by section 19(7) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Subsection (2) was amended, as from 3 June 1998, by section 2(2) Securities Amendment Act 1998 (1998 No 59) by omitting the words an authorised dealer in foreign exchange or wherever they occur.
+- Section 37(7)(a): amended, on 24 November 2009, by section 19(8) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 37(7)(b): amended, on 24 November 2009, by section 19(8) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Subsection (8) was amended, as from 1 December 2002, by section 21(2) Securities Markets Amendment Act 2002 (2002 No 44) by inserting the words , on the terms and conditions (if any) that it thinks fit after the word may.
 - Subsection (8A) was inserted, as from 1 December 2002, by section 21(3) Securities Markets Amendment Act 2002 (2002 No 44).
 - Subsection (10) was inserted, as from 3 June 1998, by section 2(3) Securities Amendment Act 1998 (1998 No 59).

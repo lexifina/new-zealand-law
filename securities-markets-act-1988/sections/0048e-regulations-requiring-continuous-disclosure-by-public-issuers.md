@@ -6,9 +6,9 @@
 
   - **(a)** declare that section 19C applies to a registered exchange:
 
-  - **(b)** contain requirements for the purpose of requiring public issuers that are parties to listing agreements with that exchange to notify information about events or matters as they arise (being material information that is not generally available to the market) for the purpose of that information being made available to participants in the registered exchange's market:
+  - **(b)** contain requirements for the purpose of requiring public issuers that are parties to listing agreements with that exchange to notify information about events or matters as they arise (being material information that is not generally available to the market) for the purpose of that information being made available to participants in the registered exchange's securities market:
 
-  - **(c)** determine the form in which, how, and when that information must be made available to participants in the registered exchange's market, or provide who may determine any of these matters:
+  - **(c)** determine the form in which, how, and when that information must be made available to participants in the registered exchange's securities market, or provide who may determine any of these matters:
 
   - **(d)** determine the form of, method of, and any additional details required with, the notification of that information, or provide who may determine any of these matters:
 
@@ -27,3 +27,5 @@
 ## History
 
 - Section 48E: inserted, on 29 February 2008, by section 13 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 48E(2)(b): amended, on 24 November 2009, by section 22 of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 48E(2)(c): amended, on 24 November 2009, by section 22 of the Securities Markets Amendment Act 2009 (2009 No 54).

@@ -4,7 +4,7 @@
 
   - **(a)** the ordinary business of A consists of, or includes, the lending of money or the provision of financial services, or both, and A has the relevant interest only as security given for the purposes of a transaction entered into in the ordinary course of the business of A; or
 
-  - **(b)** A is authorised to undertake trading activities on a registered exchange's market and A acts for another person to acquire or dispose of those securities on behalf of that person in the ordinary course of A's business of carrying out those trading activities; or
+  - **(b)** A is authorised to undertake trading activities on a registered exchange's securities market and A acts for another person to acquire or dispose of those securities on behalf of that person in the ordinary course of A's business of carrying out those trading activities; or
 
   - **(c)** A has been authorised by resolution of the directors or other governing body of a body corporate to act as its representative at a particular meeting of members, or class of members, of a public issuer, and a copy of the resolution is deposited with the public issuer before the meeting; or
 
@@ -25,5 +25,6 @@
 - Section 6: substituted, on 29 February 2008, by section 4 of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Subsection (1) was amended, as from 1 December 2002, by section 7(1) Securities Markets Amendment Act 2002 (2002 No 44) by inserting the words or other security after the words voting security in the first place where they occur.
 - Subsection (1) was amended, as from 1 December 2002, by section 30 Securities Markets Amendment Act 2002 (2002 No 44) by substituting the words subpart 3 of Part 2 for the words Part 2 of this Act.
+- Section 6(1)(b): amended, on 24 November 2009, by section 22 of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Subsection (1)(b)(i) was substituted, as from 1 December 2002, by section 30 Securities Markets Amendment Act 2002 (2002 No 44).
 - Subsection (1)(f) was amended, as from 1 December 2002, by section 7(2) Securities Markets Amendment Act 2002 (2002 No 44) by omitting the word voting.

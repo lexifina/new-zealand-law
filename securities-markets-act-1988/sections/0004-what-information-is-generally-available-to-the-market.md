@@ -14,8 +14,9 @@
 
 - **(2)** In this section, **relevant securities** means securities of a kind the price or (in the case of futures contracts) the value of which might reasonably be expected to be affected by the information.
 
-- **(3)** Information that is notified in accordance with a continuous disclosure obligation is generally available to the market under subsection (1)(a) immediately on it being made available to participants in a registered exchange's market (without limiting how quickly the reasonable period of dissemination in subsection (1)(a)(ii) may be satisfied in other cases).
+- **(3)** Information that is notified in accordance with a continuous disclosure obligation is generally available to the market under subsection (1)(a) immediately on it being made available to participants in a registered exchange's securities market (without limiting how quickly the reasonable period of dissemination in subsection (1)(a)(ii) may be satisfied in other cases).
 
 ## History
 
 - Section 4: substituted, on 29 February 2008, by section 4 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 4(3): amended, on 24 November 2009, by section 22 of the Securities Markets Amendment Act 2009 (2009 No 54).
