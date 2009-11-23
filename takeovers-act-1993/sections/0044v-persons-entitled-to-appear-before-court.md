@@ -6,7 +6,7 @@ The following persons are entitled to appear and be heard at the hearing of an a
 
 - **(b)** the Panel:
 
-- **(c)** if the specified company's securities are, or were at the material time, quoted on a registered exchange's market, that registered exchange:
+- **(c)** if the specified company's securities are, or were at the material time, quoted on a registered exchange's securities market, that registered exchange:
 
 - **(d)** the specified company:
 
@@ -23,3 +23,4 @@ The following persons are entitled to appear and be heard at the hearing of an a
 ## History
 
 - Subpart 5 (comprising sections 44Q to 44X) was inserted, as from 25 October 2006, by section 24 Takeovers Amendment Act 2006 (2006 No 48). *See* sections 31 and 32 of that Act for the transitional provisions.
+- Section 44V(c): amended, on 24 November 2009, by section 23(1) of the Securities Markets Amendment Act 2009 (2009 No 54).

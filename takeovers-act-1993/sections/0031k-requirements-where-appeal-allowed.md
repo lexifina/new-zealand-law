@@ -4,7 +4,7 @@ To the extent that an appeal in respect of an act or decision of the Panel or Re
 
 - **(a)** the Panel or Registrar must ensure that, as soon as practicable after the decision on the appeal is given, all records made by the Panel or Registrar, or by a person authorised by the Panel or Registrar, under section 31A(1)(c) in respect of the act or decision are destroyed; and
 
-- **(b)** No information acquired under paragraph (a) or paragraph (b) of section 31A(1) in respect of the act or decision is admissible in evidence in any proceedings.
+- **(b)** no information acquired under paragraph (a) or paragraph (b) of section 31A(1) in respect of the act or decision is admissible in evidence in any proceedings.
 
 ## History
 

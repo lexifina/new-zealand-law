@@ -2,7 +2,7 @@
 
 The object of this Act is to—
 
-- **(a)** Establish a panel to be called the Takeovers Panel:
+- **(a)** establish a panel to be called the Takeovers Panel:
 
 - **(b)** empower the Minister, in consultation with the Panel, to formulate and make recommendations concerning the takeovers code (which sets out the rules applying to takeovers of specified companies):
 

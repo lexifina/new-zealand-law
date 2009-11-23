@@ -2,17 +2,17 @@
 
 - **(1)** In formulating recommendations concerning a takeovers code, the Minister shall consider the following objectives as the objectives for the code, namely,—
 
-  - **(a)** Encouraging the efficient allocation of resources:
+  - **(a)** encouraging the efficient allocation of resources:
 
-  - **(b)** Encouraging competition for the control of specified companies:
+  - **(b)** encouraging competition for the control of specified companies:
 
-  - **(c)** Assisting in ensuring that the holders of securities in a takeover are treated fairly:
+  - **(c)** assisting in ensuring that the holders of securities in a takeover are treated fairly:
 
-  - **(d)** Promoting the international competitiveness of New Zealand's capital markets:
+  - **(d)** promoting the international competitiveness of New Zealand's capital markets:
 
-  - **(e)** Recognising that the holders of securities must ultimately decide for themselves the merits of a takeover offer:
+  - **(e)** recognising that the holders of securities must ultimately decide for themselves the merits of a takeover offer:
 
-  - **(f)** Maintaining a proper relation between the costs of compliance with the code and the benefits resulting from it.
+  - **(f)** maintaining a proper relation between the costs of compliance with the code and the benefits resulting from it.
 
 - **(2)** In formulating recommendations concerning a takeovers code, it is for the Minister to determine the weight that should be given to any particular objective or objectives referred to in subsection (1).
 

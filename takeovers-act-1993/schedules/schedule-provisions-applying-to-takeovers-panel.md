@@ -1,6 +1,6 @@
 # Schedule: Provisions applying to Takeovers Panel
 
-*Made under Section 18*
+*Made under s 18*
 
 ## 1: Term of office
 

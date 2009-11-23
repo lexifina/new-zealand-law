@@ -4,7 +4,7 @@ A person must not communicate to any other person any information acquired in th
 
 - **(a)** in accordance with section 31C; or
 
-- **(b)** for the purposes of this Act, the Securities Act 1978, the Securities Markets Act 1988, or any of the Acts listed in the First Schedule of the Securities Act 1978; or
+- **(b)** for the purposes of this Act, the Securities Act 1978, the Securities Markets Act 1988, or any of the Acts listed in the Schedule 1of the Securities Act 1978; or
 
 - **(c)** in accordance with the Official Information Act 1982 or the Privacy Act 1993; or
 

@@ -6,11 +6,11 @@
 
 - **(3)** Nothing in subsections (1) and (2) of this section applies in respect of proceedings for—
 
-  - **(a)** An offence against section 78 or section 78A or section 105 or section 105A of the Crimes Act 1961; or
+  - **(a)** an offence against section 78 or section 78A or section 105 or section 105A of the Crimes Act 1961; or
 
-  - **(b)** The offence of conspiring to commit an offence against section 78 or section 78A or section 105 or section 105A of the Crimes Act 1961; or
+  - **(b)** the offence of conspiring to commit an offence against section 78 or section 78A or section 105 or section 105A of the Crimes Act 1961; or
 
-  - **(c)** The offence of attempting to commit an offence against section 78 or section 78A or section 105 or section 105A of the Crimes Act 1961.
+  - **(c)** the offence of attempting to commit an offence against section 78 or section 78A or section 105 or section 105A of the Crimes Act 1961.
 
 - **(3A)** Section 59(3) of the Crown Entities Act 2004 (which provides that a statutory entity may bring an action against a member for breach of an individual duty) does not apply, unless it is shown that the person acted in bad faith.
 

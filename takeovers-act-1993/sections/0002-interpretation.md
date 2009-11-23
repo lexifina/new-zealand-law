@@ -10,7 +10,7 @@
 
 > Court: this definition was substituted, as from 1 December 2002, by section 4(1) Takeovers Amendment Act 2002 (2002 No 45).
 
-  **Director** means, in relation to a company or other body corporate, any person occupying the position of a director of the company or body by whatever name called
+  **director** means, in relation to a company or other body corporate, any person occupying the position of a director of the company or body by whatever name called
 
   **document** means any record of information; and includes—
 
@@ -38,23 +38,19 @@
 
 > Panel: this definition was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
 
-  **Public issuer**
+  **public issuer**
 
 > public issuer: this definition was amended, as from 1 December 2002, by section 30 Securities Markets Amendment Act 2002 (2002 No 44) by substituting the words registered exchange for the words stock exchange in each place they occur.
 
 > public issuer: this definition was repealed, as from 25 October 2006, by section 4(4) Takeovers Amendment Act 2006 (2006 No 48). *See* sections 31 and 32 of that Act for the transitional provisions.
 
-  **quoted**, in relation to securities of a person, means securities of the person that are approved for trading on a registered exchange's market (and, for the avoidance of doubt, securities do not cease to be quoted merely because trading in those securities is suspended)
-
-> quoted: this definition was inserted, as from 25 October 2006, by section 4(3) Takeovers Amendment Act 2006 (2006 No 48). *See* sections 31 and 32 of that Act for the transitional provisions.
+  **quoted**, in relation to securities of a person, means securities of the person that are approved for trading on a registered exchange's securities market (and, for the avoidance of doubt, securities do not cease to be quoted merely because trading in those securities is suspended)
 
   **registered exchange** has the meaning set out in section 2(1) of the Securities Markets Act 1988
 
 > registered exchange: this definition was inserted, as from 1 December 2002, by section 30 Securities Markets Amendment Act 2002 (2002 No 44).
 
-  **registered exchange's market** has the meaning set out in section 2(1) of the Securities Markets Act 1988.
-
-> registered exchange's market: this definition was inserted, as from 1 December 2002, by section 30 Securities Markets Amendment Act 2002 (2002 No 44).
+  **registered exchange's securities market** has the meaning set out in section 2(1) of the Securities Markets Act 1988.
 
   **Registrar** means a person who for the time being holds the office of Registrar of Companies or Deputy Registrar of Companies in accordance with the Companies Act 1993
 
@@ -64,19 +60,19 @@
 
 > Securities Commission: this definition was inserted, as from 1 June 2001, by section 4 Takeovers Amendment Act 2001 (2001 No 30).
 
-  **Security**, in relation to a specified company, means—
+  **security**, in relation to a specified company, means—
 
-  - **(a)** An equity security within the meaning of section 2 of the Securities Act 1978, whether or not the security carries voting rights:
+  - **(a)** an equity security within the meaning of section 2 of the Securities Act 1978, whether or not the security carries voting rights:
 
-  - **(b)** A debt security within the meaning of section 2 of the Securities Act 1978 which carries the right to vote at any annual or general meeting of the specified company:
+  - **(b)** a debt security within the meaning of section 2 of the Securities Act 1978 which carries the right to vote at any annual or general meeting of the specified company:
 
-  - **(c)** A participatory security within the meaning of section 2 of the Securities Act 1978 which carries the right to vote at any annual or general meeting of the specified company,—
+  - **(c)** a participatory security within the meaning of section 2 of the Securities Act 1978 which carries the right to vote at any annual or general meeting of the specified company,—
 
   and includes a security that is convertible, at the option of the security holder, into a security of the type referred to in paragraph (a) or paragraph (b) or paragraph (c) of this definition
 
   **specified company** means a company that—
 
-  - **(a)** is a party to a listing agreement with a registered exchange and that has securities that confer voting rights quoted on the registered exchange's market; or
+  - **(a)** is a party to a listing agreement with a registered exchange and that has securities that confer voting rights quoted on the registered exchange's securities market; or
 
   - **(b)** was within paragraph (a) at any time during a period specified in the takeovers code (being a period not exceeding 12 months before any date or the occurrence of any event referred to in the code); or
 
@@ -84,7 +80,7 @@
 
 > specified company: this definition was substituted, as from 25 October 2006, by section 4(2) Takeovers Amendment Act 2006 (2006 No 48). *See* sections 31 and 32 of that Act for the transitional provisions.
 
-  **Stock exchange**
+  **stock exchange**
 
 > Stock exchange: this definition was repealed, as from 1 December 2002, by section 30 Securities Markets Amendment Act 2002 (2002 No 44).
 
@@ -126,3 +122,8 @@
 
 - Subsection (2) was repealed, as from 1 December 2002, by section 4(4) Takeovers Amendment Act 2002 (2002 No 45).
 - Subsection (2) was inserted, as from 25 October 2006, by section 4(5) Takeovers Amendment Act 2006 (2006 No 48). *See* sections 31 and 32 of that Act for the transitional provisions.
+- quoted: this definition was inserted, as from 25 October 2006, by section 4(3) Takeovers Amendment Act 2006 (2006 No 48). *See* sections 31 and 32 of that Act for the transitional provisions.
+- Section 2(1) *quoted*: amended, on 24 November 2009, by section 23(1) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) *registered exchange's market*: repealed, on 24 November 2009, by section 23(1) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) *registered exchange's securities market*: inserted, on 24 November 2009, by section 23(1) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) *specified company* paragraph (a): amended, on 24 November 2009, by section 23(1) of the Securities Markets Amendment Act 2009 (2009 No 54).

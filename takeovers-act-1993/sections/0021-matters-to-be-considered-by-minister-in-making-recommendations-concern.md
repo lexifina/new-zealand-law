@@ -2,19 +2,19 @@
 
 Without limiting the matters that the Minister may consider, the Minister must, in formulating recommendations concerning a takeovers code, consider whether the code should provide—
 
-- **(a)** That advance notice and publicity should be given of takeovers:
+- **(a)** that advance notice and publicity should be given of takeovers:
 
-- **(b)** That in a takeover, the specified company and its security holders should be fully informed:
+- **(b)** that in a takeover, the specified company and its security holders should be fully informed:
 
-- **(c)** That in a takeover, offers should be made to all security holders, that the consideration offered should be the same for all security holders, and that all security holders should have the same opportunity for acceptance:
+- **(c)** that in a takeover, offers should be made to all security holders, that the consideration offered should be the same for all security holders, and that all security holders should have the same opportunity for acceptance:
 
-- **(d)** That incremental acquisitions and partial bids should be permitted:
+- **(d)** that incremental acquisitions and partial bids should be permitted:
 
-- **(e)** That there should be rules to determine the price or prices payable for the acquisition of securities in a takeover:
+- **(e)** that there should be rules to determine the price or prices payable for the acquisition of securities in a takeover:
 
-- **(f)** For the compulsory acquisition of securities in a specified company at the option of offerors or security holders, or both:
+- **(f)** for the compulsory acquisition of securities in a specified company at the option of offerors or security holders, or both:
 
-- **(g)** For the regulation of defensive tactics.
+- **(g)** for the regulation of defensive tactics.
 
 ## History
 

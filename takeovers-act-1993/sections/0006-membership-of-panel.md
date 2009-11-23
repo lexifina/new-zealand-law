@@ -14,10 +14,10 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 December 2002, by 6(1) Takeovers Amendment Act 2002 (2002 No 45) by substituting the expression 11 for the expression 8.
+- Subsection (1) was amended, as from 1 December 2002, by section 6(1) Takeovers Amendment Act 2002 (2002 No 45) by substituting the expression 11 for the expression 8.
 - Subsection (1) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by omitting the words appointed from time to time by the Minister.
 - Subsection (2) was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
 - Subsection (2A) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (3) was amended, as from 1 December 2002, by 6(2) Takeovers Amendment Act 2002 (2002 No 45) by substituting the words barrister, a solicitor, or a barrister and solicitor for the words barrister or solicitor.
+- Subsection (3) was amended, as from 1 December 2002, by section 6(2) Takeovers Amendment Act 2002 (2002 No 45) by substituting the words barrister, a solicitor, or a barrister and solicitor for the words barrister or solicitor.
 - Subsection (4) was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
 - Subsection (5) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
