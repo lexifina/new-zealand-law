@@ -16,6 +16,8 @@
 
   - **(d)** To promote public understanding of the law and practice relating to securities and the law and practice relating to financial advisers; and
 
+  - **(da)** to keep under review the law and practices relating to settlement systems (as defined in Part 5C of the Reserve Bank of New Zealand Act 1989, but not including any designated settlement system that is declared to be a pure payment system in accordance with section 156N(3)(d)) and to perform the functions and duties, and exercise the powers, given to it under that Part; and
+
   - **(e)** by agreement with the Takeovers Panel, to provide administrative and support services to the Panel.
 
 - **(2)** Except as expressly provided otherwise in this or any other Act, the Commission must act independently in performing its statutory functions and duties, and exercising its statutory powers, under—
@@ -34,5 +36,6 @@
 - Subsection (1)(caa) and (cb) were inserted, as from 1 December 2002, by section 8(3) Securities Amendment Act 2002 (2002 No 43).
 - Section 10(1)(d): amended, on 5 December 2008, by section 163(4) of the Financial Advisers Act 2008 (2008 No 91).
 - Subsection (1)(d) was amended, as from 1 June 2001, by section 4 Securities Amendment Act (No 2) 2001 (2001 No 29) by inserting the expression ; and.
+- Section 10(1)(da): inserted, on 24 November 2009, by section 9 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Subsection (1)(e) was inserted, as from 1 June 2001, by section 4 Securities Amendment Act (No 2) 2001 (2001 No 29).
 - Subsection (2) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

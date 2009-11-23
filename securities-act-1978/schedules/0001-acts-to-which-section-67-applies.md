@@ -16,6 +16,8 @@ The Industrial and Provident Societies Act 1908.
 
 The Local Government Act 2002.
 
+Part 5C of the Reserve Bank of New Zealand Act 1989
+
 Securities Markets Act 1988 Part 4.
 
 The Trustee Companies Act 1967.
@@ -37,3 +39,7 @@ The Unit Trusts Act 1960.
 > Local Government Act 2002: this item was inserted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
 > Schedule 1 Securities Markets Act 1988: inserted, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
+
+## History
+
+- Schedule 1: amended, on 24 November 2009, by section 11 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
