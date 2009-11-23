@@ -82,9 +82,7 @@ that are transferable and registered
 
 > Stock exchange transaction: this definition was amended, as from 1 December 2002, by section 30 Securities Markets Amendment Act 2002 (2002 No 44) by substituting the words person authorised to undertake trading activities on a stock exchange's market for the words member of a stock exchange.
 
-**stock exchange's market** means a registered exchange's market within the meaning of section 2(1) of the Securities Markets Act 1988.
-
-> Stock exchange's market: this definition replaced the definition of stock exchange, as from 1 December 2002, pursuant to section 30 Securities Markets Amendment Act 2002 (2002 No 44).
+**stock exchange's market** means a registered exchange's securities market within the meaning of section 2(1) of the Securities Markets Act 1988.
 
 **Unlimited company** means—
 
@@ -101,3 +99,5 @@ as the case may be.
 - Authorised transaction: paragraph (a) of this definition was substituted, as from 1 December 2002, by section 30 Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 2 *authorised transaction* paragraph (b): amended, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Authorised transaction: paragraph (c) of this definition was substituted, as from 1 October 1996, by section 23 Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
+- Stock exchange's market: this definition replaced the definition of stock exchange, as from 1 December 2002, pursuant to section 30 Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 2 *stock exchange's market*: amended, on 24 November 2009, by section 23(1) of the Securities Markets Amendment Act 2009 (2009 No 54).
