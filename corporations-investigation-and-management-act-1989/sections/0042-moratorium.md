@@ -40,17 +40,17 @@
 
   - **(c)** Nothing in subsection (1) limits or prevents the exercise by a recognised clearing house (within the meaning of section 310A of the Companies Act 1993), of any right referred to in subsection (1)(d) to (f) in respect of any property of that corporation if the right that is exercised has been granted to secure, or to assist in securing, the due performance, by that corporation, of obligations entered into by that corporation under a recognised multilateral netting agreement (within the meaning of that section).
 
-- **(8)** In the case of netting under the rules of a payment system that is declared to be a designated payment system under Part 5C of the Reserve Bank of New Zealand Act 1989,—
+- **(8)** In the case of netting under the rules of a settlement system that is declared to be a designated settlement system under Part 5C of the Reserve Bank of New Zealand Act 1989,—
 
   - **(a)** nothing in subsection (1) limits or prevents the exercise of any rights relating to the calculation of a netted balance under those rules; and
 
-  - **(b)** nothing in subsection subsection (1) limits or prevents the exercise of any right referred to in paragraphs (d) to (f) of that subsection in respect of any property of that corporation if the right that is exercised—
+  - **(b)** nothing in subsection (1) limits or prevents the exercise of any right referred to in paragraphs (d) to (f) of that subsection in respect of any property of that corporation if the right that is exercised—
 
-    - **(i)** is provided under the rules of the designated payment system; and
+    - **(i)** is provided under the rules of the designated settlement system; and
 
     - **(ii)** has been granted to secure, or to assist in securing, the due performance, by that corporation, of obligations entered into by that corporation under those rules.
 
-- **(9)** For the purpose of subsection (8), *netted balance*, *netting*, and *rules* have the meanings set out in section 156L of the Reserve Bank of New Zealand Act 1989.
+- **(9)** For the purpose of subsection (8), *netted balance*, *netting*, and *rules* have the meanings set out in section 156M of the Reserve Bank of New Zealand Act 1989.
 
 ## History
 
@@ -61,4 +61,8 @@
 - Subsections (5) and (6) were amended, as from 26 April 1999, by section 3(1) Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20) by inserting the words , and the time at which,.
 - Subsection (7) was inserted, as from 26 April 1999, by section 3(2) Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
 - Section 42(7): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
-- Subsections (8) and (9) were inserted, as from 21 August 2003, by section 48(1) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Subsection (8) was inserted, as from 21 August 2003, by section 48(1) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 42(8): amended, on 24 November 2009, by section 13(1) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 42(8)(b)(i): amended, on 24 November 2009, by section 13(1) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Subsection (9) was inserted, as from 21 August 2003, by section 48(1) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 42(9): amended, on 24 November 2009, by section 13(2) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
