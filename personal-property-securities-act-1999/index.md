@@ -182,6 +182,8 @@
 
 ### Part 8: Priority of other interests in collateral
 
+> Heading: added, on 24 November 2009, by section 22 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+
 
 *Priority of liens*
 
@@ -205,6 +207,10 @@
 
 - [Section 102: Priority of interests on assignment of account receivable or chattel paper](sections/0102-priority-of-interests-on-assignment-of-account-receivable-or-chattel-p.md)
 - [Section 103: Execution creditor has priority over unperfected security interest](sections/0103-execution-creditor-has-priority-over-unperfected-security-interest.md)
+
+*Priority of interests of certain operators of designated settlement system*
+
+- [Section 103A: Priority of interests of certain operators of designated settlement system](sections/0103a-priority-of-interests-of-certain-operators-of-designated-settlement-sy.md)
 
 ### Part 9: Enforcement of security interests
 

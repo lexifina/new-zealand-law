@@ -98,7 +98,23 @@
 
   - **(b)** in which it is stated that the goods identified in it will be delivered to a named person, or to the transferee of that person, or to bearer, or to the order of a named person
 
-  **emissions unit** means a unit as defined in section 4(1) of the Climate Change Response Act 2002
+  **emissions units** means—
+
+  - **(a)** units as defined in section 4(1) of the Climate Change Response Act 2002; and
+
+  - **(b)** personal property that—
+
+    - **(i)** is created by, or in accordance with, any enactment (whether of New Zealand, another country, or any jurisdiction of any country), rule of law, contractual provision, or international treaty or protocol as—
+
+      - **(A)** one of a fixed number of units issued by reference to a specified amount of greenhouse gas; or
+
+      - **(B)** evidence of a specified amount of reductions, removals, avoidance, storage, sequestration, or any other form of mitigation of greenhouse gas emissions; and
+
+    - **(ii)** can be surrendered, retired, cancelled, or otherwise used to—
+
+      - **(A)** offset greenhouse gas emissions under, or otherwise comply with, any enactment (whether of New Zealand, another country, or any jurisdiction of any country), rule of law, contractual provision, or international treaty or protocol; or
+
+      - **(B)** enable a person who surrenders, retires, cancels, or otherwise uses it to claim an environmental benefit
 
   **equipment** means goods that are held by a debtor other than as inventory or consumer goods
 
@@ -129,6 +145,8 @@
   - **(b)** includes crops, the unborn young of animals, trees that have been severed, and petroleum or minerals that have been extracted; but
 
   - **(c)** does not include chattel paper, a document of title, a negotiable instrument, an investment security, or money
+
+  **greenhouse gas** has the meaning set out in section 31 of the Climate Change Response Act 2002
 
   **intangible** means personal property other than chattel paper, a document of title, goods, an investment security, money, or a negotiable instrument
 
@@ -366,8 +384,9 @@
 
 - Section 16(1) *Court* or *court*: inserted, on 15 December 2005, by section 3 of the Personal Property Securities Amendment Act 2005 (2005 No 110).
 - Section 16(1) *dealer*: repealed, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
-- Section 16(1) *emissions unit*: inserted, on 26 September 2008, by section 81(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 16(1) *emissions unit*: substituted, on 24 November 2009, by section 4 of the Personal Property Securities Amendment Act 2009 (2009 No 55).
 - Section 16(1) *futures contract*: amended, on 1 December 2002, by section 30 of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 16(1) *greenhouse gas*: inserted, on 24 November 2009, by section 4(2) of the Personal Property Securities Amendment Act 2009 (2009 No 55).
 - Section 16(1) *investment security* paragraph (a): substituted, on 26 September 2008, by section 81(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 16(1) *registered trader*: inserted, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Section 16(1) *related company*: inserted, on 15 April 2004, by section 5 of the Personal Property Securities Amendment Act 2004 (2004 No 30).
