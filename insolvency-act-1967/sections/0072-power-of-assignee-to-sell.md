@@ -14,7 +14,7 @@
 
     Provided that the sale shall be in accordance with the terms of the authority so conferred:
 
-  - **(e)** Securities in any company, securities of the Government of New Zealand, and securities issued by any local authority, if the sale is made through a person authorised to undertake trading activities on a registered exchange's market (within the meaning of section 2(1) of the Securities Markets Act 1988).
+  - **(e)** Securities in any company, securities of the Government of New Zealand, and securities issued by any local authority, if the sale is made through a person authorised to undertake trading activities on a registered exchange's securities market (within the meaning of section 2(1) of the Securities Markets Act 1988).
 
 - **(3)** The Assignee may surrender to a building society in accordance with the rules of the society any shares of the bankrupt in the society.
 
@@ -26,5 +26,6 @@
 
 ## History
 
+- Section 72(2)(e): amended, on 24 November 2009, pursuant to section 23(3) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Subsection (2)(e) was amended, as from 1 December 2002, by section 30 Securities Markets Amendment Act 2002 (2002 No 44) by substituting the words person authorised to undertake trading activities on a registered exchange's market (within the meaning of section 2(1) of the Securities Markets Act 1988) for the words member of a registered stock exchange.
 - Subsection (2)(e) was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84) by omitting the words within the meaning of Part 1 of the Local Authorities Loans Act 1956. *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
