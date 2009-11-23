@@ -354,61 +354,103 @@
 
 - [Section 156J: Penalties for offences](sections/0156j-penalties-for-offences.md)
 
-### Part 5C: Designated payment systems
+### Part 5C: Designated settlement systems
 
-> Part 5C: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Part 5C: substituted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
-> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: substituted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
-> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: repealed, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
-> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: inserted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
-> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: repealed, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
-> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: inserted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
-> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: repealed, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+
+> Heading: substituted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+
+> Heading: inserted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+
+> Heading: substituted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+
+> Heading: inserted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+
+> Heading: inserted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+
+> Heading: inserted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 
 *General*
 
 - [Section 156K: Exercise of powers under this Part](sections/0156k-exercise-of-powers-under-this-part.md)
-- [Section 156L: Definitions for this Part](sections/0156l-definitions-for-this-part.md)
+- [Section 156L: Commission may exercise powers under Securities Act 1978](sections/0156l-commission-may-exercise-powers-under-securities-act-1978.md)
 
 *Designation*
 
-- [Section 156M: Designation of payment system](sections/0156m-designation-of-payment-system.md)
-- [Section 156N: Bank's recommendation subject to procedure in sections 156V to 156X](sections/0156n-bank-s-recommendation-subject-to-procedure-in-sections-156v-to-156x.md)
+- [Section 156M: Definitions for this Part](sections/0156m-definitions-for-this-part.md)
+
+*Designation*
+
+- [Section 156N: Designation of settlement system](sections/0156n-designation-of-settlement-system.md)
 
 *Effect of designation*
 
-- [Section 156O: Rules of designated payment system are valid and enforceable](sections/0156o-rules-of-designated-payment-system-are-valid-and-enforceable.md)
-- [Section 156P: Settlements must not be reversed, etc](sections/0156p-settlements-must-not-be-reversed-etc.md)
-- [Section 156Q: Limits on application of section 156P(1)](sections/0156q-limits-on-application-of-section-156p-1.md)
-- [Section 156R: Netting is valid and enforceable](sections/0156r-netting-is-valid-and-enforceable.md)
-- [Section 156S: Certain provisions of Companies Act 1993 and of Insolvency Act 2006 not to apply to netting](sections/0156s-certain-provisions-of-companies-act-1993-and-of-insolvency-act-2006-no.md)
-- [Section 156T: Limits on effect of section 156O or section 156P or section 156R](sections/0156t-limits-on-effect-of-section-156o-or-section-156p-or-section-156r.md)
-- [Section 156U: Certain enactments prevail over sections 156O, 156P, and 156R](sections/0156u-certain-enactments-prevail-over-sections-156o-156p-and-156r.md)
+- [Section 156O: Joint regulators' recommendations subject to procedure in sections 156Y to 156ZA](sections/0156o-joint-regulators-recommendations-subject-to-procedure-in-sections-156y.md)
+
+*Effect of designation*
+
+- [Section 156P: Application of this Part to pure payment systems](sections/0156p-application-of-this-part-to-pure-payment-systems.md)
+- [Section 156Q: Rules of designated settlement system are valid and enforceable](sections/0156q-rules-of-designated-settlement-system-are-valid-and-enforceable.md)
+- [Section 156R: Settlements must not be reversed, etc](sections/0156r-settlements-must-not-be-reversed-etc.md)
+- [Section 156S: Limits on application of section 156R(1)](sections/0156s-limits-on-application-of-section-156r-1.md)
+- [Section 156T: Netting is valid and enforceable](sections/0156t-netting-is-valid-and-enforceable.md)
+- [Section 156U: Interrelationship between netting and Companies Act 1993 and Insolvency Act 2006](sections/0156u-interrelationship-between-netting-and-companies-act-1993-and-insolvenc.md)
 
 *Procedure for making designation*
 
-- [Section 156V: Application for designation](sections/0156v-application-for-designation.md)
-- [Section 156W: Consideration of application](sections/0156w-consideration-of-application.md)
-- [Section 156X: Decision on application](sections/0156x-decision-on-application.md)
+- [Section 156V: Underlying transactions, settlements, and limits on effect of sections 156Q, 156R, and 156T](sections/0156v-underlying-transactions-settlements-and-limits-on-effect-of-sections-1.md)
+- [Section 156W: Interrelationship with other enactments](sections/0156w-interrelationship-with-other-enactments.md)
+- [Section 156X: Transfer of property in accordance with rules is effective](sections/0156x-transfer-of-property-in-accordance-with-rules-is-effective.md)
 
-*Further provisions relating to designation*
+*Procedure for making designation*
 
-- [Section 156Y: Variation of designation](sections/0156y-variation-of-designation.md)
-- [Section 156Z: Revocation of designation](sections/0156z-revocation-of-designation.md)
-- [Section 156ZA: Settlement and netting not affected by variation or revocation of designation](sections/0156za-settlement-and-netting-not-affected-by-variation-or-revocation-of-desi.md)
-- [Section 156ZB: Matters Bank may have regard to in recommending variation or revocation of designation](sections/0156zb-matters-bank-may-have-regard-to-in-recommending-variation-or-revocatio.md)
-- [Section 156ZC: Procedure for variation or revocation of designation](sections/0156zc-procedure-for-variation-or-revocation-of-designation.md)
+- [Section 156Y: Application for designation](sections/0156y-application-for-designation.md)
+- [Section 156Z: Consideration of application](sections/0156z-consideration-of-application.md)
+- [Section 156ZA: Decision on application](sections/0156za-decision-on-application.md)
 
-*Supply of information*
+*Amendments to rules*
 
-- [Section 156ZD: Supply of information relating to designated payment system](sections/0156zd-supply-of-information-relating-to-designated-payment-system.md)
-- [Section 156ZE: Contact person must be notified of insolvency](sections/0156ze-contact-person-must-be-notified-of-insolvency.md)
+- [Section 156ZB: Joint regulators must be notified of proposed amendments to rules](sections/0156zb-joint-regulators-must-be-notified-of-proposed-amendments-to-rules.md)
+- [Section 156ZC: Proposed amendments to rules may be disallowed](sections/0156zc-proposed-amendments-to-rules-may-be-disallowed.md)
+
+*Variation and revocation of designation*
+
+- [Section 156ZD: Variation of designation](sections/0156zd-variation-of-designation.md)
+- [Section 156ZE: Revocation of designation](sections/0156ze-revocation-of-designation.md)
+- [Section 156ZF: Settlement and netting not affected by variation or revocation of designation](sections/0156zf-settlement-and-netting-not-affected-by-variation-or-revocation-of-desi.md)
+- [Section 156ZG: Application for variation or revocation of designation](sections/0156zg-application-for-variation-or-revocation-of-designation.md)
+- [Section 156ZH: Either joint regulator may independently begin review of designation](sections/0156zh-either-joint-regulator-may-independently-begin-review-of-designation.md)
+- [Section 156ZI: Matters joint regulators may have regard to in recommending variation or revocation of designation](sections/0156zi-matters-joint-regulators-may-have-regard-to-in-recommending-variation.md)
+- [Section 156ZJ: Procedure for variation or revocation of designation](sections/0156zj-procedure-for-variation-or-revocation-of-designation.md)
+
+*Obligations to give notice and supply information*
+
+- [Section 156ZK: Contact person must be notified of insolvency event](sections/0156zk-contact-person-must-be-notified-of-insolvency-event.md)
+- [Section 156ZL: Supply of information relating to designated settlement system](sections/0156zl-supply-of-information-relating-to-designated-settlement-system.md)
+
+*Disclosure of information*
+
+- [Section 156ZM: Disclosure of information between joint regulators](sections/0156zm-disclosure-of-information-between-joint-regulators.md)
+- [Section 156ZN: Disclosure of information to third parties](sections/0156zn-disclosure-of-information-to-third-parties.md)
+- [Section 156ZO: Limits on further disclosure of information](sections/0156zo-limits-on-further-disclosure-of-information.md)
+- [Section 156ZP: Application of other enactments to information published or disclosed under section 156ZN](sections/0156zp-application-of-other-enactments-to-information-published-or-disclosed.md)
+
+*Penalties for offences against this Part*
+
+- [Section 156ZQ: Penalties for offences](sections/0156zq-penalties-for-offences.md)
 
 ### Part 5D: Deposit takers
 

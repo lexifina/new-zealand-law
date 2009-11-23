@@ -6,13 +6,11 @@
 
   **banking group** has the meaning given to it in the Orders in Council made under section 81
 
-  **clearing house** means a person that provides clearing or settlement services for a payment system
-
   **Deputy Chief Executive** means, if 1 person is appointed under this Act as the Deputy Governor of the Bank, that person, and if 2 persons are appointed under this Act as Deputy Governors of the Bank, the Deputy Governor designated by the Board as the Deputy Chief Executive
 
   **Deputy Governor** means, if 1 person is appointed under this Act as the Deputy Governor of the Bank, that person, and if 2 persons are appointed under this Act as Deputy Governors, each of those persons
 
-  **designated payment system** has the meaning set out in section 156L
+  **designated settlement system** has the meaning set out in section 156M
 
   **director**, except in relation to the Bank, means—
 
@@ -96,13 +94,7 @@
 
     - **(iii)** any expenses agreed by the Minister and the Bank not to be operating expenses
 
-  **operator**, in relation to a payment system, means—
-
-  - **(a)** a clearing house; or
-
-  - **(b)** a settlement agent; or
-
-  - **(c)** any other person that provides clearing, settlement, or processing services to participants in that payment system
+  **operator**, in relation to either a settlement system or a payment system, means any person that provides clearing, settlement, or processing services in respect of that system
 
   **overseas bank** means any person that is formed, licensed, or registered as a bank in any country other than New Zealand
 
@@ -114,11 +106,11 @@
 
   **parent bank** means an overseas bank that is a holding company of a registered bank
 
-  **participant**, in relation to a payment system,—
+  **participant**, in relation to either a settlement system or a payment system,—
 
-  - **(a)** means a person that participates in the payment system in accordance with the rules of that payment system; and
+  - **(a)** means a person who has agreed to participate in either a settlement system or a payment system in accordance with the rules of that system; and
 
-  - **(b)** in the case of a designated payment system, includes an operator of the designated payment system if the designation under section 156M so provides
+  - **(b)** in the case of a designated settlement system, includes an operator of the settlement system if the designation under section 156N(3)(b) so provides
 
   **payment system**—
 
@@ -156,13 +148,17 @@
 
     - **(ii)** a translation of those words into another language (whether or not the translation of those words is part of any other word)
 
-  **Security** has the same meaning as in section 2 of the Securities Act 1978
+  **security** has the same meaning as in section 2 of the Securities Act 1978
+
+  **settlement system** has the meaning set out in section 156M
 
   **significant influence**, in relation to a registered bank, means—
 
   - **(a)** the ability to directly or indirectly appoint 25% or more of the board of directors (or other persons exercising powers of management, however described) of the registered bank; or
 
   - **(b)** a direct or indirect qualifying interest in 10% or more of the voting securities issued or allotted by the registered bank
+
+  **specified operator** has the meaning set out in section 156M
 
   **specified security** has the meaning given to security in section 6(1) of the Overseas Investment Act 2005
 
@@ -219,8 +215,9 @@
 ## History
 
 - Section 2(1) *banking group*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 2(1) *clearing house*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 2(1) *designated payment system*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) *clearing house*: repealed, on 24 November 2009, by section 4(1) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 2(1) *designated payment system*: repealed, on 24 November 2009, by section 4(2) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 2(1) *designated settlement system*: inserted, on 24 November 2009, by section 4(2) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) *director*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *disclosure statement*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *financial institution* paragraph (d): amended, on 1 November 2006, by section 4 of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
@@ -235,15 +232,17 @@
 - Section 2(1) *operating expenses*: inserted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) *operating expenses* paragraph (b)(ii): amended, on 10 September 2008, by section 6 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 - Section 2(1) *operating expenses* paragraph (b)(iii): added, on 10 September 2008, by section 6 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
-- Section 2(1) *operator*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) *operator*: substituted, on 24 November 2009, by section 4(3) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) *overseas bank*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *overseas person*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *parent bank*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 2(1) *participant*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) *participant*: substituted, on 24 November 2009, by section 4(4) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) *payment system*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *qualifying interest*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *restricted word*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) *settlement system*: inserted, on 24 November 2009, by section 4(5) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) *significant influence*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) *specified operator*: inserted, on 24 November 2009, by section 4(5) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) *specified security*: substituted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(1) *subsidiary*: substituted, 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2(1) *trade mark*: inserted, 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

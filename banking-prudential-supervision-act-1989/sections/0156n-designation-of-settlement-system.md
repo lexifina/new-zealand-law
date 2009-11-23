@@ -1,0 +1,37 @@
+# Section 156N: Designation of settlement system
+
+- **(1)** The Governor-General may, by Order in Council, on the advice of both the Minister and the Minister responsible for the Securities Act 1978 given in accordance with a joint recommendation of the joint regulators, declare any settlement system to be a designated settlement system.
+
+- **(2)** The order must specify—
+
+  - **(a)** the settlement system that is the subject of the designation; and
+
+  - **(b)** the documents that evidence the rules of that settlement system; and
+
+  - **(c)** which operator of the settlement system is the specified operator; and
+
+  - **(d)** the name or title of the person to whom notices relating to that settlement system must be given (the **contact person**).
+
+- **(3)** The order may also specify all or any of the following:
+
+  - **(a)** conditions to which the designation is subject:
+
+  - **(b)** that a particular operator is a participant in the settlement system that is the subject of the designation:
+
+  - **(c)** that the operator specified in accordance with subsection (2)(c) is an operator to whom section 103A of the Personal Property Securities Act 1999 applies:
+
+  - **(d)** that the settlement system that is the subject of the designation is a pure payment system.
+
+- **(4)** Both of the joint regulators must, as soon as practicable after a settlement system has been declared to be a designated settlement system, post on their respective Internet sites the contact details and the name or title of the contact person of that designated settlement system.
+
+- **(5)** However, the Commission does not have to comply with subsection (4) if a settlement system is specified to be a pure payment system in accordance with subsection (3)(d).
+
+- **(6)** To avoid doubt,—
+
+  - **(a)** rules are not regulations for the purposes of the Regulations (Disallowance) Act 1989 and the Acts and Regulations Publication Act 1989; and
+
+  - **(b)** a breach of a condition to which the designation of a settlement system is subject does not affect the application of section 156Q, 156R, 156T, or 156X of this Act or section 103A of the Personal Property Securities Act 1999.
+
+## History
+
+- Section 156N: substituted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).

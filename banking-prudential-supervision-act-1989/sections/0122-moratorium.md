@@ -40,13 +40,13 @@
 
   - **(c)** nothing in subsection (1) limits or prevents the exercise of any right referred to in paragraphs (d) to (f) of that subsection in respect of any property of that registered bank to the extent that the right is exercised to enforce, or to assist in enforcing, the due performance, by that registered bank, of obligations entered into by that registered bank under a recognised multilateral netting agreement (within the meaning of section 310A of the Companies Act 1993).
 
-- **(8)** In the case of netting under the rules of a designated payment system,—
+- **(8)** In the case of netting under the rules of a designated settlement system,—
 
   - **(a)** nothing in subsection (1) limits or prevents the exercise of any rights relating to the calculation of a netted balance under those rules; and
 
   - **(b)** nothing in subsection (1) limits or prevents the exercise of any right referred to in paragraphs (d) to (f) of that subsection in respect of any property of that registered bank if the right that is exercised—
 
-    - **(i)** is provided under the rules of the designated payment system; and
+    - **(i)** is provided under the rules of the designated settlement system; and
 
     - **(ii)** has been granted to secure, or to assist in securing, the due performance, by that registered bank, of obligations entered into by that registered bank under those rules.
 
@@ -64,4 +64,6 @@
 - Section 122(7): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Section 122(7)(c): substituted, on 21 August 2003, by section 35(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 122(8): added, on 21 August 2003, by section 35(3) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 122(8): amended, on 24 November 2009, by section 5 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 122(8)(b)(i): amended, on 24 November 2009, by section 5 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 122(9): added, on 21 August 2003, by section 35(3) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
