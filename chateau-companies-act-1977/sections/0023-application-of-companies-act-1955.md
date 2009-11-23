@@ -4,4 +4,4 @@
 
 - **(2)** Subject to the provisions of this Act, all the provisions of the Companies Act 1955 and all rules and regulations under that Act shall, so far as they are applicable, and with the necessary modifications, apply to any company to which this Act applies:
 
-  Provided that, except as otherwise provided in this Act, the provisions of the Companies Act 1955 specified in Schedule 2 to this Act shall not apply to any such company.
+  provided that, except as otherwise provided in this Act, the provisions of the Companies Act 1955 specified in Schedule 2 shall not apply to any such company.

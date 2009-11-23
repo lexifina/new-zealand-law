@@ -6,4 +6,4 @@
 
 - **(3)** At the end of each 6-monthly period after the commencement of this Act the trustee shall report to the Minister on the financial affairs of the company and his management thereof.
 
-- **(4)** In each period of 12 months and within one month after his discharge under section 17 of this Act the trustee shall submit a statement of accounts, duly audited, showing in detail his receipts and payments in respect of that company.
+- **(4)** In each period of 12 months and within 1 month after his discharge under section 17 the trustee shall submit a statement of accounts, duly audited, showing in detail his receipts and payments in respect of that company.

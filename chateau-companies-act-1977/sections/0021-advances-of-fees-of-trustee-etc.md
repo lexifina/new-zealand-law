@@ -8,6 +8,6 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 July 1989, by section 86(1) Public Finance Act 1989 (1989 No 44) by substituting the words public money for the words money in the Consolidated Account.
-- Subsection (2) amended, as from 1 July 1989, by section 86(1) Public Finance Act 1989 (1989 No 44) by omitting the words All money so refunded to the Crown shall be credited upon receipt to the Consolidated Account..
-- Subsection (3) amended, as from 1 July 1989, by section 86(1) Public Finance Act 1989 (1989 No 44) by substituting the words the Public Finance Act 1989 for the words section 86 of the Public Finance Act 1877.
+- Section 21(1): amended (with effect on 1 July 1989), on 26 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
+- Section 21(2): amended (with effect on 1 July 1989), on 26 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
+- Section 21(3): amended (with effect on 1 July 1989), on 26 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
