@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 40 was substituted by section 16(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from 1 April 1999.
+- Section 40: substituted, by section 16(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).

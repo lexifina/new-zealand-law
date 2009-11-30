@@ -13,29 +13,32 @@
 ### 1: General
 
 This is an eprint of the Tax Administration Act 1994.
-It incorporates all the amendments to the Act as at 6 October 2009.
+It incorporates all the amendments to the Act as at 1 December 2009.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007.
+
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2: About this eprint
 
 This eprint has not been officialised.
-For more information about officialisation, please see Making online legislation official under Status of legislation on this site in the About section of this website.
+For more information about officialisation, please *see* Making online legislation official under Status of legislation on this site in the About section of this website.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): sections 596–702
 
-Taxation (Business Tax Measures) Act 2009 (2009 No 5): sections 23 and 32
+Criminal Proceeds (Recovery) Act 2009 (2009 No 8): sections 216, 217
 
-Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 16(1), 17(1), 24, 26, 27, 39 and 40
+Taxation (Business Tax Measures) Act 2009 (2009 No 5): sections 23, 32
+
+Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 16(1), 17(1), 24, 26, 27, 39, 40
 
 Policing Act 2008 (2008 No 72): section 130(1)
 
 Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): sections 10, 11, 18(1), 54, 55, 56
 
-Taxation (Limited Partnerships) Act 2008 (2008 No 2): sections 28 and 29
+Taxation (Limited Partnerships) Act 2008 (2008 No 2): sections 28, 29
 
 Taxation (KiwiSaver) Act 2007 (2007 No 110): sections 14–25
 

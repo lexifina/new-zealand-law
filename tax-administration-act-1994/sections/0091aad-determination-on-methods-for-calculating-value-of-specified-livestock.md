@@ -25,7 +25,7 @@
 
 ## History
 
-- Sections 91AAD to 91AAM were inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Section 91AAD: inserted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91AAD(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAD(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAD(6): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

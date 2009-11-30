@@ -54,6 +54,6 @@
 
 ## History
 
-- Section 85A was inserted, as from 1 November 1998, by section 30 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (4)(c) was substituted, as from 10 April 2006, by section 4(1) Tax Administration Amendment Act 2006 (2006 No 14).
-- Subsection (4)(d) to (f) was inserted, as from 10 April 2006, by section 4(1) Tax Administration Amendment Act 2006 (2006 No 14).
+- Section 85A: inserted, on 1 November 1998, by section 30 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 85A(4)(c): substituted, on 10 April 2006, by section 4(1) of the Tax Administration Amendment Act 2006 (2006 No 14).
+- Section 85A(4)(d) to (f): inserted, on 10 April 2006, by section 4(1) of the Tax Administration Amendment Act 2006 (2006 No 14).

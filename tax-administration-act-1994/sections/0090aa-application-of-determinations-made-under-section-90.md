@@ -6,7 +6,8 @@
 
 ## History
 
-- Sections 90AA to 90AE were inserted, as from 20 May 1999, by section 74(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 90AA: inserted, on 20 May 1999, by section 74(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 90AA(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 90AA(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsections (1) and (2) were amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words subpart EW of the Income Tax Act 2004 for the words Part EH Division 2.
+- Section 90AA(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 90AA(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

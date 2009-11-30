@@ -38,6 +38,6 @@
 
 ## History
 
-- Sections 85B and 85C were inserted, as from 23 November 2000, by section 9 Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
-- Subsection (4)(a)(iii) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
-- Subsection (4)(a)(iii) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross wherever it appears.
+- Section 85B: inserted, on 23 November 2000, by section 9 of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
+- Section 85B(4)(a)(iii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 85B(4)(a)(iii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

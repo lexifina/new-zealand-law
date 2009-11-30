@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 68C was inserted, as from 1 July 2007, by section 56 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 68C: inserted, on 1 July 2007, by section 56 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 68C(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 630(1)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 68C(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 630(1)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 68C(2)(c): amended (with effect on 1 April 2008), on 6 October 2009, by section 630(1)(c) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

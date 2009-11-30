@@ -74,42 +74,45 @@
 
 - Section 25 heading: substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(1): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) was amended by section 74(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by substituting the words that contains for the words in such form as the Commissioner may approve and containing with application to resident withholding certificates provided as from 1 April 2002 that relate to interest or specified dividends paid as from the 2001-02 income year.
-- Subsections (1) and (2) were amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994 wherever they appear.
+- Section 25(1): amended, by section 74(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 25(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 25(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 25(1B): inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(2)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
+- Section 25(2)(a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 25(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (3) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by inserting the words , by notice after the word request in the first place where it appears.
+- Section 25(3): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 25(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(4)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(6): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (6) was substituted by section 7(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to a resident withholding tax deduction certificate required to be issued in respect of interest paid as from 1 April 1999.
-- Subsection (6)(a) was substituted by section 46(1) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application as from 27 March 2001.
+- Section 25(6): substituted, by section 7(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 25(6)(a): substituted, by section 46(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 25(6)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (6)(g) was amended by section 15(1) Taxation (Tax Rate Increase) Act 1999 (1999 No 143) by substituting the expression clause 1(a), (b), (c), (d) or (e) for the expression clause 1(c) with application to a resident withholding tax deduction certificate required to be issued in respect of interest paid as from 1 April 2000.
-- Subsection (6)(g) was substituted by section 46(2) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application as from 1 April 2001.
-- Subsection (6) was substituted by section 74(2) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application to resident withholding certificates provided as from 1 April 2002 that relate to interest or specified dividends paid as from the 2001-02 income year.
+- Section 25(6)(g): amended, by section 15(1) of the Taxation (Tax Rate Increase) Act 1999 (1999 No 143).
+- Section 25 (6)(g): substituted, by section 46(2) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 25(6): substituted, by section 74(2) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 25(6A): repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (6A) was inserted by section 7(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to a resident withholding tax deduction certificate required to be issued in respect of interest paid as from 1 April 1999.
-- Subsection (6A) was substituted by section 15(2) Taxation (Tax Rate Increase) Act 1999 (1999 No 143) with application to a resident withholding tax deduction certificate required to be issued in respect of interest paid as from 1 April 2000.
+- Section 25(6A): inserted, by section 7(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 25(6A): substituted, by section 15(2) of the Taxation (Tax Rate Increase) Act 1999 (1999 No 143).
 - Section 25(6B): inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (7) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-- Subsection (7), the text before the paragraphs, was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
-- Subsection (7) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words , by notice, for the words in writing.
-- Subsection (7)(a) was substituted, as from 20 May 1999, by section 64(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 25(7): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 25(7), the text before the paragraphs, was amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 25(7): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 25(7)(a): substituted, on 20 May 1999, by section 64(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 25(7)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (7)(a) and (b) were amended by section 74(3) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by substituting the expression $50 for the expression $20 with application as from the 2002-03 income year.
-- Subsection (7)(a) and (b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
+- Section 25(7)(a): amended, by section 74(3) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 25(7)(b): amended, by section 74(3) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 25(7)(a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 25(7)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 25(7)(b): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(8): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(9): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (9) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 25(9): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 25(10): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (10)(d) was amended by section 74(4) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by substituting the words business; or for the expression business. with application to resident withholding certificates provided as from 1 April 2002 that relate to interest or specified dividends paid as from the 2001-02 income year.
-- Subsection (10)(e) was inserted by section 74(4) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application to resident withholding certificates provided as from 1 April 2002 that relate to interest or specified dividends paid as from the 2001-02 income year.
+- Section 25(10)(d): amended by section 74(4) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 25(10)(e): inserted by section 74(4) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 25(11): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (11) was inserted, as from 21 December 2004, by section 123 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 25(11): inserted, on 21 December 2004, by section 123 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).

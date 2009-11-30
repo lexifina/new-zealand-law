@@ -26,15 +26,15 @@
 
 ## History
 
-- Subsection (1)(d) was substituted by section 442(1) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-- Subsection (1)(d) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross.
-- Subsection (1)(e) was substituted by section 442(1) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-- Subsection (2) was substituted by section 442(2) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-- Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross in both places it appeared.
-- Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
-- Subsection (3) was amended, as from 1 October 1996, by section 10 Tax Administration Amendment Act (No 2) 1996 (1996 No 56) by substituting the words to object to the assessment under Part 8 or to challenge the assessment under Part 8A for the words of objection. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Subsection (5) was substituted by section 442(3) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-- Subsection (5) was amended, by section 197(1) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by substituting the words an assessment is made under this section for the words any such assessment of taxable income is made, with application as from the 2002-03 income year.
-- Subsection (6) was substituted by section 442(3) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-- Subsection (6) was amended, by section 197(2) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by substituting the word for for the words in respect of the taxable income of the person during, with application as from the 2002-03 income year.
-- Subsection (6) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
+- Section 44(1)(d): substituted, by section 442(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 44(1)(d): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 44(1)(e): substituted, by section 442(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 44(2): substituted, by section 442(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 44(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 44(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 44(3): amended, on 1 October 1996, by section 10 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 44(5): substituted, by section 442(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 44(5): amended, by section 197(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 44(6): substituted, by section 442(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 44: amended, by section 197(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 44: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

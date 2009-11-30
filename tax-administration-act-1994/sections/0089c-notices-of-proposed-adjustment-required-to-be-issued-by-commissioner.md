@@ -38,19 +38,20 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 
 ## History
 
-- Part 4A (comprising sections 89A to 89M) was inserted, as from 1 October 1996, by section 11 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Section 89C (that part before paragraph (a)) was amended, by section 202(1) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by substituting the makes an assessment for the words may issue a taxpayer with an assessment of tax, with application as from the 2002-03 income year.
-- Paragraph (db) was inserted, as from 21 December 2004, by section 95(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application to assessments issued on or after 1 April 2005.
-- Paragraph (db) was amended, as from 3 April 2006, by section 232 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the word period for the words income year.
-- Paragraph (eb) was inserted, as from 21 December 2004, by section 95(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application to assessments issued on or after 1 April 2005.
-- Paragraph (eb) was amended, as from 18 December 2006, by section 190 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by omitting the words left New Zealand and may have.
-- Paragraphs (g) and (i) were amended, by section 202(2) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by substituting the word made for the word issued, with application as from the 2002-03 income year.
+- Part 4A section 89C: inserted, on 1 October 1996, by section 11 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 89C (that part before paragraph (a)): amended, by section 202(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 89C paragraph (db): inserted, on 21 December 2004, by section 95(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89C paragraph (db): amended, on 3 April 2006, by section 232 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 89C paragraph (eb): inserted, on 21 December 2004, by section 95(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89C paragraph (eb): amended, on 18 December 2006, by section 190 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 89C paragraph (g) and (i): amended, by section 202(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 89C paragraph (i): amended, by section 202(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89C(i): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Paragraph (k) was amended by section 25(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) by substituting the words taxpayer; or for the word taxpayer. with application to assessments made or deemed to be made as from 1 April 1999.
-- Paragraph (k) was amended, by section 202(3)(a) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by substituting the words makes, made, and make for the words issues, issued, and issue respectively, with application as from the 2002-03 income year.
-- Paragraph (k) was amended, by section 202(3)(b) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by substituting the words assessment for for the words assessment to, with application as from the 2002-03 income year
-- Paragraph (l) was inserted by section 25(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to assessments made or deemed to be made as from 1 April 1999.
-- Paragraph (l) was amended, by section 202(4) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by substituting the expression IIIA; or for the expression IIIA., with application as from the 2002-03 income year.
-- Paragraph (m) was inserted, by section 202(4) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
+- Section 89C paragraph (k): amended, by section 25(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 89C paragraph (k): amended, by section 202(3)(a) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 89C paragraph (k): amended, by section 202(3)(b) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 89C paragraph (l): inserted, by section 25(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 89C paragraph (l): amended, by section 202(4) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 89C paragraph (m): inserted, by section 202(4) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89C(m): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Paragraph (m) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words subpart KD of the Income Tax Act 2004 for the words Part KD of the Income Tax Act 1994.
+- Section 89C paragraph (m): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

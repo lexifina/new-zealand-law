@@ -50,12 +50,13 @@
 
 ## History
 
-- Subsection (1) was substituted by section 19(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from 1 April 1999.
-- Subsections (2) to (5) were substituted, and subsection (5A) and (5B) were inserted by section 19(2) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from 1 April 1999.
-- Subsection (5)(da) and (db) was inserted by section 68(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) with application as from 1 July 1999.
+- Section 46(1): substituted, by section 19(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Sections 46(2) to (5): substituted, and subsection (5A) and (5B) were inserted by section 19(2) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 46(5)(da): inserted, by section 68(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 46(5)(db): inserted, by section 68(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 46(5)(f): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (5)(f) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words subpart KD of the Income Tax Act 2004 for the words Part KD of the Income Tax Act 1994.
-- Subsection (6) was amended by section 19(3)(a) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from 1 April 1999 by substituting the words Nothing in the employer monthly schedule requires information in relation to— for the words Nothing in subsection (2) requires a certificate to be furnished, or to contain information, in relation to—.
-- Subsection (6)(c) was repealed by section 19(3)(b) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from 1 April 1999.
+- Section 46(5)(f): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 46(6): amended, by section 19(3)(a) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 46(6)(c): repealed, by section 19(3)(b) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 46(7): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (7) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section OB 2(2) of the Income Tax Act 2004 for the words subsection (2) or subsection (3) of section OB 2 of the Income Tax Act 1994.
+- Section 46(7): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

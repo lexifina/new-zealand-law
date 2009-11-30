@@ -47,14 +47,14 @@
 
 ## History
 
-- Sections 91AAD to 91AAM were inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Section 91AAF: inserted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91AAF(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) was amended, as from 3 April 2006, by section 238(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words section EE 25B, EE 25C, EE 25E, or EZ 21B for the expression section EE 25 with application as from the income year corresponding to the 2005-06 tax year.
-- Section 91AAF(1B): inserted (with effect on 1 April 2005), on 6 October 2009, by section 646(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAF(1): amended, on 3 April 2006, by section 238(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 91AAF(1B): inserted (with effect on 1 April 2005): on 6 October 2009, by section 646(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 91AAF(4)(b): substituted (with effect on 3 April 2006), on 6 October 2009, by section 646(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Subsection (4)(b) was amended, as from 3 April 2006, by section 238(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting the words or is an item of property to which section EE 25B, EE 25C, EE 25E, or EZ 21B of the Income Tax Act 2004 applies after the word reacquired with application as from the income year corresponding to the 2005-06 tax year.
-- Subsection (4)(b) was substituted, as from 18 December 2006, by section 192 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 91AAF(4)(b): amended, on 3 April 2006, by section 238(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 91AAF(4)(b): substituted, on 18 December 2006, by section 192 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 91AAF(4)(b)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (5) was inserted, as from 3 April 2006, by section 238(3) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005-06 tax year.
+- Section 91AAF(5): inserted, on 3 April 2006, by section 238(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 91AAF(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAF(6): added (with effect on 1 April 2008), on 6 October 2009, by section 646(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

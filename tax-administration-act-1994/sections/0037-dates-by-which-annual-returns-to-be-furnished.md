@@ -42,13 +42,14 @@
 
 ## History
 
-- Subsection (1)(a) was repealed by section 14(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101). *See* section 14(3) of that Act as to the repeal having application as from the 1999-2000 income year.
-- Subsection (1)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words corresponding income year for the words accounting year.
-- Subsection (3) was amended, as from 23 September 1997, by section 70 Taxation (Remedial Provisions) Act 1997 (1997 No 74) by omitting the words in that behalf made in writing.
-- Subsection (4) was substituted, and subsection (4A) was inserted, by section 43(1) Taxation (Remedial Provisions) Act 1998 (1998 No 7) with application as from the 1997-98 income year.
-- Subsection (4A) was substituted, as from 20 May 1999, by section 66(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (4A) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
-- Subsection (4A)(b) and (c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax years for the words income years wherever they appear.
+- Section 37(1)(a): repealed, by section 14(1)of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 37(1)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 37(3): amended, on 23 September 1997, by section 70 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 37(4): substituted, and section 37(4A): inserted, by section 43(1) of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
+- Section 37(4A): substituted, on 20 May 1999, by section 66(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 37(4A): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 37(4A)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 37(4A)(c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 37(4B): inserted, on 19 December 2007, by section 200 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (6) was substituted by section 435 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-- Subsection (6) was repealed by section 14(2) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from the 1999-2000 income year.
+- Section 37(6): substituted, by section 435 of the Taxation (Core Provisions) Act 1996 (1996 No 67) income year.
+- Section 37(6): repealed, by section 14(2) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).

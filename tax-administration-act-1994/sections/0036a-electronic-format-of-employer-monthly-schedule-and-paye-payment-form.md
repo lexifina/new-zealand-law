@@ -17,11 +17,11 @@
 
 ## History
 
-- Sections 36A to 36E were inserted by section 12(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to employer monthly schedules, forms, and returns furnished as from 1 April 1999.
+- Section 36A: inserted, by section 12(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 36A heading: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) was amended by section 91(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the words or a PAYE intermediary after the words an employer in the second place where they occur, with application for pay periods beginning as from as from 1 April 2004.
+- Section 36A(1): amended, by section 91(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 36A(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 620(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 36A(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2) was amended by section 91(2) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the words or a PAYE intermediary after the words an employer with application for pay periods beginning as from as from 1 April 2004.
+- Section 36A(2): amended, by section 91(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 36A(2B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 620(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Subsection (3) was amended by section 91(3) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting the words , a class of employers, a PAYE intermediary, or a class of PAYE intermediaries for the words or to a class of employer with application for pay periods beginning as from as from 1 April 2004.
+- Section 36A(3): amended by section 91(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

@@ -8,4 +8,4 @@
 
 ## History
 
-- Sections 90AA to 90AE were inserted, as from 20 May 1999, by section 74(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 90AB: inserted, on 20 May 1999, by section 74(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

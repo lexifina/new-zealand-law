@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 57 was substituted by section 444 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-- Section 57 was substituted by section 97(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2004–05 income year.
+- Section 57: substituted by section 444 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 57: substituted by section 97(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

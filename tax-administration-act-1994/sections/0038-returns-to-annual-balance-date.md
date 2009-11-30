@@ -10,10 +10,10 @@
 
 ## History
 
-- Subsection (1) was substituted by section 436 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-- Subsection (1) was amended by section 15(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) by substituting the words a taxpayer (other than a taxpayer to whom section 33A applies) for the words any taxpayer with application as from the 1999-2000 income year.
-- Subsection (1) was amended by section 63(1) Taxation (Remedial Matters) Act 1999 (1999 No 98) by substituting the words sections 33A(1) or (5) for the words section 33A with application as from the 1999-2000 income years.
-- Subsection (1) was substituted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Section 38(1): substituted, by section 436 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 38(1): amended, by section 15(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 38(1): amended, by section 63(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 38(1): substituted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 38(1B): inserted, on 1 October 2007, by section 185 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 38(1B): amended, on 1 April 2008, by section 201 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (2) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Section 38 (2): repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

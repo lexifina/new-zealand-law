@@ -20,4 +20,4 @@ give notice to the Commissioner, in such form as the Commissioner may approve, d
 
 ## History
 
-- Section 75 was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the words in writing.
+- Section 75: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

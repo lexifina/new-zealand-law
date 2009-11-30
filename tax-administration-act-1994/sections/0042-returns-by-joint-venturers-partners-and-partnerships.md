@@ -23,10 +23,12 @@
 ## History
 
 - Section 42: substituted, on 1 April 2008, by section 29(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section 42 was substituted by section 439 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-- Subsection (1)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words income and deductions for the words gross income and allowable deductions.
-- Subsection (1)(b)(i) and (ii) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross wherever it appears.
-- Subsection (1)(b)(i) and (ii) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word allowable.
-- Subsection (1)(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross in both places it appeared.
-- Subsection (1)(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word allowable.
-- Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words income derived by and the for the words gross income derived by and the allowable.
+- Section 42: substituted, by section 439 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 42(1)(a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 42(1)(b)(i): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 42(1)(b)(ii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 42(1)(b)(i): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 42(1)(b)(ii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 42(1)(c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 42(1)(c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 42(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

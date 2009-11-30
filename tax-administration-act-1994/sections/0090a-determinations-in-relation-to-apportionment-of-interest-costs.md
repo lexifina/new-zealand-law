@@ -32,17 +32,18 @@
 
 ## History
 
-- Section 90A was inserted by section 2(1) Tax Administration Amendment Act (No 2) 1995 (1995 No 72) with application to tax on income derived as from 1 April 1996.
-- Subsection (1) was substituted, as from 20 May 1999, by section 75(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 90A: inserted by section 2(1) of the Tax Administration Amendment Act (No 2) 1995 (1995 No 72).
+- Section 90A(1): substituted, on 20 May 1999, by section 75(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 90A(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words subpart FG of the Income Tax Act 2004 for the words Part FG of the Income Tax Act 1994.
+- Section 90A(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 90A(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words subpart FG of the Income Tax Act 2004 for the words Part FG of the Income Tax Act 1994.
-- Subsections (4) and (5) were repealed by section 73(1) Taxation (Remedial Provisions) Act 1997) (1997 No 74 with application as from 1 October 1996.
-- Subsection (6) was substituted, as from 21 December 2004, by section 108(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Subsection (6B) was inserted, as from 21 December 2004, by section 108(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Subsection (6B) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
-- Subsection (7) was amended, as from 21 December 2004, by section 108(2)(a) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words and notices issued by the Commissioner under subsection (6)(b) after the words subsection (1).
-- Subsection (7) was amended, as from 21 December 2004, by section 108(2)(b) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words or notice after the word determination.
-- Subsection (8) was amended, as from 21 December 2004, by section 108(3) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words or notice after the word determination.
-- Subsection (9) was substituted, and subsection (10) was inserted, by section 207 Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
+- Section 90A(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 90A(4): repealed, by section 73(1) of the Taxation (Remedial Provisions) Act 1997) (1997 No 74) with application as from 1 October 1996.
+- Section 90A(5): repealed, by section 73(1) of the Taxation (Remedial Provisions) Act 1997) (1997 No 74) with application as from 1 October 1996.
+- Section 90A(6): substituted, on 21 December 2004, by section 108(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 90A(6B): inserted, on 21 December 2004, by section 108(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 90A(6B): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 90A(7): amended, on 21 December 2004, by section 108(2)(a) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 90A(7): amended, on 21 December 2004, by section 108(2)(b) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 90A(8): amended, on 21 December 2004, by section 108(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 90A(9): substituted, and subsection (10): inserted, by section 207 of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

@@ -20,9 +20,9 @@ A share user under a share-lending arrangement who pays a replacement payment to
 
 ## History
 
-- Sections 30B and 30C were inserted, as from 1 July 2006, by section 214 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Paragraph (d) was repealed, as from 1 July 2006, by section 178 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 30B: inserted, on 1 July 2006, by section 214 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 30B(d): repealed, on 1 July 2006, by section 178 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 30B(e): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 30B(f): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 30B(g): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Paragraph (h) was repealed, as from 1 July 2006, by section 178 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 30B(h): repealed, on 1 July 2006, by section 178 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

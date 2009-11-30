@@ -299,6 +299,8 @@
 
 ### Part 3A: Income statements
 
+> Part 3A (comprising sections 80A to 80M): inserted, by section 22(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+
 - [Section 80A: Application](sections/0080a-application.md)
 - [Section 80B: Notification required that taxpayer not subject to this Part](sections/0080b-notification-required-that-taxpayer-not-subject-to-this-part.md)
 - [Section 80C: Natural person to request income statement](sections/0080c-natural-person-to-request-income-statement.md)
@@ -393,7 +395,7 @@
 
 ### Part 4A: Disputes procedures
 
-> Part 4A (comprising sections 89A to 89M) was inserted, as from 1 October 1996, by section 11 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+> Part 4A (comprising sections 89A to 89M): inserted, on 1 October 1996, by section 11 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
 - [Section 89A: Purpose of this Part](sections/0089a-purpose-of-this-part.md)
 - [Section 89AB: Response periods](sections/0089ab-response-periods.md)
@@ -421,15 +423,15 @@
 
 ### Part 5: Determinations
 
-> This heading was inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35)
+> This heading: inserted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35)
 
-> This heading was inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35)
+> This heading was inserted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35)
 
-> This heading was inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35)
+> This heading: inserted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35)
 
-> This heading was inserted, as from 21 June 2005, by section 140 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+> This heading: inserted, on 21 June 2005, by section 140 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 
-> This heading was inserted, as from 1 April 2007, by section 193 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+> This heading: inserted, on 1 April 2007, by section 193 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 > Heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 652 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -486,7 +488,7 @@
 
 ### Part 5A: Binding rulings
 
-> Part 5A comprising sections 91A to 91I was inserted, as from 1 April 1995, by section 10 Tax Administration Amendment Act 1995 (1995 No 24).
+> Part 5A (comprising sections 91A to 91I): inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
 > Part 5A comprising sections 91A to 91I was inserted, as from 1 April 1995, by section 10 Tax Administration Amendment Act 1995 (1995 No 24).
 

@@ -1284,7 +1284,7 @@
 - Section 3(1) *taxpayer's tax position*: substituted by section 3(1)(e) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) *taxpayer's tax position*: substituted by section 68(5) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 3(1) *taxpayer's tax position*: inserted by section 3(62) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 3(1) *taxpayers tax position* paragraph (a): of amended, by section 189(7)(a) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 3(1) *taxpayers tax position* paragraph (a): amended, by section 189(7)(a) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) *taxpayers tax position* paragraph (b): repealed, by section 189(7)(b) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) *taxpayer's total tax figure*: inserted by section 3(62) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *third instalment date*: repealed, on 1 October 2007, by section 210(17) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

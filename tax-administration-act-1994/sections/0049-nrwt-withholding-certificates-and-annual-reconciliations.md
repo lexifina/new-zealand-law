@@ -60,25 +60,26 @@
 
 ## History
 
-- Section 49 was substituted, as from 12 December 1995, by section 5 Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
+- Section 49: substituted, on 12 December 1995, by section 5 of the Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
 - Section 49 heading: substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 49(1): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 49(1B): inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994 in both places they appear.
-- Subsection (1) was amended, as from 3 April 2006, by section 219(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words must prepare and for the words shall prepare, and shall by not later than 31 May in the following year with application as from the income year corresponding to the 2005-06 tax year.
+- Section 49(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 49(1): amended, on 3 April 2006, by section 219(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 49(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 49(2)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 49(2)(d): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 49(2)(e): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 49(2)(f): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 49(2)(g): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (4) was amended, as from 3 April 2006, by section 219(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words must furnish to the Commissioner for the words shall furnish to the Commissioner within 40 working days after the end of that month with application as from the income year corresponding to the 2005-06 tax year.
+- Section 49(4): amended, on 3 April 2006, by section 219(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 49(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 49(4)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsections (4B) and (4C) were inserted, as from 3 April 2006, by section 219(3) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005-06 tax year.
+- Section 49(4B): inserted, on 3 April 2006, by section 219(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 49(4C): inserted, on 3 April 2006, by section 219(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 49(4B): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (4B) was amended, as from 3 April 2006, by section 186(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting the words date of the emigration time for the words emigration date with application as from the 2005–06 income year.
+- Section 49(4B): amended, on 3 April 2006, by section 186(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 49(4B)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 49(4C): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 49(4C)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (4C)(c) was amended, as from 3 April 2006, by section 186(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting the words date of the emigration time for the words emigration date with application as from the 2005–06 income year.
+- Section 49(4C)(c): amended, on 3 April 2006, by section 186(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

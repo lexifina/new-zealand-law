@@ -25,9 +25,10 @@
 - Section 39(1): substituted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 39(1): amended, on 1 October 2007, by section 217(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 39(2): amended, on 1 October 2007, by section 217(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Subsections (2) and (3) were substituted by section 437 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-- Subsection (3) was substituted, by section 194 Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
-- Subsection (4) was amended, by section 194 Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by omitting the words or additional assessments, with application as from the 2002-03 income year.
-- Subsection (4) was amended by section 94(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting the words an income year, make an assessment for the expression any year or years of assessment, make all such assessments with application as from the 2002–03 income year.
+- Section 39(2): substituted, by section 437 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 39(3): substituted, by section 437 of the Taxation (Core Provisions) Act 1996 (1996 No 67) income year.
+- Section 39(3): substituted, by section 194 of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 39(4): amended, by section 194 of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 39(4): amended, by section 94(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 39(5): added, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 39(6): added, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

@@ -15,8 +15,8 @@
 
 ## History
 
-- Sections 90AA to 90AE were inserted, as from 20 May 1999, by section 74(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- The heading to section 90AD was amended, as from 21 December 2004, by section 106(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words and notices after the word determinations.
-- Subsection (1) was amended, as from 21 December 2004, by section 106(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words or notice after the word determination wherever it occurs.
-- Subsection (2) was amended, as from 21 December 2004, by section 106(3) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words or notice after the word determination.
-- Subsection (3) was substituted, and subsection (4) was inserted, by section 206(1) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
+- Section 90AD: inserted, on 20 May 1999, by section 74(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 90AD heading: amended, on 21 December 2004, by section 106(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 90AA(1): amended, on 21 December 2004, by section 106(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 90AA(2): amended, on 21 December 2004, by section 106(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 90AA(3): substituted, and subsection (4): inserted, by section 206(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

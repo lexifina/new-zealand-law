@@ -28,28 +28,28 @@
 
 ## History
 
-- Part 3A (comprising sections 80A to 80I) was inserted by section 22(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from the 1999-2000 income year.
-- The heading to section 80H was substituted, by section 200(4) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
-- Subsection (1) was substituted, by section 200(1) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
-- Subsection (2) was repealed, as from 25 November 2003, by section 116(1) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Subsection (3) was amended by section 200(2) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by substituting the words an assessment for the words a general assessment, with application as from the 2002-03 income year.
-- Subsection (3) was amended by section 116(2) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words or (5) for the words or (6) with application as from the 2002-03 income year.
-- Subsection (3)(a) was substituted by section 67(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application to income statements issued for the 1999-2000 and subsequent income years.
-- Subsection (3)(a) was repealed by section 105(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2002-03 income year.
-- Subsection (3)(ab) was inserted by section 67(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application to income statements issued for the 1999-2000 and subsequent income years.
-- Subsection (3)(ab) was repealed by section 105(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2002-03 income year.
-- Subsection (3)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
+- Part 3A section 80H: inserted, by section 22(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 80H heading: substituted, by section 200(4) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 80H(1): substituted, by section 200(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85.
+- Section 80H(2): repealed, on 25 November 2003, by section 116(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 80H(3): amended, by section 200(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 80H(3): amended, by section 116(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 80H(3)(a): substituted, by section 67(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 80H(3)(a): repealed, by section 105(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 80H(3)(ab): inserted, by section 67(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 80H(3)(ab): repealed, by section 105(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 80H(3)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 80H(3)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (3)(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 80H(3)(c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 80H(3)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (3)(d) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-- Subsection (4) was substituted by section 67(2) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application to income statements issued for the 1999-2000 and subsequent income years.
-- Subsection (4) was amended by section 200(3) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by substituting the words An assessment for the words A general assessment, with application as from the 2002-03 income year.
-- Subsection (4) was substituted by section 105(2) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2002-03 income year.
-- Subsection (5) was amended by section 67(3) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), by substituting the expression section NC 17(2) for the expression section NC 17, with application to income statements issued for the 1999-2000 and subsequent income years.
-- Subsections (5) was amended by section 200(2) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by substituting the words an assessment for the words a general assessment, with application as from the 2002-03 income year.
-- Subsection (5) was repealed by section 105(2) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2002-03 income year.
-- Subsection (6) was inserted by section 67(4) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application to income statements issued for the 1999-2000 and subsequent income years.
-- Subsection (6) was amended by section 200(2) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by substituting the words an assessment for the words a general assessment, with application as from the 2002-03 income year.
-- Subsection (6) was amended by section 105(3) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by omitting the words or the date their income tax is payable under section NC 17(3) with application as from the 2002-03 income year.
-- Subsection (6) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
+- Section 80H(3)(d): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 80H(4): substituted, by section 67(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 80H(4): amended, by section 200(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 80H(4): substituted, by section 105(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 80H(5) was amended by section 67(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 80H(5): amended, by section 200(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 80H(5): repealed, by section 105(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 80H(6): inserted, by section 67(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 80H(6): amended, by section 200(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 80H(6): amended, by section 105(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 80H(6): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

@@ -20,7 +20,7 @@
 
 ## History
 
-- Part 4A (comprising sections 89A to 89M) was inserted, as from 1 October 1996, by section 11 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Subsection (3) was inserted, as from 20 May 1999, by section 73(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (3) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax years for the words income years.
-- Subsection (3) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
+- Part 4A section 89A: inserted, on 1 October 1996, by section 11 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 89A(3): inserted, on 20 May 1999, by section 73(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 89A(3): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 89A(3): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

@@ -21,13 +21,13 @@
 ## History
 
 - Section 74 heading: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- The heading to section 74 was amended, as from 1 April 2003, by section 114(1) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words consolidated imputation group for the words consolidated groups.
-- Subsection (1) (that part before paragraph (a)) was substituted, as from 1 April 2003, by section 114(2) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Heading section 74: amended, on 1 April 2003, by section 114(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 74(1) (that part before paragraph (a)): substituted, on 1 April 2003, by section 114(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 74(1)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1)(b) was amended, as from 1 April 2003, by section 114(3) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words consolidated group ceasing to exist for the words consolidated imputation group—.
+- Section 74(1)(b): amended, on 1 April 2003, by section 114(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 74(1)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1)(c) was amended, as from 1 April 2003, by section 114(4) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words consolidated imputation group for the words consolidated groups.
-- Subsection (1)(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-- Subsection (2) was inserted, as from 1 April 2003, by section 114(5) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 74(1)(c): amended, on 1 April 2003, by section 114(4) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 74(1)(c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 74(2): inserted, on 1 April 2003, by section 114(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 74(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by inserting the words of the Income Tax Act 2004 after the words section ME 14(3).
+- Section 74(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

@@ -42,36 +42,36 @@
 
 ## History
 
-- Sections 90AA to 90AE were inserted, as from 20 May 1999, by section 74(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 90AC: inserted, on 20 May 1999, by section 74(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 90AC(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words financial arrangements rules in subpart EW of the Income Tax Act 2004 for the words accrual rules in Part EH Division 2 of the Income Tax Act 1994.
+- Section 90AC(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 90AC(1)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section EW 16 of the Income Tax Act 2004 for the words section EH 34(1).
+- Section 90A(1)(a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 90AC(1)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section EW 17 of the Income Tax Act 2004 for the words section EH 35.
+- Section 90AC(1)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 90AC(1)(bb): inserted (with effect from 1 April 2007), on 19 December 2007, by section 227(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 90AC(1)(bb): amended, on 1 April 2008, by section 227(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 90AC(1)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1)(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section EW 18 of the Income Tax Act 2004 for the words section EH 36.
+- Section 90AC(1)(c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 90AC(1)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1)(d) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section EW 20 of the Income Tax Act 2004 for the words section EH 38(1).
+- Section 90AC(1)(d): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 90AC(1)(e): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1)(e) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section EW 16(2) or EW 20(2) of the Income Tax Act 2004 for the words section EH 34(2) or EH 38(2).
+- Section 90AC(1)(e): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 90AC(1)(f): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1)(f) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section EW 23(2) of the Income Tax Act 2004 for the words section EH 42(1).
+- Section 90AC(1)(f): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 90AC(1)(g): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1)(g) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section EW 23(3) of the Income Tax Act 2004 for the words section EH 42(3).
-- Subsection (1)(h) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words an excepted financial arrangement is part of a financial arrangement for the words a financial arrangement includes an excepted financial arrangement.
+- Section 90AC(1)(g): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 90AC(1)(h): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 90AC(1)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1)(i) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section EW 32(5) or (6) of the Income Tax Act 2004 for the words section EH 48(3)(c) or EH 48(3)(d).
+- Section 90AC(1)(i): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 90AC(1)(j): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1)(j) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by inserting the words of the Income Tax Act 2004 after the words section FD 10(4).
-- Subsection (1)(j) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section EW 31 of that Act for the words section EH 47.
+- Section 90AC(1)(j): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 90AC(1)(j): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 90AC(1)(k): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1)(k) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section EW 34(4) of the Income Tax Act 2004 for the words section OB 7(2)(c)(ii).
-- Subsection (1)(k) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section EW 34(4)(a) or (b) of that Act for the words section OB 7(2)(a) or (b).
-- Subsection (3) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words financial arrangements rules for the words accrual rules.
+- Section 90AC(1)(k): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 90AC(1)(k): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 90AC(3): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 90AC(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (4) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section EW 16 of the Income Tax Act 2004 for the words section EH 34.
-- Subsection (4) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section EW 20 of that Act for the words section EH 38 of the Income Tax Act 1994.
-- Subsection (6) was substituted, as from 21 December 2004, by section 105 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 90AC(4): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 90AC(4): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 90AC(6): substituted, on 21 December 2004, by section 105 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

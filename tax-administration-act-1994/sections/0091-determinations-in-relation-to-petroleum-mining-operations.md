@@ -59,13 +59,14 @@
 ## History
 
 - Section 91(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) was amended by section 450 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words that question shall be determined, for the purposes of ascertaining the gross income of the petroleum miner for any year,— for the words that question shall be determined, for the purposes of ascertaining the assessable income of the petroleum miner for any year,— with application as from the 1997-98 income year.
-- Subsection (1) (after paragraph (f)) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross.
-- Subsection (1)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word deferred.
-- Subsection (1)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word deferred.
-- Subsection (1)(b)(ii) was substituted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Section 91(1): amended, by section 450 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 91(1) (after paragraph (f)): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91(1)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91(1)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91(1)(b)(ii): substituted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91(1)(b)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1B) was inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
-- Subsection (3)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word written.
-- Subsections (4) and (5) were repealed, as from 1 October 1996, by section 13 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Subsection (7) was repealed, as from 1 October 1996, by section 13 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Section 91(1B): inserted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91(3)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91(4): repealed, on 1 October 1996, by section 13 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 91(5): repealed, on 1 October 1996, by section 13 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 91(7): repealed, on 1 October 1996, by section 13 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).

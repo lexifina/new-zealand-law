@@ -40,15 +40,15 @@
 
 ## History
 
-- Section 91AA was inserted, as from 25 November 2003, by section 120 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 91AA was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross wherever it appears.
-- Subsection (2) (before paragraph (a)) was amended, as from 21 December 2004, by section 109(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words an amount for the words gross income with application as from the 2003–04 income year.
+- Section 91AA: inserted, on 25 November 2003, by section 120 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 91AA: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91AA(2) (before paragraph (a)): amended, on 21 December 2004, by section 109(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 91AA(2)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2)(a) was amended, as from 21 December 2004, by section 109(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words section CB 9(gb) and (h) of the Income Tax Act 1994 for the words section CB 9(h) with application as from the 2003–04 income year.
-- Subsection (2)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section CW 49 of the Income Tax Act 2004 for the words section CB 9(gb) and (h) of the Income Tax Act 1994. It appears that the amending provision mistakenly said to delete the words section CB 9(gb) or (h) of the Income Tax Act 1994.
-- Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
-- Subsection (3) was amended, as from 21 December 2004, by section 109(3) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words an amount for the words gross income with application as from the 2003–04 income year.
-- Subsection (3) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
-- Subsection (3) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words the tax year for the words the income year.
-- Subsection (4) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words the tax year for the words the income year.
-- Subsection (7) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax years for the words income years.
+- Section 91AA(2)(a) was amended, as from 21 December 2004, by section 109(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 91AA(2)(a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91AA(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91AA(3): amended, on 21 December 2004, by section 109(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 91AA(3): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91AA(3): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91AA(4): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91AA(7): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

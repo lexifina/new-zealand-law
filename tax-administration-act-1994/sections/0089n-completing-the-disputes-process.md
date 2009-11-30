@@ -48,9 +48,9 @@
 
 ## History
 
-- Section 89N was inserted by section 103(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application to disputes that are commenced under Part 4A of this Act on or after 1 April 2005.
+- Section 89N: inserted by section 103(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 89N(1)(c)(iii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 89N(1)(c)(v): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1)(c)(vi) was amended, as from 3 April 2006, by section 235(1)(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words a requirement under a statute to produce information for the words a request under a statute for information.
-- Subsection (1)(c)(vi) was amended, as from 3 April 2006, by section 235(1)(b) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words the requirement for the words the request in both places they occur.
-- Subsection (5) was substituted, as from 3 April 2006, by section 235(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 89N(1)(c)(vi): amended, on 3 April 2006, by section 235(1)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 89N(1)(c)(vi): amended, on 3 April 2006, by section 235(1)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 89N(5): substituted, on 3 April 2006, by section 235(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

@@ -4,4 +4,4 @@ Every company that makes any bonus issue in any year shall, within the time with
 
 ## History
 
-- Section 63 was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
+- Section 63: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

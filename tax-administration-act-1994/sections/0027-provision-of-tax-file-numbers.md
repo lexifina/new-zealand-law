@@ -13,6 +13,7 @@
 ## History
 
 - Section 27(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) was amended, as from 21 December 2004, by section 125(a) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the words resident withholding tax payment for the words resident withholding tax deduction.
-- Subsection (1) was amended, as from 21 December 2004, by section 125(b) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by omitting the words by a payer.
-- Subsections (1) and (2) were amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a request, by notice, for the words any written request.
+- Section 27(1): amended, on 21 December 2004, by section 125(a) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 27(1): amended, on 21 December 2004, by section 125(b) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 27(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 27(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

@@ -10,12 +10,12 @@
 
 ## History
 
-- Part 3A (comprising sections 80A to 80I) was inserted by section 22(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from the 1999-2000 income year.
-- Subsection (1) was amended by section 65(1) Taxation (Remedial Matters) Act 1999 (1999 No 98) by substituting the words interest or di vidends for the words or received interest or dividends, with application as from the 1999-2000 income year.
-- Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
-- Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
-- Subsection (2) was substituted by section 63(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from the 1999-2000 income year.
-- Subsection (2) was substituted by section 102(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2002-03 income year.
-- Subsection (3) was amended by section 63(2) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), by substituting the expression section NC 17(2) for the expression section NC 17, with application as from the 1999-2000 income year.
-- Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
-- Subsection (3) was repealed by section 102(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2002-03 income year.
+- Part 3A section 80B: inserted, by section 22(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 80B(1): amended, by section 65(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 80B(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 80B(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 80B(2): substituted, by section 63(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 80B(2): substituted, by section 102(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 80B(3): amended, by section 63(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 80B(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 80B(3): repealed, by section 102(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

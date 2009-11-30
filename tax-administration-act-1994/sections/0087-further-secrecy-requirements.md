@@ -22,13 +22,15 @@
 
   - **(db)** where it is given by any person referred to in section 81(4)(gb), be kept by the New Zealand Customs Service as a permanent record:
 
+  - **(dc)** where it is given to any authorised person (as defined in section 98(1) of the Criminal Proceeds (Recovery) Act 2009), be kept by the Commissioner as a permanent record:
+
   - **(e)** in any other case be kept by the Inland Revenue Department as a permanent record.
 
 - **(5)** In this section, **person with access to restricted information** means any person who—
 
   - **(a)** acquires or has access to or is given restricted information—
 
-    - **(i)** Through the agency of the Commissioner under any of paragraphs (d), (e), (eb), (f), (g), (gb), (h), (i) and (q) of section 81(4); or
+    - **(i)** Through the agency of the Commissioner under any of paragraphs (d), (e), (eb), (f), (g), (gb), (gc), (h), (i) and (q) of section 81(4); or
 
     - **(ii)** by virtue of the person's access to the information processing and storage systems of the Department; or
 
@@ -42,16 +44,18 @@
 
 ## History
 
-- Subsection (4)(b) was amended, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting department for the time being responsible for the administration of the Social Security Act 1964 for Department of Social Welfare.
-- Subsection (4)(c) was amended, as from 19 December 1998, by section 416 Accident Insurance Act 1998 (1998 No 114), by inserting or the Accident Compensation Corporation.
-- Subsection (4)(db) was inserted, as from 28 March 2007, by section 44(5) Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Subsection (5) was amended, as from 26 March 2003, by section 107(a) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting subsection (3); or for subsection (3)..
-- Subsection (5)(a)(i) was amended, as from 21 December 2004, by section 94(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting (eb), after (e) with application for secrecy certificates that are signed as from 21 December 2004.
-- Subsection (5)(a)(i) was amended, as from 21 June 2005, by section 136 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting , (i) and (q) for and (i).
-- Subsection (5)(a)(i) was amended, as from 28 March 2007, by section 44(6) Student Loan Scheme Amendment Act 2007 (2007 No 13) by inserting (gb), after (g),.
-- Subsection (5)(c) was inserted, as from 26 March 2003, by section 107(b) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Subsection (5)(c) was amended, as from 25 November 2003, by section 119(1) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting information; or for information..
-- Subsection (5)(d) was inserted, as from 25 November 2003, by section 119(2) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 87(4)(b): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 87(4)(c): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 87(4)(db): inserted, on 28 March 2007, by section 44(5) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 87(4)(dc): inserted, on 1 December 2009, by section 217(1) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 87(5): amended, on 26 March 2003, by section 107(a) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 87(5)(a)(i): amended, on 1 December 2009, by section 217(2) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 87(5)(a)(i): amended, on 21 December 2004, by section 94(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 87(5)(a)(i): amended, on 21 June 2005, by section 136 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 87(5)(a)(i): amended, on 28 March 2007, by section 44(6) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 85(5)(c): inserted, on 26 March 2003, by section 107(b) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 85(5)(c): amended, on 25 November 2003, by section 119(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 85(5)(d): inserted, on 25 November 2003, by section 119(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 87(5)(d): substituted, on 6 October 2009, by section 641 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- (5)(d) was amended, as from 21 April 2005, by section 67(1) Public Records Act 2005 (2005 No 40) by inserting ; or.
-- Subsection (5)(e) was inserted, as from 21 April 2005, by section 67(1) Public Records Act 2005 (2005 No 40).
+- Section 87(5)(d): amended, on 21 April 2005, by section 67(1) of the Public Records Act 2005 (2005 No 40).
+- Section 87(5)(e): inserted, on 21 April 2005, by section 67(1) of the Public Records Act 2005 (2005 No 40).

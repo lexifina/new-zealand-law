@@ -53,14 +53,14 @@
 ## History
 
 - Section 29(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) (before paragraph (a)) was amended, as from 3 April 2006, by section 213(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the word must for the words ; shall at the time of payment of the dividend, with application as from the income year corresponding to the 2005-06 tax year.
-- Subsection (1) was amended by section 40(1) Taxation (Remedial Provisions) Act 1998 (1998 No 7) by inserting the words or a conduit tax relief amount attached, with application to dividends paid as from 1 April 1998.
-- Subsection (1) was amended by section 59(1) Taxation (Remedial Matters) Act 1999 (1999 No 98) by substituting the words conduit tax relief credit for the words conduit tax relief amount, with application to dividends paid as from 1 April 1998.
-- Subsection (1) was amended by section 59(1) Taxation (Remedial Matters) Act 1999 (1999 No 98) by substituting the words conduit tax relief credit for the words conduit tax relief amount, with application to dividends paid as from 1 April 1998.
+- Section 29(1) (before paragraph (a)): amended, on 3 April 2006, by section 213(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 29(1): amended by section 40(1) of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
+- Section 29(1): amended by section 59(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 29(1): amended by section 59(1) of theTaxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 29(1)(d): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 29(1)(e): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 29(1)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1)(ia) was inserted by section 59(2) Taxation (Remedial Matters) Act 1999 (1999 No 98) with application to dividends paid as from 1 April 1998.
+- Section 29(1)(ia): inserted by section 59(2) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 29(1)(ia): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 29(1)(ib): inserted (with effect from 1 April 2007), on 19 December 2007, by section 193(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 29(1)(ic): inserted (with effect from 1 April 2007), on 19 December 2007, by section 193(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -68,8 +68,8 @@
 - Section 29(1)(id): amended, on 1 April 2008, by section 193(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 29(1)(ie): inserted (with effect from 1 April 2007), on 19 December 2007, by section 193(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 29(1)(ie): amended, on 1 April 2008, by section 193(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (1B) was inserted, as from 1 April 2003, by section 106 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 29(1B): inserted, on 1 April 2003, by section 106 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 29(1B): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1C) was inserted, as from 3 April 2006, by section 213(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005-06 tax year.
+- Section 29(1C): inserted, on 3 April 2006, by section 213(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 29(1C)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1C)(b) was amended, as from 3 April 2006, by section 177(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting the words date of the emigration time for the words emigration date with application as from the 2005–06 income year.
+- Section 29(1C)(b): amended, on 3 April 2006, by section 177(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

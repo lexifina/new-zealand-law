@@ -58,30 +58,31 @@
 
 ## History
 
-- Section 43A was inserted, as from 10 April 1995, by section 8 Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (1), before the paragraphs, was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
-- Subsection (1)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
-- Subsection (2), before the paragraphs, was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
-- Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year in both places they appear.
-- Subsection (2)(a) was substituted by section 441(1) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-- Subsection (2)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross.
-- Subsection (2)(b) was substituted by section 441(1) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-- Subsection (2)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross wherever it appears.
-- Subsection (2)(c) was substituted, and subsection (2)(d) was inserted by section 441(1) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-- Subsection (2)(d)(i) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross.
+- Section 43A: inserted, on 10 April 1995, by section 8 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 43A(1), before the paragraphs: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 43A(1)(a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 43A(2), before the paragraphs: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 43A(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 43A(2)(a): substituted, by section 441(1) of the Taxation (Core Provisions) Act 1996.
+- Section 43A(2)(a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 43A(2)(b): substituted, by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 43A(2)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 43A(2)(c): substituted, and subsection (2)(d) inserted, by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 43A(2)(d)(i): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(2)(d)(iib): repealed, on 1 April 2009, by section 26(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 43A(2)(d)(iib): inserted, on 1 April 2008, by section 204(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 43A(2)(d)(iii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (3)(b) and (c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
+- Section 43A(3)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 43A(3)(c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (4) was amended, as from 1 April 2003, by section 109(1) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by inserting the words that is resident in New Zealand after the words A company.
+- Section 43A(4): amended, on 1 April 2003, by section 109(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 43A(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (5) was amended, as from 1 April 2003, by section 109(2) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by inserting the words that is resident in New Zealand after the words A company.
-- Subsection (5) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax years for the words income years.
+- Section 43A(5): amended, on 1 April 2003, by section 109(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 43A(5): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(6)(b)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (6)(b)(i) was amended by section 441(2) Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words net income for the word income with application as from the 1997-98 income year.
-- Subsection (6)(b)(i) was amended by section 483(2) Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words net loss for the word loss.
-- Subsection (6)(b)(i) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
+- Section 43A(6)(b)(i): amended, by section 441(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 43A(6)(b)(i): by section 483(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 43A(6)(b)(i): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(6)(b)(iii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (6)(b)(iii) was amended by section 483(2) Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words net loss for the word loss with application as from the 1997-98 income year.
+- Section 43A(6)(b)(iii): amended, by section 483(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 43A(7): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

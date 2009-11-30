@@ -17,7 +17,7 @@
 
 ## History
 
-- Part 5A comprising sections 91A to 91I was inserted, as from 1 April 1995, by section 10 Tax Administration Amendment Act 1995 (1995 No 24).
+- Part 5A section 91EI: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Subsection (2)(c) was inserted, as from 20 May 1999, by section 87(3) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Subsection (2A) was inserted, as from 20 May 1999, by section 87(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Subsection (3)(b) was amended, as from 20 May 1999, by section 87(2) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by inserting the words or income year.

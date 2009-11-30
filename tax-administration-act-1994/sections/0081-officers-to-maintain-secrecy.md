@@ -90,6 +90,8 @@
 
   - **(gb)** communicating to the chief executive of the New Zealand Customs Service under section 62A of the Student Loan Scheme Act 1992 any information specified in subsection (2) of that section for the purpose set out in subsection (1) of that section.
 
+  - **(gc)** communicating to any authorised person (as defined in section 98(1) of the Criminal Proceeds (Recovery) Act 2009) any information required for the purpose specified in subsection (2)(b) of that section:
+
   - **(h)** communicating to any officer or employee or agent of any of the State Services any information in relation to the processing of information, data, documents, or any other matter necessary for the effective administration of the Inland Revenue Acts (including all Acts at any time administered by or in the Department) or any other function that may from time to time be lawfully conferred on the Commissioner:
 
   - **(i)** communicating to any person, or employee of that person, being a person engaged by the Commissioner for the performance of services necessary for the effective administration of the Inland Revenue Acts (including all Acts at any time administered by or in the Department) or any other function that may from time to time be lawfully conferred on the Commissioner, such information as the Commissioner considers necessary for the performance of those services:
@@ -158,47 +160,48 @@
 
 ## History
 
-- Subsection (1)(a)(ii) was amended, as from 19 December 1998, by section 416 Accident Insurance Act 1998 (1998 No 114), by inserting after the expression 1992, the words or the Accident Insurance Act 1998.
-- Subsection (1)(b) was amended, as from 1 April 1995, by section 44(1) Taxation (Remedial Provisions) Act 1996 (1996 No 159) by substituting the words or an officer of the Department, for the words or a Deputy Commissioner, or a Regional Controller, or a District Commissioner,.
-- Subsection (1)(a) was amended, as from 1 April 2002, by section 338 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49) by substituting the expression subparagraphs (i), (ii), and (iia) for the expression subparagraphs (i) and (ii). *See* Part 10 of that Act for provisions relating to transition from competitive provisions of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
-- Subsection (1)(a)(iia) was inserted, as from 1 April 2002, by section 338 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49). *See* Part 10 of that Act for provisions relating to transition from competitive provisions of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
-- Subsection (3)(a)(ii) was amended, as from 19 December 1998, by section 416 Accident Insurance Act 1998 (1998 No 114), by inserting after the expression 1992, the words or the Accident Insurance Act 1998.
-- Subsection (3)(a)(ii) was amended, as from 1 April 2002, by section 338 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49), by inserting, after the words the Accident Insurance Act, the words or the Injury Prevention, Rehabilitation, and Compensation Act 2001. *See* Part 10 of that Act for provisions relating to transition from competitive provisions of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
-- Subsection (4)(c) was amended, as from 1 April 2002, by section 338 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49) by substituting the expression subparagraphs (i), (ii), and (iia) for the expression subparagraphs (i) and (ii). *See* Part 10 of that Act for provisions relating to transition from competitive provisions of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
-- Subsection (4)(eb) was inserted, as from 25 November 2003, by section 117(1) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Subsection (4)(f) was amended, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting the words department for the time being responsible for the administration of the Social Security Act 1964 and chief executive of that department for the words Department of Social Welfare and Director-General of Social Welfare respectively.
-- Subsection (4)(f) was substituted, as from 1 November 1998, by section 30 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (4)(f) was amended, as from 19 December 1998, by section 416 Accident Insurance Act 1998 (1998 No 114), by omitting the words Accident Rehabilitation and Compensation Insurance Corporation wherever they appear.
-- Subsection (4)(f) was to be amended, as from 21 December 2004, by section 91(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words the responsible department for the words the department for the time being responsible for the administration of the Social Security Act 1964.
-- Subsection (4)(f) (that part before subpara (i)) was substituted, as from 21 December 2004, by section 230(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Subsection (4)(f)(i) was amended, as from 19 December 1998, by section 416 Accident Insurance Act 1998 (1998 No 114), by inserting after the words Managing Director, the words or Chief Executive.
-- Subsection (4)(f)(ii) was amended, as from 10 April 1995, by section 9(1) Tax Administration Amendment Act 1995 (1995 No 24) by inserting the words or section 84 or section 85.
-- Subsection (4)(f)(ii) was amended, as from 26 September 2006, by section 51(1) Child Support Amendment Act 2006 (2006 No 42) by adding the words or section 85K.
-- Subsection (4)(fa) was inserted, as from 19 December 1998, by section 416 Accident Insurance Act 1998 (1998 No 114).
-- Subsection (4)(fb) was inserted, as from 1 November 2006, by section 71 Charities Act 2005 (2005 No 39). *See* clause 2 Charities Act Commencement Order 2006 (SR 2006/300).
+- Section 81(1)(a)(ii): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 81(1)(b): amended, on 1 April 1995, by section 44(1) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 81(1)(a): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 81(1)(a)(iia): inserted, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 81(3)(a)(ii): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 81(3)(a)(ii): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 81(4)(c): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 81(4)(eb): inserted, on 25 November 2003, by section 117(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 81(4)(f): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 81(4)(f): substituted, on 1 November 1998, by section 30 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 81(4)(f): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 81(4)(f): amended, on 21 December 2004, by section 91(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 81(4)(f) (that part before subpara (i)) was substituted, on 21 December 2004, by section 230(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 81(4)(f)(i): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114),
+- Section 81(4)(f)(ii): amended, on 10 April 1995, by section 9(1) of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 81(4)(f)(ii): amended, on 26 September 2006, by section 51(1) of the Child Support Amendment Act 2006 (2006 No 42)
+- Section 81(4)(fa): inserted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 81(4)(fb): inserted, on 1 November 2006, by section 71 Charities Act 2005 (2005 No 39).
 - Section 81(4)(fc): inserted, on 8 August 2008, by section 220(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (4)(g) was amended, as from 26 November 1998, by section 27 Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107) by inserting the expression or (2A).
-- Subsection (4)(g) was amended, as from 15 December 2000, by section 16 Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) by inserting, after the expression subsection (2), the expression , (2AA),.
-- Subsection (4)(gb) was inserted, as from 28 March 2007, by section 44(3) Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Subsection (4)(l) was amended by section 23(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) by inserting the words or in such other manner as the Commissioner prescribes with application as from 1 April 1999.
-- Subsection (4)(lb) was inserted, as from 26 March 2003, by section 106 Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 81(4)(g): amended, on 26 November 1998, by section 27 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
+- Section 81(4)(g): amended, on 15 December 2000, by section 16 of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96).
+- Section 81(4)(gb): inserted, on 28 March 2007, by section 44(3) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 81(4)(gc): inserted, on 1 December 2009, by section 216 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 81(4)(l): amended by section 23(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 81(4)(lb): inserted, on 26 March 2003, by section 106 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 81(4)(lb): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (4)(lb) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section MBA 5 of the Income Tax Act 2004 for the words section MBB 5 of the Income Tax Act 1994.
-- Subsection (4)(m) was inserted, as from 10 April 1995, by section 9(2) Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (4)(mb) was inserted, as from 1 October 2006, by section 230(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Subsection (4)(mc) was inserted, as from 1 April 2007, by section 189 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Subsection (4)(n) was inserted, as from 1 November 1998, by section 30 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- A new subsection (4)(n) was inserted, after (4)(m), by section 23(2) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from 1 April 1999. It would appear that the intention was to insert a new paragraph (o), as a paragraph (n) had already been inserted by section 30 Summary Proceedings Amendment Act (No 3) 1998.
-- Subsection (4)(n) (as inserted by section 23(2) Taxation (Simplification and Other Remedial Matters) Act 1998) was repealed, as from 25 November 2003, by section 117(2) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Subsection (4)(o) was inserted, as from 25 November 2003, by section 117(2) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Subsection (4)(o) was amended, as from 21 December 2004, by section 91(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words the responsible department for the words the department for the time being responsible for the administration of the Social Security Act 1964 where they first appear.
-- Subsection (4)(o) was amended, as from 21 December 2004, by section 91(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words that department for the words the department for the time being responsible for the administration of the Social Security Act 1964 where they secondly appear.
+- Section 81(4)(lb): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 81(4)(m): inserted, on 10 April 1995, by section 9(2) of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 81(4)(mb): inserted, on 1 October 2006, by section 230(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 81(4)(mc): inserted, on 1 April 2007, by section 189 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 81(4)(n): inserted, on 1 November 1998, by section 30 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 81 a new subsection (4)(n): inserted, after subsection(4)(m), by section 23(2) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 81(4)(n): (as inserted by section 23(2) of the Taxation (Simplification and Other Remedial Matters) Act 1998) repealed, on 25 November 2003, by section 117(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 81(4)(o): inserted, on 25 November 2003, by section 117(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 81(4)(o): amended, on 21 December 2004, by section 91(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 81(4)(o): amended, on 21 December 2004, by section 91(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 81(4)(p): substituted, on 6 October 2009, by section 638(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Subsection (4)(p) was inserted, as from 25 November 2003, by section 117(3) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Subsection (4)(p) was amended, as from 21 June 2005, by section 133 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the expression Commission: for the expression Commission.
-- Subsection (4)(q) was inserted, as from 21 June 2005, by section 133 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Subsection (4)(r) was inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
-- Subsection (4)(s) was inserted, as from 26 September 2006, by section 51(2) Child Support Amendment Act 2006 (2006 No 42).
+- Section 81(4)(p): inserted, on 25 November 2003, by section 117(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 81(4)(p): amended, on 21 June 2005, by section 133 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79)
+- Section 81(4)(q): inserted, on 21 June 2005, by section 133 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 81(4)(r): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
+- Section 81(4)(s): inserted, on 26 September 2006, by section 51(2) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 81(4)(s)(ii): amended (with effect on 19 December 2007), on 6 October 2009, by section 638(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 81(4)(t): added (with effect on 19 December 2007), on 6 October 2009, by section 638(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Subsection (7) was inserted by section 71 Taxation (Remedial Provisions) Act 1997 (1997 No 74). *See* section 66(1) of that Act as to the application of this amendment as from 1 April 1997.
+- Section 81(7): inserted by section 71 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).

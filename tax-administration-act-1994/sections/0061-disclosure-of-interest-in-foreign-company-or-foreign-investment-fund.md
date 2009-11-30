@@ -18,18 +18,18 @@
 
 ## History
 
-- The heading to section 61 was amended by section 80(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by inserting the words foreign company or after the word in with application as from 17 October 2002.
+- Section 61 heading: amended, by section 80(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 61(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 628(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 61(1): amended (with effect on 1 April 2005), on 6 October 2009, by section 628(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Subsection (1), before the paragraphs, was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
-- Subsection (1), before paragraph (a), was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
-- Subsection (1) proviso was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section EX 3(b) or (d) of the Income Tax Act 2004 for the words paragraph (b) or paragraph (d) of section CG 4(2) of the Income Tax Act 1994.
-- Subsection (1) was amended, as from 1 April 2005, by section 131 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the words attributing interest in a foreign investment fund for the words interest in a foreign investment fund.
+- Section 61(1), before the paragraphs: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 61(1), before paragraph (a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 6(1) proviso: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 61(1): amended, on 1 April 2005, by section 131 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 61(1)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 61(1)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 61(1) proviso: amended (with effect on 1 April 2008), on 6 October 2009, by section 628(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 61(1) proviso: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1B) was inserted, as from 1 October 2006, by section 222 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 61(1B): inserted, on 1 October 2006, by section 222 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 61(1C): substituted (with effect on 1 April 2008), on 6 October 2009, by section 628(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 61(1C): inserted (with effect from 1 October 2007), on 19 December 2007, by section 208(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 61(1C): amended, on 1 April 2008, by section 208(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

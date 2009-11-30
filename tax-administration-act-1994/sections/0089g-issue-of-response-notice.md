@@ -16,5 +16,5 @@
 
 ## History
 
-- Part 4A (comprising sections 89A to 89M) was inserted, as from 1 October 1996, by section 11 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Subsection (2) was substituted by section 100(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application to disputes that are commenced under Part 4A of this Act on or after 1 April 2005.
+- Part 4A section 89G: inserted, on 1 October 1996, by section 11 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 89G(2): substituted, by section 100(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

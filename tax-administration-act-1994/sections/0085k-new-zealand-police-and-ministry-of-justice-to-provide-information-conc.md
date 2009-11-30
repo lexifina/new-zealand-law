@@ -44,5 +44,5 @@
 
 ## History
 
-- Sections 85K and 85L were inserted, as from 26 September 2006, by section 52 Child Support Amendment Act 2006 (2006 No 42).
+- Section 85K: inserted, on 26 September 2006, by section 52 of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 85K(5) *authorised officer of the police*: amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

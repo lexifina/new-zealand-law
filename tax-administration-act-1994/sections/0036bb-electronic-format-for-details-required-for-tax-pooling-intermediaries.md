@@ -4,8 +4,8 @@ The Commissioner may prescribe one or more electronic formats in which details t
 
 ## History
 
-- Section 36BB was inserted, as from 1 April 2003, by section 92 Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 36BB: inserted, on 1 April 2003, by section 92 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 36BB heading: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 36BB: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- The heading to section 36BB was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words subpart MBA of Income Tax Act 2004 for the words Part MBB of Income Tax Act 1994.
-- Section 36BB was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words subpart MBA of the Income Tax Act 2004 for the words Part MBB of the Income Tax Act 1994.
+- Heading to section 36BB: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 36BB: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

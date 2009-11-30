@@ -24,6 +24,6 @@
 
 ## History
 
-- Section 81B was inserted, as from 21 June 2005, by section 134 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 81B: inserted, on 21 June 2005, by section 134 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 81B heading: substituted, on 19 December 2007, by section 221(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 81B(2): added, on 19 December 2007, by section 221(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

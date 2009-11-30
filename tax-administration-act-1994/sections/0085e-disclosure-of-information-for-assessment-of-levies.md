@@ -26,5 +26,5 @@
 
 ## History
 
-- Section 85E was inserted, as from 1 April 2002, by section 338 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49). *See* Part 10 of that Act for provisions relating to transition from competitive provisions of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
-- Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by inserting the words , by notice, after the word request.
+- Section 85E: inserted, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 85E(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

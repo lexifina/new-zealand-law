@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 32 was substituted by section 41 Taxation (Remedial Provisions) Act 1996 (1996 No 159) with application as from the 1996-97 income year.
+- Section 32: substituted, by section 41 of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).

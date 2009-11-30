@@ -84,18 +84,18 @@
 
 ## History
 
-- Part 5A comprising sections 91A to 91I was inserted, as from 1 April 1995, by section 10 Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (1)(e) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words on an application to which section YA 4(1)(a)(i) of the Income Tax Act 2004 applies, except to the extent to which the matter in question is or could have been, before the repeal of the Income Tax Act 1994 for the words except to the extent that the matter in question is or could be.
-- Subsection (1)(e)(i) was amended, as from 20 May 1999, by section 76(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by substituting the expression Sections 90 or 90AC for the expression Section 90.
-- Subsection (1)(e)(iA) was inserted by section 74(3) Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application to tax on assessable income derived in the 1996-97 income year and taxable income for the 1997-98 and subsequent income years.
-- Subsection (1)(e)(v) was amended by section 74(1) Taxation (Remedial Provisions) Act 1997 (1997 No 74) by omitting the words or section EL 9(3) with application as from 1 October 1996.
-- Subsection (1)(e)(vi) was inserted, as from 23 September 1997, by section 74(2) Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Subsection (1)(e)(iA) was substituted, as from 20 May 1999, by section 76(2) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (1)(eb) was inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Part 5A section 91C: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91C(1)(e): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91C(1)(e)(i): amended, on 20 May 1999, by section 76(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91C(1)(e)(iA): inserted, by section 74(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 91C(1)(e)(v): amended, by section 74(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 91C(1)(e)(vi): inserted, on 23 September 1997, by section 74(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 91C(1)(e)(iA):substituted, on 20 May 1999, by section 76(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91C(1)(eb): inserted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91C(1)(eb): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 91C(1)(ec): inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 91C(1)(f): amended (with effect from 1 April 2005), on 19 December 2007, by section 230(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91C(1)(f)(i): amended (with effect from 1 April 2005), on 19 December 2007, by section 230(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91C(1)(f)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1A) was inserted, as from 20 May 1999, by section 76(3) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91C(1A): inserted, on 20 May 1999, by section 76(3) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91C(4): added, on 19 December 2007, by section 230(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

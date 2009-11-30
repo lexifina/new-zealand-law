@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 45 was repealed by section 14 Taxation (Superannuitant Surcharge Abolition) Act 1997 (1997 No 59) with application to tax on taxable income as from the 1998-99 income year.
+- Section 45: repealed by section 14 of the Taxation (Superannuitant Surcharge Abolition) Act 1997 (1997 No 59).

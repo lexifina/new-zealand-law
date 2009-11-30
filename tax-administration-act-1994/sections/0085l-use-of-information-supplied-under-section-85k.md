@@ -6,4 +6,4 @@
 
 ## History
 
-- Sections 85K and 85L were inserted, as from 26 September 2006, by section 52 Child Support Amendment Act 2006 (2006 No 42).
+- Section 85L: inserted, on 26 September 2006, by section 52 of the Child Support Amendment Act 2006 (2006 No 42).

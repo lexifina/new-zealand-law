@@ -40,7 +40,7 @@
 
 ## History
 
-- Sections 91AAD to 91AAM were inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
-- Subsection (2) was amended, as from 1 October 2005, by section 139(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the words Unless subsection (2B) applies, within for the word Within with application as from the 2005-06 income year.
-- Subsection (2B) was inserted, as from 1 October 2005, by section 139(2) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005-06 income year.
+- Section 91AAMD: inserted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91AAMD(2): amended, on 1 October 2005, by section 139(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 91AAMD(2B): inserted, on 1 October 2005, by section 139(2) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005-06 income year.
 - Section 91AAM(4): amended (with effect on 1 April 2008), on 6 October 2009, by section 650(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

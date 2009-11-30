@@ -12,6 +12,6 @@
 
 ## History
 
-- Part 3A (comprising sections 80A to 80I) was inserted by section 22(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from the 1999-2000 income year.
-- Subsection (2) was amended by section 69(1) Taxation (Remedial Matters) Act 1999 (1999 No 98) by substituting the words Except in section 37 for the words Except in sections 37 and 38 with application as from the 1999-2000 income year.
-- Subsection (2) was amended, by section 199 Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by substituting the words to contain a notice of assessment signed for the words, to be signed, with application as from the 2002-03 income year.
+- Part 3A section 80G: inserted, by section 22(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 80G(2): amended, by section 69(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 80G(2): amended, by section 199 of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

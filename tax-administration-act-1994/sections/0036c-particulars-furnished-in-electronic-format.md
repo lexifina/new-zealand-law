@@ -6,6 +6,6 @@
 
 ## History
 
-- Sections 36A to 36E were inserted by section 12(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to employer monthly schedules, forms, and returns furnished as from 1 April 1999.
-- Subsection (1) was amended by section 93(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting the expression 36B or 36BB for the expression or 36B with application as from the 2003–04 income year.
-- Subsection (1) was amended, as from 21 June 2005, by section 128 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the expression , 36BB, or 36BC for the quote or 36BB.
+- Section 36C: inserted, by section 12(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 36C(1): amended, by section 93(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 36C(1): amended, on 21 June 2005, by section 128 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).

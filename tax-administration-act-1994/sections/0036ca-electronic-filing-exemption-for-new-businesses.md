@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 36CA was inserted by section 62(1) Taxation (Remedial Matters) Act 1999 (1999 No 98) with application to employer monthly schedules that must be furnished as from 1 April 1999.
+- Section 36CA: inserted by section 62(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).

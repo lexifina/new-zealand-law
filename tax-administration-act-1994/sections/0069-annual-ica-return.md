@@ -45,16 +45,20 @@
 ## History
 
 - Section 69: substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) (that part before paragraph (a)) was substituted, as from 1 April 2003, by section 112(1) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Subsection (1)(b), (c), and (e)(ii) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-- Subsection (1)(ea) was inserted by section 45 Taxation (Remedial Provisions) Act 1998 (1998 No 7) with application as from the 1998-99 income year.
-- Subsection (1)(ea)(ii) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-- Subsection (1)(ea)(ii) was amended, as from 1 April 2005, by section 132 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the expression subpart MI for the expression Part MI.
-- Subsection (1)(f)(ii) and (fa)(ii) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-- Subsection (1)(fa) was inserted by section 81(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from the 2002-03 income year.
-- Subsection (1B) was inserted, as from 1 April 2003, by section 112(2) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Subsection (1B)(a) was amended, as from 1 April 2005, by section 227(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words tax year for the words income year with application as from the income year corresponding to the 2005-06 tax year.
-- Subsection (1B)(b) was amended, as from 1 April 2005, by section 227(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words tax year for the words income year with application as from the income year corresponding to the 2005-06 tax year.
-- Subsections (2) and (3) were repealed by section 99(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2002-03 imputation year.
-- Subsection (4) was inserted by section 45 Taxation (Remedial Provisions) Act 1998 (1998 No 7) with application as from the 1998-99 income year.
-- Subsection (4) was repealed by section 99(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2002-03 imputation year.
+- Section 69(1) (that part before paragraph (a)): substituted, on 1 April 2003, by section 112(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 69(1)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 69(1)(c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 69(1)(e)(ii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 69(1)(ea): inserted by section 45 of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
+- Section 69(1)(ea)(ii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 69(1)(ea)(ii): amended, on 1 April 2005, by section 132 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 69(1)(fa)(ii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 69(1)(f)(ii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 69(1)(fa) was inserted by section 81(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 69(1B): inserted, on 1 April 2003, by section 112(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 69(1B)(a): amended, on 1 April 2005, by section 227(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 69(1B)(b): amended, on 1 April 2005, by section 227(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 69(2): repealed, by section 99(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 69(3): repealed, by section 99(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 69(4): inserted, by section 45 of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
+- Section 69(4): repealed, by section 99(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

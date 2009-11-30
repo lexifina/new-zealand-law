@@ -60,4 +60,4 @@
 
 ## History
 
-- Section 59B was inserted, as from 1 October 2006, by section 221 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 59B: inserted, on 1 October 2006, by section 221 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

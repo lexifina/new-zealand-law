@@ -36,27 +36,27 @@
 
 ## History
 
-- Sections 32A to 32C were inserted by section 35(1) Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34) with application as from 14 September 2000.
+- Section 32B: inserted, by section 35(1) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34).
 - Section 32B heading: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- The heading to section 32B was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section CS 1 of Income Tax Act 2004 for the words section CL 4 of Income Tax Act 1994.
-- Subsection (1), before the paragraphs, was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year in both places they appear.
+- Section 32B heading : amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 32B(1), before the paragraphs: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 32B(1)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 615(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 32B(1)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 32B(1)(b): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 32B(1)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 615(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Subsection (1)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words schedule 1, part A, clause 10(a) of the Income Tax Act 2004 for the words Schedule 1, Part A, clause 10(a).
-- Subsection (1)(b) was substituted, as from 1 April 2007, by section 181 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 32B(1)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 32B(1)(b): substituted, on 1 April 2007, by section 181 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 32B(1)(c): amended (with effect on 1 April 2008), on 6 October 2009, by section 615(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 32B(1)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1)(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by adding the words of the Income Tax Act 2004.
-- Subsection (1)(d) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax years for the words income years.
-- Subsection (1)(d) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
+- Section 32B(1)(c): amended, on 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by adding the words of the Income Tax Act 2004.
+- Subsection (1)(d) was amended, as from 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 32B(1)(d): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 32B(1)(k): amended (with effect on 1 April 2008), on 6 October 2009, by section 615(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 32B(1)(k): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 32B(1)(l): amended (with effect on 1 April 2008), on 6 October 2009, by section 615(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 32B(1)(l): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 32B(1)(m): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1)(m) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words income under section CS 1 of the Income Tax Act 2004 for the words gross income under section CL 4 of the Income Tax Act 1994.
-- Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words by notice for the words in writing.
+- Section 32B(1)(m): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 32B(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 32B(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (4) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words income under section CS 1 of Income Tax Act 2004 for the words gross income under section CL 4 of Income Tax Act 1994.
+- Section 32B(4): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

@@ -12,8 +12,8 @@
 
 ## History
 
-- Subsection (1) was substituted by section 440 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-- Subsection (3) was inserted by section 18(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from 1 April 1999.
-- Section 43 was substituted, by section 196 Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
-- Subsection (4) was substituted by section 77(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from the 2002-03 income year.
-- Subsection (5) was inserted by section 77(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from the 2002-03 income year.
+- Section 43(1): substituted, by section 440 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 43(3): inserted, by section 18(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 43: substituted, by section 196 of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 43(4): substituted, by section 77(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 43(5): inserted, by section 77(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).

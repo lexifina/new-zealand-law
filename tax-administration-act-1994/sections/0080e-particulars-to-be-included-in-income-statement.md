@@ -22,14 +22,14 @@
 
 ## History
 
-- Part 3A (comprising sections 80A to 80I) was inserted by section 22(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from the 1999-2000 income year.
-- Subsection (1) was substituted by section 66(1) Taxation (Remedial Matters) Act 1999 (1999 No 98) with application as from the 1999-2000 income year.
-- Subsection (2)(a) and (b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by inserting the words for the tax year after the words annual gross income.
+- Part 3A section 80E: inserted, by section 22(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 80E(1): substituted, by section 66(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 80E(2)(a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 80E(2)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2)(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words annual gross income for the tax year for the words gross annual income.
-- Subsection (2)(d) was amended, as from 1 April 2002, by section 338 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49), by inserting, after the word premium, the words or earner levy. *See* Part 10 of that Act for provisions relating to transition from competitive provisions of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
-- Subsection (2)(ea) was inserted by section 66(2) Taxation (Remedial Matters) Act 1999 (1999 No 98) with application as from the 1999-2000 income year.
+- Section 80E(2)(c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 80E(2)(d): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 80E(2)(ea): inserted, by section 66(2) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 80E(2)(ea): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 80E(2)(ea): amended (with effect from 1 April 2007), on 19 December 2007, by section 210(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (2)(ea) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-- Subsection (3) was inserted by section 66(3) Taxation (Remedial Matters) Act 1999 (1999 No 98) with application as from the 1999-2000 income year.
+- Section 80E(2)(ea): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 80E(3): inserted, by section 66(3) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).

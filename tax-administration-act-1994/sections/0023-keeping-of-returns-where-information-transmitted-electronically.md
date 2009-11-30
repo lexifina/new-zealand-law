@@ -16,7 +16,7 @@
 
 ## History
 
-- Subsection (1)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
-- Subsection (1)(a) was amended, as from 1 April 2005, by section 212(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words income year for the words tax year with application as from the income year corresponding to the 2005-06 tax year.
-- Subsection (2)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the words in writing.
-- Subsection (2)(b) was amended by section 6(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) by substituting the words liquidated; or for the word liquidated, and subsection (2)(c) was inserted, with application as from 1 April 1999.
+- Section 23(1)(a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 23(1)(a): amended, on 1 April 2005, by section 212(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 23(2)(a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 23(2)(b): amended. by section 6(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).

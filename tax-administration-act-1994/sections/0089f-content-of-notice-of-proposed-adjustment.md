@@ -26,6 +26,6 @@
 
 ## History
 
-- Part 4A (comprising sections 89A to 89M) was inserted, as from 1 October 1996, by section 11 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Section 89F was amended by section 28(1) Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107) by inserting the words be in the prescribed form and with application as from 1 April 1999.
-- Section 89F was substituted by section 99(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application to disputes that are commenced under Part 4A of this Act on or after 1 April 2005.
+- Part 4A section 89F: inserted, on 1 October 1996, by section 11 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 89F: amended, by section 28(1) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
+- Section 89F: substituted, by section 99(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

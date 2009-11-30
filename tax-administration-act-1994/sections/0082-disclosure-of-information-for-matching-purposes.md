@@ -86,29 +86,29 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting the words department for the time being responsible for the administration of the Social Security Act 1964 for the words Department of Social Welfare.
-- Subsection (1)(c) was amended, as from 1 April 2002, by section 338 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49), by inserting, after the word premium in both places where it occurs, the words or levy. *See* Part 10 of that Act for provisions relating to transition from competitive provisions of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
-- Subsection (1) was amended, as from 21 December 2004, by section 92(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words the responsible department for the words the department for the time being responsible for the administration of the Social Security Act 1964.
-- Subsection (2) was amended, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting the words department for the time being responsible for the administration of the Social Security Act 1964 for the words Department of Social Welfare.
-- Subsection (2) was amended by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 by substituting the words chief executive of that department for the words Director-General of Social Welfare.
-- Subsection (2) was amended, as from 21 December 2004, by section 92(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words the responsible department for the words the department for the time being responsible for the administration of the Social Security Act 1964.
-- Subsection (3) was amended, as from 19 December 1998, by section 416 Accident Insurance Act 1998 (1998 No 114) by inserting the words or Chief Executive.
-- Subsection (5)(a) was amended by section 483(1) Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words gross income for the word income with application as from the 1997-98 income year.
-- Subsection (5) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross.
-- Subsection (6)(b) was amended by section 483(1) Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words gross income for the word income with application as from the 1997-98 income year.
-- Subsection (6) was amended, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting the words department for the time being responsible for the administration of the Social Security Act 1964 for the words Department of Social Welfare.
-- Subsection (6) was amended, as from 21 December 2004, by section 92(3) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words the responsible department for the words the department for the time being responsible for the administration of the Social Security Act 1964.
-- Subsection (6)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross wherever it appears.
-- Subsection (7) was amended by section 483(1) Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words gross income for the word income with application as from the 1997-98 income year.
-- Subsection (7) was amended, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting the words department for the time being responsible for the administration of the Social Security Act 1964 for the words Department of Social Welfare.
-- Subsection (7) was amended, as from 21 December 2004, by section 92(4) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words the responsible department for the words the department for the time being responsible for the administration of the Social Security Act 1964.
-- Subsection (7) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross wherever it appears.
-- Subsection (7B) was inserted, as from 21 December 2004, by section 92(5) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application for withholding payments made as from 1 April 2005.
-- Subsection (9) was amended, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting the words department for the time being responsible for the administration of the Social Security Act 1964 for the words Department of Social Welfare.
-- Subsection (9) was amended by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 by substituting the words chief executive of that department for the words Director-General of Social Welfare.
-- Subsection (9) authorised officer: paragraph (b) of this definition was amended, as from 19 December 1998, by section 416 Accident Insurance Act 1998 (1998 No 114) by inserting the words or Chief Executive.
-- Subsection (9) authorised officer: paragraph (a) of this definition was amended, as from 21 December 2004, by section 92(6)(a) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words the responsible department for the words the department for the time being responsible for the administration of the Social Security Act 1964.
-- Subsection (9) beneficiary: this definition was substituted, as from 21 December 2004, by section 92(6)(b) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Subsection (9) benefit: this definition was inserted, as from 21 December 2004, by section 92(6)(c) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Subsection (9) Earnings related compensation: paragraph (c) of this definition was inserted, as from 19 December 1998, by section 416 Accident Insurance Act 1998 (1998 No 114).
-- Subsection (9) Earnings related compensation: this definition was amended, as from 1 April 2002, by section 338 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49), by inserting, after the word the Accident Insurance Act 1998, the words or the Injury Prevention, Rehabilitation, and Compensation Act 2001. *See* Part 10 of that Act for provisions relating to transition from competitive provisions of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
+- Section 82(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 82(1)(c): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 81(1): amended, on 21 December 2004, by section 92(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 81(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 81(2): amended, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998.
+- Section 81(2): amended, on 21 December 2004, by section 92(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 81(3): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 81(5)(a): amended, by section 483(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 81(5): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 81(6)(b): amended, by section 483(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 81(6): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 81(6): amended, on 21 December 2004, by section 92(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 81(6)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 81(7): amended, by section 483(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 81(7): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 81(7): amended, on 21 December 2004, by section 92(4) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 81(7): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 81(7B): inserted, on 21 December 2004, by section 92(5) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 81(9): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 81(9): amended, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998.
+- Section 81(9) *authorised officer* paragraph (b): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 81(9) *authorised officer* paragraph (a): amended, on 21 December 2004, by section 92(6)(a) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 81(9) *beneficiary:* substituted, on 21 December 2004, by section 92(6)(b) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 81(9) *benefit:* inserted, on 21 December 2004, by section 92(6)(c) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 81(9) *Earnings related compensation* paragraph (c): inserted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 81(9) *Earnings related compensation:* amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).

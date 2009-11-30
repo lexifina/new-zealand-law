@@ -32,13 +32,17 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting the words department for the time being responsible for the administration of the Social Security Act 1964 and the word department for the words Department of Social Welfare.
-- Subsection (1) was substituted, as from 21 December 2004, by section 93(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Subsections (2), (3), (4), and (6) (definition of Authorised officer) were amended, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting the words department for the time being responsible for the administration of the Social Security Act 1964 for the words Department of Social Welfare.
-- Subsections (2) and (6) (definition of Authorised officer) were amended, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting the words chief executive of that department for the words Director-General of Social Welfare.
-- Subsection (2) was amended, as from 21 December 2004, by section 93(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words the responsible department for the words the department for the time being responsible for the administration of the Social Security Act 1964.
-- Subsection (3) was amended, as from 21 December 2004, by section 93(3) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words the responsible department for the words the department for the time being responsible for the administration of the Social Security Act 1964.
-- Subsection (6) authorised officer: this definition was amended, as from 21 December 2004, by section 93(4)(a) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words the responsible department for the words the department for the time being responsible for the administration of the Social Security Act 1964.
-- Subsection (6) Debtor: paragraph (b) was amended, as from 16 September 1997, by section 2(a) Tax Administration Amendment Act 1997 (1997 No 70) by inserting the word ; or.
-- Subsection (6)(c) Debtor: paragraph (c) was inserted, as from 16 September 1997, by section 2(b) Tax Administration Amendment Act 1997 (1997 No 70).
-- Subsection (6) Debtor: paragraph (d) of this definition was inserted, as from 21 December 2004, by section 93(4)(b) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 85(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 85(1): substituted, on 21 December 2004, by section 93(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 85(2) (definition of *Authorised officer*): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 85(3) (definition of *Authorised officer*): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 85(4) (definition of *Authorised officer*): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 85(6) (definition of *Authorised officer*): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 85(2) (definition of *Authorised officer*): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 85(6) (definition of *Authorised officer*): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 85(2): amended, on 21 December 2004, by section 93(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 85(3): amended, on 21 December 2004, by section 93(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 85(6) *authorised officer*: amended, on 21 December 2004, by section 93(4)(a) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 85(6) *Debtor*paragraph (b): amended, on 16 September 1997, by section 2(a) of the Tax Administration Amendment Act 1997 (1997 No 70).
+- Section 85(6)(c) *Debtor*: paragraph (c): inserted, on 16 September 1997, by section 2(b) of the Tax Administration Amendment Act 1997 (1997 No 70).
+- Section 85(6) *Debtor* paragraph (d): inserted, on 21 December 2004, by section 93(4)(b) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
