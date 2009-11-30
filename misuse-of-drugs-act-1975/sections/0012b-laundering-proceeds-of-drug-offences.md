@@ -56,7 +56,7 @@
 
   - **(b)** knowing or believing that all or part of the property is the proceeds of a specified drug offence, or being reckless as to whether or not the property is the proceeds of a specified drug offence.
 
-- **(4)** For the purposes of this section, a person *engages in a money laundering transaction* if that person—
+- **(4)** For the purposes of this section, a person **engages in a money laundering transaction** if that person—
 
   - **(a)** deals with any property; or
 
@@ -78,7 +78,7 @@
 
   - **(a)** the enforcement or intended enforcement of this section or any other provision of this Act or any other enactment relating to a specified drug offence or any other serious offence; or
 
-  - **(b)** the enforcement or intended enforcement of the Proceeds of Crime Act 1991; or
+  - **(b)** the enforcement or intended enforcement of the Criminal Proceeds (Recovery) Act 2009; or
 
   - **(ba)** the enforcement or intended enforcement of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009; or
 
@@ -103,4 +103,5 @@
 - Section 12B(1) *specified drug offence* paragraph (a): amended, on 22 June 2005, by section 11 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 12B(2): substituted, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 12B(3): substituted, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 12B(6)(b): amended, on 1 December 2009, by section 212 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 12B(6)(ba): inserted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).

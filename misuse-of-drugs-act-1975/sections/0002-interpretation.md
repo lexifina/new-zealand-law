@@ -66,7 +66,7 @@
 
   **Vienna Convention** means the United Nations Convention Against Illicit Traffic in Narcotic Drugs and Psychotropic Substances adopted in Vienna on 19 December 1988.
 
-- **(1A)** Any reference in this Act to an *amount, level, or quantity at and over which a controlled drug is presumed to be for supply* is a reference to the amount, level, or quantity specified in Schedule 5.
+- **(1A)** Any reference in this Act to an **amount, level, or quantity at and over which a controlled drug is presumed to be for supply** is a reference to the amount, level, or quantity specified in Schedule 5.
 
 - **(2)** For the purposes of this Act, the things which a person has in his possession include any thing subject to his control which is in the custody of another.
 

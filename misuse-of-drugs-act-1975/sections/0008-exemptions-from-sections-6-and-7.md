@@ -54,9 +54,9 @@
 
 - **(2B)** In subsection (2A),—
 
-  - **(a)** references to a *designated prescriber* or a *person authorised under a standing order to supply and administer any controlled drugs*, mean a designated prescriber or person acting in the course of his or her practice or employment; and
+  - **(a)** references to a **designated prescriber** or a **person authorised under a standing order to supply and administer any controlled drugs**, mean a designated prescriber or person acting in the course of his or her practice or employment; and
 
-  - **(b)** references to the *supply of controlled drugs* include an offer to supply controlled drugs.
+  - **(b)** references to the **supply of controlled drugs** include an offer to supply controlled drugs.
 
 - **(3)** Subject to section 22 and to any regulations under this Act and to any other enactment or rule of law prohibiting, restricting, or regulating the import, export, supply, or administration of drugs, any person may—
 

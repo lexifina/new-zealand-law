@@ -6,7 +6,7 @@
 
 ## *1*
 
-*Cannabis fruit*
+**Cannabis fruit**
 
 **Cannabis plant** (whether fresh, dried, or otherwise)—that is, any part of any plant of the genus *Cannabis* except a part from which all the resin has been extracted
 
