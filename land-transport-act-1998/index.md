@@ -39,7 +39,9 @@
 
 ### Part 3: Additional responsibilities concerning road transport
 
-> This heading was inserted, as from 16 January 2006, by section 11 Land Transport Amendment Act 2005 (2005 No 77).
+> Heading: inserted, on 1 December 2009, by section 8 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+
+> This heading: inserted, on 16 January 2006, by section 11 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 14: False or misleading information not to be given](sections/0014-false-or-misleading-information-not-to-be-given.md)
 - [Section 15: Persons not to impersonate enforcement officers](sections/0015-persons-not-to-impersonate-enforcement-officers.md)
@@ -51,6 +53,14 @@
 - [Section 21: Enforcement officers to ameliorate hazards](sections/0021-enforcement-officers-to-ameliorate-hazards.md)
 - [Section 22: Driver's duties where accident occurs](sections/0022-driver-s-duties-where-accident-occurs.md)
 - [Section 22A: Persons not to engage in unauthorised street or drag racing, or other related prohibited activities on roads](sections/0022a-persons-not-to-engage-in-unauthorised-street-or-drag-racing-or-other-r.md)
+
+*Bylaws*
+
+- [Section 22AB: Road controlling authorities may make certain bylaws](sections/0022ab-road-controlling-authorities-may-make-certain-bylaws.md)
+- [Section 22AC: Minister may amend, replace, or disallow bylaws](sections/0022ac-minister-may-amend-replace-or-disallow-bylaws.md)
+- [Section 22AD: Consultation](sections/0022ad-consultation.md)
+- [Section 22AE: Publication and proof of bylaws](sections/0022ae-publication-and-proof-of-bylaws.md)
+- [Section 22AF: Warning notices](sections/0022af-warning-notices.md)
 
 *Traction engine safety*
 
@@ -182,6 +192,7 @@
 - [Section 35: Contravention of section 7, or section 22 where no injury or death involved](sections/0035-contravention-of-section-7-or-section-22-where-no-injury-or-death-invo.md)
 - [Section 36: Contravention of section 7 or section 22 involving injury or death](sections/0036-contravention-of-section-7-or-section-22-involving-injury-or-death.md)
 - [Section 36A: Contravention of section 22A](sections/0036a-contravention-of-section-22a.md)
+- [Section 36AB: Contravention of sections 7 and 114](sections/0036ab-contravention-of-sections-7-and-114.md)
 - [Section 36B: Contravention of section 22B or section 22C](sections/0036b-contravention-of-section-22b-or-section-22c.md)
 - [Section 37: Contravention of section 8](sections/0037-contravention-of-section-8.md)
 - [Section 38: Contravention of section 8 causing injury or death](sections/0038-contravention-of-section-8-causing-injury-or-death.md)
@@ -320,6 +331,8 @@
 
 > Heading: inserted, on 1 October 2007, by section 45 of the Land Transport Amendment Act 2005 (2005 No 77).
 
+> Heading: inserted, on 1 December 2009, by section 26 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+
 
 *Disqualification*
 
@@ -371,6 +384,11 @@
 - [Section 96A: Impoundment of vehicle used in transport service](sections/0096a-impoundment-of-vehicle-used-in-transport-service.md)
 - [Section 97: Storage of impounded vehicles](sections/0097-storage-of-impounded-vehicles.md)
 - [Section 98: Release of vehicle after 28 days](sections/0098-release-of-vehicle-after-28-days.md)
+
+*Prohibiting sale or disposal of motor vehicles*
+
+- [Section 98A: Commissioner may prohibit sale or disposal of certain motor vehicles](sections/0098a-commissioner-may-prohibit-sale-or-disposal-of-certain-motor-vehicles.md)
+- [Section 98B: Appeal of notice to District Court](sections/0098b-appeal-of-notice-to-district-court.md)
 
 ### Part 8: Mitigation of penalties and rights of appeal
 
@@ -425,6 +443,7 @@
 - [Section 119: Powers of entry](sections/0119-powers-of-entry.md)
 - [Section 120: Arrest of persons for alcohol or drug-related offences, or assault on enforcement officer](sections/0120-arrest-of-persons-for-alcohol-or-drug-related-offences-or-assault-on-e.md)
 - [Section 121: Enforcement officer may immobilise vehicle, etc, if driver incapable of proper control of vehicle](sections/0121-enforcement-officer-may-immobilise-vehicle-etc-if-driver-incapable-of.md)
+- [Section 121A: Enforcement officer may give directions or immobilise vehicle if driver breaches certain licence conditions](sections/0121a-enforcement-officer-may-give-directions-or-immobilise-vehicle-if-drive.md)
 - [Section 122: Enforcement officer may seize and impound vehicle for up to 12 hours in emergency](sections/0122-enforcement-officer-may-seize-and-impound-vehicle-for-up-to-12-hours-i.md)
 - [Section 123: Enforcement officer may seize and impound vehicle for up to 7 days where serious accident or hit and run offence or for failure to stop](sections/0123-enforcement-officer-may-seize-and-impound-vehicle-for-up-to-7-days-whe.md)
 
@@ -437,6 +456,7 @@
 - [Section 128: Enforcement officer to order heavy vehicle to stop until load secured](sections/0128-enforcement-officer-to-order-heavy-vehicle-to-stop-until-load-secured.md)
 - [Section 128A: Enforcement officer's powers in respect of non-complying small passenger service vehicles](sections/0128a-enforcement-officer-s-powers-in-respect-of-non-complying-small-passeng.md)
 - [Section 128B: Enforcement officer's powers in respect of non-complying vehicle recovery service vehicles](sections/0128b-enforcement-officer-s-powers-in-respect-of-non-complying-vehicle-recov.md)
+- [Section 128C: Enforcement officer's powers in respect of certain motor vehicles subject to service inspection and certification requirements](sections/0128c-enforcement-officer-s-powers-in-respect-of-certain-motor-vehicles-subj.md)
 
 *Dangerous goods*
 
@@ -549,11 +569,11 @@
 
 > Part 14 heading: substituted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> This heading was repealed, as from 1 December 2004, by section 11(1)(f) Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.
+> This heading: repealed, on 1 December 2004, by section 11(1)(f) of the Land Transport Amendment Act 2004 (2004 No 96).
 
-> This heading was repealed, as from 1 December 2004, by section 11(1)(h) Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.
+> This heading: repealed, on 1 December 2004, by section 11(1)(h) of the Land Transport Amendment Act 2004 (2004 No 96).
 
-> This heading was repealed, as from 1 December 2004, by section 11(1)(i) Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.
+> This heading: repealed, on 1 December 2004, by section 11(1)(i) of the Land Transport Amendment Act 2004 (2004 No 96).
 
 - [Section 184: Land Transport Safety Authority of New Zealand continued](sections/0184-land-transport-safety-authority-of-new-zealand-continued.md) *(repealed)*
 - [Section 185: Authority to be Crown entity](sections/0185-authority-to-be-crown-entity.md) *(repealed)*

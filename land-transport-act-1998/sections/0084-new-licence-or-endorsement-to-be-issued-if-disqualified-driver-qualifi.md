@@ -24,7 +24,7 @@
 
 ## History
 
-- Section 84 was substituted, as from 16 January 2006, by section 44 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 84: substituted, on 16 January 2006, by section 44 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 84(1)(b)(ii)(A): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 84(1)(b)(ii)(B): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 84(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

@@ -84,8 +84,8 @@ Without limiting the general power to make rules under section 152, ordinary rul
 
 ## History
 
-- Paragraph (a)(ix) was amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by inserting the words (other than the rail transport system) after the words land transport system wherever they appear. *See* sections 105 to 111 of that Act as to the transitional provisions.
-- Paragraph (b)(vi)(A) was amended, as from 22 June 2005, by section 76(1) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words work time and rest time for the words on-duty time, the off-duty periods, and rest periods. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Paragraph (b)(vii) to (xx) was inserted, as from 22 June 2005, by section 76(2) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 158(a)(ix): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 158(b)(vi)(A): amended, on 22 June 2005, by section 76(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(vii) to (xx): inserted, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 158(b)(viii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 158(b)(ix): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

@@ -16,5 +16,5 @@
 
 ## History
 
-- Subsection (3A) was inserted, as from 28 June 2006, by section 5 Land Transport Amendment Act (No 2) 2006 (2006 No 30). *See* sections 2(1) and 6(1)(b) of that Act as to the repeal of subsection (3A) on 1 July 2009. Section 6(2) of that Act provides that the repeal does not affect any proceedings commenced by a local authority or Transit, or any infringement fees collected (or to be collected) by a local authority, before that date.
+- Section 141(3A): inserted, on 28 June 2006, by section 5 of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
 - Section 141(3A): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

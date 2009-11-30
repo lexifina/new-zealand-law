@@ -44,8 +44,8 @@
 
 ## History
 
-- Subsection (1)(c) was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9) by substituting Part 2 of the Sentencing Act 2002 for Part 3 of the Criminal Justice Act 1985. *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176)
-- Subsection (3)(b) was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9) by substituting Sentencing Act 2002 for Criminal Justice Act 1985. *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (3A) was inserted, as from 16 January 2006, by section 48(1) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 94(1)(c): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 94(3)(b): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 94(3A): inserted, on 16 January 2006, by section 48(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 94(3A): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
-- Subsection (4) was substituted, as from 16 January 2006, by section 48(2) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 94(4): substituted, on 16 January 2006, by section 48(2) of the Land Transport Amendment Act 2005 (2005 No 77).

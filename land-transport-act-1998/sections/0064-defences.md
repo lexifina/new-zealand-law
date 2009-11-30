@@ -54,11 +54,11 @@
 
 ## History
 
-- Subsection (1) was amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word registered. *See* sections 178 to 227 of that Act as to the transitional provisions.
+- Section 64(1): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 64(1A): inserted, on 1 November 2009, by section 13 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 64(1A): amended, on 1 November 2009, by section 15(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 64(1A)(a)(ii): amended, on 1 November 2009, by section 15(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 64(1B): inserted, on 1 November 2009, by section 13 of the Land Transport Amendment Act 2009 (2009 No 17).
-- Subsection (2) was amended, as from 29 December 2001, by section 5(1) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104) by substituting the expression sections 68 to 75 for the expression 68 to 75A and 77.
-- Subsection (3A) was inserted, as from 22 June 2005, by section 35 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsection (4)(a) was amended, as from 29 December 2001, by section 5(2) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104) by inserting, after the words the breath screening test, the words or evidential breath test.
+- Section 64(2): amended, on 29 December 2001, by section 5(1) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 64(3A): inserted, on 22 June 2005, by section 35 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 64(4)(a): amended, on 29 December 2001, by section 5(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).

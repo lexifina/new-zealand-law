@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 36B was inserted, as from 16 January 2006, by section 24 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 36B: inserted, on 16 January 2006, by section 24 of the Land Transport Amendment Act 2005 (2005 No 77).

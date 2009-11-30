@@ -32,6 +32,6 @@
 
 - Section 164(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 164(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (2)(d) and (e) was substituted, as from 1 December 2004, by section 5 Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.
-- Subsection (2)(ea) was inserted, as from 1 December 2004, by section 5 Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.
+- Section 164(2)(d) and (e): substituted, on 1 December 2004, by section 5 of the Land Transport Amendment Act 2004 (2004 No 96).
+- Section 164(2)(ea): inserted, on 1 December 2004, by section 5 of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 164(2)(g): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

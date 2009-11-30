@@ -32,6 +32,10 @@
 
     - **(iii)** new evidence of vehicle inspection has been issued for the vehicle by a person authorised by the Agency and is displayed on that vehicle.
 
+- **(3A)** When issuing a notice under subsection (3), an enforcement officer may direct the driver or owner of the vehicle to comply with any applicable requirements with respect to the noise emitted by the vehicle's exhaust system if the enforcement officer believes on reasonable grounds that the vehicle does not comply with those requirements.
+
+- **(3B)** If a vehicle is subject to a direction under subsection (1) or (3) on the grounds that the vehicle's exhaust system exceeds any prescribed noise or decibel limits, the vehicle's exhaust system must, before new evidence of vehicle inspection may be issued, be certified as complying with the relevant limits in accordance with any prescribed testing and certification procedure.
+
 - **(4)** A notice under subsection (1) may include a condition to the effect that the vehicle may continue to be driven to reach a specified place for repair or may continue to be driven for a given time or under limitations as to speed or route or otherwise.
 
 - **(5)** A notice under subsection (3) may include a condition to the effect that the vehicle may continue to be driven to reach a specified place for repair.
@@ -40,14 +44,16 @@
 
 ## History
 
-- Subsections (1) and (2) were substituted, as from 16 January 2006, by section 65 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 115(1) and (2): substituted, on 16 January 2006, by section 65 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 115(1)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 115(1)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 115(2)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 115(2)(c): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (2A) was inserted, as from 16 January 2006, by section 65 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 115(2A): inserted, on 16 January 2006, by section 65 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 115(3)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 115(3)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 115(3)(b)(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 115(3)(b)(iii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 115(3A): inserted, on 1 December 2009, by section 31 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 115(3B): inserted, on 1 December 2009, by section 31 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 115(6): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

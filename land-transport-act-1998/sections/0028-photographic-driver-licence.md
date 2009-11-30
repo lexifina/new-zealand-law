@@ -56,7 +56,7 @@
 
 ## History
 
-- Subsection (1)(g) was amended, as from 16 January 2006, by section 14(1) Land Transport Amendment Act 2005 (2005 No 77) by inserting the word original before the word date. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsection (4) was amended, as from 16 January 2006, by section 14(2) Land Transport Amendment Act 2005 (2005 No 77) by adding the words , subject to subsections (4A), (4B), and (4C). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsections (4A) to (4C) were inserted, as from 16 January 2006, by section 14(3) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 28(1)(g): amended, on 16 January 2006, by section 14(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 28(4): amended, on 16 January 2006, by section 14(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 28(4A) to (4C): inserted, on 16 January 2006, by section 14(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 28(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

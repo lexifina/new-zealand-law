@@ -70,10 +70,10 @@
 
 ## History
 
-- Sections 29A and 29B were inserted, as from 16 January 2006, by section 16 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- The heading was amended, as from 21 March 2006, by section 4(1) Land Transport Amendment Act 2006 (2006 No 2) by omitting the words or applying for..
-- Subsection (1) was amended, as from 21 March 2006, by section 4(2) Land Transport Amendment Act 2006 (2006 No 2) by omitting the words or apply for.
-- Subsection (3) was substituted, as from 21 March 2006, by section 4(3) Land Transport Amendment Act 2006 (2006 No 2).
+- Section 29A: inserted, on 16 January 2006, by section 16 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 29A heading: amended, on 21 March 2006, by section 4(1) of the Land Transport Amendment Act 2006 (2006 No 2).
+- Section 29A(1): amended, on 21 March 2006, by section 4(2) of the Land Transport Amendment Act 2006 (2006 No 2).
+- Section 29A(3): substituted, on 21 March 2006, by section 4(3) of the Land Transport Amendment Act 2006 (2006 No 2).
 - Section 29A(3)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 29A(3)(b): amended, on 20 September 2007, by section 4 of the Land Transport Amendment Act 2007 (2007 No 66).
-- Subsection (4) was inserted, as from 21 March 2006, by section 4(3) Land Transport Amendment Act 2006 (2006 No 2).
+- Section 29A(4): inserted, on 21 March 2006, by section 4(3) of the Land Transport Amendment Act 2006 (2006 No 2).

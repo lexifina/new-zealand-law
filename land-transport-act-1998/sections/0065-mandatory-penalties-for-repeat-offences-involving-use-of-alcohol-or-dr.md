@@ -31,5 +31,5 @@
 ## History
 
 - Section 65(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (4) was substituted, as from 16 January 2006, by section 36 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 65(4): substituted, on 16 January 2006, by section 36 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 65(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

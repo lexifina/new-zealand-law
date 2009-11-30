@@ -28,8 +28,8 @@
 
 ## History
 
-- Subsections (1) and (2) were amended, as from 16 January 2006, by section 34(1) Land Transport Amendment Act 2005 (2005 No 77) by omitting the words on a road. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 61(1) and (2): amended, on 16 January 2006, by section 34(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 61(2): substituted, on 1 November 2009, by section 11 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 61(2A): inserted, on 1 November 2009, by section 11 of the Land Transport Amendment Act 2009 (2009 No 17).
-- Subsection (3)(b) was substituted, as from 16 January 2006, by section 34(2) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsections (3A) and (3B) were inserted, as from 16 January 2006, by section 34(3) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 61(3)(b): substituted, on 16 January 2006, by section 34(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 61(3A) and (3B): inserted, on 16 January 2006, by section 34(3) of the Land Transport Amendment Act 2005 (2005 No 77).

@@ -31,9 +31,9 @@
 ## History
 
 - Section 60 heading: amended, on 1 November 2009, by section 10(1) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Subsection (1)(b) and (c) was amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word registered. *See* sections 178 to 227 of that Act as to the transitional provisions.
+- Section 60(1)(b) and (c): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 60(1)(c): amended, on 1 November 2009, by section 10(2) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 60(1)(d): added, on 1 November 2009, by section 10(2) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Subsection (3) was amended, as from 16 January 2006, by section 33(1) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words 58(1), and 61(1) and (2) for the words and 58(1). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsection (3)(b) was amended, as from 16 January 2006, by section 32(3) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words more than 1 year for the words 1 year or more. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsection (3A) was inserted, as from 16 January 2006, by section 33(3) Land Transport Amendment Act 2005 (2005 No 77).
+- Section 60(3): amended, on 16 January 2006, by section 33(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 60(3)(b): amended, on 16 January 2006, by section 32(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 60(3A): inserted, on 16 January 2006, by section 33(3) of the Land Transport Amendment Act 2005 (2005 No 77).

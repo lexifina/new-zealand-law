@@ -33,15 +33,15 @@
 ## History
 
 - Section 30 heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- The heading was amended, as from 22 June 2005, by section 17(1) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words surrendered in certain circumstances for the words returned if suspended, revoked, etc. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 30 heading: amended, on 22 June 2005, by section 17(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (1) was amended, as from 22 June 2005, by section 17(2) Land Transport Amendment Act 2005 (2005 No 77) by substituting the expression (4A) for the expression (4). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 30(1): amended, on 22 June 2005, by section 17(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(3A): inserted, on 20 September 2007, by section 5(1) of the Land Transport Amendment Act 2007 (2007 No 66).
 - Section 30(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(4): amended, on 20 September 2007, by section 5(2) of the Land Transport Amendment Act 2007 (2007 No 66).
-- Subsection (4A) was inserted, as from 22 June 2005, by section 17(3) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 30(4A): inserted, on 22 June 2005, by section 17(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30(4A)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(4A)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

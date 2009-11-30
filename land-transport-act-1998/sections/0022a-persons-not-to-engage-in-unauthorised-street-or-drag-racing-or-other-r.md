@@ -10,6 +10,8 @@
 
 - **(3)** A person must not, without reasonable excuse, operate a motor vehicle on a road in a manner that causes the vehicle to undergo sustained loss of traction unless the operation of the vehicle in that manner is authorised by law.
 
+- **(3A)** A person may not, without reasonable excuse, operate a motor vehicle on a road in a manner that contravenes a bylaw made under section 22AB or 22AC.
+
 - **(4)** In this section and in section 96(9), the operation of a motor vehicle in a particular manner is authorised by law if,—
 
   - **(a)** in the case of a race or an exhibition of speed or acceleration,—
@@ -24,4 +26,5 @@
 
 ## History
 
-- Section 22A was inserted, as from 2 May 2003, by section 5 Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 22A: inserted, on 2 May 2003, by section 5 of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 22A(3A): inserted, on 1 December 2009, by section 7 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).

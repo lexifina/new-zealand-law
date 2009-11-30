@@ -27,4 +27,4 @@
 
 ## History
 
-- Section 75A was inserted, as from 29 December 2001, by section 8 Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104). *See* section 16 of that Act for savings and transitional provisions relating to certificates of compliance.
+- Section 75A: inserted, on 29 December 2001, by section 8 of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).

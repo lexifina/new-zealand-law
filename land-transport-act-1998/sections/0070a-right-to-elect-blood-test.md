@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 70A was inserted, as from 29 December 2001, by section 6 Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 70A: inserted, on 29 December 2001, by section 6 of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).

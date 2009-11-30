@@ -32,8 +32,8 @@
 
 ## History
 
-- The heading was amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by omitting the words rail service vehicles and. *See* sections 105 to 111 of that Act as to the transitional provisions.
-- Subsections (1)(a) and (2) were amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by substituting the words rail vehicle for the words rail service vehicle wherever they appear. *See* sections 105 to 111 of that Act as to the transitional provisions.
-- Subsection (2)(b) was amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by substituting the words rail operator for the words rail service operator. *See* sections 105 to 111 of that Act as to the transitional provisions.
-- Subsection (3)(a) was amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by substituting the words rail vehicle for the word train. *See* sections 105 to 111 of that Act as to the transitional provisions.
+- Section 130 heading: amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 130(1)(a) and (2): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 130(2)(b): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 130(3)(a): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 130(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

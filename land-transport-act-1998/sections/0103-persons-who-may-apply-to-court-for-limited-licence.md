@@ -28,5 +28,5 @@
 
 ## History
 
-- Subsection (2)(d)(iii) was amended, as from 22 June 2005, by section 57 Land Transport Amendment Act 2005 (2005 No 77) by adding the word ; or. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsection (2)(d)(iv) was inserted, as from 22 June 2005, by section 57 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 103(2)(d)(iii): amended, on 22 June 2005, by section 57 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 103(2)(d)(iv): inserted, on 22 June 2005, by section 57 of the Land Transport Amendment Act 2005 (2005 No 77).

@@ -18,8 +18,8 @@
 
 ## History
 
-- The heading was amended, as from 22 June 2005, by section 20(1) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words 30(3), or 30(4A) for the words or 30(3). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsection (1)(a) was substituted, as from 22 June 2005, by section 20(2) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- The heading: amended, on 22 June 2005, by section 20(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 31(1)(a): substituted, on 22 June 2005, by section 20(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 31(1)(d): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (1)(d) was amended, as from 22 June 2005, by section 20(4) Land Transport Amendment Act 2005 (2005 No 77) by inserting the words , a person appointed by the Director, or a member of the police after the word Director. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsection (1)(d) was amended, as from 22 June 2005, by section 20(3) Land Transport Amendment Act 2005 (2005 No 77) by inserting the words or subsection (4A) after the words subsection (3). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 31(1)(d): amended, on 22 June 2005, by section 20(4) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 31(1)(d): amended, on 22 June 2005, by section 20(3) of the Land Transport Amendment Act 2005 (2005 No 77).

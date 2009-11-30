@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 36A was inserted, as from 2 May 2003, by section 6 Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 36A: inserted, on 2 May 2003, by section 6 of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).

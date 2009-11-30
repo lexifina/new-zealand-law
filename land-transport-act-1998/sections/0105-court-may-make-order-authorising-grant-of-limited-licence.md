@@ -50,4 +50,4 @@
 
 - Section 105(6): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 105(8): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (9) was inserted, as from 22 June 2005, by section 59 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 105(9): inserted, on 22 June 2005, by section 59 of the Land Transport Amendment Act 2005 (2005 No 77).

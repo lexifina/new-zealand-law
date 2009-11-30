@@ -12,7 +12,7 @@
 
   - **(b)** on demand by an enforcement officer,—
 
-    - **(i)** give his or her name and address and date of birth, or such of those particulars as the enforcement officer may specify; and
+    - **(i)** give his or her full name, full address, date of birth, occupation, and telephone number, or such of those particulars as the enforcement officer may specify; and
 
     - **(ii)** state whether or not he or she is the owner of the vehicle; and
 
@@ -30,4 +30,5 @@
 
 ## History
 
-- Subsection (2A) was inserted, as from 22 June 2005, by section 64 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 114(2A): inserted, on 22 June 2005, by section 64 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 114(3)(b)(i): amended, on 1 December 2009, by section 30 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).

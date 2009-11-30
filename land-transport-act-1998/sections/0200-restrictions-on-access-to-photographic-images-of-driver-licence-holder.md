@@ -25,10 +25,10 @@
 ## History
 
 - Section 200(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (1) was amended, as from 16 January 2006, by section 84(1) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words this section for the expression subsection (2). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 200(1): amended, on 16 January 2006, by section 84(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 200(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (2A) was inserted, as from 16 January 2006, by section 84(2) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 200(2A): inserted, on 16 January 2006, by section 84(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 200(2A)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 200(2A)(a)(i): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 200(2A)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (4) was inserted, as from 16 January 2006, by section 84(3) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 200(4): inserted, on 16 January 2006, by section 84(3) of the Land Transport Amendment Act 2005 (2005 No 77).

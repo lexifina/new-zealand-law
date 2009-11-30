@@ -108,6 +108,8 @@
 
   - **(s)** providing for unpaid fees and charges to be recoverable as a debt due to the Crown:
 
+  - **(sa)** setting the number of demerit points to be recorded in respect of an offence that concerns the driving of a motor vehicle:
+
   - **(t)** providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Part and for its due administration.
 
 - **(2)** Without limiting the generality of subsection (1), regulations may—
@@ -151,3 +153,4 @@
 ## History
 
 - Section 269: added, on 29 June 2009, by section 32(16) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 269(1)(sa): inserted, on 1 December 2009, by section 36 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).

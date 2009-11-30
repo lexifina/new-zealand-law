@@ -44,8 +44,8 @@
 
 ## History
 
-- Section 72 was amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word registered wherever it occurred. *See* sections 178 to 227 of that Act as to the transitional provisions.
-- Subsection (1)(b) was amended, as from 29 December 2001, by section 7 Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104), by omitting the words (other than a test carried out by means of a conclusive evidential breath-testing device that indicates that the proportion of alcohol in the person's breath exceeds 600 micrograms of alcohol per litre of breath).
+- Section 72: amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 72(1)(b): amended, on 29 December 2001, by section 7 of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104),.
 - Section 72(1)(d): amended, on 1 November 2009, by section 16(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 72(1)(e): added, on 1 November 2009, by section 16(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 72(1A): inserted, on 1 November 2009, by section 16(2) of the Land Transport Amendment Act 2009 (2009 No 17).

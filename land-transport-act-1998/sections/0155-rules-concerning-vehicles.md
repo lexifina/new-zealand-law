@@ -30,4 +30,4 @@ Without limiting the general power to make rules under section 152, ordinary rul
 
 ## History
 
-- Paragraph (ea) was inserted, as from 16 January 2006, by section 75 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 155(ea): inserted, on 16 January 2006, by section 75 of the Land Transport Amendment Act 2005 (2005 No 77).

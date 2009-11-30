@@ -42,8 +42,8 @@
 
 ## History
 
-- Subsections (1) to (5) were amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word registered wherever it occurred. *See* sections 178 to 227 of that Act as to the transitional provisions.
-- Subsection (5) was amended, as from 22 June 2005, by section 37(a) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words Despite subsection (3)(b), a for the word A in the first place that it appears. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsection (5) was amended, as from 22 June 2005, by section 37(b) Land Transport Amendment Act 2005 (2005 No 77) by omitting the words (other than subsection (3)(b)). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 73(1) to (5): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 73(5): amended, on 22 June 2005, by section 37(a) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 73(5): amended, on 22 June 2005, by section 37(b) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 73(5)(a): substituted, on 1 November 2009, by section 17 of the Land Transport Amendment Act 2009 (2009 No 17).
-- Subsection (7) was amended, as from 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting the words the Crown, a district health board for the words Health Funding Authority, a hospital and health service.
+- Section 73(7): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).

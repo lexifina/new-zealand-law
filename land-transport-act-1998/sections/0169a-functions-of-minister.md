@@ -10,4 +10,4 @@ The functions of the Minister under this Act are—
 
 ## History
 
-- Section 169A was inserted, as from 1 December 2004, by section 6 Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.
+- Section 169A: inserted, on 1 December 2004, by section 6 of the Land Transport Amendment Act 2004 (2004 No 96).

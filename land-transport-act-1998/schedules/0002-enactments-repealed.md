@@ -162,7 +162,7 @@
 
 ### Land Transport Amendment Act 1997
 
-- **(14)** 1997, No 4—The Land Transport Amendment Act 1997 (which relates to the transfer of staff).
+- **(14)** Land Transport Amendment Act 1997(1997 No 4) (which relates to the transfer of staff).
 
 ### Part 5: Enactments repealed on date or dates appointed by Order in Council
 

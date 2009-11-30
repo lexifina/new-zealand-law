@@ -16,9 +16,9 @@
 
   - **(a)** complete a notice in the prescribed form, or in a form to the same effect, acknowledging the seizure and impoundment, and setting out (if the particulars are reasonably ascertainable)—
 
-    - **(i)** the name and address of the driver; and
+    - **(i)** the full name and full address of the driver; and
 
-    - **(ii)** the name and address of the transport service operator, if different from the driver; and
+    - **(ii)** the full name and full address of the transport service operator, if different from the driver; and
 
     - **(iii)** the year of manufacture and make of the vehicle, and its registration plate details or vehicle identification number; and
 
@@ -36,9 +36,41 @@
 
   - **(e)** retain a copy of the notice for 12 months.
 
+- **(2A)** The driver of a motor vehicle seized or impounded under this section must, if requested to do so by an enforcement officer,—
+
+  - **(a)** provide the driver’s—
+
+    - **(i)** full name; and
+
+    - **(ii)** full address; and
+
+    - **(iii)** date of birth; and
+
+    - **(iv)** occupation; and
+
+    - **(v)** telephone number; and
+
+    - **(vi)** driver licence number:
+
+  - **(b)** provide, if known to the driver and different from the driver, the transport service operator’s—
+
+    - **(i)** full name; and
+
+    - **(ii)** full address; and
+
+    - **(iii)** date of birth (if an individual); and
+
+    - **(iv)** telephone number.
+
 - **(3)** The owner of an impounded vehicle has the rights of appeal provided in sections 102 and 110.
 
-- **(4)** Personal property (other than property attached to or used in connection with the operation of the vehicle) present in a motor vehicle at the time of the seizure and impoundment must be released on request to a person who produces satisfactory evidence to the effect that he or she was lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved; and goods present in a motor vehicle at the time of the seizure and impoundment must be released subsequently to a person acting on behalf of the owner of the goods if the person produces satisfactory evidence of the owner's consent to such release.
+- **(4)** Personal property (other than property attached to or used in connection with the operation of the vehicle) present in a motor vehicle at the time of the seizure and impoundment must be released on request to a person who produces satisfactory evidence to the effect that he or she was lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved.
+
+- **(5)** Personal property present in a motor vehicle at the time of the seizure and impoundment must be released subsequently to—
+
+  - **(a)** a bailiff or constable who is executing a warrant to seize property:
+
+  - **(b)** a person acting on behalf of the owner of the goods if the person produces satisfactory evidence of the owner's consent to such release.
 
 - **(5)** An enforcement officer does not have to seize or impound a motor vehicle if the officer has good cause to suspect that the vehicle is a stolen vehicle or had been converted, is a write-off, or has suffered severe damage.
 
@@ -55,3 +87,8 @@
 ## History
 
 - Section 96A: inserted, on 1 October 2007, by section 51 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 96A(2)(a)(i): amended, on 1 December 2009, by section 23(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96A(2)(a)(ii): amended, on 1 December 2009, by section 23(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96A(2A): inserted, on 1 December 2009, by section 23(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96A(4): substituted, on 1 December 2009, by section 23(4) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96A first subsection (5): inserted, on 1 December 2009, by section 23(4) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).

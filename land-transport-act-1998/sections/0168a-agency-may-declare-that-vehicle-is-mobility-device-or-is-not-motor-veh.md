@@ -20,7 +20,7 @@
 
 ## History
 
-- Section 168A was inserted, as from 22 June 2005, by section 80 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 168A: inserted, on 22 June 2005, by section 80 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 168A heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 168A(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 168A(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

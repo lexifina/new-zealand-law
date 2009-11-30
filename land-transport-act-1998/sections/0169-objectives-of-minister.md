@@ -8,4 +8,4 @@ The objectives of the Minister under this Act are—
 
 ## History
 
-- Section 169 was substituted, as from 1 December 2004, by section 6 Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.
+- Section 169: substituted, on 1 December 2004, by section 6 of the Land Transport Amendment Act 2004 (2004 No 96).

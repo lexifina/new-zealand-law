@@ -35,4 +35,4 @@
 - Section 19(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 19(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 19(7): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 19 was amended, as from 1 December 2004, by section 10 Land Transport Amendment Act 2004 (2004 No 96) by omitting the word Safety wherever it occurs. *See* section 12 of that Act for the transitional provisions relating to rules.
+- Section 19: amended, on 1 December 2004, by section 10 of the Land Transport Amendment Act 2004 (2004 No 96).

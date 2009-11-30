@@ -30,4 +30,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 9 October 2006, by section 35 Summary Proceedings Amendment Act 2006 (2006 No 13) by substituting the words must be in the form prescribed by regulations made under this Act, and for the words may be in a form prescribed by regulations made under this Act or by regulations made under the Summary Proceedings Act 1957, but, if the form is prescribed under this Act, the reminder notice.
+- Section 140(1): amended, on 9 October 2006, by section 35 of the Summary Proceedings Amendment Act 2006 (2006 No 13).

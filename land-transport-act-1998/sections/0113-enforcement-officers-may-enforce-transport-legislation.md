@@ -2,13 +2,13 @@
 
 - **(1)** An enforcement officer in uniform or in possession of a warrant or other evidence of his or her authority as an enforcement officer may enforce the provisions of—
 
-  - **(a)** The Transport Act 1962, the Local Government Act 1974, the Local Government Act 2002, the Road User Charges Act 1977, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Public Transport Management Act 2008, the Government Roading Powers Act 1989, the Railways Act 2005, the Land Transport Management Act 2003, and this Act:
+  - **(a)** the Transport Act 1962, the Local Government Act 1974, the Local Government Act 2002, the Road User Charges Act 1977, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Public Transport Management Act 2008, the Government Roading Powers Act 1989, the Railways Act 2005, the Land Transport Management Act 2003, and this Act:
 
   - **(b)** Regulations and rules and bylaws in force under any Acts mentioned in paragraph (a).
 
 - **(2)** Without limiting any other powers conferred on an enforcement officer, an enforcement officer, in enforcing any provisions referred to in subsection (1), may at any time—
 
-  - **(a)** direct a person on a road (whether or not in charge of a vehicle) to give the person's name and address and date of birth, or such of those particulars as the enforcement officer may specify, and give any other particulars required as to the person's identity, and (unless the person is for the time being detained or under arrest under any enactment) give such information as is within the person's knowledge and as may lead to the identification of the driver or person in charge of a vehicle:
+  - **(a)** direct a person on a road (whether or not in charge of a vehicle) to give the person's full name, full address, date of birth, occupation, and telephone number, or such of those particulars as the enforcement officer may specify, and give any other particulars required as to the person's identity, and (unless the person is for the time being detained or under arrest under any enactment) give such information as is within the person's knowledge and as may lead to the identification of the driver or person in charge of a vehicle:
 
   - **(b)** inspect, test, and examine—
 
@@ -40,7 +40,8 @@
 
 - Section 113(1)(a): amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 113(1)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (1)(a) was amended, as from 1 July 2003, by 2section 62 Local Government Act 2002 (2002 No 84) by inserting the words the Local Government Act 2002, after the words Local Government Act 1974,. *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-- Subsection (1)(a) was amended, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118) by inserting the words the Land Transport Management Act 2003, after the words the Railway Safety and Corridor Management Act 1992,. *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
-- Subsection (1)(a) was amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by substituting the expression Railways Act 2005 for the expression Railway Safety and Corridor Management Act 1992. *See* sections 105 to 111 of that Act as to the transitional provisions.
+- Section 113(1)(a): amended, on 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84).
+- Section 113(1)(a): amended, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+- Section 113(1)(a): amended, on 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37).
+- Section 113(2)(a): amended, on 1 December 2009, by section 29 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 113(2)(f): added, on 1 October 2007, by section 62 of the Land Transport Amendment Act 2005 (2005 No 77).

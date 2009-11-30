@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118) by inserting the words the fact that a toll has not been paid in respect of the vehicle, after the words traffic control device,. *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
+- Section 145(1): amended, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).

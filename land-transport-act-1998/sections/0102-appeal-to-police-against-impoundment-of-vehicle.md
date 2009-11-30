@@ -12,9 +12,9 @@
 
   - **(e)** the driver drove the vehicle in a serious medical emergency (which for the purpose of this paragraph includes carrying a person who is about to give birth); or
 
-  - **(f)** if section 96(1A) applies, the owner did not know and could not reasonably be expected to know that the operator of the vehicle would contravene section 22A(1) or (3) (whichever applies); or
+  - **(f)** if section 96(1A), (1AA), or (1AB) applies, the owner did not know and could not reasonably be expected to know that the operator of the vehicle would contravene section 22A(1) or (3), 22AF, or 114(1) or (2) (whichever applies); or
 
-  - **(g)** if section 96(1A) applies, the owner took all reasonable steps to prevent the operator of the vehicle from contravening section 22A(1) or (3) (whichever applies); or
+  - **(g)** if section 96(1A), (1AA), or (1AB) applies, the owner took all reasonable steps to prevent the operator of the vehicle from contravening section 22A(1) or (3), 22AF, or 114(1) or (2) (whichever applies); or
 
   - **(h)** if section 96A applies, the owner did not know, and could not reasonably have been expected to know, that the operator of the transport service in which the vehicle was being used—
 
@@ -24,7 +24,7 @@
 
     - **(iii)** did not hold a transport service licence and had previously been forbidden to operate a transport service.
 
-- **(2)** An appeal under this section must be set out in a statutory declaration.
+- **(2)** An appeal under this section must be set out in a statutory declaration and lodged no later than 14 days after the date on which the vehicle is seized and impounded.
 
 - **(3)** An enforcement officer authorised for the purpose by the Commissioner may hear and determine the appeal, and, if satisfied that a ground referred to in subsection (1) has been established,-
 
@@ -45,8 +45,9 @@
 - Section 102(1): amended, on 1 October 2007, by section 56(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 102(1)(b): amended, on 1 October 2007, by section 56(2)(a) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 102(1)(b): amended, on 1 October 2007, by section 56(2)(b) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Subsection (1)(e) was amended, as from 2 May 2003, by section 9(1) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11) by adding the word ; or.
-- Subsection (1)(f) and (g) were inserted, as from 2 May 2003, by section 9(1) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
-- Section 102(1)(g): amended, on 1 October 2007, by section 56(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 102(1)(e): amended, on 2 May 2003, by section 9(1) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 102(1)(f): substituted, on 1 December 2009, by section 27(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 102(1)(g): substituted, on 1 December 2009, by section 27(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 102(1)(h): added, on 1 October 2007, by section 56(3) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Subsection (3) was substituted, as from 2 May 2003, by section 9(2) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 102(2): amended, on 1 December 2009, by section 27(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 102(3): substituted, on 2 May 2003, by section 9(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).

@@ -68,10 +68,10 @@
 
 ## History
 
-- Subsection (1)(a) was substituted, as from 16 January 2006, by section 49(1) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsection (1)(c) was substituted, as from 16 January 2006, by section 49(2) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsection (1A) was inserted, as from 29 December 2001, by section 10(1) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
-- Subsection (1A) was amended, as from 16 January 2006, by section 49(3) Land Transport Amendment Act 2005 (2005 No 77) by substituting the expression 650 for the expression 800. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsection (1A)(b) was amended, as from 16 January 2006, by section 49(4) Land Transport Amendment Act 2005 (2005 No 77) by substituting the expression 130 for the expression 160. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsection (8) was inserted, as from 29 December 2001, by section 10(2) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
-- Subsection (8)(a) was amended, as from 16 January 2006, by section 49(5) Land Transport Amendment Act 2005 (2005 No 77) by substituting the expression 130 for the expression 160. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 95(1)(a): substituted, on 16 January 2006, by section 49(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 95(1)(c): substituted, on 16 January 2006, by section 49(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 95(1A): inserted, on 29 December 2001, by section 10(1) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 95(1A): amended, on 16 January 2006, by section 49(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 95(1A)(b): amended, on 16 January 2006, by section 49(4) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 95(8): inserted, on 29 December 2001, by section 10(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 95(8)(a): amended, on 16 January 2006, by section 49(5) of the Land Transport Amendment Act 2005 (2005 No 77).

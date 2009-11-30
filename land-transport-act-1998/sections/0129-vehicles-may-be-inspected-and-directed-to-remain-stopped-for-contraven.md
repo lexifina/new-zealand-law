@@ -18,4 +18,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by omitting the words (other than a rail service vehicle). *See* sections 105 to 111 of that Act as to the transitional provisions.
+- Section 129(1): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).

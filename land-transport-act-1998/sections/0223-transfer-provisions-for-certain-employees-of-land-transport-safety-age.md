@@ -38,7 +38,7 @@
 
 - Section 223 heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 223(1)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (1)(a)(ii) was amended, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118) by inserting the words or Part 2 of the Land Transport Management Act 2003. *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
+- Section 223(1)(a)(ii): amended, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 11).
 - Section 223(1)(a)(iii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 223(1)(a)(iv): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 223(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

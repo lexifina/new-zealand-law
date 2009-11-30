@@ -18,5 +18,5 @@
 
 ## History
 
-- Subsection (3) was amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by inserting the words or rail vehicle after the word vehicle wherever it appears. *See* sections 105 to 111 of that Act as to the transitional provisions.
-- Subsection (4) was inserted, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37). *See* sections 105 to 111 of that Act as to the transitional provisions.
+- Section 148(3): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 148(4): inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).

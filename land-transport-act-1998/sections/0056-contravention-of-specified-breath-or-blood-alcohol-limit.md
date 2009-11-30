@@ -24,6 +24,6 @@
 
 ## History
 
-- Subsection (4) was amended, as from 16 January 2006, by section 31(1) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words any of sections 58(1), 60(1), or 61(1) or (2) for the words section 58(1) or section 60(1). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsection (4)(b) was amended, as from 16 January 2006, by section 31(2) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words more than 1 year for the words 1 year or more. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsection (4A) was inserted, as from 16 January 2006, by section 31(3) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 56(4): amended, on 16 January 2006, by section 31(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 56(4)(b): amended, on 16 January 2006, by section 31(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 56(4A): inserted, on 16 January 2006, by section 31(3) of the Land Transport Amendment Act 2005 (2005 No 77).

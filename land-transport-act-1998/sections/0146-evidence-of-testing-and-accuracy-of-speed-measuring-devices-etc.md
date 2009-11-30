@@ -16,5 +16,5 @@
 ## History
 
 - Section 146(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (1) was amended, as from 19 December 2001, by section 11 Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104) by substituting the words a speeding offence against any bylaws or enactment, any other offence against this Act, or an offence against the Road User Charges Act 1977 for the words an offence against this Act. *See* section 15 of that Act for savings provisions relating to certificates of accuracy.
-- Subsection (1) was amended, as from 22 June 2005, by section 74 Land Transport Amendment Act 2005 (2005 No 77) by substituting the word proof for the word evidence. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 146(1): amended, on 19 December 2001, by section 11 of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 146(1): amended, on 22 June 2005, by section 74 of the Land Transport Amendment Act 2005 (2005 No 77).

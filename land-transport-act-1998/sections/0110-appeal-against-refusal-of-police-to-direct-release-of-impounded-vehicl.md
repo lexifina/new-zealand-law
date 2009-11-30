@@ -2,6 +2,10 @@
 
 - **(1)** A person who unsuccessfully appeals to an enforcement officer under section 102 may, on any grounds set out in subsection (1) of that section, appeal to a District Court against the decision under that section.
 
+- **(1A)** If a person fails to lodge an appeal under section 102 within the time specified, the person may, if an enforcement officer agrees, appeal to a District Court.
+
+- **(1B)** An enforcement officer may agree in writing to an appeal under subsection (1A) if the enforcement officer is satisfied that there are exceptional circumstances that prevented the filing of the appeal within the time specified under section 102(2).
+
 - **(2)** The court must determine the appeal on 1 or more of the applicable grounds set out in subsection (1) or subsection (5) of section 102 and may not consider any other grounds.
 
 - **(3)** The court may—
@@ -16,5 +20,7 @@
 
 ## History
 
-- Subsection (2) was amended, as from 2 May 2003, by section 10(1) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11) by inserting the word applicable before the words grounds set out.
-- Subsection (3) was substituted, as from 2 May 2003, by section 10(2) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 110(1A): inserted, on 1 December 2009, by section 28 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 110(1B): inserted, on 1 December 2009, by section 28 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 110(2): amended, on 2 May 2003, by section 10(1) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 110(3): substituted, on 2 May 2003, by section 10(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).

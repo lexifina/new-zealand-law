@@ -19,4 +19,4 @@ Without limiting the powers conferred by section 167, the Governor-General may f
 ## History
 
 - Section 216(b): amended, on 29 June 2009, by section 28 of the Land Transport Amendment Act 2009 (2009 No 17).
-- Paragraph (d) was inserted, as from 22 June 2005, by section 88 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 216(d): inserted, on 22 June 2005, by section 88 of the Land Transport Amendment Act 2005 (2005 No 77).

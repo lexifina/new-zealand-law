@@ -154,10 +154,10 @@ Item repealed.
 
 *Amendment(s) incorporated in the Act(s).*
 
-> The item relating to the Income Tax Act 1994 was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+> The item relating to the Income Tax Act 1994: repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 
-> The item relating to the Criminal Justice Act 1985 was repealed, as from 30 June 2002, by section 187 Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+> The item relating to the Criminal Justice Act 1985: repealed, on 30 June 2002, by section 187 Sentencing Act 2002 (2002 No 9).
 
-> The items relating sections 37S(1)(h), 587(1), 588(1), 589, 590, and 709A(1) of the Local Government Act 1974 were repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+> The items relating sections 37S(1)(h), 587(1), 588(1), 589, 590, and 709A(1) of the Local Government Act 1974: repealed, on 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84).
 
-> The item relating to the definition of local authority in section 2(1) of the Transport Act 1962 was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+> The item relating to the definition of local authority in section 2(1) of the Transport Act 1962: repealed, on 1 July 2003, by section 266 of the Local Government Act 2002 (2002 No 84).

@@ -8,7 +8,7 @@
 
     - **(ii)** passing the tests and examinations approved by the Agency for that purpose; and
 
-  - **(b)** The Agency may issue a new licence or endorse the existing licence.
+  - **(b)** The Agency may issue a new licence.
 
 - **(1A)** If a person to whom subsection (1) applies has passed the appropriate theory test, the Agency may—
 
@@ -20,10 +20,11 @@
 
 ## History
 
-- The heading to section 83 was amended, as from 16 January 2006, by section 43(1) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words approved tests or courses for the words prescribed tests. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsection (1)(a) was substituted, as from 16 January 2006, by section 43(2) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 83 heading: amended, on 16 January 2006, by section 43(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 83(1)(a): substituted, on 16 January 2006, by section 43(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 83(1)(a)(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 83(1)(a)(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 83(1)(b): amended, on 1 December 2009, by section 19 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 83(1)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (1A) was inserted, as from 16 January 2006, by section 43(3) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 83(1A): inserted, on 16 January 2006, by section 43(3) Land Transport Amendment Act 2005 (2005 No 77).
 - Section 83(1A): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

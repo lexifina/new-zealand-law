@@ -20,11 +20,19 @@
 
     - **(ii)** had been convicted of 2 or more previous offences against any of sections 56(1) or (2), 58(1), 60(1), or 61(1) or (2) within the last 4 years.
 
-- **(1A)** An enforcement officer may seize and impound, or seize and authorise the impoundment of, a motor vehicle for 28 days if the officer believes on reasonable grounds that a person—
+- **(1AA)** An enforcement officer must, if practicable, seize and impound, or seize and authorise the impoundment of, a motor vehicle for 28 days if the officer believes on reasonable grounds that—
+
+  - **(a)** the driver operated the vehicle in a manner that breached a qualifying bylaw; and
+
+  - **(b)** the vehicle is subject to a warning notice attached under section 22AF.
+
+- **(1A)** An enforcement officer must, if practicable, seize and impound, or seize and authorise the impoundment of, a motor vehicle for 28 days if the officer believes on reasonable grounds that a person—
 
   - **(a)** operated the vehicle in a race, or in an unnecessary exhibition of speed or acceleration, on a road in contravention of section 22A(1); or
 
   - **(b)** without reasonable excuse, operated the vehicle on a road in a manner that caused the vehicle to undergo sustained loss of traction in contravention of section 22A(3).
+
+- **(1AB)** An enforcement officer may seize and impound, or seize and authorise the impoundment of, a motor vehicle for 28 days if the officer believes on reasonable grounds that a person driving the vehicle has failed to stop as signalled, requested, or required under section 114(1) or (2).
 
 - **(1B)** An enforcement officer who seizes and impounds (or authorises the impoundment of) a motor vehicle under subsection (1A) must, by means of a notice in the form approved for the purposes of section 115(1), direct that the vehicle is not to be driven on a road.
 
@@ -42,7 +50,7 @@
 
   - **(a)** complete a notice in the prescribed form, or in a form to the same effect, acknowledging the seizure and impoundment, and setting out (if the particulars are reasonably ascertainable)—
 
-    - **(i)** the name and address of the driver; and
+    - **(i)** the full name and full address of the driver; and
 
     - **(ii)** the year and make of the vehicle, and its registration plate details or vehicle identification number; and
 
@@ -62,15 +70,49 @@
 
   - **(e)** retain a copy of the notice for 12 months.
 
+- **(2A)** The driver of a motor vehicle seized or impounded under this section must, if requested to do so by an enforcement officer,—
+
+  - **(a)** provide the driver's—
+
+    - **(i)** full name; and
+
+    - **(ii)** full address; and
+
+    - **(iii)** date of birth; and
+
+    - **(iv)** occupation; and
+
+    - **(v)** telephone number; and
+
+    - **(vi)** driver licence number:
+
+  - **(b)** provide, if known to the driver and the driver is not the registered person, the registered person's—
+
+    - **(i)** full name; and
+
+    - **(ii)** full address; and
+
+    - **(iii)** date of birth; and
+
+    - **(iv)** occupation; and
+
+    - **(v)** telephone number.
+
 - **(3)** The owner of an impounded vehicle has the rights of appeal provided in sections 102 and 110.
 
-- **(4)** Personal property (other than property attached to or used in connection with the operation of the vehicle) present in a motor vehicle at the time of the seizure and impoundment must be released on request to a person who produces satisfactory evidence to the effect that he or she was lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved; and goods present in a motor vehicle at the time of the seizure and impoundment must be released subsequently to a person acting on behalf of the owner of the goods if the person produces satisfactory evidence of the owner's consent to such release.
+- **(4)** Personal property (other than property attached to or used in connection with the operation of the vehicle) present in a motor vehicle at the time of the seizure and impoundment must be released on request to a person who produces satisfactory evidence to the effect that he or she was lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved.
+
+- **(4A)** Personal property present in a motor vehicle at the time of the seizure and impoundment must be released subsequently to—
+
+  - **(a)** a bailiff or constable who is executing a warrant to seize property:
+
+  - **(b)** a person acting on behalf of the owner of the goods if the person produces satisfactory evidence of the owner's consent to such release.
 
 - **(5)** An enforcement officer does not have to seize or impound a motor vehicle if the officer has good cause to suspect that the vehicle is a stolen vehicle or had been converted, is a write-off, or has suffered severe damage.
 
 - **(6)** A vehicle to which a notice under this section relates must be released to the owner if—
 
-  - **(a)** the Police have decided finally that proceedings will not be taken against the person who drove the vehicle in circumstances referred to in subsection (1) or operated the vehicle in circumstances referred to in subsection (1A), or such proceedings have been taken and the person is acquitted; and
+  - **(a)** the Police have decided finally that proceedings will not be taken against the person who drove the vehicle in circumstances referred to in subsection (1) or operated the vehicle in circumstances referred to in subsection (1A) or (1AA) or failed to stop in the circumstances referred to in subsection (1AB), or such proceedings have been taken and the person is acquitted; and
 
   - **(b)** the vehicle has not already been released.
 
@@ -96,15 +138,26 @@
 
 ## History
 
-- The heading to section 96 was amended, as from 2 May 2003, by section 8(1) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11) by omitting the words *to be*.
-- Subsection (1)(c) was amended, as from 16 January 2006, by section 50(1) Land Transport Amendment Act 2005 (2005 No 77) by adding the word ; or. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsection (1)(d) was inserted, as from 16 January 2006, by section 50(1) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsections (1A) to (1D) were inserted, as from 2 May 2003, by section 8(2) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
-- Subsection (1E) was inserted, as from 16 January 2006, by section 50(2) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsection (2)(a)(iia) was inserted, as from 2 May 2003 by section 8(3) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
-- Subsection (6)(a) was amended, as from 2 May 2003, by section 8(4) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11) by inserting the words or operated the vehicle in circumstances referred to in subsection (1A), after the expression subsection (1).
-- Subsection (6A) was inserted, as from 16 January 2006, by section 50(3) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsection (8)(a) was amended, as from 16 January 2006, by section 50(4) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words an approved course or programme for the words a traffic improvement school. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsection (8)(b) was amended, as from 16 January 2006, by section 50(5) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words course or programme for the word school. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 96 heading: amended, on 2 May 2003, by section 8(1) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 96(1)(c): amended, on 16 January 2006, by section 50(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 96(1)(d): inserted, on 16 January 2006, by section 50(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 96(1AA): inserted, on 1 December 2009, by section 22(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96(1A): inserted, on 2 May 2003, by section 8(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 96(1A): amended, on 1 December 2009, by section 22(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96(1AB): inserted, on 1 December 2009, by section 22(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96(1B): inserted, on 2 May 2003, by section 8(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 96(1C): inserted, on 2 May 2003, by section 8(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 96(1D): inserted, on 2 May 2003, by section 8(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 96(1E): inserted, on 16 January 2006, by section 50(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 96(2)(a)(i): amended, on 1 December 2009, by section 22(4) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96(2)(a)(iia): inserted, on 2 May 2003 by section 8(3) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 96(2A): inserted, on 1 December 2009, by section 22(5) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96(4): substituted, on 1 December 2009, by section 22(6) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96(4A): inserted, on 1 December 2009, by section 22(6) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96(6)(a): amended, on 1 December 2009, by section 22(7) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96(6)(a): amended, on 2 May 2003, by section 8(4) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 96(6A): inserted, on 16 January 2006, by section 50(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 96(8)(a): amended, on 16 January 2006, by section 50(4) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 96(8)(b): amended, on 16 January 2006, by section 50(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(8)(b)(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (9) was inserted, as from 2 May 2003, by section 8(5) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 96(9): inserted, on 2 May 2003, by section 8(5) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).

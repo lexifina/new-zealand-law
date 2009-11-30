@@ -4,4 +4,4 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 ## History
 
-- Section 43A was inserted, as from 22 June 2005, by section 27 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 43A: inserted, on 22 June 2005, by section 27 of the Land Transport Amendment Act 2005 (2005 No 77).

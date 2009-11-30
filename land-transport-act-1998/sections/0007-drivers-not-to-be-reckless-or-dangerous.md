@@ -6,5 +6,5 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 22 June 2005, by section 6(1) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsection (2) was amended, as from 22 June 2005, by section 6(2) Land Transport Amendment Act 2005 (2005 No 77) by omitting the words on a road in both places where they occur. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 7(1): substituted, on 22 June 2005, by section 6(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 7(2): amended, on 22 June 2005, by section 6(2) of the Land Transport Amendment Act 2005 (2005 No 77).

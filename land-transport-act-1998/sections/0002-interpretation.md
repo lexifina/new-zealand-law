@@ -16,7 +16,7 @@
 
   - **(a)** a person who is designated by the Science Minister, by notice in the *Gazette*, as the analyst in charge of an approved laboratory; or
 
-  - **(b)** a person who works in an approved laboratory and who is authorised, by the analyst in charge of that laboratory, to act as an approved analyst, either generally or in a particular case:
+  - **(b)** a person who works in an approved laboratory and who is authorised, by the analyst in charge of that laboratory, to act as an approved analyst, either generally or in a particular case
 
   **approved health authority** means an institution approved by the Minister, with the agreement of the Minister of Health, for the purposes of section 209
 
@@ -34,7 +34,7 @@
 
   - **(b)** if the longitudinal centre line of an axle of a motor vehicle is less than 1 metre distant from the longitudinal centre line of another axle, the 2 axles are to be treated as 1 axle (*a dual axle*):
 
-  - **(c)** for the purposes of measuring the distance of a dual axle from any other axle, the measurement must be taken from the longitudinal centre line of that 1 of the 2 axles comprising the dual axle which is nearer to the axle from which the distance is to be measured:
+  - **(c)** for the purposes of measuring the distance of a dual axle from any other axle, the measurement must be taken from the longitudinal centre line of that 1 of the 2 axles comprising the dual axle which is nearer to the axle from which the distance is to be measured
 
   **blood specimen** means a specimen of venous blood taken in accordance with normal medical procedures
 
@@ -44,16 +44,6 @@
 
   **blood test fee** means the fee for the analysis of a blood specimen prescribed by the Minister of Police, by notice in the *Gazette*, under section 67
 
-  **Board**
-
-> Board: this definition was repealed, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
-
-  **Board** and **Transfund**
-
-> Board and Transfund: this definition was inserted, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
-
-> Board and Transfund: this definition was repealed, as from 1 December 2004, by section 3(1) Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.
-
   **breath screening device** means a device of a kind approved for the purpose of breath screening tests by the Minister of Police, by notice in the *Gazette*
 
   **breath screening test** means a test carried out by means of a breath screening device in a manner prescribed in respect of that device by the Minister of Police, by notice in the *Gazette*
@@ -61,8 +51,6 @@
   **carriage** includes haulage
 
   **certificate of compliance** means a certificate given under section 75A by a person authorised by the Science Minister
-
-> certificate of compliance: this definition was inserted, as from 29 December 2001, by section 4(1) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 
   **certificate of loading** means a certificate of loading issued under the regulations or the rules
 
@@ -72,13 +60,19 @@
 
   **compulsory impairment test** means a test, carried out in a manner prescribed by the Minister of Police by notice in the *Gazette*, to determine whether a person’s capacity to drive is impaired
 
-  **Conclusive evidential breath-testing device**
-
-> Conclusive evidential breath-testing device: this definition was repealed, as from 29 December 2001, by section 4(2) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
-
   **control**, in relation to a transport service or a proposed or approved taxi organisation, means direct or indirect control of the management of the whole or part of the transport service or taxi organisation by a shareholding or the holding of any position (however described) in the management of the whole or part of the transport service or taxi organisation that gives the person a significant influence on the operation of the whole or part of the service or organisation (whether or not other persons are also involved)
 
   **Court** means a District Court
+
+  **cruising** means driving repeatedly in the same direction over the same section of a road in a motor vehicle in a manner that—
+
+  - **(a)** draws attention to the power or sound of the engine of the motor vehicle being driven; or
+
+  - **(b)** creates a convoy that—
+
+    - **(i)** is formed otherwise than in trade; and
+
+    - **(ii)** impedes traffic flow
 
   **cumulative work day** means a period—
 
@@ -100,8 +94,6 @@
 
   **doctor's surgery** means a medical practitioner's surgery or any other place where a medical examination or medical care or treatment is carried out or given
 
-> Doctor's surgery: this definition was amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word registered. *See* sections 178 to 227 of that Act as to the transitional provisions.
-
   **drink** means alcoholic drink
 
   **driver**, in relation to a vehicle, includes the rider of the motor cycle or moped or bicycle; and *drive* has a corresponding meaning
@@ -122,7 +114,7 @@
 
     - **(ii)** for which an infringement notice is issued by an employee of the local authority or on behalf of the local authority:
 
-  - **(e)** a public road controlling authority that is an enforcement authority for the purposes of an Order in Council made under section 46 of the Land Transport Management Act 2003, in the case of an infringement offence that is a toll offence.
+  - **(e)** a public road controlling authority that is an enforcement authority for the purposes of an Order in Council made under section 46 of the Land Transport Management Act 2003, in the case of an infringement offence that is a toll offence
 
   **enforcement officer** means—
 
@@ -130,7 +122,7 @@
 
   - **(b)** A non-sworn member of the Police who is authorised for the purpose by the Commissioner:
 
-  - **(c)** A person who is appointed to that office by warrant under section 208 or who holds that office by virtue of this Act:
+  - **(c)** A person who is appointed to that office by warrant under section 208 or who holds that office by virtue of this Act
 
   **evidence of vehicle inspection**, in relation to a vehicle, means any certificate, label, or document issued under this Act as evidence of the completion of the periodic vehicle inspection requirements in respect of that vehicle
 
@@ -146,7 +138,7 @@
 
   - **(b)** an airport fire brigade; and
 
-  - **(c)** the employed firefighters or other members of any fire brigade referred to in this definition:
+  - **(c)** the employed firefighters or other members of any fire brigade referred to in this definition
 
   **former enactment** means a provision of the Transport Act 1962, or of Part 2 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986, or of the Land Transport Act 1993, repealed by this Act
 
@@ -194,7 +186,7 @@
 
   - **(b)** if evidence is adduced in respect of any but not all of the 3 weights referred to in paragraph (a), the greater of the weights, or (as the case may be) the only weight, in respect of which evidence is adduced:
 
-  - **(c)** if evidence is not adduced in respect of any of the weights referred to in paragraph (a), the total of the unladen weight of the vehicle and the weight of the maximum load that the vehicle may safely carry:
+  - **(c)** if evidence is not adduced in respect of any of the weights referred to in paragraph (a), the total of the unladen weight of the vehicle and the weight of the maximum load that the vehicle may safely carry
 
   **gross weight**, in relation to a vehicle or combination of vehicles, means the weight of the vehicle or of the vehicles comprising the combination, together with the load that the vehicle or (as the case may be) the vehicles are for the time being carrying, including equipment and accessories; and, for the purposes of this Act and of the regulations and the rules, and without limiting the methods by which the gross weight of a vehicle may be determined, the gross weight of a vehicle may be determined by adding the weight on its axles or groups of axles
 
@@ -218,11 +210,7 @@
 
   - **(ca)** a toll offence:
 
-  - **(d)** any other offence against this Act or any other enactment that is specified as an infringement offence against this Act (other than an offence that carries a penalty of imprisonment or mandatory disqualification from holding or obtaining a driver licence):
-
-  **Invalid carriage**
-
-> Invalid carriage: this definition was repealed, as from 22 June 2005, by section 4(2) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+  - **(d)** any other offence against this Act or any other enactment that is specified as an infringement offence against this Act (other than an offence that carries a penalty of imprisonment or mandatory disqualification from holding or obtaining a driver licence)
 
   **land transport** means transport on land by any means and the infrastructure facilitating such transport; and includes rail, surface-effect vehicles, and harbour ferries
 
@@ -232,7 +220,7 @@
 
   - **(a)** registers kept under this Act, the Railways Act 2005, ; and
 
-  - **(b)** other information and records relating to vehicle and operator licensing kept by the Agency:
+  - **(b)** other information and records relating to vehicle and operator licensing kept by the Agency
 
   **large passenger service vehicle** means any passenger service vehicle that is designed or adapted to carry more than 12 persons (including the driver)
 
@@ -244,11 +232,9 @@
 
     - **(ii)** licensed for a specified purpose or to carry out a specified activity, including an authority conferred by an endorsement on a driver licence:
 
-  - **(b)** in relation to a vehicle, licensed under Part 1 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986:
+  - **(b)** in relation to a vehicle, licensed under Part 1 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986
 
   **light rail vehicle** has the same meaning as in section 4(1) of the Railways Act 2005
-
-> light rail vehicle: this definition was inserted, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37). *See* sections 105 to 111 of that Act as to the transitional provisions.
 
   **light rental service vehicle** means a rental service vehicle having a gross laden weight of not more than 3 500 kg
 
@@ -258,11 +244,9 @@
 
   - **(b)** includes covers, ropes, ties, blocks, tackles, barrows, or other equipment or object used in the securing or containing of loads on vehicles or the loading or unloading of vehicles, whether or not any other load is on the vehicle; but
 
-  - **(c)** does not include animal wastes discharged from animals being carried on a vehicle at the time:
+  - **(c)** does not include animal wastes discharged from animals being carried on a vehicle at the time
 
   **local authority** means any regional council or territorial authority within the meaning of the Local Government Act 2002
-
-> Local authority: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
   **logbook** means a logbook that is in a form approved by the Agency in accordance with the rules, and includes any alternative means approved under section 30ZG
 
@@ -278,25 +262,13 @@
 
   - **(c)** a medical laboratory technologist
 
-> medical officer: this definition was substituted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
-
   **medical laboratory technologist** means a health practitioner who is, or is deemed to be, registered with the Medical Laboratory Science Board continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medical laboratory science
 
-> medical laboratory technologist: this definition was inserted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
-
   **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
-
-> medical practitioner: this definition was inserted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
-
-  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
-
-> medical practitioner: this definition was inserted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
 
   **member** means a person appointed as a member of the Agency
 
   **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act or the relevant Part or provision of this Act
-
-> Minister: this definition was substituted, as from 1 December 2004, by section 3(1) and (2) Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.
 
   **Minister of Police** means, subject to any enactment, the Minister who, under authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the Police
 
@@ -344,25 +316,17 @@
 
   - **(c)** any offence against regulations made under this Act or the Transport (Vehicle and Driver Registration and Licensing) Act 1986, or against the Transport Act 1962 or any regulations or bylaws made under that Act, that is declared by regulations under this Act to be a moving vehicle offence for the purposes of this definition; or
 
-  - **(d)** a toll offence:
-
-> Moving vehicle offence: paragraph (c) of this definition was amended, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118) by inserting the expression ; or. *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
-
-> Moving vehicle offence: paragraph (d) of this definition was inserted, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
+  - **(d)** a toll offence
 
   **novice driver** has the meaning specified by the rules
 
   **nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
 
-> nurse: this definition was inserted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
-
   **offence against this Act** includes an offence against or prescribed by the regulations
 
   **operate**, in relation to a vehicle, means to drive or use the vehicle on a road, or to cause or permit the vehicle to be on a road or to be driven on a road, whether or not the person is present with the vehicle; and **operator** has a corresponding meaning
 
-  **optometrist** means a health practitioner who is, or is deemed to be, registered with the Optometrists and Dispensing Opticians Board continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of optometry.
-
-> optometrist: this definition was inserted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
+  **optometrist** means a health practitioner who is, or is deemed to be, registered with the Optometrists and Dispensing Opticians Board continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of optometry
 
   **organised criminal activity** means an activity that—
 
@@ -428,10 +392,6 @@
 
   **passive breath-testing device** means a passive breath-testing device of a kind approved by the Minister of Police, by notice in the *Gazette*
 
-  **Performance agreement**
-
-> Performance agreement: this definition was repealed, as from 1 December 2004, by section 3(1) Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.
-
   **positive evidential breath test** means an evidential breath test that indicates that the proportion of alcohol in the breath of the person who underwent the test,—
 
   - **(a)** in any case, exceeds 400 micrograms of alcohol per litre of breath; or
@@ -442,19 +402,23 @@
 
   **premises**, in sections 130 and 131, includes a vehicle, rail vehicle, carriage, box, or receptacle; but does not include a dwelling or Maori reservation constituted by or under the Maori Affairs Act 1953 or Part 17 of Te Ture Whenua Maori Act 1993
 
-> Premises: this definition was amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by inserting the words rail vehicle, after the word vehicle,. *See* sections 105 to 111 of that Act as to the transitional provisions.
-
   **prescribed** means,—
 
   - **(a)** in relation to a matter under this Act, prescribed by this Act or by regulations, rules, or notice made under this Act:
 
-  - **(b)** in relation to a matter prescribed under any other enactment, prescribed in accordance with that enactment:
+  - **(b)** in relation to a matter prescribed under any other enactment, prescribed in accordance with that enactment
 
   **prescription medicine** has the same meaning as in section 3(3) of the Medicines Act 1981
 
   **private analyst** means a person qualified by academic or technical training in chemical or biochemical analysis; and includes a body corporate or organisation that employs such a person
 
   **proceedings**, in relation to an infringement offence, means proceedings under the Summary Proceedings Act 1957; and includes the issue of an infringement notice under section 139
+
+  **qualifying bylaw** means a bylaw made by a road controlling authority under section 22AB(1)(b) of this Act, section 72(1)(d) of the Transport Act 1962, section 684(1)(13) of the Local Government Act 1974, or section 145 of the Local Government Act 2002 for the stated purpose of—
+
+  - **(a)** restricting or placing conditions on the racing of motor vehicles or any associated activities:
+
+  - **(b)** controlling or restricting cruising or any associated activities
 
   **qualifying drug**—
 
@@ -542,39 +506,17 @@
 
   **rail operator** has the same meaning as in section 4(1) of the Railways Act 2005
 
-> rail operator: this definition was inserted, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37). *See* sections 105 to 111 of that Act as to the transitional provisions.
-
   **rail participant** has the same meaning as in section 4(1) of the Railways Act 2005
-
-> rail participant: this definition was inserted, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37). *See* sections 105 to 111 of that Act as to the transitional provisions.
-
-  **Rail service operator**
-
-> Rail service operator: this definition was repealed, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37). *See* sections 105 to 111 of that Act as to the transitional provisions.
-
-  **Rail service vehicle**
-
-> Rail service vehicle: this definition was repealed, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37). *See* sections 105 to 111 of that Act as to the transitional provisions.
 
   **rail vehicle** has the same meaning as in section 4(1) of the Railways Act 2005
 
-> rail vehicle: this definition was inserted, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37). *See* sections 105 to 111 of that Act as to the transitional provisions.
-
   **regional council** means a regional council within the meaning of the Local Government Act 2002
-
-> Regional council: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
   **register of motor vehicles** means a register kept under section 18 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986
 
   **registered**, in relation to a vehicle, means registered under the Transport (Vehicle and Driver Registration and Licensing) Act 1986
 
-  **Registered medical practitioner**
-
-> Registered medical practitioner: this definition was repealed, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
-
-  **Registered optometrist**
-
-> Registered optometrist: this definition was repealed, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
+  **Registrar**, in relation to the execution of a warrant of confiscation, means any Registrar of the High Court or of a District Court, as the case may require, and includes a Deputy Registrar
 
   **the regulations** means regulations made under this Act and the regulations referred to in section 218
 
@@ -612,13 +554,13 @@
 
   - **(e)** all bridges, culverts, ferries, and fords forming part of a road or street or motorway, or a place referred to in paragraph (d):
 
-  - **(f)** all sites at which vehicles may be weighed for the purposes of this Act or any other enactment:
+  - **(f)** all sites at which vehicles may be weighed for the purposes of this Act or any other enactment
 
   **road controlling authority**, in relation to a road,—
 
   - **(a)** means the authority, body, or person having control of the road; and
 
-  - **(b)** includes a person acting under and within the terms of a delegation or authorisation given by the controlling authority:
+  - **(b)** includes a person acting under and within the terms of a delegation or authorisation given by the controlling authority
 
   **the rules** means the ordinary rules and emergency rules made under this Act and the rules referred to in section 220
 
@@ -632,17 +574,11 @@
 
   - **(b)** an operation carried out solely for the benefit of the persons carrying it out
 
-  **Service charter**
-
-> Service charter: this definition was repealed, as from 1 December 2004, by section 3(1) Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.
-
   **site**, in section 147, means a site where a dynamic axle weigher is used
 
   **small passenger service vehicle** means any passenger service vehicle that is designed or adapted to carry 12 or fewer persons (including the driver)
 
-  **special vehicle lane** has the meaning given to it in clause 1.6 of the Land Transport (Road User) Rule 2004.
-
-> special vehicle lane: this definition was inserted, as from 28 June 2006, by section 4(2) Land Transport Amendment Act (No 2) 2006 (2006 No 30).
+  **special vehicle lane** has the meaning given to it in clause 1.6 of the Land Transport (Road User) Rule 2004
 
   **speed limit** means a speed limit set by or under this Act, the Transport Act 1962, the Local Government Act 1974, the Government Roading Powers Act 1989, or the rules
 
@@ -662,15 +598,9 @@
 
   **territorial authority** means a territorial authority within the meaning of the Local Government Act 2002
 
-> Territorial authority: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-
   **toll** has the same meaning as in section 5 of the Land Transport Management Act 2003
 
-> toll: this definition was inserted, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
-
-  **toll offence** means an offence against section 54(1) of the Land Transport Management Act 2003.
-
-> toll offence: this definition was inserted, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
+  **toll offence** means an offence against section 54(1) of the Land Transport Management Act 2003
 
   **traction engine** means a vehicle that—
 
@@ -689,10 +619,6 @@
   - **(c)** marking or road surface treatment—
 
   used on a road for the purpose of traffic control
-
-  **Transit New Zealand**
-
-> Transit New Zealand: this definition was repealed, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
 
   **transport service**—
 
@@ -742,8 +668,6 @@
 
   **unlicensed**, in relation to a driver, includes holding an expired licence
 
-> unlicensed: this definition was inserted, as from 22 June 2005, by section 4(4) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-
   **vehicle**—
 
   - **(a)** means a contrivance equipped with wheels, tracks, or revolving runners on which it moves or is moved; and
@@ -770,13 +694,7 @@
 
     - **(ix)** any other contrivance specified by the rules not to be a vehicle for the purposes of this definition:
 
-    - **(x)** any rail vehicle:
-
-> Vehicle: paragraph (c)(iv) of this definition was repealed, as from 22 June 2005, by section 4(11) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-
-> Vehicle: paragraph (viii) of this definition was amended, as from 22 June 2005, by section 4(12) Land Transport Amendment Act 2005 (2005 No 77) by substituting a for An invalid. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-
-> Vehicle: paragraph (c)(x) of this definition was inserted, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37). *See* sections 105 to 111 of that Act as to the transitional provisions.
+    - **(x)** any rail vehicle
 
   **vehicle recovery service**—
 
@@ -870,16 +788,21 @@
 - Section 2(1) *Authority*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *blood test*: amended, on 1 November 2009, by section 5(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *blood test fee*: amended, on 1 November 2009, by section 5(2) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 2(1) *Board*: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+- Section 2(1) *Board and Transfund*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Amendment Act 2004 (2004 No 96).
+- Section 2(1) *certificate of compliance*: inserted, on 29 December 2001, by section 4(1) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 2(1) *commercial public transport service*: inserted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 2(1) *compulsory impairment test*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 2(1) *conclusive evidential breath-testing device*: repealed, on 29 December 2001, by section 4(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 2(1) *control*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *controlled drug*: repealed, on 1 November 2009, by section 4(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 2(1) *controlled drug*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 2(1) *cruising*: inserted, on 1 December 2009, by section 4(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) *cumulative work day*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *cumulative work period*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *Director*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Enforcement authority: this definition was substituted, as from 28 June 2006, by section 4(1) Land Transport Amendment Act (No 2) 2006 (2006 No 30). *See* sections 2(1) and 6(1)(a) of that Act as to the repeal of paras (c) and (d) of this definition on 1 July 2009. Section 6(2) of that Act provides that the repeal does not affect any proceedings commenced by a local authority or Transit, or any infringement fees collected (or to be collected) by a local authority, before that date.
+- Section 2(1) *doctor's surgery*: amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *enforcement authority* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *enforcement authority*: substituted, on 28 June 2006, by section 4(1) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
 - Section 2(1) *enforcement authority* paragraph (c): repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *financial year*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *goods service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -887,56 +810,89 @@
 - Section 2(1) *goods service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *health practitioner*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *infringement offence* paragraph (ba): inserted, on 1 October 2007, by section 4(6) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Infringement offence: paragraph (ca) of this definition was inserted, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
+- Section 2(1) *infringement offence* paragraph (ca): inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+- Section 2(1) *invalid carriage*: repealed, on 22 June 2005, by section 4(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *land transport documents*: amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 2(1) *land transport documents*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *Land Transport Register* paragraph (a): amended, on 1 October 2007, by section 4(7) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Land Transport Register: paragraph (a) of this definition was amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by inserting the words , the Railways Act 2005, after the words this Act. *See* sections 105 to 111 of that Act as to the transitional provisions.
+- Section 2(1) *Land Transport Register*: paragraph (a): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *Land Transport Register* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *large passenger service vehicle*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *light rail vehicle*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *logbook*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *logbook*: amended, on 1 October 2007, by section 4(8) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *medical expenses*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 2(1) *medical officer*: substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *medical laboratory technologist*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *member*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Member: this definition was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by omitting the words under section 184 of this Act.
-- mobility device: this definition was inserted, as from 22 June 2005, by section 4(4) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 2(1) *member*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 2(1) *Minister*: substituted, on 1 December 2004, by section 3(1) and (2) of the Land Transport Amendment Act 2004 (2004 No 96).
+- Section 2(1) *mobility device*: inserted, on 22 June 2005, by section 4(4) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *mobility device* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Motor vehicle: paragraph (c)(ii) of this definition was repealed, as from 22 June 2005, by section 4(9) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Motor vehicle: paragraph (c)(vi) of this definition was amended, as from 22 June 2005, by section 4(10) Land Transport Amendment Act 2005 (2005 No 77) by adding the word ; or. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Motor vehicle: paragraphs (c)(vii) and (viii) of this definition were inserted, as from 22 June 2005, by section 4(10) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 2(1) *motor vehicle*: paragraph (c)(ii) of this definition: repealed, on 22 June 2005, by section 4(9) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *motor vehicle*: paragraph (c)(vi) of this definition: amended, on 22 June 2005, by section 4(10) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *motor vehicle*: paragraphs (c)(vii) and (viii) of this definition: inserted, on 22 June 2005, by section 4(10) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *motor vehicle* paragraph (c)(vii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *moving vehicle offence* paragraph (c): amended, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+- Section 2(1) *moving vehicle offence*paragraph (d): inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) *national land transport strategy* or *strategy*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *nurse*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *optometrist*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *organised criminal activity*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *outputs*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *parking warden*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *passenger service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *passenger service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *passenger service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *performance agreement*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Amendment Act 2004 (2004 No 96).
+- Section 2(1) *premises*: amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *prescription medicine*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 2(1) *qualifying bylaw*: inserted, on 1 December 2009, by section 4(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) *qualifying drug*: inserted, on 1 November 2009, by section 4(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 2(1) *rail operator*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 2(1) *rail participant*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 2(1) *rail service operator*: repealed, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 2(1) *rail service vehicle*: repealed, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 2(1) *rail vehicle*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 2(1) *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *regional land transport strategy*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *registered medical practitioner*: repealed, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *registered optometrist*: repealed, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *Registrar*: inserted, on 1 December 2009, by section 4(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) *rental service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *rental service licence*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *rental service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *rest time*: inserted, on 1 October 2007, by section 4(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *service*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *service charter*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) *small passenger service vehicle*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *special vehicle lane*: inserted, on 28 June 2006, by section 4(2) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
 - Section 2(1) *speed limit*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Speed limit: this definition was amended, as from 19 December 2001, by section 4(3) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104) by substituting the words this Act, the Transport Act 1962, the Local Government Act 1974, the Transit New Zealand Act 1989, or the rules for the words the Transport Act 1962 or the rules.
+- Section 2(1) *speed limit*: amended, on 19 December 2001, by section 4(3) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 2(1) *taxi*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *taxi service*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
-- traction engine: this definition was inserted, as from 22 June 2005, by section 4(4) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 2(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) *toll*: inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+- Section 2(1) *toll offence*: inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+- Section 2(1) *traction engine*: inserted, on 22 June 2005, by section 4(4) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *traction engine* paragraph (b): substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 2(1) *Transit New Zealand*: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) *Transit* and *Transit New Zealand*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *transport service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *transport service driver*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *transport service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *transport service operator*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *transport service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *unlicensed*: inserted, on 22 June 2005, by section 4(4) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *vehicle* paragraph (c)(iv): repealed, on 22 June 2005, by section 4(11) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *vehicle* paragraph (viii): amended, on 22 June 2005, by section 4(12) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *vehicle* paragraph (c)(x): inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *vehicle recovery service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *vehicle recovery service* paragraph (b)(vii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *vehicle recovery service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *vehicle recovery service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *work time*: inserted, on 1 October 2007, by section 4(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1A): inserted, on 1 October 2007, by section 4(13) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Subsection (2) was amended, as from 29 December 2001, by section 4(4) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104) by inserting, after the words for any purpose specified in subsection (1), the words or in section 75A(5).
+- Section 2(2): amended, on 29 December 2001, by section 4(4) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).

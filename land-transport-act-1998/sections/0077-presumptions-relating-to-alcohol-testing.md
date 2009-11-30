@@ -16,7 +16,7 @@
 
     - **(i)** advises an enforcement officer, within 10 minutes of being advised of the matters specified in paragraph (a), that the person wishes to undergo a blood test; and
 
-    - **(ii)** complies with 7section 2(2).
+    - **(ii)** complies with section 72(2).
 
 - **(4)** Subsection (3)(a) does not apply if the person who underwent the test fails or refuses to remain at the place where the person underwent the test until the person can be advised of the result of the test.
 
@@ -26,6 +26,6 @@
 
 ## History
 
-- Subsection (3)(a) was amended, as from 29 December 2001, by section 9(1)(a) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104) by substituting the words without delay for the word immediately.
-- Subsection (3)(a) was further amended, as from 29 December 2001, by section 9(1)(b) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104) by substituting the word conclusive for the word sufficient in both places that it appeared.
-- Subsection (5) was repealed, as from 29 December 2001, by section 9(2) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 77(3)(a): amended, on 29 December 2001, by section 9(1)(a) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 77(3)(a): further amended, on 29 December 2001, by section 9(1)(b) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 77(5): repealed, on 29 December 2001, by section 9(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).

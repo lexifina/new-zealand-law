@@ -50,5 +50,5 @@
 
 ## History
 
-- Subsection (4) was amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word registered in both places it occurred. *See* sections 178 to 227 of that Act as to the transitional provisions.
+- Section 74(4): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 74(7)(a)(ii): amended, on 29 June 2009, by section 18 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).

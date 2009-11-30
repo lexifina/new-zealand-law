@@ -19,8 +19,8 @@
 - Section 100 heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 100(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 100(1)(a)(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (1)(a)(i) was amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word registered. *See* sections 178 to 227 of that Act as to the transitional provisions.
+- Section 100(1)(a)(i): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48)
 - Section 100(1)(a)(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (1)(b) was repealed, as from 16 January 2006, by section 55(1) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 100(1)(b): repealed, on 16 January 2006, by section 55(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 100(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (3) was amended, as from 16 January 2006, by section 55(2) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words 1 year and 1 day for the words 2 years. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 100(3): amended, on 16 January 2006, by section 55(2) of the Land Transport Amendment Act 2005 (2005 No 77).

@@ -18,5 +18,5 @@
 
 ## History
 
-- Subsection (1A) was inserted, as from 22 June 2005, by section 25(1) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsection (2) was amended, as from 22 June 2005, by section 25(2) Land Transport Amendment Act 2005 (2005 No 77) by inserting the words or subsection (1A) after the expression subsection (1). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 38(1A): inserted, on 22 June 2005, by section 25(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 38(2): amended, on 22 June 2005, by section 25(2) of the Land Transport Amendment Act 2005 (2005 No 77).

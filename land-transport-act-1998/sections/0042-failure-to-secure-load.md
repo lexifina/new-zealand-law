@@ -10,4 +10,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 22 June 2005, by section 26 Land Transport Amendment Act 2005 (2005 No 77) by inserting the words , and any person loading that vehicle, after the words on a road. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 41(1): amended, on 22 June 2005, by section 26 of the Land Transport Amendment Act 2005 (2005 No 77).

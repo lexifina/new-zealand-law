@@ -12,7 +12,7 @@
 
     - **(iii)** section 36A(1)(a) or (c):
 
-    - **(iv)** 3section 6A(2):
+    - **(iv)** section 36A(2):
 
     - **(v)** section 39(1):
 
@@ -62,13 +62,13 @@
 
 ## History
 
-- The heading to section 99 was amended, as from 16 January 2006, by section 53(1) Land Transport Amendment Act 2005 (2005 No 77) by substituting the word reduce for the word remove. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsection (1) was substituted, as from 16 January 2006, by section 53(2) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 99 heading: amended, on 16 January 2006, by section 53(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 99(1): substituted, on 16 January 2006, by section 53(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 99(1)(b)(x): amended, on 1 November 2009, by section 39(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Subsection (1A) was inserted, as from 16 January 2006, by section 53(2) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsection (2)(a) was amended, as from 16 January 2006, by section 53(3) Land Transport Amendment Act 2005 (2005 No 77) by substituting the word reduce for the word remove. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsection (3)(a) was substituted, as from 16 January 2006, by section 53(4) Land Transport Amendment Act 2005 (2005 No 77).
-- Subsection (3)(b) was amended, as from 16 January 2006, by section 53(5) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words approved programme for the word course. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsection (3)(c) was amended, as from 16 January 2006, by section 53(6) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words an approved programme for the words a course. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-- Subsection (3)(d) was amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word registered. *See* sections 178 to 227 of that Act as to the transitional provisions.
-- Subsection (5) was amended, as from 16 January 2006, by section 53(7) Land Transport Amendment Act 2005 (2005 No 77) by omitting the words exercising jurisdiction in the court by which the order was made. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 99(1A): inserted, on 16 January 2006, by section 53(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 99(2)(a): amended, on 16 January 2006, by section 53(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 99(3)(a): substituted, on 16 January 2006, by section 53(4) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 99(3)(b): amended, on 16 January 2006, by section 53(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 99(3)(c): amended, on 16 January 2006, by section 53(6) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 99(3)(d): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 99(5): amended, on 16 January 2006, by section 53(7) of the Land Transport Amendment Act 2005 (2005 No 77).

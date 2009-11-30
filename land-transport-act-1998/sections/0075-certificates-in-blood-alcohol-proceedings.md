@@ -52,5 +52,5 @@
 
 ## History
 
-- Subsections (2) to (4) were amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word registered wherever it occurred. *See* sections 178 to 227 of that Act as to the transitional provisions.
+- Section 75(2) to (4): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 75(5)(b): amended, on 1 November 2009, by section 19 of the Land Transport Amendment Act 2009 (2009 No 17).
