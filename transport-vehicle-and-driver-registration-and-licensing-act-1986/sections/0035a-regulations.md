@@ -44,9 +44,12 @@
 
   - **(f)** Provide for the renewal and revocation of exemptions referred to in subsection (1)(a) that are granted by the Secretary.
 
+- **(3)** The Governor-General may, by Order in Council, make regulations setting the number of demerit points to be recorded in respect of an offence under section 17 that concerns the driving of a motor vehicle.
+
 ## History
 
 - The original section 35A and the preceding heading were inserted, as from 5 November 1993, by section 19 Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1992 (1992 No 110). *See* regulation 2 Transport (Vehicle and Driver Registration and Licensing) Amendment Act Commencement Order (No 2) 1993 (SR 1993/328).
 - Paragraph (a) of the original section 35A was amended, as from 29 July 1995, by section 8 Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1995 (1995 No 45) by inserting the words any motor vehicles or.
 - This section was substituted, as from 30 April 1997, by section 11 Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1997 (1997 No 2).
 - Subsections (1)(b), (c), (d), and (i) were repealed, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110).
+- Section 35A(3): added, on 1 December 2009, by section 39(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
