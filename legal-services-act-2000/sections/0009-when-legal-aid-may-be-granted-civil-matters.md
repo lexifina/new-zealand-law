@@ -54,7 +54,19 @@
 
 - **(10)** Subsection (4)(d)(i) does not apply to original proceedings under an enactment specified in Schedule 4.
 
+- **(11)** The Agency may grant legal aid to an applicant in respect of a civil proceeding under the Criminal Proceeds (Recovery) Act 2009 if the Agency considers that the interests of justice require that the applicant be granted legal aid.
+
+- **(12)** In considering whether or not the interests of justice require that an applicant be granted legal aid under subsection (7), the Agency must have regard to—
+
+  - **(a)** whether there are any serious consequences for the applicant if legal aid is not granted; and
+
+  - **(b)** whether there are any complex factual, legal, or evidential matters in the proceeding that require the applicant to be legally represented.
+
+- **(13)** Subsections (3) and (4) do not apply to an application for legal aid in respect of a civil proceeding under the Criminal Proceeds (Recovery) Act 2009.
+
 ## History
 
-- Subsection (4A) was inserted, as from 4 June 2005, by section 68 Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
-- Sections 8 and 9 were substituted, as from 1 March 2007, by section 6 Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
+- Section 9: substituted, on 1 March 2007, by section 6 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 9(11): added, on 1 December 2009, by section 209 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 9(12): added, on 1 December 2009, by section 209 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 9(13): added, on 1 December 2009, by section 209 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).

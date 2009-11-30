@@ -4,4 +4,4 @@ Sections 144 to 144B of the Summary Proceedings Act 1957 (which provide for appe
 
 ## History
 
-- Section 60 was substituted, as from 1 January 2004, by section 48(1) Supreme Court Act 2003 (2003 No 53). *See* sections 50 to 55 of that Act for the transitional and savings provisions.
+- Section 60: substituted, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).

@@ -22,4 +22,4 @@
 
 ## History
 
-- Subsection (2)(b) was amended, as from 1 March 2007, by section 10 Legal Services Amendment Act 2006 (2006 No 5) by omitting and any other listed provider who may provide services under the grant. *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
+- Section 14(2)(b): amended, on 1 March 2007, by section 10 of the Legal Services Amendment Act 2006 (2006 No 5).

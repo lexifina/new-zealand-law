@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 35A was inserted, as from 1 March 2007, by section 24 Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
+- Section 35A: inserted, on 1 March 2007, by section 24 of the Legal Services Amendment Act 2006 (2006 No 5).

@@ -20,6 +20,9 @@
 
 ## History
 
-- Section 116A was inserted, as from 22 October 2003, by section 7 Legal Services Amendment Act 2003 (2003 No 81).
-- Subsection (2) was substituted, as from 10 April 2006, by section 43 Legal Services Amendment Act 2006 (2006 No 5). *See* section 47 of that Act as to applications for legal aid and grants of legal aid made before the commencement of that Act.
-- Subsections (3) to (6) were inserted, as from 10 April 2006, by section 43 Legal Services Amendment Act 2006 (2006 No 5). *See* section 47 of that Act as to applications for legal aid and grants of legal aid made before the commencement of that Act.
+- Section 116A: inserted, on 22 October 2003, by section 7 of the Legal Services Amendment Act 2003 (2003 No 81).
+- Section 116A(2): substituted, on 10 April 2006, by section 43 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 116A(3): added, on 10 April 2006, by section 43 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 116A(4): added, on 10 April 2006, by section 43 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 116A(5): added, on 10 April 2006, by section 43 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 116A(6): added, on 10 April 2006, by section 43 of the Legal Services Amendment Act 2006 (2006 No 5).

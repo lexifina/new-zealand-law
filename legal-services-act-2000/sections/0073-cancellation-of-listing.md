@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 73 was substituted, as from 1 March 2007, by section 36 Legal Services Amendment Act 2006 (2006 No 5). *See* section 48 of that Act as to transitional provisions in relation to providers of legal services, etc. See clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
+- Section 73: substituted, on 1 March 2007, by section 36 of the Legal Services Amendment Act 2006 (2006 No 5).

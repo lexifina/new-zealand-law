@@ -42,6 +42,6 @@
 
 ## History
 
-- Subsection (2)(c) was substituted, as from 1 March 2007, by section 30(1) Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
-- Subsection (4) was substituted, as from 10 April 2006, by section 30(2) Legal Services Amendment Act 2006 (2006 No 5).
-- Subsection (5) was inserted, as from 10 April 2006, by section 30(2) Legal Services Amendment Act 2006 (2006 No 5).
+- Section 54(2)(c): substituted, on 1 March 2007, by section 30(1) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 54(4): substituted, on 10 April 2006, by section 30(2) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 54(5): added, on 10 April 2006, by section 30(2) of the Legal Services Amendment Act 2006 (2006 No 5).

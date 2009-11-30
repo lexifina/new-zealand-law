@@ -10,4 +10,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 March 2007, by section 26 Legal Services Amendment Act 2006 (2006 No 5) by omitting (as defined in section 18(2)). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
+- Section 38(1): amended, on 1 March 2007, by section 26 of the Legal Services Amendment Act 2006 (2006 No 5).

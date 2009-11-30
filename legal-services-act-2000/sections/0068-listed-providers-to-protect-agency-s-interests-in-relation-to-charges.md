@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 68 was substituted, as from 1 March 2007, by section 34 Legal Services Amendment Act 2006 (2006 No 5). *See* section 48 of that Act as to transitional provisions in relation to providers of legal services, etc. See clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
+- Section 68: substituted, on 1 March 2007, by section 34 of the Legal Services Amendment Act 2006 (2006 No 5).

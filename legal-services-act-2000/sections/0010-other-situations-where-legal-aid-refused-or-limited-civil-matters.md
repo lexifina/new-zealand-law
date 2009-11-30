@@ -36,7 +36,7 @@
 
 ## History
 
+- Section (1)(b): substituted, on 1 March 2007, by section 7 of the Legal Services Amendment Act 2006 (2006 No 5).
 - Section 10(1)(b): amended, on 20 September 2007, by section 5 of the Legal Services Amendment Act 2007 (2007 No 68).
-- Subsection (1)(b) was substituted, as from 1 March 2007, by section 7 Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
-- Subsection (1)(c) was inserted, as from 1 March 2007, by section 7 Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
-- Subsection (2) was substituted, as from 22 October 2003, by section 3 Legal Services Amendment Act 2003 (2003 No 81).
+- Section 10(1)(c): added, on 1 March 2007, by section 7 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 10(2): substituted, on 22 October 2003, by section 3 of the Legal Services Amendment Act 2003 (2003 No 81).

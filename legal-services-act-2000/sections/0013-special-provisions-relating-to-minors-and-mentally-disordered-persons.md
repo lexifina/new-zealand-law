@@ -18,5 +18,5 @@
 
 ## History
 
-- Subsection (1)(a) was amended, as from 1 March 2007, by section 9(1) Legal Services Amendment Act 2006 (2006 No 5) by substituting repayment for contribution. *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
-- Subsection (4) was amended, as from 1 March 2007, by section 9(2) Legal Services Amendment Act 2006 (2006 No 5) by substituting repayment for contribution. *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
+- Section 13(1)(a): amended, on 1 March 2007, by section 9(1) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 13(4): amended, on 1 March 2007, by section 9(2) of the Legal Services Amendment Act 2006 (2006 No 5).

@@ -16,5 +16,7 @@
 
 ## History
 
-- Subsections (1) and (2) were repealed, as from 22 October 2003, by section 5(1) Legal Services Amendment Act 2003 (2003 No 81).
-- Subsections (3) and (4) were repealed, as from 22 October 2003, by section 5(2) Legal Services Amendment Act 2003 (2003 No 81) by substituting the words A team assigned to a review for the words The team.
+- Section 56(1): repealed, on 22 October 2003, by section 5(1) of the Legal Services Amendment Act 2003 (2003 No 81).
+- Section 56(2): repealed, on 22 October 2003, by section 5(1) of the Legal Services Amendment Act 2003 (2003 No 81).
+- Section 56(3): amended, on 22 October 2003, by section 5(2) of the Legal Services Amendment Act 2003 (2003 No 81).
+- Section 56(4): amended, on 22 October 2003, by section 5(2) of the Legal Services Amendment Act 2003 (2003 No 81).

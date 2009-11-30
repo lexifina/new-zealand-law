@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 31 was substituted, as from 1 March 2007, by section 22 Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
+- Section 31: substituted, on 1 March 2007, by section 22 of the Legal Services Amendment Act 2006 (2006 No 5).

@@ -10,5 +10,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 27 September 2001, by section 3 Legal Services Amendment Act 2001 (2001 No 70) by inserting the words subject to section 117A, after the word but,.
-- Subsection (4) was repealed, as from 22 October 2003, by section 8 Legal Services Amendment Act 2003 (2003 No 81).
+- Section 117(1): amended, on 27 September 2001, by section 3 of the Legal Services Amendment Act 2001 (2001 No 70).
+- Section 117(4): repealed, on 22 October 2003, by section 8 of the Legal Services Amendment Act 2003 (2003 No 81).

@@ -78,13 +78,13 @@
 
 ## History
 
+- Section 7(1)(b):amended, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).
+- Section 7(1)(i): amended, on 1 July 2006, by section 5(2)(e) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 7(1)(p): added, on 27 November 2002, by section 64(1) of the Weathertight Homes Resolution Services Act 2002 (2002 No 47).
+- Section 7(1)(p): amended, on 1 April 2007, by section 127(4)(b) of the Weathertight Homes Resolution Services Act 2006 (2006 No 84).
+- Section 7(1)(p): amended, on 1 April 2007, by section 127(4)(c) of the Weathertight Homes Resolution Services Act 2006 (2006 No 84).
+- Section 7(1)(q): added, on 4 June 2005, by section 67 of the Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
+- Section 7(4)(c): amended, on 1 July 2001, by section 151 of the Local Electoral Act 2001 (2001 No 35).
 - Section 7(4)(f): amended, on 20 September 2007, by section 4 of the Legal Services Amendment Act 2007 (2007 No 68).
-- Subsection (1)(b) was amended, as from 1 January 2004, by section 48(1) Supreme Court Act 2003 (2003 No 53) by substituting , the Court of Appeal, or the Supreme Court for or the Court of Appeal. *See* sections 50 to 55 of that Act for the transitional and savings provisions.
-- Subsection (1)(i) was amended, as from 1 July 2006, by section 5(2)(e) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting and Tenancy Matters after Restructuring.
-- Subsection (1)(p) was inserted, as from 27 November 2002, by section 64(1) Weathertight Homes Resolution Services Act 2002 (2002 No 47).
-- Subsection (1)(p) was amended, as from 1 April 2007, by section 127(4)(b) Weathertight Homes Resolution Services Act 2006 (2006 No 84) by substituting the tribunal for an adjudicator. *See* sections 128 to 160 of that Act for the transitional provisions. *See* clause 2 Weathertight Homes Resolution Services Act 2006 Commencement Order 2007 (SR 2007/21).
-- Subsection (1)(p) was amended, as from 1 April 2007, by section 127(4)(c) Weathertight Homes Resolution Services Act 2006 (2006 No 84) by substituting 2006 for 2002. *See* sections 128 to 160 of that Act for the transitional provisions. *See* clause 2 Weathertight Homes Resolution Services Act 2006 Commencement Order 2007 (SR 2007/21).
-- Subsection (1)(q) was inserted, as from 4 June 2005, by section 67 Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
-- Subsection (4)(c) was amended, as from 1 July 2001, by section 151 Local Electoral Act 2001 (2001 No 35), by substituting Local Electoral Act 2001 for Local Elections and Polls Act 1976. *See* sections 153 to 157 of that Act as to the transitional provisions. See clause 2 Local Electoral Act Commencement Order 2001 (SR 2001/144).
-- Subsection (4)(f) was amended, as from 1 March 2007, by section 5(1) Legal Services Amendment Act 2006 (2006 No 5) by substituting Residence Appeal Board for Residence Appeal Authority. *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
-- Subsection (4)(h) was inserted, as from 1 March 2007, by section 5(2) Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
+- Section 7(4)(f): amended, on 1 March 2007, by section 5(1) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 7(4)(h): added, on 1 March 2007, by section 5(2) of the Legal Services Amendment Act 2006 (2006 No 5).

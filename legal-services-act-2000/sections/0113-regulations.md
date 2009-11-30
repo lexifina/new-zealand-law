@@ -80,6 +80,4 @@
 
 ## History
 
-- Subsection (1)(b) was substituted, as from 4 June 2005, by section 72 Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
-- Subsection (1)(ba) was inserted, as from 4 June 2005, by section 72 Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
-- Section 113 was substituted, as from 1 March 2007, by section 42 Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
+- Section 113: substituted, on 1 March 2007, by section 42 of the Legal Services Amendment Act 2006 (2006 No 5).

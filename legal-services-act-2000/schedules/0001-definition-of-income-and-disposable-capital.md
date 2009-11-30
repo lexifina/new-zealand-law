@@ -22,7 +22,7 @@ In this schedule, unless the context otherwise requires,—
 
   - **(a)** means the person's total gross income during the 12 months immediately before the application for legal aid, or during such other period of 12 months as the Agency considers appropriate in the circumstances; and
 
-  - **(b)** has the meaning given to it in paragraphs (a) to (e) of the definition of income in section 3(1) of the Social Security Act 1964; and
+  - **(b)** has the meaning given to it in paragraphs (a) to (e) of the definition of income in section 3(1)of the Social Security Act 1964; and
 
   - **(c)** includes a benefit payable under Part 1 of the Social Security Act 1964; but does not include—
 
@@ -62,9 +62,15 @@ In this schedule, unless the context otherwise requires,—
 
   - **(e)** the amount of the actual debts of the person, other than those that are secured and have been taken into account in determining the amount of the person's assets:
 
-  - **(f)** the value of the subject matter of the proceedings unless the Agency determines a proportion of that value that should be included in the assessment of the person's total assets.
+  - **(f)** the value of the subject matter of the proceedings, unless the Agency determines a proportion of that value that should be included in the assessment of the person’s total assets:
+
+  - **(g)** the value of any property that is the subject of a restraining order under the Criminal Proceeds (Recovery) Act 2009.
 
 - **(2)** This clause is subject to clauses 4 and 5.
+
+> Schedule 1 clause 3(1)(f): substituted, on 1 December 2009, by section 210 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+
+> Schedule 1 clause 3(1)(g): added, on 1 December 2009, by section 210 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 
 ## 4: Resources of spouse or partner, or of parents of minor
 
@@ -132,4 +138,4 @@ If an applicant for legal aid is concerned in the matter only in a representativ
 
 ## History
 
-- Schedule 1 was substituted, as from 1 March 2007, by section 45 Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
+- Schedule 1: substituted, on 1 March 2007, by section 45 of the Legal Services Amendment Act 2006 (2006 No 5).

@@ -32,5 +32,4 @@
 
 ## History
 
-- Subsections (3) and (4) were inserted, as from 4 June 2005, by section 71 Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
-- Section 24 was substituted, as from 1 March 2007, by section 16 Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
+- Section 24: substituted, on 1 March 2007, by section 16 of the Legal Services Amendment Act 2006 (2006 No 5).

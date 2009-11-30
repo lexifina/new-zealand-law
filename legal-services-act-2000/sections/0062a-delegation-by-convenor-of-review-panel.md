@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 62A was inserted, as from 22 October 2003, by section 6 Legal Services Amendment Act 2003 (2003 No 81).
+- Section 62A: inserted, on 22 October 2003, by section 6 of the Legal Services Amendment Act 2003 (2003 No 81).

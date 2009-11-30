@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 64A was inserted, as from 10 April 2006, by section 33 Legal Services Amendment Act 2006 (2006 No 5).
+- Section 64A: inserted, on 10 April 2006, by section 33 of the Legal Services Amendment Act 2006 (2006 No 5).

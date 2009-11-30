@@ -4,55 +4,59 @@
 
 ### Board membership
 
+> Heading: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+
 ## 1: Members' appointment
 
-> Clauses 1 to 12 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 2 clause 1: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 2: Members ceasing to hold office
 
-> Clauses 1 to 12 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 2 clause 2: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 3: Remuneration and expenses of Board members
 
-> Clauses 1 to 12 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 2 clause 3: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 4: Members not in service of Crown
 
-> Clauses 1 to 12 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 2 clause 4: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ### Procedures of Board
 
+> Heading: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+
 ## 5: Chairperson
 
-> Clauses 1 to 12 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 2 clause 5: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 6: Meetings
 
-> Clauses 1 to 12 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 2 clause 6: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 7: Quorum
 
-> Clauses 1 to 12 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 2 clause 7: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 8: Proceedings not invalidated by vacancy
 
-> Clauses 1 to 12 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 2 clause 8: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 9: Committees
 
-> Clauses 1 to 12 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 2 clause 9: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 10: Delegations
 
-> Clauses 1 to 12 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 2 clause 10: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 11: Contracts
 
-> Clauses 1 to 12 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 2 clause 11: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 12: Conflict of interest
 
-> Clauses 1 to 12 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 2 clause 12: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ### Employees
 
@@ -62,15 +66,15 @@
 
 - **(2)** Subclause (1) is subject to section 117 of the Crown Entities Act 2004.
 
-> Subclause (2) was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 2 clause 13(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 14: Other employees
 
-> Clause 14 was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 2 clause 14: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 15: Certain State Sector Act 1988 provisions apply
 
-> Clause 15 was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 2 clause 15: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 16: Superannuation
 
@@ -84,4 +88,4 @@
 
 - **(5)** For the purposes of applying the Government Superannuation Fund Act 1956, the chief executive of the Agency is the controlling authority.
 
-> Subclause (1) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 2 clause 16(1): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -10,10 +10,6 @@
 
   - **(b)** includes a person whose grant of legal aid has been withdrawn under section 27 of this Act
 
-> aided person: this definition was repealed, as from 1 March 2007, by section 4(1) Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
-
-> aided person: a new definition was inserted, as from 1 March 2007, by section 4(2) Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
-
   **approved scheme** means a scheme (other than the legal aid, duty solicitor, or PDLA schemes) that is administered by the Agency and approved by the Minister under a purchase agreement for the provision of particular legal services
 
   **auditor** means a person employed or appointed by the Agency for the purpose of conducting examinations, or audits, or both
@@ -21,8 +17,6 @@
   **Board** means the Board of the Agency referred to in section 94
 
   **capital**, in relation to a person, means that person's capital as described in Schedule 1
-
-> capital: this definition was inserted, as from 1 March 2007, by section 4(2) Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
 
   **civil proceedings** includes—
 
@@ -32,19 +26,7 @@
 
   - **(c)** despite paragraph (b), proceedings under Part 2 of the Children, Young Persons, and Their Families Act 1989 on the ground specified in section 14(1)(e) of that Act
 
-> civil proceedings: paragraph (a) of this definition was amended, as from 1 February 2002, by section 64(2) Property (Relationships) Amendment Act 2001 (2001 No 5) by substituting the expression Property (Relationships) Act 1976 for the expression Matrimonial Property Act 1976.
-
-> civil proceedings: paragraph (a) of this definition was amended, as from 27 November 2002, by section 64(1) Weathertight Homes Resolution Services Act 2002 (2002 No 47) by substituting the words the Domestic Violence Act 1995, or sections 22 to 55 of the Weathertight Homes Resolution Services Act 2002 for the words or the Domestic Violence Act 1995.
-
-> civil proceedings: paragraph (a) of this definition was amended, as from 1 July 2005, by section 151 Care of Children Act 2004 (2004 No 90) by substituting the words Care of Children Act 2004 for the words Guardianship Act 1968.
-
-> civil proceedings: paragraph (a) of this definition was amended, as from 1 April 2007, by section 127(4)(a) Weathertight Homes Resolution Services Act 2006 (2006 No 84) by substituting subparts 5, 7, 8, and 9 of Part 1 of the Weathertight Homes Resolution Services Act 2006 for sections 22 to 55 of the Weathertight Homes Resolution Services Act 2002. *See* sections 128 to 160 of that Act for the transitional provisions. *See* clause 2 Weathertight Homes Resolution Services Act 2006 Commencement Order 2007 (SR 2007/21).
-
   **community legal services** means services provided or funded under this Act other than through a scheme
-
-  **contribution**
-
-> contribution: this definition was repealed, as from 1 March 2007, by section 4(1) Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
 
   **cost of services** means the sum of the following
 
@@ -53,8 +35,6 @@
   - **(b)** the fees of, or charges attributable to, any other listed provider who acted on the matter, as approved for payment under section 75 or prescribed by regulations; and
 
   - **(c)** the disbursements claimed by the lead provider and any other listed provider who acted on the matter, as approved for payment under section 75
-
-> cost of services: this definition was inserted, as from 1 March 2007, by section 4(2) Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
 
   **criminal proceedings** includes—
 
@@ -66,13 +46,7 @@
 
   - **(d)** proceedings before a District Court Judge under the Extradition Act 1999 relating to the surrender to a foreign country of the person to whom the proceedings relate
 
-> criminal proceedings: paragraph (a) of this definition was amended, as from 30 June 2002, by section 187 Sentencing Act 2002 (2002 No 9), by substituting the words sections 54, 68, or 121 of the Sentencing Act 2002 for the words sections 28H, 28I, 35, 44, 51, 57, or 64 of the Criminal Justice Act 1985. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
-
   **disposable capital**, in relation to a person, means that person's disposable capital as described in Schedule 1
-
-  **disposable income**
-
-> disposable income: this definition was repealed, as from 1 March 2007, by section 4(1) Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
 
   **duty solicitor scheme** means the scheme of that name administered by the Agency under section 46
 
@@ -82,11 +56,7 @@
 
   **income**, in relation to a person, means that person's income as described in Schedule 1
 
-> income: this definition was inserted, as from 1 March 2007, by section 4(2) Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
-
   **interim repayment** means the amount that an aided person is required to pay to the Agency under section 15(1) as a condition of a grant of legal aid
-
-> interim repayment: this definition was inserted, as from 1 March 2007, by section 4(2) Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
 
   **lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
 
@@ -126,17 +96,13 @@
 
   **Minister** means the Minister of Justice
 
-  **output agreement** has the same meaning as in section 10 of the Crown Entities Act 2004.
-
-> output agreement: this definition was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+  **output agreement** has the same meaning as in section 10 of the Crown Entities Act 2004
 
   **PDLA scheme** means the police detention legal assistance scheme administered by the Agency under section 49
 
   **prescribed manner** means the manner prescribed by the Agency
 
   **prescribed repayment amount** is the amount, based on income and capital, set by regulations made under this Act for the purposes of sections 17(1) and 18
-
-> prescribed repayment amount: this definition was inserted, as from 1 March 2007, by section 4(2) Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
 
   **proceeds of proceedings**, in relation to civil proceedings for which legal aid has been granted, means—
 
@@ -148,19 +114,9 @@
 
   **proposed care recipient** has the meaning given to it by section 6(4) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
 
-> proposed care recipient: this definition was inserted, as from 1 March 2007, by section 4(2) Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
-
   **proposed patient** has the meaning given to it by section 2A of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
-> proposed patient: this definition was inserted, as from 1 March 2007, by section 4(2) Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
-
-  **purchase agreement**
-
-> purchase agreement: this definition was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-
   **repayment** means the amount of money that an aided person is required to pay to the Agency under section 15(2) as a condition of a grant of legal aid
-
-> repayment: this definition was inserted, as from 1 March 2007, by section 4(2) Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
 
   **Review Panel** means the Legal Aid Review Panel established under section 62
 
@@ -178,11 +134,7 @@
 
   **transition date** means 1 February 2001
 
-> transition date: this definition was amended, as from 4 June 2005, by section 66(1) Prisoners’ and Victims’ Claims Act 2005 (2005 No 74) by substituting the expression 2001 for the expression 2001..
-
   **victims' claims proceedings** means proceedings of the kind specified in section 7(1)(q).
-
-> victims' claims proceedings: this definition was inserted, as from 4 June 2005, by section 66(2) Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
 
 - **(2)** In this Act, a reference to an application by a person, or a grant to a person includes a reference to an application made by one person on behalf of another, or a grant made in respect of a person other than the person to whom the grant is made.
 
@@ -190,5 +142,25 @@
 
 ## History
 
+- Section 4(1) *aided person*: substituted, on 1 March 2007, by section 4 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 4(1) *capital*: inserted, on 1 March 2007, by section 4(2) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 4(1) *civil proceedings* paragraph (a): amended, on 1 April 2007, by section 127(4)(a) of the Weathertight Homes Resolution Services Act 2006 (2006 No 84).
+- Section 4(1) *civil proceedings* paragraph (a): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
+- Section 4(1) *civil proceedings* paragraph (a): amended, on 27 November 2002, by section 64(1) of the Weathertight Homes Resolution Services Act 2002 (2002 No 47).
+- Section 4(1) *civil proceedings* paragraph (a): amended, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 4(1) *contribution*: repealed, on 1 March 2007, by section 4(1) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 4(1) *cost of services*: inserted, on 1 March 2007, by section 4(2) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 4(1) *criminal proceedings* paragraph (a): amended, on 30 June 2002, by section 187 of the Sentencing Act 2002 (2002 No 9).
+- Section 4(1) *disposable income*: repealed, on 1 March 2007, by section 4(1) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 4(1) *income*: inserted, on 1 March 2007, by section 4(2) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 4(1) *interim repayment*: inserted, on 1 March 2007, by section 4(2) of the Legal Services Amendment Act 2006 (2006 No 5).
 - Section 4(1) *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 4(1) *output agreement*: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 4(1) *prescribed repayment amount*: inserted, on 1 March 2007, by section 4(2) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 4(1) *proposed care recipient*: inserted, on 1 March 2007, by section 4(2) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 4(1) *proposed patient*: inserted, on 1 March 2007, by section 4(2) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 4(1) *purchase agreement*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 4(1) *repayment*: inserted, on 1 March 2007, by section 4(2) of the Legal Services Amendment Act 2006 (2006 No 5).
 - Section 4(1) *Special Fund*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 4(1) *transition date*: amended, on 4 June 2005, by section 66(1) of the Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
+- Section 4(1) *victims' claims proceedings*: inserted, on 4 June 2005, by section 66(2) of the Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).

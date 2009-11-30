@@ -30,6 +30,6 @@
 
 ## History
 
-- Subsection (1) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting The annual report of the Agency under section 150 of the Crown Entities Act 2004 for At the end of every financial year, the Board must give the Minister a report on the operation of this Act, which.
-- Subsection (1)(c) was amended, as from 1 March 2007, by section 38 Legal Services Amendment Act 2006 (2006 No 5) by substituting interim repayments for contributions. *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
-- Subsection (2) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 102(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 102(1)(c): amended, on 1 March 2007, by section 38 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 102(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

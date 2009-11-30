@@ -28,5 +28,5 @@
 
 ## History
 
-- Section 117A was inserted, as from 27 September 2001, by section 3 Legal Services Amendment Act 2001 (2001 No 70).
-- Subsection (4) was amended, as from 1 March 2007, by section 44 Legal Services Amendment Act 2006 (2006 No 5) by adding (as it read before the commencement of the Legal Services Amendment Act 2006). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
+- Section 117A: inserted, on 27 September 2001, by section 3 of the Legal Services Amendment Act 2001 (2001 No 70).
+- Section 117A(4): amended, on 1 March 2007, by section 44 of the Legal Services Amendment Act 2006 (2006 No 5).

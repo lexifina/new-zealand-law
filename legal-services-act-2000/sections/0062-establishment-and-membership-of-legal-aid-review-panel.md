@@ -38,4 +38,5 @@
 
 ## History
 
-- Subsections (8) and (9) were inserted, as from 10 April 2006, by section 32 Legal Services Amendment Act 2006 (2006 No 5).
+- Section 62(8): added, on 10 April 2006, by section 32 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 62(9): added, on 10 April 2006, by section 32 of the Legal Services Amendment Act 2006 (2006 No 5).

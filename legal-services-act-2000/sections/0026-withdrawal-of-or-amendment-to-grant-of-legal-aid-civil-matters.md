@@ -34,6 +34,6 @@
 
 ## History
 
-- Subsection (1)(a) was substituted, as from 1 March 2007, by section 18(1) Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
-- Subsection (2) was amended, as from 1 March 2007, by section 18(2) Legal Services Amendment Act 2006 (2006 No 5) by inserting at any time after In relation to a civil matter, the Agency may. *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
-- Subsection (3) was inserted, as from 1 March 2007, by section 18(3) Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
+- Section 26(1)(a): substituted, on 1 March 2007, by section 18(1) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 26(2): amended, on 1 March 2007, by section 18(2) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 26(3): added, on 1 March 2007, by section 18(3) of the Legal Services Amendment Act 2006 (2006 No 5).

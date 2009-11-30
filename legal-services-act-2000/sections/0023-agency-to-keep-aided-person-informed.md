@@ -28,6 +28,6 @@
 
 ## History
 
-- Subsection (1)(d) was substituted, as from 1 March 2007, by section 14(1) Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
-- Subsection (1)(e) was inserted, as from 1 March 2007, by section 14(1) Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
-- Subsection (2)(a) was substituted, as from 1 March 2007, by section 14(2) Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
+- Section 23(1)(d): substituted, on 1 March 2007, by section 14(1) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 23(1)(e): added, on 1 March 2007, by section 14(1) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 23(2)(a): substituted, on 1 March 2007, by section 14(2) of the Legal Services Amendment Act 2006 (2006 No 5).
