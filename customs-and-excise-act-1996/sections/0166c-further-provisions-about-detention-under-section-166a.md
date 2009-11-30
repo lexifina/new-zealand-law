@@ -20,7 +20,7 @@
 
   - **(c)** Mutual Assistance in Criminal Matters Act 1992:
 
-  - **(d)** Proceeds of Crime Act 1991:
+  - **(d)** Criminal Proceeds (Recovery) Act 2009:
 
   - **(e)** Terrorism Suppression Act 2002.
 
@@ -28,3 +28,4 @@
 
 - Section 166C: inserted, on 2 July 2004, by section 35 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 166C(4)(ba): inserted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 166C(4)(d): amended, on 1 December 2009, by section 181 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).

@@ -354,7 +354,7 @@
 - [Section 164: Chief Executive may take possession of and retain documents and records](sections/0164-chief-executive-may-take-possession-of-and-retain-documents-and-record.md)
 - [Section 165: Copying of documents obtained during search](sections/0165-copying-of-documents-obtained-during-search.md)
 - [Section 166: Retention of documents and goods obtained during search](sections/0166-retention-of-documents-and-goods-obtained-during-search.md)
-- [Section 166A: Detention of goods suspected to be tainted property](sections/0166a-detention-of-goods-suspected-to-be-tainted-property.md)
+- [Section 166A: Detention of goods suspected to be instrument of crime or tainted property](sections/0166a-detention-of-goods-suspected-to-be-instrument-of-crime-or-tainted-prop.md)
 - [Section 166B: Return of cash necessary to satisfy essential human needs](sections/0166b-return-of-cash-necessary-to-satisfy-essential-human-needs.md)
 - [Section 166C: Further provisions about detention under section 166A](sections/0166c-further-provisions-about-detention-under-section-166a.md)
 - [Section 166D: Return of goods detained under section 166A](sections/0166d-return-of-goods-detained-under-section-166a.md)

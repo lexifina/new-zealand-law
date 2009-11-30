@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Customs and Excise Act 1996.
-It incorporates all the amendments to the Act as at 17 October 2009.
+It incorporates all the amendments to the Act as at 1 December 2009.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order.
@@ -31,6 +31,10 @@ Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 3
 Excise and Excise-equivalent Duties (Motor Spirits) Amendment Order 2009 (SR 2009/221): clause 3
 
 Excise and Excise-equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 2009
+
+Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9): section 14
+
+Criminal Proceeds (Recovery) Act 2009 (2009 No 8): sections 180–182
 
 Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2008
 
