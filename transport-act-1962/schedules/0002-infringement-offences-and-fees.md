@@ -220,12 +220,11 @@
 
 > Part 8 item 16 was repealed, as from 27 February 2005, by clause 3(2)(e) Transport (Amendments to Schedules of Transport Act 1962) Order 2004 (SR 2004/450).
 
-### 9: Offences against Land Transport Act 1998
+### Part 9: Offences against Land Transport Act 1998
 
 | Section | Brief Description of Offence | Infringement Fee $ |
 | --- | --- | --- |
 | 31(1)(a) | Driving without appropriate current driver licence | 400 |
-| 31(1)(b) | Driving contrary to the conditions of driver licence | 400 |
 | 31(1)(c) | Failing to produce driver licence | 55 |
 | 34(1)(b) | Operating vehicle without displaying current evidence of vehicle inspection or certificate of loading, where the vehicle is a heavy motor vehicle or is used in a transport service | 600 |
 | 34(1)(b) | Operating vehicle without displaying current evidence of vehicle inspection or certificate of loading, where the vehicle is not a heavy motor vehicle or is not used in a transport service | 200 |
@@ -241,6 +240,8 @@
 | 52(1)(c) | Failing to comply with direction to stop heavy motor vehicle or to drive heavy motor vehicle to weighing device | 1000 |
 | 53(1) | Obstruction, etc, in relation to inspection of vehicle required to have evidence of vehicle inspection or certificate of loading | 370 |
 | 79M | Failure to pay passenger service fares | 150 |
+
+> Schedule 2 Part 9: amended, on 1 December 2009, by section 39(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 
 > The second item in Part 9, relating to section 17 Transport (Vehicle and Driver Registration and Licensing) Act 1986, was inserted, as from 1 April 1993, by section 39(4) Transport Amendment Act (No 3) 1992 (1992 No 108).
 
