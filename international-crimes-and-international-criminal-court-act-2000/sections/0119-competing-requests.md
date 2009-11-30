@@ -8,4 +8,4 @@
 
   - **(b)** attach conditions to the provision of assistance under either or both of the requests.
 
-- **(3)** If it is not possible to resolve the issue by consultation, the method of dealing with the competing requests must be resolved in accordance with article 90 of the Statute, and sections 61 to 65 apply with any necessary modifications.
+- **(3)** If it is not possible to resolve the issue by consultation, the method of dealing with the competing requests must be resolved in accordance with Article 90 of the Statute, and sections 61 to 65 apply with any necessary modifications.

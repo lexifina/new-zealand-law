@@ -6,4 +6,4 @@
 
 - **(3)** Before making a decision to postpone the execution of a request, the Attorney-General must consider whether the assistance could be provided immediately subject to certain conditions.
 
-- **(4)** If the Attorney-General decides to postpone the execution of a request and the ICC seeks assistance in the preservation of evidence under article 93(1)(j) of the Statute, the Attorney-General must deal with that request in accordance with this Part.
+- **(4)** If the Attorney-General decides to postpone the execution of a request and the ICC seeks assistance in the preservation of evidence under Article 93(1)(j) of the Statute, the Attorney-General must deal with that request in accordance with this Part.

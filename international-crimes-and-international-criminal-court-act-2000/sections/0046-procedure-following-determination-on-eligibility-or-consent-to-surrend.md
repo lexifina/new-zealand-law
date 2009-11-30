@@ -8,7 +8,7 @@
 
 - **(2)** If this section applies, the District Court must—
 
-  - **(a)** issue a warrant for the detention of the person in a prison or other place authorised in accordance with section 42 of this Act or section 184T(3) of the Summary Proceedings Act 1957 pending the surrender of the person to the ICC or the person's discharge according to law; and
+  - **(a)** issue a warrant for the detention of the person in a prison or other place authorised in accordance with section 42 of this Act or section 184T(3) of the Summary Proceedings Act 1957 pending the surrender of the person to the ICC or the person’s discharge according to law; and
 
   - **(b)** send to the Minister a copy of the warrant of detention and such report on the case as the court thinks fit; and
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 46(2)(a): amended, on 29 June 2009, by section 18 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 46(2)(a): amended, on 29 June 2009, by section 18 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).

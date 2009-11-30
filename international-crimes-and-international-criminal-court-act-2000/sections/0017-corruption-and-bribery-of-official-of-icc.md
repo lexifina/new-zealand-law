@@ -8,4 +8,4 @@
 
 - **(2)** Every person is liable on conviction on indictment to imprisonment for a term not exceeding 3 years who, in New Zealand or elsewhere, corruptly gives or offers, or agrees to give, a bribe to any person with intent to influence an official of the ICC in respect of an act or omission by that officer in his or her official capacity.
 
-- **(3)** In this section and in section 21, an **official of the ICC** means a person employed under article 44 of the Statute.
+- **(3)** In this section and in section 21, an **official of the ICC** means a person employed under Article 44 of the Statute.

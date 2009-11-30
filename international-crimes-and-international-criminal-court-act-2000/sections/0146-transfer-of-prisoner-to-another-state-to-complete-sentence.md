@@ -10,4 +10,4 @@ If an ICC prisoner of any nationality is to be transferred from New Zealand to a
 
 ## History
 
-- Section 146(a): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 146(a): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

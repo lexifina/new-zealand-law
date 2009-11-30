@@ -1,8 +1,8 @@
 # Section 78: Disposal of property seized
 
-- **(1)** If the Minister makes a surrender order or temporary surrender order under this Act, the Minister may also direct that any thing that was seized under section 77 that may be evidence of the offence the person is alleged to have committed or has committed be delivered with the person on the person's surrender to the ICC.
+- **(1)** If the Minister makes a surrender order or temporary surrender order under this Act, the Minister may also direct that any thing that was seized under section 77 that may be evidence of the offence the person is alleged to have committed or has committed be delivered with the person on the person’s surrender to the ICC.
 
-- **(2)** If the person cannot be surrendered or temporarily surrendered by reason of the person's death or escape from custody, the Minister may direct that any thing that was seized under section 77 that may be evidence of the offence the person is alleged to have committed or has committed be delivered up to the ICC.
+- **(2)** If the person cannot be surrendered or temporarily surrendered by reason of the person’s death or escape from custody, the Minister may direct that any thing that was seized under section 77 that may be evidence of the offence the person is alleged to have committed or has committed be delivered up to the ICC.
 
 - **(3)** If a person is discharged under this Act without being surrendered or temporarily surrendered, the Minister may direct that any thing seized under section 77 be returned to the person from whom it was seized.
 

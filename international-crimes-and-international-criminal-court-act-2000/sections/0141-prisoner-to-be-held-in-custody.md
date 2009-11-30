@@ -22,11 +22,11 @@
 
     - **(ii)** temporarily removed from prison under section 62 of the Corrections Act 2004 unless that removal is to a hospital:
 
-  - **(d)** the Minister must advise the ICC if the ICC prisoner is transferred to a hospital under section 62 of the Corrections Act 2004
+  - **(d)** the Minister must advise the ICC if the ICC prisoner is transferred to a hospital under section 62 of the Corrections Act 2004.
 
 ## History
 
-- Section 141(1)(a): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Section 141(2): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 141(3)(c): substituted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 141(3)(d): substituted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 141(1)(a): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 141(2): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 141(3)(c): substituted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 141(3)(d): substituted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

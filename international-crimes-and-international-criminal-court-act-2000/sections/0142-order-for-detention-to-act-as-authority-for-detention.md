@@ -8,4 +8,4 @@ The order for detention issued by the Minister under section 140(2) is sufficien
 
 ## History
 
-- Section 142: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 142: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

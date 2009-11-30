@@ -20,11 +20,11 @@
 
   - **(a)** a certificate requested under subsection (1) is obtained from the ICC; and
 
-  - **(b)** the time period specified in that certificate is different from that specified in the Attorney-General's certificate.
+  - **(b)** the time period specified in that certificate is different from that specified in the Attorney-General’s certificate.
 
 - **(6)** If this subsection applies, the new certificate is a substitute certificate for the purposes of section 91(4) of the Parole Act 2002.
 
 ## History
 
-- Section 99(4): amended, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
-- Section 99(6): substituted, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
+- Section 99(4): amended, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
+- Section 99(6): substituted, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).

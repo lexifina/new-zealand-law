@@ -1,28 +1,28 @@
 # Section 108: Disposal of things seized
 
-- **(1)** If a member of the police seizes a thing under a warrant issued under section 102, it must be delivered into the custody and control of—
+- **(1)** If a constable seizes a thing under a warrant issued under section 102, it must be delivered into the custody and control of—
 
   - **(a)** the Commissioner of Police; or
 
-  - **(b)** a commissioned officer of police designated by the Commissioner to receive things seized under this Act.
+  - **(b)** a constable who is of or above the level of position of inspector designated by the Commissioner to receive things seized under this Act.
 
-- **(2)** The Commissioner of Police or designated officer must—
+- **(2)** The Commissioner of Police or designated constable must—
 
   - **(a)** inform the Attorney-General, without delay, that the thing has been so delivered; and
 
-  - **(b)** retain the thing for a period not exceeding 3 months from the day on which the thing was seized, pending the Attorney-General's direction under subsection (3) about how to deal with the thing; and
+  - **(b)** retain the thing for a period not exceeding 3 months from the day on which the thing was seized, pending the Attorney-General’s direction under subsection (3) about how to deal with the thing; and
 
   - **(c)** comply with any direction that the Attorney-General gives.
 
-- **(3)** The Attorney-General may, by written notice, give the Commissioner of Police or designated officer a direction—
+- **(3)** The Attorney-General may, by written notice, give the Commissioner of Police or designated constable a direction—
 
-  - **(a)** requiring the Commissioner of Police or designated officer to send the thing to the ICC; or
+  - **(a)** requiring the Commissioner of Police or designated constable to send the thing to the ICC; or
 
-  - **(b)** requiring the Commissioner of Police or designated officer to deal with the thing in some other way.
+  - **(b)** requiring the Commissioner of Police or designated constable to deal with the thing in some other way.
 
-- **(4)** The Attorney-General must direct the Commissioner of Police or designated officer to return the thing seized to the person from whose possession it was seized as soon as practicable, if—
+- **(4)** The Attorney-General must direct the Commissioner of Police or designated constable to return the thing seized to the person from whose possession it was seized as soon as practicable, if—
 
-  - **(a)** the ICC advises that the thing is not required for the Prosecutor's investigation or its proceeding; or
+  - **(a)** the ICC advises that the thing is not required for the Prosecutor’s investigation or its proceeding; or
 
   - **(b)** no other direction is given by the Attorney-General before the expiry of 3 months from the day on which the thing was seized.
 
@@ -33,3 +33,13 @@
   - **(b)** the thing is required for the investigation of an offence within the jurisdiction of New Zealand; or
 
   - **(c)** possession of the thing by the person would be unlawful in New Zealand.
+
+## History
+
+- Section 108(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 108(1)(b): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
+- Section 108(2): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
+- Section 108(3): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
+- Section 108(3)(a): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
+- Section 108(3)(b): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
+- Section 108(4): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).

@@ -8,7 +8,7 @@
 
   - **(b)** that it wishes to withdraw a condition referred to in subsection (1) or paragraph (a).
 
-- **(3)** Before providing advice under subsection (1) or subsection (2), the Minister must consult with—
+- **(3)** Before providing advice under subsection (1) or subsection (2), the Minister must consult with—
 
   - **(a)** the Commissioner of Police; and
 

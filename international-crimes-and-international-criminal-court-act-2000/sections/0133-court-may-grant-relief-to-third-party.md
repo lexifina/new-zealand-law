@@ -4,19 +4,19 @@
 
   - **(a)** a person applies to the High Court for an order under this section in respect of an interest in property; and
 
-  - **(b)** the Court is satisfied that the applicant's claim is valid.
+  - **(b)** the court is satisfied that the applicant’s claim is valid.
 
 - **(2)** If this section applies, the High Court must make an order—
 
-  - **(a)** declaring the nature, extent, and value of the applicant's interest in the property; and
+  - **(a)** declaring the nature, extent, and value of the applicant’s interest in the property; and
 
   - **(b)** either—
 
     - **(i)** directing that the interest be transferred to the applicant; or
 
-    - **(ii)** declaring that payment be made to the applicant of an amount equal to the value of the interest declared by the Court.
+    - **(ii)** declaring that payment be made to the applicant of an amount equal to the value of the interest declared by the court.
 
-- **(3)** Despite subsection (2), the Court may, if it thinks fit, refuse to make an order under that subsection if it is satisfied that—
+- **(3)** Despite subsection (2), the court may, if it thinks fit, refuse to make an order under that subsection if it is satisfied that—
 
   - **(a)** the applicant was, in any respect, involved in the commission of the offence in respect of which the order was made; or
 

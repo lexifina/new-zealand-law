@@ -12,7 +12,7 @@
 
     - **(ii)** the conduct had been investigated in New Zealand and a decision was made not to prosecute the person sought, that decision not being due to the unwillingness or genuine inability to prosecute; and
 
-  - **(d)** a challenge to the admissibility of the case is being or has been made to the ICC under article 19(2)(b) of the Statute.
+  - **(d)** a challenge to the admissibility of the case is being or has been made to the ICC under Article 19(2)(b) of the Statute.
 
 - **(2)** If this section applies, the Minister may postpone the execution of the request for surrender until the ICC has made its determination on admissibility.
 

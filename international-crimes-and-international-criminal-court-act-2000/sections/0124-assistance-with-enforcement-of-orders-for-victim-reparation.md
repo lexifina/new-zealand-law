@@ -4,9 +4,9 @@
 
   - **(a)** the ICC—
 
-    - **(i)** makes an order under article 75 of the Statute requiring reparation; and
+    - **(i)** makes an order under Article 75 of the Statute requiring reparation; and
 
-    - **(ii)** requests that the order be enforced in accordance with article 109 of the Statute; and
+    - **(ii)** requests that the order be enforced in accordance with Article 109 of the Statute; and
 
   - **(b)** neither the conviction in respect of which the order was imposed nor the order requiring reparation is subject to further appeal.
 
@@ -36,17 +36,17 @@
 
   - **(b)** Part 6 of the High Court Rules apply, with any necessary modifications, to an order referred to in subsection (3)(b)(iii).
 
-- **(5)** Despite subsection (4), an order may not be made under Part 3 of the Summary Proceedings Act 1957—
+- **(5)** Despite subsection (4), an order may not be made under Part 3 of the Summary Proceedings Act 1957—
 
   - **(a)** imposing a sentence for non-payment of an order of the ICC requiring monetary payment; or
 
-  - **(b)** modifying an order of the ICC made under article 75 of the Statute, without the prior agreement of the ICC; or
+  - **(b)** modifying an order of the ICC made under Article 75 of the Statute, without the prior agreement of the ICC; or
 
   - **(c)** remitting or directing that no further steps be taken to enforce all or any part of a sum of money due under an order made by the ICC, without the prior agreement of the ICC.
 
-- **(6)** Nothing in this section limits or affects the provision of other types of assistance to the ICC in relation to an order made under article 75 of the Statute.
+- **(6)** Nothing in this section limits or affects the provision of other types of assistance to the ICC in relation to an order made under Article 75 of the Statute.
 
 ## History
 
-- Section 124(3)(b)(i): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 124(4)(a): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 124(3)(b)(i): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 124(4)(a): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).

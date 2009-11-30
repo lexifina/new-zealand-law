@@ -32,15 +32,15 @@
 
   - **(b)** any of the following articles of the Statute:
 
-    - **(i)** article 19(8) (which relates to various steps that the Prosecutor may take with the authority of the ICC):
+    - **(i)** Article 19(8) (which relates to various steps that the Prosecutor may take with the authority of the ICC):
 
-    - **(ii)** article 56 (which relates to various measures that can be taken by the Pre-Trial Chamber):
+    - **(ii)** Article 56 (which relates to various measures that can be taken by the Pre-Trial Chamber):
 
-    - **(iii)** article 64 (which relates to various measures that can be taken by the Trial Chamber):
+    - **(iii)** Article 64 (which relates to various measures that can be taken by the Trial Chamber):
 
-    - **(iv)** article 76 (which relates to the imposition of sentence by the Trial Chamber):
+    - **(iv)** Article 76 (which relates to the imposition of sentence by the Trial Chamber):
 
-    - **(v)** article 109 of the Statute (which relates to the enforcement of fines and forfeiture measures).
+    - **(v)** Article 109 of the Statute (which relates to the enforcement of fines and forfeiture measures).
 
 - **(2)** Nothing in this section—
 

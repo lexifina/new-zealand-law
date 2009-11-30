@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 182: repealed, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
+- Section 182: repealed (without coming into force), on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).

@@ -10,7 +10,7 @@
 
     - **(ii)** convicted of an offence against the administration of justice; and
 
-  - **(c)** the ICC designates New Zealand, under article 103 of the Statute, as the State in which the sentence is to be served.
+  - **(c)** the ICC designates New Zealand, under Article 103 of the Statute, as the State in which the sentence is to be served.
 
 - **(2)** If the Minister accepts the designation, the Minister must issue an order for detention in the prescribed form, and forward that order and any information about the person supplied by the ICC to each of the following persons:
 

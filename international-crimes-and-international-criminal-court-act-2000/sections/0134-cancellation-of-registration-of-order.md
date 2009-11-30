@@ -12,6 +12,10 @@
 
   - **(d)** the ICC so requests.
 
-- **(3)** If, in accordance with a direction given under subsection (1), the Solicitor-General applies to the High Court for cancellation of the registration of a forfeiture order, the Court must cancel the registration accordingly.
+- **(3)** If, in accordance with a direction given under subsection (1), the Solicitor-General applies to the High Court for cancellation of the registration of a forfeiture order, the court must cancel the registration accordingly.
 
-- **(4)** If, under the Proceeds of Crime Act 1991, a forfeiture order registered under section 128 of this Act is discharged (in whole or in part) or is revoked, that discharge or revocation constitutes a ground for an application for cancellation of the order under this section.
+- **(4)** If, under the Criminal Proceeds (Recovery) Act 2009, a forfeiture order registered under section 128 of this Act is discharged (in whole or in part) or is revoked, that discharge or revocation constitutes a ground for an application for cancellation of the order under this section.
+
+## History
+
+- Section 134(4): amended, on 1 December 2009, by section 201 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).

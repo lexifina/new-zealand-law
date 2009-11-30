@@ -1,6 +1,6 @@
 # Section 102: Issue of search warrant
 
-- **(1)** This section applies if a District Court Judge, on an application in writing made on oath or affirmation by a member of the police, is satisfied that there are reasonable grounds for believing that there is in or on any place or thing—
+- **(1)** This section applies if a District Court Judge, on an application in writing made on oath or affirmation by a constable, is satisfied that there are reasonable grounds for believing that there is in or on any place or thing—
 
   - **(a)** any thing on or in respect of which an international crime has been, or is suspected of having been, committed; or
 
@@ -11,3 +11,7 @@
 - **(3)** A Judge must not issue a warrant under this section unless the application contains, or the applicant otherwise supplies to the Judge, such information as the Judge requires concerning the grounds on which the warrant is sought.
 
 - **(4)** A Judge may issue a warrant under this section subject to such conditions as the Judge thinks fit.
+
+## History
+
+- Section 102(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

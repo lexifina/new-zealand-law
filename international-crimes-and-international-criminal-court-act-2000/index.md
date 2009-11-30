@@ -34,7 +34,7 @@
 
 *Consent to prosecutions for international crimes*
 
-- [Section 13: Attorney-General's consent to prosecutions required](sections/0013-attorney-general-s-consent-to-prosecutions-required.md)
+- [Section 13: Attorney-General’s consent to prosecutions required](sections/0013-attorney-generals-consent-to-prosecutions-required.md)
 
 *Jurisdiction to try offences against administration of justice*
 
@@ -52,7 +52,7 @@
 
 *Consent to prosecutions for offences against administration of justice*
 
-- [Section 22: Attorney-General's consent to prosecutions required](sections/0022-attorney-general-s-consent-to-prosecutions-required.md)
+- [Section 22: Attorney-General’s consent to prosecutions required](sections/0022-attorney-generals-consent-to-prosecutions-required.md)
 
 *Co-operation relating to offences against administration of justice*
 
@@ -191,7 +191,7 @@
 - [Section 95: Request for temporary transfer of prisoner](sections/0095-request-for-temporary-transfer-of-prisoner.md)
 - [Section 96: Consent required and assurances may be sought](sections/0096-consent-required-and-assurances-may-be-sought.md)
 - [Section 97: Attorney-General may arrange for transfer](sections/0097-attorney-general-may-arrange-for-transfer.md)
-- [Section 98: Effect of transfer on prisoner's sentence](sections/0098-effect-of-transfer-on-prisoner-s-sentence.md)
+- [Section 98: Effect of transfer on prisoner’s sentence](sections/0098-effect-of-transfer-on-prisoners-sentence.md)
 - [Section 99: Request for information about time spent in custody overseas](sections/0099-request-for-information-about-time-spent-in-custody-overseas.md)
 
 *Examination of places or sites*
@@ -257,7 +257,7 @@
 - [Section 128: Method of registration of order](sections/0128-method-of-registration-of-order.md)
 - [Section 129: Notice of registration of order](sections/0129-notice-of-registration-of-order.md)
 - [Section 130: Effect of registration of order](sections/0130-effect-of-registration-of-order.md)
-- [Section 131: Forfeiture order may be treated as pecuniary penalty order](sections/0131-forfeiture-order-may-be-treated-as-pecuniary-penalty-order.md)
+- [Section 131: Forfeiture order may be treated as profit forfeiture order](sections/0131-forfeiture-order-may-be-treated-as-profit-forfeiture-order.md)
 - [Section 132: Third parties may apply for relief](sections/0132-third-parties-may-apply-for-relief.md)
 - [Section 133: Court may grant relief to third party](sections/0133-court-may-grant-relief-to-third-party.md)
 - [Section 134: Cancellation of registration of order](sections/0134-cancellation-of-registration-of-order.md)
@@ -304,24 +304,24 @@
 
 *National security*
 
-- [Section 157: National security issues to be dealt with under article 72](sections/0157-national-security-issues-to-be-dealt-with-under-article-72.md)
+- [Section 157: National security issues to be dealt with under Article 72](sections/0157-national-security-issues-to-be-dealt-with-under-article-72.md)
 - [Section 158: Part 9 request involving national security](sections/0158-part-9-request-involving-national-security.md)
 - [Section 159: Information or evidence involving national security](sections/0159-information-or-evidence-involving-national-security.md)
 - [Section 160: Other situations involving national security](sections/0160-other-situations-involving-national-security.md)
 - [Section 161: Consultation with ICC required](sections/0161-consultation-with-icc-required.md)
 - [Section 162: Procedure where no resolution](sections/0162-procedure-where-no-resolution.md)
-- [Section 163: Attorney-General must take into account ICC's ability to refer matter to Security Council](sections/0163-attorney-general-must-take-into-account-icc-s-ability-to-refer-matter.md)
+- [Section 163: Attorney-General must take into account ICC’s ability to refer matter to Security Council](sections/0163-attorney-general-must-take-into-account-iccs-ability-to-refer-matter-t.md)
 
 *Information provided by third party*
 
 - [Section 164: Disclosure of information provided by third party](sections/0164-disclosure-of-information-provided-by-third-party.md)
-- [Section 165: Request for New Zealand's consent to disclosure](sections/0165-request-for-new-zealand-s-consent-to-disclosure.md)
+- [Section 165: Request for New Zealand’s consent to disclosure](sections/0165-request-for-new-zealands-consent-to-disclosure.md)
 
 ### Part 9: Investigations or sittings of ICC in New Zealand
 
 - [Section 166: Prosecutor may conduct investigations in New Zealand](sections/0166-prosecutor-may-conduct-investigations-in-new-zealand.md)
 - [Section 167: ICC sittings in New Zealand](sections/0167-icc-sittings-in-new-zealand.md)
-- [Section 168: ICC's powers while sitting in New Zealand](sections/0168-icc-s-powers-while-sitting-in-new-zealand.md)
+- [Section 168: ICC’s powers while sitting in New Zealand](sections/0168-iccs-powers-while-sitting-in-new-zealand.md)
 - [Section 169: ICC may administer oaths in New Zealand](sections/0169-icc-may-administer-oaths-in-new-zealand.md)
 - [Section 170: Orders made by ICC not subject to review](sections/0170-orders-made-by-icc-not-subject-to-review.md)
 - [Section 171: Power to detain ICC prisoners in New Zealand prisons if ICC holds sitting in New Zealand](sections/0171-power-to-detain-icc-prisoners-in-new-zealand-prisons-if-icc-holds-sitt.md)
@@ -337,7 +337,9 @@
 
 ### Part 11: Miscellaneous provisions and consequential amendments
 
-> Heading: repealed, on 1 June 2005, by section 208(1) of the Corrections Act 2004 (2004 No 50).
+> Heading: repealed (without coming into force), on 30 June 2002, pursuant to section 125 of the Parole Act 2002 (2002 No 10).
+
+> Heading: repealed, on 1 June 2005, by section 208(1) of the Corrections Act 2004 (2004 No 50).
 
 
 *Miscellaneous provisions*
@@ -376,4 +378,4 @@
 
 ### Schedules
 
-- [Schedule](schedules/schedule.md)
+- [Schedule](schedules/9999.md)

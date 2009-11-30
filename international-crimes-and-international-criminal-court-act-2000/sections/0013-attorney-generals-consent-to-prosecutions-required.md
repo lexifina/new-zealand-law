@@ -1,4 +1,4 @@
-# Section 13: Attorney-General's consent to prosecutions required
+# Section 13: Attorney-General’s consent to prosecutions required
 
 - **(1)** Proceedings for an offence against section 9 or section 10 or section 11 may not be instituted in any New Zealand court without the consent of the Attorney-General.
 

@@ -4,4 +4,4 @@
 
 - **(2)** A person is liable on conviction on indictment to imprisonment for a term not exceeding 7 years who, in New Zealand or elsewhere, gives false evidence.
 
-- **(3)** Despite subsection (2), if the false evidence is given in order to obtain the conviction of a person for an offence for which the maximum punishment is not less than 3 years' imprisonment, the punishment may be imprisonment for a term not exceeding 14 years.
+- **(3)** Despite subsection (2), if the false evidence is given in order to obtain the conviction of a person for an offence for which the maximum punishment is not less than 3 years’ imprisonment, the punishment may be imprisonment for a term not exceeding 14 years.

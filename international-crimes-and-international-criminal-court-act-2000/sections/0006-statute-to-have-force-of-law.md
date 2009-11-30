@@ -18,7 +18,7 @@
 
   - **(b)** Part 3 (which relates to general principles of criminal law):
 
-  - **(c)** articles 51 and 52 of the Statute (which relate respectively to the Rules of Procedure and Evidence, and Regulations of the Court):
+  - **(c)** Articles 51 and 52 of the Statute (which relate respectively to the Rules of Procedure and Evidence, and Regulations of the Court):
 
   - **(d)** Part 5 (which relates to the investigation and prosecution of crimes within the jurisdiction of the ICC):
 

@@ -14,7 +14,7 @@
 
 - **(4)** An application under subsection (1) must be made before the expiry of the period of 2 months beginning on the date on which the forfeiture order is registered in the High Court.
 
-- **(5)** Despite subsection (4), the High Court may grant a person leave to make an application under subsection (1) after the expiry of the period referred to in subsection (4) if it is satisfied that the person's failure to apply within that period was not owing to any neglect on the person's part.
+- **(5)** Despite subsection (4), the High Court may grant a person leave to make an application under subsection (1) after the expiry of the period referred to in subsection (4) if it is satisfied that the person’s failure to apply within that period was not owing to any neglect on the person’s part.
 
 - **(6)** A person who makes an application under subsection (1) must serve notice of the application on the Solicitor-General, who must be a party to any proceedings on the application.
 

@@ -16,13 +16,13 @@
 
   - **(a)** does not limit or affect—
 
-    - **(i)** the District Court's ability to accept notification of consent to the surrender:
+    - **(i)** the District Court’s ability to accept notification of consent to the surrender:
 
     - **(ii)** the ability to continue to detain a person under any warrant issued under this Part:
 
   - **(b)** does not affect the validity of any act that has been done or any warrant or order made under this Part before the decision was made.
 
-- **(5)** If no decision on the execution of the request for surrender is made within 6 months after the date of the Minister's decision to postpone the execution of the request, the person may apply to a Judge of the High Court to be discharged.
+- **(5)** If no decision on the execution of the request for surrender is made within 6 months after the date of the Minister’s decision to postpone the execution of the request, the person may apply to a Judge of the High Court to be discharged.
 
 - **(6)** If an application to be discharged is made under subsection (5), the Judge may, on proof that reasonable notice of the intention to make the application has been given to the Minister, unless sufficient cause is shown against the discharge,—
 

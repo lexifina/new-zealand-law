@@ -1,6 +1,6 @@
 # Section 89: Assistance in questioning persons
 
-- **(1)** This section applies if the ICC requests assistance under any of articles 19(8), 56, 64, or 93(1)(c) of the Statute in questioning a person who is being investigated or prosecuted.
+- **(1)** This section applies if the ICC requests assistance under any of Articles 19(8), 56, 64, or 93(1)(c) of the Statute in questioning a person who is being investigated or prosecuted.
 
 - **(2)** The Attorney-General may give authority for the request to proceed if the Attorney-General is satisfied that—
 

@@ -8,4 +8,6 @@
 
 ## History
 
-- Section 143: amended, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
+- Section 143 heading: amended, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
+- Section 143(2): amended, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
+- Section 143(3): amended, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).

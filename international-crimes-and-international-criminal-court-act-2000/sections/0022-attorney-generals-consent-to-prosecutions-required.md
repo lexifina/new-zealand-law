@@ -1,4 +1,4 @@
-# Section 22: Attorney-General's consent to prosecutions required
+# Section 22: Attorney-General’s consent to prosecutions required
 
 - **(1)** Proceedings for an offence against any of sections 15 to 21 may not be instituted in any New Zealand court without the consent of the Attorney-General.
 

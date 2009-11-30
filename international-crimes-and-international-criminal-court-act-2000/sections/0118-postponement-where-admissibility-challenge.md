@@ -1,10 +1,10 @@
 # Section 118: Postponement where admissibility challenge
 
-- **(1)** This section applies if the ICC is considering an admissibility challenge under article 18 or article 19 of the Statute in respect of a case that a request to which this Part applies relates.
+- **(1)** This section applies if the ICC is considering an admissibility challenge under Article 18 or Article 19 of the Statute in respect of a case that a request to which this Part applies relates.
 
-- **(2)** If the ICC has not made an order under article 18 or article 19 of the Statute allowing the Prosecutor to collect evidence to which the request relates, the Attorney-General may postpone the execution of the request until the ICC's determination on admissibility is issued.
+- **(2)** If the ICC has not made an order under Article 18 or Article 19 of the Statute allowing the Prosecutor to collect evidence to which the request relates, the Attorney-General may postpone the execution of the request until the ICC’s determination on admissibility is issued.
 
-- **(3)** If the ICC has made an order under article 18 or article 19 of the Statute allowing the Prosecutor to collect evidence to which the request relates, the Attorney-General may not postpone the execution of a request under this section but must deal with it under this Part.
+- **(3)** If the ICC has made an order under Article 18 or Article 19 of the Statute allowing the Prosecutor to collect evidence to which the request relates, the Attorney-General may not postpone the execution of a request under this section but must deal with it under this Part.
 
 - **(4)** If the ICC determines that the case to which the request relates is inadmissible, the request must be refused.
 

@@ -1,6 +1,6 @@
 # Section 91: Assistance in arranging service of documents
 
-- **(1)** This section applies if the ICC requests assistance under any of articles 19(8), 56, 58(7), 64, or 93(1)(d) of the Statute in arranging for the service of a document in New Zealand.
+- **(1)** This section applies if the ICC requests assistance under any of Articles 19(8), 56, 58(7), 64, or 93(1)(d) of the Statute in arranging for the service of a document in New Zealand.
 
 - **(2)** The Attorney-General may give authority for the request to proceed if the Attorney-General is satisfied that—
 
@@ -26,4 +26,4 @@
 
   - **(a)** a summons requiring a person to appear as a witness; and
 
-  - **(b)** a summons to an accused that has been issued under article 58(7) of the Statute.
+  - **(b)** a summons to an accused that has been issued under Article 58(7) of the Statute.

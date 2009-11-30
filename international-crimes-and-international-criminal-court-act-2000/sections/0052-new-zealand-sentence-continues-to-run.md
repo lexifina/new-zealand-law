@@ -4,4 +4,4 @@
 
 - **(2)** If, while a person is within the jurisdiction of the ICC under a temporary surrender order or surrender order, the person ceases to be liable to be detained in a New Zealand prison, the Minister must inform the ICC that any undertakings relating to custody referred to in section 49(3)(a) and section 49(3)(b) no longer need to be complied with.
 
-- **(3)** Nothing in this section affects the ICC's power to direct that any sentence of imprisonment that it imposes is to be cumulative on a sentence imposed under New Zealand law.
+- **(3)** Nothing in this section affects the ICC’s power to direct that any sentence of imprisonment that it imposes is to be cumulative on a sentence imposed under New Zealand law.

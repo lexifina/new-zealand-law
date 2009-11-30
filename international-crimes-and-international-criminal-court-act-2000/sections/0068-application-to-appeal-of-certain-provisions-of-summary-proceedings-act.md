@@ -30,7 +30,7 @@
 
   - **(n)** section 136 (custody of person after determination of appeal):
 
-  - **(o)** section 143 (no Court fees payable on appeal by person sentenced to detention):
+  - **(o)** section 143 (no court fees payable on appeal by person sentenced to detention):
 
   - **(p)** section 144 (appeal to Court of Appeal).
 
@@ -38,6 +38,6 @@
 
 ## History
 
-- Section 68 heading: amended, on 19 December 2002, by section 6(1) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
-- Section 68(1)(h): repealed, on 19 December 2002, by section 6(2) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
-- Section 68(2): added, on 19 December 2002, by section 6(3) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 68 heading: amended, on 19 December 2002, by section 6(1) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 68(1)(h): repealed, on 19 December 2002, by section 6(2) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 68(2): added, on 19 December 2002, by section 6(3) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).

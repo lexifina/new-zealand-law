@@ -2,7 +2,7 @@
 
 - **(1)** The Attorney-General or the Minister, as the case may be, must consult with the ICC, without delay, if—
 
-  - **(a)** a request for assistance is received from the ICC that does not contain or is not accompanied by the appropriate information or the appropriate documents specified in articles 87, 91, 92, 93, or 96 of the Statute; or
+  - **(a)** a request for assistance is received from the ICC that does not contain or is not accompanied by the appropriate information or the appropriate documents specified in Articles 87, 91, 92, 93, or 96 of the Statute; or
 
   - **(b)** the ICC has not provided sufficient information for a request for assistance to be executed; or
 

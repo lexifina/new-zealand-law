@@ -1,12 +1,12 @@
 # Section 32: Request for arrest and surrender
 
-- **(1)** This Part applies to a request made by the ICC under article 89(1) of the Statute for the arrest and surrender from New Zealand of—
+- **(1)** This Part applies to a request made by the ICC under Article 89(1) of the Statute for the arrest and surrender from New Zealand of—
 
-  - **(a)** a person in respect of whom the Pre-Trial Chamber has issued a warrant of arrest under article 58 or article 60 of the Statute for an international crime:
+  - **(a)** a person in respect of whom the Pre-Trial Chamber has issued a warrant of arrest under Article 58 or Article 60 of the Statute for an international crime:
 
   - **(b)** a person who has been convicted by the ICC of an international crime.
 
-- **(2)** This Part applies to a request made under article 92 of the Statute for the provisional arrest of a person accused or convicted of an international crime.
+- **(2)** This Part applies to a request made under Article 92 of the Statute for the provisional arrest of a person accused or convicted of an international crime.
 
 - **(3)** The following provisions of this Part apply subject to sections 55 to 66 (which deal with restrictions on surrender and the execution of a request for surrender):
 

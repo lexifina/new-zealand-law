@@ -20,6 +20,6 @@
 
 - **(3)** Subsection (2) does not apply to a person who—
 
-  - **(a)** remains voluntarily in New Zealand for more than 30 days after the date of completion of, or release from, the sentence imposed by the ICC; or
+  - **(a)** remains voluntarily in New Zealand for more than 30 days after the date of completion of, or release from, the sentence imposed by the ICC; or
 
   - **(b)** voluntarily returns to New Zealand after having left it.

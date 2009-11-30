@@ -2,9 +2,9 @@
 
 - **(1)** The Attorney-General must refuse a request by the ICC for assistance to which this Part applies if—
 
-  - **(a)** the ICC does not accept the conditions or other modifications suggested in order to implement the request as contemplated by article 93(5) of the Statute and section 113(4); or
+  - **(a)** the ICC does not accept the conditions or other modifications suggested in order to implement the request as contemplated by Article 93(5) of the Statute and section 113(4); or
 
-  - **(b)** the ICC determines under article 18 or article 19 of the Statute that the case to which the request relates is inadmissible and section 118(4) applies; or
+  - **(b)** the ICC determines under Article 18 or Article 19 of the Statute that the case to which the request relates is inadmissible and section 118(4) applies; or
 
   - **(c)** section 120(4) applies.
 

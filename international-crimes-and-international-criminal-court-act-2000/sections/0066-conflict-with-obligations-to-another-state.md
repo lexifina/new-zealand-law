@@ -4,9 +4,9 @@
 
   - **(a)** the ICC makes a request for surrender; and
 
-  - **(b)** the ICC has not previously made a final determination on whether or not article 98 of the Statute applies to that request; and
+  - **(b)** the ICC has not previously made a final determination on whether or not Article 98 of the Statute applies to that request; and
 
-  - **(c)** a request is made to the ICC to determine whether or not article 98 of the Statute applies to the request for surrender.
+  - **(c)** a request is made to the ICC to determine whether or not Article 98 of the Statute applies to the request for surrender.
 
 - **(2)** If this section applies, the Minister may postpone the request for surrender until the ICC advises whether or not it intends to proceed with the request for surrender.
 

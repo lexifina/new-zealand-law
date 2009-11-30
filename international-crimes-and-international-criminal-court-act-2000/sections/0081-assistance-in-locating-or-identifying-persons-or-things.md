@@ -1,6 +1,6 @@
 # Section 81: Assistance in locating or identifying persons or things
 
-- **(1)** This section applies if the ICC requests assistance under any of articles 19(8), 56, 64, or 93(1)(a) of the Statute in locating, or identifying and locating, a person or a thing believed to be in New Zealand.
+- **(1)** This section applies if the ICC requests assistance under any of Articles 19(8), 56, 64, or 93(1)(a) of the Statute in locating, or identifying and locating, a person or a thing believed to be in New Zealand.
 
 - **(2)** The Attorney-General may give authority for the request to proceed if the Attorney-General is satisfied that—
 

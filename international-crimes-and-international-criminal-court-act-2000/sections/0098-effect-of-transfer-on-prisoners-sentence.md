@@ -1,4 +1,4 @@
-# Section 98: Effect of transfer on prisoner's sentence
+# Section 98: Effect of transfer on prisoner’s sentence
 
 - **(1)** If a prisoner who is charged with or convicted of an offence against the law of New Zealand is transferred to the ICC under section 97, the provisions of section 99 of this Act and section 90 of the Parole Act 2002 apply to any period that the person spends in custody outside New Zealand in connection with the request before sentence is imposed for the New Zealand offence.
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 98(1): amended, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
+- Section 98(1): amended, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).

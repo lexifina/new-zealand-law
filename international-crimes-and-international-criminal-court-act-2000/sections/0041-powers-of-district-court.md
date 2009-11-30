@@ -24,10 +24,10 @@
 
 ## History
 
-- Section 41(1)(b): substituted, on 19 December 2002, by section 4(1) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
-- Section 41(1)(b)(iii): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 41(3): amended, on 19 December 2002, by section 4(2) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
-- Section 41(4): repealed, on 19 December 2002, by section 4(3) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
-- Section 41(5): substituted, on 19 December 2002, by section 4(4) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
-- Section 41(5): amended, on 29 June 2009, by section 18 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 41(6): added, on 19 December 2002, by section 4(4) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 41(1)(b): substituted, on 19 December 2002, by section 4(1) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 41(1)(b)(iii): substituted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 41(3): amended, on 19 December 2002, by section 4(2) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 41(4): repealed, on 19 December 2002, by section 4(3) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 41(5): substituted, on 19 December 2002, by section 4(4) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 41(5): amended, on 29 June 2009, by section 18 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 41(6): added, on 19 December 2002, by section 4(4) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).

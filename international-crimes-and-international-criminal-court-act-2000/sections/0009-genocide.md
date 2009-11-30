@@ -6,7 +6,7 @@
 
   - **(b)** conspires or agrees with any person to commit genocide, whether that genocide is to take place in New Zealand or elsewhere.
 
-- **(2)** For the purposes of this section, **genocide** is an act referred to in article 6 of the Statute.
+- **(2)** For the purposes of this section, **genocide** is an act referred to in Article 6 of the Statute.
 
 - **(3)** The penalty for genocide, or conspiring with, or agreeing with any person to commit genocide is,—
 

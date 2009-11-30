@@ -6,9 +6,9 @@
 
   - **(a)** the ICC makes a request for assistance; and
 
-  - **(b)** the ICC has not previously made a final determination on whether or not article 98(1) of the Statute applies to that request; and
+  - **(b)** the ICC has not previously made a final determination on whether or not Article 98(1) of the Statute applies to that request; and
 
-  - **(c)** a request is made to the ICC to determine whether or not article 98(1) applies to the request for surrender.
+  - **(c)** a request is made to the ICC to determine whether or not Article 98(1) applies to the request for surrender.
 
 - **(3)** If this subsection applies, the Minister may postpone the request for assistance until the ICC advises whether or not it wishes to proceed with the request for assistance.
 

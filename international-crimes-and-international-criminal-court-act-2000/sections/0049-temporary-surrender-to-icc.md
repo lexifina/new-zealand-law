@@ -18,6 +18,6 @@
 
   - **(a)** the return of the person to New Zealand:
 
-  - **(b)** the custody of the person while travelling to and from and while in the ICC's jurisdiction:
+  - **(b)** the custody of the person while travelling to and from and while in the ICC’s jurisdiction:
 
   - **(c)** such other matters, if any, that the Minister thinks appropriate.

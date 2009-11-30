@@ -6,7 +6,7 @@
 
   - **(a)** the Minister is satisfied that surrender of the person must be refused because a mandatory restriction on surrender specified in section 55(1) applies; or
 
-  - **(b)** the Minister is satisfied that 1 of the discretionary restrictions on surrender specified in section 55(2) applies and that it is appropriate in the circumstances that surrender be refused; or
+  - **(b)** the Minister is satisfied that one of the discretionary restrictions on surrender specified in section 55(2) applies and that it is appropriate in the circumstances that surrender be refused; or
 
   - **(c)** the Minister postpones the execution of a request for surrender in accordance with section 56; or
 
@@ -34,7 +34,7 @@
 
     - **(ii)** the right, in relation to only 1 or some of those international crimes, to lodge an appeal under section 67,—
 
-    if the ICC withdraws its request for the surrender of the person for the international crime or crimes to which the waiver does not relate.
+  if the ICC withdraws its request for the surrender of the person for the international crime or crimes to which the waiver does not relate.
 
 - **(5)** If the Minister makes a surrender order in respect of a person described in section 4(2), the Minister may arrange for any approvals, authorities, and permissions that may be needed to be obtained before surrender, including the variation, cancellation, or suspension of the sentence, or of any conditions of the sentence.
 

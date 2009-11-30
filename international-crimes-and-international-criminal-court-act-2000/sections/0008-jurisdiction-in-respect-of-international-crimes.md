@@ -28,6 +28,6 @@
 
 - **(4)** In subsection (1)(a)(ii), **applicable date** means,—
 
-  - **(a)** in relation to an offence against section 9, 28 March 1979:
+  - **(a)** in relation to an offence against section 9, 28 March 1979:
 
-  - **(b)** in relation to an offence against section 10, 1 January 1991.
+  - **(b)** in relation to an offence against section 10, 1 January 1991.
