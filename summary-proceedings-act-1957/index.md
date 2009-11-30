@@ -157,6 +157,8 @@
 
 > Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by section 14 Summary Proceedings Amendment Act 1987 (1987 No 165).
 
+> Heading: inserted, on 1 December 2009, by section 8 of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
 - [Section 79: Interpretation](sections/0079-interpretation.md)
 - [Section 80: Fines generally payable within 28 days](sections/0080-fines-generally-payable-within-28-days.md)
 - [Section 81: Time to pay or payment by instalments](sections/0081-time-to-pay-or-payment-by-instalments.md)
@@ -187,15 +189,44 @@
 - [Section 91: Defendant on substituted sentence to be discharged on payment of fine](sections/0091-defendant-on-substituted-sentence-to-be-discharged-on-payment-of-fine.md)
 - [Section 92: Effect of warrant of commitment](sections/0092-effect-of-warrant-of-commitment.md)
 - [Section 93: Warrant to seize property](sections/0093-warrant-to-seize-property.md)
+- [Section 93A: Seizure and disposal of motor vehicles: application of sections 100A to 100Y instead of sections 94 to 100](sections/0093a-seizure-and-disposal-of-motor-vehicles-application-of-sections-100a-to.md)
 - [Section 94: Seizure and delivery of property](sections/0094-seizure-and-delivery-of-property.md)
-- [Section 94A: Personal property securities register to be checked](sections/0094a-personal-property-securities-register-to-be-checked.md)
-- [Section 94B: Immobilisation of motor vehicles](sections/0094b-immobilisation-of-motor-vehicles.md)
+- [Section 94A: Personal property securities register to be checked](sections/0094a-personal-property-securities-register-to-be-checked.md) *(repealed)*
+- [Section 94B: Immobilisation of motor vehicles](sections/0094b-immobilisation-of-motor-vehicles.md) *(repealed)*
 - [Section 95: Sale of property seized](sections/0095-sale-of-property-seized.md)
 - [Section 96: Claims to property seized](sections/0096-claims-to-property-seized.md)
 - [Section 97: Procedure where property seized subject to hire purchase agreement, bill of sale, etc](sections/0097-procedure-where-property-seized-subject-to-hire-purchase-agreement-bil.md)
 - [Section 98: Application of proceeds of sale](sections/0098-application-of-proceeds-of-sale.md)
 - [Section 99: Compensation to third party with interest in property sold](sections/0099-compensation-to-third-party-with-interest-in-property-sold.md)
 - [Section 100: Return of property on payment of fine](sections/0100-return-of-property-on-payment-of-fine.md)
+
+*Seizure, release, and sale of motor vehicles*
+
+- [Section 100A: Interpretation](sections/0100a-interpretation.md)
+- [Section 100B: Purpose of sections 100C to 100Y](sections/0100b-purpose-of-sections-100c-to-100y.md)
+- [Section 100C: Written caution to person holding interest in motor vehicle](sections/0100c-written-caution-to-person-holding-interest-in-motor-vehicle.md)
+- [Section 100D: Review of written caution](sections/0100d-review-of-written-caution.md)
+- [Section 100E: Written caution of no effect if fine quashed or set aside](sections/0100e-written-caution-of-no-effect-if-fine-quashed-or-set-aside.md)
+- [Section 100F: Seizure of motor vehicles](sections/0100f-seizure-of-motor-vehicles.md)
+- [Section 100G: Seizure of motor vehicles impounded under Land Transport Act 1998](sections/0100g-seizure-of-motor-vehicles-impounded-under-land-transport-act-1998.md)
+- [Section 100H: Seizure not precluded by low value or low interest](sections/0100h-seizure-not-precluded-by-low-value-or-low-interest.md)
+- [Section 100I: Seized motor vehicle to be retained by or for Registrar](sections/0100i-seized-motor-vehicle-to-be-retained-by-or-for-registrar.md)
+- [Section 100J: Immobilisation of motor vehicles](sections/0100j-immobilisation-of-motor-vehicles.md)
+- [Section 100K: Personal property securities register to be checked](sections/0100k-personal-property-securities-register-to-be-checked.md)
+- [Section 100L: Release of vehicles if fine and other costs paid or if certain appeals successful](sections/0100l-release-of-vehicles-if-fine-and-other-costs-paid-or-if-certain-appeals.md)
+- [Section 100M: Sale of motor vehicle seized](sections/0100m-sale-of-motor-vehicle-seized.md)
+- [Section 100N: Registrar must defer sale if storage costs paid](sections/0100n-registrar-must-defer-sale-if-storage-costs-paid.md)
+- [Section 100O: Application of proceeds of sale](sections/0100o-application-of-proceeds-of-sale.md)
+- [Section 100P: Remission of fine and costs of sale in certain cases](sections/0100p-remission-of-fine-and-costs-of-sale-in-certain-cases.md)
+- [Section 100Q: Release of motor vehicle to certain owners](sections/0100q-release-of-motor-vehicle-to-certain-owners.md)
+- [Section 100R: Challenge of seizure by persons treated as substitutes](sections/0100r-challenge-of-seizure-by-persons-treated-as-substitutes.md)
+- [Section 100S: Determination of claim by owners](sections/0100s-determination-of-claim-by-owners.md)
+- [Section 100T: Lessor under leasing agreement may apply to Registrar](sections/0100t-lessor-under-leasing-agreement-may-apply-to-registrar.md)
+- [Section 100U: Claims by creditors](sections/0100u-claims-by-creditors.md)
+- [Section 100V: Certain payments required before release to lessor or creditor takes effect](sections/0100v-certain-payments-required-before-release-to-lessor-or-creditor-takes-e.md)
+- [Section 100W: Application of proceeds of sale by creditor](sections/0100w-application-of-proceeds-of-sale-by-creditor.md)
+- [Section 100X: Failure by creditor to sell or account for proceeds](sections/0100x-failure-by-creditor-to-sell-or-account-for-proceeds.md)
+- [Section 100Y: Compensation to person with interest in motor vehicle sold](sections/0100y-compensation-to-person-with-interest-in-motor-vehicle-sold.md)
 - [Section 101: Offence to interfere with or rescue property seized](sections/0101-offence-to-interfere-with-or-rescue-property-seized.md)
 - [Section 102: Protection of Registrar, Bailiff, etc](sections/0102-protection-of-registrar-bailiff-etc.md)
 - [Section 102A: Resisting or obstructing Bailiffs](sections/0102a-resisting-or-obstructing-bailiffs.md)

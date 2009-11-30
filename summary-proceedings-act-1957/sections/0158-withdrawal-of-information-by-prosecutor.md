@@ -13,3 +13,4 @@
 ## History
 
 - Section 158: substituted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 158(2)(b): amended, on 29 June 2009, pursuant to section 215 of the Evidence Act 2006 (2006 No 69).

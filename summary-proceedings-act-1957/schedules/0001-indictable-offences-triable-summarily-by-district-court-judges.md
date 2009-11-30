@@ -171,6 +171,10 @@
 
 ### Part 2: Indictable offences under other enactments
 
+> Schedule 1 Part 2: amended, on 1 December 2009, by section 214(1) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+
+> Schedule 1 Part 2: amended, on 1 December 2009, by section 214(2) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+
 | Title of Act | Section of Act | Offence |
 | --- | --- | --- |
 | The Accident Compensation Act 1972 |  |  |
@@ -249,6 +253,11 @@
 | The Coroners Act 1988 | 43(4) | False statement |
 | Credit Contracts and Consumer Finance Act 2003 | 103(2) | Dealing with land without leave of the High Court |
 | Criminal Investigations (Bodily Samples) Act 1995 | 77(2) | Offences in respect of DNA profile databank |
+| Criminal Proceeds (Recovery) Act 2009 | 150 | Contravention of restraining orders or foreign restraining orders |
+|  | 151 | Contravention of forfeiture orders or foreign forfeiture orders |
+|  | 152 | Failing to comply with orders and search warrants |
+|  | 154 | Offence to disclose existence or operation of search order |
+|  | 155 | Offence of obstruction |
 | Customs and Excise Act 1996 | 182 | Unauthorised access to or improper use of Customs computerised entry processing system |
 |  | 183 | Interference with Customs computerised entry processing system |
 |  | 205(5) | Offences in relation to records |
@@ -365,8 +374,6 @@
 | The Plant Varieties Act 1973 |  |  |
 | The Police Offences Act 1927 |  |  |
 | The Post Office Act 1959 |  |  |
-| The Proceeds of Crime Act 1991 | 58 | Contravention of restraining orders |
-|  | 84 | Dealings with forfeited property. |
 | The Prostitution Reform Act 2003 | 23 | Offence to breach prohibitions on use in prostitution of persons under 18 years |
 | The Protection of Personal and Property Rights Act 1988 | 45(3) | False statement |
 | The Public Service Investment Society Management Act (No 2) 1979 | 22 | Destroying or altering records |
