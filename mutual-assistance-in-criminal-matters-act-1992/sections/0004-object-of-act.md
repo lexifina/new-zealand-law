@@ -14,10 +14,25 @@ The object of this Act is to facilitate the provision and obtaining, by New Zeal
 
 - **(f)** The execution of requests for search and seizure:
 
-- **(g)** The forfeiture or confiscation of tainted property:
+- **(g)** the forfeiture of—
 
-- **(h)** The recovery of pecuniary penalties in respect of offences:
+  - **(i)** tainted property; and
 
-- **(i)** The restraining of dealings in property, or the freezing of assets, that may be forfeited or confiscated, or that may be needed to satisfy pecuniary penalties imposed, in respect of offences:
+  - **(ii)** property of persons who have unlawfully benefited from significant criminal activity or significant foreign criminal activity; and
 
-- **(j)** The location of property that may be forfeited, or that may be needed to satisfy pecuniary penalties imposed, in respect of offences.
+  - **(iii)** instruments of crime; and
+
+  - **(iv)** property that will satisfy all or part of a foreign pecuniary penalty order:
+
+- **(h)** the location of property that may be forfeited:
+
+- **(i)** the recovery of property to satisfy foreign pecuniary penalty orders:
+
+- **(j)** the restraining of dealings with property, or the freezing of assets, that may be forfeited.
+
+## History
+
+- Section 4(g): substituted, on 1 December 2009, by section 7 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 4(h): substituted, on 1 December 2009, by section 7 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 4(i): substituted, on 1 December 2009, by section 7 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 4(j): substituted, on 1 December 2009, by section 7 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).

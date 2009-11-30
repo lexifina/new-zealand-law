@@ -9,12 +9,18 @@
 ### Part 1: Preliminary provisions
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Certain investigations relating to civil proceedings deemed to be criminal investigations](sections/0002a-certain-investigations-relating-to-civil-proceedings-deemed-to-be-crim.md)
+- [Section 2B: Certain civil proceedings deemed to be criminal proceedings](sections/0002b-certain-civil-proceedings-deemed-to-be-criminal-proceedings.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 4: Object of Act](sections/0004-object-of-act.md)
 - [Section 5: Act not to limit other provision of assistance](sections/0005-act-not-to-limit-other-provision-of-assistance.md)
 - [Section 6: Act not authority for extradition of any person](sections/0006-act-not-authority-for-extradition-of-any-person.md)
 
 ### Part 2: Requests by New Zealand
+
+> Heading: substituted, on 1 December 2009, by section 8 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+
+> Heading: substituted, on 1 December 2009, by section 8 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 
 
 *Preliminary provisions*
@@ -49,19 +55,23 @@
 
 - [Section 20: Assistance in obtaining article or thing](sections/0020-assistance-in-obtaining-article-or-thing.md)
 
-*Requests for enforcement of orders made under Proceeds of Crime Act*
+*Request to enforce orders under Criminal Proceeds (Recovery) Act 2009*
 
-- [Section 21: Request for enforcement of orders made under Proceeds of Crime Act](sections/0021-request-for-enforcement-of-orders-made-under-proceeds-of-crime-act.md)
+- [Section 21: Request to enforce orders under Criminal Proceeds (Recovery) Act 2009](sections/0021-request-to-enforce-orders-under-criminal-proceeds-recovery-act-2009.md)
 
-*Requests for issue of warrants or orders in foreign country*
+*Request to issue warrant or order in foreign country*
 
-- [Section 22: Request for issue of warrants or orders in foreign country](sections/0022-request-for-issue-of-warrants-or-orders-in-foreign-country.md)
+- [Section 22: Request to issue warrant or order in foreign country](sections/0022-request-to-issue-warrant-or-order-in-foreign-country.md)
 
 *Miscellaneous provisions*
 
 - [Section 23: Restriction on use of evidence](sections/0023-restriction-on-use-of-evidence.md)
 
 ### Part 3: Requests to New Zealand
+
+> Heading: substituted, on 1 December 2009, by section 10 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+
+> Heading: substituted, on 1 December 2009, by section 10 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 
 
 *Preliminary provisions*
@@ -118,20 +128,20 @@
 - [Section 52: Undertaking required from foreign country](sections/0052-undertaking-required-from-foreign-country.md)
 - [Section 53: Penalty not to be imposed for failure to comply with summons](sections/0053-penalty-not-to-be-imposed-for-failure-to-comply-with-summons.md)
 
-*Requests for enforcement of foreign confiscation orders and foreign restraining orders*
+*Requests to enforce foreign restraining orders and foreign forfeiture orders*
 
-- [Section 54: Request for enforcement of foreign confiscation order](sections/0054-request-for-enforcement-of-foreign-confiscation-order.md)
-- [Section 55: Request for enforcement of foreign restraining order](sections/0055-request-for-enforcement-of-foreign-restraining-order.md)
-- [Section 56: Method of registration of foreign orders](sections/0056-method-of-registration-of-foreign-orders.md)
-- [Section 57: Effect of registration of foreign orders](sections/0057-effect-of-registration-of-foreign-orders.md)
-- [Section 58: Cancellation of registration of foreign orders](sections/0058-cancellation-of-registration-of-foreign-orders.md)
+- [Section 54: Request to enforce foreign restraining order](sections/0054-request-to-enforce-foreign-restraining-order.md)
+- [Section 55: Request to enforce foreign forfeiture order](sections/0055-request-to-enforce-foreign-forfeiture-order.md)
+- [Section 56: Method for registering foreign orders in New Zealand](sections/0056-method-for-registering-foreign-orders-in-new-zealand.md)
+- [Section 57: Effect of registering foreign orders in New Zealand](sections/0057-effect-of-registering-foreign-orders-in-new-zealand.md)
+- [Section 58: Cancelling registration of foreign orders in New Zealand](sections/0058-cancelling-registration-of-foreign-orders-in-new-zealand.md)
 
 *Requests by foreign countries for orders or warrants in New Zealand*
 
-- [Section 59: Request for search warrant in respect of tainted property](sections/0059-request-for-search-warrant-in-respect-of-tainted-property.md)
-- [Section 60: Request for restraining order](sections/0060-request-for-restraining-order.md)
-- [Section 61: Request for production order](sections/0061-request-for-production-order.md)
-- [Section 62: Request for monitoring order](sections/0062-request-for-monitoring-order.md)
+- [Section 59: Request for search warrant in New Zealand](sections/0059-request-for-search-warrant-in-new-zealand.md)
+- [Section 60: Interim foreign restraining order](sections/0060-interim-foreign-restraining-order.md)
+- [Section 61: Request for production order in New Zealand](sections/0061-request-for-production-order-in-new-zealand.md)
+- [Section 62: Request for examination order in New Zealand](sections/0062-request-for-examination-order-in-new-zealand.md)
 
 ### Part 4: Miscellaneous provisions
 
