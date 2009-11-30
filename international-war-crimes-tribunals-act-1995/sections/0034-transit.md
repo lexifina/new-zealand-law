@@ -2,11 +2,11 @@
 
 - **(1)** Where a person is to be transported in custody from a foreign country through New Zealand to another foreign country for the purpose of—
 
-  - **(a)** Giving evidence in a proceeding before a Tribunal; or
+  - **(a)** giving evidence in a proceeding before a Tribunal; or
 
-  - **(b)** Giving assistance in relation to an investigation being conducted by a Tribunal; or
+  - **(b)** giving assistance in relation to an investigation being conducted by a Tribunal; or
 
-  - **(c)** Being surrendered to a Tribunal,—
+  - **(c)** being surrendered to a Tribunal,—
 
   that person may be transported through New Zealand in the custody of another person.
 
@@ -14,12 +14,12 @@
 
 - **(3)** Where—
 
-  - **(a)** A person is being held in custody pursuant to a direction under subsection (2) of this section; and
+  - **(a)** a person is being held in custody pursuant to a direction under subsection (2); and
 
-  - **(b)** The person's transportation is not, in the Attorney-General's opinion, continued within a reasonable time,—
+  - **(b)** the person's transportation is not, in the Attorney-General's opinion, continued within a reasonable time,—
 
   the Attorney-General may direct that the person be transported in custody to the foreign country from which the person was first transported, and such a direction shall be sufficient authority for that person's removal from New Zealand by such means as the Attorney-General directs.
 
 - **(4)** For the purposes of enabling the grant of a temporary permit under the Immigration Act 1987 to any person whom it is proposed to transport through New Zealand pursuant to this section, the Attorney-General may issue a certificate, in writing, that the person is to be transported through New Zealand pursuant to this section.
 
-- **(5)** The Attorney-General may, at any time by notice in writing, cancel any certificate issued under subsection (4) of this section in respect of any person who is in New Zealand for the purposes of being transported through New Zealand pursuant to this section if the Attorney-General is satisfied that that person's presence in New Zealand is no longer necessary for that purpose.
+- **(5)** The Attorney-General may, at any time by notice in writing, cancel any certificate issued under subsection (4) in respect of any person who is in New Zealand for the purposes of being transported through New Zealand pursuant to this section if the Attorney-General is satisfied that that person's presence in New Zealand is no longer necessary for that purpose.
