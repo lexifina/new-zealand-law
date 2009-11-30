@@ -171,6 +171,8 @@
 
 > Heading: repealed, on 20 November 2007, by section 38 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
+> Heading: repealed, on 1 December 2009, pursuant to section 225 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+
 
 *Evidence that States are, or are not, Parties to Conventions*
 
@@ -195,7 +197,7 @@
 
 *Relationship with other enactments*
 
-- [Section 71: Proceeds of Crime Act 1991 not affected](sections/0071-proceeds-of-crime-act-1991-not-affected.md)
+- [Section 71: Criminal Proceeds (Recovery) Act 2009 not affected](sections/0071-criminal-proceeds-recovery-act-2009-not-affected.md)
 - [Section 72: United Nations Act 1946 not affected](sections/0072-united-nations-act-1946-not-affected.md)
 
 *Regulations*
@@ -226,7 +228,7 @@
 
 *Amendment to Proceeds of Crime Act 1991*
 
-- [Section 81: Amendment to Proceeds of Crime Act 1991](sections/0081-amendment-to-proceeds-of-crime-act-1991.md)
+- [Section 81: Amendment to Proceeds of Crime Act 1991](sections/0081-amendment-to-proceeds-of-crime-act-1991.md) *(repealed)*
 
 ### Schedules
 

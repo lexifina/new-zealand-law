@@ -16,7 +16,7 @@
 
   - **(a)** if the Prime Minister has, under section 11, authorised the dealing with the property; or
 
-  - **(b)** if the property concerned is the subject of a direction under section 48 and the dealing concerned forms part of the exercise by the Official Assignee of his or her powers under section 50 of the Proceeds of Crime Act 1991 (as modified and applied by section 51(a)).
+  - **(b)** if the property concerned is the subject of a direction under section 48 and the dealing concerned forms part of the exercise by the Official Assignee of his or her powers under section 80 of the Criminal Proceeds (Recovery) Act 2009 (as modified and applied by section 51(a)).
 
 - **(4)** A person who commits an offence against subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 7 years.
 
@@ -29,5 +29,6 @@
 - Section 9 heading: amended, on 20 November 2007, by section 8(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 9(1)(a): amended, on 20 November 2007, by section 8(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 9(2): substituted, on 20 November 2007, by section 8(3) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 9(3)(b): amended, on 1 December 2009, by section 219 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 9(5): repealed, on 20 November 2007, by section 8(4) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 9(6): amended, on 20 November 2007, by section 8(5) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

@@ -18,8 +18,9 @@
 
   - **(ab)** on the entity ceasing to be a United Nations listed terrorist entity; or
 
-  - **(b)** on a forfeiture order being made under section 55 in relation to the property concerned, in which case section 54 of the Proceeds of Crime Act 1991 (as modified and applied by section 57(c) of this Act) applies.
+  - **(b)** on a forfeiture order being made under section 55 in relation to the property concerned, in which case section 85 of the Criminal Proceeds (Recovery) Act 2009 (as modified and applied by section 57(b) of this Act) applies.
 
 ## History
 
 - Section 50(3)(ab): inserted, on 20 November 2007, by section 28 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 50(3)(b): substituted, on 1 December 2009, by section 221 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
