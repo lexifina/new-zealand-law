@@ -66,6 +66,7 @@
 |  |  | Legal Services Agency (access is limited to obtaining information for the purpose of processing cases before a court, and for determining an application for a grant of legal aid relating to a criminal matter) |
 | Vehicles of interest | Particulars of motor vehicles stolen, unlawfully taken, missing, abandoned, or found, or where location is for other reasons required to be known by the Police | Ministry of Transport (access is limited so as to exclude such particulars as the Police may determine in any case) |
 |  |  |  |
+| Vehicles impounded under Land Transport Act 1998 | Particulars of an impounded vehicle, including make, model, type, registration plate number, vehicle identification number; the section of the Land Transport Act 1998 under which it is impounded, the date on which it was impounded, and the place where it is impounded; whether any appeals are yet to be determined; particulars of the person who was driving the vehicle immediately before its impoundment, including the full name, full address, telephone number, occupation, driver licence number, and date of birth of that person and the same particulars also for every person, other than that driver, who is registered in respect of the vehicle | Ministry of Justice (access is limited to giving effect to action taken, under Part 3 of the Summary Proceedings Act 1957, to enforce the payment of fines, reparation, and related payments) |
 | Wanted persons | Particulars concerning persons wanted for arrest | New Zealand Transport Agency |
 |  |  | Ministry of Justice (access is limited to obtaining information for the purposes of— |
 |  |  | (a) subpart 2 of Part 4A of the Land Transport Act 1998: |
@@ -144,6 +145,7 @@
 ## History
 
 - Schedule 5: substituted, on 27 June 1997, by clause 2 of the Privacy (Fifth Schedule) Order 1997 (SR 1997/86).
+- Schedule 5: amended, on 1 December 2009, by section 4 of the Privacy Amendment Act 2009 (2009 No 39).
 - Schedule 5 *Ministry of Justice records* Details of hearings: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 5 *Ministry of Justice records* Suspended sentences: repealed, on 20 September 2007, by section 4(1) of the Privacy Amendment Act 2007 (2007 No 73).
 - Schedule 5 *Ministry of Justice Records* Non-performance of bail conditions: inserted, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).

@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Privacy Act 1993.
-It incorporates all the amendments to the Act as at 17 November 2009.
+It incorporates all the amendments to the Act as at 1 December 2009.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order.
@@ -27,6 +27,8 @@ For more information about officialisation, please *see* Making online legislati
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
 Insolvency Amendment Act 2009 (2009 No 52): section 21(2)
+
+Privacy Amendment Act 2009
 
 Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97): section 81
 
