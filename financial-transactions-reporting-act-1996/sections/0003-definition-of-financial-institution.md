@@ -1,4 +1,4 @@
-# Section 3: Definition of *financial institution*
+# Section 3: Definition of financial institution
 
 - **(1)** In this Act, unless the context otherwise requires, and subject to any regulations made under this Act, the term **financial institution** means any of the following:
 
@@ -24,7 +24,7 @@
 
   - **(h)** a trustee or administration manager or investment manager of a superannuation scheme:
 
-  - **(i)** a **trustee** or **manager** of a unit trust within the meaning of the Unit Trusts Act 1960:
+  - **(i)** a trustee or manager of a unit trust within the meaning of the Unit Trusts Act 1960:
 
   - **(j)** the New Zealand Racing Board established by section 7 of the Racing Act 2003:
 
@@ -58,7 +58,7 @@
 
 ## History
 
-- Section 3(1)(e): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
-- Section 3(1)(j): substituted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
-- Section 3(1)(l): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section 3(1)(la): inserted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 3(1)(e): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 3(1)(j): substituted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
+- Section 3(1)(l): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 3(1)(la): inserted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).

@@ -1,12 +1,12 @@
 # Section 12: Procedures for verifying identity
 
-- **(1)** Subject to subsections (3) to (5) of this section, where, by virtue of any provision of this Part of this Act, a financial institution is required to verify the identity of any person, that verification shall be done by means of such documentary or other evidence as is reasonably capable of establishing the identity of that person.
+- **(1)** Subject to subsections (3) to (5), where, by virtue of any provision of this Part, a financial institution is required to verify the identity of any person, that verification shall be done by means of such documentary or other evidence as is reasonably capable of establishing the identity of that person.
 
-- **(2)** Without limiting the generality of subsection (1) of this section, in verifying the identity of any person, a financial institution may rely (in whole or in part) on evidence used by that financial institution on an earlier occasion to verify that person's identity, if the financial institution has reasonable grounds to believe that the evidence is still reasonably capable of establishing the identity of that person.
+- **(2)** Without limiting the generality of subsection (1), in verifying the identity of any person, a financial institution may rely (in whole or in part) on evidence used by that financial institution on an earlier occasion to verify that person's identity, if the financial institution has reasonable grounds to believe that the evidence is still reasonably capable of establishing the identity of that person.
 
 - **(3)** Where,—
 
-  - **(a)** by virtue of any provision of this Part of this Act, a financial institution is required to verify the identity of any person in relation to any facility; and
+  - **(a)** by virtue of any provision of this Part, a financial institution is required to verify the identity of any person in relation to any facility; and
 
   - **(b)** transactions may be conducted through that facility by means of an existing facility—
 
@@ -24,7 +24,7 @@
 
 - **(4)** Where,—
 
-  - **(a)** by virtue of any provision of this Part of this Act, a financial institution is required to verify the identity of any person in relation to an occasional transaction; and
+  - **(a)** by virtue of any provision of this Part, a financial institution is required to verify the identity of any person in relation to an occasional transaction; and
 
   - **(b)** that occasional transaction is conducted by means of an existing facility—
 
@@ -32,11 +32,11 @@
 
     - **(ii)** in relation to which that person is a facility holder,—
 
-    the first-mentioned financial institution shall be deemed to have complied with the requirement to verify the identity of that person if that financial institution takes all such steps as are reasonably necessary to confirm the existence of the facility.
+  the first-mentioned financial institution shall be deemed to have complied with the requirement to verify the identity of that person if that financial institution takes all such steps as are reasonably necessary to confirm the existence of the facility.
 
 - **(5)** Where,—
 
-  - **(a)** by virtue of any provision of this Part of this Act, a trustee or administration manager or investment manager of a superannuation scheme is required to verify the identity of any person by reason that the person has become, or is seeking to become, a member of that scheme; and
+  - **(a)** by virtue of any provision of this Part, a trustee or administration manager or investment manager of a superannuation scheme is required to verify the identity of any person by reason that the person has become, or is seeking to become, a member of that scheme; and
 
   - **(b)** the superannuation scheme is established principally for the purpose of providing retirement benefits to employees,—
 
@@ -44,4 +44,4 @@
 
 ## History
 
-- Section 12(3A): inserted, on 7 May 1999, by section 2 of the Financial Transactions Reporting Amendment Act 1999 (1999 No 32).
+- Section 12(3A): inserted, on 7 May 1999, by section 2 of the Financial Transactions Reporting Amendment Act 1999 (1999 No 32).

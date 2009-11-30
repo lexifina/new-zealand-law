@@ -2,7 +2,7 @@
 
 - **(1)** Every search warrant shall be in the prescribed form.
 
-- **(2)** Every search warrant shall be directed to any member of the Police by name, or to any class of members of the Police specified in the warrant, or generally to every member of the Police.
+- **(2)** Every search warrant shall be directed to any constable by name, or to any class of constables specified in the warrant, or generally to every constable.
 
 - **(3)** Every search warrant shall be subject to such special conditions (if any) as the person issuing the warrant may specify in the warrant.
 
@@ -16,4 +16,8 @@
 
   - **(d)** the period during which the warrant may be executed, being a period not exceeding 14 days from the date of issue:
 
-  - **(e)** any conditions specified pursuant to subsection (3) of this section.
+  - **(e)** any conditions specified pursuant to subsection (3).
+
+## History
+
+- Section 45(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

@@ -1,6 +1,6 @@
 # Section 10: Application of sections 8 and 9 in relation to beneficiaries under trust
 
-Nothing in section 8 or section 9 of this Act requires the verification of the identity of any person, in any case where it is believed—
+Nothing in section 8 or section 9 requires the verification of the identity of any person, in any case where it is believed—
 
 - **(a)** that a transaction is being, or has been, conducted on that person's behalf in his or her capacity as the beneficiary under a trust; and
 

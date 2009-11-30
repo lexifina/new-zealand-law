@@ -1,8 +1,8 @@
 # Section 6: Financial institutions to verify identity of facility holders
 
-- **(1)** Subject to subsections (3) and (4) of this section, where any request is made to a financial institution for a person to become a facility holder (whether in relation to an existing facility provided by that financial institution or by means of the establishment, by that financial institution, of a new facility), that financial institution shall verify the identity of that person.
+- **(1)** Subject to subsections (3) and (4), where any request is made to a financial institution for a person to become a facility holder (whether in relation to an existing facility provided by that financial institution or by means of the establishment, by that financial institution, of a new facility), that financial institution shall verify the identity of that person.
 
-- **(2)** Where subsection (1) of this section applies in respect of any request for a person to become a facility holder in relation to a facility, the financial institution shall verify the identity of that person—
+- **(2)** Where subsection (1) applies in respect of any request for a person to become a facility holder in relation to a facility, the financial institution shall verify the identity of that person—
 
   - **(a)** before that person becomes a facility holder in relation to that facility; or
 
@@ -12,9 +12,9 @@
 
     - **(ii)** it is impracticable to undertake the verification before the person becomes a facility holder.
 
-- **(3)** Notwithstanding anything in subsection (1) of this section, in any case where, in relation to a facility provided by a financial institution, there are 3 or more facility holders, it shall not be necessary for that financial institution to have verified the identity of every such facility holder, as long as the financial institution has verified the identity of every person who is, for the time being, a principal facility holder.
+- **(3)** Notwithstanding anything in subsection (1), in any case where, in relation to a facility provided by a financial institution, there are 3 or more facility holders, it shall not be necessary for that financial institution to have verified the identity of every such facility holder, as long as the financial institution has verified the identity of every person who is, for the time being, a principal facility holder.
 
-- **(4)** Notwithstanding anything in subsection (1) of this section, nothing in that subsection requires a trustee or administration manager or investment manager of a superannuation scheme to verify the identity of any person—
+- **(4)** Notwithstanding anything in subsection (1), nothing in that subsection requires a trustee or administration manager or investment manager of a superannuation scheme to verify the identity of any person—
 
   - **(a)** who becomes a member of that superannuation scheme by virtue of the transfer, to that scheme, of all the members of another superannuation scheme; or
 

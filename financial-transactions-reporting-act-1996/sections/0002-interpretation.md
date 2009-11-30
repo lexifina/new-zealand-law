@@ -14,7 +14,7 @@
 
     - **(iii)** postal notes:
 
-    - **(iv)** money orders:
+    - **(iv)** money orders
 
   **Commissioner** means the Commissioner of Police
 
@@ -38,7 +38,7 @@
 
     - **(ii)** membership of a superannuation scheme:
 
-    - **(iii)** the provision, by a financial institution, of facilities for safe custody, including (without limitation) a safety deposit box:
+    - **(iii)** the provision, by a financial institution, of facilities for safe custody, including (without limitation) a safety deposit box
 
   **facility holder**, in relation to a facility,—
 
@@ -52,9 +52,9 @@
 
   - **(c)** in relation to a facility that is a life insurance policy, means any person who for the time being is the legal holder of that policy; and
 
-  - **(d)** in relation to a facility that consists of membership of a superannuation scheme, means any person who is a member of the scheme within the meaning of section 2(1) of the Superannuation Schemes Act 1989:
+  - **(d)** in relation to a facility that consists of membership of a superannuation scheme, means any person who is a member of the scheme within the meaning of section 2(1) of the Superannuation Schemes Act 1989
 
-  **financial institution** has the meaning given to it by section 3 of this Act
+  **financial institution** has the meaning given to it by section 3
 
   **incorporated conveyancing firm** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
 
@@ -72,17 +72,17 @@
 
   - **(a)** that involves the deposit, withdrawal, exchange, or transfer of cash; and
 
-  - **(b)** that is conducted by any person otherwise than through a facility in respect of which that person is a facility holder:
+  - **(b)** that is conducted by any person otherwise than through a facility in respect of which that person is a facility holder
 
   **prescribed amount**,—
 
-  - **(a)** in relation to Part 2 of this Act, means such amount as is for the time being prescribed for the purposes of that Part of this Act by regulations made under section 56 of this Act:
+  - **(a)** in relation to Part 2, means such amount as is for the time being prescribed for the purposes of that Part by regulations made under section 56:
 
-  - **(b)** in relation to Part 5 of this Act, means such amount as is for the time being prescribed for the purposes of that Part of this Act by regulations made under section 56 of this Act:
+  - **(b)** in relation to Part 5, means such amount as is for the time being prescribed for the purposes of that Part by regulations made under section 56
 
   **principal facility holder**, in relation to a facility provided by a financial institution, means the facility holder or facility holders whom that financial institution reasonably regards, for the time being, as principally responsible for the administration of that facility
 
-  **real estate agent** has the same meaning as the definition of **agent** in section 4 of the Real Estate Agents Act 2008.
+  **real estate agent** has the same meaning as the definition of agent in section 4 of the Real Estate Agents Act 2008
 
   **real estate transaction** means any matter that involves any work that, by virtue of sections 35 and 36(2) of the Lawyers and Conveyancers Act 2006, may be done only—
 
@@ -96,7 +96,7 @@
 
   - **(e)** by a real estate agent who holds a licence in force under the Real Estate Agents Act 2008
 
-  **search warrant** means a warrant issued under section 44 of this Act
+  **search warrant** means a warrant issued under section 44
 
   **superannuation scheme** means a superannuation scheme within the meaning of the Superannuation Schemes Act 1989; but does not include—
 
@@ -110,11 +110,11 @@
 
     - **(i)** that has no more than 7 members; and
 
-    - **(ii)** in respect of which no advertisement has been published inviting the public or any section of the public to become contributors to the scheme:
+    - **(ii)** in respect of which no advertisement has been published inviting the public or any section of the public to become contributors to the scheme
 
-  **suspicious transaction guideline** means any guideline for the time being in force pursuant to section 24 of this Act
+  **suspicious transaction guideline** means any guideline for the time being in force pursuant to section 24
 
-  **suspicious transaction report** means a report made pursuant to section 15(1) of this Act
+  **suspicious transaction report** means a report made pursuant to section 15(1)
 
   **transaction**—
 
@@ -134,24 +134,24 @@
 
     - **(ii)** participation in gambling as defined in section 4(1) of the Gambling Act 2003:
 
-    - **(iii)** any transaction that is exempted from the provisions of this Act by or under regulations made under section 56 of this Act.
+    - **(iii)** any transaction that is exempted from the provisions of this Act by or under regulations made under section 56.
 
 - **(2)** For the purposes of this Act, a person becomes a facility holder in relation to a facility when that person is first able to use the facility to conduct transactions.
 
 ## History
 
-- Section 2(1) *cash* paragraph (b): amended, on 17 October 2009, by section 161(1) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 2(1) *cash report*: repealed, on 17 October 2009, by section 161(1) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 2(1) *collector*: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 2(1) *control of the Customs*: amended, on 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27).
-- Section 2(1) *conveyancing practitioner*: inserted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section 2(1) *Customs officer*: repealed, on 17 October 2009, by section 161(1) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 2(1) *incorporated conveyancing firm*: inserted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section 2(1) *incorporated law firm*: inserted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section 2(1) *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section 2(1) *money laundering offence*: amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 2(1) *Officer of Customs*: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *cash* paragraph (b): amended, on 17 October 2009, by section 161(1) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 2(1) *cash report*: repealed, on 17 October 2009, by section 161(1) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 2(1) *collector*: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *control of the Customs*: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *conveyancing practitioner*: inserted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 2(1) *Customs officer*: repealed, on 17 October 2009, by section 161(1) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 2(1) *incorporated conveyancing firm*: inserted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 2(1) *incorporated law firm*: inserted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 2(1) *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 2(1) *money laundering offence*: amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 2(1) *officer of Customs*: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) *real estate agent*: substituted, on 16 November 2009, by section 173 of the Real Estate Agents Act 2008 (2008 No 66).
-- Section 2(1) *real estate transaction*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 2(1) *real estate transaction*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 2(1) *real estate transaction* paragraph (e): amended, on 16 November 2009, by section 173 of the Real Estate Agents Act 2008 (2008 No 66).
-- Section 2(1) *transaction* paragraph (c)(ii): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 2(1) *transaction* paragraph (c)(ii): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).

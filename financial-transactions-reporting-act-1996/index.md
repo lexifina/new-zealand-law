@@ -9,7 +9,7 @@
 ### Part 1: Preliminary provisions
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Definition of *financial institution*](sections/0003-definition-of-financial-institution.md)
+- [Section 3: Definition of financial institution](sections/0003-definition-of-financial-institution.md)
 - [Section 4: Amounts not in New Zealand currency](sections/0004-amounts-not-in-new-zealand-currency.md)
 - [Section 5: Act to bind the Crown](sections/0005-act-to-bind-the-crown.md)
 
@@ -23,7 +23,7 @@
 - [Section 8: Verification where persons acting on behalf of others in respect of occasional transactions](sections/0008-verification-where-persons-acting-on-behalf-of-others-in-respect-of-oc.md)
 - [Section 9: Verification where facility holders acting on behalf of others](sections/0009-verification-where-facility-holders-acting-on-behalf-of-others.md)
 - [Section 10: Application of sections 8 and 9 in relation to beneficiaries under trust](sections/0010-application-of-sections-8-and-9-in-relation-to-beneficiaries-under-tru.md)
-- [Section 11: Verification of identity where money laundering or proceeds of crime suspected](sections/0011-verification-of-identity-where-money-laundering-or-proceeds-of-crime-s.md)
+- [Section 11: Verification of identity where money laundering or proceeds of significant criminal activity suspected](sections/0011-verification-of-identity-where-money-laundering-or-proceeds-of-signifi.md)
 
 *Procedures for verifying identity*
 
@@ -77,7 +77,7 @@
 - [Section 38: Power to search persons](sections/0038-power-to-search-persons.md)
 - [Section 39: Power to search accompanying baggage](sections/0039-power-to-search-accompanying-baggage.md)
 - [Section 40: Offences](sections/0040-offences.md)
-- [Section 41: Chief Executive of New Zealand Customs Service may deal with cash reporting offences](sections/0041-chief-executive-of-new-zealand-customs-service-may-deal-with-cash-repo.md)
+- [Section 41: Chief executive of New Zealand Customs Service may deal with cash reporting offences](sections/0041-chief-executive-of-new-zealand-customs-service-may-deal-with-cash-repo.md)
 - [Section 42: Information to be forwarded to Commissioner](sections/0042-information-to-be-forwarded-to-commissioner.md)
 - [Section 43: Application of Privacy Act 1993](sections/0043-application-of-privacy-act-1993.md)
 
@@ -118,4 +118,4 @@
 
 ### Schedules
 
-- [Schedule: Details to be included in suspicious transaction reports](schedules/schedule-details-to-be-included-in-suspicious-transaction-reports.md)
+- [Schedule : Details to be included in suspicious transaction reports](schedules/9999-details-to-be-included-in-suspicious-transaction-reports.md)

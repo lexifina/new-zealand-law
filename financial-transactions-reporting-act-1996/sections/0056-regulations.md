@@ -6,7 +6,7 @@
 
   - **(b)** prescribing amounts that are required to be prescribed for the purposes of Part 2:
 
-  - **(c)** prescribing, for the purposes of section 31 of this Act, records to be kept and retained by financial institutions, or any specified class or classes of financial institutions, and the periods for which those records are to be retained:
+  - **(c)** prescribing, for the purposes of section 31, records to be kept and retained by financial institutions, or any specified class or classes of financial institutions, and the periods for which those records are to be retained:
 
   - **(d)** exempting or providing for the exemption of any transaction or class of transactions from all or any of the provisions of this Act:
 
@@ -22,7 +22,7 @@
 
   - **(j)** providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for their due administration.
 
-- **(2)** No regulations may be made pursuant to any of paragraphs (d) to (g) of subsection (1) of this section except on the recommendation of the Minister of Justice, and before making any such recommendation, the Minister shall—
+- **(2)** No regulations may be made pursuant to any of paragraphs (d) to (g) of subsection (1) except on the recommendation of the Minister of Justice, and before making any such recommendation, the Minister shall—
 
   - **(a)** do everything reasonably possible on the Minister's part to advise all persons who in the Minister's opinion will be affected by any regulations made in accordance with the recommendation, or representatives of those persons, of the proposed terms of the recommendation, and of the reasons for it; and
 
@@ -32,8 +32,8 @@
 
   - **(d)** make copies of the recommendation available for inspection by any person who so requests before any regulations are made in accordance with the recommendation.
 
-- **(3)** Failure to comply with subsection (2) of this section shall in no way affect the validity of any regulations made under this section.
+- **(3)** Failure to comply with subsection (2) shall in no way affect the validity of any regulations made under this section.
 
 ## History
 
-- Section 56(1)(b): amended, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 56(1)(b): amended, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).

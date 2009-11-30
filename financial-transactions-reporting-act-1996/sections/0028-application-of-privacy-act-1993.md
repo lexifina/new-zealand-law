@@ -10,16 +10,22 @@ Any information contained in a suspicious transaction report or supplied in conn
 
   - **(ii)** any serious offence (within the meaning of section 243 of the Crimes Act 1961), in any case where any property (being property that is suspected of being connected with any money laundering transaction) is suspected of being the proceeds of that serious offence:
 
-- **(c)** the enforcement of the Proceeds of Crime Act 1991:
+- **(c)** the enforcement of the Criminal Proceeds (Recovery) Act 2009:
 
-- **(d)** the detection, investigation, and prosecution of any serious offence (within the meaning of the Proceeds of Crime Act 1991), in any case where that offence may reasonably give rise to, or form the basis of, any proceedings under that Act:
+- **(d)** any activity relating to an application for a restraining order, assets forfeiture order, or profit forfeiture order under the Criminal Proceeds (Recovery) Act 2009:
 
 - **(da)** the enforcement of the Terrorism Suppression Act 2002:
 
-- **(e)** the administration of the Mutual Assistance in Criminal Matters Act 1992.
+- **(e)** any activity relating to the making of an instrument forfeiture order under section 142N of the Sentencing Act 2002:
+
+- **(f)** the administration of the Mutual Assistance in Criminal Matters Act 1992.
 
 ## History
 
-- Section 28: amended, on 3 June 1998, by section 6 of the Financial Transactions Reporting Amendment Act 1998 (1998 No 46).
-- Section 28(b)(ii): amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 28(da): inserted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 28: amended, on 3 June 1998, by section 6 of the Financial Transactions Reporting Amendment Act 1998 (1998 No 46).
+- Section 28(b)(ii): amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 28(c): amended, on 1 December 2009, by section 194(1) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 28(d): substituted, on 1 December 2009, by section 194(2) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 28(da): inserted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 28(e): substituted, on 1 December 2009, by section 194(2) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 28(f): added, on 1 December 2009, by section 194(2) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).

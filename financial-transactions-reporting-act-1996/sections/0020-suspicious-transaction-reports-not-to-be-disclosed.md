@@ -10,16 +10,16 @@
 
   - **(d)** the Reserve Bank of New Zealand, for the purpose of assisting the Reserve Bank of New Zealand to carry out its functions under Part 5 of the Reserve Bank of New Zealand Act 1989.
 
-- **(2)** No person referred to in paragraph (b) of subsection (1) of this section to whom disclosure of any information to which that subsection applies has been made shall disclose that information except to another person of the kind referred to in that subsection, for the purpose of—
+- **(2)** No person referred to in paragraph (b) of subsection (1) to whom disclosure of any information to which that subsection applies has been made shall disclose that information except to another person of the kind referred to in that subsection, for the purpose of—
 
   - **(a)** the performance of the first-mentioned person's duties; or
 
   - **(b)** obtaining legal advice or representation in relation to the matter.
 
-- **(3)** No person referred to in paragraph (c) of subsection (1) of this section to whom disclosure of any information to which that subsection applies has been made shall disclose that information except to a person of the kind referred to in that subsection for the purpose of giving legal advice or making representations in relation to the matter.
+- **(3)** No person referred to in paragraph (c) of subsection (1) to whom disclosure of any information to which that subsection applies has been made shall disclose that information except to a person of the kind referred to in that subsection for the purpose of giving legal advice or making representations in relation to the matter.
 
-- **(4)** Subject to section 21 of this Act, nothing in any of subsections (1) to (3) of this section shall prevent the disclosure of any information in connection with, or in the course of, proceedings before a court.
+- **(4)** Subject to section 21, nothing in any of subsections (1) to (3) shall prevent the disclosure of any information in connection with, or in the course of, proceedings before a court.
 
 ## History
 
-- Section 20(1)(a): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 20(1)(a): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

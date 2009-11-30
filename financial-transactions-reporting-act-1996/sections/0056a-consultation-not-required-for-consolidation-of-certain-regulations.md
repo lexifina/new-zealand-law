@@ -8,4 +8,4 @@ The Minister of Justice is not required to comply with section 56(2) in respect 
 
 ## History
 
-- Section 56A: inserted, on 3 June 1998, by section 8 of the Financial Transactions Reporting Amendment Act 1998 (1998 No 46).
+- Section 56A: inserted, on 3 June 1998, by section 8 of the Financial Transactions Reporting Amendment Act 1998 (1998 No 46).

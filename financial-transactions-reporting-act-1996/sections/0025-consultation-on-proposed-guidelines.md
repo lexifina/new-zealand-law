@@ -12,6 +12,6 @@
 
   - **(c)** consult with, and invite representations from, those financial institutions and industry organisations who express such an interest, and shall have regard to any such representations.
 
-- **(2)** Nothing in subsection (1) of this section prevents the Commissioner from adopting any additional means of publicising the proposal to issue any suspicious transaction guidelines or of consulting with interested parties in relation to such a proposal.
+- **(2)** Nothing in subsection (1) prevents the Commissioner from adopting any additional means of publicising the proposal to issue any suspicious transaction guidelines or of consulting with interested parties in relation to such a proposal.
 
 - **(3)** This section shall apply in respect of any amendment or revocation of any suspicious transaction guidelines.
