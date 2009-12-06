@@ -9,7 +9,7 @@
 
 - **(2)** The consideration is,—
 
-  - **(a)** in a case other than one described in any of subsections (3) to (6), the consideration that the company incurs for the acquisition of the asset:
+  - **(a)** in a case other than a case described in any of subsections (3) to (6), the consideration that the company incurs for the acquisition of the asset:
 
   - **(b)** in the case described in subsection (3), the consideration specified in the subsection for the acquisition of the asset:
 
@@ -51,3 +51,7 @@
 - **(6)** The consideration for the acquisition is the amount that the mining company and the person specify in the notice.
 
 *Defined in this Act: amount, associated mining operations, associated person, Commissioner, income year, mining company, mining development expenditure, mining exploration expenditure, mining operations, notice, return of income*
+
+## History
+
+- Section DU 2(2)(a): amended (with effect on 1 April 2008), on 7 December 2009, by section 17(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

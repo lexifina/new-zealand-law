@@ -38,6 +38,11 @@
 
 - **(5B)** For the purposes of subsection (1), an amount of retirement scheme contribution that is not excluded income of the person and would be their excluded income in the absence of section CX 50B(2) (Contributions to retirement savings schemes) is not included in family scheme income.
 
+### Amounts of depreciation loss on sale of building
+
+- **(5C)** For the purposes of subsection (1), in relation to a building from the sale of which the person derives assessable income, an amount of depreciation loss allowed in the 2002–03 or earlier income year is not included in family scheme income.
+  However, this subsection does not apply to an amount of depreciation loss of a business that under section MB 4 is treated as having no net income for the purposes of calculating family scheme income.
+
 ### All known income sources
 
 - **(6)** The Commissioner must have regard to—
@@ -50,11 +55,15 @@
 
 - **(7)** The amounts described in section MZ 2 (Calculation of child tax credit) are not included in the person’s family scheme income.
 
-*Defined in this Act: amount, assessable income, Commissioner, deduction, excluded income, exempt income, family scheme, family scheme income, income, income from employment, income statement, income-tested benefit, income year, LAQC, net income, pay, portfolio investor allocated income, qualifying company, relationship period, retirement scheme contribution, shareholder, tax credit, tax loss, tax year*
+*Defined in this Act: amount, assessable income, business, Commissioner, deduction, depreciation loss, excluded income, exempt income, family scheme, family scheme income, income, income from employment, income statement, income-tested benefit, income year, LAQC, net income, pay, portfolio investor allocated income, qualifying company, relationship period, retirement scheme contribution, shareholder, tax credit, tax loss, tax year*
 
 ## History
 
 - Section MB 1(5): amended, on 1 April 2008, by section 456(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MB 1(5B) heading: inserted, on 1 April 2008, by section 456(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MB 1(5B): inserted, on 1 April 2008, by section 456(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 1(5C) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by section 84(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section MB 1(5C): inserted (with effect on 1 April 2008), on 7 December 2009, by section 84(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section MB 1 list of defined terms *business*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section MB 1 list of defined terms *depreciation loss*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section MB 1 list of defined terms *retirement scheme contribution*: inserted, on 1 April 2008, by section 456(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

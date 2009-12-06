@@ -39,10 +39,14 @@
 
 - **(7)** Section OZ 12 (Tax credits for non-resident investors) may apply to modify subsection (2).
 
-*Defined in this Act: amount, associated person, company, consolidated group, corresponding income year, dividend, imputation credit, non-resident, pay, resident in New Zealand, supplementary dividend, supplementary dividend holding company, tax credit, tax year, year of payment*
+*Defined in this Act: amount, associated person, company, consolidated group, corresponding income year, direct voting interest, dividend, imputation credit, non-resident, pay, resident in New Zealand, supplementary dividend, tax credit, tax year*
 
 ## History
 
 - Section LP 2(2) formula: amended (with effect from 1 April 2008), on 29 May 2008, by section 32(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section LP 2(2) formula: amended, on 1 April 2008, by section 450(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LP 2(7): added, on 1 April 2008, by section 450(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LP 2 list of defined terms *direct voting interest*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LP 2 list of defined terms *post-treaty tax rate*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LP 2 list of defined terms *supplementary dividend holding company*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LP 2 list of defined terms *year of payment*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

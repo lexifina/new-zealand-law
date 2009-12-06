@@ -38,4 +38,8 @@
 
   - **(d)** whether the payment is an instalment of the purchase price of personal property.
 
-*Defined in this Act: income, pay, royalty, standing timber*
+*Defined in this Act: income, natural resource, pay, royalty, standing timber*
+
+## History
+
+- Section CC 9 list of defined terms *natural resource*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

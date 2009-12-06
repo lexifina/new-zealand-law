@@ -3079,6 +3079,7 @@
 - [Section HZ 2: Trusts that may become complying trusts](sections/hz-0002-trusts-that-may-become-complying-trusts.md)
 - [Section HZ 3: Special partnerships: transition into limited partnerships and limited partnerships deduction rules](sections/hz-0003-special-partnerships-transition-into-limited-partnerships-and-limited.md)
 - [Section HZ 4: Overseas limited partnerships: transition into limited partnerships deduction rules](sections/hz-0004-overseas-limited-partnerships-transition-into-limited-partnerships-ded.md)
+- [Section HZ 7: Saving of binding rulings relating to settlements on trusts](sections/hz-0007-saving-of-binding-rulings-relating-to-settlements-on-trusts.md)
 
 ### Part I: Treatment of tax losses
 
@@ -3159,6 +3160,7 @@
 #### Subpart IQ: Attributed controlled foreign company net losses and foreign investment fund net losses
 
 - [Section IQ 1: General treatment](sections/iq-0001-general-treatment.md)
+- [Section IQ 1B: Losses carried forward to tax year](sections/iq-0001b-losses-carried-forward-to-tax-year.md)
 - [Section IQ 2: Ring-fencing cap on attributed CFC net losses](sections/iq-0002-ring-fencing-cap-on-attributed-cfc-net-losses.md)
 - [Section IQ 2B: Attributed CFC net loss from tax year before first affected year](sections/iq-0002b-attributed-cfc-net-loss-from-tax-year-before-first-affected-year.md)
 - [Section IQ 3: Ring-fencing cap on FIF net losses](sections/iq-0003-ring-fencing-cap-on-fif-net-losses.md)
@@ -3171,8 +3173,8 @@
 
 #### Subpart IS: Mining companies’ and petroleum miners’ tax losses
 
-- [Section IS 1: General treatment of mining companies’ tax losses](sections/is-0001-general-treatment-of-mining-companies-tax-losses.md)
-- [Section IS 2: Treatment of tax losses resulting from certain expenditure](sections/is-0002-treatment-of-tax-losses-resulting-from-certain-expenditure.md)
+- [Section IS 1: General treatment of mining companies' net losses](sections/is-0001-general-treatment-of-mining-companies-net-losses.md)
+- [Section IS 2: Treatment of net losses resulting from certain expenditure](sections/is-0002-treatment-of-net-losses-resulting-from-certain-expenditure.md)
 - [Section IS 3: Holding companies’ tax losses](sections/is-0003-holding-companies-tax-losses.md)
 - [Section IS 4: Adjustments in certain circumstances](sections/is-0004-adjustments-in-certain-circumstances.md)
 - [Section IS 5: Petroleum miners’ tax losses](sections/is-0005-petroleum-miners-tax-losses.md)
@@ -3662,6 +3664,8 @@
 
 > Table O2 row 12: repealed (with effect on 30 June 2009), on 6 October 2009, by section 400(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Table O2 row 14: amended (with effect on 1 April 2008), on 7 December 2009, by section 88 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
 
 *Introductory provisions*
 
@@ -3787,6 +3791,8 @@
 > Table O3 row 7: repealed (with effect on 30 June 2009), on 6 October 2009, by section 419(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Table O4 row 5: substituted (with effect on 1 April 2008), on 6 October 2009, by section 420(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O4 row 13: amended (with effect on 1 April 2008), on 7 December 2009, by section 90 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 
 *Introductory provisions*
@@ -3914,6 +3920,8 @@
 > Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 433(1) the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Table O7 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by section 436(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O7 row 5: amended (with effect on 1 April 2008), on 7 December 2009, by section 92 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 > Table O8: repealed (with effect on 30 June 2009), on 6 October 2009, by section 437(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -4070,6 +4078,8 @@
 
 > Table O18 row 6B: inserted (with effect on 1 April 2008), on 6 October 2009, by section 444(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Table O18 row 7: amended (with effect on 1 April 2008), on 7 December 2009, by section 94 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
 
 *Introductory provision*
 
@@ -4126,6 +4136,8 @@
 
 > Table O20 row 18: amended (with effect on 1 April 2008), on 6 October 2009, by section 460(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Table O20 row 20: amended (with effect on 1 April 2008), on 7 December 2009, by section 96 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
 > Table O21 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by section 468(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Table O21 row 3: repealed (with effect on 30 June 2009), on 6 October 2009, by section 468(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -4135,6 +4147,8 @@
 > Table O21 row 8: repealed (with effect on 30 June 2009), on 6 October 2009, by section 468(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Table O22 row 8: repealed (with effect on 30 June 2009), on 6 October 2009, by section 469(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O22 row 11: amended (with effect on 1 April 2008), on 7 December 2009, by section 98 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 > Table O23 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by section 476(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -4147,6 +4161,8 @@
 > Heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 480(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Table O25 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by section 481(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O25 row 5: amended (with effect on 1 April 2008), on 7 December 2009, by section 100 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 > Table O26: repealed (with effect on 30 June 2009), on 6 October 2009, by section 482(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -4663,6 +4679,7 @@
 - [Section RE 8: When resident passive income paid to nominees](sections/re-0008-when-resident-passive-income-paid-to-nominees.md)
 - [Section RE 9: Agents’ or trustees’ obligations in relation to certain dividends](sections/re-0009-agents-or-trustees-obligations-in-relation-to-certain-dividends.md)
 - [Section RE 10: Special rule relating to payments of interest](sections/re-0010-special-rule-relating-to-payments-of-interest.md)
+- [Section RE 10B: Amounts withheld from distributions to holders of FIF attributing interests](sections/re-0010b-amounts-withheld-from-distributions-to-holders-of-fif-attributing-inte.md)
 - [Section RE 11: Notification by companies](sections/re-0011-notification-by-companies.md)
 
 *Calculating amounts of tax*
@@ -5063,3 +5080,5 @@
 ## Other content
 
 ### Flowchart B2: Calculating and satisfying income tax liabilities
+
+> Flowchart B2: amended (with effect on 1 April 2008), on 7 December 2009, by section 4 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

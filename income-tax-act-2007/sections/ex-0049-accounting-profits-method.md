@@ -35,7 +35,7 @@
 
 ### Election to measure on 31 March only
 
-- **(6)** In order to simplify the process of calculating the person’s income interest, the person may choose to be treated as holding, at all times during a tax year, the same interest, including a zero one, that they held at the end of the tax year.
+- **(6)** For an income interest that the person has held for more than 12 months, the person may follow a simplified calculation process by choosing to be treated as holding, at all times in the income year, the same interest, including zero interest, that they held at the end of the income year.
   The person makes the election by completing their return of income accordingly for the relevant income year.
 
 ### Election irrevocable
@@ -67,3 +67,7 @@
 - **(11)** Subsection (9) also applies if the amount of FIF loss is more than any corresponding economic loss suffered by the person, whether because of the application of the rules for calculating the person’s income interest or any other reason.
 
 *Defined in this Act: accounting period, accounting profits method, amount, attributing interest, CFC, close of trading spot exchange rate, FIF, FIF income, FIF loss, income interest, income year, loss, New Zealand, non-resident, pay, quarter, return of income, tax, tax year*
+
+## History
+
+- Section EX 49(6): substituted (with effect on 1 April 2008), on 7 December 2009, by section 31(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

@@ -23,4 +23,8 @@
 - **(3)** This section overrides the general permission and the capital limitation.
   The other general limitations still apply.
 
-*Defined in this Act: business, capital limitation, deduction, diminished value, general limitation, general permission, income, income year, tax year*
+*Defined in this Act: business, capital limitation, deduction, diminished value, forestry business, general limitation, general permission, income, income year, tax year*
+
+## History
+
+- Section DP 4 list of defined terms *forestry business*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

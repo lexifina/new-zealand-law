@@ -34,13 +34,13 @@
 
   - **(d)** a determination made by the Commissioner under section 90AC(1)(bb) of the Tax Administration Act 1994:
 
-  - **(e)** a method other than those set out in paragraphs (a) to (d) if the alternative—
+  - **(e)** a method other than those set out in paragraphs (aa) to (d) if the alternative—
 
     - **(i)** has regard to the purposes of the financial arrangements rules under section EW 1(3); and
 
-    - **(ii)** is for a financial arrangement similar to 1 to which the methods set out in paragraphs (a) to (d) may apply; and
+    - **(ii)** is for a financial arrangement similar to 1 to which the methods set out in paragraphs (aa) to (d) may apply; and
 
-    - **(iii)** results in the allocation to each income year of amounts that are not materially different from those that would have been allocated using 1 of the methods set out in paragraphs (a) to (d).
+    - **(iii)** results in the allocation to each income year of amounts that are not materially different from those that would have been allocated using 1 of the methods set out in paragraphs (aa) to (d).
 
 ### Modifications
 
@@ -74,6 +74,9 @@
 - Section EW 15E(1)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 136(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15E(2): amended (with effect on 1 April 2009), on 6 October 2009, by section 136(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15E(2)(aa): inserted (with effect on 1 April 2008), on 6 October 2009, by section 136(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15E(2)(e): amended (with effect on 1 April 2009), on 7 December 2009, by section 19(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EW 15E(2)(e)(ii): amended (with effect on 1 April 2009), on 7 December 2009, by section 19(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EW 15E(2)(e)(iii): amended (with effect on 1 April 2009), on 7 December 2009, by section 19(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EW 15E(3B) heading: inserted (with effect on 1 April 2009), on 6 October 2009, by section 136(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15E(3B): inserted (with effect on 1 April 2009), on 6 October 2009, by section 136(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15E list of defined terms *derivative instrument*: inserted (with effect on 1 April 2009), on 6 October 2009, by section 136(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

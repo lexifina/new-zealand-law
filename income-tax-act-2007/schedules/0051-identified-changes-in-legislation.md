@@ -9,9 +9,11 @@
 | FA 5(6) | The time of association is clarified as being the time at which the associated person acquires the asset. |
 | FA 9(2) and (3) | The time of association is clarified as being the time at which the associated person acquires the asset. |
 | FC 2 to FC 6 | The transfer on death to the executor/administrator and the subsequent transfer from the executor/administrator to the estate is treated as one transfer. |
+| GB 1 | Section GB 1(3) is clarified to confirm that the amount of the dividend derived is part of the consideration for the shares. |
 | GB 27(2)(c) | The $60,000 threshold is clarified in order to take into account all income that would be attributed under section GB 29. |
 | GB 35(2)(d) | The ambiguity is removed in order to clarify that multiple purposes are referred to. |
 | GB 42(2)(d) | The ambiguity is removed in order to clarify that multiple purposes are referred to. |
+| HC 27(2) | The definition of **settlor** is clarified so that any transfer to a trust that increases the net assets of the trust is a settlement on the trust and any deductible payments settled on a trust are included in trustee income. |
 | HC 34(2) | The date for the payment of tax on a taxable distribution from a non-complying trust is the terminal tax date of the person liable to pay that tax. |
 | IA 4(1) | Carried forward tax losses are used first by a person, before the losses may be grouped or otherwise used. |
 | LA 1 to LA 10 | Tax credits (other than personal and family tax credits) are used for the year that corresponds to the income year in which the credits arise. |
@@ -21,6 +23,10 @@
 | YA 1, definition of **mortgage** | The definition of mortgage was introduced at a time when mortgages were subject to tax as a subset of land tax. The drafting in the bill provides for an updated and simplified term to apply generally for the Act. This is consistent with the objectives of plain accessible and up-to-date legislation and is thought highly unlikely to result in any material change in law. However, as this change in drafting could conceivably result in a change in outcome in some circumstances, the change should be identified for readers. |
 | YA 1, definition of **natural resource** | A definition of **natural resource** is inserted for the purposes of section BH 1, and the definitions of **land** and **New Zealand**. |
 | YA 1, definition of **pay** | The provision is simplified and structured so it is to apply generally for the Act. This is consistent with the objectives of plain accessible legislation and is thought highly unlikely to result in any material change in law. However, as this change in drafting could conceivably result in a change in outcome in some circumstances, the change should be identified for readers. |
+
+> Schedule 51: amended (with effect on 1 April 2008), on 7 December 2009, by section 125(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+> Schedule 51: amended (with effect on 1 April 2008), on 7 December 2009, by section 125(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 > Schedule 51: amended (with effect on 1 April 2008), on 6 October 2009, by section 592 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 

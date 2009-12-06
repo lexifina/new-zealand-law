@@ -20,6 +20,10 @@ The basic tax rate amount for a payment of salary or wages is set by applying th
 
 If an employee has notified their employer that the employee’s tax code is M, ME, or ML under section 24B(3) of the Tax Administration Act 1994, and the payment of salary or wages is for a pay period longer than a week, then the basic tax rate amount for the payment is calculated using the formula—
 
+|  | total payment |  | × | weekly PAYE table amount. |
+| --- | --- | --- | --- | --- |
+| weekly portion of the payment |  |  |  |  |
+
 - **(a)** **total payment** means the payment of salary or wages to which this clause applies:
 
 - **(b)** **weekly portion of the payment** means the portion of the payment that is attributable to the part of the pay period that is for a week if it is assumed that the payment accrued at a uniform daily rate throughout the pay period:
@@ -29,6 +33,8 @@ If an employee has notified their employer that the employee’s tax code is M, 
 > Schedule 2 Part A clause 2 heading: amended, on 1 April 2009, by section 37(3) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 > Schedule 2 Part A clause 2: amended, on 1 April 2009, by section 37(4) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+
+> Schedule 2 Part A clause 2 formula: substituted (with effect on 1 April 2008), on 7 December 2009, by section 123(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 ## 3: No notification tax code
 

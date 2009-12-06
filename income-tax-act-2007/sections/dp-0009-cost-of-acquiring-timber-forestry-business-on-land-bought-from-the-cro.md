@@ -20,4 +20,8 @@
 
   - **(b)** the amount described in section CB 25(3) (Disposal of land with standing timber).
 
-*Defined in this Act: business, forestry company, holding company, Maori incorporation, Maori owners, standing timber, trustee*
+*Defined in this Act: business, forestry business, forestry company, holding company, Maori incorporation, Maori owners, standing timber, trustee*
+
+## History
+
+- Section DP 9 list of defined terms *forestry business*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

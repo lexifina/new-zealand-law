@@ -52,7 +52,11 @@
 
   - **(c)** chooses to have the dividend treated as if it were paid by a qualifying company.
 
-*Defined in this Act: amount, associated person, attributable CFC amount, attributed CFC income, attributed CFC loss, business, CFC, company, dividend, income, income year, net income, non-resident, qualifying company, relative, tax year, trustee*
+### Cancellation of notional imputation credits
+
+- **(5)** For the purposes of subsection (4), to the extent to which the dividend paid by the company would have had an imputation credit attached that arose under section OB 16 (ICA attribution for personal services) in the absence of the election made under subsection (4)(c), the credit is treated as cancelled immediately before it would have been attached under sections HA 14 to HA 19 (which relate to dividends paid by qualifying companies).
+
+*Defined in this Act: amount, associated person, attributable CFC amount, attributed CFC income, attributed CFC loss, business, CFC, company, dividend, imputation credit, income, income year, net income, non-resident, pay, qualifying company, relative, tax year, trustee*
 
 ## History
 
@@ -61,6 +65,8 @@
 - Section GB 27(3)(e): added (with effect on 30 June 2009), on 6 October 2009, by section 238(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 27(4) heading: added, on 1 April 2008, by section 407(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section GB 27(4): added, on 1 April 2008, by section 407(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section GB 27(5) heading: added (with effect on 1 April 2008), on 7 December 2009, by section 41(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section GB 27(5): added (with effect on 1 April 2008), on 7 December 2009, by section 41(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section GB 27 list of defined terms *amount*: inserted, on 1 April 2008, by section 407(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section GB 27 list of defined terms *attributable CFC amount*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 238(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 27 list of defined terms *attributed CFC income*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 238(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -69,5 +75,7 @@
 - Section GB 27 list of defined terms *CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 238(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 27 list of defined terms *company*: inserted, on 1 April 2008, by section 407(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section GB 27 list of defined terms *dividend*: inserted, on 1 April 2008, by section 407(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section GB 27 list of defined terms *imputation credit*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section GB 27 list of defined terms *pay*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section GB 27 list of defined terms *qualifying company*: inserted, on 1 April 2008, by section 407(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section GB 27 compare note: amended, on 1 April 2008, by section 407(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

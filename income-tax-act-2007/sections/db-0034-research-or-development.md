@@ -7,7 +7,11 @@
 
 ### Person recognising expenditure as expense
 
-- **(2)** Subsection (1) applies to a person who recognises the expenditure as an expense for financial reporting purposes under paragraph 68(a) of the reporting standard, applying, for the purposes of that paragraph, paragraphs 54 to 67 of the reporting standard.
+- **(2)** Subsection (1) applies to a person who recognises the expenditure as an expense for financial reporting purposes—
+
+  - **(a)** under paragraph 5.1 or 5.2 of the old reporting standard or because paragraph 5.4 of that standard applies; or
+
+  - **(b)** under paragraph 68(a) of the new reporting standard applying, for the purposes of that paragraph, paragraphs 54 to 67 of that standard.
 
 ### Person not recognising expenditure as asset
 
@@ -19,7 +23,11 @@
 
   - **(a)** recognises the expenditure as an expense for financial reporting purposes because it is an amount written off as an immaterial amount for financial reporting purposes; and
 
-  - **(b)** would be required, if the expenditure were material, to recognise it for financial reporting purposes under paragraph 68(a) of the reporting standard, applying, for the purposes of that paragraph, paragraphs 54 to 67 of the reporting standard.
+  - **(b)** would be required, if the expenditure were material, to recognise it for financial reporting purposes—
+
+    - **(i)** under paragraph 5.1 or 5.2 of the old reporting standard or because paragraph 5.4 of that standard applies; or
+
+    - **(ii)** under paragraph 68(a) of the new reporting standard applying, for the purposes of that paragraph, paragraphs 54 to 67 of that standard.
 
 ### Person with minor expenditure
 
@@ -72,13 +80,18 @@
 - **(10)** This section overrides the capital limitation.
   The general permission must still be satisfied and the other general limitations still apply.
 
-*Defined in this Act: amount, capital limitation, deduction, depreciable intangible property, depreciation loss, development, general limitation, general permission, income, income year, reporting standard, research, return of income, revenue account property*
+*Defined in this Act: amount, capital limitation, deduction, depreciable intangible property, depreciation loss, development, general limitation, general permission, income, income year, new reporting standard, old reporting standard, research, return of income, revenue account property*
 
 ## History
 
+- Section DB 34(2): substituted (with effect on 1 April 2008), on 7 December 2009, by section 11(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB 34(2): amended, on 1 April 2008, by section 338(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DB 34(3) heading: repealed, on 1 April 2008, pursuant to section 338(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DB 34(3): repealed, on 1 April 2008, by section 338(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DB 34(4)(a): amended, on 1 April 2008, by section 338(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 34(4)(b): substituted (with effect on 1 April 2008), on 7 December 2009, by section 11(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB 34(4)(b): substituted, on 1 April 2008, by section 338(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DB 34(5)(b): substituted, on 1 April 2008, by section 338(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 34 list of defined terms *new reporting standard*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section DB 34 list of defined terms *old reporting standard*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section DB 34 list of defined terms *reporting standard*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

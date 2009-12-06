@@ -17,7 +17,7 @@
 
   - **(b)** income tax paid on income derived when the company is not an ICA company; or
 
-  - **(c)** income tax paid by a life insurer subject to section EY 48 (Non-resident life insurers with life insurance policies in New Zealand) to satisfy its policyholder base income tax liability; or
+  - **(c)** income tax paid by a life insurer to satisfy its policyholder base income tax liability; or
 
   - **(d)** income tax paid under sections LA 2 and LE 1 (which relate to tax credits for imputation credits and their use) by crediting an imputation credit; or
 
@@ -45,6 +45,7 @@
 
 ## History
 
+- Section OB 4(3)(c): substituted (with effect on 1 April 2008), on 7 December 2009, by section 86 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section OB 4(3)(e): substituted (with effect on 1 April 2008), on 6 October 2009, by section 381(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4(3)(eb): substituted (with effect on 1 April 2008), on 6 October 2009, by section 381(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4(3)(eb): inserted, on 1 April 2008, by section 494 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -26,10 +26,14 @@
 
 ### Employment ends for other reason
 
-- **(4)** If the period of restriction ends because the employee ends their employment for any reason other than one described in subsection (3), the scheme must provide for the trustee to buy the shares at their market value on the date on which the employee ends their employment, subject to the repayment of any outstanding loan under the scheme for the shares.
+- **(4)** If the period of restriction ends because the employee ends their employment for any reason other than a reason described in subsection (3), the scheme must provide for the trustee to buy the shares at their market value on the date on which the employee ends their employment, subject to the repayment of any outstanding loan under the scheme for the shares.
 
 ### Purchase price when trustee buys shares
 
 - **(5)** If the trustee buys the shares when the period of restriction ends, the scheme must provide for the purchase price to be no more than the price paid for the shares by the employee.
 
 *Defined in this Act: Commissioner, company, employee, normal retiring age, pay, period of restriction, share, share purchase scheme, trustee*
+
+## History
+
+- Section DC 14(4): amended (with effect on 1 April 2008), on 7 December 2009, by section 13 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

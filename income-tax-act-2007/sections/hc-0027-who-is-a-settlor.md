@@ -38,6 +38,14 @@
 
   - **(b)** the trust is neither a foreign superannuation scheme nor a superannuation fund.
 
+### Employee share purchase agreements
+
+- **(3B)** Despite subsection (2), an employer is not a settlor for the purposes of the trust rules in relation to a payment made by them to the trustee of an employee share purchase agreement if—
+
+  - **(a)** some or all of the payment is used by the trustee to acquire shares under the terms of the employee share purchase agreement; and
+
+  - **(b)** an amount that is less than or equal to the payment used by the trustee would be income of an employee under section CE 1(d).
+
 ### Indirect settlement
 
 - **(4)** A person may make the transfer or provision in subsection (2) directly or indirectly, or by 1 transaction or a number of transactions, whether connected or otherwise.
@@ -46,8 +54,17 @@
 
 - **(5)** The fact that a person is, or will become, a beneficiary of a trust does not constitute the giving or receiving of value.
 
-*Defined in this Act: consolidation rules, employee, employer, foreign superannuation scheme, pay, resident in New Zealand, settlor, superannuation fund, transfer of value, trust rules*
+*Defined in this Act: amount, assessable income, Commissioner, consolidation rules, employee, employer, foreign superannuation scheme, income, pay, resident in New Zealand, settlor, share, share purchase agreement, superannuation fund, transfer of value, trust rules, trustee*
 
 ## History
 
 - Section HC 27(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 264(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 27(3B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by section 44(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HC 27(3B): inserted (with effect on 1 April 2008), on 7 December 2009, by section 44(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HC 27 list of defined terms *amount*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HC 27 list of defined terms *assessable income*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HC 27 list of defined terms *Commissioner*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HC 27 list of defined terms *income*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HC 27 list of defined terms *share*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HC 27 list of defined terms *share purchase agreement*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HC 27 list of defined terms *trustee*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

@@ -65,7 +65,7 @@
 
   - **(n)** income from a telecommunications service to the extent to which the service is physically performed in New Zealand and is not described in subsection (11).
 
-### Arrangement income
+### Arrangement
 
 - **(4)** *Arrangement* is the total for the CFC and the accounting period of amounts of income under section CC 3 (Financial arrangements) for—
 
@@ -83,7 +83,7 @@
 
     - **(ii)** that is not entered in the ordinary course of a business of the CFC:
 
-    - **(iii)** to the extent that the income is from a hedging relationship, of a type referred to in NZIAS 39, with income of the CFC referred to in subsection (3) or paragraph (a) or with a transaction producing such income of the CFC.
+    - **(iii)** to the extent to which the income is from a hedging relationship, of a type referred to in NZIAS 39, with income of the CFC referred to in subsection (3) or paragraph (a) or with a transaction producing such income of the CFC.
 
 ### Attributable CFC amount: royalties
 
@@ -197,11 +197,11 @@
 
   - **(a)** the service is the transmission, emission, or reception of information between New Zealand and the country or territory in which the CFC is liable to income tax on its income because of its domicile, residence, place of incorporation, or centre of management; and
 
-  - **(b)** the CFC is a network operator under the Telecommunications (Interception Capability) Act 2004 or—
+  - **(b)** the CFC is a network operator under the Telecommunications (Interception Capability) Act 2004 (a **network operator**), or—
 
-    - **(i)** a person who is such a network operator holds an income interest of 50% or more in the CFC:
+    - **(i)** a group of persons has, for the whole of the CFC's accounting period, voting interests and, if a market circumstance exists, market value interests, of more than 50% in the CFC; and
 
-    - **(ii)** a person who holds a voting interest of 50% or more in such a network operator holds an income interest of 50% or more in the CFC; and
+    - **(ii)** the group of persons also has, for the whole of the CFC's accounting period, voting interests and, if a market value circumstance exists, market value interests, of more than 50% in a network operator; and
 
   - **(c)** the service is not performed using equipment that at the time is physically located in New Zealand and is in the possession of the CFC or of another CFC that is associated with the CFC; and
 
@@ -261,8 +261,15 @@
 
   - **(b)** is not associated with a person who has owned the property while it had a link with New Zealand.
 
-*Defined in this Act: accounting period, agreement for the sale or purchase of property or services, associated, associated non-attributing active CFC, attributable CFC amount, business, CFC, comparative value method, deductible foreign equity distribution, deduction, deemed rate of return method, depreciable property, derivative instrument, dividend, exempt income, fair dividend rate method, finance lease, financial arrangement, fixed-rate foreign equity, fully imputed, general insurance, hire purchase agreement, income, insurance contract, interest, land, life insurance, life insurance policy, loan, loss, money lent, New Zealand, New Zealand resident, non-attributing active CFC, non-resident, reinsurance contract, relative, resident in New Zealand, revenue account property, royalty, share, short-term agreement for sale and purchase, telecommunications service*
+*Defined in this Act: accounting period, agreement for the sale or purchase of property or services, associated, associated non-attributing active CFC, attributable CFC amount, business, CFC, comparative value method, deductible foreign equity distribution, deduction, deemed rate of return method, depreciable property, derivative instrument, dividend, exempt income, fair dividend rate method, finance lease, financial arrangement, fixed-rate foreign equity, fully imputed, general insurance, group of persons, hire purchase agreement, income, insurance contract, interest, land, life insurance, life insurance policy, loan, loss, market value circumstance, market value interest, money lent, New Zealand, New Zealand resident, non-attributing active CFC, non-resident, reinsurance contract, relative, resident in New Zealand, revenue account property, royalty, share, short-term agreement for sale and purchase, telecommunications service, voting interest*
 
 ## History
 
 - Section EX 20B: inserted (with effect on 30 June 2009), on 6 October 2009, by section 156(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 20B(4) heading: substituted (with effect on 30 June 2009), on 7 December 2009, by section 23(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20B(4)(b)(iii): amended (with effect on 30 June 2009), on 7 December 2009, by section 23(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20B(11)(b): substituted (with effect on 30 June 2009), on 7 December 2009, by section 23(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20B list of defined terms *group of persons*: inserted (with effect on 30 June 2009), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20B list of defined terms *market value circumstance*: inserted (with effect on 30 June 2009), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20B list of defined terms *market value interest*: inserted (with effect on 30 June 2009), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20B list of defined terms *voting interest*: added (with effect on 30 June 2009), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

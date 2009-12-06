@@ -2,7 +2,11 @@
 
 ### Income
 
-- **(1)** **Income from forestry** means income derived from either or both of the sales described in subsection (2) in the circumstances described in subsection (3).
+- **(1)** **Income from forestry**—
+
+  - **(a)** means income derived from either or both of the sales described in subsection (2) in the circumstances described in subsection (3):
+
+  - **(b)** includes PFSI forestry income.
 
 ### Sales
 
@@ -20,4 +24,9 @@
 
   - **(b)** the timber the subject of the sale is standing or cut or fallen timber in its natural state grown on the land.
 
-*Defined in this Act: income, income from forestry, New Zealand, own, person, timber*
+*Defined in this Act: income, income from forestry, New Zealand, own, person, PFSI forestry income, timber*
+
+## History
+
+- Section EH 34(1): substituted (with effect on 1 April 2008), on 7 December 2009, by section 18(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EH 34 list of defined terms *PFSI forestry income*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

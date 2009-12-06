@@ -16,4 +16,8 @@
 
   - **(b)** any provision of any of the income equalisation schemes referred to in section EH 1(2).
 
-*Defined in this Act: accounting year, amount, business, deposit, income, income year, person, thinning operations, thinning operations income equalisation account, thinning operations maximum deposit*
+*Defined in this Act: accounting year, amount, business, deposit, forestry business, income, income year, person, thinning operations, thinning operations income equalisation account, thinning operations maximum deposit*
+
+## History
+
+- Section EH 78 list of defined terms *forestry business*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

@@ -26,9 +26,9 @@
 
   **accident compensation payment** means—
 
-  - **(a)** a payment under the Accident Compensation Act 1982 of earnings-related compensation that is not recovered or recoverable by, or refunded to, to the chief executive of the administering department:
+  - **(a)** a payment under the Accident Compensation Act 1982 of earnings-related compensation that is not recovered or recoverable by, or refunded to, the chief executive of the administering department:
 
-  - **(b)** a payment under section 80(4) of the Accident Compensation Act 1982 that is not recovered or recoverable by, or refunded to, to the chief executive of the administering department:
+  - **(b)** a payment under section 80(4) of the Accident Compensation Act 1982 that is not recovered or recoverable by, or refunded to, the chief executive of the administering department:
 
   - **(c)** a payment of any of the following kinds under the Accident Rehabilitation and Compensation Insurance Act 1992, none of which is recovered or recoverable:
 
@@ -64,6 +64,8 @@
 
 ## History
 
+- Section CF 1(2)(a) *accident compensation payment*: amended (with effect on 1 April 2008), on 7 December 2009, by section 7 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section CF 1(2)(b) *accident compensation payment*: amended (with effect on 1 April 2008), on 7 December 2009, by section 7 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section CF 1(2)(f) *accident compensation payment*: substituted (with effect on 1 April 2008), on 6 October 2009, by section 26 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CF 1(2)(g) *accident compensation payment*: substituted (with effect on 1 April 2008), on 6 October 2009, by section 26 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CF 1(2)(g) *accident compensation payment*: substituted, on 1 July 2008, by section 320(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

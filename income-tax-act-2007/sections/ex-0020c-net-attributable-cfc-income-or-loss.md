@@ -55,7 +55,7 @@
 
     - **(i)** under which the CFC provides funds to another CFC associated with the CFC under section YB 2 (Two companies with common control); and
 
-    - **(ii)** which produce for the CFC an amount included in the item *arrangement income* under section EX 20B(4).
+    - **(ii)** which produce for the CFC an amount included in the item *arrangement* under section EX 20B(4).
 
 ### Financial arrangements and shares contributing to funding costs
 
@@ -128,3 +128,4 @@
 ## History
 
 - Section EX 20C: inserted (with effect on 30 June 2009), on 6 October 2009, by section 156(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 20C(6)(c)(ii): amended (with effect on 30 June 2009), on 7 December 2009, by section 24(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

@@ -30,10 +30,14 @@
 
 ### Transferee’s deduction
 
-- **(5)** The deduction that the transferee is allowed for the cost of acquiring the timber is calculated on the basis that the transferee acquired the timber of the total of—
+- **(5)** The deduction that the transferee is allowed for the cost of acquiring the timber is calculated on the basis that the transferee acquired the timber for the total of—
 
   - **(a)** the cost to the transferee of acquiring the timber; and
 
   - **(b)** the amount, if any, for which the transferor is denied a deduction under subsection (4).
 
 *Defined in this Act: amount, associated person, dispose, income, pay, right to take timber, standing timber, timber*
+
+## History
+
+- Section DP 10(5): amended (with effect on 1 April 2008), on 7 December 2009, by section 14(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

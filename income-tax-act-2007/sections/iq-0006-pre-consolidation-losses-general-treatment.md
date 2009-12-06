@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies if a company that is part of a consolidated group has under section ID 2 (Pre-consolidation losses: general treatment) an attributed CFC net loss or FIF net loss carried forward to a tax year.
+- **(1)** This section applies if a company that is part of a consolidated group has under section IQ 1B an attributed CFC net loss or FIF net loss carried forward to a tax year.
 
 ### First use
 
@@ -27,3 +27,7 @@
   - **(c)** make the remaining amount available under section IC 5 (Company B using company A’s tax loss).
 
 *Defined in this Act: amount, attributed CFC income, attributed CFC net loss, CFC, company, consolidated group, FIF, FIF income, FIF net loss, net income, tax year*
+
+## History
+
+- Section IQ 6(1): amended (with effect on 1 April 2008), on 7 December 2009, by section 65(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

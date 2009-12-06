@@ -22,8 +22,13 @@
 
 - **(4)** If a person has a balance of tax loss remaining for a tax year after the uses described in this section, the balance is carried forward to the next tax year as a loss balance.
 
-### Relationship with sections IA 5 to IA 8
+### Relationship with other provisions in this subpart
 
-- **(5)** Sections IA 5 to IA 8 override this section.
+- **(5)** Sections IA 5, IA 8, and IA 10 override this section.
 
 *Defined in this Act: amount, company, corresponding income year, FDP, foreign dividend, loss balance, net income, non-complying trust, pay, shortfall penalty, tax loss, tax year, taxable distribution*
+
+## History
+
+- Section IA 3(5) heading: substituted (with effect on 1 April 2008), on 7 December 2009, by section 55(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 3(5): amended (with effect on 1 April 2008), on 7 December 2009, by section 55(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

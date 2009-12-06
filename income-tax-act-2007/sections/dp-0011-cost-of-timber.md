@@ -2,29 +2,41 @@
 
 ### When this section applies
 
-- **(1)** This section applies when—
+- **(1)** This section applies when a person—
 
-  - **(a)** an amount of cost of some timber is treated by a person under generally accepted accounting practice as a cost of the timber for the person and reported accordingly for financial reporting purposes; and
+  - **(a)** derives an amount on the disposal of timber and the amount is income of the person under section CB 24 (Disposal of timber or right to take timber) or CB 25 (Disposal of land with standing timber); and
 
-  - **(b)** in the absence of section DB 46 (Avoiding, remedying, or mitigating effects of discharge of contaminant), no other provision of this Act would allow the person a deduction for the amount; and
-
-  - **(c)** an amount derived by the person from disposing of the timber would be income of the person under section CB 24 (Disposal of timber or right to take timber) or CB 25 (Disposal of land with standing timber).
+  - **(b)** has incurred expenditure in relation to the timber that is a cost of timber.
 
 ### Deduction
 
-- **(2)** The person is allowed a deduction for the amount.
+- **(2)** The person is allowed a deduction for the amount that is a cost of timber.
 
-### Timing of deduction: trading stock
+### Timing of deduction
 
-- **(3)** If the amount is a cost of trading stock, the deduction is allocated to the income year in which the timber first becomes trading stock of the person.
+- **(3)** The deduction is allocated—
 
-### Timing of deduction: not trading stock
+  - **(a)** for timber harvested from the land before the time of disposal, to the income year in which the timber first becomes trading stock of the person; or
 
-- **(4)** If the amount is not a cost of trading stock, the deduction is allocated by section EA 2 (Other revenue account property).
+  - **(b)** otherwise, by section EA 2 (Other revenue account property).
 
-### Link with subpart DA
+### Meaning of timber
+
+- **(4)** In this section, **timber** includes—
+
+  - **(a)** the creation or grant of a right to take timber:
+
+  - **(b)** the grant of a licence or an easement in relation to timber:
+
+  - **(c)** the creation of a forestry right as defined in section 2 of the Forestry Rights Registration Act 1983, other than a right in favour of the proprietor in relation to establishing, maintaining, and harvesting timber.
+
+### Link with subpart DA
 
 - **(5)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
 
-*Defined in this Act: amount, capital limitation, cost of timber, deduction, dispose, general limitation, general permission, generally accepted accounting practice, income, income year, supplement, timber, trading stock*
+*Defined in this Act: amount, capital limitation, cost of timber, deduction, dispose, general permission, income year, timber, trading stock*
+
+## History
+
+- Section DP 11: substituted (with effect on 1 April 2008), on 7 December 2009, by section 15(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

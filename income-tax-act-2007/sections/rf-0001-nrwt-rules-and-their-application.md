@@ -18,4 +18,24 @@
 
 - **(2)** The NRWT rules apply to a person who makes a payment that consists of non-resident passive income.
 
-*Defined in this Act: non-resident passive income, NRWT rules, pay*
+### What this section does not apply to
+
+- **(3)** This section does not apply to an amount referred to in section CC 1(2)(a) to (d) (Land) to which section CC 9 (Royalties) applies.
+
+### Exception: certain income from land
+
+- **(4)** Despite subsection (3), this section does apply to non-resident passive income that is an amount paid for—
+
+  - **(a)** the exploitation of, or right to exploit, plant material or a naturally occurring material or mineral arising in or on the land:
+
+  - **(b)** the removal of, or right to remove, plant material or a naturally occurring material or mineral arising in or on the land.
+
+*Defined in this Act: amount, non-resident passive income, NRWT rules, pay*
+
+## History
+
+- Section RF 1(3) heading: added (with effect on 1 April 2008), on 7 December 2009, by section 111(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RF 1(3): added (with effect on 1 April 2008), on 7 December 2009, by section 111(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RF 1(4) heading: added (with effect on 1 April 2008), on 7 December 2009, by section 111(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RF 1(4): added (with effect on 1 April 2008), on 7 December 2009, by section 111(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RF 1 list of defined terms *amount*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

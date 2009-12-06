@@ -29,4 +29,8 @@
 - **(4)** This section overrides the capital limitation.
   The general permission must still be satisfied and the other general limitations still apply.
 
-*Defined in this Act: acquire, amount, business, capital limitation, deduction, depreciation loss, general limitation, general permission, New Zealand*
+*Defined in this Act: acquire, amount, business, capital limitation, deduction, depreciation loss, forestry business, general limitation, general permission, New Zealand*
+
+## History
+
+- Section DP 2 list of defined terms *forestry business*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

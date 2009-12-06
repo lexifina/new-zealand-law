@@ -8,6 +8,10 @@
 
 - **(2)** The supplementary dividend holding company derives assessable income equal to an amount calculated using the formula—
 
+|  |  | attached credit + dividend |  |  |
+| --- | --- | --- | --- | --- |
+|  | tax rate. |  |  |  |
+
 ### Definition of items in formula
 
 - **(3)** In the formula,—
@@ -28,5 +32,6 @@
 
 ## History
 
+- Section LP 8(2) formula: substituted (with effect on 1 April 2008), on 7 December 2009, by section 80(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 8(3)(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LP 8(5): added, on 1 April 2008, by section 452 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

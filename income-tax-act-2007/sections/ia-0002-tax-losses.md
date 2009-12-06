@@ -6,7 +6,7 @@
 
 ### Loss balances carried forward
 
-- **(2)** If the person has a loss balance carried forward to the tax year, the amount is included in their tax loss for the tax year to the extent to which it is not subtracted from their net income for the tax year.
+- **(2)** If the person has a loss balance carried forward under section IA 3(4) to the tax year, the amount is included in their tax loss for the tax year to the extent to which it is not subtracted under section IA 4(1)(a) from their net income for the tax year.
 
 ### Net losses
 
@@ -22,17 +22,17 @@
 
     - **(ii)** the amount that the fund chooses under section DV 7(2) (Carry forward of expenditure) to treat as an amount added to the tax loss under this section:
 
-  - **(b)** a person whose imputation credits are included in their annual gross income for the tax year: the amount of converted imputation credits arising under section LE 1 (Tax credits for imputation credits) for the tax year:
+  - **(b)** a person whose imputation credits are included in their annual gross income for the tax year: the amount of converted imputation credits arising under section LE 2 (Use of remaining credits by companies and trustees) for the tax year:
 
-  - **(c)** a person who has an unallocated deduction for the payment of a supplementary dividend in the corresponding income year: the amount referred to in section LP 10 (Limitation on deductions) for the tax year:
+  - **(c)** a person who has an unallocated deduction for the payment of a supplementary dividend in the corresponding income year: the amount referred to in section LP 10(3) (Limitation on deductions) for the tax year:
 
-  - **(d)** a company (**company A**) if an Australian ICA company has chosen under section OB 69(5) (Further income tax paid satisfying liability for income tax) to have a payment treated as a tax loss component of company A: the payment referred to in section OB 69(5) for the tax year:
+  - **(d)** a company (**company A**) if an Australian ICA company has chosen under section OB 69(5) (Further income tax paid satisfying liability for income tax) to have a payment converted into a tax loss component of company A: the amount calculated under section OB 69(7) for the tax year:
 
-  - **(e)** a person who has an unused attributed controlled foreign company (CFC) net loss for the corresponding income year: the amount referred to in section IQ 2(3) (Ring-fencing cap on attributed CFC net losses) for the corresponding income year:
+  - **(e)** a person who has an unused attributed controlled foreign company (CFC) net loss for the tax year: the amount referred to in section IQ 2(3) (Ring-fencing cap on attributed CFC net losses) for the tax year:
 
-  - **(f)** a person who has an unused foreign investment fund (FIF) net loss for the corresponding income year: the amount referred to in section IQ 3 (Ring-fencing cap on FIF net losses) for the corresponding income year:
+  - **(f)** a person who has an unused foreign investment fund (FIF) net loss for the tax year: the amount referred to in section IQ 3(3) (Ring-fencing cap on FIF net losses) for the tax year:
 
-  - **(g)** a person with a specified activity net loss for the corresponding income year: the amount referred to in section IZ 1(1) (Use of specified activity net losses) for the corresponding income year.
+  - **(g)** a person with a specified activity net loss for the tax year: the amount referred to in section IZ 1(1) (Use of specified activity net losses) for the tax year.
 
 ### Ring-fenced amounts
 
@@ -40,10 +40,37 @@
 
 ### Exclusion: net losses from schedular income
 
-- **(6)** When a person with a schedular income tax liability for a tax year has an amount that would be a net loss for the tax year, if their only income for the tax year were schedular income, the amount is not a net loss under subsection (3) that is included in a tax loss for the tax year.
+- **(6)**
 
 ### Meaning of tax loss component
 
-- **(7)** For the purposes of this Part, a **tax loss component** means an amount included in a tax loss for a tax year under subsection (3) or (4).
+- **(7)** For the purposes of this subpart, a **tax loss component**, for a tax year,—
 
-*Defined in this Act: amount, annual gross income, attributed CFC net loss, Australian ICA company, company, corresponding income year, deduction, FIF net loss, imputation credit, income, loss balance, net income, net loss, pay, schedular income, schedular income tax liability, specified activity net loss, supplementary dividend, tax loss, tax loss component, tax year*
+  - **(a)** means an amount included in a tax loss for the tax year under subsection (3) or (4):
+
+  - **(b)** includes—
+
+    - **(i)** an unused amount of a net loss or an amount treated as a net loss or as an available net loss of a person arising before the 2008–09 tax year which the person was entitled to have carried forward under section IE 1 (Net losses may be offset against future net income) of the Income Tax Act 2004 to that tax year:
+
+    - **(ii)** an amount included in a company's loss balance at the end of the tax year to which sections IZ 4 to IZ 6 (which relate to tax losses for tax years before 1992) apply, or other amounts in relation to which modified continuity rules apply.
+
+*Defined in this Act: amount, annual gross income, attributed CFC net loss, Australian ICA company, company, deduction, FIF net loss, imputation credit, income, loss balance, net income, net loss, pay, specified activity net loss, supplementary dividend, tax loss, tax loss component, tax year, trustee*
+
+## History
+
+- Section IA 2(2): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(1)(a) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(2): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(1)(b) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(4)(b): substituted (with effect on 1 April 2008), on 7 December 2009, by section 54(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(4)(c): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(4)(d): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(4)(e): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(4)(f): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(4)(f): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(6) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(4)(g): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(7) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(6) heading: repealed (with effect on 1 April 2008), on 7 December 2009, pursuant to section 54(8) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(6): repealed (with effect on 1 April 2008), on 7 December 2009, by section 54(8) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(7): substituted (with effect on 1 April 2008), on 7 December 2009, by section 54(9) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2 list of defined terms *corresponding income year*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2 list of defined terms *schedular income*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2 list of defined terms *schedular income tax liability*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2 list of defined terms *trustee*: added (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

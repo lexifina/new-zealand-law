@@ -91,7 +91,7 @@
 ### Related person transactions
 
 - **(11)** No capital gain amount is derived or capital loss amount is incurred by a company after 31 March 1988 on disposing of property under an arrangement with a related person.
-  This subsection is overridden by subsection (12).
+  This subsection is overridden by subsections (7)(c) and (12).
 
 ### Close companies liquidations
 
@@ -167,3 +167,7 @@
 - **(18)** In this section, **capital property** means property of the company that is not revenue account property.
 
 *Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, available capital distribution amount, available subscribed capital, bonus issue, capital property, close company, company, dividend, income, liquidation, non-taxable bonus issue, ordering rule, pay, related person, relative, resident in New Zealand, revenue account property, share, shareholder, tax year, trustee*
+
+## History
+
+- Section CD 44(11): amended (with effect on 1 April 2008), on 7 December 2009, by section 6 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

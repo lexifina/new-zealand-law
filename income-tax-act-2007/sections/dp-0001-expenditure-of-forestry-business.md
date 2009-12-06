@@ -39,4 +39,8 @@
 - **(3)** This section overrides the capital limitation.
   The general permission must still be satisfied and the other general limitations still apply.
 
-*Defined in this Act: business, capital limitation, deduction, general limitation, general permission, interest, New Zealand, revenue account property, standing timber, timber*
+*Defined in this Act: business, capital limitation, deduction, forestry business, general limitation, general permission, interest, New Zealand, revenue account property, standing timber, timber*
+
+## History
+
+- Section DP 1 list of defined terms *forestry business*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

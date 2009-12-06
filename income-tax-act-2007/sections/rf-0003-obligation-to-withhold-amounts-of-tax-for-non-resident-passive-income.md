@@ -1,6 +1,21 @@
 # Section RF 3: Obligation to withhold amounts of tax for non-resident passive income
 
-A person who makes a payment of non-resident passive income must withhold the amount of tax for the payment and pay it to the Commissioner.
-The obligation to withhold arises under section RA 6(2) (Withholding and payment obligations for passive income) at the time of payment.
+### Withholding amount of tax
 
-*Defined in this Act: amount of tax, Commissioner, non-resident passive income, pay*
+- **(1)** A person who makes a payment of non-resident passive income must withhold the amount of tax for the payment and pay it to the Commissioner.
+  The obligation to withhold arises under section RA 6(2) (Withholding and payment obligations for passive income) at the time of payment.
+
+### Exclusion
+
+- **(2)** Despite subsection (1), no obligation to withhold NRWT arises in relation to an amount treated as a dividend under section GB 1(3) (Arrangements involving dividend stripping).
+
+*Defined in this Act: amount, amount of tax, Commissioner, dividend, non-resident passive income, NRWT, pay*
+
+## History
+
+- Section RF 3(1) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by section 112(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RF 3(2) heading: added (with effect on 1 April 2008), on 7 December 2009, by section 112(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RF 3(2): added (with effect on 1 April 2008), on 7 December 2009, by section 112(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RF 3 list of defined terms *amount*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RF 3 list of defined terms *dividend*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RF 3 list of defined terms *NRWT*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

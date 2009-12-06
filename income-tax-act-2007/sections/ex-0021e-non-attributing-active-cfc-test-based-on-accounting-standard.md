@@ -114,7 +114,7 @@
 
     - **(ii)** if the instrument is not entered in the ordinary course of a business of the CFC:
 
-    - **(iii)** to the extent that the income or loss is from a hedging relationship, of a type referred to in NZIAS 39, with an amount that would change the numerator of the formula in subsection (5) or with a transaction producing such an amount of income or gain:
+    - **(iii)** to the extent to which the income or loss is from a hedging relationship, of a type referred to in NZIAS 39, with an amount that would change the numerator of the formula in subsection (5) or with a transaction producing such an amount of income or gain:
 
   - **(h)** income or gains from a business of insurance, including income or gains from property used to back insurance assets.
 
@@ -144,7 +144,7 @@
 
   - **(c)** rent that would be included in the attributable CFC amount for the accounting period but for section EX 20B(7)(a) to (c):
 
-  - **(d)** the cost of revenue account property producing an amount (the *included amount*) included in the attributable CFC amount under section EX 20B(3)(k) to the extent, not exceeding the included amount, that—
+  - **(d)** the cost of revenue account property producing an amount (the *included amount*) included in the attributable CFC amount under section EX 20B(3)(k) to the extent, not exceeding the included amount, to which—
 
     - **(i)** the cost would be a deduction of the CFC in the accounting period if the CFC were a resident of New Zealand; and
 
@@ -176,7 +176,7 @@
 
     - **(ii)** if the derivative instrument is not entered in the ordinary course of a business of the CFC:
 
-    - **(iii)** to the extent that the gain or loss is from a hedging relationship, of a type referred to in NZIAS 39, with an amount that would change the denominator of the formula in subsection (5) or with a transaction producing such an amount of income or gain:
+    - **(iii)** to the extent to which the gain or loss is from a hedging relationship, of a type referred to in NZIAS 39, with an amount that would change the denominator of the formula in subsection (5) or with a transaction producing such an amount of income or gain:
 
   - **(e)** income or a gain from a business of insurance, including from property used to back insurance assets, if the applicable accounting standard is not generally accepted accounting practice without IFRS.
 
@@ -253,3 +253,6 @@
 ## History
 
 - Section EX 21E: inserted (with effect on 30 June 2009), on 6 October 2009, by section 162(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21E(7)(g)(iii): amended (with effect on 30 June 2009), on 7 December 2009, by section 28(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 21E(9)(d): amended (with effect on 30 June 2009), on 7 December 2009, by section 28(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 21E(10)(d)(iii): amended (with effect on 30 June 2009), on 7 December 2009, by section 28(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

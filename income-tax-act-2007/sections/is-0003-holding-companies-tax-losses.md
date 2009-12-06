@@ -4,7 +4,7 @@
 
 - **(1)** This section applies in a tax year if—
 
-  - **(a)** a mining company has net income for the tax year after having subtracted an amount of any loss balance that is carried forward; and
+  - **(a)** a mining company has net income for the tax year after having subtracted an amount of any net mining loss that is carried forward; and
 
   - **(b)** the company and a holding company, which is not a mining company, would be included in a wholly-owned group of companies in the absence of section IS 1(1); and
 
@@ -22,4 +22,10 @@
 
 - **(4)** This section overrides section IS 1(1).
 
-*Defined in this Act: amount, deduction, holding company, loan, loss balance, mining company, net income, tax loss, tax year, wholly-owned group of companies*
+*Defined in this Act: amount, deduction, holding company, loan, mining company, net income, net mining loss, tax loss, tax year, wholly-owned group of companies*
+
+## History
+
+- Section IS 3(1)(a): amended (with effect on 1 April 2008), on 7 December 2009, by section 70(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IS 3 list of defined terms *loss balance*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IS 3 list of defined terms *net mining loss*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

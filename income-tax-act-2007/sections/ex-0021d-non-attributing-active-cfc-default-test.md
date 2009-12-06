@@ -78,7 +78,7 @@
 
     - **(ii)** not included in an attributable CFC amount under another paragraph of section EX 20B(3) and (4):
 
-  - **(b)** if the interest holder chooses that this paragraph apply, the cost of revenue account property producing an amount (the *included amount*) included in the attributable CFC amount under section EX 20B(3)(k) to the extent, not exceeding the included amount, that—
+  - **(b)** if the interest holder chooses that this paragraph apply, the cost of revenue account property producing an amount (the *included amount*) included in the attributable CFC amount under section EX 20B(3)(k) to the extent, not exceeding the included amount, to which—
 
     - **(i)** the cost is treated as a deduction of the CFC in the accounting period; and
 
@@ -105,3 +105,4 @@
 ## History
 
 - Section EX 21D: inserted (with effect on 30 June 2009), on 6 October 2009, by section 162(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21D(7)(b): amended (with effect on 30 June 2009), on 7 December 2009, by section 27(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

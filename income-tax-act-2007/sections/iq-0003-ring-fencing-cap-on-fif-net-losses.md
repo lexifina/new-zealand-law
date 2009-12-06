@@ -4,9 +4,9 @@
 
 - **(1)** If a person's FIF net loss is carried forward to a tax year, and they have calculated the amount of FIF net loss under the branch equivalent method, the maximum amount that they may subtract from their net income for the tax year must be no more than—
 
-  - **(a)** all attributed CFC income that they derive in the tax year in relation to a CFC resident in the country in which the loss arose; and
+  - **(a)** all attributed CFC income that they derive in the tax year in relation to a CFC resident in the same country in which the CFC that had the loss was resident at the time the loss arose; and
 
-  - **(b)** all FIF income calculated under the branch equivalent method that they derive in the tax year in relation to a FIF resident in the country in which the loss arose.
+  - **(b)** all FIF income calculated under the branch equivalent method that they derive in the tax year in relation to a CFC resident in the same country in which the CFC that had the loss was resident at the time the loss arose.
 
 ### Relationship with section CQ 5
 
@@ -21,6 +21,8 @@
 ## History
 
 - Section IQ 3(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 304(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IQ 3(1)(a): amended (with effect on 1 April 2008), on 7 December 2009, by section 63(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IQ 3(1)(b): amended (with effect on 1 April 2008), on 7 December 2009, by section 63(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IQ 3(3) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 304(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IQ 3(3): added (with effect on 1 April 2008), on 6 October 2009, by section 304(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IQ 3 list of defined terms *attributed CFC income*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 304(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

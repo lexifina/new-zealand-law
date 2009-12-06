@@ -144,13 +144,13 @@
 
   - **(c)** an interest in a non-resident holding directly or indirectly assets of which 80% or more by value at a time in the income year—
 
-    - **(i)** consist of fixed-rate shares, or financial arrangements providing funds to a person; and
+    - **(i)** consist of fixed-rate foreign equities, or financial arrangements providing funds to a person; and
 
     - **(ii)** are denominated in New Zealand dollars or, under NZIAS 39, are hedged items having a value in New Zealand dollars governed by a hedging instrument that is highly effective:
 
   - **(cb)** an interest in a non-resident if––
 
-    - **(i)** the non-resident holds directly or indirectly assets of which 80% or more by value at a time in the income year consist of fixed-rate shares or financial arrangements providing funds to a person ignoring financial arrangements between the non-resident and other members of a group of companies that it is a member of; and
+    - **(i)** the non-resident holds directly or indirectly assets of which 80% or more by value at a time in the income year consist of fixed-rate foreign equities or financial arrangements providing funds to a person ignoring financial arrangements between the non-resident and other members of a group of companies that it is a member of; and
 
     - **(ii)** the non-resident is not listed on a recognised exchange or is listed on a recognised exchange but is a foreign investment vehicle, ignoring section HL 10(4) (Further eligibility requirements relating to investments) for the purposes of this subparagraph; and
 
@@ -194,7 +194,9 @@
 - Section EX 46(10): amended (with effect on 1 April 2008), on 6 October 2009, by section 173(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(10)(a): substituted (with effect on 1 January 2009), on 6 October 2009, by section 173(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(10)(c): substituted, on 1 April 2008, by section 392(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 46(10)(c)(i): amended (with effect on 1 April 2009), on 7 December 2009, by section 30 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 46(10)(cb): inserted (with effect on 1 April 2009), on 6 October 2009, by section 173(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46(10)(cb)(i): amended (with effect on 1 April 2009), on 7 December 2009, by section 30 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 46(11) heading: amended, on 1 April 2008, by section 392(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 46(11): amended, on 1 April 2008, by section 392(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 46(12) heading: added, on 1 April 2008, by section 392(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

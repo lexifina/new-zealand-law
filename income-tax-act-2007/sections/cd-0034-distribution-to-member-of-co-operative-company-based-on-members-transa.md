@@ -50,4 +50,8 @@
 
 - **(6)** The election applies for distributions in the income year referred to in subsection (5) and for distributions in later income years.
 
-*Defined in this Act: company, co-operative company, foreign-sourced amount, income year, resident in New Zealand, shareholder, tax year, trading stock*
+*Defined in this Act: company, co-operative company, income year, resident in New Zealand, shareholder, tax year, trading stock*
+
+## History
+
+- Section CD 34 list of defined terms *foreign-sourced amount*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

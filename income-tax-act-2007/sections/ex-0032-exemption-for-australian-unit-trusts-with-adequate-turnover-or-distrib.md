@@ -18,7 +18,7 @@
 
   - **(e)** the unit trust is, at all times in the year, not an entity described in schedule 25, part B (Foreign investment funds); and
 
-  - **(f)** at all times in the year when the unit trust makes a distribution to investors, there is an RWT proxy under section 15T of the Tax Administration Act 1994 for the unit trust and payments by the unit trust to the person; and
+  - **(f)** at all times in the year when the unit trust makes a distribution to investors, there is an RWT proxy under section 15N of the Tax Administration Act 1994 for the unit trust and payments by the unit trust to the person; and
 
   - **(g)** for the trust's accounting year (the **trust's year**) that ends in the person's income year, the unit trust meets—
 
@@ -93,4 +93,5 @@
 ## History
 
 - Section EX 32: substituted, on 1 April 2008, by section 386 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 32(1)(f): amended (with effect on 1 April 2008), on 7 December 2009, by section 29(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 32(9)(d): amended (with effect on 1 April 2008), on 6 October 2009, by section 169(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

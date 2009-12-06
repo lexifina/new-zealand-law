@@ -10,8 +10,9 @@
 
 ### Net losses reduced
 
-- **(2)** The petroleum miner’s tax loss is reduced by the amount of the deduction but only to the extent of the amount of the tax loss.
-  The petroleum miner is then allowed a deduction for the amount of the reduction in an earlier tax year allocated under section EJ 14 (Spreading deduction backwards).
+- **(2)** The petroleum miner's tax loss is reduced by the amount of the deduction, but only to the extent of the amount of the tax loss.
+  For the reduction in their tax loss, the petroleum miner is allowed a deduction in an earlier tax year for an amount that is equal to the amount of the reduction.
+  The deduction is allocated under section EJ 14 (Spreading deduction backwards).
 
 ### Petroleum mining activities outside New Zealand
 
@@ -26,3 +27,7 @@
 - **(4)** A shareholder company may use a tax loss component referred to in section IZ 2(2) (Petroleum mining companies: treatment of payments from shareholders) but only in the way described in section IZ 2(3) to (6).
 
 *Defined in this Act: amount, CFC, deduction, New Zealand, petroleum miner, petroleum permit, relinquishment, removal or restoration operations, tax loss, tax year*
+
+## History
+
+- Section IS 5(2): substituted (with effect on 1 April 2008), on 7 December 2009, by section 71(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

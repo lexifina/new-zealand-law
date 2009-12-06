@@ -4,9 +4,9 @@
 
 - **(1)** If a person’s attributed CFC net loss is carried forward to a tax year, the maximum amount that they may subtract from their net income for the tax year must be no more than the total of—
 
-  - **(a)** all attributed CFC income that they derive in the tax year in relation to a CFC resident in the country in which the loss arose; and
+  - **(a)** all attributed CFC income that they derive in the tax year in relation to a CFC resident in the same country in which the CFC that had the loss was resident at the time the loss arose; and
 
-  - **(b)** all FIF income calculated under the branch equivalent method that they derive in the tax year in relation to a FIF resident in the country in which the loss arose.
+  - **(b)** all FIF income calculated under the branch equivalent method that they derive in the tax year in relation to a FIF resident in the same country in which the CFC that had the loss was resident at the time the loss arose.
 
 ### Attributed CFC net losses from year after transition
 
@@ -26,7 +26,7 @@
 
   - **(a)** calculating a deduction under sections DN 4 or DN 8 (which relate to ring-fencing caps); or
 
-  - **(b)** establishing their entitlement to make the tax loss available under sections IC 5 (Company B using company A’s tax loss) or IQ 4; or
+  - **(b)** establishing their entitlement to make the attributed CFC net loss carried forward available under sections IC 5 (Company B using company A’s tax loss) or IQ 4; or
 
   - **(c)** applying subsection (1) in relation to another attributed CFC net loss.
 
@@ -34,12 +34,16 @@
 
 - **(3)** If the person cannot use all of the maximum amount referred to in subsection (1) because there is insufficient net income, the surplus is no longer available to them as a CFC net loss, but becomes a tax loss component under section IA 2(4) (Tax losses).
 
-*Defined in this Act: amount, attributed CFC income, attributed CFC net loss, branch equivalent method, CFC, deduction, FIF, FIF income, net income, tax loss, tax loss component, tax year*
+*Defined in this Act: amount, attributed CFC income, attributed CFC net loss, branch equivalent method, CFC, deduction, FIF, FIF income, net income, tax loss component, tax year*
 
 ## History
 
+- Section IQ 2(1)(a): amended (with effect on 1 April 2008), on 7 December 2009, by section 62(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IQ 2(1)(b): amended (with effect on 1 April 2008), on 7 December 2009, by section 62(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IQ 2(1B) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 302(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IQ 2(1B): inserted (with effect on 30 June 2009), on 6 October 2009, by section 302(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IQ 2(1C) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 302(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IQ 2(1C): inserted (with effect on 30 June 2009), on 6 October 2009, by section 302(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IQ 2(2)(b): amended (with effect on 1 April 2008), on 7 December 2009, by section 62(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IQ 2(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 302(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IQ 2 list of defined terms *tax loss*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
