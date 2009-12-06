@@ -1,0 +1,31 @@
+# Section 54: New section 156A inserted
+
+The following section is inserted after section 156:
+
+## 156A: Removal of activities from consolidated groups
+
+- **(1)** A member of a consolidated group may elect to remove 1 or more activities from the activities in respect of which the member is treated as a member of the consolidated group by giving notice to the chief executive in the prescribed form.
+
+- **(2)** The activity or activities specified in the notice under subsection (1) are removed from the activities in respect of which the member is treated as a member of the consolidated group,—
+
+  - **(a)** if the notice of the election is received by the chief executive by 30 September in a year, on and after 1 January of that year:
+
+  - **(b)** if the notice of the election is received by the chief executive after 30 September in a year, on and after 1 January of the next year.
+
+- **(3)** The chief executive must acknowledge that the activity or activities specified in the notice under subsection (1) are removed from the activities in respect of which the member is treated as a member of the consolidated group by giving notice to all members of the group within 1 month of the chief executive’s receipt of the notice.
+
+- **(4)** If a member has removed an activity from the activities in respect of which the member is treated as a member of a consolidated group, that member continues to be jointly and severally liable with the other members of the consolidated group for any obligations under this Part or Part 5 in respect of emissions and removals related to the activity, and jointly entitled to any units transferred for the activity (if it is a removal activity), in respect of the period in which the activity was an activity in respect of which the member was treated as a member of the consolidated group.
+
+- **(5)** Subsection (6) applies to a member of a consolidated group that—
+
+  - **(a)** removes 1 or more activities from the activities in respect of which the member is treated as a member of the consolidated group; and
+
+  - **(b)** remains a participant in respect of 1 or more of those activities; but
+
+  - **(c)** does not have its own holding account.
+
+- **(6)** A member of a consolidated group to which this subsection applies must—
+
+  - **(a)** apply to open a holding account under section 18A immediately upon removal of the activity or activities from the activities in respect of which the member is treated as a member of the consolidated group; and
+
+  - **(b)** supply the account number of the holding account, or ensure the account number of the holding account is supplied, to the chief executive within 10 working days of receiving the account number from the Registrar.

@@ -1,0 +1,25 @@
+# Section 50: New section 151A inserted
+
+The following section is inserted after section 151:
+
+## 151A: Addition of activities to consolidated groups
+
+- **(1)** A member of a consolidated group may elect to add to the activities in respect of which the member is treated as a member of the consolidated group by giving notice to the chief executive in the prescribed form.
+
+- **(2)** A notice given under subsection (1) must—
+
+  - **(a)** include the name of the member and the activity or activities the member is electing to add to the activities in respect of which the member is treated as a member of the consolidated group; and
+
+  - **(b)** contain the agreement of every existing member of the consolidated group—
+
+    - **(i)** to be jointly and severally liable with the other members of the group for any obligations under this Part or Part 5 in respect of emissions and removals resulting from the member's activity or activities specified in the notice; and
+
+    - **(ii)** to the transfer to the consolidated group’s holding account, on behalf of the group, of any units to which the adding member may become entitled in respect of the activity or activities specified in the notice.
+
+- **(3)** The chief executive must acknowledge that the member has added the activity or activities specified in the notice under subsection (1) to the activities in respect of which the member is treated as a member of the consolidated group by giving notice to all members of the group within 1 month of the chief executive’s receipt of the notice.
+
+- **(4)** If a member has elected under subsection (1) to add to the activities in respect of which the member is treated as a member of the consolidated group, the activity or activities specified in the notice are added,—
+
+  - **(a)** if the notice of the election is received by the chief executive by 30 September in a year, on and after 1 January of that year:
+
+  - **(b)** if the notice of the election is received by the chief executive after 30 September in a year, on and after 1 January of the next year.
