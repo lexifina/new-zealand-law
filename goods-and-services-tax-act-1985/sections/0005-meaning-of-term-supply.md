@@ -34,6 +34,15 @@
 
 - **(6AB)** For the purposes of this Act, a levy that is paid to the New Zealand Fire Service Commission under section 48 of the Fire Service Act 1975 and is not a penalty surcharge or interest payable under that Act is treated as being consideration for a supply of services to the insured person in the course or furtherance of a taxable activity carried on by the Commission.
 
+- **(6AC)** For the purposes of this Act, a levy that is paid under the Waste Minimisation Act 2008 is treated as being consideration for a supply of services in the course or furtherance of a taxable activity.
+  For the purposes of this subsection, the payment of the levy includes, and is for, the following transactions:
+
+  - **(a)** a payment made by a waste disposal facility user to a waste disposal facility operator; and
+
+  - **(b)** a payment made by a waste disposal facility operator to the Secretary for the Ministry for the Environment; and
+
+  - **(c)** a payment made by the Secretary to a funding recipient or territorial authority to fund waste minimisation activities in the community as described in section 30 of the Waste Minimisation Act 2008.
+
 - **(6B)** For the purposes of this Act, any amount of road user charge paid on or after the 26th day of April 1993 pursuant to section 9 of the Road User Charges Act 1977 shall be deemed to be a consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
 
 - **(6C)** For the purposes of this Act, the amount of any deposit specified in, and paid under, section 127A or section 144 or section 146F of the Electoral Act 1993 is deemed to be consideration (inclusive of tax) for a supply of services by the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of the Electoral Act 1993 in the course or furtherance of a taxable activity, and that supply is deemed to take place when and if the deposit is forfeited under section 127A(3) or section 144(3) or section 146F(3) of that Act.
@@ -215,6 +224,7 @@
 - Subsection (6A) was amended, as from 10 April 1995, by section 3(2)(a) Goods and Services Tax Amendment Act 1995 (1995 No 22) by substituting the words carried on by the Land Transport Safety Authority for the words carried on by the Ministry of Transport.
 - Subsection (6A) was amended, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words Land Transport New Zealand for the words the Land Transport Safety Authority. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
 - Subsection (6AB) was inserted, as from 1 October 1986, by section 155 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 5(6AC): inserted (with effect on 1 July 2009), on 7 December 2009, by section 147 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Subsection (6B) was inserted, as from 3 December 1985, by section 5(1) Goods and Service Tax Amendment Act 1986 (1986 No 43).
 - Subsection (6B) was substituted, as from 1 October 1989, by section 116(4) Transit New Zealand Act 1989 (1989 No 75).
 - Subsection (6B) was substituted, as from 26 April 1993, by section 3(1) Goods and Services Tax Amendment Act 1993 (1993 No 10), with respect to road user charges paid on or after that date.
