@@ -91,7 +91,7 @@
 ### Related person transactions
 
 - **(11)** No capital gain amount is derived or capital loss amount is incurred by a company after 31 March 1988 on disposing of property under an arrangement with a related person.
-  This subsection is overridden by subsection (12).
+  This subsection is overridden by subsections (7)(c) and (12).
 
 ### Close companies liquidations
 
@@ -172,6 +172,7 @@
 
 - Subsection (2)(c) was amended, as from 1 April 2005, by section 12(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting capital gain amounts available for capital gain available with application as from the income year corresponding to the 2005–06 tax year.
 - Subsection (7)(b) was substituted, as from 1 April 2005, by section 12(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
+- Section CD 33(11): amended (with effect on 1 April 2005), on 7 December 2009, by section 149 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Subsection (16)(a) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse.
 - Subsection (16)(a) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner.
 - Subsection (16)(c) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse.

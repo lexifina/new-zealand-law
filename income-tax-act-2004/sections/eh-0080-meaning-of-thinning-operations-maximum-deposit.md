@@ -16,8 +16,9 @@
 
   - **(b)** any provision of any of the income equalisation schemes referred to in section EH 1(2).
 
-*Defined in this Act: amount, business, deposit, income, person, tax year, thinning operations, thinning operations income equalisation account, thinning operations maximum deposit*
+*Defined in this Act: amount, business, deposit, forestry business, income, person, tax year, thinning operations, thinning operations income equalisation account, thinning operations maximum deposit*
 
 ## History
 
 - Subsection (3)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Section EH 80 list of defined terms *forestry business*: inserted (with effect on 1 April 2005), on 7 December 2009, by section 163 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

@@ -17,7 +17,7 @@
 
   - **(b)** an allowance for additional transport costs under section CW 14 (Allowance for additional transport costs):
 
-  - **(bb)** an amount paid under section CW 13B (Relocation payments) or section CW 13C (Payments for overtime meals):
+  - **(bb)** an amount paid under section CW 13B (Relocation payments) or section CW 13C (Payments for overtime meals and certain other allowances):
 
   - **(c)** expenses that an employee pays in connection with their employment or service to the extent to which the expenditure is their employer's liability, if the employee undertakes to discharge the liability in consideration of the making of the payment by the employer:
 
@@ -47,6 +47,7 @@
 - Subsection (2) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner.
 - Subsection (3)(a) to (h) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
 - Section CE 5(3)(bb): inserted (with effect on 1 April 2005), on 6 October 2009, by section 742 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CE 5(3)(bb): amended (with effect on 1 April 2005), on 7 December 2009, by section 150 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Subsection (3)(f) before subpara (i) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse.
 - Subsection (3)(f) before subpara (i) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner.
 - Subsection (3)(f)(ii) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse in both places it occurs.

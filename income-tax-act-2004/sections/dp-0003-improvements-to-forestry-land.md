@@ -56,4 +56,8 @@
 - **(6)** This section overrides the capital limitation.
   The general permission must still be satisfied and the other general limitations still apply.
 
-*Defined in this Act: amount, business, capital limitation, deduction, diminished value, general limitation, general permission, income year, New Zealand, own*
+*Defined in this Act: amount, business, capital limitation, deduction, diminished value, forestry business, general limitation, general permission, income year, New Zealand, own*
+
+## History
+
+- Section DP 3 list of defined terms *forestry business*: inserted (with effect on 1 April 2005), on 7 December 2009, by section 163 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

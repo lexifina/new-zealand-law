@@ -6,7 +6,7 @@
 
     - **(i)** in the case of a company acting in the capacity of trustee, income tax paid by the company in respect of its activities when acting in the capacity of trustee:
 
-    - **(ii)** in the case of a company carrying on a business of providing life insurance to which section EY 47 applies, income tax paid to the extent that that income tax does not exceed the company's policyholder base income tax liability for the imputation year:
+    - **(ii)** in the case of a company carrying on a business of providing life insurance, income tax paid to the extent that that income tax does not exceed the company's policyholder base income tax liability for the imputation year:
 
     - **(iii)** in the case of a company that is a group investment fund deriving category B income, income tax paid in respect of the income:
 
@@ -164,6 +164,7 @@
 
 ## History
 
+- Section ME 4(1)(a)(ii): amended (with effect on 1 April 2005), on 7 December 2009, by section 160 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section ME 4(1)(ae): inserted (with effect from 17 May 2007), on 19 December 2007, by section 156(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1)(cb) to (cd) was inserted, as from 1 October 2005, by section 75(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 - Subsection (1)(eb) to (ed) was inserted, as from 1 July 2006, by section 142(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

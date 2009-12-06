@@ -1088,9 +1088,27 @@ CFCs)
 
 > cost method: this definition was inserted, as from 1 April 2007, by section 155(7) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 155(49) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
 
-**cost of timber**, for some timber, means the amount given for the timber by section DP 10(1) (Cost of timber) that is a deduction under section DP 10(2).
+**cost of timber**, in sections DP 10, EJ 1, EW 2, and EZ 41 (which relate to the disposal of timber)—
 
-> cost of timber: this definition was inserted, as from 1 April 2005, by section 261(4) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- **(a)** means the amount of expenditure incurred by a person in relation to timber—
+
+  - **(i)** before harvest, for a disposal of harvested timber:
+
+  - **(ii)** before the disposal of the timber or the relevant right, for a disposal of standing timber or a disposal of a right to take timber, or another right referred to in section DP 10(4) (Cost of timber); and
+
+- **(b)** includes, for section DP 10,—
+
+  - **(i)** expenditure on planning, planting, and growing the timber:
+
+  - **(ii)** expenditure incurred in relation to the rights listed in section DP 10(4); and
+
+- **(c)** excludes—
+
+  - **(i)** expenditure for which a deduction is allowed under a provision of this Act other than section DP 10:
+
+  - **(ii)** expenditure to which section DB 37 (Avoiding, remedying, or mitigating effects of discharge of contaminant) applies:
+
+  - **(iii)** an amount allowed as a deduction under section DQ 4 (Environmental restoration accounts scheme)
 
 **cost price**,—
 
@@ -1164,17 +1182,19 @@ but does not include the Auckland Regional Transport Authority (as established b
 
 - **(b)** includes, for a person,—
 
-  - **(i)** the period ending on the day on which securities are first allotted by the KiwiSaver scheme for the person, and beginning on the earliest of—
-
-    - **(A)** the first day of the month in which contributions are first received by the Commissioner for the person:
-
-    - **(B)** the first day of the month in which KiwiSaver contributions are first deducted for the person:
-
-    - **(C)** the day which the Commissioner nominates in answer to a request by the person for such nomination, in circumstances where, due to matters outside the control of the person, the first deduction of KiwiSaver contributions was delayed:
+  - **(i)** the period described in paragraph (c):
 
   - **(ii)** the days in the month in which securities are first allotted by the KiwiSaver scheme or complying superannuation fund in relation to the person:
 
-  - **(iii)** for the period beginning on 1 July 2007 and ending on the day on which securities are first allotted by the KiwiSaver scheme for the person, the days in the month that the KiwiSaver scheme receives a valid application for membership from the person and any remaining days in that period, if the person makes contributions in relation to the KiwiSaver scheme before 1 November 2007
+  - **(iii)** for the period beginning on 1 July 2007 and ending on the day on which securities are first allotted by the KiwiSaver scheme for the person, the days in the month that the KiwiSaver scheme receives a valid application for membership from the person and any remaining days in that period, if the person makes contributions in relation to the KiwiSaver scheme before 1 November 2007:
+
+- **(c)** the period referred to in paragraph (b)(i) is the period ending on the day on which securities are first allotted by the KiwiSaver scheme for the person and beginning on the earliest of—
+
+  - **(i)** the first day of the month in which contributions are first received by the Commissioner for the person:
+
+  - **(ii)** the first day of the month in which KiwiSaver contributions are first deducted for the person:
+
+  - **(iii)** the day that the Commissioner nominates following a request by the person when, due to matters beyond the control of the person, the first deduction of KiwiSaver contributions was delayed
 
 **Crown Research Institute** is defined in section 2 of the Crown Research Institutes Act 1992
 
@@ -2275,19 +2295,21 @@ where—
 
 - **(e)** in sections EX 40 (Limits on choice of calculation methods), FG 8G (New Zealand net equity of New Zealand banking group), and LF 2 (Granting of foreign underlying tax credit) has the meaning given in section LF 2(3):
 
-- **(f)** in section FC 2B (Stapled debt securities) and the definitions of **proportional-stapling company** and **stapled debt security**, means––
+- **(f)** in section FC 2B (Stapled debt securities), and the definitions of **proportional-stapling company** and **stapled debt security**, means—
 
-  - **(i)** a share described in paragraph (a):
+  - **(i)** a share described in paragraph (a):
 
-  - **(ii)** a share that would be a share described in paragraph (a) but for any dividend or variation in the rate of dividend that may occur due to a gain arising when the share is converted into another share (the *other share*), if that gain is attributable solely to—
+  - **(ii)** a share that would be a share described in paragraph (a) but for a dividend or a variation in the rate of dividend that may occur when the share is converted into another share (the **other share**) if the gain is attributable solely to a cause set out in paragraph (g):
 
-    - **(A)** a change in value of the other share in a period, and that period finishes when the share is converted, starts not more than 30 days before the share is converted, and was a term or condition of the share when the share was first issued:
+  - **(iii)** a share for which the dividend payable is the equivalent of the payment of interest for money lent, having regard to the factors set out in paragraph (h):
 
-    - **(B)** a term or condition of the share that was a term or condition when the share was first issued, and that term or condition set, for the gain, a fixed percentage equal to 5%, or a lesser percentage, of the amount subscribed for the share:
+- **(g)** for the purposes of paragraph (f)(ii), the causes are—
 
-  - **(iii)** a share for which the dividend payable is the equivalent of the payment of interest for money lent having regard to the factors in paragraph (g):
+  - **(i)** a change in value of the other share occurs in a period that starts no more than 30 days before the share is converted and ends when the share is converted, and the period was a term or condition of the share when the share was first issued:
 
-- **(g)** for the purposes of paragraph (f)(iii), the factors are––
+  - **(ii)** a term or condition of the share that existed when the share was first issued, and the term or condition sets the gain at a fixed percentage equal to 5% or a lesser percentage of the amount subscribed for the share:
+
+- **(h)** for the purposes of paragraph (f)(iii), the factors are—
 
   - **(i)** whether or not the share is redeemable:
 
@@ -2400,6 +2422,8 @@ where—
 **forest land unit** means a pre-1990 forest land unit or a post-1989 forest land unit
 
 **forester** is defined in section EH 3(1)(c) (Persons to whom main income equalisation scheme applies)
+
+**forestry business** includes the forestry activities carried on by a person who, as landowner, is subject to obligations under a forest sink covenant referred to in section 67X of the Forests Act 1949 in relation to the land specified in the covenant
 
 **forestry company** means a company that is incorporated, under an agreement between the Crown, the Maori owners, and a holding company of the company, for the purposes of—
 
@@ -3988,6 +4012,8 @@ where—
 
   - **(iii)** has, in the current tax year, both ceased to derive income from employment and, after so ceasing, started to derive income from a taxable activity
 
+**new reporting standard** is defined in section DB 27 (Some definitions) for the purposes of section DB 26 (Research or development)
+
 **new start grant** means a grant of money that is designated by the Minister of Agriculture as a new start grant and is paid by the Government of New Zealand to a person in respect of—
 
 - **(a)** an adverse event:
@@ -4286,6 +4312,8 @@ where—
 
   - **(ii)** section 90
 
+**old reporting standard** is defined in section DB 27 (Some definitions) for the purposes of section DB 26 (Research or development)
+
 **on-market cancellation** means an acquisition by a company of a share in the company if—
 
 - **(a)** the company acquires the share in a transaction occurring on a recognised exchange, through a broker or some other similar agent independent of the company; and
@@ -4352,7 +4380,7 @@ where—
 
 **overseas pension** is defined in section CW 23(2) (Pensions) for the purposes of that section
 
-**overtime** is defined in section CW 13C(4) (Payments for overtime meals) for the purposes of that section
+**overtime** is defined in section CW 13C(6) (Payments for overtime meals and certain other allowances) for the purposes of that section
 
 **own**,—
 
@@ -6763,25 +6791,27 @@ short-term agreement for the sale and purchase of property or services means an 
 
 **this Act** is defined in section AA 3(1) (Definitions)
 
-**timber** includes standing timber in—
+**timber**—
 
-- **(a)** section FB 4 (Income derived from disposal of trading stock together with other assets of business):
+- **(a)** is defined in section DP 10(4) (Cost of timber) for the purposes of that section:
 
-- **(b)** section FF 7 (Disposal of timber under matrimonial agreement):
+- **(b)** includes standing timber in—
 
-- **(c)** section GD 1 (Sale of trading stock for inadequate consideration):
+  - **(i)** section DP 10:
 
-- **(d)** section GD 2 (Distribution of trading stock to shareholders of company):
+  - **(ii)** section FB 4 (Income derived from disposal of trading stock together with other assets of business):
 
-- **(e)**
+  - **(iii)** section FF 7 (Disposal of timber under relationship agreement):
 
-- **(f)** the definition of *dispose* (paragraph (b)):
+  - **(iv)** section GD 1 (Sale or other disposal of trading stock for inadequate consideration):
 
-- **(g)** the definition of *right to take timber*:
+  - **(v)** section GD 2 (Distribution of trading stock to shareholders of company):
 
-- **(h)** the definition of *trading stock* (paragraph (b)(iv))
+  - **(vi)** the definition of **dispose**, paragraph (b):
 
-> timber: paragraph (e) of this definition was repealed, as from 1 April 2005, by section 261(36) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+  - **(vii)** the definition of **right to take timber**:
+
+  - **(viii)** the definition of **trading stock**, paragraph (b)(iv)
 
 **time bar** means the provisions of sections 108 and 108B of the Tax Administration Act 1994
 
@@ -7239,8 +7269,12 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *consideration* paragraph (aa): inserted (with effect on 25 February 2008), on 6 October 2009, by section 844(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *consolidation rules* paragraph (a)(vii): amended, on 1 October 2007, by section 191(7) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section OB 1 *convert*: inserted, on 26 September 2008, by section 66(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section OB 1 *cost of timber*: substituted (with effect on 1 April 2005), on 7 December 2009, by section 162(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- cost of timber: this definition was inserted, as from 1 April 2005, by section 261(4) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section OB 1 *creditable membership*: inserted (with effect from 1 July 2007), on 19 December 2007, by section 12(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section OB 1 *creditable membership* paragraph (b): substituted (with effect on 1 July 2007), on 7 December 2009, by section 162(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section OB 1 *creditable membership* paragraph (b)(i): substituted (with effect on 1 July 2007), on 6 October 2009, by section 844(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1 *creditable membership* paragraph (c): added (with effect on 1 July 2007), on 7 December 2009, by section 162(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section OB 1 *debt security*: inserted (with effect on 25 February 2008), on 6 October 2009, by section 844(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *derivative instrument*: inserted (with effect on 1 April 2007), on 6 October 2009, by section 844(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *elected period*: amended (with effect from 1 April 2007), on 19 December 2007, by section 182(8) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -7283,10 +7317,14 @@ Australian wine producer rebate) for the purposes of that section
 - fixed rate share: paragraph (e) of this definition was substituted, as from 1 July 2005, by section 87(13) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 - Section OB 1 *fixed rate share* paragraph (e): amended (with effect on 25 February 2008), on 6 October 2009, by section 844(12) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - fixed rate share: paragraph (e) of this definition was amended, as from 1 April 2007, by section 155(19)(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting EX 40 (Limits on choice of calculation methods), FG 8G (New Zealand net equity of New Zealand banking group), for FG 8G (New Zealand net equity of New Zealand banking group) with application for income years beginning as from 1 October 2007.
+- Section OB 1 *fixed rate share* paragraph (f): substituted (with effect on 25 February 2008), on 7 December 2009, by section 162(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section OB 1 *fixed rate share* paragraph (f): added (with effect on 25 February 2008), on 6 October 2009, by section 844(12) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1 *fixed rate share* paragraph (g): substituted (with effect on 25 February 2008), on 7 December 2009, by section 162(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section OB 1 *fixed rate share* paragraph (g): added (with effect on 25 February 2008), on 6 October 2009, by section 844(12) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1 *fixed rate share* paragraph (h): added (with effect on 25 February 2008), on 7 December 2009, by section 162(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section OB 1 *foreign investment vehicle*: inserted, on 1 October 2007, by section 155(20) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section OB 1 *forest land unit*: inserted, on 26 September 2008, by section 66(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section OB 1 *forestry business*: inserted (with effect on 1 April 2005), on 7 December 2009, by section 162(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section OB 1 *general insurance contract*: inserted (with effect on 1 April 2006), on 6 October 2009, by section 844(13) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *gifting settlor*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(20) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *group of companies*: amended, on 19 December 2007, by section 182(21) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -7317,6 +7355,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *member credit contributions*: substituted (with effect from 1 July 2007), on 19 December 2007, by section 12(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section OB 1 *member credit contributions* paragraph (a)(iib): inserted (with effect on 1 July 2007), on 6 October 2009, by section 844(17) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *minimum family tax credit*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(27) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 *new reporting standard*: inserted (with effect on 1 April 2005), on 7 December 2009, by section 162(6) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section OB 1 *new tax rate person*: inserted, on 1 October 2007, by section 49(10) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section OB 1 *New Zealand unit*: inserted, on 26 September 2008, by section 66(6) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 *Niue International Trust Fund*: inserted (with effect from 1 April 2005), on 19 December 2007, by section 182(28) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -7331,9 +7370,11 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *NZIAS 41*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(30) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *offshore development*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 844(19) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *old company tax rate*: inserted (with effect from 1 October 2007), on 19 December 2007, by section 182(31) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 *old reporting standard*: inserted (with effect on 1 April 2005), on 7 December 2009, by section 162(7) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section OB 1 *onshore development*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 844(20) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *operating lease*: amended (with effect on 1 April 2007), on 6 October 2009, by section 844(21) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *outstanding claims reserve*: inserted (with effect on 1 April 2006), on 6 October 2009, by section 844(22) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1 *overtime*: substituted (with effect on 1 April 2005), on 7 December 2009, by section 162(8) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section OB 1 *overtime*: inserted (with effect on 1 April 2005), on 6 October 2009, by section 844(23) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *PAYE period*: substituted, on 1 April 2008, by section 12(8) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section OB 1 *personal service rehabilitation payment*: inserted, on 1 July 2008, by section 182(32) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -7458,6 +7499,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *surrender*: inserted, on 26 September 2008, by section 66(11) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 *taxable period*: substituted, on 1 October 2007, by section 191(65) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section OB 1 *third instalment date*: repealed, on 1 October 2007, by section 191(66) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 *timber*: substituted (with effect on 1 April 2005), on 7 December 2009, by section 162(9) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- timber: paragraph (e) of this definition was repealed, as from 1 April 2005, by section 261(36) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section OB 1 *Tokelau International Trust Fund*: inserted (with effect from 1 April 2005), on 19 December 2007, by section 182(55) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *total taxable supplies*: inserted, on 1 October 2007, by section 191(67) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - venture investment agreement: this definition was inserted, as from 3 April 2006, by section 191(71) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

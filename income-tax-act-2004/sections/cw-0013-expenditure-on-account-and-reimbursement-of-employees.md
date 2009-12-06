@@ -18,7 +18,7 @@
 
 ### Relationship with sections CW 13B and CW 13C
 
-- **(4)** This section does not apply to an amount referred to in section CW 13B (Relocation payments) or section CW 13C (Payments for overtime meals).
+- **(4)** This section does not apply to an amount referred to in section CW 13B or CW 13C.
 
 ### Depreciation loss included
 
@@ -30,6 +30,7 @@
 
 - Section CW 13(4) heading: added (with effect on 1 April 2005), on 6 October 2009, by section 746(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CW 13(4): added (with effect on 1 April 2005), on 6 October 2009, by section 746(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CW 13(4): amended (with effect on 1 April 2005), on 7 December 2009, by section 151 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section CW 13(5) heading: added (with effect on 1 April 2005), on 6 October 2009, by section 746(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CW 13(5): added (with effect on 1 April 2005), on 6 October 2009, by section 746(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CW 13 list of defined terms *depreciation loss*: inserted (with effect on 1 April 2005), on 6 October 2009, by section 746(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

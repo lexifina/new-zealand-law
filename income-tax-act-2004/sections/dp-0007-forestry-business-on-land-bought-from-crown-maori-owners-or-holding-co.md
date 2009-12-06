@@ -24,9 +24,10 @@
 
 - **(4)** This section overrides the general permission.
 
-*Defined in this Act: business, deduction, exempt income, forestry company, general permission, holding company, interest, Maori investment company, Maori owners, qualifying debenture*
+*Defined in this Act: business, deduction, exempt income, forestry business, forestry company, general permission, holding company, interest, Maori investment company, Maori owners, qualifying debenture*
 
 ## History
 
 - Section DP 7(3) heading: amended (with effect on 25 February 2008), on 6 October 2009, by section 762(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DP 7(3): amended (with effect on 25 February 2008), on 6 October 2009, by section 762(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DP 7 list of defined terms *forestry business*: inserted (with effect on 1 April 2005), on 7 December 2009, by section 163 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

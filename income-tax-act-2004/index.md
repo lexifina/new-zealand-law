@@ -3371,6 +3371,7 @@
 - [Section NF 2B: Companies to notify interest payer](sections/nf-0002b-companies-to-notify-interest-payer.md)
 - [Section NF 2C: Transitional rule: notifications by companies between 1 April 2001 and 31 May 2001 (both dates inclusive)](sections/nf-0002c-transitional-rule-notifications-by-companies-between-1-april-2001-and.md)
 - [Section NF 2D: Election rates of deduction for companies](sections/nf-0002d-election-rates-of-deduction-for-companies.md)
+- [Section NF 2E: Amounts withheld from distributions to holders of FIF attributing interests](sections/nf-0002e-amounts-withheld-from-distributions-to-holders-of-fif-attributing-inte.md)
 - [Section NF 3: Requirements for agents or trustees to make resident withholding tax deductions on receipt of payments](sections/nf-0003-requirements-for-agents-or-trustees-to-make-resident-withholding-tax-d.md)
 
 *Payment of resident withholding tax*

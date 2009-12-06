@@ -50,8 +50,9 @@
 
 - **(6)** The election applies for distributions in the income year referred to in subsection (5) and for distributions in later income years.
 
-*Defined in this Act: company, co-operative company, foreign-sourced amount, resident in New Zealand, shareholder*
+*Defined in this Act: company, co-operative company, resident in New Zealand, shareholder*
 
 ## History
 
 - Section CD 24B was inserted, as from 3 April 2006, by section 10(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for distributions made as from 3 April 2006.
+- Section CD 24B list of defined terms *foreign-sourced amount*: repealed (with effect on 1 April 2005), on 7 December 2009, by section 163 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

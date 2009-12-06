@@ -23,7 +23,7 @@
 - **(3)** This section overrides the general permission and the capital limitation.
   The other general limitations still apply.
 
-*Defined in this Act: business, capital limitation, deduction, diminished value, general limitation, general permission, income, income year, *
+*Defined in this Act: business, capital limitation, deduction, diminished value, general limitation, general permission, income, income year*
 
 ## History
 

@@ -33,7 +33,7 @@
 
 ### Election to measure on 31 March only
 
-- **(5)** In order to simplify the process of calculating the person's income interest, the person may choose to be treated as holding, at all times during a tax year, the same interest (including a zero one) that they held at the end of the tax year.
+- **(5)** For an income interest that the person has held for more than 12 months, the person may follow a simplified calculation process by choosing to be treated as holding, at all times in the income year, the same interest, including zero interest, that they held at the end of the income year.
   The person makes the election by completing their return of income accordingly for the relevant income year.
 
 ### Election irrevocable
@@ -71,4 +71,5 @@
 - Subsection (1) formula was substituted, as from 3 April 2006, by section 96(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2006–07 tax year.
 - Subsection (3B) was inserted, as from 3 April 2006, by section 96(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2006–07 tax year.
 - Subsection (4)(a) and (b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Section EX 42(5): substituted (with effect on 1 April 2005), on 7 December 2009, by section 158(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Subsection (7) the words before paragraph (a) were substituted, as from 1 April 2007, by section 68(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 68(2) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.

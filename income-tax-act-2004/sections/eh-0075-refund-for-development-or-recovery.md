@@ -20,8 +20,9 @@
 
 - **(4)** If the Commissioner is satisfied that the person will use the refund for either or both of the purposes, the Commissioner must refund to them the amount applied for, regardless of the length of time it has been in the account.
 
-*Defined in this Act: amount, business, Commissioner, date the deposit ends, deposit, person, thinning operations income equalisation account*
+*Defined in this Act: amount, business, Commissioner, date the deposit ends, deposit, forestry business, person, thinning operations income equalisation account*
 
 ## History
 
 - Subsection (3)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Section EH 75 list of defined terms *forestry business*: inserted (with effect on 1 April 2005), on 7 December 2009, by section 163 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
