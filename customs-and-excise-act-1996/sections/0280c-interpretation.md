@@ -6,7 +6,7 @@ In sections 280D and 280E, unless the context otherwise requires,—
 
 - **(a)** means any officer, employee, or agent of the Department who is authorised by the chief executive of the Department to supply information to, or receive information from, the chief executive of the Customs under section 280D; and
 
-- **(b)** includes any sworn member of the police
+- **(b)** includes a constable
 
 **Department** means the Ministry of Justice or other department of State that, with the authority of the Prime Minister, is for the time being responsible for the enforcement of fines
 
@@ -43,3 +43,4 @@ In sections 280D and 280E, unless the context otherwise requires,—
 ## History
 
 - Section 280C: inserted, on 10 April 2006, by section 4of the Customs and Excise Amendment Act 2006 (2006 No 7).
+- Section 280C *authorised officer* paragraph (b): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).

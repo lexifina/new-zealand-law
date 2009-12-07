@@ -14,19 +14,19 @@
 
 - **(2)** A Customs officer may question any or all of the following about any cargo destined to be exported from New Zealand:—
 
-  - **(a)** a person who is the owner or operator of a vehicle that a Customs officer has reasonable cause to suspect has in or on it, or has within the previous 72 hours had in or on it, goods subject to the control of the Customs and in a Customs-approved secure package or in a package to which a Customs seal has been applied:
+  - **(a)** a person who is the owner or operator of a vehicle that a Customs officer has reasonable cause to suspect has in or on it, or has within the previous 72 hours had in or on it, goods subject to the control of the Customs and in a Customs-approved secure package or in a package in relation to which a Customs seal has been used:
 
-  - **(b)** a person who is the owner or occupier of premises that a Customs officer has reasonable cause to suspect have in or on them, or have within the previous 72 hours had in or on them, goods subject to the control of the Customs and in a Customs-approved secure package or in a package to which a Customs seal has been applied:
+  - **(b)** a person who is the owner or occupier of premises that a Customs officer has reasonable cause to suspect have in or on them, or have within the previous 72 hours had in or on them, goods subject to the control of the Customs and in a Customs-approved secure package or in a package in relation to which a Customs seal has been used:
 
   - **(c)** a person employed by a person described in paragraph (a) or paragraph (b).
 
 - **(3)** A question under subsection (2) about cargo destined to be exported from New Zealand may relate to any or all of the following:—
 
-  - **(a)** whether, and if so how, goods that are or were some or all of the cargo are or were packed in a package to which a Customs seal was applied or in a Customs-approved secure package to which a seal or marking of the kind referred to in section 53E(1)(b) was applied:
+  - **(a)** whether, and if so how, goods that are or were some or all of the cargo are or were packed in a package in relation to which a Customs seal was used or in a Customs-approved secure package in relation to which a seal, marking, substance, or device of the kind referred to in section 53E(1)(b) was used:
 
   - **(b)** the transportation or storage of packages of the kind referred to in paragraph (a) at any time before they are or were exported:
 
-  - **(c)** tampering or interference with a package of the kind referred to in paragraph (a) or with a seal or marking of the kind referred to in that paragraph.
+  - **(c)** tampering or interference with a package of the kind referred to in paragraph (a) or with a seal, marking, substance, or device of the kind referred to in that paragraph.
 
 - **(4)** Subsection (3) does not limit subsection (2).
 
@@ -37,3 +37,7 @@
 ## History
 
 - Section 146: substituted, on 2 July 2004, by section 27 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 146(2)(a): amended, on 8 December 2009, by section 4(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 146(2)(b): amended, on 8 December 2009, by section 4(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 146(3)(a): amended, on 8 December 2009, by section 4(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 146(3)(c): amended, on 8 December 2009, by section 4(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).

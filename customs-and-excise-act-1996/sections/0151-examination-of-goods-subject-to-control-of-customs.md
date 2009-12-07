@@ -20,7 +20,7 @@
 
   - **(a)** subject to the control of the Customs; and
 
-  - **(b)** in a Customs-approved secure package or in a package to which a Customs seal has been applied.
+  - **(b)** in a Customs-approved secure package or in a package in relation to which a Customs seal has been used.
 
 - **(8)** Despite subsection (7), a Customs officer must not enter a private dwelling except with the consent of an occupier or owner of that dwelling or pursuant to a warrant issued under this Act.
 
@@ -29,3 +29,4 @@
 - Section 151(4): substituted, on 2 July 2004, by section 34(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 151(6): inserted, on 27 September 2001, by section 9 of the Customs and Excise Amendment Act 2001 (2001 No 61).
 - Section 151(7) and (8): inserted, on 2 July 2004, by section 34(4) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 151(7)(b): amended, on 8 December 2009, by section 4(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).

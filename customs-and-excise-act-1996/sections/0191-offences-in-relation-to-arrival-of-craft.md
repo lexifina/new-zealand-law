@@ -24,11 +24,11 @@
 
   - **(d)** being the person in charge of any craft, fails to comply with section 24(1) of this Act (which relates to the arrival of craft at a nominated Customs place only):
 
-  - **(e)** being a member of the crew of, or a passenger on, any craft, or being any other person (other than a Customs officer or authorised person), acts in contravention of section 24(2) of this Act:
+  - **(e)** being a member of the crew of, or a passenger on, any craft, or being any other person (other than a Customs officer), acts in contravention of section 24(2) of this Act:
 
   - **(f)** being a person in charge of any craft, fails to comply with, or acts in contravention of, section 25(2) of this Act (which relates to craft arriving at a place other than a nominated Customs place):
 
-  - **(g)** being a member of the crew of, or a passenger on, any craft, acts in contravention of section 25(3) or (4) of this Act:
+  - **(g)** being a member of the crew of, or a passenger on, any craft, acts in contravention of section 24(3) or (4) of this Act:
 
   - **(h)** being the person in charge of or the owner of any craft,—
 
@@ -53,4 +53,5 @@
 ## History
 
 - Section 191(1)(a): substituted, on 6 March 2007, by section 17 of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 191(1)(e): amended, on 8 December 2009, by section 5(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 191(1)(e): amended, on 2 July 2004, by section 37 of the Customs and Excise Amendment Act 2004 (2004 No 55).

@@ -2,7 +2,7 @@
 
 - **(1)** A person detained under section 149B(1), (2), or (3) must be informed of his or her right to be taken, before being searched, before an officer nominated for that purpose by the Chief Executive, or before a Justice of the Peace or Community Magistrate (a reviewer).
 
-- **(2)** If a person detained under section 149B(1), (2), or (3) asks to be taken before a reviewer, in accordance with subsection (1), the Customs officer, or member of the police, as the case may be, must immediately take the person before the reviewer.
+- **(2)** If a person detained under section 149B(1), (2), or (3) asks to be taken before a reviewer, in accordance with subsection (1), the Customs officer, or constable, as the case may be, must immediately take the person before the reviewer.
 
 - **(3)** The reviewer before whom the person is taken may,—
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 149D: inserted, on 9 October 2002, by section 11 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 149D(2): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).

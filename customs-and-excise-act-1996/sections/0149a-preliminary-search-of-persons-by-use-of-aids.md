@@ -1,6 +1,6 @@
 # Section 149A: Preliminary search of persons by use of aids
 
-- **(1)** A Customs officer or member of the police may conduct a preliminary search of a person to whom this section applies, and may detain that person for the purposes of conducting that preliminary search.
+- **(1)** A Customs officer or constable may conduct a preliminary search of a person to whom this section applies, and may detain that person for the purposes of conducting that preliminary search.
 
 - **(2)** A **preliminary search** is a search that—
 
@@ -8,9 +8,11 @@
 
   - **(b)** is conducted by using an aid or aids such as a dog, or a chemical substance, or x-ray or imaging equipment, or some other mechanical, electrical, or electronic device, or other similar aid, but not by any more invasive means.
 
-- **(3)** If, after a preliminary search under subsection (1), a Customs officer or member of the police has reasonable cause to suspect that a person has hidden on or about his or her person any thing described in section 149B(1)(a), (b), or (c), sections 149B to 149D apply.
+- **(3)** If, after a preliminary search under subsection (1), a Customs officer or constable has reasonable cause to suspect that a person has hidden on or about his or her person any thing described in section 149B(1)(a), (b), or (c), sections 149B to 149D apply.
 
 ## History
 
 - Section 149A: inserted, on 9 October 2002, by section 11 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 149A(1): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 149A(2)(b): amended, on 2 July 2004, by section 34(2) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 149A(3): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).

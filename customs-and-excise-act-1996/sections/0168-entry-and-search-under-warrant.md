@@ -28,7 +28,7 @@
 
 - **(3B)** A person who is being searched under subsection (3)(b) must remain at the place where he or she is being searched until the search is completed.
 
-- **(3C)** A Customs officer or member of the police who has reasonable grounds to suspect that a person has refused or failed to comply with subsection (3A) or subsection (3B) may arrest that person without warrant under section 174(1).
+- **(3C)** A Customs officer or constable who has reasonable cause to suspect that a person has by failing to comply with subsection (3A) or (3B) committed an offence against section 188A may under section 174(1) or (2) arrest that person without warrant while that cause to suspect continues and before the end of the seventh day after the date on which it arose.
 
 - **(3D)** No person may be detained under subsection (3)(a) or (b) for a period of time that is unreasonable.
 
@@ -40,7 +40,7 @@
 
 - **(5)** A person to be searched shall be informed of his or her right to be taken, before being searched, before an officer nominated for that purpose by the Chief Executive, or before a Justice of the Peace or Community Magistrate.
 
-- **(6)** Where a person to be searched asks to be taken before a nominated officer or a Justice of the Peace or Community Magistrate in accordance with subsection (5) of this section, the Customs officer or member of the Police, as the case may be, must take the person forthwith before a nominated officer, or before a Justice of the Peace or Community Magistrate, as the case may be.
+- **(6)** Where a person to be searched asks to be taken before a nominated officer or a Justice of the Peace or Community Magistrate in accordance with subsection (5) of this section, the Customs officer or constable, as the case may be, must take the person forthwith before a nominated officer, or before a Justice of the Peace or Community Magistrate, as the case may be.
 
 - **(7)** The nominated officer or Justice of the Peace or Community Magistrate before whom the person is taken may,—
 
@@ -50,7 +50,7 @@
 
 - **(8)** Where there is no suitable searcher available at the place where the search is to take place, the person to be searched may be taken to another place to be searched.
 
-- **(9)** A Customs officer or member of the Police may seize any thing found in carrying out the search of the person that the Customs officer or member of the Police has reasonable cause to believe is a thing referred to in the warrant, and reasonable force may be used to seize the thing.
+- **(9)** A Customs officer or constable may seize any thing found in carrying out the search of the person that the Customs officer or constable has reasonable cause to believe is a thing referred to in the warrant, and reasonable force may be used to seize the thing.
 
 - **(10)** Every person called upon to assist the officer executing the warrant has, for that purpose, the powers referred to in subsections (1)(c) and (2) of this section.
 
@@ -58,6 +58,9 @@
 
 - Section 168(2): substituted, on 6 March 2007, by section 14 of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 168(3): substituted, on 8 January 2003, by section 15 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 168(3C): substituted, on 8 December 2009, by section 19(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 1683A to 3D: inserted, on 8 January 2003, by section 15 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 168(4): substituted, on 8 January 2003, by section 15 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 168(6): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 168(5) to (7): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 168(9): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).

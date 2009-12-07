@@ -1,8 +1,16 @@
 # Section 128: Imposition of penalty
 
-- **(1AA)** In this Part, **entry**, in relation to any goods or class of goods deemed by regulations made under section 40(d) to have been entered under section 39(1), includes a document that, under those regulations, the Chief Executive requires to be lodged with the Customs before the goods or class of goods will be deemed to be entered.
+- **(1AA)** In this Part, **entry** means an entry required under this Act, including, without limitation,—
 
-- **(1)** Subject to section 130 of this Act, where the Chief Executive is satisfied that an entry of goods pursuant to section 39 of this Act contains an error or omission and that as a result—
+  - **(a)** every declaration, invoice, certificate, written statement, or other document required or authorised by or under this Act to be made or produced by a person making the entry; and
+
+  - **(b)** every amendment of the entry; and
+
+  - **(c)** in relation to any goods or class of goods deemed by regulations made under section 40(d) to have been entered under section 39(1), a document that, under those regulations, the chief executive requires to be lodged with the Customs before the goods or class of goods will be deemed to be entered; and
+
+  - **(d)** in relation to any goods or class of goods deemed by regulations made under section 50(b) to have been entered under section 49(1), a document that, under those regulations, the chief executive requires to be lodged with the Customs before the goods or class of goods will be deemed to be entered.
+
+- **(1)** Subject to section 130 of this Act, where the Chief Executive is satisfied that an entry of goods contains an error or omission and that as a result—
 
   - **(a)** an amount of duty payable under this Act has not been paid or declared for payment or would not have been paid or declared for payment; or
 
@@ -28,9 +36,9 @@
 
 - **(5)** No person by or on whose behalf the amount of the penalty is paid is liable to prosecution for an offence in relation to the error or omission and the goods in relation to which the error or omission occurred are not liable to seizure under this Act.
 
-- **(6)** Nothing in subsection (5) of this section applies to a prosecution or seizure in relation to goods that have been forfeited to the Crown by reason of the importation of the goods being prohibited or unlawful.
+- **(6)** Nothing in subsection (5) of this section applies to a prosecution or seizure in relation to goods that have been forfeited to the Crown by reason of the importation or exportation of the goods being prohibited or unlawful.
 
-- **(7)** For the purposes of this section, **materially incorrect** means that the entry contains an error or omission in relation to any of the following matters:
+- **(7)** For the purposes of this section, **materially incorrect**, in relation to an entry pursuant to section 39, means that the entry contains an error or omission in relation to any of the following matters:
 
   - **(a)** the identity of the overseas supplier:
 
@@ -64,6 +72,8 @@
 
   - **(p)** the insurance costs associated with transporting the goods to New Zealand, inclusive of any insurance costs in the country of exportation.
 
+- **(7A)** For the purposes of this section, **materially incorrect**, in relation to an entry that is not an entry pursuant to section 39, means that the entry contains a material error or omission in relation to a matter that the entry is required by or under this Act to address.
+
 - **(8)** Where any penalty imposed under this section remains unpaid by the due date for payment, there shall be imposed—
 
   - **(a)** an additional penalty of 5 percent of the amount of the penalty unpaid by the due date; and
@@ -74,14 +84,19 @@
 
 - **(9)** Notwithstanding subsection (8) of this section, the Chief Executive may, in his or her discretion, remit or refund the whole or any part of any additional penalty imposed by that subsection.
 
-- **(10)** Where the goods referred to in subsection (1) of this section become free of duty or subject to a lower rate of duty under Part 1 or Part 2 of Schedule 1 to the Tariff Act 1988 after the entry is made, then the penalty shall be calculated according to the provisions of subsection (2)(a) of this section as if the duty liability had not so changed.
+- **(10)** Where the goods referred to in subsection (1) of this section and entered pursuant to section 39 become free of duty or subject to a lower rate of duty under Part 1 or Part 2 of Schedule 1 to the Tariff Act 1988 after the entry is made, then the penalty shall be calculated according to the provisions of subsection (2)(a) of this section as if the duty liability had not so changed.
 
 - **(11)** A person who is dissatisfied with a decision of the Chief Executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
 ## History
 
-- Section 128(1AA): inserted, on 9 October 2002, by section 9 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 128(1AA): substituted, on 8 December 2009, by section 16(1) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 128(1): amended, on 8 December 2009, by section 16(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 128(6): amended, on 8 December 2009, by section 16(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 128(7): amended, on 8 December 2009, by section 16(4) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 128(7)(f): amended, on 3 June 1998, by section 7(1) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
 - Section 128(7)(j): substituted, on 3 June 1998, by section 7(2) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
 - Section 128(7)(o): substituted, on 3 June 1998, by section 7(3) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
 - Section 128(7)(p): inserted, on 3 June 1998, by section 7(3) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
+- Section 128(7A): inserted, on 8 December 2009, by section 16(5) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 128(10): amended, on 8 December 2009, by section 16(6) of the Customs and Excise Amendment Act 2009 (2009 No 61).

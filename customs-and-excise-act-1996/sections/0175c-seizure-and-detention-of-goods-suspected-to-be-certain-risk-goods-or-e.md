@@ -24,7 +24,7 @@
 
 - **(4)** The appropriate person referred to in subsection (2) is—
 
-  - **(a)** if the Customs officer believes that subsection (1)(b)(ii), (iv), or (vi) applies to the goods, a member of the police; and
+  - **(a)** if the Customs officer believes that subsection (1)(b)(ii), (iv), or (vi) applies to the goods, a constable; and
 
   - **(b)** if the Customs officer believes that another provision of subsection (1) applies to the goods, an appropriately authorised officer who holds office under the Act specified in that provision or is employed by the department of State that administers the Act.
 
@@ -33,3 +33,4 @@
 ## History
 
 - Section 175C: inserted, on 6 March 2007, by section 16 of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 175C(4)(a): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).

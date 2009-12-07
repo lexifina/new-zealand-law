@@ -1,6 +1,6 @@
 # Section 139: Boarding craft
 
-- **(1)** Any Customs officer and any authorised person assisting the officer may at any time board a craft that is within New Zealand if—
+- **(1)** Any Customs officer may at any time board a craft that is within New Zealand if—
 
   - **(a)** the craft has arrived in New Zealand from a point outside New Zealand; or
 
@@ -25,3 +25,7 @@
   - **(c)** safe means of leaving the craft.
 
 - **(4)** No charge shall be levied against the Customs for the carriage of a Customs officer who is stationed on board a craft or for his or her accommodation and board.
+
+## History
+
+- Section 139(1): amended, on 8 December 2009, by section 5(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).

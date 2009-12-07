@@ -1,6 +1,6 @@
 # Section 226: Procedure for seizure
 
-- **(1)** A Customs officer or member of the Police may seize any forfeited goods or any goods that he or she has reasonable cause to suspect are forfeited.
+- **(1)** A Customs officer or constable may seize any forfeited goods or any goods that he or she has reasonable cause to suspect are forfeited.
 
 - **(2)** Goods may be seized as forfeited wherever the goods are found within New Zealand.
 
@@ -8,7 +8,7 @@
 
 - **(4)** Goods that are forfeited because they are prohibited goods may be seized at any time after the forfeiture has arisen.
 
-- **(5)** A Customs officer or member of the Police may use such force as is reasonably necessary for effecting the seizure and securing the goods.
+- **(5)** A Customs officer or constable may use such force as is reasonably necessary for effecting the seizure and securing the goods.
 
 - **(6)** Except as provided in subsections (7) and (8) of this section, all goods seized shall be taken to such place of security as a Customs officer directs, and there detained.
 
@@ -25,3 +25,8 @@
   - **(b)** not alter, or dispose of, or remove the goods from New Zealand, unless he or she is authorised to do so by a Customs officer; and
 
   - **(c)** return the goods on demand to the custody of the Customs.
+
+## History
+
+- Section 226(1): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 226(5): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).

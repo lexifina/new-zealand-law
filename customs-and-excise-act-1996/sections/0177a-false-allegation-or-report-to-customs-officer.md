@@ -1,0 +1,17 @@
+# Section 177A: False allegation or report to Customs officer
+
+- **(1)** Every person commits an offence who,—
+
+  - **(a)** contrary to the fact and without a belief in the truth of the statement, makes or causes to be made to a Customs officer a written or verbal statement alleging that an offence has been committed; or
+
+  - **(b)** with the intention of causing wasteful deployment, or of diverting deployment, of the Customs personnel or resources, or being reckless as to that result,—
+
+    - **(i)** makes a statement to any person that gives rise to serious apprehension for the person's own safety or the safety of any person or property, knowing that the statement is false; or
+
+    - **(ii)** behaves in a manner that is likely to give rise to such apprehension, knowing that such apprehension would be groundless.
+
+- **(2)** Every person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000.
+
+## History
+
+- Section 177A: inserted, on 8 December 2009, by section 20 of the Customs and Excise Amendment Act 2009 (2009 No 61).

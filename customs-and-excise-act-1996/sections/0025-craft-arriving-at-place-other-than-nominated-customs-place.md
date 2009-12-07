@@ -34,7 +34,7 @@
 
 - **(2)** The person in charge of the craft—
 
-  - **(a)** must forthwith report to a Customs officer or to a member of the Police; and
+  - **(a)** must forthwith report to a Customs officer or to a constable; and
 
   - **(b)** must not, without the consent of a Customs officer, permit any goods carried in the craft to be unloaded from it or any of the crew or passengers to depart from its vicinity; and
 
@@ -56,3 +56,4 @@
 - Section 25(1A): inserted, on 24 September 2009, by section 5 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
 - Section 25(1B): inserted, on 24 September 2009, by section 5 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
 - Section 25(1C): inserted, on 24 September 2009, by section 5 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+- Section 25(2)(a): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).

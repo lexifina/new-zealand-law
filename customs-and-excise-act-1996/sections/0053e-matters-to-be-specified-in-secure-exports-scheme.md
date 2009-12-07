@@ -4,7 +4,7 @@
 
   - **(a)** the secure package to be used:
 
-  - **(b)** the seal or markings to be applied to the package, as soon as it is secured,—
+  - **(b)** the seal, marking, substance, or device to be used in relation to the package, as soon as it is secured,—
 
     - **(i)** to show that, when it was secured, the package contained only the goods, and was secured in an approved way; and
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section 53E: inserted, on 2 July 2004, by section 19 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 53E(1)(b): amended, on 8 December 2009, by section 4(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).

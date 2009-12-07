@@ -18,7 +18,7 @@
 
 - **(3)** If the House of Representatives resolves that any Order in Council to which this section applies should be revoked or varied, it shall thereupon be revoked or varied in accordance with the terms of the resolution, and any duty collected thereunder in excess of the duty otherwise payable shall, so far as such resolution provides, be refunded.
 
-- **(4)** The repeal of any Act of Parliament passed for the purpose of expressly validating or confirming any Orders in Council pursuant to subsection (1) of this section shall not, unless there is any express provision to the contrary, affect the validity or confirmation of those Orders in Council.
+- **(4)** The repeal of any Act of Parliament that expressly confirms pursuant to subsection (1A) any Orders in Council does not, unless there is any express provision to the contrary, affect the validity or confirmation of those Orders in Council.
 
 ## History
 
@@ -27,3 +27,4 @@
 - Section 80(2): amended, on 1 August 2008, by section 49(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 80(3): amended, on 1 August 2008, by section 49(5) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 80(1) and (3): amended, on 1 January 2006, by section 5 of the Customs and Excise (Motor Spirits) Amendment Act 2005 (2005 No 1).
+- Section 80(4): substituted, on 8 December 2009, by section 14 of the Customs and Excise Amendment Act 2009 (2009 No 61).

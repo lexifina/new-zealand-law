@@ -173,8 +173,8 @@
 
 *Customs seals*
 
-- [Section 53A: Customs seal may be applied to goods for export](sections/0053a-customs-seal-may-be-applied-to-goods-for-export.md)
-- [Section 53B: Warning notices for packages to which seal applied](sections/0053b-warning-notices-for-packages-to-which-seal-applied.md)
+- [Section 53A: Customs seal may be used in relation to goods for export](sections/0053a-customs-seal-may-be-used-in-relation-to-goods-for-export.md)
+- [Section 53B: Warning notices for packages in relation to which seal used](sections/0053b-warning-notices-for-packages-in-relation-to-which-seal-used.md)
 
 *Customs-approved secure exports schemes*
 
@@ -183,7 +183,7 @@
 - [Section 53E: Matters to be specified in secure exports scheme](sections/0053e-matters-to-be-specified-in-secure-exports-scheme.md)
 - [Section 53F: Matters to be acknowledged in secure exports scheme](sections/0053f-matters-to-be-acknowledged-in-secure-exports-scheme.md)
 - [Section 53G: Goods to be exported under Customs-approved secure exports scheme may be exported under drawback](sections/0053g-goods-to-be-exported-under-customs-approved-secure-exports-scheme-may.md)
-- [Section 53H: Application of Customs seals to goods to be exported under Customs-approved secure exports schemes](sections/0053h-application-of-customs-seals-to-goods-to-be-exported-under-customs-app.md)
+- [Section 53H: Use of Customs seals in relation to goods to be exported under Customs-approved secure exports schemes](sections/0053h-use-of-customs-seals-in-relation-to-goods-to-be-exported-under-customs.md)
 - [Section 53I: Exporters may be involved in exportation of goods outside Customs-approved secure exports scheme](sections/0053i-exporters-may-be-involved-in-exportation-of-goods-outside-customs-appr.md)
 - [Section 53J: Review of Customs-approved secure exports scheme](sections/0053j-review-of-customs-approved-secure-exports-scheme.md)
 
@@ -220,15 +220,18 @@
 
 - [Section 68: Manufacture of excisable goods](sections/0068-manufacture-of-excisable-goods.md)
 - [Section 68A: Exemption for tobacco manufactured for personal use](sections/0068a-exemption-for-tobacco-manufactured-for-personal-use.md)
+- [Section 68B: Exemption for alcohol manufactured for personal use](sections/0068b-exemption-for-alcohol-manufactured-for-personal-use.md)
 - [Section 69: Goods deemed to have been manufactured](sections/0069-goods-deemed-to-have-been-manufactured.md)
 - [Section 70: Entry of excisable goods](sections/0070-entry-of-excisable-goods.md)
 - [Section 71: Regulations relating to entry of excisable goods](sections/0071-regulations-relating-to-entry-of-excisable-goods.md)
 - [Section 72: Removal for home consumption](sections/0072-removal-for-home-consumption.md)
 - [Section 73: Excise duty on goods manufactured in manufacturing areas](sections/0073-excise-duty-on-goods-manufactured-in-manufacturing-areas.md)
-- [Section 74: Excise duty on goods manufactured otherwise than in a manufacturing area](sections/0074-excise-duty-on-goods-manufactured-otherwise-than-in-a-manufacturing-ar.md)
+- [Section 74: Excise duty on goods manufactured outside manufacturing area](sections/0074-excise-duty-on-goods-manufactured-outside-manufacturing-area.md)
 - [Section 75: Excise-equivalent duty on imported goods](sections/0075-excise-equivalent-duty-on-imported-goods.md)
 - [Section 75A: Accident compensation levies are additional to excise duty on motor spirits](sections/0075a-accident-compensation-levies-are-additional-to-excise-duty-on-motor-sp.md) *(repealed)*
 - [Section 76: Excise duty a Crown debt](sections/0076-excise-duty-a-crown-debt.md)
+- [Section 76A: Interpretation](sections/0076a-interpretation.md)
+- [Section 76B: Certification of 2010 Excise and Excise-equivalent Duties Document](sections/0076b-certification-of-2010-excise-and-excise-equivalent-duties-document.md)
 - [Section 77: Modification of rates of excise duty and excise-equivalent duty](sections/0077-modification-of-rates-of-excise-duty-and-excise-equivalent-duty.md)
 - [Section 78: Power to amend Schedule 3 for certain purposes](sections/0078-power-to-amend-schedule-3-for-certain-purposes.md)
 - [Section 79: Indexation of rates of excise duty and excise-equivalent duty on alcoholic beverages and tobacco products](sections/0079-indexation-of-rates-of-excise-duty-and-excise-equivalent-duty-on-alcoh.md)
@@ -308,7 +311,7 @@
 - [Section 133: Registered users to be allocated unique user identifier](sections/0133-registered-users-to-be-allocated-unique-user-identifier.md)
 - [Section 134: Use of unique user identifier](sections/0134-use-of-unique-user-identifier.md)
 - [Section 134A: Conditions may be imposed on registered users](sections/0134a-conditions-may-be-imposed-on-registered-users.md)
-- [Section 135: Cancellation of registration of registered user](sections/0135-cancellation-of-registration-of-registered-user.md)
+- [Section 135: Suspension or cancellation of registration of registered user](sections/0135-suspension-or-cancellation-of-registration-of-registered-user.md)
 - [Section 136: Customs to keep records of transmissions](sections/0136-customs-to-keep-records-of-transmissions.md)
 
 ### Part 12: Powers of Customs officers
@@ -369,7 +372,7 @@
 - [Section 171: Emergency warrants](sections/0171-emergency-warrants.md)
 - [Section 172: Use of aids by Customs officer](sections/0172-use-of-aids-by-customs-officer.md)
 - [Section 173: Conditions applying to entry of buildings](sections/0173-conditions-applying-to-entry-of-buildings.md)
-- [Section 174: Arrest of offenders](sections/0174-arrest-of-offenders.md)
+- [Section 174: Arrest of suspected offenders](sections/0174-arrest-of-suspected-offenders.md)
 - [Section 175: Protection of persons acting under authority of Act](sections/0175-protection-of-persons-acting-under-authority-of-act.md)
 - [Section 175A: Seizure and detention of dangerous civil aviation goods](sections/0175a-seizure-and-detention-of-dangerous-civil-aviation-goods.md)
 - [Section 175B: Unlawful travel document](sections/0175b-unlawful-travel-document.md)
@@ -384,8 +387,9 @@
 
 - [Section 176: Threatening or resisting Customs officer](sections/0176-threatening-or-resisting-customs-officer.md)
 - [Section 177: Obstructing Customs officer or interfering with Customs property](sections/0177-obstructing-customs-officer-or-interfering-with-customs-property.md)
+- [Section 177A: False allegation or report to Customs officer](sections/0177a-false-allegation-or-report-to-customs-officer.md)
 - [Section 178: Personation of Customs officer](sections/0178-personation-of-customs-officer.md)
-- [Section 179: Counterfeit seals or marks](sections/0179-counterfeit-seals-or-marks.md)
+- [Section 179: Counterfeit seals, stamps, markings, substances, or devices](sections/0179-counterfeit-seals-stamps-markings-substances-or-devices.md)
 - [Section 180: Obligations of persons arriving in or departing from New Zealand](sections/0180-obligations-of-persons-arriving-in-or-departing-from-new-zealand.md)
 - [Section 181: Unauthorised presence in certain Customs controlled areas](sections/0181-unauthorised-presence-in-certain-customs-controlled-areas.md)
 - [Section 182: Unauthorised access to or improper use of Customs computerised entry processing system](sections/0182-unauthorised-access-to-or-improper-use-of-customs-computerised-entry-p.md)
@@ -417,7 +421,7 @@
 *Other offences*
 
 - [Section 196: Adapting craft for smuggling](sections/0196-adapting-craft-for-smuggling.md)
-- [Section 197: Interference with seals and fastenings](sections/0197-interference-with-seals-and-fastenings.md)
+- [Section 197: Interference with seals, etc](sections/0197-interference-with-seals-etc.md)
 - [Section 198: Interference with cargo](sections/0198-interference-with-cargo.md)
 - [Section 199: Unloading goods without authorisation](sections/0199-unloading-goods-without-authorisation.md)
 - [Section 200: Offences in relation to manufacture, movement, and storage of goods](sections/0200-offences-in-relation-to-manufacture-movement-and-storage-of-goods.md)
@@ -538,10 +542,14 @@
 
 ### Part 17: Miscellaneous provisions
 
+- [Section 274A: Use of automated electronic systems by Customs to make decisions, exercise powers, comply with obligations, and take related actions](sections/0274a-use-of-automated-electronic-systems-by-customs-to-make-decisions-exerc.md)
+- [Section 274B: Publication of details of arrangements for use of automated electronic systems](sections/0274b-publication-of-details-of-arrangements-for-use-of-automated-electronic.md)
+- [Section 274C: Variation and substitution of decisions made by automated electronic systems](sections/0274c-variation-and-substitution-of-decisions-made-by-automated-electronic-s.md)
+- [Section 274D: Appeals and reviews unaffected](sections/0274d-appeals-and-reviews-unaffected.md)
 - [Section 275: Payments by Chief Executive out of public money](sections/0275-payments-by-chief-executive-out-of-public-money.md)
 - [Section 276: Application of Act to postal articles](sections/0276-application-of-act-to-postal-articles.md)
 - [Section 277: Declarations under this Act](sections/0277-declarations-under-this-act.md)
-- [Section 278: Power of Chief Executive to determine seals, stamps, and marks](sections/0278-power-of-chief-executive-to-determine-seals-stamps-and-marks.md)
+- [Section 278: Power of Chief Executive to determine seals, etc](sections/0278-power-of-chief-executive-to-determine-seals-etc.md)
 - [Section 279: Arrival and departure information](sections/0279-arrival-and-departure-information.md)
 - [Section 280: Supply of arrival and departure information for benefit and benefit debt recovery purposes](sections/0280-supply-of-arrival-and-departure-information-for-benefit-and-benefit-de.md)
 - [Section 280A: Interpretation](sections/0280a-interpretation.md)
@@ -564,6 +572,12 @@
 - [Section 285: Additional provision relating to notices under this Act](sections/0285-additional-provision-relating-to-notices-under-this-act.md)
 - [Section 286: Regulations](sections/0286-regulations.md)
 - [Section 287: Regulations for fees, charges, and expenses](sections/0287-regulations-for-fees-charges-and-expenses.md)
+- [Section 287A: Incorporation of provisions by reference in regulations](sections/0287a-incorporation-of-provisions-by-reference-in-regulations.md)
+- [Section 287B: Effect of amendments to, or replacement of, provisions incorporated by reference](sections/0287b-effect-of-amendments-to-or-replacement-of-provisions-incorporated-by-r.md)
+- [Section 287C: Proof of provisions incorporated by reference](sections/0287c-proof-of-provisions-incorporated-by-reference.md)
+- [Section 287D: Access to provisions incorporated by reference](sections/0287d-access-to-provisions-incorporated-by-reference.md)
+- [Section 287E: Acts and Regulations Publication Act 1989 not applicable to provisions incorporated by reference](sections/0287e-acts-and-regulations-publication-act-1989-not-applicable-to-provisions.md)
+- [Section 287F: Application of Regulations (Disallowance) Act 1989 to provisions incorporated by reference](sections/0287f-application-of-regulations-disallowance-act-1989-to-provisions-incorpo.md)
 - [Section 288: Chief Executive may make rules for certain purposes](sections/0288-chief-executive-may-make-rules-for-certain-purposes.md)
 - [Section 288A: Use of reasonable force must be reported](sections/0288a-use-of-reasonable-force-must-be-reported.md)
 - [Section 289: Acts and regulations amended](sections/0289-acts-and-regulations-amended.md)

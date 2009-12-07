@@ -48,7 +48,7 @@
 
   **another officer** means—
 
-  - **(a)** a member of the police; or
+  - **(a)** constable; or
 
   - **(b)** a bailiff; or
 
@@ -69,3 +69,4 @@
 ## History
 
 - Section 32C: inserted, on 6 March 2007, by section 6 of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 32C(5) *another officer* paragraph (a): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).

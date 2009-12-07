@@ -6,7 +6,7 @@
 
   - **(aa)** where the goods are lawfully removed from a Customs controlled area under a conditional permit granted pursuant to section 47(1)(c), until such time as the Chief Executive is satisfied that the conditions of the permit have been met; or.
 
-  - **(ab)** where the goods are to be exported (whether under drawback or not) and are in a package to which a Customs seal has been applied (whether or not any other paragraph of this subsection applies to the goods), from the time when a Customs seal is first applied to the package until the exportation of the goods to a point outside New Zealand; or
+  - **(ab)** where the goods are to be exported (whether under drawback or not) and are in a package in relation to which a Customs seal has been used (whether or not any other paragraph of this subsection applies to the goods), from the time when a Customs seal is first used until the exportation of the goods to a point outside New Zealand; or
 
   - **(ac)** where the goods are to be exported (whether under drawback or not) under a Customs-approved secure exports scheme (whether or not any other paragraph of this subsection applies to the goods), from the time when the goods are first secured in a Customs-approved secure package until the exportation of the goods to a point outside New Zealand; or
 
@@ -38,6 +38,8 @@
 
 - Section 20(1)(a): substituted, on 3 June 1998, by section 3(1) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
 - Section 20(1)(aa): inserted, on 3 June 1998, by section 3(1) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
-- Section 20(1)(ab) and (c): inserted, on 2 July 2004, by section 9 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 20(1)(ab): inserted, on 2 July 2004, by section 9 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 20(1)(ab): amended, on 8 December 2009, by section 4(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 20(1)(ac): inserted, on 2 July 2004, by section 9 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 20(1)(b) and (c): substituted, on 2 July 2004, by section 9 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 20(2): inserted, on 3 June 1998, by section 2(1) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).

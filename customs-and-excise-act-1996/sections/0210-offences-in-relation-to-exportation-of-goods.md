@@ -2,7 +2,7 @@
 
 - **(1)** Every person commits an offence who—
 
-  - **(a)** acts in contravention of subsection (1) or subsection (5) of section 49 of this Act (which relates to entries required):
+  - **(a)** acts in contravention of subsection (1), (5), or (6) of section 49 of this Act (which relates to entries required):
 
   - **(b)** fails to comply with a request made under section 49(2)(b) of this Act:
 
@@ -21,3 +21,7 @@
   - **(b)** in the case of a body corporate, to a fine not exceeding $50,000; or
 
   - **(c)** in either case, to a fine of an amount not exceeding 3 times the value of the goods to which the offence relates.
+
+## History
+
+- Section 210(1)(a): amended, on 8 December 2009, by section 6(4) of the Customs and Excise Amendment Act 2009 (2009 No 61).

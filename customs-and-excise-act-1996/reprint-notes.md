@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Customs and Excise Act 1996.
-It incorporates all the amendments to the Act as at 1 December 2009.
+It incorporates all the amendments to the Act as at 8 December 2009.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order.
@@ -25,6 +25,8 @@ This eprint has not been officialised.
 For more information about officialisation, please *see* Making online legislation official under Status of legislation on this site in the About section of this website.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
+
+Customs and Excise Amendment Act 2009
 
 Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): section 161(2)
 

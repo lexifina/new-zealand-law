@@ -14,7 +14,7 @@
 
   **arrival hall** means a place licensed under section 12 of this Act for the processing of persons arriving in New Zealand
 
-  **authorised person** means a person for the time being authorised under section 6 of this Act
+  **authorised person** means a person authorised under section 6
 
   **beer** means the product of the alcoholic fermentation by yeast of liquid derived from a mash of drinking water and malt grains with hops or their extract
 
@@ -44,7 +44,7 @@
 
   **Customs-approved secure exports scheme** means, in relation to goods that are to be exported (whether under drawback or not), a scheme, approved by the Chief Executive under section 53C,—
 
-  - **(a)** for the packing of the goods, in a Customs-approved secure package, by approved persons, in approved conditions, and subject to approved requirements (including, without limitation, a requirement that a seal or markings in an approved form be applied to the package, as soon as it is secured,—
+  - **(a)** for the packing of the goods, in a Customs-approved secure package, by approved persons, in approved conditions, and subject to approved requirements (including, without limitation, a requirement that a seal, marking, substance, or device in an approved form be applied to the package, as soon as it is secured,—
 
     - **(i)** to show that, when it was secured, the package contained only the goods, and was secured in an approved way; and
 
@@ -80,7 +80,19 @@
 
   **Customs direction** means a lawful request, order, command, or instruction given by a Customs officer to any person to do or to refrain from doing an act or to submit to a procedure for the purposes of this Act; and includes any notice, poster, or sign publicly displayed in a Customs place or Customs controlled area; and includes a direction contained in a form prescribed under this Act
 
-  **Customs officer** or **officer** means a person appointed by the Chief Executive as a Customs officer for the purpose of this Act, or any other person employed by the Chief Executive who is declared by the Chief Executive to be a Customs officer for the purpose of this Act, whether at the time of appointment or otherwise
+  **Customs officer** or **officer**,—
+
+  - **(a)** in any provision of this Act, and in any enactment that is not this Act or a portion of it but that uses the definition in this subsection of both or either of those terms, means a person who is—
+
+    - **(i)** a person appointed by the chief executive as a Customs officer for the purpose of this Act; or
+
+    - **(ii)** any other person employed by the chief executive and who is declared, whether at the time of appointment or otherwise, by the chief executive to be a Customs officer for the purpose of this Act; and
+
+  - **(b)** in a provision of this Act (other than this section, and sections 6(4), 7, 38P, and 175) includes an authorised person who—
+
+    - **(i)** is performing or exercising a function or power in accordance with that person's authorisation; and
+
+    - **(ii)** is therefore required by section 6(4) to be treated for the purposes of that provision as a Customs officer
 
   **Customs place** means a Customs port or Customs airport designated under section 9 of this Act
 
@@ -88,9 +100,9 @@
 
   **Customs revenue** or **revenue of the Customs** means revenue managed by the Customs on behalf of the Crown
 
-  **Customs seal**, in relation to a package of goods to be exported, means a seal approved by the Chief Executive for application to the package, as soon as it is secured (and in accordance with a notice under section 53A)—
+  **Customs seal**, in relation to a package of goods to be exported, means a seal, marking, substance, or device approved by the Chief Executive for use in relation to the package, as soon as it is secured (and in accordance with a notice under section 53A), to fulfil either or both of the following purposes:
 
-  - **(a)** to show that, when it was secured, the package contained only the goods, and was secured in an approved way; and
+  - **(a)** to show that, when it was secured, the package contained only the goods, and was secured in an approved way:
 
   - **(b)** to help to identify interference or tampering with the package after it is secured
 
@@ -338,10 +350,17 @@
 
 ## History
 
+- Section 2(1) *authorised person*: amended, on 8 December 2009, by section 5(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Customs-approved area for storing exports or CASE: this definition: inserted, on 2 July 2004, by section 3(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Customs-approved secure exports scheme: this definition: inserted, on 2 July 2004, by section 3(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 2(1) *Customs-approved secure exports scheme* paragraph (a): amended, on 8 December 2009, by section 4(1) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Customs-approved secure package: this definition: inserted, on 2 July 2004, by section 3(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 2(1) *Customs officer* or *officer*: substituted, on 8 December 2009, by section 5(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Customs seal: this definition: inserted, on 2 July 2004, by section 3(2) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 2(1) *Customs seal*: amended, on 8 December 2009, by section 4(2)(a) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 2(1) *Customs seal*: amended, on 8 December 2009, by section 4(2)(b) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 2(1) *Customs seal*: amended, on 8 December 2009, by section 4(2)(c) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 2(1) *Customs seal* paragraph (a): amended, on 8 December 2009, by section 4(2)(d) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - dangerous item: this definition: inserted, on 6 March 2007, by section 4(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - duty: paragraph (c)of this definition: amended, on 22 November 2006, by section 6(2) of the Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63).
 - duty: paragraph (e) of this definition: inserted, on 1 July 2003, by section 13(1) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
