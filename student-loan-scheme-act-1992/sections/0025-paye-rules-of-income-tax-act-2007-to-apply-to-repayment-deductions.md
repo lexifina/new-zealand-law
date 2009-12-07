@@ -2,9 +2,9 @@
 
 - **(1)** Subject to this section, the PAYE rules as defined in section YA 1 of the Income Tax Act 2007 shall, as far as applicable and with the necessary modifications, apply as if—
 
-  - **(a)** Every reference to income tax were a reference to a borrower's repayment obligation; and
+  - **(a)** every reference to income tax were a reference to a borrower's repayment obligation; and
 
-  - **(b)** Every reference to withholding or deducting an amount of tax were a reference to repayment deductions; and
+  - **(b)** every reference to withholding or deducting an amount of tax were a reference to repayment deductions; and
 
   - **(c)** every reference to a tax code were a reference to a repayment code,—
 

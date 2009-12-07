@@ -20,11 +20,15 @@
 
 - **(5)** The borrower's repayment obligation for the portion of any tax year (being less than a full tax year) during which the borrower is overseas based is calculated as follows:
 
+|  | x |  | × y |
+| --- | --- | --- | --- |
+|  | 365 |  |  |
+
   where—
 
-  - **(x)** = the number of days in the tax year during which the borrower was overseas based
+  - **(x)** is the number of days in the tax year during which the borrower was overseas based
 
-  - **(y)** = 1 of the following:
+  - **(y)** is 1 of the following:
 
     - **(a)** $1,000, if the borrower's loan balance is $15,000 or less; or
 

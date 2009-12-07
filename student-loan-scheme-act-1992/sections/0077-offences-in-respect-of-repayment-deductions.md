@@ -8,9 +8,9 @@
 
   - **(c)**
 
-  - **(d)** Wilfully fails to notify an employer or a PAYE intermediary in accordance with section 18 of this Act or wilfully gives any false information, or wilfully misleads or attempts to mislead the Commissioner or any other officer, or any employer or other person, in relation to any matter or thing affecting a repayment deduction; or
+  - **(d)** wilfully fails to notify an employer or a PAYE intermediary in accordance with section 18 of this Act or wilfully gives any false information, or wilfully misleads or attempts to mislead the Commissioner or any other officer, or any employer or other person, in relation to any matter or thing affecting a repayment deduction; or
 
-  - **(e)** Negligently fails to notify an employer or a PAYE intermediary in accordance with section 18 of this Act, , or negligently gives any false information, or negligently misleads or attempts to mislead the Commissioner or any other officer, or any employer or other person, in relation to any matter or thing affecting a repayment deduction.
+  - **(e)** negligently fails to notify an employer or a PAYE intermediary in accordance with section 18 of this Act, , or negligently gives any false information, or negligently misleads or attempts to mislead the Commissioner or any other officer, or any employer or other person, in relation to any matter or thing affecting a repayment deduction.
 
 - **(2)**
 

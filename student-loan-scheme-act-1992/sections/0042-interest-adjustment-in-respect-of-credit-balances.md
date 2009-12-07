@@ -8,15 +8,15 @@
 
 - **(4)** Nothing in this section limits the application of section 120 of the Tax Administration Act 1994 (as in force before the enactment of the Tax Administration Amendment Act (No 2) 1996),—
 
-  - **(a)** Where it applies by virtue of section 36(2) of the Tax Administration Amendment Act (No 2) 1996; and
+  - **(a)** where it applies by virtue of section 36(2) of the Tax Administration Amendment Act (No 2) 1996; and
 
-  - **(b)** Which is to be construed as if—
+  - **(b)** which is to be construed as if—
 
-    - **(i)** References in that section to a *competent objection* were references to a challenge a borrower is entitled to make under Part 8A of the Tax Administration Act 1994 as it applies by virtue of Part 5 of this Act; and
+    - **(i)** references in that section to a *competent objection* were references to a challenge a borrower is entitled to make under Part 8A of the Tax Administration Act 1994 as it applies by virtue of Part 5 of this Act; and
 
-    - **(ii)** The proviso to section 120(1) of the Tax Administration Act 1994 read Provided that where the amount of the disputed repayment obligation that has been paid is less than $100, no interest shall be payable under this section.; and
+    - **(ii)** the proviso to section 120(1) of the Tax Administration Act 1994 read Provided that where the amount of the disputed repayment obligation that has been paid is less than $100, no interest shall be payable under this section.; and
 
-    - **(iii)** All other changes necessary to give effect to this section were made.
+    - **(iii)** all other changes necessary to give effect to this section were made.
 
 ## History
 

@@ -2,6 +2,10 @@
 
 If a borrower's net income is for a period other than 12 months as a result of the borrower changing his or her balance date for income tax purposes, for the purpose of calculating the amount of that borrower's repayment obligation, the repayment threshold is calculated as follows:
 
+| a × |  | b |  |
+| --- | --- | --- | --- |
+| 365 |  |  |  |
+
 where—
 
 - **(a)** is the amount of the repayment threshold referred to in section 2:

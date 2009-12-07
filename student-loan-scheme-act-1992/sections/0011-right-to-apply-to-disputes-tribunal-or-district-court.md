@@ -2,9 +2,9 @@
 
 - **(1)** If an objection under section 6(1) of this Act that the chief executive is required to determine under section 8 of this Act is not wholly allowed by the chief executive, the objector may, within 30 days after the date on which the notice of the disallowance is given to the objector by or on behalf of the chief executive, either—
 
-  - **(a)** Apply to a Disputes Tribunal for determination of the dispute if the amount in dispute is within the financial jurisdiction of the Disputes Tribunal; or
+  - **(a)** apply to a Disputes Tribunal for determination of the dispute if the amount in dispute is within the financial jurisdiction of the Disputes Tribunal; or
 
-  - **(b)** Apply to a District Court for determination of the dispute.
+  - **(b)** apply to a District Court for determination of the dispute.
 
 - **(2)** A Referee of a Disputes Tribunal or a District Court Judge, as the case may be, may extend the time allowed under subsection (1) of this section for applying to a Disputes Tribunal or District Court.
 

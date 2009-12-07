@@ -4,13 +4,13 @@
 
   - **(a)** either—
 
-    - **(i)** the Commissioner receives an amnesty application (in any form or manner acceptable to the Commissioner) by or on behalf of that borrower on or after 1 April 2007 and before the close of 31 March 2008; or
+    - **(i)** the Commissioner receives an amnesty application (in any form or manner acceptable to the Commissioner) by or on behalf of that borrower on or after 1 April 2007 and before the close of 31 March 2008; or
 
-    - **(ii)** the old amnesty applies to the borrower and the borrower is not in breach of the condition of the old amnesty as at 1 April 2007; and
+    - **(ii)** the old amnesty applies to the borrower and the borrower is not in breach of the condition of the old amnesty as at 1 April 2007; and
 
   - **(b)** the borrower meets the relevant amnesty condition.
 
-- **(2)** To avoid doubt, a borrower to whom the old amnesty applies and who is in breach of a condition of that amnesty as at 1 April 2007 may make an amnesty application under subsection (1)(a)(i).
+- **(2)** To avoid doubt, a borrower to whom the old amnesty applies and who is in breach of a condition of that amnesty as at 1 April 2007 may make an amnesty application under subsection (1)(a)(i).
 
 ## History
 

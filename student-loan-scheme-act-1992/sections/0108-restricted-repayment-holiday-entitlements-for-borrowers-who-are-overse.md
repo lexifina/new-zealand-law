@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to a borrower who—
 
-  - **(a)** was overseas based on 1 April 2007; and
+  - **(a)** was overseas based on 1 April 2007; and
 
   - **(b)** applied to come under the amnesty under section 93 but failed to comply with all of the relevant amnesty conditions.
 

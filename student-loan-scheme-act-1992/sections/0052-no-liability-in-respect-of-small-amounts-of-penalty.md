@@ -4,9 +4,9 @@
 
 - **(2)** Where the amount of any penalty initially calculated in respect of any default does not exceed $5 (or such other amount as may be declared under subsection (1) of this section),—
 
-  - **(a)** The amount so calculated shall be deemed not to be a penalty, and shall not be added to the amount in default; and
+  - **(a)** the amount so calculated shall be deemed not to be a penalty, and shall not be added to the amount in default; and
 
-  - **(b)** No further amount of penalty shall be added under the relevant provision in respect of any further period during which the default continues.
+  - **(b)** no further amount of penalty shall be added under the relevant provision in respect of any further period during which the default continues.
 
 - **(3)** This section applies only to borrowers' obligations under this Act.
 

@@ -4,9 +4,9 @@
 
 - **(2)** The instalments are due and payable in the tax year on—
 
-  - **(a)** 30 September:
+  - **(a)** 30 September:
 
-  - **(b)** 31 March.
+  - **(b)** 31 March.
 
 ## History
 

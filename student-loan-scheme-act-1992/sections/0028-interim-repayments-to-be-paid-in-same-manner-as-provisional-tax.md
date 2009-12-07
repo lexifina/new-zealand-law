@@ -4,13 +4,13 @@
 
 - **(2)** The provisional tax rules of the Income Tax Act 2007 and of the Tax Administration Act 1994 shall, as far as applicable and with all necessary modifications, apply as if—
 
-  - **(a)** Every reference to provisional tax were a reference to the amount of interim repayments payable by a periodic payer; and
+  - **(a)** every reference to provisional tax were a reference to the amount of interim repayments payable by a periodic payer; and
 
-  - **(b)** Every reference to a provisional taxpayer or a person liable to pay provisional tax were a reference to a periodic payer; and
+  - **(b)** every reference to a provisional taxpayer or a person liable to pay provisional tax were a reference to a periodic payer; and
 
-  - **(c)** Every reference to residual income tax were a reference to the amount of residual repayment obligation; and
+  - **(c)** every reference to residual income tax were a reference to the amount of residual repayment obligation; and
 
-  - **(d)** Every reference to income tax were a reference to the repayment obligation,—
+  - **(d)** every reference to income tax were a reference to the repayment obligation,—
 
   and every periodic payer shall comply with the requirements of that Part to the extent to which the Part applies by virtue of this section.
 
@@ -20,7 +20,7 @@
 
   - **(b)** section RC 5(3) of the Income Tax Act 2007 (which relates to amounts of instalments where return not furnished)—
 
-    - **(i)** Shall apply only where the periodic payer's residual repayment obligation for the second preceding tax year exceeds $1,000; and
+    - **(i)** shall apply only where the periodic payer's residual repayment obligation for the second preceding tax year exceeds $1,000; and
 
     - **(ii)** Shall apply as if, where the return for the immediately preceding tax year, or an estimate of the residual repayment obligation, is not furnished by the due date for payment of the third instalment, the periodic payer is deemed to have furnished a statement showing an estimate of the residual repayment obligation for that tax year equal to the amount of any interim repayments paid by the periodic payer on or before that date; and
 

@@ -2,9 +2,9 @@
 
 - **(1)** Sections 17B to 25 of this Act apply to any borrower—
 
-  - **(a)** Who reasonably expects that his or her gross income from salary or wages that are primary employment earnings for any tax year will exceed the repayment threshold for that tax year; or
+  - **(a)** who reasonably expects that his or her gross income from salary or wages that are primary employment earnings for any tax year will exceed the repayment threshold for that tax year; or
 
-  - **(b)** Who is issued with a special repayment deduction rate certificate under section 21 of this Act.
+  - **(b)** who is issued with a special repayment deduction rate certificate under section 21 of this Act.
 
 - **(2)** Earnings from employment—
 
@@ -12,9 +12,9 @@
 
   - **(b)**
 
-  - **(c)** As a *casual agricultural worker*; or
+  - **(c)** as a *casual agricultural worker*; or
 
-  - **(d)** As an *election day worker*,—
+  - **(d)** as an *election day worker*,—
 
   (as those terms are defined in section YA 1 of the Income Tax Act 2007) shall not be taken into account under subsection (1)(a) of this section.
 

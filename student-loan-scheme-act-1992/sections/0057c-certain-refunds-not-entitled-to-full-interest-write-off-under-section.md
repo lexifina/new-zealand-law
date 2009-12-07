@@ -1,6 +1,6 @@
 # Section 57C: Certain refunds not entitled to full interest write-off under section 38AK
 
-- **(1)** This section applies to refunds made under section 56 or section 57 of any amount that was deducted or paid in excess (as set out in section 56(1)(a) to (e) or section 57(1)) during the period from 31 March 2004 to 31 March 2006 (referred to in this section and section 57D as a **relevant refund**).
+- **(1)** This section applies to refunds made under section 56 or section 57 of any amount that was deducted or paid in excess (as set out in section 56(1)(a) to (e) or section 57(1)) during the period from 31 March 2004 to 31 March 2006 (referred to in this section and section 57D as a **relevant refund**).
 
 - **(2)** The amount of any relevant refund must be excluded from the amount of a borrower's loan balance for the purposes of section 38AK(1).
 

@@ -6,7 +6,7 @@
 
   - **(a)** despite any provision in a loan contract; and
 
-  - **(b)** with effect from 1 April 1992.
+  - **(b)** with effect from 1 April 1992.
 
 ## History
 

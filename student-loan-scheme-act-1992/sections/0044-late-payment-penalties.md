@@ -2,15 +2,15 @@
 
 - **(1)** A borrower is liable to pay a late payment penalty if the borrower does not pay by the due date—
 
-  - **(a)** Any part of a terminal repayment obligation; or
+  - **(a)** any part of a terminal repayment obligation; or
 
-  - **(b)** Any part of an instalment of an interim repayment; or
+  - **(b)** any part of an instalment of an interim repayment; or
 
-  - **(c)** Any part of an overseas based repayment obligation; or
+  - **(c)** any part of an overseas based repayment obligation; or
 
-  - **(d)** Any amount, being a loan balance or interest, that is payable as a result of a demand made under a loan contract.
+  - **(d)** any amount, being a loan balance or interest, that is payable as a result of a demand made under a loan contract.
 
-  - **(e)** Any underestimation penalty imposed under section 44A.
+  - **(e)** any underestimation penalty imposed under section 44A.
 
 - **(2)** The late payment penalty the borrower is liable to pay under subsection (1) of this section is—
 
@@ -20,21 +20,21 @@
 
 - **(3)** For the purposes of this section—
 
-  **Amount of the default** means
+  **amount of the default** means
 
-  - **(a)** In respect of a terminal repayment obligation, the amount of the terminal repayment obligation not paid by the due date:
+  - **(a)** in respect of a terminal repayment obligation, the amount of the terminal repayment obligation not paid by the due date:
 
-  - **(b)** In respect of an interim repayment, the amount that is the smallest of—
+  - **(b)** in respect of an interim repayment, the amount that is the smallest of—
 
-    - **(i)** The difference between 105% of the residual repayment obligation for the immediately preceding tax year and the amount of interim repayments made; and
+    - **(i)** the difference between 105% of the residual repayment obligation for the immediately preceding tax year and the amount of interim repayments made; and
 
-    - **(ii)** The difference between the residual repayment obligation for the tax year and the amount of interim repayments made; and
+    - **(ii)** the difference between the residual repayment obligation for the tax year and the amount of interim repayments made; and
 
-    - **(iii)** The difference between the amount of the interim repayment last notified by the Commissioner as due by the third instalment date and the amount of the interim repayments made:
+    - **(iii)** the difference between the amount of the interim repayment last notified by the Commissioner as due by the third instalment date and the amount of the interim repayments made:
 
-  - **(c)** The amount of any instalment of an interim repayment due after the third instalment date not paid by the due date:
+  - **(c)** the amount of any instalment of an interim repayment due after the third instalment date not paid by the due date:
 
-  - **(d)** In respect of an overseas based repayment obligation, the amount of any overseas based repayment obligation not paid by the last day of the tax year;—
+  - **(d)** in respect of an overseas based repayment obligation, the amount of any overseas based repayment obligation not paid by the last day of the tax year;—
 
   and includes the amount of any late payment penalty payable under this section
 
@@ -44,15 +44,15 @@
 
 > Amount of the default: paragraph (d) of this definition was amended, as from 1 April 2007, by section 19(3)(b) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting overseas based for non-resident in the second place it appears.
 
-  **Due date** means—
+  **due date** means—
 
-  - **(a)** For a terminal repayment obligation, the date specified in schedule 3 of the Income Tax Act 2007 or any later date specified in the notice of assessment:
+  - **(a)** for a terminal repayment obligation, the date specified in schedule 3 of the Income Tax Act 2007 or any later date specified in the notice of assessment:
 
-  - **(b)** For any instalment of an interim repayment due on or before the third instalment date, the date specified in schedule 3 of the Income Tax Act 2007 as the date for payment of the third instalment:
+  - **(b)** for any instalment of an interim repayment due on or before the third instalment date, the date specified in schedule 3 of the Income Tax Act 2007 as the date for payment of the third instalment:
 
-  - **(c)** For any instalment of an interim repayment due after the third instalment date, the date specified in the notice of assessment as the due date:
+  - **(c)** for any instalment of an interim repayment due after the third instalment date, the date specified in the notice of assessment as the due date:
 
-  - **(d)** For an overseas based repayment obligation, the last day of the tax year.
+  - **(d)** for an overseas based repayment obligation, the last day of the tax year.
 
 ## History
 

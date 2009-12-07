@@ -2,27 +2,27 @@
 
 - **(1)** Where for any tax year a borrower has—
 
-  - **(a)** Had repayment deductions made in excess of the repayment obligation for that tax year; or
+  - **(a)** had repayment deductions made in excess of the repayment obligation for that tax year; or
 
-  - **(b)** Paid interim repayments in excess of the repayment obligation for that tax year; or
+  - **(b)** paid interim repayments in excess of the repayment obligation for that tax year; or
 
-  - **(c)** Paid an amount in excess of the amount of any instalment of an interim repayment; or
+  - **(c)** paid an amount in excess of the amount of any instalment of an interim repayment; or
 
-  - **(d)** Made a voluntary payment in excess of the repayment obligation for that tax year; or
+  - **(d)** made a voluntary payment in excess of the repayment obligation for that tax year; or
 
-  - **(e)** Paid an amount in excess of the amount of any penalty charged,—
+  - **(e)** paid an amount in excess of the amount of any penalty charged,—
 
   the Commissioner shall—
 
-  - **(f)** Credit the amount so deducted or paid in excess, so far as it extends, to any repayment obligation or instalment of an interim repayment for any other tax year or any other amount that has become due and payable that the borrower has failed to pay in the order in which that repayment obligation or instalment of an interim repayment obligation or other amount became due and apply any amount not so credited in accordance with either subsection (1A) or (1B)
+  - **(f)** credit the amount so deducted or paid in excess, so far as it extends, to any repayment obligation or instalment of an interim repayment for any other tax year or any other amount that has become due and payable that the borrower has failed to pay in the order in which that repayment obligation or instalment of an interim repayment obligation or other amount became due and apply any amount not so credited in accordance with either subsection (1A) or (1B)
 
   - **(g)**
 
 - **(1A)** A borrower may elect that the whole or part of the amount not credited—
 
-  - **(a)** Be refunded; or
+  - **(a)** be refunded; or
 
-  - **(b)** Be applied to the loan balance.
+  - **(b)** be applied to the loan balance.
 
 - **(1B)** Where a borrower does not make an election, the Commissioner must apply the amount not credited to the loan balance.
 

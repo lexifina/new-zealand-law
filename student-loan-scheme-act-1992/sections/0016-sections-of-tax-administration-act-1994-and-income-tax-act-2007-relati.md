@@ -2,11 +2,11 @@
 
 Sections 21, 33, 34, 36 to 39, 41 to 44, 63, 79, 80, 92, 92A, 106 to 111, 113, and 114 of the Tax Administration Act 1994 and section LC 10 and paragraph (b) of the definition of **basic tax rate** in section YA 1 of the Income Tax Act 2007 shall, as far as applicable and with all necessary modifications, apply for the purposes of this Act as if—
 
-- **(a)** Every reference to a taxpayer were a reference to a borrower; and
+- **(a)** every reference to a taxpayer were a reference to a borrower; and
 
-- **(b)** Every reference to the assessment and levy of income tax or tax were a reference to the assessment and levy of a repayment obligation; and
+- **(b)** every reference to the assessment and levy of income tax or tax were a reference to the assessment and levy of a repayment obligation; and
 
-- **(c)** Every reference to income tax were a reference to a repayment obligation.
+- **(c)** every reference to income tax were a reference to a repayment obligation.
 
 ## History
 

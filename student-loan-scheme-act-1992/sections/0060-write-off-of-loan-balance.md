@@ -2,11 +2,11 @@
 
 If—
 
-- **(a)** A borrower should die; or
+- **(a)** a borrower should die; or
 
-- **(b)** The Commissioner has reasonable grounds for believing that a borrower has died; or
+- **(b)** the Commissioner has reasonable grounds for believing that a borrower has died; or
 
-- **(c)** A borrower has an IRD loan balance that, as at the last day of any tax year, is less than $20,—
+- **(c)** a borrower has an IRD loan balance that, as at the last day of any tax year, is less than $20,—
 
 the IRD loan balance shall be reduced to zero.
 

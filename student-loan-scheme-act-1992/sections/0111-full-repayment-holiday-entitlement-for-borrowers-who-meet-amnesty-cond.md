@@ -2,9 +2,9 @@
 
 - **(1)** This section applies to a borrower who—
 
-  - **(a)** was overseas based on 1 April 2007; and
+  - **(a)** was overseas based on 1 April 2007; and
 
-  - **(b)** has, since 1 April 2007, become a compliant borrower (as defined in section 110(2)); and
+  - **(b)** has, since 1 April 2007, become a compliant borrower (as defined in section 110(2)); and
 
   - **(c)** does not make an application to the Commissioner under section 110(3).
 

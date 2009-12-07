@@ -2,11 +2,11 @@
 
 - **(1)** This section applies to a borrower who was—
 
-  - **(a)** non-resident on 31 March 2006; and
+  - **(a)** non-resident on 31 March 2006; and
 
-  - **(b)** in arrears in respect of all or part of an old repayment obligation as at 1 April 2007.
+  - **(b)** in arrears in respect of all or part of an old repayment obligation as at 1 April 2007.
 
-- **(2)** All old repayment obligations and all associated penalties of a borrower to whom this section applies are reduced to zero, to the extent that the old repayment obligations or the associated penalties are unpaid as at 1 April 2007.
+- **(2)** All old repayment obligations and all associated penalties of a borrower to whom this section applies are reduced to zero, to the extent that the old repayment obligations or the associated penalties are unpaid as at 1 April 2007.
 
 - **(3)** The amount that was to be paid in respect of the old repayment obligations is subject to interest from the date that the old repayment obligations were (or would have been) originally due at the total interest rate that applied over the period of non-payment of those obligations on the daily amount outstanding.
 

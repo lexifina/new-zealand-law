@@ -2,9 +2,9 @@
 
 - **(1)** This section applies to a borrower who—
 
-  - **(a)** was overseas based on 1 April 2007; and
+  - **(a)** was overseas based on 1 April 2007; and
 
-  - **(b)** has, since 1 April 2007, become a compliant borrower.
+  - **(b)** has, since 1 April 2007, become a compliant borrower.
 
 - **(2)** For the purposes of subsection (1), a borrower becomes a **compliant borrower** when that borrower applies to come under the amnesty under section 93 and has complied with all of the relevant amnesty conditions.
 

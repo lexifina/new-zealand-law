@@ -4,7 +4,7 @@
 
 - **(2)** Subsection (1)—
 
-  - **(a)** applies only to days on or after 1 April 2006 on which a borrower—
+  - **(a)** applies only to days on or after 1 April 2006 on which a borrower—
 
     - **(i)** is personally present in New Zealand in accordance with the requirements of sections 38AB to 38AD; or
 

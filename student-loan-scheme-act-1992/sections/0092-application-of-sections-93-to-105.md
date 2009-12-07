@@ -2,11 +2,11 @@
 
 - **(1)** Sections 93 to 105 apply only to a borrower who was—
 
-  - **(a)** non-resident on 31 March 2006; and
+  - **(a)** non-resident on 31 March 2006; and
 
-  - **(b)** in arrears in respect of all or part of an old repayment obligation as at 1 April 2007.
+  - **(b)** in arrears in respect of all or part of an old repayment obligation as at 1 April 2007.
 
-- **(2)** However, sections 93 to 105 do not apply to a borrower whose loan balance was treated by the Commissioner as being zero or less on 13 November 2006.
+- **(2)** However, sections 93 to 105 do not apply to a borrower whose loan balance was treated by the Commissioner as being zero or less on 13 November 2006.
 
 ## History
 

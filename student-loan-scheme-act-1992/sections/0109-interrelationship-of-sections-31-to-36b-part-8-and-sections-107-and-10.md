@@ -1,6 +1,6 @@
 # Section 109: Interrelationship of sections 31 to 36B, Part 8, and sections 107 and 108
 
-- **(1)** The restricted repayment holidays in section 107(2) to (4) apply only for the ongoing period from 1 April 2007 during which a borrower remains overseas based.
+- **(1)** The restricted repayment holidays in section 107(2) to (4) apply only for the ongoing period from 1 April 2007 during which a borrower remains overseas based.
 
 - **(2)** A borrower to whom section 107 or section 108 applies and who subsequently becomes New Zealand based is entitled to a repayment holiday in accordance with sections 31 to 36B if that borrower becomes overseas based again.
 

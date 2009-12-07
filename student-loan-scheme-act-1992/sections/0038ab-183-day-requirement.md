@@ -1,6 +1,6 @@
 # Section 38AB: 183-day requirement
 
-- **(1)** A borrower satisfies the 183-day requirement if that borrower is personally present in New Zealand for a period of 183 or more consecutive days after 31 March 2006 (a **183-day period**).
+- **(1)** A borrower satisfies the 183-day requirement if that borrower is personally present in New Zealand for a period of 183 or more consecutive days after 31 March 2006 (a **183-day period**).
 
 - **(2)** For the purposes of subsection (1), a borrower is treated as being personally present in New Zealand if—
 

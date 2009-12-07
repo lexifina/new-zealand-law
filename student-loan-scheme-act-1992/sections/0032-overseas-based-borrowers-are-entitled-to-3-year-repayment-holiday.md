@@ -1,6 +1,6 @@
 # Section 32: Overseas based borrowers are entitled to 3-year repayment holiday
 
-- **(1)** A borrower who becomes overseas based after 1 April 2007 is entitled to a repayment holiday for a maximum period of 3 years.
+- **(1)** A borrower who becomes overseas based after 1 April 2007 is entitled to a repayment holiday for a maximum period of 3 years.
 
 - **(2)** A borrower is only entitled to a repayment holiday for periods when the borrower is overseas based.
 

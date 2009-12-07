@@ -259,7 +259,7 @@
 
 *Fresh start for certain non-resident borrowers*
 
-- [Section 90: No need to issue non-resident repayment obligations for period before 1 April 2007](sections/0090-no-need-to-issue-non-resident-repayment-obligations-for-period-before.md)
+- [Section 90: No need to issue non-resident repayment obligations for period before 1 April 2007](sections/0090-no-need-to-issue-non-resident-repayment-obligations-for-period-before.md)
 - [Section 91: Penalties cancelled, and interest imposed, for certain non-resident borrowers](sections/0091-penalties-cancelled-and-interest-imposed-for-certain-non-resident-borr.md)
 
 *New amnesty*
@@ -267,8 +267,8 @@
 - [Section 92: Application of sections 93 to 105](sections/0092-application-of-sections-93-to-105.md)
 - [Section 93: Borrowers whose loan balance is not increased under section 103](sections/0093-borrowers-whose-loan-balance-is-not-increased-under-section-103.md)
 - [Section 94: Amnesty condition for borrowers who apply for amnesty after 31 March 2007](sections/0094-amnesty-condition-for-borrowers-who-apply-for-amnesty-after-31-march-2.md)
-- [Section 95: Payment arrangements if amnesty application date is between 1 April 2007 and 31 August 2007](sections/0095-payment-arrangements-if-amnesty-application-date-is-between-1-april-20.md)
-- [Section 96: Payment arrangements if amnesty application date is between 1 September 2007 and 29 February 2008](sections/0096-payment-arrangements-if-amnesty-application-date-is-between-1-septembe.md)
+- [Section 95: Payment arrangements if amnesty application date is between 1 April 2007 and 31 August 2007](sections/0095-payment-arrangements-if-amnesty-application-date-is-between-1-april-20.md)
+- [Section 96: Payment arrangements if amnesty application date is between 1 September 2007 and 29 February 2008](sections/0096-payment-arrangements-if-amnesty-application-date-is-between-1-septembe.md)
 - [Section 97: Payment arrangements if amnesty application date is in March 2008](sections/0097-payment-arrangements-if-amnesty-application-date-is-in-march-2008.md)
 - [Section 98: Commissioner may reduce instalments if significant financial hardship](sections/0098-commissioner-may-reduce-instalments-if-significant-financial-hardship.md)
 - [Section 98A: No repayment deductions to be made from income-tested benefits before 1 April 1994](sections/0098a-no-repayment-deductions-to-be-made-from-income-tested-benefits-before.md) *(repealed)*
@@ -283,10 +283,10 @@
 ### Part 9: Other transitional provisions
 
 
-*Repayment holiday entitlements for borrowers who are overseas based on 1 April 2007*
+*Repayment holiday entitlements for borrowers who are overseas based on 1 April 2007*
 
-- [Section 106: Full repayment holiday entitlement for borrowers who are overseas based on 1 April 2007 and compliant](sections/0106-full-repayment-holiday-entitlement-for-borrowers-who-are-overseas-base.md)
-- [Section 107: Restricted repayment holiday entitlements for borrowers who are overseas based on 1 April 2007 and non-compliant](sections/0107-restricted-repayment-holiday-entitlements-for-borrowers-who-are-overse.md)
+- [Section 106: Full repayment holiday entitlement for borrowers who are overseas based on 1 April 2007 and compliant](sections/0106-full-repayment-holiday-entitlement-for-borrowers-who-are-overseas-base.md)
+- [Section 107: Restricted repayment holiday entitlements for borrowers who are overseas based on 1 April 2007 and non-compliant](sections/0107-restricted-repayment-holiday-entitlements-for-borrowers-who-are-overse.md)
 - [Section 108: Restricted repayment holiday entitlements for borrowers who are overseas based on 1 April 2007 and do not comply with amnesty conditions](sections/0108-restricted-repayment-holiday-entitlements-for-borrowers-who-are-overse.md)
 - [Section 109: Interrelationship of sections 31 to 36B, Part 8, and sections 107 and 108](sections/0109-interrelationship-of-sections-31-to-36b-part-8-and-sections-107-and-10.md)
 - [Section 110: Full repayment holiday entitlement for borrowers who meet amnesty conditions](sections/0110-full-repayment-holiday-entitlement-for-borrowers-who-meet-amnesty-cond.md)

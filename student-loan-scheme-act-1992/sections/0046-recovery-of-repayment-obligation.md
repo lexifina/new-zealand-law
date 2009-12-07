@@ -4,11 +4,11 @@
 
 - **(2)** Sections 156 to 165 of the Tax Administration Act 1994, as far as they are applicable and with the necessary modifications, shall apply for the purposes of this Act, as if—
 
-  - **(a)** Every reference in those provisions to income tax were a reference to a repayment obligation; and
+  - **(a)** every reference in those provisions to income tax were a reference to a repayment obligation; and
 
-  - **(b)** The reference to an assessment in section 162 were a reference to an assessment made under Part 2 or Part 3 of this Act; and
+  - **(b)** the reference to an assessment in section 162 were a reference to an assessment made under Part 2 or Part 3 of this Act; and
 
-  - **(c)** Every reference to *this Act* in sections 164 and 165 were a reference to this Act.
+  - **(c)** every reference to *this Act* in sections 164 and 165 were a reference to this Act.
 
 ## History
 

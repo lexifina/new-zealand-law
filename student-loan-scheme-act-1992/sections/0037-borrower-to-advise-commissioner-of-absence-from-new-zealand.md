@@ -2,13 +2,13 @@
 
 - **(1)** Any borrower who will be absent from New Zealand for a period of more than 6 months shall, before leaving New Zealand, provide the Commissioner with—
 
-  - **(a)** Either—
+  - **(a)** either—
 
-    - **(i)** A permanent overseas address; or
+    - **(i)** a permanent overseas address; or
 
-    - **(ii)** A New Zealand address to which any notice to the borrower may be delivered; or
+    - **(ii)** a New Zealand address to which any notice to the borrower may be delivered; or
 
-    - **(iii)** The name and address of a person in New Zealand empowered to act for the borrower; and
+    - **(iii)** the name and address of a person in New Zealand empowered to act for the borrower; and
 
   - **(b)** Any information that the Commissioner reasonably requires in order to determine the borrower's overseas based repayment obligation (if any); and
 

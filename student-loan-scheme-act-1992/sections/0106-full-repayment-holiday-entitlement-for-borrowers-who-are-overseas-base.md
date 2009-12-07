@@ -1,6 +1,6 @@
-# Section 106: Full repayment holiday entitlement for borrowers who are overseas based on 1 April 2007 and compliant
+# Section 106: Full repayment holiday entitlement for borrowers who are overseas based on 1 April 2007 and compliant
 
-- **(1)** This section applies to a borrower who, on 1 April 2007,—
+- **(1)** This section applies to a borrower who, on 1 April 2007,—
 
   - **(a)** is overseas based; and
 

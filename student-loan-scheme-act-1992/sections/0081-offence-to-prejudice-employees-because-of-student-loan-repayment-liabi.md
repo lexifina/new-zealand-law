@@ -2,15 +2,15 @@
 
 - **(1)** Every employer commits an offence against this Act who—
 
-  - **(a)** Refuses to employ, or to pay salary or wages to, another person; or
+  - **(a)** refuses to employ, or to pay salary or wages to, another person; or
 
-  - **(b)** Dismisses, or threatens to dismiss, another person from his or her employment; or
+  - **(b)** dismisses, or threatens to dismiss, another person from his or her employment; or
 
-  - **(c)** Terminates, or threatens to terminate, the payment of salary or wages to another person; or
+  - **(c)** terminates, or threatens to terminate, the payment of salary or wages to another person; or
 
-  - **(d)** Prejudices, or threatens to prejudice, another person in his or her employment or otherwise in the receipt of salary or wages; or
+  - **(d)** prejudices, or threatens to prejudice, another person in his or her employment or otherwise in the receipt of salary or wages; or
 
-  - **(e)** Intimidates or coerces, imposes any pecuniary or other penalty on, or takes any other disciplinary action in relation to, another person,—
+  - **(e)** intimidates or coerces, imposes any pecuniary or other penalty on, or takes any other disciplinary action in relation to, another person,—
 
   because the other person has a student loan.
 

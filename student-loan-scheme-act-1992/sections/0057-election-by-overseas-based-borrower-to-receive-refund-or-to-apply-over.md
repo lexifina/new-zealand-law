@@ -2,9 +2,9 @@
 
 - **(1)** Where any overseas based borrower has paid an amount in excess of the overseas based repayment obligation for any year, the Commissioner shall—
 
-  - **(a)** Credit the amount so paid in excess, so far as it extends, to any repayment obligation for any other tax year or any other amount that has become due and payable that the borrower has failed to pay in the order in which that repayment obligation or other amount became due; and
+  - **(a)** credit the amount so paid in excess, so far as it extends, to any repayment obligation for any other tax year or any other amount that has become due and payable that the borrower has failed to pay in the order in which that repayment obligation or other amount became due; and
 
-  - **(b)** Notify the borrower of any amount so paid in excess that is not credited under paragraph (a) of this subsection.
+  - **(b)** notify the borrower of any amount so paid in excess that is not credited under paragraph (a) of this subsection.
 
 - **(2)** The borrower may request the Commissioner, within 2 months of the date on which the Commissioner issued the notice, to refund any amount so paid in excess that is not credited under subsection (1)(a) of this section.
 

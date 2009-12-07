@@ -2,13 +2,13 @@
 
 - **(1)** Any borrower who is assessed under section 85 of this Act with a penal repayment obligation may,—
 
-  - **(a)** On the ground the borrower is not chargeable with the amounts so assessed; or
+  - **(a)** on the ground the borrower is not chargeable with the amounts so assessed; or
 
-  - **(b)** On the ground that the amount so assessed is excessive having regard to either or both of—
+  - **(b)** on the ground that the amount so assessed is excessive having regard to either or both of—
 
-    - **(i)** The nature and degree of the act or default in respect of which the assessment was made; or
+    - **(i)** the nature and degree of the act or default in respect of which the assessment was made; or
 
-    - **(ii)** The reason for the imposition of the penal repayment obligation,—
+    - **(ii)** the reason for the imposition of the penal repayment obligation,—
 
   challenge the assessment.
 

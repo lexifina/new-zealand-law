@@ -10,7 +10,7 @@
 
 - **(3)** This section applies despite anything in this Act.
 
-- **(4)** This section expires on the close of 30 September 2007.
+- **(4)** This section expires on the close of 30 September 2007.
 
 ## History
 

@@ -2,9 +2,9 @@
 
 - **(1)** If a borrower wishes to vary the standard deduction rate, the borrower may apply by notice in writing to the Commissioner for the issue of a special repayment deduction rate certificate that takes into account the greater of—
 
-  - **(a)** The borrower's estimated repayment obligation for the tax year; or
+  - **(a)** the borrower's estimated repayment obligation for the tax year; or
 
-  - **(b)** Some other amount required by the borrower.
+  - **(b)** some other amount required by the borrower.
 
 - **(2)** Any borrower who has been issued with a special tax code certificate under section 24F of the Tax Administration Act 1994 and whose net income for the tax year will exceed the repayment threshold shall be deemed to have made such an application.
 

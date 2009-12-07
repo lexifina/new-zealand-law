@@ -2,15 +2,15 @@
 
 - **(1)** The Governor-General may from time to time, by Order in Council, make regulations, not inconsistent with this Act, for all or any of the following purposes:
 
-  - **(a)** Determining—
+  - **(a)** determining—
 
-    - **(i)** The amount of the repayment threshold:
+    - **(i)** the amount of the repayment threshold:
 
     - **(ii)**
 
     - **(iii)**
 
-    - **(iv)** The repayment percentage,—
+    - **(iv)** the repayment percentage,—
 
     that shall apply in respect of any tax year or years:
 
@@ -18,15 +18,15 @@
 
   - **(ac)** determining, in accordance with the formula or methodology and requirements specified under paragraph (ab), the total interest rate that is to apply in respect of any tax year
 
-  - **(b)** Amending any amount specified in section 32 of this Act:
+  - **(b)** amending any amount specified in section 32 of this Act:
 
   - **(ba)**
 
   - **(bb)** specifying a list of charitable organisations for the purposes of section 38AE(1)(b):
 
-  - **(c)** Prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Act, and the amounts of the fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $500:
+  - **(c)** prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Act, and the amounts of the fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $500:
 
-  - **(d)** Providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
+  - **(d)** providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
 - **(2)**
 

@@ -6,7 +6,7 @@ In this Part, unless the context otherwise requires,—
 
 **amnesty condition** means the conditions set out in sections 94 to 97 and 100, as applicable
 
-**late payment penalties** —
+**late payment penalties**—
 
 - **(a)** means any penalty that was charged under section 44 (despite being cancelled under section 91); and
 
@@ -18,7 +18,7 @@ In this Part, unless the context otherwise requires,—
 
 **old amnesty** means the amnesty provided under sections 45A to 45D before their repeal by section 21 of the Student Loan Scheme Amendment Act 2007
 
-**old repayment obligation** means every repayment obligation that was assessed by the Commissioner in respect of a period before 1 April 2007, or that should have been assessed by the Commissioner in respect of any such period if section 90 had not been enacted (whether a non-resident repayment obligation or a resident repayment obligation)
+**old repayment obligation** means every repayment obligation that was assessed by the Commissioner in respect of a period before 1 April 2007, or that should have been assessed by the Commissioner in respect of any such period if section 90 had not been enacted (whether a non-resident repayment obligation or a resident repayment obligation)
 
 **resident repayment obligation** means a repayment obligation assessed under Part 2 before that Part was amended by the Student Loan Scheme Amendment Act 2007.
 

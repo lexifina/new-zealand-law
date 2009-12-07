@@ -2,11 +2,11 @@
 
 - **(1)** Section 30 of this Act applies to any borrower whose repayment obligation in respect of any tax year exceeds the sum of—
 
-  - **(a)** Any repayment deductions credited against the repayment obligation for the tax year; and
+  - **(a)** any repayment deductions credited against the repayment obligation for the tax year; and
 
-  - **(b)** Any interim repayments credited against the repayment obligation for the tax year; and
+  - **(b)** any interim repayments credited against the repayment obligation for the tax year; and
 
-  - **(c)** Any voluntary payments made to the Commissioner and credited against the repayment obligation for the tax year.
+  - **(c)** any voluntary payments made to the Commissioner and credited against the repayment obligation for the tax year.
 
 - **(2)** The amount by which the borrower's repayment obligation exceeds the sum of those amounts for any tax year is referred to as the borrower's terminal repayment obligation.
 

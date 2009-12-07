@@ -2,7 +2,7 @@
 
 - **(1)** Every person commits an offence against this Act who—
 
-  - **(a)** Being a borrower, wilfully makes any false return, or wilfully gives any false information, or wilfully misleads or attempts to mislead the Commissioner or any other officer, in relation to any matter or thing affecting the borrower's own or any other person's repayment obligation; or
+  - **(a)** being a borrower, wilfully makes any false return, or wilfully gives any false information, or wilfully misleads or attempts to mislead the Commissioner or any other officer, in relation to any matter or thing affecting the borrower's own or any other person's repayment obligation; or
 
   - **(b)**
 
@@ -10,21 +10,21 @@
 
   - **(d)**
 
-  - **(e)** Aids, abets, incites, or conspires with any borrower to commit any offence against this Act.
+  - **(e)** aids, abets, incites, or conspires with any borrower to commit any offence against this Act.
 
 - **(2)** Every person who commits an offence against subsection (1) of this section shall,—
 
-  - **(a)** On the first occasion on which the person is convicted of any such offence or more than one such offence, be liable, in respect of that offence or, as the case may be, each of those offences, to a fine not exceeding $15,000:
+  - **(a)** on the first occasion on which the person is convicted of any such offence or more than one such offence, be liable, in respect of that offence or, as the case may be, each of those offences, to a fine not exceeding $15,000:
 
-  - **(b)** On every occasion, other than the occasion referred to in paragraph (a) of this subsection, on which the person is convicted of any such offence or more than one such offence, be liable, in respect of that offence or, as the case may be, each of those offences, to a fine not exceeding $25,000.
+  - **(b)** on every occasion, other than the occasion referred to in paragraph (a) of this subsection, on which the person is convicted of any such offence or more than one such offence, be liable, in respect of that offence or, as the case may be, each of those offences, to a fine not exceeding $25,000.
 
 - **(3)** Every person commits an offence against this Act who—
 
-  - **(a)** Being a borrower, refuses or fails to furnish any return or information as and when required by this Act or the Commissioner; or
+  - **(a)** being a borrower, refuses or fails to furnish any return or information as and when required by this Act or the Commissioner; or
 
-  - **(b)** Being a borrower, negligently makes any false return, or negligently gives any false information, or negligently misleads or attempts to mislead the Commissioner or any other officer, in relation to any matter or thing affecting the borrower's repayment obligation; or
+  - **(b)** being a borrower, negligently makes any false return, or negligently gives any false information, or negligently misleads or attempts to mislead the Commissioner or any other officer, in relation to any matter or thing affecting the borrower's repayment obligation; or
 
-  - **(c)** Being a borrower, obstructs any officer of the Inland Revenue Department acting in the discharge of that officer's duties or in the exercise of that officer's powers under this Act; or
+  - **(c)** being a borrower, obstructs any officer of the Inland Revenue Department acting in the discharge of that officer's duties or in the exercise of that officer's powers under this Act; or
 
   - **(d)**
 
@@ -32,11 +32,11 @@
 
 - **(4)** Every person who commits an offence against subsection (3) of this section shall,—
 
-  - **(a)** On the first occasion on which the person is convicted of any such offence or more than one such offence, be liable, in respect of that offence or, as the case may be, each of those offences, to a fine not exceeding $2,000:
+  - **(a)** on the first occasion on which the person is convicted of any such offence or more than one such offence, be liable, in respect of that offence or, as the case may be, each of those offences, to a fine not exceeding $2,000:
 
-  - **(b)** On the second occasion on which the person is convicted of any such offence or more than one such offence, be liable, in respect of that offence or, as the case may be, each of those offences, to a fine not exceeding $4,000:
+  - **(b)** on the second occasion on which the person is convicted of any such offence or more than one such offence, be liable, in respect of that offence or, as the case may be, each of those offences, to a fine not exceeding $4,000:
 
-  - **(c)** On every occasion, other than the occasions referred to in paragraphs (a) and (b) of this subsection, on which the person is convicted of any such offence or more than one such offence, be liable, in respect of that offence or, as the case may be, each of those offences, to a fine not exceeding $6,000.
+  - **(c)** on every occasion, other than the occasions referred to in paragraphs (a) and (b) of this subsection, on which the person is convicted of any such offence or more than one such offence, be liable, in respect of that offence or, as the case may be, each of those offences, to a fine not exceeding $6,000.
 
 ## History
 

@@ -2,9 +2,9 @@
 
 - **(1)** Subsection (2) applies if—
 
-  - **(a)** The Commissioner notifies a borrower of the borrower's outstanding IRD loan balance; and
+  - **(a)** the Commissioner notifies a borrower of the borrower's outstanding IRD loan balance; and
 
-  - **(b)** The borrower pays that loan balance in full (including interest charged to the date of notification) within 15 days of the date of notification.
+  - **(b)** the borrower pays that loan balance in full (including interest charged to the date of notification) within 15 days of the date of notification.
 
 - **(2)** The Commissioner must cancel the interest that accrues between the date of a notification and the date on which the payment is received.
 

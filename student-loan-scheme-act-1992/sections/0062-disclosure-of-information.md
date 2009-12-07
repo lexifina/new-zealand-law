@@ -2,41 +2,41 @@
 
 - **(1)** For the purposes of this section, **authorised person** means—
 
-  - **(a)** The Commissioner of Inland Revenue or any officer of the Inland Revenue Department who is authorised by the Commissioner to disclose and receive information under this section; or
+  - **(a)** the Commissioner of Inland Revenue or any officer of the Inland Revenue Department who is authorised by the Commissioner to disclose and receive information under this section; or
 
-  - **(b)** Any employee of the loan manager who is authorised by the chief executive to disclose and receive information under this section; or
+  - **(b)** any employee of the loan manager who is authorised by the chief executive to disclose and receive information under this section; or
 
-  - **(c)** Any employee of any tertiary institution who is authorised by the chief executive to disclose and receive information under this section.
+  - **(c)** any employee of any tertiary institution who is authorised by the chief executive to disclose and receive information under this section.
 
 - **(1A)** For the purposes of section 81(4)(g) of the Tax Administration Act 1994, **authorised person** includes the Secretary of Education, or any officer of the Ministry of Education who is authorised by the Secretary of Education to disclose or receive information under this section.
 
 - **(2)** No obligation as to secrecy or other restriction imposed by any enactment or otherwise on the disclosure of information may prevent—
 
-  - **(a)** An authorised person from disclosing to another authorised person any information required for the purpose of enabling the Commissioner to correctly identify a borrower whose loan is to be transferred from the loan manager to the Commissioner for collection; or
+  - **(a)** an authorised person from disclosing to another authorised person any information required for the purpose of enabling the Commissioner to correctly identify a borrower whose loan is to be transferred from the loan manager to the Commissioner for collection; or
 
   - **(ab)**
 
   - **(b)** The Commissioner from disclosing to the chief executive such information as may be necessary to investigate circumstances in which an authorised person considers—
 
-    - **(i)** A student loan may have been improperly obtained; or
+    - **(i)** a student loan may have been improperly obtained; or
 
-    - **(ii)** An attempt has been made to obtain a student loan by improper means.
+    - **(ii)** an attempt has been made to obtain a student loan by improper means.
 
 - **(2AA)**
 
 - **(2A)** For the purposes of subsection (2)(b), the information that the Commissioner may disclose includes the following:
 
-  - **(a)** Particulars of any loan repayments made:
+  - **(a)** particulars of any loan repayments made:
 
-  - **(b)** The current loan balance:
+  - **(b)** the current loan balance:
 
-  - **(c)** Such particulars as the Commissioner may possess as to the whereabouts of a borrower:
+  - **(c)** such particulars as the Commissioner may possess as to the whereabouts of a borrower:
 
-  - **(d)** Whether a person specified by the chief executive is a taxpayer:
+  - **(d)** whether a person specified by the chief executive is a taxpayer:
 
-  - **(e)** In respect of an address specified by the chief executive, the number of borrowers recorded as resident at that address:
+  - **(e)** in respect of an address specified by the chief executive, the number of borrowers recorded as resident at that address:
 
-  - **(f)** Any other particulars that the Commissioner considers relevant to the purposes of subsection (2)(b).
+  - **(f)** any other particulars that the Commissioner considers relevant to the purposes of subsection (2)(b).
 
 - **(3)** Subject to subsection (4) of this section, information obtained pursuant to subsection (2) of this section shall not be disclosed except to an authorised person and for the purposes of that subsection.
 

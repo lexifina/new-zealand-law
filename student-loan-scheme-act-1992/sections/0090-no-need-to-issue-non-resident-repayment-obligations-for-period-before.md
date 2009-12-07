@@ -1,6 +1,6 @@
-# Section 90: No need to issue non-resident repayment obligations for period before 1 April 2007
+# Section 90: No need to issue non-resident repayment obligations for period before 1 April 2007
 
-The Commissioner is not obliged to issue any new non-resident repayment obligation in relation to a borrower for any period before 1 April 2007 if the Commissioner has not previously issued a non-resident repayment obligation in relation to that borrower for that period.
+The Commissioner is not obliged to issue any new non-resident repayment obligation in relation to a borrower for any period before 1 April 2007 if the Commissioner has not previously issued a non-resident repayment obligation in relation to that borrower for that period.
 
 ## History
 
