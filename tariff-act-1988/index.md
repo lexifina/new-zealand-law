@@ -17,7 +17,7 @@
 - [Section 7A: Application of Tariff to goods of Singaporean origin](sections/0007a-application-of-tariff-to-goods-of-singaporean-origin.md)
 - [Section 8: Concessions](sections/0008-concessions.md)
 - [Section 9: Alterations and modifications of Tariff](sections/0009-alterations-and-modifications-of-tariff.md)
-- [Section 9A](sections/0009a.md) *(repealed)*
+- [Section 9A: Certification of 2010 Tariff Document](sections/0009a-certification-of-2010-tariff-document.md)
 - [Section 10: Alterations to nomenclature](sections/0010-alterations-to-nomenclature.md)
 - [Section 11: Orders in Council relating to Tariff](sections/0011-orders-in-council-relating-to-tariff.md)
 - [Section 12: Actions pending alteration of Tariff](sections/0012-actions-pending-alteration-of-tariff.md)

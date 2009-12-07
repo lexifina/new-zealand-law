@@ -2,6 +2,8 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
+  **2010 Tariff Document** means the document certified under section 9A(1)
+
   **chief executive** means the chief executive of the Ministry of Economic Development
 
 > Chief executive: this definition was inserted, as from 7 September 2000, by section 8(1) Ministry of Economic Development Act 2000 (2000 No 28).
@@ -104,8 +106,12 @@
 
 > TPA: this definition was inserted, as from 1 May 2006, by section 5 Tariff (Trans-Pacific Strategic Economic Partnership) Amendment Act 2006 (2006 No 4).
 
+  **Working Tariff Document** means the document maintained under that name by the person holding office under the State Sector Act 1988 as the Chief Executive of the New Zealand Customs Service
+
 - **(2)**
 
 ## History
 
+- Section 2(1) *2010 Tariff Document*: inserted, on 8 December 2009, by section 6(2) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 2(1) *Working Tariff Document*: inserted, on 8 December 2009, by section 6(2) of the Tariff Amendment Act 2009 (2009 No 62).
 - Subsection (2) was repealed, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27).
