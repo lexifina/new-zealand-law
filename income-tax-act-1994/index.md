@@ -52,6 +52,8 @@
 
 > Section ME 1(2)(i): amended (with effect from 1 April 2002), on 19 December 2007, by section 285 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
+> Section ME 4(1)(a)(ii): amended (with effect on 1 April 1995), on 8 December 2009, by section 164 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
 > Section MF 5(5B): inserted (with effect from 1 April 1997), on 19 December 2007, by section 286(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Section MF 5(5C): inserted (with effect from 1 April 1997), on 19 December 2007, by section 286(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
