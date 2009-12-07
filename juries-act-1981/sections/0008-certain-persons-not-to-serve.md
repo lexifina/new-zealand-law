@@ -36,7 +36,7 @@ The following persons shall not serve on any jury in any court on any occasion:
 
   - **(iii)** the Public Advisory Committee established under Part 7 of that Act):
 
-- **(ha)** a party to a management contract entered into under section 4A of the Penal Institutions Act 1954 or to a security contract entered into under section 166 of the Corrections Act 2004; or
+- **(ha)** a party to a prison management contract entered into under section 198(1) of the Corrections Act 2004 or to a security contract entered into under section 166 of the Corrections Act 2004; or
 
 - **(hb)** a security officer within the meaning of section 3(1) of the Corrections Act 2004:
 
@@ -59,6 +59,7 @@ The following persons shall not serve on any jury in any court on any occasion:
 - Section 8(h)(iii): repealed, on 1 October 2003, by section 12(2) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 8(haa): inserted, on 25 December 2008, by section 6(3) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 8(ha): inserted, on 30 July 2000, by section 6(2) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 8(ha): amended, on 8 December 2009, by section 8(2) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 8(ha): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 8(hb): inserted, on 30 July 2000, by section 6(2) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 8(hb): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
