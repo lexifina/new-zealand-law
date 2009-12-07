@@ -8,9 +8,9 @@
 
     **Appropriation Account** means the account provided for under section 23
 
-    **Common Fund** means the separate fund authorised by section 23(1)(b)
+    **Common Fund** means the separate fund authorised by section 23(1)﻿(b)
 
-    **General Purposes Fund** means the separate fund authorised by section 23(1)(c)
+    **General Purposes Fund** means the separate fund authorised by section 23(1)﻿(c)
 
     **Māori Trustee**—
 

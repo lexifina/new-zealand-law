@@ -6,7 +6,7 @@
 
 Heading to section 20: omit Maori and substitute Māori.
 
-Section 20(1)(a) and (b): omit Maori Trustee in each place where it appears and substitute in each case Māori Trustee.
+Section 20(1)﻿(a) and (b): omit Maori Trustee in each place where it appears and substitute in each case Māori Trustee.
 
 ### Crown Proceedings Act 1950 (1950 No 54)
 
@@ -18,9 +18,7 @@ Section 2: omit the definition of *Government Department* or *department* and su
 
 - **(b)** includes the Māori Trustee
 
-.
-
-Section 35(2)(j): omit Maori Trustee and substitute Māori Trustee.
+Section 35(2)﻿(j): omit Maori Trustee and substitute Māori Trustee.
 
 ### Insolvency Act 2006 (2006 No 55)
 
@@ -64,7 +62,7 @@ Section 5A: omit Maori Trustee in each place where it appears and substitute in 
 
 ### Maori Vested Lands Administration Act 1954 (1954 No 60)
 
-Section 4A(1)(b): omit Maori Trustee in each place where it appears and substitute in each case Māori Trustee.
+Section 4A(1)﻿(b): omit Maori Trustee in each place where it appears and substitute in each case Māori Trustee.
 
 Section 31(1): omit Maori Trustee and substitute Māori Trustee.
 
@@ -80,7 +78,7 @@ Section 64: omit Maori Trustee in each place where it appears and substitute in 
 
 ### Mining Tenures Registration Act 1962 (1962 No 48)
 
-Section 15(2)(b): omit Maori Trustee and substitute Māori Trustee.
+Section 15(2)﻿(b): omit Maori Trustee and substitute Māori Trustee.
 
 ### Official Information Act 1982 (1982 No 156)
 
@@ -128,12 +126,12 @@ Section 159: omit Maori Trustee in each place where it appears and substitute in
 
 Section 193(2) and (3): omit Maori Trustee in each place where it appears and substitute in each case Māori Trustee.
 
-Section 224(h)(i): omit Maori Trustee and substitute Māori Trustee.
+Section 224(h)﻿(i): omit Maori Trustee and substitute Māori Trustee.
 
-Section 225(k)(i): omit Maori Trustee and substitute Māori Trustee.
+Section 225(k)﻿(i): omit Maori Trustee and substitute Māori Trustee.
 
 ### Trustee Act 1956 (1956 No 61)
 
-Section 49(5)(a): omit Maori Trustee and substitute Māori Trustee.
+Section 49(5)﻿(a): omit Maori Trustee and substitute Māori Trustee.
 
-Section 50(4)(a): omit Maori Trustee and substitute Māori Trustee.
+Section 50(4)﻿(a): omit Maori Trustee and substitute Māori Trustee.

@@ -6,7 +6,7 @@ Section 26 is repealed and the following sections are substituted:
 
 - **(1)** All money held in trust in the Common Fund is invested in that fund, and any income derived from investment of the money forms part of the Common Fund.
 
-- **(2)** Unless an exception is provided for in regulations made under section 52(a)(i), the Māori Trustee must pay distributable income at least annually on that money, in accordance with subsection (3) and as provided for in regulations made under section 52(a)(ii).
+- **(2)** Unless an exception is provided for in regulations made under section 52(a)﻿(i), the Māori Trustee must pay distributable income at least annually on that money, in accordance with subsection (3) and as provided for in regulations made under section 52(a)﻿(ii).
 
 - **(3)** Distributable income payable under subsection (2) must be calculated in accordance with the following formula:
 

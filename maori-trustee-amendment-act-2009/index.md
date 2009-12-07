@@ -1,4 +1,4 @@
-# Māori Trustee Amendment Act 2009
+# Māori Trustee Amendment Act 2009
 
 - Act 2009 No 12
 
