@@ -38,12 +38,12 @@
 ## History
 
 - Part 5A section 91DE: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (2) was substituted, as from 20 May 1999, by section 81(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (3) was substituted, as from 20 May 1999, by section 81(2) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (4)(b) was substituted, as from 20 May 1999, by section 81(3) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (4) was substituted by section 84(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 17 October 2002.
-- Subsection (4A) was inserted by section 84(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 17 October 2002.
-- Subsection (4A)(b)(i) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
-- Subsection (5)(c) was amended, as from 20 May 1999, by section 81(4) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by inserting the words or income year.
-- Subsection (5)(c) was substituted by section 84(2) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 17 October 2002.
-- Subsection (5)(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year in both places they appear.
+- Section 91DE(2): substituted, on 20 May 1999, by section 81(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91DE(3): substituted, on 20 May 1999, by section 81(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91DE(4)(b): substituted, on 20 May 1999, by section 81(3) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91DE(4): substituted, by section 84(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 17 October 2002.
+- Section 91DE(4A): inserted, by section 84(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 91DE(4A)(b)(i): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91DE(5)(c): amended, on 20 May 1999, by section 81(4) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91DE(5)(c): substituted, by section 84(2) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 91DE(5)(c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

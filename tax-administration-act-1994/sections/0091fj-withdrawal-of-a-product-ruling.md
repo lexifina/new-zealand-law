@@ -38,14 +38,15 @@
 ## History
 
 - Part 5A section 91FJ: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (2) was substituted, as from 20 May 1999, by section 95(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (3) was substituted, and subsection (3A) was inserted, as from 20 May 1999, by section 95(2) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (4)(b) was amended, as from 20 May 1999, by section 95(3) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by inserting the words or income year.
-- Subsection (4) was amended, as from 20 May 1999, by section 95(4) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by substituting the words withdrawal; and for the word withdrawal.
-- Subsection (4)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
-- Subsection (4)(c) was inserted, as from 20 May 1999, by section 95(4) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (4)(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
-- Subsection (5)(c) was amended, as from 20 May 1999, by section 95(5) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by inserting the words or income year.
-- Subsection (5)(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
-- Subsections (5)(ca) and (cb) were inserted, as from 20 May 1999, by section 95(6) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (6) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words give notice of the withdrawal for the words notify the withdrawal in writing.
+- Section 91FJ: substituted, on 20 May 1999, by section 95(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ: substituted, and subsection (3A): inserted, on 20 May 1999, by section 95(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ: amended, on 20 May 1999, by section 95(3) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ: amended, on 20 May 1999, by section 95(4) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91FJ: inserted, on 20 May 1999, by section 95(4) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(4)(c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91FJ(5)(c): amended, on 20 May 1999, by section 95(5) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(5)(c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91FJ(5)(ca): inserted, on 20 May 1999, by section 95(6) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(5)(cb): inserted, on 20 May 1999, by section 95(6) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(6): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

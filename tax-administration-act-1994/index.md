@@ -303,7 +303,7 @@
 
 - [Section 80A: Application](sections/0080a-application.md)
 - [Section 80B: Notification required that taxpayer not subject to this Part](sections/0080b-notification-required-that-taxpayer-not-subject-to-this-part.md)
-- [Section 80C: Natural person to request income statement](sections/0080c-natural-person-to-request-income-statement.md)
+- [Section 80C: Requests for income statements](sections/0080c-requests-for-income-statements.md)
 - [Section 80D: Commissioner must issue income statement](sections/0080d-commissioner-must-issue-income-statement.md)
 - [Section 80E: Particulars to be included in income statement](sections/0080e-particulars-to-be-included-in-income-statement.md)
 - [Section 80F: Taxpayer obligations and assessment on receipt of income statement](sections/0080f-taxpayer-obligations-and-assessment-on-receipt-of-income-statement.md)
@@ -429,9 +429,9 @@
 
 > This heading: inserted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35)
 
-> This heading: inserted, on 21 June 2005, by section 140 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+> Heading: inserted, on 21 June 2005, by section 140 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 
-> This heading: inserted, on 1 April 2007, by section 193 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+> Heading: inserted, on 1 April 2007, by section 193 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 > Heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 652 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -492,9 +492,9 @@
 
 > Part 5A comprising sections 91A to 91I was inserted, as from 1 April 1995, by section 10 Tax Administration Amendment Act 1995 (1995 No 24).
 
-> Part 5A comprising sections 91A to 91I was inserted, as from 1 April 1995, by section 10 Tax Administration Amendment Act 1995 (1995 No 24).
+> Part 5A comprising sections 91A to 91I: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
-> Part 5A comprising sections 91A to 91I was inserted, as from 1 April 1995, by section 10 Tax Administration Amendment Act 1995 (1995 No 24).
+> Part 5A comprising sections 91A to 91I: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
 - [Section 91A: Purpose of this Part](sections/0091a-purpose-of-this-part.md)
 - [Section 91B: Interpretation](sections/0091b-interpretation.md)
@@ -595,6 +595,7 @@
 - [Section 111: Commissioner to give notice of assessment to taxpayer](sections/0111-commissioner-to-give-notice-of-assessment-to-taxpayer.md)
 - [Section 112: Commissioner to make determination of life insurer's policyholder net loss](sections/0112-commissioner-to-make-determination-of-life-insurer-s-policyholder-net.md) *(repealed)*
 - [Section 113: Commissioner may at any time amend assessments](sections/0113-commissioner-may-at-any-time-amend-assessments.md)
+- [Section 113A: Correction of minor errors in subsequent returns](sections/0113a-correction-of-minor-errors-in-subsequent-returns.md)
 - [Section 113B: Amended assessments if dividend recovered or repaid](sections/0113b-amended-assessments-if-dividend-recovered-or-repaid.md)
 - [Section 113C: Amended assessments for attributed repatriation dividends](sections/0113c-amended-assessments-for-attributed-repatriation-dividends.md)
 - [Section 113D: Amended assessments for research and development tax credits](sections/0113d-amended-assessments-for-research-and-development-tax-credits.md)

@@ -168,8 +168,6 @@
 
   **Contested act of assistance** is defined in section 173B
 
-  **Contested tax** is defined in section 173B
-
   **contract payment**, for the purpose of section 141AA, has the meaning given by section YA 1 of the Income Tax Act 2007
 
   **Co-operative company**, in section 64 of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
@@ -1012,6 +1010,7 @@
 - Section 3(1) *consideration*: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *contract payment*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *contested act of assistance*: inserted, on 20 May 1999, by section 62(1)(b) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 3(1) *contested tax*: repealed, on 8 December 2009, by section 128 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 3(1) *contested tax*: inserted, on 20 May 1999, by section 62(1)(b) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) *contract payment*: inserted, on 21 December 2004, by section 88(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) *co-operative company*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

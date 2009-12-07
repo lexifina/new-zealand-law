@@ -26,7 +26,7 @@
 
     - **(iii)** Any of sections CD 15, CD 19, HD 2, HD 3(2), HD 5(4), HD 15, HD 24, HD 26 to HD 29, LA 6 to LA 8, LJ 1 to LJ 7, RD 3, RM 2 to RM 4, RM 6, RM 8, and RM 10 of the Income Tax Act 2007 and sections 33, 89, 92A,139 (insofar as it applies to unpaid tax for periods before 1 April 1997) and 184 of the Tax Administration Act 1994; or
 
-    - **(iv)** any of sections 21 to 23, 34B, 36 to 46, 58, 62, 63, 78B, 78C,80, 88, 89C, 89K, 89M, 92, 106, 107, 108A, 108B, 109, 110, 111, 113, 114, 120A to 120U, 138N, 142A, 142C, 146, 150A, 157, 160, 166, 166B, 167, 174AA, 176, 177, 177A to 177D,183A,183D, and 183F, 225B of this Act; or
+    - **(iv)** any of sections 21 to 23, 34B, 36 to 46, 58, 62, 63, 78B, 78C,80, 88, 89C, 89K, 89M, 92, 106, 107, 108A, 108B, 109, 110, 111, 113, 114, 120A to 120U, 138I(2B), 138N, 142A, 142C, 146, 150A, 157, 160, 166, 166B, 167, 174AA, 176, 177, 177A to 177D,183A,183D, and 183F, 225B of this Act; or
 
     - **(ivb)** any of Parts 1 to 3 of the KiwiSaver Act 2006; or
 
@@ -55,6 +55,7 @@
 - Subsection (1)(e)(iii) was amended by section 87(1)(b) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by inserting the expression 92A, after the expression 176, 177 with application as from 1 December 2002.
 - Subsection (1)(e)(iii) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the expression CD 9, CD 11 for the expression CF 6.
 - Subsection (1)(e)(iii) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 138E(1)(e)(iv): amended, on 8 December 2009, by section 141 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 138E(1)(e)(iv): amended, on 6 October 2009, by section 670 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsection (1)(e)(iv) was amended by section 87(2) Taxation (Remedial Provisions) Act 1997 (1997 No 74) by omitting the expression 108, with application as from 1 April 1995.
 - Subsection (1)(e)(iv) was amended by section 110(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by substituting the expression 174AA, for the expression 174, with application as from 1 April 1999.

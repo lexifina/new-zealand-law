@@ -25,7 +25,7 @@
 
 ## History
 
-- Subsection (1) was substituted by section 451(1) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
+- Section 92: substituted,by section 451(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Subsection (2)(a) was amended, as from 1 October 1996, by section 14(1)(a) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) by substituting the expression Part 8A and sections 107, 108, 109, 110 for the expression Part 8 and sections 107 to 110. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act. This amendment appears to be in error as the original subsection (2)(a) was worded sections 107 to 111 not sections 107 to 110.
 - Subsection (2)(b) was amended, as from 1 October 1996, by section 14(1)(b) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) by substituting the expression section 138K for the expression section 129. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 - Subsection (2)(b) was amended, as from 1 October 1996, by section 14(1)(c) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) by substituting the words that is challenged for the words objected to. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.

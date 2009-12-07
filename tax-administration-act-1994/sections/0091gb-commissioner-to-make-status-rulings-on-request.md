@@ -14,4 +14,4 @@
 
 ## History
 
-- Sections 91GA to 91GI were inserted, as from 20 May 1999, by section 96(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91GB: inserted, on 20 May 1999, by section 96(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

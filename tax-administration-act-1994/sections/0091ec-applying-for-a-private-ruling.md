@@ -25,5 +25,5 @@
 ## History
 
 - Part 5A section 91EC: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (1) was substituted, as from 20 May 1999, by section 85(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (2) was substituted, as from 20 May 1999, by section 85(2) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EC(1): substituted, on 20 May 1999, by section 85(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EC(2): substituted, on 20 May 1999, by section 85(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

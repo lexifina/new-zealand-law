@@ -26,8 +26,8 @@
 
 ## History
 
-- Part 5A comprising sections 91DA was inserted, as from 1 April 1995, by section 10 Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (1) was substituted, as from 20 May 1999, by section 77(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (1)(e) was substituted by section 82(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 17 October 2002.
-- Subsection (1)(e) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year in both places they appear.
-- Subsection (3) was inserted, as from 20 May 1999, by section 77(2) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Part 5A comprising sections 91DA: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91DA(1): substituted, on 20 May 1999, by section 77(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91DA(1)(e): substituted, by section 82(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 91DA(1)(e): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91DA(3): inserted, on 20 May 1999, by section 77(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

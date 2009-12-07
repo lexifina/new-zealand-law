@@ -21,6 +21,7 @@
 ## History
 
 - Part 5A section 91FC: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (1) was substituted, as from 20 May 1999, by section 92(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsections (1A) and (1B) were inserted, as from 20 May 1999, by section 92(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (3) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the words in writing.
+- Section 91FC: substituted, on 20 May 1999, by section 92(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FC(1A): inserted, on 20 May 1999, by section 92(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FC: inserted, on 20 May 1999, by section 92(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FC: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

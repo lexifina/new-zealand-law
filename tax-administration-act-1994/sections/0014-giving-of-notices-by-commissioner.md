@@ -16,7 +16,8 @@
 
 - **(6)** The Commissioner may give the notice by personal delivery to an addressee that is a corporate body, if the personal delivery is made to the addressee's office during working hours.
 
-- **(7)** The Commissioner may give the notice by an electronic means of communication to the addressee, if the Commissioner complies with the Electronic Transactions Act 2002.
+- **(7)** The Commissioner may give the notice to the addressee by an electronic means of communication unless there are reasonable grounds to suppose that the notice will not be received by the addressee.
+  This subsection overrides the consent provisions of the Electronic Transactions Act 2002.
 
 - **(8)** The Commissioner may give the notice by post—
 
@@ -40,4 +41,5 @@
 - Section 14(1)(d): amended, on 1 April 1995, by section 104(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 14(1)(e): inserted, on 1 April 1995, by section 104(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 14: substituted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 14(7): substituted, on 8 December 2009, by section 129 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 14(9): substituted, on 1 April 2005, by section 170 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

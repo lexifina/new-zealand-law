@@ -6,14 +6,6 @@ In this Part—
 
 **Contested act of assistance** means an act of or on behalf of a competent authority that a person affected by the act considers is inconsistent with a tax recovery agreement or this Part
 
-**Contested tax** means an amount of tax that is contested because—
-
-- **(a)** a time limit on a right to object to or to challenge the amount of a tax assessed by the competent authority of the territory outside New Zealand has not expired; or
-
-- **(b)** the time limit in paragraph (a) has expired and the person assessed with the amount of tax has made a valid objection or challenge to the amount of the tax assessed; and
-
-- **(c)** if paragraph (b) applies, the objection or challenge has not been finally determined by a court or tribunal of competent jurisdiction in the territory:
-
 **Tax recovery agreement** means—
 
 - **(a)** a convention or an agreement negotiated to assist in the recovery of unpaid tax due to either or both of the Governments that are parties to the convention or the agreement that has—
@@ -27,3 +19,4 @@ In this Part—
 ## History
 
 - Part 10A (comprising sections 173A to 173J) was inserted, as from 20 May 1999, by section 112(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 173B *contested tax*: repealed, on 8 December 2009, by section 142 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

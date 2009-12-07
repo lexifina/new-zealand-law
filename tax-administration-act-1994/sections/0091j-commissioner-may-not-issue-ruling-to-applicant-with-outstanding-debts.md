@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 91J was inserted, as from 20 May 1999, by section 99(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91J: inserted, on 20 May 1999, by section 99(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

@@ -13,6 +13,6 @@
 ## History
 
 - Part 5A section 91DD: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year in both places they appear.
-- Subsection (2)(b) was amended, as from 20 May 1999, by section 80(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by inserting the words or income year.
-- Subsection (2)(c) was amended, as from 20 May 1999, by section 80(2) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by inserting the words or income year.
+- Section 91DD(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91DD(2)(b): amended, on 20 May 1999, by section 80(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91DD(2)(c): amended, on 20 May 1999, by section 80(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

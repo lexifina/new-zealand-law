@@ -39,12 +39,12 @@
 ## History
 
 - Part 5A section 91F: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (3)(b) was amended, as from 1 October 1996, by section 76(1) Taxation (Remedial Provisions) Act 1997 (1997 No 74) by inserting the word , challenge,.
-- Subsection (3)(b) was amended, as from 20 May 1999, by section 89(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by inserting the expression ; or.
-- Subsection (3)(c) was inserted, as from 20 May 1999, by section 89(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (4)(b) was substituted, as from 20 May 1999, by section 89(2) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (4)(d) was substituted, as from 23 September 1997, by section 76(3) Taxation (Remedial Provisions) Act 1997 (1997 No 74)
-- Subsection (4)(e) was substituted, as from 20 May 1999, by section 89(3) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (4)(e) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
-- Subsection (4)(g) was amended, as from 26 November 1998, by section 30 Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107) by inserting the expression ; or, and subs (4)(h) was inserted.
-- Subsection (4)(h) was amended, as from 25 November 2003, by section 122 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words generally accepted accounting practice for the words generally accepted accounting principle.
+- Section 91F(3)(b): amended, on 1 October 1996, by section 76(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 91F(3)(b): amended, on 20 May 1999, by section 89(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91F(3)(c): inserted, on 20 May 1999, by section 89(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91F(4)(b): substituted, on 20 May 1999, by section 89(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91F(4)(d): substituted, on 23 September 1997, by section 76(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74)
+- Section 91F(4)(e): substituted, on 20 May 1999, by section 89(3) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91F(4)(e): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91F(4)(g): amended, on 26 November 1998, by section 30 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
+- Section 91F(4)(h): amended, on 25 November 2003, by section 122 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

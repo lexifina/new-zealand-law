@@ -14,7 +14,7 @@
 
 ## History
 
-- Part 5A comprising sections 91A to 91I was inserted, as from 1 April 1995, by section 10 Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (1) was amended, as from 20 May 1999, by section 98(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by substituting the word private, product and status rulings for the words private rulings and product rulings.
-- Subsection (2)(c) was amended by section 98(2) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by substituting the word services: for the word services. with application as from 1 April 1995.
-- Subsection (2)(d) was inserted by section 98(2) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) with application as from 1 April 1995.
+- Part 5A section 91I: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91I: amended, on 20 May 1999, by section 98(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91I: amended,by section 98(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59)
+- Section 91I: inserted,by section 98(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

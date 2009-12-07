@@ -10,7 +10,7 @@
 
   - **(d)** the Stamp and Cheque Duties Act 1971; or
 
-  - **(e)** the Income Tax Act 1994, on an application to which section YA 4(1)(a)(i) of the Income Tax Act 2004 applies, except to the extent to which the matter in question is or could have been, before the repeal of the Income Tax Act 1994 the subject of a determination of the Commissioner under—
+  - **(e)** the Income Tax Act 1994, except to the extent to which the matter in question is or could have been, before the repeal of the Income Tax Act 1994 the subject of a determination of the Commissioner under—
 
     - **(i)** sections 90 or 90AC of this Act in relation to a financial arrangement; or
 
@@ -26,7 +26,7 @@
 
     - **(vi)** section EL 9(3) of the Income Tax Act 1994 in relation to non-specified livestock; or
 
-  - **(eb)** the Income Tax Act 2004, on an application to which section ZA 4(1)(a)(i) of the Income Tax Act 2007 applies, except to the extent to which the matter in question is or could be the subject of a determination of the Commissioner under—
+  - **(eb)** the Income Tax Act 2004, except to the extent to which the matter in question is or could be the subject of a determination of the Commissioner under—
 
     - **(i)** sections 90 or 90AC in relation to a financial arrangement; or
 
@@ -85,6 +85,7 @@
 ## History
 
 - Part 5A section 91C: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91C(1)(e): amended (with effect on 1 April 2008), on 7 December 2009, by section 139(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 91C(1)(e): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91C(1)(e)(i): amended, on 20 May 1999, by section 76(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91C(1)(e)(iA): inserted, by section 74(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
@@ -92,6 +93,7 @@
 - Section 91C(1)(e)(vi): inserted, on 23 September 1997, by section 74(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 91C(1)(e)(iA):substituted, on 20 May 1999, by section 76(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91C(1)(eb): inserted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91C(1)(eb): amended (with effect on 1 April 2008), on 7 December 2009, by section 139(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 91C(1)(eb): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 91C(1)(ec): inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 91C(1)(f): amended (with effect from 1 April 2005), on 19 December 2007, by section 230(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

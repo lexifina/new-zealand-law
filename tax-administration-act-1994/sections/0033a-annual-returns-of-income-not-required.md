@@ -164,7 +164,7 @@
 
 - **(4)** Subject to section 80D, the Commissioner may not issue an income statement to a person to whom subsection (1) applies.
 
-- **(5)** The Commissioner must issue an income statement to a natural person to whom none of section 33A(1), (2) and (2B) applies.
+- **(5)** The Commissioner may issue an income statement to a natural person to whom none of section 33A(1), (2) and (2B) applies.
 
 ## History
 
@@ -315,3 +315,4 @@
 - Section 33A(3): amended, by section 13(3) and (4) Taxation (Superannuitant Surcharge Abolition) Act 1997 (1997 No 59).
 - Section 33A(3)(b): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 33A(4): amended, by section 13(3) and (4) Taxation (Superannuitant Surcharge Abolition) Act 1997 (1997 No 59).
+- Section 33A(5): amended, on 8 December 2009, by section 134(8) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

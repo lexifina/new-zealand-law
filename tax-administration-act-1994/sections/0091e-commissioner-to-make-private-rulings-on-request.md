@@ -49,26 +49,27 @@
 ## History
 
 - Part 5A section 91E: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (1) was substituted, as from 20 May 1999, by section 82(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (3)(b) was amended, as from 1 October 1996, by section 75(1) Taxation (Remedial Provisions) Act 1997 (1997 No 74) by inserting the word , challenge,.
-- Subsection (3)(b) was amended, as from 20 May 1999, by section 82(2) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by inserting the expression ; or.
-- Subsection (3)(c) was inserted, as from 20 May 1999, by section 82(2) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (4)(b) was substituted, as from 20 May 1999, by section 82(3) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (4)(d)(i) was substituted, as from 20 May 1999, by section 82(4) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (4)(d)(ii) was substituted, as from 23 September 1997, by section 75(3) Taxation (Remedial Provisions) Act 1997 (1997 No 74)
-- Subsection (4)(e) was amended, as from 20 May 1999, by section 82(5) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by substituting the words a period or an income year for the words any period.
-- Subsection (4)(e) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
-- Subsection (4)(f) was substituted, as from 20 May 1999, by section 82(6) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (4)(f) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
-- Subsection (4)(g) was substituted, and subsection (4)(ga) was inserted, as from 20 May 1999, by section 82(7) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (4)(g) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
-- Subsection (4)(i) was amended, as from 26 November 1998, by section 29 Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107) by inserting the expression ; or.
-- Subsection (4)(j) was inserted, as from 26 November 1998, by section 29 Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
-- Subsection (4)(j) was amended, as from 25 November 2003, by section 121 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words generally accepted accounting practice for the words generally accepted accounting principle.
-- Subsection (4A) was inserted by section 3(1) Tax Administration Amendment Act (No 2) 1995 (1995 No 72) with application with respect to tax on income derived as from 1 April 1996.
-- Subsection (4A) was substituted, as from 20 May 1999, by section 82(8) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(1): substituted, on 20 May 1999, by section 82(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(3)(b): amended, on 1 October 1996, by section 75(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 91E(3)(b): amended, on 20 May 1999, by section 82(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(3)(c): inserted, on 20 May 1999, by section 82(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4)(b): substituted, on 20 May 1999, by section 82(3) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4)(d)(i): substituted, on 20 May 1999, by section 82(4) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4)(d)(ii): substituted, on 23 September 1997, by section 75(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74)
+- Section 91E(4)(e): amended, on 20 May 1999, by section 82(5) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4)(e): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91E(4)(f): substituted, on 20 May 1999, by section 82(6) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4)(f): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91E(4)(g): substituted, inserted, on 20 May 1999, by section 82(7) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4)(4)(ga): substituted, inserted, on 20 May 1999, by section 82(7) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4)(g): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91E(4)(i): amended, on 26 November 1998, by section 29 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
+- Section 91E(4)(j): inserted, on 26 November 1998, by section 29 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
+- Section 91E(4)(j): amended, on 25 November 2003, by section 121 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 91E(4A): inserted, by section 3(1) of the Tax Administration Amendment Act (No 2) 1995 (1995 No 72).
+- Section 91E(4A): substituted, on 20 May 1999, by section 82(8) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(4A): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (4A) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-- Subsection (6)(d) was repealed, as from 1 April 2005, by section 111 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Subsection (6)(e) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by inserting the words or the Income Tax 2004 after the words Income Tax Act 1994.
-- Subsection (6) was repealed, as from 21 June 2005, by section 141 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 91E(4A): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91E(6)(d): repealed, on 1 April 2005, by section 111 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 91E(6)(e): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91E(6): repealed, on 21 June 2005, by section 141 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).

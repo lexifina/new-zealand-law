@@ -14,13 +14,13 @@
 
   - **(c)** is a person—
 
-    - **(i)** to whom section 33A(1) does not apply:
+    - **(i)**
 
     - **(ii)** to whom section 33A(1) does apply and who requests the Commissioner to issue an income statement:
 
     - **(iii)** to whom section 33A(1) does apply and who is required by section RD 4(2) of the Income Tax Act 2007 to provide to the Commissioner an employer monthly schedule relating to a PAYE income payment that the person derived in the tax year.
 
-- **(2)** Despite subsection (1), the Commissioner may issue an income statement to a person at any time if the Commissioner considers the person has received income in a tax year.
+- **(2)** Despite subsection (1), the Commissioner may issue an income statement to a person, or require a person to apply for an income statement, at any time if the Commissioner considers the person has received income in a tax year.
 
 - **(3)** The Commissioner may issue more than one income statement in respect of a tax year to a person.
 
@@ -30,8 +30,10 @@
 - Section 80D(1): substituted, by section 115(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 80D(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 80D(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 80D(1)(c)(i): repealed, on 8 December 2009, by section 137(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 80D(1)(c)(iii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 80D(1)(c)(iii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 80D(2): amended, on 8 December 2009, by section 137(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 80D(2): amended, by section 65(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 80D(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 80D(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
