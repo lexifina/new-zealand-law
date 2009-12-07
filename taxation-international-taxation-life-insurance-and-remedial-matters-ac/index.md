@@ -775,7 +775,7 @@
 - [Section 754: Determining tax liabilities](sections/0754-determining-tax-liabilities.md)
 - [Section 755: New section DB 8B inserted](sections/0755-new-section-db-8b-inserted.md)
 - [Section 756: Cost of revenue account property](sections/0756-cost-of-revenue-account-property.md)
-- [Section 757: Gifts of money by company](sections/0757-gifts-of-money-by-company.md)
+- [Section 757: Gifts of money by company](sections/0757-gifts-of-money-by-company.md) *(repealed)*
 - [Section 758: New section DB 46B inserted](sections/0758-new-section-db-46b-inserted.md)
 - [Section 759: Criteria for approval of share purchase schemes: before period of restriction ends](sections/0759-criteria-for-approval-of-share-purchase-schemes-before-period-of-restr.md)
 - [Section 760: Employment-related activities](sections/0760-employment-related-activities.md)

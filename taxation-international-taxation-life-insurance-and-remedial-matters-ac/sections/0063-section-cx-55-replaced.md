@@ -50,6 +50,10 @@ Defined in this Act: actuarially determined, amount, arrangement, company, doubl
 
   - **(b)** for a life insurer, other than in relation to a life fund PIE,—
 
-    - **(i)** on and after 1 July 2010, unless paragraph (b) applies:
+    - **(i)** on and after 1 July 2010, unless subparagraph (ii) applies:
 
     - **(ii)** for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
+## History
+
+- Section 63(2)(b)(i): amended (with effect on 7 October 2009), on 8 December 2009, by section 166 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

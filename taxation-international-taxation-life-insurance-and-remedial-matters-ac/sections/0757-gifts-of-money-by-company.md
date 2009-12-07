@@ -1,9 +1,7 @@
 # Section 757: Gifts of money by company
 
-- **(1)** Section DB 32(3) is replaced by the following:
+*[repealed]*
 
-### Amount of deduction
+## History
 
-  - **(3)** The deduction for the total of all gifts made in an income year is limited to the amount that would be the company's net income in the corresponding tax year in the absence of this section.
-
-- **(2)** Subsection (1) applies for the 2007–08 and later income years.
+- Section 757: repealed (with effect on 7 October 2009), on 8 December 2009, by section 167 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
