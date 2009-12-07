@@ -189,6 +189,8 @@
 
 #### Subpart 3: Miscellaneous provisions
 
+> Heading: inserted, on 8 December 2009, by section 4 of the Policing (Constable's Oaths Validation) Amendment Act 2009 (2009 No 58).
+
 - [Section 96: Evidence of Police identity and authority](sections/0096-evidence-of-police-identity-and-authority.md)
 - [Section 97: When policing powers cease](sections/0097-when-policing-powers-cease.md)
 - [Section 98: Evidentiary provisions](sections/0098-evidentiary-provisions.md)
@@ -212,6 +214,10 @@
 - [Section 113: Appointments and authorisations by Commissioner under section 13 of Police Act 1958](sections/0113-appointments-and-authorisations-by-commissioner-under-section-13-of-po.md)
 - [Section 114: Police crest and badge](sections/0114-police-crest-and-badge.md)
 - [Section 115: Sitting members of local authorities](sections/0115-sitting-members-of-local-authorities.md)
+
+*Validation of constable's oaths*
+
+- [Section 115A: Validation of constable's oaths](sections/0115a-validation-of-constable-s-oaths.md)
 
 *Terms relating to Police in other enactments*
 
