@@ -10,7 +10,7 @@
 
   - **(d)** placing notifications in the *Gazette* in accordance with section 170:
 
-  - **(e)** presenting a copy of the terms of any variation to a management contract to the House of Representatives in accordance with section 219:
+  - **(e)** presenting a copy of the terms of any prison management contract, and of the terms of any variation to a prison management contract, to the House of Representatives in accordance with section 199I:
 
   - **(f)** any other powers and functions conferred under this Act or regulations made under this Act.
 
@@ -19,3 +19,7 @@
 - **(3)** Subsection (2) does not authorise the Minister to give directions about the exercise of powers and functions in relation to a particular person.
 
 - **(4)** As soon as practicable after giving a direction under subsection (2), the Minister must publish in the *Gazette* and present to the House of Representatives a copy of the direction.
+
+## History
+
+- Section 7(1)(e): substituted, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).

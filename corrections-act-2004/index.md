@@ -419,8 +419,19 @@
 
 *Management of prisons*
 
-- [Section 198: No new management contracts may be entered into](sections/0198-no-new-management-contracts-may-be-entered-into.md)
-- [Section 199: Who may manage prison](sections/0199-who-may-manage-prison.md)
+- [Section 198: Management of prisons under contract](sections/0198-management-of-prisons-under-contract.md)
+- [Section 199: Requirements of prison management contracts](sections/0199-requirements-of-prison-management-contracts.md)
+- [Section 199A: Delegation of powers and functions of contractor](sections/0199a-delegation-of-powers-and-functions-of-contractor.md)
+- [Section 199B: Liability of contractor](sections/0199b-liability-of-contractor.md)
+- [Section 199C: Subcontractors](sections/0199c-subcontractors.md)
+- [Section 199D: Reporting responsibilities](sections/0199d-reporting-responsibilities.md)
+- [Section 199E: Monitors](sections/0199e-monitors.md)
+- [Section 199F: Accommodation and access](sections/0199f-accommodation-and-access.md)
+- [Section 199G: Monitors to report on certain matters](sections/0199g-monitors-to-report-on-certain-matters.md)
+- [Section 199H: Control of contract prison in emergency](sections/0199h-control-of-contract-prison-in-emergency.md)
+- [Section 199I: Prison management contracts to be presented to House of Representatives](sections/0199i-prison-management-contracts-to-be-presented-to-house-of-representative.md)
+- [Section 199J: Release of prisoner information to and by contract prisons](sections/0199j-release-of-prisoner-information-to-and-by-contract-prisons.md)
+- [Section 199K: Transferring staff who are contributors to Government Superannuation Fund](sections/0199k-transferring-staff-who-are-contributors-to-government-superannuation-f.md)
 
 *Regulations*
 
@@ -445,21 +456,23 @@
 
 ### Part 3: Transitional provisions
 
+> Heading: repealed, on 8 December 2009, by section 6 of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+
 
 *Management of prisons under contract*
 
-- [Section 209: Existing management contracts must not be extended](sections/0209-existing-management-contracts-must-not-be-extended.md)
-- [Section 210: Delegation of powers and functions of contractor](sections/0210-delegation-of-powers-and-functions-of-contractor.md)
-- [Section 211: References in existing management contracts altered](sections/0211-references-in-existing-management-contracts-altered.md)
-- [Section 212: Liability of contractor](sections/0212-liability-of-contractor.md)
-- [Section 213: Subcontractors](sections/0213-subcontractors.md)
-- [Section 214: Reporting responsibilities](sections/0214-reporting-responsibilities.md)
-- [Section 215: Monitors](sections/0215-monitors.md)
-- [Section 216: Accommodation and access](sections/0216-accommodation-and-access.md)
-- [Section 217: Monitors to report on certain matters](sections/0217-monitors-to-report-on-certain-matters.md)
-- [Section 218: Control of contract prison in emergency](sections/0218-control-of-contract-prison-in-emergency.md)
-- [Section 219: Variation to management contracts to be presented to House of Representatives](sections/0219-variation-to-management-contracts-to-be-presented-to-house-of-represen.md)
-- [Section 220: Release of prisoner information to contract prisons](sections/0220-release-of-prisoner-information-to-contract-prisons.md)
+- [Section 209: Existing management contracts must not be extended](sections/0209-existing-management-contracts-must-not-be-extended.md) *(repealed)*
+- [Section 210: Delegation of powers and functions of contractor](sections/0210-delegation-of-powers-and-functions-of-contractor.md) *(repealed)*
+- [Section 211: References in existing management contracts altered](sections/0211-references-in-existing-management-contracts-altered.md) *(repealed)*
+- [Section 212: Liability of contractor](sections/0212-liability-of-contractor.md) *(repealed)*
+- [Section 213: Subcontractors](sections/0213-subcontractors.md) *(repealed)*
+- [Section 214: Reporting responsibilities](sections/0214-reporting-responsibilities.md) *(repealed)*
+- [Section 215: Monitors](sections/0215-monitors.md) *(repealed)*
+- [Section 216: Accommodation and access](sections/0216-accommodation-and-access.md) *(repealed)*
+- [Section 217: Monitors to report on certain matters](sections/0217-monitors-to-report-on-certain-matters.md) *(repealed)*
+- [Section 218: Control of contract prison in emergency](sections/0218-control-of-contract-prison-in-emergency.md) *(repealed)*
+- [Section 219: Variation to management contracts to be presented to House of Representatives](sections/0219-variation-to-management-contracts-to-be-presented-to-house-of-represen.md) *(repealed)*
+- [Section 220: Release of prisoner information to contract prisons](sections/0220-release-of-prisoner-information-to-contract-prisons.md) *(repealed)*
 
 *Provision of escort services or courtroom custodial services under contract*
 

@@ -44,9 +44,9 @@
 
   - **(b)** does not include any action taken by a prisoner to review or appeal a decision by a hearing adjudicator or Visiting Justice under subpart 5 of Part 2 or any other complaint by a prisoner about a decision of that kind
 
-  **contract prison** means a prison that is for the time being managed under a management contract entered into under section 4A of the Penal Institutions Act 1954
+  **contract prison** means a prison that is for the time being managed under a prison management contract
 
-  **contractor** means a person who is a party to a management contract entered into under section 4A of the Penal Institutions Act 1954 under which that person is to manage a prison
+  **contractor** means a person who is a party to a prison management contract under which that person is to manage a prison
 
   **corrections prison**—
 
@@ -182,7 +182,7 @@
 
   **Minister** means the Minister of the Crown for the time being responsible for the department
 
-  **monitor** means any person appointed under section 215
+  **monitor** means any person appointed under section 199E(1) or (2)
 
   **offender**—
 
@@ -261,6 +261,8 @@
   - **(a)** means a prison established or deemed to be established under section 32; and
 
   - **(b)** to avoid doubt, includes any land or building declared to be a prison
+
+  **prison management contract** means a contract for the management of a corrections prison entered into pursuant to section 198(1)
 
   **prison manager** or **manager**—
 
@@ -418,12 +420,15 @@
 
 - Section 3(1): amended, on 15 December 2005, by section 3 of the Corrections Amendment Act 2005 (2005 No 97).
 - Section 3(1) *attendance for judicial purposes* paragraph (g): repealed, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+- Section 3(1) *contract prison*: amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 3(1) *contractor*: amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) *electronic communication device*: inserted, on 3 April 2009, by section 4(1) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *enforcement officer* paragraph (a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 3(1) *family* paragraph (b): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(1) *Independent Police Conduct Authority*: inserted, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) *legal adviser* paragraph (a): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 3(1) *legal adviser* paragraph (b): amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+- Section 3(1) *monitor*: amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) *officer* paragraph (a)(v): amended, on 3 April 2009, by section 4(2) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *officer* paragraph (a)(v): amended, on 3 April 2009, by section 4(3) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *officer* paragraph (a)(vi): added, on 3 April 2009, by section 4(3) of the Corrections Amendment Act 2009 (2009 No 3).
@@ -432,6 +437,7 @@
 - Section 3(1) *official agency* paragraph (k): added, on 3 April 2009, by section 4(4) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *person under control or supervision*: substituted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 3(1) *Police Complaints Authority*: repealed, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 3(1) *prison management contract*: inserted, on 8 December 2009, by section 4 of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) *staff member of a prison* or *staff member* paragraph (a)(ii): amended, on 3 April 2009, by section 4(5) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *staff member of a prison* or *staff member* paragraph (b)(ii): amended, on 3 April 2009, by section 4(5) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *unauthorised item* paragraph (c): substituted, on 3 April 2009, by section 4(6) of the Corrections Amendment Act 2009 (2009 No 3).

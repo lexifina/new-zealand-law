@@ -1,7 +1,7 @@
 # Section 210: Delegation of powers and functions of contractor
 
-Without limiting sections 41 and 42 of the State Sector Act 1988, but subject to section 10 of this Act, those sections of that Act apply in relation to a contract prison as if—
+*[repealed]*
 
-- **(a)** the contractor were the chief executive of the department; or
+## History
 
-- **(b)** each staff member of the prison were an employee of the department.
+- Section 210: repealed, on 8 December 2009, by section 6 of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).

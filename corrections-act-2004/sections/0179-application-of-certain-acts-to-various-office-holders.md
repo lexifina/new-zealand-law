@@ -4,6 +4,10 @@ No person is deemed to be employed in the service of the Crown for the purposes 
 
 - **(a)** of that person's appointment or engagement under section 11(2) or (4), section 17(2), or section 24(2); or
 
-- **(b)** that the person has entered into a contract under section 4A of the Penal Institutions Act 1954; or
+- **(b)** that the person has entered into a prison management contract; or
 
 - **(c)** that the person has entered into a security contract under section 166.
+
+## History
+
+- Section 179(b): amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).

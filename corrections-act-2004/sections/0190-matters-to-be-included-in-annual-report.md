@@ -48,9 +48,9 @@
 
   - **(a)** a summary of—
 
-    - **(i)** the reports forwarded to the chief executive under section 214(2) or (3) (and, if applicable, the reports forwarded to the chief executive under section 4F(2) or (3) of the Penal Institutions Act 1954); and
+    - **(i)** the reports forwarded to the chief executive under section 199D(2) and (3); and
 
-    - **(ii)** the reports made to the chief executive under section 215(2)(b) (and, if applicable, the reports made to the chief executive under section 4G(2)(b) of the Penal Institutions Act 1954)—
+    - **(ii)** the reports made to the chief executive under section 199E(3)(b)—
 
     during the year to which the annual report relates; and
 
@@ -60,3 +60,5 @@
 
 - Section 190(1): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 190(1)(b)(i): amended, on 15 December 2005, by section 5 of the Corrections Amendment Act 2005 (2005 No 97).
+- Section 190(3)(a)(i): amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 190(3)(a)(ii): amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).

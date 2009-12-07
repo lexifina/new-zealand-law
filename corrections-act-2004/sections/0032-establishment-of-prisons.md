@@ -8,6 +8,8 @@
 
 - **(2)** The Minister may, in the same way, declare any land or building or any part of any land or building to be added to, or excluded from, any prison.
 
+- **(2A)** Nothing in section 9 of the Resource Management Act 1991 applies to the detention of prisoners in a court cell block that is declared by notice in the *Gazette* to be a part of a corrections prison.
+
 - **(3)** Every notice under this section takes effect from the date specified in the notice.
 
 - **(4)** Despite subsections (1) to (3), the Minister may, by notice in writing, declare any land or building, or part of any land or building that is the subject of a direction under section 191 (which relates to requisitioned property) to be a temporary corrections prison.
@@ -23,3 +25,7 @@
   - **(a)** make a declaration under subsection (5)(b) in respect of any land and buildings as soon as practicable after receiving a notice from the chief executive under section 194(2)(a) relating to the land and buildings in question:
 
   - **(b)** publish in the *Gazette* a notice of any declaration under subsection (4) or subsection (5)(b) as soon as practicable after the declaration is made.
+
+## History
+
+- Section 32(2A): inserted, on 8 December 2009, by section 4 of the Corrections (Use of Court Cells) Amendment Act 2009 (2009 No 60).

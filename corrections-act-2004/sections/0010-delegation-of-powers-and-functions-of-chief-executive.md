@@ -20,6 +20,10 @@ Despite anything in sections 41 and 42 of the State Sector Act 1988 or in any ot
 
 - **(i)** the power to issue guidelines or instructions under section 196; or
 
-- **(j)** the power to appoint monitors under section 215; or
+- **(j)** the power to appoint monitors under section 199E(1) or (2); or
 
 - **(k)** any power, function, or duty conferred or imposed on the chief executive by or under this enactment or any other enactment where the power, function, or duty relates to the review of any act or omission of any staff member of a contract prison.
+
+## History
+
+- Section 10(j): amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
