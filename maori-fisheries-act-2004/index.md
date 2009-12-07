@@ -301,6 +301,7 @@
 
 - [Section 137: Transfer of money](sections/0137-transfer-of-money.md)
 - [Section 138: Allocation of surplus funds](sections/0138-allocation-of-surplus-funds.md)
+- [Section 138A: Allocation and transfer of New Zealand units](sections/0138a-allocation-and-transfer-of-new-zealand-units.md)
 
 *Income shares*
 

@@ -194,7 +194,13 @@ In this Act, unless the context otherwise requires,—
 
 **Rongomaiwahine** means the group that is a member of Ngati Kahungunu
 
-**settlement assets** means the assets transferred to Te Ohu Kai Moana Trustee Limited under section 194(1)(c) (including Aotearoa Fisheries Limited and all its assets), and any further quota shares allocated to Te Ohu Kai Moana Trustee Limited under section 44 of the Fisheries Act 1996
+**settlement assets** means—
+
+- **(a)** the assets transferred to Te Ohu Kai Moana Trustee Limited under section 194(1)(c) (including Aotearoa Fisheries Limited and all its assets); and
+
+- **(b)** any further quota shares allocated to Te Ohu Kai Moana Trustee Limited under section 44 of the Fisheries Act 1996; and
+
+- **(c)** any New Zealand units allocated to Te Ohu Kai Moana Trustee Limited under the fishing allocation plan issued under the Climate Change Response Act 2002
 
 **settlement quota** means quota shares that have a settlement quota interest registered against them
 
@@ -253,3 +259,7 @@ In this Act, unless the context otherwise requires,—
 **voting share** means a voting share in Aotearoa Fisheries Limited
 
 **wananga** has the meaning given to it in section 159 of the Education Act 1989.
+
+## History
+
+- Section 5 *settlement assets*: substituted, on 8 December 2009, by section 87(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
