@@ -4,7 +4,7 @@
 
 - **(2)** The Authority shall deliver to the Minister copies of all determinations made by it—
 
-  - **(a)** Under any of the provisions of section 12(1)(a) of this Act (other than determinations fixing the remuneration of officers of the corporations and bodies specified in Part 2 of Schedule 1 to this Act); or
+  - **(a)** Under any of the provisions of section 12(1)(a) of this Act; or
 
   - **(b)** Under section 12B of this Act.
 
@@ -20,6 +20,7 @@
 
 - Section 15 was amended, as from 1 April 2003, by section 3(2) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the word Authority for the word Commission wherever it appears.
 - Subsection (2) was substituted, as from 1 April 1985, by section 9(1) Higher Salaries Commission Amendment Act (No 2) 1985 (1985 No 135).
+- Section 15(2)(a): amended, on 8 December 2009, by section 8 of the Remuneration Authority Amendment Act 2009 (2009 No 65).
 - Subsection (2)(a) was amended, as from 1 April 1988, by section 6(a) Higher Salaries Commission Amendment Act 1988 (1988 No 24) by substituting the word remuneration for the words salaries or the principal allowances or both.
 - Subsection (2)(a) was amended, as from 1 November 1989, by section 2(4) Higher Salaries Commission Amendment Act 1989 (1989 No 35) by omitting the words or determinations made under section 12(1)(a)(iv) of this Act.
 - Subsection (3) was repealed, as from 1 April 1988, by section 6(b) Higher Salaries Commission Amendment Act 1988 (1988 No 24).

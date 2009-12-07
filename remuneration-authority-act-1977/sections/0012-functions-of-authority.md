@@ -6,7 +6,7 @@
 
     - **(i)** The salaries and allowances of members of the House of Representatives, being the salaries and allowances required to be fixed by the Authority pursuant to the Civil List Act 1979:
 
-    - **(ii)** The remuneration of the highest paid executive officer of each of the corporations and bodies specified (either by name or by class) in Schedule 1 to this Act and the remuneration of such other officers of those corporations and bodies as the Authority from time to time specifies:
+    - **(ii)**
 
     - **(iii)**
 
@@ -46,6 +46,7 @@
 - Section 12 was substituted, as from 1 April 1985, by section 3(1) Higher Salaries Commission Amendment Act (No 2) 1985 (1985 No 135).
 - Section 12 was substituted, as from 1 April 1988, by section 4 Higher Salaries Commission Amendment Act 1988 (1988 No 24).
 - Section 12 was amended, as from 1 April 2003, by section 3(2) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the word Authority for the word Commission wherever it appears.
+- Section 12(1)(a)(ii): repealed, on 8 December 2009, by section 6 of the Remuneration Authority Amendment Act 2009 (2009 No 65).
 - Subsection (1)(a)(iii) was repealed, as from 19 December 1989, by section 32(1) State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Subsection (1)(a)(iv) was repealed, as from 1 November 1989, by section 2(1) Higher Salaries Commission Amendment Act 1989 (1989 No 35). *See* section 11 of that Act for transitional provision in respect of allowances.
 - Subsection (1)(a)(va) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

@@ -20,13 +20,14 @@
 - [Section 12AA: Superannuation](sections/0012aa-superannuation.md)
 - [Section 12B: Functions of Authority in relation to judicial salaries and superannuation](sections/0012b-functions-of-authority-in-relation-to-judicial-salaries-and-superannua.md)
 - [Section 12C: Allowances](sections/0012c-allowances.md)
-- [Section 13: Amendment of Schedules 1, 2, 3, and 4](sections/0013-amendment-of-schedules-1-2-3-and-4.md)
+- [Section 13: Amendment of Schedules 2, 3, and 4](sections/0013-amendment-of-schedules-2-3-and-4.md)
 - [Section 14: Implementation of determinations](sections/0014-implementation-of-determinations.md)
 - [Section 15: Release of determinations](sections/0015-release-of-determinations.md)
 - [Section 16: Publication of determinations fixing Parliamentary salary and allowances](sections/0016-publication-of-determinations-fixing-parliamentary-salary-and-allowanc.md)
 - [Section 17: Provisions relating to Parliamentary and judicial superannuation](sections/0017-provisions-relating-to-parliamentary-and-judicial-superannuation.md)
 - [Section 17A: Obligation to consult before making determinations about Parliamentary salaries and allowances](sections/0017a-obligation-to-consult-before-making-determinations-about-parliamentary.md)
 - [Section 18: Criteria for Authority](sections/0018-criteria-for-authority.md)
+- [Section 18A: Countervailing economic conditions](sections/0018a-countervailing-economic-conditions.md)
 - [Section 19: Frequency of adjustments](sections/0019-frequency-of-adjustments.md)
 - [Section 20: Interim adjustments](sections/0020-interim-adjustments.md) *(repealed)*
 - [Section 21: Submissions to Authority](sections/0021-submissions-to-authority.md)
@@ -48,7 +49,7 @@
 
 ### Schedules
 
-- [Schedule 1: Corporations and bodies whose highest paid executive officers' remuneration is to be determined by Authority](schedules/0001-corporations-and-bodies-whose-highest-paid-executive-officers-remunera.md)
+- [Schedule 1: Corporations and bodies whose highest paid executive officers' remuneration is to be determined by Authority](schedules/0001-corporations-and-bodies-whose-highest-paid-executive-officers-remunera.md) *(repealed)*
 - [Schedule 2: University positions the salaries for which are to be determined by Higher Salaries Commission](schedules/0002-university-positions-the-salaries-for-which-are-to-be-determined-by-hi.md) *(repealed)*
 - [Schedule 3: Local authorities whose chief executive officers' remuneration is to be determined by Higher Salaries Commission](schedules/0003-local-authorities-whose-chief-executive-officers-remuneration-is-to-be.md) *(repealed)*
 - [Schedule 4: Officers whose remuneration is to be determined by Authority](schedules/0004-officers-whose-remuneration-is-to-be-determined-by-authority.md)

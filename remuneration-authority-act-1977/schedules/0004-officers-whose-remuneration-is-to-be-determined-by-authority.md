@@ -6,8 +6,6 @@ The members of the Accounting Standards Review Board.
 
 The Controller and Auditor-General and the Deputy Controller and Auditor-General.
 
-The Chairman of the Broadcasting Corporation of New Zealand.
-
 The Children's Commissioner.
 
 The members and associate members of the Commerce Commission.
@@ -70,7 +68,7 @@ The members of the Waitangi Tribunal.
 
 The chair of the tribunal under the Weathertight Homes Resolution Services Act 2006.
 
-The Chief of Defence Staff and the Deputy Chief of Defence Staff.
+The Chief of Defence Force
 
 The Chief of Navy.
 
@@ -98,6 +96,8 @@ The Registrar of the Court Martial
 
 ## History
 
+- Schedule 4: amended, on 8 December 2009, by section 12(a) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
+- Schedule 4: amended, on 8 December 2009, by section 12(b) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
 - Schedules 1, 2, 3 and 4 were substituted, as from 14 November 1980, by section 3 Higher Salaries Commission Amendment Act 1980 (1980 No 31).
 - The item relating to the Managing Director and the Deputy Managing Director of the Accident Compensation Corporation was substituted, as from 1 January 1981, for an item relating to the Accident Compensation Commission by section 10(4) Accident Compensation Amendment Act 1980 (1980 No 73). That Act was repealed, as from 1 April 1983, by section 122(1) Accident Compensation Act 1982, (1982 No 181) but subsection (3)(c) of section 122 saved the amendment made by section 10(4). The Accident Rehabilitation and Compensation Insurance Act 1992 replaced the Accident Compensation Act 1982, as from 1 July 1992, pursuant to section 179(1) Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13).
 - The item relating to the Managing Director and the Deputy Managing Directors of the Accident Compensation Corporation was omitted, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
