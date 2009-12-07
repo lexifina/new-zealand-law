@@ -42,6 +42,14 @@
 
   - **(b)** until the expiry of a period (if any) specified for the purposes of this paragraph in the notice of intention.
 
+- **(4)** For the purposes of this section,—
+
+  - **(a)** **sawn beech** means sawn beech timber; and
+
+  - **(b)** **sawn rimu** means sawn rimu timber—
+
+  of any length that has a cross-sectional area not exceeding 30 000 square millimetres.
+
 ## History
 
 - Part 3A (comprising sections 67A to 67V) was inserted, as from 1 July 1993, by section 3 Forests Amendment Act 1993 (1993 No 7).

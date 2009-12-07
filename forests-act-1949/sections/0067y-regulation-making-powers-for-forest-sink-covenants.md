@@ -46,7 +46,7 @@
 
     - **(ii)** any additional units calculated on the basis of an annual compounding rate of 10% applied to each year's carbon sequestration from that proportion of the forest for the period beginning on the date that the covenant came into force and ending on the date that the breach occurred (or their monetary equivalent).
 
-- **(3A)** Regulations made under subsection (1)(k) may incorporate by reference any form or format for a record, return, or information prescribed under section 80, or in regulations made under section 168(1)(k) of the Climate Change Response Act 2002 or in any guidelines or standards issued under regulations made under section 163(1)(d) of that Act.
+- **(3A)** Regulations made under subsection (1)(k) may incorporate by reference any form or format for a record, return, or information prescribed under section 90 of the Climate Change Response Act 2002, or in regulations made under section 168(1)(k) of that Act, or in any guidelines or standards issued under regulations made under section 163(1)(d) of that Act.
 
 - **(4)** However, nothing in this Part requires the Minister to negotiate, enter into, or enforce any provisions of, any forest sink covenant.
 
@@ -56,3 +56,4 @@
 - Section 67Y(1)(ja): inserted, on 26 September 2008, by section 54(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 67Y(2A): inserted, on 26 September 2008, by section 54(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 67Y(3A): inserted, on 26 September 2008, by section 54(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 67Y(3A): amended, on 8 December 2009, by section 88(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
