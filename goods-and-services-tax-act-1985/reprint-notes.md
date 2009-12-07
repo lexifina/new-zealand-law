@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Goods and Services Tax Act 1985.
-It incorporates all the amendments to the Act as at 7 December 2009.
+It incorporates all the amendments to the Act as at 8 December 2009.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order.

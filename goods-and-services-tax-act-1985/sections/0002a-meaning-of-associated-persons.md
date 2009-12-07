@@ -38,15 +38,19 @@
 
   - **(e)** a partnership and a person if the person is associated with a partner in the partnership:
 
-  - **(f)** a trustee of a trust and a person who has benefited or is eligible to benefit under the trust, except if, in relation to a supply of goods and services—
+  - **(f)** a trustee of a trust and a person who has benefited or is eligible to benefit under the trust, except if, in relation to a supply of goods and services,—
 
-    - **(i)** the trustee is a charitable or non-profit body with wholly or principally charitable, benevolent, philanthropic or cultural purposes; and
+    - **(i)** the trustee is a charitable or non-profit body with wholly or principally charitable, benevolent, philanthropic, or cultural purposes and the supply is made in carrying out these purposes; or
 
-    - **(ii)** the supply is made in carrying out these purposes:
+    - **(ii)** the person is a charitable or non-profit body with wholly or principally charitable, benevolent, philanthropic, or cultural purposes and the supply enables them to carry out these purposes:
 
   - **(g)** a trustee of a trust and a settlor of the trust, except if the trustee is a charitable or non-profit body with wholly or principally charitable, benevolent, philanthropic or cultural purposes:
 
-  - **(h)** a trustee of a trust and a trustee of another trust if the same person is a settlor of both trusts:
+  - **(h)** a trustee of a trust and a trustee of another trust if the same person is a settlor of both trusts, except if, in relation to a supply of goods and services,—
+
+    - **(i)** either trustee is a charitable or non-profit body with wholly or principally charitable, benevolent, philanthropic, or cultural purposes; and
+
+    - **(ii)** the supply is made in, or enables, the carrying out of the charitable, benevolent, philanthropic, or cultural purposes:
 
   - **(i)** a person (person A) and another person (person B) if—
 
@@ -87,7 +91,9 @@
 - Subsection (1)(c) was substituted, as from 26 April 2005, by section 3(1) Goods and Services Tax Amendment Act 2005 (2005 No 9).
 - Subsection (1)(c)(iv) was repealed, as from 18 December 2006, by section 211(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (1)(cb) was inserted, as from 18 December 2006, by section 211(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 2A(1)(f): substituted, on 8 December 2009, by section 145(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Subsection (1)(g) was substituted by section 61(1) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application as from 10 October 2000.
+- Section 2A(1)(h): substituted, on 8 December 2009, by section 145(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 2A(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Section 2A(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
