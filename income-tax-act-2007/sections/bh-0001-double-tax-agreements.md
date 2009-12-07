@@ -56,4 +56,14 @@
 
 - **(6)** A reference in a double tax agreement to the profits of an activity or business is to be read, if possible, as a reference to the amount that would be a person's net income if that activity or business were their only activity or business.
 
-*Defined in this Act: business, double tax agreement, income, income tax, Inland Revenue Acts, net income, New Zealand, New Zealand resident, non-resident, pay, source in New Zealand, tax*
+### Reference to unrelated persons
+
+- **(7)** A reference in a double tax agreement to 2 persons being unrelated is to be read, if possible, as a reference to 2 persons being not associated.
+
+*Defined in this Act: associated, business, double tax agreement, income, income tax, Inland Revenue Acts, net income, New Zealand, New Zealand resident, non-resident, pay, source in New Zealand, tax*
+
+## History
+
+- Section BH 1(7) heading: added, on 8 December 2009, by section 5 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section BH 1(7): added, on 8 December 2009, by section 5 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section BH 1 list of defined terms *associated*: inserted, on 8 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
