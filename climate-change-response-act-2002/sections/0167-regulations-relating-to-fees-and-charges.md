@@ -2,21 +2,33 @@
 
 - **(1)** The Governor-General may, by Order in Council, make regulations prescribing the amount of any fees payable under this Part or Part 5 and the procedures for payment.
 
-- **(2)** The Governor-General may, by Order in Council, make regulations prescribing the fees or charges payable by a person who is a participant, or who has applied to be a participant, in respect of an activity listed in Part 1 or 2 of Schedule 4, to enable the recovery of all or part of the direct and indirect costs of the chief executive in—
+- **(2)** The Governor-General may, by Order in Council, make regulations prescribing the fees or charges payable by a person—
 
-  - **(a)** publicising and informing people about the operation of this Part and Part 5 in relation to an activity listed in Part 1 or 2 of Schedule 4:
+  - **(a)** who has made an application for an emissions ruling under section 107, to enable the recovery of all or part of the direct and indirect costs of the chief executive in—
 
-  - **(b)** administering the operation of this Part and Part 5 in relation to an activity listed in Part 1 or 2 of Schedule 4:
+    - **(i)** receiving and processing the application; and
 
-  - **(c)** enforcing and monitoring compliance with this Part or Part 5 in relation to an activity listed in Part 1 or 2 of Schedule 4:
+    - **(ii)** considering whether to make the ruling, making the ruling, or declining to make the ruling; or
 
-  - **(d)** doing anything else authorised or required under this Part or Part 5 in relation to an activity listed in Part 1 or 2 of Schedule 4.
+  - **(b)** who is a participant, or who has applied to be a participant, in respect of an activity listed in Part 1 or 2 of Schedule 4, to enable the recovery of all or part of the direct and indirect costs of the chief executive in—
+
+    - **(i)** publicising and informing people about the operation of this Part and Part 5 in relation to an activity listed in Part 1 or 2 of Schedule 4:
+
+    - **(ii)** administering the operation of this Part and Part 5 in relation to an activity listed in Part 1 or 2 of Schedule 4:
+
+    - **(iii)** enforcing and monitoring compliance with this Part or Part 5 in relation to an activity listed in Part 1 or 2 of Schedule 4:
+
+    - **(iv)** doing anything else authorised or required under this Part or Part 5 in relation to an activity listed in Part 1 or 2 of Schedule 4.
 
 - **(3)** Examples of the costs that may be recovered under subsection (2) include (but are not limited to)—
 
   - **(a)** the cost of processing applications and returns:
 
-  - **(b)** the costs of providing, operating, and maintaining systems, databases, or other processes in connection with the administration of this Part or Part 5 in relation to an activity listed in Parts 1 and 2 of Schedule 4:
+  - **(b)** the costs of providing, operating, and maintaining systems, databases, and other processes in connection with—
+
+    - **(i)** the making of emissions rulings; or
+
+    - **(ii)** the administration of this Part or Part 5 in relation to an activity listed in Part 1 or 2 of Schedule 4:
 
   - **(c)** the costs of services provided by third parties.
 
@@ -36,10 +48,19 @@
 
   - **(g)** prescribe an annual fee or charge, or classes of fees or charges, payable by participants or classes of participants; and
 
-  - **(h)** prescribe the time of payment of fees and charges, the means of collection of fees and charges, and the person who is responsible for paying a fee or charge.
+  - **(h)** prescribe the time of payment of fees and charges, the means of collection of fees and charges, and the person who is responsible for paying a fee or charge; and
+
+  - **(i)** authorise the chief executive to recover the full costs of services from third parties (other than services in respect of which a fee or charge is prescribed) in circumstances prescribed in the regulations; and
+
+  - **(j)** authorise the chief executive to grant, in whole or in part, an exemption, waiver, or refund in relation to any fee or charge.
 
 - **(5)** Subsection (2) is subject to sections 173(2) and 174(1) (which relate to material incorporated by reference).
 
 ## History
 
 - Section 167: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 167(2): substituted, on 8 December 2009, by section 58(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 167(3)(b): substituted, on 8 December 2009, by section 58(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 167(4)(h): amended, on 8 December 2009, by section 58(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 167(4)(i): added, on 8 December 2009, by section 58(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 167(4)(j): added, on 8 December 2009, by section 58(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

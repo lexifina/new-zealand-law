@@ -6,21 +6,33 @@
 
   - **(b)** must define the carbon accounting area or areas in respect of which the applicant wishes to be a participant; and
 
-  - **(c)** must be accompanied by a declaration, in the prescribed form, that any action taken by the applicant after 1 January 2008 in relation to the post-1989 forest land in respect of which the application is submitted (including, but not limited to, removal of any existing vegetation prior to planting of the forest species on the land) complied with the provisions of the Resource Management Act 1991, including any plan under that Act, and the Forests Act 1949, as in force at the time that the action was taken; and
+  - **(c)** must be accompanied by a declaration, in the prescribed form, that—
+
+    - **(i)** any action taken by the applicant since 1 January 2008 in relation to the post-1989 forest land in respect of which the application is submitted (including, but not limited to, removal of any existing vegetation before planting of a forest species on the land) complied with the Resource Management Act 1991, including any plan under that Act, or the Forests Act 1949, that was in force at the time the action was taken; and
+
+    - **(ii)** if the post-1989 forest land is subject to a pest management strategy under the Biosecurity Act 1993 that imposes requirements in respect of any forest species on the land, the applicant has—
+
+      - **(A)** complied with the requirements; or
+
+      - **(B)** verified that any other person required to comply with the requirements has done so; and
 
   - **(d)** must be accompanied by any information prescribed by regulations made under this Act.
 
-- **(2)** The chief executive must, in respect of every person who is a participant in respect of an activity listed in Part 1 of Schedule 4, keep a record of the carbon accounting area or areas in respect of which the person is a participant.
+- **(2)** The chief executive must, for every person who is a participant in respect of an activity listed in Part 1 of Schedule 4, keep a record of—
+
+  - **(a)** the carbon accounting area or areas in respect of which the person is a participant; and
+
+  - **(b)** the unit balance of each carbon accounting area in respect of which the person is a participant, as calculated in accordance with section 190(2).
 
 - **(3)** A person who is a participant in respect of an activity listed in Part 1 of Schedule 4—
 
   - **(a)** may apply to the chief executive to—
 
-    - **(i)** add or remove any carbon accounting area to or from the post-1989 forest land in respect of which the person is recorded as a participant; or
+    - **(i)** add or remove any carbon accounting area or areas to or from the post-1989 forest land in respect of which the person is recorded as a participant; or
 
-    - **(ii)** remove post-1989 forest land from a carbon accounting area in respect of which the person is recorded as a participant; and
+    - **(ii)** remove post-1989 forest land from any carbon accounting area or areas in respect of which the person is recorded as a participant; and
 
-  - **(b)** must notify the chief executive if the person ceases to carry out the activity in respect of a carbon accounting area or any land in a carbon accounting area in respect of which the person is recorded as a participant.
+  - **(b)** must, as soon as practicable, notify the chief executive if the person ceases to carry out the activity in respect of a carbon accounting area or any land in a carbon accounting area in respect of which the person is recorded as a participant.
 
 - **(4)** An application or a notice under subsection (3) must be—
 
@@ -46,7 +58,9 @@
 
       - **(B)** if the activity relates to being the holder of a registered forestry right or registered lease, or being a party to a Crown conservation contract in respect of post-1989 forest land, the landowner of the land in the carbon accounting area; and
 
-    - **(ii)** update the participant’s record to reflect the addition of the carbon accounting area and notify the participant accordingly.
+    - **(ii)** update the participant's record to reflect the addition of the carbon accounting area; and
+
+    - **(iii)** notify the participant accordingly.
 
 - **(7)** If the chief executive receives—
 
@@ -72,12 +86,38 @@
 
       - **(B)** if a holder of a registered forestry right or registered lease, or a party to a Crown conservation contract is the participant, the landowner of the post-1989 forest land; and
 
-    - **(ii)** update the participant's record to reflect the changes made to the participant's carbon accounting areas and notify the participant accordingly.
+    - **((ii))** update the participant's record to reflect,—
 
-- **(8)** A change made to the participant’s record under subsection (6)(b)(ii) or (7)(b)(ii) has effect on and from the date of the relevant notice given under subsection (6)(b)(ii) or (7)(b)(ii), as the case may be.
+      - **(A)** if a carbon accounting area is removed or the person has ceased to carry out the activity in respect of all of the carbon accounting area, the removal of the carbon accounting area from the post-1989 forest land in respect of which the person is recorded as a participant; or
 
-- **(9)** Despite section 57(8), a person who has terminated a forest sink covenant registered under section 67ZD of the Forests Act 1949 and then registers as a participant in respect of that land is to be treated as being a participant in respect of the post-1989 forest land from the date the covenant was registered on the land under section 67ZD of the Forests Act 1949.
+      - **(B)** if land has been removed from a carbon accounting area or the person has ceased to carry out the activity in respect of part of a carbon accounting area, a new carbon accounting area constituted from the remaining land and the unit balance of the new carbon accounting area determined in accordance with section 190(3)(b); and
+
+    - **(iii)** notify the participant accordingly.
+
+- **(8)** A change made to the participant's record under subsection (6)(b)(ii) or (7)(b)(ii) has effect on and after the date of the relevant notice given under subsection (6)(b)(iii) or (7)(b)(iii), as the case may be.
+
+- **(9)** Subsection (10) applies if a person terminates a forest sink covenant registered under section 67ZD of the Forests Act 1949 and then registers as a participant in respect of the post-1989 forest land that was covered by the covenant.
+
+- **(10)** If this subsection applies,—
+
+  - **(a)** despite section 57(8), the person registering as a participant is to be treated as being a participant in respect of the land formerly the subject of the covenant on and after the date the covenant was registered on the land under section 67ZD of the Forests Act 1949; and
+
+  - **(b)** for the purposes of sections 189 to 194, any units transferred by or to the Crown in respect of the post-1989 forest land while it was the subject of the forest sink covenant must be treated as New Zealand units transferred for removals or surrendered for emissions from the land under this Act; and
+
+  - **(c)** the post-1989 forest land formerly the subject of the covenant constitutes a single carbon accounting area in respect of which the person is registered as a participant for the purposes of subsection (2).
 
 ## History
 
 - Section 188: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 188(1)(c): substituted, on 8 December 2009, by section 64(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 188(2): substituted, on 8 December 2009, by section 64(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 188(3)(a)(i): amended, on 8 December 2009, by section 64(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 188(3)(a)(ii): amended, on 8 December 2009, by section 64(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 188(3)(b): amended, on 8 December 2009, by section 64(5) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 188(6)(b)(ii): substituted, on 8 December 2009, by section 64(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 188(6)(b)(iii): added, on 8 December 2009, by section 64(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 188(7)(b)(ii): substituted, on 8 December 2009, by section 64(7) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 188(7)(b)(iii): added, on 8 December 2009, by section 64(7) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 188(8): substituted, on 8 December 2009, by section 64(8) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 188(9): substituted, on 8 December 2009, by section 64(9) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 188(10): added, on 8 December 2009, by section 64(9) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

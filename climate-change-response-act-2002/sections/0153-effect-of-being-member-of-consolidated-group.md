@@ -26,10 +26,14 @@
 
     - **(i)** a quarterly emissions return under section 66 for other removal activities of the consolidated group; or
 
-    - **(ii)** submitting an emissions return under section 118 in respect of a participant who is a member of the consolidated group; and
+    - **(ii)** submitting an emissions return under section 187 in respect of an entity who is a member of the consolidated group; and
 
   - **(b)** applies with any necessary modifications to the period of an emissions return in either of those circumstances.
+
+- **(7)** To avoid doubt, an emissions return for a consolidated group or any member of a consolidated group may be submitted only by the nominated entity of the consolidated group.
 
 ## History
 
 - Section 153: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 153(6)(a)(ii): amended, on 8 December 2009, by section 51(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 153(7): added, on 8 December 2009, by section 51(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

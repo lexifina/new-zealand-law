@@ -4,6 +4,8 @@
 
   - **(a)** prescribing the data or other information that must be collected under section 62(a) in respect of an activity, and, if relevant, the mechanism or method by which the data or information must be collected; and
 
+  - **(ab)** authorising, in respect of an activity listed in Part 1 of Schedule 3 or Part 1 of Schedule 4, the chief executive to specify the location where, and the device by which, the data or other information prescribed in accordance with paragraph (a) must be collected; and
+
   - **(b)** prescribing a methodology or methodologies for calculating emissions or removals from an activity for the purposes of section 62(b); and
 
   - **(c)** prescribing the data or other information, or the calculations of emissions or removals, that must be verified by a person or organisation recognised by the chief executive under section 92; and
@@ -59,3 +61,4 @@
 ## History
 
 - Section 163: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 163(1)(ab): inserted, on 8 December 2009, by section 57 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

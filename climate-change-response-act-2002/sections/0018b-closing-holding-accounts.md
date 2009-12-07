@@ -36,6 +36,8 @@
 
   - **(c)** if the chief executive is satisfied that an account holder no longer requires a holding account, make a written submission to the chief executive, before the account is closed, regarding the account holder’s need to retain the account.
 
+- **(7)** The Registrar must give effect to any directions given by the chief executive under subsection (2) in accordance with, and subject to, the procedures set out in this subpart and any regulations made under section 30G.
+
 ## History
 
 - Section 18B: inserted, on 19 November 2007, by section 14 of the Climate Change Response Amendment Act 2006 (2006 No 59).
@@ -46,3 +48,4 @@
 - Section 18B(2)(b)(ii)(B): amended, on 26 September 2008, by section 18(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 18B(2)(b)(ii)(C): amended, on 26 September 2008, by section 18(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 18B(6): substituted, on 26 September 2008, by section 18(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 18B(7): added, on 8 December 2009, by section 12 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

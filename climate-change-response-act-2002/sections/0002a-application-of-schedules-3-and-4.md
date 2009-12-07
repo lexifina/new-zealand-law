@@ -2,9 +2,13 @@
 
 - **(1)** Any provision in this Act that imposes an obligation on, or provides an entitlement to, a person in respect of an activity listed in Schedule 3 or 4—
 
-  - **(a)** does not apply to that person unless the Part or subpart in Schedule 3 or 4 in which the activity is listed applies; and
+  - **(a)** does not apply to that person unless—
 
-  - **(b)** applies subject to sections 217 to 221.
+    - **(i)** the Part or subpart in Schedule 3 or 4 in which the activity is listed applies; and
+
+    - **(ii)** the person, if carrying out an activity listed in subpart 2 or 4 of Part 5 of Schedule 3, falls within a class of persons prescribed in an Order in Council that applies that subpart; and
+
+  - **(b)** applies subject to sections 2C(3), 217 to 221, and 222A to 222D.
 
 - **(2)** Part 1 of Schedule 3 and Parts 1 and 3 of Schedule 4 apply on and after 1 January 2008.
 
@@ -12,36 +16,50 @@
 
 - **(4)** Part 3 of Schedule 3, subpart 1 of Part 4 of Schedule 3, and subpart 1 of Part 2 of Schedule 4 apply on and after 1 January 2010.
 
-- **(5)** Subpart 1 of Part 5 of Schedule 3 applies on and after 1 January 2011, unless repealed under subsection (10) before that date.
+- **(5)** Subpart 1 of Part 5 of Schedule 3 applies on and after 1 January 2011.
 
-- **(6)** Subpart 3 of Part 5 of Schedule 3 applies on and after 1 January 2011, unless repealed under subsection (11) before that date.
+- **(6)** Subpart 3 of Part 5 of Schedule 3 applies on and after 1 January 2011.
 
 - **(7)** Subpart 2 of Part 4 of Schedule 3, Part 6 of Schedule 3, and subpart 3 of Part 2 of Schedule 4 apply on and after 1 January 2011.
 
-- **(8)** Subpart 2 of Part 5 of Schedule 3 applies on and after 1 January 2011 if the Governor-General makes an Order in Council to that effect.
+- **(8)** Subpart 2 of Part 5 of Schedule 3 applies on and after a date appointed by the Governor-General by Order in Council.
 
-- **(9)** Subpart 4 of Part 5 of Schedule 3 applies on and after 1 January 2011 if the Governor-General makes an Order in Council to that effect.
+- **(9)** Subpart 4 of Part 5 of Schedule 3 applies on and after a date appointed by the Governor-General by Order in Council.
 
-- **(10)** If the Governor-General makes an Order in Council under subsection (8), then subsection (5) and subpart 1 of Part 5 of Schedule 3 expire and are repealed.
+- **(10)**
 
-- **(11)** If the Governor-General makes an Order in Council under subsection (9), then subsection (6) and subpart 3 of Part 5 of Schedule 3 expire and are repealed.
+- **(11)**
 
-- **(12)** If, by 30 June 2010, the Governor-General does not make an Order in Council under subsection (8) that applies subpart 2 of Part 5 of Schedule 3, then that subpart and subsection (8) expire and are repealed on 30 June 2010.
+- **(12)**
 
-- **(13)** If, by 30 June 2010, the Governor-General does not make an Order in Council under subsection (9) that applies subpart 4 of Part 5 of Schedule 3, then that subpart and subsection (9) expire and are repealed on 30 June 2010.
+- **(13)**
 
 - **(14)** Subpart 2 of Part 2 of Schedule 4 applies on and after a date to be appointed by the Governor-General by Order in Council.
 
-- **(15)** Subpart 1 of Part 5 of Schedule 4 applies on and after a date no earlier than 1 January 2011 to be appointed by the Governor-General by Order in Council.
+- **(15)**
 
-- **(16)** Subpart 2 of Part 5 of Schedule 4 applies on and after a date no earlier than 1 January 2011 to be appointed by the Governor-General by Order in Council.
+- **(16)**
 
-- **(17)** If, by 31 December 2012, the Governor-General does not make an Order in Council under subsection (15) that applies subpart 1 of Part 5 of Schedule 4, then that subpart and subsection (15) expire and are repealed on 31 December 2012.
+- **(17)**
 
-- **(18)** If, by 31 December 2012, the Governor-General does not make an Order in Council under subsection (16) that applies subpart 2 of Part 5 of Schedule 4, then that subpart and subsection (16) expire and are repealed on 31 December 2012.
+- **(18)**
 
-- **(19)** If, by 31 December 2012, the Governor-General does not make an Order in Council under subsection (15) or (16) that applies subpart 1 or 2 of Part 5 of Schedule 4, as the case may be, then subpart 4 of Part 5 (consisting of sections 213 to 216) expires and is repealed on 31 December 2012.
+- **(19)**
 
 ## History
 
 - Section 2A: inserted, on 26 September 2008, by section 4 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 2A(1): substituted, on 8 December 2009, by section 4(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 2A(5): amended, on 8 December 2009, by section 4(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 2A(6): amended, on 8 December 2009, by section 4(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 2A(8): amended, on 8 December 2009, by section 4(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 2A(9): amended, on 8 December 2009, by section 4(5) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 2A(10): repealed, on 8 December 2009, by section 4(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 2A(11): repealed, on 8 December 2009, by section 4(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 2A(12): repealed, on 8 December 2009, by section 4(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 2A(13): repealed, on 8 December 2009, by section 4(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 2A(15): repealed, on 8 December 2009, by section 4(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 2A(16): repealed, on 8 December 2009, by section 4(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 2A(17): repealed, on 8 December 2009, by section 4(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 2A(18): repealed, on 8 December 2009, by section 4(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 2A(19): repealed, on 8 December 2009, by section 4(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

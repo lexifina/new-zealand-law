@@ -1,14 +1,18 @@
 # Section 108: Matters in relation to which chief executive may decline to make emissions rulings
 
-- **(1)** The chief executive may not make an emissions ruling with respect to a provision that authorises or requires the chief executive to—
+- **(1)** The chief executive may not make an emissions ruling––
 
-  - **(a)** impose or remit a penalty; or
+  - **(a)** with respect to a provision that authorises or requires the chief executive to—
 
-  - **(b)** inquire into the correctness of any return or other information supplied by any person; or
+    - **(i)** impose or remit a penalty; or
 
-  - **(c)** prosecute any person; or
+    - **(ii)** inquire into the correctness of any return or other information supplied by any person; or
 
-  - **(d)** recover any debt owing by any person.
+    - **(iii)** prosecute any person; or
+
+    - **(iv)** recover any debt owing by any person; or
+
+  - **(b)** if the information submitted with the application for the ruling, including (but not limited to) information submitted under section 107(3), raises questions of fact that the chief executive would need to determine in order to make the ruling.
 
 - **(2)** The chief executive may decline to make an emissions ruling if—
 
@@ -33,3 +37,4 @@
 ## History
 
 - Section 108: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 108(1): substituted, on 8 December 2009, by section 36 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

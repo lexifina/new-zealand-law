@@ -2,9 +2,9 @@
 
 - **(1)** This section applies to a person who—
 
-  - **(a)** is a landowner of an area of pre-1990 forest land at the date of issue of the allocation plan referred to in section 71; or
+  - **(a)** is a landowner of an area of pre-1990 forest land at the date of issue of the allocation plan referred to in section 72; or
 
-  - **(b)** was the landowner of an area of pre-1990 forest land that was converted to land that is not forest land between 1 January 2008 and the date of issue of the allocation plan referred to in section 71 at the date of the land’s conversion.
+  - **(b)** was the landowner of an area of pre-1990 forest land that was converted to land that is not forest land between 1 January 2008 and the date of issue of the allocation plan referred to in section 72 at the date of the land’s conversion.
 
 - **(2)** A person to whom this section applies may apply to the chief executive for the area of pre-1990 forest land to be declared exempt land if—
 
@@ -12,7 +12,7 @@
 
   - **(b)** the area was owned on 1 September 2007 by a person or persons who, along with any associated persons, owned in total less than 50 hectares of pre-1990 forest land; and
 
-  - **(c)** no allocation of units to a landowner has been made in respect of the area under an allocation plan under section 71.
+  - **(c)** no allocation of units to a landowner has been made in respect of the area under an allocation plan under section 72.
 
 - **(3)** An application under subsection (2) must—
 
@@ -20,7 +20,7 @@
 
     - **(i)** the date prescribed by regulations made under section 168(1)(ca); or
 
-    - **(ii)** in the absence of a date prescribed by regulations made under section 168(1)(ca), the date specified by public notice given by the chief executive, which must be no later than 1 July 2010; and
+    - **(ii)** in the absence of a date prescribed by regulations made under section 168(1)(ca), the date specified by public notice given by the chief executive; and
 
   - **(b)** be in the prescribed form and accompanied by the prescribed fee (if any); and
 
@@ -63,6 +63,10 @@
 ## History
 
 - Section 183: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 183(1)(a): amended, on 8 December 2009, by section 61(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 183(1)(b): amended, on 8 December 2009, by section 61(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 183(2)(c): amended, on 8 December 2009, by section 61(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 183(3): amended, on 1 July 2009, by section 5(1) of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).
 - Section 183(3)(a): substituted, on 1 July 2009, by section 5(2) of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).
+- Section 183(3)(a)(ii): amended, on 8 December 2009, by section 61(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 183(5): amended, on 1 July 2009, by section 5(3) of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).

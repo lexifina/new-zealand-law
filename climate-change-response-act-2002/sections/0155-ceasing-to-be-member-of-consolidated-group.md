@@ -14,13 +14,17 @@
 
 - **(2)** An entity is treated as having ceased to be a member of a consolidated group,—
 
-  - **(a)** if subsection (1)(a) applies, with effect from the date of receipt by the chief executive of the notice of election to cease to be a member of the consolidated group; and
+  - **(a)** if subsection (1)(a) applies and the notice of election to cease to be a member of the consolidated group is received by the chief executive—
+
+    - **(i)** by 30 September in any year, on and after 1 January of that year; or
+
+    - **(ii)** after 30 September in any year, on and after 1 January of the following year; and
 
   - **(b)** if subsection (1)(b) applies, with effect from the date on which the entity ceased to be a member of the group in respect of which it is eligible to be a member of the consolidated group; and
 
   - **(c)** if subsection (1)(c) applies, with effect from the date the participant’s name is removed from the register of participants under section 58 or 59; and
 
-  - **(d)** if subsection (1)(d) applies, with effect from the date of receipt by the chief executive of the notice under section 152(3) notifying that the entity has ceased to be the nominated entity for the group; and
+  - **(d)** if subsection (1)(d) applies, with effect from the date of receipt by the chief executive of the notice under section 152(3) notifying that the entity has ceased to be the nominated entity for the consolidated group; and
 
   - **(e)** if subsection (1)(e) applies, with effect from the date on which the consolidated group ceased to have a nominated entity.
 
@@ -44,6 +48,22 @@
 
   - **(c)** the member being removed from the register of participants under section 58 or 59.
 
+- **(6)** Subsection (7) applies to an entity that—
+
+  - **(a)** ceases to be a member of a consolidated group but remains a participant; and
+
+  - **(b)** does not have its own holding account.
+
+- **(7)** An entity to which this subsection applies must,—
+
+  - **(a)** immediately upon ceasing to be a member of the consolidated group, apply to open a holding account under section 18A; and
+
+  - **(b)** supply the account number of the holding account, or ensure the account number of the holding account is supplied, to the chief executive within 10 working days of receiving the account number from the Registrar.
+
 ## History
 
 - Section 155: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 155(2)(a): substituted, on 8 December 2009, by section 53(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 155(2)(d): amended, on 8 December 2009, by section 53(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 155(6): added, on 8 December 2009, by section 53(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 155(7): added, on 8 December 2009, by section 53(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

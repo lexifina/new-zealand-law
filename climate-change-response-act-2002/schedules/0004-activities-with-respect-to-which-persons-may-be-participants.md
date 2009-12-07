@@ -1,6 +1,6 @@
 # Schedule 4: Activities with respect to which persons may be participants
 
-*Made under ss 2A, 4(1), 18CC, 18CD, 54, 57, 59, 62, 63, 65 to 67, 73, 74, 76, 89, 92, 107, 118, 143, 150, 154, 157, 160 to 162, 167, 168, 182, 187 to 193, 197 to 202, 208, 221*
+*Made under s 2A*
 
 ### Part 1: Forestry removal activities
 
@@ -72,24 +72,9 @@ Purchasing natural gas from 1 or more participants who mine natural gas where th
 
 ### Part 5: Agriculture
 
-### Subpart 1—Fertiliser
-
-### (applies, subject to sections 218 and 219, if determined by Order in Council)
-
-Purchasing, other than for on-selling, synthetic fertiliser containing nitrogen, where the total synthetic fertiliser purchased exceeds the prescribed amount.
-
-### Subpart 2—Animals
-
-### (applies, subject to sections 218 and 219, if determined by Order in Council)
-
-Farming, raising, growing, or keeping ruminant animals—
-
-- **(a)** for reward; or
-
-- **(b)** for the purpose of trade in those animals, or in animal material or animal products taken or derived from those animals; and
-
-- **(c)** where the total number of animals, or emissions from those animals, exceeds the prescribed amount.
+> Schedule 4 Part 5: repealed, on 8 December 2009, by section 86(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 
 ## History
 
 - Schedule 4: added, on 26 September 2008, by section 52 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Schedule 4 heading: amended, on 8 December 2009, by section 86(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

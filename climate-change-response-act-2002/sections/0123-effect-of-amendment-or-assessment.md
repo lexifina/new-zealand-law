@@ -14,7 +14,7 @@
 
 - **(4)** If the amendment shows that a participant has surrendered too many units, the chief executive must, within 20 working days after the date of the notice under subsection (1), arrange for reimbursement to the participant, in accordance with section 124, of the number of units incorrectly surrendered.
 
-- **(5)** If the amendment or assessment results in an entitlement for a participant to receive New Zealand units for the participant’s removal activities, the chief executive must notify the Minister of Finance under section 64(2) of the entitlement.
+- **(5)** If the amendment or assessment results in an entitlement for a participant to receive New Zealand units for the participant's removal activities, the chief executive must direct the Registrar to transfer the number of New Zealand units to which the participant is entitled to the participant's holding account.
 
 - **(6)** If the amendment shows that a participant was transferred too many New Zealand units for the participant’s removal activities, the participant must, within 90 days after the date of the notice under subsection (1), repay the number of units to which the amendment shows the participant was not entitled by transferring them to a Crown holding account designated by the chief executive.
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 123: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 123(5): substituted, on 8 December 2009, by section 39 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

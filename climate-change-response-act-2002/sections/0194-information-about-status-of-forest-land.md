@@ -8,14 +8,18 @@
 
 - **(2)** A statement under subsection (1) must set out—
 
-  - **(a)** the emissions returns (if any) that have been submitted in respect of the carbon accounting area or areas covered by the information request, and the period covered by those returns; and
+  - **(a)** the emissions returns (if any) that have been submitted in respect of the carbon accounting area or areas covered by the information request since the carbon accounting area or areas were constituted, and the period covered by those returns; and
 
-  - **(b)** the net number of New Zealand units (if any) that have been transferred for removals in respect of each carbon accounting area covered by the information request (determined by subtracting the number of units repaid under section 123(6) or 189(7), if any, from the number of units transferred for removals); and
+  - **(b)** the unit balance of the carbon accounting area or areas covered by the information request.
 
-  - **(c)** the net number of units (if any) that have been surrendered in respect of each carbon accounting area covered by the information request (determined by subtracting the number of units reimbursed under section 124 or 189(7), if any, from the number of units surrendered).
+  - **(c)**
 
-- **(3)** In this section, units transferred for removals, surrendered, repaid, or reimbursed in relation to a carbon accounting area include units that a person would have been entitled to receive or been required to surrender or repay in respect of the carbon accounting area, but that were not actually transferred, surrendered, repaid, or reimbursed because of an election under section 189(8).
+- **(3)**
 
 ## History
 
 - Section 194: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 194(2)(a): amended, on 8 December 2009, by section 67(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 194(2)(b): substituted, on 8 December 2009, by section 67(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 194(2)(c): repealed, on 8 December 2009, by section 67(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 194(3): repealed, on 8 December 2009, by section 67(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

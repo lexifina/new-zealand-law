@@ -18,7 +18,7 @@
 
   - **(d)** the total quantity of emissions and removals reported in emissions returns; and
 
-  - **(e)** subject to subsection (3), the total quantity of emissions by activity and the total quantity of removals by activity reported in emissions returns; and
+  - **(e)** subject to subsections (3) and (4), the total quantity of emissions by activity and the total quantity of removals by activity reported in emissions returns; and
 
   - **(f)** the number of participants who failed to comply with their obligation to—
 
@@ -30,7 +30,7 @@
 
   - **(h)** the total number of New Zealand units transferred for removal activities; and
 
-  - **(i)** the total number of New Zealand units allocated free of charge under any allocation plan.
+  - **(i)** the total number of New Zealand units allocated under subpart 2 less any units repaid.
 
 - **(2)** The chief executive—
 
@@ -38,12 +38,20 @@
 
   - **(b)** may publish the information specified in subsection (1), in whole or in part, at any other time and in whatever manner and format that the chief executive considers appropriate.
 
-- **(3)** The chief executive is not required to publish the information required under subsection (1)(e) in respect of an activity if the chief executive is satisfied that publishing the information would result in the disclosure of a participant’s individual emissions, unless—
+- **(3)** The chief executive is not required to publish the information required under subsection (1)(e) in respect of an activity or the information required under subsection (1)(i) if the chief executive is satisfied that publishing the information would result in the disclosure of a participant’s individual emissions or an eligible person's own allocation, unless—
 
-  - **(a)** the participant to whom the information relates has consented to the publication of the information; or
+  - **(a)** the participant or eligible person to whom the information relates has consented to the publication of the information; or
 
   - **(b)** the information is already in the public domain.
+
+- **(4)** The chief executive is only required to publish the total quantity of emissions and the total quantity of removals in aggregate for the activities in Part 1 of Schedule 4.
 
 ## History
 
 - Section 89: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 89(1)(e): amended, on 8 December 2009, by section 34(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 89(1)(i): substituted, on 8 December 2009, by section 34(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 89(3): amended, on 8 December 2009, by section 34(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 89(3): amended, on 8 December 2009, by section 34(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 89(3)(a): amended, on 8 December 2009, by section 34(5) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 89(4): added, on 8 December 2009, by section 34(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

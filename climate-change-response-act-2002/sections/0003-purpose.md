@@ -10,11 +10,14 @@
 
   - **(b)** provide for the implementation, operation, and administration of a greenhouse gas emissions trading scheme in New Zealand that supports and encourages global efforts to reduce greenhouse gas emissions by assisting New Zealand to meet its international obligations under the Convention and the Protocol, and by reducing New Zealand's net emissions below business-as-usual levels.
 
-- **(2)** For the purposes of this section, **business-as-usual levels** means the levels of New Zealand's greenhouse gas emissions, estimated by a Minister or chief executive with powers or functions under this Act at any particular point in time, as if the greenhouse gas emissions trading scheme provided for under this Act had not been implemented.
+- **(2)**
 
 - **(2)** A person who exercises a power or discretion, or carries out a duty, under this Act must exercise that power or discretion, or carry out that duty, in a manner that is consistent with the purpose of this Act.
+
+- **(3)** For the purposes of this section, **business-as-usual levels** means the levels of New Zealand's greenhouse gas emissions, estimated by a Minister or chief executive with powers or functions under this Act at any particular point in time, as if the greenhouse gas emissions trading scheme provided for under this Act had not been implemented.
 
 ## History
 
 - Section 3(1): substituted, on 26 September 2008, by section 5 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 3 first subsection (2): inserted, on 26 September 2008, by section 5 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 3 first subsection (2): repealed, on 8 December 2009, by section 6(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 3(3): added, on 8 December 2009, by section 6(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

@@ -14,6 +14,9 @@
 
   - **(b)** the date of the expiry or termination of the forestry right, Crown forestry licence, lease, or other agreement relating to the land that is inconsistent with the hectare remaining forest land.
 
+- **(4)** This section applies only if section 4(5) does not apply.
+
 ## History
 
 - Section 181: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 181(4): added, on 8 December 2009, by section 60 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

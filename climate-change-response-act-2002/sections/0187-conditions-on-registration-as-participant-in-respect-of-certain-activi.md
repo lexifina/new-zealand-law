@@ -34,8 +34,20 @@
 
   - **(c)** complies with subsection (1), if applicable.
 
-- **(3)** To avoid doubt, and subject to sections 191 and 193, if there is a person registered as a participant in respect of carrying out an activity listed in Part 1 of Schedule 4 in respect of any post-1989 forest land, no other person may be registered as a participant in respect of carrying out a different activity listed in Part 1 of Schedule 4 in respect of that land.
+- **(3)** To avoid doubt, if there is a person registered as a participant in respect of carrying out an activity listed in Part 1 of Schedule 4 in respect of any post-1989 forest land, no other person may be registered as a participant in respect of carrying out a different activity listed in Part 1 of Schedule 4 in respect of that land.
+
+- **(4)** A person may not be registered as a participant under section 57 in respect of carrying out an activity listed in Part 1 of Schedule 4 in respect of post-1989 forest land unless—
+
+  - **(a)** any action taken by the person in respect of the post-1989 forest land since 1 January 2008 (including, but not limited to, removal of any existing vegetation before planting of a forest species on the land) complied with the Resource Management Act 1991, including any plan under that Act, or the Forests Act 1949 that was in force at the time the action was taken; and
+
+  - **(b)** if the post-1989 forest land is subject to a pest management strategy under the Biosecurity Act 1993 that imposes requirements in respect of any forest species on the land, the person—
+
+    - **(i)** has complied with the requirements; or
+
+    - **(ii)** verified that any other person required to comply with the requirements has done so.
 
 ## History
 
 - Section 187: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 187(3): amended, on 8 December 2009, by section 63(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 187(4): added, on 8 December 2009, by section 63(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

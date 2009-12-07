@@ -6,9 +6,9 @@
 
   - **(b)** prescribing matters in respect of which applications for emissions rulings may be made; and
 
-  - **(c)** prescribing the manner in which 25 or more owners of land may be described in the register of participants under section 56 or 57, for the purposes of section 157(2)(c); and
+  - **(c)**
 
-  - **(ca)** prescribing a date by which an application to the chief executive must be submitted under section 183, which must be no later than 1 July 2010; and
+  - **(ca)** prescribing a date by which an application to the chief executive must be submitted under section 183; and
 
   - **(d)** prescribing forest species that are tree weeds for the purposes of section 184; and
 
@@ -18,9 +18,9 @@
 
   - **(g)** providing for the circumstances in which a notice of the status of forest land must be cancelled by the Registrar-General of Land, a Registrar of the Maori Land Court, or the Registrar of Deeds; and
 
-  - **(h)** prescribing a threshold or amount in respect of the number of animals, the level of emissions, or the volume of synthetic fertiliser for the activities listed in Part 5 of Schedule 4; and
+  - **(h)**
 
-  - **(i)** requiring information to be provided, and prescribing the information that must be provided, to a person who is a participant in respect of an activity listed in Part 5 of Schedule 3 by a person who is a participant in respect of an activity listed in Part 5 of Schedule 4 for the purposes of section 216(3); and
+  - **(i)**
 
   - **(j)** prescribing a format or formats for the keeping of records under section 62(d); and
 
@@ -39,4 +39,8 @@
 ## History
 
 - Section 168: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 168(1)(c): repealed, on 8 December 2009, by section 59(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 168(1)(ca): inserted, on 1 July 2009, by section 4 of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).
+- Section 168(1)(ca): amended, on 8 December 2009, by section 59(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 168(1)(h): repealed, on 8 December 2009, by section 59(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 168(1)(i): repealed, on 8 December 2009, by section 59(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

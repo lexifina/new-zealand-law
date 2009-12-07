@@ -1,6 +1,6 @@
 # Section 24: Priority of registration
 
-- **(1)** A direction given by the Minister of Finance or an application for the registration of a transaction by an account holder must, as soon as practicable, be processed in the chronological order in which it is received by the Registrar.
+- **(1)** A direction given to the Registrar by a Minister or chief executive under a provision of this Act or an application for the registration of a transaction by an account holder must, as soon as practicable, be processed in the chronological order in which it is received by the Registrar.
 
 - **(2)** A direction or an application is received by the Registrar when it is recorded as being downloaded into the computer maintained to operate the unit register.
 
@@ -9,5 +9,6 @@
 ## History
 
 - Section 24(1): substituted, on 26 September 2008, by section 28(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 24(1): amended, on 8 December 2009, by section 18 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 24(2): amended, on 19 November 2007, by section 19(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 24(3): added, on 26 September 2008, by section 28(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

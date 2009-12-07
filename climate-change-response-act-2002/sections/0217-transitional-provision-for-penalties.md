@@ -1,14 +1,16 @@
 # Section 217: Transitional provision for penalties
 
-- **(1)** This section applies to a participant who submits an annual emissions return in respect of the activity in—
+- **(1)** This section applies to a participant who submits an annual emissions return in respect of an activity listed in—
 
-  - **(a)** Part 1 of Schedule 3 that relates to the period from 1 January 2008 to 31 December 2009; or
+  - **(a)** Part 1 of Schedule 3 that relates to the period 1 January 2008 to 31 December 2009; or
 
-  - **(b)** Part 2 of Schedule 3 or Part 3 of Schedule 4 that relates to the year from 1 January 2011 to 31 December 2011; or
+  - **(b)** Part 2, Part 3, or subpart 1 of Part 4 of Schedule 3 or Part 3 or 4 of Schedule 4 that relates to the period 1 January 2010 to 31 December 2010; or
 
-  - **(c)** Part 3 of Schedule 3, subpart 1 of Part 4 of Schedule 3, and Part 4 of Schedule 4 that relates to the year from 1 January 2010 to 31 December 2010; or
+  - **(c)** subpart 2 of Part 4 or Part 6 of Schedule 3 that relates to the period 1 January 2013 to 31 December 2013; or
 
-  - **(d)** subpart 2 of Part 4 of Schedule 3, Part 5 or 6 of Schedule 3, or Part 5 of Schedule 4 that relates to the year from 1 January 2013 to 31 December 2013.
+  - **(d)** subpart 1 or 3 of Part 5 of Schedule 3 that relates to the period 1 January 2015 to 31 December 2015; or
+
+  - **(e)** subpart 2 or 4 of Part 5 of Schedule 3 that relates to the first year in respect of which the participant is required to surrender units for emissions from the activity.
 
 - **(2)** Despite anything in this Act,—
 
@@ -29,3 +31,4 @@
 ## History
 
 - Section 217: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 217(1): substituted, on 8 December 2009, by section 76 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

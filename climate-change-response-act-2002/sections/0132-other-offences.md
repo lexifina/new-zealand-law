@@ -10,9 +10,17 @@
 
   - **(d)** knowingly fails to submit an emissions return when required to do so under section 65, 118, 189, 191, or 193; or
 
-  - **(e)** knowingly fails to keep records as required under section 67; or
+  - **(da)** knowingly fails to comply with the requirements relating to the calculation of, application for, or notification of an annual allocation adjustment or a closing allocation adjustment under section 83 or 84, including when required to comply with section 84(1)(a) to (c) by the chief executive under section 84(2)(c); or
 
-  - **(f)** knowingly provides altered, false, incomplete, or misleading information (including emissions returns) to the chief executive or any other person in respect of any matter in this Part or Part 5; or
+  - **(e)** knowingly fails to keep records as required—
+
+    - **(i)** under section 67 or 86D; or
+
+    - **(ii)** by a fishing allocation plan; or
+
+    - **(iii)** by a pre-1990 forest land allocation plan; or
+
+  - **(f)** knowingly provides altered, false, incomplete, or misleading information (including emissions returns) to the Minister or the chief executive or any other person in respect of any matter in this Part or Part 5; or
 
   - **(g)** wilfully obstructs, hinders, resists, or deceives a person exercising a power conferred on that person under this Part or Part 5; or
 
@@ -29,3 +37,6 @@
 ## History
 
 - Section 132: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 132(1)(da): inserted, on 8 December 2009, by section 43(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 132(1)(e): substituted, on 8 December 2009, by section 43(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 132(1)(f): amended, on 8 December 2009, by section 43(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

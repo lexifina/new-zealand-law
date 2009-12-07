@@ -2,19 +2,21 @@
 
 - **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, exempt any person or class of persons carrying out an activity listed in Schedule 3 from being a participant under this Act in respect of—
 
-  - **(a)** an activity; or
+  - **(a)** the activity; or
 
-  - **(b)** part of an activity; or
+  - **(b)** part of the activity; or
 
-  - **(c)** a proportion of the emissions from an activity; or
+  - **(c)** a proportion of the emissions from the activity; or
 
   - **(d)** a combination of the matters specified in paragraphs (a) to (c).
+
+- **(1A)** An Order in Council made under subsection (1) may specify any terms and conditions (including, but not limited to, terms and conditions imposing geographical or operational restrictions) that the Governor-General thinks fit.
 
 - **(2)** Before recommending the making of an order under subsection (1), the Minister must be satisfied that—
 
   - **(a)** the order will not materially undermine the environmental integrity of the greenhouse gas emissions trading scheme established under this Act; and
 
-  - **(b)** the costs of making the order do not exceed the benefits of not making the order.
+  - **(b)** the costs of making the order do not exceed the benefits of making the order.
 
 - **(3)** In determining whether to recommend the making of an order under subsection (1), the Minister must have regard to the following matters:
 
@@ -53,3 +55,8 @@
 ## History
 
 - Section 60: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 60(1)(a): amended, on 8 December 2009, by section 27(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 60(1)(b): amended, on 8 December 2009, by section 27(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 60(1)(c): amended, on 8 December 2009, by section 27(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 60(1A): inserted, on 8 December 2009, by section 27(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 60(2)(b): amended, on 8 December 2009, by section 27(5) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

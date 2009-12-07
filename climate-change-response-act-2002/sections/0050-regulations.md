@@ -70,6 +70,16 @@
 
   - **(c)** the Protocol.
 
+- **(8)** The Governor-General may, by Order in Council, make regulations—
+
+  - **(a)** amending Schedule 1 by making any amendments to the text of the Convention set out in that schedule as are required to bring the text up to date:
+
+  - **(b)** revoking Schedule 1 and substituting a new schedule setting out in an up-to-date form the text of the Convention:
+
+  - **(c)** amending Schedule 2 by making any amendments to the text of the Protocol set out in that schedule as are required to bring the text up to date:
+
+  - **(d)** revoking Schedule 2 and substituting a new schedule setting out in an up-to-date form the text of the Protocol.
+
 ## History
 
 - Section 50(1)(a): repealed, on 26 September 2008, by section 47(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -85,3 +95,4 @@
 - Section 50(2): amended, on 26 September 2008, by section 47(11) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 50(3): amended, on 26 September 2008, by section 47(11) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 50(5): substituted, on 26 September 2008, by section 47(12) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(8): added, on 8 December 2009, by section 21 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

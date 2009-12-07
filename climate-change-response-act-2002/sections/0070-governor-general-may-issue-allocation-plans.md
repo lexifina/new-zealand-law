@@ -1,0 +1,17 @@
+# Section 70: Governor-General may issue allocation plans
+
+- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, issue an allocation plan providing for the matters in section 72 or 74.
+
+- **(2)** The allocation plan must—
+
+  - **(a)** comply with any relevant requirements specified in this subpart; and
+
+  - **(b)** be presented to the House of Representatives as soon as practicable after it is issued, along with, in the case of the fishing allocation plan, the report provided to the Minister under section 76(5) and any of the Minister's decisions on the recommendations contained in the report.
+
+- **(3)** An allocation plan comes into force on the day after the date it is presented to the House of Representatives.
+
+- **(4)** An allocation plan is a regulation for the purposes of the Regulations (Disallowance) Act 1989 and for the purposes of the Acts and Regulations Publication Act 1989.
+
+## History
+
+- Section 70: substituted, on 8 December 2009, by section 32 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

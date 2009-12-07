@@ -1,16 +1,16 @@
 # Section 161: Appointment and conduct of review panel
 
-- **(1)** When appointing members to a review panel under section 160, the Minister responsible for the administration of the Act must—
+- **(1)** When appointing members to a review panel under section 160, the Minister responsible for the administration of this Act must—
 
-  - **(a)** ensure there are a minimum of 3 and maximum of 7 members; and
+  - **(a)** ensure that there are a minimum of 3 and a maximum of 7 members; and
 
-  - **(b)** ensure the majority of members are not employees of a Department as defined in the State Sector Act 1998; and
+  - **(b)** ensure that the majority of the members are not employees under the State Sector Act 1988; and
 
-  - **(c)** consider whether the members have, in the Minister's opinion, the appropriate knowledge, skill, and experience, including with respect to—
+  - **(c)** consider whether the members have, in the Minister's opinion, the appropriate knowledge, skill, and experience to conduct the review, including knowledge, skill, and experience of—
 
     - **(i)** this Act; and
 
-    - **(ii)** New Zealand’s international obligations under the Protocol and the Convention and any other relevant international agreement; and
+    - **(ii)** New Zealand's international obligations under the Protocol and the Convention and any other relevant international agreement; and
 
     - **(iii)** the operation of the emissions trading scheme established under this Act, including its environmental, social, and economic effects; and
 
@@ -18,14 +18,22 @@
 
 - **(2)** The Minister must, by written notice to the panel, specify the terms of reference for the review to be conducted by the panel.
 
-- **(3)** A review panel must complete a draft report on the review and provide the report to the Minister responsible for the administration of the Act at least 1 month prior to completion of the final report.
+- **(3)** A review panel must complete a draft report on the review and provide the report to the Minister responsible for the administration of this Act at least 1 month before the date on which the review is required to be completed under section 160.
 
-- **(4)** In conducting a review, the panel—
+- **(4)** The review panel must—
+
+  - **(a)** allow the Minister at least 10 working days within which to respond to and comment on the contents of the draft report; and
+
+  - **(b)** after considering the Minister's response and comments (if any), prepare a final report and provide it to the Minister by the date on which the review is required to be completed under section 160.
+
+- **(5)** In conducting a review, the review panel—
 
   - **(a)** must establish a procedure that is appropriate, fair in the circumstances, and in accordance with the terms of reference for the review; and
 
-  - **(b)** may call for submissions.
+  - **(b)** must consult persons (or their representatives) that appear to the panel likely to have an interest in the review; and
+
+  - **(c)** may call for submissions.
 
 ## History
 
-- Section 161: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 161: substituted, on 8 December 2009, by section 56 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

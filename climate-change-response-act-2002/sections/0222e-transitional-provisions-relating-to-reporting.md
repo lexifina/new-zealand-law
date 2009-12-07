@@ -1,0 +1,19 @@
+# Section 222E: Transitional provisions relating to reporting
+
+- **(1)** In the period beginning on the date this section comes into force and ending with the close of 31 January 2014, the information that can be obtained by a search of the unit register in accordance with section 27(2)(c) must include—
+
+  - **(a)** the total quantity of New Zealand units issued during the relevant year; and
+
+  - **(b)** the total quantity of New Zealand units issued under section 68 in that year; and
+
+  - **(c)** the total quantity of New Zealand units issued under section 222D in that year.
+
+- **(2)** In the period from the date this section comes into force until 30 June 2013, the chief executive must publish, in accordance with section 89(2),—
+
+  - **(a)** the total sum of money paid to a Crown bank account in accordance with section 222C(2)(a)(ii) or (iii)(B); and
+
+  - **(b)** the total sum of money paid by the chief executive in accordance with section 222C(2)(b)(ii) or (iii)(B).
+
+## History
+
+- Section 222E: inserted, on 8 December 2009, by section 81 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

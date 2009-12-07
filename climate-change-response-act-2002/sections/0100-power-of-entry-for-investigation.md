@@ -1,6 +1,6 @@
 # Section 100: Power of entry for investigation
 
-- **(1)** An enforcement officer may enter land or premises (excluding any dwellinghouse or marae) at any reasonable time during the ordinary hours of business to investigate whether a person is complying with this Part and Part 5.
+- **(1)** An enforcement officer may enter land or premises (excluding any dwellinghouse or marae) at any reasonable time during the ordinary hours of business to investigate whether a person is complying with this Part or Part 5.
 
 - **(2)** During an investigation, an enforcement officer may—
 
@@ -31,3 +31,4 @@
 ## History
 
 - Section 100: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 100(1): amended, on 8 December 2009, by section 35 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

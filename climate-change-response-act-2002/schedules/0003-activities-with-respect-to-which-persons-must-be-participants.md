@@ -1,6 +1,6 @@
 # Schedule 3: Activities with respect to which persons must be participants
 
-*Made under ss 2A, 4(1), 18CC, 18CD, 30F, 54 to 56, 59, 60, 62, 63, 65, 67, 73, 74, 76, 89, 92, 107, 118, 129, 150, 157, 158, 160, 168, 180 to 182, 186, 187, 196, 198, 201, 202, 204 to 207, 213, 216 to 219, 221*
+*Made under s 2A*
 
 ### Part 1: Forestry
 
@@ -56,7 +56,7 @@ Producing glass using soda ash.
 
 Producing gold.
 
-Producing cable using a nitrogen cure process.
+> Schedule 3 Part 4 subpart 1: amended, on 8 December 2009, by section 85(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 
 ### Subpart 2
 
@@ -84,7 +84,9 @@ Importing or manufacturing synthetic fertilisers containing nitrogen.
 
 ### (applies, subject to sections 218 and 219, from 1 January 2011, if determined by Order in Council)
 
-Purchasing, other than for on-selling, synthetic fertiliser containing nitrogen.
+Purchasing, other than for on-selling, synthetic fertiliser containing nitrogen for application to land.
+
+> Schedule 3 Part 5 subpart 2: amended, on 8 December 2009, by section 85(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 
 ### Subpart 3—Animals (processor)
 
@@ -97,6 +99,12 @@ Slaughtering ruminant animals, pigs, horses, or poultry by a person who—
 - **(b)** is not a retail butcher, as defined in section 4(1) of the Animal Products Act 1999.
 
 Dairy processing of milk or colostrum.
+
+Exporting from New Zealand live cattle, sheep, or pigs in accordance with an animal welfare export certificate.
+
+Producing eggs by a person who is the operator of a risk management programme registered under the Animal Products Act 1999.
+
+> Schedule 3 Part 5 subpart 3: amended, on 8 December 2009, by section 85(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 
 ### Subpart 4—Animals (farmer)
 
@@ -117,3 +125,4 @@ Operating a disposal facility.
 ## History
 
 - Schedule 3: added, on 26 September 2008, by section 52 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Schedule 3 heading: amended, on 8 December 2009, by section 85(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

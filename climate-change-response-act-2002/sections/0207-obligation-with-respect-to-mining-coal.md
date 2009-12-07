@@ -1,6 +1,6 @@
 # Section 207: Obligation with respect to mining coal
 
-A participant who carries out the activity of mining coal, where the volume of coal mined exceeds 2 000 tonnes in a year, listed in Part 3 of Schedule 3—
+A participant who carries out the activity of mining coal, where the volume of coal mined exceeds 2 000 tonnes in a year, listed in Part 3 of Schedule 3—
 
 - **(a)** is not required to surrender units in respect of any carbon dioxide emissions from any coal that is exported:
 

@@ -4,11 +4,19 @@
 
   **account number** means a unique account number assigned to a holding account by the Registrar under section 15(1)(a)
 
-  **allocation plan** means an allocation plan issued under section 79 or 80
+  **allocate**, in relation to New Zealand units,—
+
+  - **(a)** means the allocation or provisional allocation of New Zealand units; but
+
+  - **(b)** does not include the transfer of New Zealand units
+
+  **allocation plan** means an allocation plan issued under section 70
 
   **animal material** has the same meaning as in section 4(1) of the Animal Products Act 1999
 
   **animal product** has the same meaning as in section 4(1) of the Animal Products Act 1999
+
+  **animal welfare export certificate** means an animal welfare export certificate issued under section 46 of the Animal Welfare Act 1999
 
   **approved overseas unit** means a unit, other than a Kyoto unit,—
 
@@ -24,13 +32,17 @@
 
   **associated person** has the meaning given to it by subsection (3)
 
+  **Australian eligible industrial activity** means an activity that is, or is likely to be, specified as an emissions-intensive trade-exposed activity in respect of which a person may be allocated emissions units under Australian law
+
   **cancel**, in relation to a unit, means the transfer of the unit to a cancellation account in the Registry with the effect specified in section 18CA(1)
 
   **carbon accounting area** means an area of post-1989 forest land that—
 
   - **(a)** is defined by a person who is registered or has applied to register as a participant under section 57 in relation to an activity listed in Part 1 of Schedule 4; and
 
-  - **(b)** meets any relevant criteria specified in regulations made under this Act
+  - **(b)** meets any relevant criteria specified in regulations made under this Act; or
+
+  - **(c)** is constituted as a carbon accounting area by operation of section 188(7)(b) or 192(3)(b)
 
   **carbon dioxide equivalent**, in relation to a gas in Annex A of the Protocol, means the amount, in tonnes, of carbon dioxide that would produce the same global warming as the amount of that gas, calculated by multiplying the tonnes of that gas by its global warming potential (as determined under Article 5.3 of the Protocol)
 
@@ -40,7 +52,7 @@
 
   **certified emission reduction unit** means a unit derived from a clean development mechanism project, issued by the CDM registry, and designated as a certified emission reduction unit by the CDM registry
 
-  **chief executive**, in relation to a Part, means the chief executive of the department that is, with the authority of the Prime Minister, responsible for the administration of the Part
+  **chief executive**, in relation to a Part or subpart, means the chief executive of the department that is, with the authority of the Prime Minister, responsible for the administration of the Part or subpart
 
   **chief executive responsible for the administration of this Act** means the chief executive of the department that is, with the authority of the Prime Minister, responsible for the administration of this Act
 
@@ -66,13 +78,25 @@
 
   **Conference of the Parties** means the Conference of the Parties to the Convention
 
-  **Convention** means the United Nations Framework Convention on Climate Change done at New York on 9 May 1992, a copy of the English text of which is set out in Schedule 1
+  **consolidated group** means a consolidated group formed under section 150
+
+  **Convention**—
+
+  - **(a)** means the United Nations Framework Convention on Climate Change done at New York on 9 May 1992, a copy of the English text of which is set out in Schedule 1; and
+
+  - **(b)** includes any amendments made to the Convention that are, or will become, binding on New Zealand from time to time
 
   **conversion account** means an account in the Registry used for the purpose of converting New Zealand units into assigned amount units
 
   **convert**, in relation to a New Zealand unit, means the transfer of the unit to a conversion account in the Registry with the effect specified in section 18CA(5)
 
   **Crown conservation contract** means a written agreement with the Crown (including a concession granted in accordance with Part 3B of the Conservation Act 1987) for the removal and storage of greenhouse gases on post-1989 forest land that is Crown land managed or administered under the Conservation Act 1987 or any of the Acts listed in Schedule 1 of that Act
+
+  **Crown holding account**—
+
+  - **(a)** means a holding account that is established and held by the Crown in accordance with a direction of the Minister of Finance under section 6; and
+
+  - **(b)** does not include a holding account opened by any other person on behalf of the Crown under section 18A
 
   **Crown land** has the same meaning as in section 2(1) of the Crown Minerals Act 1991
 
@@ -118,9 +142,29 @@
 
   - **(e)** any photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
 
-  **draft allocation plan** means a draft allocation plan prepared under section 78
-
   **elect**, in relation to a sink activity under Article 3.4 of the Protocol, means that a Party has advised the Secretariat of its intention to report to the Secretariat on that activity for the purpose of compliance with that Party's obligations under Article 3.1 of the Protocol
+
+  **eligible activity** means—
+
+  - **(a)** an eligible agricultural activity; or
+
+  - **(b)** an eligible industrial activity
+
+  **eligible agricultural activity** means an activity or subclass of an activity listed in Part 5 of Schedule 3 in respect of which a person is required to surrender units for emissions under this Act
+
+  **eligible industrial activity** means an activity that is specified as an eligible industrial activity in regulations made under section 161A
+
+  **eligible land** means pre-1990 forest land (other than land that has been declared to be exempt land under section 183 or 184)
+
+  **eligible person** means a person who meets any requirements for receiving an allocation of New Zealand units specified in, as relevant,—
+
+  - **(a)** section 80(1):
+
+  - **(b)** section 85(1):
+
+  - **(c)** any regulations made under this Act:
+
+  - **(d)** an allocation plan
 
   **emission reduction unit** means a unit derived from a joint implementation project, issued by converting an assigned amount unit or removal unit, and designated as an emission reduction unit by—
 
@@ -166,23 +210,27 @@
 
   **farm dairy** has the same meaning as in section 4(1) of the Animal Products Act 1999
 
+  **financial year** has the same meaning as in section 2(1) of the Public Finance Act 1989
+
   **first commitment period** means the commitment period from 1 January 2008 to 31 December 2012 (inclusive)
+
+  **fishing allocation plan** means the allocation plan that provides for the matters specified in section 74
 
   **Food Standards Code** has the same meaning as in section 4(1) of the Animal Products Act 1999
 
   **forest land**—
 
-  - **(a)** means an area of land of at least 1 hectare that has, or is likely when the forest species reach maturity to have, tree crown cover from forest species of more than 30% in each hectare; and
+  - **(a)** means an area of land of at least 1 hectare that has, or is likely to have, tree crown cover from forest species of more than 30% in each hectare; and
 
   - **(b)** includes an area of land that temporarily does not meet the requirements specified in paragraph (a) because of human intervention or natural causes but that is likely to revert to land that meets the requirements specified in paragraph (a); but
 
   - **(c)** does not include—
 
-    - **(i)** a shelter belt of forest species, where the tree crown cover at maturity has, or is likely to have, an average width of less than 30 metres; or
+    - **(i)** a shelter belt of forest species, where the tree crown cover has, or is likely to have, an average width of less than 30 metres; or
 
-    - **(ii)** an area of land where the forest species have, or are likely to have, a tree crown cover at maturity of an average width of less than 30 metres, unless the area is contiguous with land that meets the requirements specified in paragraph (a) or (b)
+    - **(ii)** an area of land where the forest species have, or are likely to have, a tree crown cover of an average width of less than 30 metres, unless the area is contiguous with land that meets the requirements specified in paragraph (a) or (b)
 
-  **forest species** means a tree species capable of reaching at least 5 metres in height at maturity in the place where it is located
+  **forest species** means a tree species capable of reaching at least 5 metres in height at maturity in the place where it is located, but does not include tree species grown or managed primarily for the production of fruit or nut crops
 
   **general cancellation account** means an account in the Registry for the purpose of holding units on behalf of the Crown that are cancelled for any reason other than sink activities being a source of emissions or a determination that New Zealand is not in compliance with Article 3.1 of the Protocol
 
@@ -250,6 +298,8 @@
 
   **Maori land** has the same meaning as in section 4 of Te Ture Whenua Maori Act 1993
 
+  **member**, in relation to an unincorporated body, means a partner, joint venturer, trustee, joint owner of land, or other member of the body
+
   **merchantable timber** means timber from the stem of a tree more than 10 years old, other than—
 
   - **(a)** the stump; and
@@ -273,6 +323,8 @@
   - **(c)** coal seam gas
 
   **New Zealand unit** means a unit issued by the Registrar and designated as a New Zealand unit
+
+  **nominated entity**, in relation to a consolidated group, means an entity appointed under section 150(4)(b) or 152(3)(b) as the nominated entity of a consolidated group
 
   **non-compliance cancellation account** means an account in the Registry for the purpose of holding any units on behalf of the Crown that are cancelled as a result of a determination that New Zealand is not in compliance with Article 3.1 of the Protocol
 
@@ -302,7 +354,7 @@
 
   - **(a)** was not forest land on 31 December 1989; or
 
-  - **(b)** was forest land on 31 December 1989 but was deforested between 1 January 1990 and 31 December 2007; or
+  - **(b)** was forest land on 31 December 1989 but was deforested in the period beginning on 1 January 1990 and ending on 31 December 2007; or
 
   - **(c)** was pre-1990 forest land, other than exempt land,—
 
@@ -332,6 +384,8 @@
 
     - **(ii)** was declared to be exempt land, has been deforested, and the number of units that would have been required to be surrendered in respect of an activity listed in Part 1 of Schedule 3 had the land not been exempt land have been surrendered under section 187(2)(b)
 
+  **pre-1990 forest land allocation plan** means an allocation plan that provides for the matters specified in section 72
+
   **previous commitment period** means a commitment period, including (but not limited to) the first commitment period, that—
 
   - **(a)** is specified or determined under the Protocol; and
@@ -342,7 +396,13 @@
 
   **production land** means any land used for the production of primary products (including agricultural, pastoral, horticultural, and forestry products); but does not include any buildings
 
-  **Protocol** means the Protocol to the United Nations Framework Convention on Climate Change done at Kyoto on 11 December 1997, a copy of the English text of which is set out in Schedule 2
+  **Protocol**—
+
+  - **(a)** means the Protocol to the United Nations Framework Convention on Climate Change done at Kyoto on 11 December 1997, a copy of the English text of which is set out in Schedule 2; and
+
+  - **(b)** includes any amendments made to the Protocol that are, or will become, binding on New Zealand from time to time
+
+  **provisional allocation** means a provisional allocation made under section 81
 
   **public notice** means a notice published in a daily newspaper in each of the cities of Auckland, Wellington, Christchurch, and Dunedin, and made accessible via the Internet
 
@@ -414,6 +474,8 @@
 
   **sink cancellation account** means an account in the Registry for the purpose of holding units that the Minister of Finance has cancelled on behalf of the Crown as a result of sink activities resulting in a net source of emissions
 
+  **solid biofuel** means wood, wood waste, sulphate lyes, or charcoal
+
   **subsequent commitment period** means a commitment period that—
 
   - **(a)** is specified or determined under the Protocol; and
@@ -434,13 +496,41 @@
 
   **temporary certified emission reduction unit** means a unit derived from a clean development mechanism project issued by the CDM registry, and designated as a temporary certified emission reduction unit by the CDM registry
 
+  **unincorporated body**—
+
+  - **(a)** means an unincorporated body of persons; and
+
+  - **(b)** includes (but is not limited to)—
+
+    - **(i)** a partnership, a joint venture, or the trustees of a trust; and
+
+    - **(ii)** if land, a lease, a forestry right, or a Crown conservation contract is not owned, held, or entered into by a partnership, joint venture, or the trustees of a trust, 3 or more joint—
+
+      - **(A)** landowners; or
+
+      - **(B)** leaseholders; or
+
+      - **(C)** holders of a registered forestry right; or
+
+      - **(D)** parties to a Crown conservation contract; but
+
+  - **(c)** does not, unless they are partners, joint venturers, or trustees of a trust, include 2 joint—
+
+    - **(i)** landowners; or
+
+    - **(ii)** leaseholders; or
+
+    - **(iii)** holders of a registered forestry right; or
+
+    - **(iv)** parties to a Crown conservation contract
+
   **unit** means a Kyoto unit, a New Zealand unit, or an approved overseas unit
 
-  **waste** means any thing that—
+  **waste** means any thing that has been disposed of or discarded—
 
-  - **(a)** has been disposed of or discarded; and
+  - **(a)** including (but not limited to) any disposed of or discarded thing that is defined by its composition or source (for example, organic waste, electronic waste, or construction and demolition waste); but
 
-  - **(b)** includes waste that is defined by its composition or source (for example, organic waste, electronic waste, or construction and demolition waste)
+  - **(b)** excluding any solid biofuel combusted for the purposes of generating electricity or industrial heat
 
   **year** means a calendar year ending on 31 December.
 
@@ -468,29 +558,40 @@
 
   - **(c)** removed from the land for any other reason.
 
-- **(5)** Pre-1990 forest land, in respect of which conversion to land that is not forest land had commenced prior to 31 December 2007, is to be treated as deforested on 31 December 2007 if, on that date, the land had—
+- **(5)** Despite anything in this Act, a hectare of land is not to be treated as pre-1990 forest land if,—
 
-  - **(a)** no standing exotic forest species (dead or alive), other than a strip of standing exotic forest species that had, or was likely at maturity to have, tree crown cover of an average width of less than 30 metres; and
+  - **(a)** on 1 January 2008, the land had—
 
-  - **(b)** no other merchantable timber from exotic forest species.
+    - **(i)** no standing exotic forest species (dead or alive), other than a strip of standing exotic forest species that had, or was likely to have, tree crown cover of an average width of less than 30 metres; and
+
+    - **(ii)** no other merchantable timber from exotic forest species; and
+
+  - **(b)** 4 years after the date on which the land met the conditions in paragraph (a), it is not forest land and no allocation has been made in respect of the land under the pre-1990 forest land allocation plan.
 
 ## History
 
 - Section 4(1) *account number*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *allocate*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *allocation plan*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *allocation plan*: amended, on 8 December 2009, by section 8(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *animal material*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *animal product*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *animal welfare export certificate*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *approved overseas unit*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *assigned amount unit*: amended, on 26 September 2008, by section 6(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *associated person*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *Australian eligible industrial activity*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *cancel*: substituted, on 26 September 2008, by section 6(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *carbon accounting area*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *carbon accounting area* paragraph (b): amended, on 8 December 2009, by section 8(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) *carbon accounting area* paragraph (c): added, on 8 December 2009, by section 8(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *carbon dioxide equivalent*: amended, on 26 September 2008, by section 6(5) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *carry-over*: amended, on 26 September 2008, by section 6(6)(a) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *carry-over*: amended, on 26 September 2008, by section 6(6)(b) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *carry-over*: amended, on 1 August 2003, by section 5(1)(a) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *certified emission reduction unit*: amended, on 26 September 2008, by section 6(7) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *chief executive*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *chief executive*: amended, on 8 December 2009, by section 8(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *chief executive responsible for the administration of this Act*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *clean development mechanism project*: amended, on 1 August 2003, by section 5(1)(b) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *clear*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -498,9 +599,12 @@
 - Section 4(1) *commitment period*: repealed, on 1 August 2003, by section 5(3) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *commitment period reserve*: amended, on 26 September 2008, by section 6(8) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *commitment period reserve* paragraph (b): amended, on 26 September 2008, by section 6(9) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *consolidated group*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) *Convention*: substituted, on 8 December 2009, by section 8(5) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *conversion account*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *convert*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *Crown conservation contract*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *Crown holding account*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *Crown land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *dairy processing*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *deforest*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -508,7 +612,12 @@
 - Section 4(1) *disposal facility*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *dispose*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *document*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *draft allocation plan*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *draft allocation plan*: repealed, on 8 December 2009, by section 8(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) *eligible activity*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) *eligible agricultural activity*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) *eligible industrial activity*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) *eligible land*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) *eligible person*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *emission reduction unit*: amended, on 26 September 2008, by section 6(10) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *emissions*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *emissions return*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -519,10 +628,16 @@
 - Section 4(1) *expire* or *expiry*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *export*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *farm dairy*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *financial year*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *first commitment period*: inserted, on 1 August 2003, by section 5(3) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 4(1) *fishing allocation plan*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *Food Standards Code*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *forest land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *forest land* paragraph (a): amended, on 8 December 2009, by section 8(7) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) *forest land* paragraph (c)(i): amended, on 8 December 2009, by section 8(8) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) *forest land* paragraph (c)(ii): amended, on 8 December 2009, by section 8(9) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *forest species*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *forest species*: amended, on 8 December 2009, by section 8(10) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *group*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *holding account*: amended, on 26 September 2008, by section 6(11) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *holding account*: amended, on 1 August 2003, by section 5(1)(c) of the Climate Change Response Amendment Act 2006 (2006 No 59).
@@ -539,6 +654,7 @@
 - Section 4(1) *long-term certified emission reduction unit*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *long-term certified emission reduction unit*: amended, on 26 September 2008, by section 6(15) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *Maori land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *member*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *merchantable timber*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *mining*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *Minister*: substituted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -547,15 +663,20 @@
 - Section 4(1) *Minister responsible for the Registry*: repealed, on 26 September 2008, by section 6(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *natural gas*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *New Zealand unit*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *nominated entity*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *obligation fuel*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *obligation jet fuel*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *operating*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *overseas registry* paragraph (c): added, on 26 September 2008, by section 6(16) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *participant*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *post-1989 forest land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *post-1989 forest land* paragraph (b): amended, on 8 December 2009, by section 8(11) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *pre-1990 forest land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *pre-1990 forest land allocation plan*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *previous commitment period*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *primary representative*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *Protocol*: substituted, on 8 December 2009, by section 8(12) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) *provisional allocation*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *public notice*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *recover*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *recycle*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -570,15 +691,17 @@
 - Section 4(1) *retire*: substituted, on 26 September 2008, by section 6(20) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *retirement account*: amended, on 26 September 2008, by section 6(21) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *reuse*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *solid biofuel*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *subsequent commitment period*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *surrender*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *surrender account*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *temporary certified emission reduction replacement account*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *temporary certified emission reduction unit*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *temporary certified emission reduction unit*: amended, on 26 September 2008, by section 6(22) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *unincorporated body*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *unit*: substituted, on 26 September 2008, by section 6(23) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *waste*: added, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *waste*: substituted, on 8 December 2009, by section 8(13) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *year*: added, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(3): added, on 26 September 2008, by section 6(24) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(4): added, on 26 September 2008, by section 6(24) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(5): added, on 26 September 2008, by section 6(24) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(5): substituted, on 8 December 2009, by section 8(14) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

@@ -8,7 +8,7 @@
 
 - **(2)** Section 65(2) and (3) apply to the return submitted under subsection (1)(b) with all necessary modifications, as if each reference to a year were a reference to the period commencing on 1 January 2008 and ending on 31 December 2009.
 
-- **(2A)** A participant referred to in subsection (1) must, by 30 April 2011 but not before 1 January 2011, surrender the number of units listed in the participant’s assessment in the emissions return submitted under subsection (1)(b) in relation to the activity.
+- **(2A)** A participant referred to in subsection (1) must, by 31 May 2011 but not before 1 January 2011, surrender the number of units listed in the participant’s assessment in the emissions return submitted under subsection (1)(b) in relation to the activity.
 
 - **(3)** For all other purposes of this Act, the emissions return submitted under subsection (1)(b) is to be treated as an annual emissions return required to be submitted under section 65.
 
@@ -26,6 +26,7 @@
 - Section 196(1): amended, on 1 July 2009, by section 6(1) of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).
 - Section 196(2): amended, on 1 July 2009, by section 6(2) of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).
 - Section 196(2A): inserted, on 1 July 2009, by section 6(3) of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).
+- Section 196(2A): amended, on 8 December 2009, by section 68 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 196(3): amended, on 1 July 2009, by section 6(4) of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).
 - Section 196(5): amended, on 1 July 2009, by section 6(5) of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).
 - Section 196(7): added, on 1 July 2009, by section 6(6) of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).

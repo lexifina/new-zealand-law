@@ -12,10 +12,12 @@
 
     - **(i)** participant in relation to the activity; or
 
-    - **(ii)** a person engaged in a joint activity in accordance with section 157; or
+    - **(ii)** member of an unincorporated body; or
 
-    - **(iii)** a member of a consolidated group under section 150, if the associated person qualifies to be a member of a consolidated group.
+    - **(iii)** member of a consolidated group under section 150, if the associated person qualifies to be a member of a consolidated group.
 
 ## History
 
 - Section 55: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 55(3)(b)(ii): substituted, on 8 December 2009, by section 23(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 55(3)(b)(iii): amended, on 8 December 2009, by section 23(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
