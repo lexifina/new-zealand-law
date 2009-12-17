@@ -18,11 +18,21 @@
 
   **college of education** means, subject to subsection (3), a body referred to in section 162(1)(b) or a body established as a college of education under section 162(2)
 
+  **combined council** means a body constituted under section 222AM
+
   **Commission** means the Tertiary Education Commission established under section 159C
+
+  **constitutents**, in relation to an institution, means the people who (by virtue of section 163) constitute it
 
   **council**, in relation to an institution, means the body that governs the institution in accordance with section 165
 
   **course of study or training**, in relation to an institution, means a course of study or training leading to an award
+
+  **designated polytechnic**,—
+
+  - **(a)** after 28 February 2010 and before 1 May 2010, means a polytechnic designated for the purposes of Part 15A by the Governor-General by Order in Council:
+
+  - **(b)** on or after 1 May 2010, means any polytechnic
 
   **domestic student**, at any time, means a person who is then—
 
@@ -108,6 +118,12 @@
 
   - **(b)** a body established as a polytechnic under section 162(2)
 
+  **polytechnic council**—
+
+  - **(a)** means the council of a polytechnic; and
+
+  - **(b)** includes a combined council
+
   **private training establishment** means an establishment, other than an institution, that provides post-school education or vocational training
 
   **proceeding** means any legal or administrative proceeding, and includes an arbitration
@@ -115,6 +131,12 @@
   **proposed plan** means a proposed plan in relation to which an organisation is seeking funding approval
 
   **Qualifications Authority** means the New Zealand Qualifications Authority established by Part 20
+
+  **reconstitution day**,—
+
+  - **(a)** in relation to a polytechnic designated for the purposes of Part 15A by the Governor-General by Order in Council, means the day on which the order comes into force:
+
+  - **(b)** in relation to any other polytechnic, means 1 May 2010
 
   **Regional Employment and Access Council** means a council of that name established under section 7 of the Access Training Scheme Act 1988
 
@@ -179,7 +201,10 @@
 - Section 159(1) *association of students*: repealed, on 8 July 2000, by section 26(6) of the Education Amendment Act 2000 (2000 No 21).
 - Section 159(1) *charter*: repealed, on 1 January 2008, by section 6(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) *Chief Review Officer*: repealed, on 25 June 1993, by section 26(1) of the Education Amendment Act 1993 (1993 No 51).
+- Section 159(1) *combined council*: inserted, on 18 December 2009, by section 4 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) *Commission*: inserted, on 1 January 2003, by section 7(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159(1) *constitutents*: inserted, on 18 December 2009, by section 4 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 159(1) *designated polytechnic*: inserted, on 18 December 2009, by section 4 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) *domestic student* paragraph (b): substituted, on 1 January 2003, by section 7(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) *funding approval*: inserted, on 1 January 2008, by section 6(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) *give public notice*: inserted, on 1 January 2003, by section 7(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
@@ -190,8 +215,10 @@
 - Section 159(1) *Minister*: substituted, on 1 January 1992, by section 2(5) of the Education Amendment Act No (4) 1991 (1991 No 136).
 - Section 159(1) *Ministry*: substituted, on 1 January 1992, by section 2(5) of the Education Amendment Act No (4) 1991 (1991 No 136).
 - Section 159(1) *plan*: inserted, on 1 January 2008, by section 6(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159(1) *polytechnic council*: inserted, on 18 December 2009, by section 4 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) *profile*: repealed, on 1 January 2008, by section 6(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) *proposed plan*: inserted, on 1 January 2008, by section 6(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159(1) *reconstitution day*: inserted, on 18 December 2009, by section 4 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) *specialist college*: inserted, on 1 January 2003, by section 7(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) *statement of tertiary education priorities*: repealed, on 1 January 2008, by section 6(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) *tertiary education provider*: inserted, on 1 January 2003, by section 7(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

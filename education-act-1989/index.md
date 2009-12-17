@@ -693,11 +693,11 @@
 
 *Constitution of councils*
 
-- [Section 168: Constitutions of councils of existing institutions](sections/0168-constitutions-of-councils-of-existing-institutions.md)
+- [Section 168: Constitutions of councils of existing institutions](sections/0168-constitutions-of-councils-of-existing-institutions.md) *(repealed)*
 - [Section 169: Constitutions of councils of new institutions](sections/0169-constitutions-of-councils-of-new-institutions.md)
 - [Section 170: Amendment of constitution](sections/0170-amendment-of-constitution.md)
 - [Section 171: Requirements as to constitutions of councils](sections/0171-requirements-as-to-constitutions-of-councils.md)
-- [Section 172: Transitional provisions relating to an institution's first council](sections/0172-transitional-provisions-relating-to-an-institution-s-first-council.md)
+- [Section 172: Transitional provisions relating to an institution's first council](sections/0172-transitional-provisions-relating-to-an-institution-s-first-council.md) *(repealed)*
 - [Section 173: Term of office](sections/0173-term-of-office.md)
 - [Section 174: Vacation of office](sections/0174-vacation-of-office.md)
 - [Section 175: Disclosure of interest](sections/0175-disclosure-of-interest.md)
@@ -787,6 +787,17 @@
 - [Section 220: Annual report](sections/0220-annual-report.md)
 - [Section 221: Annual report to be available for inspection](sections/0221-annual-report-to-be-available-for-inspection.md)
 - [Section 222: Delegation by council](sections/0222-delegation-by-council.md)
+
+### Part 15A: Special provisions relating to polytechnics
+
+> Part 15A: inserted, on 18 December 2009, by section 15 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+
+- [Section 222A: Specialist help](sections/0222a-specialist-help.md)
+- [Section 222B: Performance improvement plans](sections/0222b-performance-improvement-plans.md)
+- [Section 222C: Crown manager](sections/0222c-crown-manager.md)
+- [Section 222D: Protection of Crown managers](sections/0222d-protection-of-crown-managers.md)
+- [Section 222E: Powers may be used concurrently](sections/0222e-powers-may-be-used-concurrently.md)
+- [Section 222F: Polytechnic council may request intervention](sections/0222f-polytechnic-council-may-request-intervention.md)
 
 ### Part 16: Courses and students
 
