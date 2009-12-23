@@ -9,9 +9,8 @@ A tick alongside the name of a Crown entity company means that the Crown entity 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | s 161 | s 162 | s 163 | s 164 |  |  |
 | Crown Research Institutes |  |  |  |  |  |  |  |
-| New Zealand Fast Forward Fund Limited |  |  |  |  |  |  |  |
 | New Zealand Venture Investment Fund Limited |  |  |  |  |  |  |  |
 | Radio New Zealand Limited |  |  |  |  |  |  |  |
 | Television New Zealand Limited |  |  |  |  |  |  |  |
 
-> Schedule 2 New Zealand Fast Forward Fund Limited: inserted, on 15 August 2008, by clause 3 of the Crown Entities (New Zealand Fast Forward Fund Limited) Order 2008 (SR 2008/248).
+> Schedule 2: amended, on 24 December 2009, by clause 3 of the Crown Entities (New Zealand Fast Forward Fund Limited) Order 2009 (SR 2009/353).
