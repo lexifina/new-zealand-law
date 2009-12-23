@@ -416,8 +416,6 @@ The New Zealand Conservation Authority
 
 New Zealand Defence Force
 
-New Zealand Fast Forward Limited
-
 New Zealand Film Commission
 
 The New Zealand Fire Service Commission
@@ -527,6 +525,8 @@ Veterans' Affairs New Zealand
 The Vice-Chancellors Committee.
 
 Te Waka Toi
+
+> Schedule 1 Part 2: amended, on 24 December 2009, by clause 3 of the Ombudsmen Act (Schedule 1) Order 2009 (SR 2009/354).
 
 > Accident Compensation Corporation: this item was omitted and Accident Rehabilitation and Compensation Insurance Corporation was inserted, as from 1 July 1992, by section 170 Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13).
 
