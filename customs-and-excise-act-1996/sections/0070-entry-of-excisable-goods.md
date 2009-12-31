@@ -1,6 +1,6 @@
 # Section 70: Entry of excisable goods
 
-- **(1)** Subject to any regulations made under section 71 of this Act, all goods that are specified in Part A of Schedule 3 to this Act must, on removal from a Customs controlled area, be entered —
+- **(1)** Subject to any regulations made under section 71, all goods that are specified in Part A of the Excise and Excise-equivalent Duties Table must, on removal from a Customs controlled area, be entered—
 
   - **(a)** in such form and manner (including by electronic means into a computer or other device) as may be prescribed; and
 
@@ -18,6 +18,7 @@
 
 ## History
 
+- Section 70(1): amended, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 70(1): amended, on 3 June 1998, by section 4(1) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
 - Section 70(1A): inserted, on 3 June 1998, by section 4(2) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
 - Section 70(1A)(b): amended, on 8 January 2003, by section 6 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).

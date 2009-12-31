@@ -6,13 +6,13 @@
 
   - **(b)** if the person has arrived in New Zealand, not reporting forthwith to a Customs officer or a police station (in contravention of section 27(1)); or
 
-  - **(c)** if the person has arrived in New Zealand and reported to a Customs officer or a police station under section 27(1), leaving the Customs officer or police station to which he or she reported, despite a Customs officer or, if applicable, a constable requiring the person to remain for a reasonable time in order that the Customs officer or, if applicable, the member of police might exercise a power under this Act in relation to that person (in contravention of section 27(1)); or
+  - **(c)** if the person has arrived in New Zealand and reported to a Customs officer or a police station under section 27(1), leaving the Customs officer or police station to which he or she reported, despite a Customs officer or, if applicable, a constable requiring the person to remain for a reasonable time in order that the Customs officer or, if applicable, the member of police might exercise a power under this Act in relation to that person (in contravention of section 27(2)); or
 
   - **(d)** if the person is on board a craft that has arrived in New Zealand, not complying with any Customs direction concerning disembarkation (in contravention of section 28(1)); or
 
   - **(e)** having disembarked from a craft that has arrived in New Zealand, leaving a Customs controlled area when the Customs requires the person to remain there for such reasonable time as is required to enable a Customs officer to exercise a power under this Act in relation to that person (in contravention of section 28(3)); or
 
-  - **(f)** if the person is required to comply with a direction given under section 28(3), failing to comply with that direction.
+  - **(f)** if the person is required to comply with a direction given under section 32B(3), failing to comply with that direction.
 
 - **(2)** A Customs officer or, if applicable, a constable may only detain a person under subsection (1) for the purpose of ensuring the person's compliance with 1 or more of the provisions referred to in subsection (1).
 

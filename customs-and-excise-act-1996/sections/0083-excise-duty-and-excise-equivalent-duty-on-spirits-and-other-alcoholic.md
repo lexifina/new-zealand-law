@@ -4,11 +4,11 @@
 
 - **(2)** Subsection (1) applies to an approval granted under any of the following:
 
-  - **(a)** excise item number 99.35.30E in Part A of Schedule 3:
+  - **(a)** excise item number 99.35.30E in Part A of the Excise and Excise-equivalent Duties Table:
 
-  - **(b)** excise item number 99.55.00D in Part A of Schedule 3:
+  - **(b)** excise item number 99.55.00D in Part A of the Excise and Excise-equivalent Duties Table:
 
-  - **(c)** tariff item number 2207.10.29 in Part B of Schedule 3.
+  - **(c)** tariff item number 2207.10.29 in Part B of the Excise and Excise-equivalent Duties Table.
 
 - **(3)** Where an assessment is made under subsection (1), the rate of duty to be applied must be the rate that would be applicable if the goods to which the relevant approval relates were entered for home consumption.
 
@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 83(1): amended, on 27 September 2001, by section 6 of the Customs and Excise Amendment Act 2001 (2001 No 61).
 - Section 83: substituted, on 6 March 2007, by section 11 of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 83(2): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).

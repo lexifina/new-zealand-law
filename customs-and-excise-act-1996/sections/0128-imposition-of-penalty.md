@@ -84,7 +84,7 @@
 
 - **(9)** Notwithstanding subsection (8) of this section, the Chief Executive may, in his or her discretion, remit or refund the whole or any part of any additional penalty imposed by that subsection.
 
-- **(10)** Where the goods referred to in subsection (1) of this section and entered pursuant to section 39 become free of duty or subject to a lower rate of duty under Part 1 or Part 2 of Schedule 1 to the Tariff Act 1988 after the entry is made, then the penalty shall be calculated according to the provisions of subsection (2)(a) of this section as if the duty liability had not so changed.
+- **(10)** Where the goods referred to in subsection (1) and entered pursuant to section 39 become free of duty or subject to a lower rate of duty under Part 1 or Part 2 of the Tariff after the entry is made, then the penalty must be calculated according to subsection (2)(a) as if the duty liability had not so changed.
 
 - **(11)** A person who is dissatisfied with a decision of the Chief Executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
@@ -99,4 +99,4 @@
 - Section 128(7)(o): substituted, on 3 June 1998, by section 7(3) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
 - Section 128(7)(p): inserted, on 3 June 1998, by section 7(3) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
 - Section 128(7A): inserted, on 8 December 2009, by section 16(5) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 128(10): amended, on 8 December 2009, by section 16(6) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 128(10): substituted, on 1 January 2010, by section 9(6) of the Tariff Amendment Act 2009 (2009 No 62).

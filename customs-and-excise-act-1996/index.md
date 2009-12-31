@@ -209,7 +209,7 @@
 *Origin and Preferential Tariff provisions*
 
 - [Section 64: Origin of fish or other produce of the sea](sections/0064-origin-of-fish-or-other-produce-of-the-sea.md)
-- [Section 64A: New Zealand certificates of origin for goods for export to China](sections/0064a-new-zealand-certificates-of-origin-for-goods-for-export-to-china.md)
+- [Section 64A: New Zealand certificates of origin for goods for export to party to free trade agreement](sections/0064a-new-zealand-certificates-of-origin-for-goods-for-export-to-party-to-fr.md)
 - [Section 64B: Bodies authorised to issue New Zealand certificates of origin](sections/0064b-bodies-authorised-to-issue-new-zealand-certificates-of-origin.md)
 - [Section 64C: Regulations relating to New Zealand certificates of origin and certification bodies](sections/0064c-regulations-relating-to-new-zealand-certificates-of-origin-and-certifi.md)
 - [Section 65: Regulations for determining country of produce or manufacture](sections/0065-regulations-for-determining-country-of-produce-or-manufacture.md)
@@ -232,8 +232,14 @@
 - [Section 76: Excise duty a Crown debt](sections/0076-excise-duty-a-crown-debt.md)
 - [Section 76A: Interpretation](sections/0076a-interpretation.md)
 - [Section 76B: Certification of 2010 Excise and Excise-equivalent Duties Document](sections/0076b-certification-of-2010-excise-and-excise-equivalent-duties-document.md)
+- [Section 76C: Access to Excise and Excise-equivalent Duties Table](sections/0076c-access-to-excise-and-excise-equivalent-duties-table.md)
+- [Section 76D: Regulations (Disallowance) Act 1989 and Acts and Regulations Publication Act 1989](sections/0076d-regulations-disallowance-act-1989-and-acts-and-regulations-publication.md)
+- [Section 76E: Judicial notice of Table](sections/0076e-judicial-notice-of-table.md)
+- [Section 76F: Evidence of Table](sections/0076f-evidence-of-table.md)
+- [Section 76G: Table may be amended, and must be interpreted, as if it were an enactment](sections/0076g-table-may-be-amended-and-must-be-interpreted-as-if-it-were-an-enactmen.md)
+- [Section 76H: References to Schedule 3](sections/0076h-references-to-schedule-3.md)
 - [Section 77: Modification of rates of excise duty and excise-equivalent duty](sections/0077-modification-of-rates-of-excise-duty-and-excise-equivalent-duty.md)
-- [Section 78: Power to amend Schedule 3 for certain purposes](sections/0078-power-to-amend-schedule-3-for-certain-purposes.md)
+- [Section 78: Power to amend Excise and Excise-equivalent Duties Table for certain purposes](sections/0078-power-to-amend-excise-and-excise-equivalent-duties-table-for-certain-p.md)
 - [Section 79: Indexation of rates of excise duty and excise-equivalent duty on alcoholic beverages and tobacco products](sections/0079-indexation-of-rates-of-excise-duty-and-excise-equivalent-duty-on-alcoh.md)
 - [Section 79A: Power to alter rates of excise duty and excise-equivalent duty on motor spirits by Order in Council](sections/0079a-power-to-alter-rates-of-excise-duty-and-excise-equivalent-duty-on-moto.md)
 - [Section 80: Certain Orders in Council subject to confirmation](sections/0080-certain-orders-in-council-subject-to-confirmation.md)
@@ -542,6 +548,8 @@
 
 ### Part 17: Miscellaneous provisions
 
+> Heading: repealed, on 1 January 2010, by section 9(6) of the Tariff Amendment Act 2009 (2009 No 62).
+
 - [Section 274A: Use of automated electronic systems by Customs to make decisions, exercise powers, comply with obligations, and take related actions](sections/0274a-use-of-automated-electronic-systems-by-customs-to-make-decisions-exerc.md)
 - [Section 274B: Publication of details of arrangements for use of automated electronic systems](sections/0274b-publication-of-details-of-arrangements-for-use-of-automated-electronic.md)
 - [Section 274C: Variation and substitution of decisions made by automated electronic systems](sections/0274c-variation-and-substitution-of-decisions-made-by-automated-electronic-s.md)
@@ -604,7 +612,7 @@
 - [Section 304: Transitional provision relating to persons approved to defer payment of duty](sections/0304-transitional-provision-relating-to-persons-approved-to-defer-payment-o.md)
 - [Section 305: Transitional provision relating to businesses not required to be licensed](sections/0305-transitional-provision-relating-to-businesses-not-required-to-be-licen.md)
 - [Section 305A: Transitional provisions relating to investigations of offences under Customs Act 1966](sections/0305a-transitional-provisions-relating-to-investigations-of-offences-under-c.md)
-- [Section 306: Power to amend Schedule 3 before this Act comes into force](sections/0306-power-to-amend-schedule-3-before-this-act-comes-into-force.md)
+- [Section 306: Power to amend Schedule 3 before this Act comes into force](sections/0306-power-to-amend-schedule-3-before-this-act-comes-into-force.md) *(repealed)*
 
 *Amendment to Goods and Services Tax Act 1985*
 
@@ -612,18 +620,18 @@
 
 *Amendments to Tariff Act 1988*
 
-- [Section 308: Tariff items substituted](sections/0308-tariff-items-substituted.md)
-- [Section 309: New concession reference inserted](sections/0309-new-concession-reference-inserted.md)
+- [Section 308: Tariff items substituted](sections/0308-tariff-items-substituted.md) *(repealed)*
+- [Section 309: New concession reference inserted](sections/0309-new-concession-reference-inserted.md) *(repealed)*
 
 ### Schedules
 
 - [Schedule 1: Prohibited imports](schedules/0001-prohibited-imports.md)
 - [Schedule 2: Valuation of goods for the purposes of the Tariff](schedules/0002-valuation-of-goods-for-the-purposes-of-the-tariff.md)
-- [Schedule 3: Excise and excise-equivalent duties](schedules/0003-excise-and-excise-equivalent-duties.md)
+- [Schedule 3: Excise and excise-equivalent duties](schedules/0003-excise-and-excise-equivalent-duties.md) *(repealed)*
 - [Schedule 4: Valuation of goods for the purposes of excise](schedules/0004-valuation-of-goods-for-the-purposes-of-excise.md)
 - [Schedule 5: Acts amended](schedules/0005-acts-amended.md)
 - [Schedule 6: Regulations amended](schedules/0006-regulations-amended.md)
 - [Schedule 7: Enactments repealed](schedules/0007-enactments-repealed.md)
 - [Schedule 8: Regulations, orders, and notices revoked](schedules/0008-regulations-orders-and-notices-revoked.md)
-- [Schedule 9: Tariff items removed from Tariff](schedules/0009-tariff-items-removed-from-tariff.md)
-- [Schedule 10: Substituted Tariff items](schedules/0010-substituted-tariff-items.md)
+- [Schedule 9: Tariff items removed from Tariff](schedules/0009-tariff-items-removed-from-tariff.md) *(repealed)*
+- [Schedule 10: Substituted Tariff items](schedules/0010-substituted-tariff-items.md) *(repealed)*

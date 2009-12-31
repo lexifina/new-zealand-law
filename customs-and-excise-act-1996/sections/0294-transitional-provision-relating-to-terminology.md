@@ -12,4 +12,12 @@
 
   - **(b)** all rights and obligations of the Customs Department existing immediately before the commencement of this Act shall become the rights and obligations of the New Zealand Customs Service.
 
-- **(5)** Every reference in any enactment or Order in Council in force immediately before the commencement of this Act to Schedule 3 to the Customs Act 1966 shall, on and after the commencement of this Act, be read as a reference to Schedule 3 to this Act.
+- **(5)** Every reference in any enactment in force immediately before the commencement, on 1 October 1996, of this Act to Schedule 3 of the Customs Act 1966 must, on and after that commencement, be read as a reference to (as the case may be)—
+
+  - **(a)** Schedule 3 of this Act; or
+
+  - **(b)** the Excise and Excise-equivalent Duties Table.
+
+## History
+
+- Section 294(5): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).

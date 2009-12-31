@@ -1,6 +1,8 @@
 # Section 79: Indexation of rates of excise duty and excise-equivalent duty on alcoholic beverages and tobacco products
 
-- **(1)** Subject to this section, the Governor-General may from time to time, by Order in Council, amend Schedule 3 to this Act to impose such rates of excise duty and excise-equivalent duty as the Governor-General thinks fit on all or any of the alcoholic beverages and tobacco products as defined in subsection (4) of this section.
+- **(1)** The Governor-General may from time to time, by Order in Council, amend the Excise and Excise-equivalent Duties Table to impose such rates of excise duty and excise-equivalent duty as the Governor-General thinks fit on all or any of the alcoholic beverages and tobacco products as defined in subsection (4).
+
+- **(1A)** Subsection (1) is subject to subsections (2) to (4).
 
 - **(2)** Any change in the rates of excise duty and excise-equivalent duty made by Order in Council under subsection (1) of this section,—
 
@@ -30,15 +32,19 @@
 
 - **(4)** In this section,—
 
-  **alcoholic beverages** means goods specified in headings 22.03, 22.04, 22.05, 22.06, 22.08, 99.10, 99.20, 99.25, 99.30, 99.45, and 99.50 of Schedule 3 to this Act, not being goods which are exempt from excise duty and excise-equivalent duty; and includes undenatured ethyl alcohol and other goods specified in headings21.05, 21.06, 22.07, 33.02, 99.05, 99.06, 99.35, 99.42, and 99.43 of that Schedule (also not being goods exempt from excise duty and excise-equivalent duty)
+  **alcoholic beverages** means goods that are—
 
-  **tobacco products** means goods specified in headings 24.02, 24.03, 99.60 and 99.65 of Schedule 3 to this Act.
+  - **(a)** goods specified in headings 22.03, 22.04, 22.05, 22.06, 22.08, 99.10, 99.20, 99.25, 99.30, 99.45, and 99.50 of the Excise and Excise-equivalent Duties Table, not being goods that are exempt from excise duty and excise-equivalent duty; or
+
+  - **(b)** undenatured ethyl alcohol and other goods specified in headings 21.05, 21.06, 22.07, 33.02, 99.05, 99.06, 99.35, 99.42, and 99.43 of that table (also not being goods exempt from excise duty and excise-equivalent duty)
+
+  **tobacco products** means goods specified in headings 24.02, 24.03, 99.60, and 99.65 of the Excise and Excise-equivalent Duties Table.
 
 ## History
 
+- Section 79(1): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 79(1A): inserted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 79(2)(b): amended, on 6 March 2007, by section 10(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 79(2)(c): amended, on 6 March 2007, by section 10(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 79(3): amended, on 6 March 2007, by section 10(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 79(4): amended, on 15 November 2000, by section 4 of the Customs and Excise Amendment Act (No 2) 2000 (2000 No 58).
-- Section 79(4): amended, on 9 October 2002, by section 8(a) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Section 79(4): amended, on 9 October 2002, by section 8(b) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 79(4): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).

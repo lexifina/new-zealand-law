@@ -2,13 +2,13 @@
 
 - **(1)** A person may make an application, in respect of particular goods specified in the application, to the Chief Executive for a Customs ruling in respect of any one or more of the following matters:
 
-  - **(a)** the Tariff classification of those goods under Part 1 of Schedule 1 to the Tariff Act 1988:
+  - **(a)** the Tariff classification of those goods under Part 1 of the Tariff:
 
-  - **(b)** the excise classification of those goods under Schedule 3 to this Act:
+  - **(b)** the excise classification of those goods under the Excise and Excise-equivalent Duties Table:
 
   - **(c)** whether or not those goods are, for the purposes of the Tariff and in accordance with any applicable regulations made under this Act, the produce or manufacture of a particular country or group of countries, referred to in the application:
 
-  - **(d)** whether or not those goods are subject to a specified duty concession under Part 2 of Schedule 1 to the Tariff Act 1988 referred to in the application.
+  - **(d)** whether or not those goods are subject to a specified duty concession under Part 2 of the Tariff referred to in the application.
 
 - **(2)** An application under subsection (1) of this section may be made—
 
@@ -43,3 +43,9 @@
   - **(d)** be accompanied by the prescribed fee.
 
 - **(5)** The Chief Executive may, at any time, request further information from an applicant if the Chief Executive considers that the information is relevant to the application.
+
+## History
+
+- Section 119(1)(a): substituted, on 1 January 2010, by section 9(6) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 119(1)(b): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 119(1)(d): substituted, on 1 January 2010, by section 9(6) of the Tariff Amendment Act 2009 (2009 No 62).

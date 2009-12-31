@@ -2,6 +2,8 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
+  **2010 Excise and Excise-equivalent Document** has the meaning given in section 76A
+
   **aircraft** means a machine that can derive support in the atmosphere from the reaction of the air
 
   **Armed Forces** has the meaning given to that term by section 2 of the Defence Act 1990
@@ -190,7 +192,15 @@
 
   **electronic publication** means a thing (including, but not limited to, a disc, or an electronic or computer file) on which is recorded or stored information that, by the use of a computer or other electronic device, is capable of being reproduced or shown as 1 or more (or a combination of 1 or more) images, representations, signs, statements, or words
 
-  **excisable goods** means goods on which excise duty is payable in accordance with Part A of Schedule 3 to this Act
+  **excisable goods** means goods on which excise duty is payable in accordance with Part A of the Excise and Excise-equivalent Duties Table
+
+  **Excise and Excise-equivalent Duties Table** has the meaning given in section 76A
+
+  **excise item number**—
+
+  - **(a)** means excise items that appear in the Excise and Excise-equivalent Duties Table and are identified by 6 digits and 1 alphabetical check letter; and
+
+  - **(b)** includes the heading to those excise items that appear in that Table and are identified in that way
 
   **exportation**,—
 
@@ -238,7 +248,7 @@
 
   **liquefied petroleum gas** means propane, propylene, butane, butylene, or isobutane; and includes a mixture consisting wholly or principally of any such substance, whether or not the mixture contains any other hydrocarbon
 
-  **manufacture**, in relation to goods specified in Schedule 3, means,—
+  **manufacture**, in relation to goods specified in the Excise and Excise-equivalent Duties Table, means,—
 
   - **(a)** if the goods are tobacco, the process of cutting, pressing, grinding, crushing, or rubbing raw or leaf tobacco, or otherwise preparing raw or leaf tobacco or manufactured or partially manufactured tobacco, and of making cigarettes whether from duty-paid or from non-duty-paid tobacco, and of putting up for use or consumption scraps, waste, chippings, stems, or deposits of tobacco resulting from processing tobacco:
 
@@ -336,11 +346,11 @@
 
   - **(c)** the expressions **percent volume** and **% vol** are used to express alcoholic strength in parts of alcohol per 100 parts of the mixture:
 
-  - **(d)** the term ‘per litre’, in respect of the levying of excise duty, for all Excise items under the heading **fuels** in Part A of Schedule 3, means the quantity of product expressed in litres at a temperature of 15°C:
+  - **(d)** the term *per litre*, in respect of the levying of excise duty, for all excise items under the heading *Fuels* in Part A of the Excise and Excise-equivalent Duties Table, means the quantity of product expressed in litres at a temperature of 15°C:
 
-  - **(e)** the term ‘per litre’, in respect of the levying of excise-equivalent duty, for all Tariff items under the heading **fuels** in Part B of Schedule 3, means the quantity of product expressed in litres at a temperature of 15°C.
+  - **(e)** the term *per litre*, in respect of the levying of excise-equivalent duty, for all Tariff items under the heading *Fuels* in Part B of the Excise and Excise-equivalent Duties Table, means the quantity of product expressed in litres at a temperature of 15°C.
 
-- **(3)** For the purposes of paragraph (c)(ii) of the definition of *manufacture* in subsection (1), the term *ancillary process*, in relation to the manufacture of goods specified in Schedule 3 that are neither tobacco nor a fuel, means any 1 or more of the following processes:
+- **(3)** For the purposes of paragraph (c)(ii) of the definition of manufacture in subsection (1), the term *ancillary process*, in relation to the manufacture of goods specified in the Excise and Excise-equivalent Duties Table that are neither tobacco nor a fuel, means 1 or more of the following processes:
 
   - **(a)** filtering the goods, diluting the goods, or blending the goods with other goods (whether the other goods are the same as, similar to, or different from, the goods):
 
@@ -350,6 +360,7 @@
 
 ## History
 
+- Section 2(1) *2010 Excise and Excise-equivalent Document*: inserted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) *authorised person*: amended, on 8 December 2009, by section 5(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Customs-approved area for storing exports or CASE: this definition: inserted, on 2 July 2004, by section 3(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Customs-approved secure exports scheme: this definition: inserted, on 2 July 2004, by section 3(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
@@ -367,10 +378,14 @@
 - Section 2(1) *duty* paragraph (f): added, on 1 October 2008, by section 4(1) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
 - electronic publication: this definition: inserted, on 9 October 2002, by section 3(1) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - electronic publication: this definition: substituted, on 22 February 2005, by section 39 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 2(1) *excisable goods*: substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 2(1) *Excise and Excise-equivalent Duties Table*: inserted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 2(1) *excise item number*: inserted, on 1 January 2010, by section 11(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - exportation: this definition: substituted, on 22 February 2005, by section 39 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - exportation: paragraph (b) of this definition: amended, on 6 March 2007, by section 4(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - importation: this definition: substituted, on 9 October 2002, by section 3(2) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - manufacture: this definition: substituted, on 9 October 2002, by section 3(3) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 2(1) *manufacture*: amended, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Minister: this definition: amended, on 1 October 1996, by section 2(1) of the Customs and Excise Amendment Act 1996 (1996 No 80).
 - New Zealand: this definition: substituted, on 1 October 1996, by section 2(2) of the Customs and Excise Amendment Act 1996 (1996 No 80).
 - New Zealand: this definition: substituted, on 3 June 1998, by section 2(1) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
@@ -382,6 +397,7 @@
 - prohibited exports: this definition: amended, on 6 March 2007, by section 4(4) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - prohibited imports: this definition: substituted, on 22 February 2005, by section 39 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Secretary of Commerce: this definition: repealed, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
-- Section 2(2)(d): substituted, on 1 October 2008, by section 4(2) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
-- Section 2(2)(e): substituted, on 1 October 2008, by section 4(2) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+- Section 2(2)(d): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 2(2)(e): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(3): inserted, on 9 October 2002, by section 3(4) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 2(3): amended, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
