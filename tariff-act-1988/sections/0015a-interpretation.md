@@ -10,7 +10,9 @@ In this section and sections 15B to 15H, unless the context otherwise requires,�
 
 - **(a)** the Thai FTA; or
 
-- **(b)** the China FTA
+- **(b)** the China FTA; or
+
+- **(c)** the AANZFTA and AANZFTA side instruments that relate to safeguards
 
 **industry**, in relation to any goods, means—
 
@@ -37,4 +39,6 @@ In this section and sections 15B to 15H, unless the context otherwise requires,�
 - Sections 15A to 15H were inserted, as from 1 July 2005, by section 7 Tariff (New Zealand-Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
 - Section 15A *China FTA*: inserted, on 1 October 2008, by section 7(2) of the Tariff Amendment Act 2008 (2008 No 49).
 - Section 15A *free trade agreement*: substituted, on 1 October 2008, by section 7(1) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15A *free trade agreement* paragraph (b): amended, on 1 January 2010, by section 8 of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
+- Section 15A *free trade agreement* paragraph (c): added, on 1 January 2010, by section 8 of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 15A *Thai FTA*: inserted, on 1 October 2008, by section 7(2) of the Tariff Amendment Act 2008 (2008 No 49).

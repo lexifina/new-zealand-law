@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Tariff Act 1988.
-It incorporates all the amendments to the Act as at 8 December 2009.
+It incorporates all the amendments to the Act as at 1 January 2010.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order.
@@ -27,6 +27,10 @@ For more information about officialisation, please *see* Making online legislati
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
 Tariff Amendment Act 2009
+
+Tariff (AANZFTA) Amendment Order 2009
+
+Tariff (AANZFTA) Amendment Act 2009
 
 Tariff Amendment Order (No 2) 2008
 

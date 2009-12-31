@@ -4,6 +4,10 @@
 
   **2010 Tariff Document** means the document certified under section 9A(1)
 
+  **AANZFTA** means the Agreement Establishing the ASEAN–Australia–New Zealand Free Trade Area done at Cha-am, Phetchaburi, Thailand on 27 February 2009
+
+  **ASEAN** means the Association of South East Asian Nations
+
   **chief executive** means the chief executive of the Ministry of Economic Development
 
 > Chief executive: this definition was inserted, as from 7 September 2000, by section 8(1) Ministry of Economic Development Act 2000 (2000 No 28).
@@ -38,9 +42,9 @@
 
   **Importer** means any person by or for whom any goods are imported; and includes the consignee of any goods and any person who is or becomes the owner of or entitled to the possession of or beneficially interested in any goods on or at any time after their importation and before they have ceased to be subject to the control of the Customs
 
-  **Least developed country** means any country for the time being declared by Order in Council, under section 7 of this Act, to be a least developed country for the purposes of this Act
+  **least developed country** means any country for the time being declared by Order in Council, under section 7A(1)(c), to be a least developed country for the purposes of this Act
 
-  **Less developed country** means any country for the time being declared by an Order in Council, under section 7 of this Act, to be a less developed country for the purposes of this Act
+  **less developed country** means any country for the time being declared by an Order in Council, under section 7A(1)(d), to be a less developed country for the purposes of this Act
 
   **Manufacturing area** has the meaning given to it by section 2(1) of the Customs and Excise Act 1996
 
@@ -53,6 +57,10 @@
 > Normal Tariff: this definition was amended, as from 7 October 1998, by section 3(1) Tariff (Zero Duty) Amendment Act 1998 (1998 No 100) by inserting the words , subject to sections 3A and 3B,.
 
 > Normal Tariff: this definition was amended, as from 1 June 2000, by section 3(2)(a) Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15) by repealing the words , subject to sections 3A and 3B,.
+
+  **preferential abbreviation** has the meaning given to it by section 7(3)
+
+  **preferential country** has the meaning given to it by section 7(3)
 
   **Preferential Tariff** means the rates of duty and the exemptions from duty specified in the column headed Preferential Tariff in the Tariff; and includes any modification or amendment thereof that may hereafter be made
 
@@ -78,9 +86,9 @@
 
 > South Pacific Regional Trade and Economic Co-operation Agreement: this definition was inserted, as from 23 February 1995, by section 2 Tariff Amendment Act 1994 (1994 No 163). *See* regulation 2 Tariff Trade Commencement Order 1995 (SR 1995/2).
 
-  **specified TPA party** means a country that is for the time being declared by Order in Council to be a specified TPA party for the purposes of this Act
+  **specified AANZFTA party** means a country that is for the time being declared by Order in Council under section 7A(1)(a) to be a specified AANZFTA party for the purposes of this Act
 
-> specified TPA party: this definition was inserted, as from 1 May 2006, by section 5 Tariff (Trans-Pacific Strategic Economic Partnership) Amendment Act 2006 (2006 No 4).
+  **specified TPA party** means a country that is for the time being declared by Order in Council under section 7A(1)(b) to be a specified TPA party for the purposes of this Act
 
   **Standard Tariff** means Standard Tariff comprised in Part 1 of the Tariff; and includes any modification or amendment thereof that may hereafter be made
 
@@ -90,11 +98,11 @@
 
   **Statistical key** means the code number and unit identified by 2 numeric and one alphabetical digits shown under the heading Statistical Key in the Standard Tariff and includes all the descriptions shown beside such numbers preceded by dots
 
-  **Tariff** means the Tariff of New Zealand (comprising the Standard Tariff set out in Part 1 thereof and the provisions set out in Part 2 thereof), as set out in Schedule 1 to this Act; and includes all notes to the Tariff, or to any Part, section, chapter, subchapter, heading, subheading, or item thereof, set out in that Schedule; and also includes any modification or amendment of the Tariff or of the said notes that may hereafter be made
+  **Tariff**—
 
-> Tariff: this definition was amended, as from 7 October 1998, by section 3(1) Tariff (Zero Duty) Amendment Act 1998 (1998 No 100) by inserting the words , subject to sections 3A and 3B,.
+  - **(a)** means the Tariff of New Zealand as set out in the 2010 Tariff Document; but
 
-> Tariff: this definition was amended, as from 1 June 2000, by section 3(2)(a) Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15) by repealing the words , subject to sections 3A and 3B,.
+  - **(b)** if, and in so far as, the Tariff referred to in paragraph (a) is on or after 1 January 2010 from time to time amended, modified, or revoked and replaced, then despite paragraph (a) means that Tariff as from time to time amended, modified, or revoked and replaced
 
   **Tariff heading** or **heading**, means a heading of the Standard Tariff (printed in bold type), being a heading of the Harmonised System established by the International Convention on the Harmonised Commodity Description and Coding System signed in Brussels on the 14th day of June 1983 and identified by 4 digits; and includes any modification or amendment thereof that may hereafter be made
 
@@ -113,5 +121,15 @@
 ## History
 
 - Section 2(1) *2010 Tariff Document*: inserted, on 8 December 2009, by section 6(2) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 2(1) *AANZFTA*: inserted, on 1 January 2010, by section 5(4) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
+- Section 2(1) *ASEAN*: inserted, on 1 January 2010, by section 5(4) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
+- Section 2(1) *least developed country*: amended, on 1 January 2010, by section 5(1) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
+- Section 2(1) *less developed country*: amended, on 1 January 2010, by section 5(2) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
+- Section 2(1) *preferential abbreviation*: inserted, on 1 January 2010, by section 5(4) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
+- Section 2(1) *preferential country*: inserted, on 1 January 2010, by section 5(4) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
+- Section 2(1) *specified AANZFTA party*: inserted, on 1 January 2010, by section 5(4) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
+- specified TPA party: this definition was inserted, as from 1 May 2006, by section 5 Tariff (Trans-Pacific Strategic Economic Partnership) Amendment Act 2006 (2006 No 4).
+- Section 2(1) *specified TPA party*: amended, on 1 January 2010, by section 5(3) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
+- Section 2(1) *Tariff*: substituted, on 1 January 2010, by section 6(1) of the Tariff Amendment Act 2009 (2009 No 62).
 - Section 2(1) *Working Tariff Document*: inserted, on 8 December 2009, by section 6(2) of the Tariff Amendment Act 2009 (2009 No 62).
 - Subsection (2) was repealed, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27).

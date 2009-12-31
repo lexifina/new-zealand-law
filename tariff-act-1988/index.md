@@ -7,17 +7,30 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 2A: Act to bind the Crown](sections/0002a-act-to-bind-the-crown.md)
-- [Section 3: The tariff](sections/0003-the-tariff.md)
+- [Section 3: The Tariff](sections/0003-the-tariff.md)
 - [Section 3A: Removal of all tariff duties by no later than 1 July 2006](sections/0003a-removal-of-all-tariff-duties-by-no-later-than-1-july-2006.md) *(repealed)*
 - [Section 3B: Limits on rates of duty for certain goods pending removal of duty](sections/0003b-limits-on-rates-of-duty-for-certain-goods-pending-removal-of-duty.md) *(repealed)*
 - [Section 4: Enforcement of Tariff](sections/0004-enforcement-of-tariff.md)
 - [Section 5: Value of goods for the purpose of applying Tariff](sections/0005-value-of-goods-for-the-purpose-of-applying-tariff.md)
 - [Section 6: Duty payable under Normal Tariff](sections/0006-duty-payable-under-normal-tariff.md)
 - [Section 7: Application of Tariff](sections/0007-application-of-tariff.md)
-- [Section 7A: Application of Tariff to goods of Singaporean origin](sections/0007a-application-of-tariff-to-goods-of-singaporean-origin.md)
+- [Section 7A: Orders in Council about preferential countries](sections/0007a-orders-in-council-about-preferential-countries.md)
+- [Section 7B: Evidence of whether South Pacific Regional Trade and Economic Co-operation Agreement is in force in relation to country](sections/0007b-evidence-of-whether-south-pacific-regional-trade-and-economic-co-opera.md)
+- [Section 7C: Incorporation of provisions by reference in regulations](sections/0007c-incorporation-of-provisions-by-reference-in-regulations.md)
+- [Section 7D: Effect of amendments to, or replacement of, provisions incorporated by reference](sections/0007d-effect-of-amendments-to-or-replacement-of-provisions-incorporated-by-r.md)
+- [Section 7E: Proof of provisions incorporated by reference](sections/0007e-proof-of-provisions-incorporated-by-reference.md)
+- [Section 7F: Access to provisions incorporated by reference](sections/0007f-access-to-provisions-incorporated-by-reference.md)
+- [Section 7G: Acts and Regulations Publication Act 1989 not applicable to provisions incorporated by reference](sections/0007g-acts-and-regulations-publication-act-1989-not-applicable-to-provisions.md)
+- [Section 7H: Application of Regulations (Disallowance) Act 1989 to provisions incorporated by reference](sections/0007h-application-of-regulations-disallowance-act-1989-to-provisions-incorpo.md)
 - [Section 8: Concessions](sections/0008-concessions.md)
 - [Section 9: Alterations and modifications of Tariff](sections/0009-alterations-and-modifications-of-tariff.md)
 - [Section 9A: Certification of 2010 Tariff Document](sections/0009a-certification-of-2010-tariff-document.md)
+- [Section 9B: Access to Tariff](sections/0009b-access-to-tariff.md)
+- [Section 9C: Regulations (Disallowance) Act 1989 and Acts and Regulations Publication Act 1989](sections/0009c-regulations-disallowance-act-1989-and-acts-and-regulations-publication.md)
+- [Section 9D: Judicial notice of Tariff](sections/0009d-judicial-notice-of-tariff.md)
+- [Section 9E: Evidence of Tariff](sections/0009e-evidence-of-tariff.md)
+- [Section 9F: Tariff may be amended, and must be interpreted, as if it were an enactment](sections/0009f-tariff-may-be-amended-and-must-be-interpreted-as-if-it-were-an-enactme.md)
+- [Section 9G: References to Schedule 1](sections/0009g-references-to-schedule-1.md)
 - [Section 10: Alterations to nomenclature](sections/0010-alterations-to-nomenclature.md)
 - [Section 11: Orders in Council relating to Tariff](sections/0011-orders-in-council-relating-to-tariff.md)
 - [Section 12: Actions pending alteration of Tariff](sections/0012-actions-pending-alteration-of-tariff.md)
@@ -40,6 +53,6 @@
 
 ### Schedules
 
-- [Schedule 1: The Tariff](schedules/0001-the-tariff.md)
+- [Schedule 1: The Tariff](schedules/0001-the-tariff.md) *(repealed)*
 - [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)
 - [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)
