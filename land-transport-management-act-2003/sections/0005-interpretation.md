@@ -136,7 +136,7 @@
 
   - **(b)** does not include in-house professional services or works associated with a State highway
 
-  **motor spirits** does not include aviation spirits of a kind specified in Schedule 3 of the Customs and Excise Act 1996 as aviation fuel
+  **motor spirits** does not include aviation spirits of a kind specified in the Excise and Excise-equivalent Duties Table (as defined in section 76A of the Customs and Excise Act 1996) as aviation fuel
 
   **motor vehicle** has the same meaning as in section 2(1) of the Land Transport Act 1998
 
@@ -293,7 +293,8 @@
 - Section 5(1) *land transport programme*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *Minister*or*responsible Minister*: substituted, on 1 December 2004, by section 3 of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) *minor and ancillary works* paragraph (a): amended, on 1 August 2008, by section 6(6) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1): *minor and ancillary works*: amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 5(1) *minor and ancillary works*: amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 5(1) *motor spirits*: substituted, on 1 January 2010, by section 11(4) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 5(1) *national energy efficiency and conservation strategy*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *national land transport account*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *national land transport fund* or *fund*: substituted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
