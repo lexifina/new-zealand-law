@@ -4,5 +4,4 @@
 
 ## History
 
-- Section 15A was inserted, as from 13 July 1978, by section 6 Alcoholic Liquor Advisory Council Amendment Act 1978 (1978 No 7).
-- Sections 14 to 16 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 15A: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

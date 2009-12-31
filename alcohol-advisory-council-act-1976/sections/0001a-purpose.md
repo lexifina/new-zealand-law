@@ -10,4 +10,4 @@ The purpose of this Act is to—
 
 ## History
 
-- Section 1A was inserted, as from 20 August 2000, by section 5 Alcohol Advisory Council Amendment Act 2000 (2000 No 25).
+- Section 1A: inserted, on 20 August 2000, by section 5 of the Alcohol Advisory Council Amendment Act 2000 (2000 No 25).

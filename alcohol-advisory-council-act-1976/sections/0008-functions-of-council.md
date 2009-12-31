@@ -46,7 +46,4 @@
 
 ## History
 
-- Subsection (1)(f) of the original section 8 was amended, as from 13 July 1978, by section 4(1) Alcoholic Liquor Advisory Council Amendment Act 1978 (1978 No 7) by substituting the words such person or persons as the Council thinks fit for the words the Minister.
-- Subsection (1)(g) and (ga) of the original section 8 were substituted for the original subsection (1)(g), as from 10 July 1987, by section 2(2) Alcoholic Advisory Liquor Council Amendment Act 1987 (1987 No 131).
-- Subsection (4) of the original section 8 was inserted, as from 13 July 1978, by section 4(2) Alcoholic Liquor Advisory Council Amendment Act 1978 (1978 No 7).
-- Sections 7 and 8 were substituted, as from 20 August 2000, by section 11 Alcohol Advisory Council Amendment Act 2000 (2000 No 25).
+- Section 8: substituted, on 20 August 2000, by section 11 of the Alcohol Advisory Council Amendment Act 2000 (2000 No 25).

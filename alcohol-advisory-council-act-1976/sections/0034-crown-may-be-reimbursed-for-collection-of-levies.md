@@ -8,10 +8,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 April 1990, by section 230(1) Sale of Liquor Act 1989 (1989 No 63) by substituting the words Secretary of any District Licensing Agency for the words Clerk of any Licensing Committee. It was further amended by substituting the word Secretary for the word Clerk of that Act.
-- Subsection (1) was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27) by substituting the word Customs for the words Collector of Customs and also for the word Collector.
-- Subsection (3) was amended, as from 1 April 1990, by section 230(1) Sale of Liquor Act 1989 (1989 No 63) by substituting the words Secretary of any District Licensing Agency for the words Clerk of a Licensing Committee.
-- Subsection (3) was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27) by substituting the word Customs for the words Collector of Customs.
-- Subsection (4) was inserted, as from 13 July 1978, by section 13(2) Alcoholic Liquor Advisory Council Amendment Act 1978 (1978 No 7).
-- Subsection (4) was amended, as from 10 July 1987, by section 2(4) Alcoholic Liquor Advisory Council Amendment Act 1987 (1987 No 131) by substituting the words Director-General of Health for the words Department of Justice.
-- Section 34 was substituted, as from the close of 30 June 2004, by section 124(2) Wine Act 2003 (2003 No 114).
+- Section 34: substituted, on 1 July 2004, by section 124(2) of the Wine Act 2003 (2003 No 114).

@@ -16,9 +16,10 @@
 
 ## History
 
-- Subsections (1) to (3) were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (4) was amended, as from 25 October 1989, by section 4 Alcoholic Liquor Advisory Council Amendment Act 1989 (1989 No 96) by substituting the words approved by the Minister on the recommendation of the Council for the words fixed by the Minister of Finance.
-- Subsection (4) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (5) was substituted, as from 1 April 1991, by section 80 National Provident Fund Restructuring Act 1990 (1990 No 126).
-- Subsection (5) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (6) was repealed, as from 13 December 1979, by section 2 Alcoholic Liquor Advisory Council Amendment Act 1979 (1979 No 75).
+- Section 13(1): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 13(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 13(3): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 13(4): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 13(5): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 13(6): repealed, on 13 December 1979, by section 2 of the Alcoholic Liquor Advisory Council Amendment Act 1979 (1979 No 75).
+- Section 13(7): amended, on 1 November 1976, pursuant to section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).

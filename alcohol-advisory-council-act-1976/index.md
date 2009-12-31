@@ -8,15 +8,15 @@
 - [Section 1A: Purpose](sections/0001a-purpose.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 
-### Part : Constitution of Council
+*Constitution of Council*
 
 - [Section 3: Constitution of Alcohol Advisory Council](sections/0003-constitution-of-alcohol-advisory-council.md)
 - [Section 3A: Membership of Council](sections/0003a-membership-of-council.md)
 - [Section 4: Term of office of members of Council](sections/0004-term-of-office-of-members-of-council.md) *(repealed)*
-- [Section 5: Deputy Chairperson](sections/0005-deputy-chairperson.md) *(repealed)*
+- [Section 5: Deputy chairperson](sections/0005-deputy-chairperson.md) *(repealed)*
 - [Section 6: Deputies of members](sections/0006-deputies-of-members.md) *(repealed)*
 
-### Part : Objective, functions, and powers of Council
+*Objective, functions, and powers of Council*
 
 - [Section 7: Primary objective of Council](sections/0007-primary-objective-of-council.md)
 - [Section 8: Functions of Council](sections/0008-functions-of-council.md)
@@ -24,7 +24,7 @@
 - [Section 10: Council may appoint advisory and technical committees](sections/0010-council-may-appoint-advisory-and-technical-committees.md) *(repealed)*
 - [Section 11: Council may co-opt specialist advice](sections/0011-council-may-co-opt-specialist-advice.md) *(repealed)*
 
-### Part : Administrative provisions
+*Administrative provisions*
 
 - [Section 12: Meetings of Council](sections/0012-meetings-of-council.md) *(repealed)*
 - [Section 13: Council to appoint chief executive officer](sections/0013-council-to-appoint-chief-executive-officer.md)
@@ -39,16 +39,14 @@
 - [Section 19B: Unauthorised expenditure](sections/0019b-unauthorised-expenditure.md) *(repealed)*
 - [Section 19C: Council may borrow funds to meet temporary shortfall](sections/0019c-council-may-borrow-funds-to-meet-temporary-shortfall.md) *(repealed)*
 
-### Part : Liquor Fund
-
-> This heading was amended, as from 20 August 2000, by section 17 Alcohol Advisory Council Amendment Act 2000 (2000 No 25) by omitting the word Alcoholic. It previously read as follows: Alcoholic Liquor Fund.
+*Liquor Fund*
 
 - [Section 20: Establishment of Fund](sections/0020-establishment-of-fund.md)
 - [Section 21: Alcoholic Liquor Account](sections/0021-alcoholic-liquor-account.md) *(repealed)*
 - [Section 22: Investment of Fund](sections/0022-investment-of-fund.md) *(repealed)*
 - [Section 23: Crown entity](sections/0023-crown-entity.md) *(repealed)*
 
-### Part : Imposition and payment of levies
+*Imposition and payment of levies*
 
 - [Section 24: Council to prepare and submit annual budget](sections/0024-council-to-prepare-and-submit-annual-budget.md) *(repealed)*
 - [Section 25: Minister to assess aggregate expenditure figure and determine aggregate levy figure](sections/0025-minister-to-assess-aggregate-expenditure-figure-and-determine-aggregat.md)
@@ -63,7 +61,7 @@
 - [Section 33: All levies collected to be paid to Council](sections/0033-all-levies-collected-to-be-paid-to-council.md)
 - [Section 34: Crown may be reimbursed for collection of levies](sections/0034-crown-may-be-reimbursed-for-collection-of-levies.md)
 
-### Part : Miscellaneous provisions
+*Miscellaneous provisions*
 
 - [Section 35: Transitional provisions relating to funding](sections/0035-transitional-provisions-relating-to-funding.md) *(repealed)*
 - [Section 36: Donations and bequests to Council](sections/0036-donations-and-bequests-to-council.md)

@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 30 was repealed, as from 1 October 1986, by section 29(1) Customs Amendment Act 1986 (1986 No 44).
+- Section 30: repealed, on 1 October 1986, by section 29(1) of the Customs Amendment Act 1986 (1986 No 44).

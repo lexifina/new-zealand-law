@@ -16,8 +16,8 @@
 
 For a given financial year, the variable rate for a class is the average alcohol content by volume of all the liquor of that class that was imported into or manufactured in New Zealand in the preceding statistical year.
 
-> Schedule table: substituted, on 19 June 2009, by clause 3 of the Alcohol Advisory Council (Schedule Amendment) Order 2009 (SR 2009/142).
+> Schedule table: substituted, on 19 June 2009, by clause 3 of the Alcohol Advisory Council (Schedule Amendment) Order 2009 (SR 2009/142).
 
 ## History
 
-- Schedule: added, on 17 March 2009, by section 8 of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
+- Schedule: added, on 17 March 2009, by section 8 of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).

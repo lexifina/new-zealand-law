@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 27: substituted, on 17 March 2009, by section 5 of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
+- Section 27: substituted, on 17 March 2009, by section 5 of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).

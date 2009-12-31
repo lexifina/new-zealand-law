@@ -4,7 +4,7 @@
 
 - **(2)** The members of the Council must include—
 
-  - **(a)** at least 1 person who is Maori:
+  - **(a)** at least 1 person who is Māori:
 
   - **(b)** at least 1 person from the Pacific Island community:
 
@@ -20,6 +20,7 @@
 
 ## History
 
-- Section 3 was substituted, and section 3A was inserted, as from 20 August 2000, by section 7 Alcohol Advisory Council Amendment Act 2000 (2000 No 25). *See* 24 of that Act as to the transitional provisions.
-- Subsection (1) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by omitting the words to be appointed by the Governor-General on the recommendation of the Minister.
-- Subsections (3) and (4) were substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 3A: inserted, on 20 August 2000, by section 7 of the Alcohol Advisory Council Amendment Act 2000 (2000 No 25).
+- Section 3A(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 3A(3): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 3A(4): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

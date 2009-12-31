@@ -4,4 +4,4 @@ The primary objective of the Council is the encouragement and promotion of moder
 
 ## History
 
-- Sections 7 and 8 were substituted, as from 20 August 2000, by section 11 Alcohol Advisory Council Amendment Act 2000 (2000 No 25).
+- Section 7: substituted, on 20 August 2000, by section 11 of the Alcohol Advisory Council Amendment Act 2000 (2000 No 25).

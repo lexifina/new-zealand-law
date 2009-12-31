@@ -6,7 +6,4 @@
 
 ## History
 
-- Section 29A was inserted, as from 1 October 1986, by section 29(1) Customs Amendment Act 1986 (1986 No 44).
-- Section 29A was substituted, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27).
-- Subsection (2) was amended, as from 20 August 2000, by section 20 Alcohol Advisory Council Amendment Act 2000 (2000 No 25) by substituting the words excise-equivalent duty for the words excise duty.
-- Section 29A was substituted, as from the close of 30 June 2004, by section 124(2) Wine Act 2003 (2003 No 114).
+- Section 29A: substituted, on 1 July 2004, by section 124(2) of the Wine Act 2003 (2003 No 114).
