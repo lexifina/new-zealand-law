@@ -2699,18 +2699,6 @@ Australian wine producer rebate) for the purposes of that section
 
 **LAQC** means a loss-attributing qualifying company as defined in section HA 3 (Meaning of loss-attributing qualifying company)
 
-**large budget screen production grant** means a payment that—
-
-- **(a)** is in the nature of a large budget screen production grant; and
-
-- **(b)** is made in relation to a film or television production; and
-
-- **(c)** is authorised by the New Zealand Film Commission in relation to a company that—
-
-  - **(i)** is resident in New Zealand; or
-
-  - **(ii)** has a permanent establishment in New Zealand
-
 **late balance date** has the meaning given in section YE 1(7) (References to balance dates and years)
 
 **lease**—
@@ -2796,6 +2784,8 @@ Australian wine producer rebate) for the purposes of that section
 **levy**, for a statutory producer board, means a sum payable by a member of the board under a power of the board to require or request the member to pay an amount of levy
 
 **licence-specific assets** is defined in section DZ 5(6) (Farmout arrangements for petroleum mining before 16 December 1991) for the purposes of that section
+
+**life financial reinsurance** is defined in section EY 12 (Meaning of life reinsurance)
 
 **life insurance** is defined in sections EY 8 (Meaning of life insurance) and EY 14 (Life insurance and life reinsurance: how sections relate)
 
@@ -5992,6 +5982,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *KiwiSaver calculation period*: repealed, on 1 April 2009, by section 56(3) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 *Kyoto unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 557(105) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *Kyoto unit*: inserted, on 26 September 2008, by section 76(5) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section YA 1 *large budget screen production grant*: repealed, on 1 January 2010, by section 557(108) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *lease* paragraph (d)(vi): amended (with effect on 1 April 2008), on 7 December 2009, by section 118(9) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *lease* paragraph (d)(vii): amended (with effect on 1 April 2008), on 7 December 2009, by section 118(9) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *lease* paragraph (f)(i): amended (with effect on 1 April 2008), on 6 October 2009, by section 557(109) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6001,6 +5992,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *lessee* paragraph (b): amended (with effect on 1 April 2008), on 7 December 2009, by section 118(11)(b) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *lessor* paragraph (a): amended (with effect on 1 April 2008), on 7 December 2009, by section 118(12)(a) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *lessor* paragraph (b): amended (with effect on 1 April 2008), on 7 December 2009, by section 118(12)(b) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 *life financial reinsurance*: inserted, on 1 January 2010, by section 557(110) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *limited partner*: inserted, on 1 April 2008, by section 23(8) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *limited partnership*: inserted, on 1 April 2008, by section 23(8) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *limited partnership deduction*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(114) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

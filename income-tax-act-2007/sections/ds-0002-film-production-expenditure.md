@@ -36,9 +36,9 @@
 
 - **(4)** The deduction is allocated under—
 
-  - **(a)** section EJ 4 (Expenditure incurred in acquiring film rights in feature films) or EJ 5 (Expenditure incurred in acquiring film rights in films other than feature films) if the film is one for which a large budget screen production grant is made; or
+  - **(a)** section EJ 4 or EJ 5 (which relate to expenditure incurred in acquiring film rights) if the film is one for which a government screen production payment is made; or
 
-  - **(b)** section EJ 7 (Film production expenditure for New Zealand films having no large budget screen production grant) or EJ 8 (Film production expenditure for other films having no large budget screen production grant) if the film is not one for which a large budget screen production grant is made.
+  - **(b)** section EJ 7 or EJ 8 (which relate to film production expenditure) if the film is not one for which a government screen production payment is made.
 
 ### No other deduction
 
@@ -68,12 +68,14 @@
 
     - **(ii)** a provision that supplements the general permission must be satisfied.
 
-*Defined in this Act: arrangement, capital limitation, completed, deduction, film, film production expenditure, film right, general limitation, general permission, large budget screen production grant, New Zealand, pay, supplement*
+*Defined in this Act: arrangement, capital limitation, completed, deduction, film, film production expenditure, film right, general limitation, general permission, government screen production payment, New Zealand, pay, supplement*
 
 ## History
 
 - Section DS 2(3) heading: substituted, on 1 April 2008, by section 346(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DS 2(3): substituted, on 1 April 2008, by section 346(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section DS 2(4) heading: substituted, on 1 April 2008, by section 346(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section DS 2(4): substituted, on 1 April 2008, by section 346(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DS 2(4) heading: substituted, on 1 January 2010, by section 95(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DS 2(4): substituted, on 1 January 2010, by section 95(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DS 2(5): amended, on 1 April 2008, by section 346(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DS 2 list of defined terms *government screen production payment*: inserted, on 1 January 2010, by section 95(2)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DS 2 list of defined terms *large budget screen production grant*: repealed, on 1 January 2010, by section 95(2)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

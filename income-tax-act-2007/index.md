@@ -1687,8 +1687,8 @@
 - [Section EJ 4: Expenditure incurred in acquiring film rights in feature films](sections/ej-0004-expenditure-incurred-in-acquiring-film-rights-in-feature-films.md)
 - [Section EJ 5: Expenditure incurred in acquiring film rights in films other than feature films](sections/ej-0005-expenditure-incurred-in-acquiring-film-rights-in-films-other-than-feat.md)
 - [Section EJ 6: Certification of New Zealand films](sections/ej-0006-certification-of-new-zealand-films.md)
-- [Section EJ 7: Film production expenditure for New Zealand films having no large budget screen production grant](sections/ej-0007-film-production-expenditure-for-new-zealand-films-having-no-large-budg.md)
-- [Section EJ 8: Film production expenditure for other films having no large budget screen production grant](sections/ej-0008-film-production-expenditure-for-other-films-having-no-large-budget-scr.md)
+- [Section EJ 7: Film production expenditure for New Zealand films having no government screen production payment](sections/ej-0007-film-production-expenditure-for-new-zealand-films-having-no-government.md)
+- [Section EJ 8: Film production expenditure for other films having no government screen production payment](sections/ej-0008-film-production-expenditure-for-other-films-having-no-government-scree.md)
 - [Section EJ 9: Avoidance arrangements](sections/ej-0009-avoidance-arrangements.md)
 
 *Leases*

@@ -6,7 +6,7 @@
 
   - **(a)** the deduction is allowed under section DS 1 (Acquiring film rights):
 
-  - **(b)** the deduction is allowed under section DS 2 (Film production expenditure) and the film is one for which a large budget screen production grant is made.
+  - **(b)** the deduction is allowed under section DS 2 (Film production expenditure) and the film is one for which a government screen production payment is made.
 
 ### Timing of deduction: retention of film right
 
@@ -46,8 +46,10 @@
 
 - **(6)** In this section, **remaining deduction** means, for an income year, the amount of the deduction for expenditure incurred before the end of the income year that has not been allocated to an earlier income year.
 
-*Defined in this Act: amount, completed, deduction, feature film, film, film income, film right, income year, remaining deduction*
+*Defined in this Act: amount, completed, deduction, feature film, film, film income, film right, government screen production payment, income year, remaining deduction*
 
 ## History
 
 - Section EJ 4(1): substituted, on 1 April 2008, by section 360 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EJ 4(1)(b): substituted, on 1 January 2010, by section 123(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EJ 4 list of defined terms *government screen production payment*: inserted, on 1 January 2010, by section 123(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
