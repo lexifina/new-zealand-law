@@ -3961,17 +3961,21 @@ Australian wine producer rebate) for the purposes of that section
 
 **poolable property** is defined in section EE 66 (Meaning of poolable property)
 
-**portable New Zealand superannuation** means New Zealand superannuation paid or payable overseas under any of—
+**portable New Zealand superannuation** means New Zealand superannuation paid or payable overseas under—
 
-- **(a)** sections 26 to 29 and 31 of the New Zealand Superannuation and Retirement Income Act 2001; or
+- **(a)** section 26(2)(a) of the New Zealand Superannuation and Retirement Income Act 2001, or under section 26(2)(b) where the superannuitant is residing in a country to which section 26(1)(a) of that Act applies; or
 
-- **(b)** sections 17, 17BA, or 19 of the Social Welfare (Transitional Provisions) Act 1990
+- **(b)** section 31 of the New Zealand Superannuation and Retirement Income Act 2001; or
 
-**portable veteran’s pension** means a veteran’s pension paid or payable overseas under any of—
+- **(c)** section 19 of the Social Welfare (Transitional Provisions) Act 1990
 
-- **(a)** sections 74J to 74M and 74O of the War Pensions Act 1954:
+**portable veteran’s pension** means a veteran's pension paid or payable overseas under—
 
-- **(b)** sections 17, 17BA, and 19 of the Social Welfare (Transitional Provisions) Act 1990
+- **(a)** section 74J(2)(a) of the War Pensions Act 1954, or under section 74J(2)(b) where the pensioner is residing in a country to which section 74J(1)(a) of that Act applies; or
+
+- **(b)** section 74O of the War Pensions Act 1954; or
+
+- **(c)** section 19 of the Social Welfare (Transitional Provisions) Act 1990
 
 **portfolio allocation period**, for a portfolio tax rate entity, means a period that meets the requirements of section HL 16 (Portfolio allocation period and portfolio calculation period) to which the entity allocates income
 
@@ -6062,6 +6066,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *petroleum mining operations*: substituted, on 1 April 2008, by section 550(39) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *PFSI forestry business*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 118(17) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *PFSI forestry income*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 118(17) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 *portable New Zealand superannuation*: substituted, on 5 January 2010, by section 118(20) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 *portable veteran's pension*: substituted, on 5 January 2010, by section 118(20) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *portfolio entity investment*: amended, on 1 April 2008, by section 550(40) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *portfolio investment entity* paragraph (c): amended, on 1 April 2008, by section 550(41) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *portfolio investment entity* paragraph (d): inserted, on 1 April 2008, by section 550(41) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

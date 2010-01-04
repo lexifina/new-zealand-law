@@ -56,15 +56,13 @@
 
   - **(a)** a gratuitous payment as described in paragraph (a) of the definition of **pension** in section CF 1(2) (Benefits, pensions, compensation, and government grants):
 
-  - **(b)** a payment of—
+  - **(b)** an income-tested benefit:
 
-    - **(i)** an income-tested benefit; or
+  - **(bb)** a veteran's pension, other than a veteran's pension paid under section 74J(2)(b) of the War Pensions Act 1954:
 
-    - **(ii)** a veteran’s pension; or
+  - **(bc)** New Zealand superannuation, other than New Zealand superannuation paid under section 26(2)(b) of the New Zealand Superannuation and Retirement Income Act 2001:
 
-    - **(iii)** New Zealand superannuation; or
-
-    - **(iv)** a living alone payment:
+  - **(bd)** a living alone payment:
 
   - **(c)** a basic grant and independent circumstances grant made under regulations made under section 193 of the Education Act 1964 or section 303 of the Education Act 1989.
 
@@ -89,6 +87,10 @@
 - Section RD 5(1)(c)(vi): amended, on 1 April 2008, by section 133 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section RD 5(1)(d): added, on 1 April 2008, by section 133 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section RD 5(6)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 504(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 5(6)(b): substituted, on 5 January 2010, by section 102 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 5(6)(bb): inserted, on 5 January 2010, by section 102 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 5(6)(bc): inserted, on 5 January 2010, by section 102 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 5(6)(bd): inserted, on 5 January 2010, by section 102 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 5(8) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 504(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5(8): added (with effect on 1 April 2008), on 6 October 2009, by section 504(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5(9) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 504(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

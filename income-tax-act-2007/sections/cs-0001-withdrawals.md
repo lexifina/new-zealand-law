@@ -44,7 +44,7 @@
 
   - **(a)** the income year is 1 of the 4 income years before the income year in which the withdrawal is made; and
 
-  - **(b)** in the corresponding tax year, the total of the member's taxable income and the employer's superannuation cash contributions made for the member's benefit is less than $60,000.
+  - **(b)** in the corresponding tax year, the total of the member's taxable income and the employer's superannuation cash contributions made for the member's benefit is less than $70,000.
 
 ### Timing of income
 
