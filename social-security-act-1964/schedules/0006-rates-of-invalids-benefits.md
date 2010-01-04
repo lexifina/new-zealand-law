@@ -10,7 +10,7 @@
 | (e) To a beneficiary (with or without dependent children) who is married or in a civil union, or in a de facto relationship whose spouse or partner is granted, in his or her own right, a benefit (other than a veteran's pension) | $198.31 a week, subject to Income Test 2. |
 | (f) To a beneficiary (with or without dependent children) who is married or in a civil union, or in a de facto relationship whose spouse or partner is not granted a benefit in his or her own right | $198.31 a week, increased by $198.31 a week in respect of his or her spouse or partner, the total rate to be subject to Income Test 1. |
 | (g) To a beneficiary (with or without dependent children) who is married or in a civil union, or in a de facto relationship whose spouse or partner is granted, in his or her own right, a veteran's pension | $198.31 a week, subject to Income Test 1. |
-| Provided that, in computing the income of any beneficiary for the purpose of this Schedule, the chief executive shall—aDisregard that part of the beneficiary's income (not exceeding $20 a week) earned by the beneficiary's own efforts; andbDisregard all of the income of a totally blind beneficiary earned by the beneficiary's own efforts. |  |
+| Provided that, in computing the income of any beneficiary for the purpose of this Schedule, the chief executive shall— a Disregard that part of the beneficiary's income (not exceeding $20 a week) earned by the beneficiary's own efforts; and b Disregard all of the income of a totally blind beneficiary earned by the beneficiary's own efforts. |  |
 | 2. Maximum amount from all sources where subsidy paid on earnings of blind invalid, in every case | $308.31 a week, increased by $39.66 a week if the beneficiary is a single person. |
 
 ## History

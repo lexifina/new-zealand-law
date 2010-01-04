@@ -18,6 +18,10 @@
 
   such overseas benefit, pension, or periodical allowance, or part of it, as the case may be, shall be treated as if it were in fact such compensation, war pension or allowance, or disability allowance.
 
+- **(1A)** Subsection (1) does not apply to New Zealand superannuation payable overseas under section 26 of the New Zealand Superannuation and Retirement Income Act 2001.
+
+- **(1B)** Subsection (1) does not apply to a veteran's pension payable overseas under section 74J of the War Pensions Act 1954.
+
 - **(2)** Nothing in subsection (1) of this section shall preclude the chief executive from deciding the date on which its determination under paragraph (b) of, or the proviso to, the said subsection (1) shall take effect, which date may be a date before, on, or after the date of such determination.
 
 - **(3)** In any case where paragraph (a) and paragraph (b) of subsection (1) of this section apply and the proviso to subsection (1) of this section does not apply, the chief executive may—
@@ -68,6 +72,8 @@
 - Subsection (1) proviso was amended by section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106) by substituting Director-General for Commission.
 - Subsection (1) proviso paragraph (a) was substituted, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
 - Subsection (1) proviso paragraph (a) was amended, as from 1 April 2002, by section 337(1) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49) by substituting the Injury Prevention, Rehabilitation, and Compensation Act 2001 for the Accident Insurance Act 1998. *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
+- Section 70(1A): inserted, on 5 January 2010, by section 9 of the New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40).
+- Section 70(1B): inserted, on 5 January 2010, by section 8 of the War Pensions Amendment Act 2009 (2009 No 41).
 - Subsection (3) was inserted, as from 7 November 1996, by section 4(2) Social Security Amendment Act (No 6) 1996 (1996 No 157). *See* clause 2 Social Security (Alternative Arrangements for Overseas Pensions) Commencement Order 1996 (SR 1996/316).
 - Subsection (3)(a) and (b) was amended, as from 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
 - Subsection (3)(a) and (b) was amended, as from 12 October 2001, by section 77 New Zealand Superannuation Act 2001 (2001 No 84) by inserting the words or under the New Zealand Superannuation Act 2001 after the expression Social Welfare (Transitional Provisions) Act 1990.
