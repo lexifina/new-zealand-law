@@ -49,6 +49,8 @@
 - [Section 24: Absences up to 156 weeks with aid agencies](sections/0024-absences-up-to-156-weeks-with-aid-agencies.md)
 - [Section 25: Date absence commences](sections/0025-date-absence-commences.md)
 - [Section 26: Payment overseas of New Zealand superannuation](sections/0026-payment-overseas-of-new-zealand-superannuation.md)
+- [Section 26A: Calculation of amount of New Zealand superannuation payable overseas](sections/0026a-calculation-of-amount-of-new-zealand-superannuation-payable-overseas.md)
+- [Section 26B: Entitlement](sections/0026b-entitlement.md)
 - [Section 27: Applications after leaving New Zealand](sections/0027-applications-after-leaving-new-zealand.md)
 - [Section 28: Date of commencement of payment overseas](sections/0028-date-of-commencement-of-payment-overseas.md)
 - [Section 29: Relationship with other benefit provisions](sections/0029-relationship-with-other-benefit-provisions.md)
