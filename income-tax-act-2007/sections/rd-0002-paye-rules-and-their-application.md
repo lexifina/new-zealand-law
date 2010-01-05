@@ -6,8 +6,7 @@
 
   - **(a)** section BC 1 (Non-filing and filing taxpayers); and
 
-  - **(b)** sections LA 6 (Remaining refundable credits:
-    PAYE, RWT, and certain other items) and LB 1 (Tax credits for PAYE income payments); and
+  - **(b)** sections LA 6, LB 1, and LD 4 (which relate to tax credits); and
 
   - **(c)** sections RD 3 to RD 24; and
 
@@ -24,3 +23,7 @@
 - **(3)** The executor or administrator of a deceased employer must complete any uncompleted PAYE obligations of the employer.
 
 *Defined in this Act: employer, PAYE income payment, PAYE rules*
+
+## History
+
+- Section RD 2(1)(b): substituted, on 6 January 2010, by section 502 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -3272,11 +3272,28 @@
 
 - [Section LC 13: Tax credits for independent earners](sections/lc-0013-tax-credits-for-independent-earners.md)
 
-#### Subpart LD: Tax credits for charitable or other public benefit gifts
+#### Subpart LD: Tax credits for gifts and donations
+
+> Subpart LD heading: amended, on 6 January 2010, by section 319 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 6 January 2010, by section 320 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: added, on 6 January 2010, by section 323 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+
+*Charitable and other public benefit gifts*
 
 - [Section LD 1: Tax credits for charitable or other public benefit gifts](sections/ld-0001-tax-credits-for-charitable-or-other-public-benefit-gifts.md)
 - [Section LD 2: Exclusions](sections/ld-0002-exclusions.md)
 - [Section LD 3: Meaning of charitable or other public benefit gift](sections/ld-0003-meaning-of-charitable-or-other-public-benefit-gift.md)
+
+**Payroll donations**
+
+- [Section LD 4: Tax credits for payroll donations](sections/ld-0004-tax-credits-for-payroll-donations.md)
+- [Section LD 5: Calculating amount of tax credit and filing particulars](sections/ld-0005-calculating-amount-of-tax-credit-and-filing-particulars.md)
+- [Section LD 6: When donation is paid to ineligible recipient](sections/ld-0006-when-donation-is-paid-to-ineligible-recipient.md)
+- [Section LD 7: When donation returned to person](sections/ld-0007-when-donation-returned-to-person.md)
+- [Section LD 8: Meaning and ranking of payroll donation](sections/ld-0008-meaning-and-ranking-of-payroll-donation.md)
 
 #### Subpart LE: Tax credits for imputation credits
 
@@ -4568,6 +4585,7 @@
 
 - [Section RD 12: Multiple payments of salary or wages](sections/rd-0012-multiple-payments-of-salary-or-wages.md)
 - [Section RD 13: Advance payments of salary or wages](sections/rd-0013-advance-payments-of-salary-or-wages.md)
+- [Section RD 13B: Adjustments for payroll donations](sections/rd-0013b-adjustments-for-payroll-donations.md)
 - [Section RD 14: Changes to tax rates for salary or wages](sections/rd-0014-changes-to-tax-rates-for-salary-or-wages.md)
 - [Section RD 15: Payments of salary or wages in pay periods](sections/rd-0015-payments-of-salary-or-wages-in-pay-periods.md)
 - [Section RD 16: Payments to private domestic workers](sections/rd-0016-payments-to-private-domestic-workers.md)
