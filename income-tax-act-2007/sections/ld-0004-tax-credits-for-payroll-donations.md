@@ -43,10 +43,11 @@
 
   - **(b)** includes any similar amount earned by an employee in the normal course of their employment; and
 
-  - **(c)** excludes a benefit or grant, a payment of fees, a payment of compensation for accident or loss of employment or services, an amount paid for attendant care, or any other similar benefit in money.
+  - **(c)**
 
 *Defined in this Act: amount, amount of tax, employee, employer, employer monthly schedule, employment, non-refundable tax credit, pay, pay period, PAYE income payment, PAYE income payment form, payroll donation, salary or wages, tax credit*
 
 ## History
 
 - Section LD 4: added, on 6 January 2010, by section 323 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LD 4(7)(c): repealed, on 7 January 2010, by section 74 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
