@@ -6,7 +6,7 @@
 
   - **(b)** knowingly applies or permits the application of the amount of a deduction or withholding of tax made or deemed to be made under a tax law for any purpose other than in payment to the Commissioner; or
 
-  - **(c)** knowingly does not make a deduction or withholding of tax required to be made by a tax law; or
+  - **(c)** knowingly does not make a deduction, withholding of tax, or transfer of payroll donation required to be made by a tax law; or
 
   - **(d)** obtains a refund or payment of tax, knowing that the taxpayer is not lawfully entitled to the refund or payment under a tax law; or
 
@@ -29,6 +29,7 @@
 ## History
 
 - Part 9 (comprising sections 139 to 152) was substituted for the previous Part 9 (comprising sections 139 to 155) by section 43 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Section 141E(1)(c): substituted, on 7 January 2010, by section 682 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsection (1)(da) was inserted, by section 52(1) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4). *See* section 52(4) of that Act as to when this amendment applies. *See* section 52(5) of that Act as to when this amendment does not apply.
 - Subsection (1)(e) was amended by section 52(2) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) (by substituting the words law; or for the expression law,—).
 - Subsection (1)(f) was inserted, by section 52(2) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) *See* section 52(4) of that Act as to when this amendment applies. *See* section 52(5) of that Act as to when this amendment does not apply.

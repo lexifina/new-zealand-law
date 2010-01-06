@@ -1,6 +1,6 @@
 # Section 24: Records to be kept by employer or PAYE intermediary
 
-- **(1)** An employer who makes a PAYE income payment to an employee must keep a proper record relating to the employee, showing the amount of the PAYE income payment before tax and the amount of the tax withheld from it, and must enter those amounts in the record at the time of making the PAYE income payment.
+- **(1)** An employer who makes a PAYE income payment to an employee must keep a proper record relating to the employee, showing the amount of the PAYE income payment before tax and the amount of the tax withheld from it, and the amount of any payroll donation, and must enter those amounts in the record at the time of making the PAYE income payment.
 
 - **(1B)** For a pay period in which a person acts as a PAYE intermediary for an employer in relation to an employee—
 
@@ -16,6 +16,7 @@
 
 - Section 24 Heading: amended, by section 87(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 24(1): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 24(1): amended, on 7 January 2010, by section 606 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 24(1B): inserted, by section 87(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 24(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 24(2): amended, by section 87(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

@@ -48,7 +48,7 @@ Except so far as may be expressly provided to the contrary in this Act or the In
 - Section 125, before the paragraphs, and paras (b) and (c) were amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Section 125(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 125(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 125(d): amended (with effect on 1 April 2008), on 6 October 2009, by section 669 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 125(d): substituted (with effect on 1 April 2008), on 6 October 2009, by section 669 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 125(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Paragraph (d) was amended, as from 1 April 1995, by section 42(a) Taxation (Remedial Provisions) Act 1996 (1996 No 159) by substituting the expression section CB 5(1)(g) for the expression section CB 5(g).
 - Paragraph (d) was amended, as from 25 November 2003, by section 127 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the expression CB 5(1)(g) for the expression CB 5(1)(g) and (i).

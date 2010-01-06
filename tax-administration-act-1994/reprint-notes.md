@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Tax Administration Act 1994.
-It incorporates all the amendments to the Act as at 8 December 2009.
+It incorporates all the amendments to the Act as at 7 January 2010.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order.
@@ -28,7 +28,7 @@ For more information about officialisation, please *see* Making online legislati
 
 Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): sections 128, 129, 134(8), 135–143
 
-Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): sections 596–598, 599(1), 600–604, 605(2), (4), 607–609, 612, 614–617, 620, 623–625, 627, 628 (1)-(4), 630–650, 651(1)-(3), (5), 652–662, 664–678, 680, 683–702
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): sections 596–598, 599(1), 600–604, 605–610, 612, 614–617, 620, 623–625, 627, 628 (1)-(4), 630–650, 651(1)-(3), (5), 652–662, 664–678, 680, 682–702
 
 Criminal Proceeds (Recovery) Act 2009 (2009 No 8): sections 216, 217
 

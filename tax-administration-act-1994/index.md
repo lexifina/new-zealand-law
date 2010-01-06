@@ -97,6 +97,8 @@
 
 > Heading: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
+> Heading: inserted, on 7 January 2010, by section 610 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 > Heading: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 > Heading: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -157,6 +159,10 @@
 - [Section 24N: Special tax rate certificates for schedular payments](sections/0024n-special-tax-rate-certificates-for-schedular-payments.md)
 - [Section 24O: Certain information required from agricultural, horticultural, or viticultural employers](sections/0024o-certain-information-required-from-agricultural-horticultural-or-viticu.md)
 - [Section 24P: Variation of requirements](sections/0024p-variation-of-requirements.md)
+
+**Payroll donations**
+
+- [Section 24Q: Transfer of payroll donations by employers](sections/0024q-transfer-of-payroll-donations-by-employers.md)
 - [Section 25: RWT withholding certificates](sections/0025-rwt-withholding-certificates.md)
 - [Section 26: Records to be kept for RWT purposes](sections/0026-records-to-be-kept-for-rwt-purposes.md)
 - [Section 27: Provision of tax file numbers](sections/0027-provision-of-tax-file-numbers.md)
