@@ -312,6 +312,8 @@ Community arts providers designated under the Arts Council of New Zealand Toi Ao
 
 Crown entities within the meaning of section 7 of the Crown Entities Act 2004 (other than the Independent Police Conduct Authority)
 
+Crown Fibre Holdings Limited
+
 Crown Health Financing Agency
 
 Crown Research Institutes
@@ -525,6 +527,8 @@ Veterans' Affairs New Zealand
 The Vice-Chancellors Committee.
 
 Te Waka Toi
+
+> Schedule 1 Part 2: amended, on 14 January 2010, by clause 3 of the Ombudsmen Act (Schedule 1) Order (No 2) 2009 (SR 2009/399).
 
 > Schedule 1 Part 2: amended, on 24 December 2009, by clause 3 of the Ombudsmen Act (Schedule 1) Order 2009 (SR 2009/354).
 
