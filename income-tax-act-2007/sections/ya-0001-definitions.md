@@ -4145,6 +4145,8 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(b)** held continuously by the person since the issue
 
+**post-treaty tax rate** means the rate of tax, after taking into account the overriding effect of a relevant double tax agreement, if there is one, as provided by section BH 1 (Double tax agreements)
+
 **pre-1983 investments** is defined in section HR 3(8) (Definitions for section HR 2: group investment funds) for the purposes of section HR 2 (Group investment funds)
 
 **pre-1990 forest land** means pre-1990 forest land as defined in section 4(1) of the Climate Change Response Act 2002
@@ -6116,6 +6118,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *post-1989 forest land emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 557(159) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *post-1989 forest land unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 557(159) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *post-1989 forest land unit*: inserted, on 26 September 2008, by section 76(7) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section YA 1 *post-treaty tax rate*: inserted, on 1 February 2010, by section 118(21) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *pre-1990 forest land*: substituted (with effect on 1 January 2009), on 6 October 2009, by section 557(160) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *pre-1990 forest land*: inserted, on 26 September 2008, by section 76(8) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section YA 1 *pre-1990 forest land emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 557(160) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -4750,6 +4750,7 @@
 - [Section RF 9: When dividends fully imputed or fully credited](sections/rf-0009-when-dividends-fully-imputed-or-fully-credited.md)
 - [Section RF 10: Non-cash dividends](sections/rf-0010-non-cash-dividends.md)
 - [Section RF 11: Dividends paid to companies under control of non-residents](sections/rf-0011-dividends-paid-to-companies-under-control-of-non-residents.md)
+- [Section RF 11B: Certain dividends paid to certain non-residents](sections/rf-0011b-certain-dividends-paid-to-certain-non-residents.md)
 - [Section RF 12: Interest paid by approved issuers or transitional residents](sections/rf-0012-interest-paid-by-approved-issuers-or-transitional-residents.md)
 - [Section RF 12B: Interest derived jointly with residents](sections/rf-0012b-interest-derived-jointly-with-residents.md)
 - [Section RF 12C: Amount derived from non-resident life insurer becoming resident](sections/rf-0012c-amount-derived-from-non-resident-life-insurer-becoming-resident.md)
