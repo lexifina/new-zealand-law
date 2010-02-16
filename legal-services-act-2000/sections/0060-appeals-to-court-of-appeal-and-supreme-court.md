@@ -4,4 +4,4 @@ Sections 144 to 144B of the Summary Proceedings Act 1957 (which provide for appe
 
 ## History
 
-- Section 60: substituted, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).
+- Section 60: substituted, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).

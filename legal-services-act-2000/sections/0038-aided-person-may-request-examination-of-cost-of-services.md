@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 38(1): amended, on 1 March 2007, by section 26 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 38(1): amended, on 1 March 2007, by section 26 of the Legal Services Amendment Act 2006 (2006 No 5).

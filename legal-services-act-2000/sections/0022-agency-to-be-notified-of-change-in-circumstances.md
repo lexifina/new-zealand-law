@@ -1,12 +1,12 @@
 # Section 22: Agency to be notified of change in circumstances
 
-- **(1)** An aided person (and any person acting for an aided person as a lawyer, next friend, guardian ad litem, or in any other capacity) must notify the Agency of the following:
+- **(1)** An aided person (and any person acting for an aided person as a lawyer, next friend, guardian *ad litem*, or in any other capacity) must notify the Agency of the following:
 
   - **(a)** any increase in the income or disposable capital of (or being treated as being of) the aided person by an amount that could affect the aided person's eligibility for legal aid:
 
   - **(b)** any change to the address of the aided person (and the person acting for the aided person, if applicable).
 
-- **(2)** A person applying for legal aid (in this section, the *applicant*) must notify the Agency of the following:
+- **(2)** A person applying for legal aid (in this section, the **applicant**) must notify the Agency of the following:
 
   - **(a)** any increase in the income or disposable capital of (or being treated as being of) the applicant by an amount that could affect the applicant's eligibility for legal aid:
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 22: substituted, on 1 March 2007, by section 13 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 22: substituted, on 1 March 2007, by section 13 of the Legal Services Amendment Act 2006 (2006 No 5).

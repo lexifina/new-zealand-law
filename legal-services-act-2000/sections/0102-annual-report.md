@@ -30,6 +30,6 @@
 
 ## History
 
-- Section 102(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 102(1)(c): amended, on 1 March 2007, by section 38 of the Legal Services Amendment Act 2006 (2006 No 5).
-- Section 102(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 102(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 102(1)(c): amended, on 1 March 2007, by section 38 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 102(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -14,5 +14,5 @@ Legal aid may be granted in respect of the following criminal matters:
 
 ## History
 
-- Section 6(a): amended, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).
-- Section 6(c): substituted, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
+- Section 6(a): amended, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).
+- Section 6(c): substituted, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).

@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 28(2): substituted, on 1 March 2007, by section 20 of the Legal Services Amendment Act 2006 (2006 No 5).
-- Section 28(3): substituted, on 1 March 2007, by section 20 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 28(2): substituted, on 1 March 2007, by section 20 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 28(3): substituted, on 1 March 2007, by section 20 of the Legal Services Amendment Act 2006 (2006 No 5).

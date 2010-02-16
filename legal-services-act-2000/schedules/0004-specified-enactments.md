@@ -26,4 +26,4 @@ Protection of Personal and Property Rights Act 1988
 
 ## History
 
-- Schedule 4: added, on 1 March 2007, by section 46 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Schedule 4: added, on 1 March 2007, by section 46 of the Legal Services Amendment Act 2006 (2006 No 5).

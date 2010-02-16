@@ -2,9 +2,9 @@
 
 - **(1)** The Legal Aid Review Panel is established.
 
-- **(2)** The Review Panel consists of members who are each appointed by the Attorney-General for a specified term of not more than 3 years.
+- **(2)** The Review Panel consists of members who are each appointed by the Attorney-General for a specified term of not more than 3 years.
 
-- **(3)** The Attorney-General must appoint 1 member, who must be a lawyer who has held a practising certificate for at least 7 years, to be Convenor of the Panel.
+- **(3)** The Attorney-General must appoint 1 member, who must be a lawyer who has held a practising certificate for at least 7 years, to be Convenor of the Panel.
 
 - **(4)** When appointing members, the Attorney-General must ensure that the Review Panel has a sufficient number of people of the following classes to deal promptly with all reviews:
 
@@ -38,5 +38,5 @@
 
 ## History
 
-- Section 62(8): added, on 10 April 2006, by section 32 of the Legal Services Amendment Act 2006 (2006 No 5).
-- Section 62(9): added, on 10 April 2006, by section 32 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 62(8): added, on 10 April 2006, by section 32 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 62(9): added, on 10 April 2006, by section 32 of the Legal Services Amendment Act 2006 (2006 No 5).

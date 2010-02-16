@@ -48,7 +48,19 @@
 
 - **(7)** To avoid doubt, legal aid in respect of civil proceedings is not available to any body of persons, whether corporate or unincorporate, except as provided in subsection (1) and section 42.
 
-- **(8)** Subsections (2), (4)(a) and (b) do not apply to applications for legal aid in respect of victims' claims proceedings.
+- **(8)** Subsections (2) and (4)(a) and (b) do not apply to—
+
+  - **(a)** applications for legal aid in respect of victims' claims proceedings; or
+
+  - **(b)** applications for legal aid by a victim in respect of—
+
+    - **(i)** an inquest held by a coroner for the purposes of Part 3 of the Coroners Act 2006; or
+
+    - **(ii)** a hearing of the New Zealand Parole Board (other than one in a proceeding specified in section 6(c)(i)) that concerns an offender and is a hearing at which the victim may appear as of right or with the Board's leave; or
+
+  - **(c)** applications for legal aid by a person of a class specified in regulations as exempted from the application of subsections (2) and (4)(a) and (b); or
+
+  - **(d)** applications for legal aid in respect of a proceeding of a class specified in regulations as exempted from the application of subsections (2) and (4)(a) and (b).
 
 - **(9)** Subsections (1), (2), and (4)(a) do not apply to applications for legal aid under section 42 in respect of certain proceedings before the Waitangi Tribunal.
 
@@ -66,7 +78,8 @@
 
 ## History
 
-- Section 9: substituted, on 1 March 2007, by section 6 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 9: substituted, on 1 March 2007, by section 6 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 9(8): substituted, on 17 February 2010, by section 6 of the Legal Services Amendment Act 2009 (2009 No 69).
 - Section 9(11): added, on 1 December 2009, by section 209 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 9(12): added, on 1 December 2009, by section 209 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 9(13): added, on 1 December 2009, by section 209 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).

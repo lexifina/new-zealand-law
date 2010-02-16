@@ -2,7 +2,7 @@
 
 - **(1)** The Convenor of the Review Panel may delegate any of the Convenor's functions, duties, and powers to a member of the Panel who the Convenor is satisfied has the capability, skills, and experience to perform and exercise those functions, duties, or powers.
 
-- **(2)** A delegation
+- **(2)** A delegation—
 
   - **(a)** must be in writing; and
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 62A: inserted, on 22 October 2003, by section 6 of the Legal Services Amendment Act 2003 (2003 No 81).
+- Section 62A: inserted, on 22 October 2003, by section 6 of the Legal Services Amendment Act 2003 (2003 No 81).

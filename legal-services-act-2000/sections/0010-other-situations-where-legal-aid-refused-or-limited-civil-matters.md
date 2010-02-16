@@ -14,7 +14,7 @@
 
 - **(2)** Subsection (1) does not apply in respect of—
 
-  - **(a)** proceedings referred to in that subsection for which a person was granted legal aid before 1 October 1999; or
+  - **(a)** proceedings referred to in that subsection for which a person was granted legal aid before 1 October 1999; or
 
   - **(b)** proceedings specified in section 7(1)(j) to (m).
 
@@ -36,7 +36,7 @@
 
 ## History
 
-- Section (1)(b): substituted, on 1 March 2007, by section 7 of the Legal Services Amendment Act 2006 (2006 No 5).
-- Section 10(1)(b): amended, on 20 September 2007, by section 5 of the Legal Services Amendment Act 2007 (2007 No 68).
-- Section 10(1)(c): added, on 1 March 2007, by section 7 of the Legal Services Amendment Act 2006 (2006 No 5).
-- Section 10(2): substituted, on 22 October 2003, by section 3 of the Legal Services Amendment Act 2003 (2003 No 81).
+- Section 10(1)(b): substituted, on 1 March 2007, by section 7 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 10(1)(b): amended, on 20 September 2007, by section 5 of the Legal Services Amendment Act 2007 (2007 No 68).
+- Section 10(1)(c): added, on 1 March 2007, by section 7 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 10(2): substituted, on 22 October 2003, by section 3 of the Legal Services Amendment Act 2003 (2003 No 81).

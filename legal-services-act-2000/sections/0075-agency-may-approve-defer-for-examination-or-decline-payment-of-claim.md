@@ -14,7 +14,7 @@
 
   - **(b)** an aided person has requested an examination of the cost of services, under section 38.
 
-- **(3)** The Agency may decline some or all of a claim on any one or more of the following grounds:
+- **(3)** The Agency may decline some or all of a claim on any 1 or more of the following grounds:
 
   - **(a)** the claim exceeds the maximum grant specified in the grant:
 

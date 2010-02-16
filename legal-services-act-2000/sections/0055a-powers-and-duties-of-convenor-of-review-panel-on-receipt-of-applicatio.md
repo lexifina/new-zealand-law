@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 55A: inserted, on 22 October 2003, by section 4 of the Legal Services Amendment Act 2003 (2003 No 81).
-- Section 55A(3): added, on 10 April 2006, by section 31 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 55A: inserted, on 22 October 2003, by section 4 of the Legal Services Amendment Act 2003 (2003 No 81).
+- Section 55A(3): added, on 10 April 2006, by section 31 of the Legal Services Amendment Act 2006 (2006 No 5).

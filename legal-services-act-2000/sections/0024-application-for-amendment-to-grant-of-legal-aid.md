@@ -10,7 +10,7 @@
 
 - **(2)** An application for an amendment to a grant of legal aid may be made after the final disposition only if—
 
-  - **(a)** the Agency receives the application within 15 working days from the date of the final disposition; and
+  - **(a)** the Agency receives the application within 15 working days from the date of the final disposition; and
 
   - **(b)** the Agency is satisfied that—
 
@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 24: substituted, on 1 March 2007, by section 16 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 24: substituted, on 1 March 2007, by section 16 of the Legal Services Amendment Act 2006 (2006 No 5).

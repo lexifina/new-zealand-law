@@ -38,10 +38,10 @@
 
   - **(b)** wrong in law.
 
-- **(5)** In this section, *decision* includes a failure or refusal to make a decision.
+- **(5)** In this section, **decision** includes a failure or refusal to make a decision.
 
 ## History
 
-- Section 54(2)(c): substituted, on 1 March 2007, by section 30(1) of the Legal Services Amendment Act 2006 (2006 No 5).
-- Section 54(4): substituted, on 10 April 2006, by section 30(2) of the Legal Services Amendment Act 2006 (2006 No 5).
-- Section 54(5): added, on 10 April 2006, by section 30(2) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 54(2)(c): substituted, on 1 March 2007, by section 30(1) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 54(4): substituted, on 10 April 2006, by section 30(2) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 54(5): added, on 10 April 2006, by section 30(2) of the Legal Services Amendment Act 2006 (2006 No 5).

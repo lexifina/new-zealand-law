@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 32(1)(a): repealed, on 1 March 2007, by section 23 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 32(1)(a): repealed, on 1 March 2007, by section 23 of the Legal Services Amendment Act 2006 (2006 No 5).

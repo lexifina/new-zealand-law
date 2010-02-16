@@ -8,7 +8,7 @@
 
   - **(c)** either—
 
-    - **(i)** the offence to which the application relates is punishable by a maximum term of imprisonment of 6 months or more; or
+    - **(i)** the offence to which the application relates is punishable by a maximum term of imprisonment of 6 months or more; or
 
     - **(ii)** it appears to the Agency that the interests of justice require that the applicant be granted legal aid.
 
@@ -44,4 +44,4 @@
 
 ## History
 
-- Section 8: substituted, on 1 March 2007, by section 6 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 8: substituted, on 1 March 2007, by section 6 of the Legal Services Amendment Act 2006 (2006 No 5).

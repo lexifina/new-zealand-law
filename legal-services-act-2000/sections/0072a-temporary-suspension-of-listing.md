@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 72A: inserted, on 1 March 2007, by section 35 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 72A: inserted, on 1 March 2007, by section 35 of the Legal Services Amendment Act 2006 (2006 No 5).

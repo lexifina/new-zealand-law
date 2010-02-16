@@ -6,11 +6,11 @@
 
   - **(b)** is personally liable for any costs that the court orders the person to pay; and
 
-  - **(c)** may, unless the court directs otherwise, sue or be sued without a guardian ad litem or next friend.
+  - **(c)** may, unless the court directs otherwise, sue or be sued without a guardian *ad litem* or next friend.
 
 - **(2)** An application for legal aid in respect of a civil matter for a person who is aged under 16 or is mentally disordered must be made by a person of full age and capacity.
 
-- **(3)** If the rules of court require proceedings to be brought or defended by a next friend or guardian ad litem, then an application for legal aid in respect of a civil matter for a person who is aged under 16 or is mentally disordered must be made by the person's next friend or guardian ad litem, or by a person intending to act in that capacity.
+- **(3)** If the rules of court require proceedings to be brought or defended by a next friend or guardian *ad litem*, then an application for legal aid in respect of a civil matter for a person who is aged under 16 or is mentally disordered must be made by the person's next friend or guardian *ad litem*, or by a person intending to act in that capacity.
 
 - **(4)** An application for civil legal aid in respect of a person who is aged under 16 or is mentally disordered must be accompanied by an undertaking by the person making the application that he or she will pay any repayment required to be paid under the grant.
 
@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 13(1)(a): amended, on 1 March 2007, by section 9(1) of the Legal Services Amendment Act 2006 (2006 No 5).
-- Section 13(4): amended, on 1 March 2007, by section 9(2) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 13(1)(a): amended, on 1 March 2007, by section 9(1) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 13(4): amended, on 1 March 2007, by section 9(2) of the Legal Services Amendment Act 2006 (2006 No 5).

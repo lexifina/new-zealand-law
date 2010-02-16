@@ -42,4 +42,4 @@
 
 ## History
 
-- Section 31A: inserted, on 1 March 2007, by section 22 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 31A: inserted, on 1 March 2007, by section 22 of the Legal Services Amendment Act 2006 (2006 No 5).

@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 117(1): amended, on 27 September 2001, by section 3 of the Legal Services Amendment Act 2001 (2001 No 70).
-- Section 117(4): repealed, on 22 October 2003, by section 8 of the Legal Services Amendment Act 2003 (2003 No 81).
+- Section 117(1): amended, on 27 September 2001, by section 3(2) of the Legal Services Amendment Act 2001 (2001 No 70).
+- Section 117(4): repealed, on 22 October 2003, by section 8 of the Legal Services Amendment Act 2003 (2003 No 81).

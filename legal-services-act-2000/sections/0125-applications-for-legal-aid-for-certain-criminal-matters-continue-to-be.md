@@ -1,8 +1,8 @@
 # Section 125: Applications for legal aid for certain criminal matters continue to be dealt with by Registrars
 
-- **(1)** Despite section 12, during the period starting on the transition date and ending with the close of 31 October 2001 (the **transition period**), applications for legal aid in relation to criminal matters must be made in the prescribed manner to,—
+- **(1)** Despite section 12, during the period starting on the transition date and ending with the close of 31 October 2001 (the **transition period**), applications for legal aid in relation to criminal matters must be made in the prescribed manner to,—
 
-  - **(a)** in the case of proceedings in the High Court, the Registrar of that Court; or
+  - **(a)** in the case of proceedings in the High Court, the Registrar of that court; or
 
   - **(b)** in the case of proceedings in a District Court, the Registrar of the relevant District Court; or
 
@@ -23,4 +23,4 @@
 
 ## History
 
-- Section 125(1)(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 125(1)(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

@@ -22,12 +22,12 @@
 
 - **(5)** If, because of this section, no order for costs is made against the aided person, an order may be made specifying what order for costs would have been made against that person with respect to the proceedings if this section had not affected that person's liability.
 
-- **(6)** If an order for costs is made against a next friend or guardian ad litem of an aided person who is a minor or is mentally disordered, then—
+- **(6)** If an order for costs is made against a next friend or guardian *ad litem* of an aided person who is a minor or is mentally disordered, then—
 
-  - **(a)** that next friend or guardian ad litem has the benefit of this section; and
+  - **(a)** that next friend or guardian *ad litem* has the benefit of this section; and
 
-  - **(b)** the means of the next friend or guardian ad litem are taken as being the means of the aided person.
+  - **(b)** the means of the next friend or guardian *ad litem* are taken as being the means of the aided person.
 
 ## History
 
-- Section 40: substituted, on 1 March 2007, by section 28 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 40: substituted, on 1 March 2007, by section 28 of the Legal Services Amendment Act 2006 (2006 No 5).

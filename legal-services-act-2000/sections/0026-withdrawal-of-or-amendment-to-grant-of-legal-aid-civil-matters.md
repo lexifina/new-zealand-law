@@ -34,6 +34,6 @@
 
 ## History
 
-- Section 26(1)(a): substituted, on 1 March 2007, by section 18(1) of the Legal Services Amendment Act 2006 (2006 No 5).
-- Section 26(2): amended, on 1 March 2007, by section 18(2) of the Legal Services Amendment Act 2006 (2006 No 5).
-- Section 26(3): added, on 1 March 2007, by section 18(3) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 26(1)(a): substituted, on 1 March 2007, by section 18(1) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 26(2): amended, on 1 March 2007, by section 18(2) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 26(3): added, on 1 March 2007, by section 18(3) of the Legal Services Amendment Act 2006 (2006 No 5).

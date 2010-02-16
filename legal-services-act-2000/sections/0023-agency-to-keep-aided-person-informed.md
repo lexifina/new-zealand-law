@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 23(1)(d): substituted, on 1 March 2007, by section 14(1) of the Legal Services Amendment Act 2006 (2006 No 5).
-- Section 23(1)(e): added, on 1 March 2007, by section 14(1) of the Legal Services Amendment Act 2006 (2006 No 5).
-- Section 23(2)(a): substituted, on 1 March 2007, by section 14(2) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 23(1)(d): substituted, on 1 March 2007, by section 14(1) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 23(1)(e): added, on 1 March 2007, by section 14(1) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 23(2)(a): substituted, on 1 March 2007, by section 14(2) of the Legal Services Amendment Act 2006 (2006 No 5).

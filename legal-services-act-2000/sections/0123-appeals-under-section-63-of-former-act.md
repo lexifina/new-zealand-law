@@ -10,7 +10,7 @@
 
 - **(3)** Sections 135 to 144 of the former Act continue to apply to appeals under section 63 of that Act as if those sections had not been repealed.
 
-- **(4)** If there are any appeals under section 63 of the former Act that have not, by the close of 30 June 2001, been finally disposed of by the Authority,—
+- **(4)** If there are any appeals under section 63 of the former Act that have not, by the close of 30 June 2001, been finally disposed of by the Authority,—
 
   - **(a)** the Authority must forward the file relating to the appeal to the Convenor of the Review Panel; and
 

@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 23A: inserted, on 1 March 2007, by section 15 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 23A: inserted, on 1 March 2007, by section 15 of the Legal Services Amendment Act 2006 (2006 No 5).

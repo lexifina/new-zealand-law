@@ -11,4 +11,4 @@
 
 ## History
 
-- Section 20(4): added, on 4 June 2005, by section 70 of the Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
+- Section 20(4): added, on 4 June 2005, by section 70 of the Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).

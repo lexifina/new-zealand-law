@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 41: substituted, on 1 March 2007, by section 28 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 41: substituted, on 1 March 2007, by section 28 of the Legal Services Amendment Act 2006 (2006 No 5).

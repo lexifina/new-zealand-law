@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 14(2)(b): amended, on 1 March 2007, by section 10 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 14(2)(b): amended, on 1 March 2007, by section 10 of the Legal Services Amendment Act 2006 (2006 No 5).

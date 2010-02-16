@@ -64,6 +64,7 @@
 - [Section 35: Enforcement of charge](sections/0035-enforcement-of-charge.md)
 - [Section 35A: Interest on unpaid legal aid debt](sections/0035a-interest-on-unpaid-legal-aid-debt.md)
 - [Section 36: Aided person to enforce judgment or out-of-court settlement](sections/0036-aided-person-to-enforce-judgment-or-out-of-court-settlement.md)
+- [Section 36A: Agency may decide not to recover debt in certain circumstances](sections/0036a-agency-may-decide-not-to-recover-debt-in-certain-circumstances.md)
 - [Section 37: Agency may write off amounts payable](sections/0037-agency-may-write-off-amounts-payable.md)
 - [Section 38: Aided person may request examination of cost of services](sections/0038-aided-person-may-request-examination-of-cost-of-services.md)
 - [Section 39: Agency to refund excess payments](sections/0039-agency-to-refund-excess-payments.md)
@@ -86,7 +87,7 @@
 - [Section 47: Object of duty solicitor scheme](sections/0047-object-of-duty-solicitor-scheme.md)
 - [Section 48: Duties of duty solicitors](sections/0048-duties-of-duty-solicitors.md)
 
-*Police detention legal assistance scheme*
+*Police Detention Legal Assistance scheme*
 
 - [Section 49: Continuation and administration of PDLA scheme](sections/0049-continuation-and-administration-of-pdla-scheme.md)
 - [Section 50: Object of PDLA scheme](sections/0050-object-of-pdla-scheme.md)
@@ -186,7 +187,7 @@
 - [Section 94: Agency managed by Board](sections/0094-agency-managed-by-board.md) *(repealed)*
 - [Section 95: Appointment of Board](sections/0095-appointment-of-board.md)
 - [Section 96: Schedule 2 contains provisions applying to Board and members](sections/0096-schedule-2-contains-provisions-applying-to-board-and-members.md)
-- [Section 97: Agency to comply with government policy](sections/0097-agency-to-comply-with-government-policy.md) *(repealed)*
+- [Section 97: Agency to comply with Government policy](sections/0097-agency-to-comply-with-government-policy.md) *(repealed)*
 - [Section 98: Limitation on Minister's powers to direct](sections/0098-limitation-on-minister-s-powers-to-direct.md) *(repealed)*
 - [Section 99: Agency to have powers of Commission of Inquiry](sections/0099-agency-to-have-powers-of-commission-of-inquiry.md)
 - [Section 100: Agency may employ listed providers as salaried officers](sections/0100-agency-may-employ-listed-providers-as-salaried-officers.md)
@@ -255,7 +256,7 @@
 
 ### Schedules
 
-- [Schedule 1: Definition of income and disposable capital](schedules/0001-definition-of-income-and-disposable-capital.md)
-- [Schedule 2: Provisions applying to Board and members](schedules/0002-provisions-applying-to-board-and-members.md)
+- [Schedule 1: Definition of income and disposable capital](schedules/0001-definition-of-income-and-disposable-capital/index.md)
+- [Schedule 2: Provisions applying to Board and members](schedules/0002-provisions-applying-to-board-and-members/index.md)
 - [Schedule 3: Enactments amended](schedules/0003-enactments-amended.md)
 - [Schedule 4: Specified enactments](schedules/0004-specified-enactments.md)

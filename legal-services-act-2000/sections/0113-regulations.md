@@ -52,6 +52,12 @@
 
   - **(o)** adjusting, or prescribing a method for adjusting, the maximum amount of repayments for the purposes of section 17:
 
+  - **(oa)** exempting, in accordance with subsection (8), any specified class or classes of person or proceeding from the application of—
+
+    - **(i)** section 9(2) and (4)(a) and (b):
+
+    - **(ii)** section 15:
+
   - **(p)** providing for any other matters contemplated by the Act, necessary for its administration, or necessary for giving it full effect.
 
 - **(2)** When prescribing amounts, or methods of calculating amounts, regulations made under this section may—
@@ -78,6 +84,16 @@
 
 - **(7)** Any adjustment required by subsection (5) contained in regulations made under subsection (1) takes effect on the first day of April following the making of those regulations.
 
+- **(8)** No regulations may be made for the purposes of subsection (1)(oa) unless the Minister is satisfied that the proposed exemption is justified on 1 or more of the following grounds:
+
+  - **(a)** the proposed exemption is in the public interest:
+
+  - **(b)** the proposed exemption facilitates access to justice:
+
+  - **(c)** the proposed exemption is just and equitable in the circumstances.
+
 ## History
 
-- Section 113: substituted, on 1 March 2007, by section 42 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 113: substituted, on 1 March 2007, by section 42 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 113(1)(oa): inserted, on 17 February 2010, by section 9(1) of the Legal Services Amendment Act 2009 (2009 No 69).
+- Section 113(8): added, on 17 February 2010, by section 9(2) of the Legal Services Amendment Act 2009 (2009 No 69).

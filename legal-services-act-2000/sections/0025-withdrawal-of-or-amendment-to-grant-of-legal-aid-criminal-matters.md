@@ -14,4 +14,4 @@ In relation to a criminal matter, the Agency may at any time—
 
 ## History
 
-- Section 25: substituted, on 1 March 2007, by section 17 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 25: substituted, on 1 March 2007, by section 17 of the Legal Services Amendment Act 2006 (2006 No 5).

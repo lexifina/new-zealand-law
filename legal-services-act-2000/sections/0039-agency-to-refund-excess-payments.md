@@ -8,4 +8,4 @@ The Agency must refund any amount paid by an aided person to the Agency that is�
 
 ## History
 
-- Section 39(b): amended, on 1 March 2007, by section 27 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 39(b): amended, on 1 March 2007, by section 27 of the Legal Services Amendment Act 2006 (2006 No 5).

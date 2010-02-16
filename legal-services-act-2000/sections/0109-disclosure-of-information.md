@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 109(5): substituted, on 1 March 2007, by section 39 of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 109(5): substituted, on 1 March 2007, by section 39 of the Legal Services Amendment Act 2006 (2006 No 5).
