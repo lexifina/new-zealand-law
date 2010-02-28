@@ -792,6 +792,44 @@
 
 > Part 15A: inserted, on 18 December 2009, by section 15 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 
+> Heading: inserted, on 1 March 2010, by section 16 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+
+> Heading: inserted, on 1 March 2010, by section 16 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+
+> Heading: inserted, on 1 March 2010, by section 16 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+
+> Heading: inserted, on 1 March 2010, by section 16 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+
+
+*Polytechnic councils*
+
+- [Section 222AA: Constitution of polytechnic councils](sections/0222aa-constitution-of-polytechnic-councils.md)
+- [Section 222AB: Statutes relating to appointment of members by polytechnic councils](sections/0222ab-statutes-relating-to-appointment-of-members-by-polytechnic-councils.md)
+- [Section 222AC: Membership of more than one polytechnic council](sections/0222ac-membership-of-more-than-one-polytechnic-council.md)
+- [Section 222AD: Matters to be considered when appointments made](sections/0222ad-matters-to-be-considered-when-appointments-made.md)
+- [Section 222AE: Term of office](sections/0222ae-term-of-office.md)
+- [Section 222AF: Reappointment and re-election](sections/0222af-reappointment-and-re-election.md)
+- [Section 222AG: Chairperson and deputy chairperson](sections/0222ag-chairperson-and-deputy-chairperson.md)
+- [Section 222AH: Duties of members of polytechnic councils](sections/0222ah-duties-of-members-of-polytechnic-councils.md)
+- [Section 222AI: Accountability for individual duties](sections/0222ai-accountability-for-individual-duties.md)
+- [Section 222AJ: Removal of members](sections/0222aj-removal-of-members.md)
+- [Section 222AK: Process for removal](sections/0222ak-process-for-removal.md)
+
+*Combination of polytechnic councils*
+
+- [Section 222AL: Voluntary combination of councils](sections/0222al-voluntary-combination-of-councils.md)
+- [Section 222AM: Constitution of combined councils](sections/0222am-constitution-of-combined-councils.md)
+- [Section 222AN: Effect of combination](sections/0222an-effect-of-combination.md)
+- [Section 222AO: Dissolution of combined council](sections/0222ao-dissolution-of-combined-council.md)
+- [Section 222AP: Effect of dissolution](sections/0222ap-effect-of-dissolution.md)
+- [Section 222AQ: Initial membership of polytechnic councils after dissolution of combined council](sections/0222aq-initial-membership-of-polytechnic-councils-after-dissolution-of-combin.md)
+
+*Combined academic boards*
+
+- [Section 222AR: Polytechnic councils may establish combined academic boards](sections/0222ar-polytechnic-councils-may-establish-combined-academic-boards.md)
+
+*Interventions*
+
 - [Section 222A: Specialist help](sections/0222a-specialist-help.md)
 - [Section 222B: Performance improvement plans](sections/0222b-performance-improvement-plans.md)
 - [Section 222C: Crown manager](sections/0222c-crown-manager.md)

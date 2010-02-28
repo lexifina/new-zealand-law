@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Education Act 1989.
-The reprint incorporates all the amendments to the Act as at 18 December 2009, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 March 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 

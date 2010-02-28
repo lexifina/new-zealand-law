@@ -1,12 +1,20 @@
 # Section 174: Vacation of office
 
-- **(1)** A member of a council (other than the chief executive) may resign as a member by written notice signed by the member and given to the chief executive.
+- **(1)** A member of a council may resign as a member by written notice signed by the member and given to the chief executive.
+
+- **(1A)** Subsection (1) does not apply to—
+
+  - **(a)** the chief executive of an institution that is not a designated polytechnic; or
+
+  - **(b)** the chief executive of a designated polytechnic who has been appointed by its council pursuant to a statute requiring it to appoint the chief executive a member of its council.
 
 - **(2)** A member of the council of an institution who was elected as mentioned in paragraph (c) or paragraph (d) of section 171(2) ceases to hold office as a member if he or she—
 
   - **(a)** being a member referred to in section 171(2)(c), ceases to be a permanent member of the academic staff of the institution; or
 
   - **(b)** being a member referred to in section 171(2)(d), ceases to be a permanent member of the general staff of the institution.
+
+- **(2A)** Subsection (2) does not apply to the council of a designated polytechnic.
 
 - **(3)** The council may, by resolution, dismiss a member of a council (other than the chief executive) as a member if the member—
 
@@ -39,6 +47,9 @@
 ## History
 
 - Section 174: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 174(1): amended, on 1 March 2010, by section 12(1) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 174(1A): inserted, on 1 March 2010, by section 12(2) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 174(2A): inserted, on 1 March 2010, by section 12(3) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 174(3)(b): substituted, on 10 September 2008, by section 4(5) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 174(3)(ba): inserted, on 10 September 2008, by section 4(5) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 174(3A): inserted, on 10 September 2008, by section 4(6) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).

@@ -26,6 +26,9 @@
 
 - **(8)** The deputy chairperson of the council of a university may be referred to as the Pro-Chancellor or by such other title as the council determines and the deputy chairperson of the council of an institution other than a university may be referred to by such title (other than Pro-Chancellor or another title that includes the word Chancellor) as the council determines.
 
+- **(9)** Subsections (1) to (8) do not apply to the chairperson and deputy chairperson of the council of a designated polytechnic (for which section 222AG provides).
+
 ## History
 
 - Section 177: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 177(9): added, on 1 March 2010, by section 13 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).

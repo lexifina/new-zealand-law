@@ -20,6 +20,9 @@
 
 - **(7)** This section has effect subject to sections 172, 174, and 176.
 
+- **(8)** Subsections (1) to (7) do not apply to the term of office of a member of the council of a designated polytechnic (for which section 222AE provides).
+
 ## History
 
 - Section 173: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 173(8): added, on 1 March 2010, by section 11 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
