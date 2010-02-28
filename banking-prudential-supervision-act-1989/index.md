@@ -496,6 +496,7 @@
 
 *Credit ratings*
 
+- [Section 157I: Deposit taker must have current credit rating](sections/0157i-deposit-taker-must-have-current-credit-rating.md)
 - [Section 157J: Bank may approve rating agencies](sections/0157j-bank-may-approve-rating-agencies.md)
 - [Section 157K: Regulations relating to credit ratings](sections/0157k-regulations-relating-to-credit-ratings.md)
 
