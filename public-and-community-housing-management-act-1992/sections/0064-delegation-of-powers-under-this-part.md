@@ -20,5 +20,5 @@
 
 ## History
 
-- Part 5 (comprising sections 42 to 65) was inserted, as from 9 August 2000, by section 5 Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
-- Subsection (1) was substituted, as from 1 July 2001, by section 24(1) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 64: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 64(1): substituted, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).

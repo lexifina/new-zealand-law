@@ -2,7 +2,7 @@
 
 - **(1)** The things to which the company may have regard in doing either or both of the things stated in subsection (2) may include criteria that have, or are capable of having, the effect that people (including prospective tenants, people who might be applicable persons in relation to those prospective tenants, and other people who might reside in the housing concerned) are treated differently on the basis of—
 
-  - **(a)** their marital status, disability or absence of disability, age, or family status (as the terms *marital status*, *disability*, *age*, and *family status* are defined in paragraphs (b), (h), (i), and (l) of section 21(1) of the Human Rights Act 1993); or
+  - **(a)** their marital status, disability or absence of disability, age, or family status (as the terms marital status, disability, age, and family status are defined in paragraphs (b), (h), (i), and (l) of section 21(1) of the Human Rights Act 1993); or
 
   - **(b)** whether or not they are resident, or ordinarily resident, or permanently resident, or lawfully resident, in New Zealand; or
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Part 5 (comprising sections 42 to 65) was inserted, as from 9 August 2000, by section 5 Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 61: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).

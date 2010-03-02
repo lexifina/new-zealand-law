@@ -26,4 +26,4 @@ In this Part, unless the context otherwise requires,—
 
 ## History
 
-- Part 6 (comprising sections 66 to 69) was amended, as from 1 July 2006, by section 6 Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 66: added, on 1 July 2006, by section 6 of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).

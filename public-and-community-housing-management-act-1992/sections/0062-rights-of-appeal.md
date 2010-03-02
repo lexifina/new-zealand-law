@@ -38,14 +38,15 @@
 
 - **(5)** If regulations under section 63(1)(a) establish a body to dispose of appeals under this section, any party to any appeal to the body who is dissatisfied with any determination of the body may appeal to a District Court; and in that case,—
 
-  - **(a)** within 14 days after the date of the determination, the appellant must lodge a notice of appeal with the Court, and forthwith deliver or post a copy of the notice to every other party to the appeal:
+  - **(a)** within 14 days after the date of the determination, the appellant must lodge a notice of appeal with the court, and forthwith deliver or post a copy of the notice to every other party to the appeal:
 
-  - **(b)** the Court or a Judge may, on the application of the appellant or intending appellant, extend any time prescribed or allowed under this section for the lodging of a notice of appeal:
+  - **(b)** the court or a Judge may, on the application of the appellant or intending appellant, extend any time prescribed or allowed under this section for the lodging of a notice of appeal:
 
-  - **(c)** except as provided by this subsection, the case must be dealt with in accordance with the District Courts Rules 1992.
+  - **(c)** except as provided by this subsection, the case must be dealt with in accordance with the District Courts Rules 2009.
 
 - **(6)** Nothing in this section, or in any regulations under section 63, limits or affects the rights of any tenant of HNZ housing under the Residential Tenancies Act 1986.
 
 ## History
 
-- Part 5 (comprising sections 42 to 65) was inserted, as from 9 August 2000, by section 5 Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 62: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 62(5)(c): amended, on 1 November 2009, pursuant to rule 17.1 of the District Courts Rules 2009 (SR 2009/257).

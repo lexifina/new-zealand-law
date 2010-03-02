@@ -1,5 +1,7 @@
 # Schedule 2: Prescribed elements of calculation mechanism
 
+*Made under s 42*
+
 ### Prescribed proportions, thresholds, and amounts
 
 ## 1: Proportion of income up to threshold
@@ -14,41 +16,39 @@ The following thresholds are prescribed for the purposes of paragraphs (a) and (
 
 - **(b)** in every other case, is the rate stated in clause 1(c) of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001, after deduction of standard tax, multiplied by 2.
 
-> Clause 2(a) was amended, as from 12 October 2001, by section 77 New Zealand Superannuation Act 2001 (2001 No 84) by substituting the words clause 1(a) of Schedule 1 of the New Zealand Superannuation Act 2001, for the words clause 1(a) of Schedule 1 of the Social Welfare (Transitional Provisions) Act 1990.
+> Schedule 2 clause 2(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
-> Clause 2(a) was amended, as from 21 April 2005, by section 9(1) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting the words New Zealand Superannuation and Retirement Income Act 2001 for the words New Zealand Superannuation Act 2001.
+> Schedule 2 clause 2(a): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 
-> Clause 2(a) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words spouse or partner for the word partner.
+> Schedule 2 clause 2(a): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation Act 2001 (2001 No 84).
 
-> Clause 2(b) was amended, as from 12 October 2001, by section 77 New Zealand Superannuation Act 2001 (2001 No 84) by substituting the words clause 1(c) of Schedule 1 of the New Zealand Superannuation Act 2001, for the words clause 1(c) of Schedule 1 of the Social Welfare (Transitional Provisions) Act 1990.
+> Schedule 2 clause 2(b): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 
-> Clause 2(b) was amended, as from 21 April 2005, by section 9(1) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting the words New Zealand Superannuation and Retirement Income Act 2001 for the words New Zealand Superannuation Act 2001.
+> Schedule 2 clause 2(b): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation Act 2001 (2001 No 84).
 
 ## 3: Proportion of income above threshold
 
-The proportion of 50% is prescribed for the purposes of section 46(2)(b).
+The proportion of 50% is prescribed for the purposes of section 46(2)(b).
 
 ## 4: Proportion of family tax credit
 
 The proportion of 25% is prescribed for the purposes of sections 46(2)(c) and 46(3)(b).
 
-> Schedule 2 clause 4 heading: amended (with effect from 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 2 clause 4 heading: amended (with effect on 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 ## 5: Prescribed amount of family tax credit
 
 The maximum rate of family tax credit payable under subparts MA to MF and MZ of the Income Tax Act 2007 in respect of an eldest dependent child who is under 16 is prescribed for the purposes of sections 46(2)(c)(ii) and 46(3)(b)(ii).
 
-> Schedule 2 clause 5 heading: amended (with effect from 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 2 clause 5 heading: amended (with effect on 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Schedule 2 clause 5: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Schedule 2 clause 5: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
-> Schedule 2 clause 5: amended (with effect from 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-
-> Clause 5 was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+> Schedule 2 clause 5: amended (with effect on 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 ## 6: Proportion of benefit
 
-The proportion of 25% is prescribed for the purposes of section 46(3)(a).
+The proportion of 25% is prescribed for the purposes of section 46(3)(a).
 
 ### Contributions by additional residents
 
@@ -84,23 +84,21 @@ For the purposes of section 49(1)(a), a person's weekly income includes—
 
   - **(iii)** a study grant; and
 
-- **(b)** amounts received from the Corporation or an insurer under the Injury Prevention, Rehabilatation, and Compensation Act 2001 as weekly compensation for loss of earnings or potential earning capacity; and
+- **(b)** amounts received from the Corporation or an insurer under the Accident Compensation Act 2001 as weekly compensation for loss of earnings or potential earning capacity; and
 
 - **(c)** any minimum family tax credit the person is eligible for under subparts MA to MF and MZ of the Income Tax Act 2007.
 
-> Clause 9(a)(ii) was substituted, as from 12 October 2001, by section 77 New Zealand Superannuation Act 2001 (2001 No 84).
+> Schedule 2 clause 9(a)(ii): substituted, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 
-> Clause 9(b) was amended, as from 1 April 2002, by section 337(1) Injury Prevention, Rehabilatation, and Compensation Act 2001 (2001 No 49), by substituting the words the Corporation or an insurer under the Injury Prevention, Rehabilatation, and Compensation Act 2001 for the words an insurer under the Accident Insurance Act 1998. *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
+> Schedule 2 clause 9(a)(ii): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 
-> Clause 9(a)(ii) was amended, as from 21 April 2005, by section 9(1) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting the words New Zealand Superannuation and Retirement Income Act 2001 for the words New Zealand Superannuation Act 2001.
+> Schedule 2 clause 9(b): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
-> Clause 9(c) was substituted, as from 15 April 2003, by section 12(1) War Pensions Amendment Act 2003 (2003 No 18).
+> Schedule 2 clause 9(b): amended, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 
-> Schedule 2 clause 9(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Schedule 2 clause 9(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
-> Schedule 2 clause 9(c): amended (with effect from 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-
-> Clause 9(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+> Schedule 2 clause 9(c): amended (with effect on 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 ## 10: Certain payments not to be income
 
@@ -122,13 +120,11 @@ For the purposes of section 49(1)(b), a person's weekly income does not include�
 
   - **(ii)** is a person with a disability.
 
-> Schedule 2 clause 10(a)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Schedule 2 clause 10(a)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
-> Schedule 2 clause 10(a)(ii): amended (with effect from 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 2 clause 10(a)(ii): amended (with effect on 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Paragraph (a)(ii) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-
-> Paragraph (a)(ii) was amended, as from 1 April 2006, by section 23(1) Taxation (Working for Families) Act 2004 (2004 No 52) by substituting the words , child tax credit, or in-work payment for the words or child tax credit.
+> Schedule 2 clause 10(a)(ii): amended, on 1 April 2006, by section 23(1) of the Taxation (Working for Families) Act 2004 (2004 No 52).
 
 ## 11: Assessable assets
 
@@ -138,11 +134,13 @@ For the purposes of section 49(1)(b), a person's weekly income does not include�
 
   - **(b)** in any other case, means any cash assets (within the meaning of section 61E of the Social Security Act 1964) in excess of $2,700.
 
-- **(2)** If, on or after the date this subclause comes into force, a person receives an impairment lump sum under Schedule 1 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 or a lump sum payment of an independence allowance under Part 13 or Part 4 of Schedule 1 of the Accident Insurance Act 1998, then for the period of 12 months following the receipt of that lump sum payment, the applicable amount in subclause (1)(a) or (b) is considered to be increased by the amount of that payment.
+- **(2)** If, on or after the date this subclause comes into force, a person receives an impairment lump sum under Schedule 1 of the Accident Compensation Act 2001 or a lump sum payment of an independence allowance under Part 13 or Part 4 of Schedule 1 of the Accident Insurance Act 1998, then for the period of 12 months following the receipt of that lump sum payment, the applicable amount in subclause (1)(a) or (b) is considered to be increased by the amount of that payment.
 
-> Clause 11(1)(a) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words spouse or partner for the word partner.
+> Schedule 2 clause 11(1)(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
-> Clause 11(2) was inserted, as from 1 April 2002, by section 337(1) Injury Prevention, Rehabilatation, and Compensation Act 2001 (2001 No 49). *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
+> Schedule 2 clause 11(2): added, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+
+> Schedule 2 clause 11(2): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 ### Period for estimating income
 
@@ -152,4 +150,4 @@ The period of 52 weeks is prescribed for the purposes of section 52.
 
 ## History
 
-- Schedules 2 and 3 were inserted, as from 9 August 2000 by section 6 Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Schedule 2: added, on 9 August 2000, by section 6 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).

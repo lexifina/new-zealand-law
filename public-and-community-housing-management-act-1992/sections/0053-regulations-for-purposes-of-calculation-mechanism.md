@@ -2,7 +2,7 @@
 
 - **(1)** The Governor-General may, by Order in Council, make regulations for any or all of the following purposes:
 
-  - **(a)** prescribing a definition of *assessable assets* for the purposes of section 50(2):
+  - **(a)** prescribing a definition of assessable assets for the purposes of section 50(2):
 
   - **(b)** prescribing matters contemplated by sections 46 to 52:
 
@@ -36,5 +36,6 @@
 
 ## History
 
-- Part 5 (comprising sections 42 to 65) was inserted, as from 9 August 2000, by section 5 Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
-- Subsection (2)(b)(i) and (ii) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words relationship status for the words marital status.
+- Section 53: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 53(2)(b)(i): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 53(2)(b)(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

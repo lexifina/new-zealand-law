@@ -18,21 +18,19 @@
 
   - **(b)** includes every person who is the spouse or partner of such a person
 
-> applicable person: paragraph (b) of this definition was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words spouse or partner for the word partner.
-
   **appointed day** means the day appointed under section 2(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 for the commencement of subsections (1), (2), and (4) to (7) of section 7 of that Act
 
   **assessable assets** has the meaning given to that term by the calculation mechanism
 
-  **assessable income** has the meaning given to that term by section 47
+  **assessable income** has the meaning given to that term by section 47
 
   **calculate** includes ascertain
 
   **calculation mechanism**,—
 
-  - **(a)** before the commencement of the regulations first made under section 53, means sections 46 to 52 and the provisions of Schedule 2; and
+  - **(a)** before the commencement of the regulations first made under section 53, means sections 46 to 52 and the provisions of Schedule 2; and
 
-  - **(b)** after that commencement, means sections 46 to 52 and the regulations for the time being in force under section 53
+  - **(b)** after that commencement, means sections 46 to 52 and the regulations for the time being in force under section 53
 
   **contributions**, in relation to an additional resident of any HNZ housing, means all payments made by the resident, and the value of all goods or services provided or paid for by the resident,—
 
@@ -46,19 +44,17 @@
 
   **HNZ housing** means premises (whether owned by the Crown, the company, or any other person) let or to be let by or on behalf of the company for occupation by any person as a place of residence
 
-  **income-related purpose** has the same meaning as in section 3(1) of the Social Security Act 1964
+  **income-related purpose** has the same meaning as in section 3(1) of the Social Security Act 1964
 
   **income-related rent**, in relation to a tenant, means a rent calculated for the tenant under the calculation mechanism, or under Schedule 3
 
   **market rent**, in relation to any HNZ housing, means the rent for the time being determined by the company (or the Tenancy Tribunal under the Residential Tenancies Act 1986) as the market rent for that housing
 
-  **partner**, in the phrase **spouse or partner** and in related contexts, means, in relation to any person (A), a person—
+  **partner**, in the phrase spouse or partner and in related contexts, means, in relation to any person (**A**), a person—
 
   - **(a)** who is A's civil union partner or de facto partner; and
 
-  - **(b)** who is not, in the company's opinion, living apart from A.
-
-> partner: this definition was substituted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).
+  - **(b)** who is not, in the company's opinion, living apart from A
 
   **prescribed**, in any provision of this Part, means for the time being—
 
@@ -100,7 +96,8 @@
 
 ## History
 
-- Part 5 (comprising sections 42 to 65) was inserted, as from 9 August 2000, by section 5 Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
-- standard tax: this definition was substituted, as from 15 April 2003, by section 12(1) War Pensions Amendment Act 2003 (2003 No 18).
-- Section 42(1) *standard tax*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- standard tax: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 42: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 42(1) *applicable person* paragraph (b): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 42(1) *partner*: substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 42(1) *standard tax*: substituted, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 42(1) *standard tax*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

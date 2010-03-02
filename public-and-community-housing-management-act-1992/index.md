@@ -18,6 +18,8 @@
 
 ### Part 2: Acquisition by the Crown of shares in company
 
+> Part 2: repealed, on 1 July 2001, pursuant to section 25(1)(c) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+
 - [Section 9: Acquisition by the Crown of shares in company](sections/0009-acquisition-by-the-crown-of-shares-in-company.md) *(repealed)*
 - [Section 10: Application of Companies Act 1955](sections/0010-application-of-companies-act-1955.md) *(repealed)*
 - [Section 11: Shareholding Ministers may subscribe for additional shares and equity bonds in company](sections/0011-shareholding-ministers-may-subscribe-for-additional-shares-and-equity.md) *(repealed)*
@@ -27,6 +29,8 @@
 
 ### Part 3: Accountability
 
+> Part 3: repealed, on 1 July 2001, pursuant to section 25(1)(c) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+
 - [Section 15: Statement of corporate intent](sections/0015-statement-of-corporate-intent.md) *(repealed)*
 - [Section 16: Annual report, accounts, and dividend](sections/0016-annual-report-accounts-and-dividend.md) *(repealed)*
 - [Section 17: Half-yearly reports](sections/0017-half-yearly-reports.md) *(repealed)*
@@ -35,7 +39,7 @@
 - [Section 20: Auditor-General to be auditor of company and subsidiaries](sections/0020-auditor-general-to-be-auditor-of-company-and-subsidiaries.md) *(repealed)*
 - [Section 21: Protection from disclosure of sensitive information](sections/0021-protection-from-disclosure-of-sensitive-information.md) *(repealed)*
 
-### Part 4: Vesting of state housing assets and liabilities and corporation assets and liabilities in company
+### Part 4: Vesting of State housing assets and liabilities and Corporation assets and liabilities in company
 
 - [Section 22: Agreements in relation to vesting of State housing assets and liabilities and Corporation assets and liabilities](sections/0022-agreements-in-relation-to-vesting-of-state-housing-assets-and-liabilit.md)
 - [Section 23: Assets relating to land and interests in land may be dealt with separately](sections/0023-assets-relating-to-land-and-interests-in-land-may-be-dealt-with-separa.md)
@@ -60,7 +64,19 @@
 
 ### Part 5: Income-related rents
 
-> Part 5 (comprising sections 42 to 65) was inserted, as from 9 August 2000, by section 5 Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+> Part 5: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+
+> Heading: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+
+> Heading: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+
+> Heading: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+
+> Heading: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+
+> Heading: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+
+> Heading: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 
 - [Section 42: Interpretation](sections/0042-interpretation.md)
 - [Section 43: Income-related rent](sections/0043-income-related-rent.md)
@@ -106,6 +122,8 @@
 - [Section 65: Reimbursement of company](sections/0065-reimbursement-of-company.md)
 
 ### Part 6: Information matching
+
+> Part 6: added, on 1 July 2006, by section 6 of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 
 - [Section 66: Interpretation](sections/0066-interpretation.md)
 - [Section 67: Purpose of section 68](sections/0067-purpose-of-section-68.md)

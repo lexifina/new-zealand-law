@@ -10,10 +10,10 @@
 
     - **(i)** a copy of any document or other written information; or
 
-    - **(ii)** a print-out of any information stored digitally.
+    - **(ii)** a printout of any information stored digitally.
 
 - **(2)** The person does not have to comply with the request; but (for the purposes of section 7(1) of the Privacy Act 1993) this subsection authorises the person to make personal information available in response to the request.
 
 ## History
 
-- Part 5 (comprising sections 42 to 65) was inserted, as from 9 August 2000, by section 5 Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 59: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).

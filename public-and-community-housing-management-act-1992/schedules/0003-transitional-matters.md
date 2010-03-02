@@ -6,19 +6,17 @@
 
 In this schedule, unless the context otherwise requires,—
 
-**55+ rent protection programme** means the programme for the protection of rents applied by the company on and after 1 July 1995 to any tenant of HNZ housing who on that day—
+**55+ rent protection programme** means the programme for the protection of rents applied by the company on and after 1 July 1995 to any tenant of HNZ housing who on that day—
 
 - **(a)** did not qualify for the tenure protection allowance; and
 
-- **(b)** had been a tenant of that housing continuously since at least 30 July 1991; and
+- **(b)** had been a tenant of that housing continuously since at least 30 July 1991; and
 
 - **(c)** either was, or had a spouse or partner who was, aged 55 or more
 
-> 55+ rent protection programme: paragraph (c) of this definition was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words spouse or partner for the word partner.
-
 **accommodation assistance**, in relation to any HNZ housing, means accommodation benefit, accommodation supplement, tenure protection allowance, or special transfer allowance, payable in respect of that housing
 
-**accommodation benefit** means an accommodation benefit under regulation 9 of the Student Allowance Regulations 1998
+**accommodation benefit** means an accommodation benefit under regulation 9 of the Student Allowances Regulations 1998
 
 **accommodation supplement** means an accommodation supplement under section 61EA of the Social Security Act 1964
 
@@ -28,11 +26,13 @@ In this schedule, unless the context otherwise requires,—
 
 **tenure protection allowance** means the tenure protection allowance formerly payable under the sections 61FC and 61FD of the Social Security Act 1964.
 
+> Schedule 3 clause 1 *55+ rent protection programme* paragraph (c): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+
 ## 2: Saving in respect of tenure protection allowance and special transfer allowance
 
 - **(1)** This clause applies to an affected tenant who, immediately before the appointed day, was receiving in respect of the housing a tenure protection allowance or special transfer allowance that the tenant was entitled to receive.
 
-- **(2)** The income-related rent for any HNZ housing occupied immediately before the appointed day by an affected tenant to whom subclause (1) applies must be calculated by deducting from the rent otherwise payable under the calculation mechanism the appropriate rebate (if any) calculated under subclause (3).
+- **(2)** The income-related rent for any HNZ housing occupied immediately before the appointed day by an affected tenant to whom subclause (1) applies must be calculated by deducting from the rent otherwise payable under the calculation mechanism the appropriate rebate (if any) calculated under subclause (3).
 
 - **(3)** The rebate is the amount (if any) by which—
 
@@ -48,7 +48,7 @@ In this schedule, unless the context otherwise requires,—
 
 ## 3: Saving in respect of 55+ rent protection programme
 
-- **(1)** this clause applies to an affected tenant who, immediately before the appointed day, was receiving, and was entitled to receive, the protection of the 55+ rent protection programme.
+- **(1)** This clause applies to an affected tenant who, immediately before the appointed day, was receiving, and was entitled to receive, the protection of the 55+ rent protection programme.
 
 - **(2)** The income-related rent for any HNZ housing occupied immediately before the appointed day by an affected tenant to whom subclause (1) applies must be calculated by deducting from the rent otherwise payable under the calculation mechanism the appropriate rebate (if any)—
 
@@ -66,13 +66,13 @@ In this schedule, unless the context otherwise requires,—
 
 - **(4)** The company must reduce the amount of the rebate by $5 a week if—
 
-  - **(a)** It reviews the tenant's income-related rent under section 57 at a time after 30 June 2001; and
+  - **(a)** it reviews the tenant's income-related rent under section 57 at a time after 30 June 2001; and
 
   - **(b)** the rebate has not been reduced under this subclause during the 12 months before that time.
 
 ## 4: Saving in other circumstances
 
-- **(1)** The following provisions apply to an affected tenant who is not and never has been entitled to a rebate under clause 2 or clause 3:
+- **(1)** The following provisions apply to an affected tenant who is not and has never been entitled to a rebate under clause 2 or clause 3:
 
   - **(a)** the income-related rent for the housing must be calculated by applying the calculation mechanism, if—
 
@@ -90,13 +90,13 @@ In this schedule, unless the context otherwise requires,—
 
   - **(a)** the weekly income-related rent for the housing calculated in accordance with the calculation mechanism—
 
-  exceeds
+  exceeds—
 
   - **(b)** the weekly amount of the rent that applied to the tenant immediately before the appointed day (after the deduction of the sum of the accommodation assistance the applicable persons in relation to the housing were entitled to receive immediately before the appointed day).
 
 - **(3)** The company must reduce the amount of the rebate by $5 a week if—
 
-  - **(a)** it reviews the tenant's income-related rent under section 57 at a time after 30 June 2001; and
+  - **(a)** it reviews the tenant's income-related rent under section 57 at a time after 30 June 2001; and
 
   - **(b)** the rebate has not been reduced under this subclause during the 12 months before that time.
 
@@ -116,4 +116,4 @@ In this schedule, unless the context otherwise requires,—
 
 ## History
 
-- Schedules 2 and 3 were inserted, as from 9 August 2000 by section 6 Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Schedule 3: added, on 9 August 2000, by section 6 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).

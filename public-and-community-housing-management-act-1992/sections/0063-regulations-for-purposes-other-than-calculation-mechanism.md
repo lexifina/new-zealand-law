@@ -14,7 +14,7 @@
 
   - **(b)** providing for any other matters contemplated by the provisions of this Part (other than sections 46 to 52), necessary for their administration, or necessary for giving them full effect.
 
-- **(2)** Any body established under subsection (1)(a)(i) is a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951; and every member of it is entitled to—
+- **(2)** Any body established under subsection (1)(a)(i) is a statutory board within the meaning of the Fees and Travelling Allowances Act 1951; and every member of it is entitled to—
 
   - **(a)** remuneration by way of fees, salary, or allowances, for the member's services as a member of it:
 
@@ -22,5 +22,5 @@
 
 ## History
 
-- Part 5 (comprising sections 42 to 65) was inserted, as from 9 August 2000, by section 5 Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
-- Subsection (1)(a)(iii) was amended, as from 24 November 2003, by section 4 District Courts Amendment Act 2002 (2002 No 63) by substituting the words the High Court Rules for the words rules made under it. *See* section 5 of that Act for the transitional provision relating to appeals. See clause 2 District Courts Amendment Act Commencement Order 2003 (SR 2003/281).
+- Section 63: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 63(1)(a)(iii): amended, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).

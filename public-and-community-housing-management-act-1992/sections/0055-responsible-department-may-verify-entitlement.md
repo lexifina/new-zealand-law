@@ -20,7 +20,7 @@ For the purposes of section 54 and Schedule 3,—
 
 ## History
 
-- Part 5 (comprising sections 42 to 65) was inserted, as from 9 August 2000, by section 5 Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
-- The heading to section 55 was amended, as from 1 October 2001, by section 12(1) State Sector Amendment Act 2003 (2003 No 41) by substituting the words Responsible department for the words Department of Work and Income.
-- Paragraph (a) was amended, as from 1 October 2001, by section 12(1) State Sector Amendment Act 2003 (2003 No 41) by substituting the words department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Social Security Act 1964 for the words Department of Work and Income.
-- Paragraph (b) was amended, as from 1 October 2001, by section 12(1) State Sector Amendment Act 2003 (2003 No 41) by substituting the word department for the word Department.
+- Section 55: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 55 heading: amended (with effect on 1 October 2001), on 2 August 2003, by section 12(1) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 55(a): amended (with effect on 1 October 2001), on 2 August 2003, by section 12(1) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 55(b): amended (with effect on 1 October 2001), on 2 August 2003, by section 12(1) of the State Sector Amendment Act 2003 (2003 No 41).

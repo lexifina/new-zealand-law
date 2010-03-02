@@ -8,13 +8,13 @@ The assessable income of an applicable person is the company's estimate of the p
 
   - **(ii)** the company's estimate of the amount of income tax payable in respect of it; and
 
-- **(b)** if the company considers that any premium is payable in respect of any part of it under section 219(1) of the Injury Prevention, Rehabilatation, and Compensation Act 2001, after the deduction of whichever of the following the company thinks fit in the particular case:
+- **(b)** if the company considers that any premium is payable in respect of any part of it under section 219(1) of the Accident Compensation Act 2001, after the deduction of whichever of the following the company thinks fit in the particular case:
 
   - **(i)** any premium actually paid in respect of that part; or
 
   - **(ii)** the company's estimate of the amount of premium payable in respect of it; and
 
-- **(c)** if the company considers that any levy is payable in respect of any part of it under section 219(2) of the Injury Prevention, Rehabilatation, and Compensation Act 2001, after the deduction of whichever of the following the company thinks fit in the particular case:
+- **(c)** if the company considers that any levy is payable in respect of any part of it under section 219(2) of the Accident Compensation Act 2001, after the deduction of whichever of the following the company thinks fit in the particular case:
 
   - **(i)** any levy actually paid in respect of that part; or
 
@@ -22,6 +22,8 @@ The assessable income of an applicable person is the company's estimate of the p
 
 ## History
 
-- Part 5 (comprising sections 42 to 65) was inserted, as from 9 August 2000, by section 5 Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
-- Paragraph (b) was amended, as from 1 April 2002, by section 337(1) Injury Prevention, Rehabilatation, and Compensation Act 2001 (2001 No 49), by substituting the words section 219(1) of the Injury Prevention, Rehabilatation, and Compensation Act 2001 for the words section 283(1) of the Accident Insurance Act 1998. *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
-- Paragraph (c) was amended, as from 1 April 2002, by section 337(1) Injury Prevention, Rehabilatation, and Compensation Act 2001 (2001 No 49), by substituting the words section 219(2) of the Injury Prevention, Rehabilatation, and Compensation Act 2001 for the words section 283(2) of the Accident Insurance Act 1998. *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
+- Section 47: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 47(b): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 47(b): amended, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 47(c): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 47(c): amended, on 1 April 2002, pursuant to section 339(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
