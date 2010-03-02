@@ -30,11 +30,7 @@
 
     - **(ii)** an employer’s premium to fund the Employers’ Account under section 281B of the Accident Insurance Act 1998:
 
-  - **(b)** a Residual Claims levy under—
-
-    - **(i)** section 193 of the Injury Prevention, Rehabilitation, and Compensation Act 2001; or
-
-    - **(ii)** section 304 of the Accident Insurance Act 1998:
+  - **(b)**
 
   - **(c)** the following levy or premium:
 
@@ -48,11 +44,7 @@
 
     - **(ii)** a premium to fund the Earners’ Account under section 283(1) of the Accident Insurance Act 1998:
 
-  - **(e)** the following levy:
-
-    - **(i)** an Earners’ Account Residual levy under section 219(2) of the Injury Prevention, Rehabilitation, and Compensation Act 2001; or
-
-    - **(ii)** an Earners’ Account levy under section 283(2) of the Accident Insurance Act 1998:
+  - **(e)** an Earners' Account levy under section 283(2) of the Accident Insurance Act 1998:
 
   - **(f)** a levy to meet the costs of the Regulator under section 236 of the Accident Insurance Act 1998:
 
@@ -63,3 +55,8 @@
   - **(i)** a base premium under sections 466 to 470 of the Accident Insurance Act 1998.
 
 *Defined in this Act: ACC levy or premium, Commissioner, deduction, employer, income year, pay, time bar*
+
+## History
+
+- Section EF 3(5)(b): repealed, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section EF 3(5)(e): substituted, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).

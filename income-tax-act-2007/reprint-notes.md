@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Income Tax Act 2007.
-It incorporates all the amendments to the Act as at 1 February 2010.
+It incorporates all the amendments to the Act as at 3 March 2010.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order.
@@ -25,6 +25,8 @@ This eprint has not been officialised.
 For more information about officialisation, please *see* Making online legislation official under Status of legislation on this site in the About section of this website.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
+
+Accident Compensation Amendment Act 2010 (2010 No 1): section 49
 
 Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): sections 4–7, 10–20, 23–31, 40–45, 53–72, 74–76, 78(1), 80(1), 84–101, 102, 104(1), 105–107, 110–117, 118(2)–(4), (7)–(17), (20), (24), (26), (27), (29), (31)–(33), 121, 122(1), 123(1), 125, 126
 
