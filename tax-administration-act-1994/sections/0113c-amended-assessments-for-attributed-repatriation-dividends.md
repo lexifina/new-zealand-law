@@ -18,7 +18,7 @@
 
 ## History
 
-- Sections 113B and 113C were inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Section 113C: inserted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 113C(1)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 113C(1)(d)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 113C(1)(d)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

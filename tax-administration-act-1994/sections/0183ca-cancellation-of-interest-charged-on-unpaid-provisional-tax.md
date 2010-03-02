@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 183CA was inserted by section 114(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) with application to the 1997-98 income year.
-- Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
+- Section 183CA: inserted, by section 114(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) with application to the 1997-98 income year.
+- Section 183CA(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

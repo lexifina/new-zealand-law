@@ -24,12 +24,12 @@
 
 ## History
 
-- Subsection (1)(a)(i) was substituted by section 479(1) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-- Subsection (1) was amended by section 77(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), by omitting the words in writing, with application to applications for relief made as from 10 October 2000.
-- Subsection (1A) was inserted by section 77(2) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application to applications for relief made as from 10 October 2000.
-- Subsection (2) was substituted by section 479(2) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-- Subsection (4) was amended, as from 1 October 1996, by section 55 Tax Administration Amendment Act (No 2) 1996 (1996 No 56) by inserting, after the words objection to, the words and no right to challenge. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Section 177 was substituted by section 78(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application to applications for relief made as from 1 April 2001.
-- Subsection (4) was amended, by section 234 Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by substituting the words amend an for the words issue and amended, with application as from the 2002-03 income year.
-- Sections 176 and 177 were substituted by section 92(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application to tax that is outstanding on and after 1 December 2002. *See* section 92(3) and (4) of that Act as to when this amendment does not apply.
-- Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words by notice for the words in writing.
+- Section 177(1)(a)(i): substituted, by section 479(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
+- Section 177(1): amended, by section 77(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 177(1A): inserted, by section 77(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application to applications for relief made as from 10 October 2000.
+- Section 177(2): substituted, by section 479(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
+- Section 177(4): amended, on 1 October 1996, by section 55 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 177: substituted, by section 78(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application to applications for relief made as from 1 April 2001.
+- Section 177(4): amended, by section 234 of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 177: substituted, by section 92(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application to tax that is outstanding on and after 1 December 2002.
+- Section 177(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

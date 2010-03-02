@@ -58,12 +58,12 @@
 
 ## History
 
-- Part 10B (comprising sections 173K to 173U) was inserted by section 91(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32). *See* section 91(2) of that Act as to its application.
+- Section 173M: inserted, by section 91(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 173M(2)(fb): inserted, on 6 October 2009, by section 692(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 173M(2)(g): substituted, on 6 October 2009, by section 692(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 173M(4)(ab): inserted, on 6 October 2009, by section 692(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Subsection (5) family trust: paragraph (b) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section CW 34 or CW 35 of the Income Tax Act 2004 for the words section CB 4(1)(c) or CB 4(1)(e) of the Income Tax Act 1994.
-- Subsection (5) relative: this definition was amended, as from 26 April 2005, by section 3(1) Tax Administration Amendment Act 2005 (2005 No 22) by substituting the words marriage, civil union or de facto relationship, for the word marriage.
+- Section 173M(5) *family trust* paragraph (b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 173M(5) *relative*: amended, on 26 April 2005, by section 3(1) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 173M(5)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (6)(b) was substituted, as from 26 April 2005, by section 3(1) Tax Administration Amendment Act 2005 (2005 No 22).
-- Subsection (7) was repealed, as from 26 April 2005, by section 3(1) Tax Administration Amendment Act 2005 (2005 No 22).
+- Section 173M(6)(b): substituted, on 26 April 2005, by section 3(1) of the Tax Administration Amendment Act 2005 (2005 No 22).
+- Section 173M(7): repealed, on 26 April 2005, by section 3(1) of the Tax Administration Amendment Act 2005 (2005 No 22).

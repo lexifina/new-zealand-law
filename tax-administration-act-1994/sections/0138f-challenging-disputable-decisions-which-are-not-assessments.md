@@ -12,5 +12,5 @@
 
 ## History
 
-- Part 8A (comprising sections 138A to 138S) was inserted, as from 1 October 1996, by section 42 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Subsection (1) was amended, as from 21 December 2004, by section 123 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words under section 138B after the word challenge.
+- Section 138F: inserted, on 1 October 1996, by section 42 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 138F(1): amended, on 21 December 2004, by section 123 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

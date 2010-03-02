@@ -26,8 +26,9 @@
 
 ## History
 
-- Part 8A (comprising sections 138A to 138S) was inserted, as from 1 October 1996, by section 42 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Subsection (1B) was inserted by section 119(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a challenge brought as from 26 March 2003.
-- Subsections (3) and (4) were amended, by section 236(1) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by substituting the word amend for the word alter, with application as from the 2002-03 income year.
-- Subsection (5) was amended, by section 236(3) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by substituting the word amendment for the word alteration, with application as from the 2002-03 income year.
-- Subsection (5)(a) was amended by section 119(2) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the expression or subsection (1B) with application to a challenge brought as from 26 March 2003.
+- Section 138P: inserted, on 1 October 1996, by section 42 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 138P(1B): inserted, by section 119(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a challenge brought as from 26 March 2003.
+- Section 138P(3): amended, by section 236(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 138P(4): amended, by section 236(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 138P(5): amended, by section 236(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 138P(5)(a): amended, by section 119(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

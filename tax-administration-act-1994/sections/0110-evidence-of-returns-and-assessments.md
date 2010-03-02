@@ -6,9 +6,9 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 April 1995, by section 44(2) Taxation (Remedial Provisions) Act 1996 (1996 No 159) by substituting the words an officer of the Department for the words a Regional Controller or a District Commissioner and the words Regional Controller or District Commissioner.
-- Subsection (1) was amended by section 29(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) by substituting the words return, income statement, or assessment for the words return or assessment, with application as from the 1999-2000 income year.
-- Subsection (2) was amended, as from 1 April 1995, by section 44(2) Taxation (Remedial Provisions) Act 1996 (1996 No 159) by substituting the words an officer of the Department for the words a Regional Controller or a District Commissioner and the words Regional Controller or District Commissioner.
-- Subsection (2) was amended, as from 12 December 1995, by section 7 Tax Administration Amendment Act (No 3) 1995 (1995 No 77) by inserting the words or the Goods and Services Tax Act 1985.
-- Subsection (2) was amended, as from 1 October 1996, by section 31 Tax Administration Amendment Act (No 2) 1996 (1996 No 56) by substituting the words any of the other Inland Revenue Acts for the words the Income Tax Act 1994. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Subsection (2) was amended by section 29(2) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) by inserting the words , or section 36A, with application as from the 1999-2000 income year.
+- Section 110(1): amended, on 1 April 1995, by section 44(2) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 110(1): amended, by section 29(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 110(2): amended, on 1 April 1995, by section 44(2) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 110(2): amended, on 12 December 1995, by section 7 of the Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
+- Section 110(2): amended, on 1 October 1996, by section 31 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 110(2): amended, by section 29(2) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).

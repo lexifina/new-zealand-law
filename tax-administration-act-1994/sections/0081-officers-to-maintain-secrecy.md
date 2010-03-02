@@ -8,7 +8,7 @@
 
     - **(ii)** the Accident Compensation Act 1982 or Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998; and
 
-    - **(iia)** the Injury Prevention, Rehabilitation, and Compensation Act 2001 where the Commissioner is acting as agent for the collection of levies under sections 193 and 219 and earner levies from employees under section 219 of that Act; and
+    - **(iia)** the Injury Prevention, Rehabilitation, and Compensation Act 2001 where the Commissioner is acting as agent for the collection of levies under section 219 and earner levies from employees under section 219 of that Act; and
 
     - **(iii)** the New Zealand Superannuation Act 1974,—
 
@@ -160,10 +160,11 @@
 
 ## History
 
-- Section 81(1)(a)(ii): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 81(1)(b): amended, on 1 April 1995, by section 44(1) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
 - Section 81(1)(a): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 81(1)(a)(ii): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 81(1)(a)(iia): inserted, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 81(1)(a)(iia): amended, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 81(1)(b): amended, on 1 April 1995, by section 44(1) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
 - Section 81(3)(a)(ii): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 81(3)(a)(ii): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 81(4)(c): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).

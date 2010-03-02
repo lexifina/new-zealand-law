@@ -24,12 +24,12 @@
 
 ## History
 
-- Section 225A was inserted, as from 1 July 1996, by section 16 Tax Administration Amendment Act 1996 (1996 No 19).
-- Section 225A was substituted, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 225A was substituted by section 21 Taxation (Parental Tax Credit) Act 1999 (1999 No 62) with application as from 1 October 1999.
+- Section 225A: inserted, on 1 July 1996, by section 16 of the Tax Administration Amendment Act 1996 (1996 No 19).
+- Section 225A: substituted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 225A: substituted, by section 21 of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62) with application as from 1 October 1999.
 - Section 225A heading: amended, on 1 April 2008, by section 267(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 225A heading: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 225A was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994 wherever they appear.
+- Section 225A: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 225A(1)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 225A(1)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 225A(2)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -37,8 +37,8 @@
 - Section 225A(2)(b)(iii): amended (with effect on 1 April 2008), on 6 October 2009, by section 702(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 225(2)(b)(iii): amended, on 1 April 2008, by section 267(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 225(2)(b)(iii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2)(b)(iii) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words subpart KD credit under that Act for the words Part KD credit.
+- Section 225(2)(b)(iii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 225A(2)(b)(iv): amended (with effect on 1 April 2008), on 6 October 2009, by section 702(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 225(2)(b)(iv): amended, on 1 April 2008, by section 267(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 225(2)(b)(iv): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2)(b)(iv) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words subpart KD credit under that Act for the words Part KD credit.
+- Section 225(2)(b)(iv): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

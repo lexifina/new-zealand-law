@@ -34,22 +34,22 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
-- Subsection (1)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
-- Subsection (1)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax years for the words income years.
-- Subsection (1)(d) was substituted by section 80(1) Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application to the 1998-99 and subsequent income years.
+- Section 119(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 119(1)(a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 119(1)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 119(1)(d): substituted, by section 80(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application to the 1998-99 and subsequent income years.
 - Section 119(1)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 119(1)(d): amended, on 1 October 2007, by section 241(1)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Subsection (1)(d) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 119(1)(d): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 119(1)(d)(ii): amended, on 1 October 2007, by section 241(1)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 119(1)(e): added, on 1 October 2007, by section 241(1)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 119(1)(e): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
-- Subsection (2)(a) was repealed by section 80(2) Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application to the 1998-99 and subsequent income years.
-- Subsection (2)(b) was amended by section 459 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the expression section BH 1 for the expression section BB 11 with application as from the 1997-98 income year.
-- Subsection (2)(b) was substituted, as from 23 September 1997, by section 81 Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 119(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 119(2)(a): repealed, by section 80(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application to the 1998-99 and subsequent income years.
+- Section 119(2)(b): amended, by section 459 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 119(2)(b): substituted, on 23 September 1997, by section 81 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 119(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-- Subsection (3) was substituted by section 80(3) Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application to the 1998-99 and subsequent income years.
-- Subsection (4) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words must give the taxpayer notice accordingly for the words shall advise the taxpayer accordingly in writing.
-- Subsection (5) was amended, as from 1 October 1996, by section 34 Tax Administration Amendment Act (No 2) 1996 (1996 No 56) by inserting after the words under Part 8 the words or may be challenged under Part 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Section 119(2)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 119(3): substituted, by section 80(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application to the 1998-99 and subsequent income years.
+- Section 119(4): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 119(5): amended, on 1 October 1996, by section 34 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).

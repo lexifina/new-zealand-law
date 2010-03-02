@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 183AB was inserted by section 94(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application to arrangements entered into before 1 April 2002.
+- Section 183AB: inserted, by section 94(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application to arrangements entered into before 1 April 2002.

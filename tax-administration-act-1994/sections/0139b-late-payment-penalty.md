@@ -74,31 +74,33 @@
 
 ## History
 
-- Part 9 (comprising sections 139 to 152) was substituted for the previous Part 9 (comprising sections 139 to 155) by section 43 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Section 139B: substituted, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 139B(1): substituted, on 1 April 2008, by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(2): substituted, on 1 April 2008, by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (2)(b) was amended by section 72(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression 1% for the expression 2%, with application to late payment penalties imposed as from 1 April 2001.
-- Subsection (2) was substituted, by section 51(1) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application to late payment penalties imposed as from 1 April 2002.
+- Section 139B(2)(b): amended, by section 72(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 139B(2): substituted, by section 51(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application to late payment penalties imposed as from 1 April 2002.
 - Section 139B(2A): repealed, on 1 April 2008, by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsections (2A) and (2B) were inserted, by section 51(1) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application to late payment penalties imposed as from 1 April 2002.
+- Section 139B(2A): inserted, by section 51(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application to late payment penalties imposed as from 1 April 2002.
+- Section 139B(2B): inserted, by section 51(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application to late payment penalties imposed as from 1 April 2002.
 - Section 139B(2B): repealed, on 1 April 2008, by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (2B) was amended by section 88(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by inserting the words , or section (2) as it was before the enactment of section 51(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 after the words this subsection with application to late payment penalties imposed as from 1 April 2002.
+- Section 139B(2B): amended, by section 88(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 139B(3): substituted, on 1 April 2008, by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (3) was substituted by section 51(2) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4), with application to late payment penalties imposed as from 1 April 2002.
+- Section 139B(3): substituted, by section 51(2) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4), with application to late payment penalties imposed as from 1 April 2002.
 - Section 139B(3A): repealed, on 1 April 2008, by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsections (3A) and (3B) were inserted, by section 51(3) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application to late payment penalties imposed as from 1 April 2002.
+- Section 139B(3A): inserted, by section 51(3) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application to late payment penalties imposed as from 1 April 2002.
+- Section 139B(3B): inserted, by section 51(3) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application to late payment penalties imposed as from 1 April 2002.
 - Section 139B(3B): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (3B)(a) was amended by section 88(2) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by omitting the words and complies with all of their obligations under the instalment arrangement with application to instalment arrangements entered into as from 1 April 2002.
-- Subsection (3B)(b) was amended by section 88(3) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by inserting the words and has received the tax deducted in accordance with the requirements of a notice issued as a result of the Commissioner exercising those powers with application to late payment penalties imposed as from 1 April 2002.
-- Subsection (3B) was substituted by section 88(4) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 1 December 2002.
-- Section 139(3B): amended, on 1 April 2008, by section 243(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 139(3B): amended, on 1 April 2008, by section 243(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (5A) was inserted by section 51(4) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application to instalment arrangements entered into as from 1 April 2002.
-- Subsection (5A)(b) was amended by section 88(5) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by inserting the words and has received the tax deducted in accordance with the requirements of a notice issued as a result of the Commissioner exercising those powers with application to instalment arrangements entered into as from 1 April 2002.
-- Subsection (5A) was substituted by section 88(6) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 1 December 2002.
+- Section 139B(3B)(a): amended, by section 88(2) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 139B(3B)(b): amended, by section 88(3) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 139B(3B): substituted, by section 88(4) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 1 December 2002.
+- Section 139B(3B): amended, on 1 April 2008, by section 243(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 139B(3B): amended, on 1 April 2008, by section 243(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 139B(5A): inserted, by section 51(4) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application to instalment arrangements entered into as from 1 April 2002.
+- Section 139B(5A)(b): amended, by section 88(5) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 139B(5A): substituted, by section 88(6) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 1 December 2002.
 - Section 139B(5A): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 139B(5B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 672(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 139B(5C): inserted (with effect on 1 April 2008), on 6 October 2009, by section 672(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Subsection (6) was amended by section 88(7) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by inserting the words and section 139BA with application as from 1 July 2002.
+- Section 139B(6): amended, by section 88(7) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 139B(6)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 672(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 139B(6)(c)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

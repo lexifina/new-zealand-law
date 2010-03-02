@@ -28,7 +28,7 @@
 
 ## History
 
-- Sections 141EB and 141EC were inserted by section 128(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to arrangements entered into as from 26 March 2003.
-- Subsection (1)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
+- Section 141EB: inserted, by section 128(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to arrangements entered into as from 26 March 2003.
+- Section 141EB(1)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 141EB(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (4)(b) was amended by section 129(1) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words taken a tax position under which the arrangement is treated as producing for the words taken the tax position that the arrangement produced with application to arrangements entered into as from 26 March 2003.
+- Section 141EB(4)(b): amended, by section 129(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

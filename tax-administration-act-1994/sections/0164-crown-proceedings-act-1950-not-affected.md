@@ -5,4 +5,4 @@ Nothing in this Act or the Income Tax Act 2007 shall be so construed as to limit
 ## History
 
 - Section 164: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 164 was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994 in both places they appear.
+- Section 164: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

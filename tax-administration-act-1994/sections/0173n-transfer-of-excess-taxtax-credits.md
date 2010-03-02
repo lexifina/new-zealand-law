@@ -8,6 +8,5 @@ Despite sections 173L and 173M, if a taxpayer makes a request to transfer a refu
 
 ## History
 
-- Part 10B (comprising sections 173K to 173U) was inserted by section 91(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32). *See* section 91(2) of that Act as to its application.
 - Section 173N heading: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 173N: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

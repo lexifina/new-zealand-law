@@ -12,5 +12,5 @@
 
 ## History
 
-- Part 9 (comprising sections 139 to 152) was substituted for the previous Part 9 (comprising sections 139 to 155) by section 43 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- The heading to section 141H was amended by section 131(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting the words tax position for the word interpretation with application to a tax position that a taxpayer takes as from 1 April 2003.
+- Section 141H: substituted, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Heading to section 141H: amended, by section 131(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

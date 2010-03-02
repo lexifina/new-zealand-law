@@ -12,7 +12,7 @@
 
 ## History
 
-- Section 141AA was inserted, as from 21 December 2004, by section 126 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application for withholding payments made as from 1 April 2005.
+- Section 141AA: inserted, on 21 December 2004, by section 126 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application for withholding payments made as from 1 April 2005.
 - Section 141AA(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 141AA(1)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 141AA(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

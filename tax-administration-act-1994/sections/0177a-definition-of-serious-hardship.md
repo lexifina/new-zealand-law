@@ -32,6 +32,6 @@
 
 ## History
 
-- Sections 177A to 177CA were inserted by section 92(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application to tax that is outstanding on and after 1 December 2002. *See* section 92(3) and (4) of that Act as to when this amendment does not apply.
+- Section 177A: inserted, by section 92(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application to tax that is outstanding on and after 1 December 2002.
 - Section 177A(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (3) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words paragraphs (a) and (c) of the definition of close company in section OB 1 of the Income Tax Act 2004 for the words paragraph (a) of the definition of close company in section OB 1 o f the Income Tax Act 1994.
+- Section 177A(3): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

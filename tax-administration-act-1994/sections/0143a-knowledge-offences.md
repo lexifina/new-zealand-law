@@ -76,19 +76,19 @@
 
 ## History
 
-- Part 9 (comprising sections 139 to 152) was substituted for the previous Part 9 (comprising sections 139 to 155) by section 43 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Subsection (2) was substituted, as from 25 November 2003, by section 134 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) with application as from the 2003-04 income year.
+- Section 143A: substituted, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 143A(2): substituted, on 25 November 2003, by section 134 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) with application as from the 2003-04 income year.
 - Section 143A(3): repealed (with effect on 30 June 2009), on 6 October 2009, by section 687(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 143A(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(5)(a): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(5)(b): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (5)(b) was amended, as from 1 April 2002, by section 338 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49), by adding the words or a combined tax and earner levy deduction. *See* Part 10 of that Act for provisions relating to transition from competitive provisions of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
+- Section 143A(5)(b): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 143A(5)(c): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(5)(d): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(5)(e): repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(5)(f): repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(5)(f): amended (with effect from 1 April 2007), on 19 December 2007, by section 262(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (5)(f) was inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
+- Section 143A(5)(f): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
 - Section 143A(5)(g): substituted, on 1 April 2008, by section 262(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 143A(5)(g): added (with effect from 1 April 2007), on 19 December 2007, by section 262(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 143A(5)(h): added, on 1 April 2009, by section 21 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -96,4 +96,4 @@
 - Section 143A(6): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(6)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(6)(b)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (6)(b)(i) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 143A(6)(b)(i): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

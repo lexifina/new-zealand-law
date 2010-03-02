@@ -14,4 +14,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year in both places they appear.
+- Section 227(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

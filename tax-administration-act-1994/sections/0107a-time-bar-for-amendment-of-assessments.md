@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 107A was inserted, as from 1 October 1996, by section 78(1) Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 107A was amended, by section 236(1) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by substituting the word amend for the word alter wherever it occurs, with application as from the 2002-03 income year.
+- Section 107A: inserted, on 1 October 1996, by section 78(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 107A: amended, by section 236(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

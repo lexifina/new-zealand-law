@@ -16,8 +16,8 @@
 
 ## History
 
-- Part 10B (comprising sections 173K to 173U) was inserted by section 91(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32). *See* section 91(2) of that Act as to its application.
-- Subsection (2)(a) was amended, as from 1 April 2005, by section 134 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words GST return period for the words taxable period .
+- Section 173L: inserted, by section 91(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 173L(2)(a): amended, on 1 April 2005, by section 134 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 173L(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 173L(2)(bb): inserted (with effect on 1 April 2008), on 6 October 2009, by section 691(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 173L(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 691(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

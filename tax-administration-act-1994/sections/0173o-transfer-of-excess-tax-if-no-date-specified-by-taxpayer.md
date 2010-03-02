@@ -6,4 +6,4 @@
 
 ## History
 
-- Part 10B (comprising sections 173K to 173U) was inserted by section 91(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32). *See* section 91(2) of that Act as to its application.
+- Section 173O: inserted, by section 91(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).

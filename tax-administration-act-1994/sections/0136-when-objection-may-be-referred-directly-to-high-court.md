@@ -125,9 +125,10 @@
 
 ## History
 
-- Subsection (2)(a) and (3)(a) were amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the words in writing.
-- Subsection (5) was amended by section 471 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words National Office for the words Head office, with application as from the 1997-98 income year.
-- Subsection (5) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words the Commissioner has given notice of for the words may have been notified in writing by the Commissioner.
-- Subsection (11) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words has given notice of to the Commissioner for the words may have notified to the Commissioner in writing.
-- Subsection (17)(a) was amended, by section 236(2) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by substituting the word amended for the word altered, with application as from the 2002-03 income year.
-- Subsection (19)(a) was amended, by section 236(3) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by substituting the word amendment for the word alteration, with application as from the 2002-03 income year.
+- Section 136(2)(a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 136(3)(a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 136(5): amended, by section 471 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 136(5): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 136(11): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 136(17)(a): amended, by section 236(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 136(19)(a): amended, by section 236(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

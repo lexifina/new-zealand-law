@@ -4,4 +4,4 @@ An account called the Listed PAYE Intermediary Bank Account is established by th
 
 ## History
 
-- Sections 185C and 185D were inserted, as from 3 April 2006, by section 264 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 185C: inserted, on 3 April 2006, by section 264 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

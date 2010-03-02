@@ -57,8 +57,10 @@
 
 ## History
 
-- Subsection (3) was amended, as from 1 October 1996, by section 41 Tax Administration Amendment Act (No 2) 1996 (1996 No 56) by inserting, after the words similar objection the words or challenge. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Subsection (3) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words give notice to the objector for the words notify the objector in writing.
-- Subsections (4) and (5) were amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the word notice for the words written notification.
-- Subsections (5) and 9(a) were amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the words in writing.
-- Subsection (10)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the word notice for the words written notification.
+- Section 137(3): amended, on 1 October 1996, by section 41 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56.
+- Section 137(3): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 137(4): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 137(5): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 137(5): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 137(9)(a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 137(10)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

@@ -30,6 +30,6 @@
 
 ## History
 
-- Part 8A (comprising sections 138A to 138S) was inserted, as from 1 October 1996, by section 42 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Subsection (3)(b) was amended, as from 21 December 2004, by section 121 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words adjusted; and for the word adjusted..
-- Subsection (3)(c) was inserted, as from 21 December 2004, by section 121 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 138B: inserted, on 1 October 1996, by section 42 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 138B(3)(b): amended, on 21 December 2004, by section 121 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 138B(3)(c): inserted, on 21 December 2004, by section 121 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

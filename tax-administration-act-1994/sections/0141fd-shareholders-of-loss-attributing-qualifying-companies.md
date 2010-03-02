@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 141FD was inserted, as from 21 December 2004, by section 129 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application in respect of a shortfall penalty that is imposed in relation to a return period beginning on or after 1 April 2005.
+- Section 141FD: inserted, on 21 December 2004, by section 129 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application in respect of a shortfall penalty that is imposed in relation to a return period beginning on or after 1 April 2005.
 - Section 141FD heading: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 141FD(1)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 141FD(1)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

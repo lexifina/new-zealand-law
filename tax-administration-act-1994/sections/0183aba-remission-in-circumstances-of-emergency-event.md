@@ -39,13 +39,14 @@
 ## History
 
 - Section 183ABA: substituted, on 6 October 2009, by section 698 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 183ABA was inserted by section 8(1) Taxation (Disaster Relief) Act 2004 (2004 No 4). *See* section 8(2) of that Act as to subsections (1) to (3) coming into force as from 1 February 2004. See section 8(3) of that Act as to subsections (4) and (5) coming into force as from 17 March 2004.
+- Section 183ABA: inserted, by section 8(1) of the Taxation (Disaster Relief) Act 2004 (2004 No 4).
 - Section 183ABA(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) was amended, as from 1 April 2005, by section 153(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994 with application as from the 2005–06 income year.
-- Subsection (2) was substituted, as from 3 April 2006, by section 261(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005-06 tax year.
-- Subsection (3) (before paragraph (a)) was amended, as from 3 April 2006, by section 261(2)(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by omitting the words penalty and with application as from the income year corresponding to the 2005-06 tax year.
-- Subsection (3)(a) was amended, as from 3 April 2006, by section 261(2)(b) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by omitting the words penalty or with application as from the income year corresponding to the 2005-06 tax year.
-- Subsections (3A) and (3B) were inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
+- Section 183ABA(1): amended, on 1 April 2005, by section 153(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 183ABA(2): substituted, on 3 April 2006, by section 261(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005-06 tax year.
+- Section 183ABA(3) (before paragraph (a)): amended, on 3 April 2006, by section 261(2)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 183ABA(3)(a): amended, on 3 April 2006, by section 261(2)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 183ABA(3A): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
+- Section 183ABA(3B): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
 - Section 183ABA(3A): amended, on 1 April 2009, by section 24 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Subsection (4) was amended, as from 1 April 2005, by section 153(2) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994 with application as from the 2005–06 income year.
-- Subsection (4) was amended, as from 3 April 2006, by section 261(3) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by omitting the words and section MB 3B of the Income Tax Act 2004 with application as from the income year corresponding to the 2005-06 tax year.
+- Section 183ABA(4): amended, on 1 April 2005, by section 153(2) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 183ABA(4): amended, on 3 April 2006, by section 261(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

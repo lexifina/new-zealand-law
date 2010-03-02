@@ -114,25 +114,25 @@
 
 ## History
 
-- Part 9 (comprising sections 139 to 152) was substituted for the previous Part 9 (comprising sections 139 to 155) by section 43 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Subsection (2) was amended, as from 21 December 2004, by section 125(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words , subject to section 141AA(1) after the word penalty with application for withholding payments made on or after 1 April 2005.
-- Subsection (3) was substituted by section 92(1) Taxation (Remedial Provisions) Act 1997 (1997 No 74). *See* section 66(1) of that Act as to the application of this amendment as from 1 April 1997.
-- Subsection (5) was substituted by section 92(2) Taxation (Remedial Provisions) Act 1997 (1997 No 74). *See* section 66(1) of that Act as to the application of this amendment as from 1 April 1997.
+- Section 141: substituted, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 141(2): amended, on 21 December 2004, by section 125(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 141(3): substituted, by section 92(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 141(5): substituted, by section 92(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 141(7): amended, on 1 April 2008, by section 250(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141(7)(b): amended, on 1 April 2008, by section 250(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141(7)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (7)(c) was amended by section 74(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression section OD 8(1) for the expression section OD 8, with application as from 10 October 2000.
-- Subsection (7)(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 141(7)(c): amended, by section 74(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 141(7)(c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 141(7B): inserted, on 1 April 2008, by section 250(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141(7C): inserted, on 19 December 2007, by section 250(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141(7D): inserted, on 19 December 2007, by section 250(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (9) was amended by section 92(3) Taxation (Remedial Provisions) Act 1997 (1997 No 74) by substituting the words If, in the application of subsection (6), for the word If. *See* section 66(1) of that Act as to the application of this amendment as from 1 April 1997.
-- Subsection (11) was substituted by section 474(1) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-- Subsection (11) was repealed, by section 227 Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the first day of the 2002-03 income year.
-- Subsection (12A) was inserted by section 474(2) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
+- Section 141(9): amended, by section 92(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 141(11): substituted, by section 474(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
+- Section 141(11): repealed, by section 227 of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the first day of the 2002-03 income year.
+- Section 141(12A): inserted, by section 474(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
 - Section 141(12A): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (12A) was amended by section 123(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting the expression 141EB for the expression 141E with application to an arrangement that a taxpayer enters into as from 26 March 2003.
-- Subsection (12A) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
-- Subsection (12A) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words underwriting result in the formula in section EY 42(1) of the Income Tax Act 2004 for the words item 'u' in the formula in section CM 15(1).
-- Subsection (14) was inserted by section 92(4) Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Subsection (14) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
+- Section 141(12A): amended, by section 123(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 141(12A): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 141(12A): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 141(14)of the : inserted, by section 92(4) Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 141(14): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

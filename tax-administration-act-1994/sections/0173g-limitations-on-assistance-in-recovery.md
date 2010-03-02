@@ -38,7 +38,7 @@
 
 ## History
 
-- Part 10A (comprising sections 173A to 173J) was inserted, as from 20 May 1999, by section 112(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 173G: inserted, on 20 May 1999, by section 112(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 173G(1): substituted, on 8 December 2009, by section 143 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 173G(1B): inserted, on 8 December 2009, by section 143 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 173G(1C): inserted, on 8 December 2009, by section 143 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

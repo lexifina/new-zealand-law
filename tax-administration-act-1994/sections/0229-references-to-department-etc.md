@@ -24,5 +24,6 @@
 
 ## History
 
-- Subsections (4) and (5) were amended, as from 1 April 1995, by section 44(4) Taxation (Remedial Provisions) Act 1996 (1996 No 159) by substituting the words an officer of the Department for the words a Deputy Commissioner of Inland Revenue.
-- Subsection (6) was amended, as from 1 April 1995, by section 44(5) Taxation (Remedial Provisions) Act 1996 (1996 No 159) by substituting the words an officer of the Department for the words a District Commissioner of Inland Revenue.
+- Section 229(4): amended, on 1 April 1995, by section 44(4) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 229(5): amended, on 1 April 1995, by section 44(4) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 229(6): amended, on 1 April 1995, by section 44(5) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).

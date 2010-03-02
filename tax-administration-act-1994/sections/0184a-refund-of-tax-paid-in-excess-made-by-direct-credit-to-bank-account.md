@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 184A was inserted by section 41(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from 1 April 2000.
-- Subsection (5) was substituted by section 80(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 1 April 2000. *See* Section 80(2) of that Act which proposed to make the substitution with application as from the 1999-2000 income year. Section 184A however, was only inserted with application as from 1 April 2000.
-- Subsection (5)(c) was repealed by section 56(1) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application as from 27 March 2001.
-- Subsection (6) was inserted by section 75(1) Taxation (Remedial Matters) Act 1999 (1999 No 98) with application as from 1 April 2000. *See* Section 75(2) of that Act which proposed to make the insertion with application as from 8 September 1999. Section 184A however, was only inserted with application as from 1 April 2000.
+- Section 184A: inserted, by section 41(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from 1 April 2000.
+- Section 184A(5): substituted, by section 80(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 1 April 2000.
+- Section 184A(5)(c): repealed, by section 56(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application as from 27 March 2001.
+- Section 184A(6): inserted, by section 75(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98) with application as from 1 April 2000.

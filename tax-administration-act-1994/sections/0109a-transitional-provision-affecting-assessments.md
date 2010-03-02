@@ -4,4 +4,4 @@ A notice of assessment issued on or after 1 April 1995 and relating to return pe
 
 ## History
 
-- Section 109A was inserted, as from 1 April 1995, by section 79(1) Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 109A: inserted, on 1 April 1995, by section 79(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).

@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended, by section 236(1) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by substituting the word amend for the word alter, with application as from the 2002-03 income year.
+- Section 127(1): amended, by section 236(1) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

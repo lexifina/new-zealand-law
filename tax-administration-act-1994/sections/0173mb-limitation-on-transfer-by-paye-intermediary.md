@@ -8,6 +8,6 @@ Despite sections 173L and 173M, and section RP 6(4) of the Income Tax Act 2007, 
 
 ## History
 
-- Section 173MB was inserted by section 145(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application for pay periods beginning as from 1 April 2004.
+- Section 173MB: inserted, by section 145(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application for pay periods beginning as from 1 April 2004.
 - Section 173MB: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 173MB, before the paragraphs, was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section NBA 6(4) of the Income Tax Act 2004 for the words section NBB 6(4) of the Income Tax Act 1994.
+- Section 173MB, before the paragraphs: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

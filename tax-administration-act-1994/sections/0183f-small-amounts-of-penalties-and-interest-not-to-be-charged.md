@@ -14,7 +14,7 @@
 
 ## History
 
-- Sections 183A to 183I were inserted by section 62 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Section 183F: inserted, by section 62 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 183F(1): substituted, on 6 October 2009, by section 699 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Subsection (1)(ba) was inserted by section 105 Taxation (Remedial Provisions) Act 1997 (1997 No 74). *See* section 66(1) of that Act as to the application of this amendment as from 1 April 1997.
+- Section 183F(1)(ba): inserted, by section 105 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 183F(1)(bb): inserted, on 1 April 2008, by section 266 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

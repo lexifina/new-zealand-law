@@ -20,4 +20,4 @@ A natural person who is resident in New Zealand commits an offence against this 
 
 ## History
 
-- Section 147B was inserted, as from 1 October 2006, by section 256 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 147B: inserted, on 1 October 2006, by section 256 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

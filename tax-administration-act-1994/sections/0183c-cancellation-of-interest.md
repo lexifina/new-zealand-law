@@ -30,8 +30,9 @@
 
 ## History
 
-- Sections 183A to 183I were inserted by section 62 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Sections 183A to 183D were substituted, as from 1 April 1997, by section 104(1) Taxation (Remedial Provisions) Act 1997 (1997 No 74). *See* section 104(2) of that Act.
-- Subsection (2) was repealed, as from 1 April 2003, by section 149 Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Subsections (4) and (5) were amended by section 79(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression 30th for the expression 15th, with application to statements of account issued on or after 1 April 2001.
-- Subsection (5) was substituted, and subsection (6) was inserted, by section 55(1) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application to interest cancellations made as from 27 March 2001.
+- Section 183C: inserted, by section 62 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 183C: substituted, on 1 April 1997, by section 104(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 183C(2): repealed, on 1 April 2003, by section 149 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 183C(4): amended, by section 79(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 183C(5): amended, by section 79(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 183C(5) substituted, and subsection (6): inserted, by section 55(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application to interest cancellations made as from 27 March 2001.

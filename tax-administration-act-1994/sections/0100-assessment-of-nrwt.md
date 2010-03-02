@@ -16,16 +16,16 @@
 
 - Section 100 heading: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 100(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) was amended, as from 1 October 1996, by section 23(1) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) by substituting the words in proceedings challenging the assessment for the words on objection. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Subsection (1) was amended by section 483(3) Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the word imposed for the word levied with application as from the 1997-98 income year.
-- Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 100(1): amended, on 1 October 1996, by section 23(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 100(1): amended, by section 483(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 100(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 100(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2) was amended, as from 25 November 2003, by section 124 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words in proceedings challenging the assessment for the words on objection.
-- Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words subpart NG of the Income Tax Act 2004 for the words Part NG of the Income Tax Act 1994.
+- Section 100(2): amended, on 25 November 2003, by section 124 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 100(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 100(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 100(3)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 100(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (4) was amended, as from 1 October 1996, by section 23(2)(a) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) by substituting the words to challenge for the words to objection. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Subsection (4) was amended, as from 1 October 1996, by section 23(2)(b) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) by substituting the words and Part 8A of this Act shall apply accordingly for all the words after Income Tax Act 1994,. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Subsection (4) was amended by section 483(3) Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the word imposed for the word levied with application as from the 1997-98 income year.
-- Subsection (4) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 100(4): amended, on 1 October 1996, by section 23(2)(a) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 100(4): amended, on 1 October 1996, by section 23(2)(b) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 100(4): amended, by section 483(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 100(4): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

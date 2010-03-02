@@ -38,17 +38,17 @@
 
 ## History
 
-- Part 9 (comprising sections 139 to 152) was substituted for the previous Part 9 (comprising sections 139 to 155) by section 43 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Section 142A: substituted, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 142A(1): substituted, on 1 April 2008, by section 261(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (1)(b) was substituted by section 97 Taxation (Remedial Provisions) Act 1997 (1997 No 74). *See* section 66(1) of that Act as to the application of this amendment as from 1 April 1997.
-- Subsection (1) was substituted, by section 228(1) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
-- Subsection (1) was substituted by section 138(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2002–03 income year.
+- Section 142A(1)(b): substituted, by section 97 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 142A(1) was substituted, by section 228(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
+- Section 142A(1): substituted, by section 138(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2002–03 income year.
 - Section 142A(1B): repealed, on 1 April 2008, by section 261(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (1B) was inserted by section 138(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2002–03 income year.
+- Section 142A(1B): inserted, by section 138(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2002–03 income year.
 - Section 142A(2): substituted, on 1 April 2008, by section 261(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (2) was amended, by section 228(2) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by substituting the word assessment for the word reassessment, with application as from the 2002-03 income year.
+- Section 142A(2): amended, by section 228(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 142A(3): amended, on 1 April 2008, by section 261(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 142A(3)(ab): inserted, on 6 October 2009, by section 685 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 142A(3)(b): amended, on 1 April 2008, by section 261(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 142A(4): repealed, on 1 April 2008, by section 261(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (4) was amended, by section 228(3) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by omitting the words or reassessment, with application as from the 2002-03 income year.
+- Section 142A(4): amended, by section 228(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

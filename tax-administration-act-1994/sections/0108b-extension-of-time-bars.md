@@ -30,14 +30,14 @@
 
 ## History
 
-- Section 108B was inserted, as from 1 October 1996, by section 29 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Section 108B was substituted by section 101(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) with application as from 1 October 1996. *See* Section 101(3) of that Act which states that this substitution does not apply to a waiver made under subsection 108B if the waiver was signed and delivered to the Commissioner before 17 November 1998.
-- Subsection (1) was substituted, as from 21 December 2004, by section 116(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005.
-- Subsection (1B) was inserted, as from 21 December 2004, by section 116(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005.
-- Subsection (2) was amended, as from 18 December 2006, by section 194(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting the words An agreement under subsection (1)(a) for the words A waiver under subsection (1).
-- Subsection (2B) was inserted, as from 18 December 2006, by section 194(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 108B: inserted, on 1 October 1996, by section 29 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 108B: substituted, by section 101(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) with application as from 1 October 1996.
+- Section 108B(1): substituted, on 21 December 2004, by section 116(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005.
+- Section 108B(1B): inserted, on 21 December 2004, by section 116(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005.
+- Section 108B(2): amended, on 18 December 2006, by section 194(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 108B(2B): inserted, on 18 December 2006, by section 194(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 108B(3)(d): amended (with effect on 1 April 2008), on 6 October 2009, by section 660(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 108B(3)(d): amended, on 19 December 2007, by section 233(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (3)(d) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
-- Subsection (3)(f) was amended, as from 21 December 2004, by section 116(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words in which the GST tax return was provided. for the words for which the GST return was provided or, as the case may be, the assessment made; and with application for GST return periods beginning on or after 1 April 2005.
-- Subsection (3)(g) was repealed, as from 21 December 2004, by section 116(3) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application for GST return periods beginning on or after 1 April 2005.
+- Section 108B(3)(d): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 108B(3)(f): amended, on 21 December 2004, by section 116(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 108B(3)(g): repealed, on 21 December 2004, by section 116(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application for GST return periods beginning on or after 1 April 2005.

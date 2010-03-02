@@ -16,9 +16,10 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 October 1996, by section 28 Tax Administration Amendment Act (No 2) 1996 (1996 No 56) by inserting, after the words on objection the words or in proceedings challenging the assessment. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Subsection (1) was amended by section 483(3) Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the word imposed for the word levied with application as from the 1997-98 income year.
-- Subsections (1A) to (1C) were inserted by section 27(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from the 1999-2000 income year.
-- Subsection (1B) was amended by section 125(1) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words subsection (1A) for the words this subsection with application to the 1999-2000 to 2001-02 income years.
-- Subsection (1B) was substituted by section 125(2) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) with application as from the 2002-03 income year.
-- Subsections (1D) and (1E) were inserted by section 114(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application to GST return periods beginning on or after 1 April 2005.
+- Section 106(1): amended, on 1 October 1996, by section 28 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 106(1): amended, by section 483(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 106(1A) to (1C): inserted, by section 27(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from the 1999-2000 income year.
+- Section 106(1B): amended, by section 125(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 106(1B): substituted, by section 125(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) with application as from the 2002-03 income year.
+- Section 106(1D): inserted, by section 114(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application to GST return periods beginning on or after 1 April 2005.
+- Section 106(1E): inserted, by section 114(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application to GST return periods beginning on or after 1 April 2005.

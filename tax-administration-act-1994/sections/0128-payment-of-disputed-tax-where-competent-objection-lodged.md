@@ -28,15 +28,16 @@
 
 ## History
 
-- Section 128 was substituted, as from 1 October 1996, by section 39 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- The heading to section 128 was substituted, as from 1 April 2003, by section 114(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Subsection (1) was repealed, as from 1 April 2003, by section 114(2) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Subsection (2B) was inserted, as from 1 April 2003, by section 114(3) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Subsection (3)(a) and (3)(b) was substituted, as from 1 April 2003, by section 114(4) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Subsection (5) was inserted by section 72 Taxation (Remedial Matters) Act 1999 (1999 No 98) with application as from 1 April 1997.
-- Subsection (5) was amended, as from 1 April 2003, by section 114(5) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by omitting the words and non-deferrable.
-- Subsection (5) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
-- Subsection (5) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
-- Subsection (6) was inserted by section 72 Taxation (Remedial Matters) Act 1999 (1999 No 98) with application as from 1 April 1997.
-- Subsection (6) was amended, as from 1 April 2003, by section 114(6) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by omitting the words or non-deferrable.
-- Subsection (6) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
+- Section 128: substituted, on 1 October 1996, by section 39 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Heading to section 128: substituted, on 1 April 2003, by section 114(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 128(1): repealed, on 1 April 2003, by section 114(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 128(2B): inserted, on 1 April 2003, by section 114(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 128(3)(a): substituted, on 1 April 2003, by section 114(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 128(3)(b): substituted, on 1 April 2003, by section 114(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 128(5): inserted, by section 72 of the Taxation (Remedial Matters) Act 1999 (1999 No 98) with application as from 1 April 1997.
+- Section 128(5): amended, on 1 April 2003, by section 114(5) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 128(5): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 128(5): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 128(6): inserted, by section 72 of the Taxation (Remedial Matters) Act 1999 (1999 No 98) with application as from 1 April 1997.
+- Section 128(6): amended, on 1 April 2003, by section 114(6) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 128(6): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

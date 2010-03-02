@@ -32,11 +32,15 @@
 
 ## History
 
-- Subsection (1)(ba) and (bb) were inserted by section 30(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from the 1999-2000 income year.
-- Subsection (1) was amended, by section 214(1) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by substituting the words making an assessment for the words an assessment is made, with application as from the 2002-03 income year.
-- Subsections (2), (3), (5) and (6) were amended by section 483(2) Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words net loss for the word loss, wherever it occurs, with application as from the 1997-98 income year.
-- Subsections (2) to (5) were repealed, by section 214(2) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the first day of the 2002-03 income year.
-- Subsection (6) was substituted, by section 214(3) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
-- Subsection (7) was inserted by section 30(2) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from the 1999-2000 income year.
-- Subsection (7) was amended, by section 214(4) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by substituting the words a notice of assessment for the words an assessment, with application as from the 2002-03 income year.
-- Subsection (8) was inserted, as from 21 December 2004, by section 117(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application to notices that are issued on or after 1 April 2005.
+- Section 111(1)(ba): inserted, by section 30(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from the 1999-2000 income year.
+- Section 111(1)(bb): inserted, by section 30(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from the 1999-2000 income year.
+- Section 111(1): amended, by section 214(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 111(2): amended, by section 483(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 111(3): amended, by section 483(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 111(5): amended, by section 483(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 111(6): amended, by section 483(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 111(2) to (5): repealed, by section 214(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the first day of the 2002-03 income year.
+- Section 111(6): substituted, by section 214(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
+- Section 111(7): inserted, by section 30(2) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from the 1999-2000 income year.
+- Section 111(7): amended, by section 214(4) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 111(8): inserted, on 21 December 2004, by section 117(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application to notices that are issued on or after 1 April 2005.

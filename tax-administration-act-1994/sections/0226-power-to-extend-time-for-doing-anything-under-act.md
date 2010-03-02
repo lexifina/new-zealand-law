@@ -6,7 +6,7 @@
 
 ## History
 
-- Section 226 was amended, as from 21 December 2004, by section 142 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words or the Goods and Services Tax Act 1985 after the words Income Tax Act 1994 in both places where they appear.
-- Section 226 was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994 in both places where they appear.
+- Section 226: amended, on 21 December 2004, by section 142 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 226: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 226(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 226(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

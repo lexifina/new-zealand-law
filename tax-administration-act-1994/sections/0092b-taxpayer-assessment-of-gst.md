@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 92B was inserted by section 113(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application to GST return periods beginning on or after 1 April 2005.
+- Section 92B: inserted by section 113(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application to GST return periods beginning on or after 1 April 2005.

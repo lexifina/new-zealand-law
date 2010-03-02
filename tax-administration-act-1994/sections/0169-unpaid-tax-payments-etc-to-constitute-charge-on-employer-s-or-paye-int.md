@@ -40,24 +40,25 @@
 ## History
 
 - Section 169 heading: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- The heading to section 169 was amended by section 144(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the words or PAYE intermediary's after the word employer's with application for pay periods beginning as from 1 April 2004.
+- Heading to section 169: amended, by section 144(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 169(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) was amended by section 50 Tax Administration Amendment Act (No 2) 1996 (1996 No 56) by substituting the words late payment penalty or shortfall penalty for the words additional tax or penal tax. *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Subsection (1) was amended, as from 19 December 1998, by section 416 Accident Insurance Act 1998 (1998 No 114), by inserting the words or section 285 of the Accident Insurance Act 1998, and or that section 285 respectively.
-- Subsection (1) was amended, as from 1 April 2002, by section 338 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49) by inserting the words or combined tax and earner levy deduction after the word deduction in the second place where it occurs.
-- Subsection (1) was amended, as from 1 April 2002, by section 338 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49) by inserting the words or section 221 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 after the words the Accident Insurance Act 1998.
-- Subsection (1) was amended, as from 1 April 2002, by section 338 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49) by inserting the words or that section 221 after the words or that section 285. *See* Part 10 of that Act for provisions relating to transition from competitive provisions of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
-- Subsection (1B) was inserted by section 144(2) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application for pay periods beginning as from 1 April 2004.
+- Section 169(1): amended, by section 50 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 169(1): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 169(1): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 169(1): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 169(1): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 169(1B): inserted, by section 144(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application for pay periods beginning as from 1 April 2004.
 - Section 169B(1B)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1B)(a) was amended, as from 21 December 2004, by section 133(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words section NBB 4(1) for the words section NBB 4(1)(b) with application for pay periods beginning as from 1 April 2004.
-- Subsection (1B)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section NBA 4(1) of the Income Tax Act 2004 for the words section NBB 4(1) of the Income Tax Act 1994.
+- Section 169(1B)(a): amended, on 21 December 2004, by section 133(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 169(1B)(a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 169(1B)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1B)(b) was amended, as from 21 December 2004, by section 133(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words section NBB 4(1B)(b) for the words section NBB 4(1)(d) with application for pay periods beginning as from 1 April 2004.
-- Subsection (1B)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section NBA 4(1B)(b) of the Income Tax Act 2004 for the words section NBB 4(1B)(b) of the Income Tax Act 1994.
-- Subsection (1C) was inserted by section 144(2) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application for pay periods beginning as from 1 April 2004.
-- Subsections (3) and (4) were substituted, as from 25 November 2003, by section 137(1) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Subsection (4B) was inserted, as from 25 November 2003, by section 137(1) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Subsection (5) was substituted, as from 25 November 2003, by section 137(1) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Subsection (9) was amended, as from 25 November 2003, by section 137(2) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by omitting the words and the order shall be subject to stamp duty accordingly;.
-- Subsection (11) was substituted, as from 1 May 2002, by section 191(1) Personal Property Securities Act 1999 (1999 No 126). *See* also Part 12 of that Act for transitional provisions. *See* also clause 2 Personal Property Securities Act Commencement Order 2002 (SR 2002/60).
-- Subsection (11) was substituted, as from 25 November 2003, by section 137(3) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 169(1B)(b): amended, on 21 December 2004, by section 133(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 169(1B)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 169(1C): inserted, by section 144(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application for pay periods beginning as from 1 April 2004.
+- Section 169(1C)(3): substituted, on 25 November 2003, by section 137(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 169(1C)(4): substituted, on 25 November 2003, by section 137(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 169(4B): inserted, on 25 November 2003, by section 137(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 169(5): substituted, on 25 November 2003, by section 137(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 169(9): amended, on 25 November 2003, by section 137(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 169(11): substituted, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126)..
+- Section 169: substituted, on 25 November 2003, by section 137(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

@@ -615,7 +615,7 @@
 
 ### Part 7: Interest
 
-> Part 7 (comprising sections 120 to 124) was substituted by a new Part 7 (comprising sections 120A to 120U) by section 36(1) Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* section 36(2) of that Act as to the continued application of the original Part 7. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+> Part 7 (comprising sections 120 to 124): substituted, by a new Part 7 (comprising sections 120A to 120U) by section 36(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
 - [Section 120: Commissioner to pay interest on certain excess tax](sections/0120-commissioner-to-pay-interest-on-certain-excess-tax.md) *(repealed)*
 - [Section 120A: Purpose of this Part and nature of interest](sections/0120a-purpose-of-this-part-and-nature-of-interest.md)
@@ -686,7 +686,7 @@
 
 ### Part 8A: Challenges
 
-> Part 8A (comprising sections 138A to 138S) was inserted, as from 1 October 1996, by section 42 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+> Part 8A (comprising sections 138A to 138S): inserted, on 1 October 1996, by section 42 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
 - [Section 138A: Application of this Part](sections/0138a-application-of-this-part.md)
 - [Section 138B: When disputant entitled to challenge assessment](sections/0138b-when-disputant-entitled-to-challenge-assessment.md)
@@ -710,7 +710,7 @@
 
 ### Part 9: Penalties
 
-> Part 9 (comprising sections 139 to 152) was substituted for the previous Part 9 (comprising sections 139 to 155) by section 43 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. The previous Part title read as Additional tax. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+> Part 9 (comprising sections 139 to 152): substituted, for the previous Part 9 (comprising sections 139 to 155) by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
 - [Section 139: Purposes of this Part](sections/0139-purposes-of-this-part.md)
 - [Section 139A: Late filing penalty for certain returns](sections/0139a-late-filing-penalty-for-certain-returns.md)
@@ -835,7 +835,7 @@
 
 ### Part 10A: Tax recovery agreements
 
-> Part 10A (comprising sections 173A to 173J) was inserted, as from 20 May 1999, by section 112(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+> Part 10A (comprising sections 173A to 173J): inserted, on 20 May 1999, by section 112(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 - [Section 173A: Application of Part](sections/0173a-application-of-part.md)
 - [Section 173B: Definitions](sections/0173b-definitions.md)
@@ -850,7 +850,7 @@
 
 ### Part 10B: Transfers of excess tax
 
-> Part 10B (comprising sections 173K to 173U) was inserted by section 91(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32). *See* section 91(2) of that Act as to its application.
+> Part 10B (comprising sections 173K to 173U): inserted, by section 91(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 
 - [Section 173K: Application](sections/0173k-application.md)
 

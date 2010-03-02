@@ -15,12 +15,12 @@
 ## History
 
 - Section 130(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) was amended, as from 1 April 1995, by section 14(1)(a) Tax Administration Amendment Act 1995 (1995 No 24) by substituting the words , before 1 April 1995, was granted or was to be granted for the words is granted or is to be granted.
-- Subsection (1) was amended, as from 1 April 1995, by section 14(1)(b) Tax Administration Amendment Act 1995 (1995 No 24) by substituting the words subsection (2) or subsection (3) of section 73 of the Income Tax Act 1976 for the words subsection (1) or subsection (2) of section CB 12 of the Income Tax Act 1994.
-- Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-- Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word written.
-- Subsection (2) was amended, as from 1 April 1995, by section 14(2)(a) Tax Administration Amendment Act 1995 (1995 No 24) by inserting the words , being an allowance paid or payable before 1 April 1995,.
-- Subsection (2) was amended, as from 1 April 1995, by section 14(2)(b) Tax Administration Amendment Act 1995 (1995 No 24) by substituting the words subsection (2) or subsection (3) or subsection (4) of section 73 of the Income Tax Act 1976 for the words subsection (1) or subsection (2) or subsection (3) of section CB 12 of the Income Tax Act 1994.
-- Subsection (2) was amended, as from 1 April 1995, by section 14(2)(c) Tax Administration Amendment Act 1995 (1995 No 24) by substituting the words was granted or was for the words is granted or is.
-- Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word written.
-- Subsection (4) was amended, by section 236(1) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by substituting the word amend for the word alter, with application as from the 2002-03 income year.
+- Section 130(1): amended, on 1 April 1995, by section 14(1)(a) of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 130(1): amended, on 1 April 1995, by section 14(1)(b) of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 130(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 130(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 130(2): amended, on 1 April 1995, by section 14(2)(a) of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 130(2): amended, on 1 April 1995, by section 14(2)(b) of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 130(2): amended, on 1 April 1995, by section 14(2)(c) of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 130(2): amended of the , on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 130(4): amended, by section 236(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

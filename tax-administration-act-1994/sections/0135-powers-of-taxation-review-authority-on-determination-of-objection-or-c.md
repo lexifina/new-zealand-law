@@ -18,6 +18,6 @@
 
 ## History
 
-- Subsection (2) was amended, as from 20 May 1999, by section 107(a) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by substituting the expression either section 90(1) or 90AC(1) for the expression section 90(1).
-- Subsection (2) was amended, as from 20 May 1999 by section 107(b) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by substituting the expression either section 90(6) or sections 90AC(6) and 90AE for the expression section 90(6).
-- Subsection (3)(a) was amended, by section 236(3) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by substituting the word amendment for the word alteration wherever it occurs, with application as from the 2002-03 income year.
+- Section 135(2): amended, on 20 May 1999, by section 107(a) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 135(2): amended, on 20 May 1999 by section 107(b) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 135(3)(a): amended, by section 236(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

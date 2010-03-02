@@ -28,11 +28,11 @@
 
 ## History
 
-- Part 9 (comprising sections 139 to 152) was substituted for the previous Part 9 (comprising sections 139 to 155) by section 43 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Section 141E: substituted, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 141E(1)(c): substituted, on 7 January 2010, by section 682 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Subsection (1)(da) was inserted, by section 52(1) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4). *See* section 52(4) of that Act as to when this amendment applies. *See* section 52(5) of that Act as to when this amendment does not apply.
-- Subsection (1)(e) was amended by section 52(2) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) (by substituting the words law; or for the expression law,—).
-- Subsection (1)(f) was inserted, by section 52(2) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) *See* section 52(4) of that Act as to when this amendment applies. *See* section 52(5) of that Act as to when this amendment does not apply.
+- Section 141E(1)(da): inserted, by section 52(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 141E(1)(e): amended, by section 52(2) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 141E(1)(f): inserted, by section 52(2) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 141E(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 141E(2B): inserted, on 1 April 2008, by section 254(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (3) was amended, by section 52(3) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) by substituting the words enables or attempts to enable for the word enables. *See* section 52(4) of that Act as to when this amendment applies. *See* section 52(5) of that Act as to when this amendment does not apply.
+- Section 141E(3): amended, by section 52(3) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4)

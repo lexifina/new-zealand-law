@@ -8,4 +8,4 @@ Except in objection proceedings under Part 8 or a challenge under Part 8A,—
 
 ## History
 
-- Section 109 was substituted, as from 1 October 1996, by section 30 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Section 109: substituted, on 1 October 1996, by section 30 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).

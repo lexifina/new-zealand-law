@@ -18,11 +18,12 @@
 
 ## History
 
-- Section 165AA was inserted by section 39(1) Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34) with application as from 14 September 2000.
+- Section 165AA: inserted, by section 39(1) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34) with application as from 14 September 2000.
 - Section 165AA(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section CS 1 of the Income Tax Act 2004 for the words section CL 4 of the Income Tax Act 1994.
+- Section 165AA(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 165AA(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words schedule 1, part A, clause 4 of the Income Tax Act 2004 for the words Schedule 1, Part A, clause 4 of the Income Tax Act 1994.
-- Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross wherever it appeared.
-- Subsection (2) and (4) were amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section CS 1 of the Income Tax Act 2004 for the words section CL 4 of the Income Tax Act 1994.
+- Section 165AA(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 165AA(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 165AA(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 165AA(4): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 165AA(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

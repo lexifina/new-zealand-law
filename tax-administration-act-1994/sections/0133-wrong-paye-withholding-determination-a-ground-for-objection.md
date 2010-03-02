@@ -4,7 +4,7 @@ A taxpayer may object to an assessment that is issued by the Commissioner in rel
 
 ## History
 
-- Section 133 was substituted, as from 1 October 1996, by section 40 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Section 133: substituted, on 1 October 1996, by section 40 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 133 heading: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 133: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 133 was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 133: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

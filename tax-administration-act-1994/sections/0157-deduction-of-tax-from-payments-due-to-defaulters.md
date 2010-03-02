@@ -116,7 +116,7 @@
 
   **Penalty**
 
-> Penalty: this definition was repealed by section 45(2) Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+> Section 157 *Penalty*: repealed, by section 45(2) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
   **taxpayer**—
 
@@ -124,38 +124,39 @@
 
   - **(b)** in relation to income tax within the meaning of paragraph (e) of the definition of *income tax* in this subsection, includes an employer.
 
-> Taxpayer: this definition was substituted by section 140(2) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application for pay periods beginning as from 1 April 2004.
+> Section 157 *Taxpayer*: substituted, by section 140(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application for pay periods beginning as from 1 April 2004.
 
 ## History
 
-- Subsection (1) was substituted by section 45(1) Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Subsection (1) was substituted, as from 1 April 1997, by section 99(1) Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Subsection (1), before the paragraphs, was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the words in writing.
-- Subsection (1)(c) was substituted by section 476(1) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
+- Section 157(1): substituted, by section 45(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 157(1): substituted, on 1 April 1997, by section 99(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 157(1), before the paragraphs: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 157(1)(c): substituted, by section 476(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
 - Section 157(1)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsections (1A) and (1B) were inserted, as from 1 April 1997, by section 99(1) Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Subsection (4) was amended, by section 229 Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by substituting the words income year for the words year of assessment, with application as from the 2002-03 income year.
-- Subsection (4) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by inserting the words , by notice, after the word request.
-- Subsection (4) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
-- Subsection (5) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the words ; and for the purposes of section 14 every such copy shall be deemed to be a notice required by this Act to be given by the Commissioner to the taxpayer.
-- Subsection (6) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the word notice for the words statement in writing.
-- Income Tax: paragraph (a) of this definition was substituted, as from 1 April 1995, by section 99(2) Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Income Tax: paragraph (a) of this definition was substituted, by section 476(2) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
+- Section 157(1A): inserted, on 1 April 1997, by section 99(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 157(1B): inserted, on 1 April 1997, by section 99(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 157(4): amended, by section 229 of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 157(4): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 157(4): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 157(5): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 157(6): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 157 *Income Tax* paragraph (a): substituted, on 1 April 1995, by section 99(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 157 *Income Tax* paragraph (a): substituted, by section 476(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
 - Section 157(10) *income tax* paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Income Tax: paragraph (a) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by inserting the words Income Tax Act 2004 and the after the words payable under the..
+- Section 157 *Income Tax* paragraph (a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 157(10) *income tax* paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Income Tax: paragraph (b) of this definition was amended, as from 19 December 1998, by section 416 Accident Insurance Act 1998 (1998 No 114), by inserting the words or section 285 of the Accident Insurance Act 1998.
-- Income Tax: paragraph (b) of this definition was amended, as from 1 April 2002, by section 338 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49), by inserting after the word deduction in the second place where it occurs, the words or combined tax and earner levy deduction.
-- Income Tax: paragraph (b) of this definition was amended by section 338 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49), by inserting after the words the Accident Insurance Act 1998 the words or section 221 of the Injury Prevention, Rehabilitation, and Compensation Act 2001. *See* Part 10 of that Act for provisions relating to transition from competitive provisions of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
-- Income Tax: paragraph (b) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by inserting the words of the Income Tax Act 2004 or of the after the words section NC 15. The new words of the have been editorially omitted where they were to be inserted for the second time.
-- Income Tax: paragraph (bb) of this definition was inserted, as from 1 April 2003, by section 140(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 157 *Income Tax* paragraph (b): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 157 *Income Tax* paragraph (b): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 157 *Income Tax* paragraph (b): amended, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 157 *Income Tax* paragraph (b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 157 *Income Tax* paragraph (bb): inserted, on 1 April 2003, by section 140(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 157(10) *income tax* paragraph (bb): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Income Tax: paragraph (bb) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words subpart MBA of the Income Tax Act 2004 for the words Part MBB of the Income Tax Act 1994.
+- Section 157 *Income Tax* paragraph (bb): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 157(10) *income tax* paragraph (c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Income Tax: paragraph (c) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by inserting the words of the Income Tax Act 2004 or of the after the words section NC 16(b). The new words of the have been editorially omitted where they were to be inserted for the second time.
+- Section 157 *Income Tax* paragraph (c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 157(10) *income tax* paragraph (e): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Income Tax: paragraph (e) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by inserting the words of the Income Tax Act 2004 or of the after the words section NE 5. The new words of the have been editorially omitted where they were to be inserted for the second time.
-- Income Tax: paragraph (f) of this definition was inserted, as from 20 May 1999, by section 111(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Income Tax: paragraph (g) of this definition was inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
+- Section 157 *Income Tax* paragraph (e): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 157 *Income Tax* paragraph (f): inserted, on 20 May 1999, by section 111(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 157 *Income Tax*: paragraph (g): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
 - Section 157(10) *income tax* paragraph (h): added, on 1 April 2008, by section 22 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 157(10) *income tax* paragraph (i): added, on 1 April 2008, by section 22 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

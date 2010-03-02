@@ -16,7 +16,7 @@
 
 ## History
 
-- Section 124A was inserted, as from 1 October 1996, by section 37 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Subsection (1) was substituted by section 104(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) with application as from 1 October 1996.
-- Subsection (3) was inserted, as from 20 May 1999, by section 104(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (3) was amended by section 71(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), by substituting the expression Part 3 for the expression Part 3A, with application as from 20 May 1999
+- Section 124A: inserted, on 1 October 1996, by section 37 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 124A(1): substituted by section 104(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) with application as from 1 October 1996.
+- Section 124A(3): inserted, on 20 May 1999, by section 104(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 124A(3): amended by section 71(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

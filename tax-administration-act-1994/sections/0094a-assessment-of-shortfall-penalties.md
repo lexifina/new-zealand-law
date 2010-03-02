@@ -13,5 +13,5 @@
 
 ## History
 
-- Sections 94A and 94B were inserted by section 17 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Section 94A: inserted, by section 17 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 94A(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 654(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

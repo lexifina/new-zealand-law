@@ -4,4 +4,4 @@ The person who, on 1 April 1995, holds office as Commissioner of Inland Revenue 
 
 ## History
 
-- Section 228 was substituted, as from 1 April 1995, by section 43 Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 228: substituted, on 1 April 1995, by section 43 of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).

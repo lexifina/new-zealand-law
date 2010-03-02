@@ -70,25 +70,26 @@
 
 ## History
 
-- Part 9 (comprising sections 139 to 152) was substituted for the previous Part 9 (comprising sections 139 to 155) by section 43 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- The heading to section 141B was substituted by section 125(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
-- Subsection (1) was substituted by section 94(1) Taxation (Remedial Provisions) Act 1997 (1997 No 74). *See* section 66(1) of that Act as to the application of this amendment as from 1 April 1997.
-- Subsection (1) was substituted by section 125(2) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
-- Subsection (1B) was inserted by section 125(3) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
+- Section 141B: substituted, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- hheading to section 141B: substituted, by section 125(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
+- Section 141B(1): substituted, by section 94(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 141B(1): substituted, by section 125(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
+- Section 141B(1B): inserted, by section 125(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
 - Section 141B(1B): amended, on 1 April 2008, by section 252(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141B(1C): inserted (with effect from 1 April 2007), on 19 December 2007, by section 252(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141B(2): substituted, on 1 April 2008, by section 252(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (2) was substituted by section 125(4) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
-- Subsection (3) was amended by section 475(2) Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words that is shown as tax paid or payable, or as net losses of the taxpayer, or as a refund to which the taxpayer is entitled, in a tax return provided on time by the taxpayer for the return period. for the words after paragraph (b) with application as from the 1997-98 income year.
-- Subsection (3) was amended by section 94(2) Taxation (Remedial Provisions) Act 1997 (1997 No 74) by omitting the words on time. *See* section 66(1) of that Act as to the application of this amendment as from 1 April 1997.
-- Subsection (3)(a) was amended by section 94(3) Taxation (Remedial Provisions) Act 1997 (1997 No 74) by inserting the words , in the case of income tax,. *See* section 66(1) of that Act as to the application of this amendment as from 1 April 1997.
-- Section 141(3)(b): substituted, on 1 April 2008, by section 252(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (3)(b)(i)(A) and (B) was substituted by section 475(1) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-- Subsection (3)(b)(i)(A) was substituted by section 94(4) Taxation (Remedial Provisions) Act 1997 (1997 No 74). *See* section 66(1) of that Act as to the application of this amendment as from 1 April 1997.
-- Subsection (3)(b)(i)(A) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-- Subsection (5) was amended, as from 21 June 2005, by section 147(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the words tax position for the words interpretation of a tax law.
-- Subsection (6) was substituted, as from 21 June 2005, by section 147(2) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Subsection (7) (that part before paragraph (a)) was substituted by section 125(5) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
+- Section 141B(2): substituted, by section 125(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
+- Section 141B(3): amended, by section 475(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 141B(3): amended, by section 94(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 141B(3)(a): amended, by section 94(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 141B(3)(b): substituted, on 1 April 2008, by section 252(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 141B(3)(b)(i)(A): substituted, by section 475(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
+- Section 141B(3)(b)(i)(B): substituted, by section 475(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
+- Section 141B(3)(b)(i)(A): substituted, by section 94(4) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 141B(3)(b)(i)(A): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 141B(5): amended, on 21 June 2005, by section 147(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 141B(6): substituted, on 21 June 2005, by section 147(2) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 141B(7) (that part before paragraph (a)): substituted, by section 125(5) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
 - Section 141B(8): amended (with effect on 1 April 2008), on 6 October 2009, by section 680(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Subsection (8)(a)(ii) was substituted by section 475(3) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-- Subsection (8)(b) was substituted by section 475(4) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
+- Section 141B(8)(a)(ii): substituted, by section 475(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
+- Section 141B(8)(b): substituted, by section 475(4) of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.

@@ -44,28 +44,29 @@
 
 ## History
 
-- Part 8A (comprising sections 138A to 138S) was inserted, as from 1 October 1996, by section 42 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Section 138E: inserted, on 1 October 1996, by section 42 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 138E(1)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1)(d) was amended, as from 1 July 1998, by section 54(1) Rating Valuations Act 1998 (1998 No 69) by inserting the words or a registered valuer. *See* sections 55 to 63 of that Act for the savings and transitional provisions.
-- Subsection (1)(d) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-- Subsection (1)(e)(i) was amended by section 116(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by omitting the words (except section NC 17) with application as from the 2002-03 income year.
-- Subsection (1)(e)(iii) was substituted by section 87(1) Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application as from 1 April 1995.
+- Section 138E(1)(d): amended, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
+- Section 138E(1)(d): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 138E(1)(e)(i): amended, by section 116(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 138E(1)(e)(iii): substituted, by section 87(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application as from 1 April 1995.
 - Section 138E(1)(e)(iii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1)(e)(iii) was amended by section 87(1)(a) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by omitting the expression IB 1, with application as from 1 December 2002.
-- Subsection (1)(e)(iii) was amended by section 87(1)(b) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by inserting the expression 92A, after the expression 176, 177 with application as from 1 December 2002.
-- Subsection (1)(e)(iii) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the expression CD 9, CD 11 for the expression CF 6.
-- Subsection (1)(e)(iii) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 138E(1)(e)(iii): amended, by section 87(1)(a) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 138E(1)(e)(iii): amended, by section 87(1)(b) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 138E(1)(e)(iii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 138E(1)(e)(iii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 138E(1)(e)(iv): amended, on 8 December 2009, by section 141 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 138E(1)(e)(iv): amended, on 6 October 2009, by section 670 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Subsection (1)(e)(iv) was amended by section 87(2) Taxation (Remedial Provisions) Act 1997 (1997 No 74) by omitting the expression 108, with application as from 1 April 1995.
-- Subsection (1)(e)(iv) was amended by section 110(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by substituting the expression 174AA, for the expression 174, with application as from 1 April 1999.
-- Subsection (1)(e)(iv) was substituted, by section 225(1) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application from the 2002-03 income year.
+- Section 138E(1)(e)(iv): amended, by section 87(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 138E(1)(e)(iv): amended, by section 110(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 138E(1)(e)(iv) was substituted, by section 225(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application from the 2002-03 income year.
 - Section 138E(1)(e)(iv): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1)(e)(iv) was amended by section 225(2) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by omitting the expression 183B, with application as from 1 April 2002.
-- Subsection (1)(e)(iv) was amended by section 50(1) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) by omitting the expression 183B, with application as from 1 April 2002.
-- Subsection (1)(e)(iv) was amended by section 87(2) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by inserting the expression 177A to 177D, with application as from 1 July 2002.
-- Subsection (1)(e)(iv) was amended, as from 1 April 2003, by section 116(2) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by omitting the expression 128A,.
-- Subsection (1)(e)(iv) was amended, as from 21 December 2004, by section 122 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words Act; or for the word Act,—.
-- Subsection (1)(e)(ivb) was inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
-- Subsection (1)(e)(v) was inserted, as from 21 December 2004, by section 122 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Subsection (1)(ea) and (eb) were inserted, as from 20 May 1999, by section 110(2) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 138E(1)(e)(iv): amended, by section 225(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 138E(1)(e)(iv): amended by section 50(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 138E(1)(e)(iv): amended, by section 87(2) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 138E(1)(e)(iv): amended, on 1 April 2003, by section 116(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 138E(1)(e)(iv): amended, on 21 December 2004, by section 122 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 138E(1)(e)(ivb): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
+- Section 138E(1)(e)(v): inserted, on 21 December 2004, by section 122 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 138E(1)(ea): inserted, on 20 May 1999, by section 110(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 138E(1)(eb): inserted, on 20 May 1999, by section 110(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

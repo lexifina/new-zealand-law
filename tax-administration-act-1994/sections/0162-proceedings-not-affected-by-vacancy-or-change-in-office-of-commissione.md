@@ -4,4 +4,4 @@ No action instituted by the Commissioner for the recovery of tax, and no proceed
 
 ## History
 
-- Section 162 was amended, as from 1 October 1996, by section 47 Tax Administration Amendment Act (No 2) 1996 (1996 No 56) by substituting the words no proceedings objecting to or challenging an assessment of tax or other disputable decision for the words no proceedings on objection to an assessment of tax. *See* section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Section 162: amended, on 1 October 1996, by section 47 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).

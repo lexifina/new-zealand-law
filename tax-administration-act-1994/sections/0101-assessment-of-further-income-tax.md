@@ -13,10 +13,10 @@
 ## History
 
 - Section 101(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) was amended, as from 1 October 1996, by section 24(1) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) by substituting the words in proceedings challenging the assessment for the words on objection. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Subsection (1) was amended by section 483(3) Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the word imposed for the word levied with application as from the 1997-98 income year.
-- Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-- Subsection (3) was amended, as from 1 October 1996, by section 24(2)(a) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) by substituting the words to challenge for the words to objection. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Subsection (3) was substituted, as from 1 October 1996, by section 77 Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 101(1): amended, on 1 October 1996, by section 24(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 101(1): amended, by section 483(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 101(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 101(3): amended, on 1 October 1996, by section 24(2)(a) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 101(3): substituted, on 1 October 1996, by section 77 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 101(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (3) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 101(3): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

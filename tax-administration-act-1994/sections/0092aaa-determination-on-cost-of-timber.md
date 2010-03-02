@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 92AAA was inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Section 92AAA: inserted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

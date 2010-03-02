@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 120AA was inserted by section 102(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) with application as from 1 April 1997.
+- Section 120AA: inserted by section 102(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) with application as from 1 April 1997.

@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 142G was inserted by section 35(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to employer monthly schedules required to be furnished as from 1 April 1999.
+- Section 142G: inserted, by section 35(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to employer monthly schedules required to be furnished as from 1 April 1999.

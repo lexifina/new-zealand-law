@@ -14,7 +14,15 @@
 
   - **(e)** in the case of a self-employed person, the earnings as a self-employed person:
 
-  - **(f)** in the case of a shareholder-employee, the earnings as a shareholder-employee.
+  - **(f)** in the case of a shareholder-employee, the earnings as a shareholder-employee:
+
+  - **(g)** whether an employer, self-employed person, private domestic worker, or shareholder-employee has a tax agent and, if so, the tax agent's name and contact details:
+
+  - **(h)** in the case of an employer, self-employed person, private domestic worker, or shareholder-employee who is an individual, whether the individual is deceased and, if so,—
+
+    - **(i)** the individual's date of death; and
+
+    - **(ii)** the name and contact details of the administrator or executor of the individual's estate.
 
 - **(3)** In this section,—
 
@@ -28,3 +36,5 @@
 
 - Section 85E: inserted, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 85E(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 85E(2)(g): added, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 85E(2)(h): added, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).
