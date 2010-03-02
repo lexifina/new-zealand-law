@@ -2,13 +2,13 @@
 
 - **(1)** Every employer shall maintain (in the prescribed form) a register of accidents and serious harm; and shall record in the register the prescribed particulars relating to—
 
-  - **(a)** Every accident that harmed (or, as the case may be, might have harmed)—
+  - **(a)** every accident that harmed (or, as the case may be, might have harmed)—
 
-    - **(i)** Any employee at work; or
+    - **(i)** any employee at work; or
 
-    - **(ii)** Any person in a place of work controlled by the employer; and
+    - **(ii)** any person in a place of work controlled by the employer; and
 
-  - **(b)** Every occurrence of serious harm to an employee at work, or as a result of any hazard to which the employee was exposed while at work, in the employment of the employer.
+  - **(b)** every occurrence of serious harm to an employee at work, or as a result of any hazard to which the employee was exposed while at work, in the employment of the employer.
 
 - **(1A)** Every self-employed person must maintain (in the prescribed form) a register of accidents and serious harm, and must record in the register the prescribed particulars relating to—
 
@@ -42,9 +42,9 @@
 
 - **(2)** Subsection (3) of this section applies to—
 
-  - **(a)** Serious harm in respect of which an employer, self-employed person, or principal is required by this section to record particulars; and
+  - **(a)** serious harm in respect of which an employer, self-employed person, or principal is required by this section to record particulars; and
 
-  - **(b)** Accidents of a kind or description required by regulations made under section 21 of this Act to be notified to the Secretary.
+  - **(b)** accidents of a kind or description required by regulations made under section 21 of this Act to be notified to the Secretary.
 
 - **(3)** If there occurs any serious harm or accident to which this subsection applies, the employer, self-employed person, or principal concerned must,—
 
@@ -60,7 +60,9 @@
 
 ## History
 
-- Subsections (1A) to (1C) were inserted, as from 5 May 2003, by section 16(1) Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section 31 of that Act as to the general transitional provision.
-- Subsection (2)(a) was amended, as from 5 May 2003, by section 16(2) Health and Safety in Employment Amendment Act 2002 (2002 No 86) by substituting the words , self-employed person, or principal is required by this section for the words is required by subsection (1)(b) of this section. *See* section 31 of that Act as to the general transitional provision.
-- Subsection (3) was substituted, as from 5 May 2003, by section 16(3) Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section 31 of that Act as to the general transitional provision.
-- Subsection (4) was inserted, as from 5 December 2006, by section 4 Health and Safety in Employment Amendment Act 2006 (2006 No 72).
+- Section 25(1A): inserted, on 5 May 2003, by section 16(1) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 25(1B): inserted, on 5 May 2003, by section 16(1) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 25(1C): inserted, on 5 May 2003, by section 16(1) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 25(2)(a): amended, on 5 May 2003, by section 16(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 25(3): substituted, on 5 May 2003, by section 16(3) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 25(4): inserted, as from 5 December 2006, by section 4 of the Health and Safety in Employment Amendment Act 2006 (2006 No 72).

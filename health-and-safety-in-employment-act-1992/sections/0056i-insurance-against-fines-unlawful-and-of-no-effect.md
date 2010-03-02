@@ -4,7 +4,7 @@
 
   - **(a)** the policy or contract is of no effect; and
 
-  - **(b)** No court or tribunal has jurisdiction to grant relief in respect of the policy or contract, whether under section 7 of the Illegal Contracts Act 1970 or otherwise.
+  - **(b)** no court or tribunal has jurisdiction to grant relief in respect of the policy or contract, whether under section 7 of the Illegal Contracts Act 1970 or otherwise.
 
 - **(2)** A person must not—
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Sections 56A to 56I were inserted, as from 5 May 2003, by section 29 Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section 31 of that Act as to the general transitional provision.
+- Section 56I: inserted, on 5 May 2003, by section 29 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

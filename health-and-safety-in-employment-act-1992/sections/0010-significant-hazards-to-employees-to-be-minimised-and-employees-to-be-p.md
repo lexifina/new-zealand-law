@@ -2,33 +2,33 @@
 
 - **(1)** Where—
 
-  - **(a)** There is a significant hazard to employees at work; and
+  - **(a)** there is a significant hazard to employees at work; and
 
-  - **(b)** Either—
+  - **(b)** either—
 
-    - **(i)** There are no practicable steps that may be taken to eliminate it; or
+    - **(i)** there are no practicable steps that may be taken to eliminate it; or
 
-    - **(ii)** All practicable steps to eliminate it have been taken, but it has not been eliminated; and
+    - **(ii)** all practicable steps to eliminate it have been taken, but it has not been eliminated; and
 
-  - **(c)** Either—
+  - **(c)** either—
 
-    - **(i)** There are no practicable steps that may be taken to isolate it from the employees; or
+    - **(i)** there are no practicable steps that may be taken to isolate it from the employees; or
 
-    - **(ii)** All practicable steps to isolate it from the employees have been taken, but it has not been isolated,—
+    - **(ii)** all practicable steps to isolate it from the employees have been taken, but it has not been isolated,—
 
     the employer shall take the steps set out in subsection (2) of this section.
 
 - **(2)** The steps are—
 
-  - **(a)** To take all practicable steps to minimise the likelihood that the hazard will be a cause or source of harm to the employees; and
+  - **(a)** to take all practicable steps to minimise the likelihood that the hazard will be a cause or source of harm to the employees; and
 
   - **(b)** to provide, make accessible to, and ensure the use by the employees of suitable clothing and equipment to protect them from any harm that may be caused by or may arise out of the hazard; and
 
-  - **(c)** To monitor the employees' exposure to the hazard; and
+  - **(c)** to monitor the employees' exposure to the hazard; and
 
-  - **(d)** To take all practicable steps to obtain the employees' consent to the monitoring of their health in relation to the hazard; and
+  - **(d)** to take all practicable steps to obtain the employees' consent to the monitoring of their health in relation to the hazard; and
 
-  - **(e)** With their informed consent, to monitor the employees' health in relation to exposure to the hazard.
+  - **(e)** with their informed consent, to monitor the employees' health in relation to exposure to the hazard.
 
 - **(3)** An employer does not comply with subsection (2)(b) by—
 
@@ -48,5 +48,8 @@
 
 ## History
 
-- Subsection (2)(b) was amended, as from 5 May 2003, by section 8(1) Health and Safety in Employment Amendment Act 2002 (2002 No 86) by substituting the words to provide, make accessible to, and ensure the use by the employees of for the word To ensure that there is provided for, accessible to, and used by the employees.
-- Subsections (3) to (6) were inserted, as from 5 May 2003, by section 8(2) Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section 31 of that Act as to the general transitional provision.
+- Section 10(2)(b): amended, on 5 May 2003, by section 8(1) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 10(3): inserted, on 5 May 2003, by section 8(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 10(4): inserted, on 5 May 2003, by section 8(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 10(5): inserted, on 5 May 2003, by section 8(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 10(6): inserted, on 5 May 2003, by section 8(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

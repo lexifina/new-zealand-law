@@ -24,4 +24,4 @@
 
 ## History
 
-- Sections 28A and 28B were inserted, as from 5 May 2003, by section 17 Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section 31 of that Act as to the general transitional provision. See 32 of that Act as to the transitional provision for ships at sea.
+- Section 28B: inserted, on 5 May 2003, by section 17 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

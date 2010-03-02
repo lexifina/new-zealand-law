@@ -2,17 +2,17 @@
 
 - **(1)** For the purpose of performing any function as an inspector, any inspector may at any reasonable time enter any place of work and—
 
-  - **(a)** Conduct examinations, tests, inquiries, and inspections, or direct the employer or any other person who or that controls the place of work, to conduct examinations, tests, inquiries, or inspections:
+  - **(a)** conduct examinations, tests, inquiries, and inspections, or direct the employer or any other person who or that controls the place of work, to conduct examinations, tests, inquiries, or inspections:
 
-  - **(b)** Be accompanied and assisted by any other people and bring into the place of work any equipment necessary to carry out the inspector's functions:
+  - **(b)** be accompanied and assisted by any other people and bring into the place of work any equipment necessary to carry out the inspector's functions:
 
-  - **(c)** Take photographs and measurements and make sketches and recordings:
+  - **(c)** take photographs and measurements and make sketches and recordings:
 
-  - **(d)** Require the employer, or any other person who or that controls the place of work, to ensure that the place of work or any place or thing in the place of work specified by the inspector is not disturbed for a reasonable period pending any examination, test, inquiry, or inspection:
+  - **(d)** require the employer, or any other person who or that controls the place of work, to ensure that the place of work or any place or thing in the place of work specified by the inspector is not disturbed for a reasonable period pending any examination, test, inquiry, or inspection:
 
-  - **(e)** Require the employer, or any other person who or that controls the place of work, to produce documents or information relating to the place of work or the employees who work there and permit the inspector to examine and make copies or extracts of the documents and information:
+  - **(e)** require the employer, or any other person who or that controls the place of work, to produce documents or information relating to the place of work or the employees who work there and permit the inspector to examine and make copies or extracts of the documents and information:
 
-  - **(f)** Require the employer, or any other person who or that controls the place of work, to make or provide statements, in any form and manner the inspector specifies, about conditions, material, or equipment that affect the safety or health of employees who work there.
+  - **(f)** require the employer, or any other person who or that controls the place of work, to make or provide statements, in any form and manner the inspector specifies, about conditions, material, or equipment that affect the safety or health of employees who work there.
 
 - **(1A)** An inspector may do any of the things referred to in subsection (1), whether or not—
 
@@ -36,17 +36,17 @@
 
 - **(2)** Notwithstanding subsection (1) or subsection (1A) of this section, an inspector shall not enter a place of work—
 
-  - **(a)** That is, or is within, a home; or
+  - **(a)** that is, or is within, a home; or
 
-  - **(b)** Through a home,—
+  - **(b)** through a home,—
 
   except with the consent of an occupier or pursuant to a warrant issued under subsection (3) of this section.
 
 - **(3)** A District Court Judge who, on application made on oath, is satisfied that there is reasonable ground for believing that a home—
 
-  - **(a)** Is a place of work or has a place of work inside it; or
+  - **(a)** is a place of work or has a place of work inside it; or
 
-  - **(b)** Is the only practicable means through which a place of work may be entered,—
+  - **(b)** is the only practicable means through which a place of work may be entered,—
 
   may issue to an inspector named in it a warrant to enter any part of the home that is, or is the only practicable means through which the inspector may enter, the place of work.
 
@@ -54,11 +54,11 @@
 
 - **(5)** Notwithstanding subsection (1)(e) of this section, if all or any part of a document, or of any information, relates to any person's health status and identifies the person, no inspector shall, without the person's consent,—
 
-  - **(a)** Require any person to produce; or
+  - **(a)** require any person to produce; or
 
-  - **(b)** Examine; or
+  - **(b)** examine; or
 
-  - **(c)** Make any copy or extract from,—
+  - **(c)** make any copy or extract from,—
 
   the document or information (or that part of the document or information).
 
@@ -66,5 +66,5 @@
 
 ## History
 
-- Subsection (1A) was inserted, as from 5 May 2003, by section 19(1) Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section 31 of that Act as to the general transitional provision.
-- Subsection (2) was amended, as from 5 May 2003, by section 19(2) Health and Safety in Employment Amendment Act 2002 (2002 No 86) by inserting the words or subsection (1A) after the expression subsection (1). *See* section 31 of that Act as to the general transitional provision.
+- Section 31(1A): inserted, on 5 May 2003, by section 19(1) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 31(2): amended, on 5 May 2003, by section 19(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

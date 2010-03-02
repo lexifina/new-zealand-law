@@ -12,8 +12,8 @@
 
 ## History
 
-- Subsection (2) was inserted, as from 18 October 2002, by section 25 Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
-- Sections 53 and 54 were substituted, as from 5 May 2003, by section 27 Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section 31 of that Act as to the general transitional provision.
+- Section 54: substituted, on 5 May 2003, by section 27 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 54(2): inserted, on 18 October 2002, by section 25 of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 54(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (3) was amended, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words Land Transport New Zealand for the words the Land Transport Safety Authority. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
-- Subsection (3) was amended, as from 1 July 2005, by section 11(3) Maritime Transport Amendment Act 2004 (2004 No 98) by substituting the words Maritime New Zealand for the words the Maritime Safety Authority.
+- Section 54(3): amended, on 1 December 2004, by section 19(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 54(3): amended, on 1 July 2005, by section 11(3) of the Maritime Transport Amendment Act 2004 (2004 No 98).

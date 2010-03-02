@@ -18,6 +18,6 @@
 
 ## History
 
-- Subsection (1) was amended, as from 18 October 2002, by section 24(1) Crown Organisations (Criminal Liability) Act 2002 (2002 No 37) by substituting the words subsections (2) and (3) for the expression subsection (2).
-- Subsection (2) was substituted, as from 18 October 2002, by section 24(2) Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
-- Subsection (3) was inserted, as from 18 October 2002, by section 24(2) Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 3(1): amended, on 18 October 2002, by section 24(1) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 3(2): substituted, on 18 October 2002, by section 24(2) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 3(3): inserted, on 18 October 2002, by section 24(2) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).

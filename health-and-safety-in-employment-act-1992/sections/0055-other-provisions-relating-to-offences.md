@@ -4,9 +4,9 @@
 
 - **(2)** For the purposes of subsection (1) of this section, no person shall be called on to prove that—
 
-  - **(a)** The person is an inspector; or
+  - **(a)** the person is an inspector; or
 
-  - **(b)** An information was laid by an inspector.
+  - **(b)** an information was laid by an inspector.
 
 - **(3)** In any proceedings for an offence against this Act in respect of a duty imposed by this Act on employers or persons who control places of work, it is enough to state the name or title under which a person who or that is ostensibly an employer or such a person is usually known or appears to carry on business; and the Court may from time to time amend the indictment or information as to the actual name of the defendant.
 
@@ -20,5 +20,6 @@
 
 ## History
 
-- Subsection (3A) was inserted, as from 18 October 2002, by section 26 Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
-- Subsections (5) and (6) were inserted, as from 5 May 2003, by section 28(1) Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section 31 of that Act as to the general transitional provision.
+- Section 55(3A): inserted, on 18 October 2002, by section 26 of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 55(5): inserted, on 5 May 2003, by section 28(1) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 55(6): inserted, on 5 May 2003, by section 28(1) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

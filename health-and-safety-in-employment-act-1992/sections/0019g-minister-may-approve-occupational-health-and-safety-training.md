@@ -14,5 +14,5 @@
 
 ## History
 
-- Part 2A (comprising sections 19A to 19I) was inserted, as from 5 May 2003, by section 13 Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section 31 of that Act as to the general transitional provision.
-- Subsection (1) was amended, as from 1 December 2004, by section 3 Health and Safety in Employment Amendment Act 2004 (2004 No 87) by omitting the words , by notice in the *Gazette*,.
+- Section 19G: inserted, on 5 May 2003, by section 13 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 19G(1): amended, on 1 December 2004, by section 3 of the Health and Safety in Employment Amendment Act 2004 (2004 No 87).

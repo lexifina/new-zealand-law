@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (5) was repealed, as from 1 July 2001, by section 150(1) Hazardous Substances and New Organisms Act 1996 (1996 No 30). *See* Parts XI to XVI of that Act (comprising sections 151 to 259) as to the transitional provisions. *See* clause 2 Hazardous Substances and New Organisms Act Commencement Order (No 2) 2001 (SR 2001/171).
+- Section 62(5): repealed, on 1 July 2001, by section 150(1) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).

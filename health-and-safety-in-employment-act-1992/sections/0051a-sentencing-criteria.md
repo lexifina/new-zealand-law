@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 51A was inserted, as from 5 May 2003, by section 25 Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section 31 of that Act as to the general transitional provision.
+- Section 51A: inserted, on 5 May 2003, by section 25 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

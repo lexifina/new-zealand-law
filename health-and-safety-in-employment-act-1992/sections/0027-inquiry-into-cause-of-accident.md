@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 July 1995, by section 10(1) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words Minister of the Crown who is responsible for the Department for Courts for the words Minister of Justice.
+- Section 27(1): amended, on 1 July 1995, by section 10(1) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).

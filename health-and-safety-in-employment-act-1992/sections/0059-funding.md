@@ -8,7 +8,7 @@
 
   **funding levy** means the levy required to be paid by subsection (2)
 
-  **Residual Claims levy** means the levy payable under section 193 of the applicable Act.
+  **Work Account levy** means the levy payable under section 168, 168A, 168B, or 211 of the applicable Act.
 
 - **(2)** For the purpose of recovering the expected cost to the Crown of the administration of this Act, there is payable—
 
@@ -18,13 +18,13 @@
 
   - **(c)** by every shareholder-employee to whom section RD 3(2) to (4) of the Income Tax Act 2007 applies, on the amount of earnings derived or deemed to have been derived by the shareholder-employee, a levy at a rate or rates prescribed by regulations made, on the recommendation of the Minister, under this Act.
 
-- **(3)** The funding levy must be added to, and is deemed part of, the Residual Claims levy; and—
+- **(3)** The funding levy must be added to, and is deemed part of, the Work Account levy; and—
 
-  - **(a)** the funding levy is payable, collected, and remitted, and penalties are payable in respect of it, as if it were the Residual Claims levy; and
+  - **(a)** the funding levy is payable, collected, and remitted, and penalties are payable in respect of it, as if it were the Work Account levy; and
 
-  - **(b)** the Corporation and the Commissioner of Inland Revenue have all the powers in respect of the funding levy that they have in respect of the Residual Claims levy; and
+  - **(b)** the Corporation and the Commissioner of Inland Revenue have all the powers in respect of the funding levy that they have in respect of the Work Account levy; and
 
-  - **(c)** the Commissioner of Inland Revenue is not required to refer separately to or account separately for, or identify, any funding levy in performing his or her functions in relation to the Residual Claims levy or the funding levy.
+  - **(c)** the Commissioner of Inland Revenue is not required to refer separately to or account separately for, or identify, any funding levy in performing his or her functions in relation to the Work Account levy or the funding levy.
 
 - **(4)** The Corporation must, by the 20th day of the month after the month in which the Corporation receives any funding levy from the Commissioner of Inland Revenue, pay that funding levy to the Secretary.
 
@@ -38,9 +38,12 @@
 
 ## History
 
-- Section 59 was substituted, as from 1 July 1993, by section 2 Health and Safety in Employment Amendment Act 1993 (1993 No 56).
-- Subsection (9) was inserted, as from 1 April 1999, by section 479(1) Accident Insurance Act 1998 (1998 No 114).
-- Section 59 was substituted, and section 60 was repealed, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
-- Section 59 was substituted, as from 1 April 2002, by section 337(1) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49). *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
+- Section 59: substituted, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 59(1) *Residual Claims levy*: repealed, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 59(1) *Work Account levy*: added, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 59(2)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2)(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 59(2)(c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 59(3): amended, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 59(3)(a): amended, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 59(3)(b): amended, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 59(3)(c): amended, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).

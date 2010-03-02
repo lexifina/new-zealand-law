@@ -18,4 +18,4 @@
 
 ## History
 
-- Sections 3A to 3F were inserted, as from 5 May 2003, by section 6 Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section 31 of that Act as to the general transitional provision.
+- Section 3F: inserted, on 5 May 2003, by section 6 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

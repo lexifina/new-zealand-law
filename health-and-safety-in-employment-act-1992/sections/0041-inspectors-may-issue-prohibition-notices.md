@@ -4,9 +4,9 @@
 
 - **(2)** A prohibition notice shall specify—
 
-  - **(a)** The hazard to which it relates; and
+  - **(a)** the hazard to which it relates; and
 
-  - **(b)** The inspector's reasons for believing that it is likely to cause the harm concerned.
+  - **(b)** the inspector's reasons for believing that it is likely to cause the harm concerned.
 
 - **(3)** A prohibition notice may require the withdrawal of all employees of a specified kind or description except such employees as may be necessary to deal with the hazard.
 

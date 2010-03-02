@@ -6,5 +6,5 @@
 
 ## History
 
-- The heading to section 56 was amended, as from 18 October 2002, by section 27(1) Crown Organisations (Criminal Liability) Act 2002 (2002 No 37) by inserting the words or Crown organisations after the words bodies corporate.
-- Subsection (2) was inserted, as from 18 October 2002, by section 27(2) Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 56 heading: amended, on 18 October 2002, by section 27(1) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 56(2): inserted, on 18 October 2002, by section 27(2) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).

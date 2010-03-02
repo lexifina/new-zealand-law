@@ -1,286 +1,403 @@
 # Schedule 3: Enactments repealed
 
-*Made under Section 62(1)*
+*Made under s 62(1)*
 
-1937, No 27—The Petroleum Act 1937.
-(RS Vol 7, p 647.)
+### Petroleum Act 1937 (1937 No 27)
 
-1945, No 27—The Bush Workers Act 1945.
-(Reprinted 1976, Vol 3, p 2365.)
+*Amendment(s) incorporated in the Act(s).*
 
-1950, No 52—The Machinery Act 1950:
-Paragraphs (a) to (f) of section 3(1), and sections 4, 12, 17E, 19, 19A, 21B, 21C, 22, 24(2), 30, 31, 39, and 40.
-(RS Vol 18, p 309.)
+### Bush Workers Act 1945 (1945 No 27)
 
-1950, No 53—The Boilers, Lifts, and Cranes Act 1950:
-Sections 3, 4, 10 to 35, 54, 56, 59, and 60.
-(RS Vol 1, p 377.)
+*Amendment(s) incorporated in the Act(s).*
 
-1953, No 102—The Geothermal Energy Act 1953.
-(Reprinted 1975, Vol 3, p 2019.)
+### Machinery Act 1950 (1950 No 52)
 
-1956, No 17—The Machinery Amendment Act 1956.
-(RS Vol 18, p 441.)
+*Amendment(s) incorporated in the Act(s).*
 
-1956, No 65—The Health Act 1956:
-Sections 7(da) and 22A.
-(RS Vol 19, p 493.)
+### Boilers, Lifts, and Cranes Act 1950 (1950 No 53)
 
-1957, No 51—The Geothermal Energy Amendment Act 1957.
-(Reprinted 1975, Vol 3, p 2035.)
+*Amendment(s) incorporated in the Act(s).*
 
-1959, No 32—The Construction Act 1959.
-(RS Vol 23, p 227.)
+### Geothermal Energy Act 1953 (1953 No 102)
 
-1962, No 136—The Shearers Act 1962.
-(RS Vol 9, p 575.)
+*Amendment(s) incorporated in the Act(s).*
 
-1965, No 52—The Machinery Amendment Act 1965.
+### Machinery Amendment Act 1956 (1956 No 17)
 
-1966, No 40—The Construction Amendment Act 1966.
-(RS Vol 23, p 255.)
+*Amendment(s) incorporated in the Act(s).*
 
-1966, No 50—The Geothermal Energy Amendment Act 1966.
-(Reprinted 1975, Vol 3, p 2035.)
+### Health Act 1956 (1956 No 65)
 
-1966, No 100—The Boilers, Lifts, and Cranes Amendment Act 1966:
-Sections 3, and 4 to 9.
-(RS Vol 1, p 406.)
+*Amendment(s) incorporated in the Act(s).*
 
-1967, No 27—The Bush Workers Amendment Act 1967.
-(Reprinted 1976, Vol 3, p 2376.)
+### Geothermal Energy Amendment Act 1957 (1957 No 51)
 
-1967, No 64—The Construction Amendment Act 1967.
-(RS Vol 23, p 256.)
+*Amendment(s) incorporated in the Act(s).*
 
-1968, No 28—The Machinery Amendment Act 1968.
+### Construction Act 1959 (1959 No 32)
 
-1968, No 74—The Construction Amendment Act 1968.
-(RS Vol 23, p 256.)
+*Amendment(s) incorporated in the Act(s).*
 
-1969, No 11—The Construction Amendment Act 1969.
-(RS Vol 23, p 256.)
+### Shearers Act 1962 (1962 No 136)
 
-1969, No 33—The Machinery Amendment Act 1969.
-Sections 2 to 6, and 8.
-(RS Vol 18, p 443.)
+*Amendment(s) incorporated in the Act(s).*
 
-1969, No 79—The Geothermal Energy Amendment Act 1969.
-(Reprinted 1975, Vol 3, p 2036.)
+### Machinery Amendment Act 1965 (1965 No 52)
 
-1970, No 32—The Construction Amendment Act 1970.
-(RS Vol 23, p 257.)
+*Amendment(s) incorporated in the Act(s).*
 
-1970, No 128—The Machinery Amendment Act 1970.
-(RS Vol 18, p 444.)
+### Construction Amendment Act 1966 (1966 No 40)
 
-1970, No 137—The Age of Majority Act 1970:
-So much of Schedule 1 as relates to the Bush Workers Act 1945.
-(RS Vol 21, p 1.)
+*Amendment(s) incorporated in the Act(s).*
 
-1971, No 25—The Mining Act 1971.
-(RS Vol 17, p 355.)
+### Geothermal Energy Amendment Act 1966 (1966 No 50)
 
-1971, No 84—The Boilers, Lifts, and Cranes Amendment Act 1971.
-(RS Vol 1, p 409.)
+*Amendment(s) incorporated in the Act(s).*
 
-1971, No 90—The Construction Amendment Act 1971.
-(RS Vol 23, p 257.)
+### Boilers, Lifts, and Cranes Amendment Act 1966 (1966 No 100)
 
-1972, No 51—The Construction Amendment Act 1972.
-(RS Vol 23, p 258.)
+*Amendment(s) incorporated in the Act(s).*
 
-1972, No 83—The Mining Amendment Act 1972:
-Section 3.
-(RS Vol 17, p 508.)
+### Bush Workers Amendment Act 1967 (1967 No 27)
 
-1973, No 64—The Geothermal Energy Amendment Act 1973.
-(Reprinted 1975, Vol 3, p 2035.)
+*Amendment(s) incorporated in the Act(s).*
 
-1973, No 76—The Mining Amendment Act 1973.
-(RS Vol 17, p 508.)
+### Construction Amendment Act 1967 (1967 No 64)
 
-1975, No 43—The Petroleum Amendment Act 1975.
-(RS Vol 7, p 726.)
+*Amendment(s) incorporated in the Act(s).*
 
-1975, No 64—The Construction Amendment Act 1975.
-(RS Vol 23, p 259.)
+### Machinery Amendment Act 1968 (1968 No 28)
 
-1975, No 91—The Mining Amendment Act 1975:
-Section 2(2), and so much of the Schedule as relates to any of sections 191 to 215 of the Mining Act 1971.
-(RS Vol 17, p 509.)
+*Amendment(s) incorporated in the Act(s).*
 
-1976, No 37—The Machinery Amendment Act 1976.
+### Construction Amendment Act 1968 (1968 No 74)
 
-1976, No 81—The Construction Amendment Act 1976.
-(RS Vol 23, p 259.)
+*Amendment(s) incorporated in the Act(s).*
 
-1977, No 28—The Territorial Sea and Exclusive Economic Zone Act 1977:
-So much of the Schedule as relates to the Petroleum Act 1937.
+### Construction Amendment Act 1969 (1969 No 11)
 
-1977, No 43—The Agricultural Workers Act 1977.
-(RS Vol 22, p 1.)
+*Amendment(s) incorporated in the Act(s).*
 
-1977, No 89—The Geothermal Energy Amendment Act 1977.
+### Machinery Amendment Act 1969 (1969 No 33)
 
-1977, No 106—The Agricultural Workers Amendment Act 1977.
-(RS Vol 22, p 14.)
+*Amendment(s) incorporated in the Act(s).*
 
-1977, No 147—The Construction Amendment Act 1977.
-(RS Vol 23, p 260.)
+### Geothermal Energy Amendment Act 1969 (1969 No 79)
 
-1978, No 89—The Bush Workers Amendment Act 1978.
+*Amendment(s) incorporated in the Act(s).*
 
-1978, No 90—The Construction Amendment Act 1978.
-(RS Vol 23, p 260.)
+### Construction Amendment Act 1970 (1970 No 32)
 
-1979, No 21—The Coal Mines Act 1979.
+*Amendment(s) incorporated in the Act(s).*
 
-1979, No 59—The Local Government Act 1979:
-So much of Part 3 of Schedule 3 as relates to the Geothermal Energy Act 1953 or the Mining Act 1979.
-(RS Vol 25, p 609.)
+### Machinery Amendment Act 1970 (1970 No 128)
 
-1979, No 79—The Bush Workers Amendment Act 1979.
+*Amendment(s) incorporated in the Act(s).*
 
-1980, No 66—The National Parks Act 1980:
-So much of Schedule 1 as relates to the Coal Mines Act 1979.
+### Age of Majority Act 1970 (1970 No 137)
 
-1980, No 72—The Petroleum Amendment Act (No 2) 1980.
-(RS Vol 7, p 728.)
+*Amendment(s) incorporated in the Act(s).*
 
-1980, No 94—The Family Proceedings Act 1980:
-So much of Schedule 1 as relates to the Coal Mines Act 1979.
+### Mining Act 1971 (1971 No 25)
 
-1980, No 101—The Boilers, Lifts, and Cranes Amendment Act 1980.
+*Amendment(s) incorporated in the Act(s).*
 
-1980, No 104—The Coal Mines Amendment Act 1980.
+### Boilers, Lifts, and Cranes Amendment Act 1971 (1971 No 84)
 
-1980, No 113—The Geothermal Energy Amendment Act 1980.
+*Amendment(s) incorporated in the Act(s).*
 
-1981, No 8—The Agricultural Workers Amendment Act 1981.
-(RS Vol 22, p 15.)
+### Construction Amendment Act 1971 (1971 No 90)
 
-1981, No 9—The Bush Workers Amendment Act 1981.
+*Amendment(s) incorporated in the Act(s).*
 
-1981, No 10—The Machinery Amendment Act 1981.
-(RS Vol 18, p 448.)
+### Construction Amendment Act 1972 (1972 No 51)
 
-1981, No 11—The Construction Amendment Act 1981.
-(RS Vol 23, p 261.)
+*Amendment(s) incorporated in the Act(s).*
 
-1981, No 25—The Factories and Commercial Premises Act 1981.
+### Mining Amendment Act 1972 (1972 No 83)
 
-1981, No 128—The Mining Amendment Act 1981.
-(RS Vol 17, p 510.)
+*Amendment(s) incorporated in the Act(s).*
 
-1982, No 18—The Quarries and Tunnels Act 1982.
+### Geothermal Energy Amendment Act 1973 (1973 No 64)
 
-1982, No 63—The Coal Mines Amendment Act 1982.
+*Amendment(s) incorporated in the Act(s).*
 
-1982, No 133—The Reserves and Other Lands Disposal Act 1982:
-Section 13(14).
+### Mining Amendment Act 1973 (1973 No 76)
 
-1982, No 153—The Petroleum Amendment Act 1982.
+*Amendment(s) incorporated in the Act(s).*
 
-1983, No 45—The Coal Mines Amendment Act 1983.
+### Petroleum Amendment Act 1975 (1975 No 43)
 
-1983, No 61—The Agricultural Workers Amendment Act 1983.
-(RS Vol 22, p 15.)
+*Amendment(s) incorporated in the Act(s).*
 
-1983, No 64—The Bush Workers Amendment Act 1983.
+### Construction Amendment Act 1975 (1975 No 64)
 
-1983, No 72—The Factories and Commercial Premises Amendment Act 1983.
+*Amendment(s) incorporated in the Act(s).*
 
-1983, No 93—The Shearers Amendment Act 1983.
+### Mining Amendment Act 1975 (1975 No 91)
 
-1983, No 124—The Construction Amendment Act 1983.
-(RS Vol 23, p 261.)
+*Amendment(s) incorporated in the Act(s).*
 
-1985, No 35—The Petroleum Amendment Act 1985.
+### Machinery Amendment Act 1976 (1976 No 37)
 
-1986, No 15—The Machinery Amendment Act 1986:
-Section 2 to 6, 9, and 10.
-(RS Vol 18, p 448.)
+*Amendment(s) incorporated in the Act(s).*
 
-1986, No 52—The Coal Mines Amendment Act 1986.
+### Construction Amendment Act 1976 (1976 No 810
 
-1986, No 121—The Fair Trading Act 1986:
-Schedule 1.
+*Amendment(s) incorporated in the Act(s).*
 
-1986, No 122—The National Development Act Repeal Act 1986:
-Section 2(1)(d).
+### Territorial Sea and Exclusive Economic Zone Act 1977 (1977 No 28)
 
-1986, No 123—The Survey Act 1986:
-So much of Schedule 1 as relates to the Coal Mines Act 1979.
+*Amendment(s) incorporated in the Act(s).*
 
-1986, No 124—The State-Owned Enterprises Act 1986:
-Paragraphs (a), (b), (c), and (e) of section 24(5).
+### Agricultural Workers Act 1977 (1977 No 43)
 
-1987, No 8—The Official Information Amendment Act 1987:
-So much of Schedule 3 as relates to the Petroleum Act 1937, the Bush Workers Act 1945, the Construction Act 1959, the Shearers Act 1962, the Mining Act 1971, the Agricultural Workers Act 1977, the Coal Mines Act 1979, or the Factories and Commercial Premises Act 1981.
+*Amendment(s) incorporated in the Act(s).*
 
-1987, No 15—The Weights and Measures Act 1987:
-Section 43(7).
+### Geothermal Energy Amendment Act 1977 (1977 No 89)
 
-1987, No 65—The Conservation Act 1987:
-So much of Schedule 2 as relates to the Petroleum Act 1937, the Mining Act 1971, or the Coal Mines Act 1979.
+*Amendment(s) incorporated in the Act(s).*
 
-1987, No 99—The Mining Amendment Act 1987:
-Section 6.
+### Agricultural Workers Amendment Act 1977 (1977 No 106)
 
-1987, No 109—The Electricity Operators Act 1987:
-Section 3(2).
+*Amendment(s) incorporated in the Act(s).*
 
-1987, No 117—The State-Owned Enterprises Amendment Act 1987:
-So much of Schedule 1 as relates to the Petroleum Act 1937, the Geothermal Energy Act 1953, the Mining Act 1971, or the Coal Mines Act 1979.
+### Construction Amendment Act 1977 (1977 No 147)
 
-1988, No 20—The State Sector Act 1988:
-So much of Schedule 5 as relates to the Mining Act 1971.
+*Amendment(s) incorporated in the Act(s).*
 
-1988, No 57—The Coal Mines Amendment Act 1988.
+### Bush Workers Amendment Act 1978 (1978 No 89)
 
-1988, No 62—The Geothermal Energy Amendment Act 1988.
+*Amendment(s) incorporated in the Act(s).*
 
-1988, No 78—The Petroleum Amendment Act 1988.
+### Construction Amendment Act 1978 (1978 No 90)
 
-1988, No 128—The Finance Act (No 2) 1988:
-Section 12.
+*Amendment(s) incorporated in the Act(s).*
 
-1988, No 177—The Boilers, Lifts, and Cranes Amendment Act 1988.
+### Coal Mines Act 1979 (1979 No 21)
 
-1989, No 44—The Public Finance Act 1989:
-So much of Schedule 1 as relates to the Petroleum Act 1937, the Coal Mines Act 1979, or the Quarries and Tunnels Act 1982.
+*Amendment(s) incorporated in the Act(s).*
 
-1989, No 63—The Sale of Liquor Act 1989:
-So much of Schedule 1 as relates to the Factories and Commercial Premises Act 1981.
+### Local Government Act 1979 (1979 No 59)
 
-1989, No 75—The Transit New Zealand Act 1989:
-So much of Schedule 4 as relates to the Petroleum Act 1937.
+*Amendment(s) incorporated in the Act(s).*
 
-1989, No 83—The Construction Amendment Act 1989
+### Bush Workers Amendment Act 1979 (1979 No 79)
 
-1989, No 86—The Factories and Commercial Premises Amendment Act 1989.
+*Amendment(s) incorporated in the Act(s).*
 
-1989, No 140—The Ministry of Energy (Abolition) Act 1989:
-So much of Schedule 1 as relates to the Petroleum Act 1937, the Geothermal Energy Act 1953, the Mining Act 1971, the Coal Mines Act 1979, or the Quarries and Tunnels Act 1982, and so much of Schedule 3 as relates to the Mining (Safety) Regulations 1973, the Coal Mines (Electrical) Regulations 1980, or the Coal Mines (Opencast Coal Mines) Regulations 1986.
+### National Parks Act 1980 (1980 No 66)
 
-1990, No 31—The Conservation Law Reform Act 1990:
-So much of the Schedule as relates to the Petroleum Act 1937.
+*Amendment(s) incorporated in the Act(s).*
 
-1991, No 22—The Employment Contracts Act 1991:
-Section 164.
+### Petroleum Amendment Act (No 2) 1980 (1980 No 72)
 
-1991, No 60—The Judicature Amendment Act 1991:
-So much of the Schedule as relates to the Petroleum Act 1937 or the Coal Mines Act 1979.
+*Amendment(s) incorporated in the Act(s).*
 
-1991, No 69—The Resource Management Act 1991:
-So much of Schedule 8 as relates to the Geothermal Energy Act 1953.
+### Family Proceedings Act 1980 (1980 No 94)
 
-1991, No 70—The Crown Minerals Act 1991:
-Schedule 1.
+*Amendment(s) incorporated in the Act(s).*
 
-1991, No 150—The Building Act 1991:
-So much of Schedule 4 as relates to section 4 of the Boilers, Lifts, and Cranes Act 1950.
+### Boilers, Lifts, and Cranes Amendment Act 1980 (1980 No 101)
 
-1992, No 13—The Accident Rehabilitation and Compensation Insurance Act 1992:
-Section 36.
+*Amendment(s) incorporated in the Act(s).*
+
+### Coal Mines Amendment Act 1980 (1980 No 104)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Geothermal Energy Amendment Act 1980 (1980 No 113)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Agricultural Workers Amendment Act 1981 (1981 No 8)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Bush Workers Amendment Act 1981 (1981 No 9)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Machinery Amendment Act 1981 (1981 No 10)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Construction Amendment Act 1981 (1981 No 11)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Factories and Commercial Premises Act 1981 (1981 No 25)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Mining Amendment Act 1981 (1981 No 128)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Quarries and Tunnels Act 1982 (1982 No 18)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Coal Mines Amendment Act 1982 (1982 No 63)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Reserves and Other Lands Disposal Act 1982 (1982 No 133)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Petroleum Amendment Act 1982 (1982 No 153)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Coal Mines Amendment Act 1983 (1983 No 45)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Agricultural Workers Amendment Act 1983 (1983 No 61)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Bush Workers Amendment Act 1983 (1983 No 64)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Factories and Commercial Premises Amendment Act 1983 (1983 No 72)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Shearers Amendment Act 1983 (1983 No 93)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Construction Amendment Act 1983 (1983 No 124)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Petroleum Amendment Act 1985 (1985 No 35)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Machinery Amendment Act 1986 (1986 No 15)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Coal Mines Amendment Act 1986 (1986 No 52)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Fair Trading Act 1986 (1986 No 121)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### National Development Act Repeal Act 1986 (1986 No 122)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Survey Act 1986 (1986 No 123)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### State-Owned Enterprises Act 1986 (1986 No 124)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Official Information Amendment Act 1987 (1987 No 8)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Weights and Measures Act 1987 (1987 No 15)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Conservation Act 1987 (1987 No 65)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Mining Amendment Act 1987 (1987 No 99)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Electricity Operators Act 1987 (1987 No 109)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### State-Owned Enterprises Amendment Act 1987 (1987 No 117)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### State Sector Act 1988 (1988 No 20)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Coal Mines Amendment Act 1988 (1988 No 57)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Geothermal Energy Amendment Act 1988 (1988 No 62)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Petroleum Amendment Act 1988 (1988 No 78)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Finance Act (No 2) 1988 (1988 No 128)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Boilers, Lifts, and Cranes Amendment Act 1988 (1988 No 177)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Public Finance Act 1989 (1989 No 44)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Sale of Liquor Act 1989 (1989 No 63)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Transit New Zealand Act 1989 (1989 No 75)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Construction Amendment Act 1989 (1989 No 83)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Factories and Commercial Premises Amendment Act 1989 (1989 No 86)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Ministry of Energy (Abolition) Act 1989 (1989 No 1400
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Conservation Law Reform Act 1990 (1990 No 31)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Employment Contracts Act 1991 (1991 No 22)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Judicature Amendment Act 1991 (1991 No 60)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Resource Management Act 1991 (1991 No 69)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Crown Minerals Act 1991 (1991 No 70)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Building Act 1991 (1991 No 150)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13)
+
+*Amendment(s) incorporated in the Act(s).*

@@ -8,8 +8,8 @@
 
 - **(4)** Subsections (1) to (3) of this section shall have effect in respect of—
 
-  - **(a)** Any notice given by an inspector under regulations made under this Act; and
+  - **(a)** any notice given by an inspector under regulations made under this Act; and
 
-  - **(b)** Any failure or refusal by an inspector to give or allow an exemption, suspension, or variation provided for in regulations made under this Act,—
+  - **(b)** any failure or refusal by an inspector to give or allow an exemption, suspension, or variation provided for in regulations made under this Act,—
 
   as if it is an inspector's notice.

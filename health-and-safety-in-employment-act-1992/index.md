@@ -55,7 +55,7 @@
 
 ### Part 2A: Employee participation
 
-> Part 2A (comprising sections 19A to 19I) was inserted, as from 5 May 2003, by section 13 Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section 31 of that Act as to the general transitional provision.
+> Part 2A: inserted, on 5 May 2003, by section 13 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
 - [Section 19A: Purpose of Part 2A](sections/0019a-purpose-of-part-2a.md)
 - [Section 19B: General duty to involve employees in health and safety matters](sections/0019b-general-duty-to-involve-employees-in-health-and-safety-matters.md)
@@ -83,15 +83,15 @@
 
 ### Part 4: General provisions
 
-> This heading was inserted, as from 5 May 2003, by section 17 Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section 31 of that Act as to the general transitional provision.
+> Heading: inserted, on 5 May 2003, by section 17 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
-> This heading was inserted, as from 5 May 2003, by section 17 Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section 31 of that Act as to the general transitional provision.
+> Heading: inserted, on 5 May 2003, by section 17 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
-> This heading was inserted, as from 5 May 2003, by section 22 Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section 31 of that Act as to the general transitional provision.
+> Heading: inserted, on 5 May 2003, by section 22 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
-> This heading was inserted, as from 5 May 2003, by section 29 Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section 31 of that Act as to the general transitional provision.
+> Heading: inserted, on 5 May 2003, by section 29 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
-> This heading was inserted, as from 5 May 2003, by section 29 Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section 31 of that Act as to the general transitional provision.
+> Heading: inserted, on 5 May 2003, by section 29 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
 
 *Accidents*

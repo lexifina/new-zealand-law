@@ -2,9 +2,9 @@
 
 - **(1)** Every principal shall take all practicable steps to ensure that—
 
-  - **(a)** No employee of a contractor or subcontractor; and
+  - **(a)** no employee of a contractor or subcontractor; and
 
-  - **(b)** If an individual, no contractor or subcontractor,—
+  - **(b)** if an individual, no contractor or subcontractor,—
 
   is harmed while doing any work (other than residential work) that the contractor was engaged to do.
 

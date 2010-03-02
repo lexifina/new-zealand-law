@@ -2,7 +2,7 @@
 
 *Made under ss 19C(3), 19D*
 
-### 1: Examples of matters that may be included in agreed system for employee participation
+### Part 1: Examples of matters that may be included in agreed system for employee participation
 
 ## 1: Examples of matters that may be included in agreed system for employee participation
 
@@ -12,7 +12,7 @@ The following matters are examples of matters that the parties may wish to consi
 
 - **(b)** processes for ensuring regular and co-operative interaction between representatives of the employer and employees on health and safety issues generally or on particular issues.
 
-### 2: Functions of health and safety representatives
+### Part 2: Functions of health and safety representatives
 
 ## 2: Functions of health and safety representatives
 
@@ -32,7 +32,7 @@ The following functions of health and safety representatives are examples of fun
 
   - **(ii)** the employer with the agreement of the representative or a union representing the representative, including any functions referred to in a code of practice.
 
-### 3: Provisions that apply if failure to develop system for employee participation
+### Part 3: Provisions that apply if failure to develop system for employee participation
 
 ## 3: Effect of failure to develop system if fewer than 30 employees
 
@@ -104,4 +104,4 @@ The following functions of health and safety representatives are examples of fun
 
 ## History
 
-- Schedule 1A was inserted, as from 5 May 2003, by section 30 Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section 31 of that Act as to the general transitional provision.
+- Schedule 1A: inserted, on 5 May 2003, by section 30 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
