@@ -1,19 +1,23 @@
 # Schedule: Enactments repealed
 
-*Made under Section 23*
+*Made under s 23*
 
-1908, No 39—The Deaths by Accidents Compensation Act 1908 (1931 Reprint, Vol VI, p 427.)
+### Crown Proceedings Act 1950 (1950 No 54)
 
-1936, No 31—The Law Reform Act 1936:
-Part 2.
+*Amendment(s) incorporated in the Act(s).*
 
-1937, No 38—The Statutes Amendment Act 1937:
-Section 7.
+### Deaths by Accidents Compensation Act 1908 (1908 No 39) (Reprint of Statutes, Vol VI, p 427)
 
-1939, No 39—The Statutes Amendment Act 1939:
-Section 14.
+### Deaths by Accidents Compensation Amendment Act 1950 (1950 No 58)
 
-1950, No 54—The Crown Proceedings Act 1950:
-So much of Schedule 1 as relates to the Deaths by Accidents Compensation Act 1908.
+### Law Reform Act 1936 (1936 No 31)
 
-1950, No 58—The Deaths by Accidents Compensation Amendment Act 1950.
+*Amendment(s) incorporated in the Act(s).*
+
+### Statutes Amendment Act 1937 (1937 No 38)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Statutes Amendment Act 1939 (1939 No 39)
+
+*Amendment(s) incorporated in the Act(s).*

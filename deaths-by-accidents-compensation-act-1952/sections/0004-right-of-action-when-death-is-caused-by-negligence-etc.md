@@ -4,11 +4,11 @@
 
 - **(2)** Any such action shall lie whether the cause of action arose before or after the commencement of this Act.
 
-- **(3)** Not more than one action shall lie under this Act for the same subject-matter of complaint.
+- **(3)** Not more than 1 action shall lie under this Act for the same subject-matter of complaint.
 
-- **(4)** This section is subject to sections 317 and 321 of the Injury Prevention, Rehabilitation, and Compensation Act 2001.
+- **(4)** This section is subject to sections 317 and 321 of the Accident Compensation Act 2001.
 
 ## History
 
-- Subsection (4) was inserted, as from 1 April 1974, by section 184 Accident Compensation Act 1972 (1972 No 43).
-- Subsection (4) was substituted, as from 1 April 2002, by section 337(1) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49). *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
+- Section 4(4): replaced, on 1 April 2002, by section 337(1) of the Accident Compensation Act 2001 (2001 No 49).
+- Section 4(4): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
