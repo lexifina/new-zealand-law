@@ -1,7 +1,7 @@
-# Section 24: Streets, etc.
+# Section 24: Streets, etc
 
 *[repealed]*
 
 ## History
 
-- Section 24 was repealed, as from 1 April 1979, by section 4(1) Local Government Amendment Act 1978 (1978 No 43).
+- Section 24: repealed, on 1 April 1979, by section 4(1) of the Local Government Amendment Act 1978 (1978 No 43).

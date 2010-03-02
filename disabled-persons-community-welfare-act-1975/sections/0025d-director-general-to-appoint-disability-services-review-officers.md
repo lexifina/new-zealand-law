@@ -29,7 +29,4 @@
 
 ## History
 
-- Part 2A (comprising sections 25A to 25F) was inserted, as from 16 December 1997, by section 6 Disabled Persons Community Welfare Amendment Act 1997 (1997 No 69).
-- Section 25D was substituted, as from 1 July 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74).
-- Subsection (3)(b) of the previous section 25D was amended, as from 1 October 1999, by section 13 Department of Child, Youth and Family Services Act 1999 (1999 No 82) by substituting the words service agreement for the words purchase agreement.
-- Sections 25C and 25D were substituted, as from 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 25D: substituted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).

@@ -10,7 +10,7 @@
 
 - **(2)** A person to whom this Part applies has a right to a review of—
 
-  - **(a)** The adequacy of any disability services needs assessment provided in respect of that person under a Crown funding agreement or a service agreement or an arrangement of the kind described in section 88 of the New Zealand Public Health and Disability Act 2000; or
+  - **(a)** the adequacy of any disability services needs assessment provided in respect of that person under a Crown funding agreement or a service agreement or an arrangement of the kind described in section 88 of the New Zealand Public Health and Disability Act 2000; or
 
   - **(b)** whether or not the person's disability services needs, as assessed by a disability services needs assessment provided in respect of that person under a Crown funding agreement or a service agreement or an arrangement of the kind described in section 88 of the New Zealand Public Health and Disability Act 2000, are appropriately met by—
 
@@ -20,9 +20,5 @@
 
 ## History
 
-- Part 2A (comprising sections 25A to 25F) was inserted, as from 16 December 1997, by section 6 Disabled Persons Community Welfare Amendment Act 1997 (1997 No 69).
-- Subsection (1)(b) of the original section 25A was amended, as from 1 July 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74) by substituting the words funded by the Health Funding Authority for the words purchased by the regional health authority.
-- Subsection (2)(a) and (b) of the original section 25A were amended, as from 1 October 1999, by section 13 Department of Child, Youth and Family Services Act 1999 (1999 No 82) by substituting the words service agreement for the words purchase agreement.
-- Subsections (2)(a), (2)(b) and (3)(a) were amended, as from 1 July 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74) by substituting the words Health Funding Authority for the words regional health authority.
-- Section 25A was substituted, as from 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Subsection (1)(c) was substituted, as from 1 July 2005, by section 13(2) Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101). *See* sections 7 to 11 of that Act for the transitional provisions.
+- Section 25A: substituted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 25A(1)(c): substituted, on 1 July 2005, by section 13(2) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).

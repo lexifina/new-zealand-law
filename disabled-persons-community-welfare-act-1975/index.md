@@ -14,6 +14,8 @@
 
 ### Part 1: Advisory Council for the Community Welfare of Disabled Persons
 
+> Part 1: repealed, on 26 October 1988, by section 3 of the Disabled Persons Community Welfare Amendment Act 1988 (1988 No 146).
+
 - [Section 6: Advisory Council](sections/0006-advisory-council.md) *(repealed)*
 - [Section 7: Meetings of Advisory Council](sections/0007-meetings-of-advisory-council.md) *(repealed)*
 - [Section 8: Function of Council](sections/0008-function-of-council.md) *(repealed)*
@@ -21,7 +23,13 @@
 
 ### Part 2: Promotion of community welfare of disabled persons
 
-> Part 2 (other than sections 18 to 22A), was repealed, as from 1 November 1997, by section 26(2) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23). *See* regulation 2 Health Reforms (Transitional Provisions) Act Commencement Order 1997 (SR 1997/272).
+> Part 2: repealed, on 1 October 2004, pursuant to section 59(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+
+> Heading: repealed, on 1 November 1997, by section 26(2) of the Health Sector (Transfers) Act 1993 (1993 No 23).
+
+> Heading: repealed, on 1 October 2004, pursuant to section 59(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+
+> Heading: repealed, on 1 November 1997, by section 26(2) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 
 
 *Assistance to families and persons*
@@ -47,14 +55,14 @@
 - [Section 22A: Building Act 1991](sections/0022a-building-act-1991.md) *(repealed)*
 - [Section 23: Application of Children and Young Persons Act 1974](sections/0023-application-of-children-and-young-persons-act-1974.md) *(repealed)*
 
-*Premises open to public*
+*Streets and premises open to public*
 
-- [Section 24: Streets, etc.](sections/0024-streets-etc.md) *(repealed)*
+- [Section 24: Streets, etc](sections/0024-streets-etc.md) *(repealed)*
 - [Section 25: Access and facilities to and within buildings](sections/0025-access-and-facilities-to-and-within-buildings.md) *(repealed)*
 
 ### Part 2A: Right of persons in residential care to review
 
-> Part 2A (comprising sections 25A to 25F) was inserted, as from 16 December 1997, by section 6 Disabled Persons Community Welfare Amendment Act 1997 (1997 No 69).
+> Part 2A: inserted, on 16 December 1997, by section 6(1) of the Disabled Persons Community Welfare Amendment Act 1997 (1997 No 69).
 
 - [Section 25A: Right of review](sections/0025a-right-of-review.md)
 - [Section 25B: Who may apply for review](sections/0025b-who-may-apply-for-review.md)
