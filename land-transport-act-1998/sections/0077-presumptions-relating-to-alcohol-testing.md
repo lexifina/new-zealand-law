@@ -26,6 +26,7 @@
 
 ## History
 
-- Section 77(3)(a): amended, on 29 December 2001, by section 9(1)(a) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
-- Section 77(3)(a): further amended, on 29 December 2001, by section 9(1)(b) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 77(3)(a): amended, on 29 December 2001, by section 9(1)(a) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 77(3)(a)(i): amended, on 29 December 2001, by section 9(1)(b) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 77(3)(a)(ii): amended, on 29 December 2001, by section 9(1)(b) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 77(5): repealed, on 29 December 2001, by section 9(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).

@@ -8,9 +8,9 @@
 
 - **(2)** No suspension imposed under section 90 in respect of a person's driver licence, or disqualification imposed under that section in respect of a person, is invalid merely because—
 
-  - **(a)** A notice under subsection (1) was not given to that person or was given to that person after the imposition of that suspension or disqualification; or
+  - **(a)** a notice under subsection (1) was not given to that person or was given to that person after the imposition of that suspension or disqualification; or
 
-  - **(b)** A notice given under that subsection was not received by that person or was received by that person after the imposition of that suspension or disqualification.
+  - **(b)** a notice given under that subsection was not received by that person or was received by that person after the imposition of that suspension or disqualification.
 
 - **(3)** If a notice given under subsection (1) is sent by ordinary post addressed to the defendant at the defendant's last known place of residence or business or postal address, then, unless the contrary is shown, the notice is served when the notice would have been delivered in the ordinary course of post, and in proving service it is sufficient to prove that the notice was properly addressed and posted.
 

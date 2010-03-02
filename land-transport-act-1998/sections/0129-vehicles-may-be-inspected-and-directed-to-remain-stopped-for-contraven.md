@@ -1,6 +1,6 @@
 # Section 129: Vehicles may be inspected and directed to remain stopped for contravening dangerous goods rules
 
-- **(1)** An enforcement officer or dangerous goods enforcement officer who has good cause to suspect a breach of rules relating to the carriage of dangerous goods involving a vehicle —
+- **(1)** An enforcement officer or dangerous goods enforcement officer who has good cause to suspect a breach of rules relating to the carriage of dangerous goods involving a vehicle—
 
   - **(a)** may direct the driver or person in charge of the vehicle to stop the vehicle or that the vehicle remain stopped; and
 

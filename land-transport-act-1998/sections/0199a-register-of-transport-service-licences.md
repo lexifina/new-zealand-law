@@ -52,7 +52,7 @@
 
   - **(b)** is, without the consent of the holder of the transport service licence named in the application, entitled only to the information stored in the register in respect of the licence holder that is—
 
-    - **(i)** specified in subsection (2)(a) and (g) to (1); and
+    - **(i)** specified in subsection (2)(a) and (g) to (l); and
 
     - **(ii)** in the case of an approved taxi organisation, specified in subsection (3)(a) to (c) and (e) to (g).
 

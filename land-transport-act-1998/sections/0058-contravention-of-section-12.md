@@ -18,7 +18,7 @@
 
   - **(a)** the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
 
-  - **(b)** the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
+  - **(b)** the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
 
 - **(3A)** Subsection (3)(b) does not apply if an order is made under section 65.
 

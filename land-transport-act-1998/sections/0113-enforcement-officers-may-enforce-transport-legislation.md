@@ -4,7 +4,7 @@
 
   - **(a)** the Transport Act 1962, the Local Government Act 1974, the Local Government Act 2002, the Road User Charges Act 1977, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Public Transport Management Act 2008, the Government Roading Powers Act 1989, the Railways Act 2005, the Land Transport Management Act 2003, and this Act:
 
-  - **(b)** Regulations and rules and bylaws in force under any Acts mentioned in paragraph (a).
+  - **(b)** regulations and rules and bylaws in force under any Acts mentioned in paragraph (a).
 
 - **(2)** Without limiting any other powers conferred on an enforcement officer, an enforcement officer, in enforcing any provisions referred to in subsection (1), may at any time—
 
@@ -40,8 +40,8 @@
 
 - Section 113(1)(a): amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 113(1)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 113(1)(a): amended, on 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84).
+- Section 113(1)(a): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 113(1)(a): amended, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
-- Section 113(1)(a): amended, on 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37).
+- Section 113(1)(a): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 113(2)(a): amended, on 1 December 2009, by section 29 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 113(2)(f): added, on 1 October 2007, by section 62 of the Land Transport Amendment Act 2005 (2005 No 77).

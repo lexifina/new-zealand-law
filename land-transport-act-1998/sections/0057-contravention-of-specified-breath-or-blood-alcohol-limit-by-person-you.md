@@ -4,7 +4,7 @@
 
 - **(2)** A person younger than 20 commits an offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person's blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under section 72 or section 73, exceeds 30 milligrams of alcohol per 100 millilitres of blood.
 
-- **(3)** If a person commits an offence against subsection (1) or subsection (2)—
+- **(3)** If a person commits an offence against subsection (1) or subsection (2),—
 
   - **(a)** the maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $2,250; and
 

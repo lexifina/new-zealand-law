@@ -2,7 +2,7 @@
 
 - **(1)** It is a defence to proceedings for an offence against section 60 (which relates to failing or refusing to supply a blood specimen) if the court is satisfied, on the evidence of a medical practitioner, that the taking of a blood specimen from the defendant would have been prejudicial to the defendant's health.
 
-- **(1A)** It is a defence to proceedings for an offence against section 57A(1) or 62(1B) if the Court is satisfied that the person has consumed the relevant qualifying drug—
+- **(1A)** It is a defence to proceedings for an offence against section 57A(1) or 62(1B) if the court is satisfied that the person has consumed the relevant qualifying drug—
 
   - **(a)** in accordance with—
 
@@ -12,7 +12,7 @@
 
   - **(b)** because it was administered by a health practitioner, provided that the person complied with the instructions (if any) that the health practitioner has given.
 
-- **(1B)** It is a defence to proceedings for an offence against section 60(1)(d) if the Court is satisfied that the person's failure or refusal to undergo a compulsory impairment test is because of—
+- **(1B)** It is a defence to proceedings for an offence against section 60(1)(d) if the court is satisfied that the person's failure or refusal to undergo a compulsory impairment test is because of—
 
   - **(a)** a pre-existing medical condition or pre-existing disability that precludes undergoing the test:
 

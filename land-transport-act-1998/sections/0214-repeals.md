@@ -9,4 +9,3 @@
 ## History
 
 - Section 214(3): amended, on 29 June 2009, by section 27 of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 214(3): amended, on 22 June 2005, by section 87 of the Land Transport Amendment Act 2005 (2005 No 77).

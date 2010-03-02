@@ -1,6 +1,6 @@
 # Section 208: Appointment of enforcement officers and dangerous goods enforcement officers
 
-- **(1)** The Commissioner may, by warrant, appoint a person who is not a sworn member of the Police to be—
+- **(1)** The Commissioner may, by warrant, appoint a person who is not a constable to be—
 
   - **(a)** an enforcement officer for the purposes of—
 
@@ -12,7 +12,7 @@
 
   - **(b)** a dangerous goods enforcement officer.
 
-- **(2)** The Commissioner may, by warrant, appoint any sworn member of the Police to be a dangerous goods enforcement officer.
+- **(2)** The Commissioner may, by warrant, appoint any constable to be a dangerous goods enforcement officer.
 
 - **(3)** The Agency may, by warrant, appoint an employee of the Agency to be—
 
@@ -34,11 +34,11 @@
 
 ## History
 
+- Section 208(1): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).
 - Section 208(1)(a): substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 208(1)(a): amended, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+- Section 208(2): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).
 - Section 208(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 208(3)(a): substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 208(3)(a): substituted, on 1 October 2007, by section 85 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 208(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 208(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 208(6): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

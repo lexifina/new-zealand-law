@@ -16,7 +16,7 @@
 
       - **(B)** to have a blood alcohol concentration exceeding 130 milligrams of alcohol per 100 millilitres of blood; and
 
-  - **(b)** Failed or refused to undergo a blood test, after having been required or requested to do so under section 72 or section 73; or
+  - **(b)** failed or refused to undergo a blood test, after having been required or requested to do so under section 72 or section 73; or
 
   - **(c)** driven a motor vehicle on a road at a speed exceeding—
 
@@ -38,7 +38,7 @@
 
   - **(c)** require the person to immediately surrender his or her driver licence to the enforcement officer; and
 
-  - **(d)** Outline the person's rights of appeal under sections 101 and 109.
+  - **(d)** outline the person's rights of appeal under sections 101 and 109.
 
 - **(3)** A suspension under this section starts immediately after the notice is given to the person to whom it applies.
 
@@ -50,9 +50,9 @@
 
   - **(a)** was an ambulance fitted with a siren or bell, and at the time was being used on urgent ambulance service; or
 
-  - **(b)** was conveying a member of the Police in the execution of urgent duty, if compliance with the speed limit would be likely to prevent or hinder the execution of that duty; or
+  - **(b)** was conveying a constable in the execution of urgent duty, if compliance with the speed limit would be likely to prevent or hinder the execution of that duty; or
 
-  - **(c)** was being used by a fire brigade for attendance at fires or other emergencies, and at the time was being used on urgent fire-brigade service.
+  - **(c)** was being used by a fire brigade for attendance at fires or other emergencies, and at the time was being used on urgent fire brigade service.
 
 - **(7)** The suspension of a driver licence under subsection (1) ceases to have effect if—
 
@@ -73,5 +73,6 @@
 - Section 95(1A): inserted, on 29 December 2001, by section 10(1) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 95(1A): amended, on 16 January 2006, by section 49(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 95(1A)(b): amended, on 16 January 2006, by section 49(4) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 95(8): inserted, on 29 December 2001, by section 10(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 95(6)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 95(8): added, on 29 December 2001, by section 10(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 95(8)(a): amended, on 16 January 2006, by section 49(5) of the Land Transport Amendment Act 2005 (2005 No 77).

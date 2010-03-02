@@ -4,7 +4,7 @@
 
   - **(a)** the person who allegedly committed the offence:
 
-  - **(b)** a person who, at the time of the alleged offence, was registered as the owner, or 1 of the owners, of the vehicle involved in the offence in a register kept under section 18 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986:
+  - **(b)** a person who, at the time of the alleged offence, was registered as the owner, or one of the owners, of the vehicle involved in the offence in a register kept under section 18 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986:
 
   - **(c)** a person who, at the time of the alleged offence, was lawfully entitled to possession of the vehicle involved in the offence (whether jointly with any other person or not);—
 

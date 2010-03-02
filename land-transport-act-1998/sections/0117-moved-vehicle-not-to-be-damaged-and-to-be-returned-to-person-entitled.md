@@ -14,6 +14,6 @@
 
   - **(a)** has possession of a vehicle as a result of its being moved under section 113(2)(c); and
 
-  - **(b)** When requested at a reasonable time to do so by a person who produces satisfactory evidence to the effect that he or she was lawfully entitled to possession of the vehicle immediately before it was moved,—
+  - **(b)** when requested at a reasonable time to do so by a person who produces satisfactory evidence to the effect that he or she was lawfully entitled to possession of the vehicle immediately before it was moved,—
 
   must release the vehicle to that person immediately.

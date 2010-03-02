@@ -16,7 +16,7 @@
 
   - **(c)** the person's blood, as ascertained from an analysis of a blood specimen subsequently taken under section 72 or 73, contains evidence of the use of a qualifying drug.
 
-- **(2)** If a person commits an offence against subsection (1), or (1B)—
+- **(2)** If a person commits an offence against subsection (1) or (1B),—
 
   - **(a)** the maximum penalty is imprisonment for a term not exceeding 3 years or a fine not exceeding $10,000; and
 

@@ -1,6 +1,6 @@
 # Section 223: Transfer provisions for certain employees of Land Transport Safety Agency
 
-- **(1)** This section applies to any person (*the transferee*) who,—
+- **(1)** This section applies to any person (the *transferee*) who,—
 
   - **(a)** as an employee of the Agency, is or was engaged principally on duties relating to any 1 or more of the following matters:
 
@@ -14,11 +14,11 @@
 
   - **(b)** becomes or is offered the opportunity to become an employee or director of—
 
-    - **(i)** any Department or other part of the State services (as defined in section 2 of the State Sector Act 1988); or
+    - **(i)** any department or other part of the State services (as defined in section 2 of the State Sector Act 1988); or
 
     - **(ii)** any company, partnership, or person—
 
-    to which the responsibility for any of the matters specified in paragraph (a) has been or is delegated, contracted, or otherwise transferred (*the employer*).
+    to which the responsibility for any of the matters specified in paragraph (a) has been or is delegated, contracted, or otherwise transferred (the *employer*).
 
 - **(2)** No transferee is entitled to any payment, benefit, or compensation, whether for redundancy or otherwise, by reason only of the transferee ceasing to be employed by the Agency if—
 
@@ -38,7 +38,7 @@
 
 - Section 223 heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 223(1)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 223(1)(a)(ii): amended, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 11).
+- Section 223(1)(a)(ii): amended, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 223(1)(a)(iii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 223(1)(a)(iv): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 223(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

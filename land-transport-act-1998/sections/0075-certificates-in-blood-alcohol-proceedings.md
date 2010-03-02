@@ -34,7 +34,7 @@
 
   - **(a)** all the matters referred to in paragraphs (a) to (d) of subsection (2); and
 
-  - **(b)** that the practitioner or medical officer sent or caused to be sent by post, personal delivery, or delivery by courier, on a specified date, both parts of the specimen (or both specimens) to a specified approved analyst in accordance with section 74; and
+  - **(b)** that the practitioner or medical officer sent or caused to be sent by registered post, personal delivery, or delivery by courier, on a specified date, both parts of the specimen (or both specimens) to a specified approved analyst in accordance with section 74; and
 
   - **(c)** that the practitioner or medical officer notified the Commissioner in writing of the approved analyst to whom the parts of the specimen (or the specimens) were delivered or posted.
 
@@ -52,5 +52,9 @@
 
 ## History
 
-- Section 75(2) to (4): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 75(2): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 75(3): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 75(3)(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 75(4): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 75(4)(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 75(5)(b): amended, on 1 November 2009, by section 19 of the Land Transport Amendment Act 2009 (2009 No 17).

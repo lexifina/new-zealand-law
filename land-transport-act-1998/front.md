@@ -9,5 +9,3 @@ An Act—
 - **(c)** to consolidate and amend various enactments relating to road safety and land transport; and
 
 - **(d)** to enable New Zealand to implement international agreements relating to road safety and land transport
-
-Be it enacted by the Parliament of New Zealand as follows:

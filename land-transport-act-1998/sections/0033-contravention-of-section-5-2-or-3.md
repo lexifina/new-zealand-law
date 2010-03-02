@@ -4,8 +4,8 @@
 
 - **(2)** If a person is convicted of an offence against subsection (1),—
 
-  - **(a)** yhe maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
+  - **(a)** the maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
 
-  - **(b)** yhe court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
+  - **(b)** the court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
 - **(3)** The imposition of a mandatory disqualification under this section is subject to section 81.

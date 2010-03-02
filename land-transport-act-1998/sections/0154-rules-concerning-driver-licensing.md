@@ -22,7 +22,7 @@ Without limiting the general power to make rules under section 152, ordinary rul
 
 - **(j)** prescribe the form and content of temporary driver licences for the purposes of this Act:
 
-- **(k)** hive effect to any international convention concerning the recognition of driver licences and permits issued outside New Zealand and the recognition of international driving permits.
+- **(k)** give effect to any international convention concerning the recognition of driver licences and permits issued outside New Zealand and the recognition of international driving permits.
 
 ## History
 

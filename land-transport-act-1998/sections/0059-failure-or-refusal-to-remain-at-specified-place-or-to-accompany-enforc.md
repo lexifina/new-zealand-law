@@ -4,9 +4,9 @@
 
   - **(a)** fails or refuses to remain at the place where the person underwent a breath screening test under section 68 until after the result of the test is ascertained; or
 
-  - **(b)** fails or refuses to accompany without delay an enforcement officer to a place when required to do so under section 69, 71A or 72; or
+  - **(b)** fails or refuses to accompany without delay an enforcement officer to a place when required to do so under section 69, 71A, or 72; or
 
-  - **(c)** having accompanied an enforcement officer to a place under a requirement under section 69, 71A or section 72,—
+  - **(c)** having accompanied an enforcement officer to a place under a requirement under section 69, 71A, or 72,—
 
     - **(i)** fails or refuses to remain at that place until the person is required either to undergo an evidential breath test or a blood test or a compulsory impairment test under this Act; or
 

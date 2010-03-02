@@ -14,9 +14,10 @@
 
   - **(b)** if the vehicle or rail vehicle or load on the vehicle or rail vehicle contained any dangerous goods or other material, or food or food containers, for which documentation was carried by the driver or inside or on the vehicle or rail vehicle, then such dangerous goods or other material, or food or food containers, were of the nature indicated and were of the quantity (if any) specified in that documentation.
 
-- **(4)** With respect to subsection (3), the definition of *load* in section 2(1) must be read as if the references to a vehicle or vehicles in that definition were references to a rail vehicle or rail vehicles, as the case may be.
+- **(4)** With respect to subsection (3), the definition of load in section 2(1) must be read as if the references to a vehicle or vehicles in that definition were references to a rail vehicle or rail vehicles, as the case may be.
 
 ## History
 
-- Section 148(3): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
-- Section 148(4): inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 148(3)(a): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 148(3)(b): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 148(4): added, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).

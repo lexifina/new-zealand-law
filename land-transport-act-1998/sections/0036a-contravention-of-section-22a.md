@@ -4,7 +4,7 @@
 
   - **(a)** operates a motor vehicle in a race, or in an unnecessary exhibition of speed or acceleration, on a road in contravention of section 22A(1); or
 
-  - **(b)** without reasonable excuse, intentionally pours onto, places on, or allows to spill onto a road
+  - **(b)** without reasonable excuse, intentionally pours onto, places on, or allows to spill onto a road—
 
     - **(i)** any petrol, oil, or diesel fuel; or
 

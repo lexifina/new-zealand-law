@@ -1,6 +1,6 @@
 # Section 79: Circumstances in which certificate not admissible in proceedings
 
-- **(1)** No certificate referred to in subsection (2) or subsection (3) or subsection (4) of section 75 (which certificates relate to the taking of a blood specimen by a medical practitioner or medical officer) is admissible in evidence in proceedings for an offence against this Act if the court, on application made by the defendant not less than 14 days before the hearing, orders that the registered medical practitioner or medical officer who gave the certificate ought to appear as a witness at the hearing.
+- **(1)** No certificate referred to in subsection (2) or subsection (3) or subsection (4) of section 75 (which certificates relate to the taking of a blood specimen by a medical practitioner or medical officer) is admissible in evidence in proceedings for an offence against this Act if the court, on application made by the defendant not less than 14 days before the hearing, orders that the medical practitioner or medical officer who gave the certificate ought to appear as a witness at the hearing.
 
 - **(2)** No certificate referred to in section 75(5) (which certificate is given by an approved analyst and relates to the presence or proportion of alcohol, a drug, or both, found to be in a blood specimen) is admissible in evidence in proceedings for an offence against this Act if—
 
@@ -42,7 +42,7 @@
 
 ## History
 
-- Section 79(1): amended, on 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 79(1): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 79(2): amended, on 1 November 2009, by section 20(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 79(3): amended, on 1 November 2009, by section 20(2) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 79(4)(d): amended, on 1 November 2009, by section 20(3) of the Land Transport Amendment Act 2009 (2009 No 17).

@@ -12,11 +12,11 @@ Without limiting the powers conferred by section 167, the Governor-General may f
 
   - **(ii)** specified terms have the meanings given to them by the regulations:
 
-  - **(iii)** specified provisions repealed or amended or revoked by this Act are to continue to apply.
+  - **(iii)** specified provisions repealed or amended or revoked by this Act are to continue to apply:
 
 - **(d)** prescribing matters that would otherwise be covered by rules made under section 158.
 
 ## History
 
 - Section 216(b): amended, on 29 June 2009, by section 28 of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 216(d): inserted, on 22 June 2005, by section 88 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 216(d): added, on 22 June 2005, by section 88 of the Land Transport Amendment Act 2005 (2005 No 77).

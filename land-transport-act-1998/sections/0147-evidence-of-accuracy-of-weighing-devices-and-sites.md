@@ -1,6 +1,6 @@
 # Section 147: Evidence of accuracy of weighing devices and sites
 
-- **(1)** In proceedings for an offence against this Act or an offence against the Road User Charges Act 1977, the production of a certificate (or a document purporting to be a copy of a certificate) purporting to be signed by a sworn or non-sworn member of the Police authorised by the Commissioner in that behalf (either generally or in a particular case) to the effect described in subsection (2) is, in the absence of evidence to the contrary, sufficient evidence that the device or site to which the certificate relates has been tested and was accurate on the date of the alleged offence.
+- **(1)** In proceedings for an offence against this Act or an offence against the Road User Charges Act 1977, the production of a certificate (or a document purporting to be a copy of a certificate) purporting to be signed by a constable or Police employee who is not a constable authorised by the Commissioner in that behalf (either generally or in a particular case) to the effect described in subsection (2) is, in the absence of evidence to the contrary, sufficient evidence that the device or site to which the certificate relates has been tested and was accurate on the date of the alleged offence.
 
 - **(2)** A certificate referred to in subsection (1) may be to the effect that,—
 
@@ -18,7 +18,7 @@
 
     - **(i)** an employee of the Agency; or
 
-    - **(ii)** a sworn or non-sworn member of the Police; or
+    - **(ii)** a constable or Police employee who is not a constable; or
 
     - **(iii)** an employee or contractor of a laboratory for the time being approved for the purpose by the Science Minister, by notice in the *Gazette*.
 
@@ -40,5 +40,10 @@
 
 ## History
 
-- Section 147(1) and (7): amended, on 19 December 2001, by section 12 of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 147(1): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).
+- Section 147(1): amended, on 1 October 2008, pursuant to section 116(d) of the Policing Act 2008 (2008 No 72).
+- Section 147(1): amended, on 19 December 2001, by section 12 of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 147(2)(b)(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 147(2)(b)(ii): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).
+- Section 147(2)(b)(ii): amended, on 1 October 2008, pursuant to section 116(d) of the Policing Act 2008 (2008 No 72).
+- Section 147(7): amended, on 19 December 2001, by section 12 of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).

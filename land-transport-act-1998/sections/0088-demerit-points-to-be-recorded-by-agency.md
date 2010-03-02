@@ -6,9 +6,9 @@
 
 - **(3)** If a person is convicted of 2 or more offences arising out of the same set of circumstances,—
 
-  - **(a)** Demerit points must be recorded in relation to 1 offence only; and
+  - **(a)** demerit points must be recorded in relation to 1 offence only; and
 
-  - **(b)** If those offences do not carry the same number of points, points must be recorded for the offence or 1 of the offences that carries the greatest number of points.
+  - **(b)** if those offences do not carry the same number of points, points must be recorded for the offence or one of the offences that carries the greatest number of points.
 
 - **(4)** Demerit points recorded under subsection (1) have effect on and from the date of the commission of the offence for which the points are recorded.
 

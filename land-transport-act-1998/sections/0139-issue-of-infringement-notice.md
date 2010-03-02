@@ -32,6 +32,6 @@
 
   - **(c)** if the person does nothing, a reminder notice explaining fully how to defend the charge and containing a statement of the person's rights will be issued to the person; and
 
-  - **(d)** in the case of a moving vehicle offence, the owner of the vehicle is responsible for moving vehicle offences committed with the vehicle unless 1 of the relevant statutory defences can be established.
+  - **(d)** in the case of a moving vehicle offence, the owner of the vehicle is responsible for moving vehicle offences committed with the vehicle unless one of the relevant statutory defences can be established.
 
 - **(5)** Different forms of infringement notices may be prescribed for different kinds of infringement offences.

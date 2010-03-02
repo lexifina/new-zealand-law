@@ -24,9 +24,9 @@
 
     - **(iv)** for an offence against a provision of the Transport Act 1962 that corresponds to an offence specified in any of subparagraphs (i) to (iii)—
 
-  committed within 5 years after the commission of any other offence specified in this paragraph and arising from a different incident (whether or not both offences are of the same kind, regardless of when convictions were entered for those offences).
+    committed within 5 years after the commission of any other offence specified in this paragraph and arising from a different incident (whether or not both offences are of the same kind, regardless of when convictions were entered for those offences).
 
 ## History
 
 - Section 103(2)(d)(iii): amended, on 22 June 2005, by section 57 of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 103(2)(d)(iv): inserted, on 22 June 2005, by section 57 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 103(2)(d)(iv): added, on 22 June 2005, by section 57 of the Land Transport Amendment Act 2005 (2005 No 77).

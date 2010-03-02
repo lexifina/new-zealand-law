@@ -4,7 +4,7 @@
 
 - **(2)** If an infringement fee is paid to an enforcement authority other than the Police, the enforcement authority must give the Commissioner such particulars of the infringement and of the payment as the Commissioner requires.
 
-- **(3)** All infringement fees received under this Act by an enforcement authority or recovered under the Summary Proceedings Act 1957 must be paid into the Crown Bank Account, except that the enforcement authority may retain such portion of the fees so received as the Minister of Finance from time to time approves as being the expenses incidental to their collection.
+- **(3)** All infringement fees received under this Act by an enforcement authority or recovered under the Summary Proceedings Act 1957 must be paid into a Crown Bank Account, except that the enforcement authority may retain such portion of the fees so received as the Minister of Finance from time to time approves as being the expenses incidental to their collection.
 
 - **(3A)** However, an enforcement authority that is the Agency or a local authority may also retain the portion of the infringement fees received by it under this Act—
 
@@ -16,5 +16,6 @@
 
 ## History
 
-- Section 141(3A): inserted, on 28 June 2006, by section 5 of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
-- Section 141(3A): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 141(3): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
+- Section 141(3A): inserted, on 28 June 2006, by section 5 of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
+- Section 141(3A): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

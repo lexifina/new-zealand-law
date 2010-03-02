@@ -76,4 +76,4 @@
 - Section 29A(3): substituted, on 21 March 2006, by section 4(3) of the Land Transport Amendment Act 2006 (2006 No 2).
 - Section 29A(3)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 29A(3)(b): amended, on 20 September 2007, by section 4 of the Land Transport Amendment Act 2007 (2007 No 66).
-- Section 29A(4): inserted, on 21 March 2006, by section 4(3) of the Land Transport Amendment Act 2006 (2006 No 2).
+- Section 29A(4): added, on 21 March 2006, by section 4(3) of the Land Transport Amendment Act 2006 (2006 No 2).

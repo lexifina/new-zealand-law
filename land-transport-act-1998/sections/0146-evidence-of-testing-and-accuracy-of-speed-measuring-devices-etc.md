@@ -1,6 +1,6 @@
 # Section 146: Evidence of testing and accuracy of speed-measuring devices, etc
 
-- **(1)** In proceedings for a speeding offence against any bylaws or enactment, any other offence against this Act, or an offence against the Road User Charges Act 1977, the production of a certificate (or a document purporting to be a copy of the certificate) purporting to be signed by a sworn or non-sworn member of the Police authorised for the purpose by the Commissioner or by a person authorised for the purpose by the Agency, as to the testing and accuracy of any equipment or device to which this section applies that is referred to in the certificate, is, in the absence of proof to the contrary, sufficient proof that the equipment or device referred to was tested on the date specified in the certificate and was accurate on the date of the alleged offence.
+- **(1)** In proceedings for a speeding offence against any bylaws or enactment, any other offence against this Act, or an offence against the Road User Charges Act 1977, the production of a certificate (or a document purporting to be a copy of the certificate) purporting to be signed by a constable or Police employee who is not a constable authorised for the purpose by the Commissioner or by a person authorised for the purpose by the Agency, as to the testing and accuracy of any equipment or device to which this section applies that is referred to in the certificate, is, in the absence of proof to the contrary, sufficient proof that the equipment or device referred to was tested on the date specified in the certificate and was accurate on the date of the alleged offence.
 
 - **(2)** Every document purporting to be a copy of a certificate issued under this section is, in the absence of proof to the contrary, to be presumed to be a true copy.
 
@@ -15,6 +15,8 @@
 
 ## History
 
+- Section 146(1): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).
+- Section 146(1): amended, on 1 October 2008, pursuant to section 116(d) of the Policing Act 2008 (2008 No 72).
 - Section 146(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 146(1): amended, on 19 December 2001, by section 11 of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 146(1): amended, on 22 June 2005, by section 74 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 146(1): amended, on 19 December 2001, by section 11 of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).

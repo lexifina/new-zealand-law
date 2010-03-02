@@ -86,8 +86,8 @@
 
 ## History
 
-- Section 167(1)(e)(iii): amended, on 22 June 2005, by section 78(1) Land Transport Amendment Act 2005 (2005 No 77).
-- Section 167(1)(e)(iv): inserted, on 22 June 2005, by section 78(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 167(1)(e)(iii): amended, on 22 June 2005, by section 78(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 167(1)(e)(iv): added, on 22 June 2005, by section 78(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 167(1)(fa): inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 167(1)(ma): inserted, on 1 October 2007, by section 78(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 167(1)(mb): inserted, on 1 October 2007, by section 78(2) of the Land Transport Amendment Act 2005 (2005 No 77).

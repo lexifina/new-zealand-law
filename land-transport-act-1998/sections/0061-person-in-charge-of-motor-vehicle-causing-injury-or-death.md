@@ -28,8 +28,9 @@
 
 ## History
 
-- Section 61(1) and (2): amended, on 16 January 2006, by section 34(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 61(1): amended, on 16 January 2006, by section 34(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 61(2): substituted, on 1 November 2009, by section 11 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 61(2A): inserted, on 1 November 2009, by section 11 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 61(3)(b): substituted, on 16 January 2006, by section 34(2) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 61(3A) and (3B): inserted, on 16 January 2006, by section 34(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 61(3A): inserted, on 16 January 2006, by section 34(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 61(3B): inserted, on 16 January 2006, by section 34(3) of the Land Transport Amendment Act 2005 (2005 No 77).

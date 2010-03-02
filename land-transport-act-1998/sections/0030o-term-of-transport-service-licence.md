@@ -18,7 +18,7 @@
 
   - **(b)** the Fire Services Commission; or
 
-  - **(c)** the police; or
+  - **(c)** the Police; or
 
   - **(d)** any emergency service organisation approved by the Agency for the purposes of this section.
 

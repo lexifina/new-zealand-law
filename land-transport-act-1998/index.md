@@ -41,7 +41,7 @@
 
 > Heading: inserted, on 1 December 2009, by section 8 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 
-> This heading: inserted, on 16 January 2006, by section 11 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Heading: inserted, on 16 January 2006, by section 11 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 14: False or misleading information not to be given](sections/0014-false-or-misleading-information-not-to-be-given.md)
 - [Section 15: Persons not to impersonate enforcement officers](sections/0015-persons-not-to-impersonate-enforcement-officers.md)
@@ -215,7 +215,7 @@
 - [Section 45: Contravention of section 17](sections/0045-contravention-of-section-17.md)
 - [Section 46: Contravention of section 20](sections/0046-contravention-of-section-20.md)
 - [Section 47: Contravention of section 22(2), (3), (4), or (5)](sections/0047-contravention-of-section-22-2-3-4-or-5.md)
-- [Section 48: Contravention of section 92 (4)](sections/0048-contravention-of-section-92-4.md)
+- [Section 48: Contravention of section 92(4)](sections/0048-contravention-of-section-92-4.md)
 - [Section 49: Contravention of section 97(5) or (6)](sections/0049-contravention-of-section-97-5-or-6.md)
 - [Section 50: Contravention of section 117(2)](sections/0050-contravention-of-section-117-2.md)
 - [Section 51: Contravention of section 198(4)](sections/0051-contravention-of-section-198-4.md)
@@ -569,11 +569,11 @@
 
 > Part 14 heading: substituted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> This heading: repealed, on 1 December 2004, by section 11(1)(f) of the Land Transport Amendment Act 2004 (2004 No 96).
+> Heading: repealed, on 1 December 2004, by section 11(1)(f) of the Land Transport Amendment Act 2004 (2004 No 96).
 
-> This heading: repealed, on 1 December 2004, by section 11(1)(h) of the Land Transport Amendment Act 2004 (2004 No 96).
+> Heading: repealed, on 1 December 2004, by section 11(1)(h) of the Land Transport Amendment Act 2004 (2004 No 96).
 
-> This heading: repealed, on 1 December 2004, by section 11(1)(i) of the Land Transport Amendment Act 2004 (2004 No 96).
+> Heading: repealed, on 1 December 2004, by section 11(1)(i) of the Land Transport Amendment Act 2004 (2004 No 96).
 
 - [Section 184: Land Transport Safety Authority of New Zealand continued](sections/0184-land-transport-safety-authority-of-new-zealand-continued.md) *(repealed)*
 - [Section 185: Authority to be Crown entity](sections/0185-authority-to-be-crown-entity.md) *(repealed)*
@@ -621,7 +621,7 @@
 - [Section 210: Service of notices](sections/0210-service-of-notices.md)
 - [Section 211: Commissioner to provide traffic accident reports](sections/0211-commissioner-to-provide-traffic-accident-reports.md)
 - [Section 211A: Payment of fees](sections/0211a-payment-of-fees.md)
-- [Section 212: Agency to pay sum to Assessment Centres](sections/0212-agency-to-pay-sum-to-assessment-centres.md)
+- [Section 212: Agency to pay sum to assessment centres](sections/0212-agency-to-pay-sum-to-assessment-centres.md)
 - [Section 213: Customs control over imported vehicles](sections/0213-customs-control-over-imported-vehicles.md)
 - [Section 213A: Public right of way at level crossings](sections/0213a-public-right-of-way-at-level-crossings.md)
 

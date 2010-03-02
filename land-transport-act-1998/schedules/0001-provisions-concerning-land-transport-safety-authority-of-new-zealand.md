@@ -2,7 +2,7 @@
 
 *[repealed]*
 
-*Made under s185(3)*
+*Made under s 185(3)*
 
 ## History
 

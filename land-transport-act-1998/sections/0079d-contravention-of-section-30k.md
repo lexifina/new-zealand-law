@@ -2,7 +2,7 @@
 
 - **(1)** A person commits an offence if the person applies for a transport service licence while disqualified from holding or obtaining a transport service licence.
 
-- **(2)** if a person is convicted of an offence against subsection (1),—
+- **(2)** If a person is convicted of an offence against subsection (1),—
 
   - **(a)** the maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
 

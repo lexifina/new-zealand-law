@@ -2,9 +2,9 @@
 
 - **(1)** If—
 
-  - **(a)** A person is convicted of an offence that renders the person liable to be disqualified from holding or obtaining a driver licence; and
+  - **(a)** a person is convicted of an offence that renders the person liable to be disqualified from holding or obtaining a driver licence; and
 
-  - **(b)** At the time of the commission of the offence, the person was already disqualified or was the holder of a limited licence issued under section 105 (or the corresponding provisions of a former enactment),—
+  - **(b)** at the time of the commission of the offence, the person was already disqualified or was the holder of a limited licence issued under section 105 (or the corresponding provisions of a former enactment),—
 
   the court must order the person to be disqualified from holding or obtaining a driver licence for a period of 6 months, unless the court for special reasons relating to the offence thinks fit to order otherwise or the court makes an order under section 94.
 

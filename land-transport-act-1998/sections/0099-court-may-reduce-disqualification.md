@@ -46,7 +46,7 @@
 
   - **(c)** any report of a person conducting such an approved programme on the conduct of the applicant, and on the applicant's awareness of the responsibilities of drivers and suitability to hold or obtain a driver licence; and
 
-  - **(d)** any report which relates to the medical condition of the applicant and which is from a medical practitioner attached to an Assessment Centre attended by the person other than under an order made under section 65.
+  - **(d)** any report which relates to the medical condition of the applicant and which is from a medical practitioner attached to an assessment centre attended by the person other than under an order made under section 65.
 
 - **(4)** If an application under this section is refused,—
 

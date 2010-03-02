@@ -4,7 +4,7 @@ Every person who fails or refuses to comply with any requirement of or demand ma
 
 - **(a)** in the case of a driver, to a fine not exceeding $2,000, and the person may, for a period of 1 calendar month or any greater period that the court thinks fit, be disqualified from holding or obtaining a licence to drive a vehicle that—
 
-  - **(i)** requires a class 2, 3, 4, or 5 licence as specified in the rules); and
+  - **(i)** requires a class 2, 3, 4, or 5 licence (as specified in the rules); and
 
   - **(ii)** is used in the relevant transport service; and
 

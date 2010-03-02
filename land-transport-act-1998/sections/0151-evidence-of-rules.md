@@ -4,7 +4,7 @@ Without limiting any other method of proof, the production in proceedings of a c
 
 - **(a)** an ordinary rule purporting to have been made by the Minister under Part 11; or
 
-- **(b)** An emergency rule purporting to have been made by the Agency under section 162—
+- **(b)** an emergency rule purporting to have been made by the Agency under section 162—
 
 is, in the absence of evidence to the contrary, sufficient evidence of the rule and of the fact that it has been made in accordance with the provisions of this Act.
 

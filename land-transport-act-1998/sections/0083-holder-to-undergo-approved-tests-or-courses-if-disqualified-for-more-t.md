@@ -8,7 +8,7 @@
 
     - **(ii)** passing the tests and examinations approved by the Agency for that purpose; and
 
-  - **(b)** The Agency may issue a new licence.
+  - **(b)** the Agency may issue a new licence.
 
 - **(1A)** If a person to whom subsection (1) applies has passed the appropriate theory test, the Agency may—
 
@@ -26,5 +26,5 @@
 - Section 83(1)(a)(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 83(1)(b): amended, on 1 December 2009, by section 19 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 83(1)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 83(1A): inserted, on 16 January 2006, by section 43(3) Land Transport Amendment Act 2005 (2005 No 77).
+- Section 83(1A): inserted, on 16 January 2006, by section 43(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 83(1A): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

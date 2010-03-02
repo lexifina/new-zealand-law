@@ -6,7 +6,7 @@
 
   - **(b)** the person's driver licence is for the time being suspended or was revoked; or
 
-  - **(c)** In the case of a person who was previously forbidden to drive because the person was an unlicensed driver or his or her driver licence had expired, the person did not hold a driver licence; or
+  - **(c)** in the case of a person who was previously forbidden to drive because the person was an unlicensed driver or his or her driver licence had expired, the person did not hold a driver licence; or
 
   - **(d)** the person—
 
@@ -64,7 +64,7 @@
 
   - **(b)** give the driver a copy of the notice, unless the driver has left the scene; and
 
-  - **(c)** give the registered owner of the vehicle a copy of the notice, if the registered owner is present at the time of the seizure, or as soon as practicable send a copy to the registered owner by ordinary post to the registered owner's last known place of residence or business or postal address, or address as recorded on the Register of Motor Vehicles; and
+  - **(c)** give the registered owner of the vehicle a copy of the notice, if the registered owner is present at the time of the seizure, or as soon as practicable send a copy to the registered owner by ordinary post to the registered owner's last known place of residence or business or postal address, or address as recorded on the register of motor vehicles; and
 
   - **(d)** cause a copy of the notice to be given to the storage provider who stores the motor vehicle; and
 
@@ -132,7 +132,7 @@
 
     - **(i)** in the case of a motorcyclist, under the supervision of a person who holds a current certificate of approval as a driving instructor issued by the Agency under the regulations or the rules:
 
-    - **(ii)** In any other case, while accompanied by a person who holds a certificate referred to in subparagraph (i).
+    - **(ii)** in any other case, while accompanied by a person who holds a certificate referred to in subparagraph (i).
 
 - **(9)** Nothing in subsection (1A) applies to a person operating a motor vehicle in a manner that is authorised by law within the meaning of section 22A(4).
 
@@ -140,7 +140,7 @@
 
 - Section 96 heading: amended, on 2 May 2003, by section 8(1) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 96(1)(c): amended, on 16 January 2006, by section 50(1) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 96(1)(d): inserted, on 16 January 2006, by section 50(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 96(1)(d): added, on 16 January 2006, by section 50(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(1AA): inserted, on 1 December 2009, by section 22(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(1A): inserted, on 2 May 2003, by section 8(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 96(1A): amended, on 1 December 2009, by section 22(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
@@ -155,9 +155,9 @@
 - Section 96(4): substituted, on 1 December 2009, by section 22(6) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(4A): inserted, on 1 December 2009, by section 22(6) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(6)(a): amended, on 1 December 2009, by section 22(7) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 96(6)(a): amended, on 2 May 2003, by section 8(4) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 96(6)(a): amended, on 2 May 2003, by section 8(4) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 96(6A): inserted, on 16 January 2006, by section 50(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(8)(a): amended, on 16 January 2006, by section 50(4) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(8)(b): amended, on 16 January 2006, by section 50(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(8)(b)(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 96(9): inserted, on 2 May 2003, by section 8(5) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 96(9): added, on 2 May 2003, by section 8(5) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).

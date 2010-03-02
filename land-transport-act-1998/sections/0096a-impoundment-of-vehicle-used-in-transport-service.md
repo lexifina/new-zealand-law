@@ -30,7 +30,7 @@
 
   - **(b)** give the driver a copy of the notice, unless the driver has left the scene; and
 
-  - **(c)** give the registered owner of the vehicle a copy of the notice, if the registered owner is present at the time of the seizure, or as soon as practicable send a copy to the registered owner by ordinary post to the registered owner's last known place of residence or business or postal address, or address as recorded on the Motor Vehicle Register; and
+  - **(c)** give the registered owner of the vehicle a copy of the notice, if the registered owner is present at the time of the seizure, or as soon as practicable send a copy to the registered owner by ordinary post to the registered owner's last known place of residence or business or postal address, or address as recorded on the motor vehicle register; and
 
   - **(d)** cause a copy of the notice to be given to the storage provider who stores the motor vehicle; and
 
@@ -76,7 +76,7 @@
 
 - **(6)** A vehicle to which a notice under this section relates must be released to the owner if—
 
-  - **(a)** the Director or the police have decided finally that proceedings will not be taken against the transport service operator or the person who drove the vehicle in circumstances referred to in subsection (1) or such proceedings have been taken and the person is acquitted; and
+  - **(a)** the Agency or the Police have decided finally that proceedings will not be taken against the transport service operator or the person who drove the vehicle in circumstances referred to in subsection (1) or such proceedings have been taken and the person is acquitted; and
 
   - **(b)** the vehicle has not already been released.
 
@@ -92,3 +92,4 @@
 - Section 96A(2A): inserted, on 1 December 2009, by section 23(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96A(4): substituted, on 1 December 2009, by section 23(4) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96A first subsection (5): inserted, on 1 December 2009, by section 23(4) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96A(6)(a): amended, on 1 August 2008, pursuant to clause 40(2) of Schedule 2 of the Land Transport Management Amendment Act 2008 (2008 No 47).

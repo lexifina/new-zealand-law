@@ -26,7 +26,7 @@
 
 - **(2)** An appeal under this section must be set out in a statutory declaration and lodged no later than 14 days after the date on which the vehicle is seized and impounded.
 
-- **(3)** An enforcement officer authorised for the purpose by the Commissioner may hear and determine the appeal, and, if satisfied that a ground referred to in subsection (1) has been established,-
+- **(3)** An enforcement officer authorised for the purpose by the Commissioner may hear and determine the appeal, and, if satisfied that a ground referred to in subsection (1) has been established,—
 
   - **(a)** the authorised officer must direct that the vehicle be released immediately to the owner or a person authorised by the owner; and
 
@@ -45,9 +45,9 @@
 - Section 102(1): amended, on 1 October 2007, by section 56(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 102(1)(b): amended, on 1 October 2007, by section 56(2)(a) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 102(1)(b): amended, on 1 October 2007, by section 56(2)(b) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 102(1)(e): amended, on 2 May 2003, by section 9(1) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 102(1)(e): amended, on 2 May 2003, by section 9(1) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 102(1)(f): substituted, on 1 December 2009, by section 27(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 102(1)(g): substituted, on 1 December 2009, by section 27(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 102(1)(h): added, on 1 October 2007, by section 56(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 102(2): amended, on 1 December 2009, by section 27(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 102(3): substituted, on 2 May 2003, by section 9(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 102(3): substituted, on 2 May 2003, by section 9(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).

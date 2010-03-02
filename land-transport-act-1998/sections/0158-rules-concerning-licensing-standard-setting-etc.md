@@ -18,7 +18,7 @@ Without limiting the general power to make rules under section 152, ordinary rul
 
   - **(vii)** vehicle design and construction organisations:
 
-  - **(viii)** Road controlling authorities:
+  - **(viii)** road controlling authorities:
 
   - **(ix)** any other person who provides services in the land transport system (other than the rail transport system), and any vehicles, land transport related services, facilities, and equipment operated in support of the land transport system (other than the rail transport system), or classes of such persons, vehicles, land transport related services, facilities, and equipment operated in support of the land transport system (other than the rail transport system):
 
@@ -76,7 +76,7 @@ Without limiting the general power to make rules under section 152, ordinary rul
 
   - **(xix)** specify requirements for a rental service including a register of vehicles and hirers, details to be included in a rental service agreement, insurance requirements, the ability of rental service licence holders to charge hirers for fees incurred from owner-liability offences, and any requirements that rental service operators must comply with when charging for owner-liability offence fees:
 
-  - **(xx)** provide for the approval of qualifications and specify conditions for the safe use of traction engines.
+  - **(xx)** provide for the approval of qualifications and specify conditions for the safe use of traction engines:
 
 - **(c)** provide for the appointment or approval of persons or organisations who are to carry out inspections, tests, certify things, issue licences or other documents, and provide other services under this Act:
 
@@ -86,6 +86,19 @@ Without limiting the general power to make rules under section 152, ordinary rul
 
 - Section 158(a)(ix): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 158(b)(vi)(A): amended, on 22 June 2005, by section 76(1) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)(vii) to (xx): inserted, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(vii): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(viii): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 158(b)(viii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 158(b)(ix): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 158(b)(ix): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 158(b)(x): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(xi): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(xii): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(xiii): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(xiv): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(xv): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(xvi): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(xvii): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(xviii): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(xix): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(xx): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).

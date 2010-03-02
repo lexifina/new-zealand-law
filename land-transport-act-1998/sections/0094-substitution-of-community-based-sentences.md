@@ -16,7 +16,7 @@
 
     considers that it would be inappropriate to order that the offender be disqualified from holding or obtaining a driver licence; and
 
-  - **(c)** the court considers that it would be appropriate to sentence the offender to a community-based sentence in accordance with Part 2 of the Sentencing Act 2002
+  - **(c)** the court considers that it would be appropriate to sentence the offender to a community-based sentence in accordance with Part 2 of the Sentencing Act 2002.
 
 - **(2)** Despite any provision of this Act that requires a court (in the absence of special reasons relating to the offence) to order a person convicted of an offence to be disqualified from holding or obtaining a driver licence, the court may instead make an order referred to in subsection (3) if this section applies.
 

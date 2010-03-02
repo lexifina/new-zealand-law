@@ -4,9 +4,9 @@
 
   - **(a)** the applicant is a fit person to hold a driver licence, having regard to—
 
-    - **(i)** a report which is from a medical practitioner attached to an Assessment Centre and which is made available to the Agency by the applicant or the Assessment Centre; and
+    - **(i)** a report which is from a medical practitioner attached to an assessment centre and which is made available to the Agency by the applicant or the assessment centre; and
 
-    - **(ii)** any other evidence submitted by the applicant or otherwise available to the Agency relating to the medical condition of the applicant; and
+    - **(ii)** any other evidence submitted by the applicant or otherwise available to the Agency relating to the medical condition of the applicant.
 
   - **(b)**
 

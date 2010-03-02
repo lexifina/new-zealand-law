@@ -2,9 +2,9 @@
 
 - **(1)** If a vehicle or type of vehicle is powered solely by a motor that has a maximum power output not exceeding 1 500 W, the Agency may, by notice in the *Gazette*, declare that the vehicle or type of vehicle is a mobility device.
 
-- **(2)** If a vehicle or type of vehicle is propelled by a motor that has a maximum power output not exceeding 300 W, the Agency may, by notice in the *Gazette*, declare that the vehicle or type of vehicle is not a motor vehicle.
+- **(2)** If a vehicle or type of vehicle is propelled by a motor that has a maximum power output not exceeding 300 W, the Agency may, by notice in the *Gazette*, declare that the vehicle or type of vehicle is not a motor vehicle.
 
-- **(3)** If a vehicle or type of vehicle is propelled by a motor that has a maximum power output greater than 300 W but not exceeding 600 W, the Agency may, by notice in the *Gazette*, declare that the vehicle or type of vehicle is not a motor vehicle.
+- **(3)** If a vehicle or type of vehicle is propelled by a motor that has a maximum power output greater than 300 W but not exceeding 600 W, the Agency may, by notice in the *Gazette*, declare that the vehicle or type of vehicle is not a motor vehicle.
 
 - **(4)** If the Agency makes a declaration under subsection (3), the Agency may—
 

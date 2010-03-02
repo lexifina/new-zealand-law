@@ -20,7 +20,7 @@
 
   - **(a)** the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
 
-  - **(b)** the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
+  - **(b)** the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
 
 - **(3A)** Subsection (3)(b) does not apply if an order is made under section 65.
 
@@ -31,9 +31,10 @@
 ## History
 
 - Section 60 heading: amended, on 1 November 2009, by section 10(1) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 60(1)(b) and (c): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 60(1)(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 60(1)(c): amended, on 1 November 2009, by section 10(2) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 60(1)(c): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 60(1)(d): added, on 1 November 2009, by section 10(2) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 60(3): amended, on 16 January 2006, by section 33(1) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 60(3)(b): amended, on 16 January 2006, by section 32(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 60(3)(b): amended, on 16 January 2006, by section 33(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 60(3A): inserted, on 16 January 2006, by section 33(3) of the Land Transport Amendment Act 2005 (2005 No 77).

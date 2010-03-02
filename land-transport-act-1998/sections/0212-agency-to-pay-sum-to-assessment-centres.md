@@ -1,6 +1,6 @@
-# Section 212: Agency to pay sum to Assessment Centres
+# Section 212: Agency to pay sum to assessment centres
 
-The Agency must pay each Assessment Centre, from money appropriated for the purpose by Parliament, such sum as may be prescribed for the first attendance of a person ordered under this Act to attend an Assessment Centre, if that person has not previously attended an Assessment Centre following the making of the order.
+The Agency must pay each assessment centre, from money appropriated for the purpose by Parliament, such sum as may be prescribed for the first attendance of a person ordered under this Act to attend an assessment centre, if that person has not previously attended an assessment centre following the making of the order.
 
 ## History
 

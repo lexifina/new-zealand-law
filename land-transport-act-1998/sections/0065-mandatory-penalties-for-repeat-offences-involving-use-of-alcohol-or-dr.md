@@ -8,7 +8,7 @@
 
   - **(b)** the person convicted has previously been convicted of such an offence committed within 5 years of the date of the commission of the offence being dealt with by the court,—
 
-  the court must (unless prevented by subsection (3)) make an order requiring the person to attend an Assessment Centre and disqualifying the person from holding or obtaining a driver licence until the Agency removes that disqualification under section 100.
+  the court must (unless prevented by subsection (3)) make an order requiring the person to attend an assessment centre and disqualifying the person from holding or obtaining a driver licence until the Agency removes that disqualification under section 100.
 
 - **(3)** The court may not make an order referred to in subsection (2) unless at least 1 of the offences was—
 
@@ -20,7 +20,7 @@
 
   - **(b)** an offence against section 59 or section 60 (which relate to failing to remain or to accompany or to permit a blood specimen to be taken for the purposes of the administration of breath tests and blood tests).
 
-- **(4)** The court must make an order that requires a person to attend an Assessment Centre and that disqualifies that person from holding or obtaining a driver licence until the Agency removes that disqualification under section 100 if—
+- **(4)** The court must make an order that requires a person to attend an assessment centre and that disqualifies that person from holding or obtaining a driver licence until the Agency removes that disqualification under section 100 if—
 
   - **(a)** the court convicts that person of a third or subsequent offence to which this section applies; and
 

@@ -14,7 +14,7 @@
 
   - **(b)** give interested persons a reasonable time, which must be specified in the notice published under paragraph (a), to make submissions on the proposal; and
 
-  - **(c)** consult with such persons, representative groups within the land transport system or elsewhere, Government departments, and Crown entities as the Minister in each case considers appropriate.
+  - **(c)** consult with such persons, representative groups within the land transport system or elsewhere, government departments, and Crown entities as the Minister in each case considers appropriate.
 
 - **(3)** Every ordinary rule must be notified in the *Gazette* and be made available by the Agency for purchase by members of the public at a reasonable price, and the notification must specify a place where the rule is available for inspection free of charge and for purchase.
 

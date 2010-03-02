@@ -8,11 +8,11 @@
 
 - **(2)** One or more preservative substances and anti-coagulant substances may be added to a blood specimen by placing them in the bottle, whether before or after the specimen is taken and placed in the bottle.
 
-- **(3)** In the case of a blood specimen taken under section 72, an enforcement officer must, within 7 days after the date on which the specimen was taken, deliver or cause to be delivered (whether by courier or otherwise), or post by registered post or cause to be posted by registered post, both parts of the blood specimen to an approved analyst for the analysis of 1 of those parts and the custody of the other.
+- **(3)** In the case of a blood specimen taken under section 72, an enforcement officer must, within 7 days after the date on which the specimen was taken, deliver or cause to be delivered (whether by courier or otherwise), or post by registered post or cause to be posted by registered post, both parts of the blood specimen to an approved analyst for the analysis of one of those parts and the custody of the other.
 
 - **(4)** In the case of a blood specimen taken under section 73, the medical practitioner or medical officer by whom the specimen was taken must,—
 
-  - **(a)** within 7 days after the date on which the specimen was taken, deliver or cause to be delivered (whether by courier or otherwise), or post or cause to be posted by post, both parts of the blood specimen to an approved analyst for the analysis of 1 of those parts and the custody of the other; and
+  - **(a)** within 7 days after the date on which the specimen was taken, deliver or cause to be delivered (whether by courier or otherwise), or post or cause to be posted by registered post, both parts of the blood specimen to an approved analyst for the analysis of one of those parts and the custody of the other; and
 
   - **(b)** give the Commissioner a written notification—
 

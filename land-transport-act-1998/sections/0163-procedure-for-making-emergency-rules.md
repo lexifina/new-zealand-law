@@ -1,6 +1,6 @@
 # Section 163: Procedure for making emergency rules
 
-- **(1)** Before making an emergency rule, the Agency must consult with such persons, representative groups within the land transport system or elsewhere, Government departments, and Crown entities as the Agency in each case considers appropriate.
+- **(1)** Before making an emergency rule, the Agency must consult with such persons, representative groups within the land transport system or elsewhere, government departments, and Crown entities as the Agency in each case considers appropriate.
 
 - **(2)** Every emergency rule must be notified in the *Gazette* and be made available by the Agency for purchase by members of the public at a reasonable price, and the notification must specify a place where the rule is available for inspection free of charge and for purchase.
 

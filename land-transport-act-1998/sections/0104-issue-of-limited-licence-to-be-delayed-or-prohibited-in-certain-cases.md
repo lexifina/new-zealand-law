@@ -1,6 +1,6 @@
 # Section 104: Issue of limited licence to be delayed or prohibited in certain cases
 
-- **(1)** No order may be made under section 105 that authorises a person to obtain a limited licence before the expiration of 28 days from the date the order of disqualification takes effect if the person is disqualified on conviction—
+- **(1)** No order may be made under section 105 that authorises a person to obtain a limited licence before the expiration of 28 days from the date the order of disqualification takes effect if the person is disqualified on conviction—
 
   - **(a)** for an offence against this Act or the Transport Act 1962 involving driving hours or logbooks; or
 

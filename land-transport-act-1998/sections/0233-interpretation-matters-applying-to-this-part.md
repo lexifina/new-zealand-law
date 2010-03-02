@@ -2,7 +2,7 @@
 
 - **(1)** In this Part, unless the context otherwise requires,—
 
-  **accident insurance levy** means the appropriate levy payable under section 214 of the Injury Prevention, Rehabilitation, and Compensation Act 2001
+  **accident insurance levy** means the appropriate levy payable under section 214 of the Accident Compensation Act 2001
 
   **enforcement authority**, in relation to an infringement offence under this Part, means—
 
@@ -89,3 +89,4 @@
 ## History
 
 - Section 233: added, on 29 June 2009, by section 32(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 233(1) *accident insurance levy*: amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).

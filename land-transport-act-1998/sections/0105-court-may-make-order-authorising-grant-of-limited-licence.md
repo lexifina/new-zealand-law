@@ -50,4 +50,4 @@
 
 - Section 105(6): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 105(8): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 105(9): inserted, on 22 June 2005, by section 59 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 105(9): added, on 22 June 2005, by section 59 of the Land Transport Amendment Act 2005 (2005 No 77).

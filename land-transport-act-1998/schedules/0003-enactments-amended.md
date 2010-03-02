@@ -1,18 +1,18 @@
 # Schedule 3: Enactments amended
 
-*Made under s 215*
+*Made under s 215(1)*
 
 ### Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Airport Authorities Act 1966 (1966, No 51) (RS Vol 17, p 1)
+### Airport Authorities Act 1966 (1966 No 51) (RS Vol 17, p 1)
 
-*Amendment(s) incorporated in the Act(s)* .
+*Amendment(s) incorporated in the Act(s)*.
 
 ### Animals Protection Act 1960 (1960 No 30) (RS Vol 6, p 1)
 
-*Amendment(s) incorporate din the Act(s).*
+*Amendment(s) incorporated in the Act(s).*
 
 ### Building Act 1991 (1991 No 150)
 
@@ -27,6 +27,10 @@
 *Amendment(s) incorporated in the Act(s).*
 
 ### Conservation Act 1987 (1987 No 65) (RS Vol 36, p 1)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Criminal Justice Act 1985 (1985 No 120)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -50,17 +54,17 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Hazardous Substances and New Organisms Act 1996 (1996 No 30)
+### Hazardous Substances and New Organisms Act 1996 (1996 No 30)
 
 *Amendment(s) incorporated in the Act(s).*
 
 ### Health Act 1956 (1956 No 65) (RS Vol 31, p 467)
 
-*Amendment(s) incorporated in the Act (s)*.
+*Amendment(s) incorporated in the Act(s)*.
 
 ### Income Tax Act 1994 (1994 No 164)
 
-Item repealed.
+*Amendment(s) incorporated in the Act(s).*
 
 ### Juries Act 1981 (1981 No 23)
 
@@ -153,11 +157,3 @@ Item repealed.
 ### Trans-Tasman Mutual Recognition Act 1997 (1997 No 60)
 
 *Amendment(s) incorporated in the Act(s).*
-
-> The item relating to the Income Tax Act 1994: repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-
-> The item relating to the Criminal Justice Act 1985: repealed, on 30 June 2002, by section 187 Sentencing Act 2002 (2002 No 9).
-
-> The items relating sections 37S(1)(h), 587(1), 588(1), 589, 590, and 709A(1) of the Local Government Act 1974: repealed, on 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84).
-
-> The item relating to the definition of local authority in section 2(1) of the Transport Act 1962: repealed, on 1 July 2003, by section 266 of the Local Government Act 2002 (2002 No 84).

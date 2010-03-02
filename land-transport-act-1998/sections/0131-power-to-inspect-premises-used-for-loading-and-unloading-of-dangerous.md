@@ -16,9 +16,9 @@
 
 - **(3)** Every dangerous goods enforcement officer exercising any of the powers conferred under this section must, at the time of exercising that power, and thereafter on request, produce—
 
-  - **(a)** rvidence of that person's appointment as an enforcement officer; and
+  - **(a)** evidence of that person's appointment as an enforcement officer; and
 
-  - **(b)** rEvidence of that person's identity.
+  - **(b)** evidence of that person's identity.
 
 - **(4)** A dangerous goods enforcement officer may, if authorised (either generally or specifically) in writing for the purpose by the Agency or the Commissioner, take a person or animal onto the premises to assist the officer with an inspection, and a person assisting the officer has the powers conferred on a dangerous goods enforcement officer by this section.
 

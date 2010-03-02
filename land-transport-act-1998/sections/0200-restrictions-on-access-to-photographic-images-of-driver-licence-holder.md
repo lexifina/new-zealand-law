@@ -2,7 +2,7 @@
 
 - **(1)** Except as provided in this section, no person, other than a person acting in the course of the person's official duties as an employee of the Agency, may access any photographic image stored under section 28(5).
 
-- **(2)** A member of the Police may, for the purpose of enforcing any enactment referred to in section 113(1), access any photographic image stored under section 28(5) on production to the Agency of—
+- **(2)** A constable may, for the purpose of enforcing any enactment referred to in section 113(1), access any photographic image stored under section 28(5) on production to the Agency of—
 
   - **(a)** written consent to such access given by the individual to whom the image relates; or
 
@@ -26,9 +26,10 @@
 
 - Section 200(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 200(1): amended, on 16 January 2006, by section 84(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 200(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 200(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 200(2A): inserted, on 16 January 2006, by section 84(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 200(2A)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 200(2A)(a)(i): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 200(2A)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 200(4): inserted, on 16 January 2006, by section 84(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 200(4): added, on 16 January 2006, by section 84(3) of the Land Transport Amendment Act 2005 (2005 No 77).
