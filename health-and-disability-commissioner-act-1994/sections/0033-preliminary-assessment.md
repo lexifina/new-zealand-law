@@ -14,7 +14,7 @@
 
   - **(b)** whether to take no action on the complaint.
 
-- **(2)** The Commissioner must promptly notify the complainant and the health care provider or the disability services provider to whom the complaint relates of the Commissioner's preliminary assessment.
+- **(2)** The Commissioner must promptly notify the complainant and the health care provider or the disability services provider to whom the complaint relates of the Commissioner’s preliminary assessment.
 
 - **(3)** This section does not preclude the Commissioner from revising a preliminary assessment and from subsequently exercising 1 or more of his or her other powers in relation to the complaint concerned.
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Sections 31 to 45 were substituted, as from 18 September 2004, by section 9 Health and Disability Commissioner Amendment Act 2003 (2003 No 49). *See* section 22 of that Act as to the transitional provisions.
+- Section 33: substituted, on 18 September 2004, by section 9 of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).

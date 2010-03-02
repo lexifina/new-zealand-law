@@ -8,4 +8,4 @@ In exercising or performing any power or function under this Act, every person m
 
 ## History
 
-- Section 7 was substituted, as from 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 7: substituted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).

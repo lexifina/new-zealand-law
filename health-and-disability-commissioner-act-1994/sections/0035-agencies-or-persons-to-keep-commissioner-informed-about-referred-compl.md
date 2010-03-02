@@ -10,5 +10,4 @@ Each agency or person to whom a complaint is referred under section 34 must—
 
 ## History
 
-- A previous preceding heading was repealed, as from 18 September 2004, by section 9 Health and Disability Commissioner Amendment Act 2003 (2003 No 49). It previously read Investigations by Commissioner *See* section 22 of that Act as to the transitional provisions.
-- Sections 31 to 45 were substituted, as from 18 September 2004, by section 9 Health and Disability Commissioner Amendment Act 2003 (2003 No 49). *See* section 22 of that Act as to the transitional provisions.
+- Section 35: substituted, on 18 September 2004, by section 9 of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).

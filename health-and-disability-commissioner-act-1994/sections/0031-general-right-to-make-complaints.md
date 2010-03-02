@@ -2,7 +2,7 @@
 
 - **(1)** Any person may complain orally or in writing to an advocate or to the Commissioner alleging that any action of a health care provider or a disability services provider is or appears to be in breach of the Code.
 
-- **(2)** Any person may complain orally or in writing to an advocate or to the Commissioner about any action of a health practitioner that was taken at any time before 1 July 1996, if it is alleged or it appears that the action—
+- **(2)** Any person may complain orally or in writing to an advocate or to the Commissioner about any action of a health practitioner that was taken at any time before 1 July 1996, if it is alleged or it appears that the action—
 
   - **(a)** affected a health consumer; and
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Sections 31 to 45 were substituted, as from 18 September 2004, by section 9 Health and Disability Commissioner Amendment Act 2003 (2003 No 49). *See* section 22 of that Act as to the transitional provisions.
+- Section 31: substituted, on 18 September 2004, by section 9 of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).

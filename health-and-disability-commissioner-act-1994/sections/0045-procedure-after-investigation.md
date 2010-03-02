@@ -4,13 +4,13 @@
 
   - **(a)** was in breach of the Code; or
 
-  - **(b)** in the case of an action of a health practitioner that was taken at a time before 1 July 1996, affected a health consumer and was, at the time that it was taken, a ground for bringing disciplinary proceedings against the health practitioner under a former health registration enactment.
+  - **(b)** in the case of an action of a health practitioner that was taken at a time before 1 July 1996, affected a health consumer and was, at the time that it was taken, a ground for bringing disciplinary proceedings against the health practitioner under a former health registration enactment.
 
 - **(2)** If this section applies, the Commissioner may do all or any of the following:
 
-  - **(a)** report the Commissioner's opinion, with reasons, to any health care provider or disability services provider whose action was the subject matter of the investigation, and may make any recommendations as the Commissioner thinks fit:
+  - **(a)** report the Commissioner’s opinion, with reasons, to any health care provider or disability services provider whose action was the subject matter of the investigation, and may make any recommendations as the Commissioner thinks fit:
 
-  - **(b)** report the Commissioner's opinion, with reasons, together with any recommendations that the Commissioner thinks fit, to all or any of the following:
+  - **(b)** report the Commissioner’s opinion, with reasons, together with any recommendations that the Commissioner thinks fit, to all or any of the following:
 
     - **(i)** any authority or professional body:
 
@@ -38,5 +38,4 @@
 
 ## History
 
-- Paragraph (b)(i) was repealed, as from 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Sections 31 to 45 were substituted, as from 18 September 2004, by section 9 Health and Disability Commissioner Amendment Act 2003 (2003 No 49). *See* section 22 of that Act as to the transitional provisions.
+- Section 45: substituted, on 18 September 2004, by section 9 of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).

@@ -2,7 +2,7 @@
 
 - **(1)** Before proceeding to investigate a matter under this Part, the Commissioner—
 
-  - **(a)** must, by written notice, inform the complainant (if any), the health care provider or the disability services provider to whom the investigation relates, and any person alleged to be aggrieved (if not the complainant) of the Commissioner's intention to make the investigation; and
+  - **(a)** must, by written notice, inform the complainant (if any), the health care provider or the disability services provider to whom the investigation relates, and any person alleged to be aggrieved (if not the complainant) of the Commissioner’s intention to make the investigation; and
 
   - **(b)** must, by written notice, inform the health care provider or the disability services provider to whom the investigation relates of—
 
@@ -14,5 +14,4 @@
 
 ## History
 
-- A previous preceding heading was repealed, as from 18 September 2004, by section 9 Health and Disability Commissioner Amendment Act 2003 (2003 No 49). It previously read Proceedings of Commissioner *See* section 22 of that Act as to the transitional provisions.
-- Sections 31 to 45 were substituted, as from 18 September 2004, by section 9 Health and Disability Commissioner Amendment Act 2003 (2003 No 49). *See* section 22 of that Act as to the transitional provisions.
+- Section 41: substituted, on 18 September 2004, by section 9 of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).

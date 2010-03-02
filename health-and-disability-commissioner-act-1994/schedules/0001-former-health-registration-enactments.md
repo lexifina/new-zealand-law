@@ -1,6 +1,6 @@
-# Schedule 1: Former Health registration enactments
+# Schedule 1: Former health registration enactments
 
-*Made under Section 2*
+*Made under s 2*
 
 Chiropractors Act 1982
 
@@ -24,8 +24,8 @@ Physiotherapy Act 1949
 
 Psychologists Act 1981
 
+> Schedule 1: amended, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
+
 ## History
 
-- The heading to Schedule 1 was amended, as from 18 September 2004, by section 20 Health and Disability Commissioner Amendment Act 2003 (2003 No 49) by inserting the word Former before the word Health. *See* section 22 of that Act as to the transitional provisions.
-- The item relating to the Medical Practitioners Act 1968 was omitted, as from 1 July 1996, by section 143(1) Medical Practitioners Act 1995 (1995 No 95). *See* clause 2 Medical Practitioners Act Commencement Order 1996 (SR 1996/162).
-- The item relating to the Medical Practitioners Act 1995 was inserted, as from 1 July 1996, by section 143(1) Medical Practitioners Act 1995 (1995 No 95). *See* clause 2 Medical Practitioners Act Commencement Order 1996 (SR 1996/162).
+- Schedule 1 heading: amended, on 18 September 2004, by section 20 of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).

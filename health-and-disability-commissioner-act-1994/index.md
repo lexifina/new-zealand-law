@@ -6,8 +6,8 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Definition of *health care provider*](sections/0003-definition-of-health-care-provider.md)
-- [Section 4: Definition of *registered health professional*](sections/0004-definition-of-registered-health-professional.md) *(repealed)*
+- [Section 3: Definition of health care provider](sections/0003-definition-of-health-care-provider.md)
+- [Section 4: Definition of registered health professional](sections/0004-definition-of-registered-health-professional.md) *(repealed)*
 - [Section 5: Act to bind the Crown](sections/0005-act-to-bind-the-crown.md)
 - [Section 6: Purpose](sections/0006-purpose.md)
 - [Section 7: Strategies and objectives to be taken into account](sections/0007-strategies-and-objectives-to-be-taken-into-account.md)
@@ -26,7 +26,7 @@
 - [Section 17: Further provisions relating to Commissioner](sections/0017-further-provisions-relating-to-commissioner.md)
 - [Section 18: Review of operation of Act](sections/0018-review-of-operation-of-act.md)
 
-### Part 2: Code of Health and Disability Services Consumers' Rights
+### Part 2: Code of Health and Disability Services Consumers’ Rights
 
 - [Section 19: Commissioner to prepare draft Code](sections/0019-commissioner-to-prepare-draft-code.md)
 - [Section 20: Content of Code](sections/0020-content-of-code.md)
@@ -34,7 +34,7 @@
 - [Section 22: Notification of intention to forward draft Code to Minister](sections/0022-notification-of-intention-to-forward-draft-code-to-minister.md)
 - [Section 23: Consultation on preparation and review of Code](sections/0023-consultation-on-preparation-and-review-of-code.md)
 
-### Part 3: Health and Disability Services Consumer Advocacy service
+### Part 3: Health and Disability Services Consumer Advocacy Service
 
 - [Section 24: Director of Health and Disability Services Consumer Advocacy](sections/0024-director-of-health-and-disability-services-consumer-advocacy.md)
 - [Section 25: Functions of Director of Advocacy](sections/0025-functions-of-director-of-advocacy.md)
@@ -46,19 +46,19 @@
 
 ### Part 4: Complaints and investigations
 
-> This heading was substituted, as from 18 September 2004, by section 9 Health and Disability Commissioner Amendment Act 2003 (2003 No 49). It previously read Investigation of complaints. *See* section 22 of that Act as to the transitional provisions.
+> Part 4 heading: substituted, on 18 September 2004, by section 9 of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 
-> This heading was substituted, as from 18 September 2004, by section 9 Health and Disability Commissioner Amendment Act 2003 (2003 No 49). It previously read Complaints. *See* section 22 of that Act as to the transitional provisions.
+> Heading: substituted, on 18 September 2004, by section 9 of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 
-> This heading was inserted, as from 18 September 2004, by section 9 Health and Disability Commissioner Amendment Act 2003 (2003 No 49). *See* section 22 of that Act as to the transitional provisions.
+> Heading: inserted, on 18 September 2004, by section 9 of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 
-> This heading was inserted, as from 18 September 2004, by section 9 Health and Disability Commissioner Amendment Act 2003 (2003 No 49). *See* section 22 of that Act as to the transitional provisions.
+> Heading: inserted, on 18 September 2004, by section 9 of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 
-> This heading was inserted, as from 18 September 2004, by section 9 Health and Disability Commissioner Amendment Act 2003 (2003 No 49). *See* section 22 of that Act as to the transitional provisions.
+> Heading: inserted, on 18 September 2004, by section 9 of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 
-> This heading was inserted, as from 18 September 2004, by section 9 Health and Disability Commissioner Amendment Act 2003 (2003 No 49). *See* section 22 of that Act as to the transitional provisions.
+> Heading: inserted, on 18 September 2004, by section 9 of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 
-> This heading was amended, as from 1 January 2002, by section 71 Human Rights Amendment Act 2001 (2001 No 96) by substituting the words Human Rights for the word Complaints.
+> Heading: amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
 
 
 *Receipt of complaints*
@@ -91,7 +91,7 @@
 - [Section 44: Consultation required before matter referred to Director of Proceedings](sections/0044-consultation-required-before-matter-referred-to-director-of-proceeding.md)
 - [Section 45: Procedure after investigation](sections/0045-procedure-after-investigation.md)
 - [Section 46: Implementation of recommendations of Commissioner](sections/0046-implementation-of-recommendations-of-commissioner.md)
-- [Section 47: Director of Proceedings' right to participate in disciplinary and other proceedings](sections/0047-director-of-proceedings-right-to-participate-in-disciplinary-and-other.md)
+- [Section 47: Director of Proceedings’ right to participate in disciplinary and other proceedings](sections/0047-director-of-proceedings-right-to-participate-in-disciplinary-and-other.md)
 - [Section 48: Commissioner to report certain matters to appropriate authority](sections/0048-commissioner-to-report-certain-matters-to-appropriate-authority.md) *(repealed)*
 - [Section 49: Functions of Director of Proceedings](sections/0049-functions-of-director-of-proceedings.md)
 
@@ -154,5 +154,5 @@
 
 ### Schedules
 
-- [Schedule 1: Former Health registration enactments](schedules/0001-former-health-registration-enactments.md)
-- [Schedule 2: Provisions applying in respect of Commissioner](schedules/0002-provisions-applying-in-respect-of-commissioner.md)
+- [Schedule 1: Former health registration enactments](schedules/0001-former-health-registration-enactments.md)
+- [Schedule 2: Provisions applying in respect of Commissioner](schedules/0002-provisions-applying-in-respect-of-commissioner/index.md)

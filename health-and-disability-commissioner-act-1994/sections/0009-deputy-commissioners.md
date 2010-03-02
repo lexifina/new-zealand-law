@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 9: substituted, on 25 January 2005, by section 4 of the Health and Disability Commissioner Amendment Act 2007 (2007 No 62).
+- Section 9: substituted (with effect on 25 January 2005), on 20 September 2007, by section 4 of the Health and Disability Commissioner Amendment Act 2007 (2007 No 62).

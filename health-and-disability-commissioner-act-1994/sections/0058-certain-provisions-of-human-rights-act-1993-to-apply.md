@@ -4,4 +4,4 @@ Sections 92Q to 92W and Part 4 of the Human Rights Act 1993 shall apply, with su
 
 ## History
 
-- Section 58 was amended, as from 1 January 2002, by section 71 Human Rights Amendment Act 2001 (2001 No 96) by substituting the words Sections 92Q to 92W for the word Sections 89 to 92, and by by substituting the expression 92E for the expression 83.
+- Section 58: amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).

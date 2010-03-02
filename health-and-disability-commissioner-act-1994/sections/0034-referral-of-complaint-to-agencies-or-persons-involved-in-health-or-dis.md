@@ -4,11 +4,11 @@
 
   - **(a)** to the appropriate authority if it appears from the complaint that the competence of a health practitioner or his or her fitness to practise or the appropriateness of his or her conduct may be in doubt; or
 
-  - **(b)** to the Accident Compensation Corporation if it appears from the complaint that the aggrieved person may be entitled to cover under the Injury Prevention, Rehabilitation, and Compensation Act 2001; or
+  - **(b)** to the Accident Compensation Corporation if it appears from the complaint that the aggrieved person may be entitled to cover under the Accident Compensation Act 2001; or
 
   - **(c)** to the Director-General of Health if it appears from the complaint that failures or inadequacies in the systems or practices of the health care provider or the disability services provider concerned may harm the health or safety of members of the public; or
 
-  - **(d)** to the health care provider or the disability services provider to whom a complaint relates if the complaint does not raise questions about the health or safety of members of the public and can, in the Commissioner's opinion, be appropriately resolved by the provider.
+  - **(d)** to the health care provider or the disability services provider to whom a complaint relates if the complaint does not raise questions about the health or safety of members of the public and can, in the Commissioner’s opinion, be appropriately resolved by the provider.
 
 - **(2)** At any time before or after referring a complaint, in whole or in part, to an agency or person mentioned in subsection (1), the Commissioner may consult with that agency or person as to the most appropriate means of dealing with the complaint.
 
@@ -20,4 +20,5 @@
 
 ## History
 
-- Sections 31 to 45 were substituted, as from 18 September 2004, by section 9 Health and Disability Commissioner Amendment Act 2003 (2003 No 49). *See* section 22 of that Act as to the transitional provisions.
+- Section 34: substituted, on 18 September 2004, by section 9 of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
+- Section 34(1)(b): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).

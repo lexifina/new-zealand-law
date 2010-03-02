@@ -2,7 +2,7 @@
 
 - **(1)** At any time after completing a preliminary assessment of a complaint (whether or not the Commissioner is investigating, or continuing to investigate, the complaint himself or herself), the Commissioner may, at his or her discretion, decide to take no action or, as the case may require, no further action on the complaint if the Commissioner considers that, having regard to all the circumstances of the case, any action or further action is unnecessary or inappropriate.
 
-- **(2)** The Commissioner's consideration under subsection (1) may, in particular, take into account any of the following matters:
+- **(2)** The Commissioner’s consideration under subsection (1) may, in particular, take into account any of the following matters:
 
   - **(a)** the length of time that has elapsed between the date when the subject matter of the complaint arose and the date when the complaint was made:
 
@@ -28,4 +28,4 @@
 
 ## History
 
-- Sections 31 to 45 were substituted, as from 18 September 2004, by section 9 Health and Disability Commissioner Amendment Act 2003 (2003 No 49). *See* section 22 of that Act as to the transitional provisions.
+- Section 38: substituted, on 18 September 2004, by section 9 of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).

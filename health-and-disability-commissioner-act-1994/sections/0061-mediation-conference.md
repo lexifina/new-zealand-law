@@ -4,22 +4,22 @@
 
 - **(2)** Any such conference may be called by a notice in writing signed by the Commissioner notifying the date, time, and place of the conference.
 
-- **(3)** In addition to the parties or their representatives, the Commissioner may also invite to attend the conference any other person whose attendance would in the Commissioner's opinion be likely to assist in resolving the matter by agreement between the parties.
+- **(3)** In addition to the parties or their representatives, the Commissioner may also invite to attend the conference any other person whose attendance would in the Commissioner’s opinion be likely to assist in resolving the matter by agreement between the parties.
 
 - **(4)** There may be paid, out of the funds of the Commissioner,—
 
-  - **(a)** To each party or to the representatives of each party, to the number determined by the Commissioner as being necessary to enable that party to be adequately represented, attending any conference called under this section; and
+  - **(a)** to each party or to the representatives of each party, to the number determined by the Commissioner as being necessary to enable that party to be adequately represented, attending any conference called under this section; and
 
-  - **(b)** To any person (other than the Commissioner) attending any conference pursuant to subsection (3) of this section,—
+  - **(b)** to any person (other than the Commissioner) attending any conference pursuant to subsection (3),—
 
-  fees, allowances, and expenses as if the parties or their representatives and those persons were witnesses in a Court, and, for that purpose,—
+  fees, allowances, and expenses as if the parties or their representatives and those persons were witnesses in a court, and, for that purpose,—
 
-  - **(c)** The provisions of any regulations in that behalf under the Summary Proceedings Act 1957 shall apply accordingly; and
+  - **(c)** the provisions of any regulations in that behalf under the Summary Proceedings Act 1957 shall apply accordingly; and
 
-  - **(d)** The Commissioner shall have the powers of a Court under any such regulations to fix or disallow, in whole or in part, or to increase, any amounts payable under the regulations.
+  - **(d)** the Commissioner shall have the powers of a court under any such regulations to fix or disallow, in whole or in part, or to increase, any amounts payable under the regulations.
 
-- **(5)** No evidence shall be admissible in any Court, or before any person acting judicially, of any information, statement, or admission disclosed or made to any person in the course of a conference called under this section.
+- **(5)** No evidence shall be admissible in any court, or before any person acting judicially, of any information, statement, or admission disclosed or made to any person in the course of a conference called under this section.
 
 ## History
 
-- Subsection (1) was amended, as from 18 September 2004, by section 17 Health and Disability Commissioner Amendment Act 2003 (2003 No 49) by substituting the words of a complaint made to, or an investigation by, for the words of an investigation by. *See* section 22 of that Act as to the transitional provisions.
+- Section 61(1): amended, on 18 September 2004, by section 17 of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
