@@ -86,7 +86,7 @@
 
     - **(iii)** the Commissioner considers is not undesirable to disclose and is reasonably necessary for the purposes specified in sections 280K and 280L of the Customs and Excise Act 1996:
 
-  - **(g)** communicating to any authorised person under section 62 of the Student Loan Scheme Act 1992 any information required for the purpose specified in subsection (2), (2AA), or (2A of that section:
+  - **(g)** communicating to any authorised person under section 62 of the Student Loan Scheme Act 1992 any information required for the purpose specified in subsection (2) or (2A) of that section:
 
   - **(gb)** communicating to the chief executive of the New Zealand Customs Service under section 62A of the Student Loan Scheme Act 1992 any information specified in subsection (2) of that section for the purpose set out in subsection (1) of that section.
 
@@ -180,6 +180,7 @@
 - Section 81(4)(fa): inserted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 81(4)(fb): inserted, on 1 November 2006, by section 71 Charities Act 2005 (2005 No 39).
 - Section 81(4)(fc): inserted, on 8 August 2008, by section 220(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 81(4)(g): amended, on 7 March 2010, by section 29 of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 - Section 81(4)(g): amended, on 26 November 1998, by section 27 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 81(4)(g): amended, on 15 December 2000, by section 16 of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96).
 - Section 81(4)(gb): inserted, on 28 March 2007, by section 44(3) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

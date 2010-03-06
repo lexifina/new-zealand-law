@@ -88,11 +88,11 @@
 
   - **(f)** or the person with whom the natural person lives in a marriage, civil union, or de facto relationship, is not paid by the chief executive of the administering department a family assistance credit for which the amount of family credit abatement under section MD 13 of the Income Tax Act 2007 is greater than zero; and
 
-  - **(g)** is a person who has a nil IRD loan balance on the last day of the tax year; and
+  - **(g)** is a person who has a nil IRD loan balance on the last day of the tax year
 
-  - **(h)** is not eligible to receive a full interest write-off under section 38B of the Student Loan Scheme Act 1992; and
+  - **(h)**
 
-  - **(i)** is not eligible to receive a base interest write-off or reduction under section 39 or section 40 of the Student Loan Scheme Act 1992; and
+  - **(i)**
 
   - **(j)** is a non-resident seasonal worker.
 
@@ -259,8 +259,9 @@
 - Section 33A(1)(g): substituted, by section 15 of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96).
 - Section 33A(1)(h): substituted, by section 15 of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96).
 - Section 33A(1)(g): substituted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(1)(i): inserted, by section 15 of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96).
-- Section 33A(1)(i): amended (with effect on 1 April 2008), on 6 October 2009, by section 619(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 33A(1)(g): amended, on 7 March 2010, by section 28(1) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 33A(1)(h): repealed, on 7 March 2010, by section 28(2) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 33A(1)(i): repealed, on 7 March 2010, by section 28(2) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 - Section 33A(1)(j): added (with effect on 1 April 2008), on 6 October 2009, by section 619(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 33A(2) was substituted by section 61(1) Taxation (Remedial Matters) Act 1999 (1999 No 98) with application as from the 1999-2000 income year.
 - Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
