@@ -2,17 +2,17 @@
 
 A borrower may challenge a decision by the Commissioner—
 
-- **(a)** not to grant that borrower an exemption to the 183-day requirement under section 38AE(1) or section 38AJ, on the ground that that decision is not fair and reasonable:
+- **(a)** not to grant that borrower an exemption to the 183-day requirement under section 38AE(1), 38AJ, or 38AJA, on the ground that that decision is not fair and reasonable:
 
-- **(b)** that the conditions in section 38AF, 38AG, 38AH, 38AI, or 38AJ(2) are not satisfied by that borrower, on the ground that that decision is erroneous:
+- **(b)** that the conditions in section 38AEA, 38AF, 38AG, 38AH, 38AI, 38AIA, 38AJ(2), or 38AJA(4) are not satisfied by that borrower, on the ground that that decision is erroneous:
 
-- **(c)** specifying the start and end dates for the period for which that borrower is treated as being personally present in New Zealand under section 38AE(2)(a) or section 38AJ(3)(a), on the ground that those dates are—
+- **(c)** specifying the start and end dates for the period for which that borrower is treated as being personally present in New Zealand under section 38AE(2)(a), 38AJ(3)(a), or 38AJA(5)(a), on the ground that those dates are—
 
   - **(i)** not fair and reasonable; or
 
   - **(ii)** erroneous:
 
-- **(d)** specifying the conditions that must apply or be met in order for that borrower to be treated as being personally present in New Zealand under section 38AE(2)(b) or section 38AJ(3)(b), on the ground that those conditions are—
+- **(d)** specifying the conditions that must apply or be met in order for that borrower to be treated as being personally present in New Zealand under section 38AE(2)(b), 38AJ(3)(b), or 38AJA(5)(b), on the ground that those conditions are—
 
   - **(i)** not fair and reasonable; or
 
@@ -28,5 +28,9 @@ A borrower may challenge a decision by the Commissioner—
 
 ## History
 
-- Section 65A was inserted, as from 22 December 2005, by section 13 Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* sections 17 and 18 of that Act as to the transitional provisions.
-- Paragraphs (e) and (f) were inserted, as from 28 March 2007, by section 34 Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 65A: inserted, on 22 December 2005, by section 13 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 65A(a): amended, on 7 March 2010, by section 25(1) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 65A(b): amended, on 7 March 2010, by section 25(2) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 65A(c): amended, on 7 March 2010, by section 25(3) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 65A(d): amended, on 7 March 2010, by section 25(4) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 65A(e): inserted, on 28 March 2007, by section 34 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

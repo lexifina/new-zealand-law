@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 14A was inserted, as from 1 April 2007, by section 7 Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 14A: inserted, on 1 April 2007, by section 7 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 14A(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

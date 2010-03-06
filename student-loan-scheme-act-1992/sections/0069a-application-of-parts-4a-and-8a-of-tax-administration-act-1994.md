@@ -6,4 +6,4 @@
 
 ## History
 
-- Sections 69A and 69B were inserted, as from 1 October 1996, by section 16 Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 69A: inserted, on 1 October 1996, by section 16 Student Loan Scheme Amendment Act 1996 (1996 No 63).

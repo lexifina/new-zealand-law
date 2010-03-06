@@ -26,13 +26,13 @@
 
 ## History
 
-- Sections 38AA to 38AK were inserted, as from 22 December 2005, by section 7 Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* sections 17 and 18 of that Act as to the transitional provisions.
-- The heading to section 38AJ was amended, as from 1 April 2007, by section 15(1) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting study at post-graduate or under-graduate level overseas for post-graduate study overseas.
-- Subsection (1) was amended, as from 1 April 2007, by section 15(2) Student Loan Scheme Amendment Act 2007 (2007 No 13) by inserting or under-graduate after post-graduate.
-- Subsection (2)(a) was amended, as from 1 April 2007, by section 15(3)(a) Student Loan Scheme Amendment Act 2007 (2007 No 13) by omitting post-graduate in the first place it appears.
-- Subsection (2)(a) was amended, as from 1 April 2007, by section 15(3)(b) Student Loan Scheme Amendment Act 2007 (2007 No 13) by inserting or under-graduate after post-graduate in the second place it appears.
-- Subsection (2)(b) was amended, as from 1 April 2007, by section 15(4) Student Loan Scheme Amendment Act 2007 (2007 No 13) by omitting post-graduate.
-- Subsection (2)(c) was amended, as from 1 April 2007, by section 15(5) Student Loan Scheme Amendment Act 2007 (2007 No 13) by inserting ; and.
-- Subsection (2)(d) was inserted, as from 1 April 2007, by section 15(5) Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Subsection (4) was amended, as from 1 April 2007, by section 15(6)(a) Student Loan Scheme Amendment Act 2007 (2007 No 13) by inserting or under-graduate after post-graduate.
-- Subsection (4) was amended, as from 1 April 2007, by section 15(6)(b) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting level 7, for levels.
+- Section 38AJ: inserted, on 22 December 2005, by section 7 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Heading to section 38AJ: amended, on 1 April 2007, by section 15(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38AJ(1): amended, on 1 April 2007, by section 15(2) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38AJ(2)(a): amended, on 1 April 2007, by section 15(3)(a) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38AJ(2)(a): amended, on 1 April 2007, by section 15(3)(b) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38AJ(2)(b): amended, on 1 April 2007, by section 15(4) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38AJ(2)(c): amended, on 1 April 2007, by section 15(5) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38AJ(2)(d): inserted, on 1 April 2007, by section 15(5) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38AJ(4): amended, on 1 April 2007, by section 15(6)(a) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38AJ(4); amended, on 1 April 2007, by section 15(6)(b) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

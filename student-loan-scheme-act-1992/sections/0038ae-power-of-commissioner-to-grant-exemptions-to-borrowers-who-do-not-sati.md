@@ -4,7 +4,7 @@
 
   - **(a)** the borrower was personally absent from New Zealand in the service in any capacity of the Government of New Zealand; or
 
-  - **(b)** the borrower was personally absent from New Zealand because he or she was working as a volunteer or for token payment for a charitable organisation named in regulations made under this Act (**charity**); or
+  - **(b)** the borrower was personally absent from New Zealand because he or she was working as a volunteer or for token payment for a charitable organisation that, at the time the borrower did that work, was named in regulations made under this Act (**charity**); or
 
   - **(c)** of an unexpected delay; or
 
@@ -12,7 +12,9 @@
 
   - **(e)** the borrower is required to be personally absent from New Zealand because of the borrower's employment or occupation; or
 
-  - **(f)** the borrower was personally absent from New Zealand because the borrower accompanied his or her wife or husband, civil union partner, or de facto partner (**partner**) overseas.
+  - **(f)** the borrower was personally absent from New Zealand because the borrower accompanied his or her wife or husband, civil union partner, or de facto partner (**partner**) overseas; or
+
+  - **(g)** the borrower was personally absent from New Zealand because he or she was in 1 or more of Niue, the Cook Islands, Tokelau, or the Ross Dependency.
 
 - **(2)** If the Commissioner grants an exemption under subsection (1), the Commissioner must specify either—
 
@@ -36,9 +38,19 @@
 
 - **(7)** The conditions in section 38AI apply to subsection (1)(f).
 
-- **(8)** A borrower who applies to the Commissioner under this section must supply the Commissioner with all information, and in the manner, that the Commissioner may reasonably require in order to establish whether 1 of the grounds for the grant of an exemption in subsection (1)(a) to (f) applies.
+- **(7A)** The conditions in section 38AIA apply to subsection (1)(g).
+
+- **(8)** A borrower who applies to the Commissioner under this section must supply the Commissioner with all information, and in the manner, that the Commissioner may reasonably require in order to establish whether 1 of the grounds for the grant of an exemption in subsection (1)(a) to (g) applies.
+
+- **(9)** Subsections (1)(g) and (7A) apply with effect from 31 March 2009.
 
 ## History
 
-- Sections 38AA to 38AK were inserted, as from 22 December 2005, by section 7 Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* sections 17 and 18 of that Act as to the transitional provisions.
-- Subsection (3A) was inserted, as from 1 April 2007, by section 12 Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38AE: inserted, on 22 December 2005, by section 7 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 38AE(1)(b): amended, on 7 March 2010, by section 10(1) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 38AE(1)(f): amended, on 7 March 2010, by section 10(2) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 38AE(1)(g): added, on 7 March 2010, by section 10(2) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 38AE(3A): inserted, on 1 April 2007, by section 12 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38AE(7A): inserted, on 7 March 2010, by section 10(3) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 38AE(8): amended, on 7 March 2010, by section 10(4) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 38AE(9): added, on 7 March 2010, by section 10(5) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).

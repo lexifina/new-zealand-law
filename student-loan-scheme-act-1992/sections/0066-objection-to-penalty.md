@@ -10,4 +10,4 @@ challenge the notice given to the person under section 45 of this Act.
 
 ## History
 
-- Section 66 was amended, as from 1 October 1996, by section 12 Student Loan Scheme Amendment Act 1996 (1996 No 63) by substituting the word challenge for the words object to.
+- Section 66: amended, on 1 October 1996, by section 12 of the Student Loan Scheme Amendment Act 1996 (1996 No 63).

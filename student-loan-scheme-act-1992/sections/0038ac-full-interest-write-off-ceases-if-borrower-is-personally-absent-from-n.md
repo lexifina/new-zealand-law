@@ -12,8 +12,9 @@
 
 - **(4)** A borrower who has had a 184-day absence ceases to be entitled to the full interest write-off set out in section 38AK for the first day within the 184-day absence and, subject to section 38AB, for each subsequent day.
 
-- **(5)** Subsection (4) is subject to the Commissioner granting an exemption to a borrower under section 38AE or section 38AJ.
+- **(5)** Subsection (4) is subject to the Commissioner granting an exemption to a borrower under section 38AE, 38AJ, or 38AJA.
 
 ## History
 
-- Sections 38AA to 38AK were inserted, as from 22 December 2005, by section 7 Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* sections 17 and 18 of that Act as to the transitional provisions.
+- Section 38AC: inserted, on 22 December 2005, by section 7 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 38AC(5): amended, on 7 March 2010, by section 9 of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).

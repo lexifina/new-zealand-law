@@ -10,5 +10,5 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
-- Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words that tax year for the words that income year.
+- Section 49(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 49(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

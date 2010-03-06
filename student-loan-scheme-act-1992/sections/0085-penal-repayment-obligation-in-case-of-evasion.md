@@ -4,4 +4,4 @@ If any borrower evades, or attempts to evade, or does any act with intent to eva
 
 ## History
 
-- Section 85 was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words sections 186 to 191 and section 193 of the Tax Administration Act 1994 for the words sections 420 to 424 and 426 of the Income Tax Act 1976, and by substituting the words section 188 of the Tax Administration Act 1994 for the words section 422 of the Income Tax Act 1976.
+- Section 85: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).

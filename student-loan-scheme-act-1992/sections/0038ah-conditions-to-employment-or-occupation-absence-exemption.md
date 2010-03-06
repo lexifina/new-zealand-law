@@ -16,6 +16,6 @@ An applicant under section 38AE(1)(e) must—
 
 ## History
 
-- Sections 38AA to 38AK were inserted, as from 22 December 2005, by section 7 Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* sections 17 and 18 of that Act as to the transitional provisions.
-- Paragraph (c)(i) was substituted, as from 28 March 2007, by section 14(1) Student Loan Scheme Amendment Act 2007 (2007 No 13). *See* section 14(2) of that Act for the requirement of paragraph (c)(i) applying to a borrower.
+- Section 38AH: inserted, on 22 December 2005, by section 7 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 38AH paragraph (c)(i): substituted, on 28 March 2007, by section 14(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 38AH(c)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

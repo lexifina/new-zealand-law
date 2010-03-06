@@ -8,10 +8,11 @@
 
     - **(i)** is personally present in New Zealand in accordance with the requirements of sections 38AB to 38AD; or
 
-    - **(ii)** is treated as being personally present in New Zealand under section 38AB(2) or section 38AE(2) or section 38AJ(3); and
+    - **(ii)** is treated as being personally present in New Zealand under section 38AB(2), 38AE(2), 38AJ(3), or 38AJA(5); and
 
   - **(b)** does not apply to the days on which a borrower is personally present in New Zealand but is treated as being personally absent from New Zealand under section 38AC(2).
 
 ## History
 
-- Sections 38AA to 38AK were inserted, as from 22 December 2005, by section 7 Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* sections 17 and 18 of that Act as to the transitional provisions.
+- Section 38AK: inserted, on 22 December 2005, by section 7 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 38AK(2)(a)(ii): amended, on 7 March 2010, by section 15 of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).

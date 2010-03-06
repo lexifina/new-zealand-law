@@ -2,7 +2,7 @@
 
 - **(1)** A borrower may apply to the Commissioner for 1 or more of the following:
 
-  - **(a)** hardship relief for the tax year immediately prior to the current tax year:
+  - **(a)** hardship relief for any tax year prior to the current tax year:
 
   - **(b)** hardship relief for the current tax year:
 
@@ -22,4 +22,5 @@
 
 ## History
 
-- Sections 54 and 55 were substituted, as from 1 April 2007, by section 27 Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 54: substituted, on 1 April 2007, by section 27of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 54(1)(a): substituted, on 7 March 2010, by section 19 of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).

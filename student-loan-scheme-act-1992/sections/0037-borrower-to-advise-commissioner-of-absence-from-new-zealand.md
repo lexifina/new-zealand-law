@@ -20,10 +20,10 @@
 
 ## History
 
-- Subsection (1) was amended, as from 22 December 2005, by section 4(1) Student Loan Scheme Amendment Act 2005 (2005 No 122) by adding ; and. *See* sections 17 and 18 of that Act as to the transitional provisions.
-- Subsection (1) was amended, as from 1 April 2007, by section 11(1) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting 6 for 3.
-- Subsection (1)(b) was amended, as from 1 April 2007, by section 11(2) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting overseas based for non-resident.
-- Subsection (1)(c) was inserted, as from 22 December 2005, by section 4(1) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* sections 17 and 18 of that Act as to the transitional provisions.
-- Subsection (2) was substituted, as from 22 December 2005, by section 4(2) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* sections 17 and 18 of that Act as to the transitional provisions.
-- Subsection (2) was amended, as from 1 April 2007, by section 11(3) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting 6 for 3.
-- Subsection (3) was repealed, as from 22 December 2005, by section 4(2) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* sections 17 and 18 of that Act as to the transitional provisions.
+- Section 37(1): amended, on 22 December 2005, by section 4(1) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 37(1): amended, on 1 April 2007, by section 11(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 37(1)(b): amended, on 1 April 2007, by section 11(2) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 37(1)(c): inserted, on 22 December 2005, by section 4(1) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 37(2): substituted, on 22 December 2005, by section 4(2) of the Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* sections 17 and 18 of that Act as to the transitional provisions.
+- Section 32(2): amended, on 1 April 2007, by section 11(3) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 32(3): repealed, on 22 December 2005, by section 4(2) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).

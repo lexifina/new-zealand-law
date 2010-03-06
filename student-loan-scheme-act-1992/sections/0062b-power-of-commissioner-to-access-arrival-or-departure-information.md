@@ -4,4 +4,4 @@ In accordance with, and for the purpose set out in, section 280I of the Customs 
 
 ## History
 
-- Sections 62A and 62B were inserted, as from 28 March 2007, by section 33 Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 62B: inserted, on 28 March 2007, by section 33 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

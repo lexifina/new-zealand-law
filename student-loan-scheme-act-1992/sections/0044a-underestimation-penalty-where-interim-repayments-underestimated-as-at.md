@@ -40,17 +40,18 @@
 
 ## History
 
-- Section 44A was inserted by section 5 Student Loan Scheme Amendment Act 1997 (1997 No 79) with application as from the 1998-99 income year.
-- Subsection (1) (that part before paragraph (a)) was amended by section 9(1)(a) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) by inserting the word interim before the word repayment with application to estimated interim repayment obligations arising as from the 1998-99 income year.
-- Subsection (1)(a) was amended by section 9(1)(b) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) by inserting the word residual before the word repayment where it first appears with application to estimated interim repayment obligations arising as from the 1998-99 income year.
-- Subsection (1)(a) was amended by section 9(1)(c) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) by inserting the word interim before the word repayment where it secondly appears with application to estimated interim repayment obligations arising as from the 1998-99 income year.
-- Subsection (1)(b) was amended by section 9(1)(d) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) by inserting the word residual before the word repayment with application to estimated interim repayment obligations arising as from the 1998-99 income year.
-- Subsection (1)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
-- Subsection (2) item a was amended by section 9(2) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) by inserting the word residual before the word repayment with application to estimated interim repayment obligations arising as from the 1998-99 income year.
-- Subsections (2) and (3) were amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year wherever they appear.
-- Subsection (3) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
-- Subsection (3) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994 in both places they appear.
+- Section 44A: inserted, by section 5 of the Student Loan Scheme Amendment Act 1997 (1997 No 79) with application as from the 1998-99 income year.
+- Section 44A(1) (that part before paragraph (a)): amended by section 9(1)(a) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124).
+- Section 44A(1)(a): amended by section 9(1)(b) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124).
+- Section 44A(1)(a): amended, by section 9(1)(c) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124).
+- Section 44A(1)(b): amended, by section 9(1)(d) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124).
+- Section 44A(1)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 44A(2) item a: amended by section 9(2) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124).
+- Section 44A(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 44A(3): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 44A(3): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 44A(3): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 44A(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 44A(3)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (4) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words schedule 13, part A, of the Income Tax Act 2004 for the words Schedule 13 Part A of the Income Tax Act 1994 wherever they appear.
+- Section 44A(4): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 44A(4)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

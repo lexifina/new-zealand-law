@@ -10,5 +10,5 @@
 
 ## History
 
-- Subsection 26 was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year wherever they appear.
-- Subsection (4) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words net income for for the words income derived in with application as from 1 April 1997.
+- Section 26 was amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 26(4): amended, by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).

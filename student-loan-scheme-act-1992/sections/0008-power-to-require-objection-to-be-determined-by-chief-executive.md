@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 8 was amended, as from 19 September 2000, by section 4(1) Student Loan Scheme Amendment Act 2000 (2000 No 33) by substituting the words chief executive for the words Secretary of Education wherever they appear.
-- The heading to section 8 was amended, as from 19 September 2000, by section 4(2) Student Loan Scheme Amendment Act 2000 (2000 No 33) by substituting the words chief executive for the words Secretary of Education. *See* section 11 of that Act for transitional provisions relating to transfer of loans entered into before 31 December 1999.
+- Section 8: amended, on 19 September 2000, by section 4(1) of the Student Loan Scheme Amendment Act 2000 (2000 No 33).
+- Heading to section 8: amended, on 19 September 2000, by section 4(2) of the Student Loan Scheme Amendment Act 2000 (2000 No 33).

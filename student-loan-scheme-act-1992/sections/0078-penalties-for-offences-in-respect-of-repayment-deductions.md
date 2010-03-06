@@ -18,6 +18,6 @@
 
 ## History
 
-- Subsection (1) was repealed, as from 1 April 1997, by section 19(1)(a) Student Loan Scheme Amendment Act 1996 (1996 No 63).
-- Subsection (2) was amended, as from 1 April 1997, by section 19(1)(b) Student Loan Scheme Amendment Act 1996 (1996 No 63) by substituting the words Every borrower who commits an offence against section 77(1)(d) of this Act for the words Every person who commits an offence against section 77(1)(a) or section 77(1)(c) or section 77(1)(d) of this Act.
-- Subsection (3) was amended, as from 1 April 1997, by section 19(1)(c) Student Loan Scheme Amendment Act 1996 (1996 No 63) by substituting the words Every borrower for the words Every person.
+- Section 78(1): repealed, on 1 April 1997, by section 19(1)(a) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 78(2): amended, on 1 April 1997, by section 19(1)(b) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 78(3): amended, on 1 April 1997, by section 19(1)(c) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).

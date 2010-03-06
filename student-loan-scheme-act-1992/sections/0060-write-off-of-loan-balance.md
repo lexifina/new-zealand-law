@@ -13,4 +13,4 @@ the IRD loan balance shall be reduced to zero.
 ## History
 
 - Section 60(c): amended, on 1 October 2007, by section 30 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Paragraph (c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting tax year for income year.
+- Section 60 paragraph (c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

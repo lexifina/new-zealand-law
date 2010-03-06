@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 80 was repealed, as from 1 April 1997, by section 21 Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 80: repealed, on1 April 1997, by section 21 of the Student Loan Scheme Amendment Act 1996 (1996 No 63).

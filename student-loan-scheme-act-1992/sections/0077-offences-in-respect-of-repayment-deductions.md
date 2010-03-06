@@ -18,10 +18,11 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 April 1997, by section 18(1)(a) Student Loan Scheme Amendment Act 1996 (1996 No 63) by substituting the words every borrower commits for the words every person commits.
-- Subsection (1)(a) to (c) was repealed, as from 1 April 1997, by section 18(1)(b) Student Loan Scheme Amendment Act 1996 (1996 No 63).
-- Subsection (1)(d) was amended, as from 1 April 1997, by section 18(1)(c) Student Loan Scheme Amendment Act 1996 (1996 No 63) by omitting the words , or wilfully fails to supply information to the Commissioner as required by section 24 of this Act,.
-- Subsection (1)(d) was amended by section 11(1) Student Loan Scheme Amendment Act 2003 (2003 No 7) by inserting the words or a PAYE intermediary after the words an employer with application as from 1 April 2004.
-- Subsection (1)(e) was amended, as from 1 April 1997, by section 18(1)(d) Student Loan Scheme Amendment Act 1996 (1996 No 63) by omitting the words or negligently fails to supply information to the Commissioner as required by section 24 of this Act.
-- Subsection (1)(e) was amended by section 11(1) Student Loan Scheme Amendment Act 2003 (2003 No 7) by inserting the words or a PAYE intermediary after the words an employer with application as from 1 April 2004.
-- Subsections (2) and (3) were repealed, as from 1 April 1997, by section 18(2) Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 77(1): amended, on 1 April 1997, by section 18(1)(a) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 77(1)(a) to (c): repealed, on 1 April 1997, by section 18(1)(b) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 77(1)(d): amended, on 1 April 1997, by section 18(1)(c) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 77(1)(d): amended, by section 11(1) of the Student Loan Scheme Amendment Act 2003 (2003 No 7) with application as from 1 April 2004.
+- Section 77(1)(e): amended, on 1 April 1997, by section 18(1)(d) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 77(1)(e): amended, by section 11(1) of the Student Loan Scheme Amendment Act 2003 (2003 No 7 with application as from 1 April 2004.
+- Section 77(2) and (3) were repealed, as from 1 April 1997, by section 18(2) Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 77(2): repealed, on 1 April 1997, by section 18(2) Student Loan Scheme Amendment Act 1996 (1996 No 63).

@@ -24,5 +24,5 @@ In this Part, unless the context otherwise requires,—
 
 ## History
 
-- Section 89 was repealed, as from 1 April 2007, by section 39(2) Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by section 40 Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 89: repealed, on 1 April 2007, by section 39(2) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 89: inserted, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

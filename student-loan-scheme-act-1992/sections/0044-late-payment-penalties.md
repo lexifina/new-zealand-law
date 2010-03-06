@@ -8,7 +8,7 @@
 
   - **(c)** any part of an overseas based repayment obligation; or
 
-  - **(d)** any amount, being a loan balance or interest, that is payable as a result of a demand made under a loan contract.
+  - **(d)** any amount, being a loan balance or interest, that is payable as a result of a demand made under a loan contract; or
 
   - **(e)** any underestimation penalty imposed under section 44A.
 
@@ -38,12 +38,6 @@
 
   and includes the amount of any late payment penalty payable under this section
 
-> Amount of the default: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting tax year for income year wherever they appear.
-
-> Amount of the default: paragraph (d) of this definition was amended, as from 1 April 2007, by section 19(3)(a) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting an overseas based for a non-resident.
-
-> Amount of the default: paragraph (d) of this definition was amended, as from 1 April 2007, by section 19(3)(b) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting overseas based for non-resident in the second place it appears.
-
   **due date** means—
 
   - **(a)** for a terminal repayment obligation, the date specified in schedule 3 of the Income Tax Act 2007 or any later date specified in the notice of assessment:
@@ -56,15 +50,18 @@
 
 ## History
 
-- Subsection (2)(a) of the original section 44 was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section 140 of the Tax Administration Act 1994 for section 370 of the Income Tax Act 1976.
-- Subsection (2)(b) of the original section 44 was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section 143 of the Tax Administration Act 1994 for section 384 of the Income Tax Act 1976.
-- Subsection (2)(c) of the original section 44 was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section 187 of the Tax Administration Act 1994 for section 421 of the Income Tax Act 1976.
-- Section 44 was substituted by section 6(1) Student Loan Scheme Amendment Act 1996 (1996 No 63) with application to any amount due as from 7 February 1996.
-- Subsection (1)(c) was amended, as from 1 April 2007, by section 19(1) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting an overseas based for a non-resident.
-- Subsection (1)(e) was inserted by section 4 Student Loan Scheme Amendment Act 1997 (1997 No 79) with application as from the 1998-99 income year.
-- Subsection (2)(a) and (b) was amended, as from 1 April 2007, by section 19(2) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting 1.5% for 2%.
+- Section 44: substituted by section 6(1) of the Student Loan Scheme Amendment Act 1996 (1996 No 63) with application to any amount due as from 7 February 1996.
+- Section 44(1)(c): amended, on 1 April 2007, by section 19(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 44(1)(d): amended, on 7 March 2010, by section 17 of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 44(1)(e): inserted by section 4 of the Student Loan Scheme Amendment Act 1997 (1997 No 79) with application as from the 1998-99 income year.
+- Section 44(2)(a): amended, on 1 April 2007, by section 19(2) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 44(2)(b): amended, on 1 April 2007, by section 19(2) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 44(3) *amount of the default* paragraph (d): amended, on 1 April 2007, by section 19(3)(a) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 44(3) *amount of the default* paragraph (d): amended, on 1 April 2007, by section 19(3)(b) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 44(3) *amount of the default*: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 44(3) *due date* paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 44(3) *due date* paragraph (a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 44(3) *due date* paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Due date: paragraphs (a) and (b) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting schedule 13 of the Income Tax Act 2004 for Schedule 13 to the Income Tax Act 1994 wherever it appears.
-- Due date: paragraph (d) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting tax year for income year.
-- Due date: paragraph (d) of this definition was amended, as from 1 April 2007, by section 19(4) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting an overseas based for a non-resident.
+- Section 44(3) *due date* paragraph (b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 44(3) *due date* paragraph (d): amended, on 1 April 2007, by section 19(4) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 44(3) *due date* paragraph (d): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

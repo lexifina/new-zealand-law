@@ -48,21 +48,21 @@
 
 ## History
 
-- Subsection (1) was amended, as from 19 September 2000, by section 9(1)(a) Student Loan Scheme Amendment Act 2000 (2000 No 33) by substituting chief executive for Secretary of Education.
-- Subsection (1A) was inserted by section 11(1) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
-- Subsection (1A) was amended, as from 1 April 2007, by section 32(1) Student Loan Scheme Amendment Act 2007 (2007 No 13) by omitting subsection (2)(ab) and.
-- Subsection (2) was substituted, as from 26 November 1998, by section 2(1) Student Loan Scheme Amendment Act (No 3) 1998 (1998 No 108).
-- Subsection (2) was amended, as from 19 September 2000, by section 9(1)(a) Student Loan Scheme Amendment Act 2000 (2000 No 33) by substituting chief executive for Secretary of Education.
-- Subsection (2)(ab) was inserted by section 11(2) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
-- Subsection (2)(ab) was repealed, as from 1 April 2007, by section 32(2) Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Subsection (2AA) was inserted by section 11(3) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
-- Subsection (2AA) was repealed, as from 1 April 2007, by section 32(3) Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Subsection (2A) was inserted, as from 26 November 1998, by section 2(1) Student Loan Scheme Amendment Act (No 3) 1998 (1998 No 108).
-- Subsection (2A) was amended, as from 19 September 2000, by section 9(1)(a) Student Loan Scheme Amendment Act 2000 (2000 No 33) by substituting chief executive for Secretary of Education.
-- Subsection (2A) was amended, as from 19 September 2000, by section 9(1)(b) Student Loan Scheme Amendment Act 2000 by substituting specified department for Ministry of Education.
-- Subsection (4) was amended, as from 19 September 2000, by section 9(1)(a) Student Loan Scheme Amendment Act 2000 (2000 No 33) by substituting chief executive for Secretary of Education.
-- Subsection (4) was amended, as from 19 September 2000, by section 9(1)(b) Student Loan Scheme Amendment Act 2000 by substituting specified department for Ministry of Education.
-- Subsection (5) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section 82(5)(g) of the Tax Administration Act 1994 for section 13(4)(bc) of the Inland Revenue Department Act 1974.
-- Subsection (5) was amended, as from 1 April 1995, by section 2(2) Student Loan Scheme Amendment Act (No 3) 1998 (1998 No 108) by substituting section 81(4)(g) for section 82(5)(g).
-- Subsection (5) was amended, as from 19 September 2000, by section 9(1)(a) Student Loan Scheme Amendment Act 2000 (2000 No 33) by substituting chief executive for Secretary of Education.
-- Subsection (6) was inserted, as from 19 September 2000, by section 9(2) Student Loan Scheme Amendment Act 2000 (2000 No 33).
+- Section 62(1): amended, on 19 September 2000, by section 9(1)(a) of the Student Loan Scheme Amendment Act 2000 (2000 No 33).
+- Section 62(1A): inserted, by section 11(1) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
+- Section 62(1A): amended, on 1 April 2007, by section 32(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 62(2): substituted, on 26 November 1998, by section 2(1) of the Student Loan Scheme Amendment Act (No 3) 1998 (1998 No 108).
+- Section 62(2): amended, on 19 September 2000, by section 9(1)(a) of the Student Loan Scheme Amendment Act 2000 (2000 No 33).
+- Section 62(2)(ab): inserted by section 11(2) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
+- Section 62(2)(ab): repealed, on 1 April 2007, by section 32(2) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 62(2AA): inserted, by section 11(3) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
+- Section 62(2AA): repealed, on 1 April 2007, by section 32(3) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 62(2A): inserted, on 26 November 1998, by section 2(1) of the Student Loan Scheme Amendment Act (No 3) 1998 (1998 No 108).
+- Section 62(2A): amended, on 19 September 2000, by section 9(1)(a) of the Student Loan Scheme Amendment Act 2000 (2000 No 33).
+- Section 62(2A): amended, on 19 September 2000, by section 9(1)(b) of the Student Loan Scheme Amendment Act 2000.
+- Section 62(4): amended, onm 19 September 2000, by section 9(1)(a) of the Student Loan Scheme Amendment Act 2000 (2000 No 33).
+- Section 62(4): amended, on 19 September 2000, by section 9(1)(b) of the Student Loan Scheme Amendment Act 2000.
+- Section 62(5): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 62(5): amended, on 1 April 1995, by section 2(2) of the Student Loan Scheme Amendment Act (No 3) 1998 (1998 No 108).
+- Section 62(5): amended, on 19 September 2000, by section 9(1)(a) of the Student Loan Scheme Amendment Act 2000 (2000 No 33).
+- Section 62(6): inserted, on 19 September 2000, by section 9(2) Student Loan Scheme Amendment Act 2000 (2000 No 33).

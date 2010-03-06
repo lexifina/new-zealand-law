@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 29 was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year wherever they appear.
+- Section 29: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

@@ -14,7 +14,7 @@ where—
 
 ## History
 
-- The heading to section 61 was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting tax year for income year.
-- Section 61 was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting net for assessable with application as from 1 April 1997.
-- Section 61 was amended by section 10 Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) by inserting, after the formula in paragraph (b), ; and and by inserting paragraph (c), with application as from the income year commencing on 1 April 2000.
-- Section 61 was substituted, as from 1 April 2007, by section 31 Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Heading to section 61: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 61: amended, by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
+- Section 61: amended, by section 10 of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
+- Section 61: substituted, on 1 April 2007, by section 31 Student Loan Scheme Amendment Act 2007 (2007 No 13).

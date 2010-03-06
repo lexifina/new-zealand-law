@@ -20,6 +20,7 @@
 
 ## History
 
-- Subsection (1) was amended, as from 28 March 2007, by section 26(1) Student Loan Scheme Amendment Act 2007 (2007 No 13) by omitting in writing.
-- Subsections (1A) and (1B) were inserted, as from 28 March 2007, by section 26(2) Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Subsection (4) was inserted, as from 1 April 1997, by section 8 Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 53(1): amended, on 28 March 2007, by section 26(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 53(1A): inserted, on 28 March 2007, by section 26(2) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 53(B): inserted, on 28 March 2007, by section 26(2) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 53(4): inserted, on 1 April 1997, by section 8 of the Student Loan Scheme Amendment Act 1996 (1996 No 63).

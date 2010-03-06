@@ -10,4 +10,4 @@ The chief executive may extend—
 
 ## History
 
-- Section 10 was amended, as from 19 September 2000, by section 6 Student Loan Scheme Amendment Act 2000 (2000 No 33) by substituting the words chief executive for the words Secretary of Education. *See* section 11 Student Loan Scheme Amendment Act 2000 (2000 No 33) for the transitional provisions relating to transfer of loans entered into before 31 December 1999.
+- Section 10: amended, on 19 September 2000, by section 6 of the Student Loan Scheme Amendment Act 2000 (2000 No 33).

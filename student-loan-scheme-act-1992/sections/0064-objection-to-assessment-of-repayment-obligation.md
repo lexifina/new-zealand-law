@@ -4,4 +4,4 @@ Any borrower whose repayment obligation has been assessed under Part 2 or Part 3
 
 ## History
 
-- Section 64 was amended, as from 1 October 1996, by section 10 Student Loan Scheme Amendment Act 1996 (1996 No 63) by substituting the word challenge for the words object to.
+- Section 64: amended, on 1 October 1996, by section 10 of the Student Loan Scheme Amendment Act 1996 (1996 No 63).

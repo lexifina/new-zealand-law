@@ -40,16 +40,17 @@
 
 ## History
 
-- Subsection (1)(a) was amended, as from 1 April 1997, by section 20(1)(a) Student Loan Scheme Amendment Act 1996 (1996 No 63) by substituting the words Being a borrower, wilfully for the words Wilfully.
-- Subsection (1)(b) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section 157 of the Tax Administration Act 1994 for the words section 400 of the Income Tax Act 1976.
-- Subsection (1)(b) and (c) was repealed, as from 1 April 1997, by section 20(1)(b) Student Loan Scheme Amendment Act 1996 (1996 No 63).
-- Subsection (1)(d) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section 157 of the Tax Administration Act 1994 for the words section 400 of the Income Tax Act 1976.
-- Subsection (1)(d) was repealed, as from 1 April 1997, by section 20(1)(b) Student Loan Scheme Amendment Act 1996 (1996 No 63).
-- Subsection (1)(e) was amended, as from 1 April 1997, by section 20(1)(c) Student Loan Scheme Amendment Act 1996 (1996 No 63) by substituting the words any borrower for the words any person.
-- Subsection (3)(a) was amended, as from 1 April 1997, by section 20(2)(a) Student Loan Scheme Amendment Act 1996 (1996 No 63) by inserting the words Being a borrower,.
-- Subsection (3)(b) was amended, as from 1 April 1997, by section 20(2)(b) Student Loan Scheme Amendment Act 1996 (1996 No 63) by inserting the words Being a borrower,. It was further amended by section 20(2)(c) of the same Act by omitting the words own or any other person's.
-- Subsection (3)(c) was amended, as from 1 April 1997, by section 20(2)(d) Student Loan Scheme Amendment Act 1996 (1996 No 63) by inserting the words Being a borrower,.
-- Subsection (3)(d) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section 157 of the Tax Administration Act 1994 for the words section 400 of the Income Tax Act 1976.
-- Subsection (3)(d) was repealed, as from 1 April 1997, by section 20(2)(e) Student Loan Scheme Amendment Act 1996 (1996 No 63).
-- Subsection (3)(e) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section 157 of the Tax Administration Act 1994 for the words section 400 of the Income Tax Act 1976.
-- Subsection (3)(e) was repealed, as from 1 April 1997, by section 20(2)(e) Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(1)(a): amended, on 1 April 1997, by section 20(1)(a) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(1)(b): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 79(1)(b): repealed, on 1 April 1997, by section 20(1)(b) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(1)(c): repealed, on 1 April 1997, by section 20(1)(b) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(1)(d): amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section 157 of the Tax Administration Act 1994 for the words section 400 of the Income Tax Act 1976.
+- Section 79(1)(d): repealed, on 1 April 1997, by section 20(1)(b) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(1)(e): amended, on 1 April 1997, by section 20(1)(c) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(3)(a): amended, on 1 April 1997, by section 20(2)(a) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(3)(b): amended, on 1 April 1997, by section 20(2)(b) of Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(3)(c): amended, on 1 April 1997, by section 20(2)(d) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(3)(d): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 79(3)(d): repealed, on 1 April 1997, by section 20(2)(e) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(3)(e): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 79(3)(e): repealed, on 1 April 1997, by section 20(2)(e) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).

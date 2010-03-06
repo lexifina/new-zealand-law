@@ -20,6 +20,6 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
-- Subsection (4) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section 120 of the Tax Administration Act 1994 for the words section 34A of the Income Tax Act 1976.
-- Subsection (4) was substituted, as from 1 October 1996, by section 4 Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 42(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 42(4): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 42(4): substituted, on 1 October 1996, by section 4 of the Student Loan Scheme Amendment Act 1996 (1996 No 63).

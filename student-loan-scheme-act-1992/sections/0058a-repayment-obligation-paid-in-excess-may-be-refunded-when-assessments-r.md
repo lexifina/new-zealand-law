@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 58A was inserted, as from 22 December 2005, by section 12 Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* sections 17 and 18 of that Act as to the transitional provisions.
-- Subsection (1) was amended, as from 28 March 2007, by section 29 Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting any tax year for the tax year ending on 31 March 2006 or any prior tax year.
+- Section 58A: inserted, on 22 December 2005, by section 12 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 58A(1): amended, on 28 March 2007, by section 29 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

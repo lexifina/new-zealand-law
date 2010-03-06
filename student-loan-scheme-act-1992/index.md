@@ -30,7 +30,7 @@
 
 ### Part 2: Collection of repayments from New Zealand based borrowers
 
-> This heading was amended, as from 1 April 2007, by section 5 Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting New Zealand based borrowers for borrowers resident in New Zealand.
+> Part 2 heading: amended, on 1 April 2007, by section 5 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 - [Section 14: Repayment obligation for New Zealand based borrowers](sections/0014-repayment-obligation-for-new-zealand-based-borrowers.md)
 
@@ -47,6 +47,7 @@
 - [Section 18: Borrower's notice to employer of requirement for repayment deductions](sections/0018-borrower-s-notice-to-employer-of-requirement-for-repayment-deductions.md)
 - [Section 19: Employer or PAYE intermediary to make repayment deductions](sections/0019-employer-or-paye-intermediary-to-make-repayment-deductions.md)
 - [Section 20: Standard deduction rate](sections/0020-standard-deduction-rate.md)
+- [Section 20A: Standard deduction rate may be increased in certain circumstances](sections/0020a-standard-deduction-rate-may-be-increased-in-certain-circumstances.md)
 - [Section 21: Special deduction rates](sections/0021-special-deduction-rates.md)
 - [Section 22: Commissioner may assess amount of repayment deductions](sections/0022-commissioner-may-assess-amount-of-repayment-deductions.md)
 - [Section 23: Deductions from income-tested benefits](sections/0023-deductions-from-income-tested-benefits.md)
@@ -66,9 +67,9 @@
 
 ### Part 3: Collection of repayments from overseas based borrowers
 
-> This heading was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting *tax year* for *income year*.
+> This heading: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 
-> Part 3 (comprising sections 31 to 36) was substituted by a new Part 3 (comprising sections 31 to 36B), as from 1 April 2007, by section 10 Student Loan Scheme Amendment Act 2007 (2007 No 13). The previous headings read Collection of repayments from borrowers who are non-resident for whole or part of income year and Borrowers who are non-resident for whole of tax year.
+> Part 3 (comprising sections 31 to 36): substituted, by a new Part 3 (comprising sections 31 to 36B), as from 1 April 2007, by section 10 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 - [Section 31: Definitions used in this Part](sections/0031-definitions-used-in-this-part.md)
 - [Section 32: Overseas based borrowers are entitled to 3-year repayment holiday](sections/0032-overseas-based-borrowers-are-entitled-to-3-year-repayment-holiday.md)
@@ -83,23 +84,23 @@
 
 ### Part 4: Miscellaneous provisions applying to student loan scheme
 
-> This heading was inserted by section 6 Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96), with application as from the income year commencing on 1 April 2000.
+> Heading: inserted, by section 6 of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96), with application as from the income year commencing on 1 April 2000.
 
-> This heading was substituted, as from 22 December 2005, by section 6 Student Loan Scheme Amendment Act 2005 (2005 No 122). The heading previously read Full interest write-off. *See* sections 17 and 18 of that Act as to the transitional provisions.
+> Heading: substituted, on 22 December 2005, by section 6 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 
-> This heading was inserted, as from 22 December 2005, by section 8 Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* sections 17 and 18 of that Act as to the transitional provisions.
+> Heading: inserted, on 22 December 2005, by section 8 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 
-> This heading was repealed, as from 1 April 2007, by section 17(1) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+> Heading: repealed, on 1 April 2007, by section 17(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
-> The heading Base interest write-off was substituted for the heading Interest Reduction, as from 15 December 2000, by section 6 Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96).
+> Heading: substituted, on 15 December 2000, by section 6 of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96).
 
-> This heading was repealed, as from 1 April 2007, by section 17(1) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+> Heading: repealed, on 1 April 2007, by section 17(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
-> This heading was repealed, as from 1 April 2007, by section 17(1) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+> Heading: repealed, on 1 April 2007, by section 17(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
-> This heading was inserted, as from 22 December 2005, by section 10 Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* sections 17 and 18 of that Act as to the transitional provisions.
+> Heading: inserted, on 22 December 2005, by section 10 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 
-> This heading was repealed, as from 1 April 2007, by section 21 Student Loan Scheme Amendment Act 2007 (2007 No 13).
+> Heading: repealed, on 1 April 2007, by section 21 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 
 *Notification requirements*
@@ -119,9 +120,12 @@
 - [Section 38AG: Conditions to unplanned personal absence exemption](sections/0038ag-conditions-to-unplanned-personal-absence-exemption.md)
 - [Section 38AH: Conditions to employment or occupation absence exemption](sections/0038ah-conditions-to-employment-or-occupation-absence-exemption.md)
 - [Section 38AI: Conditions to marriage, civil union, or de facto exemption](sections/0038ai-conditions-to-marriage-civil-union-or-de-facto-exemption.md)
+- [Section 38AIA: Conditions to Niue, Cook Islands, Tokelau, and Ross Dependency exemption](sections/0038aia-conditions-to-niue-cook-islands-tokelau-and-ross-dependency-exemption.md)
 - [Section 38AJ: Power of Commissioner to grant exemption to borrowers undertaking study at post-graduate or under-graduate level overseas](sections/0038aj-power-of-commissioner-to-grant-exemption-to-borrowers-undertaking-stud.md)
+- [Section 38AJA: Power of Commissioner to grant exemption to borrowers undertaking full-time overseas study](sections/0038aja-power-of-commissioner-to-grant-exemption-to-borrowers-undertaking-full.md)
 - [Section 38AK: Terms of full interest write-off](sections/0038ak-terms-of-full-interest-write-off.md)
 - [Section 38AL: Commissioner's discretion for initial 183-day period for new borrowers](sections/0038al-commissioner-s-discretion-for-initial-183-day-period-for-new-borrowers.md)
+- [Section 38AM: Full interest write-off for quick repayment of loan balance](sections/0038am-full-interest-write-off-for-quick-repayment-of-loan-balance.md)
 
 *Full interest write-off for certain students*
 
@@ -179,15 +183,15 @@
 - [Section 52: No liability in respect of small amounts of penalty](sections/0052-no-liability-in-respect-of-small-amounts-of-penalty.md)
 - [Section 53: Relief from penalty](sections/0053-relief-from-penalty.md)
 - [Section 54: Borrowers may apply for hardship relief](sections/0054-borrowers-may-apply-for-hardship-relief.md)
-- [Section 55: Commissioner may refund or reduce amounts deducted or paid for repayment obligation](sections/0055-commissioner-may-refund-or-reduce-amounts-deducted-or-paid-for-repayme.md)
-- [Section 55A: Effect of Commissioner's decision under section 55(a)](sections/0055a-effect-of-commissioner-s-decision-under-section-55-a.md)
-- [Section 55B: Effect of Commissioner's decision under section 55(b)](sections/0055b-effect-of-commissioner-s-decision-under-section-55-b.md)
-- [Section 55C: Effect of Commissioner's decision under section 55](sections/0055c-effect-of-commissioner-s-decision-under-section-55.md)
+- [Section 55: Hardship relief for any tax year prior to current tax year](sections/0055-hardship-relief-for-any-tax-year-prior-to-current-tax-year.md)
+- [Section 55A: Hardship relief for tax year immediately prior to current tax year may include refund](sections/0055a-hardship-relief-for-tax-year-immediately-prior-to-current-tax-year-may.md)
+- [Section 55B: Hardship relief for current tax year or next tax year](sections/0055b-hardship-relief-for-current-tax-year-or-next-tax-year.md)
+- [Section 55C: Effect of Commissioner's decision under section 55, 55A, or 55B](sections/0055c-effect-of-commissioner-s-decision-under-section-55-55a-or-55b.md)
 - [Section 55D: Borrowers must inform Commissioner of change of circumstances and Commissioner may review](sections/0055d-borrowers-must-inform-commissioner-of-change-of-circumstances-and-comm.md)
 
 *Refunds*
 
-- [Section 56: Excess repayments made by residents](sections/0056-excess-repayments-made-by-residents.md)
+- [Section 56: Excess repayments made by borrowers](sections/0056-excess-repayments-made-by-borrowers.md)
 - [Section 57: Election by overseas based borrower to receive refund or to apply overpayment to loan balance](sections/0057-election-by-overseas-based-borrower-to-receive-refund-or-to-apply-over.md)
 - [Section 57A: Application of sections 57B to 57D](sections/0057a-application-of-sections-57b-to-57d.md)
 - [Section 57B: No refunds for deductions or payments made prior to 1 April 2004](sections/0057b-no-refunds-for-deductions-or-payments-made-prior-to-1-april-2004.md)
@@ -210,7 +214,7 @@
 
 ### Part 5: Challenges after transfer of loan balance to Commissioner
 
-> The heading to Part 5 was substituted, as from 1 October 1996, by section 9 Student Loan Scheme Amendment Act 1996 (1996 No 63).
+> Heading to Part 5: substituted, on 1 October 1996, by section 9 of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
 
 - [Section 64: Objection to assessment of repayment obligation](sections/0064-objection-to-assessment-of-repayment-obligation.md)
 - [Section 65: Objection to amount of interest charged](sections/0065-objection-to-amount-of-interest-charged.md)
@@ -246,14 +250,14 @@
 
 ### Part 7: Regulations and miscellaneous matters
 
-> This heading was amended, as from 28 March 2007, by section 36 Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting and miscellaneous matters for , amendments to other Acts, and transitional provisions.
+> This heading: amended, on 28 March 2007, by section 36 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 - [Section 87: Regulations](sections/0087-regulations.md)
 - [Section 88: Full interest write-offs, base interest write-offs, and interest reductions validated](sections/0088-full-interest-write-offs-base-interest-write-offs-and-interest-reducti.md)
 
 ### Part 8: 2007/08 transitional provisions for fresh start for certain borrowers
 
-> Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by section 40 Student Loan Scheme Amendment Act 2007 (2007 No 13).
+> Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112): inserted, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 - [Section 89: Interpretation](sections/0089-interpretation.md)
 

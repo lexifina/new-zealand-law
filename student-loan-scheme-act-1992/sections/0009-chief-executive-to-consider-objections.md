@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 9 was amended, as from 19 September 2000, by section 5(1) Student Loan Scheme Amendment Act 2000 (2000 No 33) by substituting the words chief executive for the words Secretary of Education. Subsection (2) was amended by section 5(2) of that Act by substituting the words chief executive's for the words Secretary of Education's. The heading of section 9 was also amended, by section 5(3) Student Loan Scheme Amendment Act 2000 (2000 No 33) by substituting the words chief executive for the words Secretary of Education. *See* section 11 Student Loan Scheme Amendment Act 2000 (2000 No 33) for the transitional provisions relating to transfer of loans entered into before 31 December 1999.
+- Section 9: amended, on 19 September 2000, by section 5(1) of the Student Loan Scheme Amendment Act 2000 (2000 No 33).

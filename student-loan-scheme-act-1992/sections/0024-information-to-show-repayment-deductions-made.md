@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended by section 6(1) Student Loan Scheme Amendment Act 2003 (2003 No 7) by inserting the words or PAYE intermediary after the words Every employer with application as from 1 April 2004.
+- Section 24(1): amended by section 6(1) of the Student Loan Scheme Amendment Act 2003 (2003 No 7).

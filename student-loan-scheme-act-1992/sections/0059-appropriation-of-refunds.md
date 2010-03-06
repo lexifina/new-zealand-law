@@ -4,4 +4,4 @@ A refund of repayment obligation or interest that has been paid in excess of the
 
 ## History
 
-- Section 59 was substituted by section 9 Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
+- Section 59: substituted by section 9 of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.

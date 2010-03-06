@@ -1,4 +1,4 @@
-# Section 56: Excess repayments made by residents
+# Section 56: Excess repayments made by borrowers
 
 - **(1)** Where for any tax year a borrower has—
 
@@ -36,10 +36,12 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year wherever they appear.
-- Subsection (1)(f) was amended by section 2(1) Student Loan Scheme Amendment Act 1998 (1998 No 8) by substituting the words and apply any amount not so credited in accordance with either subsection (1A) or (1B) for the expression ; and with application to an overpayment arising as from 1 April 1998.
-- Subsection (1)(g) was repealed by section 2(2) Student Loan Scheme Amendment Act 1998 (1998 No 8) with application to an overpayment arising as from 1 April 1998.
-- Subsections (1A) and (1B) were inserted by section 2(3) Student Loan Scheme Amendment Act 1998 (1998 No 8) with application to an overpayment arising as from 1 April 1998.
-- Subsection (2) was amended by section 2(2) Student Loan Scheme Amendment Act 1998 (1998 No 8) by substituting the expression (1A)(b) for the expression (1)(g) with application to an overpayment arising as from 1 April 1998.
-- Subsection (2A) was inserted by section 2(6) Student Loan Scheme Amendment Act 1998 (1998 No 8) with application to an overpayment arising as from 1 April 1998.
-- Subsection (2B) was inserted by section 4(1) Student Loan Scheme Amendment Act 1999 (1999 No 60) with application to amounts paid in excess of borrowers' repayment obligations that arise as from 1 April 2000.
+- Section 56 heading: amended, on 7 March 2010, by section 23 of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 56(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 56(1)(f): amended by section 2(1) of the Student Loan Scheme Amendment Act 1998 (1998 No 8) with application to an overpayment arising as from 1 April 1998.
+- Section 56(1)(g): repealed by section 2(2) of the Student Loan Scheme Amendment Act 1998 (1998 No 8) with application to an overpayment arising as from 1 April 1998.
+- Section 56(1A): inserted by section 2(3) of the Student Loan Scheme Amendment Act 1998 (1998 No 8) with application to an overpayment arising as from 1 April 1998.
+- Section 56(1B): inserted by section 2(3) of the Student Loan Scheme Amendment Act 1998 (1998 No 8) with application to an overpayment arising as from 1 April 1998.
+- Section 56(2): amended by section 2(2) of the Student Loan Scheme Amendment Act 1998 (1998 No 8) with application to an overpayment arising as from 1 April 1998.
+- Section 56(2A): inserted by section 2(6) of the Student Loan Scheme Amendment Act 1998 (1998 No 8) with application to an overpayment arising as from 1 April 1998.
+- Section 56(2B): inserted by section 4(1) of the Student Loan Scheme Amendment Act 1999 (1999 No 60) with application to amounts paid in excess of borrowers' repayment obligations that arise as from 1 April 2000.

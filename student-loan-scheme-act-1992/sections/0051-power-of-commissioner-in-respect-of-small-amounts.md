@@ -14,7 +14,7 @@
 
 - **(3)** The Commissioner may refrain from collecting payment of a repayment obligation (or part of a repayment obligation) if that repayment obligation (or part of a repayment obligation)—
 
-  - **(a)** is more than $20 but less than $333; and
+  - **(a)** is more than $20 but less than $334; and
 
   - **(b)** has not been paid by the due date (as that term is defined in section 44).
 
@@ -24,6 +24,5 @@
 
 ## History
 
-- Section 51: substituted, on 1 October 2007, by section 24 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Section 51 was amended by section 9(1) Student Loan Scheme Amendment Act 2003 (2003 No 7) by inserting or a PAYE intermediary after an employer in both places it occurs with application as from 1 April 2004.
-- Paragraph (a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting tax year for income year.
+- Section 51: substituted, on 1 October 2007, by section 24 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 51(3)(a): amended, on 7 March 2010, by section 18 of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).

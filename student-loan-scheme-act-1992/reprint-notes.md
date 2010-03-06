@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Student Loan Scheme Act 1992.
-It incorporates all the amendments to Act as at 8 December 2009.
+It incorporates all the amendments to Act as at 7 March 2010.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order.
@@ -25,6 +25,8 @@ This eprint has not been officialised.
 For more information about officialisation, please *see* Making online legislation official under Status of legislation on this site in the About section of this website.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
+
+Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010
 
 Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): section 168
 

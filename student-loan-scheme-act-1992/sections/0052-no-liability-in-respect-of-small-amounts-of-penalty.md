@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (3) was inserted, as from 1 April 1997, by section 7 Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 52(3): inserted, on 1 April 1997, by section 7 of the Student Loan Scheme Amendment Act 1996 (1996 No 63).

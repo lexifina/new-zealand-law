@@ -16,7 +16,7 @@
 
 ## History
 
-- The heading to section 57 was amended, as from 1 April 2007, by section 28(1) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting overseas based borrower for non-resident.
-- Subsection (1) was amended, as from 1 April 2007, by section 28(2) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting overseas based for non-resident in each place it appears.
-- Subsection (1)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting tax year for income year.
-- Subsection (2A) was inserted by section 6 Student Loan Scheme Amendment Act (No 2) 1998 (1998 No 105) with application to amounts paid in excess of borrowers' repayment obligations arising as from 1 April 2000.
+- Heading to section 57: amended, on 1 April 2007, by section 28(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 57(1): amended, on 1 April 2007, by section 28(2) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 57(1)(a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 57(2A): inserted by section 6 of the Student Loan Scheme Amendment Act (No 2) 1998 (1998 No 105) with application to amounts paid in excess of borrowers' repayment obligations arising as from 1 April 2000.

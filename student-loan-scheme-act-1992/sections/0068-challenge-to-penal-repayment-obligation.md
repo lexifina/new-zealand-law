@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 68 was substituted, as from 1 October 1996, by section 14 Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 68: substituted, on 1 October 1996, by section 14 Student Loan Scheme Amendment Act 1996 (1996 No 63).

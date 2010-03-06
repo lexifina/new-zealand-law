@@ -10,6 +10,7 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting tax year for income year wherever they appear.
-- Subsection (2) was amended, as from 1 October 1996, by section 5 Student Loan Scheme Amendment Act 1996 (1996 No 63) by substituting by proceedings under Part 8A of the Tax Administration Act 1994 for on objection.
-- Subsections (3) and (4) were inserted, as from 28 March 2007, by section 18 Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 43(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 43(2): amended, on 1 October 1996, by section 5 of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 43(3): inserted, on 28 March 2007, by section 18 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 43(4): inserted, on 28 March 2007, by section 18 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

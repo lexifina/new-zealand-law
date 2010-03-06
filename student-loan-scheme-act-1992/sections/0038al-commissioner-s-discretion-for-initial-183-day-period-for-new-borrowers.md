@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 38AL was inserted, as from 28 March 2007, by section 16 Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38AL: inserted, on 28 March 2007, by section 16 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

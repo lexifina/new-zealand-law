@@ -42,6 +42,6 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting a tax year for an income year.
-- Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting tax year for income year.
-- Part 3 (comprising sections 31 to 36) was substituted by a new Part 3 (comprising sections 31 to 36B), as from 1 April 2007, by section 10 Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 34(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 34(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Part 3 (comprising sections 31 to 36): substituted, by a new Part 3 (comprising sections 31 to 36B), on 1 April 2007, by section 10 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

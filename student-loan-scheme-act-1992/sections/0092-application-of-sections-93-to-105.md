@@ -10,7 +10,7 @@
 
 ## History
 
-- Section 92(2) was repealed, as from 1 April 1993, by section 3(2)(d) Inland Revenue Department Amendment Act 1993 (1993 No 11).
-- Section 92(3) was repealed, as from 1 April 1993, by section 3(2)(d) Inland Revenue Department Amendment Act 1993 (1993 No 11).
-- Sections 91 to 95 were repealed, as from 1 April 1995, by section YB 3(1) Income Tax Act 1994 (1994 No 164). *See* section YB 5 as to the transitional provisions. It appears that the preceding heading Amendments to the Inland Revenue Department Act 1974 should also have been repealed.
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by section 40 Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 92(2): repealed, on 1 April 1993, by section 3(2)(d) of the Inland Revenue Department Amendment Act 1993 (1993 No 11).
+- Section 92(3): repealed, on 1 April 1993, by section 3(2)(d) of the Inland Revenue Department Amendment Act 1993 (1993 No 11).
+- Section 92: repealed, on 1 April 1995, by section YB 3(1) of the Income Tax Act 1994 (1994 No 164).
+- Section 92: inserted, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

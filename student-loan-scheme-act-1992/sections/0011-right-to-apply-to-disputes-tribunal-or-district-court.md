@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 19 September 2000, by section 7 Student Loan Scheme Amendment Act 2000 (2000 No 33) by substituting the words chief executive for wherever the words Secretary of Education occured. *See* section 11 Student Loan Scheme Amendment Act 2000 (2000 No 33) for the transitional provisions relating to transfer of loans entered into before 31 December 1999.
+- Section 11(1): amended, on 19 September 2000, by section 7 of the Student Loan Scheme Amendment Act 2000 (2000 No 33).
