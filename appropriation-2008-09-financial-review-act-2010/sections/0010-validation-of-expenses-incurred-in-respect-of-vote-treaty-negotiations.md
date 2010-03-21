@@ -1,0 +1,5 @@
+# Section 10: Validation of expenses incurred in respect of Vote Treaty Negotiations
+
+- **(1)** The incurring of expenses by the Ministry of Justice in the circumstances set out in subsection (2) is validated.
+
+- **(2)** The circumstances are that for the financial year ended 30 June 2008, the Ministry of Justice incurred expenses of $1,026,000 outside the scope of the existing appropriation Historical Treaty of Waitangi Settlements in Vote Treaty Negotiations.
