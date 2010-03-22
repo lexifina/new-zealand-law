@@ -14,12 +14,14 @@
 - [Section 5: Interpretation](sections/0005-interpretation.md)
 - [Section 6: This Act binds the Crown](sections/0006-this-act-binds-the-crown.md)
 
-*Judicial Conduct Commissioner*
+*Judicial Conduct Commissioner and Deputy Judicial Conduct Commissioner*
 
 - [Section 7: Judicial Conduct Commissioner](sections/0007-judicial-conduct-commissioner.md)
-- [Section 8: Functions and powers](sections/0008-functions-and-powers.md)
+- [Section 8: Functions and powers of Commissioner](sections/0008-functions-and-powers-of-commissioner.md)
+- [Section 8A: Deputy Judicial Conduct Commissioner](sections/0008a-deputy-judicial-conduct-commissioner.md)
+- [Section 8B: Function and powers of Deputy Commissioner](sections/0008b-function-and-powers-of-deputy-commissioner.md)
 - [Section 9: Duty to act independently](sections/0009-duty-to-act-independently.md)
-- [Section 10: Other provisions relating to Commissioner](sections/0010-other-provisions-relating-to-commissioner.md)
+- [Section 10: Other provisions relating to Commissioner and Deputy Commissioner](sections/0010-other-provisions-relating-to-commissioner-and-deputy-commissioner.md)
 
 *Complaints about Judges*
 
@@ -28,6 +30,7 @@
 - [Section 13: How to complain](sections/0013-how-to-complain.md)
 - [Section 14: Commissioner must acknowledge complaint and deal with it promptly](sections/0014-commissioner-must-acknowledge-complaint-and-deal-with-it-promptly.md)
 - [Section 15: Commissioner must conduct preliminary examination](sections/0015-commissioner-must-conduct-preliminary-examination.md)
+- [Section 15A: Commissioner’s power in certain circumstances to take no further action in respect of complaints](sections/0015a-commissioners-power-in-certain-circumstances-to-take-no-further-action.md)
 - [Section 16: Commissioner must dismiss complaints that fail to meet required threshold](sections/0016-commissioner-must-dismiss-complaints-that-fail-to-meet-required-thresh.md)
 - [Section 17: Commissioner's power to refer complaints to Head of Bench](sections/0017-commissioner-s-power-to-refer-complaints-to-head-of-bench.md)
 - [Section 18: Commissioner's power to recommend that Attorney-General appoint Judicial Conduct Panel](sections/0018-commissioner-s-power-to-recommend-that-attorney-general-appoint-judici.md)
@@ -52,7 +55,11 @@
 - [Section 34: Attorney-General's power to take steps independently of this Act if Judge convicted of serious offence](sections/0034-attorney-general-s-power-to-take-steps-independently-of-this-act-if-ju.md)
 - [Section 35: Official Information Act 1982 amended](sections/0035-official-information-act-1982-amended.md)
 
+*Savings provision*
+
+- [Section 36: Amendments do not apply to certain complaints](sections/0036-amendments-do-not-apply-to-certain-complaints.md)
+
 ### Schedules
 
-- [Schedule 1: Overview of process for Judicial Conduct Commissioner and Judicial Conduct Panel](schedules/0001-overview-of-process-for-judicial-conduct-commissioner-and-judicial-con.md)
+- [Schedule 1: Overview of process forJudicial Conduct Commissionerand Judicial Conduct Panel](schedules/0001-overview-of-process-forjudicial-conduct-commissionerand-judicial-condu.md)
 - [Schedule 2: Provisions relating to Judicial Conduct Commissioner and members of Judicial Conduct Panel](schedules/0002-provisions-relating-to-judicial-conduct-commissioner-and-members-of-ju/index.md)
