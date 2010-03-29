@@ -42,6 +42,7 @@
 - [Section 27: Purchase of coastal permits by the Crown](sections/0027-purchase-of-coastal-permits-by-the-crown.md)
 - [Section 28: Payment of financial equivalent](sections/0028-payment-of-financial-equivalent.md)
 - [Section 29: Purchase of coastal permits to occupy space for aquaculture activities, including purchase of improvements](sections/0029-purchase-of-coastal-permits-to-occupy-space-for-aquaculture-activities.md)
+- [Section 29A: Regional agreements](sections/0029a-regional-agreements.md)
 - [Section 30: Entry on iwi aquaculture register](sections/0030-entry-on-iwi-aquaculture-register.md)
 - [Section 31: Registered entitlements to settlement assets](sections/0031-registered-entitlements-to-settlement-assets.md)
 
@@ -65,7 +66,7 @@
 
 *Allocation of settlement assets*
 
-- [Section 44: Entitlements to be determined and allocations to be made on regional basis](sections/0044-entitlements-to-be-determined-and-allocations-to-be-made-on-regional-b.md)
+- [Section 44: Determinations and allocations generally](sections/0044-determinations-and-allocations-generally.md)
 - [Section 45: Allocation of assets to iwi of region](sections/0045-allocation-of-assets-to-iwi-of-region.md)
 - [Section 46: Criteria for agreement](sections/0046-criteria-for-agreement.md)
 - [Section 47: Basis of allocation of settlement assets](sections/0047-basis-of-allocation-of-settlement-assets.md)

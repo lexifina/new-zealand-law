@@ -74,6 +74,8 @@ In this Act, unless the context otherwise requires,—
 
 **recognised iwi organisation** has the same meaning as in section 5 of the Maori Fisheries Act 2004
 
+**regional agreement** means an agreement of a kind described in section 29A (whether entered into before, on, or after the date of commencement of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010)
+
 **regional council** has the same meaning as in section 2(1) of the Resource Management Act 1991
 
 **reservation** has the same meaning as in section 186C of the Fisheries Act 1996
@@ -105,4 +107,5 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *new space* paragraph (da): inserted, on 28 September 2008, by section 4(4) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
 - Section 4 *new space* paragraph (e)(iii): amended, on 28 September 2008, by section 4(5) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
 - Section 4 *new space* paragraph (f): added, on 28 September 2008, by section 4(5) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
+- Section 4 *regional agreement*: inserted, on 30 March 2010, by section 5 of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).
 - Section 4 *regional council*: inserted, on 28 September 2008, by section 4(6) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).

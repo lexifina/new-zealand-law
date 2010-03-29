@@ -12,8 +12,14 @@
 
   - **(b)** if relevant, enter into agreements with other iwi aquaculture organisations in relation to the allocation of settlement assets:
 
+  - **(ba)** enter into regional agreements:
+
   - **(c)** establish companies to undertake aquaculture activities:
 
   - **(d)** perform other functions contemplated by or provided for by or under this Act.
 
 - **(3)** An iwi aquaculture organisation must not undertake commercial aquaculture activities except through a separate enterprise that is responsible to the organisation.
+
+## History
+
+- Section 32(2)(ba): inserted, on 30 March 2010, by section 10 of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).
