@@ -4,7 +4,7 @@
 
 - **(2)** A person appointed as an enforcement officer may be a person appointed by name or may be the holder for the time being of a particular position.
 
-- **(3)** A person appointed under subsection (1) is not by virtue of that appointment alone—
+- **(3)** A person appointed under subsection (1) is not by virtue of that appointment alone
 
   - **(a)** an officer or employee of the Public Service; or
 
@@ -22,9 +22,9 @@
 
 - **(6)** Every enforcement officer must have an instrument of appointment identifying the holder as an enforcement officer appointed under this section.
 
-- **(7)** An enforcement officer's instrument of appointment must state—
+- **(7)** An enforcement officer's instrument of appointment must state
 
-  - **(a)** that he or she is appointed to enforce—
+  - **(a)** that he or she is appointed to enforce
 
     - **(i)** all the provisions of this Part; or
 
@@ -32,7 +32,7 @@
 
     - **(iii)** all the provisions of this Part other than certain stated provisions; and
 
-  - **(b)** that he or she is appointed to exercise—
+  - **(b)** that he or she is appointed to exercise
 
     - **(i)** all enforcement powers; or
 

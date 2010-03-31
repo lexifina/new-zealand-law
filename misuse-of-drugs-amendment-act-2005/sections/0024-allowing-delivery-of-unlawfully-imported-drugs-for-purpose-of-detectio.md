@@ -2,7 +2,7 @@
 
 - **(1)** The heading to section 12 of the amendment Act is amended by inserting, after the words imported drugs, the words or precursor substances.
 
-- **(2)** Section 12(1) of the amendment Act is amended—
+- **(2)** Section 12(1) of the amendment Act is amended
 
   - **(a)** by inserting, after the words any controlled drug, the words or precursor substance ; and
 

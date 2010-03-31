@@ -4,7 +4,7 @@ The principal Act is amended by inserting, after section 12A, the following sect
 
 ## 12AB: Offence to knowingly import or export precursor substances for unlawful use
 
-- **(1)** Every person commits an offence who—
+- **(1)** Every person commits an offence who
 
   - **(a)** imports into New Zealand any precursor substance knowing that it will be used to commit an offence under section 6(1)(b) (which is the offence of producing or manufacturing any controlled drug); or
 
@@ -12,7 +12,7 @@ The principal Act is amended by inserting, after section 12A, the following sect
 
 - **(2)** A person who commits an offence under subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 7 years.
 
-- **(3)** If a person is summarily convicted of an offence under subsection (1),—
+- **(3)** If a person is summarily convicted of an offence under subsection (1),
 
   - **(a)** a court may sentence the person to imprisonment for a term not exceeding 1 year or a fine not exceeding $1,000, or both; and
 
@@ -22,9 +22,9 @@ The principal Act is amended by inserting, after section 12A, the following sect
 
 - **(1)** Every person commits an offence who, without reasonable excuse, imports into, or exports from, New Zealand any precursor substance.
 
-- **(2)** Without limiting the circumstances under subsection (1) in which a person may have a reasonable excuse, a person has a reasonable excuse if—
+- **(2)** Without limiting the circumstances under subsection (1) in which a person may have a reasonable excuse, a person has a reasonable excuse if
 
-  - **(a)** he or she imports a precursor substance into New Zealand in order that—
+  - **(a)** he or she imports a precursor substance into New Zealand in order that
 
     - **(i)** a medical practitioner, dentist, or veterinarian may, in the circumstances referred to in section 8(2)(a), produce or manufacture a controlled drug from the precursor substance; or
 

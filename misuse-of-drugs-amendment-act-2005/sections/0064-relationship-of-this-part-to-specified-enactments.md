@@ -4,7 +4,7 @@
 
 - **(2)** In the event of any inconsistency between the provisions of an Act specified in subsection (3), or between the provisions of any regulations made under that Act and the provisions of any regulations made under this Part, the provisions of that Act and any regulations made under that Act prevail.
 
-- **(3)** The Acts are the—
+- **(3)** The Acts are the
 
   - **(a)** Customs and Excise Act 1996:
 

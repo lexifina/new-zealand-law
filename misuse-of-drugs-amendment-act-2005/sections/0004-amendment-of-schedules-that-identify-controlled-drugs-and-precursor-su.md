@@ -4,11 +4,11 @@
 
 - **(2)** Section 4 of the principal Act is amended by inserting, after subsection (1), the following subsections:
 
-  - **(1A)** An Order in Council may not be made under subsection (1) in relation to a controlled drug if the effect of the Order in Council is—
+  - **(1A)** An Order in Council may not be made under subsection (1) in relation to a controlled drug if the effect of the Order in Council is
 
     - **(a)** to remove the controlled drug from all of Schedules 1 to 3; or
 
-    - **(b)** to move the controlled drug—
+    - **(b)** to move the controlled drug
 
       - **(i)** from Schedule 1 to Schedule 2 or Schedule 3; or
 

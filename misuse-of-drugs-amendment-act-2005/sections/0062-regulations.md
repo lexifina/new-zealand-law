@@ -2,7 +2,7 @@
 
 - **(1)** The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
-### Exemptions—
+### Exemptions
 
   - **(a)** exempting any specified preparation, concentration, form, or use of a restricted substance from being a restricted substance:
 

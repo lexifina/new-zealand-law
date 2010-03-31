@@ -1,6 +1,6 @@
 # Section 56: Entry and inspection for purposes of ensuring compliance with this Part
 
-- **(1)** An enforcement officer or a member of the police may enter a place, if he or she believes there is a restricted substance in that place, to—
+- **(1)** An enforcement officer or a member of the police may enter a place, if he or she believes there is a restricted substance in that place, to
 
   - **(a)** find out whether this Part is being complied with in relation to that restricted substance:
 
@@ -22,13 +22,13 @@
 
   - **(e)** inspect any article or material (for example, advertising material and display signage) in relation to which a restriction or requirement is imposed by or under this Part.
 
-- **(4)** Nothing in subsection (2) prevents an enforcement officer or a member of the police from entering a dwellinghouse or other residential accommodation and exercising the powers referred to in subsection (3)—
+- **(4)** Nothing in subsection (2) prevents an enforcement officer or a member of the police from entering a dwellinghouse or other residential accommodation and exercising the powers referred to in subsection (3)
 
   - **(a)** under authority given by or under an enactment (including another section of this Part); or
 
   - **(b)** with the occupier's consent.
 
-- **(5)** An enforcement officer or a member of the police who is exercising powers under this section in respect of or in a place, must,—
+- **(5)** An enforcement officer or a member of the police who is exercising powers under this section in respect of or in a place, must,
 
   - **(a)** if a person in charge of the place is present on initial entry, identify himself or herself to the person in charge as an enforcement officer or a member of the police; and
 

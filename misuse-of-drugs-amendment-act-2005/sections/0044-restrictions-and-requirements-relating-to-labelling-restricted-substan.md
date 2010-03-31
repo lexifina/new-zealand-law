@@ -4,7 +4,7 @@
 
 - **(2)** Every person who sells or supplies a restricted substance to which a prescribed requirement relating to labelling applies must sell or supply the restricted substance with a label that complies with that requirement.
 
-- **(3)** Every person who contravenes subsection (1) or (2) commits an offence and is liable on summary conviction,—
+- **(3)** Every person who contravenes subsection (1) or (2) commits an offence and is liable on summary conviction,
 
   - **(a)** in the case of an individual, to a fine not exceeding $5,000; and
 

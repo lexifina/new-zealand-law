@@ -2,7 +2,7 @@
 
 - **(1)** This section applies if a person has been convicted of any offence under this Part and, within 2 years of being sentenced for that offence, he or she is convicted of another offence or offences under this Part.
 
-- **(2)** If this section applies, the court imposing the sentence for the second or subsequent offence may (in addition to any sentence it might impose and any other order in the nature of a penalty it might make) make an order—
+- **(2)** If this section applies, the court imposing the sentence for the second or subsequent offence may (in addition to any sentence it might impose and any other order in the nature of a penalty it might make) make an order
 
   - **(a)** prohibiting any or all of the following:
 
@@ -34,7 +34,7 @@
 
     - **(iv)** the manufacture of restricted substances at the premises or place at which the second or subsequent offence occurred.
 
-- **(3)** The order must state—
+- **(3)** The order must state
 
   - **(a)** the date it takes effect (which may be the date on which it is made or a later date); and
 
