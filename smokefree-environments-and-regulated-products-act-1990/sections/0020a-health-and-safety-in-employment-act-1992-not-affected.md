@@ -8,4 +8,4 @@ Nothing in this Part, and no steps taken in compliance or purported compliance w
 
 ## History
 
-- Section 20A was inserted, as from 11 December 2003, by section 13 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 20A: inserted, on 11 December 2003, by section 13 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

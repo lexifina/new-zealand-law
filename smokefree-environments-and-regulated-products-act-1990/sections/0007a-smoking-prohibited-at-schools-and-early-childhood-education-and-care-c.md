@@ -34,9 +34,9 @@
 
 ## History
 
-- Section 7A was inserted, as from 1 January 2004, by section 6(1) Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 7A heading: amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
-- Section 7A(3)(a): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
-- Section 7A(3)(b): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
-- Section 7A(4)(a): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
-- Section 7A(4)(b): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 7A: inserted, on 1 January 2004, by section 6(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 7A heading: amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 7A(3)(a): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 7A(3)(b): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 7A(4)(a): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 7A(4)(b): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).

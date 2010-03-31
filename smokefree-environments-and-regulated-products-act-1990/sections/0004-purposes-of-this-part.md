@@ -10,6 +10,6 @@ The purposes of this Part are—
 
 ## History
 
-- Section 4 was substituted, as from 11 December 2003, by section 4 Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 4(b): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
-- Section 4(c): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 4: substituted, on 11 December 2003, by section 4 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 4(b): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 4(c): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).

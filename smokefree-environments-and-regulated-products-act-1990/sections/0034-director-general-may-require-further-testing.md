@@ -12,4 +12,4 @@
 
 ## History
 
-- Sections 33 and 34 were substituted, as from 10 December 2004, by section 24 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 34: substituted, on 10 December 2004, by section 24 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

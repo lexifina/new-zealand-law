@@ -18,5 +18,4 @@
 
 ## History
 
-- Section 30 was substituted, as from 29 July 1997, by section 9 Smoke-free Environments Amendment Act 1997 (1997 No 32).
-- Section 30 was substituted, as from 11 December 2003, by section 21 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 30: substituted, on 11 December 2003, by section 21 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

@@ -2,7 +2,7 @@
 
 - **(1)** An employer may permit smoking by patients or residents of a workplace that is, or is part of, a hospital care institution, a residential disability care institution, or a rest home if—
 
-  - **(a)** the smoking takes place only in one or more dedicated smoking rooms; and
+  - **(a)** the smoking takes place only in 1 or more dedicated smoking rooms; and
 
   - **(b)** each dedicated smoking room is equipped with or connected to a mechanical ventilation system to which subsection (2) applies; and
 
@@ -16,7 +16,7 @@
 
     - **(i)** directly; or
 
-    - **(ii)** through one or more other dedicated smoking rooms; and
+    - **(ii)** through 1 or more other dedicated smoking rooms; and
 
   - **(b)** no part of the workplace that is not a dedicated smoking room is equipped with or connected to the system.
 
@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 6 was substituted, as from 10 December 2004, by section 5 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 6: substituted, on 10 December 2004, by section 5 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

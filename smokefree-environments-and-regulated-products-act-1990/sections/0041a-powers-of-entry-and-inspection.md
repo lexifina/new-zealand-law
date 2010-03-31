@@ -28,7 +28,7 @@
 
     - **(ii)** inspect any advertising or display material relating to tobacco products on display in the place, or on the outside of a building containing the place.
 
-- **(4)** An enforcement officer exercising powers under this section may be accompanied by a member of the police.
+- **(4)** An enforcement officer exercising powers under this section may be accompanied by a constable.
 
 - **(5)** Subsection (2) does not prevent an enforcement officer from entering a dwellinghouse or other residential accommodation—
 
@@ -38,4 +38,5 @@
 
 ## History
 
-- Part 2A (comprising sections 41A to 41F) was inserted, as from 10 March 2004, by section 29 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 41A: inserted, on 10 March 2004, by section 29 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 41A(4): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

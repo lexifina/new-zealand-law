@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 13B was inserted, as from 10 December 2004, by section 8 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 13B: inserted, on 10 December 2004, by section 8 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

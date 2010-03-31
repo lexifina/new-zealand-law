@@ -14,4 +14,4 @@ This Act applies to a ship if, and only if, it is—
 
 ## History
 
-- Sections 10 to 13A were substituted, as from 10 December 2004, by section 8 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 10: substituted, on 10 December 2004, by section 8 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

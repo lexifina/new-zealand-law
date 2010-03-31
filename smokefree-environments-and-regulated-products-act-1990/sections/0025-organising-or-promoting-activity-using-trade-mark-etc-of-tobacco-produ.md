@@ -2,15 +2,15 @@
 
 No manufacturer, importer, distributor, or retailer of tobacco products shall—
 
-- **(a)** Organise or promote any organised activity that is to take place, in whole or in part, in New Zealand; or
+- **(a)** organise or promote any organised activity that is to take place, in whole or in part, in New Zealand; or
 
-- **(b)** Make any financial contribution towards any organised activity that is to take place, or is taking place, or has taken place, in whole or in part, in New Zealand; or
+- **(b)** make any financial contribution towards any organised activity that is to take place, or is taking place, or has taken place, in whole or in part, in New Zealand; or
 
-- **(c)** Make any financial contribution to any person in respect of—
+- **(c)** make any financial contribution to any person in respect of—
 
-  - **(i)** The organisation or promotion, by that person, of; or
+  - **(i)** the organisation or promotion, by that person, of; or
 
-  - **(ii)** The participation, by the person, in—
+  - **(ii)** the participation, by the person, in—
 
   any organised activity that is to take place, or is taking place, or has taken place, in whole or in part, in New Zealand—
 

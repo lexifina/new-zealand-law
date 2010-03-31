@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 38 was substituted, as from 29 July 1997, by section 13 Smoke-free Environments Amendment Act 1997 (1997 No 32).
+- Section 38: substituted, on 29 July 1997, by section 13 of the Smoke-free Environments Amendment Act 1997 (1997 No 32).

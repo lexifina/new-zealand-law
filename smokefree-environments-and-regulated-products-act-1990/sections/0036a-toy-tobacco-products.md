@@ -1,8 +1,8 @@
 # Section 36A: Toy tobacco products
 
-- **(1)** No person may sell a toy tobacco product to a person younger than 18 years.
+- **(1)** No person may sell a toy tobacco product to a person younger than 18 years.
 
-- **(2)** Every person who sells a toy tobacco product to a person younger than 18 years in contravention of subsection (1) commits an offence, and is liable to a fine not exceeding $2000.
+- **(2)** Every person who sells a toy tobacco product to a person younger than 18 years in contravention of subsection (1) commits an offence, and is liable to a fine not exceeding $2,000.
 
 - **(3)** It is a defence to a charge in respect of a contravention of subsection (1) if the person charged proves that the contravention occurred without his or her knowledge and that he or she took reasonable precautions and exercised due diligence to prevent the contravention of that subsection.
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 36A was inserted, as from 11 December 2003, by section 27 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 36A: inserted, on 11 December 2003, by section 27 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

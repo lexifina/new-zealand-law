@@ -38,4 +38,4 @@
 
 ## History
 
-- Section 30AB was inserted, as from 10 March 2004, by section 22 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 30AB: inserted, on 10 March 2004, by section 22 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

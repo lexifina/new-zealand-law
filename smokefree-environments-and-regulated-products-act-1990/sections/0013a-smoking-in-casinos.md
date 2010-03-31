@@ -8,6 +8,4 @@
 
 ## History
 
-- Section 13A was inserted, as from 29 July 1997, by section 3 Smoke-free Environments Amendment Act 1997 (1997 No 32).
-- Section 13A was amended, as from 1 July 2004, by section 374 Gambling Act 2003 (2003 No 51) by substituting the word gambling for the word gaming wherever it occurs. *See* sections 376 and 377 of that Act for the savings and transitional provisions. See clause 2(3) Gambling Act Commencement Order 2003 (SR 2003/384).
-- Sections 10 to 13A were substituted, as from 10 December 2004, by section 8 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 13A: substituted, on 10 December 2004, by section 8 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

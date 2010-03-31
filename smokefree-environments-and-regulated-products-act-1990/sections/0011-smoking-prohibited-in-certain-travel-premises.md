@@ -4,7 +4,7 @@
 
   - **(a)** is located within an enclosed travel terminal; and
 
-  - **(b)** is a booking area, passenger queuing area, passenger waitingroom, or passenger lounge.
+  - **(b)** is a booking area, passenger queuing area, passenger waiting room, or passenger lounge.
 
 - **(2)** The owner or occupier of an area to which this section applies must not permit any person to smoke in it.
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Sections 10 to 13A were substituted, as from 10 December 2004, by section 8 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 11: substituted, on 10 December 2004, by section 8 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

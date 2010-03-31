@@ -26,7 +26,4 @@
 
 ## History
 
-- Subsections (2A) and (2B) were inserted, as from 1 January 2004, by section 6(2) Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Subsection (8A) was inserted, as from 29 July 1997, by section 5 Smoke-free Environments Amendment Act 1997 (1997 No 32).
-- Subsection (9) was repealed, as from 1 June 2004, by section 41(3) Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 17 was substituted, as from 10 December 2004, by section 12 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 17: substituted, on 10 December 2004, by section 12 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

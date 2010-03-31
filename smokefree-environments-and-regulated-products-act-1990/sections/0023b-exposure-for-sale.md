@@ -10,7 +10,7 @@
 
     - **(ii)** from an area inside the place to which members of the public are allowed access.
 
-- **(2)** In determining for the purposes of section 23(1) in a visible stack are exposed for sale, the front package must be counted; but
+- **(2)** In determining for the purposes of section 23(1) how many tobacco packages in a visible stack are exposed for sale, the front package must be counted; but
 
   - **(a)** if there are 4 or fewer other packages behind it that are exposed for sale, the other packages must not be counted; and
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 23B was inserted, as from 11 December 2003, by section 18 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 23B: inserted, on 11 December 2003, by section 18 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

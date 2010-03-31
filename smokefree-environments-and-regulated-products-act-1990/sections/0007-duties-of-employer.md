@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 7 was repealed, as from 10 December 2004, by section 5 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 7: repealed, on 10 December 2004, by section 5 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

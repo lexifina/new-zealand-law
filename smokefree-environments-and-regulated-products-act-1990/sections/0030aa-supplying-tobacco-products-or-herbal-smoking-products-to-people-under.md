@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 30AA was inserted, as from 11 December 2003, by section 21 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 30AA: inserted, on 11 December 2003, by section 21 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

@@ -10,4 +10,4 @@
 
 ## History
 
-- Part 2A (comprising sections 41A to 41F) was inserted, as from 10 March 2004, by section 29 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 41F: inserted, on 10 March 2004, by section 29 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

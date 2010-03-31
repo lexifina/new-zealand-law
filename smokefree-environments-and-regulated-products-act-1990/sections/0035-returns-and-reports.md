@@ -1,6 +1,6 @@
 # Section 35: Returns and reports
 
-- **(1)** Every manufacturer and every importer of tobacco products must, not later than 31 January in each year, file with the Director-General, in the form and manner prescribed by regulations under this Part,—
+- **(1)** Every manufacturer and every importer of tobacco products must, not later than 31 January in each year, file with the Director-General, in the form and manner prescribed by regulations under this Part,—
 
   - **(a)** a return showing—
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 35 was substituted, as from 1 February 2004, by section 25 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 35: substituted, on 1 February 2004, by section 25 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

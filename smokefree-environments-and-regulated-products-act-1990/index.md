@@ -10,7 +10,7 @@
 
 ### Part 1: Smoke-free workplaces and public areas
 
-> This heading was substituted, as from 11 December 2003, by section 4 Smoke-free Environments Amendment Act 2003 (2003 No 127). The previous heading read: Smoke-free indoor environments.
+> Part 1 heading: substituted, on 11 December 2003, by section 4 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 
 - [Section 4: Purposes of this Part](sections/0004-purposes-of-this-part.md)
 - [Section 5: Smoking in workplaces prohibited](sections/0005-smoking-in-workplaces-prohibited.md)
@@ -39,13 +39,7 @@
 
 ### Part 2: Control of smoking products
 
-> This heading was substituted, as from 11 December 2003, by section 14 Smoke-free Environments Amendment Act 2003 (2003 No 127). The previous heading read: Tobacco Products Control.
-
-> This heading was inserted, as from 29 July 1997, by section 11 Smoke-free Environments Amendment Act 1997 (1997 No 32).
-
-> This heading was repealed, as from 11 December 1998, by section 32I Smoke-Free Environments Act 1990 (1990 No 108).
-
-> This heading was repealed, as from 10 December 2004, by section 24 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+> Part 2 heading: substituted, on 11 December 2003, by section 14 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 
 - [Section 21: Purpose of this Part](sections/0021-purpose-of-this-part.md)
 
@@ -75,18 +69,6 @@
 - [Section 32: Labelling and health messages for tobacco products](sections/0032-labelling-and-health-messages-for-tobacco-products.md)
 - [Section 32AA: Labelling and health messages for herbal smoking products](sections/0032aa-labelling-and-health-messages-for-herbal-smoking-products.md)
 
-*Code of practice relating to tobacco product advertising*
-
-- [Section 32A: Code of practice relating to tobacco product advertising](sections/0032a-code-of-practice-relating-to-tobacco-product-advertising.md) *(repealed)*
-- [Section 32B: Code to be approved by Minister](sections/0032b-code-to-be-approved-by-minister.md) *(repealed)*
-- [Section 32C: Availability of code](sections/0032c-availability-of-code.md) *(repealed)*
-- [Section 32D: Commencement of code](sections/0032d-commencement-of-code.md) *(repealed)*
-- [Section 32E: Proof of code](sections/0032e-proof-of-code.md) *(repealed)*
-- [Section 32F: Code deemed to be regulations for purposes of disallowance](sections/0032f-code-deemed-to-be-regulations-for-purposes-of-disallowance.md) *(repealed)*
-- [Section 32G: Amendment and revocation of code](sections/0032g-amendment-and-revocation-of-code.md) *(repealed)*
-- [Section 32H: Regulations may require compliance with code](sections/0032h-regulations-may-require-compliance-with-code.md) *(repealed)*
-- [Section 32I: Expiry of sections 32A to 32H](sections/0032i-expiry-of-sections-32a-to-32h.md) *(repealed)*
-
 *Testing, reports, and returns*
 
 - [Section 33: Annual testing for constituents](sections/0033-annual-testing-for-constituents.md)
@@ -108,7 +90,7 @@
 
 ### Part 2A: Powers of enforcement officers
 
-> Part 2A (comprising sections 41A to 41F) was inserted, as from 10 March 2004, by section 29 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+> Part 2A: inserted, on 10 March 2004, by section 29 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 
 - [Section 41A: Powers of entry and inspection](sections/0041a-powers-of-entry-and-inspection.md)
 - [Section 41B: Requirement to give identifying information](sections/0041b-requirement-to-give-identifying-information.md)
@@ -119,19 +101,19 @@
 
 ### Part 3: Health Sponsorship Council
 
-- [Section 42: Meaning of *sponsorship*](sections/0042-meaning-of-sponsorship.md)
+- [Section 42: Meaning of sponsorship](sections/0042-meaning-of-sponsorship.md)
 - [Section 43: Council established](sections/0043-council-established.md)
 - [Section 44: Principal functions of Council](sections/0044-principal-functions-of-council.md)
 - [Section 45: Membership of Council](sections/0045-membership-of-council.md)
 - [Section 46: Term of office of members of Council](sections/0046-term-of-office-of-members-of-council.md) *(repealed)*
 - [Section 47: Meetings of Council](sections/0047-meetings-of-council.md) *(repealed)*
 - [Section 48: Conflict of interest](sections/0048-conflict-of-interest.md) *(repealed)*
-- [Section 49: Council to appoint Director](sections/0049-council-to-appoint-director.md)
+- [Section 49: Council to appoint chief executive](sections/0049-council-to-appoint-chief-executive.md)
 - [Section 50: Other staff](sections/0050-other-staff.md) *(repealed)*
 - [Section 51: Council may appoint advisory and technical committees](sections/0051-council-may-appoint-advisory-and-technical-committees.md) *(repealed)*
 - [Section 52: Council may co-opt specialist advice](sections/0052-council-may-co-opt-specialist-advice.md) *(repealed)*
 - [Section 53: Remuneration and allowances for members of Council and committees](sections/0053-remuneration-and-allowances-for-members-of-council-and-committees.md) *(repealed)*
-- [Section 54: Salaries, etc., to be paid out of funds of Council](sections/0054-salaries-etc-to-be-paid-out-of-funds-of-council.md) *(repealed)*
+- [Section 54: Salaries, etc, to be paid out of funds of Council](sections/0054-salaries-etc-to-be-paid-out-of-funds-of-council.md) *(repealed)*
 - [Section 55: Powers of Council](sections/0055-powers-of-council.md) *(repealed)*
 - [Section 56: Council to provide alternative sponsorship](sections/0056-council-to-provide-alternative-sponsorship.md) *(repealed)*
 - [Section 57: Minister may give Council directions](sections/0057-minister-may-give-council-directions.md) *(repealed)*

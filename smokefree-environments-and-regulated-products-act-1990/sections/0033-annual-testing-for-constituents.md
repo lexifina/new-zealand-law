@@ -10,7 +10,7 @@
 
 - **(3)** If the regulations require it, each variant of the brand must be tested separately.
 
-- **(4)** In this section and section 34, product means anything that is—
+- **(4)** In this section and section 34, **product** means anything that is—
 
   - **(a)** a tobacco product of any kind; or
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Sections 33 and 34 were substituted, as from 10 December 2004, by section 24 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 33: substituted, on 10 December 2004, by section 24 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

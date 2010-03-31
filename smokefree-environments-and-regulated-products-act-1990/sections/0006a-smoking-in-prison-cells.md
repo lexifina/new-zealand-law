@@ -8,7 +8,7 @@
 
     - **(i)** as far as is reasonably practicable, an employee or inmate who does not smoke, or does not wish to smoke in the prison, must be protected from smoke arising from smoking in the prison's cells:
 
-    - **(ii)** unless it is not reasonably practicable to do other wise, an inmate who does not wish to smoke in his or her cell must not be required to share it with an inmate who does wish to smoke in it; and
+    - **(ii)** unless it is not reasonably practicable to do otherwise, an inmate who does not wish to smoke in his or her cell must not be required to share it with an inmate who does wish to smoke in it; and
 
   - **(b)** must state the procedure for making complaints under this Part.
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 6A was inserted, as from 10 December 2004, by section 5 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 6A: inserted, on 10 December 2004, by section 5 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

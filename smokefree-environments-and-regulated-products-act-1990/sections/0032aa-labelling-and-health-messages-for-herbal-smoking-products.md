@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 32AA was inserted, as from 10 December 2004, by section 24 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 32AA: inserted, on 10 December 2004, by section 24 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

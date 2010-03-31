@@ -8,4 +8,4 @@
 
 ## History
 
-- Sections 10 to 13A were substituted, as from 10 December 2004, by section 8 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 13: substituted, on 10 December 2004, by section 8 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

@@ -16,4 +16,4 @@
 
 ## History
 
-- Sections 29A and 29B were inserted, as from 10 December 2004, by section 20 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 29B: inserted, on 10 December 2004, by section 20 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

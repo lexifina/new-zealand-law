@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 5 was substituted, as from 10 December 2004, by section 5 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 5: substituted, on 10 December 2004, by section 5 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

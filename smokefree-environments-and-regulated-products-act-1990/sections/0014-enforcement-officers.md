@@ -24,7 +24,7 @@
 
   - **(a)** appoint people to enforce only some of the provisions of this Part and Part 2:
 
-  - **(b)** appoint people to exercise only some of the powers given to enforcement officers by Part 2A (**enforcement powers**):
+  - **(b)** appoint people to exercise only some of the powers given to enforcement officers by Part 2A (enforcement powers):
 
   - **(c)** appoint people subject to limitations or restrictions on their exercise of enforcement powers.
 
@@ -50,6 +50,4 @@
 
 ## History
 
-- Section 14 was substituted, as from 1 July 1993, by section 32 Health Reforms (Transitional Provisions) 1993 (1993 No 23).
-- Subsection (2) was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84) by substituting the words Local Government Act 2002 for the words Local Government Act 1974. *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-- Section 14 was substituted, as from 10 March 2004, by section 9 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 14: substituted, on 10 March 2004, by section 9 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

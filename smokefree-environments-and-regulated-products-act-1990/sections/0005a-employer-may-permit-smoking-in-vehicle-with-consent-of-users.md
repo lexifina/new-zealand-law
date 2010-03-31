@@ -18,4 +18,4 @@ An employer may permit smoking in a vehicle provided by the employer and normall
 
 ## History
 
-- Section 5A was inserted, as from 10 December 2004, by section 5 Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 5A: inserted, on 10 December 2004, by section 5 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

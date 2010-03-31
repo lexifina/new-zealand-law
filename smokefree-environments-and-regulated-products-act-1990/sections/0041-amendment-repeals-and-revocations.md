@@ -8,10 +8,11 @@
 
 - **(4)**
 
-- **(5)** Part 6A of the Toxic Substances Regulations 1983 (comprising regulations 46A to 46C) (as substituted by regulation 3 of the Toxic Substances Regulations 1983, Amendment No 2) is hereby revoked.
-
-- **(6)** Regulation 3 of the Toxic Substances Regulations 1983, Amendment No 2 is hereby revoked.
+- **((5), (6))** *Amendment(s) incorporated in the regulations.*
 
 ## History
 
-- Subsections (1) to (4) were repealed, as from 2 July 2001, by section 150(1) Hazardous Substances and New Organisms Act 1996 (1996 No 30). *See* Parts 11 to 16 of that Act (comprising sections 151 to 259) as to the transitional provisions. *See* clause 2 Hazardous Substances and New Organisms Act Commencement Order 2001 (SR 2001/111).
+- Section 41(1): repealed, on 2 July 2001, by section 150(1) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 41(2): repealed, on 2 July 2001, by section 150(1) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 41(3): repealed, on 2 July 2001, by section 150(1) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 41(4): repealed, on 2 July 2001, by section 150(1) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
