@@ -99,6 +99,8 @@
 
 > Heading: inserted, on 7 January 2010, by section 610 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 132(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
 > Heading: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 > Heading: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -142,7 +144,7 @@
 *PAYE tax codes*
 
 - [Section 24B: PAYE tax codes](sections/0024b-paye-tax-codes.md)
-- [Section 24C: Tax code for payment that includes income-tested benefit](sections/0024c-tax-code-for-payment-that-includes-income-tested-benefit.md)
+- [Section 24C: Tax code for payment that includes income-tested benefits](sections/0024c-tax-code-for-payment-that-includes-income-tested-benefits.md)
 - [Section 24D: Tax code for parental leave payment](sections/0024d-tax-code-for-parental-leave-payment.md)
 - [Section 24E: Tax code for employment as private domestic worker](sections/0024e-tax-code-for-employment-as-private-domestic-worker.md)
 - [Section 24F: Special tax code certificates](sections/0024f-special-tax-code-certificates.md)
@@ -163,11 +165,15 @@
 **Payroll donations**
 
 - [Section 24Q: Transfer of payroll donations by employers](sections/0024q-transfer-of-payroll-donations-by-employers.md)
+
+*RWT rates, certificates, and records*
+
+- [Section 25A: Use of inconsistent RWT rates](sections/0025a-use-of-inconsistent-rwt-rates.md)
 - [Section 25: RWT withholding certificates](sections/0025-rwt-withholding-certificates.md)
 - [Section 26: Records to be kept for RWT purposes](sections/0026-records-to-be-kept-for-rwt-purposes.md)
 - [Section 27: Provision of tax file numbers](sections/0027-provision-of-tax-file-numbers.md)
 - [Section 28: Recipient of resident passive income to provide tax file number when RWT not withheld](sections/0028-recipient-of-resident-passive-income-to-provide-tax-file-number-when-r.md)
-- [Section 28B: Investor to advise portfolio tax rate entity of investor's tax file number](sections/0028b-investor-to-advise-portfolio-tax-rate-entity-of-investor-s-tax-file-nu.md)
+- [Section 28B: Notification of investors’ tax rates](sections/0028b-notification-of-investors-tax-rates.md)
 - [Section 28B: Investor advising portfolio tax rate entity of portfolio investor rate](sections/0028b-investor-advising-portfolio-tax-rate-entity-of-portfolio-investor-rate.md) *(repealed)*
 - [Section 28C: Person advising retirement savings scheme of retirement scheme prescribed rate](sections/0028c-person-advising-retirement-savings-scheme-of-retirement-scheme-prescri.md)
 - [Section 29: Shareholder dividend statement to be provided by company](sections/0029-shareholder-dividend-statement-to-be-provided-by-company.md)
@@ -176,7 +182,8 @@
 - [Section 30B: Statement to share supplier when share user makes replacement payment under share-lending arrangement](sections/0030b-statement-to-share-supplier-when-share-user-makes-replacement-payment.md)
 - [Section 30C: Credit transfer notice to share supplier and Commissioner when share user transfers imputation credit under share-lending arrangement](sections/0030c-credit-transfer-notice-to-share-supplier-and-commissioner-when-share-u.md)
 - [Section 31: Maori authority to give notice of amounts distributed](sections/0031-maori-authority-to-give-notice-of-amounts-distributed.md)
-- [Section 31B: Portfolio tax rate entity to give statement to investors and request information](sections/0031b-portfolio-tax-rate-entity-to-give-statement-to-investors-and-request-i.md)
+- [Section 31B: Notification requirements for PIEs](sections/0031b-notification-requirements-for-pies.md)
+- [Section 31C: Notification requirements for multi-rate PIEs](sections/0031c-notification-requirements-for-multi-rate-pies.md)
 - [Section 32: Records of specified charitable, benevolent, philanthropic, or cultural bodies](sections/0032-records-of-specified-charitable-benevolent-philanthropic-or-cultural-b.md)
 - [Section 32A: Records to be provided by employer who contributes to superannuation fund](sections/0032a-records-to-be-provided-by-employer-who-contributes-to-superannuation-f.md)
 - [Section 32B: Certification requirements for withdrawals subject to section CS 1 of Income Tax Act 2007](sections/0032b-certification-requirements-for-withdrawals-subject-to-section-cs-1-of.md)
@@ -213,7 +220,7 @@
 - [Section 35: Power of Commissioner to prescribe forms](sections/0035-power-of-commissioner-to-prescribe-forms.md)
 - [Section 36: Commissioner may approve furnishing of return information by electronic means](sections/0036-commissioner-may-approve-furnishing-of-return-information-by-electroni.md)
 - [Section 36A: Electronic format of employer monthly schedule and PAYE payment form](sections/0036a-electronic-format-of-employer-monthly-schedule-and-paye-payment-form.md)
-- [Section 36AB: Electronic format of returns by portfolio investment entity](sections/0036ab-electronic-format-of-returns-by-portfolio-investment-entity.md)
+- [Section 36AB: Electronic return requirements for multi-rate PIEs](sections/0036ab-electronic-return-requirements-for-multi-rate-pies.md)
 - [Section 36B: Other formats of employer monthly schedule](sections/0036b-other-formats-of-employer-monthly-schedule.md)
 - [Section 36BB: Electronic format for details required for tax pooling intermediaries](sections/0036bb-electronic-format-for-details-required-for-tax-pooling-intermediaries.md)
 - [Section 36BC: Electronic format for details required under subpart EK of Income Tax Act 2007](sections/0036bc-electronic-format-for-details-required-under-subpart-ek-of-income-tax.md)
@@ -260,7 +267,7 @@
 - [Section 55: Consequence of inability to provide tax file numbers](sections/0055-consequence-of-inability-to-provide-tax-file-numbers.md)
 - [Section 56: Returns of special accounts](sections/0056-returns-of-special-accounts.md)
 - [Section 57: Maori authority to make returns of income](sections/0057-maori-authority-to-make-returns-of-income.md)
-- [Section 57B: Portfolio tax rate entities and portfolio investor proxies to make returns, file annual reconciliation statement](sections/0057b-portfolio-tax-rate-entities-and-portfolio-investor-proxies-to-make-ret.md)
+- [Section 57B: Return requirements for multi-rate PIEs](sections/0057b-return-requirements-for-multi-rate-pies.md)
 - [Section 58: Returns of specified charitable, benevolent, philanthropic, or cultural bodies](sections/0058-returns-of-specified-charitable-benevolent-philanthropic-or-cultural-b.md)
 - [Section 59: Disclosure of trust particulars](sections/0059-disclosure-of-trust-particulars.md)
 - [Section 59B: Disclosure of foreign trust particulars](sections/0059b-disclosure-of-foreign-trust-particulars.md)

@@ -26,9 +26,9 @@
 
 - **(3B)** A determination does not apply for a person and an income year beginning before the date of the determination unless the person chooses that the determination apply for the income year.
 
-- **(3C)** Subsection (3D) applies to a portfolio tax rate entity that makes payments of tax under section HL 22 of the Income Tax Act 2007.
+- **(3C)** Subsection (3D) applies to a multi-rate PIE that calculates and pays its income tax liability under the quarterly calculation option as set out in section HM 43 of the Income Tax Act 2007.
 
-- **(3D)** A determination does not apply for the portfolio tax rate entity for a quarter beginning before the date of the determination unless the PIE chooses that the determination apply for the quarter.
+- **(3D)** A determination does not apply for the multi-rate PIE for a quarter beginning before the date of the determination unless the PIE chooses that the determination apply for the quarter and all following quarters in the income year.
 
 - **(4)** A determination may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination.
 
@@ -47,6 +47,6 @@
 - Section 91AAO(2)(b)(i): substituted, on 1 April 2008, by section 228(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91AAO(3): substituted (with effect from 1 April 2007), on 19 December 2007, by section 228(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91AAO(3B): inserted (with effect from 1 April 2007), on 19 December 2007, by section 228(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 91AAO(3C): inserted (with effect on 1 April 2008), on 6 October 2009, by section 651(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 91AAO(3D): inserted (with effect on 1 April 2008), on 6 October 2009, by section 651(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAO(3C): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 651(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAO(3D): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 651(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 91AAO(5): substituted (with effect from 1 April 2007), on 19 December 2007, by section 228(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

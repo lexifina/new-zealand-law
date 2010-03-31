@@ -2,7 +2,7 @@
 
 - **(1)** Instead of furnishing a tax year return under section 33 on the basis of a corresponding income year that ends on 31 March, a taxpayer (other than a taxpayer to whom section 33A(1) or (5) applies) may, with the consent of the Commissioner, elect to furnish a return based on a corresponding income year that ends with the date of the annual balance of the taxpayer's accounts.
 
-- **(1B)** A portfolio tax rate entity that does not make payments of tax under section HL 23 of the Income Tax Act 2007 must not make an election under subsection (1).
+- **(1B)** A multi-rate PIE that does not calculate and pay tax using the provisional tax calculation option under section HM 44 of the Income Tax Act 2007 must not make an election under subsection (1).
 
 - **(2)**
 
@@ -14,6 +14,5 @@
 - Section 38(1): amended, by section 15(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 38(1): amended, by section 63(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 38(1): substituted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 38(1B): inserted, on 1 October 2007, by section 185 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 38(1B): amended, on 1 April 2008, by section 201 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 38(1B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 622(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 38 (2): repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

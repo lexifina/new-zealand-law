@@ -12,11 +12,11 @@
 
     - **(ii)** the Commissioner has reasonable grounds to believe that the disputant may take steps in relation to the existence or location of the disputant's assets to avoid or delay the collection of tax from the disputant:
 
-    - **(iii)** the Commissioner has reasonable grounds to believe that a person who is, under the 1988 version provisions in subpart YB of the Income Tax Act 2007, an associated person of the disputant may take steps in relation to the existence or location of the disputant's assets to avoid or delay the collection of tax from the disputant:
+    - **(iii)** the Commissioner has reasonable grounds to believe that a person who is an associated person of the disputant may take steps in relation to the existence or location of the disputant's assets to avoid or delay the collection of tax from the disputant:
 
     - **(iv)** the disputant has begun judicial review proceedings in relation to the dispute:
 
-    - **(v)** a person who is, under the 1988 version provisions in subpart YB of the Income Tax Act 2007, an associated person of the disputant and is involved in another dispute with the Commissioner involving similar issues has begun judicial review proceedings in relation to the other dispute:
+    - **(v)** a person who is an associated person of the disputant and is involved in another dispute with the Commissioner involving similar issues has begun judicial review proceedings in relation to the other dispute:
 
     - **(vi)** during the disputes process, the disputant receives from the Commissioner a requirement under a statute to produce information relating to the dispute and fails to comply with the requirement within a period that is specified in the requirement:
 
@@ -49,8 +49,8 @@
 ## History
 
 - Section 89N: inserted by section 103(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89N(1)(c)(iii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 89N(1)(c)(v): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 89N(1)(c)(iii): substituted, on 1 April 2010, by section 645(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 89N(1)(c)(v): substituted, on 1 April 2010, by section 645(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 89N(1)(c)(vi): amended, on 3 April 2006, by section 235(1)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 89N(1)(c)(vi): amended, on 3 April 2006, by section 235(1)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 89N(5): substituted, on 3 April 2006, by section 235(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

@@ -10,11 +10,7 @@
 
 - **(1C)** For the purpose of subsection (1B) and sections 143(2) and 143A(2)—
 
-  - **(a)** in determining whether a non-resident is controlled by a New Zealand resident—
-
-    - **(i)** anything held by a person who is resident in New Zealand, or is a controlled foreign company, and is associated with the New Zealand resident is treated as being held by the New Zealand resident; and
-
-    - **(ii)** a person is treated as being associated with the New Zealand resident if the person and the New Zealand resident are associated under subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions), interpreted as if “relative? had the meaning set out in paragraph (a) of the definition in section YA 1, or the rules for the 1988 version provisions of that Act; and
+  - **(a)** in determining whether a non-resident is controlled by a New Zealand resident, the New Zealand resident is treated as holding anything held by a person who is resident in New Zealand, or is a controlled foreign company, and is associated with the New Zealand resident; and
 
   - **(b)** a law of a foreign country that relates to the secrecy of information must be ignored.
 
@@ -35,9 +31,5 @@
 - Section 17(1B): substituted, on 25 November 2003, by section 105(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 17(1C): inserted, on 26 March 2003, by section 85 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 17(1C): amended, on 25 November 2003, by section 105(2)(a) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 17(1C)(a)(i): amended, on 25 November 2003, by section 105(2)(b) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 17(1C)(a)(i): amended, on 21 December 2004, by section 89 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 17(1C)(a)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 599(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 17(1C)(a)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 17(1C)(a)(ii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 17(1C)(a): substituted, on 1 April 2010, by section 599(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 17(1D): inserted, on 26 March 2003, by section 85 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

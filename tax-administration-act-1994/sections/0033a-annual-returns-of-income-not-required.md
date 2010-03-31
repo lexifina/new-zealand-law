@@ -30,25 +30,31 @@
 
       - **(AA)**
 
-      - **(A)** schedule 1, part D, table 2, row 3 of the Income Tax Act 2007 if that person’s annual gross income is more than $48,000 but not more than $70,000; or
+      - **(AAA)** schedule 1, part D, table 2, row 5 or 6 of the Income Tax Act 2007 if that person's annual gross income is more than $14,000 but not more than $48,000; or
+
+      - **(A)** schedule 1, part D, table 2, row 4 of the Income Tax Act 2007 if that person’s annual gross income is more than $48,000 but not more than $70,000; or
 
       - **(BA)**
 
-      - **(B)** schedule 1, part D, table 2, row 4 or 5 of the Income Tax Act 2007 if that person’s annual gross income is more than $70,000; and
+      - **(B)** schedule 1, part D, table 2, row 1, 2, or 3 of the Income Tax Act 2007 if that person’s annual gross income is more than $70,000; and
 
     - **(v)** income from employment being extra emoluments from which tax has been withheld at a rate other than that specified in—
 
       - **(AA)**
 
-      - **(A)** schedule 2, part B, table 1, row 2 of the Income Tax Act 2007 if that person's annual gross income is more than $48,000 but not more than $70,000; or
+      - **(AAA)** schedule 2, part B, row 2 of the Income Tax Act 2007 if that person's annual gross income is more than $14,000 but not more than $48,000; or
+
+      - **(A)** schedule 2, part B, table 1, row 3 of the Income Tax Act 2007 if that person's annual gross income is more than $48,000 but not more than $70,000; or
 
       - **(BA)**
 
-      - **(B)** schedule 2, part B, table 1, row 3 of the Income Tax Act 2007 if that person's annual gross income is more than $70,000; and
+      - **(B)** schedule 2, part B, table 1, row 4 of the Income Tax Act 2007 if that person's annual gross income is more than $70,000; and
 
     - **(vi)** income from employment being secondary employment earnings from which tax has been withheld at a rate other than that specified in—
 
       - **(AA)**
+
+      - **(AAA)** schedule 2, part A, clause 4 of the Income Tax Act 2007 if that person's annual gross income is more than $14,000 but not more than $48,000; or
 
       - **(A)** schedule 2, part A, clause 5 of the Income Tax Act 2007 if that person's annual gross income is more than $48,000 but not more than $70,000; or
 
@@ -194,30 +200,37 @@
 - Section 33A(1)(b)(iv): amended, by section 126(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 33A(1)(b)(iv)(AA): repealed, on 1 April 2009, by section 17(1)(a) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(iv)(AA): inserted (with effect from 1 April 2008), on 29 May 2008, by section 10(1)(a) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(iv)(AAA): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 134(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 33A(1)(b)(iv)(A): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 134(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 33A(1)(b)(iv)(A): amended, on 1 April 2009, by section 17(1)(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(iv)(A): amended (with effect from 1 April 2008), on 29 May 2008, by section 10(1)(b) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(iv)(A): amended (with effect from 1 April 2008), on 29 May 2008, by section 56(a) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(iv)(A): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(1)(b)(iv)(BA): repealed, on 1 April 2009, by section 17(1)(c) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(iv)(BA): inserted (with effect from 1 April 2008), on 29 May 2008, by section 10(1)(c) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(iv)(B): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 134(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 33A(1)(b)(iv)(B): amended (with effect from 1 April 2008), on 29 May 2008, by section 10(1)(d) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(iv)(B): amended (with effect from 1 April 2008), on 29 May 2008, by section 56(b) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(iv)(B): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(1)(b)(v): substituted, by section 16(1) of the Taxation (Tax Rate Increase) Act 1999 (1999 No 143).
 - Section 33A(1)(b)(v)(AA): repealed, on 1 April 2009, by section 17(1)(d) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(v)(AA): inserted (with effect from 1 April 2008), on 29 May 2008, by section 10(1)(e) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(v)(AAA): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 134(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 33A(1)(b)(v)(A): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 134(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 33A(1)(b)(v)(A): amended, on 1 April 2009, by section 17(1)(e) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(v)(A): amended (with effect from 1 April 2008), on 29 May 2008, by section 10(1)(f) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(v)(A): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(1)(b)(v)(A): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(1)(b)(v)(BA): repealed, on 1 April 2009, by section 17(1)(f) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(v)(BA): inserted (with effect from 1 April 2008), on 29 May 2008, by section 10(1)(g) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(v)(B): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 134(6) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 33A(1)(b)(v)(B): amended (with effect from 1 April 2008), on 29 May 2008, by section 10(1)(h) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(v)(B): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(1)(b)(v)(B): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(1)(b)(vi): substituted, by section 16(1) of the Taxation (Tax Rate Increase) Act 1999 (1999 No 143).
 - Section 33A(1)(b)(vi)(AA): repealed, on 1 April 2009, by section 17(1)(g) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(vi)(AA): inserted (with effect from 1 April 2008), on 29 May 2008, by section 10(1)(i) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(vi)(AAA): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 134(7) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 33A(1)(b)(vi)(A): amended, on 1 April 2009, by section 17(1)(h) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(vi)(A): amended (with effect from 1 April 2008), on 29 May 2008, by section 10(1)(j) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(vi)(A): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

@@ -13,26 +13,25 @@
 ### 1: General
 
 This is an eprint of the Tax Administration Act 1994.
-It incorporates all the amendments to the Act as at 7 March 2010.
-The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007.
+The eprint incorporates all the amendments to the Act as at 1 April 2010.
+The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order.
-For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2: About this eprint
 
 This eprint has not been officialised.
-For more information about officialisation, please *see* Making online legislation official under Status of legislation on this site in the About section of this website.
+For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
-### 3: List of amendments incorporated in this eprint(most recent first)
+### 3: List of amendments incorporated in this eprint(most recent first)
 
 Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3): sections 28, 29
 
 Accident Compensation Amendment Act 2010 (2010 No 1): section 49
 
-Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): sections 128, 129, 134(8), 135–143
+Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): sections 128–143
 
-Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): sections 596–598, 599(1), 600–604, 605–610, 612, 614–617, 620, 623–625, 627, 628 (1)-(4), 630–650, 651(1)-(3), (5), 652–662, 664–678, 680, 682–702
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): sections 596–628, 630–702
 
 Criminal Proceeds (Recovery) Act 2009 (2009 No 8): sections 216, 217
 

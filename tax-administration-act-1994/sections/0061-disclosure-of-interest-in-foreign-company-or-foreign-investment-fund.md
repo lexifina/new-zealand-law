@@ -10,7 +10,7 @@
 
 - **(1B)** A resident foreign trustee of a foreign trust who makes the disclosure required by section 59B is exempt from the requirements of subsection (1).
 
-- **(1C)** A portfolio tax rate entity that does not make payments of tax under section HL 23 of the Income Tax Act 2007 is required to make a disclosure under subsection (1) in the prescribed form by the due date for the entity's return under section 57B(6) for the tax year.
+- **(1C)** A multi-rate PIE that does not calculate and pay tax using the provisional tax calculation option under section HM 44 of the Income Tax Act 2007 must make a disclosure under subsection (1) in the prescribed form within the time allowed by section 37 for filing its return for the corresponding tax year under section 57B(7).
 
 - **(2)** The Commissioner may exempt any person or class of persons from the requirements of subsection (1) where, in the opinion of the Commissioner, disclosure by that person or class or classes of persons is not necessary for the administration of the international tax rules.
 
@@ -30,6 +30,4 @@
 - Section 61(1) proviso: amended (with effect on 1 April 2008), on 6 October 2009, by section 628(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 61(1) proviso: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 61(1B): inserted, on 1 October 2006, by section 222 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 61(1C): substituted (with effect on 1 April 2008), on 6 October 2009, by section 628(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 61(1C): inserted (with effect from 1 October 2007), on 19 December 2007, by section 208(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 61(1C): amended, on 1 April 2008, by section 208(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 61(1C): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 628(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

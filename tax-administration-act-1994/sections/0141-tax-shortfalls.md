@@ -40,7 +40,7 @@
 
   - **(b)** linked to the adjustment, the Commissioner adjusts another taxpayer's tax position in respect of the same tax type in the same return period, and the tax effect of the further adjustment is an entitlement to a refund or an increased refund of tax or a reduction in tax to pay; and
 
-  - **(c)** the 2 taxpayers are associated persons within the meaning of sections YB 2, YB 8 to YB 14, YB 16, YB 17, and YB 19 of the Income Tax Act 2007,—
+  - **(c)** the 2 taxpayers are associated persons,—
 
   the Commissioner may, for the purpose of imposing a penalty, treat an amount up to the refund, or increased refund, or reduction, of tax as though it were tax paid by the taxpayer referred to in paragraph (a) in the return period, and in so doing reduce that taxpayer's tax shortfall.
 
@@ -68,7 +68,7 @@
 
   - **(g)** the tax credits described in paragraphs (a) and (c) relate to expenditure or depreciation loss under subpart LH incurred while taxpayer A and taxpayer B are members of the same internal software development group, as that term is defined in section LH 17 of that Act.
 
-- **(7D)** If this subsection applies because of subsection (7C) of this Act, then, for the purposes of imposing a penalty, the Commissioner may treat an amount that is less than or equal to taxpayer B's refund amount, described in subsection (7C)(e), as an amount of tax paid by taxpayer A. Treating the amount as tax paid by taxpayer A for the purposes of imposing a penalty reduces taxpayer A's shortfall.
+- **(7D)** If this subsection applies because of subsection (7C), then, for the purposes of imposing a penalty, the Commissioner may treat an amount that is less than or equal to taxpayer B's refund amount, described in subsection (7C)(e), as an amount of tax paid by taxpayer A. Treating the amount as tax paid by taxpayer A for the purposes of imposing a penalty reduces taxpayer A's shortfall.
 
 - **(8)** The Commissioner may treat the companies in a wholly-owned group as if they were a single taxpayer for the purposes of determining a tax shortfall.
 
@@ -120,12 +120,11 @@
 - Section 141(5): substituted, by section 92(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 141(7): amended, on 1 April 2008, by section 250(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141(7)(b): amended, on 1 April 2008, by section 250(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 141(7)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 141(7)(c): amended, by section 74(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 141(7)(c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 141(7)(c): substituted, on 1 April 2010, by section 679(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 141(7B): inserted, on 1 April 2008, by section 250(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141(7C): inserted, on 19 December 2007, by section 250(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141(7D): inserted, on 19 December 2007, by section 250(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 141(7D): amended, on 1 April 2010, by section 679(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 141(9): amended, by section 92(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 141(11): substituted, by section 474(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
 - Section 141(11): repealed, by section 227 of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the first day of the 2002-03 income year.
