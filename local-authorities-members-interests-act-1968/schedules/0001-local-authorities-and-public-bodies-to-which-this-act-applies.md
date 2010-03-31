@@ -2,7 +2,7 @@
 
 *Made under Section 2(1)*
 
-### 1: Classes of local authorities or public bodies
+### Part 1: Classes of local authorities or public bodies
 
 | Class of Local Authority or Public Body | Enactment Under Which Constituted |
 | --- | --- |
@@ -172,7 +172,7 @@
 
 > The reference to Urban Fire Authorities was repealed by section 4(2) Local Authorities (Members' Interests) Amendment Act 1982.
 
-### 2: Particular local authorities and public bodies
+### Part 2: Particular local authorities and public bodies
 
 | Name of Local Authority or Public Body | Enactment Under Which Constituted |
 | --- | --- |
@@ -237,7 +237,7 @@
 | The Otago Museum Trust Board | 1955, No 6 (Local)—The Otago Museum Trust Board Act 1955. |
 | The Overseas Investment Commission | 1973, No 14—The Overseas Investment Act 1973. |
 |  |  |
-| The Plumbers, Gasfitters, and Drainlayers Board | 1976, No 69—The Plumbers, Gasfitters, and Drainlayers Act 1976. |
+| The Plumbers, Gasfitters, and Drainlayers Board | Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74) |
 |  |  |
 |  |  |
 | The Rangitaiki Drainage Board | 1956, No 34—The Rangitaiki Land Drainage Act 1956. |
@@ -260,6 +260,8 @@
 | The Wellington Regional Water Board | 1972, No 3 (Local)—The Wellington Regional Water Board Act 1972. |
 |  |  |
 | The Winston Churchill Memorial Trust Board | 1965, No 39—The Winston Churchill Memorial Trust Board Act 1965. |
+
+> Schedule 1 Part 2: amended, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 
 > The reference to the Aotea Centre Board of Management was inserted by section 19(4) Auckland Aotea Centre Empowering Act 1985.
 
