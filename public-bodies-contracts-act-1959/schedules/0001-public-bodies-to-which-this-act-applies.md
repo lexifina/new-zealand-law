@@ -2,7 +2,7 @@
 
 *Made under Section 2*
 
-### 1: Classes of Public Bodies
+### Part 1: Classes of Public Bodies
 
 | Class of Public Bodies | Enactment Under Which Constituted |
 | --- | --- |
@@ -128,7 +128,7 @@
 
 > Water Supply Boards: omitted, as from 1 December 1961, pursuant to section 73(1) Counties Amendment Act 1961 (1961 No 131).
 
-### 2: Particular Public Bodies
+### Part 2: Particular Public Bodies
 
 | Name of Public Body | Enactment by Which Constituted |
 | --- | --- |
@@ -180,7 +180,7 @@
 | The North Shore Drainage Board |  |
 |  |  |
 | The Nursing Council of New Zealand |  |
-| The Plumbers, Gasfitters, and Drainlayers Board | 1976, No 69—The Plumbers, Gasfitters, and Drainlayers Act 1976. |
+| The Plumbers, Gasfitters, and Drainlayers Board | Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74). |
 |  |  |
 | The Queen Elizabeth the Second National Trust | 1977, No 102—The Queen Elizabeth the Second National Trust Act 1977. |
 | The Rural Electrical Reticulation Council | 1992, No 122—The Electricity Act 1992 |
@@ -196,6 +196,8 @@
 | The War Pensions Advisory Board | 1988, No 149—The War Pensions Amendment Act 1988. |
 | The Wellington Regional Water Board |  |
 | The Winston Churchill Memorial Trust Board | 1965, No 39—The Winston Churchill Memorial Trust Act 1965. |
+
+> Schedule 1 Part 2: amended, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 
 > Accident Compensation Corporation: inserted, as from 30 October 1972, by section 11 Accident Compensation Act 1972 (1972 No 43). Notwithstanding the repeal of that Act, as from 1 April 1983, by section 122(1) Accident Compensation Act 1982 (1982 No 181), this insertion remains in force. *See* section 122(3)(a) of the 1982 Act.
 
