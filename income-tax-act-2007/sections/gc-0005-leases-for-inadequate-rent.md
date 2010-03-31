@@ -46,7 +46,7 @@
 
   **lease** means a tenancy of any duration, including a sublease or bailment
 
-  **related company** means a company that is under the control of,—
+  **related company** means a company that is associated with—
 
   - **(a)** in the case of a single lessor, the lessor, 1 or more relatives of the lessor, or a combination of them:
 
@@ -55,3 +55,7 @@
   **rent** includes a premium or other consideration for the lease.
 
 *Defined in this Act: Commissioner, company, income, lease, related company, relative, rent*
+
+## History
+
+- Section GC 5(5) *related company*: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 245(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

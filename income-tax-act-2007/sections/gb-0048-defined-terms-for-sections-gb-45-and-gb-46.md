@@ -6,7 +6,7 @@
 
   - **(a)** 1 person is an LAQC and the other person is a shareholder in the LAQC; or
 
-  - **(b)** the persons are associated under the parts of subpart YB (Associated persons and nominees) that apply for the purposes of the whole Act (excluding the 1973, 1988, and 1990 version provisions) or the 1988 version provisions.
+  - **(b)** the persons are associated persons.
 
 ### Limited-recourse amount
 
@@ -28,16 +28,22 @@
 
     - **(iii)** providing that the repayment of the money is in substance secured solely against assets that are employed in the arrangement:
 
-  - **(d)** if the lender is not an associated person of the borrower under subpart YB, the lender provides the money on terms that are not arm’s length and the lender is either—
+  - **(d)** if the lender is not an associated person of the borrower, the lender provides the money on terms that are not arm’s length and the lender is either—
 
     - **(i)** not a person who regularly provides money to persons on arm’s length terms under arrangements that do not meet the requirements of paragraphs (a) to (c); or
 
     - **(ii)** a person who is neither a New Zealand resident nor carrying on business in New Zealand through a fixed establishment in New Zealand:
 
-  - **(e)** if the lender is an associated person of the borrower under subpart YB, the lender obtains the money under an arrangement that meets the requirements of paragraphs (a) to (c).
+  - **(e)** if the lender is an associated person of the borrower, the lender obtains the money under an arrangement that meets the requirements of paragraphs (a) to (c).
 
-*Defined in this Act: 1973 version provisions, 1988 version provisions, 1990 version provisions, affected associate, arrangement, associated person, excepted financial arrangement, financial arrangement, fixed establishment, LAQC, limited-recourse amount, limited-recourse loan, listed company, money, resident in New Zealand*
+*Defined in this Act: affected associate, arrangement, associated person, excepted financial arrangement, financial arrangement, fixed establishment, LAQC, limited-recourse amount, limited-recourse loan, listed company, money, resident in New Zealand*
 
 ## History
 
+- Section GB 48(1)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 242(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 48(1)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 242(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 48(3)(d): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 242(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 48(3)(e): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 242(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 48 list of defined terms *1973 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 48 list of defined terms *1988 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 48 list of defined terms *1990 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

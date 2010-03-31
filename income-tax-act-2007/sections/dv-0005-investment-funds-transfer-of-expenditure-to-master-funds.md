@@ -56,10 +56,10 @@
 
 - **(7)** The formula in section DV 6 is used to calculate the maximum deduction that the master fund is allowed for expenditure of the member fund treated as being incurred by the master fund.
 
-### Amount of deduction when master fund is portfolio tax rate entity
+### Amount of deduction when master fund is multi-rate PIE
 
-- **(7B)** Despite subsection (7), a master fund that is a portfolio tax rate entity is allowed a deduction for expenditure transferred to it by a member fund.
-  However, the maximum amount transferred must be no more than the member fund's share of the entity's taxable income for the income year in which the amount is transferred, any excess being treated as not transferred.
+- **(7B)** Despite subsection (7), a master fund that is a multi-rate PIE is allowed a deduction for expenditure transferred to it by a member fund.
+  However, the maximum amount transferred must be no more than the member fund's share of the taxable income of the PIE for the income year in which the amount is transferred, any excess being treated as not transferred.
 
 ### Additional transfer
 
@@ -77,11 +77,17 @@
 
   - **(b)** subsection (9) overrides the general permission.
 
-*Defined in this Act: amount, capital limitation, category A income, Commissioner, deduction, financial arrangement, general limitation, general permission, group investment fund, income year, loss balance, master fund, portfolio investor interest, portfolio tax rate entity, public unit trust, return of income, revenue account property, superannuation fund, supplement, tax loss, tax year*
+*Defined in this Act: amount, capital limitation, category A income, Commissioner, deduction, financial arrangement, general limitation, general permission, group investment fund, income year, investor interest, loss balance, master fund, multi-rate PIE, public unit trust, return of income, revenue account property, superannuation fund, supplement, tax loss, tax year*
 
 ## History
 
+- Section DV 5(7B) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 105(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 5(7B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 105(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 5(7B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 105(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 5(7B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 105(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 5 list of defined terms *investor interest*: inserted, on 1 April 2010, by section 105(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 5 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 105(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 5 list of defined terms *portfolio investor interest*: repealed, on 1 April 2010, by section 105(4)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 5 list of defined terms *portfolio investor interest*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 105(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 5 list of defined terms *portfolio tax rate entity*: repealed, on 1 April 2010, by section 105(4)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 5 list of defined terms *portfolio tax rate entity*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 105(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

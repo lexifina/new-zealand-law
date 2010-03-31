@@ -16,4 +16,8 @@
 
 - **(3)** Despite subsection (2), a dividend taken into account under this section remains a dividend derived by the person in the income year.
 
-*Defined in this Act: amount, control, dividend, income year, pay, revenue account property, share*
+*Defined in this Act: amount, dividend, income year, pay, revenue account property, share*
+
+## History
+
+- Section FA 3 list of defined terms *control*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

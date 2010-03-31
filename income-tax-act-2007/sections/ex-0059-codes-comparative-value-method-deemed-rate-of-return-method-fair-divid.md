@@ -26,7 +26,7 @@
 
   - **(a)** the person is a portfolio investment entity, an entity eligible to be a portfolio investment entity, or a life insurance company; and
 
-  - **(b)** the FIF is a foreign investment vehicle.
+  - **(b)** the FIF is a foreign PIE equivalent.
 
 ### No income other than FIF income
 
@@ -48,7 +48,7 @@
 
 - **(4)** The interest is not trading stock in the period and accordingly subpart EB (Valuation of trading stock (including dealer’s livestock)) does not apply.
 
-*Defined in this Act: amount, attributing interest, calculation method, company, comparative value method, cost method, deduction, deemed rate of return method, direct income interest, dividend, fair dividend rate method, FIF, FIF income, FIF loss, foreign investment vehicle, grey list company, income, life insurance, loss, portfolio investment entity, trading stock*
+*Defined in this Act: amount, attributing interest, calculation method, company, comparative value method, cost method, deduction, deemed rate of return method, direct income interest, dividend, fair dividend rate method, FIF, FIF income, FIF loss, foreign PIE equivalent, grey list company, income, life insurance, loss, portfolio investment entity, trading stock*
 
 ## History
 
@@ -58,11 +58,14 @@
 - Section EX 59(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 181(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59(1C) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 181(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59(1C): inserted (with effect on 1 April 2008), on 6 October 2009, by section 181(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 59(1C)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 181(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59(2B) heading: inserted (with effect on 1 April 2009), on 6 October 2009, by section 181(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59(2B): inserted (with effect on 1 April 2009), on 6 October 2009, by section 181(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59 list of defined terms *company*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 181(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59 list of defined terms *direct income interest*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 181(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 59 list of defined terms *foreign investment vehicle*: repealed, on 1 April 2010, by section 181(6)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59 list of defined terms *foreign investment vehicle*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 181(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 59 list of defined terms *foreign PIE equivalent*: inserted, on 1 April 2010, by section 181(6)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59 list of defined terms *grey list company*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 181(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59 list of defined terms *life insurance*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 181(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59 list of defined terms *portfolio investment entity*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 181(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

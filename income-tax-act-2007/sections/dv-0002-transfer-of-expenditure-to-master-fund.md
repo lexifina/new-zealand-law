@@ -42,7 +42,7 @@
 
 - **(6)** The expenditure is treated as being incurred by the master superannuation fund as follows:
 
-  - **(a)** for a master fund that is a portfolio tax rate entity, in the income year in which the expenditure is transferred by the member superannuation fund; or
+  - **(a)** for a master fund that is a multi-rate PIE, in the income year in which the expenditure is transferred by the member superannuation fund; or
 
   - **(b)** for other master funds, in the same income year as that in which it was incurred by the member superannuation fund.
 
@@ -57,8 +57,8 @@
 
 ### Amount of deduction when master fund is portfolio tax rate entity
 
-- **(8B)** Despite subsection (8), a master superannuation fund that is a portfolio tax rate entity is allowed a deduction for expenditure transferred to it by a member superannuation fund.
-  However, the maximum amount transferred must be no more than the member fund's share of the entity's taxable income for the income year in which the amount is transferred, any excess being treated as not transferred.
+- **(8B)** Despite subsection (8), a master superannuation fund that is a multi-rate PIE is allowed a deduction for expenditure transferred to it by a member superannuation fund.
+  However, the maximum amount transferred must be no more than the member fund's share of the taxable income of the PIE for the income year in which the amount is transferred, any excess being treated as not transferred.
 
 ### Deducted expenditure not incurred by member superannuation fund
 
@@ -78,12 +78,18 @@
 
   - **(b)** subsection (9) overrides the general permission.
 
-*Defined in this Act: amount, assessable income, capital limitation, Commissioner, deduction, exempt income limitation, general limitation, general permission, income year, notice, portfolio investor interest, portfolio tax rate entity, return of income, superannuation fund, supplement*
+*Defined in this Act: amount, assessable income, capital limitation, Commissioner, deduction, exempt income limitation, general limitation, general permission, income year, investor interest, multi-rate PIE, notice, return of income, superannuation fund, supplement*
 
 ## History
 
+- Section DV 2(6): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 102(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 2(6): substituted (with effect on 1 April 2008), on 6 October 2009, by section 102(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 2(8B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 102(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 2(8B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 102(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 2(8B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 102(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 2 list of defined terms *investor interest*: inserted, on 1 April 2010, by section 102(6)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 2 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 102(6)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 2 list of defined terms *portfolio investor interest*: repealed, on 1 April 2010, by section 102(6)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 2 list of defined terms *portfolio investor interest*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 102(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 2 list of defined terms *portfolio tax rate entity*: repealed, on 1 April 2010, by section 102(6)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 2 list of defined terms *portfolio tax rate entity*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 102(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

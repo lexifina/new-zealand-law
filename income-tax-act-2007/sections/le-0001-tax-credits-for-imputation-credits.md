@@ -5,9 +5,9 @@
 - **(1)** A person whose assessable income for an income year includes an imputation credit has a tax credit for the tax year corresponding to the income year of an amount equal to the sum of the amount of the imputation credit and any credit carried forward from an earlier tax year.
   Section OZ 11 (Tax credits for imputation credits and FDP credits) may apply to modify this section.
 
-### Portfolio tax rate entities and their investors
+### Multi-rate PIEs and their investors
 
-- **(1B)** An investor in a portfolio tax rate entity who is allocated an imputation credit under section HL 29(7)(b) (Credits received by portfolio tax rate entity or portfolio investor proxy) has a tax credit for the tax year of an amount equal to the amount of the imputation credit.
+- **(1B)** An investor in a multi-rate PIE who has an imputation credit attributed for use under section HM 54 (Use of tax credits other than foreign tax credits by investors) has a tax credit for the tax year of an amount equal to the amount of the imputation credit.
 
 ### Exclusion
 
@@ -36,12 +36,14 @@
 
   - **(c)** section GB 38 (When sections GB 35 to GB 37 apply to consolidated groups).
 
-*Defined in this Act: amount, assessable income, attributing interest, credit transfer notice, dividend, FIF, imputation credit, income, income year, investor, portfolio tax rate entity, returning share transfer, share, share user, tax credit, tax year*
+*Defined in this Act: amount, assessable income, attributing interest, credit transfer notice, dividend, FIF, imputation credit, income, income year, investor, multi-rate PIE, returning share transfer, share, share user, tax credit, tax year*
 
 ## History
 
 - Section LE 1(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 324(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LE 1(1B) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 324(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 324(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LE 1(1B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 324(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 324(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(4) heading: repealed (with effect on 1 April 2008), on 6 October 2009, pursuant to section 324(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(4): repealed (with effect on 1 April 2008), on 6 October 2009, by section 324(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -50,3 +52,5 @@
 - Section LE 1 list of defined terms *attributing interest*: inserted, on 1 April 2008, by section 441(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LE 1 list of defined terms *FIF*: inserted, on 1 April 2008, by section 441(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LE 1 list of defined terms *income*: inserted, on 1 April 2008, by section 441(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LE 1 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 324(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LE 1 list of defined terms *portfolio tax rate entity*: repealed, on 1 April 2010, by section 324(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

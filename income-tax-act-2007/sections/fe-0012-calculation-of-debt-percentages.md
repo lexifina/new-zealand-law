@@ -40,7 +40,7 @@
 
 - **(7)** For a trustee, the memberships of the New Zealand group and the worldwide group are determined as described in section FE 3(1) and (2), as applicable.
 
-*Defined in this Act: accounting year, amount, company, control, excess debt entity, excess debt outbound company, income year, natural person, New Zealand, non-resident, total group assets, total group debt, trustee, ultimate parent*
+*Defined in this Act: accounting year, amount, company, excess debt entity, excess debt outbound company, income year, natural person, New Zealand, non-resident, total group assets, total group debt, trustee, ultimate parent*
 
 ## History
 
@@ -52,4 +52,5 @@
 - Section FE 12(6): substituted (with effect on 30 June 2009), on 6 October 2009, by section 212(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 12(7) heading: added (with effect on 30 June 2009), on 6 October 2009, by section 212(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 12(7): added (with effect on 30 June 2009), on 6 October 2009, by section 212(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 12(6) list of defined terms *excess debt outbound company*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 212(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 12 list of defined terms *control*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 12 list of defined terms *excess debt outbound company*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 212(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

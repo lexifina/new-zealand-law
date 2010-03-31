@@ -9,9 +9,15 @@
 
 - **(2)** An employee who notifies their employer of their tax code may choose to have the amount of tax for an extra pay fixed as follows
 
-  - **(a)** for an employee whose taxable income for the income year is expected to be no more than $70,000, the rate set out in schedule 2, part B, table 1, row 2; or
+  - **(a)** for an employee whose taxable income for the income year is expected to be not more than $48,000, the rate set out in schedule 2, part B, table 1, row 2; or
 
-  - **(b)** for other employees, the rate set out in schedule 2, part B, table 1, row 3.
+  - **(b)** for an employee whose taxable income for the income year is expected to be not more than $70,000, the rate set out in schedule 2, part B, table 1, row 3; or
+
+  - **(c)** for other employees, the rate set out in schedule 2, part B, table 1, row 4.
+
+### Relationship with section RD 17
+
+- **(2B)** Despite subsection (2), a person must not choose a rate set out in schedule 2, part B, table 1 that is lower than the rate that would apply to the amount of extra pay under section RD 17.
 
 ### Schedular payments
 
@@ -33,4 +39,9 @@
 
 ## History
 
+- Section RD 10(2)(a): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 10(2)(a): amended, on 1 October 2008, by section 14(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RD 10(2)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 10(2)(c): added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 10(2B) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 10(2B): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

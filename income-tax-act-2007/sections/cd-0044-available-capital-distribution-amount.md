@@ -88,20 +88,28 @@
 
   - **(b)** the amount of the **capital property distributed** item, minus the amount of the **cost** item, in the formula.
 
-### Related person transactions
+### Associated persons transactions
 
-- **(11)** No capital gain amount is derived or capital loss amount is incurred by a company after 31 March 1988 on disposing of property under an arrangement with a related person.
-  This subsection is overridden by subsections (7)(c) and (12).
+- **(10B)** No capital gain amount is derived or capital loss amount incurred by a company after 31 March 2010 on disposing of property under an arrangement with an associated person.
+  This subsection is overridden by subsection (10C).
 
-### Close companies liquidations
+### Close company liquidations
 
-- **(12)** Subsection (11) does not apply if—
+- **(10C)** Subsection (10B) does not apply if—
 
   - **(a)** the company is a close company; and
 
-  - **(b)** the related person is not a company; and
+  - **(b)** the associated person is not a company; and
 
   - **(c)** the disposal is on the liquidation of the company.
+
+### Related person transactions
+
+- **(11)**
+
+### Close companies liquidations
+
+- **(12)**
 
 ### Reinvested exempt dividends
 
@@ -119,55 +127,44 @@
 
     - **(ii)** an issue of a share before 1 April 1988 is treated as described in section CZ 9(2)(b).
 
+### Relationship with section CZ 9B
+
+- **(14B)** For capital gain amounts derived or capital loss amounts incurred between 1 April 1988 and 31 March 2010, *see* section CZ 9B (Available capital distribution amount: 1988 to 2010).
+
 ### Meaning of related person
 
-- **(15)** In subsections (11) and (12), **related person** means a person related to a company (the **first company**) because 1 of the following applies to the person and the company:
-
-  - **(a)** the person owns, can control, directly or indirectly, or has the right to acquire 20% or more of the first company’s ordinary shares; or
-
-  - **(b)** the person owns, can control, directly or indirectly, or has the right to acquire 20% or more of the voting rights of shareholders in the first company; or
-
-  - **(c)** the person is a company and the first company owns, can control, directly or indirectly, or has the right to acquire 20% or more of the ordinary shares in the person; or
-
-  - **(d)** the person is a company and the first company owns, can control, directly or indirectly, or has the right to acquire 20% or more of the voting rights of shareholders in the company; or
-
-  - **(e)** the person is a company and 20% or more of the shares or voting rights in the person are owned or controlled by persons that also own, control, or have the right to acquire 20% or more of the shares or voting rights in the first company; or
-
-  - **(f)** the person is a partner or co-venturer of the first company; or
-
-  - **(g)** the person is the trustee of a trust and the first company, or a person who is a related person of the first company under this subsection, benefits or can benefit under the trust, directly or indirectly; or
-
-  - **(h)** the person is a partnership and 1 or more persons, that are related persons of the first company under this subsection, are entitled to 50% or more of the partnership’s assets or profits or are able to control the partnership.
+- **(15)**
 
 ### Look-through relatives and nominees
 
-- **(16)** For the purposes of subsection (15), a person is treated as holding anything held by—
-
-  - **(a)** their spouse, civil union partner, or de facto partner; or
-
-  - **(b)** their child; or
-
-  - **(c)** a child of their spouse, civil union partner, or de facto partner; or
-
-  - **(d)** a spouse, civil union partner, or de facto partner of their child or of a child of their spouse, civil union partner, or de facto partner.
+- **(16)**
 
 ### Look-through interposed companies
 
-- **(17)** For the purposes of subsection (15)(e), if shares or voting rights in a company are owned or controlled by another company, a look-through approach must be applied.
-  The look-through approach requires that—
-
-  - **(a)** the shares or voting rights are treated as if owned or controlled by the shareholders in the other company; and
-
-  - **(b)** if a shareholder in the other company is a company, that shareholder’s portion of the shares or voting rights are treated as if owned or controlled by the shareholders in the shareholder company; and
-
-  - **(c)** the approach is applied in the same way to any chain of companies, whatever the length of the chain.
+- **(17)**
 
 ### Meaning of capital property
 
 - **(18)** In this section, **capital property** means property of the company that is not revenue account property.
 
-*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, available capital distribution amount, available subscribed capital, bonus issue, capital property, close company, company, dividend, income, liquidation, non-taxable bonus issue, ordering rule, pay, related person, relative, resident in New Zealand, revenue account property, share, shareholder, tax year, trustee*
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, available capital distribution amount, available subscribed capital, bonus issue, capital property, close company, company, dividend, income, liquidation, non-taxable bonus issue, ordering rule, pay, relative, resident in New Zealand, revenue account property, share, shareholder, tax year, trustee*
 
 ## History
 
-- Section CD 44(11): amended (with effect on 1 April 2008), on 7 December 2009, by section 6 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section CD 44(10B) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(10B): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(10C) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(10C): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(11) heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), pursuant to section 21(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(11): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(12) heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), pursuant to section 21(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(12): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(14B) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(14B): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(15) heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), pursuant to section 21(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(15): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(16) heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), pursuant to section 21(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(16): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(17) heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), pursuant to section 21(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(17): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44 list of defined terms *related person*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

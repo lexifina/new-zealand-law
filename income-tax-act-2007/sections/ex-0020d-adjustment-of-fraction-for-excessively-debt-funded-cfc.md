@@ -54,7 +54,7 @@
 
   - **(b)** if the interest holder chooses to rely on this paragraph and the item *total CFC's assets* is greater than the item *total CFC's debts*, the lesser of the item *total CFC's debts* and the total amount of outstanding balances for financial arrangements—
 
-    - **(i)** under which the CFC provides funds to another CFC associated with the CFC under section YB 2 (Two companies with common control); and
+    - **(i)** under which the CFC provides funds to another CFC associated with the CFC under section YB 2 (Two companies); and
 
     - **(ii)** which produce for the CFC an amount included in the item *arrangement* under section EX 20B(4).
 
@@ -99,4 +99,5 @@
 ## History
 
 - Section EX 20D: inserted (with effect on 30 June 2009), on 6 October 2009, by section 156(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 20D(7)(b)(i): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 159(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 20D(7)(b)(ii): amended (with effect on 30 June 2009), on 7 December 2009, by section 25(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

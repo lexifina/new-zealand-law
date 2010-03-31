@@ -38,7 +38,7 @@
 
     - **(i)** a gain that must be taken into account for the purposes of determining an income tax liability; or
 
-    - **(ii)** a capital gain derived by the trustee through a transaction or series of transactions between the trustee and a person associated with them under the parts of subpart YB (Associated persons and nominees) that apply for the purposes of the whole Act (excluding the 1973, 1988, and 1990 version provisions) or the 1988 version provisions:
+    - **(ii)** a capital gain derived by the trustee through a transaction or series of transactions between the trustee and a person associated with them:
 
   - **(b)** the amount of the profit is determined after subtracting any capital loss that the trustee incurs in the income year in which the amount was derived.
 
@@ -50,8 +50,12 @@
 
 - **(7)** If the records of a trust that is not a complying trust do not allow an accurate determination of the elements of a distribution under section HC 16, the distribution is a taxable distribution.
 
-*Defined in this Act: 1973 version provisions, 1988 version provisions, 1990 version provisions, amount, associated person, beneficiary income, complying trust, corpus, distribution, foreign trust, income tax liability, income year, non-complying trust, pay, superannuation fund, taxable distribution, trustee*
+*Defined in this Act: amount, associated person, beneficiary income, complying trust, corpus, distribution, foreign trust, income tax liability, income year, non-complying trust, pay, superannuation fund, taxable distribution, trustee*
 
 ## History
 
+- Section HC 15(5)(a)(ii): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 262(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 15(5)(a)(ii): substituted (with effect on 1 April 2008), on 6 October 2009, by section 262(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 15 list of defined terms *1973 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 15 list of defined terms *1988 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 15 list of defined terms *1990 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

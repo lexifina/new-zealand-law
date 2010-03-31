@@ -20,7 +20,7 @@
 
   - **(b)** an amount of income to which section CV 17 (Non-resident film renters) applies:
 
-  - **(c)** an amount of excluded income under section CX 56 (Portfolio investor allocated income and distributions of income by portfolio investment entities).
+  - **(c)** an amount of excluded income under section CX 56C (Distributions to investors by listed PIEs).
 
 ### When subsection (4) applies
 
@@ -66,5 +66,6 @@
 - Section RF 2(1) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 531(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 2(2)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 531(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 2(2)(c): added (with effect on 1 April 2008), on 6 October 2009, by section 531(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RF 2(2)(c): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 531(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 2(5): amended (with effect on 1 April 2008), on 6 October 2009, by section 531(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 2 list of defined terms *excluded income*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 531(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

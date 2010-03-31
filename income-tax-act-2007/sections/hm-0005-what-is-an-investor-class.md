@@ -1,0 +1,27 @@
+# Section HM 5: What is an investor class?
+
+### Meaning of investor class
+
+- **(1)** An **investor class** of an entity means a group of 1 or more investors in the entity that meet the requirements of subsections (2) to (4).
+
+### Entitlement to distributions
+
+- **(2)** Each investor in the group must have an entitlement to a distribution by the entity of proceeds from the entity's investments that means the requirements of subsections (3) and (4) are met.
+
+### Same investments
+
+- **(3)** The investments must be the same for all investors in the group.
+
+### Similar proportionate entitlement
+
+- **(4)** Each investor’s interest in the investment as a proportion of the value of their entitlement must not differ from the average value for the group and the investment by 2.5% or more unless—
+
+  - **(a)** the investment is an arrangement under which the PIE is assured of receiving sufficient proceeds from the investments to repay each investor in the group an amount contributed to it:
+
+  - **(b)** the excess in any difference between the proportion for the investor and the average value for the group arises from differences between the notified tax rates of those investors in the group.
+
+*Defined in this Act: arrangement, investor, investor class, investor interest, pay*
+
+## History
+
+- Section HM 5: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

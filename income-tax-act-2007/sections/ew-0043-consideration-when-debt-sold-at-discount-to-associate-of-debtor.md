@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a creditor sells a debt on or after 20 May 1999 to a person associated under the 1988 version provisions with the debtor and at a discount.
+- **(1)** This section applies when a creditor sells a debt on or after 20 May 1999 to a person associated with the debtor and at a discount.
 
 ### At a discount
 
@@ -25,4 +25,9 @@
 
 - **(4)** The debtor is treated as having paid the creditor the amount that the person associated with the debtor pays the creditor.
 
-*Defined in this Act: 1988 version provisions, amount, associated person, consideration, pay*
+*Defined in this Act: amount, associated person, consideration, pay*
+
+## History
+
+- Section EW 43(1): amended, on 1 April 2010, by section 21 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EW 43 list of defined terms *1988 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

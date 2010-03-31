@@ -36,7 +36,7 @@
 
   - **(d)** an excepted financial arrangement that a life insurer has:
 
-  - **(e)** an excepted financial arrangement held by a person if section CX 55 (Proceeds from certain disposals by portfolio investment entities or New Zealand Superannuation Fund) applies to the income of the person from a disposal of the excepted financial arrangement:
+  - **(e)** an excepted financial arrangement held by a person if section CX 55 (Proceeds from disposal of investment shares) applies to the income of the person from a disposal of the excepted financial arrangement:
 
   - **(f)** livestock not used in a dealing business:
 
@@ -52,6 +52,7 @@
 
 ## History
 
+- Section EB 2(3)(e): amended, on 1 April 2010, by section 112(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EB 2(3)(h): amended, on 26 September 2008, by section 72(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section EB 2(3)(i): substituted (with effect on 1 January 2009), on 6 October 2009, by section 112(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EB 2(3)(i): added, on 26 September 2008, by section 72(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

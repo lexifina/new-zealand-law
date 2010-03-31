@@ -1,0 +1,39 @@
+# Section HM 25: When entity no longer meets investment or investor requirements
+
+### Effect
+
+- **(1)** An entity loses PIE status if,—
+
+  - **(a)** on the last day of a quarter (the **first quarter**),—
+
+    - **(i)** the entity no longer meets a requirement of sections HM 11 to HM 13; or
+
+    - **(ii)** an investor class of the entity no longer meets a requirement of sections HM 13 to HM 15; and
+
+  - **(b)** the failure to meet the requirements—
+
+    - **(i)** is significant and is within the control of the entity:
+
+    - **(ii)** is not remedied by the last day of the next quarter (the **second quarter**).
+
+### Date of loss of status
+
+- **(2)** The date of loss of PIE status is—
+
+  - **(a)** when subsection (1)(b)(i) applies, the last day of the first quarter:
+
+  - **(b)** when subsection (1)(b)(i) does not apply, the last day of the second quarter.
+
+### Transitional quarters disregarded
+
+- **(3)** Subsection (1) does not apply if—
+
+  - **(a)** the start of the first quarter would be within 6 months plus 1 day of the date on which the entity becomes a PIE, or the investor class is formed; or
+
+  - **(b)** the first quarter ends more than 3 months before an announcement by the entity to its investors that it, or the relevant investor class, is winding up within 12 months of the announcement.
+
+*Defined in this Act: investor class, PIE, quarter*
+
+## History
+
+- Section HM 25: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

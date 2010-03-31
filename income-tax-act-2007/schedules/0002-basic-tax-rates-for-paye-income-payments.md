@@ -64,18 +64,22 @@ If an employee has notified their employer that the employee's tax code is NSW u
 
 > Schedule 2 Part A clause 8: added, on 6 October 2009, by section 578 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+## 9: “SB” tax code
+
+If an employee has notified their employer that the employee's tax code is “SB” under section 24B(3)(bb) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.125 for each dollar of the payment.
+
+> Schedule 2 Part A clause 9: added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 123(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
 ### Part B: Extra pays
 
-| *Row* | *Condition* | *Payment rate* |
+| *Table 1* |  |  |
 | --- | --- | --- |
-| 1 | Rows 2 and 3 do not apply | 0.21 |
-| 2 | Section RD 10(2)(a) or RD 17(2) applies | 0.33 |
-| 3 | Section RD 10(2)(b) or RD 17(3) applies | 0.38 |
+| *Row* | *Condition* | *Payment rate* |
+| 1 | Section RD 17(2)(a) applies and the sum is $14,000 or less. | 0.125 |
+| 2 | Section RD 10(2)(a) or RD 17(2)(b) applies. | 0.210 |
+| 3 | Section RD 10(2)(b) or RD 17(2)(c) applies. | 0.330 |
+| 4 | Section RD 10(2)(c) or RD 17(2)(d) applies. | 0.380 |
+| *How to use this table* |  |  |
+| Find the applicable condition in the second column, in order to find the relevant rate to apply, in the third column. |  |  |
 
-| *How to use this table* |
-| --- |
-| Find the applicable condition, in the middle column, in order to find the relevant rate to apply to each dollar of an extra pay, in the right column. |
-
-> Schedule 2 Part B table 1 row 3: amended, on 1 April 2009, by section 14(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-
-> Schedule 2 Part B table 1 row 3: amended, on 1 April 2008, by section 555 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 2 Part B table 1: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 123(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

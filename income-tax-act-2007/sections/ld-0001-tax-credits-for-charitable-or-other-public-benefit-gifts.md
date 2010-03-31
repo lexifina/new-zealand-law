@@ -8,7 +8,7 @@
 
 - **(2)** The formula referred to in subsection (1) is—
 
-> total gifts × 331 3%.
+> total gifts × 3313%.
 
 ### Definition of item in formula
 

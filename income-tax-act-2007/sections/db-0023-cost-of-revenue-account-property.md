@@ -8,9 +8,9 @@
 
 - **(2)** Despite subsection (1), a person is denied a deduction for expenditure incurred as the cost of revenue account property if—
 
-  - **(a)** the person is a portfolio investment entity or a life insurer in relation to that part of the life insurer that is a portfolio investment-linked life fund; and
+  - **(a)**
 
-  - **(b)** section CX 55 (Proceeds from certain disposals by portfolio investment entities or New Zealand Superannuation Fund) applies to income derived by the person from the disposal of the revenue account property.
+  - **(b)** section CX 55 (Proceeds from disposal of investment shares) applies to income derived by the person from the disposal of the revenue account property.
 
 ### Link with subpart DA
 
@@ -22,5 +22,7 @@
 
 ## History
 
+- Section DB 23(2)(a): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 73(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 23(2)(a): substituted, on 1 April 2008, by section 337(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 23(2)(b): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 73(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 23 list of defined terms *portfolio investment entity*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 73(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

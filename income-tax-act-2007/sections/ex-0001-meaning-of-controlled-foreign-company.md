@@ -20,13 +20,13 @@
 
 - **(2)** Even if a test in subsection (1) is met, a foreign company is not a CFC if—
 
-  - **(a)** the foreign company is a foreign investment vehicle; and
+  - **(a)** the foreign company is a foreign PIE equivalent; and
 
   - **(b)** 1 of the New Zealand residents is—
 
     - **(i)** a portfolio investment entity:
 
-    - **(ii)** an entity eligible to be a portfolio investment entity:
+    - **(ii)** an entity that qualifies for PIE status:
 
     - **(iii)** a life insurance company.
 
@@ -34,8 +34,11 @@
 
 - **(3)** If any of the tests in subsection (1) is met at any time in a foreign company’s accounting period and the exception in subsection (2) does not apply at the time, the company is treated as a CFC for the whole of the accounting period.
 
-*Defined in this Act: accounting period, associated person, CFC, company, control, control interest, control interest category, foreign company, foreign investment vehicle, life insurance, New Zealand resident, portfolio investment entity, shareholder decision-making right*
+*Defined in this Act: accounting period, associated person, CFC, company, control interest, control interest category, foreign company, foreign investment vehicle, life insurance, New Zealand resident, portfolio investment entity, shareholder decision-making right*
 
 ## History
 
 - Section EX 1(2): amended, on 1 April 2008, by section 381 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 1(2)(a): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 149(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 1(2)(b)(ii): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 149(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 1 list of defined terms *control*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

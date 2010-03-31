@@ -84,7 +84,7 @@
 
 - **(7)** In subsections (3) to (4B), ownership interests are determined under sections FE 38 to FE 41, but for the purpose of identifying a New Zealand parent, the ownership interests of an associated person are ignored.
 
-*Defined in this Act: associated person, business, company, control, double tax agreement, excess debt entity, excess debt outbound company, fixed establishment, interest, New Zealand, non-resident, non-resident company, resident in New Zealand, source in New Zealand*
+*Defined in this Act: associated person, business, company, double tax agreement, excess debt entity, excess debt outbound company, fixed establishment, interest, New Zealand, non-resident, non-resident company, resident in New Zealand, source in New Zealand*
 
 ## History
 
@@ -101,6 +101,7 @@
 - Section FE 26(4B): inserted (with effect on 30 June 2009), on 6 October 2009, by section 220(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 26(6): substituted (with effect on 30 June 2009), on 6 October 2009, by section 220(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 26(7): substituted (with effect on 30 June 2009), on 6 October 2009, by section 220(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 26 list of defined terms *control*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 26 list of defined terms *double tax agreement*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 220(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 26 list of defined terms *excess debt outbound company*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 220(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 26 list of defined terms *source in New Zealand*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 220(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

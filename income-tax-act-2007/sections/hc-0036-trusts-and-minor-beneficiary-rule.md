@@ -35,7 +35,7 @@
 
 - **(5)** In this section,—
 
-  **associated person** or **person associated** does not include a person associated only under sections YB 9 to YB 11 (which relate to relatives who are treated as being associated persons)
+  **associated person** or **person associated** does not include a person associated only under sections YB 4 and YB 5 (which relate to relatives who are treated as associated persons)
 
   **financial assistance** may include assistance through a loan, guarantee, security, or in another way, and financial assistance is treated as having been provided to, or for the benefit of, a trust for less than market value if—
 
@@ -53,6 +53,11 @@
 
   - **(d)** section 7(4) of the Adoption Act 1955
 
-  **relative** means a person referred to in paragraph (c) of the definition of **relative** in section YA 1 (Definitions) extended to include being in a marriage, civil union, or de facto relationship with a person connected to the other through adoption, as described in paragraph (c)(iv), or guardianship.
+  **relative** means a person referred to in paragraph (a) of the definition of **relative** in section YA 1 (Definitions) extended to include being in a marriage, civil union, or de facto relationship with a person connected to the other through adoption, as described in paragraph (a)(iv), or guardianship.
 
 *Defined in this Act: agent, amount, associated person, beneficiary income, financial assistance, guardian, income year, loan, minor, pay, relative, settlement, settlor*
+
+## History
+
+- Section HC 36(5) *associated person* or *person associated*: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 267(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 36(5) *relative*: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 267(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

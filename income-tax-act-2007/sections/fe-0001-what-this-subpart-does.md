@@ -30,10 +30,11 @@
 
   - **(g)** how to measure ownership interests in companies for the purposes of this subpart.
 
-*Defined in this Act: CFC, control, income, income derived from New Zealand, income interest, interest, New Zealand, New Zealand banking group, non-resident, reporting bank, taxpayer*
+*Defined in this Act: CFC, income, income derived from New Zealand, income interest, interest, New Zealand, New Zealand banking group, non-resident, reporting bank, taxpayer*
 
 ## History
 
 - Section FE 1(1)(a)(i): substituted (with effect on 30 June 2009), on 6 October 2009, by section 206(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 1 list of defined terms *CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 206(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 1 list of defined terms *control*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 1 list of defined terms *income interest*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 206(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

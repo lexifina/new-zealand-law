@@ -73,7 +73,7 @@
 
   - **(a)** a person associated with the shareholder other than merely by virtue of being a relative; or
 
-  - **(b)** a spouse, civil union partner or de facto partner, or minor child of the shareholder, or a trustee of a trust under which a spouse, civil union partner or de facto partner, or minor child of the shareholder is a beneficiary
+  - **(b)** a spouse, civil union partner or de facto partner, or minor child of the shareholder, or a trustee of a trust under which a spouse, civil union partner or de facto partner, or minor child of the shareholder has benefited or is eligible to benefit
 
   **fifteen percent capital reduction** means the circumstance in which the total amount paid by the company on account of the cancellation (or on account of any other pro rata cancellation of participating shares in the company occurring at the same time) is at least 15% of the market value of all participating shares in the company at the time the company first gave notice to shareholders of the cancellation
 
@@ -123,4 +123,5 @@
 
 ## History
 
+- Section CD 22(9) *counted associate* paragraph (b): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 15(1)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 22(9) *non-participating redeemable share* paragraph (b)(iii): amended (with effect on 1 April 2008), on 6 October 2009, by section 15(1)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

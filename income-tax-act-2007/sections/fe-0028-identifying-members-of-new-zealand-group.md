@@ -46,8 +46,9 @@
 
   - **(b)** a member of the New Zealand group has a 50% or more ownership interest in the entity.
 
-*Defined in this Act: business, company, control, double tax agreement, excess debt entity, excess debt outbound company, fixed establishment, New Zealand, New Zealand banking group, registered bank, resident in New Zealand, source in New Zealand*
+*Defined in this Act: business, company, double tax agreement, excess debt entity, excess debt outbound company, fixed establishment, New Zealand, New Zealand banking group, registered bank, resident in New Zealand, source in New Zealand*
 
 ## History
 
 - Section FE 28: substituted (with effect on 30 June 2009), on 6 October 2009, by section 221(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 28 list of defined terms *control*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -32,9 +32,9 @@
 
   - **(a)** the person is a portfolio investment entity, an entity eligible to be a portfolio investment entity, or a life insurance company; and
 
-  - **(b)** the FIF is a foreign investment vehicle.
+  - **(b)** the FIF is a foreign PIE equivalent.
 
-*Defined in this Act: amount, attributing interest, company, comparative value method, cost method, deemed rate of return method, direct income interest, dividend, fair dividend rate method, FIF income, foreign investment fund, foreign investment vehicle, grey list company, income year, life insurance, liquidation, loss, pay, portfolio investment entity*
+*Defined in this Act: amount, attributing interest, company, comparative value method, cost method, deemed rate of return method, direct income interest, dividend, fair dividend rate method, FIF income, foreign investment fund, foreign PIE equivalent, grey list company, income year, life insurance, liquidation, loss, pay, portfolio investment entity*
 
 ## History
 
@@ -47,8 +47,10 @@
 - Section CD 36(2): added (with effect on 1 April 2008), on 6 October 2009, by section 19(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36(3) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 19(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36(3): added (with effect on 1 April 2008), on 6 October 2009, by section 19(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 36(3)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 19(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36 list of defined terms *direct income interest*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 19(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CD 36 list of defined terms *foreign investment vehicle*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 19(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 36 list of defined terms *foreign investment vehicle*: repealed, on 1 April 2010, by section 19(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 36 list of defined terms *foreign PIE equivalent*: inserted, on 1 April 2010, by section 19(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36 list of defined terms *grey list company*: inserted, on 1 April 2008, by section 315(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CD 36 list of defined terms *income year*: inserted, on 1 April 2008, by section 315(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CD 36 list of defined terms *life insurance*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 19(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

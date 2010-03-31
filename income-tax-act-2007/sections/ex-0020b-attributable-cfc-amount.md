@@ -91,7 +91,7 @@
 
   - **(a)** the CFC is regularly engaged in creating, developing, or adding value to property that produces royalties and the royalty is—
 
-    - **(i)** paid by a person who is not associated with the CFC under section YB 2 (Two companies with common control); and
+    - **(i)** paid by a person who is not associated with the CFC under section YB 2 (Two companies); and
 
     - **(ii)** from property that is not linked to New Zealand under subsection (13); and
 
@@ -173,7 +173,7 @@
 
   - **(b)** the personal services are not essential support for a product supplied by the CFC; and
 
-  - **(c)** the working person is associated with the CFC under section YB 5 (Company and non-corporate 25% interest holder) at the time the services are performed or is a relative, at the beginning of the accounting period, of a person associated with the CFC under section YB 5; and
+  - **(c)** the working person is associated with the CFC under section YB 3 (Company and person other than company) at the time the services are performed or is a relative, at the beginning of the accounting period, of a person associated with the CFC under section YB 3; and
 
   - **(d)** 80% or more of the CFC's total income in the accounting period from supplying personal services is derived through personal services meeting the requirements of paragraph (a) performed by working persons meeting the requirements of paragraph (b); and
 
@@ -268,6 +268,8 @@
 - Section EX 20B: inserted (with effect on 30 June 2009), on 6 October 2009, by section 156(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 20B(4) heading: substituted (with effect on 30 June 2009), on 7 December 2009, by section 23(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B(4)(b)(iii): amended (with effect on 30 June 2009), on 7 December 2009, by section 23(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20B(5)(a)(i): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 157(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 20B(9)(c): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 157(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 20B(11)(b): substituted (with effect on 30 June 2009), on 7 December 2009, by section 23(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B list of defined terms *group of persons*: inserted (with effect on 30 June 2009), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B list of defined terms *market value circumstance*: inserted (with effect on 30 June 2009), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

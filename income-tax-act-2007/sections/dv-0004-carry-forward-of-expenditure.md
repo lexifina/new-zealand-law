@@ -12,7 +12,7 @@
 
 ### What this section does not apply to
 
-- **(1B)** This section does not apply to a transfer of expenditure to a master superannuation fund that is a portfolio tax rate entity.
+- **(1B)** This section does not apply to a transfer of expenditure to a master superannuation fund that is a multi-rate PIE.
 
 ### KiwiSaver schemes
 
@@ -67,10 +67,14 @@
 
   - **(b)** subsection (7) overrides the general permission.
 
-*Defined in this Act: amount, assessable income, capital limitation, deduction, general limitation, general permission, income, income year, KiwiSaver scheme, portfolio tax rate entity, superannuation fund, superannuation scheme, supplement*
+*Defined in this Act: amount, assessable income, capital limitation, deduction, general limitation, general permission, income, income year, KiwiSaver scheme, multi-rate PIE, superannuation fund, superannuation scheme, supplement*
 
 ## History
 
+- Section DV 4(1B) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 4(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 103(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 4(1B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 4(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 103(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 4 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 103(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 4 list of defined terms *portfolio tax rate entity*: repealed, on 1 April 2010, by section 103(4)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 4 list of defined terms *portfolio tax rate entity*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 103(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

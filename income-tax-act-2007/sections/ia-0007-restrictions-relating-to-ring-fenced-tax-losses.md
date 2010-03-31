@@ -50,11 +50,11 @@
 
 - **(9)** The general rules do not apply to an amount that an associated person has remitted as a condition of a new start grant under section CX 48 (Amounts remitted as condition of new start grant) or EW 46 (Consideration when debtor released as condition of new start grant).
 
-### Net losses of portfolio tax rate entities
+### Net losses of multi-rate PIEs
 
-- **(10)** The general rules do not apply to a portfolio tax rate entity’s net loss that does not pay tax under section HL 23 (Payments of tax by portfolio tax rate entity choosing to pay provisional tax).
+- **(10)** The general rules do not apply to a multi-rate PIE's net loss when the PIE does not calculate and pay tax using the provisional tax calculation option under section HM 44 (Provisional tax calculation option).
 
-*Defined in this Act: amount, associated person, attributed CFC net loss, FIF net loss, LAQC, life insurer, loss-attributing qualifying company, loss balance, mining company, mining permit area, net loss, new start grant, non-resident mining operator, pay, permit area, petroleum mining company, policyholder net loss, portfolio tax rate entity, ring-fenced tax loss, resident mining operator, tax, tax loss component*
+*Defined in this Act: amount, associated person, attributed CFC net loss, FIF net loss, LAQC, life insurer, loss-attributing qualifying company, loss balance, mining company, mining permit area, multi-rate PIE, net loss, new start grant, non-resident mining operator, pay, permit area, petroleum mining company, PIE, policyholder net loss, provisional tax, ring-fenced tax loss, resident mining operator, tax, tax loss component*
 
 ## History
 
@@ -64,5 +64,11 @@
 - Section IA 7(5): amended (with effect on 1 April 2008), on 6 October 2009, by section 296(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(6): amended (with effect on 1 April 2008), on 7 December 2009, by section 59(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 7(6): amended (with effect on 1 April 2008), on 6 October 2009, by section 296(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7(10) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 296(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7(10): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 296(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms *loss balance*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 7 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 296(6)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7 list of defined terms *PIE*: inserted, on 1 April 2010, by section 296(6)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7 list of defined terms *portfolio tax rate entity*: repealed, on 1 April 2010, by section 296(6)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7 list of defined terms *provisional tax*: inserted, on 1 April 2010, by section 296(6)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms *ring-fenced tax loss*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

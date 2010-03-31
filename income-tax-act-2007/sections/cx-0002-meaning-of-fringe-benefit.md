@@ -24,14 +24,19 @@
 
 ### Relationship with subpart RD
 
-- **(4)** Sections RD 25 to RD 63 (which relate to fringe benefit tax) deal with the calculation of the taxable value of fringe benefits.
+- **(4)** Sections RD 25to RD 63 (which relate to fringe benefit tax) deal with the calculation of the taxable value of fringe benefits.
 
 ### Arrangements
 
-- **(5)** A benefit may be treated as being provided by an employer to an employee under—
+- **(5)** A benefit may be treated for the purposes of the FBT rules as being provided by an employer to an employee under—
 
   - **(a)** section GB 31 (FBT arrangements: general):
 
   - **(b)** section GB 32 (Benefits provided to employee’s associates).
 
-*Defined in this Act: arrangement, associated person, employee, employer, employment, fringe benefit, unclassified benefit*
+*Defined in this Act: arrangement, associated person, employee, employer, employment, FBT rules, fringe benefit, unclassified benefit*
+
+## History
+
+- Section CX 2(5): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 51(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CX 2 list of defined terms *FBT rules*: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 51(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

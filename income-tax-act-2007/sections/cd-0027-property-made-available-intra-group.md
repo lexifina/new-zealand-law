@@ -6,7 +6,7 @@
 
   - **(a)** a transfer of value is made by a company (the **first company**) to another company (the **associated company**); and
 
-  - **(b)** in the absence of this section, the transfer would be a dividend under section CD 6(1)(a)(ii), because the associated company is associated with a shareholder in the first company, or under CD 6(1)(a)(iii), because the associated company is the trustee of a trust of which a shareholder in the first company, or a shareholder’s spouse, civil union partner, or de facto partner, is a beneficiary.
+  - **(b)** in the absence of this section, the transfer would be a dividend under section CD 6(1)(a)(ii) because the associated company is associated with a shareholder in the first company.
 
 ### Intra-group property arrangements worth $10,000 or less
 
@@ -62,5 +62,6 @@
 
 ## History
 
+- Section CD 27(1)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 17(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 27(3)(a)(ii): substituted (with effect on 30 June 2009), on 6 October 2009, by section 17(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 27 list of defined terms *FDP*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 17(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

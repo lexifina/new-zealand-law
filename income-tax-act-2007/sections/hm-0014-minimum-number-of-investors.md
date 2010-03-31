@@ -1,0 +1,22 @@
+# Section HM 14: Minimum number of investors
+
+### Requirement for entities other than listed companies
+
+- **(1)** If the entity is not a company listed on a recognised exchange in New Zealand, each investor class must include 20 or more persons.
+
+### Requirements for listed companies
+
+- **(2)** If the entity is a company listed on a recognised exchange in New Zealand, it must have only 1 investor class of which each investor is a member.
+  Each investor interest must be a share traded on the exchange.
+  This subsection applies equally to an unlisted PIE that meets the requirements of section HM 18.
+
+### Exceptions
+
+- **(3)** Sections HM 21(1) and HM 22 override subsection (1).
+
+*Defined in this Act: company, investor, investor class, investor interest, listed company, listed PIE, New Zealand, recognised exchange, share*
+
+## History
+
+- Section HM 14: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 14(3): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 46(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

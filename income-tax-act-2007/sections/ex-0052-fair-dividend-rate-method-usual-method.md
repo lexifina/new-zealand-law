@@ -40,7 +40,7 @@
 
   - **(a)** the person is a portfolio investment entity, an entity eligible to be a portfolio investment entity, or a life insurance company; and
 
-  - **(b)** the FIF is a foreign investment vehicle.
+  - **(b)** the FIF is a foreign PIE equivalent.
 
 ### When quick sale adjustment required
 
@@ -120,7 +120,7 @@
 
 - **(15)** In this section, **shareholding** means the number of shares or units in an attributing interest.
 
-*Defined in this Act: amount, attributing interest, fair dividend rate method, FIF, FIF income, foreign investment vehicle, income year, investor, life insurance, market value, original share, portfolio investment entity, returning share transfer, share, shareholding, share reorganisation, share supplier*
+*Defined in this Act: amount, attributing interest, fair dividend rate method, FIF, FIF income, foreign PIE equivalent, income year, investor, life insurance, market value, original share, portfolio investment entity, returning share transfer, share, shareholding, share reorganisation, share supplier*
 
 ## History
 
@@ -133,6 +133,7 @@
 - Section EX 52(5)(b): added, on 1 April 2008, by section 394(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 52(5B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(5B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52(5B)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 177(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(6): substituted (with effect on 1 April 2008), on 6 October 2009, by section 177(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(7)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 177(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(7)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 177(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -146,7 +147,9 @@
 - Section EX 52(14B): inserted, on 1 April 2008, by section 394(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 52(14C) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(14C): inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52 list of defined terms *foreign investment vehicle*: repealed, on 1 April 2010, by section 177(11)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52 list of defined terms *foreign investment vehicle*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52 list of defined terms *foreign PIE equivalent*: inserted, on 1 April 2010, by section 177(11)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52 list of defined terms *life insurance*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52 list of defined terms *original share*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52 list of defined terms *portfolio investment entity*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

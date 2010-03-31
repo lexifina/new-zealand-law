@@ -14,7 +14,7 @@
 
 ### Exclusion: car
 
-- **(2)** Subsection (1) does not apply to a car.
+- **(2)** Subsection (1)does not apply to a car.
 
 ### Exclusion: private use
 

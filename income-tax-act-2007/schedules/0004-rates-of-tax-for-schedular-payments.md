@@ -40,13 +40,13 @@ A payment for work or services referred to in the following paragraphs has a 0.1
 
 - **(a)** farming contract work:
 
-- **(b)** horticultural contract work:
+- **(b)** cultivation contract work:
 
 - **(c)** shearing:
 
 - **(d)** droving:
 
-- **(e)** planting, sowing, or gathering vegetables:
+- **(e)**
 
 - **(f)** forestry or bush work (including bush felling, road and tramway work, removal of timber, undergrowth cutting, burning, or clearing):
 
@@ -54,9 +54,29 @@ A payment for work or services referred to in the following paragraphs has a 0.1
 
 - **(h)** work described in section DO 1 or DO 2 that is related to land that is used or intended to be used for farming or agriculture.
 
+> Schedule 4 Part C clause 1(b): substituted, on 1 April 2010, by section 579(1)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 4 Part C clause 1(e): repealed, on 1 April 2010, by section 579(1)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 ## 2
 
 In this part,—
+
+**cultivation contract work—**
+
+- **(a)** means work or services provided under a contract or arrangement on or in connection with land that is used for the cultivation of fruit crops, vegetables, orchards, or vineyards:
+
+- **(b)** includes work or services provided—
+
+  - **(i)** under a contract or arrangement for the supply of labour, or substantially for the supply of labour:
+
+  - **(ii)** in relation to land that is intended to be used for the cultivation of fruit crops, vegetables, orchards, or vineyards:
+
+- **(c)** does not include work or services provided by—
+
+  - **(i)** a post-harvest facility:
+
+  - **(ii)** a management entity under a formal management agreement under which the entity is responsible for payment for the work or services provided
 
 **farming contract work** means work that is related to land that is used or intended to be used for farming or agriculture, if the work has the following nature
 
@@ -74,15 +94,9 @@ In this part,—
 
 - **(g)** threshing, chaffcutting, hay making, hay baling, or harvesting or gathering crops
 
-**horticultural contract work** means work or services (including the supply of labour) that are related to land that is used or intended to be used for agriculture, horticulture, or viticulture, if the work or services have the following nature
+> Schedule 4 Part C clause 2 *cultivation contract work*: added, on 1 April 2010, by section 579(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-- **(a)** pruning fruit trees or vines:
-
-- **(b)** thinning fruit trees or vines:
-
-- **(c)** picking fruit or grapes:
-
-- **(d)** packing fruit or grapes.
+> Schedule 4 Part C clause 2 *horticultural contract work*: repealed, on 1 April 2010, by section 579(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ### Part D: Payments for commercial cleaning and maintenance work, or for general contracting
 

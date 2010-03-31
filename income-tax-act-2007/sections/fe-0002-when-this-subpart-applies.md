@@ -48,7 +48,7 @@
 
 - **(4)** For the purposes of subsection (1)(b)(ii), a non-resident who does not have a direct or an indirect ownership interest in a company and a relative resident in New Zealand are not associated persons in relation to the company.
 
-*Defined in this Act: associated person, CFC, company, control, income interest, income year, interest, New Zealand, non-complying trust, non-resident, non-resident company, relative, resident in New Zealand, settlement, trustee*
+*Defined in this Act: associated person, CFC, company, income interest, income year, interest, New Zealand, non-complying trust, non-resident, non-resident company, relative, resident in New Zealand, settlement, trustee*
 
 ## History
 
@@ -57,4 +57,5 @@
 - Section FE 2(1)(f): added (with effect on 30 June 2009), on 6 October 2009, by section 207(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 2(1)(g): added (with effect on 30 June 2009), on 6 October 2009, by section 207(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 2 list of defined terms *CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 207(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 2 list of defined terms *control*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 2 list of defined terms *income interest*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 207(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -8,9 +8,9 @@
 
     - **(i)** holds shares in the company; or
 
-    - **(ii)** is associated with a shareholder; or
+    - **(ii)** is associated with a shareholder; and
 
-    - **(iii)** is the trustee of a trust, and a beneficiary of the trust is either a shareholder or the spouse, civil union partner, or de facto partner of a shareholder; and
+    - **(iii)**
 
   - **(b)** the company makes the transfer because of that shareholding of the relevant shareholder.
 
@@ -43,3 +43,8 @@
 - **(5)** For the purposes of subsections (3)(b) and (4)(b), subpart HE is not overridden by section DV 18 (Statutory producer boards and co-operative companies).
 
 *Defined in this Act: arrangement, associated person, company, co-operative company, deduction, share, shareholder, statutory producer board, transfer of value, trustee*
+
+## History
+
+- Section CD 6(1)(a)(ii): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 13(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 6(1)(a)(iii): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 13(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -6,7 +6,7 @@
 
   - **(a)** the person may incur expenditure under the arrangement and would be allowed a deduction for the expenditure under section DT 1; and
 
-  - **(b)** the person or a person associated with them under the provisions of subpart YB (Associated persons and nominees) that apply for the purposes of the whole Act (excluding the 1973, 1988, and 1990 version provisions) or the 1988 version provisions may dispose of property—
+  - **(b)** the person or a person associated with them may dispose of property—
 
     - **(i)** under the arrangement; or
 
@@ -71,13 +71,17 @@
 - **(9)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
 
-*Defined in this Act: 1973 version provisions, 1988 version provisions, 1990 version provisions, amount, arrangement, assessment, associated person, Commissioner, consideration, deduction, dispose, exploration permit, exploratory material, income year, petroleum, petroleum exploration expenditure, prospecting permit, supplement, time bar*
+*Defined in this Act: amount, arrangement, assessment, associated person, Commissioner, consideration, deduction, dispose, exploration permit, exploratory material, income year, petroleum, petroleum exploration expenditure, prospecting permit, supplement, time bar*
 
 ## History
 
+- Section DT 2(1)(b): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 98(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DT 2(1)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 98(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DT 2(1)(c)(ii): substituted (with effect on 1 April 2008), on 6 October 2009, by section 98(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DT 2(1)(c)(iii): substituted (with effect on 1 April 2008), on 6 October 2009, by section 98(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DT 2 list of defined terms *1973 version provisions*: repealed, on 1 April 2010, by section 98(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DT 2 list of defined terms *1973 version provisions*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 98(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DT 2 list of defined terms *1988 version provisions*: repealed, on 1 April 2010, by section 98(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DT 2 list of defined terms *1988 version provisions*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 98(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DT 2 list of defined terms *1990 version provisions*: repealed, on 1 April 2010, by section 98(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DT 2 list of defined terms *1990 version provisions*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 98(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

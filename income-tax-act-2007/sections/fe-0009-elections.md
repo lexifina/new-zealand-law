@@ -12,4 +12,8 @@
 
 - **(3)** A choice of control threshold under section FE 27, or an election to include certain other companies in a New Zealand group under section FE 30 by a person other than an excess debt entity is made by providing notice to the Commissioner with the return of income for the relevant income year.
 
-*Defined in this Act: assessment, Commissioner, company, control, excess debt entity, income year, New Zealand, notice, return of income*
+*Defined in this Act: assessment, Commissioner, company, excess debt entity, income year, New Zealand, notice, return of income*
+
+## History
+
+- Section FE 9 list of defined terms *control*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

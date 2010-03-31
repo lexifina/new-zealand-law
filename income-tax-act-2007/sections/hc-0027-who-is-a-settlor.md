@@ -12,7 +12,7 @@
 
   - **(d)** section YA 1 (Definitions), the definition of **settlement**; and
 
-  - **(e)** subpart YB (Associated persons and nominees).
+  - **(e)** subpart YB (Associated persons and nominees) as modified by section YB 10 (Who is a settlor?).
 
 ### Meaning of settlor
 
@@ -58,6 +58,7 @@
 
 ## History
 
+- Section HC 27(1)(e): substituted, on 1 April 2010, by section 264(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 27(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 264(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 27(3B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by section 44(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27(3B): inserted (with effect on 1 April 2008), on 7 December 2009, by section 44(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

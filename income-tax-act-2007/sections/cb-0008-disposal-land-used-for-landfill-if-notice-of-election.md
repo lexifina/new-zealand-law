@@ -6,7 +6,7 @@ An amount that a person derives from disposing of land is income of the person i
 
 - **(b)** at the time of disposal, the land is not being used as a landfill; and
 
-- **(c)** the person acquiring the land is not an associated person under subpart YB (Associated persons and nominees) to the extent to which those rules apply for the purposes of the whole of this Act, excluding the 1973, 1988, and 1990 version provisions; and
+- **(c)** the person acquiring the land is not an associated person; and
 
 - **(d)** the person gives written notice to the Commissioner of an election that the land be subject to this section by the day that is the later of the following:
 
@@ -19,3 +19,7 @@ An amount that a person derives from disposing of land is income of the person i
 - **(f)** any person associated with the person makes an election under paragraph (d) for all land that the associated person acquires and uses as a landfill.
 
 *Defined in this Act: associated person, Commissioner, dispose*
+
+## History
+
+- Section CB 8(c): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 7(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

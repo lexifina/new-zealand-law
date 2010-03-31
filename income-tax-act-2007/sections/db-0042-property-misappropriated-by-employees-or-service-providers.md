@@ -12,17 +12,7 @@
 
 ### Exclusions
 
-- **(2)** This section does not apply when—
-
-  - **(a)** the person who misappropriates the property is a relative of the person who carries on the business; or
-
-  - **(b)** the business is carried on by a company, and—
-
-    - **(i)** the company and the person who misappropriates the property are associated persons; or
-
-    - **(ii)** the company and a relative of the person who misappropriates the property are associated persons; or
-
-  - **(c)** the person who carries on the business is a trustee of a trust, and the person who misappropriates the property either created the trust, settled property on the trust, or is a beneficiary of the trust.
+- **(2)** This section does not apply when a person who misappropriates property is associated with the person who carries on the business.
 
 ### Deduction
 
@@ -38,3 +28,7 @@
   The other general limitations still apply.
 
 *Defined in this Act: associated person, business, capital limitation, Commissioner, company, deduction, employee, general limitation, general permission, income year, relative, supplement, trustee*
+
+## History
+
+- Section DB 42(2): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 75(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

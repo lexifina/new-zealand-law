@@ -34,4 +34,8 @@
 
   - **(c)** the main activity of the fixed establishment is not banking, financing, or leasing, or the ownership or control of an entity whose main activity is banking, financing, or leasing.
 
-*Defined in this Act: company, control, fixed establishment, generally accepted accounting practice, life insurance, New Zealand banking group, non-resident, reporting bank, resident in New Zealand, voting interest*
+*Defined in this Act: company, fixed establishment, generally accepted accounting practice, life insurance, New Zealand banking group, non-resident, reporting bank, resident in New Zealand, voting interest*
+
+## History
+
+- Section FE 35 list of defined terms *control*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

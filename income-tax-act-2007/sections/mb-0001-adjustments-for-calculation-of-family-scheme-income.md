@@ -30,9 +30,9 @@
 
 - **(4)** For the purposes of subsection (1), an amount of a tax loss of a qualifying company that is attributed to the person as a shareholder of the qualifying company under sections HA 20 and HA 24 (which relate to the treatment of tax losses of LAQCs) is not included in family scheme income.
 
-### Portfolio investor allocated income
+### Investment income
 
-- **(5)** For the purposes of subsection (1), an amount of portfolio investor allocated income that is not excluded income of the person and would be their excluded income in the absence of section CX 56(1)(b) and (c) (Portfolio investor allocated income and distributions of income by portfolio investment entities) is not included in family scheme income.
+- **(5)** For the purposes of subsection (1), an amount of income attributed by a portfolio investment entity that is not excluded income of the person is not included in family scheme income.
 
 ### Retirement scheme contributions
 
@@ -55,15 +55,18 @@
 
 - **(7)** The amounts described in section MZ 2 (Calculation of child tax credit) are not included in the person’s family scheme income.
 
-*Defined in this Act: amount, assessable income, business, Commissioner, deduction, depreciation loss, excluded income, exempt income, family scheme, family scheme income, income, income from employment, income statement, income-tested benefit, income year, LAQC, net income, pay, portfolio investor allocated income, qualifying company, relationship period, retirement scheme contribution, shareholder, tax credit, tax loss, tax year*
+*Defined in this Act: amount, assessable income, business, Commissioner, deduction, depreciation loss, excluded income, exempt income, family scheme, family scheme income, income, income from employment, income statement, income-tested benefit, income year, LAQC, net income, pay, portfolio investment entity, qualifying company, relationship period, retirement scheme contribution, shareholder, tax credit, tax loss, tax year*
 
 ## History
 
-- Section MB 1(5): amended, on 1 April 2008, by section 456(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 1(5) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 351(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MB 1(5): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 351(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MB 1(5B) heading: inserted, on 1 April 2008, by section 456(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MB 1(5B): inserted, on 1 April 2008, by section 456(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MB 1(5C) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by section 84(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section MB 1(5C): inserted (with effect on 1 April 2008), on 7 December 2009, by section 84(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section MB 1 list of defined terms *business*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section MB 1 list of defined terms *depreciation loss*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section MB 1 list of defined terms *portfolio investment entity*: inserted, on 1 April 2010, by section 351(2)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MB 1 list of defined terms *portfolio investor allocated income*: repealed, on 1 April 2010, by section 351(2)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MB 1 list of defined terms *retirement scheme contribution*: inserted, on 1 April 2008, by section 456(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

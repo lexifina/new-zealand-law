@@ -1,0 +1,42 @@
+# Section HM 60: Notified investor rates
+
+### Notifying PIE
+
+- **(1)** Despite sections HM 56 to HM 58, an investor who has provided their tax file number to a multi-rate PIE may notify the PIE of the investor rate to be applied for a period (the *notified investor rate*).
+  Section 28B of the Tax Administration Act 1994 sets out the requirements for the notice.
+
+### Time of notification
+
+- **(2)** The investor must give notice before the end of the relevant period.
+
+### Application of rate
+
+- **(3)** A multi-rate PIE must apply the investor rate last notified by an investor in relation to every day of the period.
+  However, this subsection does not apply if the PIE has made a voluntary payment of tax under section HM 45 that is intended to satisfy its income tax liability for the period in relation to the investor unless the rate last notified applies to the voluntary payment.
+
+### When chosen rate lower than rate in sections HM 56 to HM 58
+
+- **(4)** If an investor advises a notified investor rate that is lower than their prescribed investor rate that would apply under sections HM 56 to HM 58, income attributed to them by the PIE is not excluded income of the investor under sections CX 56 and CX 56B (which relate to attributed income of and distributions to certain investors in multi-rate PIEs).
+
+### When rate disregarded
+
+- **(5)** The Commissioner may notify a PIE to disregard an investor's notified investor rate if the Commissioner considers the rate is incorrect.
+  The notification must include a rate for the investor that the Commissioner considers appropriate.
+
+### When no rate notified
+
+- **(6)** If an investor does not advise a multi-rate PIE of their notified investor rate, the rate applying for a period is 30%.
+
+*Defined in this Act: Commissioner, excluded income, income, investor, multi-rate PIE, notify, notified investor rate, pay, PIE, prescribed investor rate, tax file number*
+
+## History
+
+- Section HM 60: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 60 heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 50(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 60(1): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 50(2)(a) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 60(1): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 50(2)(b) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 60(4) heading: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 50(3)(a) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 60(4): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 50(3)(b) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 60(4): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 50(3)(c) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 60(5): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 50(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 60(6): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 50(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

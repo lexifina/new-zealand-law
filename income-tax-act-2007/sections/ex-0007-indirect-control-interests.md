@@ -44,4 +44,8 @@
 
 - **(11)** If a foreign company becomes a CFC under this section, this section is then applied to attribute its direct control interests.
 
-*Defined in this Act: associated person, CFC, control, control interest, direct control interest, foreign company, income interest, New Zealand resident*
+*Defined in this Act: associated person, CFC, control interest, direct control interest, foreign company, income interest, New Zealand resident*
+
+## History
+
+- Section EX 7 list of defined terms *control*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

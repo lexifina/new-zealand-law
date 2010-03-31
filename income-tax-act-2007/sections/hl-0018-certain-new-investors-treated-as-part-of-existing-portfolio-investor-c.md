@@ -1,11 +1,7 @@
 # Section HL 18: Certain new investors treated as part of existing portfolio investor class
 
-A person who becomes an investor in a portfolio tax rate entity may be treated by the entity as a member of an existing portfolio investor class, of which the investor would not be a member in the absence of this section, if—
+*[repealed]*
 
-- **(a)** the investor acquires portfolio investor interests that the entity intends to qualify the investor as a member of the class; and
+## History
 
-- **(b)** the interests do not qualify the investor as a member of the class because the entity does not have sufficient portfolio entity investments corresponding to the interests; and
-
-- **(c)** the entity acquires sufficient portfolio entity investments to qualify the investor as a member of the class as soon after the investor’s acquisition of the interests as is practicable.
-
-*Defined in this Act: investor, portfolio investor class, portfolio investor interest, portfolio investor investment*
+- Section HL 18: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -133,7 +133,7 @@
 
 *Investments*
 
-- [Section CB 26: Certain disposals by portfolio investment entities](sections/cb-0026-certain-disposals-by-portfolio-investment-entities.md)
+- [Section CB 26: Disposal of certain shares by portfolio investment entities](sections/cb-0026-disposal-of-certain-shares-by-portfolio-investment-entities.md)
 
 *Farming, forestry, or fishing*
 
@@ -372,7 +372,7 @@
 
 #### Subpart CP: Income from portfolio investment entities
 
-- [Section CP 1: Portfolio investor allocated income](sections/cp-0001-portfolio-investor-allocated-income.md)
+- [Section CP 1: Attributed income of investors in multi-rate PIEs](sections/cp-0001-attributed-income-of-investors-in-multi-rate-pies.md)
 
 #### Subpart CQ: Attributed income from foreign equity
 
@@ -743,9 +743,11 @@
 
 *Portfolio investment income*
 
-- [Section CX 55: Proceeds from certain disposals by portfolio investment entities or New Zealand Superannuation Fund](sections/cx-0055-proceeds-from-certain-disposals-by-portfolio-investment-entities-or-ne.md)
-- [Section CX 56: Portfolio investor allocated income and distributions of income by portfolio investment entities](sections/cx-0056-portfolio-investor-allocated-income-and-distributions-of-income-by-por.md)
-- [Section CX 57: Credits for certain fees by portfolio tax rate entities](sections/cx-0057-credits-for-certain-fees-by-portfolio-tax-rate-entities.md)
+- [Section CX 55: Proceeds from disposal of investment shares](sections/cx-0055-proceeds-from-disposal-of-investment-shares.md)
+- [Section CX 56: Attributed income of certain investors in multi-rate PIEs](sections/cx-0056-attributed-income-of-certain-investors-in-multi-rate-pies.md)
+- [Section CX 56B: Distributions to investors in multi-rate PIEs](sections/cx-0056b-distributions-to-investors-in-multi-rate-pies.md)
+- [Section CX 56C: Distributions to investors by listed PIEs](sections/cx-0056c-distributions-to-investors-by-listed-pies.md)
+- [Section CX 57: Credits for investment fees](sections/cx-0057-credits-for-investment-fees.md)
 
 *Minors’ beneficiary income*
 
@@ -775,6 +777,7 @@
 - [Section CZ 7: Primary producer co-operative companies: 1987–88 income year](sections/cz-0007-primary-producer-co-operative-companies-198788-income-year.md)
 - [Section CZ 8: Farm-out arrangements for petroleum mining before 16 December 1991](sections/cz-0008-farm-out-arrangements-for-petroleum-mining-before-16-december-1991.md)
 - [Section CZ 9: Available capital distribution amount: 1965 and 1985–1992](sections/cz-0009-available-capital-distribution-amount-1965-and-19851992.md)
+- [Section CZ 9B: Available capital distribution amount: 1988 to 2010](sections/cz-0009b-available-capital-distribution-amount-1988-to-2010.md)
 - [Section CZ 10: Transitional relief for calculation of attributed repatriation dividends: 2 July 1992](sections/cz-0010-transitional-relief-for-calculation-of-attributed-repatriation-dividen.md)
 - [Section CZ 11: Recovery of deductions for software acquired before 1 April 1993](sections/cz-0011-recovery-of-deductions-for-software-acquired-before-1-april-1993.md)
 - [Section CZ 12: General insurance with risk period straddling 1 July 1993](sections/cz-0012-general-insurance-with-risk-period-straddling-1-july-1993.md)
@@ -911,8 +914,8 @@
 
 *Investment income*
 
-- [Section DB 53: Portfolio investment entities: zero-rated portfolio investors and allocated losses](sections/db-0053-portfolio-investment-entities-zero-rated-portfolio-investors-and-alloc.md)
-- [Section DB 54: Portfolio investment entities: treatment of certain fees charged](sections/db-0054-portfolio-investment-entities-treatment-of-certain-fees-charged.md)
+- [Section DB 53: Attributed PIE losses of certain investors](sections/db-0053-attributed-pie-losses-of-certain-investors.md)
+- [Section DB 54: Treatment of credits for investment fees](sections/db-0054-treatment-of-credits-for-investment-fees.md)
 
 *Exempt income*
 
@@ -1472,7 +1475,7 @@
 
 - [Section EG 1: Election to use balance date used in foreign country](sections/eg-0001-election-to-use-balance-date-used-in-foreign-country.md)
 - [Section EG 2: Adjustment for changes to accounting practice](sections/eg-0002-adjustment-for-changes-to-accounting-practice.md)
-- [Section EG 3: Allocation of income, deductions, and tax credits by portfolio tax rate entity](sections/eg-0003-allocation-of-income-deductions-and-tax-credits-by-portfolio-tax-rate.md)
+- [Section EG 3: Allocation of income, deductions, and tax credits by portfolio tax rate entity](sections/eg-0003-allocation-of-income-deductions-and-tax-credits-by-portfolio-tax-rate.md) *(repealed)*
 
 #### Subpart EH: Income equalisation schemes
 
@@ -2974,74 +2977,262 @@
 
 #### Subpart HL: Portfolio investment entities
 
+> Subpart HL: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 
 *Introductory provisions*
 
-- [Section HL 1: Intended effect on portfolio tax rate entities and investors](sections/hl-0001-intended-effect-on-portfolio-tax-rate-entities-and-investors.md)
-- [Section HL 2: Scheme of subpart](sections/hl-0002-scheme-of-subpart.md)
+- [Section HL 1: Intended effect on portfolio tax rate entities and investors](sections/hl-0001-intended-effect-on-portfolio-tax-rate-entities-and-investors.md) *(repealed)*
+- [Section HL 2: Scheme of subpart](sections/hl-0002-scheme-of-subpart.md) *(repealed)*
 
 *Eligibility requirements: portfolio investment entities and foreign investment vehicles*
 
-- [Section HL 3: Eligibility requirements for entities](sections/hl-0003-eligibility-requirements-for-entities.md)
-- [Section HL 4: Effect of failure to meet eligibility requirements for entities](sections/hl-0004-effect-of-failure-to-meet-eligibility-requirements-for-entities.md)
-- [Section HL 5: Foreign investment vehicles](sections/hl-0005-foreign-investment-vehicles.md)
-- [Section HL 5B: Meaning of investor and portfolio investor class](sections/hl-0005b-meaning-of-investor-and-portfolio-investor-class.md)
-- [Section HL 5C: Income interest requirement](sections/hl-0005c-income-interest-requirement.md)
-- [Section HL 6: Investor membership requirement](sections/hl-0006-investor-membership-requirement.md)
-- [Section HL 7: Investor return adjustment requirement: portfolio tax rate entity](sections/hl-0007-investor-return-adjustment-requirement-portfolio-tax-rate-entity.md)
-- [Section HL 8: Imputation credit distribution requirement: portfolio listed company](sections/hl-0008-imputation-credit-distribution-requirement-portfolio-listed-company.md)
-- [Section HL 9: Investor interest size requirement](sections/hl-0009-investor-interest-size-requirement.md)
-- [Section HL 10: Further eligibility requirements relating to investments](sections/hl-0010-further-eligibility-requirements-relating-to-investments.md)
+- [Section HL 3: Eligibility requirements for entities](sections/hl-0003-eligibility-requirements-for-entities.md) *(repealed)*
+- [Section HL 4: Effect of failure to meet eligibility requirements for entities](sections/hl-0004-effect-of-failure-to-meet-eligibility-requirements-for-entities.md) *(repealed)*
+- [Section HL 5: Foreign investment vehicles](sections/hl-0005-foreign-investment-vehicles.md) *(repealed)*
+- [Section HL 5B: Meaning of investor and portfolio investor class](sections/hl-0005b-meaning-of-investor-and-portfolio-investor-class.md) *(repealed)*
+- [Section HL 5C: Income interest requirement](sections/hl-0005c-income-interest-requirement.md) *(repealed)*
+- [Section HL 6: Investor membership requirement](sections/hl-0006-investor-membership-requirement.md) *(repealed)*
+- [Section HL 7: Investor return adjustment requirement: portfolio tax rate entity](sections/hl-0007-investor-return-adjustment-requirement-portfolio-tax-rate-entity.md) *(repealed)*
+- [Section HL 8: Imputation credit distribution requirement: portfolio listed company](sections/hl-0008-imputation-credit-distribution-requirement-portfolio-listed-company.md) *(repealed)*
+- [Section HL 9: Investor interest size requirement](sections/hl-0009-investor-interest-size-requirement.md) *(repealed)*
+- [Section HL 10: Further eligibility requirements relating to investments](sections/hl-0010-further-eligibility-requirements-relating-to-investments.md) *(repealed)*
 
 *Becoming and ceasing to be portfolio investment entity*
 
-- [Section HL 11: Election to become portfolio investment entity and cancellation of election](sections/hl-0011-election-to-become-portfolio-investment-entity-and-cancellation-of-ele.md)
-- [Section HL 12: Unlisted company choosing to become portfolio listed company](sections/hl-0012-unlisted-company-choosing-to-become-portfolio-listed-company.md)
-- [Section HL 13: Becoming portfolio investment entity](sections/hl-0013-becoming-portfolio-investment-entity.md)
-- [Section HL 14: Tax consequences from transition](sections/hl-0014-tax-consequences-from-transition.md)
-- [Section HL 15: Ceasing to be portfolio investment entity](sections/hl-0015-ceasing-to-be-portfolio-investment-entity.md)
+- [Section HL 11: Election to become portfolio investment entity and cancellation of election](sections/hl-0011-election-to-become-portfolio-investment-entity-and-cancellation-of-ele.md) *(repealed)*
+- [Section HL 12: Unlisted company choosing to become portfolio listed company](sections/hl-0012-unlisted-company-choosing-to-become-portfolio-listed-company.md) *(repealed)*
+- [Section HL 13: Becoming portfolio investment entity](sections/hl-0013-becoming-portfolio-investment-entity.md) *(repealed)*
+- [Section HL 14: Tax consequences from transition](sections/hl-0014-tax-consequences-from-transition.md) *(repealed)*
+- [Section HL 15: Ceasing to be portfolio investment entity](sections/hl-0015-ceasing-to-be-portfolio-investment-entity.md) *(repealed)*
 
 *Periods relevant to calculation of portfolio entity tax liability*
 
-- [Section HL 16: Portfolio allocation period and portfolio calculation period](sections/hl-0016-portfolio-allocation-period-and-portfolio-calculation-period.md)
+- [Section HL 16: Portfolio allocation period and portfolio calculation period](sections/hl-0016-portfolio-allocation-period-and-portfolio-calculation-period.md) *(repealed)*
 
 *Allocation of income in some cases*
 
-- [Section HL 17: Treatment of income from interest when entitlement conditional or lacking](sections/hl-0017-treatment-of-income-from-interest-when-entitlement-conditional-or-lack.md)
-- [Section HL 18: Certain new investors treated as part of existing portfolio investor class](sections/hl-0018-certain-new-investors-treated-as-part-of-existing-portfolio-investor-c.md)
+- [Section HL 17: Treatment of income from interest when entitlement conditional or lacking](sections/hl-0017-treatment-of-income-from-interest-when-entitlement-conditional-or-lack.md) *(repealed)*
+- [Section HL 18: Certain new investors treated as part of existing portfolio investor class](sections/hl-0018-certain-new-investors-treated-as-part-of-existing-portfolio-investor-c.md) *(repealed)*
 
 *Calculating portfolio entity tax liability*
 
-- [Section HL 19: Portfolio class net income and portfolio class net loss for portfolio allocation period](sections/hl-0019-portfolio-class-net-income-and-portfolio-class-net-loss-for-portfolio.md)
-- [Section HL 20: Portfolio class taxable income and portfolio class taxable loss for portfolio allocation period](sections/hl-0020-portfolio-class-taxable-income-and-portfolio-class-taxable-loss-for-po.md)
-- [Section HL 21: Portfolio entity tax liability and tax credits of portfolio tax rate entity for period](sections/hl-0021-portfolio-entity-tax-liability-and-tax-credits-of-portfolio-tax-rate-e.md)
+- [Section HL 19: Portfolio class net income and portfolio class net loss for portfolio allocation period](sections/hl-0019-portfolio-class-net-income-and-portfolio-class-net-loss-for-portfolio.md) *(repealed)*
+- [Section HL 20: Portfolio class taxable income and portfolio class taxable loss for portfolio allocation period](sections/hl-0020-portfolio-class-taxable-income-and-portfolio-class-taxable-loss-for-po.md) *(repealed)*
+- [Section HL 21: Portfolio entity tax liability and tax credits of portfolio tax rate entity for period](sections/hl-0021-portfolio-entity-tax-liability-and-tax-credits-of-portfolio-tax-rate-e.md) *(repealed)*
 
 *Payment by portfolio tax rate entity of tax for tax year*
 
-- [Section HL 22: Payments of tax by portfolio tax rate entity making no election](sections/hl-0022-payments-of-tax-by-portfolio-tax-rate-entity-making-no-election.md)
-- [Section HL 23: Payments of tax by portfolio tax rate entity choosing to pay provisional tax](sections/hl-0023-payments-of-tax-by-portfolio-tax-rate-entity-choosing-to-pay-provision.md)
-- [Section HL 24: Payments of tax by portfolio tax rate entity choosing to make payments when investor leaves](sections/hl-0024-payments-of-tax-by-portfolio-tax-rate-entity-choosing-to-make-payments.md)
-- [Section HL 25: Optional payments of tax by portfolio tax rate entities](sections/hl-0025-optional-payments-of-tax-by-portfolio-tax-rate-entities.md)
+- [Section HL 22: Payments of tax by portfolio tax rate entity making no election](sections/hl-0022-payments-of-tax-by-portfolio-tax-rate-entity-making-no-election.md) *(repealed)*
+- [Section HL 23: Payments of tax by portfolio tax rate entity choosing to pay provisional tax](sections/hl-0023-payments-of-tax-by-portfolio-tax-rate-entity-choosing-to-pay-provision.md) *(repealed)*
+- [Section HL 24: Payments of tax by portfolio tax rate entity choosing to make payments when investor leaves](sections/hl-0024-payments-of-tax-by-portfolio-tax-rate-entity-choosing-to-make-payments.md) *(repealed)*
+- [Section HL 25: Optional payments of tax by portfolio tax rate entities](sections/hl-0025-optional-payments-of-tax-by-portfolio-tax-rate-entities.md) *(repealed)*
 
 *Results for investors*
 
-- [Section HL 26: Portfolio investor allocated income and portfolio investor allocated loss](sections/hl-0026-portfolio-investor-allocated-income-and-portfolio-investor-allocated-l.md)
-- [Section HL 27: Treatment of portfolio investor allocated loss for zero-rated portfolio investors and investors with portfolio investor exit period](sections/hl-0027-treatment-of-portfolio-investor-allocated-loss-for-zero-rated-portfoli.md)
+- [Section HL 26: Portfolio investor allocated income and portfolio investor allocated loss](sections/hl-0026-portfolio-investor-allocated-income-and-portfolio-investor-allocated-l.md) *(repealed)*
+- [Section HL 27: Treatment of portfolio investor allocated loss for zero-rated portfolio investors and investors with portfolio investor exit period](sections/hl-0027-treatment-of-portfolio-investor-allocated-loss-for-zero-rated-portfoli.md) *(repealed)*
 
 *Tax credits for entity*
 
-- [Section HL 28: Treatment of portfolio investor allocated loss for other investors](sections/hl-0028-treatment-of-portfolio-investor-allocated-loss-for-other-investors.md)
-- [Section HL 29: Credits received by portfolio tax rate entity or portfolio investor proxy](sections/hl-0029-credits-received-by-portfolio-tax-rate-entity-or-portfolio-investor-pr.md)
+- [Section HL 28: Treatment of portfolio investor allocated loss for other investors](sections/hl-0028-treatment-of-portfolio-investor-allocated-loss-for-other-investors.md) *(repealed)*
+- [Section HL 29: Credits received by portfolio tax rate entity or portfolio investor proxy](sections/hl-0029-credits-received-by-portfolio-tax-rate-entity-or-portfolio-investor-pr.md) *(repealed)*
 
 *Treatment of losses for entity*
 
-- [Section HL 30: Portfolio entity formation loss](sections/hl-0030-portfolio-entity-formation-loss.md)
-- [Section HL 31: Portfolio class taxable income and portfolio class taxable loss for tax year](sections/hl-0031-portfolio-class-taxable-income-and-portfolio-class-taxable-loss-for-ta.md)
-- [Section HL 32: Treatment of portfolio class taxable loss and portfolio class land loss for tax year](sections/hl-0032-treatment-of-portfolio-class-taxable-loss-and-portfolio-class-land-los.md)
+- [Section HL 30: Portfolio entity formation loss](sections/hl-0030-portfolio-entity-formation-loss.md) *(repealed)*
+- [Section HL 31: Portfolio class taxable income and portfolio class taxable loss for tax year](sections/hl-0031-portfolio-class-taxable-income-and-portfolio-class-taxable-loss-for-ta.md) *(repealed)*
+- [Section HL 32: Treatment of portfolio class taxable loss and portfolio class land loss for tax year](sections/hl-0032-treatment-of-portfolio-class-taxable-loss-and-portfolio-class-land-los.md) *(repealed)*
 
 *Portfolio investor proxies*
 
-- [Section HL 33: Portfolio investor proxies](sections/hl-0033-portfolio-investor-proxies.md)
+- [Section HL 33: Portfolio investor proxies](sections/hl-0033-portfolio-investor-proxies.md) *(repealed)*
+
+#### Subpart HM: Portfolio investment entities
+
+> Subpart HM: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+
+**Introductory provisions**
+
+- [Section HM 1: Outline of subpart and relationship with other Parts](sections/hm-0001-outline-of-subpart-and-relationship-with-other-parts.md)
+- [Section HM 2: What is a portfolio investment entity?](sections/hm-0002-what-is-a-portfolio-investment-entity.md)
+- [Section HM 3: Foreign PIE equivalents](sections/hm-0003-foreign-pie-equivalents.md)
+- [Section HM 4: Who is an investor?](sections/hm-0004-who-is-an-investor.md)
+- [Section HM 5: What is an investor class?](sections/hm-0005-what-is-an-investor-class.md)
+- [Section HM 6: Intended effects for multi-rate PIEs and investors](sections/hm-0006-intended-effects-for-multi-rate-pies-and-investors.md)
+
+**Entry rules**
+
+- [Section HM 7: Requirements](sections/hm-0007-requirements.md)
+
+*Requirements*
+
+- [Section HM 8: Residence in New Zealand](sections/hm-0008-residence-in-new-zealand.md)
+- [Section HM 9: Collective schemes](sections/hm-0009-collective-schemes.md)
+- [Section HM 10: Exclusion: life insurance business](sections/hm-0010-exclusion-life-insurance-business.md)
+- [Section HM 11: Investment types](sections/hm-0011-investment-types.md)
+- [Section HM 12: Income sources](sections/hm-0012-income-sources.md)
+- [Section HM 13: Maximum shareholdings in investments](sections/hm-0013-maximum-shareholdings-in-investments.md)
+- [Section HM 14: Minimum number of investors](sections/hm-0014-minimum-number-of-investors.md)
+- [Section HM 15: Maximum investors’ interests](sections/hm-0015-maximum-investors-interests.md)
+- [Section HM 16: Associates combined](sections/hm-0016-associates-combined.md)
+- [Section HM 17: Same rights to all investment proceeds](sections/hm-0017-same-rights-to-all-investment-proceeds.md)
+- [Section HM 18: Requirements for listed PIEs: unlisted companies](sections/hm-0018-requirements-for-listed-pies-unlisted-companies.md)
+- [Section HM 19: Requirements for listed PIEs: fully crediting distributions](sections/hm-0019-requirements-for-listed-pies-fully-crediting-distributions.md)
+- [Section HM 20: Re-entering as PIE: 5-year rule](sections/hm-0020-re-entering-as-pie-5-year-rule.md)
+
+*Exceptions*
+
+- [Section HM 21: Exceptions for certain investors](sections/hm-0021-exceptions-for-certain-investors.md)
+- [Section HM 22: Exceptions for certain funds](sections/hm-0022-exceptions-for-certain-funds.md)
+- [Section HM 23: Exceptions for foreign PIE equivalents](sections/hm-0023-exceptions-for-foreign-pie-equivalents.md)
+
+**Exit rules**
+
+- [Section HM 24: Ending of New Zealand residence](sections/hm-0024-ending-of-new-zealand-residence.md)
+- [Section HM 25: When entity no longer meets investment or investor requirements](sections/hm-0025-when-entity-no-longer-meets-investment-or-investor-requirements.md)
+- [Section HM 26: Starting life insurance business](sections/hm-0026-starting-life-insurance-business.md)
+- [Section HM 27: When multi-rate PIE no longer meets investor interest adjustment requirements](sections/hm-0027-when-multi-rate-pie-no-longer-meets-investor-interest-adjustment-requi.md)
+- [Section HM 28: When listed PIE no longer meets crediting requirement](sections/hm-0028-when-listed-pie-no-longer-meets-crediting-requirement.md)
+- [Section HM 29: Choosing to cancel status](sections/hm-0029-choosing-to-cancel-status.md)
+- [Section HM 30: When foreign PIE equivalent no longer meets requirements](sections/hm-0030-when-foreign-pie-equivalent-no-longer-meets-requirements.md)
+
+**Rules for multi-rate PIEs**
+
+
+*Introductory provisions*
+
+- [Section HM 31: Rules for multi-rate PIEs](sections/hm-0031-rules-for-multi-rate-pies.md)
+- [Section HM 32: Rules for and treatment of investors in multi-rate PIEs](sections/hm-0032-rules-for-and-treatment-of-investors-in-multi-rate-pies.md)
+- [Section HM 33: Proxies for PIE investors](sections/hm-0033-proxies-for-pie-investors.md)
+
+*Attributing income to investors*
+
+- [Section HM 34: Attribution periods](sections/hm-0034-attribution-periods.md)
+- [Section HM 35: Determining net amounts and taxable amounts](sections/hm-0035-determining-net-amounts-and-taxable-amounts.md)
+- [Section HM 36: Calculating amounts attributed to investors](sections/hm-0036-calculating-amounts-attributed-to-investors.md)
+- [Section HM 37: When income cannot be attributed](sections/hm-0037-when-income-cannot-be-attributed.md)
+- [Section HM 38: When superannuation fund investor has conditional entitlement](sections/hm-0038-when-superannuation-fund-investor-has-conditional-entitlement.md)
+- [Section HM 39: New investors in existing investor classes](sections/hm-0039-new-investors-in-existing-investor-classes.md)
+- [Section HM 40: Deductions for attributed PIE losses for zero-rated and exiting investors](sections/hm-0040-deductions-for-attributed-pie-losses-for-zero-rated-and-exiting-invest.md)
+
+*Calculating and paying tax liability*
+
+- [Section HM 41: Options for calculation and payment of tax](sections/hm-0041-options-for-calculation-and-payment-of-tax.md)
+- [Section HM 42: Exit calculation option](sections/hm-0042-exit-calculation-option.md)
+- [Section HM 43: Quarterly calculation option](sections/hm-0043-quarterly-calculation-option.md)
+- [Section HM 44: Provisional tax calculation option](sections/hm-0044-provisional-tax-calculation-option.md)
+- [Section HM 45: Voluntary payments](sections/hm-0045-voluntary-payments.md)
+- [Section HM 46: Calculation process](sections/hm-0046-calculation-process.md)
+- [Section HM 47: Calculation of tax liability or tax credit of multi-rate PIEs](sections/hm-0047-calculation-of-tax-liability-or-tax-credit-of-multi-rate-pies.md)
+
+*Adjusting investors’ interests*
+
+- [Section HM 48: Adjustments to investors’ interests or to distributions](sections/hm-0048-adjustments-to-investors-interests-or-to-distributions.md)
+
+*Using tax credits*
+
+- [Section HM 49: Tax credits: when sections HM 50 to HM 55 apply](sections/hm-0049-tax-credits-when-sections-hm-50-to-hm-55-apply.md)
+- [Section HM 50: Attributing credits to investors](sections/hm-0050-attributing-credits-to-investors.md)
+- [Section HM 51: Use of foreign tax credits by PIEs](sections/hm-0051-use-of-foreign-tax-credits-by-pies.md)
+- [Section HM 52: Use of foreign tax credits by zero-rated and certain exiting investors](sections/hm-0052-use-of-foreign-tax-credits-by-zero-rated-and-certain-exiting-investors.md)
+- [Section HM 53: Use of tax credits other than foreign tax credits by PIEs](sections/hm-0053-use-of-tax-credits-other-than-foreign-tax-credits-by-pies.md)
+- [Section HM 54: Use of tax credits other than foreign tax credits by investors](sections/hm-0054-use-of-tax-credits-other-than-foreign-tax-credits-by-investors.md)
+- [Section HM 55: Tax credits for losses](sections/hm-0055-tax-credits-for-losses.md)
+
+**Prescribed and notified rates for investors in multi-rate PIEs**
+
+- [Section HM 56: Prescribed investor rates: schedular rates](sections/hm-0056-prescribed-investor-rates-schedular-rates.md)
+- [Section HM 57: Prescribed investor rates for certain investors: 0%](sections/hm-0057-prescribed-investor-rates-for-certain-investors-0.md)
+- [Section HM 58: Transitional rate for certain investors](sections/hm-0058-transitional-rate-for-certain-investors.md)
+- [Section HM 59: Prescribed investor rates for certain investors: 0%](sections/hm-0059-prescribed-investor-rates-for-certain-investors-0.md) *(repealed)*
+- [Section HM 60: Notified investor rates](sections/hm-0060-notified-investor-rates.md)
+- [Section HM 61: Certain exiting investors zero-rated](sections/hm-0061-certain-exiting-investors-zero-rated.md)
+
+**Exit levels and periods**
+
+- [Section HM 62: Exit levels for investors](sections/hm-0062-exit-levels-for-investors.md)
+- [Section HM 63: Exit periods](sections/hm-0063-exit-periods.md)
+
+*Treatment of losses by PIEs*
+
+
+*Losses of certain multi-rate PIEs*
+
+- [Section HM 64: Use of investor classes’ losses](sections/hm-0064-use-of-investor-classes-losses.md)
+- [Section HM 65: Use of land losses of investor classes](sections/hm-0065-use-of-land-losses-of-investor-classes.md)
+
+*Formation losses*
+
+- [Section HM 66: Formation losses carried forward to tax year](sections/hm-0066-formation-losses-carried-forward-to-tax-year.md)
+- [Section HM 67: Formation losses carried forward to first quarter](sections/hm-0067-formation-losses-carried-forward-to-first-quarter.md)
+- [Section HM 68: When formation losses carried forward are less than 5% of formation investment value](sections/hm-0068-when-formation-losses-carried-forward-are-less-than-5-of-formation-inv.md)
+- [Section HM 69: When formation losses carried forward are 5% or more of formation investment value: 3-year spread](sections/hm-0069-when-formation-losses-carried-forward-are-5-or-more-of-formation-inves.md)
+- [Section HM 70: Maximum amount of formation losses allocated by multi-rate PIEs to investor classes](sections/hm-0070-maximum-amount-of-formation-losses-allocated-by-multi-rate-pies-to-inv.md)
+
+**Elections and consequences**
+
+- [Section HM 71: Choosing to become PIE](sections/hm-0071-choosing-to-become-pie.md)
+- [Section HM 72: When elections take effect](sections/hm-0072-when-elections-take-effect.md)
+- [Section HM 73: Transition: provisional tax](sections/hm-0073-transition-provisional-tax.md)
+- [Section HM 74: Transition: entities with non-standard income years](sections/hm-0074-transition-entities-with-non-standard-income-years.md)
+- [Section HM 75: Transition: treatment of shares held in certain companies](sections/hm-0075-transition-treatment-of-shares-held-in-certain-companies.md)
+- [Section HM 76: Transition: FDPA companies](sections/hm-0076-transition-fdpa-companies.md)
 
 #### Subpart HR: Other entities
 
@@ -3079,6 +3270,8 @@
 - [Section HZ 2: Trusts that may become complying trusts](sections/hz-0002-trusts-that-may-become-complying-trusts.md)
 - [Section HZ 3: Special partnerships: transition into limited partnerships and limited partnerships deduction rules](sections/hz-0003-special-partnerships-transition-into-limited-partnerships-and-limited.md)
 - [Section HZ 4: Overseas limited partnerships: transition into limited partnerships deduction rules](sections/hz-0004-overseas-limited-partnerships-transition-into-limited-partnerships-ded.md)
+- [Section HZ 5: Transitional provisions for PIE rules](sections/hz-0005-transitional-provisions-for-pie-rules.md)
+- [Section HZ 6: Saving of binding rules relating to portfolio investment entities](sections/hz-0006-saving-of-binding-rules-relating-to-portfolio-investment-entities.md)
 - [Section HZ 7: Saving of binding rulings relating to settlements on trusts](sections/hz-0007-saving-of-binding-rulings-relating-to-settlements-on-trusts.md)
 
 ### Part I: Treatment of tax losses
@@ -3448,12 +3641,14 @@
 
 - [Section LR 1: Tax credits for policyholder income](sections/lr-0001-tax-credits-for-policyholder-income.md)
 
-#### Subpart LS: Tax credits for portfolio tax rate entities and investors
+#### Subpart LS: Tax credits for multi-rate PIEs and investors
 
-- [Section LS 1: Tax credits for portfolio tax rate entities relating to certain investors](sections/ls-0001-tax-credits-for-portfolio-tax-rate-entities-relating-to-certain-invest.md)
-- [Section LS 2: Tax credits for certain investors in portfolio tax rate entities](sections/ls-0002-tax-credits-for-certain-investors-in-portfolio-tax-rate-entities.md)
-- [Section LS 3: Tax credits for certain zero-rated portfolio investors](sections/ls-0003-tax-credits-for-certain-zero-rated-portfolio-investors.md)
-- [Section LS 4: Tax credits for certain investors in portfolio investor exit period](sections/ls-0004-tax-credits-for-certain-investors-in-portfolio-investor-exit-period.md)
+> Subpart LS: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 348(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+- [Section LS 1: Tax credits for multi-rate PIEs](sections/ls-0001-tax-credits-for-multi-rate-pies.md)
+- [Section LS 2: Tax credits for investors in multi-rate PIEs](sections/ls-0002-tax-credits-for-investors-in-multi-rate-pies.md)
+- [Section LS 3: Tax credits for zero-rated investors](sections/ls-0003-tax-credits-for-zero-rated-investors.md)
+- [Section LS 4: Tax credits for certain exiting investors](sections/ls-0004-tax-credits-for-certain-exiting-investors.md)
 
 #### Subpart LZ: Terminating provisions
 
@@ -3700,7 +3895,7 @@
 - [Section OB 7C: ICA expenditure on research and development](sections/ob-0007c-ica-expenditure-on-research-and-development.md)
 - [Section OB 8: ICA resident withholding tax withheld](sections/ob-0008-ica-resident-withholding-tax-withheld.md)
 - [Section OB 9: ICA dividend derived with imputation credit](sections/ob-0009-ica-dividend-derived-with-imputation-credit.md)
-- [Section OB 9B: ICA company allocated imputation credit with income from PTRE](sections/ob-0009b-ica-company-allocated-imputation-credit-with-income-from-ptre.md)
+- [Section OB 9B: ICA attributed PIE income with imputation credit](sections/ob-0009b-ica-attributed-pie-income-with-imputation-credit.md)
 - [Section OB 10: ICA dividend derived with FDP credit](sections/ob-0010-ica-dividend-derived-with-fdp-credit.md)
 - [Section OB 11: ICA payment of FDP](sections/ob-0011-ica-payment-of-fdp.md) *(repealed)*
 - [Section OB 12: ICA transfer from FDP account](sections/ob-0012-ica-transfer-from-fdp-account.md)
@@ -4709,7 +4904,7 @@
 - [Section RE 16: Taxable Maori authority distributions](sections/re-0016-taxable-maori-authority-distributions.md)
 - [Section RE 17: Replacement payments under share-lending arrangements](sections/re-0017-replacement-payments-under-share-lending-arrangements.md)
 - [Section RE 18: Payments made by RWT proxies](sections/re-0018-payments-made-by-rwt-proxies.md)
-- [Section RE 19: Choosing higher rates](sections/re-0019-choosing-higher-rates.md)
+- [Section RE 19: Choosing other rates](sections/re-0019-choosing-other-rates.md)
 
 *Paying amounts of tax*
 
@@ -4749,7 +4944,7 @@
 - [Section RF 8: Certain dividends](sections/rf-0008-certain-dividends.md)
 - [Section RF 9: When dividends fully imputed or fully credited](sections/rf-0009-when-dividends-fully-imputed-or-fully-credited.md)
 - [Section RF 10: Non-cash dividends](sections/rf-0010-non-cash-dividends.md)
-- [Section RF 11: Dividends paid to companies under control of non-residents](sections/rf-0011-dividends-paid-to-companies-under-control-of-non-residents.md)
+- [Section RF 11: Dividends paid to companies associated with non-residents](sections/rf-0011-dividends-paid-to-companies-associated-with-non-residents.md)
 - [Section RF 11B: Certain dividends paid to certain non-residents](sections/rf-0011b-certain-dividends-paid-to-certain-non-residents.md)
 - [Section RF 12: Interest paid by approved issuers or transitional residents](sections/rf-0012-interest-paid-by-approved-issuers-or-transitional-residents.md)
 - [Section RF 12B: Interest derived jointly with residents](sections/rf-0012b-interest-derived-jointly-with-residents.md)
@@ -4949,6 +5144,8 @@
 
 #### Subpart YA: General definitions
 
+> Table Y1: repealed, on 1 April 2010, by section 563(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 - [Section YA 1: Definitions](sections/ya-0001-definitions.md)
 - [Section YA 2: Meaning of income tax varied](sections/ya-0002-meaning-of-income-tax-varied.md)
 - [Section YA 3: Treatment of qualifying company election tax, FBT, FDP penalty tax, imputation penalty tax, and withdrawal tax](sections/ya-0003-treatment-of-qualifying-company-election-tax-fbt-fdp-penalty-tax-imput.md) *(repealed)*
@@ -4958,40 +5155,46 @@
 
 #### Subpart YB: Associated persons and nominees
 
+> Heading: substituted, on 1 April 2010, by section 563(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 
 *Associated persons*
 
 - [Section YB 1: What this subpart does](sections/yb-0001-what-this-subpart-does.md)
-- [Section YB 2: Two companies with common control](sections/yb-0002-two-companies-with-common-control.md)
-- [Section YB 3: Two companies with common control: 1988 version provisions](sections/yb-0003-two-companies-with-common-control-1988-version-provisions.md)
-- [Section YB 4: Company and associate’s associate: 1988 version provisions](sections/yb-0004-company-and-associates-associate-1988-version-provisions.md)
-- [Section YB 5: Company and non-corporate 25% interest holder](sections/yb-0005-company-and-non-corporate-25-interest-holder.md)
-- [Section YB 6: Company and relative of 25% interest holder: 1973 version provisions](sections/yb-0006-company-and-relative-of-25-interest-holder-1973-version-provisions.md)
-- [Section YB 7: Company and non-corporate 50% interest holder: 1988 version provisions](sections/yb-0007-company-and-non-corporate-50-interest-holder-1988-version-provisions.md)
-- [Section YB 8: Company and non-corporate 50% interest holder: 1990 version provisions](sections/yb-0008-company-and-non-corporate-50-interest-holder-1990-version-provisions.md)
-- [Section YB 9: Relatives: persons with blood or adoption relationships](sections/yb-0009-relatives-persons-with-blood-or-adoption-relationships.md)
-- [Section YB 10: Relatives: person and their spouse or partner](sections/yb-0010-relatives-person-and-their-spouse-or-partner.md)
-- [Section YB 11: Relatives: person with blood relationship to spouse or partner of other person](sections/yb-0011-relatives-person-with-blood-relationship-to-spouse-or-partner-of-other.md)
-- [Section YB 12: Trusts: person and trustee for their relative](sections/yb-0012-trusts-person-and-trustee-for-their-relative.md)
-- [Section YB 13: Trusts: person and trustee for person](sections/yb-0013-trusts-person-and-trustee-for-person.md)
-- [Section YB 14: Trusts: trusts with common settlor](sections/yb-0014-trusts-trusts-with-common-settlor.md)
-- [Section YB 15: Trusts: trustee and settlor: 1988 version provisions](sections/yb-0015-trusts-trustee-and-settlor-1988-version-provisions.md)
-- [Section YB 16: Partnerships: partnership and partner](sections/yb-0016-partnerships-partnership-and-partner.md)
-- [Section YB 17: Partnerships: partnership and associate of partner](sections/yb-0017-partnerships-partnership-and-associate-of-partner.md)
-- [Section YB 18: Persons habitually acting together: 1988 version provisions](sections/yb-0018-persons-habitually-acting-together-1988-version-provisions.md)
-- [Section YB 19: Person and controlled non-profit organisation: 1990 version provisions](sections/yb-0019-person-and-controlled-non-profit-organisation-1990-version-provisions.md)
-- [Section YB 20: Some definitions](sections/yb-0020-some-definitions.md)
+- [Section YB 2: Two companies](sections/yb-0002-two-companies.md)
+- [Section YB 3: Company and person other than company](sections/yb-0003-company-and-person-other-than-company.md)
+- [Section YB 4: Two relatives](sections/yb-0004-two-relatives.md)
+- [Section YB 5: Person and trustee for relative](sections/yb-0005-person-and-trustee-for-relative.md)
+- [Section YB 6: Trustee and beneficiary](sections/yb-0006-trustee-and-beneficiary.md)
+- [Section YB 7: Two trustees with common settlor](sections/yb-0007-two-trustees-with-common-settlor.md)
+- [Section YB 8: Trustee and settlor](sections/yb-0008-trustee-and-settlor.md)
+- [Section YB 9: Settlor and beneficiary](sections/yb-0009-settlor-and-beneficiary.md)
+- [Section YB 10: Who is a settlor?](sections/yb-0010-who-is-a-settlor.md)
+- [Section YB 11: Trustee and person with power of appointment or removal](sections/yb-0011-trustee-and-person-with-power-of-appointment-or-removal.md)
+- [Section YB 12: Partnership and partner](sections/yb-0012-partnership-and-partner.md)
+- [Section YB 13: Trusts: person and trustee for person](sections/yb-0013-trusts-person-and-trustee-for-person.md) *(repealed)*
+- [Section YB 14: Tripartite relationship](sections/yb-0014-tripartite-relationship.md)
+- [Section YB 15: Exceptions for employee trusts](sections/yb-0015-exceptions-for-employee-trusts.md)
+- [Section YB 16: Exceptions for certain trusts and charitable organisations](sections/yb-0016-exceptions-for-certain-trusts-and-charitable-organisations.md)
+- [Section YB 17: Partnerships: partnership and associate of partner](sections/yb-0017-partnerships-partnership-and-associate-of-partner.md) *(repealed)*
+- [Section YB 18: Persons habitually acting together: 1988 version provisions](sections/yb-0018-persons-habitually-acting-together-1988-version-provisions.md) *(repealed)*
+- [Section YB 19: Person and controlled non-profit organisation: 1990 version provisions](sections/yb-0019-person-and-controlled-non-profit-organisation-1990-version-provisions.md) *(repealed)*
+- [Section YB 20: Some definitions](sections/yb-0020-some-definitions.md) *(repealed)*
 
 *Nominees*
 
 - [Section YB 21: Transparency of nominees](sections/yb-0021-transparency-of-nominees.md)
 
-#### Subpart YC: Measurement of company control and ownership
+#### Subpart YC: Measurement of company ownership
+
+> Subpart YC heading: substituted, on 1 April 2010, by section 565 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 566(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 
 *Control*
 
-- [Section YC 1: Meaning of control](sections/yc-0001-meaning-of-control.md)
+- [Section YC 1: Meaning of control](sections/yc-0001-meaning-of-control.md) *(repealed)*
 
 *Voting and market value interests*
 
@@ -5071,6 +5274,7 @@
 - [Schedule 3: Payment of provisional tax and terminal tax](schedules/0003-payment-of-provisional-tax-and-terminal-tax.md)
 - [Schedule 4: Rates of tax for schedular payments](schedules/0004-rates-of-tax-for-schedular-payments.md)
 - [Schedule 5: Fringe benefit values for motor vehicles](schedules/0005-fringe-benefit-values-for-motor-vehicles.md)
+- [Schedule 6: Prescribed rates: PIE investments and retirement scheme contributions](schedules/0006-prescribed-rates-pie-investments-and-retirement-scheme-contributions.md)
 - [Schedule 10: Straight-line equivalents of diminishing value rates of depreciation](schedules/0010-straight-line-equivalents-of-diminishing-value-rates-of-depreciation.md)
 - [Schedule 11: New banded rates of depreciation](schedules/0011-new-banded-rates-of-depreciation.md)
 - [Schedule 12: Old banded rates of depreciation](schedules/0012-old-banded-rates-of-depreciation.md)
@@ -5086,6 +5290,7 @@
 - [Schedule 26: Low tax jurisdictions or territories](schedules/0026-low-tax-jurisdictions-or-territories.md)
 - [Schedule 27: Countries and types of income with unrecognised tax](schedules/0027-countries-and-types-of-income-with-unrecognised-tax.md)
 - [Schedule 28: Requirements for complying fund rules](schedules/0028-requirements-for-complying-fund-rules.md)
+- [Schedule 29: Portfolio investment entities: listed investors](schedules/0029-portfolio-investment-entities-listed-investors.md)
 - [Schedule 31: Annualised equivalent amount for Part M](schedules/0031-annualised-equivalent-amount-for-part-m.md)
 - [Schedule 32: Recipients of charitable or other public benefit gifts](schedules/0032-recipients-of-charitable-or-other-public-benefit-gifts.md)
 - [Schedule 36: State enterprises](schedules/0036-state-enterprises.md)

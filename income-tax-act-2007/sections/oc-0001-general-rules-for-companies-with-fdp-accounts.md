@@ -3,7 +3,7 @@
 ### FDPA company
 
 - **(1)** A company resident in New Zealand may choose to become a foreign dividend payment account (FDPA) company.
-  This subsection does not apply to a portfolio tax rate entity.
+  This subsection does not apply to a multi-rate PIE.
 
 ### FDP accounts
 
@@ -34,9 +34,12 @@
 
 - **(8)** If a company does not choose to become an FDPA company, a payment of FDP on a dividend derived from a non-resident company is accounted for under the imputation rules under section OB 11 (ICA payment of FDP).
 
-*Defined in this Act: amount, assessable income, company, dividend, exempt income, FDP account, FDP credit, FDP debit, FDPA company, imputation rules, income, non-resident company, pay, portfolio tax rate entity, resident in New Zealand, shareholder, tax year*
+*Defined in this Act: amount, assessable income, company, dividend, exempt income, FDP account, FDP credit, FDP debit, FDPA company, imputation rules, income, multi-rate PIE, non-resident company, pay, resident in New Zealand, shareholder, tax year*
 
 ## History
 
+- Section OC 1(1): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 401(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OC 1(3) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 401(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OC 1(3): repealed (with effect on 30 June 2009), on 6 October 2009, by section 401(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OC 1 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 401(3)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OC 1 list of defined terms *portfolio tax rate entity*: repealed, on 1 April 2010, by section 401(3)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
