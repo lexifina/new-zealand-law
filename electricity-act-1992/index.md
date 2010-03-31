@@ -5,7 +5,7 @@
 ## Contents
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
-- [Section 1A: Purposes](sections/0001a-purposes.md) *(repealed)*
+- [Section 1A: Purposes](sections/0001a-purposes.md)
 
 ### Part 1: Preliminary provisions
 
@@ -99,7 +99,7 @@
 - [Section 59: Returns relating to construction of works, etc](sections/0059-returns-relating-to-construction-of-works-etc.md)
 - [Section 60: Standards for electricity supply](sections/0060-standards-for-electricity-supply.md)
 - [Section 61: Safety requirements](sections/0061-safety-requirements.md)
-- [Section 61A: Electricity generators and electricity distributors must have safety management systems](sections/0061a-electricity-generators-and-electricity-distributors-must-have-safety-m.md) *(repealed)*
+- [Section 61A: Electricity generators and electricity distributors must have safety management systems](sections/0061a-electricity-generators-and-electricity-distributors-must-have-safety-m.md)
 - [Section 62: Continuance of supply](sections/0062-continuance-of-supply.md)
 
 ### Part 6A: Restriction on new fossil-fuelled thermal electricity generating capacity
@@ -154,6 +154,8 @@
 
 ### Part 7: Price restraint
 
+> Part 7: repealed, on 1 April 1997, by section 67 of the Electricity Act 1992 (1992 No 122).
+
 - [Section 63: Regulations relating to price of electricity](sections/0063-regulations-relating-to-price-of-electricity.md) *(repealed)*
 - [Section 64: Definition of domestic premises](sections/0064-definition-of-domestic-premises.md) *(repealed)*
 - [Section 65: Offences](sections/0065-offences.md) *(repealed)*
@@ -162,6 +164,8 @@
 
 ### Part 8: Licensing of electricity suppliers
 
+> Part 8: repealed, on 1 April 1994, by section 73.
+
 - [Section 68: Definition of *consumer* for purposes of this Part](sections/0068-definition-of-consumer-for-purposes-of-this-part.md) *(repealed)*
 - [Section 69: Licence to supply electricity](sections/0069-licence-to-supply-electricity.md) *(repealed)*
 - [Section 70: Offence](sections/0070-offence.md) *(repealed)*
@@ -169,151 +173,248 @@
 - [Section 72: Duty to supply](sections/0072-duty-to-supply.md) *(repealed)*
 - [Section 73: Expiry of this Part](sections/0073-expiry-of-this-part.md) *(repealed)*
 
-### Part 9: Registration and licensing of electrical workers
+### Part 9: Restrictions on electrical work
+
+> Part 9: substituted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+
+- [Section 74: Restrictions on doing or assisting with prescribed electrical work](sections/0074-restrictions-on-doing-or-assisting-with-prescribed-electrical-work.md)
+
+*Exemptions*
+
+- [Section 75: Board may exempt person or class of persons from section 74](sections/0075-board-may-exempt-person-or-class-of-persons-from-section-74.md)
+- [Section 76: Exemption for work done under supervision](sections/0076-exemption-for-work-done-under-supervision.md)
+- [Section 77: Exemption for trainees](sections/0077-exemption-for-trainees.md)
+- [Section 78: Board may issue limited certificate for purposes of section 77](sections/0078-board-may-issue-limited-certificate-for-purposes-of-section-77.md)
+- [Section 79: Exemption for domestic electrical wiring work](sections/0079-exemption-for-domestic-electrical-wiring-work.md)
+- [Section 80: Exemption for maintenance of domestic appliances](sections/0080-exemption-for-maintenance-of-domestic-appliances.md)
+
+*Board may cancel application of exemption*
+
+- [Section 81: Board may cancel application of exemption to any person](sections/0081-board-may-cancel-application-of-exemption-to-any-person.md)
+
+*Testing, certification, and inspection*
+
+- [Section 82: Testing, certification, and inspection](sections/0082-testing-certification-and-inspection.md)
+- [Section 83: Power of entry](sections/0083-power-of-entry.md)
+
+### Part 10: Registration and licensing of electrical workers and employer licences
+
+> Part 10: substituted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
 
-*Registration of electrical workers*
+#### Subpart 1: Electrical worker registration and licensing
 
-- [Section 74: Qualifications for registration as electrical service technician](sections/0074-qualifications-for-registration-as-electrical-service-technician.md)
-- [Section 75: Qualifications for registration as electrician](sections/0075-qualifications-for-registration-as-electrician.md)
-- [Section 76: Qualifications for registration as line mechanic](sections/0076-qualifications-for-registration-as-line-mechanic.md)
-- [Section 77: Qualifications for registration as electrical inspector](sections/0077-qualifications-for-registration-as-electrical-inspector.md)
-- [Section 78: Refusal of registration](sections/0078-refusal-of-registration.md)
-- [Section 79: Provisional licences](sections/0079-provisional-licences.md)
-- [Section 80: Application for registration by provisional licensee](sections/0080-application-for-registration-by-provisional-licensee.md)
-- [Section 81: Persons qualified overseas](sections/0081-persons-qualified-overseas.md)
-- [Section 82: Applications for registration or provisional licence](sections/0082-applications-for-registration-or-provisional-licence.md)
-- [Section 83: Applications to be considered by Board](sections/0083-applications-to-be-considered-by-board.md)
+> Subpart 1: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+
+
+*Classes of registration*
+
 - [Section 84: Board not to decline application without giving applicant opportunity to be heard](sections/0084-board-not-to-decline-application-without-giving-applicant-opportunity.md)
-- [Section 85: Determination of application](sections/0085-determination-of-application.md)
-- [Section 86: Limits to work that may be undertaken](sections/0086-limits-to-work-that-may-be-undertaken.md)
-- [Section 87: Registers to be kept](sections/0087-registers-to-be-kept.md)
-- [Section 88: Certificate of registration](sections/0088-certificate-of-registration.md)
+- [Section 85: Board may prescribe other registration and licensing matters](sections/0085-board-may-prescribe-other-registration-and-licensing-matters.md)
+- [Section 86: Minimum standards for registration](sections/0086-minimum-standards-for-registration.md)
+- [Section 87: Principles guiding prescribing of registration and licensing matters](sections/0087-principles-guiding-prescribing-of-registration-and-licensing-matters.md)
+- [Section 88: Board must consult before publishing notices](sections/0088-board-must-consult-before-publishing-notices.md)
+- [Section 89: Notices published under sections 84 and 85 must be approved by Minister](sections/0089-notices-published-under-sections-84-and-85-must-be-approved-by-ministe.md)
+- [Section 90: Other provisions relating to notices under sections 84 and 85](sections/0090-other-provisions-relating-to-notices-under-sections-84-and-85.md)
 
-*Maintenance of registers*
+*How to become registered*
 
-- [Section 89: Revision of registers](sections/0089-revision-of-registers.md)
-- [Section 90: Cancellation of registration or provisional licence](sections/0090-cancellation-of-registration-or-provisional-licence.md)
-- [Section 91: Correction of registers](sections/0091-correction-of-registers.md)
-- [Section 92: Notification of amendments to register, etc](sections/0092-notification-of-amendments-to-register-etc.md)
-- [Section 93: Removal of name on request](sections/0093-removal-of-name-on-request.md)
-- [Section 94: Restoration of name to register](sections/0094-restoration-of-name-to-register.md)
+- [Section 91: Entitlement to registration](sections/0091-entitlement-to-registration.md)
+- [Section 92: Applications for registration](sections/0092-applications-for-registration.md)
+- [Section 93: Board may issue provisional licence pending consideration of application](sections/0093-board-may-issue-provisional-licence-pending-consideration-of-applicati.md)
+- [Section 94: Duration of provisional licence](sections/0094-duration-of-provisional-licence.md)
+- [Section 95: Board to consider application](sections/0095-board-to-consider-application.md)
+- [Section 96: Board to register applicant or decline application](sections/0096-board-to-register-applicant-or-decline-application.md)
+- [Section 97: Registration subject to terms and conditions](sections/0097-registration-subject-to-terms-and-conditions.md)
 
-*Practising licences*
+*How to become licensed*
 
-- [Section 95: Practising licence required](sections/0095-practising-licence-required.md)
-- [Section 96: Applications for practising licences](sections/0096-applications-for-practising-licences.md)
-- [Section 97: Board to consider applications](sections/0097-board-to-consider-applications.md)
-- [Section 98: Limitations to be noted on licence](sections/0098-limitations-to-be-noted-on-licence.md)
-- [Section 99: Regulations may prescribe conditions for issue of practising licence](sections/0099-regulations-may-prescribe-conditions-for-issue-of-practising-licence.md)
-- [Section 100: Currency of practising licences](sections/0100-currency-of-practising-licences.md)
+- [Section 98: Practising licence required](sections/0098-practising-licence-required.md)
+- [Section 99: Entitlement to practising licence](sections/0099-entitlement-to-practising-licence.md)
+- [Section 100: Applications for practising licence](sections/0100-applications-for-practising-licence.md)
+- [Section 101: Board to consider application](sections/0101-board-to-consider-application.md)
+- [Section 102: Board to issue practising licence or decline application](sections/0102-board-to-issue-practising-licence-or-decline-application.md)
+- [Section 103: Practising licence subject to terms and conditions](sections/0103-practising-licence-subject-to-terms-and-conditions.md)
 
-*Employer licences*
+*Duration and renewal of practising licence*
 
-- [Section 101: Employer licence](sections/0101-employer-licence.md)
-- [Section 102: Duration and renewal of licence](sections/0102-duration-and-renewal-of-licence.md)
-- [Section 103: Revocation of licence](sections/0103-revocation-of-licence.md)
-- [Section 104: Revocation, etc, of conditions](sections/0104-revocation-etc-of-conditions.md)
-- [Section 105: Powers of inspection](sections/0105-powers-of-inspection.md)
+- [Section 104: Duration of practising licence](sections/0104-duration-of-practising-licence.md)
+- [Section 105: Applications for renewal of practising licence](sections/0105-applications-for-renewal-of-practising-licence.md)
+- [Section 106: Renewal of practising licence](sections/0106-renewal-of-practising-licence.md)
 
-*Transitional provisions*
+*Exemptions from registration and practising licence requirements and conditions*
 
-- [Section 106: Transitional provisions relating to registration](sections/0106-transitional-provisions-relating-to-registration.md)
-- [Section 107: Further transitional provisions relating to registration](sections/0107-further-transitional-provisions-relating-to-registration.md)
+- [Section 107: Board may grant exemptions from registration and practising licence requirements and conditions](sections/0107-board-may-grant-exemptions-from-registration-and-practising-licence-re.md)
 
-### Part 10: Restrictions on electrical work
+*Competence*
 
-- [Section 108: Restrictions on doing or assisting with prescribed electrical work](sections/0108-restrictions-on-doing-or-assisting-with-prescribed-electrical-work.md)
-- [Section 109: Exemption for work done under supervision](sections/0109-exemption-for-work-done-under-supervision.md)
-- [Section 110: Exemption for domestic electrical work](sections/0110-exemption-for-domestic-electrical-work.md)
-- [Section 111: Exemption for maintenance of domestic appliances](sections/0111-exemption-for-maintenance-of-domestic-appliances.md)
-- [Section 112: Exemption for tradespersons](sections/0112-exemption-for-tradespersons.md)
-- [Section 113: Temporary exemption for certain organisations](sections/0113-temporary-exemption-for-certain-organisations.md)
-- [Section 114: Testing, certification, and inspection](sections/0114-testing-certification-and-inspection.md)
-- [Section 115: Power of entry](sections/0115-power-of-entry.md)
-- [Section 116: Power to require information](sections/0116-power-to-require-information.md)
+- [Section 108: Competence programmes](sections/0108-competence-programmes.md)
+- [Section 109: Unsatisfactory results of competence programme](sections/0109-unsatisfactory-results-of-competence-programme.md)
+
+*Cancellation and suspension*
+
+- [Section 110: Cancellation and suspension generally](sections/0110-cancellation-and-suspension-generally.md)
+- [Section 111: Effect of suspension](sections/0111-effect-of-suspension.md)
+- [Section 112: Board may cancel registration or licence if obtained wrongfully](sections/0112-board-may-cancel-registration-or-licence-if-obtained-wrongfully.md)
+- [Section 113: Cancellation or suspension of overseas qualification, certificate, registration, or licence](sections/0113-cancellation-or-suspension-of-overseas-qualification-certificate-regis.md)
+
+*Miscellaneous provision*
+
+- [Section 114: Board may delegate power to Plumbers, Gasfitters, and Drainlayers Board to act under this subpart](sections/0114-board-may-delegate-power-to-plumbers-gasfitters-and-drainlayers-board.md)
+
+#### Subpart 2: Employer licences
+
+> Subpart 2: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+
+- [Section 115: Employer licence](sections/0115-employer-licence.md)
+- [Section 116: Requirements treated as satisfied if person obtains certification from approved person](sections/0116-requirements-treated-as-satisfied-if-person-obtains-certification-from.md)
+- [Section 117: Prescribed electrical work may be done under employer licence](sections/0117-prescribed-electrical-work-may-be-done-under-employer-licence.md)
+- [Section 118: Duration of employer licence](sections/0118-duration-of-employer-licence.md)
+- [Section 119: Renewal of employer licence](sections/0119-renewal-of-employer-licence.md)
+- [Section 120: Cancellation, suspension, and other actions in relation to employer licences](sections/0120-cancellation-suspension-and-other-actions-in-relation-to-employer-lice.md)
+- [Section 121: Board must give employer licence holder reasonable opportunity to be heard](sections/0121-board-must-give-employer-licence-holder-reasonable-opportunity-to-be-h.md)
+- [Section 122: Miscellaneous provisions concerning actions under section 120](sections/0122-miscellaneous-provisions-concerning-actions-under-section-120.md)
+- [Section 123: Powers of inspection](sections/0123-powers-of-inspection.md)
+
+#### Subpart 3: Register of electrical workers
+
+> Subpart 3: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+
+- [Section 124: Register of electrical workers](sections/0124-register-of-electrical-workers.md)
+- [Section 125: Registrar must enter matters in register](sections/0125-registrar-must-enter-matters-in-register.md)
+- [Section 126: Purpose of register](sections/0126-purpose-of-register.md)
+- [Section 127: Form of register](sections/0127-form-of-register.md)
+- [Section 128: Matters to be contained in register](sections/0128-matters-to-be-contained-in-register.md)
+- [Section 129: Historical registration and licence information and documentation to be included in register](sections/0129-historical-registration-and-licence-information-and-documentation-to-b.md)
+- [Section 130: Duty to notify change of address](sections/0130-duty-to-notify-change-of-address.md)
+- [Section 131: Duty to notify change of name](sections/0131-duty-to-notify-change-of-name.md)
+- [Section 132: Revision of register](sections/0132-revision-of-register.md)
+- [Section 133: Restoration of registration or licence](sections/0133-restoration-of-registration-or-licence.md)
+- [Section 134: Board may direct Registrar to record cancellation, suspension, or order](sections/0134-board-may-direct-registrar-to-record-cancellation-suspension-or-order.md)
+- [Section 135: Alterations to register](sections/0135-alterations-to-register.md)
+- [Section 136: Register to be public](sections/0136-register-to-be-public.md)
+- [Section 137: Restricting public access to information and documents on register](sections/0137-restricting-public-access-to-information-and-documents-on-register.md)
+- [Section 138: Search of register](sections/0138-search-of-register.md)
+- [Section 139: Search criteria](sections/0139-search-criteria.md)
+- [Section 140: Search purposes](sections/0140-search-purposes.md)
+- [Section 141: When search constitutes interference with privacy of individual](sections/0141-when-search-constitutes-interference-with-privacy-of-individual.md)
 
 ### Part 11: Discipline
 
-- [Section 117: Persons to whom this Part applies](sections/0117-persons-to-whom-this-part-applies.md)
-- [Section 118: Disciplinary offence defined](sections/0118-disciplinary-offence-defined.md)
-- [Section 119: Complaints](sections/0119-complaints.md)
-- [Section 120: Information to be given to person complained against](sections/0120-information-to-be-given-to-person-complained-against.md)
-- [Section 121: Investigation of complaint](sections/0121-investigation-of-complaint.md)
-- [Section 122: Committee may recommend interim suspension or disqualification](sections/0122-committee-may-recommend-interim-suspension-or-disqualification.md)
-- [Section 123: Referral of complaint to Board](sections/0123-referral-of-complaint-to-board.md)
-- [Section 124: Notice of disciplinary proceedings](sections/0124-notice-of-disciplinary-proceedings.md)
-- [Section 125: Interim suspension or disqualification](sections/0125-interim-suspension-or-disqualification.md)
-- [Section 126: Revocation of interim suspension or disqualification](sections/0126-revocation-of-interim-suspension-or-disqualification.md)
-- [Section 127: Disciplinary powers of Board](sections/0127-disciplinary-powers-of-board.md)
-- [Section 128: Costs and expenses](sections/0128-costs-and-expenses.md)
-- [Section 129: Enforcement of fines, etc](sections/0129-enforcement-of-fines-etc.md)
-- [Section 130: Suspension or disqualification to take effect immediately](sections/0130-suspension-or-disqualification-to-take-effect-immediately.md)
-- [Section 131: Effect of suspension or disqualification](sections/0131-effect-of-suspension-or-disqualification.md)
-- [Section 132: Board may fix date after which person may apply for restoration to register](sections/0132-board-may-fix-date-after-which-person-may-apply-for-restoration-to-reg.md)
-- [Section 133: Application for restoration to register](sections/0133-application-for-restoration-to-register.md)
+> Part 11: substituted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
-*Procedure*
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
-- [Section 134: Right of audience](sections/0134-right-of-audience.md)
-- [Section 135: Evidence](sections/0135-evidence.md)
-- [Section 136: Board to have powers of commission of inquiry](sections/0136-board-to-have-powers-of-commission-of-inquiry.md)
-- [Section 137: Orders to be committed to writing](sections/0137-orders-to-be-committed-to-writing.md)
-- [Section 138: Surrender of certificates or licences](sections/0138-surrender-of-certificates-or-licences.md)
-- [Section 139: Publication of orders](sections/0139-publication-of-orders.md)
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+
+> Heading: added, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+
+> Heading: added, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+
+> Heading: added, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+
+> Heading: added, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+
+
+*Preliminary provisions*
+
+- [Section 142: Persons to whom this Part applies](sections/0142-persons-to-whom-this-part-applies.md)
+- [Section 143: Disciplinary offence](sections/0143-disciplinary-offence.md)
+
+*Complaints*
+
+- [Section 144: Complaints](sections/0144-complaints.md)
+
+*Investigations*
+
+- [Section 145: Secretary must appoint investigator](sections/0145-secretary-must-appoint-investigator.md)
+- [Section 146: Investigation of complaint](sections/0146-investigation-of-complaint.md)
+- [Section 147: Investigator's powers](sections/0147-investigator-s-powers.md)
+- [Section 147A: Secretary must supply warrant of authority](sections/0147a-secretary-must-supply-warrant-of-authority.md)
+- [Section 147B: Duties of investigator supplied with warrant of authority](sections/0147b-duties-of-investigator-supplied-with-warrant-of-authority.md)
+- [Section 147C: Restriction on entry to dwellinghouse](sections/0147c-restriction-on-entry-to-dwellinghouse.md)
+- [Section 147D: Investigator must give notice to occupier of dwellinghouse](sections/0147d-investigator-must-give-notice-to-occupier-of-dwellinghouse.md)
+- [Section 147E: Notices to supply information or documents](sections/0147e-notices-to-supply-information-or-documents.md)
+- [Section 147F: Offence to fail to comply with notice to supply information or document](sections/0147f-offence-to-fail-to-comply-with-notice-to-supply-information-or-documen.md)
+
+*Consideration of complaint by Board*
+
+- [Section 147G: Board must hold hearing if investigator reports that complaint should be considered by Board](sections/0147g-board-must-hold-hearing-if-investigator-reports-that-complaint-should.md)
+- [Section 147H: Notice of disciplinary proceedings](sections/0147h-notice-of-disciplinary-proceedings.md)
+
+*Interim suspension or disqualification*
+
+- [Section 147I: Interim suspension or disqualification](sections/0147i-interim-suspension-or-disqualification.md)
+- [Section 147J: Form of interim suspension or disqualification order](sections/0147j-form-of-interim-suspension-or-disqualification-order.md)
+- [Section 147K: Revocation of interim suspension or disqualification](sections/0147k-revocation-of-interim-suspension-or-disqualification.md)
+- [Section 147L: Board must take reasonable steps to hold hearing as soon as practicable if it makes interim suspension or disqualification order](sections/0147l-board-must-take-reasonable-steps-to-hold-hearing-as-soon-as-practicabl.md)
+
+*Exercise of disciplinary powers*
+
+- [Section 147M: Disciplinary powers of Board](sections/0147m-disciplinary-powers-of-board.md)
+- [Section 147N: Costs and expenses](sections/0147n-costs-and-expenses.md)
+- [Section 147O: Enforcement of fines, costs, and expenses](sections/0147o-enforcement-of-fines-costs-and-expenses.md)
+- [Section 147P: Suspension, restriction, or disqualification may take effect immediately](sections/0147p-suspension-restriction-or-disqualification-may-take-effect-immediately.md)
+- [Section 147Q: Effect of disqualification](sections/0147q-effect-of-disqualification.md)
+- [Section 147R: Consequences of failure to comply with order to pass examination, complete competence programme, or attend course of instruction](sections/0147r-consequences-of-failure-to-comply-with-order-to-pass-examination-compl.md)
+
+*Procedure and miscellaneous matters*
+
+- [Section 147S: Right to appear and be heard](sections/0147s-right-to-appear-and-be-heard.md)
+- [Section 147T: Investigator to prosecute matter](sections/0147t-investigator-to-prosecute-matter.md)
+- [Section 147U: Appointment of legal advisor to assist Board](sections/0147u-appointment-of-legal-advisor-to-assist-board.md)
+- [Section 147V: Appointment of persons to assist investigator](sections/0147v-appointment-of-persons-to-assist-investigator.md)
+- [Section 147W: Evidence](sections/0147w-evidence.md)
+- [Section 147X: Board to have powers of commission of inquiry](sections/0147x-board-to-have-powers-of-commission-of-inquiry.md)
+- [Section 147Y: Orders to be in writing](sections/0147y-orders-to-be-in-writing.md)
+- [Section 147Z: Publication of orders](sections/0147z-publication-of-orders.md)
 
 ### Part 12: Appeals
 
-- [Section 140: Appeals](sections/0140-appeals.md)
-- [Section 141: Time for lodging appeal](sections/0141-time-for-lodging-appeal.md)
-- [Section 142: Procedure on appeal](sections/0142-procedure-on-appeal.md)
-- [Section 143: Court may refer appeals back for reconsideration](sections/0143-court-may-refer-appeals-back-for-reconsideration.md)
-- [Section 144: Costs](sections/0144-costs.md)
-- [Section 145: Power of Court to prohibit publication of person's name or affairs](sections/0145-power-of-court-to-prohibit-publication-of-person-s-name-or-affairs.md)
-- [Section 146: Decision to continue in force pending appeal](sections/0146-decision-to-continue-in-force-pending-appeal.md)
-- [Section 147: Appeal on question of law](sections/0147-appeal-on-question-of-law.md)
-- [Section 147A: Secretary must supply warrant of authority](sections/0147a-secretary-must-supply-warrant-of-authority.md) *(repealed)*
-- [Section 147B: Duties of investigator supplied with warrant of authority](sections/0147b-duties-of-investigator-supplied-with-warrant-of-authority.md) *(repealed)*
-- [Section 147C: Restriction on entry to dwellinghouse](sections/0147c-restriction-on-entry-to-dwellinghouse.md) *(repealed)*
-- [Section 147D: Investigator must give notice to occupier of dwellinghouse](sections/0147d-investigator-must-give-notice-to-occupier-of-dwellinghouse.md) *(repealed)*
-- [Section 147E: Notices to supply information or documents](sections/0147e-notices-to-supply-information-or-documents.md) *(repealed)*
-- [Section 147F: Offence to fail to comply with notice to supply information or document](sections/0147f-offence-to-fail-to-comply-with-notice-to-supply-information-or-documen.md) *(repealed)*
-- [Section 147G: Board must hold hearing if investigator reports that complaint should be considered by Board](sections/0147g-board-must-hold-hearing-if-investigator-reports-that-complaint-should.md) *(repealed)*
-- [Section 147H: Notice of disciplinary proceedings](sections/0147h-notice-of-disciplinary-proceedings.md) *(repealed)*
-- [Section 147I: Interim suspension or disqualification](sections/0147i-interim-suspension-or-disqualification.md) *(repealed)*
-- [Section 147J: Form of interim suspension or disqualification order](sections/0147j-form-of-interim-suspension-or-disqualification-order.md) *(repealed)*
-- [Section 147K: Revocation of interim suspension or disqualification](sections/0147k-revocation-of-interim-suspension-or-disqualification.md) *(repealed)*
-- [Section 147L: Board must take reasonable steps to hold hearing as soon as practicable if it makes interim suspension or disqualification order](sections/0147l-board-must-take-reasonable-steps-to-hold-hearing-as-soon-as-practicabl.md) *(repealed)*
-- [Section 147M: Disciplinary powers of Board](sections/0147m-disciplinary-powers-of-board.md) *(repealed)*
-- [Section 147N: Costs and expenses](sections/0147n-costs-and-expenses.md) *(repealed)*
-- [Section 147O: Enforcement of fines, costs, and expenses](sections/0147o-enforcement-of-fines-costs-and-expenses.md) *(repealed)*
-- [Section 147P: Suspension, restriction, or disqualification may take effect immediately](sections/0147p-suspension-restriction-or-disqualification-may-take-effect-immediately.md) *(repealed)*
-- [Section 147Q: Effect of disqualification](sections/0147q-effect-of-disqualification.md) *(repealed)*
-- [Section 147R: Consequences of failure to comply with order to pass examination, complete competence programme, or attend course of instruction](sections/0147r-consequences-of-failure-to-comply-with-order-to-pass-examination-compl.md) *(repealed)*
-- [Section 147S: Right to appear and be heard](sections/0147s-right-to-appear-and-be-heard.md) *(repealed)*
-- [Section 147T: Investigator to prosecute matter](sections/0147t-investigator-to-prosecute-matter.md) *(repealed)*
-- [Section 147U: Appointment of legal advisor to assist Board](sections/0147u-appointment-of-legal-advisor-to-assist-board.md) *(repealed)*
-- [Section 147V: Appointment of persons to assist investigator](sections/0147v-appointment-of-persons-to-assist-investigator.md) *(repealed)*
-- [Section 147W: Evidence](sections/0147w-evidence.md) *(repealed)*
-- [Section 147X: Board to have powers of commission of inquiry](sections/0147x-board-to-have-powers-of-commission-of-inquiry.md) *(repealed)*
-- [Section 147Y: Orders to be in writing](sections/0147y-orders-to-be-in-writing.md) *(repealed)*
-- [Section 147Z: Publication of orders](sections/0147z-publication-of-orders.md) *(repealed)*
-- [Section 147ZA: Appeals](sections/0147za-appeals.md) *(repealed)*
-- [Section 147ZB: Time for lodging appeal](sections/0147zb-time-for-lodging-appeal.md) *(repealed)*
-- [Section 147ZC: Procedure on appeal](sections/0147zc-procedure-on-appeal.md) *(repealed)*
-- [Section 147ZD: Court may refer appeals back for reconsideration](sections/0147zd-court-may-refer-appeals-back-for-reconsideration.md) *(repealed)*
-- [Section 147ZE: Costs](sections/0147ze-costs.md) *(repealed)*
-- [Section 147ZF: Power of Court to prohibit publication of person's name or affairs](sections/0147zf-power-of-court-to-prohibit-publication-of-person-s-name-or-affairs.md) *(repealed)*
-- [Section 147ZG: Decision to continue in force pending appeal](sections/0147zg-decision-to-continue-in-force-pending-appeal.md) *(repealed)*
-- [Section 147ZH: Appeal on question of law](sections/0147zh-appeal-on-question-of-law.md) *(repealed)*
+> Part 12: substituted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+
+- [Section 147ZA: Appeals](sections/0147za-appeals.md)
+- [Section 147ZB: Time for lodging appeal](sections/0147zb-time-for-lodging-appeal.md)
+- [Section 147ZC: Procedure on appeal](sections/0147zc-procedure-on-appeal.md)
+- [Section 147ZD: Court may refer appeals back for reconsideration](sections/0147zd-court-may-refer-appeals-back-for-reconsideration.md)
+- [Section 147ZE: Costs](sections/0147ze-costs.md)
+- [Section 147ZF: Power of Court to prohibit publication of person's name or affairs](sections/0147zf-power-of-court-to-prohibit-publication-of-person-s-name-or-affairs.md)
+- [Section 147ZG: Decision to continue in force pending appeal](sections/0147zg-decision-to-continue-in-force-pending-appeal.md)
+- [Section 147ZH: Appeal on question of law](sections/0147zh-appeal-on-question-of-law.md)
 
 ### Part 13: Administration
+
+> Heading: repealed, on 1 April 2010, by section 17(1) of the Electricity Amendment Act 2006 (2006 No 70).
 
 
 *Electrical Workers Registration Board*
 
 - [Section 148: Electrical Workers Registration Board](sections/0148-electrical-workers-registration-board.md)
-- [Section 149: Functions](sections/0149-functions.md)
+- [Section 149: Functions of Board](sections/0149-functions-of-board.md)
 - [Section 150: Membership](sections/0150-membership.md)
 - [Section 151: Registrar](sections/0151-registrar.md)
 - [Section 152: Delegation of functions and powers](sections/0152-delegation-of-functions-and-powers.md)
@@ -321,15 +422,15 @@
 
 *Complaints Assessment Committees*
 
-- [Section 154: Complaints Assessment Committees](sections/0154-complaints-assessment-committees.md)
-- [Section 155: Secretary to maintain list](sections/0155-secretary-to-maintain-list.md)
+- [Section 154: Complaints Assessment Committees](sections/0154-complaints-assessment-committees.md) *(repealed)*
+- [Section 155: Secretary to maintain list](sections/0155-secretary-to-maintain-list.md) *(repealed)*
 
 *General provisions*
 
 - [Section 156: Rules of natural justice to be observed](sections/0156-rules-of-natural-justice-to-be-observed.md)
-- [Section 156A: Power to amend or revoke](sections/0156a-power-to-amend-or-revoke.md) *(repealed)*
-- [Section 156B: Notice and service of documents by Board, member, Registrar, or investigator](sections/0156b-notice-and-service-of-documents-by-board-member-registrar-or-investiga.md) *(repealed)*
-- [Section 157: Further provisions applying to Board and Committees](sections/0157-further-provisions-applying-to-board-and-committees.md)
+- [Section 156A: Power to amend or revoke](sections/0156a-power-to-amend-or-revoke.md)
+- [Section 156B: Notice and service of documents by Board, member, Registrar, or investigator](sections/0156b-notice-and-service-of-documents-by-board-member-registrar-or-investiga.md)
+- [Section 157: Further provisions applying to Board](sections/0157-further-provisions-applying-to-board.md)
 - [Section 158: Review of operation of Act](sections/0158-review-of-operation-of-act.md)
 
 ### Part 14: Miscellaneous provisions
@@ -337,13 +438,15 @@
 
 #### Subpart 1: General electricity matters
 
-> This heading was inserted, as from 8 August 2001, by section 13(1) Electricity Amendment Act 2001 (2001 No 40).
+> Heading: inserted, on 8 August 2001, by section 13(1) of this Electricity Amendment Act 2001 (2001 No 40).
 
-> This heading was inserted, as from 18 October 2004, by section 5 Electricity Amendment Act 2004 (2004 No 80).
+> Heading: inserted, on 18 October 2004, by section 5 of the Electricity Amendment Act 2004 (2004 No 80).
 
-> The heading Regulations—Information Disclosure was repealed, as from 8 August 2001, by section 14(1) Electricity Amendment Act 2001 (2001 No 40).
+> Heading: inserted, on 1 April 2010, by section 24 of the Electricity Amendment Act 2006 (2006 No 70).
 
-> Section 170A and the heading Regulations—Consumer Choice of Electricity Retailer were inserted, as from 9 July 1998, by section 95 Electricity Industry Reform Act 1998 (1998 No 88).
+> Heading: repealed, on 8 August 2001, by section 14(1) of the Electricity Amendment Act 2001 (2001 No 40).
+
+> Heading: repealed, on 8 August 2001, by section 15 of the Electricity Amendment Act 2001 (2001 No 40).
 
 
 *Financial statements of customer and community trusts*
@@ -365,32 +468,32 @@
 
 *Offences*
 
-- [Section 160: Offences relating to registration](sections/0160-offences-relating-to-registration.md)
-- [Section 161: Offence to engage in prescribed electrical work without practising licence](sections/0161-offence-to-engage-in-prescribed-electrical-work-without-practising-lic.md)
-- [Section 162: Offence to contravene condition of employer licence](sections/0162-offence-to-contravene-condition-of-employer-licence.md)
-- [Section 163: Other offences](sections/0163-other-offences.md)
-- [Section 163A: Offence to fail to comply with condition of employer licence](sections/0163a-offence-to-fail-to-comply-with-condition-of-employer-licence.md) *(repealed)*
-- [Section 163B: Offence to breach requirement to have safety management system](sections/0163b-offence-to-breach-requirement-to-have-safety-management-system.md) *(repealed)*
-- [Section 163C: Offences for actions or omissions likely to cause serious harm or significant property damage](sections/0163c-offences-for-actions-or-omissions-likely-to-cause-serious-harm-or-sign.md) *(repealed)*
-- [Section 163D: Other offences](sections/0163d-other-offences.md) *(repealed)*
+- [Section 160: False declarations and representations](sections/0160-false-declarations-and-representations.md)
+- [Section 161: Unlicensed or unregistered person must not claim to be licensed or registered](sections/0161-unlicensed-or-unregistered-person-must-not-claim-to-be-licensed-or-reg.md)
+- [Section 162: Offence to engage in prescribed electrical work in breach of section 74](sections/0162-offence-to-engage-in-prescribed-electrical-work-in-breach-of-section-7.md)
+- [Section 163: Offence to employ person to engage in prescribed electrical work in breach of section 74](sections/0163-offence-to-employ-person-to-engage-in-prescribed-electrical-work-in-br.md)
+- [Section 163A: Offence to fail to comply with condition of employer licence](sections/0163a-offence-to-fail-to-comply-with-condition-of-employer-licence.md)
+- [Section 163B: Offence to breach requirement to have safety management system](sections/0163b-offence-to-breach-requirement-to-have-safety-management-system.md)
+- [Section 163C: Offences for actions or omissions likely to cause serious harm or significant property damage](sections/0163c-offences-for-actions-or-omissions-likely-to-cause-serious-harm-or-sign.md)
+- [Section 163D: Other offences](sections/0163d-other-offences.md)
 - [Section 164: Directors and officers of bodies corporate](sections/0164-directors-and-officers-of-bodies-corporate.md)
 - [Section 165: Time for laying information](sections/0165-time-for-laying-information.md)
 
 *Infringement offences*
 
-- [Section 165A: Infringement offences](sections/0165a-infringement-offences.md) *(repealed)*
-- [Section 165B: Infringement notices](sections/0165b-infringement-notices.md) *(repealed)*
-- [Section 165C: Procedural requirements for infringement notices](sections/0165c-procedural-requirements-for-infringement-notices.md) *(repealed)*
-- [Section 165D: Payment of infringement fee](sections/0165d-payment-of-infringement-fee.md) *(repealed)*
-- [Section 165E: Effect of infringement notice](sections/0165e-effect-of-infringement-notice.md) *(repealed)*
+- [Section 165A: Infringement offences](sections/0165a-infringement-offences.md)
+- [Section 165B: Infringement notices](sections/0165b-infringement-notices.md)
+- [Section 165C: Procedural requirements for infringement notices](sections/0165c-procedural-requirements-for-infringement-notices.md)
+- [Section 165D: Payment of infringement fee](sections/0165d-payment-of-infringement-fee.md)
+- [Section 165E: Effect of infringement notice](sections/0165e-effect-of-infringement-notice.md)
 
 *Miscellaneous provisions*
 
 - [Section 166: Payment of fees](sections/0166-payment-of-fees.md)
-- [Section 167: Certificate by Registrar or Secretary to be evidence of registration, etc](sections/0167-certificate-by-registrar-or-secretary-to-be-evidence-of-registration-e.md)
+- [Section 167: Certificate by Registrar to be evidence of various matters](sections/0167-certificate-by-registrar-to-be-evidence-of-various-matters.md)
 - [Section 168: Notices in relation to Maori land](sections/0168-notices-in-relation-to-maori-land.md)
 
-*Regulations—General*
+*Regulations—general*
 
 - [Section 169: Regulations](sections/0169-regulations.md)
 - [Section 169A: Regulations that prescribe requirements for safety management systems](sections/0169a-regulations-that-prescribe-requirements-for-safety-management-systems.md)
@@ -409,13 +512,13 @@
 
 #### Subpart 2: Electricity industry regulation-making powers
 
-> Subpart 2 (comprising sections 172A to 172K) was inserted, as from 8 August 2001, by section 16 Electricity Amendment Act 2001 (2001 No 40). *See* section 19 of that Act (for the transitional provision for Transpower's pricing methodology on and after 26 July 2001); section 20 (for the savings provision for Transpower's pricing methodology before 26 July 2001); and section 21 (for validations of actions by persons without electricity operator status).
+> Subpart 2: inserted, on 8 August 2001, by section 16 of the Electricity Amendment Act 2001 (2001 No 40).
 
-> The heading above section 172CA was inserted, as from 18 October 2004, by section 8 Electricity Amendment Act 2004 (2004 No 80).
+> Heading: inserted, on 18 October 2004, by section 8 of the Electricity Amendment Act 2004 (2004 No 80).
 
-> This heading was inserted, as from 18 October 2004, by section 12(1) Electricity Amendment Act 2004 (2004 No 80).
+> Heading: inserted, on 18 October 2004, by section 12(1) of the Electricity Amendment Act 2004 (2004 No 80).
 
-> This heading was inserted, as from 18 October 2004, by section 12(1) Electricity Amendment Act 2004 (2004 No 80).
+> Heading: inserted, on 18 October 2004, by section 12(1) of the Electricity Amendment Act 2004 (2004 No 80).
 
 - [Section 172A: Outline of subpart](sections/0172a-outline-of-subpart.md)
 
@@ -477,9 +580,9 @@
 
 #### Subpart 1: Electricity Governance Board
 
-> Part 15 Subpart 1 (comprising sections 172M to 177ZH) was inserted, as from 15 September 2003, by section 16 Electricity Amendment Act 2001 (2001 No 40). *See* clause 2 Electricity (Commencement of Electricity Governance Board) Order 2003 (SR 2003/200).
+> Subpart 1: inserted, on 15 September 2003, by section 16 of the Electricity Amendment Act 2001 (2001 No 40)..
 
-> The heading above section 172ZA was repealed, as from 18 October 2004, by section 21 Electricity Amendment Act 2004 (2004 No 80).
+> Heading: repealed, on 18 October 2004, by section 21 of the Electricity Amendment Act 2004 (2004 No 80).
 
 - [Section 172M: Continuation of Commission](sections/0172m-continuation-of-commission.md)
 - [Section 172N: Principal objectives and specific outcomes](sections/0172n-principal-objectives-and-specific-outcomes.md)
@@ -522,7 +625,7 @@
 
 #### Subpart 2: Accountability of Electricity Commission
 
-> Subpart 2 (sections 172ZI to 172ZR) was substituted by a new subpart 2 (sections 172ZJ to 172ZQ), as from 18 October 2004, by section 25 Electricity Amendment Act 2004 (2004 No 80).
+> Subpart 2: substituted, on 18 October 2004, by section 25 of the Electricity Amendment Act 2004 (2004 No 80).
 
 - [Section 172ZI: Application of subpart](sections/0172zi-application-of-subpart.md) *(repealed)*
 - [Section 172ZJ: Interpretation](sections/0172zj-interpretation.md)
@@ -536,13 +639,13 @@
 
 #### Subpart 3: Miscellaneous provisions
 
-> Subpart 3 (comprising section 172ZR) was inserted, as from 18 October 2004, by section 25 Electricity Amendment Act 2004 (2004 No 80).
+> Subpart 3: inserted, on 18 October 2004, by section 25 of the Electricity Amendment Act 2004 (2004 No 80).
 
 - [Section 172ZR: Specific authorisation for purposes of restrictive trade practices rules](sections/0172zr-specific-authorisation-for-purposes-of-restrictive-trade-practices-rul.md)
 
 ### Part 16: Repeals, etc, and transitional provisions
 
-> The heading to Part 16 was inserted, as from 8 August 2001, by section 17 of the Electricity Amendment Act 2001 (2001 No 40). *See* section 19 of that Act (as to the transitional provision for Transpower's pricing methodology on and after 26 July 2001); section 20 (as to the savings provision for Transpower's pricing methodology before 26 July 2001); and section 21 (as to validations of actions by persons without electricity operator status).
+> Heading: inserted, on 8 August 2001, by section 17 of the Electricity Amendment Act 2001 (2001 No 40).
 
 
 *Repeals, revocations, amendments, and savings*
@@ -570,7 +673,7 @@
 ### Schedules
 
 - [Schedule 1: Provisions applying in respect of Rural Electrical Reticulation Council](schedules/0001-provisions-applying-in-respect-of-rural-electrical-reticulation-counci.md) *(repealed)*
-- [Schedule 2: Provisions applying in respect of Electrical Workers Registration Board and Complaints Assessment Committees](schedules/0002-provisions-applying-in-respect-of-electrical-workers-registration-boar.md)
+- [Schedule 2: Provisions applying in respect of Electrical Workers Registration Board](schedules/0002-provisions-applying-in-respect-of-electrical-workers-registration-boar.md)
 - [Schedule 2A: Further Provisions for the Commission and the Commission's Board](schedules/0002a-further-provisions-for-the-commission-and-the-commission-s-board.md) *(repealed)*
 - [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)
 - [Schedule 4: Enactments amended](schedules/0004-enactments-amended.md)

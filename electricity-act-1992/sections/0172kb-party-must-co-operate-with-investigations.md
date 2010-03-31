@@ -12,6 +12,6 @@ Every industry participant must co-operate fully with any investigation carried 
 
 ## History
 
-- Sections 172KA to 172KQ were inserted, as from 18 October 2004, by section 12(1) Electricity Amendment Act 2004 (2004 No 80).
+- Section 172KB: inserted, on 18 October 2004, by section 12(1) of the Electricity Amendment Act 2004 (2004 No 80).
 - Section 172KB: amended, on 23 December 2008, by section 6 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
 - Section 172KB: amended, on 26 September 2008, by section 6 of the Electricity (Renewable Preference) Amendment Act 2008 (2008 No 86).

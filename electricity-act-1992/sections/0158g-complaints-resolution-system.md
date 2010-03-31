@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 158G was inserted, as from 18 October 2004, by section 5 Electricity Amendment Act 2004 (2004 No 80).
+- Section 158G: inserted, on 18 October 2004, by section 5 of the Electricity Amendment Act 2004 (2004 No 80).

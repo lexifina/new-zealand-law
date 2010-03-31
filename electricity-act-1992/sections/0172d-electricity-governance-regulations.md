@@ -146,23 +146,22 @@
 
   - **(31)** providing for compliance with electricity governance regulations and rules to be monitored and enforced by the Commission or any other person or court, and the powers and procedures of that person or court.
 
-- **(2)** In subsection (1)(2), **electricity generator** means a person who owns or operates assets that, whether taken individually or as a whole, have a rated electricity generating capacity equal to, or greater than, 10 MW.
+- **(2)** In subsection (1)﻿(2), **electricity generator** means a person who owns or operates assets that, whether taken individually or as a whole, have a rated electricity generating capacity equal to, or greater than, 10 MW.
 
-- **(3)** The Commission and the Minister must ensure, before making a recommendation for any regulations under subsection (1)(2), that those regulations do not provide for undue discrimination between electricity generators.
+- **(3)** The Commission and the Minister must ensure, before making a recommendation for any regulations under subsection (1)﻿(2), that those regulations do not provide for undue discrimination between electricity generators.
 
-- **(3A)** Subsection (1)(24A) does not override the Privacy Act 1993.
+- **(3A)** Subsection (1)﻿(24A) does not override the Privacy Act 1993.
 
 - **(4)** In this section, unless the context otherwise requires, **terms and conditions** includes both contractual matters and other types of arrangements and requirements.
 
 ## History
 
-- Subpart 2 (comprising sections 172A to 172K) was inserted, as from 8 August 2001, by section 16 Electricity Amendment Act 2001 (2001 No 40). *See* section 19 of that Act (for the transitional provision for Transpower's pricing methodology on and after 26 July 2001); section 20 (for the savings provision for Transpower's pricing methodology before 26 July 2001); and section 21 (for validations of actions by persons without electricity operator status).
-- Sections 172D to 172F were substituted, as from 18 October 2004, by section 9 Electricity Amendment Act 2004 (2004 No 80).
-- Section 172D(1)(10): amended, on 20 September 2007, by section 5 of the Electricity Amendment Act 2007 (2007 No 53).
-- Section 172D(1)(22A): inserted, on 19 April 2008, by section 5(1) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
-- Section 172D(1)(22B): inserted, on 19 April 2008, by section 5(1) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
-- Section 172D(1)(24A): inserted, on 19 April 2008, by section 5(2) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
-- Section 172D(1)(25A): inserted, on 19 April 2008, by section 5(3) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
-- Section 172D(1)(25B): inserted, on 19 April 2008, by section 5(3) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
-- Section 172D(1)(25C): inserted, on 19 April 2008, by section 5(3) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
+- Section 172D: substituted, on 18 October 2004, by section 9 of the Electricity Amendment Act 2004 (2004 No 80).
+- Section 172D(1)﻿(10): amended, on 20 September 2007, by section 5 of the Electricity Amendment Act 2007 (2007 No 53).
+- Section 172D(1)﻿(22A): inserted, on 19 April 2008, by section 5(1) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
+- Section 172D(1)﻿(22B): inserted, on 19 April 2008, by section 5(1) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
+- Section 172D(1)﻿(24A): inserted, on 19 April 2008, by section 5(2) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
+- Section 172D(1)﻿(25A): inserted, on 19 April 2008, by section 5(3) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
+- Section 172D(1)﻿(25B): inserted, on 19 April 2008, by section 5(3) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
+- Section 172D(1)﻿(25C): inserted, on 19 April 2008, by section 5(3) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
 - Section 172D(3A): inserted, on 19 April 2008, by section 5(4) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).

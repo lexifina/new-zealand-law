@@ -16,17 +16,13 @@
 
 - **(4)** For the purposes of subsection (3) of this section, the appropriate person is as follows:
 
-  - **(a)** In the case of an accident involving or affecting any works or electrical installation, the person who has control of those works or that installation:
+  - **(a)** in the case of an accident involving or affecting any works or electrical installation, the person who has control of those works or that installation:
 
-  - **(b)** Where the accident is discovered by any person—
-
-    - **(i)** Who is authorised under section 108 of this Act to do prescribed electrical work; or
-
-    - **(ii)** Who is working under an employer licence,—
+  - **(b)** if the accident is discovered by any person who is authorised to do prescribed electrical work under Part 10, that person:
 
   that person:
 
-  - **(c)** In all other cases, the occupier of the place where the accident occurred.
+  - **(c)** in all other cases, the occupier of the place where the accident occurred.
 
 - **(5)** Every notice under this section shall be in the prescribed form (if any) and shall contain such particulars as are prescribed (if any).
 
@@ -38,8 +34,8 @@
 
 ## History
 
-- The heading to section 16 was amended, as from 5 December 2006, by section 9(1) Electricity Amendment Act 2006 (2006 No 70) by omitting the words and investigation. *See* sections 29 to 42 of that Act for the transitional provisions.
-- Subsection (1) was substituted, as from 5 December 2006, by section 9(2) Electricity Amendment Act 2006 (2006 No 70). *See* sections 29 to 42 of that Act for the transitional provisions.
-- Subsection (2)(b)(ii) was substituted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act for the transitional provisions.
-- Subsection (2) was repealed, as from 5 December 2006, by section 9(2) Electricity Amendment Act 2006 (2006 No 70). *See* sections 29 to 42 of that Act for the transitional provisions.
-- Subsection (6) was inserted, as from 5 December 2006, by section 9(4) Electricity Amendment Act 2006 (2006 No 70). *See* sections 29 to 42 of that Act for the transitional provisions.
+- Section 16 heading: amended, on 5 December 2006, by section 9(1) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 16(1): substituted, on 5 December 2006, by section 9(2) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 16(2): repealed, on 5 December 2006, by section 9(2) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 16(4)﻿(b): substituted, on 1 April 2010, by section 9(3) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 16(6): inserted, on 5 December 2006, by section 9(4) of the Electricity Amendment Act 2006 (2006 No 70).

@@ -1,3 +1,17 @@
 # Section 147ZC: Procedure on appeal
 
-*[not-in-force]*
+- **(1)** Every appeal under section 147ZA must be heard as soon as practicable after the appeal is lodged.
+
+- **(2)** On the hearing of an appeal under section 147ZA, the District Court may—
+
+  - **(a)** confirm, reverse, or modify the decision, direction, or order of the Board; or
+
+  - **(b)** give any decision, or make any direction or order, that the Board could have given or made in respect of the matter.
+
+- **(3)** Nothing in this section gives a District Court power to review any part of the decision, direction, or order of the Board other than the part against which the appellant has appealed.
+
+- **(4)** Subject to section 147ZH, the decision of a District Court on any appeal under section 147ZA is final.
+
+## History
+
+- Section 147ZC: added, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).

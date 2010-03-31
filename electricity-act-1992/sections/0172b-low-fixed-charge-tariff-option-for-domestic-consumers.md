@@ -60,14 +60,14 @@
 
 ## History
 
-- Subpart 2 (comprising sections 172A to 172K) was inserted, as from 8 August 2001, by section 16 Electricity Amendment Act 2001 (2001 No 40). *See* section 19 of that Act (for the transitional provision for Transpower's pricing methodology on and after 26 July 2001); section 20 (for the savings provision for Transpower's pricing methodology before 26 July 2001); and section 21 (for validations of actions by persons without electricity operator status).
-- Low-use consumer: this definition was inserted, as from 18 October 2004, by section 7(1) Electricity Amendment Act 2004 (2004 No 80).
+- Section 172B: inserted, on 8 August 2001, by section 16 of the Electricity Amendment Act 2001 (2001 No 40).
 - Section 172B(2) *low-use consumer*: substituted, on 19 April 2008, by section 4(1) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
-- Subsection (3)(a) was amended, as from 18 October 2004, by section 7(2) Electricity Amendment Act 2004 (2004 No 80) by omitting the words or proportion calculated by reference to the total charge of the average or median domestic consumer.
-- Section 172B(3)(ab): inserted, on 19 April 2008, by section 4(2) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
-- Subsection (3)(b) was substituted, as from 18 October 2004, by section 7(3) Electricity Amendment Act 2004 (2004 No 80).
-- Section 172B(3)(e): substituted, on 19 April 2008, by section 4(3) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
-- Subsections (3A) and (3B) were inserted, as from 18 October 2004, by section 7(4) Electricity Amendment Act 2004 (2004 No 80).
-- Subsection (6) was repealed, as from 18 October 2004, by section 7(5) Electricity Amendment Act 2004 (2004 No 80).
-- Subsection (7)(d) was inserted, as from 18 October 2004, by section 7(6) Electricity Amendment Act 2004 (2004 No 80).
-- Subsection (8)(b) was repealed, as from 18 October 2004, by section 7(7) Electricity Amendment Act 2004 (2004 No 80).
+- Section 172B(3)﻿(a): amended, on 18 October 2004, by section 7(2) of the Electricity Amendment Act 2004 (2004 No 80).
+- Section 172B(3)﻿(ab): inserted, on 19 April 2008, by section 4(2) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
+- Section 172B(3)﻿(b): substituted, on 18 October 2004, by section 7(3) of the Electricity Amendment Act 2004 (2004 No 80).
+- Section 172B(3)﻿(e): substituted, on 19 April 2008, by section 4(3) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
+- Section 172B(3A): inserted, on 18 October 2004, by section 7(4) of the Electricity Amendment Act 2004 (2004 No 80).
+- Section 172B(3B): inserted, on 18 October 2004, by section 7(4) of the Electricity Amendment Act 2004 (2004 No 80).
+- Section 172B(6): repealed, on 18 October 2004, by section 7(5) of the Electricity Amendment Act 2004 (2004 No 80).
+- Section 172B(7)﻿(d): inserted, on 18 October 2004, by section 7(6) of the Electricity Amendment Act 2004 (2004 No 80).
+- Section 172B(8)﻿(b): repealed, on 18 October 2004, by section 7(7) of the Electricity Amendment Act 2004 (2004 No 80).

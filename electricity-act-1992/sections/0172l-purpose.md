@@ -12,7 +12,7 @@ The purpose of this Part is to—
 
 ## History
 
-- Part 15 (except Subpart 1) was inserted, as from 8 August 2001, by section 16 Electricity Amendment Act 2001 (2001 No 40). *See* section 19 of that Act (for the transitional provision for Transpower's pricing methodology on and after 26 July 2001); section 20 (for the savings provision for Transpower's pricing methodology before 26 July 2001); and section 21 (for validations of actions by persons without electricity operator status).
-- Paragraph (a) was amended, as from 18 October 2004, by section 13(1) Electricity Amendment Act 2004 (2004 No 80) by substituting the words provide for the Electricity Commission for the words enable the establishment of the Electricity Governance Board.
-- Paragraph (a)(i) was amended, as from 18 October 2004, by section 13(2) Electricity Amendment Act 2004 (2004 No 80) by substituting the words give effect to its principal objectives and specific outcomes for the words promote its principal objective.
+- Part 15: inserted, on 8 August 2001, by section 16 of the Electricity Amendment Act 2001 (2001 No 40).
+- Paragraph (a): amended, on 18 October 2004, by section 13(1) of the Electricity Amendment Act 2004 (2004 No 80).
+- Paragraph (a)﻿(i): amended, on 18 October 2004, by section 13(2) of the Electricity Amendment Act 2004 (2004 No 80).
 - Section 172L(b): amended, on 20 September 2007, by section 6 of the Electricity Amendment Act 2007 (2007 No 53).

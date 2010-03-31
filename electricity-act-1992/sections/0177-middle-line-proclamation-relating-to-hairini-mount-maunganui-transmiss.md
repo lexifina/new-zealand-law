@@ -16,16 +16,16 @@
 
   - **(a)** The rights of the Crown arising out of the Proclamation are and have always been assets (within the meaning of section 29(1) of the State-Owned Enterprises Act 1986) that were transferred pursuant to section 23 of that Act by the Crown to the Electricity Corporation of New Zealand Limited (hereafter in this subsection called the Corporation) by the deed dated the 31st day of March 1988 between—
 
-    - **(i)** The Minister of Finance and the Minister for State Owned Enterprises acting jointly for Her Majesty the Queen in right of New Zealand; and
+    - **(i)** the Minister of Finance and the Minister for State Owned Enterprises acting jointly for Her Majesty the Queen in right of New Zealand; and
 
-    - **(ii)** The Corporation; and
+    - **(ii)** the Corporation; and
 
-  - **(b)** In accordance with clause 3.1 of that deed, Transpower New Zealand Limited was the purchaser of those rights; and
+  - **(b)** in accordance with clause 3.1 of that deed, Transpower New Zealand Limited was the purchaser of those rights; and
 
-  - **(c)** The value of those rights is and has always been included in the purchase price referred to in clause 2.1 of that deed.
+  - **(c)** the value of those rights is and has always been included in the purchase price referred to in clause 2.1 of that deed.
 
 - **(6)** Nothing in this section affects the question whether or not the Proclamation was validly issued.
 
 ## History
 
-- Subsection (5)(b) was amended, as from 17 November 1997, by clause 3(1) State-Owned Enterprises (Transpower New Zealand Limited) Order 1997 (SR 1997/299) by substituting the words Transpower New Zealand Limited for the words Trans Power New Zealand Limited.
+- Subsection (5)﻿(b): amended, on 17 November 1997, by clause 3(1) of the State-Owned Enterprises (Transpower New Zealand Limited) Order 1997 (SR 1997/299).

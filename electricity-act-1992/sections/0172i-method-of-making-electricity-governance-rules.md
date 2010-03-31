@@ -22,5 +22,5 @@
 
 ## History
 
-- Subpart 2 (comprising sections 172A to 172K) was inserted, as from 8 August 2001, by section 16 Electricity Amendment Act 2001 (2001 No 40). *See* section 19 of that Act (for the transitional provision for Transpower's pricing methodology on and after 26 July 2001); section 20 (for the savings provision for Transpower's pricing methodology before 26 July 2001); and section 21 (for validations of actions by persons without electricity operator status).
-- Subsection (4) was amended, as from 18 October 2004, by section 14(3) Electricity Amendment Act 2004 (2004 No 80) by omitting the words , if it is established,.
+- Section 172I: inserted, on 8 August 2001, by section 16 of the Electricity Amendment Act 2001 (2001 No 40).
+- Section 172I(4): amended, on 18 October 2004, by section 14(3) of the Electricity Amendment Act 2004 (2004 No 80).

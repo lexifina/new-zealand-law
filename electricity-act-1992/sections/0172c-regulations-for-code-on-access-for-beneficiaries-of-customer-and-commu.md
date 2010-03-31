@@ -14,8 +14,8 @@
 
   - **(b)** providing for rights of review of acts and decisions of trustees concerning matters governed by the code, the powers and procedures of the person or court undertaking that review, and consequential rights of appeal or review.
 
-- **(3)** Nothing in the code under subsection (2)(a) limits any rights to information under any other enactment or rule of law.
+- **(3)** Nothing in the code under subsection (2)﻿(a) limits any rights to information under any other enactment or rule of law.
 
 ## History
 
-- Subpart 2 (comprising sections 172A to 172K) was inserted, as from 8 August 2001, by section 16 Electricity Amendment Act 2001 (2001 No 40). *See* section 19 of that Act (for the transitional provision for Transpower's pricing methodology on and after 26 July 2001); section 20 (for the savings provision for Transpower's pricing methodology before 26 July 2001); and section 21 (for validations of actions by persons without electricity operator status).
+- Section 172C: inserted, on 8 August 2001, by section 16 of the Electricity Amendment Act 2001 (2001 No 40).

@@ -6,19 +6,19 @@ The Electricity Act 1968 is hereby amended by inserting, after section 15A (as i
 
 - **(1)** Subject to section 15A of this Act, an electricity operator (being an energy company) may—
 
-  - **(a)** Enter upon any land for the purposes of gaining access to any works—
+  - **(a)** enter upon any land for the purposes of gaining access to any works—
 
-    - **(i)** That are owned or operated by the electricity operator; and
+    - **(i)** that are owned or operated by the electricity operator; and
 
-    - **(ii)** Either—
+    - **(ii)** either—
 
-      - **(A)** That were constructed, erected, or laid (in whole or in part) on, under, or over that land before the date of the commencement of this section under the authority of any enactment; or
+      - **(A)** that were constructed, erected, or laid (in whole or in part) on, under, or over that land before the date of the commencement of this section under the authority of any enactment; or
 
-      - **(B)** That were wholly or partly in existence, or work on the construction, erection, or laying of which commenced, before that date; and
+      - **(B)** that were wholly or partly in existence, or work on the construction, erection, or laying of which commenced, before that date; and
 
-  - **(b)** Inspect, maintain, repair, or operate any such works; and
+  - **(b)** inspect, maintain, repair, or operate any such works; and
 
-  - **(c)** In the case of works the construction, erection, or laying of which had not been completed before the date of the commencement of this section, complete the works.
+  - **(c)** in the case of works the construction, erection, or laying of which had not been completed before the date of the commencement of this section, complete the works.
 
 - **(2)** A certificate signed by an electricity operator containing a statement that any specified works were constructed, erected, or laid (in whole or in part) before the date of the commencement of this section under the authority of a specified enactment shall be admissible in evidence in any proceedings and shall, in the absence of proof to the contrary, constitute proof of that statement.
 

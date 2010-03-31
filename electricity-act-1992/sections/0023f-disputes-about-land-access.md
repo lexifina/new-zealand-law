@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 23F was inserted, as from 8 August 2001, by section 12 Electricity Amendment Act 2001 (2001 No 40). *See* section 19 of that Act (for the transitional provision for Transpower's pricing methodology on and after 26 July 2001); section 20 (for the savings provision for Transpower's pricing methodology before 26 July 2001); and section 21 (for validations of actions by persons without electricity operator status).
+- Section 23F: inserted, on 8 August 2001, by section 12 of the Electricity Amendment Act 2001 (2001 No 40).

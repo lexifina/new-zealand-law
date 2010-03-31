@@ -12,8 +12,9 @@
 
 ## History
 
-- Section 4A was inserted, as from 9 July 1998, by section 101 Electricity Industry Reform Act 1998 (1998 No 88).
-- Sections 4 and 4A were substituted, as from 8 August 2001, by section 8 Electricity Amendment Act 2001 (2001 No 40). *See* section 19 of that Act (for the transitional provision for Transpower's pricing methodology on and after 26 July 2001); section 20 (for the savings provision for Transpower's pricing methodology before 26 July 2001); and section 21 (for validations of actions by persons without electricity operator status).
+- Section 4A: inserted, on 9 July 1998, by section 101 of the Electricity Industry Reform Act 1998 (1998 No 88).
+- Section 4: substituted, on 8 August 2001, by section 8 of the Electricity Amendment Act 2001 (2001 No 40).
+- Section 4A: substituted, on 8 August 2001, by section 8 of the Electricity Amendment Act 2001 (2001 No 40).
 - Section 4A heading: substituted, on 14 October 2008, by section 30(2) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
 - Section 4A(1): substituted, on 14 October 2008, by section 30(3) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
 - Section 4A(2): substituted, on 14 October 2008, by section 30(4) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).

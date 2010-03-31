@@ -1,3 +1,7 @@
 # Section 147ZE: Costs
 
-*[not-in-force]*
+On any appeal under section 147ZA, a District Court may make an order for the payment, by the Board or the appellant, of the costs incurred in respect of the appeal by the other party to the appeal.
+
+## History
+
+- Section 147ZE: added, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).

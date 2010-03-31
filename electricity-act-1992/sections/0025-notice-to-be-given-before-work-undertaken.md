@@ -2,9 +2,9 @@
 
 - **(1)** Except as provided in subsection (5) of this section, before an electricity operator proceeds to undertake any work pursuant to the powers contained in section 24(1) of this Act, the electricity operator shall give notice of its intention to undertake the work to—
 
-  - **(a)** The local authority or other body or person having jurisdiction over the road to which the work relates; and
+  - **(a)** the local authority or other body or person having jurisdiction over the road to which the work relates; and
 
-  - **(b)** The owner of any pipe, telecommunications line, or works that are constructed in, on, along, over, across, or under that road and that will be affected, or are likely to be affected, by the work.
+  - **(b)** the owner of any pipe, telecommunications line, or works that are constructed in, on, along, over, across, or under that road and that will be affected, or are likely to be affected, by the work.
 
 - **(2)** Every such notice shall be in writing, and shall specify the location of the proposed work, the nature of the work to be undertaken, and the reasons for it.
 

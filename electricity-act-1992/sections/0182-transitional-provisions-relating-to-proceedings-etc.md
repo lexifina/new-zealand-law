@@ -6,22 +6,22 @@
 
 - **(3)** Where—
 
-  - **(a)** Before the commencement of this section,—
+  - **(a)** before the commencement of this section,—
 
-    - **(i)** Any person (being the holder of a certificate of competency as an electric lineman under the Electric Linemen Act 1959) has engaged in conduct that would, in the opinion of the Board, have justified the taking of proceedings of a disciplinary nature under section 18A of that Act; or
+    - **(i)** any person (being the holder of a certificate of competency as an electric lineman under the Electric Linemen Act 1959) has engaged in conduct that would, in the opinion of the Board, have justified the taking of proceedings of a disciplinary nature under section 18A of that Act; or
 
-    - **(ii)** Any person (being registered under the Electrical Registration Act 1979 or being the holder of a provisional licence issued under that Act or being a qualified engineer) has engaged in conduct that would, in the opinion of the Board, have justified the taking of proceedings of a disciplinary nature under section 29 or section 40 of that Act; and
+    - **(ii)** any person (being registered under the Electrical Registration Act 1979 or being the holder of a provisional licence issued under that Act or being a qualified engineer) has engaged in conduct that would, in the opinion of the Board, have justified the taking of proceedings of a disciplinary nature under section 29 or section 40 of that Act; and
 
-  - **(b)** Disciplinary proceedings could have been taken against that person under Part 11 of this Act if that conduct had been engaged in by that person after the commencement of this section; and
+  - **(b)** disciplinary proceedings could have been taken against that person under Part 11 of this Act if that conduct had been engaged in by that person after the commencement of this section; and
 
-  - **(c)** No proceedings of a disciplinary nature have been taken against that person in respect of that conduct under the Electric Linemen Act 1959 or the Electrical Registration Act 1979,—
+  - **(c)** no proceedings of a disciplinary nature have been taken against that person in respect of that conduct under the Electric Linemen Act 1959 or the Electrical Registration Act 1979,—
 
   the following provisions shall apply:
 
-  - **(d)** Disciplinary proceedings may be taken against that person under Part 11 of this Act as if that conduct had been engaged in by that person after the commencement of this section:
+  - **(d)** disciplinary proceedings may be taken against that person under Part 11 of this Act as if that conduct had been engaged in by that person after the commencement of this section:
 
-  - **(e)** If the person is found guilty of a disciplinary offence under Part 11 of this Act in respect of that conduct,—
+  - **(e)** if the person is found guilty of a disciplinary offence under Part 11 of this Act in respect of that conduct,—
 
-    - **(i)** That person may be dealt with under this Act; but
+    - **(i)** that person may be dealt with under this Act; but
 
-    - **(ii)** Except with the consent of that person, neither the Board nor any court shall have power to make against that person, in respect of that conduct, any order in the nature of a penalty that could not have been made against that person at the time when that person engaged in that conduct.
+    - **(ii)** except with the consent of that person, neither the Board nor any court shall have power to make against that person, in respect of that conduct, any order in the nature of a penalty that could not have been made against that person at the time when that person engaged in that conduct.

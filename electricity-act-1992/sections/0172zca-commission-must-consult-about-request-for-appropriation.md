@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 172ZCA was inserted, as from 18 October 2004, by section 23 Electricity Amendment Act 2004 (2004 No 80).
+- Section 172ZCA: inserted, on 18 October 2004, by section 23 of the Electricity Amendment Act 2004 (2004 No 80).

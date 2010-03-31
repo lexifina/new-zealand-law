@@ -14,14 +14,14 @@
 
   - **(a)** must be a person who is qualified to act as an auditor under section 199(1) of the Companies Act 1993 and, in selecting an auditor, the beneficiaries may seek the advice of the Auditor-General:
 
-  - **(b)** must not be a trustee, director, employee, or agent of the trust or of any electricity company owned by the trust or otherwise disqualified from being an auditor under section 199(2)(b) and (d) of the Companies Act 1993.
+  - **(b)** must not be a trustee, director, employee, or agent of the trust or of any electricity company owned by the trust or otherwise disqualified from being an auditor under section 199(2)﻿(b) and (d) of the Companies Act 1993.
 
 - **(5)** In addition, sections 198, 200, and 202 to 207 of the Companies Act 1993 apply in relation to the auditor.
 
 - **(6)** These sections of the Companies Act 1993 apply as if references to a company were to a trust, references to a director were to a trustee, references to a board were to the trustees, references to shareholders were to beneficiaries, references to a subsidiary were to an electricity company owned by the trust and that company's subsidiaries, and all other necessary modifications were made.
 
-- **(7)** In this section, **electricity company** has the meaning set out in section 3(1) of the Electricity Industry Reform Act 1998.
+- **(7)** In this section, *electricity company* has the meaning set out in section 3(1) of the Electricity Industry Reform Act 1998.
 
 ## History
 
-- Sections 158A to 158F were inserted, as from 8 August 2001, by section 13(1) Electricity Amendment Act 2001 (2001 No 40). *See* 13(2) of that Act, which states that sections 158C to 158E apply to a community trust or customer trust for a financial year that begins no sooner than 8 February 2002, and for subsequent financial years. *See* section 19 of that Act (for the transitional provision for Transpower's pricing methodology on and after 26 July 2001); section 20 (for the savings provision for Transpower's pricing methodology before 26 July 2001); and section 21 (for validations of actions by persons without electricity operator status).
+- Section 158C: inserted, on 8 August 2001, by section 13(1) of the Electricity Amendment Act 2001 (2001 No 40).

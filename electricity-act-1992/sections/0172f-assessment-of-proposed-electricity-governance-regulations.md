@@ -14,9 +14,9 @@
 
   - **(c)** ensure that the objective of the regulation is unlikely to be satisfactorily achieved by any reasonably practicable means other than the making of the regulation (for example, by education, information, or voluntary compliance); and
 
-  - **(d)** prepare a statement of the proposal for the purpose of consultation under section 172E(2)(b)(ii).
+  - **(d)** prepare a statement of the proposal for the purpose of consultation under section 172E(2)﻿(b)﻿(ii).
 
-- **(2)** The statement of the proposal referred to in subsection (1)(d) must contain—
+- **(2)** The statement of the proposal referred to in subsection (1)﻿(d) must contain—
 
   - **(a)** a detailed statement of the proposal; and
 
@@ -30,5 +30,4 @@
 
 ## History
 
-- Subpart 2 (comprising sections 172A to 172K) was inserted, as from 8 August 2001, by section 16 Electricity Amendment Act 2001 (2001 No 40). *See* section 19 of that Act (for the transitional provision for Transpower's pricing methodology on and after 26 July 2001); section 20 (for the savings provision for Transpower's pricing methodology before 26 July 2001); and section 21 (for validations of actions by persons without electricity operator status).
-- Sections 172D to 172F were substituted, as from 18 October 2004, by section 9 Electricity Amendment Act 2004 (2004 No 80).
+- Section 172F: substituted, on 18 October 2004, by section 9 of the Electricity Amendment Act 2004 (2004 No 80).

@@ -36,13 +36,8 @@
 
 ## History
 
-- Part 15 Subpart 1 (comprising sections 172M to 177ZH) was inserted, as from 15 September 2003, by section 16 Electricity Amendment Act 2001 (2001 No 40). *See* clause 2 Electricity (Commencement of Electricity Governance Board) Order 2003 (SR 2003/200).
-- Section 172O was substituted, as from 18 October 2004, by section 16 Electricity Amendment Act 2004 (2004 No 80).
-- Section 172O(1)(ja): repealed, on 23 December 2008, by section 7 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
-- Section 172O(1)(ja): inserted, on 26 September 2008, by section 7 of the Electricity (Renewable Preference) Amendment Act 2008 (2008 No 86).
-- Section 172O(1)(jb): repealed, on 23 December 2008, by section 7 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
-- Section 172O(1)(jb): inserted, on 26 September 2008, by section 7 of the Electricity (Renewable Preference) Amendment Act 2008 (2008 No 86).
-- Section 172O(1)(jc): repealed, on 23 December 2008, by section 7 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
-- Section 172O(1)(jc): inserted, on 26 September 2008, by section 7 of the Electricity (Renewable Preference) Amendment Act 2008 (2008 No 86).
-- Section 172O(1)(jd): repealed, on 23 December 2008, by section 7 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
-- Section 172O(1)(jd): inserted, on 26 September 2008, by section 7 of the Electricity (Renewable Preference) Amendment Act 2008 (2008 No 86).
+- Section 172O: substituted, on 18 October 2004, by section 16 of the Electricity Amendment Act 2004 (2004 No 80).
+- Section 172O(1)﻿(ja): repealed, on 23 December 2008, by section 7 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
+- Section 172O(1)﻿(jb): repealed, on 23 December 2008, by section 7 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
+- Section 172O(1)﻿(jc): repealed, on 23 December 2008, by section 7 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
+- Section 172O(1)﻿(jd): repealed, on 23 December 2008, by section 7 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).

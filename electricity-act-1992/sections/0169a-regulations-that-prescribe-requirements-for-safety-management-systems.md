@@ -1,6 +1,6 @@
 # Section 169A: Regulations that prescribe requirements for safety management systems
 
-- **(1)** Regulations made under section 169(1)(3A) must provide for requirements relating to—
+- **(1)** Regulations made under section 169(1)﻿(3A) must provide for requirements relating to—
 
   - **(a)** the systematic identification of—
 
@@ -16,7 +16,7 @@
 
   - **(e)** the audit of the safety management system.
 
-- **(2)** Regulations made under section 169(1)(3A) for the purposes of subsection (1)(b) may include, for example, requirements relating to—
+- **(2)** Regulations made under section 169(1)﻿(3A) for the purposes of subsection (1)﻿(b) may include, for example, requirements relating to—
 
   - **(a)** the design, construction, operation, maintenance, and inspection of the electricity supply system; and
 
@@ -30,7 +30,7 @@
 
   - **(f)** the investigation of accidents that involve or affect the electricity supply system.
 
-- **(3)** Regulations made under section 169(1)(3A) for the purposes of subsection (1)(e) may include, for example, requirements relating to—
+- **(3)** Regulations made under section 169(1)﻿(3A) for the purposes of subsection (1)﻿(e) may include, for example, requirements relating to—
 
   - **(a)** who may conduct audits; and
 
@@ -50,10 +50,10 @@
 
   - **(b)** includes—
 
-    - **(i)** a situation where a person's behaviour may present a significant risk of the matters referred to in paragraph (a)(i) or (ii); and
+    - **(i)** a situation where a person's behaviour may present a significant risk of the matters referred to in paragraph (a)﻿(i) or (ii); and
 
     - **(ii)** without limitation, a situation described in subparagraph (i) resulting from physical or mental fatigue, drugs, alcohol, traumatic shock, or another temporary condition that affects a person's behaviour.
 
 ## History
 
-- Sections 169A and 169B were inserted, as from 5 December 2006, by section 27 Electricity Amendment Act 2006 (2006 No 70). *See* sections 29 to 42 of that Act for the transitional provisions.
+- Section 169A: inserted, on 5 December 2006, by section 27 of the Electricity Amendment Act 2006 (2006 No 70).

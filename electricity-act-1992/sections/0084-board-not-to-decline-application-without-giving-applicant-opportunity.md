@@ -1,7 +1,21 @@
 # Section 84: Board not to decline application without giving applicant opportunity to be heard
 
-The Board shall not decline an application for registration or for a provisional licence without first giving the applicant—
+- **(1)** The Board may, by notice in the *Gazette*,—
 
-- **(a)** A copy of any information on which the Board relies in proposing to decline the application; and
+  - **(a)** designate classes of registration for the purposes of registration under this subpart; and
 
-- **(b)** A reasonable opportunity to comment on that information and to be heard, either personally or by that person's representative, in support of the application.
+  - **(b)** specify for each of those classes the prescribed electrical work that a person is authorised to do, or assist in doing, by virtue of being a registered person of a particular class and holding a current practising licence.
+
+- **(2)** The notice may describe the classes of registration in any way the Board thinks fit, including in 1 or more of the following ways:
+
+  - **(a)** by reference to a name or form of words that is commonly understood by persons who carry out electrical work:
+
+  - **(b)** by reference to an area of science or learning:
+
+  - **(c)** by reference to tasks commonly performed.
+
+- **(3)** In specifying the work that may be carried out by registered persons who hold current practising licences, the Board may impose limitations on the circumstances in which a registered person may do, or assist in doing, that work.
+
+## History
+
+- Section 84: substituted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).

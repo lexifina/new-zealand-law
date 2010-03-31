@@ -1,6 +1,6 @@
-# Schedule 2: Provisions applying in respect of Electrical Workers Registration Board and Complaints Assessment Committees
+# Schedule 2: Provisions applying in respect of Electrical Workers Registration Board
 
-*Made under Section 157*
+*Made under s 157*
 
 ## 1: Presiding Member and Deputy Presiding Member
 
@@ -18,23 +18,23 @@
 
 Every member of the Board—
 
-- **(a)** Shall be appointed by notice published in the *Gazette*:
+- **(a)** shall be appointed by notice published in the *Gazette*:
 
-- **(b)** Shall be appointed for a term not exceeding 3 years:
+- **(b)** shall be appointed for a term not exceeding 3 years:
 
-- **(c)** Shall take office from the date of the notice of appointment or such later date as may be specified in the notice:
+- **(c)** shall take office from the date of the notice of appointment or such later date as may be specified in the notice:
 
-- **(d)** Shall be eligible for reappointment.
+- **(d)** shall be eligible for reappointment.
 
 ## 3: Continuation in office after term expires
 
 Notwithstanding clause 2 of this Schedule, every member of the Board whose term of office has expired shall, unless sooner vacating office under clause 4 of this Schedule, continue to hold office, by virtue of the appointment for the term that has expired, until—
 
-- **(a)** That member is reappointed; or
+- **(a)** that member is reappointed; or
 
-- **(b)** A successor to that member is appointed; or
+- **(b)** a successor to that member is appointed; or
 
-- **(c)** That member is informed in writing by the Minister that the member is not to be reappointed and that a successor to that member is not to be appointed.
+- **(c)** that member is informed in writing by the Minister that the member is not to be reappointed and that a successor to that member is not to be appointed.
 
 ## 4: Extraordinary vacancies
 
@@ -50,11 +50,15 @@ Notwithstanding clause 2 of this Schedule, every member of the Board whose term 
 
 - **(6)** Every person appointed to fill an extraordinary vacancy shall be appointed for the residue of the term for which the vacating member was appointed.
 
-> Subclause (1) was amended, as from 1 January 2002, by section 70(1) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words inability to perform the functions of the office for the word disability.
+> Subclause (1): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96).
 
 ## 5: Proceedings not invalidated through vacancy in membership
 
-No act or proceeding of either body, or of any person acting as a member of either body, shall be invalidated because there was a vacancy in the membership of the body at the time of the act or proceeding, or because of the subsequent discovery that there was a defect in the appointment of a person so acting, or that the person was incapable of being, or had ceased to be, a member.
+No act or proceeding of the Board, or of any person acting as a member of the Board, shall be invalidated because there was a vacancy in the membership of the Board at the time of the act or proceeding, or because of the subsequent discovery that there was a defect in the appointment of a person so acting, or that the person was incapable of being, or had ceased to be, a member.
+
+> Schedule 2 clause 5: amended, on 1 April 2010, by section 28(b) of the Electricity Amendment Act 2006 (2006 No 70).
+
+> Schedule 2 clause 5: amended, on 1 April 2010, by section 28(c) of the Electricity Amendment Act 2006 (2006 No 70).
 
 ## 6: Appointment of deputies
 
@@ -72,39 +76,61 @@ No act or proceeding of either body, or of any person acting as a member of eith
 
 - **(1)** Meetings of the Board shall be held at such times and places as the Board or its Presiding Member from time to time appoints.
 
-- **(2)** Meetings of a Committee shall be held at such times and places as the Committee or its Presiding Member from time to time appoints.
+- **(2)**
 
 - **(3)** At every meeting of the Board the quorum necessary for the transaction of business shall be 4 members.
 
-- **(4)** At every meeting of a Committee the quorum necessary for the transaction of business shall be 3 members.
+- **(4)**
+
+> Schedule 2 clause 7(2): repealed, on 1 April 2010, by section 28(d) of the Electricity Amendment Act 2006 (2006 No 70).
+
+> Schedule 2 clause 7(4): repealed, on 1 April 2010, by section 28(d) of the Electricity Amendment Act 2006 (2006 No 70).
 
 ## 8: Presiding Member to preside at meetings
 
-- **(1)** At every meeting of either body the Presiding Member of that body shall preside if he or she is present.
+- **(1)** At every meeting of the Board the Presiding Member of that body shall preside if he or she is present.
 
 - **(2)** If the Presiding Member is not present at any meeting of the Board, or if there is no Presiding Member of the Board, the Deputy Presiding Member, if present, shall preside.
 
 - **(3)** If neither the Presiding Member nor the Deputy Presiding Member are present at any meeting of the Board, or if there is no Presiding Member and no Deputy Presiding Member of the Board, the members present shall elect some member present to preside at that meeting, and the person so elected shall have and may exercise in such case all the powers and functions of the Presiding Member for the purposes of that meeting.
 
-- **(4)** If the Presiding Member is not present at any meeting of a Committee, or if there is no Presiding Member of a Committee, the members present shall elect some member present to preside at that meeting, and the person so elected shall have and may exercise in such case all the powers and functions of the Presiding Member for the purposes of that meeting.
+- **(4)**
+
+> Schedule 2 clause 8(1): amended, on 1 April 2010, by section 28(c) of the Electricity Amendment Act 2006 (2006 No 70).
+
+> Schedule 2 clause 8(4): repealed, on 1 April 2010, by section 28(d) of the Electricity Amendment Act 2006 (2006 No 70).
 
 ## 9: Voting at meetings
 
-- **(1)** Every question before either body shall be determined by a majority of the votes of the members present at a meeting of the body.
+- **(1)** Every question before the Board shall be determined by a majority of the votes of the members present at a meeting of the Board.
 
 - **(2)** The member presiding at any such meeting shall have a deliberative vote, and, in the case of an equality of votes, shall also have a casting vote.
 
-- **(3)** A resolution assented to by letter, telegram, fax message, telex, or electronic message by all members of either body is as valid and effectual as if it had been passed at a meeting of the body duly called and constituted.
+- **(3)** A resolution assented to by letter, telegram, fax message, telex, or electronic message by all members of the Board is as valid and effectual as if it had been passed at a meeting of the Board duly called and constituted.
 
-> Subclause (3) was substituted, as from 15 November 2000, by section 8 Electricity Amendment Act 2000 (2000 No 61).
+> Schedule 2 clause 9(1): amended, on 1 April 2010, by section 28(b) of the Electricity Amendment Act 2006 (2006 No 70).
+
+> Schedule 2 clause 9(1): amended, on 1 April 2010, by section 28(c) of the Electricity Amendment Act 2006 (2006 No 70).
+
+> Schedule 2 clause 9(3): substituted, on 15 November 2000, by section 8 of the Electricity Amendment Act 2000 (2000 No 61).
+
+> Schedule 2 clause 9(3): amended, on 1 April 2010, by section 28(b) of the Electricity Amendment Act 2006 (2006 No 70).
+
+> Schedule 2 clause 9(3): amended, on 1 April 2010, by section 28(c) of the Electricity Amendment Act 2006 (2006 No 70).
 
 ## 10: Disqualification from attendance
 
-No member of either body shall be entitled to be present or vote or otherwise participate in the capacity of a member of the body at any part of a meeting of the body where any matter relating to the member's registration, suspension, or discipline under this Act is being considered.
+No member of the Board shall be entitled to be present or vote or otherwise participate in the capacity of a member of the Board at any part of a meeting of the Board where any matter relating to the member's registration, suspension, or discipline under this Act is being considered.
+
+> Schedule 2 clause 10: amended, on 1 April 2010, by section 28(b) of the Electricity Amendment Act 2006 (2006 No 70).
+
+> Schedule 2 clause 10: amended, on 1 April 2010, by section 28(c) of the Electricity Amendment Act 2006 (2006 No 70).
 
 ## 11: Procedure
 
-Except as expressly provided in this Act, each body may regulate its procedure in such manner as it thinks fit.
+Except as expressly provided in this Act, the Board may regulate its procedure in such manner as it thinks fit.
+
+> Schedule 2 clause 11: amended, on 1 April 2010, by section 28(e) of the Electricity Amendment Act 2006 (2006 No 70).
 
 ## 12: Committees
 
@@ -122,13 +148,19 @@ Except as expressly provided in this Act, each body may regulate its procedure i
 
 ## 13: Remuneration and travelling allowances
 
-- **(1)** There may be paid to the members of the Board, a Committee, and the members of any committee appointed by the Board, remuneration by way of fees, salary, or allowances, and travelling allowances and expenses, in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.
+- **(1)** There may be paid to the members of the Board and the members of any committee appointed by the Board, remuneration by way of fees, salary, or allowances, and travelling allowances and expenses, in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.
 
-- **(2)** For the purposes of subclause (1) of this clause, the Board, every Committee, and every committee appointed by the Board is declared to be a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951.
+- **(2)** For the purposes of subclause (1) of this clause, the Board and every committee appointed by the Board is declared to be a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951.
+
+> Schedule 2 clause 13(1): amended, on 1 April 2010, by section 28(f) of the Electricity Amendment Act 2006 (2006 No 70).
+
+> Schedule 2 clause 13(2): amended, on 1 April 2010, by section 28(g) of the Electricity Amendment Act 2006 (2006 No 70).
 
 ## 14: Application of certain Acts to members
 
-No person shall be deemed to be employed in the service of the Crown for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956 by reason only of that person's appointment as a member of the Board, a Committee, or any committee appointed by the Board.
+No person shall be deemed to be employed in the service of the Crown for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956 by reason only of that person's appointment as a member of the Board or any committee appointed by the Board.
+
+> Schedule 2 clause 14: amended, on 1 April 2010, by section 28(f) of the Electricity Amendment Act 2006 (2006 No 70).
 
 ## 15: Seal
 
@@ -142,4 +174,12 @@ The Board shall have a seal, which shall be judicially noticed in all courts and
 
 ## 17: Members not personally liable
 
-No member of either body shall be personally liable for any act or default done or made by the body, or by any member of the body, in good faith in the course of the operations of the body.
+No member of the Board shall be personally liable for any act or default done or made by the Board, or by any member of the Board, in good faith in the course of the operations of the Board.
+
+> Schedule 2 clause 17: amended, on 1 April 2010, by section 28(b) of the Electricity Amendment Act 2006 (2006 No 70).
+
+> Schedule 2 clause 17: amended, on 1 April 2010, by section 28(c) of the Electricity Amendment Act 2006 (2006 No 70).
+
+## History
+
+- Schedule 2 heading: amended, on 1 April 2010, by section 28(a) of the Electricity Amendment Act 2006 (2006 No 70).

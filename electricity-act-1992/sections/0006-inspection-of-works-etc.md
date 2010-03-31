@@ -8,11 +8,11 @@
 
 - **(4)** Where the Secretary has entered any place under subsection (2) of this section, he or she may—
 
-  - **(a)** Inspect any fittings or associated equipment:
+  - **(a)** inspect any fittings or associated equipment:
 
-  - **(b)** By notice in writing require any person whom the Secretary reasonably believes to be for the time being in charge of the place, or of any fittings or associated equipment in the place, to take any specified action in respect of that place, those fittings, or that equipment that the Secretary reasonably believes is necessary to render that place, those fittings, or that equipment safe:
+  - **(b)** by notice in writing require any person whom the Secretary reasonably believes to be for the time being in charge of the place, or of any fittings or associated equipment in the place, to take any specified action in respect of that place, those fittings, or that equipment that the Secretary reasonably believes is necessary to render that place, those fittings, or that equipment safe:
 
-  - **(c)** Require any person who has control of the works, electrical installation, electrical appliance, or associated equipment to produce any document required by this Act or any regulations made under section 169 or section 170 of this Act to be kept by that person, and may examine and make copies of, or take extracts from, any such document.
+  - **(c)** require any person who has control of the works, electrical installation, electrical appliance, or associated equipment to produce any document required by this Act or any regulations made under section 169 or section 170 of this Act to be kept by that person, and may examine and make copies of, or take extracts from, any such document.
 
 - **(5)** This section shall apply notwithstanding anything to the contrary in section 52 of the Government Roading Powers Act 1989.
 

@@ -42,12 +42,13 @@
 
 ## History
 
-- Part 15 Subpart 1 (comprising sections 172M to 177ZH) was inserted, as from 15 September 2003, by section 16 Electricity Amendment Act 2001 (2001 No 40). *See* clause 2 Electricity (Commencement of Electricity Governance Board) Order 2003 (SR 2003/200).
-- Subsection (1) was substituted, as from 18 October 2004, by section 22(1) Electricity Amendment Act 2004 (2004 No 80).
-- Subsections (1A) and (1B) were inserted, as from 18 October 2004, by section 22(1) Electricity Amendment Act 2004 (2004 No 80).
-- Subsection (2) was amended, as from 18 October 2004, by section 22(2) Electricity Amendment Act 2004 (2004 No 80) by omitting the words under that section.
-- Subsection (2)(a) was substituted, as from 18 October 2004, by section 22(3) Electricity Amendment Act 2004 (2004 No 80).
-- Subsection (2A) was inserted, as from 18 October 2004, by section 22(4) Electricity Amendment Act 2004 (2004 No 80).
-- Subsection (3) was amended, as from 18 October 2004, by section 22(5) Electricity Amendment Act 2004 (2004 No 80) by substituting the words debt due to the Commission on behalf of the Crown for the words debt due to the Crown.
-- Subsection (4) was repealed, as from 18 October 2004, by section 22(6) Electricity Amendment Act 2004 (2004 No 80).
-- Subsection (5) was inserted, as from 18 October 2004, by section 22(7) Electricity Amendment Act 2004 (2004 No 80).
+- Section 172ZC: inserted, on 15 September 2003, by section 16 of the Electricity Amendment Act 2001 (2001 No 40).
+- Subsection (1): substituted, on 18 October 2004, by section 22(1) of the Electricity Amendment Act 2004 (2004 No 80).
+- Subsection (1A): inserted, on 18 October 2004, by section 22(1) of the Electricity Amendment Act 2004 (2004 No 80).
+- Subsection (1B): inserted, on 18 October 2004, by section 22(1) of the Electricity Amendment Act 2004 (2004 No 80).
+- Subsection (2): amended, on 18 October 2004, by section 22(2) of the Electricity Amendment Act 2004 (2004 No 80).
+- Subsection (2)﻿(a): substituted, on 18 October 2004, by section 22(3) of the Electricity Amendment Act 2004 (2004 No 80).
+- Subsection (2A): inserted, on 18 October 2004, by section 22(4) of the Electricity Amendment Act 2004 (2004 No 80).
+- Subsection (3): amended, on 18 October 2004, by section 22(5) of the Electricity Amendment Act 2004 (2004 No 80).
+- Subsection (4): repealed, on 18 October 2004, by section 22(6) of the Electricity Amendment Act 2004 (2004 No 80).
+- Subsection (5): inserted, on 18 October 2004, by section 22(7) of the Electricity Amendment Act 2004 (2004 No 80).

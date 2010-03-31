@@ -18,7 +18,7 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 24 November 2003, by section 4 District Courts Amendment Act 2002 (2002 No 63). *See* section 5 of that Act for the transitional provision relating to appeals. See clause 2 District Courts Amendment Act Commencement Order 2003 (SR 2003/281).
-- Subsection (1A) was inserted, as from 24 November 2003, by section 4 District Courts Amendment Act 2002 (2002 No 63). *See* section 5 of that Act for the transitional provision relating to appeals. See clause 2 District Courts Amendment Act Commencement Order 2003 (SR 2003/281).
-- Subsection (2) was substituted, as from 24 November 2003, by section 4 District Courts Amendment Act 2002 (2002 No 63). *See* section 5 of that Act for the transitional provision relating to appeals. See clause 2 District Courts Amendment Act Commencement Order 2003 (SR 2003/281).
-- Subsection (2A) was inserted, as from 24 November 2003, by section 4 District Courts Amendment Act 2002 (2002 No 63). *See* section 5 of that Act for the transitional provision relating to appeals. See clause 2 District Courts Amendment Act Commencement Order 2003 (SR 2003/281).
+- Section 14(1): substituted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 14(1A): inserted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 14(2): substituted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 14(2A): inserted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).

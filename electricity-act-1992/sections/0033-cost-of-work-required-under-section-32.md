@@ -4,23 +4,23 @@
 
 - **(2)** Where any work is required to be done under section 32(1) of this Act by reason that the works to which the work relates—
 
-  - **(a)** Were constructed contrary to any provision of—
+  - **(a)** were constructed contrary to any provision of—
 
-    - **(i)** This Act or any regulations made under section 169 of this Act; or
+    - **(i)** this Act or any regulations made under section 169 of this Act; or
 
-    - **(ii)** The Electricity Act 1968 (or any enactment repealed by that Act); or
+    - **(ii)** the Electricity Act 1968 (or any enactment repealed by that Act); or
 
-    - **(iii)** The Electric Power Boards Act 1925; or
+    - **(iii)** the Electric Power Boards Act 1925; or
 
     - **(iv)** the Local Government Act 1974 or the Local Government Act 2002; or
 
-    - **(v)** The Public Works Act 1981; or
+    - **(v)** the Public Works Act 1981; or
 
-    - **(vi)** Any local or private Act; or
+    - **(vi)** any local or private Act; or
 
-    - **(vii)** Any regulations made under any enactment, or under any enactment of any of the classes of enactment, referred to in any of subparagraphs (ii) to (vi) of this paragraph; or
+    - **(vii)** any regulations made under any enactment, or under any enactment of any of the classes of enactment, referred to in any of subparagraphs (ii) to (vi) of this paragraph; or
 
-  - **(b)** Are in a dangerous or unsafe condition,—
+  - **(b)** are in a dangerous or unsafe condition,—
 
   the cost of the work shall be paid by the owner of the works.
 
@@ -28,25 +28,25 @@
 
 - **(4)** Where a controlling authority within the meaning of section 54(1) of the Government Roading Powers Act 1989 requires any work to be done under section 32(1) of this Act in relation to any works, subsections (1) to (3) of this section shall apply subject to the following provisions:
 
-  - **(a)** In all cases the cost of all fittings that are used in the carrying out of the required work (other than fittings used only during the course of construction) shall be paid by the owner of the works:
+  - **(a)** in all cases the cost of all fittings that are used in the carrying out of the required work (other than fittings used only during the course of construction) shall be paid by the owner of the works:
 
-  - **(b)** Where—
+  - **(b)** where—
 
-    - **(i)** As a consequence of the requirement, the owner of the works elects to fix works to, or install works over, under, or through, a roading structure that is being, or is to be, constructed or altered; and
+    - **(i)** as a consequence of the requirement, the owner of the works elects to fix works to, or install works over, under, or through, a roading structure that is being, or is to be, constructed or altered; and
 
-    - **(ii)** The cost of that construction or those alterations is increased by reason that those works will be fixed to, or installed over, under, or through, that roading structure,—
+    - **(ii)** the cost of that construction or those alterations is increased by reason that those works will be fixed to, or installed over, under, or through, that roading structure,—
 
     an amount equal to the amount by which the cost, to the controlling authority, of that construction or those alterations, as the case requires, is so increased shall be paid to the controlling authority by the owner of the works:
 
-  - **(c)** Where, as a consequence of the requirement, the owner of the works relocates the works and reconstructs them to specifications different from those of the original works, the owner of the works shall pay the difference between—
+  - **(c)** where, as a consequence of the requirement, the owner of the works relocates the works and reconstructs them to specifications different from those of the original works, the owner of the works shall pay the difference between—
 
-    - **(i)** What it would have cost to relocate and reconstruct the works as near as reasonably practicable to their original specifications (excluding any costs to which paragraph (a) of this subsection would have applied), taking into account—
+    - **(i)** what it would have cost to relocate and reconstruct the works as near as reasonably practicable to their original specifications (excluding any costs to which paragraph (a) of this subsection would have applied), taking into account—
 
-      - **(A)** Any restrictions or conditions imposed by or under any enactment in relation to the relocation and reconstruction; and
+      - **(A)** any restrictions or conditions imposed by or under any enactment in relation to the relocation and reconstruction; and
 
-      - **(B)** The location of the original works and the alternatives reasonably available to the owner of the works; and
+      - **(B)** the location of the original works and the alternatives reasonably available to the owner of the works; and
 
-    - **(ii)** The actual cost of the relocation and reconstruction (excluding any costs to which paragraph (a) of this subsection applies),—
+    - **(ii)** the actual cost of the relocation and reconstruction (excluding any costs to which paragraph (a) of this subsection applies),—
 
     where the amount calculated in accordance with subparagraph (i) of this paragraph is less than the amount calculated in accordance with subparagraph (ii) of this paragraph.
 
@@ -54,11 +54,11 @@
 
 - **(6)** The amount of any payment that is required to be made under this section shall be determined in each case—
 
-  - **(a)** By agreement between the person liable for the payment and the person to whom it is payable; or
+  - **(a)** by agreement between the person liable for the payment and the person to whom it is payable; or
 
-  - **(b)** Failing such agreement, by arbitration under the Arbitration Act 1908, with 1 arbitrator to be appointed by each party and an umpire to be appointed by those arbitrators before entering upon their reference.
+  - **(b)** failing such agreement, by arbitration under the Arbitration Act 1908, with 1 arbitrator to be appointed by each party and an umpire to be appointed by those arbitrators before entering upon their reference.
 
 ## History
 
-- Subsection 33(2)(a)(iv) was substituted, as from 25 December 2002, by section 52 Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 33(2)﻿(a)﻿(iv): substituted, on 25 December 2002, by section 52 of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 33(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

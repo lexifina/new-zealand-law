@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 172CA was inserted, as from 18 October 2004, by section 8 Electricity Amendment Act 2004 (2004 No 80). *See* sections 27 to 29 of that Act for the transitional provision.
+- Section 172CA: inserted, on 18 October 2004, by section 8 of the Electricity Amendment Act 2004 (2004 No 80).

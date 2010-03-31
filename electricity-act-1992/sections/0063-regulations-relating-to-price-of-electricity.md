@@ -1,7 +1,7 @@
 # Section 63: Regulations relating to price of electricity
 
-*[expired]*
+*[repealed]*
 
 ## History
 
-- Part 7 (comprising sections 63 to 67) expired, as from the close of 31 March 1997, and was repealed, as from 1 April 1997, by section 67 Electricity Act 1992 (1992 No 122).
+- Section 63: repealed, on 1 April 1997, by section 67 of the Electricity Act 1992 (1992 No 122).
