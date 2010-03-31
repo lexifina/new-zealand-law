@@ -228,7 +228,7 @@ A person (the supervised person) may do any prescribed electrical work, or assis
 
   - **(b)** prescribe for each class of registration the terms and conditions subject to which persons are registered as registered persons; and
 
-  - **(c)** prescribe for each class of registration the telins and conditions subject to which practising licences are issued; and
+  - **(c)** prescribe for each class of registration the terms and conditions subject to which practising licences are issued; and
 
   - **(d)** prescribe requirements relating to the completion of competence programmes in respect of persons who—
 
@@ -540,7 +540,7 @@ A registered person is entitled to be issued with a practising licence under thi
 
 - **(3)** The conditions referred to in subsection (2)(b) and (c) may be in addition to, or instead of, any other limits that would otherwise apply in respect of the class of registration concerned.
 
-- **(4)** The Board may, by written notice to a registered person, revoke, amend, or add to any teiiii or condition imposed under subsection (1).
+- **(4)** The Board may, by written notice to a registered person, revoke, amend, or add to any term or condition imposed under subsection (1).
 
 - **(5)** Subsection (1)(a) is subject to subsection (4) and section 107.
 
@@ -604,7 +604,7 @@ A registered person is entitled to be issued with a practising licence under thi
 
   - **(b)** the person's right of appeal to a District Court against the decision.
 
-- **(4)** For the purposes of subsection (1)(c), the Board may, if it thinks fit, disregard a breach of a teiiii or condition of the practising licence.
+- **(4)** For the purposes of subsection (1)(c), the Board may, if it thinks fit, disregard a breach of a term or condition of the practising licence.
 
 - **(5)** The Board may require a registered person to complete a competence programme before it renews that person's practising licence (regardless of whether or not the Board is satisfied of the matters referred to in subsection (1)(a) to (d)) if the person is required to complete a competence programme when applying for a renewal of the licence in accordance with a condition or requirement imposed by a notice published under section 85.
 
@@ -844,7 +844,7 @@ A registered person is entitled to be issued with a practising licence under thi
 
 ## 115: Employer licence
 
-- **(1)** A person is, on application in the prescribed folin (if any) and on payment of the prescribed fee (if any), entitled to be issued with an employer licence by the Board if the person satisfies the Board that the person will at all times maintain a system of operation—
+- **(1)** A person is, on application in the prescribed form (if any) and on payment of the prescribed fee (if any), entitled to be issued with an employer licence by the Board if the person satisfies the Board that the person will at all times maintain a system of operation—
 
   - **(a)** that complies with the requirements that are prescribed by regulations; and
 
@@ -1068,13 +1068,13 @@ The Registrar must—
 
 ## 128: Matters to be contained in register
 
-- **(1)** The register must contain all of the following information, to the extent that the infolmation is relevant, for each registered person:
+- **(1)** The register must contain all of the following information, to the extent that the information is relevant, for each registered person:
 
   - **(a)** full name; and
 
   - **(b)** street address, telephone number, and email address (if any); and
 
-  - **(c)** the following infonnation about the status and history of the person's registration and practising licence (if any):
+  - **(c)** the following information about the status and history of the person's registration and practising licence (if any):
 
     - **(i)** the class or classes of registration in respect of which the person is registered; and
 
@@ -1132,7 +1132,7 @@ The Registrar must—
 
   - **(b)** all of the information referred to in subsection (2), to the extent that the information is relevant, in relation to a person who was formerly a provisional licence holder or formerly an employer licence holder; and
 
-  - **(c)** all other infounation and documentation that is prescribed as information and documentation that must be included in the register.
+  - **(c)** all other information and documentation that is prescribed as information and documentation that must be included in the register.
 
 - **(4)** The register may contain any other information or documentation that the Registrar considers necessary or desirable for the purposes of the register.
 
@@ -1244,7 +1244,7 @@ The Registrar may make any amendments to the register that are necessary to—
 
     - **(ii)** directed to do so by the Board.
 
-- **(2)** For the purposes of subsection (1)(b), the Board may direct the Registrar to restrict public access to any infoiination or documents referred to in that paragraph if, in the opinion of the Board, it is not necessary, or it is not desirable, for the information or documents to be publicly available.
+- **(2)** For the purposes of subsection (1)(b), the Board may direct the Registrar to restrict public access to any information or documents referred to in that paragraph if, in the opinion of the Board, it is not necessary, or it is not desirable, for the information or documents to be publicly available.
 
 ## 138: Search of register
 
@@ -1520,7 +1520,7 @@ Any notice given by an investigator under section 147(1)(b) is sufficiently give
 
   - **(a)** the investigator determines that the complaint should not be considered by the Board; or
 
-  - **(b)** the Board detemiines that it should not exercise its disciplinary powers under section 147M; or
+  - **(b)** the Board determines that it should not exercise its disciplinary powers under section 147M; or
 
   - **(c)** the Board does any of the things authorised by section 147M.
 
@@ -1768,7 +1768,7 @@ In all proceedings under this Part, the Board may, subject to section 156, recei
 
   - **(c)** any decision of the Board to suspend or cancel the person's registration or licence:
 
-  - **(d)** any decision of the Board to impose any term or condition in relation to the person's registration or licence or to vary any of those teaks or conditions:
+  - **(d)** any decision of the Board to impose any term or condition in relation to the person's registration or licence or to vary any of those terms or conditions:
 
   - **(e)** any decision, direction, or order under any of sections 108, 109, 120, 133, 137, and 153 or Part 11 (except section 147C).
 
