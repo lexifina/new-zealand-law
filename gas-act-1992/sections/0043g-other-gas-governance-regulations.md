@@ -2,7 +2,7 @@
 
 - **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister in accordance with sections 43I to 43P, make regulations for all or any of the purposes in subsection (2).
 
-- **(2)** The purposes are
+- **(2)** The purposes are—
 
 ### Complaints resolution system
 
@@ -56,5 +56,5 @@
 
 ## History
 
-- Subparts 1, 2, and 4 of Part 4A (comprising sections 43A to 43ZZF, and section 43ZZR) were inserted, as from 18 October 2004, by section 5 Gas Amendment Act 2004 (2004 No 83).
+- Section 43G: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
 - Section 43G(2)(c): substituted, on 20 September 2007, by section 4 of the Gas Amendment Act 2007 (2007 No 60).

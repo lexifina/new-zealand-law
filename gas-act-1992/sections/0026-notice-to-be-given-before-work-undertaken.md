@@ -2,9 +2,9 @@
 
 - **(1)** Except as provided in subsection (5) of this section, before a gas operator proceeds to undertake any work pursuant to the powers contained in section 25(1) of this Act, the gas operator shall give notice of its intention to undertake the work to—
 
-  - **(a)** The local authority or other body or person having jurisdiction over the road to which the work relates; and
+  - **(a)** the local authority or other body or person having jurisdiction over the road to which the work relates; and
 
-  - **(b)** The owner of any pipe, telecommunications line, or electric works that are laid or placed in, on, along, over, across, or under that road and that will be affected, or are likely to be affected, by the work.
+  - **(b)** the owner of any pipe, telecommunications line, or electric works that are laid or placed in, on, along, over, across, or under that road and that will be affected, or are likely to be affected, by the work.
 
 - **(2)** Every such notice shall be in writing, and shall specify the location of the proposed work, the nature of the work to be undertaken, and the reasons for it.
 

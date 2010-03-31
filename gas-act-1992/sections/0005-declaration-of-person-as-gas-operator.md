@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 5 was substituted, as from 22 October 2003, by section 4 Gas Amendment Act 2003 (2003 No 74).
+- Section 5: substituted, on 22 October 2003, by section 4 of the Gas Amendment Act 2003 (2003 No 74).

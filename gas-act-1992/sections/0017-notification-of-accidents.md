@@ -16,11 +16,11 @@
 
 - **(4)** For the purposes of subsection (3) of this section, the appropriate person is as follows:
 
-  - **(a)** In the case of an accident involving gas supplied by a gas distributor or gas retailer, that gas distributor or gas retailer:
+  - **(a)** in the case of an accident involving gas supplied by a gas distributor or gas retailer, that gas distributor or gas retailer:
 
-  - **(b)** Where the accident is discovered by any person who is a registered gasfitter or a craftsman gasfitter or a registered gas inspector within the meaning of the Plumbers, Gasfitters, and Drainlayers Act 1976, or who is working under an employer licence issued under that Act, that person:
+  - **(b)** if the accident is discovered by any person who is authorised to do gasfitting under Part 2 of the Plumbers, Gasfitters, and Drainlayers Act 2006, that person:
 
-  - **(c)** In all other cases, the occupier of the place where the accident occurred.
+  - **(c)** in all other cases, the occupier of the place where the accident occurred.
 
 - **(5)** Every notice under this section shall be in the prescribed form (if any) and shall contain such particulars as are prescribed (if any).
 
@@ -32,7 +32,8 @@
 
 ## History
 
-- The heading to section 17 was amended, as from 5 December 2006, by section 8(1) Gas Amendment Act 2006 (2006 No 71) by omitting the words and investigation.
-- Subsection (1) was substituted, as from 5 December 2006, by section 8(2) Gas Amendment Act 2006 (2006 No 71).
-- Subsection (2) was repealed, as from 5 December 2006, by section 8(2) Gas Amendment Act 2006 (2006 No 71).
-- Subsection (6) was inserted, as from 5 December 2006, by section 8(3) Gas Amendment Act 2006 (2006 No 71).
+- Heading to section 17: amended, on 5 December 2006, by section 8(1) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 17(1): substituted, on 5 December 2006, by section 8(2) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 17(2): repealed, on 5 December 2006, by section 8(2) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 17(4)(b): substituted, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
+- Section 17(6): inserted, on 5 December 2006, by section 8(3) of the Gas Amendment Act 2006 (2006 No 71).

@@ -56,4 +56,4 @@
 
 ## History
 
-- Sections 54A and 54B were inserted, as from 5 December 2006, by section 14 Gas Amendment Act 2006 (2006 No 71).
+- Section 54A: inserted, on 5 December 2006, by section 14 of the Gas Amendment Act 2006 (2006 No 71).

@@ -4,7 +4,7 @@
 
 - **(2)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who,—
 
-  - **(a)** Without reasonable excuse, refuses or fails to comply with any requirement made under subsection (1) of this section; or
+  - **(a)** without reasonable excuse, refuses or fails to comply with any requirement made under subsection (1) of this section; or
 
   - **(b)** Makes any statement knowing that it is both incorrect and material in any information or particulars furnished (whether in writing or not) under subsection (1) of this section.
 

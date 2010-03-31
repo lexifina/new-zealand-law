@@ -1,59 +1,59 @@
 # Schedule 1: Enactments repealed
 
-*Made under Section 58(1)*
+*Made under s 58(1)*
 
 ### Auckland provincial Act
 
-1863, Sess 15, No 25 — The Gas Company Lease Act 1863.
+### Gas Company Lease Act 1863 (1863 Sess 15 No 25)
 
 ### Other Acts
 
-1870, No 2 (Private)—The Christchurch Gas Act 1870.
+### Auckland Gas Company Amendment Act 1963 (1963 No 2 (P))
 
-1870, No 3 (Private)—The Wellington Gas Company's Act 1870.
+### Auckland Gas Company Amendment Act 1968 (1968 No 8 (P))
 
-1871, No 1 (Private)—The Auckland Gas Company Act 1871.
+### Auckland Gas Company Amendment Act 1969 (1969 No 3 (P))
 
-1871, No 2 (Private)—The Nelson City Gas Act 1871.
+### Auckland Gas Company Act 1871 (1871 No 1 (P))
 
-1873, No 3 (Private)—The Thames Gas Company's Act 1873.
+### Christchurch Gas Act 1870 (1870 No 2 (P))
 
-1875, No 3 (Private)—The Napier Gas Company's Act 1875.
+### Christchurch Gas Amendment Act 1971 (1971 No 1 (P))
 
-1876, No 1 (Private)—The Timaru Gas Act 1876.
+### Dunedin Suburban Gas Company Empowering Act 1907 (1907 No 2 (P))
 
-1877, No 46 (Local)—The Hokitika Gas Company Act 1877.
+### Gas Act 1982 (1982 No 27)
 
-1879, No 1 (Private)—The New Plymouth Gas Company Act 1879.
+### Gas Amendment Act 1987 (1987 No 31)
 
-1884, No 3 (Private)—The Gisborne Gas Company Act 1884.
+### Gisborne Borough Gas Act 1916 (1916 No 7 (L))
 
-1895, No 1 (Private)—The Hamilton Gasworks Act 1895.
+### Gisborne Gas Company Act 1884 (1884 No 3 (P))
 
-1899, No 28 (Local)—The Melrose Borough Gas Act 1899.
+### Hamilton Gasworks Act 1895 (1895 No 1 (P))
 
-1900, No 1 (Private)—The Pahiatua Gasworks Act 1900.
+### Hastings Gas Company Act 1958 (1958 No 3 (P))
 
-1900, No 2 (Private)—The Paeroa Gasworks Act 1900.
+### Hokitika Gas Company Act 1877 (1877 No 46 (L))
 
-1907, No 2 (Private)—The Dunedin Suburban Gas Company Empowering Act 1907.
+### Johnsonville and Makara Gas Supply Act 1928 (1928 No 7 (L))
 
-1916, No 7 (Local)—The Gisborne Borough Gas Act 1916.
+### Melrose Borough Gas Act 1899 (1899 No 28 (L))
 
-1928, No 7 (Local)—The Johnsonville and Makara Gas Supply Act 1928.
+### Napier Gas Company's Act 1875 (1875 No 3 (P))
 
-1936, No 6 (Private)—The Napier Gas Company Amendment and Enlargement Act 1936.
+### Napier Gas Company Amendment and Enlargement Act 1936 (1936 No 6 (P))
 
-1958, No 3 (Private)—The Hastings Gas Company Act 1958.
+### Nelson City Gas Act 1871 (1871 No 2 (P))
 
-1963, No 2 (Private)—The Auckland Gas Company Amendment Act 1963.
+### New Plymouth Gas Company Act 1879 (1879 No 1 (P))
 
-1968, No 8 (Private)—The Auckland Gas Company Amendment Act 1968.
+### Paeroa Gasworks Act 1900 (1900 No 2 (P))
 
-1969, No 3 (Private)—The Auckland Gas Company Amendment Act 1969.
+### Pahiatua Gasworks Act 1900 (1900 No 1 (P))
 
-1971, No 1 (Private)—The Christchurch Gas Amendment Act 1971.
+### Thames Gas Company's Act 1873 (1873 No 3 (P))
 
-1982, No 27—The Gas Act 1982.
+### Timaru Gas Act 1876 (1876 No 1 (P))
 
-1987, No 31—The Gas Amendment Act 1987.
+### Wellington Gas Company's Act 1870 (1870 No 3 (P))

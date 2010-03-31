@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 56A was inserted, as from 28 July 1997, by section 4 Gas Amendment Act 1997 (1997 No 46).
+- Section 56A: inserted, on 28 July 1997, by section 4 of the Gas Amendment Act 1997 (1997 No 46).

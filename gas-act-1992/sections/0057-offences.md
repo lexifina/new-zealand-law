@@ -2,9 +2,9 @@
 
 - **(1)** Every person commits an offence against this section who—
 
-  - **(a)** Fails, without reasonable excuse, to comply with any information disclosure requirements prescribed in regulations made under section 55 of this Act; or
+  - **(a)** fails, without reasonable excuse, to comply with any information disclosure requirements prescribed in regulations made under section 55 of this Act; or
 
-  - **(b)** Fails, without reasonable excuse, to comply with the requirements of section 56(1)(a) or section 56(1)(b) or section 56(2) or section 56(3) of this Act.
+  - **(b)** fails, without reasonable excuse, to comply with the requirements of section 56(1)(a) or section 56(1)(b) or section 56(2) or section 56(3) of this Act.
 
 - **(2)** Every person commits an offence against this section who makes a false declaration when supplying any statement, report, agreement, particulars, or information pursuant to section 56 of this Act.
 

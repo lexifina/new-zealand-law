@@ -5,7 +5,6 @@
 ## Contents
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
-- [Section 1A: Purposes](sections/0001a-purposes.md) *(repealed)*
 
 ### Part 1: Preliminary provisions
 
@@ -70,12 +69,10 @@
 
 ### Part 4A: Governance of Gas Industry
 
-> Subparts 1, 2, and 4 of Part 4A (comprising sections 43A to 43ZZF, and section 43ZZR) were inserted, as from 18 October 2004, by section 5 Gas Amendment Act 2004 (2004 No 83).
-
 
 #### Subpart 1: General and regulation-making powers
 
-> Subparts 1, 2, and 4 of Part 4A (comprising sections 43A to 43ZZF, and section 43ZZR) were inserted, as from 18 October 2004, by section 5 Gas Amendment Act 2004 (2004 No 83).
+> Subpart 1: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
 
 
 *Preliminary provisions*
@@ -140,7 +137,7 @@
 
 #### Subpart 2: Co-regulation of gas industry
 
-> Subparts 1, 2, and 4 of Part 4A (comprising sections 43A to 43ZZF, and section 43ZZR) were inserted, as from 18 October 2004, by section 5 Gas Amendment Act 2004 (2004 No 83).
+> Subpart 2: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
 
 - [Section 43ZK: Purpose of subpart](sections/0043zk-purpose-of-subpart.md)
 
@@ -186,34 +183,9 @@
 - [Section 43ZZE: Levy regulations that may be made](sections/0043zze-levy-regulations-that-may-be-made.md)
 - [Section 43ZZF: Expiry of subpart](sections/0043zzf-expiry-of-subpart.md)
 
-#### Subpart 3: Governance of gas industry by Energy Commission
-
-> Subparts 1, 2, and 4 of Part 4A (comprising sections 43A to 43ZZF, and section 43ZZR) were inserted, as from 18 October 2004, by section 5 Gas Amendment Act 2004 (2004 No 83).
-
-
-*Preliminary provisions*
-
-- [Section 43ZZG: Purpose](sections/0043zzg-purpose.md) *(repealed)*
-
-*Energy Commission*
-
-- [Section 43ZZH: Commission to govern gas industry established](sections/0043zzh-commission-to-govern-gas-industry-established.md) *(repealed)*
-- [Section 43ZZI: Continuation of Commission's functions, objectives, etc](sections/0043zzi-continuation-of-commission-s-functions-objectives-etc.md) *(repealed)*
-- [Section 43ZZJ: Additional principal objective of Energy Commission](sections/0043zzj-additional-principal-objective-of-energy-commission.md) *(repealed)*
-- [Section 43ZZK: Additional specific outcomes in relation to gas](sections/0043zzk-additional-specific-outcomes-in-relation-to-gas.md) *(repealed)*
-- [Section 43ZZL: Additional functions](sections/0043zzl-additional-functions.md) *(repealed)*
-- [Section 43ZZM: Additional duties of members](sections/0043zzm-additional-duties-of-members.md) *(repealed)*
-
-*Role of Energy Commission in relation to gas governance regulations and rules*
-
-- [Section 43ZZN: Objectives of recommendations](sections/0043zzn-objectives-of-recommendations.md) *(repealed)*
-- [Section 43ZZO: Consultation and accountability sections apply](sections/0043zzo-consultation-and-accountability-sections-apply.md) *(repealed)*
-- [Section 43ZZP: Levy of industry participants](sections/0043zzp-levy-of-industry-participants.md) *(repealed)*
-- [Section 43ZZQ: Amendments to Ombudsmen Act 1975 and Public Finance Act 1989](sections/0043zzq-amendments-to-ombudsmen-act-1975-and-public-finance-act-1989.md) *(repealed)*
-
 #### Subpart 4: Exemptions from restrictive trade practice provisions of Commerce Act 1986
 
-> Subparts 1, 2, and 4 of Part 4A (comprising sections 43A to 43ZZF, and section 43ZZR) were inserted, as from 18 October 2004, by section 5 Gas Amendment Act 2004 (2004 No 83).
+> Subpart 4: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
 
 - [Section 43ZZR: Authorisations for purposes of Commerce Act 1986](sections/0043zzr-authorisations-for-purposes-of-commerce-act-1986.md)
 
@@ -225,8 +197,6 @@
 - [Section 44: Gas suppliers](sections/0044-gas-suppliers.md)
 - [Section 45: Standards for gas supply](sections/0045-standards-for-gas-supply.md)
 - [Section 46: Safety requirements for distribution systems, etc](sections/0046-safety-requirements-for-distribution-systems-etc.md)
-- [Section 46A: Owners or operators of gas supply systems must have safety management system](sections/0046a-owners-or-operators-of-gas-supply-systems-must-have-safety-management.md) *(repealed)*
-- [Section 46B: Offence to breach requirement to have safety management system](sections/0046b-offence-to-breach-requirement-to-have-safety-management-system.md) *(repealed)*
 - [Section 47: Testing and inspection of gasfitting work](sections/0047-testing-and-inspection-of-gasfitting-work.md)
 - [Section 48: Power of entry](sections/0048-power-of-entry.md)
 - [Section 49: Power to require information](sections/0049-power-to-require-information.md)
@@ -249,14 +219,7 @@
 
 *Miscellaneous provisions*
 
-- [Section 56B: Offences for actions or omissions likely to cause serious harm or significant property damage](sections/0056b-offences-for-actions-or-omissions-likely-to-cause-serious-harm-or-sign.md) *(repealed)*
 - [Section 57: Offences](sections/0057-offences.md)
-- [Section 57A: Time for laying information](sections/0057a-time-for-laying-information.md) *(repealed)*
-- [Section 57B: Infringement offences](sections/0057b-infringement-offences.md) *(repealed)*
-- [Section 57C: Infringement notices](sections/0057c-infringement-notices.md) *(repealed)*
-- [Section 57D: Procedural requirements for infringement notices](sections/0057d-procedural-requirements-for-infringement-notices.md) *(repealed)*
-- [Section 57E: Payment of infringement fee](sections/0057e-payment-of-infringement-fee.md) *(repealed)*
-- [Section 57F: Effect of infringement notice](sections/0057f-effect-of-infringement-notice.md) *(repealed)*
 - [Section 58: Repeals, revocations, and consequential amendments](sections/0058-repeals-revocations-and-consequential-amendments.md)
 - [Section 59: Savings](sections/0059-savings.md)
 

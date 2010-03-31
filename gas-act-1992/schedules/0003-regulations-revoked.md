@@ -1,8 +1,7 @@
 # Schedule 3: Regulations revoked
 
-*Made under Section 58(3)*
+*Made under s 58(3)*
 
-| Title | Statutory Regulations Serial Number |
-| --- | --- |
-| The Gas Industry Regulations 1984 | 1984/246 |
-| The Gas Industry Regulations 1984, Amendment No 2 | 1987/347 |
+### Gas Industry Regulations 1984 (SR 1984/246)
+
+### Gas Industry Regulations 1984, Amendment No 2 (SR 1987/347)

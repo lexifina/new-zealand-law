@@ -2,9 +2,9 @@
 
 - **(1)** The Secretary may include in any gas code of practice a reference to—
 
-  - **(a)** An official standard or a specified part of an official standard; or
+  - **(a)** an official standard or a specified part of an official standard; or
 
-  - **(b)** An official standard or a specified part of an official standard with such additions or variations as are specified in the code—
+  - **(b)** an official standard or a specified part of an official standard with such additions or variations as are specified in the code—
 
   if that official standard or, as the case may be, that part of that official standard relates to the subject-matter of the code.
 

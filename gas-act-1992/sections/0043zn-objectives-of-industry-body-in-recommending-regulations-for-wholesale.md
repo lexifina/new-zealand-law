@@ -6,7 +6,7 @@ The objectives of the industry body, in recommending gas governance regulations 
 
 - **(b)** the other objectives are—
 
-  - **(i)** the facilitation and promotion of the ongoing sup-ply of gas to meet New Zealand's energy needs, by providing access to essential infrastructure and competitive market arrangements:
+  - **(i)** the facilitation and promotion of the ongoing supply of gas to meet New Zealand's energy needs, by providing access to essential infrastructure and competitive market arrangements:
 
   - **(ii)** barriers to competition in the gas industry are minimised:
 
@@ -20,4 +20,4 @@ The objectives of the industry body, in recommending gas governance regulations 
 
 ## History
 
-- Subparts 1, 2, and 4 of Part 4A (comprising sections 43A to 43ZZF, and section 43ZZR) were inserted, as from 18 October 2004, by section 5 Gas Amendment Act 2004 (2004 No 83).
+- Section 43ZN: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).

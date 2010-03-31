@@ -18,4 +18,4 @@ The following are specifically authorised for the purpose of section 43 of the C
 
 ## History
 
-- Subparts 1, 2, and 4 of Part 4A (comprising sections 43A to 43ZZF, and section 43ZZR) were inserted, as from 18 October 2004, by section 5 Gas Amendment Act 2004 (2004 No 83).
+- Section 43ZZR: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
