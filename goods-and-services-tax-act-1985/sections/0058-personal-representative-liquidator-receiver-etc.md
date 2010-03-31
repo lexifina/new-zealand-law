@@ -1,16 +1,16 @@
 # Section 58: Personal representative, liquidator, receiver, etc
 
-- **(1)** In this section and sections 46 and 55—
+- **(1)** In this section and sections 46 and 55
 
-  **Agency period** means the period beginning on the date on which a person becomes entitled to act as a specified agent carrying on a taxable activity in relation to an incapacitated person and ending on the earlier of—
+  **agency period** means the period beginning on the date on which a person becomes entitled to act as a specified agent carrying on a taxable activity in relation to an incapacitated person and ending on the earlier of
 
-  - **(a)** The date on which some person other than the incapacitated person or the specified agent is registered in respect of the taxable activity; or
+  - **(a)** the date on which some person other than the incapacitated person or the specified agent is registered in respect of the taxable activity; or
 
   - **(b)** the date on which there is no longer a person acting as a specified agent in relation to the incapacitated person.
 
-  **Incapacitated person** means a registered person who dies, or goes into liquidation or receivership, or becomes bankrupt or incapacitated
+  **incapacitated person** means a registered person who dies, or goes into liquidation or receivership, or becomes bankrupt or incapacitated
 
-  **Specified agent** means a person carrying on any taxable activity in a capacity as personal representative, liquidator, or receiver of an incapacitated person, or otherwise as agent for or on behalf of or in the stead of an incapacitated person.
+  **specified agent** means a person carrying on any taxable activity in a capacity as personal representative, liquidator, or receiver of an incapacitated person, or otherwise as agent for or on behalf of or in the stead of an incapacitated person.
 
 - **(1A)** Despite sections 5(2) and 60, a person who becomes a specified agent is treated as being a registered person carrying on the taxable activity of the incapacitated person during the agency period, and the incapacitated person is not treated as carrying on the taxable activity during the period.
 
@@ -34,4 +34,4 @@
 - Subsections (1B) and (1CB) were inserted, by section 112(2) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
 - Subsection (1C) was amended by section 166(1) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the expression section 46(7) for the expression section 46(8) with application to deductions relating to supplies made in taxable periods beginning on or after 1 April 2002.
 - Subsection (1D) was inserted, by section 112(2) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
-- Subsection (3) was amended, as from 14 December 1992, by section 11(2) Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116) by substituting the words Any person who … of the mortgagor for the words Any person carrying on such taxable activity as aforesaid shall, within 21 days of commencing to do so.
+- Subsection (3) was amended, as from 14 December 1992, by section 11(2) Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116) by substituting the words Any person who of the mortgagor for the words Any person carrying on such taxable activity as aforesaid shall, within 21 days of commencing to do so.

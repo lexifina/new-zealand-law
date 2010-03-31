@@ -13,28 +13,27 @@
 ### 1: General
 
 This is an eprint of the Goods and Services Tax Act 1985.
-It incorporates all the amendments to the Act as at 1 January 2010.
-The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+The eprint incorporates all the amendments to the Act as at 1April 2010.
+The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3September 2007.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order.
-For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2: About this eprint
 
 This eprint has not been officialised.
-For more information about officialisation, please *see* Making online legislation official under Status of legislation on this site in the About section of this website.
+For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
-Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): sections 145–147
+Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No63): sections 145147
 
-Tariff Amendment Act 2009 (2009 No 62): section 9(6)
+Tariff Amendment Act 2009 (2009 No62): section 9(6)
 
-Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): sections 704–713
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): sections 704713
 
-Taxation (Business Tax Measures) Act 2009 (2009 No 5): sections 25–27
+Taxation (Business Tax Measures) Act 2009 (2009 No 5): sections 2527
 
-Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): sections 78–80
+Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): sections 7880
 
 Affordable Housing:
 Enabling Territorial Authorities Act 2008 (2008 No 67): section 36
@@ -51,4 +50,4 @@ Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81)
 
 Insolvency Act 2006 (2006 No 55): section 445
 
-Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3): sections 283(4)-(9), 294–297
+Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3): sections 283(4)-(9), 294297

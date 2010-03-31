@@ -18,4 +18,4 @@ A registered person who receives a supply of services that is treated by section
 
 ## History
 
-- Section 24B was inserted, as from 1 January 2005, by section 158 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122). *See* clause 2 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004 (SR 2004/226).
+- Section 24B: inserted, on 1January 2005, by section 158 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

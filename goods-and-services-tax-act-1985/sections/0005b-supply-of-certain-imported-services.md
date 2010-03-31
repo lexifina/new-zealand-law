@@ -4,5 +4,5 @@ For the purpose of the definition of output tax and sections 8(1), 15A to 15E, 1
 
 ## History
 
-- Section 5B was inserted, as from 1 January 2005, by section 145 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 *See* clause 2 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004 (SR 2004/226).
-- Section 5B: amended (with effect on 1 April 2007), on 6 October 2009, by section 706 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 5B: inserted, on 1January 2005, by section 145 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 5B: amended (with effect on 1April 2007), on 6October 2009, by section 706 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

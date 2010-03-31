@@ -8,7 +8,6 @@
 
 ## History
 
-- Subsection (2) was substituted, as from 1 April 1995, by section YB 1Income Tax Act 1994 (1994 No 164).
-- Subsection (2) was amended, as from 1 October 1996, by section 51 Taxation (Remedial Provisions) Act 1998 (1998 No 7) by substituting the expression section 12 for the expression sections 12 and 13.
-- Subsection (3) was amended, as from 1 April 1993, by section 2 Goods and Services Tax Amendment Act 1993 (1993 No 10) by inserting the words , and also section 42 of this Act in so far as it applies to the Comptroller of Customs,.
-- Subsection (3) was substituted, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27).
+- Section 1(2): substituted, on 1April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 1(2): amended, on 1October 1996, by section 51 of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
+- Section 1(3): substituted, on 1October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).

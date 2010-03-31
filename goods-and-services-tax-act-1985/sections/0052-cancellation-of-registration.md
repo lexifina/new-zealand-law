@@ -12,11 +12,11 @@
 
 - **(5)** Where the Commissioner is satisfied that a registered person is not carrying on a taxable activity the Commissioner may cancel that person's registration with effect from the last day of the taxable period during which the Commissioner was so satisfied, or from such other date as may be determined by the Commissioner, and shall notify that person of the date on which the cancellation of the registration takes effect.
 
-- **(5A)** Any date determined by the Commissioner for the cancellation of registration under subsection (5) of this section may be retrospective to a date not earlier than—
+- **(5A)** Any date determined by the Commissioner for the cancellation of registration under subsection (5) of this section may be retrospective to a date not earlier than
 
-  - **(a)** The last day of the taxable period during which taxable activity by the person ceased; or
+  - **(a)** the last day of the taxable period during which taxable activity by the person ceased; or
 
-  - **(b)** The date on which the person was registered under this Act, if the Commissioner is satisfied that the person did not, from that date, carry on any taxable activity.
+  - **(b)** the date on which the person was registered under this Act, if the Commissioner is satisfied that the person did not, from that date, carry on any taxable activity.
 
 - **(6)**
 

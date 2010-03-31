@@ -16,7 +16,7 @@
 
 ## History
 
-- Sections 21A to 21I were inserted, by section 100(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application to goods and services treated as being supplied as from 10 October 2000.
-- Subsection (1A) was inserted by section 103(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 10 October 2002.
-- Subsection (1A) was amended, as from 1 January 2005, by section 156(1) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by inserting the words and subject to subsection (1B) after the words Despite subsection (1). *See* clause 2 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004 (SR 2004/226).
-- Subsection (1B) was inserted, as from 1 January 2005, by section 156(2) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122). *See* clause 2 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004 (SR 2004/226).
+- Section 21G: inserted, by section 100(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 21G(1A): inserted, by section 103(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 21G(1A): amended, on 1January 2005, by section 156(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 21G(1B): inserted, on 1January 2005, by section 156(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

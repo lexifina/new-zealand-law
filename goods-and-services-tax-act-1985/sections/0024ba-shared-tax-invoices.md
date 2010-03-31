@@ -12,7 +12,7 @@
 
   - **(e)** a description of the goods and services supplied:
 
-  - **(f)** the consideration for the supply, inclusive of tax charged, and—
+  - **(f)** the consideration for the supply, inclusive of tax charged, and
 
     - **(i)** the tax charged, and the consideration for the supply, excluding tax charged; or
 
@@ -22,15 +22,15 @@
 
 - **(3)** Where a tax invoice to which this section applies has been issued in respect of a supply, the principal supplier must maintain sufficient records to enable the name, address, and registration number, if any, of the supply's supplier to be ascertained.
 
-- **(4)** For the purposes of this section,—
+- **(4)** For the purposes of this section,
 
-  **principal supplier** means, for a shared invoice,—
+  **principal supplier** means, for a shared invoice,
 
   - **(a)** the supplier responsible for issuing the invoice, unless paragraph (b) applies:
 
   - **(b)** the representative member of a group of companies for the purposes of section 55
 
-  **shared invoice** means a single invoice for goods and services (other than goods deemed to be supplied pursuant to section 5(2)) supplied by 2 or more suppliers, if the suppliers use a single invoice because they—
+  **shared invoice** means a single invoice for goods and services (other than goods deemed to be supplied pursuant to section 5(2)) supplied by 2 or more suppliers, if the suppliers use a single invoice because they
 
   - **(a)** have statutory obligations which make it practical to use a single invoice:
 
@@ -38,4 +38,4 @@
 
 ## History
 
-- Section 24BA: inserted, on 19 December 2007, by section 277 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 24BA: inserted, on 19December 2007, by section 277 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

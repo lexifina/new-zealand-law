@@ -16,4 +16,4 @@
 
 ## History
 
-- Sections 21A to 21I were inserted, by section 100(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application to goods and services treated as being supplied as from 10 October 2000.
+- Section 21C: inserted, by section 100(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

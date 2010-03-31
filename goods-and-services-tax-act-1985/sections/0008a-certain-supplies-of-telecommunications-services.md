@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 8A was inserted, as from 1 July 2003, by section 155 Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 8A: inserted, on 1July 2003, by section 155 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

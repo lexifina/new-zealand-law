@@ -1,12 +1,12 @@
 # Section 26: Bad debts
 
-- **(1)** Where a registered person—
+- **(1)** Where a registered person
 
-  - **(a)** Has made a taxable supply for consideration in money; and
+  - **(a)** has made a taxable supply for consideration in money; and
 
-  - **(b)** Has furnished a return in relation to the taxable period during which the output tax on the supply was attributable and has properly accounted for the output tax on that supply as required under this Act; and
+  - **(b)** has furnished a return in relation to the taxable period during which the output tax on the supply was attributable and has properly accounted for the output tax on that supply as required under this Act; and
 
-  - **(c)** Has written off as a bad debt the whole or part of the consideration not paid to that person,—
+  - **(c)** has written off as a bad debt the whole or part of the consideration not paid to that person,
 
   that registered person shall make a deduction under section 20(3) of this Act of that portion of the amount of tax charged in relation to that supply as the amount written off as a bad debt bears to the total consideration for the supply:
 
@@ -16,13 +16,13 @@
 
 - **(1AB)** A registered person who is required to account for tax payable on a payments basis under either section 19 or section 19A must apply this section only to supplies made by the person to which any one of sections 9(2)(b), 9(3)(b) and 26A applies.
 
-- **(1A)** Where a registered person has, in respect of the supply by that registered person of any contract of insurance (being a supply charged with tax pursuant to section 8(1) of this Act),—
+- **(1A)** Where a registered person has, in respect of the supply by that registered person of any contract of insurance (being a supply charged with tax pursuant to section 8(1) of this Act),
 
-  - **(a)** Paid any amount to the Earthquake and War Damage Commission pursuant to the Earthquake and War Damage Act 1944 or to the New Zealand Fire Service Commission pursuant to the Fire Service Act 1975; and
+  - **(a)** paid any amount to the Earthquake and War Damage Commission pursuant to the Earthquake and War Damage Act 1944 or to the New Zealand Fire Service Commission pursuant to the Fire Service Act 1975; and
 
-  - **(b)** Sought to recover that amount, together with the consideration for that supply, from the recipient of that supply; and
+  - **(b)** sought to recover that amount, together with the consideration for that supply, from the recipient of that supply; and
 
-  - **(c)** Written off as a bad debt the whole or part of that amount not paid to that registered person,—
+  - **(c)** written off as a bad debt the whole or part of that amount not paid to that registered person,
 
   that registered person shall make a deduction under section 20(3) of this Act of the tax fraction of that amount or that part of that amount written off.
 

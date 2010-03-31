@@ -1,16 +1,16 @@
 # Section 78: Effect of imposition or alteration of tax
 
-- **(1)** For the purposes of this section the expression **alteration in the law** means the coming into force of the provisions of this Act or any amendment to this Act by which—
+- **(1)** For the purposes of this section the expression **alteration in the law** means the coming into force of the provisions of this Act or any amendment to this Act by which
 
-  - **(a)** A supply of goods and services is charged with, or exempted from, tax; or
+  - **(a)** a supply of goods and services is charged with, or exempted from, tax; or
 
-  - **(b)** The rate of tax in relation to a supply of goods and services is increased or reduced.
+  - **(b)** the rate of tax in relation to a supply of goods and services is increased or reduced.
 
 - **(2)** Where an alteration in the law is made and a supplier has, at any time entered into any agreement or contract in respect of the supply of goods and services with a recipient, unless express provision for the exclusion of any such alteration in the law is contained in the agreement or contract, or where the alteration in the law has been taken into account, every such agreement or contract shall be deemed to be modified as follows:
 
-  - **(a)** Where the alteration in the law renders that supply liable to be charged with tax or increases the amount of any tax charged or chargeable in relation to that supply, the supplier may add to the agreed price in the said agreement or contract the amount of that tax or the increase of that tax; or
+  - **(a)** where the alteration in the law renders that supply liable to be charged with tax or increases the amount of any tax charged or chargeable in relation to that supply, the supplier may add to the agreed price in the said agreement or contract the amount of that tax or the increase of that tax; or
 
-  - **(b)** Where the alteration in the law renders that supply exempt from tax or reduces the amount of tax charged or chargeable in relation to that supply, the supplier or the recipient may deduct from the agreed price in the said agreement or contract the amount of that tax or the reduction of that tax:
+  - **(b)** where the alteration in the law renders that supply exempt from tax or reduces the amount of tax charged or chargeable in relation to that supply, the supplier or the recipient may deduct from the agreed price in the said agreement or contract the amount of that tax or the reduction of that tax:
 
   Provided that this subsection shall not apply where that contract or agreement is entered into after the expiry of the period of 3 months that commences with the coming into force of the alteration in the law:
 
@@ -18,9 +18,9 @@
 
 - **(3)** Where an alteration in the law is made, any fee, charge, or other amount, prescribed by, or determined pursuant to, any Act or by any regulation (within the meaning of the Acts and Regulations Publication Act 1989), in respect of any supply of goods and services shall, unless provision to the contrary is contained in that Act or regulation, be deemed to be modified as follows:
 
-  - **(a)** Where the alteration in the law renders the fee, charge, or other amount prescribed by, or determined pursuant to, that Act or regulation liable to be charged with tax or increases the amount of tax charged or chargeable, the said fee, charge, or other amount so prescribed or determined shall be increased by that amount of tax charged or chargeable; or
+  - **(a)** where the alteration in the law renders the fee, charge, or other amount prescribed by, or determined pursuant to, that Act or regulation liable to be charged with tax or increases the amount of tax charged or chargeable, the said fee, charge, or other amount so prescribed or determined shall be increased by that amount of tax charged or chargeable; or
 
-  - **(b)** Where the alteration in the law renders the fee, charge, or other amount prescribed, or determined pursuant to, that Act or regulation exempt from tax or reduces the amount of tax charged or chargeable, the said fee, charge, or other amount so prescribed or determined shall be exempted from tax or reduced by the amount of tax no longer charged or chargeable:
+  - **(b)** where the alteration in the law renders the fee, charge, or other amount prescribed, or determined pursuant to, that Act or regulation exempt from tax or reduces the amount of tax charged or chargeable, the said fee, charge, or other amount so prescribed or determined shall be exempted from tax or reduced by the amount of tax no longer charged or chargeable:
 
   Provided that where any such Act or regulation prescribes or determines either a maximum or a minimum amount in respect of any supply of goods and services, that maximum or, as the case may be, minimum amount shall, for the purposes of any such Act or regulation, be deemed to be increased or, as the case may be, decreased, by the amount of tax charged or, as the case may be, tax no longer charged by virtue of this subsection:
 

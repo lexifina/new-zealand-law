@@ -1,10 +1,10 @@
 # Section 4: Meaning of term *open market value*
 
-- **(1)** For the purposes of this section—
+- **(1)** For the purposes of this section
 
-  - **(a)** The term **similar supply**, in relation to a supply of goods and services, means any other supply of goods and services that, in respect of the characteristics, quality, quantity, functional components, materials, and reputation of the goods and services first mentioned, is the same as, or closely or substantially resembles, that supply of goods and services:
+  - **(a)** the term **similar supply**, in relation to a supply of goods and services, means any other supply of goods and services that, in respect of the characteristics, quality, quantity, functional components, materials, and reputation of the goods and services first mentioned, is the same as, or closely or substantially resembles, that supply of goods and services:
 
-  - **(b)** The open market value of a supply shall include any goods and services tax charged pursuant to section 8(1) of this Act on that supply.
+  - **(b)** the open market value of a supply shall include any goods and services tax charged pursuant to section 8(1) of this Act on that supply.
 
 - **(2)** For the purposes of this Act, the open market value of any supply of goods and services at any date shall be the consideration in money which the supply of those goods and services would generally fetch if supplied in similar circumstances at that date in New Zealand, being a supply freely offered and made between persons who are not associated persons.
 
@@ -16,5 +16,5 @@
 
 ## History
 
-- Subsection (1)(b) was substituted, as from 3 December 1985, by section 4 Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- In subsection (3) the words consideration in money … at that date were substituted, as from 24 March 1988, for the words value of a similar supply by section 3 Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 4(1)(b): substituted, on 3December 1985, by section 4 of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 4(3): amended, on 24March 1988, by section 3 of the Goods and Services Tax Amendment Act 1988 (1988 No 7).

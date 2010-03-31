@@ -10,6 +10,5 @@
 
 ## History
 
-- Subsection (2) was repealed by section 101(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 1 October 2000.
-- Subsection (3) was amended by section 4 Goods and Services Tax Amendment Act 1996 (1996 No 59) by substituting the expression Part 4 of this Act and Part 8A of the Tax Administration Act 1994 for the expression Part 4 and Part 5 of this Act with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section 1(3) of that Act as to the application of this amendment in relation to other provisions of this Act.
-- Subsection (3) was repealed, as from 21 December 2004, by section 153(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application for taxable periods beginning on or after 1 April 2005.
+- Section 23(2): repealed, by section 101(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 23(3): repealed, on 21December 2004, by section 153(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

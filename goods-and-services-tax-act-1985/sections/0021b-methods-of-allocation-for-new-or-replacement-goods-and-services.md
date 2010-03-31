@@ -4,7 +4,7 @@
 
 - **(2)** A person must allocate the amount on the date of acquisition or production.
 
-- **(3)** If a person applies section 21C(1)(a) and either acquires or produces new goods and services or acquires goods and services in replacement of goods and services that do not have an existing pattern of use, the person must—
+- **(3)** If a person applies section 21C(1)(a) and either acquires or produces new goods and services or acquires goods and services in replacement of goods and services that do not have an existing pattern of use, the person must
 
   - **(a)** on the date of acquisition or production, allocate an amount to supplies other than taxable supplies provisionally; and
 
@@ -12,8 +12,8 @@
 
 ## History
 
-- Sections 21A to 21I were inserted, by section 100(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application to goods and services treated as being supplied as from 10 October 2000.
-- Section 21B heading was substituted by section 66(2) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4), with application as from 10 October 2000.
-- Subsection (3) was amended by section 66(1)(a) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) by inserting the words either acquires or produces new goods and services or, with application to goods and services treated as being supplied as from 10 October 2000.
-- Subsection (3)(a) was amended by section 66(1)(b) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) by substituting the words acquisition or production for the word acquisition, with application to goods and services treated as being supplied as from 10 October 2000.
-- Subsection (3)(b) was amended by section 66(1)(c) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) by substituting the words acquisition or production for the words purchase or acquisition, with application to goods and services treated as being supplied as from 10 October 2000.
+- Section 21B: inserted, by section 100(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 21B heading: substituted, by section 66(2) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 21B(3): amended, by section 66(1)(a) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 21B(3)(a): amended, by section 66(1)(b) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 21B(3)(b): amended, by section 66(1)(c) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).

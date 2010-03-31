@@ -10,12 +10,12 @@
 
 | Total value of exempt supplies for taxable period |
 | --- |
-| ————————————————————————— |
+|  |
 | Total value of all supplies for taxable period. |
 
 - **(3)** A registered person must choose a method that ensures a fair and reasonable result.
 
 ## History
 
-- Sections 21A to 21I were inserted, by section 100(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application to goods and services treated as being supplied as from 10 October 2000.
-- Subsection (3) was inserted by section 65(1) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4), with application to goods and services treated as being supplied as from 10 October 2000.
+- Section 21A: inserted, by section 100(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 21A(3): added, by section 65(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).

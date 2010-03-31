@@ -2,21 +2,21 @@
 
 - **(1)** Except as otherwise provided in this section, a supplier, being a registered person, making a taxable supply to a recipient, being a registered person, shall, at the request of the recipient, provide that recipient, within 28 days of the making of that request, with a tax invoice containing such particulars as are specified in this section:
 
-  Provided that—
+  Provided that
 
-  - **(a)** It shall not be lawful to issue more than one tax invoice for each taxable supply:
+  - **(a)** it shall not be lawful to issue more than one tax invoice for each taxable supply:
 
-  - **(b)** If a registered person claims to have lost the original tax invoice, the supplier or the recipient, as the case may be, may provide a copy clearly marked *copy only*.
+  - **(b)** if a registered person claims to have lost the original tax invoice, the supplier or the recipient, as the case may be, may provide a copy clearly marked *copy only*.
 
-- **(2)** Where a recipient, being a registered person, creates a document containing the particulars specified in this section and purporting to be a tax invoice in respect of a taxable supply of goods and services made to the recipient by a supplier, being a registered person, that document shall be deemed to be a tax invoice provided by the supplier under subsection (1) of this section where—
+- **(2)** Where a recipient, being a registered person, creates a document containing the particulars specified in this section and purporting to be a tax invoice in respect of a taxable supply of goods and services made to the recipient by a supplier, being a registered person, that document shall be deemed to be a tax invoice provided by the supplier under subsection (1) of this section where
 
-  - **(a)** The Commissioner has granted prior approval for the issue of such documents by a recipient or class or classes of recipients in relation to the taxable supplies or class or classes of taxable supplies to which the documents relate; and
+  - **(a)** the Commissioner has granted prior approval for the issue of such documents by a recipient or class or classes of recipients in relation to the taxable supplies or class or classes of taxable supplies to which the documents relate; and
 
-  - **(b)** The supplier and the recipient agree that the supplier shall not issue a tax invoice in respect of any taxable supply to which this subsection applies; and
+  - **(b)** the supplier and the recipient agree that the supplier shall not issue a tax invoice in respect of any taxable supply to which this subsection applies; and
 
-  - **(c)** The document is provided to the supplier and a copy is retained by the recipient; and
+  - **(c)** the document is provided to the supplier and a copy is retained by the recipient; and
 
-  - **(d)** The words *buyer created tax invoice-IRD approved* are contained in a prominent place on that document:
+  - **(d)** the words *buyer created tax invoice-IRD approved* are contained in a prominent place on that document:
 
   Provided that where a tax invoice is issued pursuant to this subsection any tax invoice issued by the supplier in respect of that taxable supply shall be deemed not to be a tax invoice for the purposes of this Act.
 
@@ -26,67 +26,67 @@
 
 - **(3)** Except as the Commissioner may otherwise allow, and subject to this section, a tax invoice shall contain the following particulars:
 
-  - **(a)** The words *tax invoice* in a prominent place:
+  - **(a)** the words *tax invoice* in a prominent place:
 
-  - **(b)** The name, and registration number of the supplier:
+  - **(b)** the name, and registration number of the supplier:
 
-  - **(c)** The name and address of the recipient:
+  - **(c)** the name and address of the recipient:
 
-  - **(d)** The date upon which the tax invoice is issued:
+  - **(d)** the date upon which the tax invoice is issued:
 
-  - **(e)** A description of the goods and services supplied:
+  - **(e)** a description of the goods and services supplied:
 
-  - **(f)** The quantity or volume of the goods and services supplied:
+  - **(f)** the quantity or volume of the goods and services supplied:
 
-  - **(g)** Either—
+  - **(g)** either
 
-    - **(i)** The total amount of the tax charged, the consideration, excluding tax, and the consideration, inclusive of tax for the supply; or
+    - **(i)** the total amount of the tax charged, the consideration, excluding tax, and the consideration, inclusive of tax for the supply; or
 
-    - **(ii)** Where the amount of tax charged is the tax fraction of the consideration, the consideration for the supply and a statement that it includes a charge in respect of the tax.
+    - **(ii)** where the amount of tax charged is the tax fraction of the consideration, the consideration for the supply and a statement that it includes a charge in respect of the tax.
 
 - **(4)** Notwithstanding anything in subsection (3) of this section, where the consideration in money for a supply does not exceed $1,000 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare), a tax invoice shall contain the particulars specified in that subsection or the following particulars:
 
-  - **(a)** The words *tax invoice* in a prominent place:
+  - **(a)** the words *tax invoice* in a prominent place:
 
-  - **(b)** The name and registration number of the supplier:
+  - **(b)** the name and registration number of the supplier:
 
-  - **(c)** The date upon which the tax invoice is issued:
+  - **(c)** the date upon which the tax invoice is issued:
 
-  - **(d)** A description of the goods and services supplied:
+  - **(d)** a description of the goods and services supplied:
 
-  - **(e)** The consideration for the supply and a statement that it includes a charge in respect of tax:
+  - **(e)** the consideration for the supply and a statement that it includes a charge in respect of tax:
 
   Provided that this subsection shall not apply to a supply that is charged with tax pursuant to section 11, 11A, 11AB or 11B.
 
 - **(5)** Notwithstanding any other provision of this Act, a supplier shall not be required to provide a tax invoice if the consideration in money for a supply does not exceed $50 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare).
 
-- **(6)** Where the Commissioner is satisfied that there are or will be sufficient records available to establish the particulars of any supply or class of supplies, and that it would be impractical to require that a tax invoice be issued pursuant to this section, the Commissioner may determine that, subject to any conditions that the Commissioner may consider necessary,—
+- **(6)** Where the Commissioner is satisfied that there are or will be sufficient records available to establish the particulars of any supply or class of supplies, and that it would be impractical to require that a tax invoice be issued pursuant to this section, the Commissioner may determine that, subject to any conditions that the Commissioner may consider necessary,
 
-  - **(a)** Any one or more of the particulars specified in subsection (3) or subsection (4) of this section shall not be contained on a tax invoice; or
+  - **(a)** any one or more of the particulars specified in subsection (3) or subsection (4) of this section shall not be contained on a tax invoice; or
 
-  - **(b)** A tax invoice is not required to be issued.
+  - **(b)** a tax invoice is not required to be issued.
 
 - **(6A)** Any tax invoice issued pursuant to subsection (6)(a) of this section shall contain the words *modified tax invoice-IRD approved* in a prominent place.
 
 - **(7)** Notwithstanding anything in this section, where a supplier makes a supply, not being a taxable supply, of secondhand goods to a recipient, being a registered person, the recipient shall maintain sufficient records to enable the following particulars to be ascertained:
 
-  - **(a)** The name and address of the supplier:
+  - **(a)** the name and address of the supplier:
 
-  - **(b)** The date upon which the secondhand goods were acquired:
+  - **(b)** the date upon which the secondhand goods were acquired:
 
-  - **(c)** A description of the goods supplied:
+  - **(c)** a description of the goods supplied:
 
-  - **(d)** The quantity or volume of the goods supplied:
+  - **(d)** the quantity or volume of the goods supplied:
 
-  - **(e)** The consideration for the supply:
+  - **(e)** the consideration for the supply:
 
   Provided that this subsection shall not require that recipient to keep such records where the consideration in money for that supply does not exceed $50 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare).
 
-- **(8)** Where any amount of tax charged is required to be shown on any tax invoice, and that amount consists of any number of dollars and cents together with any fraction or part of a cent, that fraction or part of that cent,—
+- **(8)** Where any amount of tax charged is required to be shown on any tax invoice, and that amount consists of any number of dollars and cents together with any fraction or part of a cent, that fraction or part of that cent,
 
-  - **(a)** If less than or equal to half of that cent, may be disregarded for the purposes of this section:
+  - **(a)** if less than or equal to half of that cent, may be disregarded for the purposes of this section:
 
-  - **(b)** If in excess of half of that cent, shall be deemed for the purposes of this section to be an amount equal to one cent.
+  - **(b)** if in excess of half of that cent, shall be deemed for the purposes of this section to be an amount equal to one cent.
 
 - **(9)** Where approval has been granted by the Commissioner to issue tax invoices pursuant to subsection (2) of this section, that approval may be withdrawn at any time where the Commissioner is satisfied that the conditions of that approval have not been complied with.
 
