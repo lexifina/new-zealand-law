@@ -26,6 +26,7 @@
 | Dog Control and Hydatids Act 1982 |  |
 | Electoral Act 1956 |  |
 | Electoral Act 1993 | Sections 100, 101, 103, 104, 105, 106, 107, 108, 109, 211, and 212 |
+| Electricity Act 1992 | section 124 |
 | Financial Service Providers (Registration and Dispute Resolution) Act 2008 | Section 24 |
 | Fisheries Act 1996 | Sections 98, 124 |
 | Friendly Societies and Credit Unions Act 1982 | Sections 5, 40, and 130 |
@@ -56,7 +57,7 @@
 | Personal Property Securities Act 1999 | Sections 139 and 171 to 174 |
 | Pharmacy Act 1970 |  |
 | Physiotherapy Act 1949 |  |
-| Plumbers, Gasfitters, and Drainlayers Act 1976 | Section 20 |
+| Plumbers, Gasfitters, and Drainlayers Act 2006 | section 70 |
 | Psychologists Act 1981 |  |
 | Radiocommunications Act 1989 | Section 5, 6, and 28 |
 | Rating Powers Act 1988 |  |
@@ -73,6 +74,10 @@
 | Valuation of Land Act 1951 |  |
 | Veterinarians Act 2005 | Section 22 |
 | Wine Act 2003 | Sections 17, 47, and 73 |
+
+> Schedule 2 Part 1: amended, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
+
+> Schedule 2 Part 1: amended, on 1 April 2010, by section 43 of the Electricity Amendment Act 2006 (2006 No 70).
 
 > Schedule 2 Part 1 Animal Products Act 1999: inserted, on 1 November 1999, by section 8(1) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 

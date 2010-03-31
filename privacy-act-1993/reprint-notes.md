@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Privacy Act 1993.
-It incorporates all the amendments to the Act as at 1 December 2009.
+It incorporates all the amendments to the Act as at 1 April 2010.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order.
@@ -29,6 +29,8 @@ For more information about officialisation, please *see* Making online legislati
 Insolvency Amendment Act 2009 (2009 No 52): section 21(2)
 
 Privacy Amendment Act 2009
+
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): section 861
 
 Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97): section 81
 
@@ -55,6 +57,10 @@ Building Societies Amendment Act 2007 (2007 No 43): section 8(2)
 Sentencing Amendment Act 2007 (2007 No 27): section 58
 
 Immigration Advisers Licensing Act 2007 (2007 No 15): section 96
+
+Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): section 185
+
+Electricity Amendment Act 2006 (2006 No 70): section 43
 
 Insolvency Act 2006 (2006 No 55): section 445
 
