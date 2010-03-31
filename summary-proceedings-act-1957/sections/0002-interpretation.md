@@ -108,13 +108,13 @@
 
   - **(d)** Section 58 of the Civil Aviation Act 1990; or
 
-  - **(da)**
+  - **(da)** section 129 of the Plumbers, Gasfitters, and Drainlayers Act 2006; or
 
   - **(e)** Section 159 or section 159A of the Biosecurity Act 1993; or
 
   - **(f)** section 66 of the Dog Control Act 1996; or
 
-  - **(fa)**
+  - **(fa)** section 165B of the Electricity Act 1992; or
 
   - **(g)** section 139 of the Land Transport Act 1998; or
 
@@ -125,38 +125,6 @@
   - **(j)** section 357 of the Gambling Act 2003; or
 
   - **(k)** any provision of any other Act providing for the use of the infringement notice procedure under section 21
-
-> Infringement notice: this definition was inserted, as from 1 November 1987, by section 2(3) Summary Proceedings Amendment Act 1987 (1987 No 165).
-
-> Infringement notice: this definition was amended, as from 1 July 1991, by section 21 Weights and Measures Amendment Act 1991 (1991 No 9) by inserting or section 32A of the Weights and Measures Act 1987.
-
-> Infringement notice: this definition was amended, as from 1 September 1993, by section 2 Summary Proceedings Amendment Act 1993 (1993 No 47) by inserting or section 58 of the Civil Aviation Act 1990 or any provision of any other Act providing for the use of the infringement notice procedure under s 21 of this Act.
-
-> Infringement notice: this definition was amended, as from 1 October 1993, by section 168(1) Biosecurity Act 1993 (1993 No 95) by inserting or section 159 of the Biosecurity Act 1993.
-
-> Infringement notice: this definition was substituted, as from 1 July 1996, by section 79 Dog Control Act 1996 (1996 No 13).
-
-> Infringement notice: paragraph (ba) of this definition was inserted, as from 18 June 2007, by section 22(2) Financial Reporting Amendment Act 2006 (2006 No 64). *See* section 23(3) and (4) of that Act regarding the accounting periods to which amendments apply. *See* clause 2(1) Financial Reporting Amendment Act 2006 Commencement Order 2007 (SR 2007/110).
-
-> Infringement notice: paragraph (e) of this definition was substituted, as from 7 May 1999, by section 6 Biosecurity Amendment Act 1999 (1999 No 29).
-
-> Infringement notice: paragraph (f) of this definition was substituted, as from 9 October 2006, by section 4 Summary Proceedings Amendment Act 2006 (2006 No 13).
-
-> Infringement notice: paragraph (fa) of this definition was inserted, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110).
-
-> Infringement notice: a second paragraph (fa) of this definition was inserted, as from 9 September 1999, by section 87(1) Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-
-> Infringement notice: a third paragraph (fa) of this definition was inserted, as from 1 January 2000, by section 194 Animal Welfare Act (1999 No 142).
-
-> Infringement notice: the three paragraphs (fa) of this definition were repealed, as from 9 October 2006, by section 4 Summary Proceedings Amendment Act 2006 (2006 No 13).
-
-> Infringement notice: paragraph (fb) of this definition was inserted, as from 1 July 2004, by section 374 Gambling Act 2003 (2003 No 51). *See* sections 376 and 377 of that Act for the savings and transitional provisions. See clause 2(3) Gambling Act Commencement Order 2003 (SR 2003/384).
-
-> Infringement notice: paragraph (fb) of this definition was repealed, as from 9 October 2006, by section 4 Summary Proceedings Amendment Act 2006 (2006 No 13).
-
-> Infringement notice: paragraph (g) of this definition was substituted, as from 9 October 2006, by section 4 Summary Proceedings Amendment Act 2006 (2006 No 13).
-
-> Infringement notice: paragraphs (h) to (k) of this definition were inserted, as from 9 October 2006, by section 4 Summary Proceedings Amendment Act 2006 (2006 No 13).
 
   **Infringement offence** means any offence under any Act in respect of which a person may be issued with an infringement notice
 
@@ -195,3 +163,21 @@
 - Section 2(1) *committal for trial*: inserted, on 1 May 1981, by section 3 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
 - Section 2(1) *committal for trial*: amended, on 29 June 2009, by section 15 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 2(1) *constable*: substituted, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Infringement notice: this definition was inserted, as from 1 November 1987, by section 2(3) Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Infringement notice: this definition was amended, as from 1 July 1991, by section 21 Weights and Measures Amendment Act 1991 (1991 No 9) by inserting or section 32A of the Weights and Measures Act 1987.
+- Infringement notice: this definition was amended, as from 1 September 1993, by section 2 Summary Proceedings Amendment Act 1993 (1993 No 47) by inserting or section 58 of the Civil Aviation Act 1990 or any provision of any other Act providing for the use of the infringement notice procedure under s 21 of this Act.
+- Infringement notice: this definition was amended, as from 1 October 1993, by section 168(1) Biosecurity Act 1993 (1993 No 95) by inserting or section 159 of the Biosecurity Act 1993.
+- Infringement notice: this definition was substituted, as from 1 July 1996, by section 79 Dog Control Act 1996 (1996 No 13).
+- Infringement notice: paragraph (ba) of this definition was inserted, as from 18 June 2007, by section 22(2) Financial Reporting Amendment Act 2006 (2006 No 64). *See* section 23(3) and (4) of that Act regarding the accounting periods to which amendments apply. *See* clause 2(1) Financial Reporting Amendment Act 2006 Commencement Order 2007 (SR 2007/110).
+- Section 2(1) *infringement notice* paragraph (da): inserted, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
+- Infringement notice: paragraph (e) of this definition was substituted, as from 7 May 1999, by section 6 Biosecurity Amendment Act 1999 (1999 No 29).
+- Infringement notice: paragraph (f) of this definition was substituted, as from 9 October 2006, by section 4 Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 2(1) *infringement notice* paragraph (fa): inserted, on 1 April 2010, by section 43 of the Electricity Amendment Act 2006 (2006 No 70).
+- Infringement notice: paragraph (fa) of this definition was inserted, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110).
+- Infringement notice: a second paragraph (fa) of this definition was inserted, as from 9 September 1999, by section 87(1) Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Infringement notice: a third paragraph (fa) of this definition was inserted, as from 1 January 2000, by section 194 Animal Welfare Act (1999 No 142).
+- Infringement notice: the three paragraphs (fa) of this definition were repealed, as from 9 October 2006, by section 4 Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Infringement notice: paragraph (fb) of this definition was inserted, as from 1 July 2004, by section 374 Gambling Act 2003 (2003 No 51). *See* sections 376 and 377 of that Act for the savings and transitional provisions. See clause 2(3) Gambling Act Commencement Order 2003 (SR 2003/384).
+- Infringement notice: paragraph (fb) of this definition was repealed, as from 9 October 2006, by section 4 Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Infringement notice: paragraph (g) of this definition was substituted, as from 9 October 2006, by section 4 Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Infringement notice: paragraphs (h) to (k) of this definition were inserted, as from 9 October 2006, by section 4 Summary Proceedings Amendment Act 2006 (2006 No 13).

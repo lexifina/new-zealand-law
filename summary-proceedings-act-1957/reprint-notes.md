@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Summary Proceedings Act 1957.
-It incorporates all the amendments to the Act as at 1 December 2009.
+It incorporates all the amendments to the Act as at 1 April 2010.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order.
@@ -61,6 +61,10 @@ Health (Drinking Water) Amendment Act 2007 (2007 No 92): section 19
 Sentencing Amendment Act 2007 (2007 No 27): section 58
 
 Immigration Advisers Licensing Act 2007 (2007 No 15): section 97
+
+Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): section 185
+
+Electricity Amendment Act 2006 (2006 No 70): section 43
 
 Insolvency Act 2006 (2006 No 55): section 445
 
