@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Ombudsmen Act 1975.
-It incorporates all the amendments to the Act as at 14 January 2010.
+It incorporates all the amendments to the Act as at 1 April 2010.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order.
@@ -47,3 +47,5 @@ Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): section 26
 State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330): clause 4
 
 State-Owned Enterprises (Asure New Zealand Limited) Order 2007 (SR 2007/273): clause 3
+
+Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): section 185

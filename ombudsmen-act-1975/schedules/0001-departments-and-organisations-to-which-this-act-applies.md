@@ -466,6 +466,8 @@ The Parliamentary Service
 
 Pharmaceutical Management Agency
 
+Plumbers, Gasfitters, and Drainlayers Board
+
 The Police
 
 Privacy Commissioner
@@ -527,6 +529,8 @@ Veterans' Affairs New Zealand
 The Vice-Chancellors Committee.
 
 Te Waka Toi
+
+> Schedule 1 Part 2: amended, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 
 > Schedule 1 Part 2: amended, on 14 January 2010, by clause 3 of the Ombudsmen Act (Schedule 1) Order (No 2) 2009 (SR 2009/399).
 
