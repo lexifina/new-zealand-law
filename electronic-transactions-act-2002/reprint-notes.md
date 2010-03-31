@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Electronic Transactions Act 2002.
-The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 April 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -86,6 +86,8 @@ Court Martial Act 2007 (2007 No 101): section 87
 Court Martial Appeals Amendment Act 2007 (2007 No 99): section 35
 
 Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98): section 81
+
+Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): section 185
 
 Public Records Act 2005 (2005 No 40): section 67(1)
 

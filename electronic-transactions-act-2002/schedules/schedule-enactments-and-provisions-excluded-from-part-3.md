@@ -200,7 +200,7 @@ Provisions of enactments relating to the practice or procedure of any of the fol
 
 - **(28)**
 
-- **(29)** the Plumbers, Gasfitters, and Drainlayers Board constituted under the Plumbers, Gasfitters, and Drainlayers Act 1976:
+- **(29)** the Plumbers, Gasfitters, and Drainlayers Board continued under the Plumbers, Gasfitters, and Drainlayers Act 2006:
 
 - **(30)** the Psychologists Board continued by, and Complaints Assessment Committees established under, the Psychologists Act 1981.
 
@@ -235,3 +235,5 @@ Provisions of enactments relating to the practice or procedure of any of the fol
 > Schedule Part 4 item (27): repealed, on 6 June 2008, by clause 6(3) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 
 > Schedule Part 4 item (28): repealed, on 6 June 2008, by clause 6(3) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+
+> Schedule Part 4 item (29): amended, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
