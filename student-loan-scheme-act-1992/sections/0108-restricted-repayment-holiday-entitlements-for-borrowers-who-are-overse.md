@@ -1,4 +1,4 @@
-# Section 108: Restricted repayment holiday entitlements for borrowers who are overseas based on 1 April 2007 and do not comply with amnesty conditions
+# Section 108: Restricted repayment holiday entitlements for borrowers who are overseas based on 1 April 2007 and do not comply with amnesty conditions
 
 - **(1)** This section applies to a borrower who—
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 108: inserted, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 108: added, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

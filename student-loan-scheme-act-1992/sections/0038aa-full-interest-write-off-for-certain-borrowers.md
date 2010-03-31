@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 38AA: inserted, on 22 December 2005, by section 7 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 38AA: inserted, on 22 December 2005, by section 7 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 - Section 38AA(1)(b): amended, on 7 March 2010, by section 8 of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).

@@ -10,7 +10,4 @@
 
 ## History
 
-- Section 92(2): repealed, on 1 April 1993, by section 3(2)(d) of the Inland Revenue Department Amendment Act 1993 (1993 No 11).
-- Section 92(3): repealed, on 1 April 1993, by section 3(2)(d) of the Inland Revenue Department Amendment Act 1993 (1993 No 11).
-- Section 92: repealed, on 1 April 1995, by section YB 3(1) of the Income Tax Act 1994 (1994 No 164).
-- Section 92: inserted, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 92: substituted, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

@@ -12,4 +12,4 @@
 
 ## History
 
-- Part 3 (comprising sections 31 to 36): substituted, by a new Part 3 (comprising sections 31 to 36B), on 1 April 2007, by section 10 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 36B: inserted, on 1 April 2007, by section 10 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

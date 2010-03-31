@@ -14,8 +14,8 @@
 
   because the other person has a student loan.
 
-- **(2)** In a prosecution for an offence against subsection (1) of this section, it is not necessary for the prosecutor to prove the reasons for the defendant's action, but it is a defence to the prosecution if the defendant proves, on the balance of probabilities, that the action was not motivated (either in whole or in part) by a reason specified in that subsection.
+- **(2)** In a prosecution for an offence against subsection (1), it is not necessary for the prosecutor to prove the reasons for the defendant's action, but it is a defence to the prosecution if the defendant proves, on the balance of probabilities, that the action was not motivated (either in whole or in part) by a reason specified in that subsection.
 
-- **(3)** Every person who commits an offence against subsection (1) of this section shall be liable to a fine not exceeding $2,000.
+- **(3)** Every person who commits an offence against subsection (1) shall be liable to a fine not exceeding $2,000.
 
-- **(4)** Where an employer is convicted of an offence against subsection (1) of this section, the Court may order the payment of compensation to the person for loss or damage suffered as a result of the offence.
+- **(4)** Where an employer is convicted of an offence against subsection (1), the court may order the payment of compensation to the person for loss or damage suffered as a result of the offence.

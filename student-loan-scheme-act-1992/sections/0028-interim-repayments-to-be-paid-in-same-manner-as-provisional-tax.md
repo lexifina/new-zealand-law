@@ -14,7 +14,7 @@
 
   and every periodic payer shall comply with the requirements of that Part to the extent to which the Part applies by virtue of this section.
 
-- **(3)** Notwithstanding subsection (1) of this section,—
+- **(3)** Notwithstanding subsection (1),—
 
   - **(a)** sections RC 3 and RC 5(2) of the Income Tax Act 2007 and section LB 2 of that Act (which provides that provisional tax is to be credited against a taxpayer's income tax liability) shall not apply to any amount of interim repayments; and
 
@@ -22,7 +22,7 @@
 
     - **(i)** shall apply only where the periodic payer's residual repayment obligation for the second preceding tax year exceeds $1,000; and
 
-    - **(ii)** Shall apply as if, where the return for the immediately preceding tax year, or an estimate of the residual repayment obligation, is not furnished by the due date for payment of the third instalment, the periodic payer is deemed to have furnished a statement showing an estimate of the residual repayment obligation for that tax year equal to the amount of any interim repayments paid by the periodic payer on or before that date; and
+    - **(ii)** shall apply as if, where the return for the immediately preceding tax year, or an estimate of the residual repayment obligation, is not furnished by the due date for payment of the third instalment, the periodic payer is deemed to have furnished a statement showing an estimate of the residual repayment obligation for that tax year equal to the amount of any interim repayments paid by the periodic payer on or before that date; and
 
   - **(c)** section RC 8 of the Income Tax Act 2007 (under which a provisional taxpayer may use the GST ratio method to determine an amount of provisional tax payable) shall not apply to any amount of interim payments; and
 
@@ -34,28 +34,22 @@
 
 ## History
 
-- Section 28: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 28(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 28(2): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 28(2): amended by section 2(1)(a) of the Student Loan Scheme Amendment Act 1997 (1997 No 79).
-- Section 28(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 28(3): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 28(3)(a): substituted, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 28(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 28(3)(a): amended, on 1 October 2007, by section 300(1)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 28(3)(a): amended by section 2(1)(b) of the Student Loan Scheme Amendment Act 1997 (1997 No 79).
-- Section 28(3)(a): amended by section 2(1)(c) of the Student Loan Scheme Amendment Act 1997 (1997 No 79).
-- Section 28(3)(a): amended, by section 256(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 28(3)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 28(3)(b): amended, on 1 October 2007, by section 300(1)(b)(i) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 28(3)(b): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 28(3)(b): amended by section 2(1)(d) of the Student Loan Scheme Amendment Act 1997 (1997 No 79).
-- Section 28(3)(b)(ii): amended, on 1 October 2007, by section 300(1)(b)(ii) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 28(3)(c): added, on 1 October 2007, by section 300(1)(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 28(3)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 28(3)(d): added, on 1 October 2007, by section 300(1)(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 28(3)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 28(3)(e): added, on 1 October 2007, by section 300(1)(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 28(3)(e): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 28(3)(f): added, on 1 October 2007, by section 300(1)(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 28(3)(f): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 28(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 28(2): amended, on 23 September 1997 (applying to the 1998–99 and subsequent income years), by section 2(1)(a) of the Student Loan Scheme Amendment Act 1997 (1997 No 79).
+- Section 28(2): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 28(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 28(3)(a): substituted, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 28(3)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 28(3)(a): amended, on 24 October 2001 (applying to the 2002–03 and subsequent income years), by section 256(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 28(3)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 28(3)(b)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 28(3)(b)(ii): amended, on 1 October 2007 (applying for student loan repayment obligations relating to the 2008–09 and subsequent tax years), by section 300(1)(b)(ii) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 28(3)(b)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 28(3)(c): added, on 1 October 2007 (applying for student loan repayment obligations relating to the 2008–09 and subsequent tax years), by section 300(1)(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 28(3)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 28(3)(d): added, on 1 October 2007 (applying for student loan repayment obligations relating to the 2008–09 and subsequent tax years), by section 300(1)(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 28(3)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 28(3)(e): added, on 1 October 2007 (applying for student loan repayment obligations relating to the 2008–09 and subsequent tax years), by section 300(1)(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 28(3)(e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 28(3)(f): added, on 1 October 2007 (applying for student loan repayment obligations relating to the 2008–09 and subsequent tax years), by section 300(1)(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 28(3)(f): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

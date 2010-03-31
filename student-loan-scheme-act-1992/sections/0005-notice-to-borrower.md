@@ -8,12 +8,12 @@
 
   - **(c)** specifying the amount of the borrower's loan balance and the date as at which it is calculated; and
 
-  - **(d)** Notifying the borrower of the rights of objection conferred on the borrower by sections 6 and 8 of this Act.
+  - **(d)** notifying the borrower of the rights of objection conferred on the borrower by sections 6 and 8.
 
-- **(2)** Where the loan balance is calculated as at the 31st day of December in any year,—
+- **(2)** Where the loan balance is calculated as at 31 December in any year,—
 
-  - **(a)** the notice required by subsection (1) of this section shall be given to the borrower not later than the 25th day of January in the following year; and
+  - **(a)** the notice required by subsection (1) shall be given to the borrower not later than 25 January in the following year; and
 
-  - **(b)** the date on which it is proposed that the transfer take effect shall not be earlier than the 28th day of February in the following year.
+  - **(b)** the date on which it is proposed that the transfer take effect shall not be earlier than 28 February in the following year.
 
-- **(3)** Where the loan balance is calculated as at a date other than the 31st day of December in any year, the notice required by subsection (1) of this section shall be given to the borrower at least one month before the date on which it is proposed that the transfer take effect.
+- **(3)** Where the loan balance is calculated as at a date other than 31 December in any year, the notice required by subsection (1) shall be given to the borrower at least 1 month before the date on which it is proposed that the transfer take effect.

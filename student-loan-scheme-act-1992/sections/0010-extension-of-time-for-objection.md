@@ -2,12 +2,12 @@
 
 The chief executive may extend—
 
-- **(a)** the time allowed under section 6(2) or section 6(3) of this Act for delivering or posting a notice of objection under section 6(1) of this Act; or
+- **(a)** the time allowed under section 6(2) or section 6(3) for delivering or posting a notice of objection under section 6(1); or
 
-- **(b)** the time allowed under section 8(2) of this Act for delivering or posting a notice of objection under section 8(1) of this Act; or
+- **(b)** the time allowed under section 8(2) for delivering or posting a notice of objection under section 8(1); or
 
 - **(c)** both.
 
 ## History
 
-- Section 10: amended, on 19 September 2000, by section 6 of the Student Loan Scheme Amendment Act 2000 (2000 No 33).
+- Section 10: amended, on 19 September 2000, by section 6 of the Student Loan Scheme Amendment Act 2000 (2000 No 33).

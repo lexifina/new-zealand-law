@@ -10,7 +10,7 @@
 
 ## History
 
-- Section 43(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 43(2): amended, on 1 October 1996, by section 5 of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
-- Section 43(3): inserted, on 28 March 2007, by section 18 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Section 43(4): inserted, on 28 March 2007, by section 18 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 43(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 43(2): amended, on 1 October 1996, by section 5(1) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 43(3): added, on 28 March 2007, by section 18 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 43(4): added, on 28 March 2007, by section 18 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

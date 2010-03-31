@@ -14,9 +14,9 @@
 
     that shall apply in respect of any tax year or years:
 
-  - **(ab)** specifying a formula or methodology, and other requirements, in accordance with which the total interest rate must be set or reset for the purposes of this Act:
+  - **(ab)**
 
-  - **(ac)** determining, in accordance with the formula or methodology and requirements specified under paragraph (ab), the total interest rate that is to apply in respect of any tax year
+  - **(ac)**
 
   - **(b)**
 
@@ -38,18 +38,14 @@
 
 ## History
 
-- Section 87(1)(a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 87(1)(a)(ii): repealed, on 22 December 2005, by section 16(1) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
-- Section 87(1)(a)(iii): repealed, on 22 December 2005, by section 16(1) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
-- Section 87(1)(ab): substituted, on 1 April 2008, by section 37(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Section 87(1)(ac): substituted, on 1 April 2008, by section 37(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 87(1)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 87(1)(a)(ii): repealed, on 22 December 2005, by section 16(1) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 87(1)(a)(iii): repealed, on 22 December 2005, by section 16(1) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 87(1)(ab): repealed, on 1 April 2010, by section 26(1) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 87(1)(ac): repealed, on 1 April 2010, by section 26(1) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 - Section 87(1)(b): repealed, on 7 March 2010, by section 26(2) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
-- Section 87(1)(ba): inserted by section 12(1) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
 - Section 87(1)(ba): repealed, on 1 April 2007, by section 37(2) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 87(1)(bb): inserted, on 22 December 2005, by section 16(3) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 - Section 87(2): repealed, on 22 December 2005, by section 16(4) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 - Section 87(3): repealed, on 22 December 2005, by section 16(4) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 - Section 87(4): amended, on 7 March 2010, by section 26(3) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
-- Section 87(4): amended, on 1 April 2007, by section 37(3) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Section 87(4): amended, on 22 December 2005, by section 16(5) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
-- Section 87(4): amended on 15 December 2000 by section 12(2) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96).

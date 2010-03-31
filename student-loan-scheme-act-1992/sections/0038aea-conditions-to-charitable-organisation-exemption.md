@@ -14,6 +14,6 @@ An applicant under section 38AE(1)(b) must—
 
 ## History
 
-- Section 38AEA: inserted, on 1 April 2007, by section 13 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38AEA: inserted, on 1 April 2007, by section 13 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 38AEA(a)(ii): amended, on 7 March 2010, by section 11 of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 - Section 38AEA(a)(iii): amended, on 7 March 2010, by section 11 of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).

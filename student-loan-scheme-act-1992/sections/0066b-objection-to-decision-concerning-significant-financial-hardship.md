@@ -4,4 +4,4 @@ A borrower may challenge a decision by the Commissioner under section 57D not to
 
 ## History
 
-- Section 66B: inserted, on 22 December 2005, by section 14 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 66B: inserted, on 22 December 2005, by section 14 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).

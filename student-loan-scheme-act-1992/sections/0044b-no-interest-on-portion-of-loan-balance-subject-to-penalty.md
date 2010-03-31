@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 44B: inserted, on 28 March 2007, by section 20 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 44B: inserted, on 28 March 2007, by section 20 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

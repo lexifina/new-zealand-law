@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 2A: inserted, on 17 May 2006, by section 59(1) of the Education Amendment Act 2006 (2006 No 19). *See* section 59(2) of that Act as to TeachNZ scholarships entered into before 17 May 2006.
+- Section 2A: inserted, on 17 May 2006, by section 59(1) of the Education Amendment Act 2006 (2006 No 19).

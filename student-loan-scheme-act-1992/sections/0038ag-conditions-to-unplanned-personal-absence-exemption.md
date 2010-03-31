@@ -14,4 +14,4 @@ An applicant under section 38AE(1)(d) must—
 
 ## History
 
-- Section 38AG: inserted, on 22 December 2005, by section 7 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 38AG: inserted, on 22 December 2005, by section 7 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).

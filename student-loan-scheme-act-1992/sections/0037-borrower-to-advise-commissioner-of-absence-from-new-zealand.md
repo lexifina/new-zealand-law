@@ -10,7 +10,7 @@
 
     - **(iii)** the name and address of a person in New Zealand empowered to act for the borrower; and
 
-  - **(b)** Any information that the Commissioner reasonably requires in order to determine the borrower's overseas based repayment obligation (if any); and
+  - **(b)** any information that the Commissioner reasonably requires in order to determine the borrower's overseas based repayment obligation (if any); and
 
   - **(c)** any information that the Commissioner reasonably requires in order to determine whether the borrower is entitled to the full interest write-off set out in section 38AK.
 
@@ -20,10 +20,10 @@
 
 ## History
 
-- Section 37(1): amended, on 22 December 2005, by section 4(1) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
-- Section 37(1): amended, on 1 April 2007, by section 11(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Section 37(1)(b): amended, on 1 April 2007, by section 11(2) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Section 37(1)(c): inserted, on 22 December 2005, by section 4(1) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
-- Section 37(2): substituted, on 22 December 2005, by section 4(2) of the Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* sections 17 and 18 of that Act as to the transitional provisions.
-- Section 32(2): amended, on 1 April 2007, by section 11(3) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Section 32(3): repealed, on 22 December 2005, by section 4(2) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 37(1): amended, on 1 April 2007, by section 11(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 37(1)(b): amended, on 1 April 2007, by section 11(2) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 37(1)(b): amended, on 22 December 2005, by section 4(1) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 37(1)(c): added, on 22 December 2005, by section 4(1) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 37(2): substituted, on 22 December 2005, by section 4(2) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 37(2): amended, on 1 April 2007, by section 11(3) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 37(3): repealed, on 22 December 2005, by section 4(2) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).

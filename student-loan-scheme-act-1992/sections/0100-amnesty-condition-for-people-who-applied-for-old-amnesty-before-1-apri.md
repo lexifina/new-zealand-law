@@ -8,7 +8,4 @@ The amnesty condition for a borrower referred to in section 93(1)(a)(ii) is that
 
 ## History
 
-- The heading to section 100: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 100 was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting tax year for income year in both places they appear.
-- Section 100: repealed, on 1 April 2007, by section 39(2) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Section 100: inserted, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 100: substituted, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

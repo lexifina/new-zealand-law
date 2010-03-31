@@ -4,4 +4,4 @@ The Commissioner must apply this Act to borrowers to whom sections 93 to 105 app
 
 ## History
 
-- Section 105: inserted, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 105: added, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

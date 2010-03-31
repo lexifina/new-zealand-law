@@ -16,7 +16,7 @@ A borrower may challenge a decision by the Commissioner—
 
   - **(i)** not fair and reasonable; or
 
-  - **(ii)** erroneous.
+  - **(ii)** erroneous:
 
 - **(e)** not to reduce the amount of interest calculated on an eligible borrower's loan balance under section 38AL, on the ground that that decision was not fair and reasonable:
 
@@ -28,9 +28,10 @@ A borrower may challenge a decision by the Commissioner—
 
 ## History
 
-- Section 65A: inserted, on 22 December 2005, by section 13 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 65A: inserted, on 22 December 2005, by section 13 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 - Section 65A(a): amended, on 7 March 2010, by section 25(1) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 - Section 65A(b): amended, on 7 March 2010, by section 25(2) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 - Section 65A(c): amended, on 7 March 2010, by section 25(3) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 - Section 65A(d): amended, on 7 March 2010, by section 25(4) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
-- Section 65A(e): inserted, on 28 March 2007, by section 34 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 65A(e): added, on 28 March 2007, by section 34 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 65A(f): added, on 28 March 2007, by section 34 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

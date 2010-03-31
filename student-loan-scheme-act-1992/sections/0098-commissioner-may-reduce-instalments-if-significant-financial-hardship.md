@@ -4,6 +4,4 @@ The Commissioner may reduce any instalment to be paid by a borrower under any of
 
 ## History
 
-- Section 98: substituted, on 1 April 1993, by section 7 of the Student Loan Scheme Amendment Act 1993 (1993 No 12).
-- Section 98: repealed, on 1 April 2007, by section 39(2) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Section 98: inserted, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 98: substituted, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

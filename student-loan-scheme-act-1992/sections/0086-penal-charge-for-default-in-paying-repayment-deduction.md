@@ -4,5 +4,4 @@
 
 ## History
 
-- Section 86(1): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164) amended, by the same provision.
-- Section 86: repealed, on 1 April 1997, by section 22 of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 86: repealed, on 26 July 1996 (applying with respect to the 1997–98 income year and subsequent years), by section 22(1) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).

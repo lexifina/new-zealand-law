@@ -20,8 +20,8 @@
 
 - **(5)** However, the Commissioner may require an application to be made in writing.
 
-- **(6)** If the Commissioner grants a borrower's application for a full repayment holiday, that borrower is entitled to a repayment holiday of up to 3 years, and sections 31 to 36B apply accordingly, with all necessary modifications.
+- **(6)** If the Commissioner grants a borrower's application for a full repayment holiday, that borrower is entitled to a repayment holiday of up to 3 years, and sections 31 to 36B apply accordingly, with all necessary modifications.
 
 ## History
 
-- Section 110: inserted, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 110: added, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

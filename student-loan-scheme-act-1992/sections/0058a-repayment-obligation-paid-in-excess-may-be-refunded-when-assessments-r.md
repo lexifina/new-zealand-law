@@ -10,7 +10,7 @@
 
   - **(a)** the Commissioner must notify the relevant borrower of the amount of the difference in assessment amounts; and
 
-  - **(b)** the borrower may request the Commissioner, within 6 months of the date on which the Commissioner issued the notice, to refund the whole or part of the portion of the repayment obligation that is the difference in assessment amounts.
+  - **(b)** the borrower may request the Commissioner, within 6 months of the date on which the Commissioner issued the notice, to refund the whole or part of the portion of the repayment obligation that is the difference in assessment amounts.
 
 - **(3)** A refund that is made under this section must be made in the manner required under section 184A of the Tax Administration Act 1994.
 
@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 58A: inserted, on 22 December 2005, by section 12 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
-- Section 58A(1): amended, on 28 March 2007, by section 29 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 58A: inserted, on 22 December 2005, by section 12 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 58A(1): amended, on 28 March 2007, by section 29 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

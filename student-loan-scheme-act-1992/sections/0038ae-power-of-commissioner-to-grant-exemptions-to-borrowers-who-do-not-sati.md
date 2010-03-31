@@ -24,9 +24,9 @@
 
 - **(3)** The Commissioner may grant an exemption—
 
-  - **(a)** under subsection (1)(b) in respect of any 1 borrower for a maximum aggregate period of up to 24 months; and
+  - **(a)** under subsection (1)(b) in respect of any one borrower for a maximum aggregate period of up to 24 months; and
 
-  - **(b)** under subsection (1)(f) in respect of any 1 borrower whose partner was personally absent from New Zealand because the partner was working as a volunteer or for token payment for a charity, for a maximum aggregate period of up to 24 months.
+  - **(b)** under subsection (1)(f) in respect of any one borrower whose partner was personally absent from New Zealand because the partner was working as a volunteer or for token payment for a charity, for a maximum aggregate period of up to 24 months.
 
 - **(3A)** The conditions in section 38AEA apply to subsection (1)(b).
 
@@ -40,13 +40,13 @@
 
 - **(7A)** The conditions in section 38AIA apply to subsection (1)(g).
 
-- **(8)** A borrower who applies to the Commissioner under this section must supply the Commissioner with all information, and in the manner, that the Commissioner may reasonably require in order to establish whether 1 of the grounds for the grant of an exemption in subsection (1)(a) to (g) applies.
+- **(8)** A borrower who applies to the Commissioner under this section must supply the Commissioner with all information, and in the manner, that the Commissioner may reasonably require in order to establish whether one of the grounds for the grant of an exemption in subsection (1)(a) to (g) applies.
 
 - **(9)** Subsections (1)(g) and (7A) apply with effect from 31 March 2009.
 
 ## History
 
-- Section 38AE: inserted, on 22 December 2005, by section 7 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 38AE: inserted, on 22 December 2005, by section 7 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 - Section 38AE(1)(b): amended, on 7 March 2010, by section 10(1) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 - Section 38AE(1)(f): amended, on 7 March 2010, by section 10(2) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 - Section 38AE(1)(g): added, on 7 March 2010, by section 10(2) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).

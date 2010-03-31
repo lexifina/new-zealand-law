@@ -12,15 +12,15 @@
 
 - **(1B)** However, the Commissioner may require an application for relief to be made in writing.
 
-- **(2)** The payment of the penalty, in whole or in part, shall not preclude the Commissioner from granting relief from that penalty in accordance with subsection (1) of this section.
+- **(2)** The payment of the penalty, in whole or in part, shall not preclude the Commissioner from granting relief from that penalty in accordance with subsection (1).
 
-- **(3)** If the amount of any penalty is reduced, the Commissioner shall apply any amount overpaid in accordance with section 56 or section 57 of this Act.
+- **(3)** If the amount of any penalty is reduced, the Commissioner shall apply any amount overpaid in accordance with section 56 or section 57.
 
 - **(4)** This section applies only to borrowers' obligations under this Act.
 
 ## History
 
-- Section 53(1): amended, on 28 March 2007, by section 26(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Section 53(1A): inserted, on 28 March 2007, by section 26(2) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Section 53(B): inserted, on 28 March 2007, by section 26(2) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Section 53(4): inserted, on 1 April 1997, by section 8 of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 53(1): amended, on 28 March 2007, by section 26(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 53(1A): inserted, on 28 March 2007, by section 26(2) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 53(1B): inserted, on 28 March 2007, by section 26(2) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 53(4): added, on 1 April 1997, by section 8 of the Student Loan Scheme Amendment Act 1996 (1996 No 63).

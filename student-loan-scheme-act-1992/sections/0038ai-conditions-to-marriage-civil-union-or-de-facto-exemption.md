@@ -24,6 +24,6 @@ An applicant under section 38AE(1)(f) must—
 
 ## History
 
-- Section 38AI: inserted, on 22 December 2005, by section 7 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 38AI: inserted, on 22 December 2005, by section 7 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 - Section 38AI(d)(iii): amended, on 7 March 2010, by section 12 of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 - Section 38AI(d)(iv): added, on 7 March 2010, by section 12 of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).

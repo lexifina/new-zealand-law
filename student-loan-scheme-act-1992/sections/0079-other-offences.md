@@ -12,11 +12,11 @@
 
   - **(e)** aids, abets, incites, or conspires with any borrower to commit any offence against this Act.
 
-- **(2)** Every person who commits an offence against subsection (1) of this section shall,—
+- **(2)** Every person who commits an offence against subsection (1) shall,—
 
-  - **(a)** on the first occasion on which the person is convicted of any such offence or more than one such offence, be liable, in respect of that offence or, as the case may be, each of those offences, to a fine not exceeding $15,000:
+  - **(a)** on the first occasion on which the person is convicted of any such offence or more than 1 such offence, be liable, in respect of that offence or, as the case may be, each of those offences, to a fine not exceeding $15,000:
 
-  - **(b)** on every occasion, other than the occasion referred to in paragraph (a) of this subsection, on which the person is convicted of any such offence or more than one such offence, be liable, in respect of that offence or, as the case may be, each of those offences, to a fine not exceeding $25,000.
+  - **(b)** on every occasion, other than the occasion referred to in paragraph (a), on which the person is convicted of any such offence or more than 1 such offence, be liable, in respect of that offence or, as the case may be, each of those offences, to a fine not exceeding $25,000.
 
 - **(3)** Every person commits an offence against this Act who—
 
@@ -30,27 +30,24 @@
 
   - **(e)**
 
-- **(4)** Every person who commits an offence against subsection (3) of this section shall,—
+- **(4)** Every person who commits an offence against subsection (3) shall,—
 
-  - **(a)** on the first occasion on which the person is convicted of any such offence or more than one such offence, be liable, in respect of that offence or, as the case may be, each of those offences, to a fine not exceeding $2,000:
+  - **(a)** on the first occasion on which the person is convicted of any such offence or more than 1 such offence, be liable, in respect of that offence or, as the case may be, each of those offences, to a fine not exceeding $2,000:
 
-  - **(b)** on the second occasion on which the person is convicted of any such offence or more than one such offence, be liable, in respect of that offence or, as the case may be, each of those offences, to a fine not exceeding $4,000:
+  - **(b)** on the second occasion on which the person is convicted of any such offence or more than 1 such offence, be liable, in respect of that offence or, as the case may be, each of those offences, to a fine not exceeding $4,000:
 
-  - **(c)** on every occasion, other than the occasions referred to in paragraphs (a) and (b) of this subsection, on which the person is convicted of any such offence or more than one such offence, be liable, in respect of that offence or, as the case may be, each of those offences, to a fine not exceeding $6,000.
+  - **(c)** on every occasion, other than the occasions referred to in paragraphs (a) and (b), on which the person is convicted of any such offence or more than 1 such offence, be liable, in respect of that offence or, as the case may be, each of those offences, to a fine not exceeding $6,000.
 
 ## History
 
-- Section 79(1)(a): amended, on 1 April 1997, by section 20(1)(a) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
-- Section 79(1)(b): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 79(1)(b): repealed, on 1 April 1997, by section 20(1)(b) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
-- Section 79(1)(c): repealed, on 1 April 1997, by section 20(1)(b) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
-- Section 79(1)(d): amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section 157 of the Tax Administration Act 1994 for the words section 400 of the Income Tax Act 1976.
-- Section 79(1)(d): repealed, on 1 April 1997, by section 20(1)(b) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
-- Section 79(1)(e): amended, on 1 April 1997, by section 20(1)(c) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
-- Section 79(3)(a): amended, on 1 April 1997, by section 20(2)(a) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
-- Section 79(3)(b): amended, on 1 April 1997, by section 20(2)(b) of Student Loan Scheme Amendment Act 1996 (1996 No 63).
-- Section 79(3)(c): amended, on 1 April 1997, by section 20(2)(d) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
-- Section 79(3)(d): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 79(3)(d): repealed, on 1 April 1997, by section 20(2)(e) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
-- Section 79(3)(e): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 79(3)(e): repealed, on 1 April 1997, by section 20(2)(e) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(1)(a): amended, on 26 July 1996 (applying with respect to the 1997–98 income year and subsequent years), by section 20(1)(a) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(1)(b): repealed, on 26 July 1996 (applying with respect to the 1997–98 income year and subsequent years), by section 20(1)(b) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(1)(c): repealed, on 26 July 1996 (applying with respect to the 1997–98 income year and subsequent years), by section 20(1)(b) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(1)(d): repealed, on 26 July 1996 (applying with respect to the 1997–98 income year and subsequent years), by section 20(1)(b) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(1)(e): amended, on 26 July 1996 (applying with respect to the 1997–98 income year and subsequent years), by section 20(1)(c) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(3)(a): amended, on 26 July 1996 (applying with respect to the 1997–98 income year and subsequent years), by section 20(2)(a) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(3)(b): amended, on 26 July 1996 (applying with respect to the 1997–98 income year and subsequent years), by section 20(2)(b) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(3)(b): amended, on 26 July 1996 (applying with respect to the 1997–98 income year and subsequent years), by section 20(2)(c) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(3)(c): amended, on 26 July 1996 (applying with respect to the 1997–98 income year and subsequent years), by section 20(2)(d) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(3)(d): repealed, on 26 July 1996 (applying with respect to the 1997–98 income year and subsequent years), by section 20(2)(e) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(3)(e): repealed, on 26 July 1996 (applying with respect to the 1997–98 income year and subsequent years), by section 20(2)(e) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).

@@ -1,6 +1,6 @@
 # Section 62A: Disclosure of information for information matching purposes
 
-- **(1)** The purpose of this section is to facilitate the exchange of information between the Department and the New Zealand Customs Service for the purpose of establishing an information matching programme to assist the Commissioner to verify—
+- **(1)** The purpose of this section is to facilitate the exchange of information between the department and the New Zealand Customs Service for the purpose of establishing an information matching programme to assist the Commissioner to verify—
 
   - **(a)** borrowers' entitlements to a full interest write-off under section 38AA:
 
@@ -8,7 +8,7 @@
 
   - **(c)** whether borrowers are resident or non-resident for the purposes of this Act.
 
-- **(2)** For the purpose of this section, the Commissioner may provide to the chief executive of the New Zealand Customs Service any of the following information that is held by the Department:
+- **(2)** For the purpose of this section, the Commissioner may provide to the chief executive of the New Zealand Customs Service any of the following information that is held by the department:
 
   - **(a)** a borrower's name or any other name by which a borrower is known:
 
@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 62A: inserted, on 28 March 2007, by section 33 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 62A: inserted, on 28 March 2007, by section 33 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

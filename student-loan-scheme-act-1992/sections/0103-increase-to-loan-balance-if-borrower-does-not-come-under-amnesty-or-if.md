@@ -4,8 +4,8 @@
 
 - **(2)** However, if the Commissioner considers that the amount in subsection (1) would have been more than the late payment penalties, the Commissioner may reduce the amount in subsection (1) to such an amount as the Commissioner considers to be fair and reasonable.
 
-- **(3)** If the borrower fails to comply with the relevant amnesty conditions, the borrower's loan balance is increased, on 31 March following the breach, by an amount equivalent to the lesser of the amounts in subsections (1) and (2) but reduced in proportion to the degree of the breach.
+- **(3)** If the borrower fails to comply with the relevant amnesty conditions, the borrower's loan balance is increased, on 31 March following the breach, by an amount equivalent to the lesser of the amounts in subsections (1) and (2) but reduced in proportion to the degree of the breach.
 
 ## History
 
-- Section 103: inserted, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 103: added, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

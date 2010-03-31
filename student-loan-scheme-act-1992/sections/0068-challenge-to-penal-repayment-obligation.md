@@ -1,6 +1,6 @@
 # Section 68: Challenge to penal repayment obligation
 
-- **(1)** Any borrower who is assessed under section 85 of this Act with a penal repayment obligation may,—
+- **(1)** Any borrower who is assessed under section 85 with a penal repayment obligation may,—
 
   - **(a)** on the ground the borrower is not chargeable with the amounts so assessed; or
 
@@ -12,8 +12,8 @@
 
   challenge the assessment.
 
-- **(2)** A challenge may be made under subsection (1) of this section notwithstanding that the amount of the assessment is not in excess of treble the amount of the deficient repayment obligation.
+- **(2)** A challenge may be made under subsection (1) notwithstanding that the amount of the assessment is not in excess of treble the amount of the deficient repayment obligation.
 
 ## History
 
-- Section 68: substituted, on 1 October 1996, by section 14 Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 68: substituted, on 1 October 1996, by section 14(1) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).

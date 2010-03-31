@@ -26,9 +26,9 @@
 
   where—
 
-  - **(x)** is the number of days in the tax year during which the borrower was overseas based
+  - **(x)** = the number of days in the tax year during which the borrower was overseas based
 
-  - **(y)** is 1 of the following:
+  - **(y)** = one of the following:
 
     - **(a)** $1,000, if the borrower's loan balance is $15,000 or less; or
 
@@ -38,10 +38,8 @@
 
 - **(6)** If subsection (3) applies to a borrower's loan balance, subsections (4) and (5) do not apply.
 
-- **(7)** For the purposes of this section, the amount of a borrower's loan balance is the amount of the loan balance as at the date on which this section first applies to that borrower and then (subject to section 36A) as at 31 March in each year after that date, and includes any interest compounded as at that day.
+- **(7)** For the purposes of this section, the amount of a borrower's loan balance is the amount of the loan balance as at the date on which this section first applies to that borrower and then (subject to section 36A) as at 31 March in each year after that date, and includes any interest compounded as at that day.
 
 ## History
 
-- Section 34(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 34(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Part 3 (comprising sections 31 to 36): substituted, by a new Part 3 (comprising sections 31 to 36B), on 1 April 2007, by section 10 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 34: substituted, on 1 April 2007, by section 10 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

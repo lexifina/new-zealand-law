@@ -1,8 +1,0 @@
-# Section 67: Objection to assessment of repayment deduction
-
-Any employer or PAYE intermediary who is required to make a repayment deduction determined under section 22 of this Act may, on the ground that the determination is erroneous, challenge the assessment made under section 22(2) of this Act.
-
-## History
-
-- Section 67: amended, on 1 October 1996, by section 12 of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
-- Section 67: amended by section 10(1) of the Student Loan Scheme Amendment Act 2003 (2003 No 7).

@@ -10,4 +10,4 @@ the repealed provision must be treated as continuing in effect for the purpose o
 
 ## History
 
-- Section 112: inserted, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 112: added, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

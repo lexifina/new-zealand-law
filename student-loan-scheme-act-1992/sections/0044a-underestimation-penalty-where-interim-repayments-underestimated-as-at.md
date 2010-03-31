@@ -10,11 +10,11 @@
 
 - **(2)** In relation to any tax year, the amount of underestimation penalty payable under this section is an amount calculated in accordance with the following formula:
 
-> (a − b) x 10%
+> (a − b) × 10%
 
   where—
 
-  - **(a)** is the periodic payer's residual repayment obligation for the tax year:
+  - **(a)** is the periodic payer's residual repayment obligation for the tax year
 
   - **(b)** is the greater of—
 
@@ -28,30 +28,32 @@
 
   - **(b)** the Commissioner making public, on or after 1 March in that tax year and on or before 20 April in the immediately succeeding tax year, any ruling in relation to any provision of the Income Tax Act 2007 and that ruling is different from that previously made public by the Commissioner in relation to that provision; or
 
-  - **(c)** the adoption by the person of an incorrect tax position which is corrected for the tax year,
+  - **(c)** the adoption by the person of an incorrect tax position which is corrected for the tax year,—
 
   the Commissioner shall, to the extent that the penalty is higher than it would otherwise have been, write off the penalty or a part thereof.
 
 - **(4)** A penalty imposed under this section is deemed to be due and payable on—
 
-  - **(a)** the 7th day of the month specified in Schedule 13 Part A of the Income Tax Act 1994 as the month for payment of the borrower's terminal tax, unless the month is January; and
+  - **(a)** the seventh day of the month specified in Schedule 13, Part A of the Income Tax Act 2004 as the month for payment of the borrower's terminal tax, unless the month is January; and
 
-  - **(b)** the 15th day of January, when January is the month specified in schedule 3, part A of the Income Tax Act 2007.
+  - **(b)** 15 January, when January is the month specified in Schedule 3, Part A of the Income Tax Act 2007.
 
 ## History
 
-- Section 44A: inserted, by section 5 of the Student Loan Scheme Amendment Act 1997 (1997 No 79) with application as from the 1998-99 income year.
-- Section 44A(1) (that part before paragraph (a)): amended by section 9(1)(a) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124).
-- Section 44A(1)(a): amended by section 9(1)(b) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124).
-- Section 44A(1)(a): amended, by section 9(1)(c) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124).
-- Section 44A(1)(b): amended, by section 9(1)(d) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124).
-- Section 44A(1)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 44A(2) item a: amended by section 9(2) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124).
-- Section 44A(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 44A(3): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 44A(3): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 44A(3): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 44A(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 44A(3)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 44A(4): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 44A(4)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 44A: inserted, on 23 September 1997 (applying to the 1998–99 and subsequent income years), by section 5 of the Student Loan Scheme Amendment Act 1997 (1997 No 79).
+- Section 44A(1): amended, on 25 November 2003 (applying to estimated interim repayment obligations arising in respect of the 1998–99 and subsequent income years), by section 9(1)(a) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124).
+- Section 44A(1)(a): amended, on 25 November 2003 (applying to estimated interim repayment obligations arising in respect of the 1998–99 and subsequent income years), by section 9(1)(b) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124).
+- Section 44A(1)(a): amended, on 25 November 2003 (applying to estimated interim repayment obligations arising in respect of the 1998–99 and subsequent income years), by section 9(1)(c) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124).
+- Section 44A(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 44A(1)(b): amended, on 25 November 2003 (applying to estimated interim repayment obligations arising in respect of the 1998–99 and subsequent income years), by section 9(1)(d) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124).
+- Section 44A(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 44A(2) formula item a: amended, 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 44A(2) formula item a: amended, on 25 November 2003 (applying to estimated interim repayment obligations arising in respect of the 1998–99 and subsequent income years), by section 9(2) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124).
+- Section 44A(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 44A(3)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 44A(3)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 44A(3)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 44A(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 44A(3)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 44A(4)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 44A(4)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

@@ -8,7 +8,7 @@
 
   - **(b)** if it is completed successfully, will count towards a qualification offered by a New Zealand tertiary education provider; and
 
-  - **(c)** is assessed by the NZQA as being equivalent to level 7 or above on the New Zealand Register of Quality Assured Qualifications developed by the NZQA under section 253(1)(c) of the Education Act 1989; and
+  - **(c)** is assessed by the NZQA as being equivalent to level 7 or above on the New Zealand Register of Quality Assured Qualifications developed by the NZQA under section 253(1)(c) of the Education Act 1989; and
 
   - **(d)** is full-time and undertaken overseas as part of either—
 
@@ -22,7 +22,7 @@
 
   - **(b)** if it is completed successfully, will count towards a qualification offered by a New Zealand tertiary education provider; and
 
-  - **(c)** is assessed by the NZQA as being equivalent to level 8 or above on the New Zealand Register of Quality Assured Qualifications developed by the NZQA under section 253(1)(c) of the Education Act 1989; and
+  - **(c)** is assessed by the NZQA as being equivalent to level 8 or above on the New Zealand Register of Quality Assured Qualifications developed by the NZQA under section 253(1)(c) of the Education Act 1989; and
 
   - **(d)** is full-time and undertaken overseas; and
 

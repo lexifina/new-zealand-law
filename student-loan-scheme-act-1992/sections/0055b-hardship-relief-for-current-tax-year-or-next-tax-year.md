@@ -6,7 +6,7 @@
 
   - **(b)** considers that there are other special reasons that make it fair and reasonable to do so.
 
-- **(2)** If the Commissioner reduces the amount to be deducted or paid by a borrower under subsection (1), the Commissioner must, as appropriate, do 1 of the following:
+- **(2)** If the Commissioner reduces the amount to be deducted or paid by a borrower under subsection (1), the Commissioner must, as appropriate, do one of the following:
 
   - **(a)** issue to that borrower a special repayment deduction rate certificate that varies the standard deduction rate in accordance with the Commissioner's decision under subsection (1) and, when assessed, reduce that borrower's repayment obligation accordingly; or
 

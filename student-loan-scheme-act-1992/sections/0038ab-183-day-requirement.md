@@ -2,7 +2,7 @@
 
 - **(1)** A borrower satisfies the 183-day requirement if that borrower is personally present in New Zealand for a period of 183 or more consecutive days after 31 March 2006 (a **183-day period**).
 
-- **(2)** For the purposes of subsection (1), a borrower is treated as being personally present in New Zealand if—
+- **(2)** For the purposes of subsection (1), a borrower is treated as being *personally present in New Zealand* if—
 
   - **(a)** he or she is personally absent from New Zealand for a period, or periods in the aggregate, of no more than 31 days during a period of what would otherwise have been a 183-day period; and
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 38AB: inserted, on 22 December 2005, by section 7 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 38AB: inserted, on 22 December 2005, by section 7 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).

@@ -30,13 +30,13 @@
 
 ### Part 2: Collection of repayments from New Zealand based borrowers
 
-> Part 2 heading: amended, on 1 April 2007, by section 5 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+> Part 2 heading: amended, on 1 April 2007, by section 5 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 - [Section 14: Repayment obligation for New Zealand based borrowers](sections/0014-repayment-obligation-for-new-zealand-based-borrowers.md)
 
 *Returns and assessments*
 
-- [Section 14A: Declaration of world-wide income by certain borrowers](sections/0014a-declaration-of-world-wide-income-by-certain-borrowers.md)
+- [Section 14A: Declaration of worldwide income by certain borrowers](sections/0014a-declaration-of-worldwide-income-by-certain-borrowers.md)
 - [Section 15: Commissioner to assess borrower's repayment obligation](sections/0015-commissioner-to-assess-borrower-s-repayment-obligation.md)
 - [Section 16: Sections of Tax Administration Act 1994 and Income Tax Act 2007 relating to returns and assessments to apply](sections/0016-sections-of-tax-administration-act-1994-and-income-tax-act-2007-relati.md)
 
@@ -67,9 +67,7 @@
 
 ### Part 3: Collection of repayments from overseas based borrowers
 
-> This heading: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-
-> Part 3 (comprising sections 31 to 36): substituted, by a new Part 3 (comprising sections 31 to 36B), as from 1 April 2007, by section 10 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+> Part 3: substituted, on 1 April 2007, by section 10 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 - [Section 31: Definitions used in this Part](sections/0031-definitions-used-in-this-part.md)
 - [Section 32: Overseas based borrowers are entitled to 3-year repayment holiday](sections/0032-overseas-based-borrowers-are-entitled-to-3-year-repayment-holiday.md)
@@ -84,23 +82,15 @@
 
 ### Part 4: Miscellaneous provisions applying to student loan scheme
 
-> Heading: inserted, by section 6 of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96), with application as from the income year commencing on 1 April 2000.
+> Heading: substituted, on 22 December 2005, by section 6 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 
-> Heading: substituted, on 22 December 2005, by section 6 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+> Heading: repealed, on 1 April 2007, by section 17(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
-> Heading: inserted, on 22 December 2005, by section 8 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+> Heading: repealed, on 1 April 2007, by section 17(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
-> Heading: repealed, on 1 April 2007, by section 17(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+> Heading: repealed, on 1 April 2007, by section 17(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
-> Heading: substituted, on 15 December 2000, by section 6 of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96).
-
-> Heading: repealed, on 1 April 2007, by section 17(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-
-> Heading: repealed, on 1 April 2007, by section 17(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-
-> Heading: inserted, on 22 December 2005, by section 10 of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
-
-> Heading: repealed, on 1 April 2007, by section 21 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+> Heading: substituted, on 1 April 2010, by section 4 of the Student Loan Scheme (Repayment Bonus) Amendment Act 2009 (2009 No 33).
 
 
 *Notification requirements*
@@ -155,12 +145,17 @@
 - [Section 44B: No interest on portion of loan balance subject to penalty](sections/0044b-no-interest-on-portion-of-loan-balance-subject-to-penalty.md)
 - [Section 45: Notification of penalties](sections/0045-notification-of-penalties.md)
 
-*Amnesty from payment of late payment penalties*
+*Ten percent bonus for excess repayments*
 
-- [Section 45A: Amnesty in respect of late payment penalties](sections/0045a-amnesty-in-respect-of-late-payment-penalties.md) *(repealed)*
-- [Section 45B: Conditions of amnesty](sections/0045b-conditions-of-amnesty.md) *(repealed)*
-- [Section 45C: Effect of amnesty on repayment obligation and interest](sections/0045c-effect-of-amnesty-on-repayment-obligation-and-interest.md) *(repealed)*
-- [Section 45D: Repayment obligation and penalties may be reinstated if amnesty condition breached](sections/0045d-repayment-obligation-and-penalties-may-be-reinstated-if-amnesty-condit.md) *(repealed)*
+- [Section 45A: Interpretation](sections/0045a-interpretation.md)
+- [Section 45B: Meaning of excess repayment](sections/0045b-meaning-of-excess-repayment.md)
+- [Section 45C: Borrower's entitlement to 10% bonus for total excess repayments of $500 or more](sections/0045c-borrower-s-entitlement-to-10-bonus-for-total-excess-repayments-of-500.md)
+- [Section 45D: Borrower's entitlement to bonus if IRD loan balance is less than $550](sections/0045d-borrower-s-entitlement-to-bonus-if-ird-loan-balance-is-less-than-550.md)
+- [Section 45E: Borrower may be entitled to 10% bonus if under-deduction is due to PAYE system](sections/0045e-borrower-may-be-entitled-to-10-bonus-if-under-deduction-is-due-to-paye.md)
+- [Section 45F: Manner in which 10% bonus is to be provided and restriction on amount of 10% bonus](sections/0045f-manner-in-which-10-bonus-is-to-be-provided-and-restriction-on-amount-o.md)
+- [Section 45G: Consequences of refund](sections/0045g-consequences-of-refund.md)
+- [Section 45H: Commissioner must advise borrowers to seek financial advice](sections/0045h-commissioner-must-advise-borrowers-to-seek-financial-advice.md)
+- [Section 45I: Application of sections 45A to 45H](sections/0045i-application-of-sections-45a-to-45h.md)
 
 *Enforcement*
 
@@ -179,7 +174,7 @@
 *Relief*
 
 - [Section 51: Power of Commissioner in respect of small amounts](sections/0051-power-of-commissioner-in-respect-of-small-amounts.md)
-- [Section 51A: Commissioner may refrain from collecting amounts between $5 and $333](sections/0051a-commissioner-may-refrain-from-collecting-amounts-between-5-and-333.md)
+- [Section 51A: Commissioner may refrain from collecting amounts between $5 and $333](sections/0051a-commissioner-may-refrain-from-collecting-amounts-between-5-and-333.md) *(repealed)*
 - [Section 52: No liability in respect of small amounts of penalty](sections/0052-no-liability-in-respect-of-small-amounts-of-penalty.md)
 - [Section 53: Relief from penalty](sections/0053-relief-from-penalty.md)
 - [Section 54: Borrowers may apply for hardship relief](sections/0054-borrowers-may-apply-for-hardship-relief.md)
@@ -194,7 +189,7 @@
 - [Section 56: Excess repayments made by borrowers](sections/0056-excess-repayments-made-by-borrowers.md)
 - [Section 57: Election by overseas based borrower to receive refund or to apply overpayment to loan balance](sections/0057-election-by-overseas-based-borrower-to-receive-refund-or-to-apply-over.md)
 - [Section 57A: Application of sections 57B to 57D](sections/0057a-application-of-sections-57b-to-57d.md)
-- [Section 57B: No refunds for deductions or payments made prior to 1 April 2004](sections/0057b-no-refunds-for-deductions-or-payments-made-prior-to-1-april-2004.md)
+- [Section 57B: No refunds for deductions or payments made prior to 1 April 2004](sections/0057b-no-refunds-for-deductions-or-payments-made-prior-to-1-april-2004.md)
 - [Section 57C: Certain refunds not entitled to full interest write-off under section 38AK](sections/0057c-certain-refunds-not-entitled-to-full-interest-write-off-under-section.md)
 - [Section 57D: Commissioner's discretion in cases of significant financial hardship](sections/0057d-commissioner-s-discretion-in-cases-of-significant-financial-hardship.md)
 - [Section 58: Repayment obligation paid in excess may be set off against increased repayment obligation when assessments reopened](sections/0058-repayment-obligation-paid-in-excess-may-be-set-off-against-increased-r.md)
@@ -214,15 +209,15 @@
 
 ### Part 5: Challenges after transfer of loan balance to Commissioner
 
-> Heading to Part 5: substituted, on 1 October 1996, by section 9 of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+> Part 5 heading: substituted, on 1 October 1996, by section 9(1) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
 
-- [Section 64: Objection to assessment of repayment obligation](sections/0064-objection-to-assessment-of-repayment-obligation.md)
-- [Section 65: Objection to amount of interest charged](sections/0065-objection-to-amount-of-interest-charged.md)
+- [Section 64: Challenge to assessment of repayment obligation](sections/0064-challenge-to-assessment-of-repayment-obligation.md)
+- [Section 65: Challenge to amount of interest charged](sections/0065-challenge-to-amount-of-interest-charged.md)
 - [Section 65A: Objection to decision concerning grant of exemption](sections/0065a-objection-to-decision-concerning-grant-of-exemption.md)
-- [Section 66: Objection to penalty](sections/0066-objection-to-penalty.md)
+- [Section 66: Challenge to penalty](sections/0066-challenge-to-penalty.md)
 - [Section 66A: Objection to decisions concerning penalty amnesty](sections/0066a-objection-to-decisions-concerning-penalty-amnesty.md) *(repealed)*
 - [Section 66B: Objection to decision concerning significant financial hardship](sections/0066b-objection-to-decision-concerning-significant-financial-hardship.md)
-- [Section 67: Objection to assessment of repayment deduction](sections/0067-objection-to-assessment-of-repayment-deduction.md)
+- [Section 67: Challenge to assessment of repayment deduction](sections/0067-challenge-to-assessment-of-repayment-deduction.md)
 - [Section 68: Challenge to penal repayment obligation](sections/0068-challenge-to-penal-repayment-obligation.md)
 - [Section 69: Objector](sections/0069-objector.md)
 - [Section 69A: Application of Parts 4A and 8A of Tax Administration Act 1994](sections/0069a-application-of-parts-4a-and-8a-of-tax-administration-act-1994.md)
@@ -250,14 +245,18 @@
 
 ### Part 7: Regulations and miscellaneous matters
 
-> This heading: amended, on 28 March 2007, by section 36 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+> Part 7 heading: amended, on 28 March 2007, by section 36 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 - [Section 87: Regulations](sections/0087-regulations.md)
 - [Section 88: Full interest write-offs, base interest write-offs, and interest reductions validated](sections/0088-full-interest-write-offs-base-interest-write-offs-and-interest-reducti.md)
 
 ### Part 8: 2007/08 transitional provisions for fresh start for certain borrowers
 
-> Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112): inserted, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+> Part 8 heading: added, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+
+> Heading: substituted, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+
+> Heading: substituted, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 - [Section 89: Interpretation](sections/0089-interpretation.md)
 
@@ -286,12 +285,18 @@
 
 ### Part 9: Other transitional provisions
 
+> Part 9: added, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+
+> Heading: added, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+
+> Heading: added, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+
 
 *Repayment holiday entitlements for borrowers who are overseas based on 1 April 2007*
 
 - [Section 106: Full repayment holiday entitlement for borrowers who are overseas based on 1 April 2007 and compliant](sections/0106-full-repayment-holiday-entitlement-for-borrowers-who-are-overseas-base.md)
 - [Section 107: Restricted repayment holiday entitlements for borrowers who are overseas based on 1 April 2007 and non-compliant](sections/0107-restricted-repayment-holiday-entitlements-for-borrowers-who-are-overse.md)
-- [Section 108: Restricted repayment holiday entitlements for borrowers who are overseas based on 1 April 2007 and do not comply with amnesty conditions](sections/0108-restricted-repayment-holiday-entitlements-for-borrowers-who-are-overse.md)
+- [Section 108: Restricted repayment holiday entitlements for borrowers who are overseas based on 1 April 2007 and do not comply with amnesty conditions](sections/0108-restricted-repayment-holiday-entitlements-for-borrowers-who-are-overse.md)
 - [Section 109: Interrelationship of sections 31 to 36B, Part 8, and sections 107 and 108](sections/0109-interrelationship-of-sections-31-to-36b-part-8-and-sections-107-and-10.md)
 - [Section 110: Full repayment holiday entitlement for borrowers who meet amnesty conditions](sections/0110-full-repayment-holiday-entitlement-for-borrowers-who-meet-amnesty-cond.md)
 - [Section 111: Full repayment holiday entitlement for borrowers who meet amnesty conditions and do not apply under section 110](sections/0111-full-repayment-holiday-entitlement-for-borrowers-who-meet-amnesty-cond.md)

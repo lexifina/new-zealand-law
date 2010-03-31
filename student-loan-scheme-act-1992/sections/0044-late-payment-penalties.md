@@ -12,15 +12,15 @@
 
   - **(e)** any underestimation penalty imposed under section 44A.
 
-- **(2)** The late payment penalty the borrower is liable to pay under subsection (1) of this section is—
+- **(2)** The late payment penalty the borrower is liable to pay under subsection (1) is—
 
   - **(a)** 1.5% of the amount of the default; and
 
-  - **(b)** 1.5% of the amount of the default as at each day that falls 1 month after the day on which a penalty is imposed under paragraph (a) of this subsection or under this paragraph.
+  - **(b)** 1.5% of the amount of the default as at each day that falls 1 month after the day on which a penalty is imposed under paragraph (a) or under this paragraph.
 
 - **(3)** For the purposes of this section—
 
-  **amount of the default** means
+  **amount of the default** means:
 
   - **(a)** in respect of a terminal repayment obligation, the amount of the terminal repayment obligation not paid by the due date:
 
@@ -40,9 +40,9 @@
 
   **due date** means—
 
-  - **(a)** for a terminal repayment obligation, the date specified in schedule 3 of the Income Tax Act 2007 or any later date specified in the notice of assessment:
+  - **(a)** for a terminal repayment obligation, the date specified in Schedule 3 of the Income Tax Act 2007 or any later date specified in the notice of assessment:
 
-  - **(b)** for any instalment of an interim repayment due on or before the third instalment date, the date specified in schedule 3 of the Income Tax Act 2007 as the date for payment of the third instalment:
+  - **(b)** for any instalment of an interim repayment due on or before the third instalment date, the date specified in Schedule 3 of the Income Tax Act 2007 as the date for payment of the third instalment:
 
   - **(c)** for any instalment of an interim repayment due after the third instalment date, the date specified in the notice of assessment as the due date:
 
@@ -50,18 +50,16 @@
 
 ## History
 
-- Section 44: substituted by section 6(1) of the Student Loan Scheme Amendment Act 1996 (1996 No 63) with application to any amount due as from 7 February 1996.
-- Section 44(1)(c): amended, on 1 April 2007, by section 19(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 44: substituted, on 26 July 1996 (applying to any amount due on or after 7 February 1996), by section 6(1) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 44(1)(c): amended, on 1 April 2007, by section 19(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 44(1)(d): amended, on 7 March 2010, by section 17 of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
-- Section 44(1)(e): inserted by section 4 of the Student Loan Scheme Amendment Act 1997 (1997 No 79) with application as from the 1998-99 income year.
-- Section 44(2)(a): amended, on 1 April 2007, by section 19(2) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 44(1)(e): added, on 23 September 1997 (applying to the 1998–99 and subsequent income years), by section 4 of the Student Loan Scheme Amendment Act 1997 (1997 No 79).
+- Section 44(2)(a): amended, on 1 April 2007, by section 19(2) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 44(2)(b): amended, on 1 April 2007, by section 19(2) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 44(3) *amount of the default* paragraph (d): amended, on 1 April 2007, by section 19(3)(a) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 44(3) *amount of the default* paragraph (d): amended, on 1 April 2007, by section 19(3)(b) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Section 44(3) *amount of the default*: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 44(3) *due date* paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 44(3) *due date* paragraph (a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 44(3) *due date* paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 44(3) *due date* paragraph (b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 44(3) *amount of the default* paragraph (d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 44(3) *due date* paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 44(3) *due date* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 44(3) *due date* paragraph (d): amended, on 1 April 2007, by section 19(4) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Section 44(3) *due date* paragraph (d): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 44(3) *due date* paragraph (d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

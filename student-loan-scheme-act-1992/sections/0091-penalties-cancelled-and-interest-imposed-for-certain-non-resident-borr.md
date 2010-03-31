@@ -28,13 +28,12 @@
 > *Example 2:
 > Keith*
 >
-> Keith left New Zealand on 31 March 2005 with a loan balance of $20,000.
+> Keith left New Zealand on 31 March 2005 with a loan balance of $20,000.
 > The Commissioner was not aware that Keith was a non-resident and therefore did not issue non-resident assessments while Keith was overseas.
-> On 1 April 2007 the Commissioner becomes aware that Keith is a non-resident and has been since 1 April 2005.
-> The Commissioner is not required to make non-resident repayment obligation assessments for tax years prior to 1 April 2007.
-> Keith has not made any repayments while overseas and his loan balance is $22,877 on 1 April 2007, including compounding interest.
+> On 1 April 2007 the Commissioner becomes aware that Keith is a non-resident and has been since 1 April 2005.
+> The Commissioner is not required to make non-resident repayment obligation assessments for tax years prior to 1 April 2007.
+> Keith has not made any repayments while overseas and his loan balance is $22,877 on 1 April 2007, including compounding interest.
 
 ## History
 
-- Section 91: repealed, on 1 April 1995, by section YB 3(1) of the Income Tax Act 1994 (1994 No 164).
-- Section 91: inserted, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 91: substituted, on 1 April 2007, by section 40 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
