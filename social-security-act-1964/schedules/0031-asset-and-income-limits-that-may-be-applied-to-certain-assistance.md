@@ -4,83 +4,111 @@
 
 ### Part 1: Asset limits
 
-| 1 | For a single person without dependent children | $952.21 |
+| 1 | For a single person without dependent children | $970.87 |
 | --- | --- | --- |
-| 2 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $1,586.63 |
-| 3 | For a sole parent with 1 dependent child | $1,250.28 |
-| 4 | For any other sole parent | $1,343.07 |
+| 2 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $1,617.73 |
+| 3 | For a sole parent with 1 dependent child | $1,274.79 |
+| 4 | For any other sole parent | $1,369.39 |
 
 ### Part 2: Per week Income limits
 
 |  |  | Per week |
 | --- | --- | --- |
-| 5 | For a single person aged 16 or 17 years without dependent children | $434.94 |
-| 6 | For any other single person without dependent children | $499.88 |
-| 7 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $726.04 |
-| 8 | For a sole parent with 1 dependent child | $606.57 |
-| 9 | For any other sole parent | $639.05 |
+| 5 | For a single person aged 16 or 17 years without dependent children | $443.46 |
+| 6 | For any other single person without dependent children | $509.68 |
+| 7 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $740.27 |
+| 8 | For a sole parent with 1 dependent child | $618.46 |
+| 9 | For any other sole parent | $651.58 |
 
 ### Part 3: Per week Disability allowance income limits
 
 |  |  | Per week |
 | --- | --- | --- |
-| 10 | For a single person aged 16 or 17 years without dependent children | $470.03 |
-| 11 | For any other single person without dependent children | $544.02 |
-| 12 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $791.53 |
-| 13 | For a sole parent with 1 dependent child | $655.54 |
-| 14 | For any other sole parent | $690.65 |
+| 10 | For a single person aged 16 or 17 years without dependent children | $479.24 |
+| 11 | For any other single person without dependent children | $554.68 |
+| 12 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $807.04 |
+| 13 | For a sole parent with 1 dependent child | $668.39 |
+| 14 | For any other sole parent | $704.19 |
+
+> Schedule 31 clause 1: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 
 > Schedule 31 clause 1: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 
 > Schedule 31 clause 1: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
+> Schedule 31 clause 2: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
+
 > Schedule 31 clause 2: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 
 > Schedule 31 clause 2: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+
+> Schedule 31 clause 3: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 
 > Schedule 31 clause 3: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 
 > Schedule 31 clause 3: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
+> Schedule 31 clause 4: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
+
 > Schedule 31 clause 4: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 
 > Schedule 31 clause 4: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+
+> Schedule 31 clause 5: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 
 > Schedule 31 clause 5: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 
 > Schedule 31 clause 5: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
+> Schedule 31 clause 6: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
+
 > Schedule 31 clause 6: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 
 > Schedule 31 clause 6: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+
+> Schedule 31 clause 7: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 
 > Schedule 31 clause 7: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 
 > Schedule 31 clause 7: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
+> Schedule 31 clause 8: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
+
 > Schedule 31 clause 8: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 
 > Schedule 31 clause 8: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+
+> Schedule 31 clause 9: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 
 > Schedule 31 clause 9: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 
 > Schedule 31 clause 9: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
+> Schedule 31 clause 10: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
+
 > Schedule 31 clause 10: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 
 > Schedule 31 clause 10: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+
+> Schedule 31 clause 11: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 
 > Schedule 31 clause 11: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 
 > Schedule 31 clause 11: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
+> Schedule 31 clause 12: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
+
 > Schedule 31 clause 12: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 
 > Schedule 31 clause 12: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
+> Schedule 31 clause 13: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
+
 > Schedule 31 clause 13: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 
 > Schedule 31 clause 13: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+
+> Schedule 31 clause 14: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 
 > Schedule 31 clause 14: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 
