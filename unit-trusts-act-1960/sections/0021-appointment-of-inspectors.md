@@ -1,6 +1,6 @@
 # Section 21: Appointment of inspectors
 
-- **(1)** One or more inspectors to investigate and report on the affairs of any unit trust and its manager may be appointed by—
+- **(1)** One or more inspectors to investigate and report on the affairs of any unit trust and its manager may be appointed by
 
   - **(a)** The Minister; or
 

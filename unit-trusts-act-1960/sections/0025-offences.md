@@ -1,6 +1,6 @@
 # Section 25: Offences
 
-- **(1)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000,000 who—
+- **(1)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000,000 who
 
   - **(a)** Issues any interest in a unit trust or offers any such interest to the public for subscription or purchase, or invites the public to subscribe for or purchase such an interest, in contravention of any provision of this Act; or
 

@@ -2,7 +2,7 @@
 
 - **(1)** Notwithstanding any rule of law or anything to the contrary in the trust deed governing any unit trust, the manager of the unit trust shall not have power to remove the trustee thereof; but may apply to the Court for an order providing for the removal of that trustee.
 
-- **(2)** The Minister shall have power—
+- **(2)** The Minister shall have power
 
   - **(a)** To remove the trustee of any unit trust in any case where the trustee was approved by the Minister under paragraph (b) of section 5 of this Act; or
 

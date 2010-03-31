@@ -1,6 +1,6 @@
 # Section 2: Interpretation
 
-- **(1)** In this Act, unless the context otherwise requires,—
+- **(1)** In this Act, unless the context otherwise requires,
 
   **Bank** means a person carrying on in New Zealand the business of banking
 
@@ -40,7 +40,7 @@
 
   **Trust deed**, in relation to any unit trust, means the trust deed that sets out the trusts governing the unit trust; and includes every instrument that varies those trusts, or affects the powers, duties, or functions of the trustee or manager of the unit trust
 
-  **Trustee**, in relation to any unit trust, means—
+  **Trustee**, in relation to any unit trust, means
 
   - **(a)** The trustee in which is vested any money, investments, and other property that are for the time being subject to the trusts governing the unit trust; or
 
@@ -52,7 +52,7 @@
 
   **Unit holder**, in relation to any unit trust, means any person (other than the manager) who is the lawful holder of a certificate evidencing that he has an interest in the unit trust; and includes a purchaser of or a subscriber for such an interest who is entitled to have a certificate issued to him in accordance with section 13 of this Act
 
-  **Unit trust** means any scheme or arrangement, whether made before or after the commencement of this Act, that is established under New Zealand law and that is made for the purpose or has the effect of providing facilities for the participation, as beneficiaries under a trust, by subscribers or purchasers as members of the public and not as an association, in income and gains (whether in the nature of capital or income) arising from the money, investments, and other property that are for the time being subject to the trust; but does not include—
+  **Unit trust** means any scheme or arrangement, whether made before or after the commencement of this Act, that is established under New Zealand law and that is made for the purpose or has the effect of providing facilities for the participation, as beneficiaries under a trust, by subscribers or purchasers as members of the public and not as an association, in income and gains (whether in the nature of capital or income) arising from the money, investments, and other property that are for the time being subject to the trust; but does not include
 
   - **(a)** A trust for the benefit of debenture holders; or
 

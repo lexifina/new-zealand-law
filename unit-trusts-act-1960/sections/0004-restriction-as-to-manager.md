@@ -1,10 +1,10 @@
 # Section 4: Restriction as to manager
 
-- **(1)** Every manager of a unit trust shall be either—
+- **(1)** Every manager of a unit trust shall be either
 
   - **(a)** A company within the meaning of the Companies Act 1955, other than a private company; or
 
-  - **(b)** A company within the meaning of the Companies Act 1993 that is—
+  - **(b)** A company within the meaning of the Companies Act 1993 that is
 
     - **(i)** A reporting entity within the meaning of the Financial Reporting Act 1993; or
 

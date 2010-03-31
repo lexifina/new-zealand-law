@@ -4,7 +4,7 @@
 
   - **(a)** That the manager of the unit trust shall use its best endeavours to ensure that the unit trust is carried on in a proper and efficient manner:
 
-  - **(b)** That the manager of the unit trust shall—
+  - **(b)** That the manager of the unit trust shall
 
     - **(i)** Make available upon demand to the trustee thereof for inspection the whole of the manager's books and papers and all books and papers relating to the unit trust:
 
@@ -12,7 +12,7 @@
 
   - **(c)** That the trustee of the unit trust shall not act on any direction of the manager to acquire any property for the unit trust or dispose of any property of the unit trust if, in the trustee's opinion conveyed in writing to the manager, the proposed acquisition or disposal is manifestly not in the interests of the unit holders; and the trustee shall not be liable to the unit holders or to the manager for so refusing to act on any direction of the manager:
 
-  - **(d)** That the manager of a unit trust shall,—
+  - **(d)** That the manager of a unit trust shall,
 
     - **(i)** On request in writing of the trustee, or of either one-tenth in number of the unit holders, or of a unit holder or unit holders holding (at the date of the receipt by the manager of the request) not less than one-tenth of the value of the interests in the unit trust then held by unit holders, summon a meeting of unit holders to be held in accordance with section 18 of this Act, by sending by post a notice specifying the time and place of the meeting to every unit holder at his last known address not later than 14 days before the date of the proposed meeting:
 

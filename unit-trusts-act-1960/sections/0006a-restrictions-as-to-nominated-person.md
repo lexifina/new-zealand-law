@@ -1,6 +1,6 @@
 # Section 6A: Restrictions as to nominated person
 
-A person must not be nominated by a trustee under section 6 if—
+A person must not be nominated by a trustee under section 6 if
 
 - **(a)** The person is the manager or proposed manager of the unit trust in respect of which the nomination relates; or
 

@@ -2,7 +2,7 @@
 
 - **(1)** The Court may, on the application of the trustee of a unit trust, or any unit holder, or of the Minister, order that the manager be removed from that office.
 
-- **(2)** The manager of any unit trust shall cease to hold that office if—
+- **(2)** The manager of any unit trust shall cease to hold that office if
 
   - **(a)** The trustee certifies that it is in the interest of the unit holders that the manager should do so; or
 

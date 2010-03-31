@@ -1,6 +1,6 @@
 # Section 6C: Restrictions as to nominee
 
-A person must not be appointed nominee by a nominated person under section 6B if—
+A person must not be appointed nominee by a nominated person under section 6B if
 
 - **(a)** The person is the manager or proposed manager of the unit trust in respect of which the appointment relates; or
 
