@@ -16,11 +16,11 @@
 
   - **(c)** if section 33(a)(i) of this Act applies, determine both the relevant period of 12 consecutive months that is to be the person's qualifying year and the quantum of the person's eligible catch during that period; and
 
-  - **(d)** if paragraph (a)(ii) or paragraph (b) or paragraph (c) of section 33of this Act applies, decide the period of 12 consecutive months within the qualifying years which the chief executive will nominate for the purpose of calculating the person's provisional catch history (which period is to maximise the person's eligible catch) and the quantum of the person's eligible catch during that period.
+  - **(d)** if paragraph (a)(ii) or paragraph (b) or paragraph (c) of section 33 of this Act applies, decide the period of 12 consecutive months within the qualifying years which the chief executive will nominate for the purpose of calculating the person's provisional catch history (which period is to maximise the person's eligible catch) and the quantum of the person's eligible catch during that period.
 
 - **(2)** The chief executive shall, as soon as practicable after deciding or determining the matters referred to in subsection (1) of this section, notify in writing every person whom the chief executive considers to be eligible for provisional catch history of the following matters:
 
-  - **(a)** the chief executive's decisions and determinations in respect of that person under subsection (!) of this section:
+  - **(a)** the chief executive's decisions and determinations in respect of that person under subsection (1) of this section:
 
   - **(b)** the applicable qualifying years for the stock for which that person is eligible to receive provisional catch history:
 

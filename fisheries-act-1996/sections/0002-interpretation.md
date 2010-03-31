@@ -34,7 +34,7 @@
 
   - **(a)** means any species of plant or animal life that, at any stage in its life history, must inhabit water, whether living or dead; and
 
-  - **(b)** includes seabirds (whether or not in the aquatic environment):
+  - **(b)** includes seabirds (whether or not in the aquatic environment)
 
   **asset-holding company** has the meaning given to it in section 5 of the Maori Fisheries Act 2004
 
@@ -76,7 +76,7 @@
 
   - **(b)** research on measures to mitigate the adverse effects of commercial fishing on protected species:
 
-  - **(c)** the development of population management plans under the Wildlife Act 1953 and the Marine Mammals Protection Act 1978:
+  - **(c)** the development of population management plans under the Wildlife Act 1953 and the Marine Mammals Protection Act 1978
 
   **Court** means a District Court or, where proceedings are commenced in the High Court, the High Court
 
@@ -98,7 +98,7 @@
 
   - **(d)** any book, map, plan, graph, or drawing:
 
-  - **(e)** any photograph, film, negative, tape, or other device in which one or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced:
+  - **(e)** any photograph, film, negative, tape, or other device in which one or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
 
   **dredge oyster** means the mollusc known as *Tiostrea chilensis*
 
@@ -116,7 +116,7 @@
 
   - **(e)** any potential effect of high probability; and
 
-  - **(f)** any potential effect of low probability which has a high potential impact:
+  - **(f)** any potential effect of low probability which has a high potential impact
 
   **encumbered**, in relation to any quota, means the situation where the quota is—
 
@@ -126,7 +126,7 @@
 
     - **(ii)** during the period of 35 working days referred to in section 62(3) or section 256(3) of this Act; or
 
-  - **(b)** withheld from allocation by the Crown under section 46 of this Act:
+  - **(b)** withheld from allocation by the Crown under section 46 of this Act
 
   **environmental principles** means the environmental principles set out in section 9 of this Act
 
@@ -230,7 +230,7 @@
 
   - **(b)** in relation to any other quota management stock, a period of 12 months commencing on each 1st day of October:
 
-  - **(c)** in relation to any stock not subject to the quota management system, a period of 12 months commencing on each 1st day of October, unless otherwise prescribed:
+  - **(c)** in relation to any stock not subject to the quota management system, a period of 12 months commencing on each 1st day of October, unless otherwise prescribed
 
   **foreign allowable catch** means a foreign allowable catch set under section 81 of this Act
 
@@ -354,7 +354,7 @@
 
   - **(b)** a person who is ordinarily resident in New Zealand; or
 
-  - **(c)** a body corporate established by or under New Zealand law:
+  - **(c)** a body corporate established by or under New Zealand law
 
   **New Zealand ship** has the same meaning as in section 2(1) of the Ship Registration Act 1992
 
@@ -382,7 +382,7 @@
 
   - **(a)** in relation to any vessel, means any person by whom the vessel is owned:
 
-  - **(b)** in relation to any quota or annual catch entitlement, means the person shown as the owner in the appropriate register kept under Part 8 of this Act:
+  - **(b)** in relation to any quota or annual catch entitlement, means the person shown as the owner in the appropriate register kept under Part 8 of this Act
 
   **Permit Register** means the Permit Register kept under section 98 of this Act
 
@@ -396,7 +396,7 @@
 
   - **(a)** any fish, aquatic life, or seaweed; or
 
-  - **(b)** any vessel, container, package, thing, premises, or place in or on which the fish, aquatic life, or seaweed are found:
+  - **(b)** any vessel, container, package, thing, premises, or place in or on which the fish, aquatic life, or seaweed are found
 
   **premises** means any land or building; and includes any vessel, or any vehicle or conveyance of any kind whatever
 
@@ -414,7 +414,7 @@
 
   - **(a)** provisional individual transferable quota allocated under section 47 or section 49 of this Act:
 
-  - **(b)** any quota that otherwise becomes provisional individual transferable quota in accordance with this Act:
+  - **(b)** any quota that otherwise becomes provisional individual transferable quota in accordance with this Act
 
   **publicly notify** means publish a notice in one or more daily newspapers circulating in the main metropolitan areas or, if the Minister, or the chief executive (as the case may be) considers it appropriate, publish a notice in one or more newspapers circulating in the area to which the notice relates; and **public notification** and **publicly notified** have corresponding meanings
 
@@ -572,11 +572,11 @@
 
   - **(a)** any species (including subspecies, hybrids, and variations of that species) listed in Schedule 3 to the Freshwater Fisheries Regulations 1983:
 
-  - **(b)** any species of fish, aquatic life, or seaweed that is determined by a chief technical officer under the Biosecurity Act 1993 to be an unwanted organism:
+  - **(b)** any species of fish, aquatic life, or seaweed that is determined by a chief technical officer under the Biosecurity Act 1993 to be an unwanted organism
 
   **vessel** means any description of vessel, aircraft, hovercraft, submersible vessel, or other vessel of whatever size
 
-  **whitebait** includes the species *Retropina retropina* and juveniles of all species of the genus *Galaxias:*
+  **whitebait** includes the species *Retropina retropina* and juveniles of all species of the genus *Galaxias*
 
   **working day** means any day other than—
 
@@ -647,23 +647,23 @@
 - Section 2(1) *individual transferable quota* paragraph (ba): inserted, on 9 September 1999, by section 2(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *infringement fee*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *infringement offence*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) *interest in fishing quota*: inserted, on 25 August 2005, by section 75 of the Overseas Investment Act (2005 No 82).
+- Section 2(1) *interest in fishing quota*: inserted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(1) *international fisheries organisation*: inserted, on 1 October 2004, by section 3(6) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) *international fisheries organisation management measure*: inserted, on 1 October 2004, by section 3(6) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) *long-term viability*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *mandated iwi organisation*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 2(1) *multi-species stock*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *New Zealand national*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 2(1) *ordinarily resident in New Zealand*: substituted, on 25 August 2005, by section 75 of the Overseas Investment Act (2005 No 82).
+- Section 2(1) *ordinarily resident in New Zealand*: substituted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(1) *outputs*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) *overseas investment fishing provisions*: inserted, on 25 August 2005, by section 75 of the Overseas Investment Act (2005 No 82).
-- Section 2(1) *overseas investment in fishing quota*: inserted, on 25 August 2005, by section 75 of the Overseas Investment Act (2005 No 82).
-- Section 2(1) *overseas person*: substituted, on 25 August 2005, by section 75 of the Overseas Investment Act (2005 No 82).
+- Section 2(1) *overseas investment fishing provisions*: inserted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 2(1) *overseas investment in fishing quota*: inserted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 2(1) *overseas person*: substituted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(1) *port*: inserted, on 1 October 2004, by section 3(7) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) *publicly notify*: amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *quota weight equivalent*: amended, on 1 April 1988, by section 3(2) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1) *Registrar*: repealed, on 9 September 1999, by section 2(6) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) *relevant Ministers*: inserted, on 25 August 2005, by section 75 of the Overseas Investment Act (2005 No 82).
+- Section 2(1) *relevant Ministers*: inserted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(1) *reservation*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 2(1) *sale* paragraph (a)(iv): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 2(1) *scampi*: inserted, on 13 August 2004, by section 3 of the Fisheries Amendment Act (No 2) 2004 (2004 No 71).

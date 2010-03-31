@@ -12,7 +12,7 @@
 
   - **(b)** the quota management area for that stock has been altered under section 25 of this Act,—
 
-  the person is entitled to a transfer of the amount of quota for the new quota management area, calculated in accordance with subsection (1) or subsection (3), as the case may be, that the person would have been allocated on the date of the alteration of the quota management area if the person had on that date owned quota for the original stock, and the chief executive has all the powers under subsections (3)(c) and (4)(b)of section 52 of this Act necessary to give effect to that entitlement.
+  the person is entitled to a transfer of the amount of quota for the new quota management area, calculated in accordance with subsection (1) or subsection (3), as the case may be, that the person would have been allocated on the date of the alteration of the quota management area if the person had on that date owned quota for the original stock, and the chief executive has all the powers under subsections (3)(c) and (4)(b) of section 52 of this Act necessary to give effect to that entitlement.
 
 - **(3)**
 

@@ -1,6 +1,6 @@
 # Section 57I: Applying good character and Immigration Act 1987 criteria
 
-- **(1)** For the purposes of section 57G(1)(d), the relevant Ministers must take the following factors into account (without limitation) in assessing whether or not a person (**A**) is of good character:
+- **(1)** For the purposes of section 57G(1)(d), the relevant Ministers must take the following factors into account (without limitation) in assessing whether or not a person (*A*) is of good character:
 
   - **(a)** offences or contraventions of the law by A, or by any person in which A has, or had at the time of the offence or contravention, a 25% or more ownership or control interest (whether convicted or not):
 

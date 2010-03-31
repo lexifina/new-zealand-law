@@ -2,11 +2,11 @@
 
 *Made under s 2(1)*
 
-PreambleThe States Parties to this Agreement,Recalling the relevant provisions of the United Nations Convention on the Law of the Sea of 10 December 1982,Determined to ensure the long-term conservation and sustainable use of straddling fish stocks and highly migratory fish stocks,Resolved to improve cooperation between States to that end,Calling for more effective enforcement by flag States, port States and coastal States of the conservation and management measures adopted for such stocks,Seeking to address in particular the problems identified in chapter 17, programme area C, of Agenda 21 adopted by the United Nations Conference on Environment and Development, namely, that the management of high seas fisheries is inadequate in many areas and that some resources are overutilized; noting that there are problems of unregulated fishing, over-capitalization, excessive fleet size, vessel reflagging to escape controls, insufficiently selective gear, unreliable databases and lack of sufficient cooperation between States,Committing themselves to responsible fisheries,Conscious of the need to avoid adverse impacts on the marine environment, preserve biodiversity, maintain the integrity of marine ecosystems and minimize the risk of long-term or irreversible effects of fishing operations,Recognizing the need for specific assistance, including financial, scientific and technological assistance, in order that developing States can participate effectively in the conservation, management and sustainable use of straddling fish stocks and highly migratory fish stocks,Convinced that an agreement for the implementation of the relevant provisions of the Convention would best serve these purposes and contribute to the maintenance of international peace and security,Affirming that matters not regulated by the Convention or by this Agreement continue to be governed by the rules and principles of general international law,Have agreed as follows:
+The States Parties to this Agreement,Recalling the relevant provisions of the United Nations Convention on the Law of the Sea of 10 December 1982,Determined to ensure the long-term conservation and sustainable use of straddling fish stocks and highly migratory fish stocks,Resolved to improve cooperation between States to that end,Calling for more effective enforcement by flag States, port States and coastal States of the conservation and management measures adopted for such stocks,Seeking to address in particular the problems identified in chapter 17, programme area C, of Agenda 21 adopted by the United Nations Conference on Environment and Development, namely, that the management of high seas fisheries is inadequate in many areas and that some resources are overutilized; noting that there are problems of unregulated fishing, over-capitalization, excessive fleet size, vessel reflagging to escape controls, insufficiently selective gear, unreliable databases and lack of sufficient cooperation between States,Committing themselves to responsible fisheries,Conscious of the need to avoid adverse impacts on the marine environment, preserve biodiversity, maintain the integrity of marine ecosystems and minimize the risk of long-term or irreversible effects of fishing operations,Recognizing the need for specific assistance, including financial, scientific and technological assistance, in order that developing States can participate effectively in the conservation, management and sustainable use of straddling fish stocks and highly migratory fish stocks,Convinced that an agreement for the implementation of the relevant provisions of the Convention would best serve these purposes and contribute to the maintenance of international peace and security,Affirming that matters not regulated by the Convention or by this Agreement continue to be governed by the rules and principles of general international law,Have agreed as follows:
 
 ### Part I: GENERAL PROVISIONS
 
-## Article 1: Use of terms and scope
+### Article 1: Use of terms and scope
 
 - **(1.)** For the purposes of this Agreement:
 
@@ -32,11 +32,11 @@ PreambleThe States Parties to this Agreement,Recalling the relevant provisions o
 
 - **(3.)** This Agreement applies mutatis mutandis to other fishing entities whose vessels fish on the high seas.
 
-## Article 2: Objective
+### Article 2: Objective
 
 The objective of this Agreement is to ensure the long-term conservation and sustainable use of straddling fish stocks and highly migratory fish stocks through effective implementation of the relevant provisions of the Convention.
 
-## Article 3: Application
+### Article 3: Application
 
 - **(1.)** Unless otherwise provided, this Agreement applies to the conservation and management of straddling fish stocks and highly migratory fish stocks beyond areas under national jurisdiction, except that articles 6 and 7 apply also to the conservation and management of such stocks within areas under national jurisdiction, subject to the different legal regimes that apply within areas under national jurisdiction and in areas beyond national jurisdiction as provided for in the Convention.
 
@@ -45,14 +45,14 @@ The objective of this Agreement is to ensure the long-term conservation and sust
 - **(3.)** States shall give due consideration to the respective capacities of developing States to apply articles 5, 6 and 7 within areas under national jurisdiction and their need for assistance as provided for in this Agreement.
   To this end, Part VII applies mutatis mutandis in respect of areas under national jurisdiction.
 
-## Article 4: Relationship between this Agreement and the Convention
+### Article 4: Relationship between this Agreement and the Convention
 
 Nothing in this Agreement shall prejudice the rights, jurisdiction and duties of States under the Convention.
 This Agreement shall be interpreted and applied in the context of and in a manner consistent with the Convention.
 
 ### Part II: CONSERVATION AND MANAGEMENT OF STRADDLING FISH STOCKS AND HIGHLY MIGRATORY FISH STOCKS
 
-## Article 5: General principles
+### Article 5: General principles
 
 In order to conserve and manage straddling fish stocks and highly migratory fish stocks, coastal States and States fishing on the high seas shall, in giving effect to their duty to cooperate in accordance with the Convention:
 
@@ -80,7 +80,7 @@ In order to conserve and manage straddling fish stocks and highly migratory fish
 
 - **(l)** implement and enforce conservation and management measures through effective monitoring, control and surveillance.
 
-## Article 6: Application of the precautionary approach
+### Article 6: Application of the precautionary approach
 
 - **(1.)** States shall apply the precautionary approach widely to conservation, management and exploitation of straddling fish stocks and highly migratory fish stocks in order to protect the living marine resources and preserve the marine environment.
 
@@ -111,7 +111,7 @@ In order to conserve and manage straddling fish stocks and highly migratory fish
   States shall also adopt such measures on an emergency basis where fishing activity presents a serious threat to the sustainability of such stocks.
   Measures taken on an emergency basis shall be temporary and shall be based on the best scientific evidence available.
 
-## Article 7: Compatibility of conservation and management measures
+### Article 7: Compatibility of conservation and management measures
 
 - **(1.)** Without prejudice to the sovereign rights of coastal States for the purpose of exploring and exploiting, conserving and managing the living marine resources within areas under national jurisdiction as provided for in the Convention, and the right of all States for their nationals to engage in fishing on the high seas in accordance with the Convention:
 
@@ -150,7 +150,7 @@ In order to conserve and manage straddling fish stocks and highly migratory fish
 
 ### Part III: MECHANISMS FOR INTERNATIONAL COOPERATION CONCERNING STRADDLING FISH STOCKS AND HIGHLY MIGRATORY FISH STOCKS
 
-## Article 8: Cooperation for conservation and management
+### Article 8: Cooperation for conservation and management
 
 - **(1.)** Coastal States and States fishing on the high seas shall, in accordance with the Convention, pursue cooperation in relation to straddling fish stocks and highly migratory fish stocks either directly or through appropriate subregional or regional fisheries management organizations or arrangements, taking into account the specific characteristics of the subregion or region, to ensure effective conservation and management of such stocks.
 
@@ -169,7 +169,7 @@ In order to conserve and manage straddling fish stocks and highly migratory fish
 - **(6.)** Any State intending to propose that action be taken by an intergovernmental organization having competence with respect to living resources should, where such action would have a significant effect on conservation and management measures already established by a competent subregional or regional fisheries management organization or arrangement, consult through that organization or arrangement with its members or participants.
   To the extent practicable, such consultation should take place prior to the submission of the proposal to the intergovernmental organization.
 
-## Article 9: Subregional and regional fisheries management organizations and arrangements
+### Article 9: Subregional and regional fisheries management organizations and arrangements
 
 - **(1.)** In establishing subregional or regional fisheries management organizations or in entering into subregional or regional fisheries management arrangements for straddling fish stocks and highly migratory fish stocks, States shall agree, inter alia. on:
 
@@ -183,7 +183,7 @@ In order to conserve and manage straddling fish stocks and highly migratory fish
 
 - **(2.)** States cooperating in the formation of a subregional or regional fisheries management organization or arrangement shall inform other States which they are aware have a real interest in the work of the proposed organization or arrangement of such cooperation.
 
-## Article 10: Functions of subregional and regional fisheries management organizations and arrangements
+### Article 10: Functions of subregional and regional fisheries management organizations and arrangements
 
 In fulfilling their obligation to cooperate through subregional or regional fisheries management organizations or arrangements, States shall:
 
@@ -213,7 +213,7 @@ In fulfilling their obligation to cooperate through subregional or regional fish
 
 - **(m)** give due publicity to the conservation and management measures established by the organization or arrangement.
 
-## Article 11: New members or participants
+### Article 11: New members or participants
 
 In determining the nature and extent of participatory rights for new members of a subregional or regional fisheries management organization, or for new participants in a subregional or regional fisheries management arrangement, States shall take into account, inter alia:
 
@@ -229,7 +229,7 @@ In determining the nature and extent of participatory rights for new members of 
 
 - **(f)** the interests of developing States from the subregion or region in whose areas of national jurisdiction the stocks also occur.
 
-## Article 12: Transparency in activities of subregional and regional fisheries management organizations and arrangements
+### Article 12: Transparency in activities of subregional and regional fisheries management organizations and arrangements
 
 - **(1.)** States shall provide for transparency in the decision-making process and other activities of subregional and regional fisheries management organizations and arrangements.
 
@@ -237,11 +237,11 @@ In determining the nature and extent of participatory rights for new members of 
   Such procedures shall not be unduly restrictive in this respect.
   Such intergovernmental organizations and non-governmental organizations shall have timely access to the records and reports of such organizations and arrangements, subject to the procedural rules on access to them.
 
-## Article 13: Strengthening of existing organizations and arrangements
+### Article 13: Strengthening of existing organizations and arrangements
 
 States shall cooperate to strengthen existing subregional and regional fisheries management organizations and arrangements in order to improve their effectiveness in establishing and implementing conservation and management measures for straddling fish stocks and highly migratory fish stocks.
 
-## Article 14: Collection and provision of information and cooperation in scientific research
+### Article 14: Collection and provision of information and cooperation in scientific research
 
 - **(1.)** States shall ensure that fishing vessels flying their flag provide such information as may be necessary in order to fulfil their obligations under this Agreement.
   To this end, States shall in accordance with Annex I:
@@ -261,11 +261,11 @@ States shall cooperate to strengthen existing subregional and regional fisheries
 - **(3.)** Consistent with Part XIII of the Convention, States shall cooperate, either directly or through competent international organizations, to strengthen scientific research capacity in the field of fisheries and promote scientific research related to the conservation and management of straddling fish stocks and highly migratory fish stocks for the benefit of all.
   To this end, a State or the competent international organization conducting such research beyond areas under national jurisdiction shall actively promote the publication and dissemination to any interested States of the results of that research and information relating to its objectives and methods and, to the extent practicable, shall facilitate the participation of scientists from those States in such research.
 
-## Article 15: Enclosed and semi-enclosed seas
+### Article 15: Enclosed and semi-enclosed seas
 
 In implementing this Agreement in an enclosed or semi-enclosed sea, States shall take into account the natural characteristics of that sea and shall also act in a manner consistent with Part IX of the Convention and other relevant provisions thereof.
 
-## Article 16: Areas of high seas surrounded entirely by an area under the national jurisdiction of a single State
+### Article 16: Areas of high seas surrounded entirely by an area under the national jurisdiction of a single State
 
 - **(1.)** States fishing for straddling fish stocks and highly migratory fish stocks in an area of the high seas surrounded entirely by an area under the national jurisdiction of a single State and the latter State shall cooperate to establish conservation and management measures in respect of those stocks in the high seas area.
   Having regard to the natural characteristics of the area, States shall pay special attention to the establishment of compatible conservation and management measures for such stocks pursuant to article 7.
@@ -278,7 +278,7 @@ In implementing this Agreement in an enclosed or semi-enclosed sea, States shall
 
 ### Part IV: NON-MEMBERS AND NON-PARTICIPANTS
 
-## Article 17: Non-members of organizations and non-participants in arrangements
+### Article 17: Non-members of organizations and non-participants in arrangements
 
 - **(1.)** A State which is not a member of a subregional or regional fisheries management organization or is not a participant in a subregional or regional fisheries management arrangement, and which does not otherwise agree to apply the conservation and management measures established by such organization or arrangement, is not discharged from the obligation to cooperate, in accordance with the Convention and this Agreement, in the conservation and management of the relevant straddling fish stocks and highly migratory fish stocks.
 
@@ -292,7 +292,7 @@ In implementing this Agreement in an enclosed or semi-enclosed sea, States shall
 
 ### Part V: DUTIES OF THE FLAG STATE
 
-## Article 18: Duties of the flag State
+### Article 18: Duties of the flag State
 
 - **(1.)** A State whose vessels fish on the high seas shall take such measures as may be necessary to ensure that vessels flying its flag comply with subregional and regional conservation and management measures and that such vessels do not engage in any activity which undermines the effectiveness of such measures.
 
@@ -336,7 +336,7 @@ In implementing this Agreement in an enclosed or semi-enclosed sea, States shall
 
 ### Part VI: COMPLIANCE AND ENFORCEMENT
 
-## Article 19: Compliance and enforcement by the flag State
+### Article 19: Compliance and enforcement by the flag State
 
 - **(1.)** A State shall ensure compliance by vessels flying its flag with subregional and regional conservation and management measures for straddling fish stocks and highly migratory fish stocks.
   To this end, that State shall:
@@ -355,7 +355,7 @@ In implementing this Agreement in an enclosed or semi-enclosed sea, States shall
   Sanctions applicable in respect of violations shall be adequate in severity to be effective in securing compliance and to discourage violations wherever they occur and shalt deprive offenders of the benefits accruing from their illegal activities.
   Measures applicable in respect of masters and other officers of fishing vessels shall include provisions which may permit, inter alia, refusal, withdrawal or suspension of authorizations to serve as masters or officers on such vessels.
 
-## Article 20: International cooperation in enforcement
+### Article 20: International cooperation in enforcement
 
 - **(1.)** States shall cooperate, either directly or through subregional or regional fisheries management organizations or arrangements, to ensure compliance with and enforcement of subregional and regional conservation and management measures for straddling fish stocks and highly migratory fish stocks.
 
@@ -375,7 +375,7 @@ In implementing this Agreement in an enclosed or semi-enclosed sea, States shall
 
 - **(7.)** States Parties which are members of a subregional or regional fisheries management organization or participants in a subregional or regional fisheries management arrangement may take action in accordance with international law, including through recourse to subregional or regional procedures established for this purpose, to deter vessels which have engaged in activities which undermine the effectiveness of or otherwise violate the conservation and management measures established by that organization or arrangement from fishing on the high seas in the subregion or region until such time as appropriate action is taken by the flag State.
 
-## Article 21: Subregional and regional cooperation in enforcement
+### Article 21: Subregional and regional cooperation in enforcement
 
 - **(1.)** In any high seas area covered by a subregional or regional fisheries management organization or arrangement, a State Party which is a member of such organization or a participant in such arrangement may, through its duly authorized inspectors, board and inspect, in accordance with paragraph 2, fishing vessels flying the flag of another State Party to this Agreement, whether or not such State Party is also a member of the organization or a participant in the arrangement, for the purpose of ensuring compliance with conservation and management measures for straddling fish stocks and highly migratory fish stocks established by that organization or arrangement.
 
@@ -447,7 +447,7 @@ In implementing this Agreement in an enclosed or semi-enclosed sea, States shall
 
 - **(18.)** States shall be liable for damage or loss attributable to them arising from action taken pursuant to this article when such action is unlawful or exceeds that reasonably required in the light of available information to implement the provisions of this article.
 
-## Article 22: Basic procedures for boarding and inspection pursuant to article 21
+### Article 22: Basic procedures for boarding and inspection pursuant to article 21
 
 - **(1.)** The inspecting State shall ensure that its duly authorized inspectors:
 
@@ -483,7 +483,7 @@ In implementing this Agreement in an enclosed or semi-enclosed sea, States shall
 - **(4.)** In the event that the master of a vessel refuses to accept boarding and inspection in accordance with this article and article 21, the flag State shall, except in circumstances where, in accordance with generally accepted international regulations, procedures and practices relating to safety at sea, it is necessary to delay the boarding and inspection, direct the master of the vessel to submit immediately to boarding and inspection and, if the master does not comply with such direction, shall suspend the vessel's authorization to fish and order the vessel to return immediately to port.
   The flag State shall advise the inspecting State of the action it has taken when the circumstances referred to in this paragraph arise.
 
-## Article 23: Measures taken by a port State
+### Article 23: Measures taken by a port State
 
 - **(1.)** A port State has the right and the duty to take measures, in accordance with the international law, to promote the effectiveness of subregional, regional and global conservation and management measures.
   When taking such measures a port State shall not discriminate in form or in fact against the vessels of any State.
@@ -496,7 +496,7 @@ In implementing this Agreement in an enclosed or semi-enclosed sea, States shall
 
 ### Part VII: REQUIREMENTS OF DEVELOPING STATES
 
-## Article 24: Recognition of the special requirements of developing States
+### Article 24: Recognition of the special requirements of developing States
 
 - **(1.)** States shall give full recognition to the special requirements of developing States in relation to conservation and management of straddling fish stocks and highly migratory fish stocks and development of fisheries for such stocks.
   To this end, States shall, either directly or through the United Nations Development Programme, the Food and Agriculture Organization of the United Nations and other specialized agencies, the Global Environment Facility, the Commission on Sustainable Development and other appropriate international and regional organizations and bodies, provide assistance to developing States.
@@ -509,7 +509,7 @@ In implementing this Agreement in an enclosed or semi-enclosed sea, States shall
 
   - **(c)** the need to ensure that such measures do not result in transferring, directly or indirectly, a disproportionate burden of conservation action onto developing States.
 
-## Article 25: Forms of cooperation with developing States
+### Article 25: Forms of cooperation with developing States
 
 - **(1.)** States shall cooperate, either directly or through subregional, regional or global organizations:
 
@@ -529,7 +529,7 @@ In implementing this Agreement in an enclosed or semi-enclosed sea, States shall
 
   - **(c)** monitoring, control, surveillance, compliance and enforcement, including training and capacity-building at the local level, development and funding of national and regional observer programmes and access to technology and equipment.
 
-## Article 26: Special assistance in the implementation of this Agreement
+### Article 26: Special assistance in the implementation of this Agreement
 
 - **(1.)** States shall cooperate to establish special funds to assist developing States in the implementation of this Agreement, including assisting developing States to meet the costs involved in any proceedings for the settlement of disputes to which they may be parties.
 
@@ -537,21 +537,21 @@ In implementing this Agreement in an enclosed or semi-enclosed sea, States shall
 
 ### Part VIII: PEACEFUL SETTLEMENT OF DISPUTES
 
-## Article 27: Obligation to settle disputes by peaceful means
+### Article 27: Obligation to settle disputes by peaceful means
 
 States have the obligation to settle their disputes by negotiation, inquiry, mediation, conciliation, arbitration, judicial settlement, resort to regional agencies or arrangements, or other peaceful means of their own choice.
 
-## Article 28: Prevention of disputes
+### Article 28: Prevention of disputes
 
 States shall cooperate in order to prevent disputes.
 To this end, States shall agree on efficient and expeditious decision-making procedures within subregional and regional fisheries management organizations and arrangements and shall strengthen existing decision-making procedures as necessary.
 
-## Article 29: Disputes of a technical nature
+### Article 29: Disputes of a technical nature
 
 Where a dispute concerns a matter of a technical nature, the States concerned may refer the dispute to an ad hoc expert panel established by them.
 The panel shall confer with the States concerned and shall endeavour to resolve the dispute expeditiously without recourse to binding procedures for the settlement of disputes.
 
-## Article 30: Procedures for the settlement of disputes
+### Article 30: Procedures for the settlement of disputes
 
 - **(1.)** The provisions relating to the settlement of disputes set out in Part XV of the Convention apply mutatis mutandis to any dispute between States Parties to this Agreement concerning the interpretation or application of this Agreement, whether or not they are also Parties to the Convention.
 
@@ -565,7 +565,7 @@ The panel shall confer with the States concerned and shall endeavour to resolve 
 
 - **(5.)** Any court or tribunal to which a dispute has been submitted under this Part shall apply the relevant provisions of the Convention, of this Agreement and of any relevant subregional, regional or global fisheries agreement, as well as generally accepted standards for the conservation and management of living marine resources and other rules of international law not incompatible with the Convention, with a view to ensuring the conservation of the straddling fish stocks and highly migratory fish stocks concerned.
 
-## Article 31: Provisional measures
+### Article 31: Provisional measures
 
 - **(1.)** Pending the settlement of a dispute in accordance with this Part, the parties to the dispute shall make every effort to enter into provisional arrangements of a practical nature.
 
@@ -573,13 +573,13 @@ The panel shall confer with the States concerned and shall endeavour to resolve 
 
 - **(3.)** A State Party to this Agreement which is not a Party to the Convention may declare that, notwithstanding article 290, paragraph 5, of the Convention, the International Tribunal for the Law of the Sea shall not be entitled to prescribe, modify or revoke provisional measures without the agreement of such State.
 
-## Article 32: Limitations on applicability of procedures for the settlement of disputes
+### Article 32: Limitations on applicability of procedures for the settlement of disputes
 
 Article 297, paragraph 3, of the Convention applies also to this Agreement.
 
 ### Part IX: NON-PARTIES TO THIS AGREEMENT
 
-## Article 33: Non-parties to this Agreement
+### Article 33: Non-parties to this Agreement
 
 - **(1.)** States Parties shall encourage non-parties to this Agreement to become parties thereto and to adopt laws and regulations consistent with its provisions.
 
@@ -587,19 +587,19 @@ Article 297, paragraph 3, of the Convention applies also to this Agreement.
 
 ### Part X: GOOD FAITH AND ABUSE OF RIGHTS
 
-## Article 34: Good faith and abuse of rights
+### Article 34: Good faith and abuse of rights
 
 States Parties shall fulfil in good faith the obligations assumed under this Agreement and shall exercise the rights recognized in this Agreement in a manner which would not constitute an abuse of right.
 
 ### Part XI: RESPONSIBILITY AND LIABILITY
 
-## Article 35: Responsibility and liability
+### Article 35: Responsibility and liability
 
 States Parties are liable in accordance with international law for damage or loss attributable to them in regard to this Agreement.
 
 ### Part XII: REVIEW CONFERENCE
 
-## Article 36: Review conference
+### Article 36: Review conference
 
 - **(1.)** Four years after the date of entry into force of this Agreement, the Secretary-General of the United Nations shall convene a conference with a view to assessing the effectiveness of this Agreement in securing the conservation and management of straddling fish stocks and highly migratory fish stocks.
   The Secretary-General shall invite to the conference all States Parties and those States and entities which are entitled to become parties to this Agreement as well as those intergovernmental and non-governmental organizations entitled to participate as observers.
@@ -608,42 +608,42 @@ States Parties are liable in accordance with international law for damage or los
 
 ### Part XIII: FINAL PROVISIONS
 
-## Article 37: Signature
+### Article 37: Signature
 
 This Agreement shall be open for signature by all States and the other entities referred to in article 1, paragraph 2(b), and shall remain open for signature at United Nations Headquarters for twelve months from the fourth of December 1995.
 
-## Article 38: Ratification
+### Article 38: Ratification
 
 This Agreement is subject to ratification by States and the other entities referred to in article 1, paragraph 2(b).
 The instruments of ratification shall be deposited with the Secretary-General of the United Nations.
 
-## Article 39: Accession
+### Article 39: Accession
 
 This Agreement shall remain open for accession by States and the other entities referred to in article 1, paragraph 2(b).
 The instruments of accession shall be deposited with the Secretary-General of the United Nations.
 
-## Article 40: Entry into force
+### Article 40: Entry into force
 
 - **(1.)** This Agreement shall enter into force 30 days after the date of deposit of the thirtieth instrument of ratification or accession.
 
 - **(2.)** For each State or entity which ratifies the Agreement or accedes thereto after the deposit of the thirtieth instrument of ratification or accession, this Agreement shall enter into force on the thirtieth day following the deposit of its instrument of ratification or accession.
 
-## Article 41: Provisional application
+### Article 41: Provisional application
 
 - **(1.)** This Agreement shall be applied provisionally by a State or entity which consents to its provisional application by so notifying the depositary in writing.
   Such provisional application shall become effective from the date of receipt of the notification.
 
 - **(2.)** Provisional application by a State or entity shall terminate upon the entry into force of this Agreement for that State or entity or upon notification by that State or entity to the depositary in writing of its intention to terminate provisional application.
 
-## Article 42: Reservations and exceptions
+### Article 42: Reservations and exceptions
 
 No reservations or exceptions may be made to this Agreement.
 
-## Article 43: Declarations and statements
+### Article 43: Declarations and statements
 
 Article 42 does not preclude a State or entity, when signing, ratifying or acceding to this Agreement, from making declarations or statements, however phrased or named, with a view, inter alia, to the harmonization of its laws and regulations with the provisions of this Agreement, provided that such declarations or statements do not purport to exclude or to modify the legal effect of the provisions of this Agreement in their application to that State or entity.
 
-## Article 44: Relation to other agreements
+### Article 44: Relation to other agreements
 
 - **(1.)** This Agreement shall not alter the rights and obligations of States Parties which arise from other agreements compatible with this Agreement and which do not affect the enjoyment by other States Parties of their rights or the performance of their obligations under this Agreement.
 
@@ -651,7 +651,7 @@ Article 42 does not preclude a State or entity, when signing, ratifying or acced
 
 - **(3.)** States Parties intending to conclude an agreement referred to in paragraph 2 shall notify the other States Parties through the depositary of this Agreement of their intention to conclude the agreement and of the modification or suspension for which it provides.
 
-## Article 45: Amendment
+### Article 45: Amendment
 
 - **(1.)** A State Party may, by written communication addressed to the Secretary-General of the United Nations, propose amendments to this Agreement and request the convening of a conference to consider such proposed amendments.
   The Secretary-General shall circulate such communication to all States Parties.
@@ -675,7 +675,7 @@ Article 42 does not preclude a State or entity, when signing, ratifying or acced
 
   - **(b)** be considered as a Party to the unamended Agreement in relation to any State Party not bound by the amendment.
 
-## Article 46: Denunciation
+### Article 46: Denunciation
 
 - **(1.)** A State Party may, by written notification addressed to the Secretary-General of the United Nations, denounce this Agreement and may indicate its reasons.
   Failure to indicate reasons shall not affect the validity of the denunciation.
@@ -683,7 +683,7 @@ Article 42 does not preclude a State or entity, when signing, ratifying or acced
 
 - **(2.)** The denunciation shall not in any way affect the duty of any State Party to fulfil any obligation embodied in this Agreement to which it would be subject under international law independently of this Agreement.
 
-## Article 47: Participation by international organizations
+### Article 47: Participation by international organizations
 
 - **(1.)** In cases where an international organization referred to in Annex IX, article 1, of the Convention does not have competence over all the matters governed by this Agreement, Annex IX to the Convention shall apply mutatis mutandis to participation by such international organization in this Agreement, except that the following provisions of that Annex shall not apply:
 
@@ -705,7 +705,7 @@ Article 42 does not preclude a State or entity, when signing, ratifying or acced
 
   - **(c)** in the event of a conflict between the obligations of an international organization under this Agreement and its obligations under the agreement establishing the international organization or any acts relating to it, the obligations under this Agreement shall prevail.
 
-## Article 48: Annexes
+### Article 48: Annexes
 
 - **(1.)** The Annexes form an integral part of this Agreement and, unless expressly provided otherwise, a reference to this Agreement or to one of its Parts includes a reference to the Annexes relating thereto.
 
@@ -714,11 +714,11 @@ Article 42 does not preclude a State or entity, when signing, ratifying or acced
   Notwithstanding the provisions of article 45, if a revision to an Annex is adopted by consensus at a meeting of States Parties, it shall be incorporated in this Agreement and shall take effect from the date of its adoption or from such other date as may be specified in the revision.
   If a revision to an Annex is not adopted by consensus at such a meeting, the amendment procedures set out in article 45 shall apply.
 
-## Article 49: Depositary
+### Article 49: Depositary
 
 The Secretary-General of the United Nations shall be the depositary of this Agreement and any amendments or revisions thereto.
 
-## Article 50: Authentic texts
+### Article 50: Authentic texts
 
 The Arabic, Chinese, English, French, Russian and Spanish texts of this Agreement are equally authentic.
 
@@ -820,6 +820,28 @@ States or, as appropriate, subregional or regional fisheries management organiza
 - **(d)** port sampling.
 
 ## Article 7: Data exchange
+
+- **(1.)** Data collected by flag States must be shared with other flag States and relevant coastal States through appropriate subregional or regional fisheries management organizations or arrangements.
+  Such organizations or arrangements shall compile data and make them available in a timely manner and in an agreed format to all interested States under the terms and conditions established by the organization or arrangement, while maintaining confidentiality of non-aggregated data, and should, to the extent feasible, develop database systems which provide efficient access to data.
+
+- **(2.)** At the global level, collection and dissemination of data should be effected through the Food and Agriculture Organization of the United Nations.
+  Where a subregional or regional fisheries management organization or arrangement does not exist, that organization may also do the same at the subregional or regional level by arrangement with the States concerned.
+
+### STANDARD REQUIREMENTS FOR THE COLLECTION AND SHARING OF DATA
+
+### Article 6: Data verification
+
+States or, as appropriate, subregional or regional fisheries management organizations or arrangements should establish mechanisms for verifying fishery data, such as:
+
+- **(a)** position verification through vessel monitoring systems;
+
+- **(b)** scientific observer programmes to monitor catch, effort, catch composition (target and non-target) and other details of fishing operations;
+
+- **(c)** vessel trip, landing and transshipment reports; and
+
+- **(d)** port sampling.
+
+### Article 7: Data exchange
 
 - **(1.)** Data collected by flag States must be shared with other flag States and relevant coastal States through appropriate subregional or regional fisheries management organizations or arrangements.
   Such organizations or arrangements shall compile data and make them available in a timely manner and in an agreed format to all interested States under the terms and conditions established by the organization or arrangement, while maintaining confidentiality of non-aggregated data, and should, to the extent feasible, develop database systems which provide efficient access to data.

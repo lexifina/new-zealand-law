@@ -58,9 +58,9 @@
 
   - **(b)** any person who is a director or employee of any company of which the person is a director or employee:
 
-  - **(c)** any person who is a relative of the person as defined in paragraphs (c) and (d) of the definition of that term in section YA 1 of the Income Tax Act 2007:
+  - **(c)** any person who is a relative of the person as defined in paragraph (c) of the definition of that term, as it was before the enactment of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in section YA 1 of the Income Tax Act 2007:
 
-  - **(d)** any person who would be an associated person under the test provided in subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions), except that paragraph (e) of the definition of *market value circumstance* in section YA 1 of that Act does not apply:
+  - **(d)** any person who would be an associated person under subpart YB of the Income Tax Act 2007 as it was before the enactment of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009, to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions, with the exception that paragraph (e) of the definition of **market value circumstance** in section YA 1 of that Act does not apply.
 
   - **(e)** any beneficiary or trustee of any trust of which the person is a trustee or beneficiary.
 
@@ -94,8 +94,10 @@
 - Section 59(8A): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 59(9): repealed (without coming into force), on 1 October 2001, by section 9(1) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 59(10): added, on 1 October 2001, by section 9(2) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 59(10)(c): amended, on 1 April 2010, by section 861 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 59(10)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 59(10)(c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 59(10)(d): substituted, on 1 April 2010, by section 861 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 59(10)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 59(10A): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 59(11): added, on 1 October 2001, by section 9(2) of the Fisheries Amendment Act 2001 (2001 No 65).

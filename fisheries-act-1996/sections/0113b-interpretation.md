@@ -8,13 +8,13 @@ In this Part, unless the context otherwise requires,—
 
 - **(a)** the state in which the vessel is registered, or
 
-- **(b)** if the vessel is unregistered, the state whose flag the vessel flies:
+- **(b)** if the vessel is unregistered, the state whose flag the vessel flies
 
 **foreign high seas inspector** means a person who is duly authorised, by a state that is a member of or is a participant in a global, regional, or sub-regional fisheries organisation or arrangement, to exercise the enforcement powers of an inspector in relation to the area covered by the organisation or arrangement under—
 
 - **(a)** the Fish Stocks Agreement; or
 
-- **(b)** the boarding and inspection procedures of the organisation or arrangement:
+- **(b)** the boarding and inspection procedures of the organisation or arrangement
 
 **global, regional, or sub-regional fisheries organisation or arrangement** means an agreement or arrangement notified in the *Gazette* in accordance with section 113C
 
@@ -22,7 +22,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(a)** adopted by a global, regional, or sub-regional fisheries organisation or arrangement; and
 
-- **(b)** notified in the *Gazette* in accordance with section 113C:
+- **(b)** notified in the *Gazette* in accordance with section 113C
 
 **participating state** means a foreign state or an organisation of foreign states that is certified by the Secretary of Foreign Affairs and Trade under section 113C as being a party to the Fish Stocks Agreement
 

@@ -6,7 +6,7 @@
 
   - **(b)** the total annual catch entitlement registered in the commercial fisher's name as at the close of the 15th day after the end of that month; and
 
-  - **(c)** the result of the comparison referred to in 7section 6(1) of this Act; and
+  - **(c)** the result of the comparison referred to in section 76(1) of this Act; and
 
   - **(d)** the result of any bycatch trade-off accepted by the chief executive on or before the 15th day after the close of that month; and
 

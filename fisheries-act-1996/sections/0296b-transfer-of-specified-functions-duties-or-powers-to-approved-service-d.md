@@ -36,7 +36,7 @@
 
   - **(b)** provide that the information and data specified in the order is the property of the Crown.
 
-- **(5)** An approved service delivery organisation or other person who knowingly falsifies information or data to which an order under subsection (4) relates commits an offence and is liable on conviction to the penalty set out in 2section 52(1).
+- **(5)** An approved service delivery organisation or other person who knowingly falsifies information or data to which an order under subsection (4) relates commits an offence and is liable on conviction to the penalty set out in section 252(1).
 
 ## History
 

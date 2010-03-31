@@ -1,6 +1,6 @@
 # Section 58A: Powers of Court on application for declaration under section 58
 
-- **(1)** This section applies if, on an application for a declaration by a person (**A**) under section 58(3)(a), the Court declares A to be an overseas person.
+- **(1)** This section applies if, on an application for a declaration by a person (*A*) under section 58(3)(a), the Court declares A to be an overseas person.
 
 - **(2)** In that case, the Court may also order—
 

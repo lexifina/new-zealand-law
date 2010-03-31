@@ -70,7 +70,7 @@
 
   - **(p)** section 296ZC(3)(a) (failure by an approved service delivery organisation to supply information to the Minister):
 
-  - **(q)** 2section 96ZD(2) (failure by an approved service delivery organisation to have information audited).
+  - **(q)** section 296ZD(2) (failure by an approved service delivery organisation to have information audited).
 
 - **(4)** Every person convicted of an offence against section 257(2) of this Act (prohibition of fishing activity in case of reoffending) is liable to imprisonment for a term not exceeding 1 year or to a fine not exceeding $100,000.
 

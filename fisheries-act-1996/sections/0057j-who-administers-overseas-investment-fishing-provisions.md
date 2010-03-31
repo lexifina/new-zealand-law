@@ -1,6 +1,6 @@
 # Section 57J: Who administers overseas investment fishing provisions
 
-The regulator as defined in section 30 of the Overseas Investment Act 2005 administers the overseas investment fishing provisions (except 5sections 7K to 58B).
+The regulator as defined in section 30 of the Overseas Investment Act 2005 administers the overseas investment fishing provisions (except sections 57K to 58B).
 
 ## History
 

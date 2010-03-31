@@ -4,7 +4,7 @@
 
   - **(a)** two or more offences against this Act that are offences referred to in subsection (1) or subsection (2) or subsection (3) of section 252 of this Act, and are offences committed on different occasions; or
 
-  - **(b)** three or more offences that are offences referred to in subsection (1) or subsection (2) or subsection (3) or subsection (5) of section 252of this Act, and are offences committed on different occasions,—
+  - **(b)** three or more offences that are offences referred to in subsection (1) or subsection (2) or subsection (3) or subsection (5) of section 252 of this Act, and are offences committed on different occasions,—
 
   within a period of 7 years, the Court shall, in addition to any other penalty imposed, order—
 
