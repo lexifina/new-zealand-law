@@ -4,8 +4,12 @@
 
 - **(2)** The first statutory manager in respect of the bodies corporate to which this Act applies shall be,—
 
-  - **(a)** In respect of the Society and of any company named in Schedule 1 to this Act, Robert William Stannard of Wellington, Chartered Accountant, who shall become the manager of the Society and of each such company without further appointment than this paragraph:
+  - **(a)** in respect of the Society and of any company named in Schedule 1, Robert William Stannard of Wellington, Chartered Accountant, who shall become the manager of the Society and of each such company without further appointment than this paragraph:
 
-  - **(b)** In respect of any other company to which this Act applies, the person appointed as statutory manager in respect of the company by the Order in Council declaring that this Act shall apply to that company and made under section 4 of this Act or (where that Order does not provide for any such appointment) the person first appointed as statutory manager in respect of the company by any subsequent Order in Council.
+  - **(b)** in respect of any other company to which this Act applies, the person appointed as statutory manager in respect of the company by the Order in Council declaring that this Act shall apply to that company and made under section 4 or (where that Order does not provide for any such appointment) the person first appointed as statutory manager in respect of the company by any subsequent Order in Council.
 
-- **(3)** Every statutory manager or deputy statutory manager shall hold office at the pleasure of the Minister, who may from time to time appoint a different or an additional person as statutory manager or deputy statutory manager and who shall have, in respect of the office of statutory manager or deputy statutory manager, the powers conferred by section 25(f) of the Acts Interpretation Act 1924.
+- **(3)** Every statutory manager or deputy statutory manager shall hold office at the pleasure of the Minister, who may from time to time appoint a different or an additional person as statutory manager or deputy statutory manager and who shall have, in respect of the office of statutory manager or deputy statutory manager, the powers conferred by section 12 of the Interpretation Act 1999.
+
+## History
+
+- Section 5(3): amended, on 3 August 1999, pursuant to section 38(1) of the Interpretation Act 1999 (1999 No 85).

@@ -2,4 +2,4 @@
 
 - **(1)** This Act may be cited as the Public Service Investment Society Management Act (No 2) 1979.
 
-- **(2)** This Act shall be deemed to have come into force at 9 pm on the 28th day of June 1979.
+- **(2)** This Act shall be deemed to have come into force at 9 pm on 28 June 1979.

@@ -1,15 +1,27 @@
 # Schedule 1: Companies to which Act applies
 
-*Made under Section 4(b)*
+*Made under s 4(b)*
 
-Investment Travel Limited.
+Avalon Wine and Spirits Limited
 
-Newmans Travel Service Limited.
+Bishop & Co.
+Limited
 
-Pubvest Holdings Limited.
+Investment Travel Limited
 
-Pubvest Securities Limited.
+J. McIlraith & Co.
+Limited
 
-Wellington Marine's Boatshed Limited.
+Newmans Travel Service Limited
 
-Wellington Marine's Dive Centre Limited.
+C. S. Passmore Limited
+
+Pubvest Holdings Limited
+
+Pubvest Securities Limited
+
+Walker's Travel Centre (1972) Limited
+
+Wellington Marine's Boatshed Limited
+
+Wellington Marine's Dive Centre Limited
