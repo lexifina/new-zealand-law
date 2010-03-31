@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the War Pensions Act 1954.
-The reprint incorporates all the amendments to the Act as at 5 January 2010, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 April 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -79,9 +79,9 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
-War Pensions Amendment Act 2009
+War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010
 
-War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2009
+War Pensions Amendment Act 2009
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
