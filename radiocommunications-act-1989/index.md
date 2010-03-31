@@ -54,6 +54,10 @@
 
 ### Part 4: Record of Management Rights
 
+> Heading: inserted, on 12 October 2001, by section 17 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+
+> Heading: inserted, on 12 October 2001, by section 17 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+
 
 *Content of record of management rights*
 
@@ -84,7 +88,7 @@
 
 ### Part 5: Transfers and aggregations of management rights
 
-> This heading was amended, as from 31 October 2006, by section 16 Radiocommunications Amendment Act 2006 (2006 No 54) by inserting the words and aggregations after the word Transfers.
+> Part 5 heading: amended, on 31 October 2006, by section 16 of the Radiocommunications Amendment Act 2006 (2006 No 54).
 
 - [Section 42: Transfer by manager](sections/0042-transfer-by-manager.md)
 - [Section 43: New record of management rights unnecessary if management rights in respect of all frequencies transferred](sections/0043-new-record-of-management-rights-unnecessary-if-management-rights-in-re.md)
@@ -207,7 +211,7 @@
 
 ### Part 12: Interference
 
-> This heading was repealed, as from 12 October 2001, by section 35 Radiocommunications Amendment Act 2000 (2000 No 8). *See* section 57 of that Act as to interference caused by lawful exercise of rights before the commencement of that Act, and the continued application of this section as if it not been repealed. *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
+> Heading: repealed, on 12 October 2001, by section 35 of the Radiocommunications Amendment Act 2000 (2000 No 8).
 
 
 *Interference to receivers*
@@ -216,8 +220,8 @@
 
 *Interference caused by lawful transmission and reception*
 
-- [Section 106: Definitions for sections 108-109C](sections/0106-definitions-for-sections-108-109c.md)
-- [Section 107: Sections 106-109C apply where transmissions not commenced](sections/0107-sections-106-109c-apply-where-transmissions-not-commenced.md)
+- [Section 106: Definitions for sections 108–109C](sections/0106-definitions-for-sections-108109c.md)
+- [Section 107: Sections 106–109C apply where transmissions not commenced](sections/0107-sections-106109c-apply-where-transmissions-not-commenced.md)
 
 *Interference from lawful transmission and reception involving holder of radio apparatus licence*
 
@@ -229,7 +233,7 @@
 
 ### Part 13: Radio licences
 
-> Part 13 heading wase substituted, as from 12 October 2001, by section 36 Radiocommunications Amendment Act 2000 (2000 No 8). The heading previously read as: Licensing and Regulation of Radio Apparatus. *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
+> Part 13 heading: substituted, on 12 October 2001, by section 36 of the Radiocommunications Amendment Act 2000 (2000 No 8).
 
 - [Section 110: Part to apply to frequencies unless or until record of management rights registered and rights commence](sections/0110-part-to-apply-to-frequencies-unless-or-until-record-of-management-righ.md)
 - [Section 111: Granting of radio licences](sections/0111-granting-of-radio-licences.md)

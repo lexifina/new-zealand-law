@@ -1,6 +1,6 @@
 # Schedule 7: Entitlements to specific licences
 
-*Made under Section 170*
+*Made under s 170*
 
 | Frequency | Operator | Location |
 | --- | --- | --- |
@@ -35,4 +35,4 @@
 | 98.3 MHz | University of Canterbury Students Association | Christchurch |
 | 99.4 MHz | Massey University Students Association | Palmerston North |
 
-> The item relating to the Trustees of the Te Arawa Lakes Trust was amended, as from 26 September 2006, by section 99(2) Te Arawa Lakes Settlement Act 2006 (2006 No 43) by substituting the words Trustees of the Te Arawa Lakes Trust for the words Te Arawa Maori Trust Board from the second column.
+> Schedule 7: amended, on 26 September 2006, by section 99(2) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).

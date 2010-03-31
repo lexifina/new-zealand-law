@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 12 October 2001, by section 54 Radiocommunications Amendment Act 2000 (2000 No 8) by inserting, before the word licence on both occasions it appears, the word spectrum. *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
+- Section 93(1): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).

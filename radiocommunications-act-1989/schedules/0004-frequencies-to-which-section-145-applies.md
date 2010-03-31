@@ -1,8 +1,8 @@
 # Schedule 4: Frequencies to which section 145 applies
 
-*Made under Section 145*
+*Made under s 145*
 
-### A
+### Part A
 
 526.50 kHz to 1606.50 kHz
 
@@ -14,7 +14,7 @@
 
 174.00 MHz to 230.00 MHz
 
-### B
+### Part B
 
 518.00 MHz to 582.00 MHz
 

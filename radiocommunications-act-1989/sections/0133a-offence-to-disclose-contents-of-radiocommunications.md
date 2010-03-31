@@ -44,7 +44,7 @@
 
 ## History
 
-- Section 133A was inserted, as from 12 October 2001, by section 46 Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
-- Subsection (2)(e)(iia) was inserted, as from 2 April 2003, by section 32(1) Government Communications Security Bureau Act 2003 (2003 No 9).
-- Subsection (3) was substituted, as from 2 April 2003, by section 32(2) Government Communications Security Bureau Act 2003 (2003 No 9).
-- Subsection (4) was amended, as from 2 April 2003, by section 32(3) Government Communications Security Bureau Act 2003 (2003 No 9) by omitting the words without an interception warrant and in accordance with that section.
+- Section 133A: inserted, on 12 October 2001, by section 46 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 133A(2)(e)(iia): inserted, on 2 April 2003, by section 32(1) of the Government Communications Security Bureau Act 2003 (2003 No 9).
+- Section 133A(3): substituted, on 2 April 2003, by section 32(2) of the Government Communications Security Bureau Act 2003 (2003 No 9).
+- Section 133A(4): amended, on 2 April 2003, by section 32(3) of the Government Communications Security Bureau Act 2003 (2003 No 9).

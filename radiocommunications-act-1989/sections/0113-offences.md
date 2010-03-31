@@ -8,4 +8,4 @@ Every person commits an offence under this Act who transmits radio waves, otherw
 
 ## History
 
-- Section 113 was substituted, as from 12 October 2001, by section 39 Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
+- Section 113: substituted, on 12 October 2001, by section 39 of the Radiocommunications Amendment Act 2000 (2000 No 8).

@@ -12,4 +12,4 @@
 
 ## History
 
-- Sections 55 to 57 were substituted, and sections 55A and 57A to 57D were inserted, as from 12 October 2001, by section 25 Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
+- Section 57A: inserted, on 12 October 2001, by section 25 of the Radiocommunications Amendment Act 2000 (2000 No 8).

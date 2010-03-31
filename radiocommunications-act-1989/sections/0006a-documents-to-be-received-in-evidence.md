@@ -4,4 +4,4 @@ Every document purporting to be signed or issued by the Registrar, or by an empl
 
 ## History
 
-- Section 6A was inserted, as from 31 October 2006, by section 6 Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 6A: inserted, on 31 October 2006, by section 6 of the Radiocommunications Amendment Act 2006 (2006 No 54).

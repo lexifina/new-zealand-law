@@ -34,6 +34,6 @@
 
 ## History
 
-- Sections 106 to 109 were substituted, and sections 109A to 109C were inserted, as from 12 October 2001, by section 35 Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
-- Subsection (1) was substituted, as from 31 October 2006, by section 27 Radiocommunications Amendment Act 2006 (2006 No 54).
-- Subsection (1A) was inserted, as from 31 October 2006, by section 27 Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 109A: added, on 12 October 2001, by section 35 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 109A(1): substituted, on 31 October 2006, by section 27 of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 109A(1A): added, on 31 October 2006, by section 27 of the Radiocommunications Amendment Act 2006 (2006 No 54).

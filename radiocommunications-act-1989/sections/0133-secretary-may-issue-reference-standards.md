@@ -2,11 +2,11 @@
 
 - **(1)** The Secretary may from time to time, by notice in the *Gazette*, issue standards or specifications relating to the performance of—
 
-  - **(a)** Any radio apparatus:
+  - **(a)** any radio apparatus:
 
-  - **(b)** Radio apparatus of any class or classes:
+  - **(b)** radio apparatus of any class or classes:
 
-  - **(c)** Any system for the effecting of radiocommunication, whether by transmission or reception, or both.
+  - **(c)** any system for the effecting of radiocommunication, whether by transmission or reception, or both.
 
 - **(2)** Any reference standard may be in like manner amended or revoked at any time.
 

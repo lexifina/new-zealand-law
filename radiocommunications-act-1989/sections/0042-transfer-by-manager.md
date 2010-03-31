@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (2) was inserted, as from 12 October 2001, by section 21 Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
+- Section 42(2): added, on 12 October 2001, by section 21 of the Radiocommunications Amendment Act 2000 (2000 No 8).

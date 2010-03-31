@@ -14,5 +14,4 @@
 
 ## History
 
-- Subsection (1)(b) was amended, as from 1 February 1995, by section 203 Maritime Transport Act 1994 (1994 No 104) by substituting the words Ship Registration Act 1992 for the words Shipping and Seamen Act 1952. *See* clause 2 Maritime Transport Act Commencement Order 1994 (SR 1994/272).
-- Section 111 was substituted, as from 12 October 2001, by section 37 Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
+- Section 111: substituted, on 12 October 2001, by section 37 of the Radiocommunications Amendment Act 2000 (2000 No 8).

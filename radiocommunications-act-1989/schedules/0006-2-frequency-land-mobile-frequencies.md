@@ -1,6 +1,6 @@
 # Schedule 6: 2 frequency land mobile frequencies
 
-*Made under Section 162*
+*Made under s 162*
 
 81.00000 MHz to 84.03125 MHz
 

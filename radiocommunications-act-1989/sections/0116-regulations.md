@@ -20,8 +20,8 @@
 
 ## History
 
-- Paragraph (ca) of the original subsection (1) was inserted, as from 30 June 1995, by section 2 Radiocommunications Amendment Act 1995 (1995 No 38).
-- Paragraph (e) of the original subsection (1) was amended, as from 31 August 1990, by section 8(1) Radiocommunications Amendment Act 1990 (1990 No 104) by inserting the words , and providing for the waiver of any such fees by the Secretary.
-- Subsection (1) was substituted, as from 12 October 2001, by section 41 Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
-- Subsection (1)(a) and (b) was substituted, as from 31 October 2006, by section 28(1) Radiocommunications Amendment Act 2006 (2006 No 54).
-- Subsection (1)(e) and (f) was substituted, as from 31 October 2006, by section 28(2) Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 116(1): substituted, on 12 October 2001, by section 41 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 116(1)(a): substituted, on 31 October 2006, by section 28(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 116(1)(b): substituted, on 31 October 2006, by section 28(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 116(1)(e): substituted, on 31 October 2006, by section 28(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 116(1)(f): substituted, on 31 October 2006, by section 28(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).

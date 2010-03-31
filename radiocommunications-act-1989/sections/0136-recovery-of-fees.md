@@ -20,6 +20,9 @@
 
 ## History
 
-- Subsection (1) was amended, as from 12 October 2001, by section 49(1) Radiocommunications Amendment Act 2000 (2000 No 8) by inserting, after the words made under this Act, the words , until paid in full, constitutes a debt to the Crown, and. It was further amended by section 49(2)(a) of that Act by inserting, after the word Secretary, the words or the Registrar. *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
-- Subsection (2) was amended, as from 12 October 2001, by section 49(2)(b) Radiocommunications Amendment Act 2000 (2000 No 8) inserting, after the word Secretary in both places where it appears, the words or the Registrar. *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
-- Subsections (3) to (5) were inserted, as from 31 October 2006, by section 32 Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 136(1): amended, on 12 October 2001, by section 49(1) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 136(1): amended, on 12 October 2001, by section 49(2)(a) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 136(2): amended, on 12 October 2001, by section 49(2)(b) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 136(3): added, on 31 October 2006, by section 32 of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 136(4): added, on 31 October 2006, by section 32 of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 136(5): added, on 31 October 2006, by section 32 of the Radiocommunications Amendment Act 2006 (2006 No 54).

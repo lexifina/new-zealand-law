@@ -16,7 +16,7 @@
 
 ## History
 
-- Section 110 was substituted, as from 12 October 2001, by section 36 Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
-- The heading to section 110 was amended, as from 19 December 2002, by section 6(1) Radiocommunications Amendment Act 2002 (2002 No 74) by substituting the words unless or until record of management rights registered and rights commence for the words where no record of management rights registered.
-- Subsection (1) was substituted, as from 19 December 2002, by section 6(2) Radiocommunications Amendment Act 2002 (2002 No 74).
-- Subsection (2) was amended, as from 19 December 2002, by section 6(3) Radiocommunications Amendment Act 2002 (2002 No 74) by inserting the words and commenced after the word registered
+- Section 110: substituted, on 12 October 2001, by section 36 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 110 heading: amended, on 19 December 2002, by section 6(1) of the Radiocommunications Amendment Act 2002 (2002 No 74).
+- Section 110(1): substituted, on 19 December 2002, by section 6(2) of the Radiocommunications Amendment Act 2002 (2002 No 74).
+- Section 110(2): amended, on 19 December 2002, by section 6(3) of the Radiocommunications Amendment Act 2002 (2002 No 74).

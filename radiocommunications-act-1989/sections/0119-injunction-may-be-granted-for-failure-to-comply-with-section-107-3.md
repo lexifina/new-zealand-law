@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 119 was repealed, as from 12 October 2001, by section 42 Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
+- Section 119: repealed, on 12 October 2001, by section 42 of the Radiocommunications Amendment Act 2000 (2000 No 8).

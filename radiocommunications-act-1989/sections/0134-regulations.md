@@ -2,11 +2,11 @@
 
 - **(1)** The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-  - **(a)** Prohibiting the supply of radio apparatus of any class or classes except pursuant to a licence or licences granted under section 131 of this Act:
+  - **(a)** prohibiting the supply of radio apparatus of any class or classes except pursuant to a licence or licences granted under section 131:
 
-  - **(b)** Providing for the exemption of certain radio apparatus, as determined by the Secretary, from the requirement that the supply of that radio apparatus be licensed, where the Secretary is satisfied that a licence for the supply of that radio apparatus is not required for the efficient and effective management of the radio frequency spectrum:
+  - **(b)** providing for the exemption of certain radio apparatus, as determined by the Secretary, from the requirement that the supply of that radio apparatus be licensed, where the Secretary is satisfied that a licence for the supply of that radio apparatus is not required for the efficient and effective management of the radio frequency spectrum:
 
-  - **(c)** Providing for the granting of licences for the supply of radio apparatus to which regulations made under paragraph (a) of this subsection apply and for the terms and conditions subject to which any such licences may be granted, refused, transferred, suspended, or revoked:
+  - **(c)** providing for the granting of licences for the supply of radio apparatus to which regulations made under paragraph (a) apply and for the terms and conditions subject to which any such licences may be granted, refused, transferred, suspended, or revoked:
 
   - **(d)**
 
@@ -20,7 +20,7 @@
 
     - **(iv)** the conduct of the examinations:
 
-  - **(f)** Prohibiting the operation of radio apparatus of any class or classes except pursuant to a certificate of competency issued under this Act:
+  - **(f)** prohibiting the operation of radio apparatus of any class or classes except pursuant to a certificate of competency issued under this Act:
 
   - **(g)** providing for the prohibition or control of the installation, use, sale, distribution, or manufacture of interfering equipment or susceptible equipment, and for the compulsory recall by a supplier of such equipment or any equipment that does not comply with regulations made under this Act:
 
@@ -32,13 +32,13 @@
 
   - **(gd)** prescribing the classes of persons who may intercept radiocommunications under section 133A:
 
-  - **(h)** Prescribing forms for the purposes of this Act:
+  - **(h)** prescribing forms for the purposes of this Act:
 
-  - **(i)** Prescribing requirements for the standardisation of—
+  - **(i)** prescribing requirements for the standardisation of—
 
-    - **(i)** Technical systems for radiocommunications:
+    - **(i)** technical systems for radiocommunications:
 
-    - **(ii)** Technical formats for radiocommunications:
+    - **(ii)** technical formats for radiocommunications:
 
   - **(j)** prescribing offences in respect of the contravention of, or non-compliance with, any regulations made under this section:
 
@@ -46,7 +46,7 @@
 
   - **(jb)** prescribing the infringement fee (not exceeding $2,000) for each infringement offence:
 
-  - **(k)** Such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
+  - **(k)** such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
 - **(1A)** Different fees and different forms may be prescribed for different infringement offences.
 
@@ -62,16 +62,23 @@
 
 - **(4)** The provisions of Schedule 8 apply to material incorporated by reference in regulations made in reliance on subsection (1D).
 
-- **(5)** In this section, **Conformity Cooperation Agreement** means the Agreement between the Government of New Zealand and the Government of the People's Republic of China on Cooperation in the Field of Conformity Assessment in Relation to Electrical and Electronic Equipment and Components, which is Annex 14 of the Free Trade Agreement between the Government of New Zealand and the Government of the People's Republic of China done at Beijing on 7 April 2008.
+- **(5)** In this section, **Conformity Cooperation Agreement** means the Agreement between the Government of New Zealand and the Government of the People's Republic of China on Cooperation in the Field of Conformity Assessment in Relation to Electrical and Electronic Equipment and Components, which is Annex 14 of the Free Trade Agreement between the Government of New Zealand and the Government of the People's Republic of China done at Beijing on 7 April 2008.
 
 ## History
 
-- Subsection (1)(d) was repealed, as from 12 October 2001, by section 47(1) Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
-- Subsection (1)(e) was substituted, as from 31 October 2006, by section 30(1) Radiocommunications Amendment Act 2006 (2006 No 54).
-- Subsection (1)(g) was substituted, and subsection (1)(ga) to (gd) was inserted, as from 12 October 2001, by section 47(2) Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
-- Subsection (1)(j) was substituted, and subsection (1)(ja) and (jb) was inserted, as from 12 October 2001, by section 47(3) Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
-- Subsection (1)(jb) was substituted, as from 31 October 2006, by section 30(2) Radiocommunications Amendment Act 2006 (2006 No 54).
-- Subsections (1A) to (1C) were inserted, as from 31 October 2006, by section 30(3) Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 134(1)(d): repealed, on 12 October 2001, by section 47(1) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 134(1)(e): substituted, on 31 October 2006, by section 30(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 134(1)(g): substituted, on 12 October 2001, by section 47(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 134(1)(ga): inserted, on 12 October 2001, by section 47(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 134(1)(gb): inserted, on 12 October 2001, by section 47(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 134(1)(gc): inserted, on 12 October 2001, by section 47(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 134(1)(gd): inserted, on 12 October 2001, by section 47(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 134(1)(j): substituted, on 12 October 2001, by section 47(3) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 134(1)(ja): inserted, on 12 October 2001, by section 47(3) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 134(1)(jb): substituted, on 31 October 2006, by section 30(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 134(1A): inserted, on 31 October 2006, by section 30(3) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 134(1B): inserted, on 31 October 2006, by section 30(3) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 134(1C): inserted, on 31 October 2006, by section 30(3) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 134(1D): inserted, on 29 July 2008, by section 5(1) of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).
 - Section 134(3): added, on 29 July 2008, by section 5(2) of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).
 - Section 134(4): added, on 29 July 2008, by section 5(2) of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).

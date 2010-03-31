@@ -20,5 +20,5 @@
 
 ## History
 
-- Sections 106 to 109 were substituted, and sections 109A to 109C were inserted, as from 12 October 2001, by section 35 Radiocommunications Amendment Act 2000 (2000 No 8). *See* section 57 of that Act as to interference caused by lawful exercise of rights before the commencement of that Act, and the continued application of this section as if it not been repealed. *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
-- Subsection (1) was amended, as from 31 October 2006, by section 26 Radiocommunications Amendment Act 2006 (2006 No 54) by substituting the words section 108(2A), (6), or (7) for the words section 108(6) or (7).
+- Section 109: substituted, on 12 October 2001, by section 35 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 109(1): amended, on 31 October 2006, by section 26 of the Radiocommunications Amendment Act 2006 (2006 No 54).

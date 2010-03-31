@@ -1,6 +1,6 @@
 # Schedule 5: AMPS B band
 
-*Made under Section 155*
+*Made under s 155*
 
 835.005 MHz to 844.995 MHz
 

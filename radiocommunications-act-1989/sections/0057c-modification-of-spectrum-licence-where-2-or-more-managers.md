@@ -4,5 +4,5 @@ If the reference number of a spectrum licence is recorded in accordance with sec
 
 ## History
 
-- Sections 55 to 57 were substituted, and sections 55A and 57A to 57D were inserted, as from 12 October 2001, by section 25 Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
-- Section 57C was amended, as from 19 December 2002, by section 5 Radiocommunications Amendment Act 2002 (2002 No 74) by substituting the expression 45(2) for the expression 45(3).
+- Section 57C: inserted, on 12 October 2001, by section 25 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 57C: amended, on 19 December 2002, by section 5 of the Radiocommunications Amendment Act 2002 (2002 No 74).

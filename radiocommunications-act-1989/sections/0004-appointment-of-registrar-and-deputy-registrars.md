@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 4: substituted, on 20 September 2007, by section 5 of the Radiocommunications Amendment Act 2007 (2007 No 75).
+- Section 4: substituted, on 20 September 2007, by section 5 of the Radiocommunications Amendment Act 2007 (2007 No 75).

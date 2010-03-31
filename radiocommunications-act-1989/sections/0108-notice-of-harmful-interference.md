@@ -12,7 +12,7 @@
 
 - **(2A)** The claimant may, after the expiry of 10 working days from the date when the matter was referred to the Secretary under subsection (2), by notice in the prescribed form to the Secretary, request that the Secretary refer the matter to arbitration under section 109 if, within that 10-working-day period,—
 
-  - **(a)** the action specified in the notice given under subsection (1) has not been taken; and
+  - **(a)** the action specified in the notice given under subsection (1) has not been taken; and
 
   - **(b)** the claimant continues to believe that the respondent's transmissions have caused or contributed to, or are causing or contributing to, harmful interference in the protection area of the claimant, and that the action that is specified in the notice is justified; and
 
@@ -52,11 +52,12 @@
 
   the claimant may, following the expiry of that 10-working day period, by notice in the prescribed form to the Secretary, request the Secretary to refer the matter to arbitration under section 109.
 
-- **(7)** Where the claimant and the respondent agree on a method of reaching an agreement to deal with the harmful interference under subsection (5)(c), but no agreement is reached within 20 working days of a notice properly given under subsection (1), the claimant may, following the expiry of that 20-working day period, by notice in the prescribed form to the Secretary, request the Secretary to refer the matter to arbitration under section 109.
+- **(7)** Where the claimant and the respondent agree on a method of reaching an agreement to deal with the harmful interference under subsection (5)(c), but no agreement is reached within 20 working days of a notice properly given under subsection (1), the claimant may, following the expiry of that 20-working day period, by notice in the prescribed form to the Secretary, request the Secretary to refer the matter to arbitration under section 109.
 
 ## History
 
-- Sections 106 to 109 were substituted, and sections 109A to 109C were inserted, as from 12 October 2001, by section 35 Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
-- Subsection (2) was substituted, as from 17 May 2005, by section 3 Radiocommunications Amendment Act 2005 (2005 No 67).
-- Subsection (2)(a) was amended, as from 31 October 2006, by section 25(1) Radiocommunications Amendment Act 2006 (2006 No 54) by substituting the words subsections (5) to (7) for the words subsections (3) to (7).
-- Subsections (2A) and (2B) were inserted, as from 31 October 2006, by section 25(2) Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 108: substituted, on 12 October 2001, by section 35 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 108(2): substituted, on 17 May 2005, by section 3 of the Radiocommunications Amendment Act 2005 (2005 No 67).
+- Section 108(2)(a): amended, on 31 October 2006, by section 25(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 108(2A): inserted, on 31 October 2006, by section 25(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 108(2B): inserted, on 31 October 2006, by section 25(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).

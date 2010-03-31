@@ -6,6 +6,6 @@
 
 ## History
 
-- Sections 34A to 34D and headings were inserted, as from 12 October 2001, by section 17 Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
-- The heading to section 34C was amended, as from 31 October 2006, by section 13(1) Radiocommunications Amendment Act 2006 (2006 No 54) by substituting the words section 45(1), 47(1), or 47B(1) for the words section 45(1) or 47(1).
-- Subsection (2) was substituted, as from 31 October 2006, by section 13(2) Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 34C: inserted, on 12 October 2001, by section 17 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 34C heading: amended, on 31 October 2006, by section 13(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 34C(2): substituted, on 31 October 2006, by section 13(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).

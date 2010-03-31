@@ -10,6 +10,6 @@
 
 ## History
 
-- Section 11B was inserted, as from 19 December 2002, by section 3 Radiocommunications Amendment Act 2002 (2002 No 74).
-- Subsection (1) was amended, as from 31 October 2006, by section 7(1) Radiocommunications Amendment Act 2006 (2006 No 54) by inserting the word spectrum after the words that apply to.
-- Subsection (1) was amended, as from 31 October 2006, by section 7(2) Radiocommunications Amendment Act 2006 (2006 No 54) by inserting the word spectrum after the words applies to a.
+- Section 11B: inserted, on 19 December 2002, by section 3 of the Radiocommunications Amendment Act 2002 (2002 No 74).
+- Section 11B(1): amended, on 31 October 2006, by section 7(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 11B(1): amended, on 31 October 2006, by section 7(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
