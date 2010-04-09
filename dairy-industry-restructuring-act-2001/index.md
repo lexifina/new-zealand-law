@@ -259,6 +259,7 @@
 - [Section 117: Information to be supplied to Commission](sections/0117-information-to-be-supplied-to-commission.md)
 - [Section 118: Offences](sections/0118-offences.md)
 - [Section 119: Regulations prescribing fees](sections/0119-regulations-prescribing-fees.md)
+- [Section 119A: Incorporation by reference](sections/0119a-incorporation-by-reference.md)
 
 *Determination by Commission*
 
@@ -360,6 +361,7 @@
 - [Schedule 5B: Rules for allocation of export licences to multiple participants for designated markets in Schedule 5A](schedules/0005b-rules-for-allocation-of-export-licences-to-multiple-participants-for-d.md)
 - [Schedule 5C: Form of statutory declaration](schedules/0005c-form-of-statutory-declaration.md)
 - [Schedule 5D: Search warrant](schedules/0005d-search-warrant.md)
+- [Schedule 5E: Incorporation of material by reference in regulations](schedules/0005e-incorporation-of-material-by-reference-in-regulations/index.md)
 - [Schedule 6: Orders revoked](schedules/0006-orders-revoked.md)
 - [Schedule 7: Enactments amended](schedules/0007-enactments-amended.md)
 - [Schedule 8: Orders amended](schedules/0008-orders-amended.md)
