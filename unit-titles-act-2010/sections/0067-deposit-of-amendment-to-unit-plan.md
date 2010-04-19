@@ -1,0 +1,21 @@
+# Section 67: Deposit of amendment to unit plan
+
+- **(1)** The application to deposit the amendment to the unit plan required by section 65 must be in the prescribed form (if any) and be accompanied by—
+
+  - **(a)** the certificate described in section 65(4); and
+
+  - **(b)** a certificate from a registered valuer—
+
+    - **(i)** determining the ownership interest of any enlarged or reduced unit; and
+
+    - **(ii)** stating that the amendment to the unit plan does not affect the ownership interest of any unit the boundary of which is not being adjusted.
+
+- **(2)** The certificate referred to in subsection (1)(a) may be relied on by the Registrar as sufficient evidence of the matters set out in it.
+
+- **(3)** On the deposit of the amendment to the unit plan and the registration of any transfers or other instruments, the Registrar must—
+
+  - **(a)** cancel the existing computer registers for the units affected by the amended boundaries; and
+
+  - **(b)** create separate computer registers in accordance with the amendment to the unit plan for the units affected by the amended boundaries; and
+
+  - **(c)** enter a reference to the amended unit plan on the supplementary record sheet.
