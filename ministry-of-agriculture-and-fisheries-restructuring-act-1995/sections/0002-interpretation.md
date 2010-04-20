@@ -2,26 +2,28 @@
 
 In this Act, unless the context otherwise requires,—
 
-**Agency** means the Ministry of Agriculture, the Ministry of Fisheries, or any Crown Research Institute
+**agency** means the Ministry of Agriculture and Forestry, the Ministry of Fisheries, or any Crown Research Institute
 
-**Intellectual property**—
+**intellectual property**—
 
-- **(a)** Includes—
+- **(a)** includes—
 
-  - **(i)** All property rights constituted by the Patents Act 1953, the Designs Act 1953, or the Trade Marks Act 1953; and
+  - **(i)** all property rights constituted by the Patents Act 1953, the Designs Act 1953, or the Trade Marks Act 1953; and
 
-  - **(ii)** Any trade secret; but
+  - **(ii)** any trade secret; but
 
-- **(b)** Does not include any property rights constituted by the Copyright Act 1994:
+- **(b)** does not include any property rights constituted by the Copyright Act 1994
 
-**Responsible chief executive**, in relation to any function or matter, means, subject to any enactment, the chief executive for the time being of a responsible Ministry who has, with the authority of the Prime Minister, assumed responsibility for that function or matter
+**responsible chief executive**, in relation to any function or matter, means, subject to any enactment, the chief executive for the time being of a responsible Ministry who has, with the authority of the Prime Minister, assumed responsibility for that function or matter
 
-**Responsible Minister**, in relation to any function or matter, means, subject to any enactment, any Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for that function or matter
+**responsible Minister**, in relation to any function or matter, means, subject to any enactment, any Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for that function or matter
 
-**Responsible Ministry**, in relation to any function or matter, means, subject to any enactment, the Ministry that has, with the authority of the Prime Minister, for the time being assumed responsibility for that function or matter
+**responsible Ministry**, in relation to any function or matter, means, subject to any enactment, the Ministry that has, with the authority of the Prime Minister, for the time being assumed responsibility for that function or matter
 
-**Working day** means any day except—
+**working day** means any day except—
 
-- **(a)** A Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
+- **(a)** a Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
-- **(b)** A day in the period commencing with the 20th day of December in any year and ending with the 15th day of January in the following year.
+- **(b)** a day in the period commencing with 20 December in any year and ending with 15 January in the following year.
+
+> Section 2 *agency*: amended, on 1 March 1998, pursuant to section 5(1)(c) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).

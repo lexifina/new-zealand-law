@@ -31,10 +31,12 @@
 
 ### Part 2: Administrative provisions
 
+> Heading: repealed, on 1 October 2001, pursuant to section 314(2)(v) of the Fisheries Act 1996 (1996 No 88).
+
 
 *Contracting out*
 
-- [Section 13: Contracting out](sections/0013-contracting-out.md)
+- [Section 13: Contracting out](sections/0013-contracting-out.md) *(repealed)*
 
 *Intellectual property*
 
@@ -45,8 +47,8 @@
 - [Section 15: Appointment of Inspectors](sections/0015-appointment-of-inspectors.md)
 - [Section 16: Employees to act under direction of chief executive](sections/0016-employees-to-act-under-direction-of-chief-executive.md)
 - [Section 17: Delegation of all chief executive's powers under any enactment](sections/0017-delegation-of-all-chief-executive-s-powers-under-any-enactment.md)
-- [Section 18: Failure to pay statutory fees, etc](sections/0018-failure-to-pay-statutory-fees-etc.md)
-- [Section 19: Ministry to deduct costs of collecting levies](sections/0019-ministry-to-deduct-costs-of-collecting-levies.md)
+- [Section 18: Failure to pay statutory fees, etc](sections/0018-failure-to-pay-statutory-fees-etc.md) *(repealed)*
+- [Section 19: Ministry to deduct costs of collecting levies](sections/0019-ministry-to-deduct-costs-of-collecting-levies.md) *(repealed)*
 - [Section 20: Regulations](sections/0020-regulations.md)
 - [Section 20A: Expiry of section 20(c)](sections/0020a-expiry-of-section-20-c.md)
 - [Section 21: Advisory and technical committees](sections/0021-advisory-and-technical-committees.md)
@@ -54,4 +56,4 @@
 
 ### Schedules
 
-- [Schedule: Enactments amended](schedules/schedule-enactments-amended.md)
+- [Schedule : Enactments amended](schedules/9999-enactments-amended.md)

@@ -2,12 +2,10 @@
 
 An Act—
 
-- **(a)** To provide for the restructuring of the Ministry of Agriculture and Fisheries; and
+- **(a)** to provide for the restructuring of the Ministry of Agriculture and Fisheries; and
 
-- **(b)** To repeal the Ministry of Agriculture and Fisheries Act 1953; and
+- **(b)** to repeal the Ministry of Agriculture and Fisheries Act 1953; and
 
-- **(c)** To amend certain related enactments; and
+- **(c)** to amend certain related enactments; and
 
-- **(d)** To provide for related matters
-
-BE IT ENACTED by the Parliament of New Zealand as follows:
+- **(d)** to provide for related matters

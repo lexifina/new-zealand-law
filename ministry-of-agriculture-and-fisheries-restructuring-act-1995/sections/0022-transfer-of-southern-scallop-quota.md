@@ -4,7 +4,7 @@
 
 - **(2)**
 
-- **(3)** Te Ohu Kai Moana Trustee Limited shall hold the quota to be allocated to Ngati Toa Rangatira for the use and benefit of Ngati Toa Rangatira; and, for that purpose, Te Ohu Kai Moana Trustee Limited may lease any part of that quota to any other quota holder named in Part 5 of Schedule 1D to the Fisheries Act 1983.
+- **(3)** Te Ohu Kai Moana Trustee Limited shall hold the quota to be allocated to Ngati Toa Rangatira for the use and benefit of Ngati Toa Rangatira; and, for that purpose, Te Ohu Kai Moana Trustee Limited may lease any part of that quota to any other quota holder named in Part 5 of Schedule 1D of the Fisheries Act 1983.
 
 - **(3A)** However, as soon as reasonably practicable after Te Ohu Kai Moana Trustee Limited has recognised the mandated iwi organisation of Ngati Toa Rangatira under section 13(1) of the Maori Fisheries Act 2004, or its recognised iwi organisation under section 27 of the Maori Fisheries Act 2004, Te Ohu Kai Moana Trustee Limited must transfer to the organisation the quota referred to in subsection (3).
 
@@ -24,8 +24,11 @@
 
 ## History
 
-- Subsections (1) and (2) were repealed, as from 29 November 2004, by section 214 Maori Fisheries Act 2004 (2004 No 78). *See* clause 3 Maori Fisheries (Appointed Day) Order 2004 (SR 2004/401).
-- Subsection (3) was amended, as from 29 November 2004, by section 214 Maori Fisheries Act 2004 (2004 No 78) by substituting the words Te Ohu Kai Moana Trustee Limited for the words the Commission in both places where they appear. *See* clause 3 Maori Fisheries (Appointed Day) Order 2004 (SR 2004/401).
-- Subsections (3A) to (3C) were inserted, as from 29 November 2004, by section 214 Maori Fisheries Act 2004 (2004 No 78). *See* clause 3 Maori Fisheries (Appointed Day) Order 2004 (SR 2004/401).
-- Subsection (4) was substituted, as from 29 November 2004, by section 214 Maori Fisheries Act 2004 (2004 No 78). *See* clause 3 Maori Fisheries (Appointed Day) Order 2004 (SR 2004/401).
-- Subsection (4A) was inserted, as from 29 November 2004, by section 214 Maori Fisheries Act 2004 (2004 No 78). *See* clause 3 Maori Fisheries (Appointed Day) Order 2004 (SR 2004/401).
+- Section 22(1): repealed, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 22(2): repealed, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 22(3): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 22(3A): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 22(3B): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 22(3C): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 22(4): substituted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 22(4A): added, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
