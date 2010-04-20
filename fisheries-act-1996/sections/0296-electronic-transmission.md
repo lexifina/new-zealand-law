@@ -2,11 +2,11 @@
 
 - **(1)** For the purpose of this Act, the chief executive may approve the transmission of accounts, records, returns, transactions, information, notices, objections, requests, applications, or other documents provided for under this Act by means of electronic transmission.
 
-- **(2)** An approval under subsection (1) of this section—
+- **(2)** An approval under subsection (1)—
 
-  - **(a)** may relate to any person or any one or more classes of person:
+  - **(a)** may relate to any person or any 1 or more classes of person:
 
-  - **(b)** may relate to any one or more classes of accounts, records, returns, transactions, information, notices, objections, requests, applications, or other documents:
+  - **(b)** may relate to any 1 or more classes of accounts, records, returns, transactions, information, notices, objections, requests, applications, or other documents:
 
   - **(c)** may specify the person or organisation to whom the accounts, records, returns, transactions, information, notices, objections, requests, applications, or other documents shall be transmitted:
 
@@ -14,8 +14,8 @@
 
   - **(e)** shall be subject to such conditions and other provisions (if any)—
 
-    - **(i)** as may be set out for the purposes of this section in regulations made under section 297 of this Act; or
+    - **(i)** as may be set out for the purposes of this section in regulations made under section 297; or
 
     - **(ii)** determined by the chief executive.
 
-- **(3)** The chief executive may alter or revoke any approval given under subsection (1) of this section.
+- **(3)** The chief executive may alter or revoke any approval given under subsection (1).

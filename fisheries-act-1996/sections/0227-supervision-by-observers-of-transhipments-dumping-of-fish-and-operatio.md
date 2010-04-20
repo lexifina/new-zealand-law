@@ -6,7 +6,7 @@
 
   - **(b)** from which any fish, aquatic life, or seaweed subject to the quota management system are returned to or abandoned in the sea; or
 
-  - **(c)** in respect of which any conversion factor certificate may be or has been given under section 188(2) of this Act; or
+  - **(c)** in respect of which any conversion factor certificate may be or has been given under section 188(2); or
 
   - **(d)** which is taking or has taken fish, aquatic life, or seaweed outside New Zealand fisheries waters,—
 
@@ -20,8 +20,8 @@
 
   - **(h)** taking, measuring, and retaining samples or whole specimens of any fish, aquatic life, seaweed, seabirds, or protected species caught.
 
-- **(2)** An observer may take and make copies of such records, documents, or information as the observer may require for the purposes of subsection (1) of this section.
+- **(2)** An observer may take and make copies of such records, documents, or information as the observer may require for the purposes of subsection (1).
 
-- **(3)** An observer may store in the vessel's freezing facilities such samples and whole specimens of any fish, aquatic life, seaweed, seabirds, or protected species as the observer may require for the purposes of subsection (1) of this section.
+- **(3)** An observer may store in the vessel's freezing facilities such samples and whole specimens of any fish, aquatic life, seaweed, seabirds, or protected species as the observer may require for the purposes of subsection (1).
 
-- **(4)** Every person commits an offence and is liable to the penalty set out in section 252(3) of this Act who contravenes or fails to comply with subsection (1) of this section.
+- **(4)** Every person commits an offence and is liable to the penalty set out in section 252(3) who contravenes or fails to comply with subsection (1).

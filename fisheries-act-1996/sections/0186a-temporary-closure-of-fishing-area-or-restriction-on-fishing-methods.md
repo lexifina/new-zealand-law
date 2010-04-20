@@ -32,7 +32,7 @@
 
 - **(8)** A person commits an offence who, in contravention of a notice given under subsection (1),—
 
-  - **(a)** takes any fish, aquatic life, or seaweed from a closed area: or
+  - **(a)** takes any fish, aquatic life, or seaweed from a closed area; or
 
   - **(b)** takes any fish, aquatic life, or seaweed using a prohibited fishing method.
 
@@ -49,5 +49,5 @@
 ## History
 
 - Section 186A: inserted, on 23 June 1998, by section 17 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
-- Section 186A(1)(a): amended, on 1 October 1998, by section 310 of the Ngai Tahu Claims Settlement Act 1998 (1998 No 97).
-- Section 186A(1)(b): amended, on 1 October 1998, by section 310 of the Ngai Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 186A(1)(a): amended, on 1 October 1998, by section 310 of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 186A(1)(b): amended, on 1 October 1998, by section 310 of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).

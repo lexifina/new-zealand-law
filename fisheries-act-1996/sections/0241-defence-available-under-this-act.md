@@ -16,11 +16,11 @@
 
 - **(2)**
 
-- **(3)** A defendant is not, without leave of the Court, entitled as part of a defence provided by this section to rely on any of the matters specified in subsection (1)(a) of this section unless the defendant has, not later than 7 days before the date on which the hearing of the proceedings commences, served on the informant a notice in writing identifying the person or the nature of the accident or cause relied on by the defendant.
+- **(3)** A defendant is not, without leave of the court, entitled as part of a defence provided by this section to rely on any of the matters specified in subsection (1)(a) unless the defendant has, not later than 7 days before the date on which the hearing of the proceedings commences, served on the informant a notice in writing identifying the person or the nature of the accident or cause relied on by the defendant.
 
 ## History
 
 - Section 241(1): amended, on 1 October 2001, by section 55(1)(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 241(1)(b): amended, on 1 October 2001 by section 55(1)(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 241(1)(b): amended, on 1 October 2001, by section 55(1)(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 241(1)(b)(ii): amended, on 1 October 2001, by section 55(1)(c) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 241(2): repealed, on 1 October 2001, by section 55(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

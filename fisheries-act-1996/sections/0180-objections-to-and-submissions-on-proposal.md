@@ -1,6 +1,6 @@
 # Section 180: Objections to, and submissions on, proposal
 
-- **(1)** Any person or any public authority, local authority, or body specifically constituted by or under any Act, and any Minister of the Crown, which or who has any function, power, or duty which relates to, or which or who is or could be affected by, any aspect of the proposed taiapure-local fishery may, within 2 months of the publication in the *Gazette* of the proposal, lodge at the office of the Maori Land Court specified under section 178(4) of this Act—
+- **(1)** Any person or any public authority, local authority, or body specifically constituted by or under any Act, and any Minister of the Crown, which or who has any function, power, or duty which relates to, or which or who is or could be affected by, any aspect of the proposed taiapure-local fishery may, within 2 months of the publication in the *Gazette* of the proposal, lodge at the office of the Maori Land Court specified under section 178(4)—
 
   - **(a)** an objection to the proposal; or
 

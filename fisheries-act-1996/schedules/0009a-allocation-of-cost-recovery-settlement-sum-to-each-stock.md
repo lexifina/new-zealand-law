@@ -4,7 +4,7 @@
 
 ### Part 1: Amounts of settlement sum to be credited to stock
 
-| *Species or other grouping* | *Stock or species code* | *Settlement sum allocated ($)* |
+| *Species or other grouping* | *Stock or species code* | *Settlement sum allocated**$* |
 | --- | --- | --- |
 | Albacore tuna | ALB | 598,273 |
 | Short and long-finned freshwater eels (South Island) | ANG11 | 3,135 |
@@ -27,7 +27,7 @@
 | Bigeye tuna | BIG1 | 791,530 |
 | Bluenose | BNS1 | 78,928 |
 | Bluenose | BNS2 | 49,244 |
-| Bluenose | BNS3 | 24.33 |
+| Bluenose | BNS3 | 24,330 |
 | Bluenose | BNS7 | 10,166 |
 | Bluenose | BNS8 | 6,416 |
 | Seal shark | BSH | 5,186 |
@@ -165,7 +165,7 @@
 | Orange roughy | ORH3B | 1,648,364 |
 | Orange roughy | ORH7A | 40,136 |
 | Orange roughy | ORH7B | 32,377 |
-| Oyster. dredge (except Foveaux Strait) | OYS | 0 |
+| Oyster, dredge (except Foveaux Strait) | OYS | 0 |
 | Oyster, dredge (except Foveaux Strait) | OYS4 | 0 |
 | Oyster, dredge (except Foveaux Strait) | OYS5B | 0 |
 | Oyster, dredge (except Foveaux Strait) | OYS7 | 47,564 |
@@ -187,7 +187,7 @@
 | Paua | PAU5A | 89,016 |
 | Paua | PAU5B | 92,098 |
 | Paua | PAU5D | 89,718 |
-| Paua | PAD6 | 0 |
+| Paua | PAU6 | 0 |
 | Paua | PAU7 | 53,803 |
 | Deepwater tuatua | PDO | 0 |
 | Packhorse rock lobster | PHC1 | 2,734 |
@@ -206,7 +206,7 @@
 | Red cod | RCO2 | 13,619 |
 | Red cod | RCO3 | 324,699 |
 | Red cod | RCO7 | 43,316 |
-| Ribaldo | RIB1 | 3.946 |
+| Ribaldo | RIB1 | 3,946 |
 | Ribaldo | RIB2 | 5,566 |
 | Ribaldo | RIB3 | 10,709 |
 | Ribaldo | RIB4 | 15,258 |
@@ -268,19 +268,19 @@
 | Snapper | SNA7 | 53,791 |
 | Snapper | SNA8 | 187,209 |
 | Spiny dogfish | SPD1 | 4,297 |
-| Spiny dogfish | SPD3 | 62 229 |
-| Spiny dogfish | SPD4 | 17 160 |
-| Spiny dogfish | SPD5 | 56 634 |
-| Spiny dogfish | SPD7 | 20 341 |
-| Spiny dogfish | SPD8 | 3 284 |
+| Spiny dogfish | SPD3 | 62,229 |
+| Spiny dogfish | SPD4 | 17,160 |
+| Spiny dogfish | SPD5 | 56,634 |
+| Spiny dogfish | SPD7 | 20,341 |
+| Spiny dogfish | SPD8 | 3,284 |
 | Sea perch, Jock Stewart | SPE1 | 2,387 |
 | Sea perch, Jock Stewart | SPE2 | 5,100 |
 | Sea perch, Jock Stewart | SPE3 | 63,135 |
 | Sea perch, Jock Stewart | SPE4 | 38,719 |
 | Sea perch, Jock Stewart | SPE5 | 2,562 |
 | Sea perch, Jock Stewart | SPE6 | 286 |
-| Sea perch. Jock Stewart | SPE7 | 7,292 |
-| Sea perch. Jock Stewart | SPE8 | 1,134 |
+| Sea perch, Jock Stewart | SPE7 | 7,292 |
+| Sea perch, Jock Stewart | SPE8 | 1,134 |
 | Sea perch, Jock Stewart | SPE9 | 517 |
 | Rig, spotted dogfish | SPO1 | 52,073 |
 | Rig, spotted dogfish | SPO2 | 6,243 |
@@ -345,7 +345,7 @@
 | White warehou | WWA2 | 988 |
 | White warehou | WWA3 | 12,980 |
 | White warehou | WWA4 | 4,163 |
-| White warehou | WWA5 | 35.837 |
+| White warehou | WWA5 | 35,837 |
 | White warehou | WWA6 | 4,363 |
 | White warehou | WWA7 | 2,083 |
 | White warehou | WWA8 | 0 |
@@ -358,21 +358,21 @@
 | Yellowfin tuna | YFN1 | 101,078 |
 | Aquaculture |  | 172,360 |
 
-> Schedule 9A Part 1 Bigeye tuna: amended, on 1 October 2004, by clause 3(1)(a) of the Fisheries (Schedule 9A) Order 2004 (SR 2004/171).
+> Schedule 9A Part 1: amended, on 1 October 2004, by section 62 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 
-> Schedule 9A Part 1 Long-finned freshwater eel: amended, on 1 July 2004, by clause 3(1)(b) of the Fisheries (Schedule 9A) Order 2004 (SR 2004/171).
+> Schedule 9A Part 1: amended, on 1 July 2004 (applying on and after 1 October 2004), by clause 3(1)(a) of the Fisheries (Schedule 9A) Order 2004 (SR 2004/171).
 
-> Schedule 9A Part 1 Short-finned freshwater eel: amended, on 1 July 2004, by clause 3(1)(c) of the Fisheries (Schedule 9A) Order 2004 (SR 2004/171).
+> Schedule 9A Part 1: amended, on 1 July 2004, by clause 3(1)(b) of the Fisheries (Schedule 9A) Order 2004 (SR 2004/171).
 
-> Schedule 9A Part 1 Spiny dogfish: substituted, on 1 October 2004, by section 62 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+> Schedule 9A Part 1: amended, on 1 July 2004, by clause 3(1)(c) of the Fisheries (Schedule 9A) Order 2004 (SR 2004/171).
 
-> Schedule 9A Part 1 Swordfish: amended, on 1 October 2004, by clause 3(1)(d) of the Fisheries (Schedule 9A) Order 2004 (SR 2004/171).
+> Schedule 9A Part 1: amended, on 1 July 2004 (applying on and after 1 October 2004), by clause 3(1)(d) of the Fisheries (Schedule 9A) Order 2004 (SR 2004/171).
 
-> Schedule 9A Part 1 Yellowfin tuna:amended, on 1 October 2004, by clause 3(1)(e) of the Fisheries (Schedule 9A) Order 2004 (SR 2004/171).
+> Schedule 9A Part 1: amended, on 1 July 2004 (applying on and after 1 October 2004), by clause 3(1)(e) of the Fisheries (Schedule 9A) Order 2004 (SR 2004/171).
 
 ### Part 2: Amounts of settlement sum to be charged to stock
 
-| *Species* | *Stock or species code* | *Settlement sum allocated ($)* |
+| *Species* | *Stock or species code* | *Settlement sum allocated**($)* |
 | --- | --- | --- |
 | Cardinal fish | CDL2 | 5,789 |
 | Ghost shark pale | GSP1 | 166 |

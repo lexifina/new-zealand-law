@@ -4,7 +4,7 @@
 
   - **(a)** made in respect of the issue, variation, refusal, revocation, or cancellation of any fishing permit under section 63 or any special permit under section 64 of the Fisheries Act 1983; and
 
-  - **(b)** made before the 1st day of October 1992—
+  - **(b)** made before 1 October 1992—
 
   is hereby declared to be and always to have been valid.
 
@@ -12,13 +12,13 @@
 
   - **(a)** made in respect of the issue, variation, refusal, revocation, or cancellation of any fishing permit under section 63 or special permit under section 64 of the Fisheries Act 1983; and
 
-  - **(b)** made on or after the 1st day of October 1992 but before the commencement of this section—
+  - **(b)** made on or after 1 October 1992 but before the commencement of this section—
 
   is hereby declared to be and always to have been valid.
 
-- **(3)** Subsection (1) of this section does not apply to a decision or purported decision referred to in that subsection if the decision or purported decision is being challenged in or is otherwise subject to any court proceedings commenced before the date of commencement of this section.
+- **(3)** Subsection (1) does not apply to a decision or purported decision referred to in that subsection if the decision or purported decision is being challenged in or is otherwise subject to any court proceedings commenced before the date of commencement of this section.
 
-- **(4)** Subsection (2) of this section does not apply to a decision or purported decision referred to in that subsection if—
+- **(4)** Subsection (2) does not apply to a decision or purported decision referred to in that subsection if—
 
   - **(a)** the decision or purported decision is being challenged in or is otherwise subject to any court proceedings commenced before the date of commencement of this section; or
 

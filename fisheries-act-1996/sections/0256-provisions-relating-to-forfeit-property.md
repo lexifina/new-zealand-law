@@ -34,9 +34,9 @@
 
   the chief executive must, within 10 working days after the date of the forfeiture, publicly notify the details of the forfeit property, and the right of any person to apply to the court for relief from the effects of forfeiture.
 
-- **(3)** Any person claiming an interest in any forfeit property may, within 35 working days after the date of the forfeiture or within such further period before the property is disposed of as the Court may allow, apply to the Court for relief from the effect of forfeiture on that interest.
+- **(3)** Any person claiming an interest in any forfeit property may, within 35 working days after the date of the forfeiture or within such further period before the property is disposed of as the court may allow, apply to the court for relief from the effect of forfeiture on that interest.
 
-- **(4)** Every application under subsection (3) of this section shall contain sufficient information to identify the interest and the property in which it is claimed, and shall include—
+- **(4)** Every application under subsection (3) shall contain sufficient information to identify the interest and the property in which it is claimed, and shall include—
 
   - **(a)** a full description of the forfeit property in which the interest is claimed, including reference to any registration or serial number; and
 
@@ -56,9 +56,9 @@
 
   - **(d)** the applicant's estimate of the value of the forfeit property and of the value of the claimed interest.
 
-- **(5)** The Court shall hear all applications in respect of the same property together, unless it considers that it would not be in the interests of justice to do so.
+- **(5)** The court shall hear all applications in respect of the same property together, unless it considers that it would not be in the interests of justice to do so.
 
-- **(6)** The Court shall, in respect of every application made under subsection (3) of this section,—
+- **(6)** The court shall, in respect of every application made under subsection (3),—
 
   - **(a)** determine the value of the forfeit property, being the amount the property would realise if sold at public auction in New Zealand; and
 
@@ -68,7 +68,7 @@
 
   - **(d)** determine the cost to the Ministry of the prosecution of the offence which resulted in the forfeiture, and the seizure, holding, and anticipated cost of disposal of the forfeit property, including the court proceedings in respect of that seizure, holding, and disposal.
 
-- **(7)** Having determined the matters specified in subsection (6) of this section, the Court may, after having regard to—
+- **(7)** Having determined the matters specified in subsection (6), the court may, after having regard to—
 
   - **(a)** the purpose of this Act; and
 
@@ -92,11 +92,11 @@
 
   - **(k)** the cost to the Ministry of the prosecution of the offence which resulted in the forfeiture, and the seizure, holding, and anticipated cost of disposal of the property or quota, including the court proceedings in respect of that seizure, holding, and disposal,—
 
-  and, subject to subsection (8), make an order or orders providing relief (either in whole or part) from the effect of forfeiture on any of the interests determined under subsection (6) of this section.
+  and, subject to subsection (8), make an order or orders providing relief (either in whole or part) from the effect of forfeiture on any of the interests determined under subsection (6).
 
-- **(8)** No order shall be made under subsection (7) of this section unless—
+- **(8)** No order shall be made under subsection (7) unless—
 
-  - **(a)** it is necessary to avoid manifest injustice or to satisfy an interest referred to in paragraph (b)(ii) or (iii) of the definition of *interest* in subsection (1)
+  - **(a)** it is necessary to avoid manifest injustice or to satisfy an interest referred to in paragraph (b)(ii) or (iii) of the definition of interest in subsection (1).
 
   - **(b)**
 
@@ -104,7 +104,7 @@
 
 - **(10)**
 
-- **(11)** Without limiting subsection (7) of this section, any order under that subsection may order one or more of the following:
+- **(11)** Without limiting subsection (7), any order under that subsection may order 1 or more of the following:
 
   - **(a)** the retention of the forfeit property by the Crown:
 
@@ -116,13 +116,13 @@
 
   - **(e)** the reinstatement (notwithstanding the forfeiture) of any interest that was forfeit or cancelled as a result of a forfeiture.
 
-- **(11A)** If the Court makes an order under subsection (11) that relates to settlement quota, the person taking possession of that quota by order of the Court may only dispose of the quota in accordance with sections 161 (except subsection (2)) and 163 of the Maori Fisheries Act 2004, as if he or she were a mandated iwi organisation.
+- **(11A)** If the court makes an order under subsection (11) that relates to settlement quota, the person taking possession of that quota by order of the court may only dispose of the quota in accordance with sections 161 (except subsection (2)) and 163 of the Maori Fisheries Act 2004, as if he or she were a mandated iwi organisation.
 
-- **(12)** This section does not require the Crown to pay, or secure the payment of, any sum of money to any person claiming an interest in forfeit property, other than the net proceeds of sale of forfeit property under a court order made under subsection (7) of this section.
+- **(12)** This section does not require the Crown to pay, or secure the payment of, any sum of money to any person claiming an interest in forfeit property, other than the net proceeds of sale of forfeit property under a court order made under subsection (7).
 
-- **(13)** For the purpose of assisting the Court in determining any application for relief, the chief executive and any employee or agent of the Ministry is entitled to appear before the Court and be heard.
+- **(13)** For the purpose of assisting the court in determining any application for relief, the chief executive and any employee or agent of the Ministry is entitled to appear before the court and be heard.
 
-- **(14)** Any forfeiture under any of sections 255A to 255D, or any payment of a sum of money or delivery of property under subsection (7) of this section, to persons claiming an interest, shall be in addition to, and not in substitution for, any other penalty that may be imposed by the Court or by this Act.
+- **(14)** Any forfeiture under any of sections 255A to 255D, or any payment of a sum of money or delivery of property under subsection (7), to persons claiming an interest, shall be in addition to, and not in substitution for, any other penalty that may be imposed by the court or by this Act.
 
 ## History
 

@@ -1,6 +1,6 @@
 # Section 45: Criteria of eligibility to receive quota
 
-A person is eligible to receive quota for any stock declared by notice in the *Gazette* under section 18 of this Act to be subject to the quota management system if the person—
+A person is eligible to receive quota for any stock declared by notice in the *Gazette* under section 18 to be subject to the quota management system if the person—
 
 - **(a)** at the date of the publication of the notice is—
 

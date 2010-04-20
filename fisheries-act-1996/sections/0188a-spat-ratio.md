@@ -1,6 +1,6 @@
 # Section 188A: Spat ratio
 
-- **(1)** For the purpose of determining spat catch in circumstances where spat can only practically be harvested when attached to another species or kind of fish, aquatic life, or seaweed, the chief executive may, by notice in the *Gazette*, set a ratio of spat to the other species or kind of fish, aquatic life, or sea-weed that translates the weight or quantity of material taken, when taken or landed or at any other stage specified in the notice, to a weight or quantity of spat and a weight or quantity of the other species or kind of fish, aquatic life, or seaweed.
+- **(1)** For the purpose of determining spat catch in circumstances where spat can only practically be harvested when attached to another species or kind of fish, aquatic life, or seaweed, the chief executive may, by notice in the *Gazette*, set a ratio of spat to the other species or kind of fish, aquatic life, or seaweed that translates the weight or quantity of material taken, when taken or landed or at any other stage specified in the notice, to a weight or quantity of spat and a weight or quantity of the other species or kind of fish, aquatic life, or seaweed.
 
 - **(2)** Before setting a spat ratio, the chief executive must consult with such bodies or persons as the chief executive considers appropriate in the circumstances.
 

@@ -6,7 +6,7 @@
 
   - **(b)** is not providing for the utilisation of the stock or species.
 
-- **(2)** The Minister must determine to make the stock or species concerned subject to the quota management system, unless he or she determines that the purpose of this Act would be better met by setting one or more sustainability measures under section 11 (other than a total allowable catch set under section 13 or section 14).
+- **(2)** The Minister must determine to make the stock or species concerned subject to the quota management system, unless he or she determines that the purpose of this Act would be better met by setting 1 or more sustainability measures under section 11 (other than a total allowable catch set under section 13 or section 14).
 
 - **(3)** Before determining whether the criteria in subsection (1)(a) or (b) have been satisfied, and before making a determination under subsection (2) the Minister must consult those persons or organisations considered by the Minister to be representative of the classes of persons who have an interest in the relevant determination.
 
@@ -18,7 +18,7 @@
 
   - **(b)** if the Minister determines not to make the stock or species concerned subject to the quota management system,—
 
-    - **(i)** the Minister must notify that fact in the *Gazette* ; and
+    - **(i)** the Minister must notify that fact in the *Gazette*; and
 
     - **(ii)** the moratorium on the issue of fishing permits for that stock or species under section 93 ceases to apply with effect on and from the first day of the fishing year for that stock or species that follows the date of that notification; and
 

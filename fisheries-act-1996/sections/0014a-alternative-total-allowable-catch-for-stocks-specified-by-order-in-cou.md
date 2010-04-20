@@ -2,7 +2,7 @@
 
 - **(1)** The Governor-General may from time to time, by Order in Council made on the recommendation of the Minister with the concurrence of the Minister responsible for the administration of the Environment Act 1986, apply section 14B to the quota management stock or stocks specified in the order.
 
-- **(2)** No recommendation relating to any stock may be made under subsection (1) unless quota owners (*proposers*) who hold in the aggregate at least 95 000 000 quota shares in that stock propose to the Minister that he or she recommend the making of an Order in Council under subsection (1).
+- **(2)** No recommendation relating to any stock may be made under subsection (1) unless quota owners (*proposers*) who hold in the aggregate at least 95 000 000 quota shares in that stock propose to the Minister that he or she recommend the making of an Order in Council under subsection (1).
 
 - **(3)** A proposal made under subsection (2) must—
 
@@ -26,7 +26,7 @@
 
   - **(a)** the stock is taken primarily as an incidental catch during the taking of 1 or more other stocks and is only a small proportion of the combined catch of the stock and other stock or stocks; and
 
-  - **(b)** the total benefits of managing the stock at a level other than that permitted under section 13 out weigh the total costs; and
+  - **(b)** the total benefits of managing the stock at a level other than that permitted under section 13 outweigh the total costs; and
 
   - **(c)** managing the stock at a level other than that permitted under section 13 will have no detrimental effects on non-commercial fishing interests in that stock; and
 

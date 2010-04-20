@@ -8,7 +8,7 @@
 
 - **(3)** Every mortgage of quota shares shall state the number of quota shares to be charged at the time of registration of the mortgage.
 
-- **(4)** Except as otherwise provided by this Act, the chief executive shall register under section 159 of this Act a mortgage of quota shares in any stock only if—
+- **(4)** Except as otherwise provided by this Act, the chief executive shall register under section 159 a mortgage of quota shares in any stock only if—
 
   - **(a)** the mortgagor owns a number of quota shares in that stock equal to or greater than the number of quota shares in that stock over which the mortgage is to be registered; and
 

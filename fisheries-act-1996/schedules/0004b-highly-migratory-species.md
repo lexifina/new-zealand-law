@@ -1,6 +1,6 @@
 # Schedule 4B: Highly migratory species
 
-*Made under s 2(1) and (4)*
+*Made under s 2(1), (4)*
 
 | Frigate mackerel (*Auxis thazard*) |  |
 | --- | --- |

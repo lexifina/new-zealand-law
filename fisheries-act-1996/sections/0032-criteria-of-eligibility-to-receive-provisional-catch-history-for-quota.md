@@ -1,6 +1,6 @@
 # Section 32: Criteria of eligibility to receive provisional catch history for quota management stock
 
-- **(1)** If a stock is declared by notice under section 18 of this Act to be subject to the quota management system a person is eligible to receive provisional catch history for the stock if the person—
+- **(1)** If a stock is declared by notice under section 18 to be subject to the quota management system a person is eligible to receive provisional catch history for the stock if the person—
 
   - **(a)** either,—
 
@@ -10,15 +10,15 @@
 
     - **(iii)** in the case of any highly migratory species outside New Zealand fisheries waters or tuna inside New Zealand fisheries waters, at any time during any applicable qualifying year,—
 
-      - **(A)** held a fishing permit or high seas fishing permit issued under section 63 of the Fisheries Act 1983 or under section 91 or section 113H of this Act that authorised the holder to take the stock; or
+      - **(A)** held a fishing permit or high seas fishing permit issued under section 63 of the Fisheries Act 1983 or under section 91 or section 113H that authorised the holder to take the stock; or
 
-      - **(B)** in the judgment of the chief executive, held a valid authority to take the stock using a New Zealand ship in the national fisheries jurisdiction of a foreign country; or.
+      - **(B)** in the judgment of the chief executive, held a valid authority to take the stock using a New Zealand ship in the national fisheries jurisdiction of a foreign country; or
 
     - **(iv)** in any other case, held, at any time during any applicable qualifying year, a fishing permit issued under section 63 of the Fisheries Act 1983 for any species of fish, aquatic life, or seaweed; and
 
   - **(b)** in any case, is not an overseas person or, if an overseas person, either has obtained consent under the overseas investment fishing provisions to acquire provisional catch history or quota or is exempt from the requirement for that consent,—
 
-  has provided the chief executive with eligible returns for the stock for the applicable qualifying year or qualifying years.
+  and has provided the chief executive with eligible returns for the stock for the applicable qualifying year or qualifying years.
 
 - **(2)** For the purposes of this Part, an **eligible return**—
 
@@ -26,7 +26,7 @@
 
     - **(i)** in the case of any stock referred to in subparagraph (ii) or subparagraph (iii) of subsection (1)(a), was given to the chief executive on or before the 15th day after the close of each applicable qualifying year; or
 
-    - **(ii)** in any other case, was given to the chief executive on or before 15 October 1994:
+    - **(ii)** in any other case, was given to the chief executive on or before 15 October 1994:
 
   - **(b)** includes, in relation to any highly migratory species, any lawfully completed return that—
 

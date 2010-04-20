@@ -6,7 +6,7 @@
 
 - **(3)** Subject to Part 2 of the Fisheries Amendment Act 2000, Part 4 of this Act (except sections 30 to 55) applies to freshwater eel in those quota management areas as if that stock were declared to be subject to the quota management system by notice in the *Gazette* under section 18.
 
-- **(4)** The fishing year for freshwater eel in those quota management areas is the year commencing on 1 October and ending with 30 September.
+- **(4)** The fishing year for freshwater eel in those quota management areas is the year commencing on 1 October and ending with 30 September.
 
 - **(5)** The total allowable commercial catch and annual catch entitlements for freshwater eel in those quota management areas are to be expressed in greenweight.
 

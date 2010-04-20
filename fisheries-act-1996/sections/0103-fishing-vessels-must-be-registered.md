@@ -6,7 +6,7 @@
 
   - **(b)** that person is named in that register as an operator of, or a notified user in relation to, that vessel; and
 
-  - **(c)** that person complies with all conditions of registration (if any) and any conditions of any consent of the chief executive given under subsection (4) of this section.
+  - **(c)** that person complies with all conditions of registration (if any) and any conditions of any consent of the chief executive given under subsection (4).
 
 - **(2)** Every application to register a fishing vessel shall—
 
@@ -14,7 +14,7 @@
 
   - **(b)** be made to the chief executive in the approved form and be accompanied by the prescribed fee (if any); and
 
-  - **(c)** in the case of a vessel that requires the consent of the chief executive under subsection (4) of this section to be registered, specify the name and address of a person (other than an overseas person) to be the authorised agent (for the purpose of this Act and the purposes specified in subsection (5) of this section) of the person from whom the operator has, by virtue of a lease, a sublease, a charter, a subcharter, or otherwise, for the time being obtained possession and control of the vessel; and
+  - **(c)** in the case of a vessel that requires the consent of the chief executive under subsection (4) to be registered, specify the name and address of a person (other than an overseas person) to be the authorised agent (for the purpose of this Act and the purposes specified in subsection (5)) of the person from whom the operator has, by virtue of a lease, a sublease, a charter, a subcharter, or otherwise, for the time being obtained possession and control of the vessel; and
 
   - **(d)** be supported by such evidence as may be specified in the approved form.
 
@@ -26,11 +26,11 @@
 
 - **(4)** No vessel owned or operated by an overseas person (other than an overseas person who has obtained consent under the overseas investment fishing provisions or is exempt from the requirement for that consent) shall be registered under this section unless the chief executive has consented, either generally or particularly, to the registration of the vessel or vessels owned or operated by that person; and any consent under this subsection may be granted subject to such conditions as the chief executive thinks fit to impose.
 
-- **(5)** If the chief executive consents under subsection (4) of this section to the registration of any vessel, or if a vessel is owned or operated by an overseas person who has obtained consent under the overseas investment fishing provisions or is exempt from the requirement for that consent the following provisions apply while the vessel is in New Zealand fisheries waters:
+- **(5)** If the chief executive consents under subsection (4) to the registration of any vessel, or if a vessel is owned or operated by an overseas person who has obtained consent under the overseas investment fishing provisions or is exempt from the requirement for that consent, the following provisions apply while the vessel is in New Zealand fisheries waters:
 
   - **(a)** for the purposes of the Minimum Wage Act 1983, the Wages Protection Act 1983, and such provisions of any other enactments as are necessary to give full effect to those Acts, a person engaged or employed to do work on the vessel who holds a work permit under the Immigration Act 1987 shall be deemed to be an employee:
 
-  - **(b)** for the purposes of the Minimum Wage Act 1983, the Wages Protection Act 1983, and such provisions of any other enactments as are necessary to give full effect to those Acts, the employer of a person referred to in paragraph (a) of this subsection shall be deemed to be,—
+  - **(b)** for the purposes of the Minimum Wage Act 1983, the Wages Protection Act 1983, and such provisions of any other enactments as are necessary to give full effect to those Acts, the employer of a person referred to in paragraph (a) shall be deemed to be,—
 
     - **(i)** if the operator of the vessel is the employer or contractor of those persons, the operator:
 
@@ -38,15 +38,15 @@
 
   - **(c)** for the purpose of determining whether the payment to any person engaged or employed to do work on any such vessel meets the requirements of the Minimum Wage Act 1983, the hours of work of, the payments received by, and the entitlements to payment of that person shall be assessed in relation to the whole of each period of such engagement or employment in New Zealand fisheries waters:
 
-  - **(d)** Labour Inspectors within the meaning of the Employment Relations Act 2000 may exercise their powers under that Act and under the enactments referred to in paragraph (a) of this subsection within New Zealand fisheries waters in respect of any person deemed to be an employee or employer by virtue of paragraph (a) or paragraph (b) of this subsection:
+  - **(d)** Labour Inspectors within the meaning of the Employment Relations Act 2000 may exercise their powers under that Act and under the enactments referred to in paragraph (a) within New Zealand fisheries waters in respect of any person deemed to be an employee or employer by virtue of paragraph (a) or paragraph (b):
 
-  - **(e)** if the operator of any vessel is not the employer by virtue of paragraph (b) of this subsection, then, notwithstanding any responsibility that may rest with the employer, the authorised agent referred to in subsection (2)(c) of this section shall be responsible under the enactments referred to in paragraph (a) of this subsection for providing any information and records to any Labour Inspector exercising powers under those Acts:
+  - **(e)** if the operator of any vessel is not the employer by virtue of paragraph (b), then, notwithstanding any responsibility that may rest with the employer, the authorised agent referred to in subsection (2)(c) shall be responsible under the enactments referred to in paragraph (a) for providing any information and records to any Labour Inspector exercising powers under those Acts:
 
-  - **(f)** the authorised agent referred to in subsection (2)(c) of this section may be served with any documents requiring service under any of the enactments referred to in paragraph (a) of this subsection, and such service shall be deemed to be service on the employer:
+  - **(f)** the authorised agent referred to in subsection (2)(c) may be served with any documents requiring service under any of the enactments referred to in paragraph (a), and such service shall be deemed to be service on the employer:
 
-  - **(g)** the Employment Relations Authority and the Employment Court may exercise jurisdiction in respect of any employment relationship that arises by virtue of paragraph (a) or paragraph (b) of this subsection as if it were a lawful employment relationship subject to New Zealand law.
+  - **(g)** the Employment Relations Authority and the Employment Court may exercise jurisdiction in respect of any employment relationship that arises by virtue of paragraph (a) or paragraph (b) as if it were a lawful employment relationship subject to New Zealand law.
 
-- **(6)** Without limiting anything in subsection (5) of this section, in considering whether to consent to the registration of a vessel owned or operated by an overseas person referred to in subsection (4) of this section, the chief executive shall have regard to—
+- **(6)** Without limiting anything in subsection (5), in considering whether to consent to the registration of a vessel owned or operated by an overseas person referred to in subsection (4), the chief executive shall have regard to—
 
   - **(a)** the previous offending history (if any), in relation to fishing or transportation (whether within the national fisheries jurisdiction of New Zealand or another country, or on the high seas), of the vessel's owner, operator, foreign charterparty, notified user, master, or crew; and
 
@@ -56,16 +56,16 @@
 
 - **(6A)** This section does not require that a vessel be registered merely because it is used to take fish, aquatic life, or seaweed produced as part of a lawful fish farming operation.
 
-- **(7)** Every person commits an offence and is liable to the penalty set out in section 252(5) of this Act who contravenes subsection (1) of this section.
+- **(7)** Every person commits an offence and is liable to the penalty set out in section 252(5) who contravenes subsection (1).
 
 ## History
 
-- Section 103(2): amended, on 1 October 2001, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 103(3): amended, on 1 October 2001, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 103(2)(b): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 103(3): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 103(4): amended, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 103(5): amended, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
-- Section 103(5)(d): amended, on 1 October 2001, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 103(5): amended, on 1 October 2001, by section 38(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 103(5)(g): amended, on 1 October 2001, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 103(5)(d): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 103(5)(g): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 103(6)(a): substituted, on 1 October 2001, by section 12 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 103(6A): inserted, on 1 October 2001, by section 38(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

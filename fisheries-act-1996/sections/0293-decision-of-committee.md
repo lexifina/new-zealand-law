@@ -2,7 +2,7 @@
 
 - **(1)** In considering any matter before it, the Catch History Review Committee shall—
 
-  - **(a)** confine itself to the evidence, written submissions received under section 291(3) of this Act, submissions presented by the parties, and its own expertise and knowledge; and
+  - **(a)** confine itself to the evidence, written submissions received under section 291(3), submissions presented by the parties, and its own expertise and knowledge; and
 
   - **(b)** exclude any member's personal knowledge of the matter gained otherwise than through the hearing of the matter before the Committee.
 
@@ -26,7 +26,7 @@
 
 - **(5)** Notwithstanding any other enactment or rule of law, a court shall not hear or determine, and no person shall make or commence, any application or other proceedings whatever in respect of a decision or purported decision of the Committee unless the application is, or the proceedings are, made or commenced within 90 days after the date of the decision or purported decision.
 
-- **(6)** Every decision of the Committee shall contain a statement as to the effect of subsections (4) and (5) of this section.
+- **(6)** Every decision of the Committee shall contain a statement as to the effect of subsections (4) and (5).
 
 ## History
 

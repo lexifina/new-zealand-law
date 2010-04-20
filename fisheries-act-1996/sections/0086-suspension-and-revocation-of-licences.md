@@ -4,7 +4,7 @@
 
   - **(a)** an offence against this Act or any other New Zealand law that applies to fishing within New Zealand fisheries waters has been committed by the owner, operator, master, or crew member of a foreign fishing vessel; or
 
-  - **(b)** any licence holder, master, or crew member of a foreign fishing vessel has failed to pay to the Crown, within the time limit set out in section 88(9) of this Act, the amount of any penalty imposed on that person under that section by the Minister,—
+  - **(b)** any licence holder, master, or crew member of a foreign fishing vessel has failed to pay to the Crown, within the time limit set out in section 88(9), the amount of any penalty imposed on that person under that section by the Minister,—
 
   the Minister may suspend the licence for such period as he or she shall specify or may revoke the licence.
 
@@ -24,4 +24,4 @@
 
   - **(b)** the licence shall cease to have any effect for the purpose of this Act.
 
-- **(6)** Any revocation of a licence under subsection (5) of this section shall be deemed to have effect on and from the date of issue of the licence; but nothing in that subsection requires the Minister to remit or refund any fees or charges paid or payable in respect of that licence from the date the licence was issued to the date of revocation.
+- **(6)** Any revocation of a licence under subsection (5) shall be deemed to have effect on and from the date of issue of the licence; but nothing in that subsection requires the Minister to remit or refund any fees or charges paid or payable in respect of that licence from the date the licence was issued to the date of revocation.

@@ -1,4 +1,4 @@
-# Schedule 4D: Species for which quota to be allocated on basis of provisional catch history, if brought into quota management system on or before 1 October 2009
+# Schedule 4D: Species for which quota to be allocated on basis of provisional catch history, if brought into quota management system on or before 1 October 2009
 
 *Made under s 29A(2)(b)*
 

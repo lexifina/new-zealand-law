@@ -31,15 +31,15 @@
 - **(4)** The Minister may from time to time, by notice in the *Gazette*, vary any total allowable catch set for any quota management stock under this section by increasing or reducing the total allowable catch.
   When considering any variation, the Minister is to have regard to the matters specified in subsections (2), (2A) (if applicable), and (3).
 
-- **(5)** Without limiting subsection (1) or subsection (4) of this section, the Minister may set or vary any total allowable catch at, or to, zero.
+- **(5)** Without limiting subsection (1) or subsection (4), the Minister may set or vary any total allowable catch at, or to, zero.
 
-- **(6)** Except as provided in subsection (7) of this section, every setting or variation of a total allowable catch shall have effect on and from the first day of the next fishing year for the stock concerned.
+- **(6)** Except as provided in subsection (7), every setting or variation of a total allowable catch shall have effect on and from the first day of the next fishing year for the stock concerned.
 
-- **(7)** After considering information about the abundance during the current fishing year of any stock listed in Schedule 2 to this Act, and after having regard to the matters specified in subsections (2), (2A) (if applicable), and (3), the Minister may, by notice in the *Gazette*, increase the total allowable catch for the stock with effect from such date in the fishing year in which the notice is published as may be stated in the notice.
+- **(7)** After considering information about the abundance during the current fishing year of any stock listed in Schedule 2, and after having regard to the matters specified in subsections (2), (2A) (if applicable), and (3), the Minister may, by notice in the *Gazette*, increase the total allowable catch for the stock with effect from such date in the fishing year in which the notice is published as may be stated in the notice.
 
-- **(8)** If a total allowable catch for any stock has been increased during any fishing year under subsection (7) of this section, the total allowable catch for that stock shall, at the close of that fishing year, revert to the total allowable catch that applied to that stock at the beginning of that fishing year; but this subsection does not prevent a variation under subsection (4) of this section of the total allowable catch that applied at the beginning of that fishing year.
+- **(8)** If a total allowable catch for any stock has been increased during any fishing year under subsection (7), the total allowable catch for that stock shall, at the close of that fishing year, revert to the total allowable catch that applied to that stock at the beginning of that fishing year; but this subsection does not prevent a variation under subsection (4) of the total allowable catch that applied at the beginning of that fishing year.
 
-- **(9)** The Governor-General may from time to time, by Order in Council, omit the name of any stock from Schedule 2 to this Act or add to that Schedule the name of any stock whose abundance is highly variable from year to year.
+- **(9)** The Governor-General may from time to time, by Order in Council, omit the name of any stock from Schedule 2 or add to that schedule the name of any stock whose abundance is highly variable from year to year.
 
 - **(10)** Subsection (1) does not require the Minister to set an initial total allowable catch for any quota management area and stock unless the Minister also proposes to set or vary a total allowable commercial catch for that area and stock under section 20.
 

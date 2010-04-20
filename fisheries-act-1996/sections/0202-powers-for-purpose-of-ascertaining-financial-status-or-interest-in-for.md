@@ -6,9 +6,9 @@ In order to ascertain—
 
 - **(aa)** whether any quota is associated quota as defined in section 255; or
 
-- **(b)** the nature of any person's interest in forfeit property, for the purpose of assisting the Court to make any determination or order in respect of such property under section 256 of this Act,—
+- **(b)** the nature of any person's interest in forfeit property, for the purpose of assisting the court to make any determination or order in respect of such property under section 256,—
 
-a fishery officer may, with the leave of the Court, exercise all or any of the fishery officer powers exercisable under other provisions of this Act as if those powers were each expressed to be exercisable in the circumstances referred to in this section.
+a fishery officer may, with the leave of the court, exercise all or any of the fishery officer powers exercisable under other provisions of this Act as if those powers were each expressed to be exercisable in the circumstances referred to in this section.
 
 ## History
 

@@ -6,7 +6,7 @@
 
     - **(i)** that person is named in that register as an operator or notified user of that vessel; and
 
-    - **(ii)** that person complies with all conditions of registration (if any) and the conditions of any consent given by the chief executive under subsection (4) of this section; or
+    - **(ii)** that person complies with all conditions of registration (if any) and the conditions of any consent given by the chief executive under subsection (4); or
 
   - **(b)** the fish, aquatic life, or seaweed was lawfully landed in New Zealand and then lawfully purchased or acquired by a licensed fish receiver prior to transportation; or
 
@@ -32,7 +32,7 @@
 
 - **(4)** No vessel shall be registered under this section unless the chief executive has consented, either generally or particularly, to registration of the vessel or vessels operated by that person; and any consent under this subsection may be granted subject to such conditions as the chief executive thinks fit to impose.
 
-- **(5)** In considering whether to consent to the registration of a vessel under subsection (4) of this section, the chief executive shall have regard to—
+- **(5)** In considering whether to consent to the registration of a vessel under subsection (4), the chief executive shall have regard to—
 
   - **(a)** the previous offending history (if any), in relation to fishing or transportation (whether within the national fisheries jurisdiction of New Zealand or another country, or on the high seas), of the vessel's owner, operator, foreign charterparty, notified user, master, or crew; and
 
@@ -40,11 +40,11 @@
 
   - **(c)** such other matters as the chief executive considers relevant.
 
-- **(6)** Every person commits an offence and is liable to the penalty set out in section 252(5) of this Act who contravenes subsection (1) of this section.
+- **(6)** Every person commits an offence and is liable to the penalty set out in section 252(5) who contravenes subsection (1).
 
 ## History
 
 - Section 105(1)(a)(i): amended, on 1 October 2001, by section 10 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 105(2)(b): amended, on 1 October 2001, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 105(3): amended, on 1 October 2001, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 105(2)(b): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 105(3): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 105(5)(a): substituted, on 1 October 2001, by section 13 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

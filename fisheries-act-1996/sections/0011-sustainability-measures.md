@@ -1,6 +1,6 @@
 # Section 11: Sustainability measures
 
-- **(1)** The Minister may, from time to time, set or vary any sustainability measure for one or more stocks or areas, after taking into account—
+- **(1)** The Minister may, from time to time, set or vary any sustainability measure for 1 or more stocks or areas, after taking into account—
 
   - **(a)** any effects of fishing on any stock and the aquatic environment; and
 
@@ -8,7 +8,7 @@
 
   - **(c)** the natural variability of the stock concerned.
 
-- **(2)** Before setting or varying any sustainability measure under subsection (1) of this section, the Minister shall have regard to any provisions of—
+- **(2)** Before setting or varying any sustainability measure under subsection (1), the Minister shall have regard to any provisions of—
 
   - **(a)** any regional policy statement, regional plan, or proposed regional plan under the Resource Management Act 1991; and
 
@@ -26,9 +26,9 @@
 
   - **(c)** any decisions not to require conservation services or fisheries services.
 
-- **(3)** Without limiting the generality of subsection (1) of this section, sustainability measures may relate to—
+- **(3)** Without limiting the generality of subsection (1), sustainability measures may relate to—
 
-  - **(a)** the catch limit (including a commercial catch limit) for any stock or, in the case of a quota management stock that is subject to section 13 or section 14 of this Act, any total allowable catch for that stock:
+  - **(a)** the catch limit (including a commercial catch limit) for any stock or, in the case of a quota management stock that is subject to section 13 or section 14, any total allowable catch for that stock:
 
   - **(b)** the size, sex, or biological state of any fish, aquatic life, or seaweed of any stock that may be taken:
 
@@ -48,10 +48,11 @@
 
     - **(ii)** by recommending the making of regulations under section 298.
 
-- **(5)** Without limiting subsection (4)(a) of this section, when setting or varying a catch limit (including a commercial catch limit) for any stock not within the quota management system, the Minister shall have regard to the matters referred to in section 13(2) or section 21(1) or both those sections, as the case may require.
+- **(5)** Without limiting subsection (4)(a), when setting or varying a catch limit (including a commercial catch limit) for any stock not within the quota management system, the Minister shall have regard to the matters referred to in section 13(2) or section 21(1) or both those sections, as the case may require.
 
 ## History
 
+- Section 11(2)(b): amended, on 27 February 2000, by section 12 of the Hauraki Gulf Marine Park Act 2000 (2000 No 1).
 - Section 11(2)(c): added, on 27 February 2000, by section 12 of the Hauraki Gulf Marine Park Act 2000 (2000 No 1).
 - Section 11(2A): inserted, on 9 September 1999, by section 5(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 11(4)(b): substituted, on 9 September 1999, by section 5(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

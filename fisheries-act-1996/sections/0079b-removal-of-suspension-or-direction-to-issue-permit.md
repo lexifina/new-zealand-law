@@ -20,8 +20,8 @@
 
   - **(a)** remove the suspension either totally or partially:
 
-  - **(b)** direct the removal of the suspension, or the issue of the permit, on such sureties or conditions as the Court considers appropriate.
+  - **(b)** direct the removal of the suspension, or the issue of the permit, on such sureties or conditions as the court considers appropriate.
 
 ## History
 
-- Section 79B: inserted, on 1 October 2001, by section 14 of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 79B: inserted, on 1 October 2001, by section 14(1) of the Fisheries Amendment Act 2001 (2001 No 65).

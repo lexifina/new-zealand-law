@@ -10,7 +10,7 @@
 
   - **(a)** calculate the difference between that annual catch entitlement and that reported catch; and
 
-  - **(b)** subject to subsection (5), allocate to the person an amount of annual catch entitlement for the stock for the fishing year after the first fishing year (the second fishing year) that is the lesser of the following:
+  - **(b)** subject to subsection (5), allocate to the person an amount of annual catch entitlement for the stock for the fishing year after the first fishing year (**the second fishing year**) that is the lesser of the following:
 
     - **(i)** the amount calculated under paragraph (a):
 

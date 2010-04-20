@@ -4,19 +4,19 @@
 
   - **(a)** the Catch History Review Committee releases a decision; or
 
-  - **(b)** any court on review of any decision of the Committee makes an order in respect of any appeal
+  - **(b)** any court on review of any decision of the Committee makes an order in respect of any appeal,—
 
   - **(c)**
 
   adjust the entry in the appropriate register for the provisional catch history of the person concerned in such manner as may be necessary to give full effect to the decision or to the order.
 
-- **(2)** Except as provided in subsection (3) of this section, subsection (1) of this section does not require the chief executive to allocate any quota as a result of any decision or order referred to in subsection (1) of this section.
+- **(2)** Except as provided in subsection (3), subsection (1) does not require the chief executive to allocate any quota as a result of any decision or order referred to in subsection (1).
 
-- **(3)** Subject to section 54 of this Act, at the close of the last day of a fishing year in which a person's provisional catch history has been finally determined other than by the transfer of provisional catch history, the chief executive shall—
+- **(3)** Subject to section 54, at the close of the last day of a fishing year in which a person's provisional catch history has been finally determined other than by the transfer of provisional catch history, the chief executive shall—
 
   - **(a)** transfer the person's provisional individual transferable quota for the relevant stock (if any) to the Crown, and that transferred quota shall be held as unencumbered provisional individual transferable quota; and
 
-  - **(b)** Calculate, in the manner set out in section 53 of this Act, the amount of individual transferable quota for the stock (if any) to which the person is entitled following the adjustment to the person's provisional catch history under subsection (1) of this section; and
+  - **(b)** calculate, in the manner set out in section 53, the amount of individual transferable quota for the stock (if any) to which the person is entitled following the adjustment to the person's provisional catch history under subsection (1); and
 
   - **(c)** either,—
 
@@ -30,25 +30,25 @@
 
     - **(ii)** after making the calculation in subparagraph (i), allocate to all persons (other than the persons subject to the appeals and Te Ohu Kai Moana Trustee Limited) who received an allocation in accordance with section 47(1)(b) and who have continuously owned and continue to be registered on the Quota Register as the owner of quota for that stock, their additional allocation of quota as calculated under subparagraph (i); and
 
-    - **(iii)** if any quota remains after allocation under subparagraph (ii) as a result of ineligibility of persons who have not continuously owned and continue to be registered on the Quota Register as the owner of quota, allocate on a pro rata basis to all persons (other than Te Ohu Kai Moana Trustee Limited) who received an allocation in accordance with section 47(1)(b) and who have continuously held and continue to hold quota for that stock up to the amount each person would receive under section 53(1).
+    - **(iii)** if any quota remains after allocation under subparagraph (ii) as a result of ineligibility of persons who have not continuously owned and continue to be registered on the Quota Register as the owner of quota, allocate on a pro rata basis to all persons (other than Te Ohu Kai Moana Trustee Limited) who received an allocation in accordance with section 47(1)(b) and who have continuously owned and continue to be registered on the Quota Register as the owner of quota for that stock up to the amount each person would receive under section 53(1).
 
-- **(4)** Subject to section 54 of this Act, at the close of the last day of a fishing year in which provisional catch history has been transferred to a person (which fishing year shall be a fishing year after the year in which quota was allocated for that stock under section 47 of this Act), the chief executive shall—
+- **(4)** Subject to section 54, at the close of the last day of a fishing year in which provisional catch history has been transferred to a person (which fishing year shall be a fishing year after the year in which quota was allocated for that stock under section 47), the chief executive shall—
 
-  - **(a)** calculate, in the manner set out in section 53 of this Act, the amount of individual transferable quota for the stock (if any) to which the person is entitled by virtue of the provisional catch history transferred to that person; and
+  - **(a)** calculate, in the manner set out in section 53, the amount of individual transferable quota for the stock (if any) to which the person is entitled by virtue of the provisional catch history transferred to that person; and
 
   - **(b)** either,—
 
     - **(i)** if the Crown has sufficient unencumbered provisional individual transferable quota to satisfy the person's entitlement to individual transferable quota for the stock, transfer to the person in the form of individual transferable quota such amount of its own provisional individual transferable quota as is sufficient to satisfy that entitlement; or
 
-    - **(ii)** if the Crown does not have sufficient unencumbered provisional individual transferable quota to satisfy the person's entitlement to individual transferable quota for the stock, deduct from all quota owners (including the Crown in respect of its encumbered quota and unencumbered individual transferable quota) on a pro rata basis sufficient quota so that, after adding the quota so obtained to the Crown's unencumbered provisional individual transferable quota holdings, the Crown has sufficient unencumbered provisional individual transferable quota to satisfy the person's entitlement to quota for the stock, and then transfer to the person in the form of individual transferable quota such amount of quota as is sufficient to satisfy that entitlement
+    - **(ii)** if the Crown does not have sufficient unencumbered provisional individual transferable quota to satisfy the person's entitlement to individual transferable quota for the stock, deduct from all quota owners (including the Crown in respect of its encumbered quota and unencumbered individual transferable quota) on a pro rata basis sufficient quota so that, after adding the quota so obtained to the Crown's unencumbered provisional individual transferable quota holdings, the Crown has sufficient unencumbered provisional individual transferable quota to satisfy the person's entitlement to quota for the stock, and then transfer to the person in the form of individual transferable quota such amount of quota as is sufficient to satisfy that entitlement.
 
   - **(c)**
 
 - **(4A)** Any quota remaining unallocated under subsection (3)(d) is the property of the Crown subject to section 49.
 
-- **(5)** If the provisional catch history of more than one person has been adjusted under this section, then, in taking the steps set out in subsection (3) or subsection (4) of this section, the chief executive shall (so far as is possible) take those steps simultaneously in respect of all such persons.
+- **(5)** If the provisional catch history of more than 1 person has been adjusted under this section, then, in taking the steps set out in subsection (3) or subsection (4), the chief executive shall (so far as is possible) take those steps simultaneously in respect of all such persons.
 
-- **(6)** The provisional catch history of every person whose provisional catch history has been finalised and registered under subsection (1) of this section shall, on and from the date of registration, be conclusive and shall be permanently fixed for all purposes.
+- **(6)** The provisional catch history of every person whose provisional catch history has been finalised and registered under subsection (1) shall, on and from the date of registration, be conclusive and shall be permanently fixed for all purposes.
 
 - **(7)** For the purposes of this section, a person registered as the owner of provisional individual transferable quota by virtue of section 162 is treated as the owner of the provisional catch history to which the quota relates.
 

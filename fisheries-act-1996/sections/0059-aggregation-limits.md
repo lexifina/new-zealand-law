@@ -2,35 +2,35 @@
 
 - **(1)** Notwithstanding the provisions of this Act relating to the transfer of quota, no person shall be entitled to own—
 
-  - **(a)** a number of quota shares for any one species the total quota weight equivalent of which is more than 45 percent of the combined total allowable commercial catches for every stock of that species (which species shall be a species named in Schedule 5 to this Act):
+  - **(a)** a number of quota shares for any one species the total quota weight equivalent of which is more than 45% of the combined total allowable commercial catches for every stock of that species (which species shall be a species named in Schedule 5):
 
-  - **(b)** more than 10,000,000 quota shares (10 percent of the total allowable commercial catch) for spiny rock lobster in any one quota management area:
+  - **(b)** more than 10 000 000 quota shares (10% of the total allowable commercial catch) for spiny rock lobster in any one quota management area:
 
-  - **(c)** more than 20,000,000 quota shares (20 percent of the total allowable commercial catch) for paua in any one quota management area:
+  - **(c)** more than 20 000 000 quota shares (20% of the total allowable commercial catch) for paua in any one quota management area:
 
-  - **(d)** in the case of bluenose (*Hyperoglyphe antarctica*), a number of quota shares for that species the quota weight equivalent of which is more than 20 percent of the combined total allowable commercial catches for every stock of that species:
+  - **(d)** in the case of bluenose (*Hyperoglyphe antarctica*), a number of quota shares for that species the quota weight equivalent of which is more than 20% of the combined total allowable commercial catches for every stock of that species:
 
-  - **(e)** in any other case, a number of quota shares for any one species the total quota weight equivalent of which is more than 35 percent of the combined total allowable commercial catches for every stock of that species.
+  - **(e)** in any other case, a number of quota shares for any one species the total quota weight equivalent of which is more than 35% of the combined total allowable commercial catches for every stock of that species.
 
-- **(2)** Subject to subsection (5) of this section, nothing in subsection (1) of this section prevents any person being allocated more than the permitted number of quota shares; but, except as may be permitted by any consent granted under section 60 of this Act, no such person may acquire any more such quota.
+- **(2)** Subject to subsection (5), nothing in subsection (1) prevents any person being allocated more than the permitted number of quota shares; but, except as may be permitted by any consent granted under section 60, no such person may acquire any more such quota.
 
-- **(3)** Nothing in subsection (1) of this section prevents any person, after an alteration of a quota management area under section 25 of this Act, being allocated more than the permitted number of quota shares; but, except as may be permitted by any consent granted under section 60 of this Act, no such person may acquire any more such quota.
+- **(3)** Nothing in subsection (1) prevents any person, after an alteration of a quota management area under section 25, being allocated more than the permitted number of quota shares; but, except as may be permitted by any consent granted under section 60, no such person may acquire any more such quota.
 
-- **(4)** Nothing in subsection (1) of this section prevents any person who has quota shares transferred to that person under section 22 or section 23 or section 52 of this Act from holding those shares; but, except as may be permitted by any consent granted under section 60 of this Act, no such person may acquire any more such quota.
+- **(4)** Nothing in subsection (1) prevents any person who has quota shares transferred to that person under section 22 or section 23 or section 52 from holding those shares; but, except as may be permitted by any consent granted under section 60, no such person may acquire any more such quota.
 
 - **(5)** If any person acquires any provisional catch history other than by allocation for any stock, the person is not entitled to be allocated any quota in respect of that provisional catch history to the extent that the allocation of such quota would result in the person being in breach of this section, and such provisional catch history shall be cancelled.
 
 - **(6)**
 
-- **(6A)** For the purposes of subsection (1)(e) of this section and section 60(1)(c), in determining the aggregate percentage ownership of any person in relation to both Foveaux Strait dredge oysters and any other dredge oyster stock,—
+- **(6A)** For the purposes of subsection (1)(e) and section 60(1)(c), in determining the aggregate percentage ownership of any person in relation to both Foveaux Strait dredge oysters and any other dredge oyster stock,—
 
   - **(a)** 980 Foveaux Strait dredge oysters (or such other number as may be fixed by the Minister under section 188(5) of this Act or section 3A(6) of the Fisheries Act 1983) are to be treated as equivalent to 100 kilogrammes; and
 
   - **(b)** the total allowable commercial catch for Foveaux Strait dredge oysters and the quota weight equivalent of quota shares held by any person for Foveaux Strait dredge oysters are to be calculated in kilogrammes accordingly before being aggregated with the relevant weight-related figures in respect of the other dredge oyster stock.
 
-- **(7)** The Governor-General may, by Order in Council made on the recommendation of the Minister, following consultation with such persons or organisations who are representative of those classes of persons the Minister considers have an interest in this section, add the name of any new species to, or delete the name of any existing species from, Schedule 5 to this Act.
+- **(7)** The Governor-General may, by Order in Council made on the recommendation of the Minister, following consultation with such persons or organisations who are representative of those classes of persons the Minister considers have an interest in this section, add the name of any new species to, or delete the name of any existing species from, Schedule 5.
 
-- **(8)** Subsection (1) of this section does not apply to the Chatham Islands Enterprise Trust, Te Ohu Kai Moana Trustee Limited, or to the Crown.
+- **(8)** Subsection (1) does not apply to the Chatham Islands Enterprise Trust, Te Ohu Kai Moana Trustee Limited, or to the Crown.
 
 - **(8A)** Subsection (1) does not prevent a person from owning the following quota, in addition to quota owned by that person immediately before the commencement of the Maori Fisheries Act 2004:
 
@@ -60,7 +60,7 @@
 
   - **(c)** any person who is a relative of the person as defined in paragraph (c) of the definition of that term, as it was before the enactment of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in section YA 1 of the Income Tax Act 2007:
 
-  - **(d)** any person who would be an associated person under subpart YB of the Income Tax Act 2007 as it was before the enactment of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009, to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions, with the exception that paragraph (e) of the definition of **market value circumstance** in section YA 1 of that Act does not apply.
+  - **(d)** any person who would be an associated person under subpart YB of the Income Tax Act 2007 as it was before the enactment of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009, to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions, with the exception that paragraph (e) of the definition of market value circumstance in section YA 1 of that Act does not apply.
 
   - **(e)** any beneficiary or trustee of any trust of which the person is a trustee or beneficiary.
 
@@ -88,17 +88,15 @@
 
 ## History
 
-- Section 59(6): repealed, on 1 October 2001, by section 9(1) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 59(6): repealed (without coming into force), on 1 October 2001, by section 9(1) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 59(6A): inserted, on 1 April 1998, by section 4 of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 59(8): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 59(8A): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 59(9): repealed (without coming into force), on 1 October 2001, by section 9(1) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 59(10): added, on 1 October 2001, by section 9(2) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 59(10)(c): amended, on 1 April 2010, by section 861 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 59(10)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 59(10)(c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 59(10)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 59(10)(d): substituted, on 1 April 2010, by section 861 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 59(10)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 59(10A): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 59(11): added, on 1 October 2001, by section 9(2) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 59(11)(a): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).

@@ -6,15 +6,15 @@
 
   - **(b)** a court directs or orders that a caveat be lodged; or
 
-  - **(c)** the chief executive directs that a caveat be lodged under section 58 or section 61 or section 214 or section 268 of this Act,—
+  - **(c)** the chief executive directs that a caveat be lodged under section 58 or section 61 or section 214 or section 268,—
 
-  the chief executive shall register under section 159 of this Act that caveat against the quota or annual catch entitlement if the caveat meets all the requirements of this Act for registration.
+  the chief executive shall register under section 159 that caveat against the quota or annual catch entitlement if the caveat meets all the requirements of this Act for registration.
 
-- **(2)** Except as otherwise provided by this Act, chief executive shall register under section 159 of this Act a caveat over quota shares or annual catch entitlement, as the case may be, only if—
+- **(2)** Except as otherwise provided by this Act, the chief executive shall register under section 159 a caveat over quota shares or annual catch entitlement, as the case may be, only if—
 
   - **(a)** the person whose quota shares or annual catch entitlement is being caveated owns a number of quota shares or an amount of annual catch entitlement, as the case may be, in the relevant stock equal to or greater than the number of quota shares or amount of annual catch entitlement over which the caveat is to be registered; and
 
-  - **(b)** in the case of a caveat lodged under subsection (1)(a) of this section, the quota shares or annual catch entitlement to be the subject of the caveat are not already subject to any other caveat registered under this Act.
+  - **(b)** in the case of a caveat lodged under subsection (1)(a), the quota shares or annual catch entitlement to be the subject of the caveat are not already subject to any other caveat registered under this Act.
 
 ## History
 

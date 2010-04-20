@@ -8,8 +8,8 @@
 
   - **(c)** any article, record, document, or thing which he or she believes on reasonable grounds is evidence of the commission of an offence against this Act.
 
-- **(2)** Any property seized under subsection (1) of this section shall be delivered into the custody of the chief executive.
+- **(2)** Any property seized under subsection (1) shall be delivered into the custody of the chief executive.
 
 - **(3)** Any documents to which section 198A of the Summary Proceedings Act 1957 applies that are seized by a fishery officer under this section shall be dealt with in accordance with section 198A of that Act, and the provisions of that section, with any necessary modifications, shall apply accordingly.
 
-- **(4)** The decision whether to lay any information or charge for an alleged offence in respect of which any property is seized under subsection (1) of this section shall be made as soon as reasonably practicable after the property is seized.
+- **(4)** The decision whether to lay any information or charge for an alleged offence in respect of which any property is seized under subsection (1) shall be made as soon as reasonably practicable after the property is seized.

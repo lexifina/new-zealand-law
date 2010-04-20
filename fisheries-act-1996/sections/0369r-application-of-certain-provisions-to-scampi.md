@@ -6,13 +6,13 @@
 
 - **(3)** Section 45 applies to scampi as if the declaration in section 369N(1) were a notice in the *Gazette* under section 18.
 
-- **(4)** For the purposes of subsection (2) of this section, section 51 must be read as if, for subsection (1) of that section, there were substituted the following subsection:
+- **(4)** For the purposes of subsection (2), section 51 must be read as if, for subsection (1) of that section, there were substituted the following subsection:
 
-  - **(1)** Any person, including the chief executive, may, subject to subsection (3) and on or before the date specified in the notification referred to in section 369P(1)(c) or section 396Q(1)(c), appeal to the Catch History Review Committee against the allocation of provisional catch history under section 369O on the ground that the information used to calculate the provisional catch history—
+  - **(1)** Any person, including the chief executive, may, subject to subsection (3) and on or before the date specified in the notification referred to in section 369P(1)(c) or section 396Q(1)(c) appeal to the Catch History Review Committee against the allocation of provisional catch history under section 369O on the ground that the information used to calculate the provisional catch history—
 
     - **(a)** was incorrectly recorded by the chief executive; or
 
-    - **(b)** excluded scampi that were lawfully taken and lawfully reported as landed or otherwise lawfully disposed of in eligible returns from the person's eligible catch during the period commencing with 1 October 1990 and ending with 30 September 1992.
+    - **(b)** excluded scampi that were lawfully taken and lawfully reported as landed or otherwise lawfully disposed of in eligible returns from the person's eligible catch during the period commencing with 1 October 1990 and ending with 30 September 1992.
 
 - **(5)** For the purposes of this section,—
 
@@ -20,7 +20,7 @@
 
     - **(i)** the provisional catch history for scampi allocated under section 369O were calculated in a manner consistent with section 34(1)(c); and
 
-    - **(ii)** the applicable qualifying years were the period commencing with 1 October 1990 and ending with 30 September 1992; and
+    - **(ii)** the applicable qualifying years were the period commencing with 1 October 1990 and ending with 30 September 1992; and
 
   - **(b)** **eligible return** has the meaning given it by section 32(2).
 

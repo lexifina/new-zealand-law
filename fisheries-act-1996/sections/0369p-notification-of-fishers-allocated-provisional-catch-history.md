@@ -2,7 +2,7 @@
 
 - **(1)** As soon as practicable after the date on which the Fisheries Amendment Act (No 2) 2004 comes into force, the chief executive must notify every person named in Schedule 14 of—
 
-  - **(a)** the amount of provisional catch history allocated to the person under section 369O for each of the quota management areas SCI1, SCI2, SCIS, SCI4A, SCIS, SCI6A, and SCI9; and
+  - **(a)** the amount of provisional catch history allocated to the person under section 369O for each of the quota management areas SCI1, SCI2, SCI3, SCI4A, SCI5, SCI6A, and SCI9; and
 
   - **(b)** the person's right to appeal under section 51(1) (as read in accordance with section 369R(4); and
 

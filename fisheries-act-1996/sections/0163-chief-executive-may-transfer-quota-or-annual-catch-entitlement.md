@@ -2,7 +2,7 @@
 
 - **(1)** The power of the chief executive to transfer any quota shares or annual catch entitlement to the Crown or any other person as a consequence of—
 
-  - **(a)** a reduction in the total allowable commercial catch under section 22 of this Act or an increase in the total allowable commercial catch under section 23 of this Act; or
+  - **(a)** a reduction in the total allowable commercial catch under section 22 or an increase in the total allowable commercial catch under section 23; or
 
   - **(b)** the determination of any appeal under section 51; or
 

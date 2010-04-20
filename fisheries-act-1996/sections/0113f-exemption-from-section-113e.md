@@ -4,17 +4,17 @@
 
   - **(a)** the applicant is a citizen of another country and that country has jurisdiction over the applicant's proposed fishing activities on the high seas; and
 
-  - **(b)** New Zealand is not a participant in, or a member of, or has not accepted the obligations of, a global, regional, or sub-regional fisheries organisation or arrangement that covers the area of the high seas in which the applicant proposes to take or transport fish, aquatic life, or seaweed; and
+  - **(b)** New Zealand is not a participant in, or a member of, or has not accepted the obligations of, a global, regional, or subregional fisheries organisation or arrangement that covers the area of the high seas in which the applicant proposes to take or transport fish, aquatic life, or seaweed; and
 
   - **(c)** the applicant has not engaged in fishing or transportation—
 
     - **(i)** in a manner that undermined the effectiveness of international conservation and management measures; and
 
-    - **(ii)** that has resulted in a high seas fishing permit, or an equivalent authorisation granted by a participating state or a party to the FAO Compliance Agreement, being suspended or revoked during the 3 years immediately preceding the application (**the 3-year period**); and
+    - **(ii)** that has resulted in a high seas fishing permit, or an equivalent authorisation granted by a participating State or a party to the FAO Compliance Agreement, being suspended or revoked during the 3 years immediately preceding the application (**the 3-year period**); and
 
   - **(d)** the applicant has not engaged in fishing or transportation on the high seas during the 3-year period—
 
-    - **(i)** without a high seas fishing permit (or equivalent authorisation granted by a participating state), if a high seas fishing permit was required for that fishing or transportation; and
+    - **(i)** without a high seas fishing permit (or equivalent authorisation granted by a participating State), if a high seas fishing permit was required for that fishing or transportation; and
 
     - **(ii)** in a manner that undermined the effectiveness of international conservation and management measures.
 

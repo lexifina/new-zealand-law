@@ -2,7 +2,7 @@
 
 - **(1)** If the Minister amends a declaration under section 19(5A), the chief executive may, if the chief executive considers it necessary to do so, do any 1 or more of the following:
 
-  - **(a)** decide or determine the matters in section 35(1).
+  - **(a)** decide or determine the matters in section 35(1):
 
   - **(b)** revoke a notice issued under section 35(2):
 

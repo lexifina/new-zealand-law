@@ -1,6 +1,6 @@
-# Section 186K: Fish farmer register
+# Section 186K: Fish Farmer Register
 
-- **(1)** The chief executive must keep a fish farmer register.
+- **(1)** The chief executive must keep a Fish Farmer Register.
 
 - **(2)** The register may be kept in the form of information stored by means of a computer.
 

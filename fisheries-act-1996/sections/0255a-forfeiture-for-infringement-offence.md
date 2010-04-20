@@ -4,13 +4,13 @@
 
   - **(a)** the infringement fee for the offence is paid; or
 
-  - **(b)** a copy of a reminder notice in respect of the infringement offence is filed or a reminder notice is deemed to have been filed in a Court under section 21 of the Summary Proceedings Act 1957, as the case requires, within 6 months from the time when the offence is alleged to have been committed; or
+  - **(b)** a copy of a reminder notice in respect of the infringement offence is filed or a reminder notice is deemed to have been filed in a court under section 21 of the Summary Proceedings Act 1957, as the case requires, within 6 months from the time when the offence is alleged to have been committed; or
 
   - **(c)** the informant and the defendant, in respect of the infringement notice, enter into an arrangement under section 21(3A) of the Summary Proceedings Act 1957 allowing the defendant to pay the relevant infringement fee by instalments; or
 
   - **(d)** the person is found guilty, or admits the commission, of the infringement offence.
 
-- **(2)** The following are forfeit to the Crown unless (if subsection (1)(d) applies) the Court for special reasons relating to the offence orders otherwise:
+- **(2)** The following are forfeit to the Crown unless (if subsection (1)(d) applies) the court for special reasons relating to the offence orders otherwise:
 
   - **(a)** any fish of an amount or quantity not exceeding 3 times the amateur individual daily prescribed limit; and
 

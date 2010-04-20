@@ -10,7 +10,7 @@
 
   - **(a)** it is likely to assist in replenishing the stock of the species of fish, aquatic life, or seaweed in the area concerned; or
 
-  - **(b)** it is likely to assist in recognising and making provision for the use and management practices of tangata whenua in the exercise of non-commercial fishing rights.
+  - **(b)** it is likely to assist in recognising and making provision for the use and management practices of tāngata whenua in the exercise of non-commercial fishing rights.
 
 - **(3)** A notice given under subsection (1) must be publicly notified.
 
@@ -24,9 +24,9 @@
 
 - **(6)** Before giving a notice under subsection (1), the chief executive must—
 
-  - **(a)** consult such persons as the chief executive considers are representative of persons having an interest in the stock concerned or in the effects of fishing in the area concerned, including tangata whenua, environmental, commercial, recreational, and local community interests; and
+  - **(a)** consult such persons as the chief executive considers are representative of persons having an interest in the stock concerned or in the effects of fishing in the area concerned, including tāngata whenua, environmental, commercial, recreational, and local community interests; and
 
-  - **(b)** provide for the participation in the decision-making process of tangata whenua with a non-commercial interest in the stock or the effects of fishing in the area concerned, having regard to kaitiakitanga.
+  - **(b)** provide for the participation in the decision-making process of tāngata whenua with a non-commercial interest in the stock or the effects of fishing in the area concerned, having regard to kaitiakitanga.
 
 - **(7)** Every person commits an offence who, in contravention of a notice given under subsection (1),—
 
@@ -38,10 +38,10 @@
 
   - **(a)** in the case of a commercial fisher, to the penalty specified in section 252(5):
 
-  - **(b)** In any other case, to the penalty specified in section 252(6).
+  - **(b)** Iin any other case, to the penalty specified in section 252(6).
 
-- **(9)** In this section, the term **South Island fisheries waters** has the same meaning as in the Ngai Tahu Claims Settlement Act 1998.
+- **(9)** In this section, the term **South Island fisheries waters** has the same meaning as in the Ngāi Tahu Claims Settlement Act 1998.
 
 ## History
 
-- Section 186B: added, on 1 October 1998, by section 311 of the Ngai Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 186B: inserted, on 1 October 1998, by section 311 of the Ngai Tahu Claims Settlement Act 1998 (1998 No 97).

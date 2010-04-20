@@ -1,4 +1,4 @@
-# Section 261: Purpose of part
+# Section 261: Purpose of Part
 
 The purpose of this Part is to enable the Crown to recover its costs in respect of the provision of conservation services and fisheries services.
 

@@ -4,13 +4,13 @@
 
 - **(2)** The Minister may from time to time, by notice in the *Gazette*, vary any total allowable commercial catch set for any quota management stock by increasing or reducing that total allowable commercial catch.
 
-- **(3)** Without limiting the generality of subsections (1) and (2) of this section, the Minister may set or vary a total allowable commercial catch at, or to, zero.
+- **(3)** Without limiting the generality of subsections (1) and (2), the Minister may set or vary a total allowable commercial catch at, or to, zero.
 
 - **(4)** Every total allowable commercial catch set or varied under this section shall have effect on and from the first day of the next fishing year for the quota management stock concerned.
 
 - **(5)** A total allowable commercial catch for any quota management stock shall not—
 
-  - **(a)** be set unless the total allowable catch for that stock has been set under section 13 or section 14 of this Act; or
+  - **(a)** be set unless the total allowable catch for that stock has been set under section 13 or section 14; or
 
   - **(b)** be greater than the total allowable catch set for that stock.
 

@@ -10,7 +10,7 @@
 
 - **(3)** Without limiting the generality of subsection (1), an order may—
 
-  - **(a)** prescribe, or provide for the fixing of different rates of levy in respect of different classes of persons, species or kinds of fish or aquatic life or seaweed, quantities of fish or aquatic life or seaweed, quota management areas, fishery management areas, or any combination of them:
+  - **(a)** prescribe, or provide for the fixing of, different rates of levy in respect of different classes of persons, species or kinds of fish or aquatic life or seaweed, quantities of fish or aquatic life or seaweed, quota management areas, fishery management areas, or any combination of them:
 
   - **(b)** prescribe, or provide for the fixing of, different rates of levy based on the value of quota or annual catch entitlement, the port price of fish or aquatic life or seaweed landed, or on any other differential basis relating to commercial fishing or fish farming:
 

@@ -2,9 +2,9 @@
 
 An application for a high seas fishing permit—
 
-- **(a)** May be made only by the operator of a vessel that is registered in the Fishing Vessel Register as either a fish carrier or a fishing vessel; and
+- **(a)** may be made only by the operator of a vessel that is registered in the Fishing Vessel Register as either a fish carrier or a fishing vessel; and
 
-- **(b)** Must be made to the chief executive in the approved form.
+- **(b)** must be made to the chief executive in the approved form.
 
 ## History
 

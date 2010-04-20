@@ -1,4 +1,4 @@
-# Section 231: Knowingly using false document to obtain benefit or making false statement
+# Section 231: Knowingly making false statement or using false document to obtain benefit
 
 - **(1)** A person commits an offence if the person knowingly, for the purpose of obtaining any benefit under this Act,—
 
@@ -16,8 +16,9 @@
 
   any false communication, application, record, or return prescribed by or in accordance with this Act, or required for its administration.
 
-- **(3)** Every person who commits an offence against subsection (1) or subsection (2) of this section is liable to the penalty set out in section 252(1) of this Act.
+- **(3)** Every person who commits an offence against subsection (1) or subsection (2) is liable to the penalty set out in section 252(1).
 
 ## History
 
+- Section 231 heading: amended, on 1 October 2001, by section 52 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 231(1): substituted, on 1 October 2001, by section 52 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

@@ -2,7 +2,7 @@
 
 - **(1)** Subject to subsections (2) to (6) and to sections 93 and 93A, the chief executive must issue to every person who applies for a fishing permit under this Act an appropriate fishing permit in the approved form for a period not exceeding 5 years.
 
-- **(2)** A fishing permit may, but is not required to, be issued to any person who owes the Crown any levy payable under Part 14 of this Act.
+- **(2)** A fishing permit may, but is not required to, be issued to any person who owes the Crown any levy payable under Part 14.
 
 - **(3)** A fishing permit authorises the taking of—
 
@@ -12,7 +12,7 @@
 
   - **(c)** any stocks or species listed in Schedule 4C that are listed on a fishing permit held by the commercial fisher.
 
-- **(4)** Despite section 93 but subject to section 306 of the Ngai Tahu Claims Settlement Act 1998, the chief executive may issue a fishing permit under this section for any beach cast seaweed, except seaweed to which section 89(2)(f) of this Act applies.
+- **(4)** Despite section 93 but subject to section 306 of the Ngāi Tahu Claims Settlement Act 1998, the chief executive may issue a fishing permit under this section for any beach cast seaweed, except seaweed to which section 89(2)(f) applies.
 
 - **(5)** Before issuing a fishing permit to an applicant, the chief executive may require the applicant to provide a suitable third party guarantee, or bond, in an amount specified by the chief executive.
 

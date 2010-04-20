@@ -26,7 +26,7 @@
 
 - **(6)** It shall be deemed to be a term of every special permit that no fish, aquatic life, or seaweed taken under the authority of the permit shall be disposed of except in the manner specified in the special permit.
 
-- **(7)** Notwithstanding anything in section 192 of this Act, it is lawful for any person to buy, or otherwise acquire, or be in possession of, any fish, aquatic life, or seaweed disposed of to that person by the holder of any special permit in the manner specified in that permit.
+- **(7)** Notwithstanding anything in section 192, it is lawful for any person to buy, or otherwise acquire, or be in possession of, any fish, aquatic life, or seaweed disposed of to that person by the holder of any special permit in the manner specified in that permit.
 
 - **(8)** The chief executive may at any time revoke any special permit by notice in writing to the holder, which revocation shall take effect from a date specified in the notice.
 
@@ -34,8 +34,8 @@
 
 - **(10)**
 
-- **(11)** Every person commits an offence and is liable to the penalty set out in section 252(5) of this Act who contravenes any term or condition placed on any special permit by or under this section.
+- **(11)** Every person commits an offence and is liable to the penalty set out in section 252(5) who contravenes any term or condition placed on any special permit by or under this section.
 
 ## History
 
-- Section 97(10): repealed, on 9 September 1999, by section 86 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 97(10): repealed (without coming into force), on 9 September 1999, by section 86 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

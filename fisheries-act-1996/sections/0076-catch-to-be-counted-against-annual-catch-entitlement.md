@@ -1,6 +1,6 @@
 # Section 76: Catch to be counted against annual catch entitlement
 
-- **(1)** In this section and sections 78, 79, and 80, unless the context otherwise requires, **commercial fisher** means any person who, at any time during the relevant fishing year,—
+- **(1)** In this section and sections 76A, 78, 79, and 80, unless the context otherwise requires, **commercial fisher** means any person who, at any time during the relevant fishing year,—
 
   - **(a)** held a fishing permit or a high seas fishing permit; or
 
@@ -26,7 +26,7 @@
 
   - **(b)** calculate, in respect of each stock, whether that commercial fisher's annual catch entitlement referred to in paragraph (a)(i) exceeds that commercial fisher's reported catch referred to in paragraph (a)(ii).
 
-- **(2)** Following the calculation referred to in subsection (1A) of this section, the chief executive shall calculate the amount of interim deemed value that is to be demanded from, or remitted to, that commercial fisher in accordance with regulations made for the purpose under section 297 of this Act and thereafter shall demand or remit the amount, as the case may be.
+- **(2)** Following the calculation referred to in subsection (1A), the chief executive shall calculate the amount of interim deemed value that is to be demanded from, or remitted to, that commercial fisher in accordance with regulations made for the purpose under section 297 and thereafter shall demand or remit the amount, as the case may be.
 
 - **(2A)** Subject to subsection (2B), following the calculation referred to in subsection (1B), the chief executive must calculate the amount of annual deemed value (if any) that is to be demanded from the commercial fisher in accordance with regulations made for the purpose under section 297, and must demand the amount.
 
@@ -54,13 +54,16 @@
 
   - **(a)** the close of the 15th day of the third month after the end of the fishing year; or
 
-  - **(b)** five working days after the final determination of any request for a review by a commercial fisher of a notification under section 80 of this Act.
+  - **(ab)** 5 working days after the chief executive gives written notice to a commercial fisher under section 76A(6) of the chief executive's decision to grant or refuse catch balancing relief; or
+
+  - **(b)** 5 working days after the final determination of any request for a review by a commercial fisher of a notification under section 80.
 
 - **(7)** Notwithstanding section 69 of the Public Finance Act 1989, no interest is payable in respect of any amount that is held on trust under this section, whether remitted to any commercial fisher or not.
 
 ## History
 
 - Section 76(1): substituted, on 1 October 2004, by section 30 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 76(1): amended, on 20 April 2010, by section 4(1) of the Fisheries Amendment Act 2010 (2010 No 16).
 - Section 76(1A): inserted, on 1 October 2001, by section 27(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 76(1B): inserted, on 1 October 2001, by section 27(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 76(2): amended, on 1 October 2001, by section 27(2)(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -70,5 +73,6 @@
 - Section 76(2C): inserted, on 1 October 2001, by section 27(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 76(3): amended, on 1 October 2001, by section 27(4)(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 76(3)(b): amended, on 1 October 2001, by section 27(4)(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 76(3)(c): repealed, on 1 October 2001, by section 27(4)(c) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(3)(c): repealed (without coming into force), on 1 October 2001, by section 27(4)(c) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 76(3A): inserted, on 1 October 2001, by section 27(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(6)(ab): inserted, on 20 April 2010, by section 4(2) of the Fisheries Amendment Act 2010 (2010 No 16).

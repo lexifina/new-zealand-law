@@ -6,7 +6,7 @@
 
     - **(i)** stocks that are subject to the quota management system; and
 
-    - **(ii)** stocks or species that are neither subject to the quota management system nor listed in Schedule 4C; and
+    - **(ii)** stocks or species that are neither subject to the quota management system nor listed in Schedule 4C; and
 
   - **(b)** list those stocks or species listed in Schedule 4C that the fishing permit holder, following application by that permit holder, is authorised to take.
 
@@ -36,7 +36,7 @@
 
 - **(5)** The conditions referred to in this section shall be substantially the same for all fishing permits in respect of the same stock, unless the chief executive is satisfied, on stated grounds, that different conditions are reasonable.
 
-- **(6)** Every person commits an offence and is liable to the penalty set out in section 252(5) of this Act who contravenes any condition placed on any fishing permit by the chief executive under this section.
+- **(6)** Every person commits an offence and is liable to the penalty set out in section 252(5) who contravenes any condition placed on any fishing permit by the chief executive under this section.
 
 ## History
 

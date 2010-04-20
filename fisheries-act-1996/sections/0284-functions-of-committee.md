@@ -1,6 +1,6 @@
 # Section 284: Functions of Committee
 
-- **(1)** The Catch History Review Committee shall hear and determine appeals made under section 51 of this Act, except that if the chief executive—
+- **(1)** The Catch History Review Committee shall hear and determine appeals made under section 51, except that if the chief executive—
 
   - **(a)** has decided that a person is ineligible to receive provisional catch history because the chief executive believes the person to be an overseas person; and
 

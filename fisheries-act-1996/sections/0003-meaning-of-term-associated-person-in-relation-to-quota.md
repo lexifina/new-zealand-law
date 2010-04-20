@@ -1,4 +1,4 @@
-# Section 3: Meaning of term associated person
+# Section 3: Meaning of term associated person in relation to quota
 
 *[repealed]*
 

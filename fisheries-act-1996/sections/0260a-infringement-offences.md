@@ -8,7 +8,7 @@
 
 - **(2)** Despite anything in section 21 of the Summary Proceedings Act 1957, leave of a District Court Judge or Registrar to lay an information is not necessary if a fishery officer proceeds with an infringement offence summarily.
 
-- **(3)** If an infringement notice is issued, a fishery officer may do 1 or more of the following with the infringement notice:
+- **(3)** If an infringement notice is issued, a fishery officer may do 1 or more of the following with the infringement notice:
 
   - **(a)** deliver it (or a copy of it) to the person:
 

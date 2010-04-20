@@ -1,4 +1,4 @@
-# Section 55: Determination or order not to affect quota allocated to Te Ohu Kai Moana Trustee Limited
+# Section 55: Determination or order not to affect quota allocated to Te Ohu Kai Moana Trustee Limited
 
 None of the following, namely, any—
 

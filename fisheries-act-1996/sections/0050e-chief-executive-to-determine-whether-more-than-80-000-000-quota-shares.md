@@ -1,4 +1,4 @@
-# Section 50E: Chief executive to determine whether more than 80 000 000 quota shares held by other quota owners
+# Section 50E: Chief executive to determine whether more than 80 000 000 quota shares held by other quota owners
 
 *[repealed]*
 

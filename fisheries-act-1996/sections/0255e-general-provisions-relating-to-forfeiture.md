@@ -16,7 +16,7 @@
 
     - **(iii)** completing, keeping, or providing any return.
 
-- **(3)** At the time of conviction of any offence against this Act, the Court must determine what, if any, of the following is forfeit under any of sections 255A to 255D:
+- **(3)** At the time of conviction of any offence against this Act, the court must determine what, if any, of the following is forfeit under any of sections 255A to 255D:
 
   - **(a)** fish and any proceeds from the sale of such fish:
 
@@ -24,19 +24,19 @@
 
   - **(c)** property used in the commission of the offence:
 
-  - **(d)** quota.
+  - **(d)** quota:
 
-  - **(e)** associated quota, unless the Court is satisfied that subsection (3B) applies to preclude forfeiture.
+  - **(e)** associated quota, unless the court is satisfied that subsection (3B) applies to preclude forfeiture.
 
-- **(3A)** Where the Court is considering the forfeiture of any quota alleged to be associated quota, the Court must give any person who owns that quota a reasonable opportunity to make submissions and be heard on the questions of whether—
+- **(3A)** Where the court is considering the forfeiture of any quota alleged to be associated quota, the court must give any person who owns that quota a reasonable opportunity to make submissions and be heard on the questions of whether—
 
   - **(a)** the quota is associated quota; and
 
-  - **(b)** if so, whether or not the Court should find in favour of the owner under subsection (3B).
+  - **(b)** if so, whether or not the court should find in favour of the owner under subsection (3B).
 
-- **(3B)** Where the Court is satisfied that associated quota exists, forfeiture must be considered in accordance with sections 255C(3) and 255D(2) unless the Court is satisfied that the associated quota is associated quota, rather than quota owned by the offender, for reasons principally other than avoiding the consequences of the application of this Act in respect of that forfeiture.
+- **(3B)** Where the court is satisfied that associated quota exists, forfeiture must be considered in accordance with sections 255C(3) and 255D(2) unless the court is satisfied that the associated quota is associated quota, rather than quota owned by the offender, for reasons principally other than avoiding the consequences of the application of this Act in respect of that forfeiture.
 
-- **(4)** No person may be discharged without conviction in respect of an offence referred to in any of sections 255A to 255D unless the Court for special reasons relating to the offence considers that the property, illegal fishing gear, fish, any proceeds from the sale of such fish, and quota should not be forfeit.
+- **(4)** No person may be discharged without conviction in respect of an offence referred to in any of sections 255A to 255D unless the court for special reasons relating to the offence considers that the property, illegal fishing gear, fish, any proceeds from the sale of such fish, and quota should not be forfeit.
 
 - **(5)** Nothing in any of sections 255A to 255D applies to any offence against a provision in Part 15A.
 

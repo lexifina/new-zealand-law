@@ -4,7 +4,7 @@
 
 ### Part 1: Quota management area SCI1
 
-| *Legal name* | *Client number* | *Provisional catch history allocation (kgs)* |
+| *Legal name* | *Client number* | *Provisional catch**history allocation**(kgs)* |
 | --- | --- | --- |
 | Barine Developments Limited | 8920034 | 1 707 |
 | Deadman, Brian Sydney & Lees, Robert Whitelaw trading as Mount Fish Market | 8630094 | 14 280 |
@@ -15,7 +15,7 @@
 
 ### Part 2: Quota management area SCI2
 
-| *Legal name* | *Client number* | *Provisional catch history allocation (kgs)* |
+| *Legal name* | *Client number* | *Provisional catch**history allocation**(kgs)* |
 | --- | --- | --- |
 | Barine Developments Limited | 8920034 | 69 350 |
 | Montgomery, Robert Johnstone | 8720123 | 1 684 |
@@ -26,7 +26,7 @@
 
 ### Part 3: Quota management area SCI3
 
-| *Legal name* | *Client number* | *Provisional catch history allocation (kgs)* |
+| *Legal name* | *Client number* | *Provisional catch**history allocation**(kgs)* |
 | --- | --- | --- |
 | Amaltal Fishing Co. Limited | 8460042 | 11 530 |
 | Barine Developments Limited | 8920034 | 7 881 |
@@ -38,7 +38,7 @@
 
 ### Part 4: Quota management area SCI4A
 
-| *Legal name* | *Client number* | *Provisional catch history allocation (kgs)* |
+| *Legal name* | *Client number* | *Provisional catch**history allocation**(kgs)* |
 | --- | --- | --- |
 | Deadman, Brian Sydney & Lees, Robert Whitelaw trading as Mount Fish Market | 8630094 | 1 669 |
 | Petromont Holdings Limited | 9120012 | 4 106 |
@@ -48,13 +48,13 @@
 
 ### Part 5: Quota management area SCI5
 
-| *Legal name* | *Client number* | *Provisional catch history allocation (kgs)* |
+| *Legal name* | *Client number* | *Provisional catch**history allocation**(kgs)* |
 | --- | --- | --- |
-| Deadman. Brian Sydney & Lees, Robert Whitelaw trading as Mount Fish Market | 8630094 | 258 |
+| Deadman, Brian Sydney & Lees, Robert Whitelaw trading as Mount Fish Market | 8630094 | 258 |
 
 ### Part 6: Quota management area SCI6A
 
-| *Legal name* | *Client number* | *Provisional catch history allocation (kgs)* |
+| *Legal name* | *Client number* | *Provisional catch**history allocation**(kgs)* |
 | --- | --- | --- |
 | Amaltal Fishing Co. Limited | 8460042 | 18 350 |
 | Barine Developments Limited | 8920034 | 32 675 |
@@ -66,7 +66,7 @@
 
 ### Part 7: Quota management area SCI9
 
-| *Legal name* | *Client number* | *Provisional catch history allocation (kgs)* |
+| *Legal name* | *Client number* | *Provisional catch**history allocation**(kgs)* |
 | --- | --- | --- |
 | Deadman, Brian Sydney & Lees, Robert Whitelaw trading as Mount Fish Market | 8630094 | 1 |
 

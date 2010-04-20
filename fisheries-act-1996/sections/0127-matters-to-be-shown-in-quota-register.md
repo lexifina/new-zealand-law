@@ -28,11 +28,11 @@
 
     - **(iii)** the time and date of the registration of the transfer:
 
-  - **(h)** every increase and every decrease of the number of quota shares held by any person that results from the transfer by the Crown of any quota by virtue of the operation of section 22 or section 23 or section 52 of this Act:
+  - **(h)** every increase and every decrease of the number of quota shares held by any person that results from the transfer by the Crown of any quota by virtue of the operation of section 22 or section 23 or section 52:
 
   - **(i)** the aggregate holding of each kind of quota and provisional catch history held by each person:
 
-  - **(j)** every caveat registered in respect of any quota shares under section 159 of this Act, and—
+  - **(j)** every caveat registered in respect of any quota shares under section 159, and—
 
     - **(i)** the names of the caveator and the quota owner over whose quota shares the caveat is registered; and
 
@@ -54,7 +54,7 @@
 
     - **(iii)** the number of quota shares over which the settlement quota interest is registered:
 
-  - **(k)** every mortgage registered under section 159 of this Act, and—
+  - **(k)** every mortgage registered under section 159, and—
 
     - **(i)** the names of the mortgagor and the mortgagee; and
 
@@ -74,15 +74,15 @@
 
     - **(i)** the time and date of the registration of the resulting transfer to the Crown of the quota or provisional catch history; and
 
-    - **(ii)** the number of quota shares or kilogrammes of provisional catch history transferred to the Crown; and:
+    - **(ii)** the number of quota shares or kilogrammes of provisional catch history transferred to the Crown; and
 
     - **(iii)** that any settlement quota that is forfeit is subject to a settlement quota interest registered under section 152A:
 
-  - **(n)** such other matters as may be required by regulations made under section 297 of this Act.
+  - **(n)** such other matters as may be required by regulations made under section 297.
 
 - **(2)** Each Quota Register shall contain the last known postal address of the quota owner and persons having a registered interest in the quota.
 
-- **(3)** Each Quota Register shall contain corrections made under section 165 of this Act and the time and date of the corrections.
+- **(3)** Each Quota Register shall contain corrections made under section 165 and the time and date of the corrections.
 
 ## History
 

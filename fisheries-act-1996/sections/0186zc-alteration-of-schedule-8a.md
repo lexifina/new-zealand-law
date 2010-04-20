@@ -10,7 +10,7 @@
 
 - **(3)** The Minister may make a recommendation under subsection (1) to include a species of fish, aquatic life, or seaweed in Schedule 8A only if he or she is satisfied that including the species in Schedule 8A is not likely to have an adverse effect on recruitment to the adult population of the species concerned.
 
-- **(4)** Before making a recommendation under subsection (1) to include a species of fish, aquatic life, or seaweed in Schedule 8A, the Minister must consult the persons or organisations that the Minister considers are representative of the classes of persons having an interest in the species concerned, including Maori, environmental, commercial, and recreational interests.
+- **(4)** Before making a recommendation under subsection (1) to include a species of fish, aquatic life, or seaweed in Schedule 8A, the Minister must consult the persons or organisations that the Minister considers are representative of the classes of persons having an interest in the species concerned, including Māori, environmental, commercial, and recreational interests.
 
 ## History
 

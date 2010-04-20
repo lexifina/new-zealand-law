@@ -6,6 +6,6 @@ The purchase money from the sale by the mortgagee of any quota shares shall be a
 
 - **(b)** secondly, in payment of the money then due or owing to the mortgagee:
 
-- **(c)** thirdly, to the Crown in payment of any levies under Part 14 of this Act that are the subject of a caveat registered over the quota:
+- **(c)** thirdly, to the Crown in payment of any levies under Part 14 that are the subject of a caveat registered over the quota:
 
 - **(d)** fourthly, the surplus (if any) shall be paid to the mortgagor.

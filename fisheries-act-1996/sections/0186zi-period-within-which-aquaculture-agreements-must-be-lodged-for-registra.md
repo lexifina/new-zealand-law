@@ -12,7 +12,7 @@
 
     - **(iii)** the date on which a notice of receipt is given under section 15(3) of the Maori Commercial Aquaculture Claims Settlement Act 2004.
 
-- **(2)** However, the chief executive may give a person a further 3 months to lodge an aquaculture agreement if the chief executive is satisfied that—
+- **(2)** However, the chief executive may give a person a further 3 months to lodge an aquaculture agreement if the chief executive is satisfied that—
 
   - **(a)** the person has taken reasonable steps to obtain the consent of all the fishers whose consent is required; and
 

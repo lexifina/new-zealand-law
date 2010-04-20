@@ -1,6 +1,6 @@
 # Section 113W: Persons on New Zealand ships to co-operate with foreign high seas inspectors
 
-- **(1)** The master of a ship must co-operate with a foreign high seas inspector appointed by a participating state that is a member of or participant in a global, regional, or sub-regional fisheries organisation or arrangement where—
+- **(1)** The master of a ship must co-operate with a foreign high seas inspector appointed by a participating State that is a member of or participant in a global, regional, or subregional fisheries organisation or arrangement where—
 
   - **(a)** the ship—
 
@@ -8,11 +8,11 @@
 
     - **(ii)** flies the New Zealand flag; and
 
-  - **(b)** the ship is on the high seas in an area covered by that organisation or arrangement
+  - **(b)** the ship is on the high seas in an area covered by that organisation or arrangement.
 
   - **(c)**
 
-- **(2)** The master of a ship must co-operate with a foreign high seas inspector appointed in relation to an area covered by a global, regional, or sub-regional fisheries organisation or arrangement where—
+- **(2)** The master of a ship must co-operate with a foreign high seas inspector appointed in relation to an area covered by a global, regional, or subregional fisheries organisation or arrangement where—
 
   - **(a)** the ship—
 
@@ -34,7 +34,7 @@
 
   - **(c)** not obstruct, intimidate, or interfere with the foreign high seas inspector in the performance of his or her duties; and
 
-  - **(d)** allow the foreign high seas inspector to communicate with the authorities of New Zealand and of the state that appointed the inspector; and
+  - **(d)** allow the foreign high seas inspector to communicate with the authorities of New Zealand and of the State that appointed the inspector; and
 
   - **(e)** provide reasonable facilities to the foreign high seas inspector, including food and accommodation (where appropriate); and
 

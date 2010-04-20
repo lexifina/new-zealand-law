@@ -4,13 +4,13 @@
 
 - **(2)** The provisions of sections 28S, 28W, and 28Z of the Fisheries Act 1983 shall apply to quota allocated under section 47 of this Act in accordance with section 363 of this Act as if it were quota allocated under section 28O of the Fisheries Act 1983.
 
-- **(2A)** On and from 30 September 1999, the provisions of sections 28S and 28W of the Fisheries Act 1983 apply to quota variations made in accordance with sections 52 and 53 of this Act as if those variations were variations to which sections 28OD and 28OE of the Fisheries Act 1983 related.
+- **(2A)** On and from 30 September 1999, the provisions of sections 28S and 28W of the Fisheries Act 1983 apply to quota variations made in accordance with sections 52 and 53 of this Act as if those variations were variations to which sections 28OD and 28OE of the Fisheries Act 1983 related.
 
-- **(3)** Section 28V of the Fisheries Act 1983 shall not apply to any quota allocated under section 47 of this Act in accordance with section 363 of this Act.
+- **(3)** Section 28V of the Fisheries Act 1983 shall not apply to any quota allocated under section 47 of this Act in accordance with section 363.
 
 - **(3A)** Despite subsection (3), section 28V of the Fisheries Act 1983 applies to any stock that becomes subject to the quota management system after the commencement of this subsection.
 
-- **(4)** The reference to fishery management area in section 28B(3) of the Fisheries Act 1983 shall be read as a reference to a fishery management area set out in Schedule 1 to this Act.
+- **(4)** The reference to fishery management area in section 28B(3) of the Fisheries Act 1983 shall be read as a reference to a fishery management area set out in Schedule 1.
 
 - **(5)** If the holder of any individual transferable quota that is subject to a reduction under section 52 has leased that quota to any person,—
 

@@ -2,9 +2,9 @@
 
 - **(1)** The chief executive may, from time to time, issue—
 
-  - **(a)** to any person appointed in accordance with section 196 of this Act to be a fishery officer a warrant authorising the person to exercise the powers conferred on fishery officers under this Act:
+  - **(a)** to any person appointed in accordance with section 196 to be a fishery officer a warrant authorising the person to exercise the powers conferred on fishery officers under this Act:
 
-  - **(b)** to any person appointed under section 197 of this Act to be an honorary fishery officer a warrant that shall specify—
+  - **(b)** to any person appointed under section 197 to be an honorary fishery officer a warrant that shall specify—
 
     - **(i)** such of those powers conferred on fishery officers under this Act as the person may exercise:
 
@@ -12,7 +12,7 @@
 
     - **(iii)** if appropriate, the species or stock of fish, aquatic life, or seaweed to which the warrant relates:
 
-  - **(c)** to any person appointed under section 222 of this Act to be an examiner a warrant specifying such of the powers conferred on fishery officers under this Act as the person may exercise.
+  - **(c)** to any person appointed under section 222 to be an examiner a warrant specifying such of the powers conferred on fishery officers under this Act as the person may exercise.
 
 - **(1A)** Except as otherwise specified in the warrant, a warrant issued to an honorary fishery officer under subsection (1)(b) applies to all species or stocks of fish, aquatic life, or seaweed.
 

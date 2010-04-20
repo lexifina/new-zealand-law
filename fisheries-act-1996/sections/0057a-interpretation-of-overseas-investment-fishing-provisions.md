@@ -18,7 +18,7 @@
 
   - **(a)** the Overseas Investment Act 2005 incorporates those provisions as if they were part of that Act, so that a reference in that Act to *this Act* includes a reference to those provisions; and
 
-  - **(b)** the terms **associate**, **give effect to an overseas investment**, **overseas person**, **securities**, **transaction**, and **25% or more ownership or control interest**, and any other term or expression that is defined in the Overseas Investment Act 2005 and used in those provisions, has the same meaning as in that Act; and
+  - **(b)** the terms associate, give effect to an overseas investment, overseas person, securities, transaction, and 25% or more ownership or control interest, and any other term or expression that is defined in the Overseas Investment Act 2005 and used in those provisions, has the same meaning as in that Act; and
 
   - **(c)** a term or expression that is defined in this Act and that is used in those provisions (and is not defined in the Overseas Investment Act 2005) has the same meaning in those provisions.
 

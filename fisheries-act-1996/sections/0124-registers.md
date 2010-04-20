@@ -12,4 +12,4 @@
 
 - **(4)** The Crown owns all information contained in any Quota Register or Annual Catch Entitlement Register that is required by this Act to be contained in that register.
 
-- **(5)** Without limiting anything in section 297 of this Act, regulations under that section may provide for the operation of the registers under this section, including the electronic transmission of documents and information for the purposes of notifying any matter and inspection of the register.
+- **(5)** Without limiting anything in section 297, regulations under that section may provide for the operation of the registers under this section, including the electronic transmission of documents and information for the purposes of notifying any matter and inspection of the register.

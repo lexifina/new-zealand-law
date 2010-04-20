@@ -1,6 +1,6 @@
 # Section 369M: Expiry of section 369L(3)
 
-Section 369L(3) expires with the close of 31 January 2007.
+Section 369L(3) expires with the close of 31 January 2007.
 
 ## History
 

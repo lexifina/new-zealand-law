@@ -4,7 +4,7 @@
 
 - **(2)** Every such certified copy in hard copy form signed by or on behalf of the chief executive, and sealed with the chief executive's seal, shall be received in evidence for all purposes as conclusive evidence that the particulars shown on the certified copy have been duly registered.
 
-- **(3)** This section does not apply to any record entered on a register in accordance with section 128(1)(g) of this Act.
+- **(3)** This section does not apply to any record entered on a register in accordance with section 128(1)(g).
 
 ## History
 

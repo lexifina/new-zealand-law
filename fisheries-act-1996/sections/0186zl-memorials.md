@@ -10,11 +10,11 @@
 
   - **(b)** the space is subject to a reservation in relation to commercial fishing.
 
-- **(2)** The chief executive must ensure that a memorial is recorded in the appropriate register against all quota for the stocks specified in a notice given by the chief executive under section 186H of this Act or section 41 of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 in relation to the reservation.
+- **(2)** The chief executive must ensure that a memorial is recorded in the appropriate register against all quota for the stocks specified in a notice given by the chief executive under section 186H or section 41 of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 in relation to the reservation.
 
 - **(3)** A memorial must be to the effect that—
 
-  - **(a)** the chief executive has made a reservation under section 186E of this Act or section 38 of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004; and
+  - **(a)** the chief executive has made a reservation under section 186E or section 38 of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004; and
 
   - **(b)** as a result, an aquaculture agreement can be registered under this Part; and
 

@@ -1,6 +1,6 @@
 # Section 301: Regulations relating to freshwater fish farming
 
-Without limiting the generality of section 297 of this Act, the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+Without limiting the generality of section 297, the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - **(a)** authorising persons, to be registered for the purpose, to construct and maintain ponds as fish farms for breeding and rearing fish (other than trout), aquatic life, or seaweed for sale subject to such conditions as are specified in the regulations:
 
@@ -10,9 +10,9 @@ Without limiting the generality of section 297 of this Act, the Governor-General
 
 - **(d)** providing for the appointment of officers, including any class of officers with specialist qualifications, to inspect such fish farms and ensure that any regulations made under this section are enforced, and for the inspection of any such fish farm or facilities for processing or storing any fish, aquatic life, or seaweed reared on the farm:
 
-- **(e)** providing for the application for, issue, revocation, renewal, variation, and transfer of licences in respect of any such operation, and the form and contents of any such licence; and prescribing the fees payable in advance in respect of any such matter relating to any such licence and the fees payable annually or six-monthly in advance for the continued validity of any such licence:
+- **(e)** providing for the application for, issue, revocation, renewal, variation, and transfer of licences in respect of any such operation, and the form and contents of any such licence; and prescribing the fees payable in advance in respect of any such matter relating to any such licence and the fees payable annually or 6-monthly in advance for the continued validity of any such licence:
 
-- **(f)** specifying the species, sub-species, varieties, or hybrids of fish, aquatic life, or seaweed that may be bred or reared in any such farm; and regulating the types and quantities of food that may be fed to any such fish, aquatic life, or seaweed, and the methods of feeding:
+- **(f)** specifying the species, subspecies, varieties, or hybrids of fish, aquatic life, or seaweed that may be bred or reared in any such farm; and regulating the types and quantities of food that may be fed to any such fish, aquatic life, or seaweed, and the methods of feeding:
 
 - **(g)** regulating or prohibiting the sale, possession, disposal, or processing of any such fish, aquatic life, or seaweed:
 

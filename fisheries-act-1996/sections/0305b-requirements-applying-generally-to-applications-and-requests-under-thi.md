@@ -15,4 +15,4 @@
 ## History
 
 - Section 305B: inserted, on 9 September 1999, by section 70 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 305B(3): inserted, on 1 January 2005, by section 19 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 305B(3): added, on 1 January 2005, by section 19 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).

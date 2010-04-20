@@ -18,7 +18,7 @@
 
   - **(b)** have regard to the extent to which conservation services or fisheries services are wholly or partly purchased or provided by persons other than the Crown.
 
-- **(5)** Without limiting the Acts Interpretation Act 1924, no order made under this section is invalid because it leaves any matter to the discretion of any person.
+- **(5)** Without limiting the Interpretation Act 1999, no order made under this section is invalid because it leaves any matter to the discretion of any person.
 
 ## History
 

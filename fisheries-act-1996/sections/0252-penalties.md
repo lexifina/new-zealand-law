@@ -6,7 +6,7 @@
 
   - **(b)** section 231(2) (using a false communication, etc to obtain a benefit):
 
-  - **(c)** section 233(1) and (2) (knowingly acting in contravention of Act to obtain a benefit).
+  - **(c)** section 233(1) and (2) (knowingly acting in contravention of Act to obtain a benefit):
 
   - **(d)** section 296B(5) (approved service delivery organisation knowingly falsifying information):
 
@@ -14,7 +14,7 @@
 
   - **(f)** section 296ZC(3)(c) (approved service delivery organisation knowingly omitting material particular in information supplied to the Minister).
 
-- **(2)** Every person convicted of an offence against section 84(3) (licensing offences by foreign vessels) of this Act is liable to a fine not exceeding $500,000.
+- **(2)** Every person convicted of an offence against section 84(3) (licensing offences by foreign vessels) is liable to a fine not exceeding $500,000.
 
 - **(3)** Every person convicted of an offence against any of the following provisions of this Act is liable to a fine not exceeding $250,000:
 
@@ -64,7 +64,7 @@
 
   - **(m)** section 230(1) (neglecting or refusing to supply particulars or improperly disclosing information):
 
-  - **(n)** section 232(1) and (2) (buying, selling, or possessing fish contrary to this Act).
+  - **(n)** section 232(1) and (2) (buying, selling, or possessing fish contrary to this Act):
 
   - **(o)** section 271(2) (failure to keep or provide records or returns):
 
@@ -72,7 +72,7 @@
 
   - **(q)** section 296ZD(2) (failure by an approved service delivery organisation to have information audited).
 
-- **(4)** Every person convicted of an offence against section 257(2) of this Act (prohibition of fishing activity in case of reoffending) is liable to imprisonment for a term not exceeding 1 year or to a fine not exceeding $100,000.
+- **(4)** Every person convicted of an offence against section 257(2) (prohibition of fishing activity in case of reoffending) is liable to imprisonment for a term not exceeding 1 year or to a fine not exceeding $100,000.
 
 - **(5)** Every person convicted of an offence against any of the following provisions of this Act is liable to a fine not exceeding $100,000:
 
@@ -104,15 +104,15 @@
 
   - **(i)** section 226(2) (provisions relating to food and accommodation for observers):
 
-  - **(j)** section 228(1) (contravening conditions or requirements.):
+  - **(j)** section 228(1) (contravening conditions or requirements):
 
   - **(k)** section 232(1) and (2) (individuals buying, selling, or possessing fish contrary to Act where section 232(4) applies):
 
-  - **(l)** section 234(1) (using hazardous substance to catch or destroy fish).
+  - **(l)** section 234(1) (using hazardous substance to catch or destroy fish):
 
   - **(la)** sections 312 and 313 (taking scallops outside of season or fishery, or when fishery closed):
 
-  - **(m)** section 368A (taking Foveaux Strait dredge oyster outside season or from prohibited area).
+  - **(m)** section 368A (taking Foveaux Strait dredge oyster outside season or from prohibited area):
 
   - **(o)** section 369 (taking Northland scallops outside fishery season).
 
@@ -124,11 +124,11 @@
 
   - **(c)** section 186A(8) or section 186B(7) (contravention by individual, for purposes other than sale, of notice closing area, or prohibiting or restricting fishing methods):
 
-  - **(ca)** section 186N(3) (failing to notify change of information in fish farmer register):
+  - **(ca)** section 186N(3) (failing to notify change of information in Fish Farmer Register):
 
   - **(d)** section 288(5) (contravening provisions relating to public meetings).
 
-- **(7)** Notwithstanding anything in the Sentencing Act 2002, if any person is convicted of an offence against this Act, the Court may, in addition to any other sentence it may impose, sentence the defendant to serve such specified community-based sentence (as defined in section 4(1) of that Act) as the Court in the circumstances of the case considers appropriate.
+- **(7)** Notwithstanding anything in the Sentencing Act 2002, if any person is convicted of an offence against this Act, the court may, in addition to any other sentence it may impose, sentence the defendant to serve such specified community-based sentence (as defined in section 4(1) of that Act) as the court in the circumstances of the case considers appropriate.
 
 ## History
 
@@ -166,4 +166,4 @@
 - Section 252(6): substituted, on 1 October 2001, by section 23(3) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 252(6)(c): amended, on 1 October 2004, by section 47(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 252(6)(ca): inserted, on 1 January 2005, by section 11(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 252(7): amended, on 30 June 2002 by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 252(7): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).

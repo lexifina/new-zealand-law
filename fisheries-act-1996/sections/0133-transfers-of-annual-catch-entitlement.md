@@ -8,7 +8,7 @@
 
   - **(c)** the person is not an overseas person or, if an overseas person, either has obtained consent under the overseas investment fishing provisions to acquire annual catch entitlement or is exempt from the requirement for that consent.
 
-- **(2)** Subsection (4) of this section does not prevent the chief executive receiving in any fishing year a transfer of an annual catch entitlement that relates to the next fishing year and is intended to take effect on the commencement of the next fishing year, but no such forward transfer shall be registered until the commencement of that next fishing year.
+- **(2)** Subsection (4) does not prevent the chief executive receiving in any fishing year a transfer of an annual catch entitlement that relates to the next fishing year and is intended to take effect on the commencement of the next fishing year, but no such forward transfer shall be registered until the commencement of that next fishing year.
 
 - **(3)** A part of a kilogramme of annual catch entitlement is not transferable.
 

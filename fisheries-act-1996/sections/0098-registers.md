@@ -4,7 +4,7 @@
 
   - **(a)** a register to be called the Fishing Vessel Register:
 
-  - **(b)** a register to be called the Permit Register.
+  - **(b)** a register to be called the Permit Register:
 
   - **(c)** a register to be called the High Seas Permit Register.
 
@@ -16,7 +16,7 @@
 
 - **(5)** The chief executive shall, by notice in the *Gazette*, appoint the places at which the registers are to be located and state the hours when they are to be open for inspection by the public.
 
-- **(6)** Without limiting anything in section 297 of this Act, regulations under that section may provide for the operation of registers under this section, including the electronic transmission of information for the purposes of this Part of this Act.
+- **(6)** Without limiting anything in section 297, regulations under that section may provide for the operation of registers under this section, including the electronic transmission of information for the purposes of this Part.
 
 ## History
 

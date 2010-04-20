@@ -1,6 +1,6 @@
 # Section 369T: Allocation of quota for pipi in quota management area 1A
 
-- **(1)** In this section, the reference to pipi in quota management area 1A is a reference to pipi in the quota management area described in Schedule 4 of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2003.
+- **(1)** In this section, the reference to pipi in quota management area 1A is a reference to pipi in the quota management area described in Schedule 4 of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2003.
 
 - **(2)** Each person named in the first column of Schedule 16 is allocated the amount of quota shares for pipi in quota management area 1A set out in the third column of that schedule opposite that person's name.
 

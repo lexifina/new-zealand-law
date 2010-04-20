@@ -2,7 +2,7 @@
 
 - **(1)** The Governor-General may from time to time, by Order in Council made on the recommendation of the Minister, declare that section 14B no longer applies to the stock specified in the order.
 
-- **(2)** If an order under subsection (1) is made in respect of any stock, the total allowable catch for the stock must be set under section 13 or section 14, as the case may require.
+- **(2)** If an order under subsection (1) is made in respect of any stock, the total allowable catch for the stock must be set under section 13 or section 14, as the case may require.
 
 ## History
 

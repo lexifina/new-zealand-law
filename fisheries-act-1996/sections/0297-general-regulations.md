@@ -52,7 +52,7 @@
 
   - **(ga)** requiring notified users and registered operators of vessels to notify the chief executive of the user of the vessel from time to time:
 
-  - **(h)** prescribing the accounts, records, returns, and information that any person or class of persons may be required to keep or provide under Part 10 of this Act or any other provision of this Act, and providing for—
+  - **(h)** prescribing the accounts, records, returns, and information that any person or class of persons may be required to keep or provide under Part 10 or any other provision of this Act, and providing for—
 
     - **(i)** the manner and form in which such accounts, records, returns, and information are to be kept or provided:
 
@@ -76,7 +76,7 @@
 
   - **(j)** prescribing for the auditing of licensed fish receivers, including regulations—
 
-    - **(i)** requiring every licensed fish receiver to provide one or more certificates of system audit in respect of the receiving, accounting, and other systems required by this Act to be maintained by the licensed fish receiver, and requiring every licensed fish receiver to provide a description and details of such systems operated by that person:
+    - **(i)** requiring every licensed fish receiver to provide 1 or more certificates of system audit in respect of the receiving, accounting, and other systems required by this Act to be maintained by the licensed fish receiver, and requiring every licensed fish receiver to provide a description and details of such systems operated by that person:
 
     - **(ii)** specifying the frequency with which certificates of system audit and other documentation should be provided to the chief executive:
 
@@ -84,7 +84,7 @@
 
     - **(iv)** providing for the issuing of circulars and notices by the chief executive in relation to the processes and methods of system audit to be applied by approved persons:
 
-  - **(k)** making such provision as may be necessary or expedient for the purpose of giving effect to any determination in relation to any dispute made under section 123 of this Act:
+  - **(k)** making such provision as may be necessary or expedient for the purpose of giving effect to any determination in relation to any dispute made under section 123:
 
   - **(l)** prescribing forms and other documents required for the purpose of this Act:
 
@@ -108,13 +108,13 @@
 
   - **(nd)** specifying serious non-commercial offences for the purposes of this Act, which offences must be offences against regulations made under this Act or the Fisheries Act 1983:
 
-  - **(o)** implementing any provisions of, or giving effect to, any bilateral or multilateral treaty, convention, or agreement to which New Zealand is a signatory or a party, or any understanding concluded by the Government of New Zealand and the government of any other country; and declaring any such regulations to apply beyond the outer limits of New Zealand fisheries waters in respect of any New Zealand citizen, person entitled to reside in New Zealand indefinitely, body incorporated in New Zealand, or any New Zealand ship or vessel registered under this Act:
+  - **(o)** implementing any provisions of, or giving effect to, any bilateral or multilateral treaty, convention, or agreement to which New Zealand is a signatory or a party, or any understanding concluded by the Government of New Zealand and the Government of any other country; and declaring any such regulations to apply beyond the outer limits of New Zealand fisheries waters in respect of any New Zealand citizen, person entitled to reside in New Zealand indefinitely, body incorporated in New Zealand, or any New Zealand ship or vessel registered under this Act:
 
   - **(oa)** implementing or giving effect to provisional measures of an international court or tribunal:
 
   - **(p)**
 
-  - **(q)** providing for the operation of registers under sections 98, 124, 186K, and 186ZE of this Act, including the electronic transmission of information:
+  - **(q)** providing for the operation of registers under sections 98, 124, 186K, and 186ZE, including the electronic transmission of information:
 
   - **(qa)** prescribing, for the purposes of section 158(1), when an instrument (including an application) is to be treated as having been received for registration, and different rules may be prescribed for different types of instruments and for instruments presented by different means:
 
@@ -124,19 +124,19 @@
 
   - **(sa)** specifying the order in which the chief executive is to action transactions specified in the regulations for the purposes of section 63:
 
-  - **(t)** specifying reasons on the basis of which applications to correct a register may be made under section 164 of this Act, and on the basis of which the chief executive may correct a register under section 165 of this Act:
+  - **(t)** specifying reasons on the basis of which applications to correct a register may be made under section 164, and on the basis of which the chief executive may correct a register under section 165:
 
-  - **(u)** setting out conditions and other provisions that apply to approvals given under section 296 of this Act for the electronic transmission of accounts, records, returns, transactions, information, notices, objections, requests, applications, or other documents:
+  - **(u)** setting out conditions and other provisions that apply to approvals given under section 296 for the electronic transmission of accounts, records, returns, transactions, information, notices, objections, requests, applications, or other documents:
 
-  - **(v)** prescribing circumstances in which, and times and places at which, a commercial fisher or a person authorised to fish in New Zealand fisheries waters under Part 5 of this Act is to notify the Ministry that the commercial fisher or person is intending to land any fish, aquatic life, or seaweed:
+  - **(v)** prescribing circumstances in which, and times and places at which, a commercial fisher or a person authorised to fish in New Zealand fisheries waters under Part 5 is to notify the Ministry that the commercial fisher or person is intending to land any fish, aquatic life, or seaweed:
 
-  - **(w)** closing an area or areas to commercial fishing, or prohibiting a method or methods of commercial fishing within an area or areas, for the purpose of better providing for recreational fishing for a stock under section 311 of this Act:
+  - **(w)** closing an area or areas to commercial fishing, or prohibiting a method or methods of commercial fishing within an area or areas, for the purpose of better providing for recreational fishing for a stock under section 311:
 
-  - **(x)** prescribing the matters required to be notified to commercial fishers under section 80(1) of this Act:
+  - **(x)** prescribing the matters required to be notified to commercial fishers under section 80(1):
 
   - **(y)** providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
-- **(2)** Without limiting anything in subsection (1) of this section, any such regulations may—
+- **(2)** Without limiting anything in subsection (1), any such regulations may—
 
   - **(a)** authorise the Minister or the chief executive to issue or impose, as the case may be, any authority, approval, requirement, prohibition, restriction, condition, direction, instruction, order, permit, notice, or circular:
 

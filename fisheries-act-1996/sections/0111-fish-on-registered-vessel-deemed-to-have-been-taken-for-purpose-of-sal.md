@@ -6,7 +6,7 @@
 
   - **(b)** the taking or possession occurred after that approval was given.
 
-- **(2)** Subsection (1) of this section does not apply if the fish, aquatic life, or seaweed were lawfully taken under regulations made under section 186 of this Act.
+- **(2)** Subsection (1) does not apply if the fish, aquatic life, or seaweed were lawfully taken under regulations made under section 186.
 
 ## History
 

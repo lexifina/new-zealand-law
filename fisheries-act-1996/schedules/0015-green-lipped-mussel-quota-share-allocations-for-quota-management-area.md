@@ -14,12 +14,8 @@
 | Houhora Bay Marine Farms Limited | 9510021 | 964 000 |
 | Robert Lovell Garden | 8420824 | 36 000 |
 | Patrick Hugh Wedding | 8413324 | 330 000 |
-| Te Ohu Kai Moana Trustee Limited | 8600300 | 20 000 000 |
+| Treaty of Waitangi Fisheries Commission | 8600300 | 20 000 000 |
 | The Crown in right of New Zealand acting by and through the Minister of Fisheries or the Ministry of Fisheries, either individually or collectively | 8600000 | 9 670 000 |
-
-> Schedule 15 Treaty of Waitangi Fisheries Commission: repealed, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-
-> Schedule 15 Te Ohu Kai Moana Trustee Limited: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 
 ## History
 

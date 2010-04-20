@@ -4,7 +4,7 @@
 
 - **(2)** If the chief executive imposes a penalty on a person under this section in respect of an offence, the chief executive must cause a notice in writing, in the approved form, of the particulars of the penalty to be served on the person.
 
-- **(3)** A person on whom a penalty is imposed under this section must pay the amount of the penalty to the Crown within 28 days after the notice of the penalty is served on the person in accordance with subsection (2).
+- **(3)** A person on whom a penalty is imposed under this section must pay the amount of the penalty to the Crown within 28 days after the notice of the penalty is served on the person in accordance with subsection (2).
 
 - **(4)** Despite subsection (3), a penalty that has been imposed under this section is recoverable by the Crown, from the person on whom it has been imposed, in the same manner as a fine is recoverable on summary conviction for an offence.
 

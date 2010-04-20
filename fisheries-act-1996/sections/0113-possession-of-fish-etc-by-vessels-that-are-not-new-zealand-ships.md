@@ -12,8 +12,8 @@
 
   - **(c)** the fish, aquatic life, or seaweed were lawfully received by that vessel within New Zealand or New Zealand fisheries waters.
 
-- **(2)** The chief executive may impose any conditions on an approval granted under subsection (1) of this section, including conditions relating to the taking, storage, transportation, recording, reporting, landing, and disposal of the fish, aquatic life, or seaweed.
+- **(2)** The chief executive may impose any conditions on an approval granted under subsection (1), including conditions relating to the taking, storage, transportation, recording, reporting, landing, and disposal of the fish, aquatic life, or seaweed.
 
-- **(3)** Any fish, aquatic life, or seaweed landed in New Zealand with the chief executive's approval under subsection (1) of this section and landed after that approval was given, may, in accordance with the conditions of that approval, be sold; and, notwithstanding anything in this Act, no offence of buying or selling or being in possession of any fish, aquatic life, or seaweed shall be deemed to have been committed in respect of any fish, aquatic life, or seaweed sold in accordance with that approval.
+- **(3)** Any fish, aquatic life, or seaweed landed in New Zealand with the chief executive's approval under subsection (1) and landed after that approval was given, may, in accordance with the conditions of that approval, be sold; and, notwithstanding anything in this Act, no offence of buying or selling or being in possession of any fish, aquatic life, or seaweed shall be deemed to have been committed in respect of any fish, aquatic life, or seaweed sold in accordance with that approval.
 
-- **(4)** Every person commits an offence and is liable to the penalty set out in section 252(3) of this Act who contravenes subsection (1) of this section.
+- **(4)** Every person commits an offence and is liable to the penalty set out in section 252(3) who contravenes subsection (1).

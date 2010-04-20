@@ -12,7 +12,7 @@
 
 - **(3)** Before issuing a licence under this section, the Minister—
 
-  - **(a)** must have regard to the previous offending history (if any), in relation to fishing or transportation (whether within the national fisheries jurisdiction of New Zealand or another country, or on the high seas), of the vessel's owner, operator, master, or crew; and.
+  - **(a)** must have regard to the previous offending history (if any), in relation to fishing or transportation (whether within the national fisheries jurisdiction of New Zealand or another country, or on the high seas), of the vessel's owner, operator, master, or crew; and
 
   - **(b)** may have regard to such other matters as the Minister considers to be relevant.
 
@@ -66,7 +66,7 @@
 
   with effect on and from a date specified in the notice.
 
-- **(6)** In exercising powers under this section, the Minister shall ensure that the total catch authorised to be taken from any stock within the exclusive economic zone by vessels licensed under this section that are vessels of a particular country does not exceed that country's apportionment for that stock under section 82 of this Act.
+- **(6)** In exercising powers under this section, the Minister shall ensure that the total catch authorised to be taken from any stock within the exclusive economic zone by vessels licensed under this section that are vessels of a particular country does not exceed that country's apportionment for that stock under section 82.
 
 ## History
 

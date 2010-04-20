@@ -18,7 +18,7 @@
 
 - **(5)** All preferential allocation rights held under section 23 must be apportioned in the same manner as quota is allocated under subsection (2).
 
-- **(6)** This section does not confer on Te Ohu Kai Moana Trustee Limited any entitlement to any further allocation quota under section 14 or under any other enactment.
+- **(6)** This section does not confer on Te Ohu Kai Moana Trustee Limited any entitlement to any further allocation of quota under section 44 or under any other enactment.
 
 ## History
 

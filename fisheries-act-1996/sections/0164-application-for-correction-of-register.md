@@ -1,14 +1,14 @@
 # Section 164: Application for correction of register
 
-- **(1)** A person who presents an instrument for registration under section 157 of this Act and any other person having a registered interest in the quota shares or annual catch entitlement to which the instrument applies may apply to the chief executive to correct the record on the register of the particulars set out in the instrument on the grounds that the register does not record accurately those particulars or is incorrect for any other reason specified for the purpose in any regulations made under section 297 of this Act.
+- **(1)** A person who presents an instrument for registration under section 157 and any other person having a registered interest in the quota shares or annual catch entitlement to which the instrument applies may apply to the chief executive to correct the record on the register of the particulars set out in the instrument on the grounds that the register does not record accurately those particulars or is incorrect for any other reason specified for the purpose in any regulations made under section 297.
 
-- **(2)** Every application made under subsection (1) of this section shall—
+- **(2)** Every application made under subsection (1) shall—
 
-  - **(a)** be made within 14 days after the registration notice issued under section 159(b) of this Act is forwarded to that person; and
+  - **(a)** be made within 14 days after the registration notice issued under section 159(b) is forwarded to that person; and
 
   - **(b)** be in the approved form (if any); and
 
-  - **(c)** include a copy of the registration notice issued under section 159(b) of this Act that relates to the record on the register to which the application relates.
+  - **(c)** include a copy of the registration notice issued under section 159(1)(b) that relates to the record on the register to which the application relates.
 
 ## History
 

@@ -8,9 +8,9 @@
 
     - **(i)** the appellant:
 
-    - **(ii)** any other party (including any person granted permission under section 291(4) of this Act):
+    - **(ii)** any other party (including any person granted permission under section 291(4)):
 
-    - **(iii)** any person whose evidence has been received by the Committee under subsection (1) of this section:
+    - **(iii)** any person whose evidence has been received by the Committee under subsection (1):
 
   - **(b)** require any person to verify by statutory declaration any statement made by him or her with respect to the proceedings.
 

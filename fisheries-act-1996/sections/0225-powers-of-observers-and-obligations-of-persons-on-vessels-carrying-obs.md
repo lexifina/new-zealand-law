@@ -1,6 +1,6 @@
 # Section 225: Powers of observers and obligations of persons on vessels carrying observers
 
-- **(1)** The owner, master, or operator of any vessel, or licence holder in respect of any vessel, on which an observer is placed under this Part of this Act shall allow the observer, at any reasonable time, having regard to the operations of the vessel, to—
+- **(1)** The owner, master, or operator of any vessel, or licence holder in respect of any vessel, on which an observer is placed under this Part shall allow the observer, at any reasonable time, having regard to the operations of the vessel, to—
 
   - **(a)** have access to the fishing gear and the storage and processing facilities on the vessel:
 
@@ -16,8 +16,8 @@
 
   - **(g)** store samples and whole specimens on the vessel, including samples and whole specimens held in the vessel's freezing facilities.
 
-- **(2)** Every person on board a vessel on which there is an observer commits an offence, and is liable to the penalty set out in section 252(3) of this Act, who—
+- **(2)** Every person on board a vessel on which there is an observer commits an offence, and is liable to the penalty set out in section 252(3), who—
 
-  - **(a)** fails to provide reasonable assistance to enable the observer to exercise powers under subsection (1) of this section; or
+  - **(a)** fails to provide reasonable assistance to enable the observer to exercise powers under subsection (1); or
 
   - **(b)** hinders or prevents the observer exercising those powers.

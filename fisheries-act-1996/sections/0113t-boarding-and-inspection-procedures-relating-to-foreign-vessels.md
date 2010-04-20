@@ -8,11 +8,11 @@
 
   - **(c)** promptly leave the vessel after completing the inspection unless he or she finds evidence that the vessel has committed a serious violation.
 
-- **(2)** The chief executive must provide a copy of the report referred to in subsection (1)(b) to the authorities of the flag state of the vessel.
+- **(2)** The chief executive must provide a copy of the report referred to in subsection (1)(b) to the authorities of the flag State of the vessel.
 
-- **(3)** At the time of a boarding and inspection under section 113S(1), the chief executive must initiate action to give notice of the boarding and inspection to the authorities of the flag state of a vessel that is boarded and inspected.
+- **(3)** At the time of a boarding and inspection under section 113S(1), the chief executive must initiate action to give notice of the boarding and inspection to the authorities of the flag State of a vessel that is boarded and inspected.
 
-- **(4)** A high seas fishery inspector must not interfere with any attempt by the master of the vessel to communicate with the authorities of the flag state of the vessel during the boarding and inspection.
+- **(4)** A high seas fishery inspector must not interfere with any attempt by the master of the vessel to communicate with the authorities of the flag State of the vessel during the boarding and inspection.
 
 - **(5)** When undertaking a boarding and inspection under section 113S(1), a high seas fishery inspector is authorised, in order to verify compliance by the vessel with the relevant international conservation and management measures, to inspect—
 

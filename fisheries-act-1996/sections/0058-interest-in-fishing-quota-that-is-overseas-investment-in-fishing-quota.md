@@ -4,7 +4,7 @@
 
 - **(2)** The chief executive—
 
-  - **(a)** may direct that a caveat be registered in the appropriate register under Part 8 of this Act over that interest in fishing quota; and
+  - **(a)** may direct that a caveat be registered in the appropriate register under Part 8 over that interest in fishing quota; and
 
   - **(b)** must give A a written notice of forfeiture that complies with subsection (3).
 
@@ -14,7 +14,7 @@
 
   - **(b)** state the period, which must not be less than 60 clear days after the notice is given, for A to make the application.
 
-- **(4)** A caveat that is directed to be registered under subsection (2)(a) must remain on the register until removed by direction of the chief executive or order of the Court pursuant to an application by A for a declaration under subsection (3)(a).
+- **(4)** A caveat that is directed to be registered under subsection (2)(a) must remain on the register until removed by direction of the chief executive or order of the court pursuant to an application by A for a declaration under subsection (3)(a).
 
 - **(5)** If A fails to apply for a declaration within the time stipulated in the notice, the relevant interest in fishing quota is forfeit to the Crown without compensation at the end of that period.
 

@@ -1,12 +1,12 @@
 # Section 368A: Foveaux Strait dredge oyster fishery subject to quota system
 
-- **(1)** On 1 April 1998, Foveaux Strait dredge oysters become subject to the quota management system under Part 2A of the Fisheries Act 1983.
+- **(1)** On 1 April 1998, Foveaux Strait dredge oysters become subject to the quota management system under Part 2A of the Fisheries Act 1983.
 
-- **(2)** Each person named in the first column of Part 5 of Schedule 9 of this Act is allocated the amount of individual transferable quota for dredge oysters stated in the third column of that schedule opposite that person's name.
+- **(2)** Each person named in the first column of Part 5 of Schedule 9 is allocated the amount of individual transferable quota for dredge oysters stated in the third column of that schedule opposite that person's name.
 
-- **(3)** The initial total allowable catch for the Foveaux Strait dredge oyster fishery is 26 000 000 oysters.
+- **(3)** The initial total allowable catch for the Foveaux Strait dredge oyster fishery is 26 000 000 oysters.
 
-- **(4)** The initial total allowable commercial catch for the fishery is 14 950 000 oysters.
+- **(4)** The initial total allowable commercial catch for the fishery is 14 950 000 oysters.
 
 - **(5)** The Minister may, by notice in the *Gazette*,—
 
@@ -20,7 +20,7 @@
 
   - **(b)** where the Minister does so, the increased total allowable catch or total allowable commercial catch has effect on and from the first day of that Foveaux Strait dredge oyster season.
 
-- **(7)** The fishing year ending immediately before 1 October 1998 is deemed to be the period 1 April 1998 to 30 September 1998 (both dates inclusive).
+- **(7)** The fishing year ending immediately before 1 October 1998 is deemed to be the period 1 April 1998 to 30 September 1998 (both dates inclusive).
 
 - **(8)** The Minister may, by notice in the *Gazette*, prohibit the taking of Foveaux Strait dredge oysters from any specified area.
 

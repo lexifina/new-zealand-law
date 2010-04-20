@@ -2,19 +2,19 @@
 
 - **(1)** No New Zealand national may use a vessel that is not registered under the Ship Registration Act 1992, or a tender of that vessel,—
 
-  - **(a)** to take (by any method), on the high seas, any fish, aquatic life, or seaweed for sale, except in accordance with an authorisation issued by a state to which subsection (2) applies; or
+  - **(a)** to take (by any method), on the high seas, any fish, aquatic life, or seaweed for sale, except in accordance with an authorisation issued by a State to which subsection (2) applies; or
 
-  - **(b)** to transport any fish, aquatic life, or seaweed taken on the high seas, unless that fish, aquatic life, or seaweed was taken in accordance with an authorisation issued by a state to which subsection (2) applies.
+  - **(b)** to transport any fish, aquatic life, or seaweed taken on the high seas, unless that fish, aquatic life, or seaweed was taken in accordance with an authorisation issued by a State to which subsection (2) applies.
 
 - **(2)** An authorisation may be issued—
 
-  - **(a)** by a state that is a party to the Fish Stocks Agreement; or
+  - **(a)** by a State that is a party to the Fish Stocks Agreement; or
 
-  - **(b)** by a state that is a party to the FAO Compliance Agreement; or
+  - **(b)** by a State that is a party to the FAO Compliance Agreement; or
 
-  - **(c)** by a state that is a party to, or has accepted the obligations of, a global, regional, or sub-regional fisheries organisation or arrangement to which the authorisation relates; or
+  - **(c)** by a State that is a party to, or has accepted the obligations of, a global, regional, or subregional fisheries organisation or arrangement to which the authorisation relates; or
 
-  - **(d)** by a state that—
+  - **(d)** by a State that—
 
     - **(i)** is a signatory to the Fish Stocks Agreement; and
 

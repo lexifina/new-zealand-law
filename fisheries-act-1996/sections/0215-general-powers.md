@@ -10,7 +10,7 @@
 
   - **(c)** beyond New Zealand fisheries waters.
 
-- **(3)** Subsection (2)(c) of this section does not authorise a fishery officer to exercise any powers under this Act in respect of any foreign vessel or any person aboard any such vessel unless the fishery officer—
+- **(3)** Subsection (2)(c) does not authorise a fishery officer to exercise any powers under this Act in respect of any foreign vessel or any person aboard any such vessel unless the fishery officer—
 
   - **(a)** believes on reasonable grounds that any person on board the vessel has committed an offence in New Zealand fisheries waters; and
 

@@ -8,7 +8,7 @@
 
     - **(i)** authorised by Te Ohu Kai Moana Trustee Limited and the owner under section 160 of the Maori Fisheries Act 2004; or
 
-    - **(ii)** ordered by the Court; or
+    - **(ii)** ordered by the court; or
 
   - **(b)** the settlement quota is forfeit to the Crown under section 61 or sections 255 to 255E.
 

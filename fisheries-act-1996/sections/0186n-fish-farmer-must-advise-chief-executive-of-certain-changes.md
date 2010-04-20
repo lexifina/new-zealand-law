@@ -1,6 +1,6 @@
 # Section 186N: Fish farmer must advise chief executive of certain changes
 
-- **(1)** A fish farmer must apply to the chief executive under section 186W to correct information in the fish farmer register relating to the fish farmer as soon as practicable after becoming aware that the information is incorrect or incomplete.
+- **(1)** A fish farmer must apply to the chief executive under section 186W to correct information in the Fish Farmer Register relating to the fish farmer as soon as practicable after becoming aware that the information is incorrect or incomplete.
 
 - **(2)** To avoid doubt, subsection (1) applies to a change to a resource consent or certificate of compliance under the Resource Management Act 1991 that relates to the fish farmer's aquaculture activities.
 

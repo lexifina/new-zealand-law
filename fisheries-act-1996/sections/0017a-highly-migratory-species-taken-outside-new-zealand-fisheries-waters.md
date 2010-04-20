@@ -8,9 +8,9 @@
 
 - **(2)** Except as otherwise expressly provided in subsection (3) or elsewhere in this Part, this Part applies in relation to any relevant stock as if the area outside New Zealand fisheries waters in which it was taken were in fact within New Zealand fisheries waters.
 
-- **(3)** This section does not apply to fish taken from a relevant stock if the commercial fisher concerned can prove to the satisfaction of the chief executive that the amount of fish concerned was taken under the authority of, and, where national allocations for the species exist, against the national allocation of, another state that has agreed to comply with all international fisheries organisation management measures for the species concerned to which New Zealand has agreed.
+- **(3)** This section does not apply to fish taken from a relevant stock if the commercial fisher concerned can prove to the satisfaction of the chief executive that the amount of fish concerned was taken under the authority of, and, where national allocations for the species exist, against the national allocation of, another State that has agreed to comply with all international fisheries organisation management measures for the species concerned to which New Zealand has agreed.
 
-- **(4)** In any case where New Zealand law conflicts with the laws of a state in whose jurisdiction any relevant stock was taken, the laws of that other state prevail over New Zealand law.
+- **(4)** In any case where New Zealand law conflicts with the laws of a State in whose jurisdiction any relevant stock was taken, the laws of that other State prevail over New Zealand law.
 
 - **(5)** Subsection (4) does not abrogate the obligations of the commercial fisher under this Part and Part 10.
 

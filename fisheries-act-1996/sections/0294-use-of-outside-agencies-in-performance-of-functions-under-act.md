@@ -6,7 +6,7 @@
 
   - **(b)** by entering into an arrangement or contract with any other agency or any other instrument of the Crown or any corporation sole, body of persons (whether corporate or unincorporate), or individual.
 
-- **(2)** Before deciding to perform any function, duty, or power by an arrangement or contract under subsection (1) of this section, the chief executive shall take into account the following matters:
+- **(2)** Before deciding to perform any function, duty, or power by an arrangement or contract under subsection (1), the chief executive shall take into account the following matters:
 
   - **(a)** whether the function, duty, or power might be more efficiently provided by the chief executive's own employees:
 
@@ -14,9 +14,9 @@
 
   - **(c)** whether entering into such an arrangement or contract will limit the chief executive's ability to adequately meet his or her statutory obligations.
 
-- **(3)** In deciding how to perform any function, duty, or power under subsection (1)(b) of this section, the chief executive shall give due consideration to the advantages and disadvantages of different options.
+- **(3)** In deciding how to perform any function, duty, or power under subsection (1)(b), the chief executive shall give due consideration to the advantages and disadvantages of different options.
 
-- **(4)** Before entering into any arrangement or contract under subsection (1)(b) of this section, the chief executive may, after consultation with the Minister, set contract standards and contract specifications or both which shall be complied with by the other party to the arrangement or contract.
+- **(4)** Before entering into any arrangement or contract under subsection (1)(b), the chief executive may, after consultation with the Minister, set contract standards and contract specifications or both which shall be complied with by the other party to the arrangement or contract.
 
 - **(4A)** The chief executive may, after consultation with the Minister and the other party to the arrangement or contract, amend or revoke contract standards and contract specifications set under subsection (4).
 

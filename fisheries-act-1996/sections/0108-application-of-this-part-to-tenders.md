@@ -1,6 +1,6 @@
 # Section 108: Application of this Part to tenders
 
-- **(1)** No tender is required to be registered under this Act if it is marked in accordance with regulations made for the purpose under section 297 of this Act.
+- **(1)** No tender is required to be registered under this Act if it is marked in accordance with regulations made for the purpose under section 297.
 
 - **(2)** A tender that complies with subsection (1) is to be treated as part of the registered fishing vessel with which it is used, or is intended to be used.
 

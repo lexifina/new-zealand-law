@@ -1,6 +1,6 @@
 # Section 288: Hearings to be held in public except in certain circumstances
 
-- **(1)** Except as provided by subsections (2) to (4) of this section, hearings of the Catch History Review Committee shall be held in public.
+- **(1)** Except as provided by subsections (2) to (4), hearings of the Catch History Review Committee shall be held in public.
 
 - **(2)** The Committee may deliberate in private as to its decision in any matter or as to any question arising in the course of any proceedings before it.
 
@@ -8,4 +8,4 @@
 
 - **(4)** In any case where a hearing is conducted in private, the Committee may allow any particular person to attend the private hearing if it is satisfied that the person has a proper interest in the matter to be heard.
 
-- **(5)** Every person commits an offence and is liable to the penalty set out in section 252(6) of this Act who contravenes an order made under subsection (3) of this section.
+- **(5)** Every person commits an offence and is liable to the penalty set out in section 252(6) who contravenes an order made under subsection (3).

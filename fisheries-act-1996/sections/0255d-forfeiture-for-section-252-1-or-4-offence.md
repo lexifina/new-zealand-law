@@ -2,7 +2,7 @@
 
 - **(1)** Subsection (2) applies on conviction for an offence referred to in section 252(1) or (4).
 
-- **(2)** The following are forfeit to the Crown unless the Court for special reasons relating to the offence orders otherwise:
+- **(2)** The following are forfeit to the Crown unless the court for special reasons relating to the offence orders otherwise:
 
   - **(a)** any fish and any proceeds from the sale of such fish; and
 
@@ -12,7 +12,7 @@
 
   - **(d)** any quota; and
 
-  - **(e)** any associated quota, unless the Court is satisfied that section 255E(3B) applies to preclude forfeiture.
+  - **(e)** any associated quota, unless the court is satisfied that section 255E(3B) applies to preclude forfeiture.
 
 ## History
 

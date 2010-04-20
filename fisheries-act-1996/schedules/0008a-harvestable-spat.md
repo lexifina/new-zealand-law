@@ -16,7 +16,7 @@ Cockle (*Austrovenus stutchburyi*)
 
 Dredge oysters (*Tiostrea chilensis*)
 
-Green lipped mussel or green shell mussel (*Perna canaliculus)*
+Green-lipped mussel or green shell mussel (*Perna canaliculus)*
 
 Pacific oyster (*Crassostrea gigas*)
 
@@ -30,13 +30,11 @@ Bull kelp (*Durvillaea* spp.)
 
 Karengo (*Porphyra* spp.)
 
-Karengo (*Porphyra* spp.)
-
 Lessonia (*Lessonia variegata*)
 
 Pterocladia (*Pterocladia* spp.)
 
-Sea Lettuce (*Ulva* spp.)
+Sea lettuce (*Ulva* spp.)
 
 Sea moss (*Gracilaria* spp.)
 

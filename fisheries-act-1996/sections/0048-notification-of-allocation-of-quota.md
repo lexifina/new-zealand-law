@@ -1,6 +1,6 @@
 # Section 48: Notification of allocation of quota
 
-- **(1)** At any time after the allocation of quota under section 47 of this Act and after the total allowable catch and the total allowable commercial catch for the stock have been declared, but before the commencement of the fishing year in which the stock becomes a quota management stock, the chief executive shall notify each person to whom he or she has allocated quota for that stock, and Te Ohu Kai Moana Trustee Limited, of—
+- **(1)** At any time after the allocation of quota under section 47 and after the total allowable catch and the total allowable commercial catch for the stock have been declared, but before the commencement of the fishing year in which the stock becomes a quota management stock, the chief executive shall notify each person to whom he or she has allocated quota for that stock, and Te Ohu Kai Moana Trustee Limited, of—
 
   - **(a)** the total allowable catch for that stock; and
 

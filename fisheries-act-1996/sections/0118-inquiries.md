@@ -12,12 +12,12 @@
 
 - **(4)** The Commissioner may—
 
-  - **(a)** examine, on oath or otherwise, one or more of the parties, or any person whose evidence has been received by the Commissioner under subsection (3) of this section:
+  - **(a)** examine, on oath or otherwise, 1 or more of the parties, or any person whose evidence has been received by the Commissioner under subsection (3):
 
   - **(b)** require any person to verify by statutory declaration any statement made by that person with respect to the dispute.
 
-- **(5)** If the Commissioner is not satisfied that the dispute is one to which this Part of this Act applies, he or she shall refer the dispute back to the Minister and give reasons for doing so.
+- **(5)** If the Commissioner is not satisfied that the dispute is one to which this Part applies, he or she shall refer the dispute back to the Minister and give reasons for doing so.
 
-- **(6)** Without limiting any other provision in this Part of this Act, every Commissioner shall have, and may exercise, such powers as are reasonably necessary or expedient to enable the Commissioner to carry out his or her functions.
+- **(6)** Without limiting any other provision in this Part, every Commissioner shall have, and may exercise, such powers as are reasonably necessary or expedient to enable the Commissioner to carry out his or her functions.
 
 - **(7)** The parties to the dispute are the parties to the inquiry.

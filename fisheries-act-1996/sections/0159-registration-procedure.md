@@ -1,10 +1,10 @@
 # Section 159: Registration procedure
 
-- **(1)** On receipt of an application that complies with section 157 of this Act and is completed to the satisfaction of the chief executive, the chief executive shall—
+- **(1)** On receipt of an application that complies with section 157 and is completed to the satisfaction of the chief executive, the chief executive shall—
 
   - **(a)** record in the appropriate register the particulars set out in the instrument required by this Act to be registered and the time at which the particulars are so recorded; and
 
-  - **(b)** issue, a registration notice as to the particulars recorded under paragraph (a) of this section; and
+  - **(b)** issue a registration notice as to the particulars recorded under paragraph (a); and
 
   - **(c)** forward the registration notice to the person who presented the instrument for registration and forward duplicates of the notice to each of the other parties to the transaction; and
 

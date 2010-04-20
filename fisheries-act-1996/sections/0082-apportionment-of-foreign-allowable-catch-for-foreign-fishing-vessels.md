@@ -2,7 +2,7 @@
 
 - **(1)** The Minister may from time to time apportion, among countries other than New Zealand, the foreign allowable catch in respect of any stock (other than any highly migratory species) within the exclusive economic zone.
 
-- **(2)** In making an apportionment under subsection (1) of this section, the Minister shall have regard to—
+- **(2)** In making an apportionment under subsection (1), the Minister shall have regard to—
 
   - **(a)** the degree to which fishing vessels of countries other than New Zealand have engaged in fishing within the exclusive economic zone; and
 

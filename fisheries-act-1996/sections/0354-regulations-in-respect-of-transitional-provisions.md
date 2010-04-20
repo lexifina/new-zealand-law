@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 354: repealed, on 1 October 2004, by section 60 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 354: repealed, on 2 October 2002, by section 355.

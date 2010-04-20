@@ -10,9 +10,9 @@
 
 - **(3)** If 2 or more such failures by an approved service delivery organisation occur in respect of the same set of circumstances,—
 
-  - **(a)** the Minister must record demerit points in relation to 1 failure only; and
+  - **(a)** the Minister must record demerit points in relation to 1 failure only; and
 
-  - **(b)** if the failures do not carry the same number of demerit points, the Minister must record demerit points for the failure or 1 of the failures that carries the greatest number of points.
+  - **(b)** if the failures do not carry the same number of demerit points, the Minister must record demerit points for the failure or one of the failures that carries the greatest number of points.
 
 - **(4)** Demerit points recorded under subsection (2) have effect on and from the date of the failure in respect of which the demerit points are recorded.
 

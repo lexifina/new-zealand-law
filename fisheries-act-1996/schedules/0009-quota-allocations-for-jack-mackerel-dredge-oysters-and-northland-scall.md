@@ -1,6 +1,6 @@
-# Schedule 9: Quota allocations for jack mackerel, dredge oysters, and northland scallops
+# Schedule 9: Quota allocations for jack mackerel, dredge oysters, and Northland scallops
 
-*Made under ss 367, 368, and 369*
+*Made under ss 367, 368, 369*
 
 ### Part 1: Jack mackerel quota allocations
 
@@ -94,7 +94,7 @@
 | Rawlinson, William Patrick | 8630114 | .20 |
 | Roberts, Daniel | 8920023 | .15 |
 | San Antonio Fishing Company | 8452120 | 8.00 |
-| Sanford Limited | 8422125 | 6,431.50 |
+| Sanford Limited | 8422125 | 6 431.50 |
 | Saunders, Alfred John | 8452132 | .30 |
 | Scampi Corp Limited | 8840059 | 1.50 |
 | Scott, Rodney John | 8422158 | .15 |
@@ -113,7 +113,7 @@
 | Te Runanga O Wharekauri Rekohu | 8940117 | .30 |
 | Terry, Peter | 8640007 | .10 |
 | Tomski, Michael John | 8820062 | .10 |
-| Treaty of Waitangi Fisheries Commission | 8600300 | 2,000.00 |
+| Treaty of Waitangi Fisheries Commission | 8600300 | 2 000.00 |
 | Trio Trawling Partnership | 9240005 | .50 |
 | Turnball, Raymond Walter | 8412468 | .60 |
 | Van der Voorn, Anthony Adrianus | 8422488 | .10 |
@@ -125,7 +125,7 @@
 | Wilkinson, Desmond Ross | 8412640 | .10 |
 | William Rose Trawling Company Limited | 8940141 | .40 |
 | Yardley, Kenneth Laurie and Yardley, Irene May | 8710141 | .65 |
-|  | TOTAL | 10,000.00 |
+|  | *Total* | 10 000.00 |
 
 ### Part 2: Jack mackerel quota allocations
 
@@ -167,24 +167,22 @@
 | Pegasus Bay Fishing Co Limited | 8471897 | 10.00 |
 | Pioneer Fisheries Co Limited | 8483445 | 176.00 |
 | Rodokal, Stavros George | 8472072 | .25 |
-| Sanford South Island Limited | 8480726 | 4,044.649 |
+| Sanford South Island Limited | 8480726 | 4 044.649 |
 | Lim Family Holdings Limited | 8650062 | 8.00 |
-| Sealord Products Limited | 8462165 | 4,500.501 |
+| Sealord Products Limited | 8462165 | 4 500.501 |
 | South Island Deepwater Fisheries Limited | 8472269 | 17.00 |
 | South Pacific Fishing Company Limited | 9060092 | .80 |
 | Southern Ocean Trawlers Limited | 9080009 | 105.00 |
 | Southfish Limited | 8492272 | 150.00 |
-| Staunton Investments Limited | 8470000 | 1,672.70 |
+| Staunton Investments Limited | 8470000 | 1 672.70 |
 | Summerton, Gregory Mark | 8472325 | .40 |
 | Takaroa Fisheries Limited | 9170023 | 6.00 |
-| Treaty of Waitangi Fisheries Commission | 8600300 | 3,600.00 |
-| United Fisheries Limited | 8472481 | 1,400.00 |
+| Treaty of Waitangi Fisheries Commission | 8600300 | 3 600.00 |
+| United Fisheries Limited | 8472481 | 1 400.00 |
 | Vela Fishing Limited | 8640050 | 700.00 |
-|  | TOTAL | 18,000.00 |
+|  | *Total* | 18 000.00 |
 
-> Schedule 9 Part 2 Southfish Limited: inserted, on 23 June 1998, by section 34 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
-
-> Schedule 9 Part 2 Southland Fishermen Co-operative Society Limited: repealed, on 23 June 1998, by section 34 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+> Schedule 9 Part 2: amended, on 23 June 1998, by section 34 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 
 ### Part 3: Nelson/Marlborough dredge oyster quota allocations
 
@@ -196,7 +194,7 @@
 | Aurora Fishing Partnership being Hosie, Brian Ernest and Hosie, Teressa Joan | 8760284 | 15.224 |
 | Bloomfield, Alexander Thomas | 8460218 | 16.715 |
 | Brace, Malcolm Jack and Arthur Jack | 8460249 | 9.373 |
-| Cameron, Sandra Bery | 9460038 | 5.600 |
+| Cameron, Sandra Beryl | 9460038 | 5.600 |
 | Campey, Michael Frederick | 8460379 | 13.092 |
 | Clifton Fishing Company being O'Connor, Michael Paul and O'Connor, Angela Joan | 8463303 | 3.000 |
 | Climo, Lawrence Wilfred | 8460458 | 15.377 |
@@ -235,7 +233,7 @@
 | Whalan, Patrick Albert | 8462608 | 7.496 |
 | Whiting, George Albert | 8462625 | 3.000 |
 | Wratt, Margaret as excutrix of the Estate of Gerald Bruce Wratt | 9160096 | 3.000 |
-|  | TOTAL | 505.000 |
+|  | *Total* | 505.000 |
 
 ### Part 4: Northland scallops quota allocations
 
@@ -276,14 +274,14 @@
 | Mason, Jonathan Paul | 8610115 | 5.212 |
 | Farrow, Terence Leslie | 8410711 | 5.326 |
 | Normandale, David and Normandale, Janet Lynn | 8610116 | 5.508 |
-| Wyatt, Max Terrance | 8410409 | 6.056 |
-| Chaplin, Patrick Maurice | 8412698 | 6.111 |
+| Wyatt, Max Terrance | 8412698 | 6.056 |
+| Chaplin, Patrick Maurice | 8410409 | 6.111 |
 | R L Dyer and Sons Limited | 8411985 | 6.657 |
 | Blake, Colin John and Blake, Patricia Mary | 8610110 | 6.889 |
 | Treaty of Waitangi Fisheries Commission | 8600300 | 37.712 |
-|  | TOTAL | 188.561 |
+|  | *Total* | 188.561 |
 
-### Part 5: Foveaux strait dredge oyster quota allocations
+### Part 5: Foveaux Strait dredge oyster quota allocations
 
 > Schedule 9 Part 5: added, on 1 April 1998, by section 14(2) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 
@@ -304,13 +302,13 @@
 | Stewart Island Canneries Ltd | 8492302 | 650 000 |
 | Treaty of Waitangi Fisheries Commission | 8600300 | 2 990 000 |
 | Urwin and Co Ltd | 8492485 | 650 000 |
-|  | TOTAL | 14 950 000 |
+|  | *Total* | 14 950 000 |
 
 ### Part 6: Pale ghost shark quota allocations
 
 > Schedule 9 Part 6: added, on 9 September 1999, by section 88(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
-### Quota management area GSP 1
+### Quota management area GSP1
 
 | *Legal name* | *Client number* | *Quota allocation (tonnes)* |
 | --- | --- | --- |
@@ -356,7 +354,7 @@
 | Fearnley, Brent Mervyn & Fearnley, Ann | 8473465 | .025 |
 | Barber, Barrie Anthony | 8480125 | .235 |
 | Brown, Edwin Lewin | 8480296 | 1.568 |
-| Chaplin, John MacIntosh | 8480408 | .074 |
+| Chaplin, John Macintosh | 8480408 | .074 |
 | Sanford South Island Ltd | 8480726 | 153.983 |
 | Hyland, Francis Lancelot | 8481177 | .017 |
 | Low, Bryon Robert | 8481449 | 1.288 |
@@ -372,7 +370,7 @@
 | Vela Fishing Limited | 8640050 | 26.399 |
 | Harbour Inn Holdings Ltd | 8650036 | .496 |
 | Lim Family Holdings Limited | 8650062 | 1.103 |
-| Wellington Trawling Co Ltd | 865007 | 1.053 |
+| Wellington Trawling Co Ltd | 8650071 | .053 |
 | Amaltal Corporation Limited | 8660047 | 5.583 |
 | Canterbury Bight Fisheries Limited | 8670050 | 11.266 |
 | Talasa Fishing Company Limited | 8670072 | 34.775 |
@@ -402,28 +400,28 @@
 | Claridge, Adrian Owen | 9070002 | .331 |
 | Stavefield Holdings No 63 Limited | 9070117 | 3.597 |
 | Odey Fishing Company Limited | 9080001 | 13.060 |
-| Pacifica Sealoods (Dunedin) Limited | 9080002 | .813 |
+| Pacifica Seafoods (Dunedin) Limited | 9080002 | .813 |
 | Hunter, Peter McKinlay & Pauline Gwennyth | 9080008 | .012 |
 | Southern Ocean Trawlers Limited | 9080009 | 15.167 |
 | Antons Trawling Company Limited | 9120022 | .108 |
 | Kiddie, Brian George | 9130059 | .003 |
 | Thurlow, Warren Keith & Thurlow, Bridget | 9160081 | .002 |
-| Te Whakaru Holdings Company Limited | 9170030 | .022 |
+| Te Whakaru Holding Company Limited | 9170030 | .022 |
 | Pile, Colin John | 9180009 | .099 |
-| Bartlett, Roger 0wen & Allison, Trevor Robert trading as MV Tiki Partnership | 9180024 | .117 |
+| Bartlett, Roger Owen & Allison, Trevor Robert trading as M.V. Tiki Partnership | 9180024 | .117 |
 | Te Ika Paewai Ltd | 9260029 | 27.212 |
 | Jenkins, Ross Harley & Moir, Laryanne Pearl | 9280036 | .033 |
 | Straight Arrow Holdings Ltd | 9440078 | .249 |
 | D'urville Fishing Co Ltd | 9440079 | 3.276 |
 | Physalie Marine Services Ltd | 9460073 | .014 |
 | Amos, Cushla May | 9510053 | .064 |
-|  | TOTAL | 509.000 |
+|  | *Total* | 509.000 |
 
 ### Part 7: Pale ghost shark quota allocations
 
 > Schedule 9 Part 7: added, on 9 September 1999, by section 88(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
-### Quota management area GSP 5
+### Quota management area GSP5
 
 | *Legal name* | *Client number* | *Quota allocation (tonnes)* |
 | --- | --- | --- |
@@ -432,8 +430,8 @@
 | Sealord Group Limited | 8462165 | 9.748 |
 | Staunton Investments Ltd | 8170000 | .084 |
 | Independent Fisheries Ltd | 8471188 | .120 |
-| United Fisheries Ltd | 8472481 | 1,204 |
-| Sanford South Island Ltd | 8480726 | 7,831 |
+| United Fisheries Ltd | 8472481 | 1.204 |
+| Sanford South Island Ltd | 8480726 | 7.831 |
 | Low, Bryon Robert | 8481449 | .042 |
 | Otakou Fisheries Ltd | 8481840 | .249 |
 | Fisheries (South Island) Limited | 8490755 | .417 |
@@ -454,37 +452,37 @@
 | Southern Ocean Trawlers Limited | 9080009 | .317 |
 | Paulin, Ronald William | 9090086 | .007 |
 | Te Ika Paewai Ltd | 9260029 | 15.258 |
-|  | TOTAL | 118.000 |
+|  | *Total* | 118.000 |
 
 ### Part 8: Pale ghost shark quota allocations
 
 > Schedule 9 Part 8: added, on 9 September 1999, by section 88(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
-### Quota management area GSP 7
+### Quota management area GSP7
 
 | *Legal name* | *Client number* | *Quota allocation (tonnes)* |
 | --- | --- | --- |
 | Douglass, Adrian | 8410627 | .001 |
 | Sanford Ltd | 8422125 | .053 |
 | Simunovich Fisheries Ltd | 8422209 | 3.788 |
-| Hayman, David McKay & Brown, David Boyd | 8151047 | .068 |
+| Hayman, David McKay & Brown, David Boyd | 8451047 | .068 |
 | O'Callaghan, Raymond Eroll | 8451809 | .173 |
 | Saunders, Alfred John | 8452132 | 6.958 |
-| Saunders, Robert William | 8452133 | 5.9955 |
+| Saunders, Robert William | 8452133 | 5.955 |
 | Imlach, Jack Noel & Imlach, Gary Allan | 8453310 | .713 |
 | Amaltal Fishing Co Ltd | 8460042 | .195 |
-| Brace, Malcolm Jack & Brace Arthur Jack | 8460249 | .002 |
+| Brace, Malcolm Jack & Brace, Arthur Jack | 8460249 | .002 |
 | Briggs, Kelly Dominc | 8460271 | .023 |
 | Collins, Edward Laurence | 8460470 | 6.650 |
-| Fishburn, Robert Alfred | 8160744 | 13.568 |
-| Fishburn, Thomas Albert | 8460745 | 25.619 |
-| Horncastle, Leslie Henry | 8161141 | 1.179 |
+| Fishburn, Robert Alfred | 8460744 | 13.568 |
+| Fishburn, Thomas Albert | 8460 745 | 25.619 |
+| Horncastle, Leslie Henry | 8461141 | 1.179 |
 | Jowers, Lyndon Neil | 8461265 | .001 |
 | Kelly, Leigh | 8461291 | .024 |
 | King-Turner, Victor Robert | 8461326 | .001 |
 | McDonald & Brown Ltd | 8461577 | 1.297 |
 | Westbay Seafoods Ltd | 8461835 | 1.422 |
-| RJ & JE Butts Ltd | 8462044 | .296 |
+| R J & J E Butts Ltd | 8462044 | .296 |
 | Roach, Graham Philip | 8462045 | 6.618 |
 | Sealord Group Limited | 8462165 | .902 |
 | Taylor, Quinton George | 8462377 | .101 |
@@ -530,15 +528,15 @@
 | South Pacific Fishing Company Limited | 9060092 | .289 |
 | Bloomfield, Patrick William | 9060098 | 1.018 |
 | Stavefield Holdings No 63 Limited | 9070117 | 1.938 |
-| Southern Oeean Trawlers Limited | 9080009 | .219 |
+| Southern Ocean Trawlers Limited | 9080009 | .219 |
 | Ganymede Enterprises Limited | 9160090 | .347 |
 | Te Ika Paewai Ltd | 9260029 | 1.460 |
 | Straight Arrow Holdings Ltd | 9440078 | .328 |
 | D'urville Fishing Co Ltd | 9440079 | .056 |
 | Physalie Marine Services Ltd | 9460073 | 1.322 |
 | Valliant Fishing Limited | 9660005 | 1.939 |
-| JS Fishing Ltd | 9660039 | .985 |
-|  | TOTAL | 176.000 |
+| J. S. Fishing Ltd | 9660039 | .985 |
+|  | *Total* | 176.000 |
 
 ### Part 9: Southern blue whiting quota allocations
 
@@ -553,7 +551,7 @@
 | Greben Fishing Limited | 8770045 | 50.388 |
 | Vela Fishing Limited | 8640050 | 60.341 |
 | Sanford SI Limited | 8480726 | 189.731 |
-| Amaltal Fishing Co Limited | 8460042 | 146.299 |
+| Amaltal Fishing Co. Limited | 8460042 | 146.299 |
 | Aurora Fisheries Limited | 8960136 | 59.181 |
 | Sealord Charters Limited | 9260031 | 413.619 |
 | South Island Deep Water Fisheries Limited | 8472269 | 21.207 |
@@ -568,15 +566,15 @@
 | *Legal name* | *Client number* | *Quota allocation (tonnes)* |
 | --- | --- | --- |
 | Amalgamated Marketing Limited | 8820078 | 866.914 |
-| Independent Fisheries Limited | 8471188 | 2,619.062 |
+| Independent Fisheries Limited | 8471188 | 2 619.062 |
 | Greben Fishing Limited | 8770045 | 473.151 |
 | Vela Fishing Limited | 8640050 | 566.614 |
-| Sanford SI Limited | 8480726 | 1,781.621 |
-| Amaltal Fishing Co Limited | 8460042 | 1,373.786 |
+| Sanford SI Limited | 8480726 | 1 781.621 |
+| Amaltal Fishing Co. Limited | 8460042 | 1 373.786 |
 | Aurora Fisheries Limited | 8960136 | 555.728 |
-| Sealord Charters Limited | 9260031 | 3,883.986 |
+| Sealord Charters Limited | 9260031 | 3 883.986 |
 | South Island Deep Water Fisheries Limited | 8472269 | 199.138 |
-| Treaty of Waitangi Fisheries Commission | 8600300 | 3,080.000 |
+| Treaty of Waitangi Fisheries Commission | 8600300 | 3 080.000 |
 
 ### Part 11: Southern blue whiting quota allocations
 
@@ -586,16 +584,16 @@
 
 | *Legal name* | *Client number* | *Quota allocation (tonnes)* |
 | --- | --- | --- |
-| Amalgamated Marketing Limited | 8820078 | 1,996.153 |
-| Independent Fisheries Limited | 8471188 | 6,030.646 |
-| Greben Fishing Limited | 8770045 | 1,089.478 |
-| Vela Fishing Limited | 8640050 | 1,304.683 |
-| Sanford SI Limited | 8480726 | 4,102.355 |
-| Amaltal Fishing Co Limited | 8460042 | 3,163.277 |
-| Aurora Fisheries Limited | 8960136 | 1,279.617 |
-| Sealord Charters Limited | 9260031 | 8,943.257 |
+| Amalgamated Marketing Limited | 8820078 | 1 996.153 |
+| Independent Fisheries Limited | 8471188 | 6 030.646 |
+| Greben Fishing Limited | 8770045 | 1 089.478 |
+| Vela Fishing Limited | 8640050 | 1 304.683 |
+| Sanford SI Limited | 8480726 | 4 102.355 |
+| Amaltal Fishing Co. Limited | 8460042 | 3 163.277 |
+| Aurora Fisheries Limited | 8960136 | 1 279.617 |
+| Sealord Charters Limited | 9260031 | 8 943.257 |
 | South Island Deep Water Fisheries Limited | 8472269 | 458.534 |
-| Treaty of Waitangi Fisheries Commission | 8600300 | 7,092.000 |
+| Treaty of Waitangi Fisheries Commission | 8600300 | 7 092.000 |
 
 ### Part 12: Southern blue whiting quota allocations
 
@@ -610,11 +608,11 @@
 | Greben Fishing Limited | 8770045 | 168.983 |
 | Vela Fishing Limited | 8640050 | 202.362 |
 | Sanford SI Limited | 8480726 | 636.293 |
-| Amaltal Fishing Co Limited | 8460042 | 490.638 |
+| Amaltal Fishing Co. Limited | 8460042 | 490.638 |
 | Aurora Fisheries Limited | 8960136 | 198.474 |
-| Sealord Charters Limited | 9260031 | 1,387.138 |
+| Sealord Charters Limited | 9260031 | 1 387.138 |
 | South Island Deep Water Fisheries Limited | 8472269 | 71.121 |
-| Treaty of Waitang Fisheries Commission | 8600300 | 1,100.000 |
+| Treaty of Waitang Fisheries Commission | 8600300 | 1 100.000 |
 
 ## History
 

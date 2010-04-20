@@ -2,7 +2,7 @@
 
 - **(1)** Notice in writing of—
 
-  - **(a)** every action against the Crown under section 171(1A)(a) of this Act; and
+  - **(a)** every action against the Crown under section 171(1A)(a); and
 
   - **(b)** the cause of the action; and
 

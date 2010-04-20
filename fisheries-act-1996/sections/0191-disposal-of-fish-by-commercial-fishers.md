@@ -2,31 +2,31 @@
 
 - **(1A)** In this section and section 192, **commercial fisher** includes a person who holds a high seas fishing permit issued under section 113H.
 
-- **(1)** No commercial fisher may sell or otherwise dispose of fish, aquatic life, or seaweed, taken by the commercial fisher in that capacity, except to a licensed fish receiver or as provided in subsection (2) or subsection (5) of this section.
+- **(1)** No commercial fisher may sell or otherwise dispose of fish, aquatic life, or seaweed, taken by the commercial fisher in that capacity, except to a licensed fish receiver or as provided in subsection (2) or subsection (5).
 
 - **(2)** Any commercial fisher may sell or otherwise dispose of, in any one transaction, not more than—
 
-  - **(a)** ten kilogrammes of finfish; or
+  - **(a)** 10 kilogrammes of finfish; or
 
-  - **(b)** six kilogrammes of shellfish (other than Foveaux Strait dredge oysters or shellfish of Class Crustacea); or
+  - **(b)** 6 kilogrammes of shellfish (other than Foveaux Strait dredge oysters or shellfish of class Crustacea); or
 
-  - **(ba)** sixty Foveaux Strait dredge oysters; or
+  - **(ba)** 60 Foveaux Strait dredge oysters; or
 
-  - **(c)** three kilogrammes of shellfish of Class Crustacea; or
+  - **(c)** 3 kilogrammes of shellfish of class Crustacea; or
 
   - **(d)** any combination of such finfish or shellfish within those limits—
 
   taken by the commercial fisher to any person who is not a licensed fish receiver if the transaction takes place on, or in the vicinity of, the vessel used by the commercial fisher to take the fish, aquatic life, or seaweed, or at some other place approved by the chief executive.
 
-- **(3)** A commercial fisher shall not enter into more than one transaction referred to in subsection (2) of this section with the same person within any 24-hour period.
+- **(3)** A commercial fisher shall not enter into more than 1 transaction referred to in subsection (2) with the same person within any 24-hour period.
 
-- **(4)** Every commercial fisher who sells or otherwise disposes of any finfish or shellfish under subsection (2) of this section shall, at the time of the transaction, make such records of the transaction as the commercial fisher is required to make under regulations made under this Act.
+- **(4)** Every commercial fisher who sells or otherwise disposes of any finfish or shellfish under subsection (2) shall, at the time of the transaction, make such records of the transaction as the commercial fisher is required to make under regulations made under this Act.
 
-- **(5)** Subsection (1) of this section does not apply in respect of fish, aquatic life, or seaweed—
+- **(5)** Subsection (1) does not apply in respect of fish, aquatic life, or seaweed—
 
-  - **(a)** landed outside New Zealand in accordance with any approval granted by the chief executive under section 110 of this Act; or
+  - **(a)** landed outside New Zealand in accordance with any approval granted by the chief executive under section 110; or
 
-  - **(b)** lawfully abandoned or returned, in accordance with section 72 of this Act, to the sea or waters from which the fish, aquatic life, or seaweed was taken; or
+  - **(b)** lawfully abandoned or returned, in accordance with section 72, to the sea or waters from which the fish, aquatic life, or seaweed was taken; or
 
   - **(c)** lawfully used by the commercial fisher who took the fish, aquatic life, or seaweed as bait, or consumed on board the vessel from which the fish, aquatic life, or seaweed was taken; or
 
@@ -34,7 +34,7 @@
 
   - **(e)** lawfully taken on the high seas and transhipped in accordance with a high seas fishing permit issued under section 113H.
 
-- **(6)** Every commercial fisher commits an offence and is liable to the penalty set out in section 252(3) of this Act who contravenes any provision of this section.
+- **(6)** Every commercial fisher commits an offence and is liable to the penalty set out in section 252(3) who contravenes any provision of this section.
 
 ## History
 

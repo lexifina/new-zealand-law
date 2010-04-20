@@ -2,15 +2,15 @@
 
 - **(1)** This section applies to any person who—
 
-  - **(a)** sustains loss or damage through any omission, mistake, or wrongdoing of the chief executive or, as the case may be, an approved service delivery organisation who is responsible under this Act for keeping the Quota Register, in the exercise of functions connected with the keeping of the Quota Register or
+  - **(a)** sustains loss or damage through any omission, mistake, or wrongdoing of the chief executive or, as the case may be, an approved service delivery organisation who is responsible under this Act for keeping the Quota Register, in the exercise of functions connected with the keeping of the Quota Register; or
 
   - **(b)** is deprived of the rights in respect of which the person is registered as owner or mortgagee of any individual transferable quota—
 
     - **(i)** by the registration of any other person as the owner or as mortgagee, as the case may be; or
 
-    - **(ii)** by any error, omission, or misdescription in any record in respect of such quota kept by the chief executive or, as the case may be, an approved service delivery organisation who is responsible for keeping the quota Register, or in any entry or memorial in the Quota Register; or
+    - **(ii)** by any error, omission, or misdescription in any record in respect of such quota kept by the chief executive or, as the case may be, an approved service delivery organisation who is responsible for keeping the Quota Register, or in any entry or memorial in the Quota Register; or
 
-  - **(c)** sustains any loss or damage by the wrongful inclusion in any such record of a statement about ownership or any mortgage or quota,—
+  - **(c)** sustains any loss or damage by the wrongful inclusion in any such record of a statement about ownership or any mortgage of quota,—
 
   and who, by virtue of section 168 or section 170, is unable to bring an action in respect of that quota or that interest as owner or mortgagee, as the case may be.
 

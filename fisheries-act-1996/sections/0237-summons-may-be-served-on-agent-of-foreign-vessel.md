@@ -8,4 +8,4 @@
 
   - **(c)** the operator of any foreign fishing vessel.
 
-- **(2)** For the purposes of subsection (1) of this section, the authorised agent shall be the person nominated as authorised agent at the time of registration or licensing of the vessel, as the case may be, whether or not the vessel is currently registered or licensed under this Act.
+- **(2)** For the purposes of subsection (1), the authorised agent shall be the person nominated as authorised agent at the time of registration or licensing of the vessel, as the case may be, whether or not the vessel is currently registered or licensed under this Act.

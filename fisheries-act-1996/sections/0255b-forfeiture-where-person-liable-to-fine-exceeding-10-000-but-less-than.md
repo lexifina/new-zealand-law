@@ -10,13 +10,13 @@
 
   - **(d)** on conviction for an offence against this Act (other than an offence referred to in section 255C) for which the person is liable to a maximum fine exceeding $10,000 but less than $100,000.
 
-- **(2)** The following are forfeit to the Crown unless the Court for special reasons relating to the offence orders otherwise:
+- **(2)** The following are forfeit to the Crown unless the court for special reasons relating to the offence orders otherwise:
 
   - **(a)** any fish and any proceeds from the sale of such fish; and
 
   - **(b)** any illegal fishing gear in respect of which the offence was committed (whether or not seized under section 207).
 
-- **(3)** On conviction of a person for an offence referred to in subsection (1)(d), the Court may order that any property used in the commission of the offence is forfeit to the Crown.
+- **(3)** On conviction of a person for an offence referred to in subsection (1)(d), the court may order that any property used in the commission of the offence is forfeit to the Crown.
 
 ## History
 

@@ -2,7 +2,7 @@
 
 - **(1)** The Governor-General may from time to time, by Order in Council, make regulations recognising and providing for customary food gathering by Maori and the special relationship between tangata whenua and places of importance for customary food gathering (including tauranga ika and mahinga mataitai), to the extent that such food gathering is neither commercial in any way nor for pecuniary gain or trade.
 
-- **(2)** Without limiting the generality of subsection (1) of this section, regulations made under that subsection may—
+- **(2)** Without limiting the generality of subsection (1), regulations made under that subsection may—
 
   - **(a)** declare the relationship between such regulations and general fishing regulations and regulations relating to taiapure-local fisheries; and declare that the first-mentioned regulations are to prevail over the other regulations:
 
@@ -14,7 +14,7 @@
 
   - **(e)** empower any such Maori Committee, marae committee, or kaitiaki to allow the taking of fish, aquatic life, or seaweed to continue for purposes which sustain the functions of the marae concerned, notwithstanding any such bylaws.
 
-- **(3)** The following provisions apply in relation to bylaws made under regulations made under subsection (2)(d) of this section:
+- **(3)** The following provisions apply in relation to bylaws made under regulations made under subsection (2)(d):
 
   - **(a)** every restriction and every prohibition imposed on individuals by such bylaws shall apply generally to all individuals:
 

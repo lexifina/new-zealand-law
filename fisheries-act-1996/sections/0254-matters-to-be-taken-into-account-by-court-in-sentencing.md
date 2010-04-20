@@ -1,6 +1,6 @@
-# Section 254: Matters to be taken into account by Court in sentencing
+# Section 254: Matters to be taken into account by court in sentencing
 
-If any person is convicted of an offence against this Act, the Court shall, in imposing sentence, take into account the purpose of this Act and shall have regard to—
+If any person is convicted of an offence against this Act, the court shall, in imposing sentence, take into account the purpose of this Act and shall have regard to—
 
 - **(a)** the difficulties inherent in detecting fisheries offences; and
 

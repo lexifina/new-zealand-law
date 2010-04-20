@@ -1,6 +1,6 @@
 # Section 319: Amendments to Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986
 
-- **((1)–(3))** *Amendment(s) incorporated in the regulation(s).*
+- **((1)–(3))** *Amendment(s) incorporated in the notice(s).*
 
 - **(4)** Nothing in this section shall be regarded as conferring any new rights in respect of any species or classes of fish, aquatic life, or seaweed.
 

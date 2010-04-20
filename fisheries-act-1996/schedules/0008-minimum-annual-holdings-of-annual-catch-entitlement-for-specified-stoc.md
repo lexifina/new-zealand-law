@@ -4,7 +4,7 @@
 
 ### Part 1
 
-| Stock | Minimum holding(tonnes) |
+| *Stock* | *Minimum holding**(tonnes)* |
 | --- | --- |
 |  |  |
 | ANG11 | 4 |
@@ -24,7 +24,6 @@
 | CRA9 | 3 |
 | CRA10 | 3 |
 | OYS7 | 3 |
-| OYU5 | 3 |
 | PAU1 | 1 |
 | PAU2 | 1 |
 | PAU3 | 1 |
@@ -39,28 +38,18 @@
 | SCA1 | 3 |
 | SCA7 | 3 |
 
-> Schedule 8 Part 1 ANG 11: inserted, on 1 July 2000, by section 17(5) of the Fisheries Amendment Act 2000 (2000 No 20).
+> Schedule 8 Part 1: amended, on 1 October 2007, by clause 6 of the Fisheries (Schedules 2, 5, 6, and 8) Order 2007 (SR 2007/31).
 
-> Schedule 8 Part 1 ANG 12: inserted, on 1 July 2000, by section 17(5) of the Fisheries Amendment Act 2000 (2000 No 20).
+> Schedule 8 Part 1: amended, on 31 March 2003, by clause 3 of the Fisheries (Removal of Packhorse Rock Lobster from Eighth Schedule) Order 2003 (SR 2003/28).
 
-> Schedule 8 Part 1 ANG 13: inserted, on 1 July 2000, by section 17(5) of the Fisheries Amendment Act 2000 (2000 No 20).
-
-> Schedule 8 Part 1 ANG 14: inserted, on 1 July 2000, by section 17(5) of the Fisheries Amendment Act 2000 (2000 No 20).
-
-> Schedule 8 Part 1 ANG 15: inserted, on 1 July 2000, by section 17(5) of the Fisheries Amendment Act 2000 (2000 No 20).
-
-> Schedule 8 Part 1 ANG 16: inserted, on 1 July 2000, by section 17(5) of the Fisheries Amendment Act 2000 (2000 No 20).
-
-> Schedule 8 Part 1 PAU6: amended, on 1 October 2007, by clause 6 of the Fisheries (Schedules 2, 5, 6, and 8) Order 2007 (SR 2007/31).
-
-> Schedule 8 Part 1 PHC1: repealed, on 31 March 2003, by clause 3 of the Fisheries (Removal of Packhorse Rock Lobster from Eighth Schedule) Order 2003 (SR 2003/28).
+> Schedule 8 Part 1: amended, on 1 July 2000, by section 17(5) of the Fisheries Amendment Act 2000 (2000 No 20).
 
 ### Part 2
 
-| Stock | Minimumholding(oysters) |
+| *Stock* | *Minimum**holding**(oysters)* |
 | --- | --- |
 |  |  |
-| OYU5 | 29 000 |
+| OYU5 | 29 000 |
 
 ## History
 

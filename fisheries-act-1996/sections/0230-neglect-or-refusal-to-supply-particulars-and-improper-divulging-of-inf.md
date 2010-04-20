@@ -6,4 +6,4 @@
 
   - **(b)** makes any false or misleading statement, or omits any material information, in any communication, application, record, or return prescribed by or in accordance with this Act, or required for its administration.
 
-- **(2)** Every person who commits an offence against subsection (1) of this section is liable to the penalty set out in section 252(3) of this Act.
+- **(2)** Every person who commits an offence against subsection (1) is liable to the penalty set out in section 252(3).

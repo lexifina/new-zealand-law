@@ -2,7 +2,7 @@
 
 - **(1)** No provision in any regional plan or coastal permit is enforceable to the extent that it provides for—
 
-  - **(a)** the allocation to one or more fishing sectors in preference to any other fishing sector of access to any fisheries resources in the coastal marine area; or
+  - **(a)** the allocation to 1 or more fishing sectors in preference to any other fishing sector of access to any fisheries resources in the coastal marine area; or
 
   - **(b)** the conferral on any fisher of a right to occupy any land in the coastal marine area or any related part of the coastal marine area, if the right to occupy would exclude any other fisher from fishing in any part of the coastal marine area.
 
@@ -16,7 +16,7 @@
 
 - **(3)** In this section—
 
-  **Fishing sector** means—
+  **fishing sector** means—
 
   - **(a)** commercial fishers:
 
@@ -26,7 +26,7 @@
 
   - **(d)** fish farmers:
 
-  - **(e)** other fishers authorised under this Act to take fish, aquatic life, or seaweed:
+  - **(e)** other fishers authorised under this Act to take fish, aquatic life, or seaweed
 
   **occupy** has the same meaning as in section 2(1) of the Resource Management Act 1991.
 

@@ -1,4 +1,4 @@
-# Section 109: Fish on registered vessel deemed to have been caught in New Zealand
+# Section 109: Presumption that fish on registered vessel caught in New Zealand
 
 - **(1)** For the purpose of this Act, all fish, aquatic life, or seaweed on board, landed from, or transferred to or from, a vessel registered under this Act or a New Zealand ship is deemed to have been taken in New Zealand fisheries waters and the provisions of this Act apply accordingly.
 

@@ -1,6 +1,6 @@
 # Section 18: Declaration that new stock subject to quota management system
 
-If the Minister determines under section 17B to make a stock subject to the quota management system, the Minister must, by notice in the Gazette, declare the stock to be subject to the quota management system on and from the first day of the fishing year stated in the notice.
+If the Minister determines under section 17B to make a stock subject to the quota management system, the Minister must, by notice in the *Gazette*, declare the stock to be subject to the quota management system on and from the first day of the fishing year stated in the notice.
 
 ## History
 

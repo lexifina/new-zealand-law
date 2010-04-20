@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 77: substituted, on 1 August 2001, by section 28 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 77: substituted, on 1 August 2001, by section 28(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

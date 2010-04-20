@@ -4,25 +4,25 @@
 
   - **(a)** the high seas fishery inspector must notify the chief executive as soon as practicable; and
 
-  - **(b)** the chief executive must advise the authorities of the flag state of the vessel as soon as practicable.
+  - **(b)** the chief executive must advise the authorities of the flag State of the vessel as soon as practicable.
 
-- **(2)** A high seas fishery inspector may remain on board the vessel and may require the master to assist in further investigations for so long as the flag state—
+- **(2)** A high seas fishery inspector may remain on board the vessel and may require the master to assist in further investigations for so long as the flag State—
 
   - **(a)** fails to respond to a notification under subsection (1); or
 
   - **(b)** fails to take action under its own law in respect of the serious violation.
 
-- **(3)** The high seas fishery inspector may require the master to bring the vessel without delay to a port specified by the high seas fishery inspector if the flag state fails, within 3 working days after receipt by the authorities of the flag state of the notification, to—
+- **(3)** The high seas fishery inspector may require the master to bring the vessel without delay to a port specified by the high seas fishery inspector if the flag State fails, within 3 working days after receipt by the authorities of the flag State of the notification, to—
 
   - **(a)** respond to a notification under subsection (1); or
 
   - **(b)** take action under its own law in respect of the serious violation.
 
-- **(4)** In this section, **working day**, in relation to a flag state, means any day of the week other than—
+- **(4)** In this section, **working day**, in relation to a flag State, means any day of the week other than—
 
   - **(a)** Saturday or Sunday; or
 
-  - **(b)** a public holiday in that state.
+  - **(b)** a public holiday in that State.
 
 ## History
 

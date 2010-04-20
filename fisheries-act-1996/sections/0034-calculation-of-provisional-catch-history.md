@@ -2,19 +2,19 @@
 
 - **(1)** The provisional catch history of a person is,—
 
-  - **(a)** if the qualifying year is the one referred to in section 33(a)(i) of this Act and the person is eligible to receive provisional catch history under section 32(1)(a)(ii) of this Act for any stock, the total weight of eligible catch reported in the person's eligible returns:
+  - **(a)** if the qualifying year is the one referred to in section 33(a)(i) and the person is eligible to receive provisional catch history under section 32(1)(a)(ii) for any stock, the total weight of eligible catch reported in the person's eligible returns:
 
-  - **(b)** subject to subsection (1A), if the qualifying year or years are set under section 33(b) of this Act and the person is eligible to receive provisional catch history under section 32(1)(a)(iii) of this Act for any stock, the total weight of eligible catch reported in the person's eligible returns in respect of the period of 12 consecutive months within the qualifying years relating to the person, which period shall be—
+  - **(b)** subject to subsection (1A), if the qualifying year or years are set under section 33(b) and the person is eligible to receive provisional catch history under section 32(1)(a)(iii) for any stock, the total weight of eligible catch reported in the person's eligible returns in respect of the period of 12 consecutive months within the qualifying years relating to the person, which period shall be—
 
-    - **(i)** chosen by the person in accordance with section 35(3)(c)(iv) or section 35(4)(b) of this Act; or
+    - **(i)** chosen by the person in accordance with section 35(3)(c)(iv) or section 35(4)(b); or
 
-    - **(ii)** if the person has not made such a choice, chosen by the chief executive in accordance with section 35(1)(d) of this Act:
+    - **(ii)** if the person has not made such a choice, chosen by the chief executive in accordance with section 35(1)(d):
 
-  - **(c)** in the case of any other person who is eligible to receive provisional catch history under paragraph (a)(i) or paragraph (a)(iv) of section 32(1)of this Act, the total weight of eligible catch reported in the person's eligible returns in respect of a period of 12 consecutive months within the qualifying years relating to the person, which period shall be—
+  - **(c)** in the case of any other person who is eligible to receive provisional catch history under paragraph (a)(i) or paragraph (a)(iv) of section 32(1), the total weight of eligible catch reported in the person's eligible returns in respect of a period of 12 consecutive months within the qualifying years relating to the person, which period shall be—
 
-    - **(i)** chosen by the person in accordance with section 35(3)(c)(iv) or section 35(4)(b) of this Act; or
+    - **(i)** chosen by the person in accordance with section 35(3)(c)(iv) or section 35(4)(b); or
 
-    - **(ii)** if the person has not made such a choice, chosen by the chief executive in accordance with section 35(1)(d) of this Act.
+    - **(ii)** if the person has not made such a choice, chosen by the chief executive in accordance with section 35(1)(d).
 
 - **(1A)** Despite subsection (1)(b), the provisional catch history of a person in respect of highly migratory species (other than southern bluefin tuna) taken outside New Zealand fisheries waters—
 
@@ -22,7 +22,7 @@
 
   - **(b)** subject to paragraph (a), is the total weight of eligible catch reported in the person's eligible returns divided by the number of qualifying years.
 
-- **(2)** For the purposes of this Part and Part 15 of this Act, the term **eligible catch** means the total weight of all the catch of the relevant stock lawfully taken and lawfully reported as landed or otherwise lawfully disposed of by a person eligible to receive provisional catch history under section 32 of this Act during the applicable qualifying years; and also includes fish, aquatic life, or seaweed of that stock reported as taken and used as bait; but does not include—
+- **(2)** For the purposes of this Part and Part 15, the term **eligible catch** means the total weight of all the catch of the relevant stock lawfully taken and lawfully reported as landed or otherwise lawfully disposed of by a person eligible to receive provisional catch history under section 32 during the applicable qualifying years; and also includes fish, aquatic life, or seaweed of that stock reported as taken and used as bait; but does not include—
 
   - **(a)** fish, aquatic life, or seaweed seized by a fishery officer under section 80 of the Fisheries Act 1983 or section 207 of this Act, if the fish, aquatic life, or seaweed (or the proceeds of sale thereof) were forfeit to the Crown:
 

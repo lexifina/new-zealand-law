@@ -1,6 +1,6 @@
-# Section 186L: Information to be shown in fish farmer register
+# Section 186L: Information to be shown in Fish Farmer Register
 
-The fish farmer register must contain the information required by regulations made under section 297.
+The Fish Farmer Register must contain the information required by regulations made under section 297.
 
 ## History
 

@@ -1,4 +1,4 @@
-# Section 50: Rights of the Crown in relation to quota
+# Section 50: Rights of Crown in relation to quota
 
 - **(1)** Without limiting any other provision of this Act, the chief executive may, on behalf of the Crown,—
 
@@ -20,6 +20,7 @@
 
 ## History
 
+- Section 50(1) heading: substituted, on 1 October 2001, by section 14 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 50(1): substituted, on 1 October 2001, by section 14 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 50(1A): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 50(1B): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).

@@ -1,6 +1,6 @@
 # Section 179: Notice of proposal
 
-- **(1)** The notice authorised under section 178(2) of this Act shall be published at least twice, with an interval of not less than 7 days between each notification of the proposal, in the metropolitan newspapers and in a newspaper circulating in the locality of the area to which the proposal relates.
+- **(1)** The notice authorised under section 178(2) shall be published at least twice, with an interval of not less than 7 days between each notification of the proposal, in the metropolitan newspapers and in a newspaper circulating in the locality of the area to which the proposal relates.
 
 - **(2)** A copy of the proposal shall be deposited in—
 

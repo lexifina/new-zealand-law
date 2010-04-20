@@ -4,7 +4,7 @@
 
   **annual catch entitlement** means an annual catch entitlement allocated under any of sections 67, 67A, 68, 340, and 340A
 
-  **annual Catch Entitlement Register** means the relevant Annual Catch Entitlement Register kept under section 124(1)(b) of this Act
+  **Annual Catch Entitlement Register** means the relevant Annual Catch Entitlement Register kept under section 124(1)(b)
 
   **Aotearoa Fisheries Limited** has the meaning given to it in section 5 of the Maori Fisheries Act 2004
 
@@ -18,7 +18,7 @@
 
   **aquaculture activities** has the same meaning as in the Resource Management Act 1991
 
-  **aquaculture decision** has the meaning given to it by section 186C
+  **aquaculture decision** has the meaning given to it by section 186C
 
   **aquaculture management area** has the same meaning as in the Resource Management Act 1991
 
@@ -36,7 +36,7 @@
 
   - **(b)** includes seabirds (whether or not in the aquatic environment)
 
-  **asset-holding company** has the meaning given to it in section 5 of the Maori Fisheries Act 2004
+  **asset-holding company** has the meaning given to it in section 5 of the Maori Fisheries Act 2004
 
   **associated or dependent species** means any non-harvested species taken or otherwise affected by the taking of any harvested species
 
@@ -46,7 +46,7 @@
 
   **biological diversity** means the variability among living organisms, including diversity within species, between species, and of ecosystems
 
-  **Catch History Review Committee** means the committee established under section 283 of this Act
+  **Catch History Review Committee** means the committee established under section 283
 
   **Chatham Islands Enterprise Trust** means the trustees duly incorporated under that name as a charitable trust board under the Charitable Trusts Act 1957
 
@@ -64,7 +64,7 @@
 
     - **(ii)** a person using a New Zealand ship who, in the judgment of the chief executive, holds a valid authority from a foreign country to take highly migratory species in the national fisheries jurisdiction of that foreign country
 
-  **commercial fishing** means taking fish, aquatic life, or seaweed in circumstances where a fishing permit is required by section 89 of this Act
+  **commercial fishing** means taking fish, aquatic life, or seaweed in circumstances where a fishing permit is required by section 89
 
   **Commission** means the Treaty of Waitangi Fisheries Commission established under section 4 of the Maori Fisheries Act 1989
 
@@ -78,7 +78,7 @@
 
   - **(c)** the development of population management plans under the Wildlife Act 1953 and the Marine Mammals Protection Act 1978
 
-  **Court** means a District Court or, where proceedings are commenced in the High Court, the High Court
+  **court** means a District Court or, where proceedings are commenced in the High Court, the High Court
 
   **deemed value** means an interim deemed value or an annual deemed value
 
@@ -92,13 +92,13 @@
 
   - **(a)** any writing on any material:
 
-  - **(b)** any information recorded or stored by means of any tape-recorder, computer, or other device, and any material subsequently derived from information so recorded or stored:
+  - **(b)** any information recorded or stored by means of any tape recorder, computer, or other device, and any material subsequently derived from information so recorded or stored:
 
   - **(c)** any label, marking, or other writing that identifies or describes any thing of which it forms part, or to which it is attached by any means:
 
   - **(d)** any book, map, plan, graph, or drawing:
 
-  - **(e)** any photograph, film, negative, tape, or other device in which one or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
+  - **(e)** any photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
 
   **dredge oyster** means the mollusc known as *Tiostrea chilensis*
 
@@ -124,15 +124,15 @@
 
     - **(i)** while any proceedings in respect of that forfeiture are before a court and have not been finally resolved; or
 
-    - **(ii)** during the period of 35 working days referred to in section 62(3) or section 256(3) of this Act; or
+    - **(ii)** during the period of 35 working days referred to in section 62(3) or section 256(3); or
 
-  - **(b)** withheld from allocation by the Crown under section 46 of this Act
+  - **(b)** withheld from allocation by the Crown under section 46
 
-  **environmental principles** means the environmental principles set out in section 9 of this Act
+  **environmental principles** means the environmental principles set out in section 9
 
-  **examiner** means a person appointed under section 222 of this Act to be an examiner and holding a warrant under section 198 of this Act
+  **examiner** means a person appointed under section 222 to be an examiner and holding a warrant under section 198
 
-  **exclusive economic zone of New Zealand** or **exclusive economic zone** means the exclusive economic zone of New Zealand as defined by section 9 of the Territorial Sea and Exclusive Economic Zone Act 1977
+  **exclusive economic zone of New Zealand** or **exclusive economic zone** means the exclusive economic zone of New Zealand as defined by section 9 of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
 
   **farmed fish**, in relation to a fish farmer, means fish, aquatic life, or seaweed—
 
@@ -142,7 +142,7 @@
 
   **financial year** means a period of 12 months commencing on 1 July and ending with 30 June
 
-  **finfish** includes all species of finfish of the Classes Agnatha, Chondrichthyes, and Osteichthyes, at any stage of their life history, whether living or dead
+  **finfish** includes all species of finfish of the classes Agnatha, Chondrichthyes, and Osteichthyes, at any stage of their life history, whether living or dead
 
   **fish** includes all species of finfish and shellfish, at any stage of their life history, whether living or dead
 
@@ -160,7 +160,7 @@
 
   - **(b)** who holds a current licence under the Freshwater Fish Farming Regulations 1983
 
-  **fish farmer register** means the register required to be kept under section 186K
+  **Fish Farmer Register** means the register required to be kept under section 186K
 
   **fish farming**—
 
@@ -176,13 +176,13 @@
 
   **Fish Stocks Agreement**—
 
-  - **(a)** means the Agreement for the Implementation of the Provisions of the United Nations Convention on the Law of the Sea of 10 December 1982 relating to the conservation and management of straddling fish stocks and highly migratory fish stocks, done at New York on 4 December 1995 (a copy of the English text of which is set out in Schedule 1A); and
+  - **(a)** means the Agreement for the Implementation of the Provisions of the United Nations Convention on the Law of the Sea of 10 December 1982 relating to the conservation and management of straddling fish stocks and highly migratory fish stocks, done at New York on 4 December 1995 (a copy of the English text of which is set out in Schedule 1A); and
 
   - **(b)** includes amendments to the Fish Stocks Agreement made in accordance with Article 45 of the Agreement that are, or will become, binding on New Zealand from time to time
 
-  **Fisheries Dispute Commissioner**, or **Commissioner**, means a Fisheries Dispute Commissioner appointed under section 117(1) of this Act
+  **Fisheries Dispute Commissioner**, or **Commissioner**, means a Fisheries Dispute Commissioner appointed under section 117(1)
 
-  **fisheries resources** means any one or more stocks or species of fish, aquatic life, or seaweed
+  **fisheries resources** means any 1 or more stocks or species of fish, aquatic life, or seaweed
 
   **fisheries services** means outputs produced for the purpose of this Act or the Fisheries Act 1983 as agreed between the Minister and the chief executive; and includes—
 
@@ -196,13 +196,13 @@
 
   **fishery officer** means—
 
-  - **(a)** a person deemed by section 196(2) of this Act to be a fishery officer:
+  - **(a)** a person deemed by section 196(2) to be a fishery officer:
 
-  - **(b)** a person appointed in accordance with section 196(1) of this Act to be a fishery officer and holding a warrant under section 198 of this Act:
+  - **(b)** a person appointed in accordance with section 196(1) to be a fishery officer and holding a warrant under section 198:
 
-  - **(c)** a person appointed under section 197 of this Act to be an honorary fishery officer and holding a warrant under section 198 of this Act:
+  - **(c)** a person appointed under section 197 to be an honorary fishery officer and holding a warrant under section 198:
 
-  - **(d)** a person appointed under section 222 of this Act to be an examiner and holding a warrant under section 198 of this Act
+  - **(d)** a person appointed under section 222 to be an examiner and holding a warrant under section 198
 
   **fishing**—
 
@@ -214,37 +214,37 @@
 
     - **(ii)** any operation in support of or in preparation for any activities described in this definition
 
-  **fishing permit** means a fishing permit issued under section 91 of this Act
+  **fishing permit** means a fishing permit issued under section 91
 
   **fishing-related mortality** means the accidental death or incidental death of any protected species that occurs in the course of fishing
 
   **fishing vessel** means any vessel that is capable of being used for fishing
 
-  **Fishing Vessel Register** means the Fishing Vessel Register kept under section 98 of this Act
+  **Fishing Vessel Register** means the Fishing Vessel Register kept under section 98
 
   **fishing year** means,—
 
-  - **(a)** In relation to rock lobster, southern scallops, Northland scallops, southern blue whiting, or any other stock declared under a notice made under section 18 of this Act to have a fishing year commencing on the 1st day of April in any year, a period of 12 months commencing on each 1st day of April:
+  - **(a)** in relation to rock lobster, southern scallops, Northland scallops, southern blue whiting, or any other stock declared under a notice made under section 18 to have a fishing year commencing on 1 April in any year, a period of 12 months commencing on each 1 April:
 
-  - **(aa)** in relation to freshwater eel subject to an Order in Council under section 369L(1), a period of 12 months commencing on each 1 February:
+  - **(aa)** in relation to freshwater eel subject to an Order in Council under section 369L(1), a period of 12 months commencing on each 1 February:
 
-  - **(b)** in relation to any other quota management stock, a period of 12 months commencing on each 1st day of October:
+  - **(b)** in relation to any other quota management stock, a period of 12 months commencing on each 1 October:
 
-  - **(c)** in relation to any stock not subject to the quota management system, a period of 12 months commencing on each 1st day of October, unless otherwise prescribed
+  - **(c)** in relation to any stock not subject to the quota management system, a period of 12 months commencing on each 1 October, unless otherwise prescribed
 
-  **foreign allowable catch** means a foreign allowable catch set under section 81 of this Act
+  **foreign allowable catch** means a foreign allowable catch set under section 81
 
   **foreign fishing vessel** means any fishing vessel that is neither a New Zealand fishing vessel nor a New Zealand ship
 
-  **foreign vessel** means any vessel that is neither a vessel registered under this Act nor a New Zealand ship
+  **foreign-owned New Zealand fishing vessel** means a fishing vessel registered with consent under section 103(4)
 
-  **foreign-owned New Zealand fishing vessel** means a fishing vessel registered with consent under section 103(4) of this Act
+  **foreign vessel** means any vessel that is neither a vessel registered under this Act nor a New Zealand ship
 
   **Foveaux Strait dredge oyster** means any dredge oyster found in the Foveaux Strait dredge oyster fishery
 
   **Foveaux Strait dredge oyster fishery** means the Foveaux Strait Dredge Oyster Fishery defined in regulation 2 of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986
 
-  **Freshwater eel** means the species *Anguilla australis*, *Anguilla dieffenbachii*, and *Anguilla reinhardtii*, in all areas in New Zealand fisheries waters
+  **freshwater eel** means the species *Anguilla australis*, *Anguilla dieffenbachii*, and *Anguilla reinhardtii*, in all areas in New Zealand fisheries waters
 
   **green-lipped mussel** means a shellfish of the species *Perna canaliculus*
 
@@ -260,7 +260,7 @@
 
   **high seas fishery inspector** means a person who is a high seas fishery inspector under section 113Q
 
-  **high seas fishing permit** means a permit issued under section 113H
+  **high seas fishing permit** means a permit issued under section 113H
 
   **High Seas Permit Register** means the High Seas Permit Register kept under section 98(1)(c)
 
@@ -268,11 +268,11 @@
 
   **holder**, in relation to any permit, authority, approval, permission, licence, or certificate, means the person to whom the permit, authority, approval, permission, licence, or certificate has been issued, granted, or given; and **holds** and **held** have corresponding meanings
 
-  **honorary fishery officer** means a person appointed under section 197 of this Act to be an honorary fishery officer and holding a warrant under section 198 of this Act
+  **honorary fishery officer** means a person appointed under section 197 to be an honorary fishery officer and holding a warrant under section 198
 
   **individual transferable quota** means—
 
-  - **(a)** individual transferable quota allocated under section 44 or section 47 or section 49 of this Act:
+  - **(a)** individual transferable quota allocated under section 44 or section 47 or section 49:
 
   - **(b)** quota that becomes individual transferable quota under section 49(3):
 
@@ -286,7 +286,7 @@
 
   - **(b)** any analysis of any such information
 
-  **information principles** means the information principles set out in section 10 of this Act
+  **information principles** means the information principles set out in section 10
 
   **infringement fee**, in relation to an infringement offence, means the appropriate infringement fee set in respect of that offence by regulations made under section 297(1)(nc)
 
@@ -294,15 +294,15 @@
 
   **interest in fishing quota**, in sections 56 to 58B, has the meaning set out in section 57A(1)
 
-  **internal waters of New Zealand** means all internal waters of New Zealand as defined by section 4 of the Territorial Sea and Exclusive Economic Zone Act 1977
+  **internal waters of New Zealand** means all internal waters of New Zealand as defined by section 4 of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
 
   **international fisheries organisation** means an organisation or arrangement that is defined as a global, regional, or sub-regional fisheries organisation or arrangement under section 113B
 
-  **international fisheries organisation management measure** means a measure that is within the definition of *international conservation and management measures* in section 113B
+  **international fisheries organisation management measure** means a measure that is within the definition of international conservation and management measures in section 113B
 
   **kaitiakitanga** means the exercise of guardianship; and, in relation to any fisheries resources, includes the ethic of stewardship based on the nature of the resources, as exercised by the appropriate tangata whenua in accordance with tikanga Maori
 
-  **licensed fish receiver** means a person licensed as a fish receiver under regulations made under section 297 of this Act
+  **licensed fish receiver** means a person licensed as a fish receiver under regulations made under section 297
 
   **long-term viability**, in relation to a biomass level of a stock or species, means there is a low risk of collapse of the stock or species, and the stock or species has the potential to recover to a higher biomass level
 
@@ -318,7 +318,7 @@
 
   - **(a)** in relation to scallops, the weight of the scallops remaining when the shell, skirt, and gut have been removed and discarded:
 
-  - **(b)** in relation to any other stock, the weight calculated in accordance with the notice under section 18 of this Act declaring the stock to be subject to the quota management system or in the notice relating to the stock under section 188 of this Act, as the case may be
+  - **(b)** in relation to any other stock, the weight calculated in accordance with the notice under section 18 declaring the stock to be subject to the quota management system or in the notice relating to the stock under section 188, as the case may be
 
   **Minister** means, subject to any enactment, any Minister of the Crown who, under authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -334,7 +334,7 @@
 
   **Nelson-Marlborough dredge oyster** means any mollusc of the species *Tiostrea chilensis lutaria* found in the Nelson-Marlborough dredge oyster fishery
 
-  **Nelson-Marlborough dredge oyster fishery** means those New Zealand fisheries waters defined as OYS7 in Schedule 1 to this Act
+  **Nelson-Marlborough dredge oyster fishery** means those New Zealand fisheries waters defined as OYS7 in Schedule 1
 
   **New Zealand fisheries waters** means—
 
@@ -346,7 +346,7 @@
 
   - **(d)** all other fresh or estuarine waters within New Zealand where fish, aquatic life, or seaweed that are indigenous to or acclimatised in New Zealand are found
 
-  **New Zealand fishing vessel** means any fishing vessel registered under section 103 of this Act
+  **New Zealand fishing vessel** means any fishing vessel registered under section 103
 
   **New Zealand national** means—
 
@@ -360,15 +360,15 @@
 
   **Northland scallop** means any scallop found in the Northland scallop fishery
 
-  **Northland scallop fishery** means those New Zealand fisheries waters defined as SCA1 in Schedule 1 to this Act
+  **Northland scallop fishery** means those New Zealand fisheries waters defined as SCA1 in Schedule 1
 
-  **observer** means an observer appointed under section 223 of this Act
+  **observer** means an observer appointed under section 223
+
+  **operator**, in relation to a vessel, means the person who, by virtue of ownership, a lease, a sublease, a charter, a subcharter, or otherwise, for the time being has lawful possession and control of the vessel
 
   **ordinarily resident in New Zealand** has the meaning set out in section 6(2) and (3) of the Overseas Investment Act 2005
 
-  **ornamental fish** means any species of fish, aquatic life, or seaweed declared by the chief executive, by notice in the *Gazette* under section 307 of this Act, to be an ornamental fish
-
-  **operator**, in relation to a vessel, means the person who, by virtue of ownership, a lease, a sublease, a charter, a subcharter, or otherwise, for the time being has lawful possession and control of the vessel
+  **ornamental fish** means any species of fish, aquatic life, or seaweed declared by the chief executive, by notice in the *Gazette* under section 307, to be an ornamental fish
 
   **outputs** means the goods and services that are produced by a department, Crown entity, Office of Parliament, or any other person or body
 
@@ -382,9 +382,9 @@
 
   - **(a)** in relation to any vessel, means any person by whom the vessel is owned:
 
-  - **(b)** in relation to any quota or annual catch entitlement, means the person shown as the owner in the appropriate register kept under Part 8 of this Act
+  - **(b)** in relation to any quota or annual catch entitlement, means the person shown as the owner in the appropriate register kept under Part 8
 
-  **Permit Register** means the Permit Register kept under section 98 of this Act
+  **Permit Register** means the Permit Register kept under section 98
 
   **port**—
 
@@ -408,17 +408,17 @@
 
   - **(b)** any marine mammal as defined in section 2(1) of the Marine Mammals Protection Act 1978
 
-  **provisional catch history** means the provisional catch history specified in section 34 or section 40 of this Act
+  **provisional catch history** means the provisional catch history specified in section 34 or section 40
 
   **provisional individual transferable quota** means—
 
-  - **(a)** provisional individual transferable quota allocated under section 47 or section 49 of this Act:
+  - **(a)** provisional individual transferable quota allocated under section 47 or section 49:
 
   - **(b)** any quota that otherwise becomes provisional individual transferable quota in accordance with this Act
 
-  **publicly notify** means publish a notice in one or more daily newspapers circulating in the main metropolitan areas or, if the Minister, or the chief executive (as the case may be) considers it appropriate, publish a notice in one or more newspapers circulating in the area to which the notice relates; and **public notification** and **publicly notified** have corresponding meanings
+  **publicly notify** means publish a notice in 1 or more daily newspapers circulating in the main metropolitan areas or, if the Minister or the chief executive (as the case may be) considers it appropriate, publish a notice in 1 or more newspapers circulating in the area to which the notice relates; and **public notification** and **publicly notified** have corresponding meanings
 
-  **qualifying years**, in relation to any stock, has the meaning given to it by section 33 of this Act
+  **qualifying years**, in relation to any stock, has the meaning given to it by section 33
 
   **quota** means any individual transferable quota or provisional individual transferable quota
 
@@ -426,23 +426,23 @@
 
   **quota management stock** means any stock subject to the quota management system
 
-  **quota management system** means the quota management system established under Part 4 of this Act
+  **quota management system** means the quota management system established under Part 4
 
-  **quota Register** means the relevant Quota Register kept under section 124(1)(a) of this Act
+  **Quota Register** means the relevant Quota Register kept under section 124(1)(a)
 
-  **quota share** has the meaning given to it by section 42 of this Act
+  **quota share** has the meaning given to it by section 42
 
-  **quota weight equivalent**, in relation to any quota share, means the figure in kilogrammes (or, in the case of Foveaux Strait dredge oysters, the figure in oyster numbers) arrived at by dividing by 100,000,000 the total allowable commercial catch for the stock to which the quota share relates; and, consequently, the quota weight equivalent of a parcel of shares is the quota weight equivalent of one share multiplied by the number of shares in the parcel
+  **quota weight equivalent**, in relation to any quota share, means the figure in kilogrammes (or, in the case of Foveaux Strait dredge oysters, the figure in oyster numbers) arrived at by dividing by 100 000 000 the total allowable commercial catch for the stock to which the quota share relates; and, consequently, the quota weight equivalent of a parcel of shares is the quota weight equivalent of 1 share multiplied by the number of shares in the parcel
 
   **record** includes any document, whether or not it has been completed
 
   **regional plan** has the meaning given to it by section 2(1) of the Resource Management Act 1991
 
-  **registered fish carrier** means any fish carrier registered under section 105 of this Act
+  **registered fish carrier** means any fish carrier registered under section 105
 
   **relevant Ministers**, in sections 56 to 58B, has the meaning set out in section 57A(1)
 
-  **reservation** has the meaning given to it by section 186C.
+  **reservation** has the meaning given to it by section 186C
 
   **rock lobster** means—
 
@@ -492,15 +492,15 @@
 
   **settlement quota interest** means an interest registered in respect of quota management stocks under section 152A
 
-  **shellfish** includes all species of the phylum Echinodermata and phylum Mollusca and all species of the Class Crustacea at any stage of their life history, whether living or dead
+  **shellfish** includes all species of the phylum Echinodermata and phylum Mollusca and all species of the class Crustacea at any stage of their life history, whether living or dead
 
   **southern scallop** means any scallop found in the southern scallop fishery
 
-  **southern scallop fishery** means those New Zealand fisheries waters defined as SCA7 in Schedule 1 to this Act
+  **southern scallop fishery** means those New Zealand fisheries waters defined as SCA7 in Schedule 1
 
-  **spat catching permit** means a permit issued under section 67Q of the Fisheries Act 1983
+  **spat catching permit** means a permit issued under section 67Q of the Fisheries Act 1983
 
-  **special permit** means a special permit issued under section 97 of this Act
+  **special permit** means a special permit issued under section 97
 
   **specified functions, duties, or powers**, in relation to an approved service delivery organisation, has the meaning given to it by section 296A
 
@@ -510,11 +510,11 @@
 
   **statutory debt** means any fee, charge, or levy required by this Act, or by any regulation, order, notice, direction, or other instrument made or issued under this Act, to be paid to the Crown or the Ministry or the holder of any named office
 
-  **stock** means any fish, aquatic life, or seaweed of one or more species that are treated as a unit for the purposes of fisheries management
+  **stock** means any fish, aquatic life, or seaweed of 1 or more species that are treated as a unit for the purposes of fisheries management
 
   **subcompany**, in relation to Aotearoa Fisheries Limited, has the meaning given to it in section 5 of the Maori Fisheries Act 2004
 
-  **sustainability measure** means any measure set or varied under Part 3 of this Act for the purpose of ensuring sustainability
+  **sustainability measure** means any measure set or varied under Part 3 for the purpose of ensuring sustainability
 
   **taking** means fishing; and **to take** and **taken** have a corresponding meaning
 
@@ -542,13 +542,13 @@
 
     - **(ii)** 50% of the overall length of the fishing vessel it is carried by or attached to
 
-  **territorial sea of New Zealand** or **territorial sea** means all the waters of the territorial sea of New Zealand as defined by section 3 of the Territorial Sea and Exclusive Economic Zone Act 1977
+  **territorial sea of New Zealand** or **territorial sea** means all the waters of the territorial sea of New Zealand as defined by section 3 of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
 
   **tikanga Maori** means Maori customary values and practices
 
-  **total allowable catch**, in relation to any quota management stock, means a total allowable catch as set or varied for that stock by notice in the *Gazette* under section 13 or section 14 of this Act
+  **total allowable catch**, in relation to any quota management stock, means a total allowable catch as set or varied for that stock by notice in the *Gazette* under section 13 or section 14
 
-  **total allowable commercial catch**, in relation to any quota management stock, means a total allowable commercial catch specified for that stock by notice in the *Gazette* under section 20 of this Act, and includes any total allowable commercial catch set by or under the Fisheries Act 1983
+  **total allowable commercial catch**, in relation to any quota management stock, means a total allowable commercial catch specified for that stock by notice in the *Gazette* under section 20, and includes any total allowable commercial catch set by or under the Fisheries Act 1983
 
   **transaction** means,—
 
@@ -570,7 +570,7 @@
 
   **unwanted aquatic life** means—
 
-  - **(a)** any species (including subspecies, hybrids, and variations of that species) listed in Schedule 3 to the Freshwater Fisheries Regulations 1983:
+  - **(a)** any species (including subspecies, hybrids, and variations of that species) listed in Schedule 3 of the Freshwater Fisheries Regulations 1983:
 
   - **(b)** any species of fish, aquatic life, or seaweed that is determined by a chief technical officer under the Biosecurity Act 1993 to be an unwanted organism
 
@@ -582,23 +582,23 @@
 
   - **(a)** a Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
-  - **(b)** a day in the period commencing on the 25th day of December in any year and ending with the close of the 15th day of January in the following year.
+  - **(b)** a day in the period commencing on 25 December in any year and ending with the close of 15 January in the following year.
 
-- **(1A)** References to this Act include references to rules and regulations made under this Act.
+- **(1A)** References to **this Act** include references to rules and regulations made under this Act.
 
 - **(2)** For the avoidance of doubt, it is hereby declared that, unless the context otherwise requires,—
 
-  - **(a)** Every reference in this Act to any fisheries resources, stock, fish, aquatic life, seaweed, habitat, location of stock, quota, or annual catch entitlement includes any part thereof:
+  - **(a)** every reference in this Act to any fisheries resources, stock, fish, aquatic life, seaweed, habitat, location of stock, quota, or annual catch entitlement includes any part thereof:
 
-  - **(b)** The expression of any matter or thing by way of example, or a provision to the effect that any matter or thing includes certain matters or things, does not limit the generality of the provision to which the example relates or the included matters or things relate.
+  - **(b)** the expression of any matter or thing by way of example, or a provision to the effect that any matter or thing includes certain matters or things, does not limit the generality of the provision to which the example relates or the included matters or things relate.
 
-- **(3)** For the purpose of this Act, the weight, greenweight, or meatweight of any fish, aquatic life, or seaweed shall be determined, where appropriate, in accordance with sections 187 and 188 of this Act.
+- **(3)** For the purpose of this Act, the weight, greenweight, or meatweight of any fish, aquatic life, or seaweed shall be determined, where appropriate, in accordance with sections 187 and 188.
 
 - **(4)** The Governor-General may, by Order in Council,—
 
   - **(a)** add to Schedule 4B the name of any species or stock that, based on its range and biological characteristics, is highly migratory (including any new species or stock that results from a change in taxonomic classification):
 
-  - **(b)** omit from that Schedule the name of any species or stock if the criteria set out in paragraph (a) cease to apply to that species or stock.
+  - **(b)** omit from that schedule the name of any species or stock if the criteria set out in paragraph (a) cease to apply to that species or stock.
 
 ## History
 
@@ -620,11 +620,12 @@
 - Section 2(1) *deemed value rate*: substituted, on 9 September 1999, by section 2(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *determination*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 2(1) *dredge oyster*: inserted, on 1 April 1998, by section 3(1) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 2(1) *exclusive economic zone of New Zealand* or *exclusive economic zone*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) *farmed fish*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 2(1) *financial year*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *fish farm*: substituted, on 1 January 2005, by section 4(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 2(1) *fish farmer*: substituted, on 1 January 2005, by section 4(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 2(1) *fish farmer register*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 2(1) *Fish Farmer Register*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 2(1) *fish farming*: substituted, on 1 January 2005, by section 4(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 2(1) *Fish Stocks Agreement*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 2(1) *fisheries services*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -634,7 +635,7 @@
 - Section 2(1) *fishing year* paragraph(aa): inserted, on 1 July 2000, by section 5 of the Fisheries Amendment Act 2000 (2000 No 20).
 - Section 2(1) *Foveaux Strait dredge oyster*: inserted, on 1 April 1998, by section 3(1) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1) *Foveaux Strait dredge oyster fishery*: inserted, on 1 April 1998, by section 3(1) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
-- Section 2(1) *Fresh water eel*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 2(1) *fresh water eel*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 2(1) *green-lipped mussel*: inserted, on 1 October 2004, by section 3(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) *harvestable spat*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 2(1) *high seas*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
@@ -643,13 +644,14 @@
 - Section 2(1) *High Seas Permit Register*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 2(1) *highly migratory species*: inserted, on 1 October 2004, by section 3(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) *individual catch entitlement*: repealed, on 1 October 2004, by section 3(5) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 2(1) *individual transferable quota* paragraph (b): substituted, on 9 September 1999, by section 2(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *individual transferable quota* paragraph (b): substituted, on 9 September 1999, by section 2(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *individual transferable quota* paragraph (ba): inserted, on 9 September 1999, by section 2(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *infringement fee*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *infringement offence*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *interest in fishing quota*: inserted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 2(1) *internal waters of New Zealand*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) *international fisheries organisation*: inserted, on 1 October 2004, by section 3(6) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 2(1) *international fisheries organisation management measure*: inserted, on 1 October 2004, by section 3(6) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 2(1) *international fisheries organisation management measure*: inserted, on 1 October 2004, by section 3(6) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) *long-term viability*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *mandated iwi organisation*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 2(1) *multi-species stock*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -661,7 +663,7 @@
 - Section 2(1) *overseas person*: substituted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(1) *port*: inserted, on 1 October 2004, by section 3(7) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) *publicly notify*: amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) *quota weight equivalent*: amended, on 1 April 1988, by section 3(2) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 2(1) *quota weight equivalent*: amended, on 1 April 1998, by section 3(2) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1) *Registrar*: repealed, on 9 September 1999, by section 2(6) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *relevant Ministers*: inserted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(1) *reservation*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
@@ -679,7 +681,8 @@
 - Section 2(1) *Te Wai Maori Trust*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 2(1) *Te Wai Maori Trustee Limited*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 2(1) *tender*: substituted, on 1 October 2004, by section 3(8) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 2(1) *total allowable commercial catch*: amended, on 23 June 1998, by section 2(1) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 2(1) *territorial sea of New Zealand*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Section 2(1) *total allowable commercial catch*: amended, on 23 June 1998, by section 2(2) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 2(1) *transaction* paragraph (b): substituted, on 26 May 2001, by section 3(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
 - Section 2(1A): inserted, on 19 March 2004, by section 5 of the Fisheries Amendment Act 2004 (2004 No 6).
 - Section 2(4): added, on 1 October 2004, by section 3(9) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

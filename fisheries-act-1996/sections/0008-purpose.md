@@ -10,4 +10,4 @@
 
   - **(b)** avoiding, remedying, or mitigating any adverse effects of fishing on the aquatic environment
 
-  **utilisation** means conserving, using, enhancing, and developing fisheries resources to enable people to provide for their social, economic, and cultural wellbeing.
+  **utilisation** means conserving, using, enhancing, and developing fisheries resources to enable people to provide for their social, economic, and cultural well-being.

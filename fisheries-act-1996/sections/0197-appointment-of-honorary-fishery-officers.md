@@ -4,7 +4,7 @@
 
 - **(2)** Every person appointed as an honorary fishery officer under this section—
 
-  - **(a)** shall be appointed for such term, not exceeding 3 years, as the chief executive thinks fit, and may be reappointed:
+  - **(a)** shall be appointed for such term, not exceeding 3 years, as the chief executive thinks fit, and may be reappointed:
 
   - **(b)** may, at any time, be removed from office by the chief executive if the chief executive no longer considers him or her to be a fit and proper person for reasons of incapacity, neglect of office, misconduct, or otherwise:
 

@@ -32,19 +32,21 @@
 
   **serious non-commercial offence** means any offence specified as such in regulations made under section 297.
 
-- **(2)** For the purposes of paragraph (c) of the definition of *associated quota*, a person may have had effective control of quota whether or not the person had—
+- **(2)** For the purposes of paragraph (c) of the definition of associated quota, a person may have had effective control of quota whether or not the person had—
 
   - **(a)** any legal or equitable interest in the quota; or
 
-  - **(b)** any right, power, or privilege in connection with the quota,—and those interests, rights, powers, or privileges may be determined without regard to the form of any entities in which they are owned or held.
+  - **(b)** any right, power, or privilege in connection with the quota,—
 
-- **(3)** Without limiting the generality of paragraph (c) of the definition of *associated quota*, in determining whether an offender had effective control over quota, regard may be had to the following matters:
+  and those interests, rights, powers, or privileges may be determined without regard to the form of any entities in which they are owned or held.
+
+- **(3)** Without limiting the generality of paragraph (c) of the definition of associated quota, in determining whether an offender had effective control over quota, regard may be had to the following matters:
 
   - **(a)** shareholdings in, debentures over, or directorships of, any company that had an interest (whether direct or indirect) in the quota:
 
   - **(b)** any trust that had a relationship to the quota:
 
-  - **(c)** family, domestic, and business relationships between persons who had an interest in quota, or in companies of the kind referred to in paragraphs (a) and (b) of the definition of *associated quota*, and any other persons:
+  - **(c)** family, domestic, and business relationships between persons who had an interest in quota, or in companies of the kind referred to in paragraphs (a) and (b) of the definition of associated quota, and any other persons:
 
   - **(d)** whether one person was accustomed to following the instructions of the other person in respect of the quota they own:
 

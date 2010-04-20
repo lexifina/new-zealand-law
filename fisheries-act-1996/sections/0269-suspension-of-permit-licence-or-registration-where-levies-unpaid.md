@@ -2,15 +2,11 @@
 
 - **(1)** The chief executive may, by notice in writing, after giving a person notice in writing of the chief executive's intention to do so, suspend a fishing permit or special permit or licensed fish receiver's licence or controlled fishery licence or fish farmer's registration held by the person if—
 
-  - **(a)** the person is liable to pay—
+  - **(a)** the person is liable to pay a levy imposed under section 264; and
 
-    - **(i)** a levy imposed under section 264; or
+  - **(b)** the person does not pay the levy in full within 2 months after the date on which payment of the levy is due, or within the time allowed under an arrangement with the chief executive, as the case may be; and
 
-    - **(ii)** an additional amount payable under section 18 of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995; and
-
-  - **(b)** the person does not pay the levy or additional amount in full within 2 months after the date on which payment of the levy is due, or within the time allowed under an arrangement with the chief executive, as the case may be; and
-
-  - **(c)** payment of the outstanding levy or additional amount has not been waived under section 267(2) or section 18 of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995, as the case may be.
+  - **(c)** payment of the outstanding levy has not been waived under section 267(2).
 
 - **(2)** The chief executive may suspend a permit, licence, or registration under subsection (1) regardless of whether or not the levy has been imposed on the person as a holder of a permit, licence, or registration.
 
@@ -22,7 +18,7 @@
 
 - **(6)** The chief executive—
 
-  - **(a)** must lift a suspension under this section if the outstanding levy (including any additional amount payable under section 18 of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995) is paid to the chief executive:
+  - **(a)** must lift a suspension under this section if the outstanding levy is paid to the chief executive:
 
   - **(b)** may, conditionally or unconditionally, lift a suspension under this section if the chief executive and the person liable to pay the outstanding amount of the levy enter into an arrangement for repayment of that amount.
 
@@ -31,3 +27,7 @@
 ## History
 
 - Section 269: substituted, on 1 January 2005, by section 13 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 269(1)(a): substituted, on 20 April 2010, by section 6(6) of the Ministry of Agriculture and Fisheries (Restructuring) Amendment Act 2010 (2010 No 19).
+- Section 269(1)(b): amended, on 20 April 2010, by section 6(7) of the Ministry of Agriculture and Fisheries (Restructuring) Amendment Act 2010 (2010 No 19).
+- Section 269(1)(c): substituted, on 20 April 2010, by section 6(8) of the Ministry of Agriculture and Fisheries (Restructuring) Amendment Act 2010 (2010 No 19).
+- Section 269(6)(a): amended, on 20 April 2010, by section 6(9) of the Ministry of Agriculture and Fisheries (Restructuring) Amendment Act 2010 (2010 No 19).

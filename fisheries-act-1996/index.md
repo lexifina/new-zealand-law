@@ -9,7 +9,7 @@
 ### Part 1: Preliminary provisions
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Meaning of term associated person](sections/0003-meaning-of-term-associated-person.md) *(repealed)*
+- [Section 3: Meaning of term associated person in relation to quota](sections/0003-meaning-of-term-associated-person-in-relation-to-quota.md) *(repealed)*
 - [Section 3A: Meaning of associated person in relation to issue of fishing permits](sections/0003a-meaning-of-associated-person-in-relation-to-issue-of-fishing-permits.md) *(repealed)*
 - [Section 4: Meaning of terms overseas person, ordinarily resident in New Zealand, and nominee](sections/0004-meaning-of-terms-overseas-person-ordinarily-resident-in-new-zealand-an.md) *(repealed)*
 - [Section 5: Application of international obligations and Treaty of Waitangi (Fisheries Claims) Settlement Act 1992](sections/0005-application-of-international-obligations-and-treaty-of-waitangi-fisher.md)
@@ -118,14 +118,14 @@
 
 - [Section 42: Quota to be expressed in shares](sections/0042-quota-to-be-expressed-in-shares.md)
 - [Section 43: Rounding of amounts or shares](sections/0043-rounding-of-amounts-or-shares.md)
-- [Section 44: Te Ohu Kai Moana Trustee Limited entitled to 20 percent of total new quota](sections/0044-te-ohu-kai-moana-trustee-limited-entitled-to-20-percent-of-total-new-q.md)
+- [Section 44: Te Ohu Kai Moana Trustee Limited entitled to 20% of total new quota](sections/0044-te-ohu-kai-moana-trustee-limited-entitled-to-20-of-total-new-quota.md)
 - [Section 45: Criteria of eligibility to receive quota](sections/0045-criteria-of-eligibility-to-receive-quota.md)
 - [Section 46: Withholding of quota for non-payment of cost recovery levies or deemed values](sections/0046-withholding-of-quota-for-non-payment-of-cost-recovery-levies-or-deemed.md)
 - [Section 47: Allocation of quota on basis of provisional catch history](sections/0047-allocation-of-quota-on-basis-of-provisional-catch-history.md)
 - [Section 48: Notification of allocation of quota](sections/0048-notification-of-allocation-of-quota.md)
-- [Section 49: Unallocated total allowable commercial catch to be held by the Crown](sections/0049-unallocated-total-allowable-commercial-catch-to-be-held-by-the-crown.md)
+- [Section 49: Unallocated total allowable commercial catch to be held by Crown](sections/0049-unallocated-total-allowable-commercial-catch-to-be-held-by-crown.md)
 - [Section 49A: Surrender of quota to Crown](sections/0049a-surrender-of-quota-to-crown.md)
-- [Section 50: Rights of the Crown in relation to quota](sections/0050-rights-of-the-crown-in-relation-to-quota.md)
+- [Section 50: Rights of Crown in relation to quota](sections/0050-rights-of-crown-in-relation-to-quota.md)
 
 *Special provisions relating to allocation of quota for certain Schedule 4 stocks*
 
@@ -133,7 +133,7 @@
 - [Section 50B: Allocation of quota on basis of provisional catch history](sections/0050b-allocation-of-quota-on-basis-of-provisional-catch-history.md) *(repealed)*
 - [Section 50C: Notification of allocation of quota](sections/0050c-notification-of-allocation-of-quota.md) *(repealed)*
 - [Section 50D: Quota holders may offer individual transferable quota to the Crown](sections/0050d-quota-holders-may-offer-individual-transferable-quota-to-the-crown.md) *(repealed)*
-- [Section 50E: Chief executive to determine whether more than 80 000 000 quota shares held by other quota owners](sections/0050e-chief-executive-to-determine-whether-more-than-80-000-000-quota-shares.md) *(repealed)*
+- [Section 50E: Chief executive to determine whether more than 80 000 000 quota shares held by other quota owners](sections/0050e-chief-executive-to-determine-whether-more-than-80-000-000-quota-shares.md) *(repealed)*
 - [Section 50F: Crown acquisition of quota where more than 80 000 000 quota shares held by other quota owners](sections/0050f-crown-acquisition-of-quota-where-more-than-80-000-000-quota-shares-hel.md) *(repealed)*
 - [Section 50G: Compensation for reduction of quota](sections/0050g-compensation-for-reduction-of-quota.md) *(repealed)*
 
@@ -143,7 +143,7 @@
 - [Section 52: Effect of decision to alter provisional catch history](sections/0052-effect-of-decision-to-alter-provisional-catch-history.md)
 - [Section 53: Calculation of entitlement to quota following appeal](sections/0053-calculation-of-entitlement-to-quota-following-appeal.md)
 - [Section 54: Allocation of quota if proceedings determined late in fishing year](sections/0054-allocation-of-quota-if-proceedings-determined-late-in-fishing-year.md)
-- [Section 55: Determination or order not to affect quota allocated to Te Ohu Kai Moana Trustee Limited](sections/0055-determination-or-order-not-to-affect-quota-allocated-to-te-ohu-kai-moa.md)
+- [Section 55: Determination or order not to affect quota allocated to Te Ohu Kai Moana Trustee Limited](sections/0055-determination-or-order-not-to-affect-quota-allocated-to-te-ohu-kai-moa.md)
 
 *Overseas investment in and aggregation of quota*
 
@@ -161,8 +161,8 @@
 - [Section 57J: Who administers overseas investment fishing provisions](sections/0057j-who-administers-overseas-investment-fishing-provisions.md)
 - [Section 57K: No person in breach becomes entitled to provisional catch history](sections/0057k-no-person-in-breach-becomes-entitled-to-provisional-catch-history.md)
 - [Section 58: Interest in fishing quota that is overseas investment in fishing quota to be forfeit](sections/0058-interest-in-fishing-quota-that-is-overseas-investment-in-fishing-quota.md)
-- [Section 58A: Powers of Court on application for declaration under section 58](sections/0058a-powers-of-court-on-application-for-declaration-under-section-58.md)
-- [Section 58B: Interest in fishing quota forfeited under section 58 or section 58A must be dealt with in accordance with section 62](sections/0058b-interest-in-fishing-quota-forfeited-under-section-58-or-section-58a-mu.md)
+- [Section 58A: Powers of court on application for declaration under section 58](sections/0058a-powers-of-court-on-application-for-declaration-under-section-58.md)
+- [Section 58B: Interest in fishing quota forfeited under section 58 or section 58A must be dealt with in accordance with section 62](sections/0058b-interest-in-fishing-quota-forfeited-under-section-58-or-section-58a-mu.md)
 - [Section 59: Aggregation limits](sections/0059-aggregation-limits.md)
 - [Section 60: Minister may consent to persons holding quota in excess of aggregation limits](sections/0060-minister-may-consent-to-persons-holding-quota-in-excess-of-aggregation.md)
 - [Section 61: Quota held in excess of aggregation limits to be forfeit](sections/0061-quota-held-in-excess-of-aggregation-limits-to-be-forfeit.md)
@@ -197,6 +197,8 @@
 - [Section 75A: Requirement to consult in relation to deemed values](sections/0075a-requirement-to-consult-in-relation-to-deemed-values.md)
 - [Section 75B: Limitation period for challenges to deemed values](sections/0075b-limitation-period-for-challenges-to-deemed-values.md)
 - [Section 76: Catch to be counted against annual catch entitlement](sections/0076-catch-to-be-counted-against-annual-catch-entitlement.md)
+- [Section 76A: Application for catch balancing relief](sections/0076a-application-for-catch-balancing-relief.md)
+- [Section 76B: Effect of granting catch balancing relief](sections/0076b-effect-of-granting-catch-balancing-relief.md)
 - [Section 77: Over-fishing thresholds](sections/0077-over-fishing-thresholds.md)
 - [Section 77A: Matters to be taken into account when recommending over-fishing thresholds](sections/0077a-matters-to-be-taken-into-account-when-recommending-over-fishing-thresh.md)
 - [Section 78: Catch in excess of over-fishing thresholds](sections/0078-catch-in-excess-of-over-fishing-thresholds.md)
@@ -208,7 +210,7 @@
 
 *Conclusive notification*
 
-- [Section 80: Conclusive balances](sections/0080-conclusive-balances.md)
+- [Section 80: Conclusive notification](sections/0080-conclusive-notification.md)
 
 ### Part 5: Foreign licensed access
 
@@ -233,7 +235,7 @@
 - [Section 91: Issue of fishing permit](sections/0091-issue-of-fishing-permit.md)
 - [Section 92: Fishing permit may be issued subject to conditions](sections/0092-fishing-permit-may-be-issued-subject-to-conditions.md)
 - [Section 93: Qualifications for holding fishing permit and moratorium](sections/0093-qualifications-for-holding-fishing-permit-and-moratorium.md)
-- [Section 93A: Fishing permits subject to moratorium issued to related persons on death of fishing permit holder](sections/0093a-fishing-permits-subject-to-moratorium-issued-to-related-persons-on-dea.md)
+- [Section 93A: Fishing permits subject to moratorium issued to related persons on death of fishing permit holder](sections/0093a-fishing-permits-subject-to-moratorium-issued-to-related-persons-on-dea.md) *(repealed)*
 - [Section 93B: Expiry of section 93A](sections/0093b-expiry-of-section-93a.md)
 - [Section 94: Right of review against decisions made under delegated authority](sections/0094-right-of-review-against-decisions-made-under-delegated-authority.md)
 - [Section 95: Obligations of fishing permit holder](sections/0095-obligations-of-fishing-permit-holder.md) *(repealed)*
@@ -247,7 +249,7 @@
 
 - [Section 98: Registers](sections/0098-registers.md)
 - [Section 99: Appointment of Registrars](sections/0099-appointment-of-registrars.md) *(repealed)*
-- [Section 100: Matters to be shown in Permit Register](sections/0100-matters-to-be-shown-in-permit-register.md)
+- [Section 100: Matters to be shown in Permit Register and Fishing Vessel Register](sections/0100-matters-to-be-shown-in-permit-register-and-fishing-vessel-register.md)
 - [Section 101: Matters to be shown in Fishing Vessel Register](sections/0101-matters-to-be-shown-in-fishing-vessel-register.md) *(repealed)*
 - [Section 101A: Matters to be shown in High Seas Permit Register](sections/0101a-matters-to-be-shown-in-high-seas-permit-register.md)
 - [Section 102: Access to registers and application of Privacy Act 1993](sections/0102-access-to-registers-and-application-of-privacy-act-1993.md)
@@ -260,7 +262,7 @@
 - [Section 106: Further provisions relating to registration of vessels](sections/0106-further-provisions-relating-to-registration-of-vessels.md)
 - [Section 107: Cancellation of registration of fishing vessel](sections/0107-cancellation-of-registration-of-fishing-vessel.md)
 - [Section 108: Application of this Part to tenders](sections/0108-application-of-this-part-to-tenders.md)
-- [Section 109: Fish on registered vessel deemed to have been caught in New Zealand](sections/0109-fish-on-registered-vessel-deemed-to-have-been-caught-in-new-zealand.md)
+- [Section 109: Presumption that fish on registered vessel caught in New Zealand](sections/0109-presumption-that-fish-on-registered-vessel-caught-in-new-zealand.md)
 - [Section 110: Fish taken in New Zealand fisheries waters must be landed in New Zealand](sections/0110-fish-taken-in-new-zealand-fisheries-waters-must-be-landed-in-new-zeala.md)
 - [Section 111: Fish on registered vessel deemed to have been taken for purpose of sale](sections/0111-fish-on-registered-vessel-deemed-to-have-been-taken-for-purpose-of-sal.md)
 - [Section 112: Taking of fish, etc, by other than New Zealand ships](sections/0112-taking-of-fish-etc-by-other-than-new-zealand-ships.md)
@@ -283,8 +285,13 @@
 
 > Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 
+> Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+
 - [Section 113B: Interpretation](sections/0113b-interpretation.md)
 - [Section 113C: Notification and certification by Secretary of Foreign Affairs and Trade](sections/0113c-notification-and-certification-by-secretary-of-foreign-affairs-and-tra.md)
+
+*Requirements as to taking of fish on high seas*
+
 - [Section 113D: Taking and transportation of fish, etc, on high seas using New Zealand ships](sections/0113d-taking-and-transportation-of-fish-etc-on-high-seas-using-new-zealand-s.md)
 - [Section 113E: Use of foreign vessels on high seas by New Zealand nationals](sections/0113e-use-of-foreign-vessels-on-high-seas-by-new-zealand-nationals.md)
 - [Section 113F: Exemption from section 113E](sections/0113f-exemption-from-section-113e.md)
@@ -294,10 +301,10 @@
 - [Section 113G: Application for high seas fishing permit](sections/0113g-application-for-high-seas-fishing-permit.md)
 - [Section 113H: Issue of high seas fishing permit](sections/0113h-issue-of-high-seas-fishing-permit.md)
 - [Section 113I: Term and content of high seas fishing permit](sections/0113i-term-and-content-of-high-seas-fishing-permit.md)
+
+*Compliance with conditions and regulations*
+
 - [Section 113J: Compliance with conditions and regulations](sections/0113j-compliance-with-conditions-and-regulations.md)
-
-*Compliance with Conditions and Regulations*
-
 - [Section 113K: Conditions of high seas fishing permit](sections/0113k-conditions-of-high-seas-fishing-permit.md)
 - [Section 113L: High seas fishing permit to be carried on vessel](sections/0113l-high-seas-fishing-permit-to-be-carried-on-vessel.md)
 - [Section 113M: Notification of change of ownership of vessel](sections/0113m-notification-of-change-of-ownership-of-vessel.md)
@@ -315,7 +322,7 @@
 - [Section 113S: Powers of high seas fishery inspectors in relation to foreign vessels](sections/0113s-powers-of-high-seas-fishery-inspectors-in-relation-to-foreign-vessels.md)
 - [Section 113T: Boarding and inspection procedures relating to foreign vessels](sections/0113t-boarding-and-inspection-procedures-relating-to-foreign-vessels.md)
 - [Section 113U: Investigation of serious violations](sections/0113u-investigation-of-serious-violations.md)
-- [Section 113V: Boarding and inspection procedures modified by global, regional, or sub-regional fisheries organisation or arrangement](sections/0113v-boarding-and-inspection-procedures-modified-by-global-regional-or-sub.md)
+- [Section 113V: Boarding and inspection procedures modified by global, regional, or subregional fisheries organisation or arrangement](sections/0113v-boarding-and-inspection-procedures-modified-by-global-regional-or-subr.md)
 - [Section 113W: Persons on New Zealand ships to co-operate with foreign high seas inspectors](sections/0113w-persons-on-new-zealand-ships-to-co-operate-with-foreign-high-seas-insp.md)
 - [Section 113X: Powers of foreign high seas inspector when requested to investigate](sections/0113x-powers-of-foreign-high-seas-inspector-when-requested-to-investigate.md)
 - [Section 113Y: Chief executive may withdraw authorisation to fish under high seas fishing permit](sections/0113y-chief-executive-may-withdraw-authorisation-to-fish-under-high-seas-fis.md)
@@ -339,12 +346,12 @@
 
 *Statement of procedure*
 
-- [Section 115: Minister to issue statement of Procedure](sections/0115-minister-to-issue-statement-of-procedure.md)
+- [Section 115: Minister to issue statement of procedure](sections/0115-minister-to-issue-statement-of-procedure.md)
 - [Section 116: Content of statement of procedure](sections/0116-content-of-statement-of-procedure.md)
 
-*Fisheries dispute commissioners*
+*Fisheries Dispute Commissioners*
 
-- [Section 117: Minister may appoint Fisheries Dispute Commissioner to resolve Dispute](sections/0117-minister-may-appoint-fisheries-dispute-commissioner-to-resolve-dispute.md)
+- [Section 117: Minister may appoint Fisheries Dispute Commissioner to resolve dispute](sections/0117-minister-may-appoint-fisheries-dispute-commissioner-to-resolve-dispute.md)
 - [Section 118: Inquiries](sections/0118-inquiries.md)
 - [Section 119: Secretarial services](sections/0119-secretarial-services.md)
 - [Section 120: Fees and allowances of Commissioner](sections/0120-fees-and-allowances-of-commissioner.md)
@@ -365,7 +372,7 @@
 - [Section 127: Matters to be shown in Quota Register](sections/0127-matters-to-be-shown-in-quota-register.md)
 - [Section 128: Matters to be shown in Annual Catch Entitlement Register](sections/0128-matters-to-be-shown-in-annual-catch-entitlement-register.md)
 - [Section 129: Registers to be open for inspection](sections/0129-registers-to-be-open-for-inspection.md)
-- [Section 130: Chief Executive may close register](sections/0130-chief-executive-may-close-register.md)
+- [Section 130: Chief executive may close register](sections/0130-chief-executive-may-close-register.md)
 - [Section 131: Liability of officers](sections/0131-liability-of-officers.md) *(repealed)*
 
 *Transfers of quota or annual catch entitlement*
@@ -490,9 +497,9 @@
 
 > Subpart 2: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 
-- [Section 186K: Fish farmer register](sections/0186k-fish-farmer-register.md)
-- [Section 186L: Information to be shown in fish farmer register](sections/0186l-information-to-be-shown-in-fish-farmer-register.md)
-- [Section 186M: Access to fish farmer register](sections/0186m-access-to-fish-farmer-register.md)
+- [Section 186K: Fish Farmer Register](sections/0186k-fish-farmer-register.md)
+- [Section 186L: Information to be shown in Fish Farmer Register](sections/0186l-information-to-be-shown-in-fish-farmer-register.md)
+- [Section 186M: Access to Fish Farmer Register](sections/0186m-access-to-fish-farmer-register.md)
 - [Section 186N: Fish farmer must advise chief executive of certain changes](sections/0186n-fish-farmer-must-advise-chief-executive-of-certain-changes.md)
 - [Section 186O: Limitations on holding and dealing with fish farmer registration](sections/0186o-limitations-on-holding-and-dealing-with-fish-farmer-registration.md)
 - [Section 186P: Restriction on fish farming](sections/0186p-restriction-on-fish-farming.md)
@@ -613,9 +620,9 @@
 - [Section 216: Protection against self-incrimination](sections/0216-protection-against-self-incrimination.md)
 - [Section 217: Fishery officer to provide identification](sections/0217-fishery-officer-to-provide-identification.md)
 - [Section 218: Production of warrant to be sufficient authority to act](sections/0218-production-of-warrant-to-be-sufficient-authority-to-act.md)
-- [Section 219: Persons to assist fishery officer](sections/0219-persons-to-assist-fishery-officer.md)
-- [Section 220: Protection of fishery officer from liability](sections/0220-protection-of-fishery-officer-from-liability.md)
-- [Section 221: Complaints against fishery officers](sections/0221-complaints-against-fishery-officers.md)
+- [Section 219: Persons to assist fishery officer or high seas fishery inspector](sections/0219-persons-to-assist-fishery-officer-or-high-seas-fishery-inspector.md)
+- [Section 220: Protection of fishery officer or high seas fishery inspector from liability](sections/0220-protection-of-fishery-officer-or-high-seas-fishery-inspector-from-liab.md)
+- [Section 221: Complaints against fishery officers or high seas fishery inspectors](sections/0221-complaints-against-fishery-officers-or-high-seas-fishery-inspectors.md)
 
 *Examiners*
 
@@ -636,7 +643,7 @@
 - [Section 228: Breach of conditions or requirements](sections/0228-breach-of-conditions-or-requirements.md)
 - [Section 229: Obstructing fishery officers](sections/0229-obstructing-fishery-officers.md)
 - [Section 230: Neglect or refusal to supply particulars, and improper divulging of information](sections/0230-neglect-or-refusal-to-supply-particulars-and-improper-divulging-of-inf.md)
-- [Section 231: Knowingly using false document to obtain benefit or making false statement](sections/0231-knowingly-using-false-document-to-obtain-benefit-or-making-false-state.md)
+- [Section 231: Knowingly making false statement or using false document to obtain benefit](sections/0231-knowingly-making-false-statement-or-using-false-document-to-obtain-ben.md)
 - [Section 232: Buying, selling, or possessing fish contrary to Act](sections/0232-buying-selling-or-possessing-fish-contrary-to-act.md)
 - [Section 233: Knowingly acting in contravention of Act to obtain a benefit](sections/0233-knowingly-acting-in-contravention-of-act-to-obtain-a-benefit.md)
 - [Section 234: Using hazardous substance to catch or destroy fish](sections/0234-using-hazardous-substance-to-catch-or-destroy-fish.md)
@@ -668,7 +675,7 @@
 
 - [Section 252: Penalties](sections/0252-penalties.md)
 - [Section 253: Imprisonment of foreign persons](sections/0253-imprisonment-of-foreign-persons.md)
-- [Section 254: Matters to be taken into account by Court in sentencing](sections/0254-matters-to-be-taken-into-account-by-court-in-sentencing.md)
+- [Section 254: Matters to be taken into account by court in sentencing](sections/0254-matters-to-be-taken-into-account-by-court-in-sentencing.md)
 - [Section 255: Interpretation—forfeiture provisions](sections/0255-interpretationforfeiture-provisions.md)
 - [Section 255A: Forfeiture for infringement offence](sections/0255a-forfeiture-for-infringement-offence.md)
 - [Section 255B: Forfeiture where person liable to fine exceeding $10,000 but less than $100,000](sections/0255b-forfeiture-where-person-liable-to-fine-exceeding-10-000-but-less-than.md)
@@ -694,7 +701,7 @@
 
 > Part 14: substituted, on 1 February 2001, by section 63 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
-- [Section 261: Purpose of part](sections/0261-purpose-of-part.md)
+- [Section 261: Purpose of Part](sections/0261-purpose-of-part.md)
 - [Section 262: Cost recovery principles](sections/0262-cost-recovery-principles.md)
 - [Section 263: Cost recovery rules](sections/0263-cost-recovery-rules.md)
 - [Section 264: Levies](sections/0264-levies.md)
@@ -781,7 +788,7 @@
 - [Section 296M: Compensation for transfer of property](sections/0296m-compensation-for-transfer-of-property.md)
 - [Section 296N: Resolution of disputes regarding compensation](sections/0296n-resolution-of-disputes-regarding-compensation.md)
 
-*Powers of minister in relation to approved service delivery organisations*
+*Powers of Minister in relation to approved service delivery organisations*
 
 - [Section 296O: Minister may issue standards and specifications](sections/0296o-minister-may-issue-standards-and-specifications.md)
 - [Section 296P: Procedure for issuing standards and specifications](sections/0296p-procedure-for-issuing-standards-and-specifications.md)
@@ -889,13 +896,13 @@
 - [Section 338: Transitional fishing year for packhorse rock lobster](sections/0338-transitional-fishing-year-for-packhorse-rock-lobster.md)
 - [Section 339: Transitional provisions relating to monthly and opening balances](sections/0339-transitional-provisions-relating-to-monthly-and-opening-balances.md) *(repealed)*
 - [Section 340: Transitional provisions relating to allocation of annual catch entitlement](sections/0340-transitional-provisions-relating-to-allocation-of-annual-catch-entitle.md) *(repealed)*
-- [Section 340A: Transitional provisions relating to underfishing](sections/0340a-transitional-provisions-relating-to-underfishing.md) *(repealed)*
 - [Section 340AA: Exceptions to minimum holdings of annual catch entitlement for certain paua stocks](sections/0340aa-exceptions-to-minimum-holdings-of-annual-catch-entitlement-for-certain.md) *(repealed)*
+- [Section 340A: Transitional provisions relating to underfishing](sections/0340a-transitional-provisions-relating-to-underfishing.md) *(repealed)*
 - [Section 341: Confirmation of quota](sections/0341-confirmation-of-quota.md)
 - [Section 342: Guaranteed minimum individual transferable quota](sections/0342-guaranteed-minimum-individual-transferable-quota.md) *(repealed)*
 - [Section 343: Conversion of holdings from old register to new register](sections/0343-conversion-of-holdings-from-old-register-to-new-register.md) *(repealed)*
 - [Section 344: Savings relating to balancing](sections/0344-savings-relating-to-balancing.md) *(repealed)*
-- [Section 345: Transitional register](sections/0345-transitional-register.md)
+- [Section 345: Transitional Register](sections/0345-transitional-register.md)
 - [Section 346: Provisions relating to registration of caveats in respect of leases](sections/0346-provisions-relating-to-registration-of-caveats-in-respect-of-leases.md) *(repealed)*
 - [Section 347: Provisions relating to registration of leases](sections/0347-provisions-relating-to-registration-of-leases.md)
 - [Section 347A: Provisions relating to transfer of annual catch entitlement under leases in first fishing year](sections/0347a-provisions-relating-to-transfer-of-annual-catch-entitlement-under-leas.md) *(repealed)*
@@ -927,7 +934,7 @@
 - [Section 369B: Southern blue whiting subject to quota management system](sections/0369b-southern-blue-whiting-subject-to-quota-management-system.md)
 - [Section 369C: Allocation of quota for southern blue whiting in quota management areas SBW6A, SBW6B, SBW6I, and SBW6R](sections/0369c-allocation-of-quota-for-southern-blue-whiting-in-quota-management-area.md)
 - [Section 369D: Allocation of quota for southern blue whiting in quota management area SBW1](sections/0369d-allocation-of-quota-for-southern-blue-whiting-in-quota-management-area.md)
-- [Section 369E: Southern blue whiting taken from 1 April 1999 to 31 October 1999](sections/0369e-southern-blue-whiting-taken-from-1-april-1999-to-31-october-1999.md)
+- [Section 369E: Southern blue whiting taken from 1 April 1999 to 31 October 1999](sections/0369e-southern-blue-whiting-taken-from-1-april-1999-to-31-october-1999.md)
 - [Section 369F: Initial total allowable commercial catch and total allowable catch for southern blue whiting in quota management areas SBW6A, SBW6B, SBW6I, and SBW6R](sections/0369f-initial-total-allowable-commercial-catch-and-total-allowable-catch-for.md)
 - [Section 369G: Transitional provision relating to Chatham Islands fishers](sections/0369g-transitional-provision-relating-to-chatham-islands-fishers.md) *(repealed)*
 - [Section 369H: Expiry of section 369G](sections/0369h-expiry-of-section-369g.md) *(repealed)*
@@ -956,7 +963,7 @@
 
 ### Schedules
 
-- [Schedule 1A: Agreement for the implementation of the provisions of the United Nations Convention on the Law of the Sea of 10 December 1982 relating to the conservation and management of straddling fish stocks and highly migratory fish stocks](schedules/0001a-agreement-for-the-implementation-of-the-provisions-of-the-united-natio.md)
+- [Schedule 1A: Agreement for the implementation of the provisions of the United Nations Convention on the Law of the Sea of 10 December 1982 relating to the conservation and management of straddling fish stocks and highly migratory fish stocks](schedules/0001a-agreement-for-the-implementation-of-the-provisions-of-the-united-natio.md)
 - [Schedule 1](schedules/0001.md)
 - [Schedule 2: Stocks whose abundance is highly variable](schedules/0002-stocks-whose-abundance-is-highly-variable.md)
 - [Schedule 3: Stocks managed with an alternative total allowable catch](schedules/0003-stocks-managed-with-an-alternative-total-allowable-catch.md)
@@ -964,14 +971,14 @@
 - [Schedule 4A: Compensation for certain Schedule 4 stocks transferred to the Crown](schedules/0004a-compensation-for-certain-schedule-4-stocks-transferred-to-the-crown.md) *(repealed)*
 - [Schedule 4B: Highly migratory species](schedules/0004b-highly-migratory-species.md)
 - [Schedule 4C: Stocks and species subject to section 93 permit moratorium](schedules/0004c-stocks-and-species-subject-to-section-93-permit-moratorium.md)
-- [Schedule 4D: Species for which quota to be allocated on basis of provisional catch history, if brought into quota management system on or before 1 October 2009](schedules/0004d-species-for-which-quota-to-be-allocated-on-basis-of-provisional-catch.md)
-- [Schedule 5: Species in respect of which any person may own no more than 45 percent of combined total allowable commercial catches for New Zealand fisheries waters](schedules/0005-species-in-respect-of-which-any-person-may-own-no-more-than-45-percent.md)
+- [Schedule 4D: Species for which quota to be allocated on basis of provisional catch history, if brought into quota management system on or before 1 October 2009](schedules/0004d-species-for-which-quota-to-be-allocated-on-basis-of-provisional-catch.md)
+- [Schedule 5: Species in respect of which any person may own no more than 45% of combined total allowable commercial catches for New Zealand fisheries waters](schedules/0005-species-in-respect-of-which-any-person-may-own-no-more-than-45-of-comb.md)
 - [Schedule 5A: Stocks to which sections 67A and 340A do not apply](schedules/0005a-stocks-to-which-sections-67a-and-340a-do-not-apply.md)
 - [Schedule 6: Stocks which may be returned to the sea or other waters in accordance with stated requirements](schedules/0006-stocks-which-may-be-returned-to-the-sea-or-other-waters-in-accordance.md)
 - [Schedule 7: Authority to enter private dwelling house, enclosed garden, or curtilage, or Maori reservation](schedules/0007-authority-to-enter-private-dwelling-house-enclosed-garden-or-curtilage.md)
 - [Schedule 8: Minimum annual holdings of annual catch entitlement for specified stocks](schedules/0008-minimum-annual-holdings-of-annual-catch-entitlement-for-specified-stoc.md)
 - [Schedule 8A: Harvestable spat](schedules/0008a-harvestable-spat.md)
-- [Schedule 9: Quota allocations for jack mackerel, dredge oysters, and northland scallops](schedules/0009-quota-allocations-for-jack-mackerel-dredge-oysters-and-northland-scall.md)
+- [Schedule 9: Quota allocations for jack mackerel, dredge oysters, and Northland scallops](schedules/0009-quota-allocations-for-jack-mackerel-dredge-oysters-and-northland-scall.md)
 - [Schedule 9A: Allocation of cost recovery settlement sum to each stock](schedules/0009a-allocation-of-cost-recovery-settlement-sum-to-each-stock.md)
 - [Schedule 10: Levies](schedules/0010-levies.md)
 - [Schedule 11: Bait](schedules/0011-bait.md)

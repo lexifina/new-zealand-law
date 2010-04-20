@@ -2,7 +2,7 @@
 
 If the chief executive grants an application to register a fish farmer, the chief executive must—
 
-- **(a)** enter in the fish farmer register—
+- **(a)** enter in the Fish Farmer Register—
 
   - **(i)** the date on which the application was granted; and
 

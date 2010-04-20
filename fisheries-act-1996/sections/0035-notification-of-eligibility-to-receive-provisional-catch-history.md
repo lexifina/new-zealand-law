@@ -1,10 +1,10 @@
 # Section 35: Notification of eligibility to receive provisional catch history
 
-- **(1)** The chief executive shall, as soon as practicable after the publication of a notice under section 18 of this Act declaring any stock to be subject to the quota management system,—
+- **(1)** The chief executive shall, as soon as practicable after the publication of a notice under section 18 declaring any stock to be subject to the quota management system,—
 
   - **(a)** decide whether, in the chief executive's opinion, a person is eligible to be allocated provisional catch history in accordance with this Act; and
 
-  - **(b)** if the person is eligible to be allocated provisional catch history, determine whether, in the chief executive's opinion, the person is eligible to be allocated quota under section 47 of this Act because,—
+  - **(b)** if the person is eligible to be allocated provisional catch history, determine whether, in the chief executive's opinion, the person is eligible to be allocated quota under section 47 because,—
 
     - **(i)** in the case of a stock that was a controlled fishery as at the date of the publication of the notice declaring the stock to be subject to the quota management system, the person was a holder of both a controlled fishery licence for that stock and a current fishing permit; or
 
@@ -14,19 +14,19 @@
 
       - **(B)** the person is not an overseas person or, if an overseas person, either has obtained consent under the overseas investment fishing provisions to acquire provisional catch history or quota or is exempt from the requirement for that consent; and
 
-  - **(c)** if section 33(a)(i) of this Act applies, determine both the relevant period of 12 consecutive months that is to be the person's qualifying year and the quantum of the person's eligible catch during that period; and
+  - **(c)** if section 33(a)(i) applies, determine both the relevant period of 12 consecutive months that is to be the person's qualifying year and the quantum of the person's eligible catch during that period; and
 
-  - **(d)** if paragraph (a)(ii) or paragraph (b) or paragraph (c) of section 33 of this Act applies, decide the period of 12 consecutive months within the qualifying years which the chief executive will nominate for the purpose of calculating the person's provisional catch history (which period is to maximise the person's eligible catch) and the quantum of the person's eligible catch during that period.
+  - **(d)** if paragraph (a)(ii) or paragraph (b) or paragraph (c) of section 33 applies, decide the period of 12 consecutive months within the qualifying years which the chief executive will nominate for the purpose of calculating the person's provisional catch history (which period is to maximise the person's eligible catch) and the quantum of the person's eligible catch during that period.
 
-- **(2)** The chief executive shall, as soon as practicable after deciding or determining the matters referred to in subsection (1) of this section, notify in writing every person whom the chief executive considers to be eligible for provisional catch history of the following matters:
+- **(2)** The chief executive shall, as soon as practicable after deciding or determining the matters referred to in subsection (1), notify in writing every person whom the chief executive considers to be eligible for provisional catch history of the following matters:
 
-  - **(a)** the chief executive's decisions and determinations in respect of that person under subsection (1) of this section:
+  - **(a)** the chief executive's decisions and determinations in respect of that person under subsection (1):
 
   - **(b)** the applicable qualifying years for the stock for which that person is eligible to receive provisional catch history:
 
   - **(c)** the eligible catch of that person for each month of the applicable qualifying years:
 
-  - **(d)** the rights conferred by subsection (4) of this section:
+  - **(d)** the rights conferred by subsection (4):
 
   - **(e)** the date on which the notice under this section is issued:
 
@@ -44,7 +44,7 @@
 
   - **(d)** the date by which a person to whom subsection (5) applies must lodge their notification under that subsection with the chief executive.
 
-- **(4)** Any person notified in accordance with subsection (2) of this section may, on or before the date specified in the notice,—
+- **(4)** Any person notified in accordance with subsection (2) may, on or before the date specified in the notice,—
 
   - **(a)** lodge with the chief executive in the approved form an objection giving reasons for the objection—
 
@@ -54,17 +54,17 @@
 
   - **(b)** notify the chief executive in writing of an alternative period of 12 consecutive months to the period decided by the chief executive that the person requires the chief executive to use for the purposes of calculating the person's provisional catch history.
 
-- **(5)** Any person who has not received a notification under subsection (2) of this section, but who believes that the person is or will be—
+- **(5)** Any person who has not received a notification under subsection (2), but who believes that the person is or will be—
 
   - **(a)** entitled to receive provisional catch history; or
 
   - **(b)** entitled to receive quota,—
 
-  under this Act, may, on or before the date specified in the public notification referred to in subsection (3) of this section, notify the chief executive on the approved form of—
+  under this Act, may, on or before the date specified in the public notification referred to in subsection (3), notify the chief executive on the approved form of—
 
   - **(c)** the grounds for the belief; and
 
-  - **(d)** if the qualifying years are those set out in paragraph (b) or paragraph (c) of section 33of this Act, the period of 12 consecutive months within the qualifying years for the stock that the person wishes to be used as a basis for calculating the person's provisional catch history.
+  - **(d)** if the qualifying years are those set out in paragraph (b) or paragraph (c) of section 33, the period of 12 consecutive months within the qualifying years for the stock that the person wishes to be used as a basis for calculating the person's provisional catch history.
 
 - **(6)**
 

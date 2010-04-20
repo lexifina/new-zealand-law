@@ -1,8 +1,8 @@
-# Section 113V: Boarding and inspection procedures modified by global, regional, or sub-regional fisheries organisation or arrangement
+# Section 113V: Boarding and inspection procedures modified by global, regional, or subregional fisheries organisation or arrangement
 
 - **(1)** This section applies where—
 
-  - **(a)** a global, regional, or sub-regional fisheries organisation or arrangement of which New Zealand is a member, or in which New Zealand is a participant, establishes procedures for boarding and inspection of vessels as provided in Article 21.2 of the Fish Stocks Agreement; and
+  - **(a)** a global, regional, or subregional fisheries organisation or arrangement of which New Zealand is a member, or in which New Zealand is a participant, establishes procedures for boarding and inspection of vessels as provided in Article 21.2 of the Fish Stocks Agreement; and
 
   - **(b)** a high seas fishery inspector boards and inspects a foreign vessel under section 113S(1) for the purpose of ensuring compliance with international conservation and management measures established by that organisation or arrangement.
 

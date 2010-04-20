@@ -2,7 +2,7 @@
 
 - **(1)** The relevant Ministers may determine which 1 or more of the following persons is the **relevant overseas person** for an overseas investment:
 
-  - **(a)** the person making the overseas investment (A), whether A is an overseas person or an associate of an overseas person:
+  - **(a)** the person making the overseas investment (*A*), whether A is an overseas person or an associate of an overseas person:
 
   - **(b)** any associate of A in relation to the overseas investment.
 

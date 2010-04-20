@@ -10,8 +10,8 @@
 
 - **(3)**
 
-- **(4)** If any vessel is used in fishing in contravention of this section, every person on the vessel commits an offence and is liable for the penalty set out in section 252(3) of this Act.
+- **(4)** If any vessel is used in fishing in contravention of this section, every person on the vessel commits an offence and is liable for the penalty set out in section 252(3).
 
 ## History
 
-- Section 112(3): repealed, on 9 September 1999, by section 86 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 112(3): repealed (without coming into force), on 9 September 1999, by section 86 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

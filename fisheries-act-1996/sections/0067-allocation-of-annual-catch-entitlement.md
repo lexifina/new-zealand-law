@@ -1,6 +1,6 @@
 # Section 67: Allocation of annual catch entitlement
 
-- **(1)** On the first day of each fishing year the chief executive shall allocate, to each quota owner whose quota has generated under section 66 of this Act an annual catch entitlement for any quota management stock, 75 percent of that quota owner's annual catch entitlement for that stock, as calculated by the chief executive under that section.
+- **(1)** On the first day of each fishing year, the chief executive must allocate to each quota owner the person's annual catch entitlement for any quota management stock that has been generated under section 66.
 
 - **(2)**
 
@@ -12,7 +12,7 @@
 
   - **(b)** the chief executive must, on or before the first day of the Foveaux Strait dredge oyster season, allocate to each person who receives an amount of annual catch entitlement under subsection (1) for Foveaux Strait dredge oysters a further amount of annual catch entitlement for that stock calculated in accordance with the following formula:
 
-> a - b = c
+> a – b = c
 
     where—
 

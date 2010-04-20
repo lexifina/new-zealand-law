@@ -10,7 +10,7 @@
 
     - **(ii)** is opposed to the alteration; and
 
-  - **(c)** an agreement that, in the Minister's opinion, satisfactorily addresses the matters set out in subsection (2) has been executed (either as an original or in counterparts) by the quota owners who hold in the aggregate not fewer than 75 000 000 quota shares for each of the stock or stocks for the area or areas being altered; and
+  - **(c)** an agreement that, in the Minister's opinion, satisfactorily addresses the matters set out in subsection (2) has been executed (either as an original or in counterparts) by the quota owners who hold in the aggregate not fewer than 75 000 000 quota shares for each of the stock or stocks for the area or areas being altered; and
 
   - **(d)** the quota owners have publicly notified their intention to seek an alteration of the quota management area or areas; and
 

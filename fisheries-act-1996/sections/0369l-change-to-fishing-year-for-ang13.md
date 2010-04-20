@@ -1,10 +1,10 @@
 # Section 369L: Change to fishing year for ANG13
 
-- **(1)** Despite section 369I(4), the Governor-General may, by Order in Council, specify a period of 12 months commencing on each 1 February to be the fishing year for freshwater eel in quota management area ANG13.
+- **(1)** Despite section 369I(4), the Governor-General may, by Order in Council, specify a period of 12 months commencing on each 1 February to be the fishing year for freshwater eel in quota management area ANG13.
 
 - **(2)** No order under subsection (1) may—
 
-  - **(a)** provide for the proposed new fishing year to start before 1 February 2002; or
+  - **(a)** provide for the proposed new fishing year to start before 1 February 2002; or
 
   - **(b)** be made during the period of 4 months immediately preceding the start of the proposed new fishing year.
 

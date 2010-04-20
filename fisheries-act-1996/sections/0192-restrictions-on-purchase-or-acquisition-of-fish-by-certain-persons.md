@@ -16,13 +16,13 @@
 
     - **(iii)** a fish farmer; or
 
-    - **(iv)** the operator of a foreign fishing vessel, if the fish, aquatic life, or seaweed was landed under the authority and in accordance with the conditions of a licence issued under section 83 of this Act; or
+    - **(iv)** the operator of a foreign fishing vessel, if the fish, aquatic life, or seaweed was landed under the authority and in accordance with the conditions of a licence issued under section 83; or
 
-    - **(v)** the operator of a foreign vessel, if the fish, aquatic life, or seaweed was landed and disposed of in accordance with the conditions of an approval granted under section 113 of this Act; or
+    - **(v)** the operator of a foreign vessel, if the fish, aquatic life, or seaweed was landed and disposed of in accordance with the conditions of an approval granted under section 113; or
 
   - **(b)** lawfully taken by that person for the purpose of sale in the person's capacity as a commercial fisher, where that person has lawfully kept and completed all records, returns, and other documents required under this Act as if the commercial fisher and the licensed fish receiver had been separate persons; or
 
-  - **(c)** acquired or possessed by the licensed fish receiver otherwise than for the purpose of sale by the licensed fish receiver in accordance with subsection (7) of this section.
+  - **(c)** acquired or possessed by the licensed fish receiver otherwise than for the purpose of sale by the licensed fish receiver in accordance with subsection (7).
 
 - **(3)**
 
@@ -30,15 +30,15 @@
 
 - **(5)** No person (other than a person who at the relevant time is acting in the person's capacity as a commercial fisher, licensed fish receiver, fish farmer, or spat catching permit holder) shall purchase, otherwise acquire, or be in possession of any fish, aquatic life, or seaweed for the purpose of sale, unless the fish, aquatic life, or seaweed was purchased or acquired from—
 
-  - **(a)** a commercial fisher in a transaction referred to in section 191(2) of this Act; or
+  - **(a)** a commercial fisher in a transaction referred to in section 191(2); or
 
   - **(b)** a licensed fish receiver; or
 
   - **(c)** a fish farmer.
 
-- **(6)** Every person commits an offence and is liable to the penalty set out in section 252(3) of this Act who contravenes any provision of subsections (1) to (5) of this section.
+- **(6)** Every person commits an offence and is liable to the penalty set out in section 252(3) who contravenes any provision of subsections (1) to (5).
 
-- **(7)** For the purposes of subsection (2)(c) of this section, fish, aquatic life, or seaweed is acquired or possessed by a licensed fish receiver in accordance with this subsection if the fish, aquatic life, or seaweed—
+- **(7)** For the purposes of subsection (2)(c), fish, aquatic life, or seaweed is acquired or possessed by a licensed fish receiver in accordance with this subsection if the fish, aquatic life, or seaweed—
 
   - **(a)** is held by the licensed fish receiver for a person for storage or processing; and
 
@@ -48,7 +48,7 @@
 
   - **(d)** is stored and processed in accordance with the conditions imposed by the chief executive (which conditions may relate to records and returns and such other conditions as the chief executive thinks fit to impose).
 
-- **(8)** Subsection (5) of this section does not apply in respect of fish, aquatic life, or seaweed if—
+- **(8)** Subsection (5) does not apply in respect of fish, aquatic life, or seaweed if—
 
   - **(a)** the fish, aquatic life, or seaweed was lawfully purchased or acquired from an approved person; and
 
@@ -56,13 +56,13 @@
 
   - **(c)** the purchase or acquisition, and the storage and disposal, of the fish, aquatic life, or seaweed, and the keeping of records in relation to it, was in accordance with the conditions of the approval granted by the chief executive.
 
-- **(9)** Subsection (5) of this section does not apply in respect of any fish, aquatic life, or seaweed produced in the course of a lawful fish farming operation and subsequently traded.
+- **(9)** Subsection (5) does not apply in respect of any fish, aquatic life, or seaweed produced in the course of a lawful fish farming operation and subsequently traded.
 
 - **(10)** This section does not apply in respect of—
 
-  - **(a)** whitebait, seaweed of the Class Rhodophyceae taken while it is unattached and cast ashore, unwanted aquatic life, ornamental fish, seabirds, or protected species; or
+  - **(a)** whitebait, seaweed of the class Rhodophyceae taken while it is unattached and cast ashore, unwanted aquatic life, ornamental fish, seabirds, or protected species; or
 
-  - **(b)** any fish, aquatic life, or seaweed lawfully taken outside New Zealand fisheries waters that has been landed in any country other than New Zealand before; or
+  - **(b)** any fish, aquatic life, or seaweed lawfully taken outside New Zealand fisheries waters that has been landed in any country other than New Zealand; or
 
   - **(c)** any transaction with the Crown; or
 

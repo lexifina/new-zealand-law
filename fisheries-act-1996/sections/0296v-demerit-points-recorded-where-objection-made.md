@@ -10,7 +10,7 @@
 
 - **(3)** The District Court must order the Minister to record the demerit points under section 296S if the Minister establishes on the balance of probabilities that the organisation has not complied with the standards and specifications or the direction to which the notice under section 296T relates.
 
-- **(4)** The Court may award costs as if the matter were a criminal matter.
+- **(4)** The court may award costs as if the matter were a criminal matter.
 
 ## History
 

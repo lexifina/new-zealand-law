@@ -12,7 +12,7 @@
 
     - **(iii)** an applicable direction under section 296Q; or
 
-  - **(b)** Is insolvent or likely to become insolvent.
+  - **(b)** is insolvent or likely to become insolvent.
 
 - **(3)** For the avoidance of doubt, subsection (1) does not require a person who is an auditor of an approved service delivery organisation to perform or exercise functions, duties, or powers additional to those functions, duties, or powers that the person would ordinarily perform or exercise in the course of performing that role, other than to make disclosure to the Minister as required by subsection (1).
 

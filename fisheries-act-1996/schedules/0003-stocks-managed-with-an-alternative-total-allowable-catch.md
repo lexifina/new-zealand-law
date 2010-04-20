@@ -20,32 +20,8 @@
 | Swordfish (*Xiphias gladius*) | All quota management areas |
 | Yellowfin tuna (*Thunnus albacares*) | All quota management areas |
 
-> Schedule 3 Bigeye tuna: inserted, on 1 October 2004, by clause 3 of the Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
+> Schedule 3: amended, on 1 October 2004, by clause 3 of the Fisheries (Schedules 3 and 6) Order 2004 (SR 2004/337).
 
-> Schedule 3 Blue shark: inserted, on 1 October 2004, by clause 3 of the Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
+> Schedule 3: amended, on 1 October 2004, by clause 3 of the Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
 
-> Schedule 3 Freshwater eel: inserted, on 1 July 2000, by section 17(3) of the Fisheries Amendment Act 2000 (2000 No 20).
-
-> Schedule 3 Green-lipped mussel: inserted, on 1 October 2004, by clause 3 of the Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
-
-> Schedule 3 Green-lipped mussel: amended, on 1 October 2004, by clause 3 of the Fisheries (Schedules 3 and 6) Order 2004 (SR 2004/337).
-
-> Schedule 3 Long-finned freshwater eel:inserted, on 1 October 2004, by clause 3 of the Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
-
-> Schedule 3 Mako shark:inserted, on 1 October 2004, by clause 3 of the Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
-
-> Schedule 3 Moonfish:inserted, on 1 October 2004, by clause 3 of the Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
-
-> Schedule 3 Pacific bluefin tuna:inserted, on 1 October 2004, by clause 3 of the Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
-
-> Schedule 3 Porbeagle shark:inserted, on 1 October 2004, by clause 3 of the Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
-
-> Schedule 3 Ray's bream:inserted, on 1 October 2004, by clause 3 of the Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
-
-> Schedule 3 Short-finned freshwater eel:inserted, on 1 October 2004, by clause 3 of the Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
-
-> Schedule 3 Southern bluefin tuna:inserted, on 1 October 2004, by clause 3 of the Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
-
-> Schedule 3 Swordfish:added, on 1 October 2004, by clause 3 of the Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
-
-> Schedule 3 Yellowfin tuna:added, on 1 October 2004, by clause 3 of the Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
+> Schedule 3: amended, on 1 July 2000, by section 17(3) of the Fisheries Amendment Act 2000 (2000 No 20).

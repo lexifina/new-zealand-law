@@ -20,7 +20,7 @@
 
 - **(2)** The Minister may make a recommendation under subsection (1) if—
 
-  - **(a)** the Minister complies with section 25A and quota owners who hold in the aggregate not fewer than 75 000 000 quota shares for any stock that would be affected by the proposed alteration have requested the Minister to make such a recommendation; or
+  - **(a)** the Minister complies with section 25A and quota owners who hold in the aggregate not fewer than 75 000 000 quota shares for any stock that would be affected by the proposed alteration have requested the Minister to make such a recommendation; or
 
   - **(b)** the Minister complies with section 25B, in which case a request specified in paragraph (a) is not required.
 
@@ -34,7 +34,7 @@
 
     - **(iii)** such other matters as the Minister considers relevant; and
 
-  - **(b)** consult the persons and organisations considered by the Minister to be representative of those classes of persons having an interest in the relevant quota management area, including Maori, recreational, commercial and environmental interests; and
+  - **(b)** consult the persons and organisations considered by the Minister to be representative of those classes of persons having an interest in the relevant quota management area, including Maori, recreational, commercial, and environmental interests; and
 
   - **(c)** provide for the input and participation of tangata whenua who have—
 
@@ -42,7 +42,7 @@
 
     - **(ii)** an interest in the effects of fishing on the aquatic environment in the area or areas concerned; and
 
-  - **(d)** for the purpose of paragraph (c), have particular regard to Kaitiakitanga.
+  - **(d)** for the purpose of paragraph (c), have particular regard to kaitiakitanga.
 
 - **(4)** The Minister's recommendation under subsection (1) must reflect what is in the quota owners' agreement referred to in section 25A, or in the plan referred to in section 25B, as the case may be.
 
@@ -50,7 +50,7 @@
 
   - **(a)** comes into force on the commencement of the first day of the fishing year to which it relates; and
 
-  - **(b)** must be made no fewer than 90 days before it comes into force.
+  - **(b)** must be made no fewer than 90 days before it comes into force.
 
 - **(6)** When an Order in Council is made under subsection (1), the chief executive must ensure that—
 

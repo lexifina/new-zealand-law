@@ -1,15 +1,15 @@
 # Section 210: Crown to release seized property in certain circumstances
 
-- **(1)** If any property has been seized under section 207 of this Act, and such property or the proceeds from the sale of such property under section 212 of this Act remains in the custody of the Crown, then such property or proceeds shall forthwith be released from the custody of the Crown—
+- **(1)** If any property has been seized under section 207, and such property or the proceeds from the sale of such property under section 212 remains in the custody of the Crown, then such property or proceeds shall forthwith be released from the custody of the Crown—
 
   - **(a)** if a decision is made not to lay an information or charge:
 
   - **(b)** on the acquittal of all persons charged with any offence for which forfeiture of the property or proceeds is a consequence of conviction.
 
-- **(2)** If any information or charge has been laid for any alleged offence in respect of which the property was seized under section 207 of this Act and that property, or the proceeds from the sale of such property under section 212 of this Act, remains in the custody of the Crown, the Court may at any time release the property or proceeds, on application by—
+- **(2)** If any information or charge has been laid for any alleged offence in respect of which the property was seized under section 207 and that property, or the proceeds from the sale of such property under section 212, remains in the custody of the Crown, the court may at any time release the property or proceeds, on application by—
 
   - **(a)** the person from whom the property was seized; or
 
   - **(b)** the owner or person entitled to the possession of the property seized;—
 
-  and any such release may be subject to such sureties and conditions as the Court may specify.
+  and any such release may be subject to such sureties and conditions as the court may specify.

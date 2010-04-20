@@ -1,8 +1,6 @@
 # Section 186ZD: Interpretation
 
-In this subpart, unless the context otherwise requires,—
-
-**aquaculture agreement** means 1 or more documents, in the approved form, containing the consents required under section 186ZF.
+In this subpart, unless the context otherwise requires, **aquaculture agreement** means 1 or more documents, in the approved form, containing the consents required under section 186ZF.
 
 ## History
 
