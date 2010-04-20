@@ -26,7 +26,10 @@
 
   - **(h)** any liquefied petroleum gas that is in a liquid form and is in a pipe.
 
+- **(3)** Despite subsection (2)(d), that paragraph does not apply in relation to Part 4A and, accordingly, Part 4A applies to any gas used as a feedstock.
+
 ## History
 
 - Section 3(2)(a)(iii): amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
 - Section 3(2): amended, on 27 September 2001, by section 3 of the Gas Amendment Act 2001 (2001 No 67).
+- Section 3(3): added, on 20 April 2010, by section 4 of the Gas Amendment Act 2010 (2010 No 17).
