@@ -30,7 +30,7 @@
 
 - **(3B)** The Minister may, in respect of any reserve administered or controlled by him or her, grant a concession in accordance with the provisions of Part 3B of the Conservation Act 1987 as if the reserve were a conservation area; and that Act shall apply accordingly.
 
-- **(4)** The duration of a licence under this section to occupy a reserve or any part thereof shall not exceed 5 years.
+- **(4)** The duration of a licence under this section to occupy a reserve or any part thereof shall not exceed 10 years.
 
 ## History
 
@@ -42,3 +42,4 @@
 - Subsection (3) was amended, as from 1 July 1996, by section 13(3) Reserves Amendment Act 1996 (1996 No 3) by substituting the words (not being the Minister of Conservation) for the words or the Commissioner.
 - Subsection (3A) was substituted, as from 1 July 1996, by section 13(4) Reserves Amendment Act 1996 (1996 No 3).
 - Subsection (3B) was inserted, as from 1 July 1996, by section 13(5) Reserves Amendment Act 1996 (1996 No 3).
+- Section 74(4): amended, on 20 April 2010, by section 4 of the Reserves Amendment Act 2010 (2010 No 20).
