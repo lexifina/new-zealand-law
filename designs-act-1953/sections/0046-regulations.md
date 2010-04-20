@@ -10,6 +10,12 @@
 
   - **(c)** For prescribing the form of applications for registration of designs and of any representations or specimens of designs or other documents which may be filed at the Patent Office, and for requiring copies to be furnished of any such representations, specimens, or documents:
 
+  - **(ca)** for prescribing the manner in which applications may be made under section 12(2):
+
+  - **(cb)** for regulating the procedure to be followed in connection with a request to the Commissioner under sections 41A to 41F (including providing for when and how requests must be made, the period for giving notice of opposition, penalties payable under section 41F, and the matters referred to in section 41F(2)(b)):
+
+  - **(cc)** for regulating the procedure to be followed in connection with a request to the Commissioner under sections 41G to 41J (including providing for when and how requests must be made, the period for giving notice of opposition, and the matters referred to in section 41J(2)):
+
   - **(d)** For regulating the procedure to be followed in connection with any application or request to the Commissioner or in connection with any proceeding before the Commissioner and for authorising the rectification of irregularities of procedure:
 
   - **(e)** For regulating the keeping of the register of designs:
@@ -26,4 +32,7 @@
 
 ## History
 
+- Section 46(2)(ca): inserted, on 20 April 2010, by section 7 of the Designs Amendment Act 2010 (2010 No 15).
+- Section 46(2)(cb): inserted, on 20 April 2010, by section 7 of the Designs Amendment Act 2010 (2010 No 15).
+- Section 46(2)(cc): inserted, on 20 April 2010, by section 7 of the Designs Amendment Act 2010 (2010 No 15).
 - Subsection (3) was repealed, as from 19 December 1989, by section 11 Regulations (Disallowance) Act 1989 (1989 No 143).
