@@ -8,18 +8,18 @@
 
 - **(4)** During any financial year before the first year to which a resolution under section 18(5) applies, the Board must not—
 
-  - **(a)** Pay to the Chairperson of the Board (for services as Chairperson of the Board and a director) remuneration and benefits whose sum is greater than the sum of the fees, salary, and allowances paid to the Chairman of the former Board during the last complete financial year before the commencement of this section; or
+  - **(a)** pay to the Chairperson of the Board (for services as Chairperson of the Board and a director) remuneration and benefits whose sum is greater than the sum of the fees, salary, and allowances paid to the Chairman of the former Board during the last complete financial year before the commencement of this section; or
 
-  - **(b)** Pay to the Deputy Chairperson of the Board (for services as Deputy Chairperson of the Board and a director) remuneration and benefits whose sum is greater than the sum of the fees, salary, and allowances paid to the Deputy Chairman of the former Board during the last complete financial year before the commencement of this section; or
+  - **(b)** pay to the Deputy Chairperson of the Board (for services as Deputy Chairperson of the Board and a director) remuneration and benefits whose sum is greater than the sum of the fees, salary, and allowances paid to the Deputy Chairman of the former Board during the last complete financial year before the commencement of this section; or
 
-  - **(c)** Pay to any other director (for services as a director) remuneration and benefits whose sum is greater than the average sum of the fees, salary, and allowances paid to members (other than the Chairman and Deputy Chairman) of the former Board during the last complete financial year before the commencement of this section.
+  - **(c)** pay to any other director (for services as a director) remuneration and benefits whose sum is greater than the average sum of the fees, salary, and allowances paid to members (other than the Chairman and Deputy Chairman) of the former Board during the last complete financial year before the commencement of this section.
 
 - **(5)** In this section and section 18, **benefit**,—
 
-  - **(a)** In relation to any goods or service of a non-monetary nature provided to or for a director or put at a directors disposal, means the monetary value of those goods or that service; but
+  - **(a)** in relation to any goods or service of a non-monetary nature provided to or for a director or put at a director’s disposal, means the monetary value of those goods or that service; but
 
-  - **(b)** Does not include (or include the monetary value of)—
+  - **(b)** does not include (or include the monetary value of)—
 
-    - **(i)** Any insurance of any kind in respect of any of the matters specified in paragraphs (a) and (b) of section 20(2) provided or paid for by the Board; or
+    - **(i)** any insurance of any kind in respect of any of the matters specified in paragraphs (a) and (b) of section 20(2) provided or paid for by the Board; or
 
-    - **(ii)** Any thing done or payment made by the Board in indemnifying a director in respect of any matters specified in paragraphs (a) and (b) of section 20(2).
+    - **(ii)** any thing done or payment made by the Board in indemnifying a director in respect of any matters specified in paragraphs (a) and (b) of section 20(2).

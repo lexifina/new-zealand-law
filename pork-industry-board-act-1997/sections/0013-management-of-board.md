@@ -6,7 +6,7 @@
 
   - **(a)** 4 directors elected, in accordance with regulations made under this Act, by pig farmers; and
 
-  - **(b)** At least 1, but not more than 2, directors (being people who, in the Board's opinion, are qualified by relevant expertise to be directors) appointed by the Minister on the Board's recommendation.
+  - **(b)** at least 1, but not more than 2, directors (being people who, in the Board's opinion, are qualified by relevant expertise to be directors) appointed by the Minister on the Board's recommendation.
 
 - **(3)** Before making any recommendation for the purposes of subsection (2)(b), the Board must prepare a list of possible appointees, taking particular care to ensure that there are included suitable women available for appointment.
 
@@ -18,14 +18,14 @@
 
 - **(7)** Until the earlier of—
 
-  - **(a)** The expiration of 1 year from the commencement of this section; or
+  - **(a)** the expiration of 1 year from the commencement of this section; or
 
-  - **(b)** The making of regulations under section 50(1)(g),—
+  - **(b)** the making of regulations under section 50(1)(g),—
 
-  Schedules 1 and 2 to the Pork Industry Board Act 1982 (as from time to time amended), notwithstanding their repeal by section 54, have effect as if the provisions of those schedules were regulations made under this Act, but as if every reference to a producer member were a reference to a director and every reference to a pork producer were a reference to a pig farmer.
+  Schedules 1 and 2 of the Pork Industry Board Act 1982 (as from time to time amended), notwithstanding their repeal by section 54, have effect as if the provisions of those schedules were regulations made under this Act, but as if every reference to a producer member were a reference to a director and every reference to a pork producer were a reference to a pig farmer.
 
 ## History
 
-- Subsection (2)(a) was amended, as from 31 July 2002, by section 3(1) Pork Industry Board Amendment Act 2001 (2001 No 76), by substituting the expression 4 for the word Five. *See* section 5 of that Act for the transitional provision.
-- Subsection (2)(b) was amended, as from 31 July 2002, by section 3(2)(a) Pork Industry Board Amendment Act 2001 (2001 No 76), by substituting the expression 1 for the expression 2. *See* section 5 of that Act for the transitional provision.
-- Subsection (2)(b) was amended, as from 31 July 2002, by section 3(2)(b) Pork Industry Board Amendment Act 2001 (2001 No 76), by substituting the expression 2 for the expression 4. *See* section 5 of that Act for the transitional provision.
+- Section 13(2)(a): amended, on 31 July 2002, by section 3(1) of the Pork Industry Board Amendment Act 2001 (2001 No 76).
+- Section 13(2)(b): amended, on 31 July 2002, by section 3(2)(a) of the Pork Industry Board Amendment Act 2001 (2001 No 76).
+- Section 13(2)(b): amended, on 31 July 2002, by section 3(2)(b) of the Pork Industry Board Amendment Act 2001 (2001 No 76).

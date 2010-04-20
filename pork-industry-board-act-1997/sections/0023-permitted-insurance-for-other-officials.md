@@ -2,11 +2,11 @@
 
 - **(1)** The Board may, with the approval of the board of directors (given before or after the insurance is effected), effect insurance for any official in respect of—
 
-  - **(a)** Liability (not being criminal liability) for any act or omission in the official's capacity as an official of the corporation; or
+  - **(a)** liability (not being criminal liability) for any act or omission in the official's capacity as an official of the corporation; or
 
-  - **(b)** Costs incurred by the official in defending or settling any proceeding relating to any such liability; or
+  - **(b)** costs incurred by the official in defending or settling any proceeding relating to any such liability; or
 
-  - **(c)** Costs incurred by the official in defending any criminal proceeding, in respect of an act or omission in the official's capacity as an official of the corporation, in which the official is acquitted.
+  - **(c)** costs incurred by the official in defending any criminal proceeding, in respect of an act or omission in the official's capacity as an official of the corporation, in which the official is acquitted.
 
 - **(2)** Subsection (1) does not authorise the Board to effect insurance for any director of the Board.
 

@@ -2,34 +2,34 @@
 
 - **(1)** Except as provided in this Act, the Board has—
 
-  - **(a)** The rights, powers, and privileges of a natural person; and
+  - **(a)** the rights, powers, and privileges of a natural person; and
 
-  - **(b)** The power to issue debentures; and
+  - **(b)** the power to issue debentures; and
 
-  - **(c)** The power to grant floating charges on the Board's undertaking or property, or any of it; and
+  - **(c)** the power to grant floating charges on the Board's undertaking or property, or any of it; and
 
-  - **(d)** The power to do any other thing it is authorised to do by—
+  - **(d)** the power to do any other thing it is authorised to do by—
 
-    - **(i)** This Act; or
+    - **(i)** this Act; or
 
-    - **(ii)** Any other enactment; or
+    - **(ii)** any other enactment; or
 
-    - **(iii)** Any rule of law.
+    - **(iii)** any rule of law.
 
-- **(2)** Paragraphs (b) to (d) of subsection (1) of this section do not affect the generality of paragraph (a) of that subsection.
+- **(2)** Paragraphs (b) to (d) of subsection (1) do not affect the generality of paragraph (a) of that subsection.
 
 - **(3)** The Board must not exercise any of its rights, powers, or privileges, except for the purpose of—
 
-  - **(a)** Achieving its object; or
+  - **(a)** achieving its object; or
 
-  - **(b)** Performing its functions; or
+  - **(b)** performing its functions; or
 
-  - **(c)** Entering into any financial transaction or financial obligation intended to—
+  - **(c)** entering into any financial transaction or financial obligation intended to—
 
-    - **(i)** Avoid or lessen any present or possible future risk to the Board's current or future income or assets; or
+    - **(i)** avoid or lessen any present or possible future risk to the Board's current or future income or assets; or
 
-    - **(ii)** Lessen any liability of the Board; or
+    - **(ii)** lessen any liability of the Board; or
 
-    - **(iii)** Avoid or lessen any possible future liability of the Board; or
+    - **(iii)** avoid or lessen any possible future liability of the Board; or
 
-    - **(iv)** Maximise the Board's current or future income (whether net or gross).
+    - **(iv)** maximise the Board's current or future income (whether net or gross).

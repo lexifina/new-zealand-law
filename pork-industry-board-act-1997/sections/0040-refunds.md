@@ -4,10 +4,10 @@
 
 - **(2)** The Board must not refund any amount to any person under this section unless—
 
-  - **(a)** The person—
+  - **(a)** the person—
 
-    - **(i)** Has not been reimbursed for the amount; or
+    - **(i)** has not been reimbursed for the amount; or
 
-    - **(ii)** Has been reimbursed for the amount but has since repaid it to the person from whom it was reimbursed; and
+    - **(ii)** has been reimbursed for the amount but has since repaid it to the person from whom it was reimbursed; and
 
-  - **(b)** The person provides to the Board such levy return or other information, verified in such manner as the Board may require, as in the Board's opinion enables the Board to determine the amount to be refunded.
+  - **(b)** the person provides to the Board such levy return or other information, verified in such manner as the Board may require, as in the Board's opinion enables the Board to determine the amount to be refunded.

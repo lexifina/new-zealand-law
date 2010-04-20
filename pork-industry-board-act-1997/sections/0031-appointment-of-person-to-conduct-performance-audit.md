@@ -6,12 +6,12 @@
 
 - **(3)** Where 1 month before the day to which the audit relates the Board—
 
-  - **(a)** Has purported to appoint a person to conduct it without—
+  - **(a)** has purported to appoint a person to conduct it without—
 
-    - **(i)** Consulting with the Minister under subsection (1); or
+    - **(i)** consulting with the Minister under subsection (1); or
 
-    - **(ii)** Obtaining the authority required under subsection (2); or
+    - **(ii)** obtaining the authority required under subsection (2); or
 
-  - **(b)** Has failed or refused to appoint a person to conduct it,—
+  - **(b)** has failed or refused to appoint a person to conduct it,—
 
   the audit must be conducted by a person appointed by the Minister after consultation with the Board.
