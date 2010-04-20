@@ -52,10 +52,10 @@
 
 ### Part 5: Administration
 
-> This heading was inserted, as from 1 July 1991, by section 13 Weights and Measures Amendment Act 1991 (1991 No 9).
+> Heading: inserted, on 1 July 1991, by section 13 of the Weights and Measures Amendment Act 1991 (1991 No 9).
 
 
-*Appointment and powers of inspectors*
+*Appointment and powers of Inspectors*
 
 - [Section 25: Chief Inspector and Deputy Chief Inspector of Weights and Measures](sections/0025-chief-inspector-and-deputy-chief-inspector-of-weights-and-measures.md) *(repealed)*
 - [Section 26: Inspectors of Weights and Measures](sections/0026-inspectors-of-weights-and-measures.md)

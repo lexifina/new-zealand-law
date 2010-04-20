@@ -1,16 +1,22 @@
 # Schedule 2: Standards of weights and measures
 
-*Made under Section 5*
+*Made under s 5*
 
-| 100 metres | 3 metres | 100 millimetres |
+### Measures of length
+
+| 100 metres | 3 metres | 200 millimetres |
 | --- | --- | --- |
-| 50 metres | 2 metres | 50 millimetres |
-| 20 metres | 1 metre | 20 millimetres |
-| 10 metres | 500 millimetres | 10 millimetres |
-| 5 metres | 300 millimetres |  |
+| 50 metres | 2 metres | 100 millimetres |
+| 20 metres | 1 metre | 50 millimetres |
+| 10 metres | 500 millimetres | 20 millimetres |
+| 5 metres | 300 millimetres | 10 millimetres |
+
+### Measures of area
 
 | Measures of or any multiple of 1 square decimetre. |
 | --- |
+
+### Measures of volume
 
 | Any multiple of 10 litres above 50 litres. |  |  |
 | --- | --- | --- |
@@ -23,7 +29,9 @@
 | 600 millilitres, 300 millilitres, and 150 millilitres only for use for testing milk and cream bottles. |  |  |
 | Measures of any multiple of 1 cubic decimetre in cubic form. |  |  |
 
-| 1000 kilograms | 500 grams | 500 milligrams |
+### Measures of weight
+
+| 1 000 kilograms | 500 grams | 500 milligrams |
 | --- | --- | --- |
 | 500 kilograms | 200 grams | 400 milligrams |
 | 200 kilograms | 100 grams | 300 milligrams |

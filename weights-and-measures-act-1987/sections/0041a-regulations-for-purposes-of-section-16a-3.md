@@ -34,4 +34,4 @@
 
 ## History
 
-- Section 41A was inserted, as from 15 November 2000, by section 9(1) Weights and Measures Amendment Act 2000 (2000 No 86).
+- Section 41A: inserted, on 15 November 2000, by section 10 of the Weights and Measures Amendment Act 2000 (2000 No 86).

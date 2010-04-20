@@ -4,9 +4,9 @@
 
 - **(2)** Every certificate of accuracy shall be in the prescribed form, and shall state, in relation to the weight, measure, or weighing or measuring instrument in respect of which the certificate is issued,—
 
-  - **(a)** That it has been examined and tested by an accredited person or an Inspector; and
+  - **(a)** that it has been examined and tested by an accredited person or an Inspector; and
 
-  - **(b)** That it complies with such requirements as are prescribed for the purpose by regulations made under this Act.
+  - **(b)** that it complies with such requirements as are prescribed for the purpose by regulations made under this Act.
 
 - **(3)** Different forms of certificates of accuracy may be prescribed for different purposes, including certificates in the form of labels to be attached to weights, measures, or weighing or measuring instruments.
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 22A was inserted, as from 1 July 1991, by section 6 Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 22A: inserted, on 1 July 1991, by section 6 of the Weights and Measures Amendment Act 1991 (1991 No 9).

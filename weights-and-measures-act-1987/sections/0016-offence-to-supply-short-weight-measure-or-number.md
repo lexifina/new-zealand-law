@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 16 was substituted, as from 14 November 2001, by section 7 Weights and Measures Amendment Act 2000 (2000 No 86).
+- Section 16: substituted, on 14 November 2001, by section 7 of the Weights and Measures Amendment Act 2000 (2000 No 86).

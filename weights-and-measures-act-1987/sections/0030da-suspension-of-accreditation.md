@@ -18,7 +18,7 @@
 
   - **(c)** has been convicted of an offence against section 32(fa).
 
-- **(3)** The Secretary may make a suspension under subsection (1) or subsection (2) for a period of no more than 28 days.
+- **(3)** The Secretary may make a suspension under subsection (1) or subsection (2) for a period of no more than 28 days.
 
 - **(4)** The Secretary may at any time, of his or her own motion, revoke a suspension made under subsection (1) or subsection (2).
 
@@ -46,4 +46,4 @@
 
 ## History
 
-- Sections 30DA and 30DB were inserted, as from 15 December 2005, by section 7 Weights and Measures Amendment Act 2005 (2005 No 118).
+- Section 30DA: inserted, on 15 December 2005, by section 7 of the Weights and Measures Amendment Act 2005 (2005 No 118).

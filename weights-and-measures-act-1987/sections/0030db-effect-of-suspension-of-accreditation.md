@@ -12,4 +12,4 @@
 
 ## History
 
-- Sections 30DA and 30DB were inserted, as from 15 December 2005, by section 7 Weights and Measures Amendment Act 2005 (2005 No 118).
+- Section 30DB: inserted, on 15 December 2005, by section 7 of the Weights and Measures Amendment Act 2005 (2005 No 118).
