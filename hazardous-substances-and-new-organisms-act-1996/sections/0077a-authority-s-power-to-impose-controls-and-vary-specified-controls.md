@@ -28,8 +28,8 @@
 
   - **(c)** the proposed control is more likely to achieve its purpose.
 
-- **(5)** In this section, other specified controls means controls imposed by or under any other section of this Act, and includes controls imposed by regulations made under this Act.
+- **(5)** In this section, **other specified controls** means controls imposed by or under any other section of this Act, and includes controls imposed by regulations made under this Act.
 
 ## History
 
-- Section 77A was inserted, as from 24 March 2004, by section 5 Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Section 77A: inserted, on 24 March 2004, by section 5 of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).

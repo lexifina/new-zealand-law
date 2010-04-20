@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 98A was inserted, as from 30 October 2003, by section 47 Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 98A: inserted, on 30 October 2003, by section 47 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

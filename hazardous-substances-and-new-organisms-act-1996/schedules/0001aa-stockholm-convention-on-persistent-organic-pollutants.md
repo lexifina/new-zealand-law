@@ -2,25 +2,67 @@
 
 *Made under s 2(1)*
 
-PreambleThe Parties to this Convention,*Recognizing* that persistent organic pollutants possess toxic properties, resist degradation, bioaccumulate and are transported, through air, water and migratory species, across international boundaries and deposited far from their place of release, where they accumulate in terrestrial and aquatic ecosystems,*Aware of* the health concerns, especially in developing countries, resulting from local exposure to persistent organic pollutants, in particular impacts upon women and, through them, upon future generations,*Acknowledging* that the Arctic ecosystems and indigenous communities are particularly at risk because of the biomagnification of persistent organic pollutants and that contamination of their traditional foods is a public health issue,*Conscious of* the need for global action on persistent organic pollutants,*Mindful* of decision 19/13 C of 7 February 1997 of the Governing Council of the United Nations Environment Programme to initiate international action to protect human health and the environment through measures which will reduce and/or eliminate emissions and discharges of persistent organic pollutants,*Recalling* the pertinent provisions of the relevant international environmental conventions, especially the Rotterdam Convention on the Prior Informed Consent Procedure for Certain Hazardous Chemicals and Pesticides in International Trade, and the Basel Convention on the Control of Transboundary Movements of Hazardous Wastes and their Disposal including the regional agreements developed within the framework of its Article 11,*Recalling also* the pertinent provisions of the Rio Declaration on Environment and Development and Agenda 21,*Acknowledging* that precaution underlies the concerns of all the Parties and is embedded within this Convention,*Recognizing* that this Convention and other international agreements in the field of trade and the environment are mutually supportive,*Reaffirming* that States have, in accordance with the Charter of the United Nations and the principles of international law, the sovereign right to exploit their own resources pursuant to their own environmental and developmental policies, and the responsibility to ensure that activities within their jurisdiction or control do not cause damage to the environment of other States or of areas beyond the limits of national jurisdiction,*Taking into account* the circumstances and particular requirements of developing countries, in particular the least developed among them, and countries with economies in transition, especially the need to strengthen their national capabilities for the management of chemicals, including through the transfer of technology, the provision of financial and technical assistance and the promotion of cooperation among the Parties,*Taking full account of* the Programme of Action for the Sustainable Development of Small Island Developing States, adopted in Barbados on 6 May 1994,*Noting* the respective capabilities of developed and developing countries, as well as the common but differentiated responsibilities of States as set forth in Principle 7 of the Rio Declaration on Environment and Development,*Recognizing* the important contribution that the private sector and non-governmental organizations can make to achieving the reduction and/or elimination of emissions and discharges of persistent organic pollutants,*Underlining* the importance of manufacturers of persistent organic pollutants taking responsibility for reducing adverse effects caused by their products and for providing information to users, Governments and the public on the hazardous properties of those chemicals,*Conscious of* the need to take measures to prevent adverse effects caused by persistent organic pollutants at all stages of their life cycle,*Reaffirming* Principle 16 of the Rio Declaration on Environment and Development which states that national authorities should endeavour to promote the internalization of environmental costs and the use of economic instruments, taking into account the approach that the polluter should, in principle, bear the cost of pollution, with due regard to the public interest and without distorting international trade and investment,*Encouraging* Parties not having regulatory and assessment schemes for pesticides and industrial chemicals to develop such schemes,*Recognizing* the importance of developing and using environmentally sound alternative processes and chemicals,*Determined* to protect human health and the environment from the harmful impacts of persistent organic pollutants,*Have agreed as follows:*
+The Parties to this Convention,
 
-## Article 1: Objective
+*Recognizing* that persistent organic pollutants possess toxic properties, resist degradation, bioaccumulate and are transported, through air, water and migratory species, across international boundaries and deposited far from their place of release, where they accumulate in terrestrial and aquatic ecosystems,
+
+*Aware of* the health concerns, especially in developing countries, resulting from local exposure to persistent organic pollutants, in particular impacts upon women and, through them, upon future generations,
+
+*Acknowledging* that the Arctic ecosystems and indigenous communities are particularly at risk because of the biomagnification of persistent organic pollutants and that contamination of their traditional foods is a public health issue,
+
+*Conscious of* the need for global action on persistent organic pollutants,
+
+*Mindful* of decision 19/13 C of 7 February 1997 of the Governing Council of the United Nations Environment Programme to initiate international action to protect human health and the environment through measures which will reduce and/or eliminate emissions and discharges of persistent organic pollutants,
+
+*Recalling* the pertinent provisions of the relevant international environmental conventions, especially the Rotterdam Convention on the Prior Informed Consent Procedure for Certain Hazardous Chemicals and Pesticides in International Trade, and the Basel Convention on the Control of Transboundary Movements of Hazardous Wastes and their Disposal including the regional agreements developed within the framework of its Article 11,
+
+*Recalling also* the pertinent provisions of the Rio Declaration on Environment and Development and Agenda 21,
+
+*Acknowledging* that precaution underlies the concerns of all the Parties and is embedded within this Convention,
+
+*Recognizing* that this Convention and other international agreements in the field of trade and the environment are mutually supportive,
+
+*Reaffirming* that States have, in accordance with the Charter of the United Nations and the principles of international law, the sovereign right to exploit their own resources pursuant to their own environmental and developmental policies, and the responsibility to ensure that activities within their jurisdiction or control do not cause damage to the environment of other States or of areas beyond the limits of national jurisdiction,
+
+*Taking into account* the circumstances and particular requirements of developing countries, in particular the least developed among them, and countries with economies in transition, especially the need to strengthen their national capabilities for the management of chemicals, including through the transfer of technology, the provision of financial and technical assistance and the promotion of cooperation among the Parties,
+
+*Taking full account of* the Programme of Action for the Sustainable Development of Small Island Developing States, adopted in Barbados on 6 May 1994,
+
+*Noting* the respective capabilities of developed and developing countries, as well as the common but differentiated responsibilities of States as set forth in Principle 7 of the Rio Declaration on Environment and Development,
+
+*Recognizing* the important contribution that the private sector and non-governmental organizations can make to achieving the reduction and/or elimination of emissions and discharges of persistent organic pollutants,
+
+*Underlining* the importance of manufacturers of persistent organic pollutants taking responsibility for reducing adverse effects caused by their products and for providing information to users, Governments and the public on the hazardous properties of those chemicals,
+
+*Conscious of* the need to take measures to prevent adverse effects caused by persistent organic pollutants at all stages of their life cycle,
+
+*Reaffirming* Principle 16 of the Rio Declaration on Environment and Development which states that national authorities should endeavour to promote the internalization of environmental costs and the use of economic instruments, taking into account the approach that the polluter should, in principle, bear the cost of pollution, with due regard to the public interest and without distorting international trade and investment,
+
+*Encouraging* Parties not having regulatory and assessment schemes for pesticides and industrial chemicals to develop such schemes,
+
+*Recognizing* the importance of developing and using environmentally sound alternative processes and chemicals,
+
+*Determined* to protect human health and the environment from the harmful impacts of persistent organic pollutants,
+
+*Have agreed as follows:*
+
+### Article 1: Objective
 
 Mindful of the precautionary approach as set forth in Principle 15 of the Rio Declaration on Environment and Development, the objective of this Convention is to protect human health and the environment from persistent organic pollutants.
 
-## Article 2: Definitions
+### Article 2: Definitions
 
 For the purposes of this Convention:
 
-- **(a)** **Party** means a State or regional economic integration organization that has consented to be bound by this Convention and for which the Convention is in force;
+- **(a)** Party means a State or regional economic integration organization that has consented to be bound by this Convention and for which the Convention is in force;
 
-- **(b)** **Regional economic integration organization** means an organization constituted by sovereign States of a given region to which its member States have transferred competence in respect of matters governed by this Convention and which has been duly authorized, in accordance with its internal procedures, to sign, ratify, accept, approve or accede to this Convention;
+- **(b)** Regional economic integration organization means an organization constituted by sovereign States of a given region to which its member States have transferred competence in respect of matters governed by this Convention and which has been duly authorized, in accordance with its internal procedures, to sign, ratify, accept, approve or accede to this Convention;
 
-- **(c)** **Parties present and voting** means Parties present and casting an affirmative or negative vote.
+- **(c)** Parties present and voting means Parties present and casting an affirmative or negative vote.
 
-## Article 3: Measures to reduce or eliminate releases from intentional production and use
+### Article 3: Measures to reduce or eliminate releases from intentional production and use
 
-- **(1)** Each Party shall:
+- **(1.)** Each Party shall:
 
   - **(a)** Prohibit and/or take the legal and administrative measures necessary to eliminate:
 
@@ -30,7 +72,7 @@ For the purposes of this Convention:
 
   - **(b)** Restrict its production and use of the chemicals listed in Annex B in accordance with the provisions of that Annex.
 
-- **(2)** Each Party shall take measures to ensure:
+- **(2.)** Each Party shall take measures to ensure:
 
   - **(a)** That a chemical listed in Annex A or Annex B is imported only:
 
@@ -58,7 +100,7 @@ For the purposes of this Convention:
 
   - **(c)** That a chemical listed in Annex A, for which production and use specific exemptions are no longer in effect for any Party, is not exported from it except for the purpose of environmentally sound disposal as set forth in paragraph 1(d) of Article 6;
 
-  - **(d)** For the purposes of this paragraph, the term *State not Party to this Convention* shall include, with respect to a particular chemical, a State or regional economic integration organization that has not agreed to be bound by the Convention with respect to that chemical.
+  - **(d)** For the purposes of this paragraph, the term State not Party to this Convention shall include, with respect to a particular chemical, a State or regional economic integration organization that has not agreed to be bound by the Convention with respect to that chemical.
 
 - **(3.)** Each Party that has one or more regulatory and assessment schemes for new pesticides or new industrial chemicals shall take measures to regulate with the aim of preventing the production and use of new pesticides or new industrial chemicals which, taking into consideration the criteria in paragraph 1 of Annex D, exhibit the characteristics of persistent organic pollutants.
 
@@ -69,7 +111,7 @@ For the purposes of this Convention:
 - **(6.)** Any Party that has a specific exemption in accordance with Annex A or a specific exemption or an acceptable purpose in accordance with Annex B shall take appropriate measures to ensure that any production or use under such exemption or purpose is carried out in a manner that prevents or minimizes human exposure and release into the environment.
   For exempted uses or acceptable purposes that involve intentional release into the environment under conditions of normal use, such release shall be to the minimum extent necessary, taking into account any applicable standards and guidelines.
 
-## Article 4: Register of specific exemptions
+### Article 4: Register of specific exemptions
 
 - **(1.)** A Register is hereby established for the purpose of identifying the Parties that have specific exemptions listed in Annex A or Annex B. It shall not identify Parties that make use of the provisions in Annex A or Annex B that may be exercised by all Parties.
   The Register shall be maintained by the Secretariat and shall be available to the public.
@@ -101,7 +143,7 @@ For the purposes of this Convention:
 
 - **(9.)** When there are no longer any Parties registered for a particular type of specific exemption, no new registrations may be made with respect to it.
 
-## Article 5: Measures to reduce or eliminate releases from unintentional production
+### Article 5: Measures to reduce or eliminate releases from unintentional production
 
 Each Party shall at a minimum take the following measures to reduce the total releases derived from anthropogenic sources of each of the chemicals listed in Annex C, with the goal of their continuing minimization and, where feasible, ultimate elimination:
 
@@ -138,18 +180,18 @@ Each Party shall at a minimum take the following measures to reduce the total re
 
 - **(f)** For the purposes of this paragraph and Annex C:
 
-  - **(i)** **Best available techniques** means the most effective and advanced stage in the development of activities and their methods of operation which indicate the practical suitability of particular techniques for providing in principle the basis for release limitations designed to prevent and, where that is not practicable, generally to reduce releases of chemicals listed in Part I of Annex C and their impact on the environment as a whole.
+  - **(i)** Best available techniques means the most effective and advanced stage in the development of activities and their methods of operation which indicate the practical suitability of particular techniques for providing in principle the basis for release limitations designed to prevent and, where that is not practicable, generally to reduce releases of chemicals listed in Part I of Annex C and their impact on the environment as a whole.
     In this regard:
 
-  - **(ii)** **Techniques** includes both the technology used and the way in which the installation is designed, built, maintained, operated and decommissioned;
+  - **(ii)** Techniques includes both the technology used and the way in which the installation is designed, built, maintained, operated and decommissioned;
 
-  - **(iii)** **Available** techniques means those techniques that are accessible to the operator and that are developed on a scale that allows implementation in the relevant industrial sector, under economically and technically viable conditions, taking into consideration the costs and advantages; and
+  - **(iii)** Available techniques means those techniques that are accessible to the operator and that are developed on a scale that allows implementation in the relevant industrial sector, under economically and technically viable conditions, taking into consideration the costs and advantages; and
 
-  - **(iv)** **Best** means most effective in achieving a high general level of protection of the environment as a whole;
+  - **(iv)** Best means most effective in achieving a high general level of protection of the environment as a whole;
 
-  - **(v)** **Best environmental practices** means the application of the most appropriate combination of environmental control measures and strategies;
+  - **(v)** Best environmental practices means the application of the most appropriate combination of environmental control measures and strategies;
 
-  - **(vi)** **New source** means any source of which the construction or substantial modification is commenced at least one year after the date of:
+  - **(vi)** New source means any source of which the construction or substantial modification is commenced at least one year after the date of:
 
     - **(a.)** Entry into force of this Convention for the Party concerned; or
 
@@ -157,7 +199,7 @@ Each Party shall at a minimum take the following measures to reduce the total re
 
 - **(g)** Release limit values or performance standards may be used by a Party to fulfill its commitments for best available techniques under this paragraph.
 
-## Article 6: Measures to reduce or eliminate releases from stockpiles and wastes
+### Article 6: Measures to reduce or eliminate releases from stockpiles and wastes
 
 - **(1.)** In order to ensure that stockpiles consisting of or containing chemicals listed either in Annex A or Annex B and wastes, including products and articles upon becoming wastes, consisting of, containing or contaminated with a chemical listed in Annex A, B or C, are managed in a manner protective of human health and the environment, each Party shall:
 
@@ -184,15 +226,15 @@ Each Party shall at a minimum take the following measures to reduce the total re
 
   - **(e)** Endeavour to develop appropriate strategies for identifying sites contaminated by chemicals listed in Annex A, B or C; if remediation of those sites is undertaken it shall be performed in an environmentally sound manner.
 
-- **(2.)** The Conference of the Parties shall cooperate closely with the appropriate bodies of the Basel Convention on the Control of Transboundary Movements of Hazardous Wastes and their Disposal to, inter alia:
+- **(2.)** The Conference of the Parties shall cooperate closely with the appropriate bodies of the Basel Convention on the Control of Transboundary Movements of Hazardous Wastes and their Disposal to, *inter alia*:
 
   - **(a)** Establish levels of destruction and irreversible transformation necessary to ensure that the characteristics of persistent organic pollutants as specified in paragraph 1 of Annex D are not exhibited;
 
   - **(b)** Determine what they consider to be the methods that constitute environmentally sound disposal referred to above; and
 
-  - **(c)** Work to establish, as appropriate, the concentration levels of the chemicals listed in Annexes A, B and C in order to define the low persistent organic pollutant content referred to in paragraph 1(d)(ii) .
+  - **(c)** Work to establish, as appropriate, the concentration levels of the chemicals listed in Annexes A, B and C in order to define the low persistent organic pollutant content referred to in paragraph 1(d)(ii).
 
-## Article 7: Implementation plans
+### Article 7: Implementation plans
 
 - **(1.)** Each Party shall:
 
@@ -206,7 +248,7 @@ Each Party shall at a minimum take the following measures to reduce the total re
 
 - **(3.)** The Parties shall endeavour to utilize and, where necessary, establish the means to integrate national implementation plans for persistent organic pollutants in their sustainable development strategies where appropriate.
 
-## Article 8: Listing of chemicals in Annexes A, B and C
+### Article 8: Listing of chemicals in Annexes A, B and C
 
 - **(1.)** A Party may submit a proposal to the Secretariat for listing a chemical in Annexes A, B and/or C. The proposal shall contain the information specified in Annex D. In developing a proposal, a Party may be assisted by other Parties and/or by the Secretariat.
 
@@ -235,7 +277,7 @@ Each Party shall at a minimum take the following measures to reduce the total re
 
   - **(b)** That the proposal should not proceed, it shall, through the Secretariat, make the risk profile available to all Parties and observers and set the proposal aside.
 
-- **(8.)** For any proposal set aside pursuant to paragraph 7 (b), a Party may request the Conference of the Parties to consider instructing the Committee to invite additional information from the proposing Party and other Parties during a period not to exceed one year.
+- **(8.)** For any proposal set aside pursuant to paragraph 7(b), a Party may request the Conference of the Parties to consider instructing the Committee to invite additional information from the proposing Party and other Parties during a period not to exceed one year.
   After that period and on the basis of any information received, the Committee shall reconsider the proposal pursuant to paragraph 6 with a priority to be decided by the Conference of the Parties.
   If, following this procedure, the Committee again sets the proposal aside, the Party may challenge the decision of the Committee and the Conference of the Parties shall consider the matter at its next session.
   The Conference of the Parties may decide, based on the risk profile prepared in accordance with Annex E and taking into account the evaluation of the Committee and any additional information provided by any Party or observer, that the proposal should proceed.
@@ -243,7 +285,7 @@ Each Party shall at a minimum take the following measures to reduce the total re
 
 - **(9.)** The Committee shall, based on the risk profile referred to in paragraph 6 and the risk management evaluation referred to in paragraph 7(a) or paragraph 8, recommend whether the chemical should be considered by the Conference of the Parties for listing in Annexes A, B and/or C. The Conference of the Parties, taking due account of the recommendations of the Committee, including any scientific uncertainty, shall decide, in a precautionary manner, whether to list the chemical, and specify its related control measures, in Annexes A, B and/or C.
 
-## Article 9: Information exchange
+### Article 9: Information exchange
 
 - **(1.)** Each Party shall facilitate or undertake the exchange of information relevant to:
 
@@ -255,12 +297,12 @@ Each Party shall at a minimum take the following measures to reduce the total re
 
 - **(3.)** Each Party shall designate a national focal point for the exchange of such information.
 
-- **(4.)** The Secretariat shall serve as a clearing-house mechanism for information on persistent organic pollutants, including information provided by Parties, intergovernmental organizations and nongovernmental organizations.
+- **(4.)** The Secretariat shall serve as a clearing-house mechanism for information on persistent organic pollutants, including information provided by Parties, intergovernmental organizations and non-governmental organizations.
 
 - **(5.)** For the purposes of this Convention, information on health and safety of humans and the environment shall not be regarded as confidential.
   Parties that exchange other information pursuant to this Convention shall protect any confidential information as mutually agreed.
 
-## Article 10: Public information, awareness and education
+### Article 10: Public information, awareness and education
 
 - **(1.)** Each Party shall, within its capabilities, promote and facilitate:
 
@@ -286,9 +328,9 @@ Each Party shall at a minimum take the following measures to reduce the total re
 
 - **(5.)** Each Party shall give sympathetic consideration to developing mechanisms, such as pollutant release and transfer registers, for the collection and dissemination of information on estimates of the annual quantities of the chemicals listed in Annex A, B or C that are released or disposed of.
 
-## Article 11: Research, development and monitoring
+### Article 11: Research, development and monitoring
 
-- **(.1)** The Parties shall, within their capabilities, at the national and international levels, encourage and/or undertake appropriate research, development, monitoring and cooperation pertaining to persistent organic pollutants and, where relevant, to their alternatives and to candidate persistent organic pollutants, including on their:
+- **(1.)** The Parties shall, within their capabilities, at the national and international levels, encourage and/or undertake appropriate research, development, monitoring and cooperation pertaining to persistent organic pollutants and, where relevant, to their alternatives and to candidate persistent organic pollutants, including on their:
 
   - **(a)** Sources and releases into the environment;
 
@@ -318,7 +360,7 @@ Each Party shall at a minimum take the following measures to reduce the total re
 
   - **(f)** Encourage and/or undertake cooperation with regard to storage and maintenance of information generated from research, development and monitoring.
 
-## Article 12: Technical assistance
+### Article 12: Technical assistance
 
 - **(1.)** The Parties recognize that rendering of timely and appropriate technical assistance in response to requests from developing country Parties and Parties with economies in transition is essential to the successful implementation of this Convention.
 
@@ -333,7 +375,7 @@ Each Party shall at a minimum take the following measures to reduce the total re
 
 - **(5.)** The Parties shall, in the context of this Article, take full account of the specific needs and special situation of least developed countries and small island developing states in their actions with regard to technical assistance.
 
-## Article 13: Financial resources and mechanisms
+### Article 13: Financial resources and mechanisms
 
 - **(1.)** Each Party undertakes to provide, within its capabilities, financial support and incentives in respect of those national activities that are intended to achieve the objective of this Convention in accordance with its national plans, priorities and programmes.
 
@@ -356,7 +398,7 @@ Each Party shall at a minimum take the following measures to reduce the total re
   Contributions to the mechanism shall be additional to other financial transfers to developing country Parties and Parties with economies in transition as reflected in, and in accordance with, paragraph 2.
 
 - **(7.)** Pursuant to the objectives of this Convention and paragraph 6, the Conference of the Parties shall at its first meeting adopt appropriate guidance to be provided to the mechanism and shall agree with the entity or entities participating in the financial mechanism upon arrangements to give effect thereto.
-  The guidance shall address, inter alia:
+  The guidance shall address, *inter alia*:
 
   - **(a)** The determination of the policy, strategy and programme priorities, as well as clear and detailed criteria and guidelines regarding eligibility for access to and utilization of financial resources including monitoring and evaluation on a regular basis of such utilization;
 
@@ -371,12 +413,12 @@ Each Party shall at a minimum take the following measures to reduce the total re
 - **(8.)** The Conference of the Parties shall review, not later than its second meeting and thereafter on a regular basis, the effectiveness of the mechanism established under this Article, its ability to address the changing needs of the developing country Parties and Parties with economies in transition, the criteria and guidance referred to in paragraph 7, the level of funding as well as the effectiveness of the performance of the institutional entities entrusted to operate the financial mechanism.
   It shall, based on such review, take appropriate action, if necessary, to improve the effectiveness of the mechanism, including by means of recommendations and guidance on measures to ensure adequate and sustainable funding to meet the needs of the Parties.
 
-## Article 14: Interim financial arrangements
+### Article 14: Interim financial arrangements
 
 The institutional structure of the Global Environment Facility, operated in accordance with the Instrument for the Establishment of the Restructured Global Environment Facility, shall, on an interim basis, be the principal entity entrusted with the operations of the financial mechanism referred to in Article 13, for the period between the date of entry into force of this Convention and the first meeting of the Conference of the Parties, or until such time as the Conference of the Parties decides which institutional structure will be designated in accordance with Article 13.
 The institutional structure of the Global Environment Facility should fulfill this function through operational measures related specifically to persistent organic pollutants taking into account that new arrangements for this area may be needed.
 
-## Article 15: Reporting
+### Article 15: Reporting
 
 - **(1.)** Each Party shall report to the Conference of the Parties on the measures it has taken to implement the provisions of this Convention and on the effectiveness of such measures in meeting the objectives of the Convention.
 
@@ -388,7 +430,7 @@ The institutional structure of the Global Environment Facility should fulfill th
 
 - **(3.)** Such reporting shall be at periodic intervals and in a format to be decided by the Conference of the Parties at its first meeting.
 
-## Article 16: Effectiveness evaluation.
+### Article 16: Effectiveness evaluation.
 
 - **(1.)** Commencing four years after the date of entry into force of this Convention, and periodically thereafter at intervals to be decided by the Conference of the Parties, the Conference shall evaluate the effectiveness of this Convention.
 
@@ -409,11 +451,11 @@ The institutional structure of the Global Environment Facility should fulfill th
 
   - **(c)** Non-compliance information provided pursuant to the procedures established under Article 17.
 
-## Article 17: Non-compliance
+### Article 17: Non-compliance
 
 The Conference of the Parties shall, as soon as practicable, develop and approve procedures and institutional mechanisms for determining non-compliance with the provisions of this Convention and for the treatment of Parties found to be in non-compliance.
 
-## Article 18: Settlement of disputes
+### Article 18: Settlement of disputes
 
 - **(1.)** Parties shall settle any dispute between them concerning the interpretation or application of this Convention through negotiation or other peaceful means of their own choice.
 
@@ -423,7 +465,7 @@ The Conference of the Parties shall, as soon as practicable, develop and approve
 
   - **(b)** Submission of the dispute to the International Court of Justice.
 
-- **(3.)** A Party that is a regional economic integration organization may make a declaration with like effect in relation to arbitration in accordance with the procedure referred to in paragraph 2 (a).
+- **(3.)** A Party that is a regional economic integration organization may make a declaration with like effect in relation to arbitration in accordance with the procedure referred to in paragraph 2(a).
 
 - **(4.)** A declaration made pursuant to paragraph 2 or paragraph 3 shall remain in force until it expires in accordance with its terms or until three months after written notice of its revocation has been deposited with the depositary.
 
@@ -433,7 +475,7 @@ The Conference of the Parties shall, as soon as practicable, develop and approve
   The conciliation commission shall render a report with recommendations.
   Additional procedures relating to the conciliation commission shall be included in an annex to be adopted by the Conference of the Parties no later than at its second meeting.
 
-## Article 19: Conference of the Parties
+### Article 19: Conference of the Parties
 
 - **(1.)** A Conference of the Parties is hereby established.
 
@@ -469,12 +511,11 @@ The Conference of the Parties shall, as soon as practicable, develop and approve
 
 - **(7.)** The Conference of the Parties shall, at its third meeting, evaluate the continued need for the procedure contained in paragraph 2(b) of Article 3, including consideration of its effectiveness.
 
-- **(8.)** The United Nations, its specialized agencies and the International Atomic Energy Agency, as well as any State not Party to this Convention, may be represented at meetings of the Conference of the.
-  Parties as observers.
+- **(8.)** The United Nations, its specialized agencies and the International Atomic Energy Agency, as well as any State not Party to this Convention, may be represented at meetings of the Conference of the Parties as observers.
   Any body or agency, whether national or international, governmental or non-governmental, qualified in matters covered by the Convention, and which has informed the Secretariat of its wish to be represented at a meeting of the Conference of the Parties as an observer may be admitted unless at least one third of the Parties present object.
   The admission and participation of observers shall be subject to the rules of procedure adopted by the Conference of the Parties.
 
-## Article 20: Secretariat
+### Article 20: Secretariat
 
 - **(1.)** A Secretariat is hereby established.
 
@@ -492,9 +533,9 @@ The Conference of the Parties shall, as soon as practicable, develop and approve
 
   - **(f)** To perform the other secretariat functions specified in this Convention and such other functions as may be determined by the Conference of the Parties.
 
-- **(3.)** The secretariat functions for this Convention shall be performed by the Executive Director of the United Nations Environment Programme, unless the Conference of the Parties decides, by a threefourths majority of the Parties present and voting, to entrust the secretariat functions to one or more other international organizations.
+- **(3.)** The secretariat functions for this Convention shall be performed by the Executive Director of the United Nations Environment Programme, unless the Conference of the Parties decides, by a three-fourths majority of the Parties present and voting, to entrust the secretariat functions to one or more other international organizations.
 
-## Article 21: Amendments to the Convention
+### Article 21: Amendments to the Convention
 
 - **(1.)** Amendments to this Convention may be proposed by any Party.
 
@@ -508,10 +549,10 @@ The Conference of the Parties shall, as soon as practicable, develop and approve
 - **(4.)** The amendment shall be communicated by the depositary to all Parties for ratification, acceptance or approval.
 
 - **(5.)** Ratification, acceptance or approval of an amendment shall be notified to the depositary in writing.
-  An amendment adopted in accordance with paragraph 3 shall enter into force for the Parties having accepted it on the ninetieth day after the date of deposit of instruments of ratification, acceptance or approval by at least threefourths of the Parties.
+  An amendment adopted in accordance with paragraph 3 shall enter into force for the Parties having accepted it on the ninetieth day after the date of deposit of instruments of ratification, acceptance or approval by at least three-fourths of the Parties.
   Thereafter, the amendment shall enter into force for any other Party on the ninetieth day after the date on which that Party deposits its instrument of ratification, acceptance or approval of the amendment.
 
-## Article 22: Adoption and amendment of annexes
+### Article 22: Adoption and amendment of annexes
 
 - **(1.)** Annexes to this Convention shall form an integral part thereof and, unless expressly provided otherwise, a reference to this Convention constitutes at the same time a reference to any annexes thereto.
 
@@ -540,18 +581,18 @@ The Conference of the Parties shall, as soon as practicable, develop and approve
 
 - **(6.)** If an additional annex or an amendment to an annex is related to an amendment to this Convention, the additional annex or amendment shall not enter into force until such time as the amendment to the Convention enters into force.
 
-## Article 23: Right to vote
+### Article 23: Right to vote
 
 - **(1.)** Each Party to this Convention shall have one vote, except as provided for in paragraph 2.
 
 - **(2.)** A regional economic integration organization, on matters within its competence, shall exercise its right to vote with a number of votes equal to the number of its member States that are Parties to this Convention.
   Such an organization shall not exercise its right to vote if any of its member States exercises its right to vote, and vice versa.
 
-## Article 24: Signature
+### Article 24: Signature
 
-This Convention shall be open for signature at Stockholm by all States and regional economic integration organizations on 23 May 2001, and at the United Nations Headquarters in New York from 24 May 2001 to 22 May 2002.
+This Convention shall be open for signature at Stockholm by all States and regional economic integration organizations on 23 May 2001, and at the United Nations Headquarters in New York from 24 May 2001 to 22 May 2002.
 
-## Article 25: Ratification, acceptance, approval or accession
+### Article 25: Ratification, acceptance, approval or accession
 
 - **(1.)** This Convention shall be subject to ratification, acceptance or approval by States and by regional economic integration organizations.
   It shall be open for accession by States and by regional economic integration organizations from the day after the date on which the Convention is closed for signature.
@@ -566,7 +607,7 @@ This Convention shall be open for signature at Stockholm by all States and regio
 
 - **(4.)** In its instrument of ratification, acceptance, approval or accession, any Party may declare that, with respect to it, any amendment to Annex A, B or C shall enter into force only upon the deposit of its instrument of ratification, acceptance, approval or accession with respect thereto.
 
-## Article 26: Entry into force
+### Article 26: Entry into force
 
 - **(1.)** This Convention shall enter into force on the ninetieth day after the date of deposit of the fiftieth instrument of ratification, acceptance, approval or accession.
 
@@ -574,21 +615,21 @@ This Convention shall be open for signature at Stockholm by all States and regio
 
 - **(3.)** For the purpose of paragraphs 1 and 2, any instrument deposited by a regional economic integration organization shall not be counted as additional to those deposited by member States of that organization.
 
-## Article 27: Reservations
+### Article 27: Reservations
 
 No reservations may be made to this Convention.
 
-## Article 28: Withdrawal
+### Article 28: Withdrawal
 
 - **(1.)** At any time after three years from the date on which this Convention has entered into force for a Party, that Party may withdraw from the Convention by giving written notification to the depositary.
 
 - **(2.)** Any such withdrawal shall take effect upon the expiry of one year from the date of receipt by the depositary of the notification of withdrawal, or on such later date as may be specified in the notification of withdrawal.
 
-## Article 29: Depositary
+### Article 29: Depositary
 
 The Secretary-General of the United Nations shall be the depositary of this Convention.
 
-## Article 30: Authentic texts
+### Article 30: Authentic texts
 
 The original of this Convention, of which the Arabic, Chinese, English, French, Russian and Spanish texts are equally authentic, shall be deposited with the Secretary-General of the United Nations.
 
@@ -596,42 +637,32 @@ IN WITNESS WHEREOF the undersigned, being duly authorized to that effect, have s
 
 Done at Stockholm on this twenty-second day of May, two thousand and one.
 
-### A: ELIMINATION
+### A: Elimination
 
-### 1
+### Part I
 
 | Chemical | Activity | Specific exemption |
 | --- | --- | --- |
-| Aldrin* CAS No: 309-00-2 | Production | None |
-| Use | Local ectoparasiticide Insecticide |  |
-| Chlordane* CAS No: 57-74-9 | Production | As allowed for the Parties listed in the Register |
-|  | Use | Local ectoparasiticide Insecticide |
-|  |  | Termiticide |
-|  |  | Termiticide in buildings and dams |
-|  |  | Termiticide in roads |
-|  |  | Additive in plywood adhesives |
-| Dieldrin* CAS No: 60-57-1 | Production | None |
-|  | Use | In agricultural operations |
-| Endrin* CAS No: 72-20-8 | Production | None |
-|  | Use | None |
-| Heptachlor* CAS No: 76-44-8 | Production | None |
-|  | Use | Termiticide |
-|  |  | Termiticide in structures of houses |
-|  |  | Termiticide (subterranean) |
-|  |  | Wood treatment |
-|  |  | In use in underground cable boxes |
-| Hexachlorobenzene CAS No: 118-74-1 | Production | As allowed for the Parties listed in the Register |
-| Use | Intermediate |  |
-|  |  | Solvent in pesticide |
-|  |  | Closed system site limited intermediate |
-| Mirex* CAS No: 2385-85-5 | Production | As allowed for the Parties listed in the Register |
-| Use | Termiticide |  |
-| Toxaphene* CAS No: 8001-35-2 | Production | None |
+| Aldrin*CAS No: 309-00-2 | Production | None |
+| Use | Local ectoparasiticideInsecticide |  |
+| Chlordane*CAS No: 57-74-9 | Production | As allowed for the Parties listed in the Register |
+| Use | Local ectoparasiticideInsecticideTermiticideTermiticide in buildings and damsTermiticide in roadsAdditive in plywood adhesives |  |
+| Dieldrin*CAS No: 60-57-1 | Production | None |
+| Use | In agricultural operations |  |
+| Endrin*CAS No: 72-20-8 | Production | None |
 | Use | None |  |
-| Polychlorinated Biphenyl, (PCB)* | Production | None |
+| Heptachlor*CAS No: 76-44-8 | Production | None |
+| Use | TermiticideTermiticide in structures of housesTermiticide (subterranean)Wood treatmentIn use in underground cable boxes |  |
+| HexachlorobenzeneCAS No: 118-74-1 | Production | As allowed for the Parties listed in the Register |
+| Use | IntermediateSolvent in pesticideClosed system site limited intermediate |  |
+| Mirex*CAS No: 2385-85-5 | Production | As allowed for the Parties listed in the Register |
+| Use | Termiticide |  |
+| Toxaphene*CAS No: 8001-35-2 | Production | None |
+| Use | None |  |
+| Polychlorinated Biphenyls (PCB)* | Production | None |
 | Use | Articles in use in accordance with the provisions of Part II of this Annex |  |
 
-*Notes:*
+*Notes*:
 
 - **(i)** Except as otherwise specified in this Convention, quantities of a chemical occurring as unintentional trace contaminants in products and articles shall not be considered to be listed in this Annex;
 
@@ -640,17 +671,17 @@ Done at Stockholm on this twenty-second day of May, two thousand and one.
   The Secretariat shall make such notifications publicly available;
 
 - **(iii)** This note, which does not apply to a chemical that has an asterisk following its name in the Chemical column in Part I of this Annex, shall not be considered as a production and use specific exemption for purposes of paragraph 2 of Article 3.
-  Given that no significant quantities of the chemical are expected to reach humans and the environment during the production and use of a closed-system sitelimited intermediate, a Party, upon notification to the Secretariat, may allow the production and use of quantities of a chemical listed in this Annex as a closed-system site-limited intermediate that is chemically transformed in the manufacture of other chemicals that, taking into consideration the criteria in paragraph 1 of Annex D, do not exhibit the characteristics of persistent organic pollutants.
-  This notification shall include information on total production and use of such chemical or a reasonable estimate of such information and information regarding the nature of the closed-system sitelimited process including the amount of any non-transformed and unintentional trace contamination of the persistent organic pollutant-starting material in the final product.
+  Given that no significant quantities of the chemical are expected to reach humans and the environment during the production and use of a closed-system site-limited intermediate, a Party, upon notification to the Secretariat, may allow the production and use of quantities of a chemical listed in this Annex as a closed-system site-limited intermediate that is chemically transformed in the manufacture of other chemicals that, taking into consideration the criteria in paragraph 1 of Annex D, do not exhibit the characteristics of persistent organic pollutants.
+  This notification shall include information on total production and use of such chemical or a reasonable estimate of such information and information regarding the nature of the closed-system site-limited process including the amount of any non-transformed and unintentional trace contamination of the persistent organic pollutant-starting material in the final product.
   This procedure applies except as otherwise specified in this Annex.
   The Secretariat shall make such notifications available to the Conference of the Parties and to the public.
   Such production or use shall not be considered a production or use specific exemption.
   Such production and use shall cease after a ten-year period, unless the Party concerned submits a new notification to the Secretariat, in which case the period will be extended for an additional ten years unless the Conference of the Parties, after a review of the production and use decides otherwise.
   The notification procedure can be repeated;
 
-- **(iv)** All the specific exemptions in this Annex may be exercised by Parties that have registered exemptions in respect of them in accordance with Article 4 with the exception of the use of polychlorinated biphenyls in articles in use in accordance with the provisions of Part 2 of this Annex, which may be exercised by all Parties.
+- **(iv)** All the specific exemptions in this Annex may be exercised by Parties that have registered exemptions in respect of them in accordance with Article 4 with the exception of the use of polychlorinated biphenyls in articles in use in accordance with the provisions of Part II of this Annex, which may be exercised by all Parties.
 
-### II: Polychlorinated biphenyls
+### Part II: Polychlorinated biphenyls
 
 Each Party shall:
 
@@ -676,25 +707,25 @@ Each Party shall:
 
 - **(e)** Make determined efforts designed to lead to environmentally sound waste management of liquids containing polychlorinated biphenyls and equipment contaminated with polychlorinated biphenyls having a polychlorinated biphenyls content above 0.005 per cent, in accordance with paragraph 1 of Article 6, as soon as possible but no later than 2028, subject to review by the Conference of the Parties;
 
-- **(f)** In lieu of note (ii) in of this Annex, endeavour to identify other articles containing more than 0.005 per cent polychlorinated biphenyls (e.g. cable-sheaths, cured caulk and painted objects) and manage them in accordance with paragraph 1 of Article 6;
+- **(f)** In lieu of note (ii) in Part I of this Annex, endeavour to identify other articles containing more than 0.005 per cent polychlorinated biphenyls (e.g. cable-sheaths, cured caulk and painted objects) and manage them in accordance with paragraph 1 of Article 6;
 
 - **(g)** Provide a report every five years on progress in eliminating polychlorinated biphenyls and submit it to the Conference of the Parties pursuant to Article 15;
 
 - **(h)** The reports described in subparagraph (g) shall, as appropriate, be considered by the Conference of the Parties in its reviews relating to polychlorinated biphenyls.
   The Conference of the Parties shall review progress towards elimination of polychlorinated biphenyls at five year intervals or other period, as appropriate, taking into account such reports.
 
-### B: RESTRICTION
+### B: Restriction
 
-### I
+### Part I
 
 | Chemical | Activity | Acceptable purpose or specific exemption |
 | --- | --- | --- |
-| DDT (1,1,1-trichloro-2,2-bis(4-chlorophenyl)ethane) CAS No: 50-29-3 | Production | *Acceptable purpose*: Disease vector control use in accordance with Part II of this Annex |
-| *Specific exemption*: Intermediate in production of dicofol Intermediate |  |  |
-| Use | *Acceptable purpose*: Disease vector control in accordance with Part II of this Annex |  |
-| *Specific exemption*: Production of dicofol Intermediate |  |  |
+| DDT(1,1,1-trichloro-2,2-bis(4-chlorophenyl)ethane)CAS No: 50-29-3 | Production | *Acceptable purpose*:Disease vector control use in accordance with Part II of this Annex |
+| *Specific exemption*:Intermediate in production of dicofolIntermediate |  |  |
+| Use | *Acceptable purpose*:Disease vector control in accordance with Part II of this Annex |  |
+| *Specific exemption*:Production of dicofolIntermediate |  |  |
 
-*Notes:*
+*Notes*:
 
 - **(i)** Except as otherwise specified in this Convention, quantities of a chemical occurring as unintentional trace contaminants in products and articles shall not be considered to be listed in this Annex;
 
@@ -713,72 +744,58 @@ Each Party shall:
 
 - **(iv)** All the specific exemptions in this Annex may be exercised by Parties that have registered in respect of them in accordance with Article 4.
 
-### II: DDT (1,1,1-trichloro-2,2-bis(4-chlorophenyl)ethane)
+### Part II: DDT (1,1,1-trichloro-2,2-bis(4-chlorophenyl)ethane)
 
-## 1.
+- **(1.)** The production and use of DDT shall be eliminated except for Parties that have notified the Secretariat of their intention to produce and/or use it.
+  A DDT Register is hereby established and shall be available to the public.
+  The Secretariat shall maintain the DDT Register.
 
-The production and use of DDT shall be eliminated except for Parties that have notified the Secretariat of their intention to produce and/or use it.
-A DDT Register is hereby established and shall be available to the public.
-The Secretariat shall maintain the DDT Register.
+- **(2.)** Each Party that produces and/or uses DDT shall restrict such production and/or use for disease vector control in accordance with the World Health Organization recommendations and guidelines on the use of DDT and when locally safe, effective and affordable alternatives are not available to the Party in question.
 
-## 2.
+- **(3.)** In the event that a Party not listed in the DDT Register determines that it requires DDT for disease vector control, it shall notify the Secretariat as soon as possible in order to have its name added forthwith to the DDT Register.
+  It shall at the same time notify the World Health Organization.
 
-Each Party that produces and/or uses DDT shall restrict such production and/or use for disease vector control in accordance with the World Health Organization recommendations and guidelines on the use of DDT and when locally safe, effective and affordable alternatives are not available to the Party in question.
+- **(4.)** Every three years, each Party that uses DDT shall provide to the Secretariat and the World Health Organization information on the amount used, the conditions of such use and its relevance to that Party's disease management strategy, in a format to be decided by the Conference of the Parties in consultation with the World Health Organization.
 
-## 3.
+- **(5.)** With the goal of reducing and ultimately eliminating the use of DDT, the Conference of the Parties shall encourage:
 
-In the event that a Party not listed in the DDT Register determines that it requires DDT for disease vector control, it shall notify the Secretariat as soon as possible in order to have its name added forthwith to the DDT Register.
-It shall at the same time notify the World Health Organization.
+  - **(a)** Each Party using DDT to develop and implement an action plan as part of the implementation plan specified in Article 7.
+    That action plan shall include:
 
-## 4.
+    - **(i)** Development of regulatory and other mechanisms to ensure that DDT use is restricted to disease vector control;
 
-Every three years, each Party that uses DDT shall provide to the Secretariat and the World Health Organization information on the amount used, the conditions of such use and its relevance to that Party's disease management strategy, in a format to be decided by the Conference of the Parties in consultation with the World Health Organization.
+    - **(ii)** Implementation of suitable alternative products, methods and strategies, including resistance management strategies to ensure the continuing effectiveness of these alternatives;
 
-## 5.
+    - **(iii)** Measures to strengthen health care and to reduce the incidence of the disease.
 
-With the goal of reducing and ultimately eliminating the use of DDT, the Conference of the Parties shall encourage:
+  - **(b)** The Parties, within their capabilities, to promote research and development of safe alternative chemical and non-chemical products, methods and strategies for Parties using DDT, relevant to the conditions of those countries and with the goal of decreasing the human and economic burden of disease.
+    Factors to be promoted when considering alternatives or combinations of alternatives shall include the human health risks and environmental implications of such alternatives.
+    Viable alternatives to DDT shall pose less risk to human health and the environment, be suitable for disease control based on conditions in the Parties in question and be supported with monitoring data.
 
-- **(a)** Each Party using DDT to develop and implement an action plan as part of the implementation plan specified in Article 7.
-  That action plan shall include:
+- **(6.)** Commencing at its first meeting, and at least every three years thereafter, the Conference of the Parties shall, in consultation with the World Health Organization, evaluate the continued need for DDT for disease vector control on the basis of available scientific, technical, environmental and economic information, including:
 
-  - **(i)** Development of regulatory and other mechanisms to ensure that DDT use is restricted to disease vector control;
+  - **(a)** The production and use of DDT and the conditions set out in paragraph 2;
 
-  - **(ii)** Implementation of suitable alternative products, methods and strategies, including resistance management strategies to ensure the continuing effectiveness of these alternatives;
+  - **(b)** The availability, suitability and implementation of the alternatives to DDT; and
 
-  - **(iii)** Measures to strengthen health care and to reduce the incidence of the disease.
+  - **(c)** Progress in strengthening the capacity of countries to transfer safely to reliance on such alternatives.
 
-- **(b)** The Parties, within their capabilities, to promote research and development of safe alternative chemical and non-chemical products, methods and strategies for Parties using DDT, relevant to the conditions of those countries and with the goal of decreasing the human and economic burden of disease.
-  Factors to be promoted when considering alternatives or combinations of alternatives shall include the human health risks and environmental implications of such alternatives.
-  Viable alternatives to DDT shall pose less risk to human health and the environment, be suitable for disease control based on conditions in the Parties in question and be supported with monitoring data.
+- **(7.)** A Party may, at any time, withdraw its name from the DDT Registry upon written notification to the Secretariat.
+  The withdrawal shall take effect on the date specified in the notification.
 
-## 6.
+### C: Unintentional production
 
-Commencing at its first meeting, and at least every three years thereafter, the Conference of the Parties shall, in consultation with the World Health Organization, evaluate the continued need for DDT for disease vector control on the basis of available scientific, technical, environmental and economic information, including:
-
-- **(a)** The production and use of DDT and the conditions set out in paragraph 2;
-
-- **(b)** The availability, suitability and implementation of the alternatives to DDT; and
-
-- **(c)** Progress in strengthening the capacity of countries to transfer safely to reliance on such alternatives.
-
-## 7.
-
-A Party may, at any time, withdraw its name from the DDT Registry upon written notification to the Secretariat.
-The withdrawal shall take effect on the date specified in the notification.
-
-### C: UNINTENTIONAL PRODUCTION
-
-### I: Persistent organic pollutants subject to the requirements of Article 5
+### Part I: Persistent organic pollutants subject to the requirements of Article 5
 
 This Annex applies to the following persistent organic pollutants when formed and released unintentionally from anthropogenic sources:
 
 | Chemical |
 | --- |
-| Polychlorinated dibenzo-p-dioxins and dibenzofurans (PCDD/PCDF) Hexachlorobenzene (HCB) (CAS No: 118-74-1) Polychlorinated biphenyls (PCB) |
+| Polychlorinated dibenzo-p-dioxins and dibenzofurans (PCDD/PCDF)Hexachlorobenzene (HCB) (CAS No: 118-74-1)Polychlorinated biphenyls (PCB) |
 
-### II: Source categories
+### Part II: Source categories
 
-Polychlorinated dibenzo-p-dioxins and dibenzofurans, hexachlorobenzene and polychlorinated biphenyls are unintentionally formed and released from thermal processes involving organic matter and chlorine as a result of incomplete combustion or chemical reactions:
+Polychlorinated dibenzo-p-dioxins and dibenzofurans, hexachlorobenzene and polychlorinated biphenyls are unintentionally formed and released from thermal processes involving organic matter and chlorine as a result of incomplete combustion or chemical reactions.
 The following industrial source categories have the potential for comparatively high formation and release of these chemicals to the environment:
 
 - **(a)** Waste incinerators, including co-incinerators of municipal, hazardous or medical waste or of sewage sludge;
@@ -797,7 +814,7 @@ The following industrial source categories have the potential for comparatively 
 
   - **(iv)** Secondary zinc production.
 
-### III: Source categories
+### Part III: Source categories
 
 Polychlorinated dibenzo-p-dioxins and dibenzofurans, hexachlorobenzene and polychlorinated biphenyls may also be unintentionally formed and released from the following source categories, including:
 
@@ -827,27 +844,23 @@ Polychlorinated dibenzo-p-dioxins and dibenzofurans, hexachlorobenzene and polyc
 
 - **(m)** Waste oil refineries.
 
-### IV: Definitions
+### Part IV: Definitions
 
-## 1.
+- **(1.)** For the purposes of this Annex:
 
-For the purposes of this Annex:
+  - **(a)** Polychlorinated biphenyls means aromatic compounds formed in such a manner that the hydrogen atoms on the biphenyl molecule (two benzene rings bonded together by a single carbon-carbon bond) may be replaced by up to ten chlorine atoms; and
 
-- **(a)** Polychlorinated biphenyls means aromatic compounds formed in such a manner that the hydrogen atoms on the biphenyl molecule (two benzene rings bonded together by a single carboncarbon bond) may be replaced by up to ten chlorine atoms; and
+  - **(b)** Polychlorinated dibenzo-p-dioxins and polychlorinated dibenzofurans are tricyclic, aromatic compounds formed by two benzene rings connected by two oxygen atoms in polychlorinated dibenzo-p-dioxins and by one oxygen atom and one carbon-carbon bond in polychlorinated dibenzofurans and the hydrogen atoms of which may be replaced by up to eight chlorine atoms.
 
-- **(b)** Polychlorinated dibenzo-p-dioxins and polychlorinated dibenzofurans are tricyclic, aromatic compounds formed by two benzene rings connected by two oxygen atoms in polychlorinated dibenzo-p-dioxins and by one oxygen atom and one carbon-carbon bond in polychlorinated dibenzofurans and the hydrogen atoms of which may be replaced by up to eight chlorine atoms.
+- **(2.)** In this Annex, the toxicity of polychlorinated dibenzo-p-dioxins and dibenzofurans is expressed using the concept of toxic equivalency which measures the relative dioxin-like toxic activity of different congeners of polychlorinated dibenzo-p-dioxins and dibenzofurans and coplanar polychlorinated biphenyls in comparison to 2,3,7,8-tetrachlorodibenzo-p-dioxin.
+  The toxic equivalent factor values to be used for the purposes of this Convention shall be consistent with accepted international standards, commencing with the World Health Organization 1998 mammalian toxic equivalent factor values for polychlorinated dibenzo-p-dioxins and dibenzofurans and coplanar polychlorinated biphenyls.
+  Concentrations are expressed in toxic equivalents.
 
-## 2.
-
-In this Annex, the toxicity of polychlorinated dibenzo-p-dioxins and dibenzofurans is expressed using the concept of toxic equivalency which measures the relative dioxin-like toxic activity of different congeners of polychlorinated dibenzo-p-dioxins and dibenzofurans and coplanar polychlorinated biphenyls in comparison to 2,3,7,8-tetrachlorodibenzo-p-dioxin.
-The toxic equivalent factor values to be used for the purposes of this Convention shall be consistent with accepted international standards, commencing with the World Health Organization 1998 mammalian toxic equivalent factor values for polychlorinated dibenzo-p-dioxins and dibenzofurans and coplanar polychlorinated biphenyls.
-Concentrations are expressed in toxic equivalents.
-
-### V: General guidance on best available techniques and best environmental practices
+### Part V: General guidance on best available techniques and best environmental practices
 
 This Part provides general guidance to Parties on preventing or reducing releases of the chemicals listed in Part I.
 
-### A: General prevention measures relating to both best available techniques and best environmental practices
+### A.: General prevention measures relating to both best available techniques and best environmental practices
 
 Priority should be given to the consideration of approaches to prevent the formation and release of the chemicals listed in Part I. Useful measures could include:
 
@@ -903,65 +916,59 @@ In determining best available techniques, special consideration should be given,
 
   - **(ii)** Treatment of residuals, wastewater, wastes and sewage sludge by, for example, thermal treatment or rendering them inert or chemical processes that detoxify them;
 
-  - **(iii)** Process changes that lead to the reduction or elimination of releses, such as moving to closed systems;
+  - **(iii)** Process changes that lead to the reduction or elimination of releases, such as moving to closed systems;
 
   - **(iv)** Modification of process designs to improve combustion and prevent formation of the chemicals listed in this Annex, through the control of parameters such as incineration temperature or residence time.
 
-### C: Best environmental practices
+### C.: Best environmental practices
 
 The Conference of the Parties may develop guidance with regard to best environmental practices.
 
-### D: INFORMATION REQUIREMENTS AND SCREENING CRITERIA
+### D: Information requirements and screening criteria
 
-## 1.
+- **(1.)** A Party submitting a proposal to list a chemical in Annexes A, B and/or C shall identify the chemical in the manner described in subparagraph (a) and provide the information on the chemical, and its transformation products where relevant, relating to the screening criteria set out in subparagraphs (b) to (e):
 
-A Party submitting a proposal to list a chemical in Annexes A, B and/or C shall identify the chemical in the manner described in subparagraph (a) and provide the information on the chemical, and its transformation products where relevant, relating to the screening criteria set out in subparagraphs (b) to (e):
+  - **(a)** *Chemical identity*:
 
-- **(a)** Chemical identity:
+    - **(i)** Names, including trade name or names, commercial name or names and synonyms, Chemical Abstracts Service (CAS) Registry number, International Union of Pure and Applied Chemistry (IUPAC) name; and
 
-  - **(i)** Names, including trade name or names, commercial name or names and synonyms, Chemical Abstracts Service (CAS) Registry number, International Union of Pure and Applied Chemistry (IUPAC) name; and
+    - **(ii)** Structure, including specification of isomers, where applicable, and the structure of the chemical class;
 
-  - **(ii)** Structure, including specification of isomers, where applicable, and the structure of the chemical class;
+  - **(b)** *Persistence*:
 
-- **(b)** Persistence:
+    - **(i)** Evidence that the half-life of the chemical in water is greater than two months, or that its half-life in soil is greater than six months, or that its half-life in sediment is greater than six months; or
 
-  - **(i)** Evidence that the half-life of the chemical in water is greater than two months, or that its half-life in soil is greater than six months, or that its half-life in sediment is greater than six months; or
+    - **(ii)** Evidence that the chemical is otherwise sufficiently persistent to justify its consideration within the scope of this Convention;
 
-  - **(ii)** Evidence that the chemical is otherwise sufficiently persistent to justify its consideration within the scope of this Convention;
+  - **(c)** *Bio-accumulation*:
 
-- **(c)** Bio-accumulation:
+    - **(i)** Evidence that the bio-concentration factor or bio-accumulation factor in aquatic species for the chemical is greater than 5,000 or, in the absence of such data, that the log Kow is greater than 5;
 
-  - **(i)** Evidence that the bio-concentration factor or bioaccumulation factor in aquatic species for the chemical is greater than 5,000 or, in the absence of such data, that the log Kow is greater than 5;
+    - **(ii)** Evidence that a chemical presents other reasons for concern, such as high bio-accumulation in other species, high toxicity or ecotoxicity; or
 
-  - **(ii)** Evidence that a chemical presents other reasons for concern, such as high bio-accumulation in other species, high toxicity or ecotoxicity; or
+    - **(iii)** Monitoring data in biota indicating that the bio-accumulation potential of the chemical is sufficient to justify its consideration within the scope of this Convention;
 
-  - **(iii)** Monitoring data in biota indicating that the bioaccumulation potential of the chemical is sufficient to justify its consideration within the scope of this Convention;
+  - **(d)** *Potential for long-range environmental transport*:
 
-- **(d)** Potential for long-range environmental transport:
+    - **(i)** Measured levels of the chemical in locations distant from the sources of its release that are of potential concern;
 
-  - **(i)** Measured levels of the chemical in locations distant from the sources of its release that are of potential concern;
+    - **(ii)** Monitoring data showing that long-range environmental transport of the chemical, with the potential for transfer to a receiving environment, may have occurred via air, water or migratory species; or
 
-  - **(ii)** Monitoring data showing that long-range environmental transport of the chemical, with the potential for transfer to a receiving environment, may have occurred via air, water or migratory species; or
+    - **(iii)** Environmental fate properties and/or model results that demonstrate that the chemical has a potential for long-range environmental transport through air, water or migratory species, with the potential for transfer to a receiving environment in locations distant from the sources of its release.
+      For a chemical that migrates significantly through the air, its half-life in air should be greater than two days; and
 
-  - **(iii)** Environmental fate properties and/or model results that demonstrate that the chemical has a potential for long-range environmental transport through air, water or migratory species, with the potential for transfer to a receiving environment in locations distant from the sources of its release.
-    For a chemical that migrates significantly through the air, its halflife in air should be greater than two days; and
+  - **(e)** *Adverse effects*:
 
-- **(e)** Adverse effects
+    - **(i)** Evidence of adverse effects to human health or to the environment that justifies consideration of the chemical within the scope of this Convention; or
 
-  - **(i)** Evidence of adverse effects to human health or to the environment that justifies consideration of the chemical within the scope of this convention; or
+    - **(ii)** Toxicity or ecotoxicity data that indicate the potential for damage to human health or to the environment.
 
-  - **(ii)** Toxicity or ecotoxicity data that indicate the potential for damage to human health or to the environment.
+- **(2.)** The proposing Party shall provide a statement of the reasons for concern including, where possible, a comparison of toxicity or ecotoxicity data with detected or predicted levels of a chemical resulting or anticipated from its long-range environmental transport, and a short statement indicating the need for global control.
 
-## 2.
+- **(3.)** The proposing Party shall, to the extent possible and taking into account its capabilities, provide additional information to support the review of the proposal referred to in paragraph 6 of Article 8.
+  In developing such a proposal, a Party may draw on technical expertise from any source.
 
-The proposing Party shall provide a statement of the reasons for concern including, where possible, a comparison of toxicity or ecotoxicity data with detected or predicted levels of a chemical resulting or anticipated from its long-range environmental transport, and a short statement indicating the need for global control.
-
-## 3.
-
-The proposing Party shall, to the extent possible and taking into account its capabilities, provide additional information to support the review of the proposal referred to in paragraph 6 of Article 8.
-In developing such a proposal, a Party may draw on technical expertise from any source.
-
-### E: INFORMATION REQUIREMENTS FOR THE RISK PROFILE
+### E: Information requirements for the risk profile
 
 The purpose of the review is to evaluate whether the chemical is likely, as a result of its long-range environmental transport, to lead to significant adverse human health and/or environmental effects, such that global action is warranted.
 For this purpose, a risk profile shall be developed that further elaborates on, and evaluates, the information referred to in Annex D and includes, as far as possible, the following types of information:
@@ -982,11 +989,12 @@ For this purpose, a risk profile shall be developed that further elaborates on, 
 - **(d)** Monitoring data;
 
 - **(e)** Exposure in local areas and, in particular, as a result of long-range environmental transport, and including information regarding bio-availability;
-  (f) National and international risk evaluations, assessments or profiles and labelling information and hazard classifications, as available; and
+
+- **(f)** National and international risk evaluations, assessments or profiles and labelling information and hazard classifications, as available; and
 
 - **(g)** Status of the chemical under international conventions.
 
-### F: INFORMATION ON SOCIO-ECONOMIC CONSIDERATIONS
+### F: Information on socio-economic considerations
 
 An evaluation should be undertaken regarding possible control measures for chemicals under consideration for inclusion in this Convention, encompassing the full range of options, including management and elimination.
 For this purpose, relevant information should be provided relating to socio-economic considerations associated with possible control measures to enable a decision to be taken by the Conference of the Parties.
@@ -1010,7 +1018,7 @@ Such information should reflect due regard for the differing capabilities and co
 
   - **(v)** Availability; and
 
-  - **(vi)** Accessibility
+  - **(vi)** Accessibility;
 
 - **(c)** Positive and/or negative impacts on society of implementing possible control measures:
 
@@ -1030,12 +1038,14 @@ Such information should reflect due regard for the differing capabilities and co
 
   - **(i)** Technical feasibility; and
 
-  - **(ii)** Cost
+  - **(ii)** Cost;
 
 - **(e)** Access to information and public education;
 
-- **(f)** Status of control and monitoring capacity
+- **(f)** Status of control and monitoring capacity; and
 
 - **(g)** Any national or regional control actions taken, including information on alternatives, and other relevant risk management information.
 
-> Schedule 1AA was inserted, as from 23 December 2004, by section 18 Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37). *See* clause 2 Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act Commencement Order 2004 (SR 2004/386).
+## History
+
+- Schedule 1AA: inserted, on 23 December 2004, by section 18 of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).

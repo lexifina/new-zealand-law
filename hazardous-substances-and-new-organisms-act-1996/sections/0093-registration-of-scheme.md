@@ -4,9 +4,9 @@
 
 - **(2)** The Authority shall include in the register—
 
-  - **(a)** The details of every permit issued; and
+  - **(a)** the details of every permit issued; and
 
-  - **(b)** The details of every transfer of the whole or any part of a transferable permit.
+  - **(b)** the details of every transfer of the whole or any part of a transferable permit.
 
 - **(3)** The register shall be available for inspection upon request to any person.
 

@@ -4,4 +4,4 @@ This section establishes a committee to be called Nga Kaihautu Tikanga Taiao.
 
 ## History
 
-- Part 4A (comprising sections 24A to 24D) was inserted, as from 30 October 2003, by section 11 Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 24A: inserted, on 30 October 2003, by section 11 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

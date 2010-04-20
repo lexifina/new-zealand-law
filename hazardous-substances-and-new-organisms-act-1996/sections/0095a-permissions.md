@@ -24,4 +24,4 @@
 
 ## History
 
-- Sections 95A and 95B were inserted, as from 24 March 2004, by section 6 Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Section 95A: inserted, on 24 March 2004, by section 6 of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).

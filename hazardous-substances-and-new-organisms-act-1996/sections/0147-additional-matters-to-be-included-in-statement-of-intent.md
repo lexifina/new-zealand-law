@@ -8,19 +8,21 @@
 
   - **(c)**
 
-  - **(d)** Information on decisions under section 62 of this Act:
+  - **(d)** information on decisions under section 62:
 
-  - **(e)** Any new borrowings or financial leases, or similar liabilities that the Authority intends to incur during that year:
+  - **(e)** any new borrowings or financial leases, or similar liabilities that the Authority intends to incur during that year:
 
-  - **(f)** A statement of the consideration given by the Authority when granting each approval of a hazardous substance of the reasons for and against imposing an environmental user charge as a control.
+  - **(f)** a statement of the consideration given by the Authority when granting each approval of a hazardous substance of the reasons for and against imposing an environmental user charge as a control.
 
 - **(2)**
 
-- **(3)** Every statement of intent shall be accompanied by a written statement by the Authority estimating the effect that the matters set out in the statement of intent are likely to have on the management and use of hazardous substances and new organisms in the period to which the statement of intent relates.
+- **(3)**
 
 ## History
 
-- Subsection (1) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words include in its statement of intent under section 139 of the Crown Entities Act 2004 for the words , in addition to the matters specified in section 41D of the Public Finance Act 1989, include the following matters in the statement of intent prepared under that section.
-- Subsection (1)(a) to (c) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (2) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (3) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words in the period to which the statement of intent relates for the words in the year to which the statement of intent relates and following years.
+- Section 147(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 147(1)(a): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 147(1)(b): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 147(1)(c): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 147(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 147(3): repealed, on 20 April 2010, by section 32 of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).

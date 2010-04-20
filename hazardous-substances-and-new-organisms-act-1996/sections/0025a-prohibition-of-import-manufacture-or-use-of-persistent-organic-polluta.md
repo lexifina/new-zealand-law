@@ -12,4 +12,4 @@
 
 ## History
 
-- Sections 25A to 25D were inserted, as from 23 December 2004, by section 7 Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37). *See* clause 2 Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act Commencement Order 2004 (SR 2004/386).
+- Section 25A: inserted, on 23 December 2004, by section 7 of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).

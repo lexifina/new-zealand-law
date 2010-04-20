@@ -16,17 +16,19 @@
 
 - **(3)** The Authority may, after declining any application made under this Act in relation to an organism, recommend to the Minister that an Order in Council be made to include the organism in Schedule 2, where the Authority is satisfied that—
 
-  - **(a)** The organism is likely to have any of the effects described in section 36 of this Act; and
+  - **(a)** the organism is likely to have any of the effects described in section 36; and
 
-  - **(b)** Any likely adverse effects which may occur should the organism escape from containment would outweigh any likely beneficial effects of allowing the organism to be imported into containment.
+  - **(b)** any likely adverse effects which may occur should the organism escape from containment would outweigh any likely beneficial effects of allowing the organism to be imported into containment.
 
-- **(4)** The Authority, when making a recommendation under subsection (3) of this section, may advise the Minister that a group of organisms should be included in Schedule 2 if it is difficult for persons to distinguish between high-risk and low-risk members of that group.
+- **(4)** The Authority, when making a recommendation under subsection (3), may advise the Minister that a group of organisms should be included in Schedule 2 if it is difficult for persons to distinguish between high-risk and low-risk members of that group.
 
 - **(5)** Every Order in Council made under this section shall be deemed to be a regulation for the purposes of the Regulations (Disallowance) Act 1989.
 
 ## History
 
-- Subsection (1) was amended, as from 30 October 2003, by section 30(1) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54) by substituting the expression Schedule 2 for the words the Second Schedule to this Act.
-- Subsection (2) was substituted, as from 30 October 2003, by section 30(2) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Subsections (2A) and (2B) were inserted, as from 30 October 2003, by section 30(2) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Subsections (3) and (4) were amended, as from 30 October 2003, by section 30(1) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54) by substituting the expression Schedule 2 for the words the Second Schedule to this Act.
+- Section 50(1): amended, on 30 October 2003, by section 30(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 50(2): substituted, on 30 October 2003, by section 30(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 50(2A): inserted, on 30 October 2003, by section 30(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 50(2B): inserted, on 30 October 2003, by section 30(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 50(3): amended, on 30 October 2003, by section 30(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 50(4): amended, on 30 October 2003, by section 30(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

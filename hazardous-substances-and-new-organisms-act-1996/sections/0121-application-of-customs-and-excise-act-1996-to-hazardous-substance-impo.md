@@ -4,5 +4,4 @@ A hazardous substance that is being, or has been, imported in breach of this Act
 
 ## History
 
-- Sections 121 and 122 were substituted, as from 7 May 1999, by section 11 Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
-- Section 121 was substituted, as from 22 December 2005, by section 32 Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 121: substituted, on 22 December 2005, by section 32 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).

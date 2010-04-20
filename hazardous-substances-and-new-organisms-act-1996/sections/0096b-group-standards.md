@@ -36,4 +36,4 @@
 
 ## History
 
-- Part 6A (comprising sections 96A to 96F) was inserted, as from 22 December 2005, by section 25 Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123). *See* section 26 of that Act as to pre-commencement consultation on group standards.
+- Section 96B: inserted, on 22 December 2005, by section 25 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).

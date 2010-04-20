@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 44A was inserted, as from 28 May 2002, by section 7(1) Hazardous Substances and New Organisms (Genetically Modified Organisms) Amendment Act 2002 (2002 No 13). *See* section 7(2) Hazardous Substances and New Organisms (Genetically Modified Organisms) Amendment Act 2002 (2002 No 13) as to section 44A not applying in relation to applications for approvals to develop new organisms in containment made before 1 April 2002. *See* section 10 Hazardous Substances and New Organisms (Genetically Modified Organisms) Amendment Act 2002 (2002 No 13) for the transitional provision.
-- Subsection (4) was repealed, as from 30 October 2003, by section 25 Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 44A: inserted, on 28 May 2002, by section 7(1) of the Hazardous Substances and New Organisms (Genetically Modified Organisms) Amendment Act 2002 (2002 No 13).
+- Section 44A(4): repealed, on 30 October 2003, by section 25 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

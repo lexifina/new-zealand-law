@@ -6,7 +6,7 @@
 
   - **(a)** a substance having a similar composition and similar hazardous properties has been approved; or
 
-  - **(b)** the substance has one or more hazardous properties and each hazardous property has the least degree of hazard for that property; or
+  - **(b)** the substance has 1 or more hazardous properties and each hazardous property has the least degree of hazard for that property; or
 
   - **(c)** the substance has been formulated so that 1 or more of its hazardous properties has a lesser degree of hazard than any substance that has been approved under this Act.
 
@@ -16,7 +16,7 @@
 
 ## History
 
-- Section 28A was inserted, as from 2 July 2001, by section 9 Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89). *See* clause 3 Hazardous Substances and New Organisms Act Commencement Order (No 2) 2001 (2001/171).
-- Subsection (2)(b) was amended, as from 22 December 2005, by section 10(1) Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123) by inserting the expression ; or.
-- Subsection (2)(c) was inserted, as from 22 December 2005, by section 10(1) Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
-- Subsection (3) was amended, as from 22 December 2005, by section 10(2) Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123) by substituting the words Sections 77, 77A, and 77B apply for the words Section 77 applies.
+- Section 28A: inserted, on 2 July 2001, by section 9 of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 28A(2)(b): amended, on 22 December 2005, by section 10(1) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 28A(2)(c): added, on 22 December 2005, by section 10(1) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 28A(3): amended, on 22 December 2005, by section 10(2) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).

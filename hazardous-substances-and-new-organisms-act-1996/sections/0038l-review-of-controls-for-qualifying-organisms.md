@@ -1,6 +1,6 @@
 # Section 38L: Review of controls for qualifying organisms
 
-- **(1)** The Authority may, on its own initiative or on the application of the holder of an approval under section 381 or of any person specified in section 97 or section 97A, review any controls that it has imposed on the approval, but only if—
+- **(1)** The Authority may, on its own initiative or on the application of the holder of an approval under section 38I or of any person specified in section 97 or section 97A, review any controls that it has imposed on the approval, but only if—
 
   - **(a)** the review is to amend a control so that it better meets the objective of the control; or
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Sections 38A to 38L were inserted, as from 30 October 2003, by section 20 Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 38L: inserted, on 30 October 2003, by section 20 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

@@ -2,21 +2,21 @@
 
 - **(1)** The Authority may approve the importation, development, or field testing of any new organism into containment for the following purposes:
 
-  - **(a)** The development of any new organism:
+  - **(a)** the development of any new organism:
 
-  - **(b)** Field testing any new organism:
+  - **(b)** field testing any new organism:
 
-  - **(c)** Maintaining a new organism for use in an emergency (as defined in section 46 of this Act):
+  - **(c)** maintaining a new organism for use in an emergency (as defined in section 46):
 
-  - **(d)** The conservation of any genetic material:
+  - **(d)** the conservation of any genetic material:
 
-  - **(e)** The public display of any organism including, but not limited to, display in a circus or zoological garden:
+  - **(e)** the public display of any organism including, but not limited to, display in a circus or zoological garden:
 
-  - **(f)** Maintaining a new organism in containment to produce antigens, biopesticides, biopharmaceuticals, enzymes, hormones, or vaccines for release:
+  - **(f)** maintaining a new organism in containment to produce antigens, biopesticides, biopharmaceuticals, enzymes, hormones, or vaccines for release:
 
-  - **(g)** Maintaining new organisms in containment for diagnostic purposes:
+  - **(g)** maintaining new organisms in containment for diagnostic purposes:
 
-  - **(h)** Such other purposes as the Authority thinks fit.
+  - **(h)** such other purposes as the Authority thinks fit.
 
 - **(2)** A decision by the Authority under section 38 or section 38C or section 38I to decline an application does not prevent the Authority from granting an approval to import a new organism into containment, develop a new organism in containment, or field test a new organism in containment for 1 or more of the purposes specified in subsection (1).
 
@@ -34,6 +34,7 @@
 
 ## History
 
-- Subsection (1)(a) was amended, as from 30 October 2003, by section 21(1) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54) by substituting the word new for the words genetically modified.
-- Subsection (2) was substituted, as from 30 October 2003, by section 21(2) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Subsections (3) and (4) were inserted, as from 30 October 2003, by section 21(2) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 39(1)(a): amended, on 30 October 2003, by section 21(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 39(2): substituted, on 30 October 2003, by section 21(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 39(3): added, on 30 October 2003, by section 21(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 39(4): added, on 30 October 2003, by section 21(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

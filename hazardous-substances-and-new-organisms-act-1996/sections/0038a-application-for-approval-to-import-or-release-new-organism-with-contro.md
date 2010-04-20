@@ -6,7 +6,7 @@
 
   - **(a)** all prescribed information (if any); and
 
-  - **(b)** information on all occasions where the organism has been considered by the government of any prescribed state or country or by any prescribed organisation and the results of the consideration; and
+  - **(b)** information on all occasions where the organism has been considered by the government of any prescribed State or country or by any prescribed organisation and the results of the consideration; and
 
   - **(c)** the identification of the organism; and
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Sections 38A to 38L were inserted, as from 30 October 2003, by section 20 Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 38A: inserted, on 30 October 2003, by section 20 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

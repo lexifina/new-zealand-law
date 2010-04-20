@@ -1,6 +1,6 @@
 # Section 38C: Determination of applications to import or release new organisms with controls
 
-- **(1)** The Authority may approve an application made under section 38A and grant a conditional release approval with controls, but only if the Authority determines that,—
+- **(1)** If an application made under section 38A is not approved under section 38BA, the Authority may approve the application and grant a conditional release approval with controls if the Authority determines that,—
 
   - **(a)** after taking into account the matters in subsection (3), the new organism is likely to meet the minimum standards set out in section 36; and
 
@@ -28,4 +28,5 @@
 
 ## History
 
-- Sections 38A to 38L were inserted, as from 30 October 2003, by section 20 Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 38C: inserted, on 30 October 2003, by section 20 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 38C(1): amended, on 20 April 2010, by section 10 of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).

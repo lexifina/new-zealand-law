@@ -24,4 +24,4 @@
 
 ## History
 
-- Sections 42A and 42B were inserted, as from 30 October 2003, by section 23 Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 42A: inserted, on 30 October 2003, by section 23 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

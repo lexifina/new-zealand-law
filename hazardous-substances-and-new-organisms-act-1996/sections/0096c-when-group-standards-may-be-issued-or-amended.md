@@ -18,7 +18,7 @@
 
   - **(e)** where a group standard applies—
 
-    - **(i)** to 1 hazardous substance or product (described in section 96B(2)), be satisfied that the risks of the hazardous substance or product can be effectively managed by 1 set of conditions; or
+    - **(i)** to 1 hazardous substance or product (described in section 96B(2)), be satisfied that the risks of the hazardous substance or product can be effectively managed by one set of conditions; or
 
     - **(ii)** to more than 1 hazardous substance or product (described in section 96B(2)), be satisfied that all the hazardous substances or products in the identified group have a similar nature, are of a similar type, or have similar circumstances of use, such that the risks of the group of hazardous substances or products can be effectively managed by 1 set of conditions; and
 
@@ -34,6 +34,9 @@
 
 - **(2)** Where the Authority proposes to issue, amend, or revoke group standards on its own initiative, sections 53 to 61 apply, with all necessary modifications, for the purposes of this section, as if the proposal were an application.
 
+- **(3)** However, the Authority may, on its own initiative, amend a group standard under section 96B without complying with subsections (1) and (2) of this section, if it considers that the amendment is minor in effect or corrects a minor or technical error.
+
 ## History
 
-- Part 6A (comprising sections 96A to 96F) was inserted, as from 22 December 2005, by section 25 Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123). *See* section 26 of that Act as to pre-commencement consultation on group standards.
+- Section 96C: inserted, on 22 December 2005, by section 25 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 96C(3): added, on 20 April 2010, by section 23 of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).

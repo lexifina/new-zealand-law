@@ -1,16 +1,16 @@
 # Section 45: Determination of application
 
-- **(1)** After considering any application for approval made under section 40 of this Act, the Authority (if the application is not approved under section 42 or section 42A or section 42B) may, in its discretion,—
+- **(1)** After considering any application for approval made under section 40, the Authority (if the application is not approved under section 42, 42A, 42B, or 42C) may, in its discretion,—
 
-  - **(a)** Approve the application if—
+  - **(a)** approve the application if—
 
-    - **(i)** The application is for one of the purposes specified in section 39(1) of this Act; and
+    - **(i)** the application is for one of the purposes specified in section 39(1); and
 
-    - **(ii)** After taking into account all the effects of the organism and any inseparable organism, including, but not limited to, the effects on the matters in section 43 of this Act (for applications made under section 40(1)(b) of this Act) or the matters in section 44 of this Act (for applications made under section 40(1)(a) or (c) of this Act), the beneficial effects of having the organism in containment outweigh the adverse effects of the organism and any inseparable organism; and
+    - **(ii)** after taking into account all the effects of the organism and any inseparable organism, including, but not limited to, the effects on the matters in section 43 (for applications made under section 40(1)(b)) or the matters in section 44 (for applications made under section 40(1)(a) or (c)), the beneficial effects of having the organism in containment outweigh the adverse effects of the organism and any inseparable organism; and
 
-    - **(iii)** The Authority is satisfied that the organism can be adequately contained; or
+    - **(iii)** the Authority is satisfied that the organism can be adequately contained; or
 
-  - **(b)** Decline the application in any other case.
+  - **(b)** decline the application in any other case.
 
 - **(2)** An approval under this section—
 
@@ -30,7 +30,7 @@
 
 ## History
 
-- Subsection (1) was amended, as from 30 October 2003, by section 26(1) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54) by substituting the words section 42 or section 42A or section 42B for the words section 42 of this Act. *See* section 55 of that Act for the transitional provision relating to human cell research in containment.
-- Subsection (1)(a)(ii) was amended, as from 30 October 2003, by section 26(2) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54) by omitting the words should the organism escape. *See* section 55 of that Act for the transitional provision relating to human cell research in containment.
-- Subsection (2) was substituted, as from 31 December 2000, by section 17 Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89). *See* clause 2(a) Hazardous Substances and New Organisms Amendment Act Commencement Order 2000 (SR 2000/267). See section 10 Hazardous Substances and New Organisms (Genetically Modified Organisms) Amendment Act 2002 (2002 No 13) for the transitional provision.
-- Subsection (4) was inserted, as from 30 October 2003, by section 26(3) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54). *See* section 55 of that Act for the transitional provision relating to human cell research in containment.
+- Section 45(1): amended, on 20 April 2010, by section 13 of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 45(1)(a)(ii): amended, on 30 October 2003, by section 26(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 45(2): substituted, on 31 December 2000, by section 17 of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 45(4): added, on 30 October 2003, by section 26(3) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

@@ -1,6 +1,6 @@
 # Section 82B: Delegation by approved person
 
-- **(1)** An approved person described in section 82A(5)(a) and (b) may, in writing, delegate to any person the approved person's power to search the register in accordance with section 82A(4).
+- **(1)** An approved person described in section 82A(5)(a), (b), or (ba) may, in writing, delegate to any person the approved person's power to search the register in accordance with section 82A(4).
 
 - **(2)** The approved person may delegate the power to search the register on such terms and conditions as the approved person thinks fit.
 
@@ -14,4 +14,5 @@
 
 ## History
 
-- Sections 82A to 82C were inserted, as from 22 December 2005, by section 21 Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 82B: inserted, on 22 December 2005, by section 21 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 82B(1): amended, on 20 April 2010, by section 21 of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).

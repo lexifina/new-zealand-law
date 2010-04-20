@@ -1,6 +1,6 @@
 # Section 124I: Breaches, acts, and omissions by directors, employees, or agents
 
-- **(1)** This section applies for the purposes of sections 124B and 124G
+- **(1)** This section applies for the purposes of sections 124B and 124G.
 
 - **(2)** A body corporate is to be treated as in breach of this Act or as having done or omitted to do an act if—
 
@@ -18,8 +18,8 @@
 
 - **(5)** However, the defence under section 124H(2)(c) is not available to the other person unless the other person also proves that he or she did not know, and could not reasonably have known, of the breach by the person.
 
-- **(6)** If the Court is prevented by section 124B(3) from making an order under that section against a person in breach of this Act and the breach is to be treated under subsection (2) or subsection (3) of this section as also the breach of another person, the Court must not make an order under section 124B against the other person if it is satisfied that the other person did not know and could not reasonably have known of the breach.
+- **(6)** If the court is prevented by section 124B(3) from making an order under that section against a person in breach of this Act and the breach is to be treated under subsection (2) or subsection (3) of this section as also the breach of another person, the court must not make an order under section 124B against the other person if it is satisfied that the other person did not know and could not reasonably have known of the breach.
 
 ## History
 
-- Part 7A (comprising sections 124A to 124I) was inserted, as from 30 October 2003, by section 52 Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 124I: inserted, on 30 October 2003, by section 52 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

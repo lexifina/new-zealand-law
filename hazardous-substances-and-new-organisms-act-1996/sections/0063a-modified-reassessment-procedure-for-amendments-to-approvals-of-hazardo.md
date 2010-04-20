@@ -36,4 +36,4 @@
 
 ## History
 
-- Section 63A was inserted, as from 22 December 2005, by section 16 Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 63A: inserted, on 22 December 2005, by section 16 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).

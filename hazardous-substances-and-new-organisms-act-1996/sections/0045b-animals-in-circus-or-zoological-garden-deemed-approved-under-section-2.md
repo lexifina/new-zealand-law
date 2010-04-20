@@ -10,4 +10,4 @@ The Authority may, for a deemed approval under section 255,—
 
 ## History
 
-- Section 45B was inserted, as from 30 October 2003, by section 27 Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 45B: inserted, on 30 October 2003, by section 27 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

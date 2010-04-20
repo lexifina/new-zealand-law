@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 45A was inserted, as from 28 May 2002, by section 8(1) Hazardous Substances and New Organisms (Genetically Modified Organisms) Amendment Act 2002 (2002 No 13). *See* section 8(2) Hazardous Substances and New Organisms (Genetically Modified Organisms) Amendment Act 2002 (2002 No 13) as to section 45A not applying in relation to applications for approvals to develop new organisms in containment made before 1 April 2002. See section 10 Hazardous Substances and New Organisms (Genetically Modified Organisms) Amendment Act 2002 (2002 No 13) for the transitional provision.
+- Section 45A: inserted, on 28 May 2002, by section 8(1) of the Hazardous Substances and New Organisms (Genetically Modified Organisms) Amendment Act 2002 (2002 No 13).

@@ -1,40 +1,115 @@
 # Schedule 4: Enactments amended
 
-*Made under Section 149*
+*Made under s 149*
 
-| Enactment | Amendment |
-| --- | --- |
-| 1952, No 49—The Shipping and Seaman Act 1952 (RS Vol 4, p 275) | By inserting, after subsection (3) of section 298 (as substituted by section 14 of the Shipping and Seamen Amendment Act 1987), the following subsection:3AThe Minister, before recommending the making of any regulations relating to dangerous goods, shall consult with the Environmental Risk Management Authority established under the Hazardous Substances and New Organisms Act 1996 about the contents of any such regulations, and shall take into account any submissions made by that Authority. |
-| 1956, No 65—The Health Act 1956 (RS Vol 31, p 467) | By adding to section 122 the following subsection:6The Minister, before recommending the making of any regulations under section 117 or section 119 of this Act relating to hazardous substances (as defined in section 2 of the Hazardous Substances and New Organisms Act 1996), shall consult with the Environmental Risk Management Authority established under that Act about the contents of any such regulations, and shall take into account any submissions made by the Authority. |
-| 1960, No 33—The Fertilisers Act 1960 | By repealing the definition of the term *Agricultural chemical* in section 2(1). By inserting in section 2(1), after the definition of the term *Analyst*, the following definition:**Authority** means the Environmental Risk Management Authority established under the Hazardous Substances and New Organisms Act 1996. By inserting in section 2(1), after the definition of the term *Percentage*, the following definition:**Pesticide** has the same meaning as in Part XII of the Hazardous Substances and New Organisms Act 1996. By omitting, from section 8(e),—aThe words Agricultural Chemicals Board, and substituting the word Authority; andbThe words agricultural chemical, and substituting the word pesticide. By omitting, from section 9(c),—aThe words Agricultural Chemicals Board, and substituting the word Authority, andbThe words agricultural chemical, and substituting the word pesticide. By repealing section 11. By omitting, from section 14(5), the words agricultural chemical, and substituting the word pesticide. By omitting, from section 14(6), the words agricultural chemical, and substituting the word pesticide. By omitting, from section 19, the words agricultural chemical, and substituting the word pesticide. By omitting, from section 20(1), the words agricultural chemical, and substituting the word pesticide. By omitting, from section 20(2)(aa), the words agricultural chemical, and substituting the word pesticide. By omitting, from section 20(2)(c), the words agricultural chemical, and substituting the word pesticide. By omitting, from section 20, subsection (3). |
-| 1962, No 135—The Transport Act 1962 (RS Vol 16, p 659) | By repealing the definition of the term *explosive* in section 2 (as substituted by section 2(1) of the Transport Amendment Act 1972), and substituting the following definition:**Explosive** means any hazardous substance (as defined in section 2 of the Hazardous Substances and New Organisms Act 1996) with explosive properties. By repealing the definition of the term *flammable liquid* in section 2 (as inserted by section 2(2) of the Transport Amendment Act 1987), and substituting the following definition:**Flammable liquid** means any hazardous substance (as defined in section 2 of the Hazardous Substances and New Organisms Act 1996) in liquid form with flammable properties; and includes motor spirits. By inserting in section 79 (as substituted by section 20(1) of the Transport Amendment Act 1989), after subsection (4A) (as inserted by section 35(1) of the Land Transport Act 1993), the following subsections:4BNo person may issue any certificate of fitness or approve any alternative certification system for any vehicle designed to carry any hazardous substance (as defined in section 2 of the Hazardous Substances and New Organisms Act 1996) unless there is in force in respect of that vehicle a test certificate for the carriage of hazardous goods current for a time no less than the time that the certificate of fitness or approval will remain in force.4CIn subsection (4B) of this section, a test certificate for the carriage of hazardous goods means a test certificate issued in accordance with regulations in force under the Hazardous Substances and New Organisms Act 1996 certifying that a vehicle designed to carry a hazardous substance is fit for that purpose. By adding to section 199 the following subsections:8The Minister, before recommending the making of any regulations under this section, shall consult with the Environmental Risk Management Authority established under the Hazardous Substances and New Organisms Act 1996 about the contents of any such regulations which relate to the transportation of hazardous substances or new organisms, and shall take into account any submissions made by that Authority.9In subsection (8) of this section, **hazardous substances** and **new organisms** shall have the same meanings as in section 2 of the Hazardous Substances and New Organisms Act 1996. |
-| 1965, No 23—The Radiation Protection Act 1965 (RS Vol 18, p 673) | By inserting in section 12, after subsection (2), the following subsection:2AWritten notice of any conditions imposed in accordance with subsection (2) of this section on any radioactive material which is also a hazardous substance (as defined in section 2 of the Hazardous Substances and New Organisms Act 1996) shall be given to the Environmental Risk Management Authority established under that Act. |
-| 1967, No 51—The Animal Remedies Act 1967 (RS Vol 21, p 11) | By omitting from section 21(2)(d) the words public health. By repealing section 36(1)(h). By adding to section 37 the following subsection:3Nothing in this section shall apply to any animal remedy which is also a hazardous substance as defined in section 2 of the Hazardous Substances and New Organisms Act 1996. By adding to section 65 the following subsection:2The Minister, before recommending the making of any regulations under paragraph (ma) or paragraph (o) of subsection (1) of this section in respect of any biochemical substance or animal remedy which is also a hazardous substance or new organism (as defined in section 2 of the Hazardous Substances and New Organisms Act 1996), shall consult with the Environmental Risk Management Authority established under that Act about the contents of any such regulations, and shall take into account any submissions made by that Authority. By inserting in section 66, after the words Animals Act 1967, the words the Hazardous Substances and New Organisms Act 1996,. |
-| 1975, No 9—The Ombudsmen Act 1975 (RS Vol 21, p 657) | By omitting from Part 2 of Schedule 1 (as amended by section 362 of the Resource Management Act 1991) the words The Hazards Control Commission. By omitting from Part 2 of Schedule 1 (as amended by section 24(4) of the Official Information Amendment Act 1987) the words The Pesticides Board. |
-| 1975, No 42—The Fire Service Act 1975 (RS Vol 27, p 11) | By repealing the definition of the term *hazardous substance* in section 2, and substituting the following definition:**Hazardous substance** means—aAny hazardous substance as defined in section 2 of the Hazardous Substances and New Organisms Act 1996; andbAny infectious or radioactive substance that may impair human, animal, or plant health:. By inserting in section 21(1), after the words Building Research Association of New Zealand, the words the Environmental Risk Management Authority,: By inserting in section 21(4), after the expression subsection (3) of this section,, the expression but subject to subsection (5) of this section,. By adding, to section 21, the following subsection:5The Commission, before making any recommendation under subsection (4) of this section that relates to a hazardous substance, shall consult with the Environmental Risk Management Authority established under the Hazardous Substances and New Organisms Act 1996 about the contents of such recommendation. By omitting from section 28(3B) (as enacted by section 21(1) of the Fire Service Amendment Act 1990) the words Inspector of Dangerous Goods under the Dangerous Goods Act 1974 and an officer under the Toxic Substances Act 1979, and substituting the words enforcement officer under the Hazardous Substances and New Organisms Act 1996. By omitting from the said section 28(3B) (as so enacted) the words Inspector of Dangerous Goods or an officer under the Toxic Substances Act 1979, and substituting the words such an enforcement officer. By omitting item 15 in Schedule 3 (as substituted by section 34(3) of the Fire Service Amendment Act 1990), and substituting the following item:15Any hazardous substance (as defined in section 2 of the Hazardous Substances and New Organisms Act 1996):. |
-| 1975, No 116—The Misuse of Drugs Act 1975 (RS Vol 26, p 567) | By repealing section 38. |
-| 1981, No 45—The Food Act 1981 | By inserting in section 42, after subsection (2), the following subsection:2AThe Minister, before recommending the making of any regulation under subsection (1) of this section or before giving notice in the *Gazette* in accordance with subsection (2) of this section, shall consult with the Environmental Risk Management Authority established under the Hazardous Substances and New Organisms Act 1996 about the contents of any such regulations or notice relating to the appearance in food of any substance with toxic properties. |
-| 1981, No 118—The Medicines Act 1981 | By inserting in section 20, after subsection (6), the following subsection:6AThe Minister, after having given consent or provisional consent to the distribution of any medicine in accordance with this Act, shall give written notification to the Environmental Risk Management Authority established under the Hazardous Substances and New Organisms Act 1996 of the consent or provisional consent and any condition attached to that consent. By repealing section 110, and substituting the following section:110Relationship with Hazardous Substances and New Organisms Act 19961Subject to subsection (2) of this section, nothing in this Act shall affect or derogate from the Hazardous Substances and New Organisms Act 1996.2In the event of any inconsistency between the provisions of the Hazardous Substances and New Organisms Act 1996 and the provisions of this Act, or between the provisions of any regulations made under that Act and the provisions of any regulations made under this Act, in the case of a medicine that is also a hazardous substance within the meaning of that Act, the provisions of this Act and of the regulations made under this Act shall prevail. |
-| 1982, No 134—The Fertilisers Act 1982 | By inserting in section 2, after the definition of the term *Analyst*, the following definition:**Authority** means the Environmental Risk Management Authority established under the Hazardous Substances and New Organisms Act 1996. By repealing the definition of the term *pesticide* in section 2, and substituting the following definition:**Pesticide** has the same meaning as in Part XII of the Hazardous Substances and New Organisms Act 1996. By repealing the definition of the term *Pesticides Board* in section 2. By omitting from section 5(1)(c) the words Pesticides Board, and substituting the word Authority. By omitting from section 6(1)(b) the words Pesticides Board, and substituting the word Authority. |
-| 1982, No 156—The Official Information Act 1982 (RS Vol 21, p 579) | By omitting from Schedule 1 (as amended by section 362 of the Resource Management Act 1991) the words Hazards Control Commission. |
-| 1983, No 14—The Fisheries Act 1983 (RS Vol 27, p 137) | By repealing section 98 (as substituted by section 27(1) of the Fisheries Amendment Act 1986), and substituting the following section:98Using hazardous substances to catch or destroy fish1Every person commits an offence who, for the purpose of taking or destroying any fish, uses in any water any hazardous substance, narcotic substance, or any electric fishing device.2Subsection (1) of this section shall not apply to actions taken by a Fishery Officer or any other person authorised in writing by the Director-General.3In this section, the term **hazardous substance** has the same meaning as in section 2 of the Hazardous Substances and New Organisms Act 1996. |
-| 1983, No 44—The Arms Act 1983 | By repealing paragraph (d) of the definition of the term *explosive* in section 2, and substituting the following paragraph:dDoes not include any firework as defined in section 2 of the Hazardous Substances and New Organisms Act 1996:. |
-| 1986, No 127—The Environment Act 1986 | By repealing the definition of the term *hazardous substance* (as substituted by section 362 of the Resource Management Act 1991), and substituting the following definition:**Hazardous substance** means any substance which may impair human, plant, or animal health or may adversely affect the health or safety of any person or the environment, whether or not contained in or forming part of any other substance or thing. By inserting in the Schedule, in its appropriate alphabetical order, the following item:The Hazardous Substances and New Organisms Act 1996. |
-| 1987, No 65—The Conservation Act 1987 | By repealing section 26ZR (as inserted by section 17 of the Conservation Law Reform Act 1990), and substituting the following section:26ZRUsing hazardous substances to catch or destroy fish1Every person commits an offence who, for the purpose of taking or destroying any freshwater fish, uses in any water any hazardous substance, narcotic substance, or any electric fishing device.2Subsection (1) of this section shall not apply to actions taken by a warranted officer or any person authorised in writing by the Director-General.3In this section, the term **hazardous substance** has the same meaning as in section 2 of the Hazardous Substances and New Organisms Act 1996. |
-| 1987, No 96—The Transport Amendment Act 1987 | By repealing section 2(2). |
-| 1990, No 28—The Defence Act 1990 | By repealing section 101(1)(e), and substituting the following paragraph:eControlling the packing, marking, handling, carriage, storage, and use in defence areas of hazardous substances as defined in section 2 of the Hazardous Substances and New Organisms Act 1996:. |
-| 1990, No 50—The Ozone Layer Protection Act 1990 | By repealing section 39. |
-| 1990, No 98—The Civil Aviation Act 1990 | By adding to section 34(1)(c) the word ; and. By adding to section 34(1) the following paragraph:dConsult with the Environmental Risk Management Authority, established under the Hazardous Substances and New Organisms Act 1996, about the contents of any rules which relate to the transportation of hazardous substances as defined in section 2 of that Act. |
-| 1990, No 136—The Fire Service Amendment Act 1990 | By repealing section 34(3). |
-| 1991, No 69—The Resource Management Act 1991 (RS Vol 32, p 131) | By repealing section 1(3). By inserting, after the definition of the term *Government road* in section 2(1), the following definition:**Hazardous substance** includes, but is not limited to, any substance defined in section 2 of the Hazardous Substances and New Organisms Act 1996 as a hazardous substance. By repealing Part 13 (sections 344 to 351). By repealing Schedule 5. By repealing so much of Part 1 of Schedule 8 as relates to the Ombudsmen Act 1975, the Official Information Act 1982, and the definition of the term *hazardous substance* in section 2 of the Environment Act 1986. |
-| 1991, No 150—The Building Act 1991 |  |
-| 1992, No 96—The Health and Safety in Employment Act 1992 | By adding to section 20(12) the words , including the Environmental Risk Management Authority established under the Hazardous Substances and New Organisms Act 1996. By adding to section 21 the following subsection:3The Minister, before recommending the making of any regulations relating to hazardous substances or new organisms, shall consult with the Environmental Risk Management Authority established under the Hazardous Substances and New Organisms Act 1996 about the contents of such regulations, and shall take into account any submissions made by that Authority. |
-| 1992, No 124—The Gas Act 1992 | By adding to section 37 the following subsection:4The Secretary may issue any code of practice, issued in accordance with the Hazardous Substances and New Organisms Act 1996, as a gas code of practice under this Act. By adding to section 54 the following subsection:6The Minister, before recommending the making of any regulations under this section, shall consult with the Environmental Risk Management Authority established under the Hazardous Substances and New Organisms Act 1996 about the contents of such regulations and shall take into account any submissions made by that Authority. |
-| 1993, No 88—The Land Transport Act 1993 | By adding to section 10(1)(c) the word ; and. By adding to section 10(1) the following paragraph:dConsult with the Environmental Risk Management Authority established under the Hazardous Substances and New Organisms Act 1996 about the contents of any rules relating to the transportation of hazardous substances (as defined in section 2 of that Act), and take into account any submissions made by that Authority. |
-| 1993, No 95—The Biosecurity Act 1993 |  |
+### Animal Remedies Act 1967 (1967 No 51) (RS Vol 21, p 11)
 
-> An item relating to the Biosecurity Act 1993 was repealed, as from 26 November 1997, by section 127(1)(a) Biosecurity Amendment Act 1997 (1997 No 89).
+*Amendment(s) incorporated in the Act(s)*.
 
-> Items relating to the Building Act 1991 were repealed, as from 2 July 2001, by section 42 Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89). *See* clause 3 Hazardous Substances and New Organisms Act Commencement Order (No 2) 2001 (2001/171).
+### Arms Act 1983 (1983 No 44)
 
-> An item relating to section 62(1)(ha) Resource Management Act 1991 was omitted, as from 1 August 2003, by section 103 Resource Management Amendment Act 2003 (2003 No 23). *See* sections 109 to 113 of that Act as to the transitional and savings provisions.
+*Amendment(s) incorporated in the Act(s)*.
+
+### Biosecurity Act 1993 (1993 No 95)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Building Act 1991 (1991 No 150)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Civil Aviation Act 1990 (1990 No 98)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Conservation Act 1987 (1987 No 65)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Defence Act 1990 (1990 No 28)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Environment Act 1986 (1986 No 127)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Fertilisers Act 1960 (1960 No 33)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Fertilisers Act 1982 (1982 No 134)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Fire Service Act 1975 (1975 No 42) (RS Vol 27, p 11)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Fire Service Amendment Act 1990 (1990 No 136)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Fisheries Act 1983 (1983 No 14) (RS Vol 27, p 137)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Food Act 1981 (1981 No 45)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Gas Act 1992 (1992 No 124)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Health Act 1956 (1956 No 65) (RS Vol 31, p 467)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Health and Safety in Employment Act 1992 (1992 No 96)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Land Transport Act 1993 (1993 No 88)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Medicines Act 1981 (1981 No 118)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Misuse of Drugs Act 1975 (1975 No 116) (RS Vol 26, p 567)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Official Information Act 1982 (1982 No 156) (RS Vol 21, p 579)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Ombudsmen Act 1975 (1975 No 9) (RS Vol 21, p 657)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Ozone Layer Protection Act 1990 (1990 No 50)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Radiation Protection Act 1965 (1965 No 23) (RS Vol 18, p 673)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Resource Management Act 1991 (1991 No 69) (RS Vol 32, p 131)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Shipping and Seaman Act 1952 (1952 No 49) (RS Vol 4, p 275)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Transport Act 1962 (1962 No 135) (RS Vol 16, p 659)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Transport Amendment Act 1987 (1987 No 96)
+
+*Amendment(s) incorporated in the Act(s)*.

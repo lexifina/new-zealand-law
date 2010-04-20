@@ -4,10 +4,10 @@
 
 - **(2)** The submission—
 
-  - **(a)** Shall state the reasons for making the submission;
+  - **(a)** shall state the reasons for making the submission;
 
-  - **(b)** May state any decision sought; and
+  - **(b)** may state any decision sought; and
 
-  - **(c)** Shall state whether the person making the submission wishes to be heard.
+  - **(c)** shall state whether the person making the submission wishes to be heard.
 
 - **(3)** The Authority shall forward a copy of every submission to the applicant as soon as reasonably practicable after receipt of it by the Authority.

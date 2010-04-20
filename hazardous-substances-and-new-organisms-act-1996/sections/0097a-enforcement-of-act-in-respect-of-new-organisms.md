@@ -8,6 +8,14 @@
 
 - **(4)** Without limiting subsection (2), the provisions of the Biosecurity Act 1993 that apply, with all necessary modifications, for the purposes of this section include sections 162A, 163, and 164 of that Act.
 
+- **(4A)** The enforcement agency’s costs of enforcing this Act in respect of new organisms are to be treated as if they were costs of administering the Biosecurity Act 1993, and—
+
+  - **(a)** may be recovered in accordance with section 135 of that Act; and
+
+  - **(b)** may be funded by a levy imposed under section 137 of that Act; and
+
+  - **(c)** may be prescribed, in regulations made under section 165(1)(s) of that Act, as costs that are recoverable.
+
 - **(5)** In this section,—
 
   **enforcement agency** means the chief executive of the department of State responsible for the administration of the Biosecurity Act 1993
@@ -16,4 +24,5 @@
 
 ## History
 
-- Section 97A was inserted, as from 30 October 2003, by section 45 Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 97A: inserted, on 30 October 2003, by section 45 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 97A(4A): inserted, on 20 April 2010, by section 25 of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).

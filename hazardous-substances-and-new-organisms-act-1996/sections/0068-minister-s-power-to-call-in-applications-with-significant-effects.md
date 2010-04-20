@@ -12,9 +12,10 @@
 
 - **(2B)** This section applies despite section 113 of the Crown Entities Act 2004.
 
-- **(3)** Where the application is for approval to release from containment any new organism, the Minister, in the Minister's discretion, may include in the direction given under subsection (1) of this section a statement specifying, in the circumstances of the particular case, what is or is not significant for the purposes of applying section 36 of this Act in respect of the application.
+- **(3)** Where the application is for approval to release from containment any new organism, the Minister, in the Minister's discretion, may include in the direction given under subsection (1) a statement specifying, in the circumstances of the particular case, what is or is not significant for the purposes of applying section 36 in respect of the application.
 
 ## History
 
-- Subsection (1) was substituted, as from 30 October 2003, by section 39 Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Subsections (2A) and (2B) were inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 68(1): substituted, on 30 October 2003, by section 39 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 68(2A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 68(2B): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

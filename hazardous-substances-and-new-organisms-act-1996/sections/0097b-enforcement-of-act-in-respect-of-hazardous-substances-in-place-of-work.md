@@ -6,10 +6,15 @@
 
 - **(3)** In this section,—
 
-  **enforcement agency** means the chief executive of the department of State responsible for the administration of the Health and Safety in Employment Act 1992
+  **enforcement agency**—
 
-  **inspector and place of work** have the same meanings as in section 2(1) of the Health and Safety in Employment Act 1992.
+  - **(a)** means the chief executive of the department responsible for the administration of the Health and Safety in Employment Act 1992; and
+
+  - **(b)** includes, in relation to a particular industry, sector, or type of work, the chief executive of an agency designated under section 28B(1) of that Act to administer that Act for the particular industry, sector, or type of work
+
+  **inspector** and **place of work** have the same meanings as in section 2(1) of the Health and Safety in Employment Act 1992.
 
 ## History
 
-- Section 97B was inserted, as from 22 December 2005, by section 28 Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 97B: inserted, on 22 December 2005, by section 28 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 97B(3) *enforcement agency*: substituted, on 20 April 2010, by section 26 of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).

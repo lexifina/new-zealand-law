@@ -1,12 +1,14 @@
-# Section 82C: Revocation of test certificates for approved fillers and approved handlers
+# Section 82C: Revocation of test certificates
 
-- **(1)** The Authority may, at any time and by notice in writing to the person to whom the test certificate was issued (the **certificate holder**), revoke a test certificate issued to an approved filler or an approved handler (as the case may be) if the Authority is satisfied that the certificate holder—
+- **(1)** The Authority may, at any time and by notice in writing to the person to whom the test certificate was issued (the **certificate holder**), revoke a test certificate if the Authority is satisfied that the certificate holder—
 
   - **(a)** obtained the test certificate by fraud, misrepresentation, or concealment of facts; or
 
   - **(b)** has been negligent as a certificate holder; or
 
-  - **(c)** is incompetent to act as a certificate holder.
+  - **(c)** is incompetent to act as a certificate holder; or
+
+  - **(d)** has not met, or continued to meet, any requirement for which the test certificate was issued.
 
 - **(2)** The Authority may not revoke a test certificate under subsection (1) unless the Authority—
 
@@ -48,12 +50,13 @@
 
 - **(8)** A test certificate that is revoked under this section is deemed to have expired on the date on which the test certificate was revoked.
 
-- **(9)** In this section,—
-
-  **approved filler** has the same meaning as in the Hazardous Substances (Compressed Gases) Regulations 2004
-
-  **approved handler** means a person who holds a current test certificate certifying that the person has met the requirements of the Hazardous Substances and New Organisms (Personnel Qualifications) Regulations 2001 in relation to an approved handler for 1 or more hazard classifications or hazardous substances.
+- **(9)**
 
 ## History
 
-- Sections 82A to 82C were inserted, as from 22 December 2005, by section 21 Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 82C: inserted, on 22 December 2005, by section 21 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 82C heading: amended, on 20 April 2010, by section 22(1) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 82C(1): amended, on 20 April 2010, by section 22(2) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 82C(1)(c): amended, on 20 April 2010, by section 22(3) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 82C(1)(d): added, on 20 April 2010, by section 22(3) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 82C(9): repealed, on 20 April 2010, by section 22(4) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).

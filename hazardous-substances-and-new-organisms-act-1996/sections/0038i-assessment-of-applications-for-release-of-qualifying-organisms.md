@@ -34,10 +34,10 @@
 
 - **(5)** An approval granted under this section is not an approval—
 
-  - **(a)** to use a qualifying medicine until the medicine has been lawfully supplied for use under the Medicines Act 1981: or
+  - **(a)** to use a qualifying medicine until the medicine has been lawfully supplied for use under the Medicines Act 1981; or
 
   - **(b)** to use a qualifying veterinary medicine until the veterinary medicine has been approved for use under the Agricultural Compounds and Veterinary Medicines Act 1997.
 
 ## History
 
-- Sections 38A to 38L were inserted, as from 30 October 2003, by section 20 Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 38I: inserted, on 30 October 2003, by section 20 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

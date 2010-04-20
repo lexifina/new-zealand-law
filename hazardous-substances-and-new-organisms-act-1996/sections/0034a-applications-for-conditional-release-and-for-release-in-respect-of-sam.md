@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 34A was inserted, as from 30 October 2003, by section 18 Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 34A: inserted, on 30 October 2003, by section 18 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

@@ -8,4 +8,4 @@ The Authority, when making a decision under section 45, must have regard to,—
 
 ## History
 
-- Section 43 was substituted, as from 30 October 2003, by section 24 Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 43: substituted, on 30 October 2003, by section 24 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

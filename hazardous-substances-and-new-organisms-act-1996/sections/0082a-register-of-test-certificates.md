@@ -24,7 +24,15 @@
 
     - **(i)** the name of the person; and
 
-    - **(ii)** the name and address of the person's place of work.
+    - **(ii)** the name and address of the person's place of work; and
+
+  - **(g)** in the case of a conditional test certificate issued for a hazardous substance location,—
+
+    - **(i)** details of the hazardous substance location; and
+
+    - **(ii)** the relevant requirements for the hazardous substance location that have not been met; and
+
+    - **(iii)** the date by which the requirements must be met.
 
 - **(4)** A search of the register may be carried out by the Authority, and by the following persons for the following purposes:
 
@@ -40,7 +48,9 @@
 
     - **(iii)** is necessary to avoid prejudice to the maintenance of the law (including the prevention, detection, investigation, prosecution, and punishment of offences); or
 
-    - **(iv)** has been authorised by the Privacy Commissioner under section 54(1) of the Privacy Act 1993.
+    - **(iv)** has been authorised by the Privacy Commissioner under section 54(1) of the Privacy Act 1993; or
+
+    - **(v)** is necessary to plan for responses to any emergency (as defined in section 46).
 
 - **(5)** In this section, **approved person** means—
 
@@ -48,8 +58,15 @@
 
   - **(b)** a person specified in section 97:
 
+  - **(ba)** the chief executive of the New Zealand Fire Service:
+
   - **(c)** an enforcement officer.
 
 ## History
 
-- Sections 82A to 82C were inserted, as from 22 December 2005, by section 21 Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 82A: inserted, on 22 December 2005, by section 21 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 82A(3)(f)(ii): amended, on 20 April 2010, by section 20(1) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 82A(3)(g): added, on 20 April 2010, by section 20(1) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 82A(4)(c)(iv): amended, on 20 April 2010, by section 20(2) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 82A(4)(c)(v): added, on 20 April 2010, by section 20(2) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 82A(5)(ba): inserted, on 20 April 2010, by section 20(3) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).

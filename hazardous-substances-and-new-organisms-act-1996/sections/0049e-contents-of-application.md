@@ -36,4 +36,4 @@
 
 ## History
 
-- Sections 49A to 49K were inserted, as from 30 October 2003, by section 29 Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 49E: inserted, on 30 October 2003, by section 29 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

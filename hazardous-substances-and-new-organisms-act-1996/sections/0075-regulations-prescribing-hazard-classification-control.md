@@ -1,44 +1,44 @@
 # Section 75: Regulations prescribing hazard classification control
 
-- **(1)** Subject to section 141 of this Act, the Governor-General may, from time to time, by Order in Council make regulations prescribing controls for each hazard classification for the following purposes:
+- **(1)** Subject to section 141, the Governor-General may, from time to time, by Order in Council make regulations prescribing controls for each hazard classification for the following purposes:
 
-  - **(a)** For substances with explosive properties:
+  - **(a)** for substances with explosive properties:
 
-    - **(i)** To reduce the likelihood of an unintended explosion:
+    - **(i)** to reduce the likelihood of an unintended explosion:
 
-    - **(ii)** To control the adverse effects likely to be caused by an explosion:
+    - **(ii)** to control the adverse effects likely to be caused by an explosion:
 
-  - **(b)** For substances with flammable properties:
+  - **(b)** for substances with flammable properties:
 
-    - **(i)** To reduce the likelihood of an unintended fire or explosion:
+    - **(i)** to reduce the likelihood of an unintended fire or explosion:
 
-    - **(ii)** To control the adverse effects of any fire or explosion:
+    - **(ii)** to control the adverse effects of any fire or explosion:
 
-  - **(c)** For substances with oxidising properties:
+  - **(c)** for substances with oxidising properties:
 
-    - **(i)** To reduce the likelihood of any unintended release of chemical energy as an explosion or fire:
+    - **(i)** to reduce the likelihood of any unintended release of chemical energy as an explosion or fire:
 
-    - **(ii)** To control the adverse effects of any release of chemical energy as an explosion or fire:
+    - **(ii)** to control the adverse effects of any release of chemical energy as an explosion or fire:
 
-  - **(d)** For substances with corrosive properties:
+  - **(d)** for substances with corrosive properties:
 
-    - **(i)** To reduce the likelihood of any unintended corrosion:
+    - **(i)** to reduce the likelihood of any unintended corrosion:
 
-    - **(ii)** To control the adverse effects of any corrosion:
+    - **(ii)** to control the adverse effects of any corrosion:
 
-  - **(e)** For substances with toxic properties:
+  - **(e)** for substances with toxic properties:
 
-    - **(i)** To reduce the likelihood of any unintended exposure to any such substances:
+    - **(i)** to reduce the likelihood of any unintended exposure to any such substances:
 
-    - **(ii)** To control the adverse effects of any exposure to such substances:
+    - **(ii)** to control the adverse effects of any exposure to such substances:
 
-  - **(f)** For substances with ecotoxic properties:
+  - **(f)** for substances with ecotoxic properties:
 
-    - **(i)** To reduce the likelihood of unintended exposure to any such substance:
+    - **(i)** to reduce the likelihood of unintended exposure to any such substance:
 
-    - **(ii)** To control the adverse effects of any exposure to such substances:
+    - **(ii)** to control the adverse effects of any exposure to such substances:
 
-  - **(g)** Prescribing substances as substances which are not hazardous for the purpose of this Act.
+  - **(g)** prescribing substances as substances which are not hazardous for the purpose of this Act.
 
 - **(2)** Any regulations made under this section may require any specified person to obtain a test certificate at any specified time certifying that any prescribed requirement has been met.
 
@@ -50,4 +50,4 @@
 
 ## History
 
-- Subsection (3) was inserted, as from 22 December 2005, by section 17 Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 75(3): added, on 22 December 2005, by section 17 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).

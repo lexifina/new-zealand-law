@@ -9,7 +9,7 @@
 ### Part 1: Preliminary
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 2A: Meaning of term *new organism*](sections/0002a-meaning-of-term-new-organism.md)
+- [Section 2A: Meaning of term new organism](sections/0002a-meaning-of-term-new-organism.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 
 ### Part 2: Purpose of Act
@@ -45,7 +45,7 @@
 
 ### Part 4A: Nga Kaihautu Tikanga Taiao
 
-> Part 4A (comprising sections 24A to 24D) was inserted, as from 30 October 2003, by section 11 Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+> Part 4A: inserted, on 30 October 2003, by section 11 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 
 - [Section 24A: Establishment of Nga Kaihautu Tikanga Taiao](sections/0024a-establishment-of-nga-kaihautu-tikanga-taiao.md)
 - [Section 24B: Function of Nga Kaihautu Tikanga Taiao](sections/0024b-function-of-nga-kaihautu-tikanga-taiao.md)
@@ -54,13 +54,13 @@
 
 ### Part 5: Assessment of hazardous substances and new organisms
 
-> The heading Conditional release of new organisms was inserted, as from 30 October 2003, by section 20 Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+> Heading: inserted, on 30 October 2003, by section 20 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 
-> The heading Release of qualifying organisms was inserted, as from 30 October 2003, by section 20 Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+> Heading: inserted, on 30 October 2003, by section 20 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 
-> The heading Rapid assessment and approval of agricultural compounds and medicines in special emergencies was inserted, as from 30 October 2003, by section 29 Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+> Heading: inserted, on 30 October 2003, by section 29 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 
-> This heading was inserted, as from 22 December 2005, by section 14 Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+> Heading: inserted, on 22 December 2005, by section 14 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 
 
 *Prohibition of import, etc, and types of approval*
@@ -103,6 +103,7 @@
 
 - [Section 38A: Application for approval to import or release new organism with controls](sections/0038a-application-for-approval-to-import-or-release-new-organism-with-contro.md)
 - [Section 38B: Application under section 34 may be treated as application under section 38A](sections/0038b-application-under-section-34-may-be-treated-as-application-under-secti.md)
+- [Section 38BA: Rapid assessment of risk for importation or release of new organisms with controls](sections/0038ba-rapid-assessment-of-risk-for-importation-or-release-of-new-organisms-w.md)
 - [Section 38C: Determination of applications to import or release new organisms with controls](sections/0038c-determination-of-applications-to-import-or-release-new-organisms-with.md)
 - [Section 38D: Controls](sections/0038d-controls.md)
 - [Section 38E: Duration of conditional release approval](sections/0038e-duration-of-conditional-release-approval.md)
@@ -125,6 +126,7 @@
 - [Section 42: Rapid assessment of adverse effects for development of genetically modified organisms](sections/0042-rapid-assessment-of-adverse-effects-for-development-of-genetically-mod.md)
 - [Section 42A: Rapid assessment of projects for low-risk genetic modification](sections/0042a-rapid-assessment-of-projects-for-low-risk-genetic-modification.md)
 - [Section 42B: Rapid assessment of adverse effects for importation of genetically modified organisms into containment](sections/0042b-rapid-assessment-of-adverse-effects-for-importation-of-genetically-mod.md)
+- [Section 42C: Rapid assessment of adverse effects for development in containment, etc, of certain new organisms](sections/0042c-rapid-assessment-of-adverse-effects-for-development-in-containment-etc.md)
 - [Section 43: Additional matters to be considered when application made for developing new organisms in containment](sections/0043-additional-matters-to-be-considered-when-application-made-for-developi.md)
 - [Section 44: Additional matters to be considered on applications for importing and field testing of organisms](sections/0044-additional-matters-to-be-considered-on-applications-for-importing-and.md)
 - [Section 44A: Additional matters to be considered for certain developments and field tests](sections/0044a-additional-matters-to-be-considered-for-certain-developments-and-field.md)
@@ -181,6 +183,7 @@
 - [Section 62: Grounds for reassessment of a substance or organism](sections/0062-grounds-for-reassessment-of-a-substance-or-organism.md)
 - [Section 63: Reassessment](sections/0063-reassessment.md)
 - [Section 63A: Modified reassessment procedure for amendments to approvals of hazardous substances](sections/0063a-modified-reassessment-procedure-for-amendments-to-approvals-of-hazardo.md)
+- [Section 63B: Proposal for group standard may be consulted on in same way as reassessment](sections/0063b-proposal-for-group-standard-may-be-consulted-on-in-same-way-as-reasses.md)
 - [Section 64: Suspension of approvals during reassessment](sections/0064-suspension-of-approvals-during-reassessment.md)
 - [Section 65: No compensation following reassessment](sections/0065-no-compensation-following-reassessment.md)
 - [Section 66: Requirement for disposing of substances](sections/0066-requirement-for-disposing-of-substances.md)
@@ -199,9 +202,7 @@
 
 ### Part 5A: Restrictions on approving certain applications
 
-> Part 5A (comprising sections 73A to 73G) was inserted, as from 28 May 2002, by section 9 Hazardous Substances and New Organisms (Genetically Modified Organisms) Amendment Act 2002 (2002 No 13).
-
-> Part 5A (comprising sections 73A to 73G) was repealed, as from 30 October 2003, by section 43(1) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+> Part 5A: repealed, on 30 October 2003, by section 43(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 
 - [Section 73A: Interpretation](sections/0073a-interpretation.md) *(repealed)*
 - [Section 73B: Application](sections/0073b-application.md) *(repealed)*
@@ -213,7 +214,7 @@
 
 ### Part 6: Controls
 
-> This heading was inserted, as from 24 March 2004, by section 6 Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+> Heading: inserted, on 24 March 2004, by section 6 of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
 
 
 *Hazard classification system*
@@ -234,7 +235,7 @@
 - [Section 82: Issue of test certificates by test certifiers](sections/0082-issue-of-test-certificates-by-test-certifiers.md)
 - [Section 82A: Register of test certificates](sections/0082a-register-of-test-certificates.md)
 - [Section 82B: Delegation by approved person](sections/0082b-delegation-by-approved-person.md)
-- [Section 82C: Revocation of test certificates for approved fillers and approved handlers](sections/0082c-revocation-of-test-certificates-for-approved-fillers-and-approved-hand.md)
+- [Section 82C: Revocation of test certificates](sections/0082c-revocation-of-test-certificates.md)
 - [Section 83: Applications for approval as test certifier](sections/0083-applications-for-approval-as-test-certifier.md)
 - [Section 84: Processing applications for approval as test certifier](sections/0084-processing-applications-for-approval-as-test-certifier.md)
 - [Section 85: Register of test certifiers](sections/0085-register-of-test-certifiers.md)
@@ -263,7 +264,7 @@
 
 ### Part 6A: Group standards
 
-> Part 6A (comprising sections 96A to 96F) was inserted, as from 22 December 2005, by section 25 Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123). *See* section 26 of that Act as to pre-commencement consultation on group standards.
+> Part 6A: inserted, on 22 December 2005, by section 25 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 
 - [Section 96A: Purpose of Part](sections/0096a-purpose-of-part.md)
 - [Section 96B: Group standards](sections/0096b-group-standards.md)
@@ -299,6 +300,8 @@
 *Enforcement*
 
 - [Section 109: Offences](sections/0109-offences.md)
+- [Section 109A: Time for laying information](sections/0109a-time-for-laying-information.md)
+- [Section 109B: Extension of time for laying information](sections/0109b-extension-of-time-for-laying-information.md)
 - [Section 110: Infringement offences](sections/0110-infringement-offences.md)
 - [Section 111: Commission of infringement offence](sections/0111-commission-of-infringement-offence.md)
 - [Section 112: Infringement notices](sections/0112-infringement-notices.md)
@@ -317,7 +320,13 @@
 
 ### Part 7A: Pecuniary penalties and civil liability for breaches relating to new organisms
 
-> Part 7A (comprising sections 124A to 124I) was inserted, as from 30 October 2003, by section 52 Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+> Part 7A: inserted, on 30 October 2003, by section 52 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+
+> Heading: inserted, on 30 October 2003, by section 52 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+
+> Heading: inserted, 30 October 2003, by section 52 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+
+> Heading: inserted, on 30 October 2003, by section 52 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 
 - [Section 124A: Interpretation](sections/0124a-interpretation.md)
 
@@ -366,6 +375,14 @@
 - [Section 140B: Schedule 1AA may be amended or substituted](sections/0140b-schedule-1aa-may-be-amended-or-substituted.md)
 - [Section 141: Procedure for making Orders in Council](sections/0141-procedure-for-making-orders-in-council.md)
 - [Section 141A: Incorporation of material by reference](sections/0141a-incorporation-of-material-by-reference.md)
+- [Section 141B: Amendment to, or replacement of, material incorporated by reference](sections/0141b-amendment-to-or-replacement-of-material-incorporated-by-reference.md)
+- [Section 141C: Proof of material incorporated by reference](sections/0141c-proof-of-material-incorporated-by-reference.md)
+- [Section 141D: Material incorporated by reference that ceases to have effect](sections/0141d-material-incorporated-by-reference-that-ceases-to-have-effect.md)
+- [Section 141E: Notice must be provided to committee responsible for examining regulations](sections/0141e-notice-must-be-provided-to-committee-responsible-for-examining-regulat.md)
+- [Section 141F: Requirement to consult on proposal to amend or replace material incorporated by reference](sections/0141f-requirement-to-consult-on-proposal-to-amend-or-replace-material-incorp.md)
+- [Section 141G: Access to material incorporated by reference in regulations](sections/0141g-access-to-material-incorporated-by-reference-in-regulations.md)
+- [Section 141H: Access to material incorporated by reference in group standard, notice of transfer, or code of practice](sections/0141h-access-to-material-incorporated-by-reference-in-group-standard-notice.md)
+- [Section 141I: Application of Acts and Regulations Publication Act 1989 and Regulations (Disallowance) Act 1989](sections/0141i-application-of-acts-and-regulations-publication-act-1989-and-regulatio.md)
 - [Section 142: Relationship to other Acts](sections/0142-relationship-to-other-acts.md)
 - [Section 142A: Exemptions from approval requirements](sections/0142a-exemptions-from-approval-requirements.md) *(repealed)*
 - [Section 143: Notification of hazardous substances injuries](sections/0143-notification-of-hazardous-substances-injuries.md)
@@ -377,9 +394,9 @@
 - [Section 149: Amendments to other Acts](sections/0149-amendments-to-other-acts.md)
 - [Section 150: Repeals and revocations](sections/0150-repeals-and-revocations.md)
 
-### Part 11: Transitional provisions—general
+### Part 11: Transitional provisions—General
 
-> Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).
+> Part 11: expired, on 2 July 2006, by section 152(1)(b).
 
 - [Section 151: Interpretation](sections/0151-interpretation.md) *(repealed)*
 - [Section 152: Expiry of transitional provisions](sections/0152-expiry-of-transitional-provisions.md) *(repealed)*
@@ -397,9 +414,9 @@
 - [Section 161: Regulations saved](sections/0161-regulations-saved.md) *(repealed)*
 - [Section 162: Reassessment of substances and organisms](sections/0162-reassessment-of-substances-and-organisms.md) *(repealed)*
 
-### Part 12: Transitional provisions—pesticides
+### Part 12: Transitional provisions—Pesticides
 
-> Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).
+> Part 12: expired, on 2 July 2006, by section 152(1)(b).
 
 - [Section 163: Interpretation](sections/0163-interpretation.md) *(repealed)*
 - [Section 164: Application of this Part](sections/0164-application-of-this-part.md) *(repealed)*
@@ -423,9 +440,9 @@
 - [Section 181: Variation of terms and conditions of licences](sections/0181-variation-of-terms-and-conditions-of-licences.md) *(repealed)*
 - [Section 182: Register of approved operators](sections/0182-register-of-approved-operators.md) *(repealed)*
 
-### Part 13: Transitional provisions—toxic substances
+### Part 13: Transitional provisions—Toxic substances
 
-> Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).
+> Part 13: expired, on 2 July 2006, by section 152(1)(b).
 
 - [Section 183: Interpretation](sections/0183-interpretation.md) *(repealed)*
 - [Section 184: Application of this Part](sections/0184-application-of-this-part.md) *(repealed)*
@@ -455,9 +472,9 @@
 - [Section 207: Notice to be given of imported toxic substances](sections/0207-notice-to-be-given-of-imported-toxic-substances.md) *(repealed)*
 - [Section 208: Application of toxic substances regulations](sections/0208-application-of-toxic-substances-regulations.md) *(repealed)*
 
-### Part 14: Transitional provisions—dangerous goods
+### Part 14: Transitional provisions—Dangerous goods
 
-> Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).
+> Part 14: expired, on 2 July 2006, by section 152(1)(b).
 
 - [Section 209: Interpretation](sections/0209-interpretation.md) *(repealed)*
 - [Section 210: Application of this Part](sections/0210-application-of-this-part.md) *(repealed)*
@@ -473,9 +490,9 @@
 - [Section 220: Renewal of licences](sections/0220-renewal-of-licences.md) *(repealed)*
 - [Section 221: Continuing application of dangerous goods regulations](sections/0221-continuing-application-of-dangerous-goods-regulations.md) *(repealed)*
 
-### Part 15: Transitional provisions—explosives
+### Part 15: Transitional provisions—Explosives
 
-> Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).
+> Part 15: expired, on 2 July 2006, by section 152(1)(b).
 
 - [Section 222: Interpretation](sections/0222-interpretation.md) *(repealed)*
 - [Section 223: Classification of explosives](sections/0223-classification-of-explosives.md) *(repealed)*
@@ -510,9 +527,13 @@
 - [Section 252: Damaged, defective, or unsafe explosives](sections/0252-damaged-defective-or-unsafe-explosives.md) *(repealed)*
 - [Section 253: Continuation of regulations](sections/0253-continuation-of-regulations.md) *(repealed)*
 
-### Part 16: Transitional provisions—new organisms
+### Part 16: Transitional provisions—New organisms
 
-> Part 16 (comprising sections 254-259) expired, as from 29 July 2001, pursuant to section 152(1) of this Act. Section 152(1) states that Parts 11 to 16 (comprising sections 151 to 259) and Schedule 7 expire on the later of the following dates: (a) the date that is 3 years after the commencement of those Parts; or (b) the date specified in the most recent Order in Council (if any) made under section 152(1A).
+> Part 16: expired, on 29 July 2001, by section 152(1)(a).
+
+> Heading: expired, on 29 July 2001, by section 152(1)(a).
+
+> Heading: expired, on 29 July 2001, by section 152(1)(a).
 
 
 *Animals*

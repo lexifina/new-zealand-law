@@ -1,6 +1,6 @@
 # Schedule 2: Prohibited new organisms
 
-*Made under ss 25(2), 50(1) to (4)*
+*Made under ss 25(2), 50(1)–(4)*
 
 - **(1)** Any snake of any species whatever.
 
@@ -19,9 +19,9 @@
 
 - **(8)** Any gerbil (*Meriones unguiculatus*).
 
-- **(9)** Any prairie dog (*Cyonomys* spp.).
+- **(9)** Any prairie dog (*Cyonomys* spp).
 
-- **(10)** Any pocket gopher (*Geomys* spp. and *Thomomys* spp.).
+- **(10)** Any pocket gopher (*Geomys* spp and *Thomomys* spp).
 
 - **(11)** Any red or silver fox (*Vulpes vulpes*).
 
@@ -37,9 +37,9 @@
 
 - **(17)** Any member of the families Phalangeridae and Petauridae, other than the Australian brushtail possum (*Trichosurus vulpecula*).
 
-- **(18)** Any stickleback (*Gasterosteus* spp.).
+- **(18)** Any stickleback (*Gasterosteus* spp).
 
-- **(19)** Any giant African snail (*Achatina* spp.).
+- **(19)** Any giant African snail (*Achatina* spp).
 
 - **(20)** Any predatory snail (*Euglandina rosea*).
 
@@ -79,4 +79,4 @@
 
 ## History
 
-- Schedule 2 was substituted, as from 30 October 2003, by section 54 Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Schedule 2: substituted, on 30 October 2003, by section 54 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

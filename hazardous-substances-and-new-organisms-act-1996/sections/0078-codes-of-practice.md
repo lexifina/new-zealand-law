@@ -12,13 +12,13 @@
 
 - **(6)** The Authority shall not—
 
-  - **(a)** Adopt with modification any documents previously approved by a Minister of the Crown (or by the Building Industry Authority established by section 10(1) of the Building Act 1991); or
+  - **(a)** adopt with modification any documents previously approved by a Minister of the Crown (or by the Building Industry Authority established by section 10(1) of the Building Act 1991); or
 
-  - **(b)** Approve any amendment of any part of a code of practice that comprises a document approved by a Minister of the Crown (or by the Building Industry Authority) and later adopted by the Authority—
+  - **(b)** approve any amendment of any part of a code of practice that comprises a document approved by a Minister of the Crown (or by the Building Industry Authority) and later adopted by the Authority—
 
   without the written consent of the relevant Minister or the Building Industry Authority.
 
 ## History
 
-- Subsection (1) was substituted, as from 2 July 2001, by section 28 Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89). *See* clause 3 Hazardous Substances and New Organisms Act Commencement Order (No 2) 2001 (2001/171).
-- Subsection (5) was substituted, as from 7 May 1999, by section 7 Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
+- Section 78(1): substituted, on 2 July 2001, by section 28 of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 78(5): substituted, on 7 May 1999, by section 7 of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).

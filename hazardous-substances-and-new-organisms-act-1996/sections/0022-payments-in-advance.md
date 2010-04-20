@@ -4,6 +4,6 @@
 
 - **(2)** Where the actual and reasonable costs of exercising or performing any function, power, or duty,—
 
-  - **(a)** Exceed the amount paid in advance, the difference between the amount paid and the actual and reasonable costs shall be a debt and the provisions of section 21(5) of this Act shall apply:
+  - **(a)** exceed the amount paid in advance, the difference between the amount paid and the actual and reasonable costs shall be a debt and the provisions of section 21(5) shall apply:
 
-  - **(b)** Are less than the amount paid in advance, the Authority shall refund the difference between the amount paid and the actual and reasonable costs.
+  - **(b)** are less than the amount paid in advance, the Authority shall refund the difference between the amount paid and the actual and reasonable costs.

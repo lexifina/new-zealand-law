@@ -2,11 +2,11 @@
 
 - **(1)** No—
 
-  - **(a)** Hazardous substance shall be imported, or manufactured:
+  - **(a)** hazardous substance shall be imported, or manufactured:
 
-  - **(b)** New organism shall be imported, developed, field tested, or released—
+  - **(b)** new organism shall be imported, developed, field tested, or released—
 
-  otherwise than in accordance with an approval issued under this Act or in accordance with Parts 11 to 16 of this Act.
+  otherwise than in accordance with an approval issued under this Act or in accordance with Parts 11 to 16.
 
 - **(1A)** Subsection (1)(b) does not apply to—
 
@@ -36,10 +36,14 @@
 
 ## History
 
-- Section 25 heading: amended, on 9 April 2008, by section 6(1) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
-- Section 25(1A): inserted, on 9 April 2008, by section 6(2) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
-- Section 25(1B): inserted, on 9 April 2008, by section 6(2) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
-- Subsection (2) was amended, as from 30 October 2003, by section 12(1) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54) by substituting the expression Schedule 2 for the words the Second Schedule to this Act.
-- Subsection (3) was substituted, as from 30 October 2003, by section 12(2) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Subsections (4) to (8) were inserted, as from 30 October 2003, by section 12(2) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 25(5): amended, on 9 April 2008, by section 6(3) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
+- Section 25 heading: amended, on 9 April 2008, by section 6(1) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
+- Section 25(1A): inserted, on 9 April 2008, by section 6(2) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
+- Section 25(1B): inserted, on 9 April 2008, by section 6(2) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
+- Section 25(2): amended, on 30 October 2003, by section 12(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 25(3): substituted, on 30 October 2003, by section 12(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 25(4): added, on 30 October 2003, by section 12(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 25(5): added, on 30 October 2003, by section 12(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 25(5): amended, on 9 April 2008, by section 6(3) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
+- Section 25(6): added, on 30 October 2003, by section 12(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 25(7): added, on 30 October 2003, by section 12(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 25(8): added, on 30 October 2003, by section 12(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

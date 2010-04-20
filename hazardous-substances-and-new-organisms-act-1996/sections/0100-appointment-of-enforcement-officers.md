@@ -6,4 +6,4 @@
 
 - **(3)** Every person who appoints an enforcement officer shall supply each officer with a warrant specifying the functions that the officer may carry out, and any such warrant may at any time be revoked by the person who issued it or by any successor in office of that person.
 
-- **(4)** Where the chief executive of a territorial authority appoints an enforcement officer in accordance with this section, the chief executive may designate that officer as a *district hazardous substances officer*.
+- **(4)** Where the chief executive of a territorial authority appoints an enforcement officer in accordance with this section, the chief executive may designate that officer as a district hazardous substances officer.

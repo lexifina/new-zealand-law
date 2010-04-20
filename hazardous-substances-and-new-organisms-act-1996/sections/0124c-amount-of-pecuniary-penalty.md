@@ -1,6 +1,6 @@
 # Section 124C: Amount of pecuniary penalty
 
-- **(1)** The Court must not make an order for the payment of a pecuniary penalty that exceeds,—
+- **(1)** The court must not make an order for the payment of a pecuniary penalty that exceeds,—
 
   - **(a)** in the case of an individual, $500,000; or
 
@@ -8,11 +8,11 @@
 
     - **(i)** $10,000,000; or
 
-    - **(ii)** if it can be readily ascertained and if the Court is satisfied that the contravention occurred in the course of producing a commercial gain, 3 times the value of any commercial gain resulting from the contravention; or
+    - **(ii)** if it can be readily ascertained and if the court is satisfied that the contravention occurred in the course of producing a commercial gain, 3 times the value of any commercial gain resulting from the contravention; or
 
     - **(iii)** if the commercial gain cannot be readily ascertained, 10% of the turnover of the body corporate and all of its interconnected bodies corporate (if any).
 
-- **(2)** In determining an appropriate penalty under this section, the Court must have regard to all relevant matters, including—
+- **(2)** In determining an appropriate penalty under this section, the court must have regard to all relevant matters, including—
 
   - **(a)** the nature and extent of the breach:
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Part 7A (comprising sections 124A to 124I) was inserted, as from 30 October 2003, by section 52 Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 124C: inserted, on 30 October 2003, by section 52 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

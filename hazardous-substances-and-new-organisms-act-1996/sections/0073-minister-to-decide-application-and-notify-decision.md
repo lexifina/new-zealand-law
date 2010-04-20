@@ -2,9 +2,9 @@
 
 - **(1)** When considering his or her decision on the application, the Minister shall have regard to—
 
-  - **(a)** The report and recommendations of the Authority; and
+  - **(a)** the report and recommendations of the Authority; and
 
-  - **(b)** The reasons for calling in the application.
+  - **(b)** the reasons for calling in the application.
 
 - **(2)** Within 20 working days after receiving a report from the Authority, the Minister shall give his or her decision in writing, including reasons for the decision, give written notice of the decision to the applicant and every person who made a submission, and publicly notify the decision.
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (3) was amended, as from 30 October 2003, by section 42 Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54) by omitting the words Part 6 of.
+- Section 73(3): amended, on 30 October 2003, by section 42 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

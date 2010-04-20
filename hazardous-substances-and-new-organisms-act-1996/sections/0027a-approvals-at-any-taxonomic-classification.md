@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 27A was inserted, as from 30 October 2003, by section 15 Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 27A: inserted, on 30 October 2003, by section 15 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

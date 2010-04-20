@@ -62,4 +62,4 @@
 
 ## History
 
-- Section 77B was inserted, as from 22 December 2005, by section 19 Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 77B: inserted, on 22 December 2005, by section 19 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).

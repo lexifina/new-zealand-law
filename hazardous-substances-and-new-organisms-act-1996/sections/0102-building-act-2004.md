@@ -6,4 +6,6 @@
 
 ## History
 
-- Section 102 was amended, as from 31 March 2005, by section 414 Building Act 2004 (2004 No 72) by substituting the words Building Act 2004 for the words Building Act 1991 wherever they appear. *See* subpart 4 of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
+- Section 102 heading: substituted, on 31 March 2005, pursuant to section 414 of the Building Act 2004 (2004 No 72).
+- Section 102(1): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 102(2): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).

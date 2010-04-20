@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 53A was inserted, as from 31 December 2000, with application to new organisms, by section 20 Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89). *See* clause 2(b) Hazardous Substances and New Organisms Amendment Act Commencement Order 2000 (SR 2000/267). This insertion was brought into general effect as from 2 July 2001. See clause 3 Hazardous Substances and New Organisms Act Commencement Order (No 2) 2001 (2001/171).
+- Section 53A: inserted, on 31 December 2000, by section 20 of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
