@@ -2,27 +2,27 @@
 
 - **(1)** Every person commits an offence against this Act who knowingly, and without the authority of the Minister or the Director-General,—
 
-  - **(a)** Enters or remains in any conservation area declared closed by the Minister pursuant to section 13 of this Act; or
+  - **(a)** enters or remains in any conservation area declared closed by the Minister pursuant to section 13 of this Act; or
 
-  - **(b)** Enters any conservation area with a vehicle, ship, or aircraft, in breach of any prohibition or restriction imposed pursuant to this Act; or
+  - **(b)** enters any conservation area with a vehicle, ship, or aircraft, in breach of any prohibition or restriction imposed pursuant to this Act; or
 
-  - **(ba)** Contravenes or fails to comply with any provision of section 17O(2) or section 17ZF of this Act; or
+  - **(ba)** contravenes or fails to comply with any provision of section 17O(2) or section 17ZF of this Act; or
 
-  - **(c)** Liberates any animal on any conservation area; or
+  - **(c)** liberates any animal on any conservation area; or
 
-  - **(ca)** Causes or allows any cattle, sheep, horse, or other animal of any kind whatever to enter on any conservation area; or
+  - **(ca)** causes or allows any cattle, sheep, horse, or other animal of any kind whatever to enter on any conservation area; or
 
-  - **(d)** Plants any plant, or sows or scatters the seed of any plant, or, knowing that it is likely to be injurious to plants or animals, introduces any substance, in or on any conservation area; or
+  - **(d)** plants any plant, or sows or scatters the seed of any plant, or, knowing that it is likely to be injurious to plants or animals, introduces any substance, in or on any conservation area; or
 
-  - **(e)** Interferes with or damages in any way historic or natural features of or on any conservation area; or
+  - **(e)** interferes with or damages in any way historic or natural features of or on any conservation area; or
 
-  - **(f)** Erects any building, sign, hoarding, or structure, on any conservation area; or
+  - **(f)** erects any building, sign, hoarding, or structure, on any conservation area; or
 
-  - **(g)** Constructs any apparatus on any conservation area; or
+  - **(g)** constructs any apparatus on any conservation area; or
 
-  - **(ga)** Conducts in any conservation area, any activity for which a concession is required under this Act; or
+  - **(ga)** conducts in any conservation area, any activity for which a concession is required under this Act; or
 
-  - **(h)** Takes or removes any gravel, sand, stone, clay, limestone, or other such natural resource, otherwise than in accordance with a concession or some enactment other than this Act.
+  - **(h)** takes or removes any gravel, sand, stone, clay, limestone, or other such natural resource, otherwise than in accordance with a concession or some enactment other than this Act.
 
 - **(2)** Every person commits an offence against this Act who knowingly, and without reasonable excuse, takes any plant on or from a conservation area in contravention of section 30(1) of this Act.
 
@@ -38,19 +38,19 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 July 1996, by section 34(1) Conservation Amendment act 1996 (1996 No 1) by inserting the words the Minister or.
-- Subsection (1)(b) was amended, as from 13 March 1996, by section 34(2)(a) Conservation Amendment Act 1996 (1996 No 1) by omitting the words section 48(1)(f) of.
-- Subsection (1)(ba) was inserted, as from 1 July 1996, by section 34(3) Conservation Amendment Act 1996 (1996 No 1).
-- Subsection (1)(ca) was inserted, as from 1 July 1996, by section 34(4) Conservation Amendment Act 1996 (1996 No 1).
-- Subsection (1)(ga) was inserted, as from 30 July 1988, by section 2(2) Conservation Amendment Act 1988 (1988 No 131).
-- Subsection (1)(ga) was substituted as from 13 March 1996, by section 34(5) Conservation Amendment Act 1996 (1996 No 1).
-- Subsection (1)(h) was amended, as from 13 March 1996, by section 34(2)(b) Conservation Amendment Act 1996 (1996 No 1) by inserting the words a concession or.
-- Subsection (3) was amended, as from 13 March 1996, by section 34(6) Conservation Amendment Act 1996 (1996 No 1) by substituting the word contaminant for the words substance or material.
-- Subsection (4) was inserted, as from 10 April 1990, by section 22 Conservation Law Reform Act 1990 (1990 No 31).
-- Subsection (4) was amended, as from 13 March 1996, by section 34(7) Conservation Amendment Act 1996 (1996 No 1) by substituting the word contaminant for the word substance and for the word material.
-- Subsection (5) was inserted, as from 10 April 1990, by section 22 Conservation Law Reform Act 1990 (1990 No 31).
-- Subsection (5) was substituted, as from 13 March 1996, by section 34(8) Conservation Amendment Act 1996 (1996 No 1).
-- Subsection (6) was inserted, as from 10 April 1990, by section 22 Conservation Law Reform Act 1990 (1990 No 31).
-- Subsection (6) was amended, as from 13 March 1996, by section 34(9) Conservation Amendment Act 1996 (1996 No 1) by substituting the word contaminant for the word effluent.
-- Subsection (6) was amended, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69) by substituting the words discharge permit granted under the Resource Management Act 1991 or was a permitted activity in the relevant regional plan under that Act, and for this purpose it shall be a sufficient defence to produce a certificate to that effect from the regional council in the area of which the permit was purported to be granted or activity otherwise permitted for the words water right granted or otherwise authorised pursuant to the Water and Soil Conservation Act 1967 or any other Act, and for this purpose it shall be a sufficient defence to produce a certificate to that effect from the Regional Water Board in the area of which the right was purported to be granted or otherwise authorised.
-- Subsection (7) was inserted, as from 10 April 1990, by section 22 Conservation Law Reform Act 1990 (1990 No 31).
+- Section 39(1): amended, on 1 July 1996, by section 34(1)of the Conservation Amendment act 1996 (1996 No 1).
+- Section 39(1)(b): amended, on 13 March 1996, by section 34(2)(a)of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 39(1)(ba): inserted, on 1 July 1996, by section 34(3) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 39(1)(ca): inserted, on 1 July 1996, by section 34(4) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 39(1)(ga): inserted, on 30 July 1988, by section 2(2) of the Conservation Amendment Act 1988 (1988 No 131).
+- Section 39(1)(ga): substituted on 13 March 1996, by section 34(5) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 39(1)(h) : amended, on 13 March 1996, by section 34(2)(b) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 39(3): amended, on 13 March 1996, by section 34(6)of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 39(4): inserted, on 10 April 1990, by section 22 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 39(4): amended, on 13 March 1996, by section 34(7) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 39(5): inserted, on 10 April 1990, by section 22of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 39(5): substituted, on 13 March 1996, by section 34(8) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 39(6): inserted, on 10 April 1990, by section 22 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 39(6): amended, on 13 March 1996, by section 34(9)of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 39(6): amended, on 1 October 1991, by section 362of the Resource Management Act 1991 (1991 No 69).
+- Section 39(7): inserted, on 10 April 1990, by section 22 of the Conservation Law Reform Act 1990 (1990 No 31).

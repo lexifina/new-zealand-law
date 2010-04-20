@@ -4,4 +4,4 @@ Except as otherwise provided by this Act or any regulations made under it, no me
 
 ## History
 
-- Part 5A, comprising sections 26A to 26ZF, was inserted, as from 10 April 1990, by section 17 Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26M: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).

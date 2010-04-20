@@ -12,5 +12,6 @@
 
 ## History
 
-- Subsection (1A) was inserted, as from 25 November 1994, by section 3 Conservation Amendment Act 1994 (1994 No 108).
-- Subsection (3) was substituted, and subsection (4) was inserted, as from 25 October 1989, by section 44(1) Crown Forest Assets Act 1989 (1989 No 99).
+- Section 7(1A): inserted, on 25 November 1994, by section 3 of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 7(3): substituted, on 25 October 1989, by section 44(1) of the Crown Forest Assets Act 1989 (1989 No 99).
+- Section 7(4): added, on 25 October 1989, by section 44(1) of the Crown Forest Assets Act 1989 (1989 No 99).

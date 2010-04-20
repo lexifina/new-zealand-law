@@ -19,7 +19,7 @@
 
 ### Part 2A: New Zealand Conservation Authority and Conservation Boards
 
-> Part 2A, except sections 6A and 6L, was inserted, as from 10 April 1990, by section 5 Conservation Law Reform Act 1990 (1990 No 31).
+> Part 2A, except sections 6A and 6L: inserted, on 10 April 1990, by section 5 of the Conservation Law Reform Act 1990 (1990 No 31).
 
 
 *New Zealand Conservation Authority*
@@ -53,7 +53,7 @@
 
 ### Part 2B: Guardians of Lakes Manapouri, Monowai, and Te Anau
 
-> Part 2B, comprising section 6X, was inserted, as from 10 April 1990, by section 5 Conservation Law Reform Act 1990 (1990 No 31).
+> Part 2B, comprising section 6X: inserted, on 10 April 1990, by section 5 of the Conservation Law Reform Act 1990 (1990 No 31).
 
 - [Section 6X: Guardians of Lakes Manapouri, Monowai, and Te Anau](sections/0006x-guardians-of-lakes-manapouri-monowai-and-te-anau.md)
 
@@ -74,7 +74,7 @@
 
 ### Part 3A: Management planning
 
-> Part 3A, comprising sections 17A to 17N, was inserted, as from 10 April 1990, by section 13(1) Conservation Law Reform Act 1990 (1990 No 31).
+> Part 3A, comprising sections 17A to 17N: inserted, on 10 April 1990, by section 13(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 - [Section 17A: Conservation areas to be managed by Department](sections/0017a-conservation-areas-to-be-managed-by-department.md)
 - [Section 17B: General policy](sections/0017b-general-policy.md)
@@ -93,7 +93,7 @@
 
 ### Part 3B: Concessions
 
-> Part 3B (comprising sections 17O to 17ZJ) was inserted, as from 1 July 1996, by section 7(1) Conservation Amendment Act 1996 (1996 No 1). *See* section 7(2)-(4) and (6) of that Act, and section 47 of that Act as to the transitional provisions relating to existing leases.
+> Part 3B (comprising sections 17O to 17ZJ): inserted, on 1 July 1996, by section 7(1)of the of the Conservation Amendment Act 1996 (1996 No 1).
 
 - [Section 17O: Application](sections/0017o-application.md)
 - [Section 17P: Relationship with the Resource Management Act 1991](sections/0017p-relationship-with-the-resource-management-act-1991.md)
@@ -131,7 +131,7 @@
 
 ### Part 4A: Marginal strips
 
-> Section 24, previously in Part 4 of this Act, was repealed, as from 10 April 1991, and a new Part 4A, comprising sections 24 and 24A to 24J, was inserted, as from 10 April 1991, by section 15 Conservation Law Reform Act 1990 (1990 No 31).
+> Section 24, previously in Part 4 of this Act, was repealed, on 10 April 1991, and a new Part 4A, comprising sections 24 and 24A to 24J: inserted, on 10 April 1991, by section 15 of the Conservation Law Reform Act 1990 (1990 No 31).
 
 - [Section 24: Marginal strips reserved](sections/0024-marginal-strips-reserved.md)
 - [Section 24A: Power to reduce width of marginal strip](sections/0024a-power-to-reduce-width-of-marginal-strip.md)
@@ -156,7 +156,7 @@
 
 ### Part 5A: Sports fish and game councils
 
-> Part 5A, comprising sections 26A to 26ZF, was inserted, as from 10 April 1990, by section 17 Conservation Law Reform Act 1990 (1990 No 31).
+> Sections 26A to 26ZF: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
 
 
 *Functions of Minister*
@@ -209,8 +209,6 @@
 
 ### Part 5B: Freshwater fisheries
 
-> Part 5B, comprising sections 26ZG to 26ZR, was inserted, as from 10 April 1990, by section 17 Conservation Law Reform Act 1990 (1990 No 31).
-
 - [Section 26ZG: Application of Part](sections/0026zg-application-of-part.md)
 
 *Maori fishing rights*
@@ -237,8 +235,6 @@
 - [Section 26ZR: Using hazardous substances to catch or destroy fish](sections/0026zr-using-hazardous-substances-to-catch-or-destroy-fish.md)
 
 ### Part 5C: Control of dogs
-
-> Part 5C (comprising sections 26ZS to 26ZZT) was inserted, as from 2 May 1996, by section 3 Conservation Amendment Act (No 2) 1996 (1996 No 14).
 
 - [Section 26ZS: Controlled dog areas and open dog areas](sections/0026zs-controlled-dog-areas-and-open-dog-areas.md)
 - [Section 26ZT: Areas excluded from open dog areas](sections/0026zt-areas-excluded-from-open-dog-areas.md)

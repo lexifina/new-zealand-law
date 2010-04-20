@@ -73,5 +73,5 @@
 
 ## History
 
-- Schedule 4 was inserted, as from 13 March 1996, by section 46 Conservation Amendment Act 1996 (1996 No 1).
-- The heading to Schedule 4 was amended, as from 21 October 2000, by section 22 Forests (West Coast Accord) Act 2000 (2000 No 45) by substituting the words Land that may be protected area for the words Land subject to the West Coast accord.
+- Schedule 4 was inserted, on 13 March 1996, by section 46 of the Conservation Amendment Act 1996 (1996 No 1).
+- The heading to Schedule 4 was amended, on 21 October 2000, by section 22 of the Forests (West Coast Accord) Act 2000 (2000 No 45) by substituting the words Land that may be protected area for the words Land subject to the West Coast accord.

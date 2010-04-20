@@ -6,13 +6,13 @@
 
 - **(3)** A concession is not required in respect of—
 
-  - **(a)** Any mining activity authorised under the Crown Minerals Act 1991 (including the transitional provisions of that Act); or
+  - **(a)** any mining activity authorised under the Crown Minerals Act 1991 (including the transitional provisions of that Act); or
 
-  - **(b)** Any activity that is otherwise authorised by or under this Act or any Act specified in Schedule 1 to this Act; or
+  - **(b)** any activity that is otherwise authorised by or under this Act or any Act specified in Schedule 1 to this Act; or
 
-  - **(c)** Any action or event necessary for the purposes of saving or protecting life or health, or preventing serious damage to property or avoiding an actual or likely adverse effect on the environment; or
+  - **(c)** any action or event necessary for the purposes of saving or protecting life or health, or preventing serious damage to property or avoiding an actual or likely adverse effect on the environment; or
 
-  - **(d)** Any activity that is carried out by the Minister or Director-General in the exercise of his or her functions, duties, or powers under this Act or any other Act.
+  - **(d)** any activity that is carried out by the Minister or Director-General in the exercise of his or her functions, duties, or powers under this Act or any other Act.
 
 - **(4)** An individual or organised group undertaking any recreational activity, whether for the benefit of the individual or members (individually or collectively) of the group, does not require a concession if the individual or group is undertaking the activity without any specific gain or reward for that activity, whether pecuniary or otherwise.
 
@@ -24,5 +24,5 @@
 
 ## History
 
-- Part 3B (comprising sections 17O to 17ZJ) was inserted, as from 1 July 1996, by section 7(1) Conservation Amendment Act 1996 (1996 No 1). *See* section 7(2)-(4) and (6) of that Act, and section 47 of that Act as to the transitional provisions relating to existing leases.
-- Subsection (7) was added, as from 21 October 2000, by section 22 Forests (West Coast Accord) Act 2000 (2000 No 45).
+- Section 17O: inserted, on 1 July 1996, by section 7(1)of the of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 17O(7): added, on 21 October 2000, by section 22 of the Forests (West Coast Accord) Act 2000 (2000 No 45).

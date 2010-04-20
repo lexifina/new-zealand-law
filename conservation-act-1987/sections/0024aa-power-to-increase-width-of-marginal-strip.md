@@ -4,23 +4,23 @@
 
 - **(2)** During the period of 20 working days commencing on the day after the date of the receipt of a notification under section 24(2A) of this Act in respect of the proposal,—
 
-  - **(a)** The sale or other disposition shall not proceed; and
+  - **(a)** the sale or other disposition shall not proceed; and
 
-  - **(b)** The Director-General shall notify the responsible department or agency whether or not he or she intends to investigate the proposal to ascertain whether or not it is appropriate to increase the width of any marginal strip that would be reserved from the sale or other disposition.
+  - **(b)** the Director-General shall notify the responsible department or agency whether or not he or she intends to investigate the proposal to ascertain whether or not it is appropriate to increase the width of any marginal strip that would be reserved from the sale or other disposition.
 
 - **(3)** If the Director-General fails to notify the responsible department or agency in accordance with subsection (2)(b) of this section, the department or agency may proceed with the sale or other disposition after the expiration of the period specified in that subsection and section 24 of this Act shall apply accordingly.
 
 - **(4)** If the Director-General notifies the responsible department or agency in accordance with subsection (2)(b) of this section that he or she intends to investigate the proposal,—
 
-  - **(a)** The prohibition contained in subsection (2)(a) of this section shall be deemed to be extended by a further 20 working days; and
+  - **(a)** the prohibition contained in subsection (2)(a) of this section shall be deemed to be extended by a further 20 working days; and
 
-  - **(b)** During that further period of 20 working days, the Minister shall advise the responsible department or agency whether or not he or she requires the reservation of a marginal strip having a width exceeding 20 metres, and, where the Minister requires the reservation of such a marginal strip, he or she shall also specify the width of the marginal strip to be reserved.
+  - **(b)** during that further period of 20 working days, the Minister shall advise the responsible department or agency whether or not he or she requires the reservation of a marginal strip having a width exceeding 20 metres, and, where the Minister requires the reservation of such a marginal strip, he or she shall also specify the width of the marginal strip to be reserved.
 
 - **(5)** In considering whether to require the reservation of any marginal strip having a width exceeding 20 metres, the Minister shall have regard to whether increasing the width of the marginal strip is necessary—
 
-  - **(a)** To provide effective access along the strip; and
+  - **(a)** to provide effective access along the strip; and
 
-  - **(b)** To maintain the value of the strip in terms of the purposes specified in section 24C of this Act.
+  - **(b)** to maintain the value of the strip in terms of the purposes specified in section 24C of this Act.
 
 - **(6)** Where the reservation of any marginal strip under section 24(1) of this Act creates a residual area of land that is of such size or shape that it has little or no potential use either alone or in conjunction with the remainder of the land being sold or disposed of, that residual area of land may be added to the marginal strip by agreement between the responsible department or agency, and the Minister.
 
@@ -36,5 +36,5 @@
 
 ## History
 
-- Part 5A, comprising sections 24 to 24J, was inserted, as from 10 April 1990, by section 15 Conservation Law Reform Act 1990 (1990 No 31).
-- Section 24AA was inserted, as from 13 March 1996, by section 11 Conservation Amendment Act 1996 (1996 No 1).
+- Section 24AA: inserted, on 10 April 1990, by section 15 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 24AA: inserted, on 13 March 1996, by section 11 of the Conservation Amendment Act 1996 (1996 No 1).

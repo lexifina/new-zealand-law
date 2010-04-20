@@ -4,12 +4,12 @@
 
 - **(2)** Where the Minister has given, granted, issued, made or reached any arrangement, approval, authority, concession, concurrence, consent, easement, decision, lease, licence, order, permission, permit, waiver, or other similar action under this Act or any other Act in respect of any conservation area, or any land to which section 61 or section 62 of this Act applies, the Minister may take all necessary proceedings—
 
-  - **(a)** To enforce any conditions of the arrangement, approval, authority, concession, concurrence, consent, easement, decision, lease, licence, order, permission, permit, waiver, or other similar actions:
+  - **(a)** to enforce any conditions of the arrangement, approval, authority, concession, concurrence, consent, easement, decision, lease, licence, order, permission, permit, waiver, or other similar actions:
 
-  - **(b)** In respect of any breaches of the conditions:
+  - **(b)** in respect of any breaches of the conditions:
 
-  - **(c)** In respect of any act or omission contrary to the terms upon which the arrangement, approval, concession, concurrence, consent, easement, lease, licence, decision, order, permission, permit, waiver or other action was given, granted, issued, made or reached.
+  - **(c)** in respect of any act or omission contrary to the terms upon which the arrangement, approval, concession, concurrence, consent, easement, lease, licence, decision, order, permission, permit, waiver or other action was given, granted, issued, made or reached.
 
 ## History
 
-- Section 51 was substituted, as from 1 July 1996, by section 37 Conservation Amendment Act 1996 (1996 No 1).
+- Section 51: substituted, on 1 July 1996, by section 37of the Conservation Amendment Act 1996 (1996 No 1).

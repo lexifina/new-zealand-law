@@ -4,4 +4,4 @@
 
 ## History
 
-- Sections 31 and 32 were repealed, as from 1 July 1996, by section 15(1) Conservation Amendment Act 1996 (1996 No 1).
+- Sections 32: repealed, on 1 July 1996, by section 15(1) of the Conservation Amendment Act 1996 (1996 No 1).

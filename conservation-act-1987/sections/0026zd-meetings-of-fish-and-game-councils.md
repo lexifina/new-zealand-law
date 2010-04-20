@@ -18,5 +18,5 @@
 
 ## History
 
-- Part 5A, comprising sections 26A to 26ZF, was inserted, as from 10 April 1990, by section 17 Conservation Law Reform Act 1990 (1990 No 31).
-- Subsection (7) was amended, as from 25 November 1994, by section 16 Conservation Amendment Act 1994 (1994 No 108) by substituting the words end of its financial year and not later than 3 months thereafter, for the words commencement of the 31st day of August and not later than the 30th day of November.
+- Section 26ZD: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26ZD(7): amended, on 25 November 1994, by section 16 of the Conservation Amendment Act 1994 (1994 No 108).

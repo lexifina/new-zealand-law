@@ -14,4 +14,4 @@
 
 ## History
 
-- Part 5A, comprising sections 24 to 24J, was inserted, as from 10 April 1990, by section 15 Conservation Law Reform Act 1990 (1990 No 31).
+- Section 24E: inserted, on 10 April 1990, by section 15 of the Conservation Law Reform Act 1990 (1990 No 31).

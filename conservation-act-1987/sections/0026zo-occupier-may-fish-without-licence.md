@@ -8,6 +8,6 @@
 
 ## History
 
-- Part 5B, comprising sections 26ZG to 26ZR, was inserted, as from 10 April 1990, by section 17 Conservation Law Reform Act 1990 (1990 No 31).
-- Subsection (1) was amended, as from 13 March 1996, by section 28 Conservation Amendment Act 1996 (1996 No 1) by omitting the word District.
-- Subsection (3) was amended, as from 25 November 1994, by section 17 Conservation Amendment Act 1994 (1994 No 108) by inserting the words or fish and game ranger.
+- Section 26ZO: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26ZO(1): amended, on 13 March 1996, by section 28 of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26ZO(3): amended, on 25 November 1994, by section 17 of the Conservation Amendment Act 1994 (1994 No 108).

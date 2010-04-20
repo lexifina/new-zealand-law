@@ -6,5 +6,5 @@
 
 ## History
 
-- Part 3A, comprising sections 17A to 17N, was inserted, as from 10 April 1990, by section 13(1) Conservation Law Reform Act 1990 (1990 No 31).
+- Section 17C: inserted, on 10 April 1990, by section 13(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 17C(1): amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).

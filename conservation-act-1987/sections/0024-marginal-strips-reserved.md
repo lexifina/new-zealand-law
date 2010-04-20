@@ -2,17 +2,17 @@
 
 - **(1)** There shall be deemed to be reserved from the sale or other disposition of any land by the Crown a strip of land 20 metres wide extending along and abutting the landward margin of—
 
-  - **(a)** Any foreshore; or
+  - **(a)** any foreshore; or
 
-  - **(b)** The normal level of the bed of any lake not subject to control by artificial means; or
+  - **(b)** the normal level of the bed of any lake not subject to control by artificial means; or
 
-  - **(c)** The bed of any river or any stream (not being a canal under the control of a State enterprise within the meaning of section 2 of the State-Owned Enterprises Act 1986 and used by the State enterprise for, or as part of any scheme for, the generation of electricity), being a bed that has an average width of 3 metres or more.
+  - **(c)** the bed of any river or any stream (not being a canal under the control of a State enterprise within the meaning of section 2 of the State-Owned Enterprises Act 1986 and used by the State enterprise for, or as part of any scheme for, the generation of electricity), being a bed that has an average width of 3 metres or more.
 
 - **(2)** There shall be deemed to be reserved from the sale or other disposition by the Crown of any land extending along and abutting the landward margin of any lake controlled by artificial means a strip of land that—
 
-  - **(a)** Is 20 metres wide; or
+  - **(a)** is 20 metres wide; or
 
-  - **(b)** Has a width extending from the maximum operating water level to the maximum flood level of the lake,—
+  - **(b)** has a width extending from the maximum operating water level to the maximum flood level of the lake,—
 
   whichever is the greater.
 
@@ -38,25 +38,25 @@
 
 - **(9)** For the purposes of this section, a disposition by the Crown in relation to any land, includes—
 
-  - **(a)** The grant of a Crown forestry licence under the Crown Forest Assets Act 1989:
+  - **(a)** the grant of a Crown forestry licence under the Crown Forest Assets Act 1989:
 
-  - **(b)** The grant or renewal of a lease or licence under the Land Act 1948:
+  - **(b)** the grant or renewal of a lease or licence under the Land Act 1948:
 
-  - **(c)** The vesting, pursuant to the New Zealand Railways Corporation Restructuring Act 1990, of any land held by the Crown or the New Zealand Railways Corporation in a Crown transferee company within the meaning of section 2 of that Act:
+  - **(c)** the vesting, pursuant to the New Zealand Railways Corporation Restructuring Act 1990, of any land held by the Crown or the New Zealand Railways Corporation in a Crown transferee company within the meaning of section 2 of that Act:
 
-  - **(d)** The grant or renewal of a lease or licence of any land pursuant to section 12 of the New Zealand Railways Corporation Restructuring Act 1990:
+  - **(d)** the grant or renewal of a lease or licence of any land pursuant to section 12 of the New Zealand Railways Corporation Restructuring Act 1990:
 
   - **(e)** The sale or other disposition of land held by the New Zealand Railways Corporation to a Crown transferee company within the meaning of section 2 of the New Zealand Railways Corporation Restructuring Act 1990 or to any other person.
 
 ## History
 
-- Section 24 was substituted, as from 10 April 1990, and sections 24A to 24J inserted, as from 10 April 1991, by section 15 Conservation Law Reform Act 1990 (1990 No 31).
-- Subsection (1)(c) was amended, as 14 May 1999, by section 100 Electricity Industry Reform Act 1998 (1998 No 88) by substituting the words (not being a canal under the control of a State enterprise within the meaning of section 2 of the State-Owned Enterprises Act 1986 and used by the State enterprise for, or as part of any scheme for, the generation of electricity) for the words (not being a canal under the control of the Electricity Corporation of New Zealand Limited used by the Corporation for, or as part of any scheme for, the generation of electricity). *See* clause 2 Electricity Industry Reform Act (Commencement of Section 100) Order 1999 (SR 1999/115).
-- Subsection (2A) was inserted, as from 13 March 1996, by section 9(1) Conservation Amendment Act 1996 (1996 No 1).
-- Subsection (5) was substituted, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69).
-- Subsection (7) was amended, as from 13 March 1996, by section 9(2) Conservation Amendment Act 1996 (1996 No 1) by omitting the words of New Zealand.
-- Subsection (7) was amended, as from 12 April 2001, by clause 4 State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23) by substituting the words Landcorp Farming Limited for the words Land Corporation Limited.
-- Subsection (7A) was inserted, as from 1 July 1992, by section 46(1) Crown Research Institutes Act 1992 (1992 No 47).
-- Subsection (7B) was inserted, as from 13 March 1996, by section 9(3) Conservation Amendment Act 1996 (1996 No 1).
-- Subsection (7C) was inserted, as from 25 November 2004, by section 103(1) Foreshore and Seabed Act 2004 (2004 No 93). *See* also section 103(2) and 103(3) of that Act as to the effective commencement of this amendment.
-- Subsection (9) was substituted, as from 28 August 1990, by section 2 Conservation Amendment Act 1990 (1990 No 106).
+- Section 24: substituted, on 10 April 1990, by section 15 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 24(1)(c): amended, on 14 May 1999, by section 100 of the Electricity Industry Reform Act 1998 (1998 No 88).
+- Section 24(2A): inserted, on 13 March 1996, by section 9(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 24(5): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 24(7): amended, on 13 March 1996, by section 9(2) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 24(7): amended, on 12 April 2001, by clause 4 of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
+- Section 24(7A): inserted, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).
+- Section 24(7B): inserted, on 13 March 1996, by section 9(3) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 24(7C): inserted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 24(9): substituted, on 28 August 1990, by section 2 of the Conservation Amendment Act 1990 (1990 No 106).

@@ -4,21 +4,21 @@
 
   **Crown transferee company** has the same meaning as in section 2 of the New Zealand Railways Corporation Restructuring Act 1990
 
-  **Railway operator** has the same meaning as in section 2 of the New Zealand Railways Corporation Restructuring Act 1990.
+  **railway operator** has the same meaning as in section 2 of the New Zealand Railways Corporation Restructuring Act 1990.
 
 - **(2)** The provisions of section 24D of this Act shall apply in relation to a disposition of land of the kind referred to in section 24(9)(c) of this Act with such modifications as shall be necessary and as if the reference in subsection (1) of that section to the registration of any disposition by the Crown were a reference to the registration of a Crown transferee company as the proprietor of the land in accordance with section 9(1)(a) of the New Zealand Railways Corporation Restructuring Act 1990.
 
 - **(3)** This Part of this Act (except section 24L) does not apply to—
 
-  - **(a)** Land within an area of 25 metres of a line drawn midway between the rails of a railway line:
+  - **(a)** land within an area of 25 metres of a line drawn midway between the rails of a railway line:
 
-  - **(b)** Land approved by the Minister by notice in the *Gazette* as being required for the purpose of an alteration to the route of an existing railway line.
+  - **(b)** land approved by the Minister by notice in the *Gazette* as being required for the purpose of an alteration to the route of an existing railway line.
 
 - **(4)** The Minister shall give a notice under subsection (3)(b) of this section in any case where he or she is satisfied that—
 
-  - **(a)** The land is reasonably required for the purposes of altering the route of the railway line; and
+  - **(a)** the land is reasonably required for the purposes of altering the route of the railway line; and
 
-  - **(b)** The value in terms of the purposes specified in section 24C of this Act of the land adjacent to the railway line will not be diminished any more than is reasonably necessary for the purposes of the proposed alterations to the railway line.
+  - **(b)** the value in terms of the purposes specified in section 24C of this Act of the land adjacent to the railway line will not be diminished any more than is reasonably necessary for the purposes of the proposed alterations to the railway line.
 
 - **(5)** In giving an approval under subsection (3)(b) of this section the Minister may impose such conditions as he or she thinks fit in connection with the construction of the proposed alterations to the railway line.
 
@@ -26,22 +26,22 @@
 
 - **(7)** Where, in relation to any land of the kind referred to in subsection (3) of this section,—
 
-  - **(a)** The railway line is removed permanently; or
+  - **(a)** the railway line is removed permanently; or
 
-  - **(b)** The railway line ceases to be operated by a railway operator; or
+  - **(b)** the railway line ceases to be operated by a railway operator; or
 
-  - **(c)** In the case of land referred to in a notice in the *Gazette* published under subsection (3)(b) of this section, the Minister declares, by notice in the *Gazette*, that the land or any part of it is no longer required for the purposes of the alteration to the railway line—
+  - **(c)** in the case of land referred to in a notice in the *Gazette* published under subsection (3)(b) of this section, the Minister declares, by notice in the *Gazette*, that the land or any part of it is no longer required for the purposes of the alteration to the railway line—
 
     as the case may be,—
 
   the land shall immediately become subject to this Part of this Act and the provisions of section 24D of this Act shall apply with such modifications as shall be necessary and as if—
 
-  - **(d)** The reference in subsection (1) of that section to the registration of any disposition by the Crown were a reference to land becoming subject to this Part of this Act by virtue of this subsection; and
+  - **(d)** the reference in subsection (1) of that section to the registration of any disposition by the Crown were a reference to land becoming subject to this Part of this Act by virtue of this subsection; and
 
-  - **(e)** The reference in subsection (2) of that section to notification of any disposition by the Crown were a reference to notification of land becoming subject to this Part of this Act by virtue of this subsection.
+  - **(e)** the reference in subsection (2) of that section to notification of any disposition by the Crown were a reference to notification of land becoming subject to this Part of this Act by virtue of this subsection.
 
 - **(8)** Nothing in this Part of this Act limits or affects the application of sections 30 and 31 of the New Zealand Railways Corporation Act 1981 or section 31 of the New Zealand Railways Corporation Restructuring Act 1990.
 
 ## History
 
-- Sections 24K and 24L were inserted, as from 28 August 1990, by section 3 Conservation Amendment Act 1990 (1990 No 106).
+- Section 24K:inserted, on 28 August 1990, by section 3 of the Conservation Amendment Act 1990 (1990 No 106).

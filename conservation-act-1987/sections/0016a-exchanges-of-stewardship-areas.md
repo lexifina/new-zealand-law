@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 16A was inserted, as from 10 April 1990, by section 11 Conservation Law Reform Act 1990 (1990 No 31).
-- Subsection (7A) was inserted, as from 25 November 1994, by section 5 Conservation Amendment Act 1994 (1994 No 108).
+- Section 16A: inserted, on 10 April 1990, by section 11 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 16A(7A): inserted, on 25 November 1994, by section 5 of the Conservation Amendment Act 1994 (1994 No 108).

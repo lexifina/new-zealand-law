@@ -8,5 +8,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 July 1989, by section 86(1) Public Finance Act 1989 (1989 No 44) by substituting the words in accordance with the Public Finance Act . . . or a Trust Bank Account for the words into the Public Account, and shall be credited to funds or accounts from tine to time determined by the Minister of Finance,.
-- Subsection (3) was amended, as from 1 July 1989, by section 86(1) Public Finance Act 1989 (1989 No 44) by substituting the words a Trust Bank Account established under section 67 of the Public Finance Act 1989 to be for the words the Public Account to the credit of an account within the Trust Account,. The words without further appropriation than this subsection were omitted by the same provision.
+- Section 33(1): amended, on 1 July 1989, by section 86(1)of the Public Finance Act 1989 (1989 No 44).
+- Section 33(3): amended, on 1 July 1989, by section 86(1)of the Public Finance Act 1989 (1989 No 44).

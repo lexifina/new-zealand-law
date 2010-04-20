@@ -10,11 +10,11 @@
 
 - **(5)** Nothing in any conservation management plan shall derogate from—
 
-  - **(a)** Any provision in this Act or any other Act; or
+  - **(a)** any provision in this Act or any other Act; or
 
-  - **(b)** Any policy approved under this Act or any other Act in respect of the area to which the plan relates, or any part of that area; or
+  - **(b)** any policy approved under this Act or any other Act in respect of the area to which the plan relates, or any part of that area; or
 
-  - **(c)** Any provision in any conservation management strategy.
+  - **(c)** any provision in any conservation management strategy.
 
 - **(6)** All management plans approved under this Act before the commencement of this section shall be deemed to have been approved under section 17G of this Act.
 
@@ -26,7 +26,7 @@
 
 ## History
 
-- Part 3A, comprising sections 17A to 17N, was inserted, as from 10 April 1990, by section 13(1) Conservation Law Reform Act 1990 (1990 No 31).
-- Subsection (4) was amended, as from 27 February 2000, by section 49 Hauraki Gulf Marine Park Act 2000 (2000 No 1) by inserting after the words Marine Mammals Protection Act 1978 the words Hauraki Gulf Marine Park Act 2000.
-- Subsection (5)(c) was amended, as from 25 November 1994, by section 6 Conservation Amendment Act 1994 (1994 No 108) by substituting the word conservation for the word regional.
-- Subsection (9) was amended, as from 1 July 1996, by section 5 Conservation Amendment Act 1996 (1996 No 1) by inserting after the words have regard to, the words any relevant concessions for the time being in force and to.
+- Section 17E: inserted, on 10 April 1990, by section 13(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 17E(4): amended, on 27 February 2000, by section 49 of the Hauraki Gulf Marine Park Act 2000 (2000 No 1).
+- Section 17E(5)(c): amended, on 25 November 1994, by section 6 of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 17E(9): amended, on 1 July 1996, by section 5 of the Conservation Amendment Act 1996 (1996 No 1).

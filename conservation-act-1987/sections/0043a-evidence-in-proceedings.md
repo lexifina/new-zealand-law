@@ -10,5 +10,5 @@
 
 ## History
 
-- Sections 43A and 43B were inserted, as from 10 April 1990, by section 25 Conservation Law Reform Act 1990 (1990 No 31).
-- Section 43A was substituted, as from 2 May 1996, by section 5 Conservation Amendment Act 1996 (1996 No 14).
+- Section 43A: inserted, on 10 April 1990, by section 25 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 43A: substituted, on 2 May 1996, by section 5 of the Conservation Amendment Act 1996 (1996 No 14).

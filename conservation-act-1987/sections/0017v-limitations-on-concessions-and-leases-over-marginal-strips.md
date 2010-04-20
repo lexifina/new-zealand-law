@@ -6,12 +6,12 @@
 
 - **(3)** The Minister shall not grant a lease (other than a lease that formalises an occupation of the land, where that occupation existed before the 10th day of April 1990) over a marginal strip unless he or she is satisfied that—
 
-  - **(a)** The grant is permitted by this Part of this Act; and
+  - **(a)** the grant is permitted by this Part of this Act; and
 
-  - **(b)** The activities authorised by the lease require the use of both the marginal strip and the adjacent water; and
+  - **(b)** the activities authorised by the lease require the use of both the marginal strip and the adjacent water; and
 
-  - **(c)** The land, structures, and facilities to which the lease relates are essential to the carrying out of such activities.
+  - **(c)** the land, structures, and facilities to which the lease relates are essential to the carrying out of such activities.
 
 ## History
 
-- Part 3B (comprising sections 17O to 17ZJ) was inserted, as from 1 July 1996, by section 7(1) Conservation Amendment Act 1996 (1996 No 1). *See* also section 7(2)-(4) and (6) of that Act, and section 47 of that Act as to the transitional provisions relating to existing leases.
+- Section 17V: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).

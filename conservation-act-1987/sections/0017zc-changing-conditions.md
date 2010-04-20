@@ -2,19 +2,19 @@
 
 - **(1)** The Minister and the concessionaire may at any time, by agreement in writing and without any public notification, vary any conditions in the concession document where—
 
-  - **(a)** The variation is of a minor and technical nature and does not materially increase the adverse effects of the activity or the term of the activity or materially change the location of the activity; or
+  - **(a)** the variation is of a minor and technical nature and does not materially increase the adverse effects of the activity or the term of the activity or materially change the location of the activity; or
 
-  - **(b)** The variation will result in a reduction of the adverse effects or the duration of the activity.
+  - **(b)** the variation will result in a reduction of the adverse effects or the duration of the activity.
 
 - **(2)** The concessionaire may at any time apply to the Minister for a variation or extension to the concession and such application shall be treated as if it were an application for a concession; and the provisions of sections 17S to 17ZB of this Act shall apply accordingly.
 
 - **(3)** The Minister, on request or on his or her own motion, may vary the conditions of a concession where—
 
-  - **(a)** The variation is the result of a review provided for in the concession document; or
+  - **(a)** the variation is the result of a review provided for in the concession document; or
 
-  - **(b)** The variation is necessary to deal with significant adverse effects of the activity that were not reasonably foreseeable at the time the concession was granted; or
+  - **(b)** the variation is necessary to deal with significant adverse effects of the activity that were not reasonably foreseeable at the time the concession was granted; or
 
-  - **(c)** The variation is necessary because the information made available to the Minister by the concessionaire for the purposes of the concessionaire's application contained inaccuracies that materially influenced the decision to grant a concession and the effects of the activity permitted by the concession require more appropriate conditions;—
+  - **(c)** the variation is necessary because the information made available to the Minister by the concessionaire for the purposes of the concessionaire's application contained inaccuracies that materially influenced the decision to grant a concession and the effects of the activity permitted by the concession require more appropriate conditions;—
 
   and the concessionaire shall be bound by every such variation.
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Part 3B (comprising sections 17O to 17ZJ) was inserted, as from 1 July 1996, by section 7(1) Conservation Amendment Act 1996 (1996 No 1). *See* also section 7(2)-(4) and (6) of that Act, and section 47 of that Act as to the transitional provisions relating to existing leases.
+- Section 17ZC: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).

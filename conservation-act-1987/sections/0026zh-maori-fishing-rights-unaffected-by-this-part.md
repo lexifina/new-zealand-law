@@ -6,5 +6,5 @@
 
 ## History
 
-- Part 5B, comprising sections 26ZG to 26ZR, was inserted, as from 10 April 1990, by section 17 Conservation Law Reform Act 1990 (1990 No 31).
-- Subsection (2) was inserted, as from 1 October 1998, by section 305(1) Ngai Tahu Claims Settlement Act 1998 (1998 No 97). *See* clause 2 Ngai Tahu Claims Settlement Act Commencement Order 1998 (SR 1998/295).
+- Section 26ZH: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26ZH(2): inserted, on 1 October 1998, by section 305(1) of the Ngai Tahu Claims Settlement Act 1998 (1998 No 97).

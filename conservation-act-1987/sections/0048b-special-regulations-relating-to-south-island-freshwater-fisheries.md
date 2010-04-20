@@ -6,22 +6,22 @@
 
 - **(3)** Without limiting the generality of subsections (1) and (2), the regulations may—
 
-  - **(a)** Provide for freshwater fishing for the purposes of customary food gathering by Maori, and for access to the places where such customary food gathering may be undertaken:
+  - **(a)** provide for freshwater fishing for the purposes of customary food gathering by Maori, and for access to the places where such customary food gathering may be undertaken:
 
-  - **(b)** Provide for a process including public notification and dispute resolution to identify and confirm the appointment, and the cancellation or revocation of such appointment, of any tangata tiaki/kaitiaki of the tangata whenua for the purpose of identifying and managing any food gathering area:
+  - **(b)** provide for a process including public notification and dispute resolution to identify and confirm the appointment, and the cancellation or revocation of such appointment, of any tangata tiaki/kaitiaki of the tangata whenua for the purpose of identifying and managing any food gathering area:
 
-  - **(c)** Empower any tangata tiaki/kaitiaki of the tangata whenua to authorise the taking of freshwater fish for customary food gathering from within any food gathering area for which the tangata tiaki/kaitiaki has been appointed:
+  - **(c)** empower any tangata tiaki/kaitiaki of the tangata whenua to authorise the taking of freshwater fish for customary food gathering from within any food gathering area for which the tangata tiaki/kaitiaki has been appointed:
 
-  - **(d)** Provide for tangata tiaki/kaitiaki to manage customary food gathering of freshwater fish administered under this Act:
+  - **(d)** provide for tangata tiaki/kaitiaki to manage customary food gathering of freshwater fish administered under this Act:
 
-  - **(e)** Provide for such matters as may be necessary or desirable to achieve the proper administration of the regulations, including the recording of authorisations, provision of reports, and meetings by tangata whenua:
+  - **(e)** provide for such matters as may be necessary or desirable to achieve the proper administration of the regulations, including the recording of authorisations, provision of reports, and meetings by tangata whenua:
 
-  - **(f)** Provide for the Minister of Conservation to intervene and to provide information and assistance in order to promote the objectives of the regulations:
+  - **(f)** provide for the Minister of Conservation to intervene and to provide information and assistance in order to promote the objectives of the regulations:
 
-  - **(g)** Provide for such matters as may be necessary or desirable to achieve compliance with the regulations:
+  - **(g)** provide for such matters as may be necessary or desirable to achieve compliance with the regulations:
 
-  - **(h)** Prescribe offences for the breach of the regulations and for the imposition of fines not exceeding $10,000, including the imposition of different fines in respect of a first offence, a second offence, and subsequent offences.
+  - **(h)** prescribe offences for the breach of the regulations and for the imposition of fines not exceeding $10,000, including the imposition of different fines in respect of a first offence, a second offence, and subsequent offences.
 
 ## History
 
-- Section 48B was inserted, as from 1 October 1998, by section 305(2) Ngai Tahu Claims Settlement Act 1998 (1998 No 97). *See* clause 2 Ngai Tahu Claims Settlement Act Commencement Order 1998 (SR 1998/295).
+- Section 48B: inserted, on 1 October 1998, by section 305(2)of the Ngai Tahu Claims Settlement Act 1998 (1998 No 97)..

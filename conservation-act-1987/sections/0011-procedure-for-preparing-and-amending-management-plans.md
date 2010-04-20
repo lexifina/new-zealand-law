@@ -4,4 +4,4 @@
 
 ## History
 
-- Sections 9 to 12 were repealed, as from 10 April 1990, by section 13(2) Conservation Law Reform Act 1990 (1990 No 31).
+- Section 11: repealed, on 10 April 1990, by section 13(2) of the Conservation Law Reform Act 1990 (1990 No 31).

@@ -8,15 +8,15 @@
 
 - **(4)** In considering whether or not it is reasonable in the circumstances to publicly notify an application, the Conservation Board or Fish and Game Council or the Minister, as the case may be, shall have regard to—
 
-  - **(a)** The purposes specified in section 24C of this Act; and
+  - **(a)** the purposes specified in section 24C of this Act; and
 
-  - **(b)** The interests of the public in marginal strips; and
+  - **(b)** the interests of the public in marginal strips; and
 
-  - **(c)** The potential costs of notification (including the costs of public notification) that are likely to be incurred by the seller and the purchaser of the land.
+  - **(c)** the potential costs of notification (including the costs of public notification) that are likely to be incurred by the seller and the purchaser of the land.
 
 - **(5)** The responsible department or agency disposing of the land shall pay to the Minister all the costs of and incidental to the public notification of the proposal in accordance with section 49 of this Act.
 
 ## History
 
-- Part 5A, comprising sections 24 to 24J, was inserted, as from 10 April 1990, by section 15 Conservation Law Reform Act 1990 (1990 No 31).
-- Section 24BA was inserted, as from 13 March 1996, by section 12 Conservation Amendment Act 1996 (1996 No 1).
+- Section 24BA: inserted, on 10 April 1990, by section 15 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 24BA: inserted, on 13 March 1996, by section 12 of the Conservation Amendment Act 1996 (1996 No 1).

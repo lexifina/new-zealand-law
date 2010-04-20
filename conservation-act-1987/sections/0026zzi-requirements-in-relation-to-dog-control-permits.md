@@ -4,14 +4,14 @@
 
 - **(2)** The Director-General shall not issue a dog control permit under section 26ZZH(1) of this Act unless he or she is satisfied—
 
-  - **(a)** That a dog is essential for the proposed activity; and
+  - **(a)** that a dog is essential for the proposed activity; and
 
-  - **(b)** That the proposed activity—
+  - **(b)** that the proposed activity—
 
-    - **(i)** Is lawful; and
+    - **(i)** is lawful; and
 
-    - **(ii)** Is not inconsistent with the purposes for which the land is held or any relevant conservation management strategy or conservation management plan.
+    - **(ii)** is not inconsistent with the purposes for which the land is held or any relevant conservation management strategy or conservation management plan.
 
 ## History
 
-- Part 5C (comprising sections 26ZS to 26ZZT) was inserted, as from 2 May 1996, by section 3 Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 26ZZI: inserted, on 2 May 1996, by section 3 of the Conservation Amendment Act (No 2) 1996 (1996 No 14).

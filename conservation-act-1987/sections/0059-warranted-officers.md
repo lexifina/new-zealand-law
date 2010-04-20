@@ -24,7 +24,7 @@
 
 ## History
 
-- Subsections (1) and (3)(c) were amended, as from 1 April 1988, by section 90(a) State Sector Act 1988 (1988 No 22) by substituting the expression State Sector Act 1988 for the expression State Services Act 1962.
-- Subsection (3A) was inserted, as from 10 April 1990, by section 31(1) Conservation Law Reform Act 1990 (1990 No 31).
-- Subsection (7) was amended, as from 1 April 1988, by section 90(a) State Sector Act 1988 (1988 No 22) by substituting the expression State Sector Act 1988 for the expression State Services Act 1962.
-- Subsection (9) was amended, as from 10 April 1990, by section 31(2) Conservation Law Reform Act 1990 (1990 No 31) by inserting the words or any person who is a Fishery Officer or an Honorary Fishery Officer appointed under Part 6 of the Fisheries Act 1983 to exercise powers in relation to freshwater fisheries,. *See* section 31(3) Conservation Law Reform Act 1990 (1990 No 31) for the transitional provisions.
+- Section 59(1) and Section 59(3)(c): amended, on 1 April 1988, by section 90(a) of the State Sector Act 1988 (1988 No 22).
+- Section 59(3A): inserted, on 10 April 1990, by section 31(1)of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 59(7): amended, on 1 April 1988, by section 90(a)of the State Sector Act 1988 (1988 No 22).
+- Section 59(9): amended, on 10 April 1990, by section 31(2)of the Conservation Law Reform Act 1990 (1990 No 31).

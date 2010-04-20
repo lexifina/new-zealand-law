@@ -10,9 +10,9 @@
 
 - **(4A)** If any member of a Board appointed under section 6P(2) dies, resigns, or is removed from office, the Minister must fill the vacancy so created either—
 
-  - **(a)** In the manner in which the appointment to the vacant office was originally made; or
+  - **(a)** in the manner in which the appointment to the vacant office was originally made; or
 
-  - **(b)** By appointing, in accordance with section 6P(8), a person selected from the nominations received in response to the most recent call for nominations under section 6P(4).
+  - **(b)** by appointing, in accordance with section 6P(8), a person selected from the nominations received in response to the most recent call for nominations under section 6P(4).
 
 - **(4B)** A person appointed to be a member of a Board under subsection (4) or subsection (4A) holds office for the residue of the term for which the vacating member was appointed.
 
@@ -20,6 +20,6 @@
 
 ## History
 
-- This Part, except sections 6A and 6L, was inserted, as from 10 April 1990, by section 5 Conservation Law Reform Act 1990 (1990 No 31).
-- Subsection (2) was amended, as from 1 January 2002, by section 70(1) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words inability to perform the functions of the office for the word disability.
-- Subsection (4) was substituted, and subsections (4A) and (4B) were inserted, as from 7 May 1999, by section 5 Conservation Amendment Act 1999 (1999 No 30).
+- Section 6R: inserted, on 10 April 1990, by section 5 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 6R(2): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96),.
+- Section 6R(4): substituted, and Section 6R(4A) and Section 6R(4B): inserted, on 7 May 1999, by section 5 of the Conservation Amendment Act 1999 (1999 No 30).

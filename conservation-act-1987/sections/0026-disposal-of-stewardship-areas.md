@@ -4,9 +4,9 @@
 
 - **(2)** The Minister shall not dispose of any land or any interest in any land adjacent to—
 
-  - **(a)** Any conservation area that is not a stewardship area; or
+  - **(a)** any conservation area that is not a stewardship area; or
 
-  - **(b)** Land administered by the Department under some enactment other than this Act,—
+  - **(b)** land administered by the Department under some enactment other than this Act,—
 
   unless satisfied that its retention and continued management as a stewardship area would not materially enhance the conservation or recreational values of the adjacent conservation area or land or, in the case of any marginal strip, of the adjacent water, or public access to it.
 
@@ -16,9 +16,9 @@
 
 - **(5)** As soon as is practicable after disposing of any land or interest in land, the Minister shall publish in the *Gazette* a notice—
 
-  - **(a)** Describing the area concerned; and
+  - **(a)** describing the area concerned; and
 
-  - **(b)** Specifying the interest and the revenue (or, where the interest was disposed of by way of exchange or part exchange, the consideration) received for it.
+  - **(b)** specifying the interest and the revenue (or, where the interest was disposed of by way of exchange or part exchange, the consideration) received for it.
 
 - **(6)** Any disposal under this section may be effected by transfer under the Land Transfer Act 1952.
 
@@ -28,9 +28,9 @@
 
 ## History
 
-- Subsection (1) was amended, as from 10 April 1990, by section 16(1)(a) Conservation Law Reform Act 1990 (1990 No 31) by inserting the words any stewardship area that is not foreshore or.
-- Subsections (2) and (3) were amended, as from 10 April 1990, by section 16(1)(b) and (c) Conservation Law Reform Act 1990 (1990 No 31) by inserting the words any land or.
-- Subsection (4) was amended, as from 10 April 1990, by section 16(1)(d) Conservation Law Reform Act 1990 (1990 No 31) by substituting the words the land or interest in land for the words an interest in land.
-- Subsection (5) was amended, as from 10 April 1990, by section 16(1)(e) Conservation Law Reform Act 1990 (1990 No 31) by inserting the words land or.
-- Subsections (6) and (7) were inserted, as from 10 April 1990, by section 16(2) Conservation Law Reform Act 1990 (1990 No 31).
-- Subsection (8) was inserted, as from 1 July 1996, by section 14 Conservation Amendment Act 1996 (1996 No 1).
+- Section 26(1): amended, on 10 April 1990, by section 16(1)(a) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26(2) and Section 26(3): amended, on 10 April 1990, by section 16(1)(b) and (c) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26(4): amended, on 10 April 1990, by section 16(1)(d) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26(5): amended, on 10 April 1990, by section 16(1)(e) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26(6) and Section 26(7): inserted, on 10 April 1990, by section 16(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26(8): inserted, on 1 July 1996, by section 14 of the Conservation Amendment Act 1996 (1996 No 1).

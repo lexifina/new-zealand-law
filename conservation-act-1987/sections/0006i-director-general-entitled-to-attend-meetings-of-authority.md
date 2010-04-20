@@ -4,4 +4,4 @@ Notice in writing of every meeting of the Authority and of the business proposed
 
 ## History
 
-- This Part, except sections 6A and 6L, was inserted, as from 10 April 1990, by section 5 Conservation Law Reform Act 1990 (1990 No 31).
+- Section 6I: inserted, on 10 April 1990, by section 5 of the Conservation Law Reform Act 1990 (1990 No 31).

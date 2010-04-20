@@ -12,5 +12,5 @@
 
 ## History
 
-- Part 5B, comprising sections 26ZG to 26ZR, was inserted, as from 10 April 1990, by section 17 Conservation Law Reform Act 1990 (1990 No 31).
-- Subsection (1) was amended, as from 3 June 1998, by section 3(1) Conservation Amendment Act 1998 (1998 No 33) by substituting the words by a notice published on at least 2 consecutive Saturdays in 1 or more daily newspapers circulating in the area concerned for the words by notice in the *Gazette*.
+- Section 26ZP: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26ZP(1): amended, on 3 June 1998, by section 3(1)of the Conservation Amendment Act 1998 (1998 No 33).

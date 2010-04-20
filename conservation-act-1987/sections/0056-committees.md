@@ -6,6 +6,6 @@
 
 - **(3)** Every member of an advisory committee so declared is entitled to receive—
 
-  - **(a)** Remuneration by way of fees, salary, or allowances, for the member's services as a member of the committee:
+  - **(a)** remuneration by way of fees, salary, or allowances, for the member's services as a member of the committee:
 
-  - **(b)** Payment of travelling allowances or expenses in respect of time spent travelling in connection with the member's duties as a member of the committee.
+  - **(b)** payment of travelling allowances or expenses in respect of time spent travelling in connection with the member's duties as a member of the committee.

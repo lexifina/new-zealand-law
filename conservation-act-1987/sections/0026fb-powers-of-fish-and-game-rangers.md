@@ -4,5 +4,5 @@ Subject to this Act and the terms of the warrant of appointment of any fish and 
 
 ## History
 
-- Part 5A, comprising sections 26A to 26ZF, was inserted, as from 10 April 1990, by section 17 Conservation Law Reform Act 1990 (1990 No 31).
-- Sections 26FA to 26FC were inserted, as from 25 November 1994, by section 11(1) Conservation Amendment Act 1994 (1994 No 108).
+- Section 26FB: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Sections 26FB: inserted, on 25 November 1994, by section 11(1) of the Conservation Amendment Act 1994 (1994 No 108).

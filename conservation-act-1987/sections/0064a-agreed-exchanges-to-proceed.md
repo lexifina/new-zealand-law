@@ -4,4 +4,4 @@ Where, immediately before the commencement of this Act, there was in existence a
 
 ## History
 
-- Section 64A was inserted, as from 21 December 1988, by section 4(1) Conservation Amendment Act (No 2) 1988 (1988 No 237).
+- Section 64A: inserted, on 21 December 1988, by section 4(1) of the Conservation Amendment Act (No 2) 1988 (1988 No 237).

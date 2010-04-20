@@ -4,4 +4,4 @@ Every railway operator must allow members of the public to have access on foot o
 
 ## History
 
-- Section 24K and 24L were inserted, as from 28 August 1990, by section 3 Conservation Amendment Act 1990 (1990 No 106).
+- Section 24L: inserted, on 28 August 1990, by section 3 of the Conservation Amendment Act 1990 (1990 No 106).

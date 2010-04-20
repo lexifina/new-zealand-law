@@ -14,6 +14,6 @@
 
 ## History
 
-- Part 3A, comprising sections 17A to 17N, was inserted, as from 10 April 1990, by section 13(1) Conservation Law Reform Act 1990 (1990 No 31).
-- Subsection (3) was repealed, as from 1 July 1996, by section 6 Conservation Amendment Act 1996 (1996 No 1).
-- Subsection (6) was substituted, as from 3 June 1998, by section 2 Conservation Amendment Act 1998 (1998 No 33).
+- Section 17N: inserted, on 10 April 1990, by section 13(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 17N(3): repealed, on 1 July 1996, by section 6 of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 17N(6): substituted, on 3 June 1998, by section 2 of the Conservation Amendment Act 1998 (1998 No 33).

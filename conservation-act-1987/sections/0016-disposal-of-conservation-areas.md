@@ -8,5 +8,5 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 10 April 1990, by section 10 Conservation Law Reform Act 1990 (1990 No 31).
-- Subsection (3) was inserted, as from 25 November 1994, by section 4 Conservation Amendment Act 1994 (1994 No 108).
+- Section 16(1): substituted, on 10 April 1990, by section 10 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 16(3): inserted, on 25 November 1994, by section 4 of the Conservation Amendment Act 1994 (1994 No 108).

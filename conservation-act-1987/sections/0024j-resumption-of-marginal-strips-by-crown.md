@@ -4,9 +4,9 @@
 
 - **(2)** Subject to subsection (3) of this section, where the Crown resumes the management of a marginal strip, it shall be liable to pay to the manager of the strip—
 
-  - **(a)** Compensation for any improvements made to the strip by the manager; and
+  - **(a)** compensation for any improvements made to the strip by the manager; and
 
-  - **(b)** The manager's reasonable administration costs associated with the Crown's resumption of the strip.
+  - **(b)** the manager's reasonable administration costs associated with the Crown's resumption of the strip.
 
 - **(3)** A manager shall have no right to be compensated for improvements made to or erected on the marginal strip without the prior consent of the Minister as required by section 24H(11) of this Act.
 
@@ -18,5 +18,4 @@
 
 ## History
 
-- Part 5A, comprising sections 24 to 24J, was inserted, as from 10 April 1990, by section 15 Conservation Law Reform Act 1990 (1990 No 31).
-- The Arbitration Act 1996 referred to in subsections (4) and (5) repealed, as from 1 July 1997, the Arbitration Act 1908.
+- Section 24J: inserted, on 10 April 1990, by section 15 of the Conservation Law Reform Act 1990 (1990 No 31).

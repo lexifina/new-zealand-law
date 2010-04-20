@@ -4,11 +4,11 @@
 
 - **(2)** Without limiting the generality of subsection (1) of this section, the Authority may—
 
-  - **(a)** Establish committees of members and other suitable persons, and delegate to them any of its powers and functions:
+  - **(a)** establish committees of members and other suitable persons, and delegate to them any of its powers and functions:
 
-  - **(b)** Release for public information, in such form as it thinks fit, any recommendation, report, or advice made or given by the Authority to the Minister or the Director-General:
+  - **(b)** release for public information, in such form as it thinks fit, any recommendation, report, or advice made or given by the Authority to the Minister or the Director-General:
 
-  - **(c)** Advocate the interests of the Authority at any public forum or in any statutory planning process.
+  - **(c)** advocate the interests of the Authority at any public forum or in any statutory planning process.
 
 - **(3)** In exercising powers other than advocacy or investigative powers, the Authority shall have regard to any views expressed in writing by the Minister and addressed to the Authority.
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- This Part, except sections 6A and 6L, was inserted, as from 10 April 1990, by section 5 Conservation Law Reform Act 1990 (1990 No 31).
+- Section 6C: inserted, on 10 April 1990, by section 5 of the Conservation Law Reform Act 1990 (1990 No 31).

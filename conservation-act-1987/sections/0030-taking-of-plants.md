@@ -2,11 +2,11 @@
 
 - **(1)** No person shall take any plant on or from a conservation area except—
 
-  - **(a)** With the authority of and in accordance with a concession under Part 3B of this Act; or
+  - **(a)** with the authority of and in accordance with a concession under Part 3B of this Act; or
 
-  - **(aa)** In accordance with an access arrangement under the Crown Minerals Act 1991; or
+  - **(aa)** in accordance with an access arrangement under the Crown Minerals Act 1991; or
 
-  - **(b)** In accordance with a lease or licence granted before the commencement of this Act; or
+  - **(b)** in accordance with a lease or licence granted before the commencement of this Act; or
 
   - **(c)**
 
@@ -20,9 +20,9 @@
 
 - **(4)** No conservation management strategy or conservation management plan, shall allow or provide for the taking from the conservation area to which it relates of any indigenous plant for the purpose of deriving gain or reward, whether pecuniary or otherwise, from its wood, except—
 
-  - **(a)** In accordance with a lease or licence granted before the commencement of this Act; or
+  - **(a)** in accordance with a lease or licence granted before the commencement of this Act; or
 
-  - **(b)** Pursuant to an authority under subsection (2) of this section.
+  - **(b)** pursuant to an authority under subsection (2) of this section.
 
 - **(5)**
 
@@ -30,11 +30,11 @@
 
 ## History
 
-- Subsection (1)(a) was substituted, and subsection (1)(aa) was inserted, as from 1 July 1996, by section 32(1) Conservation Amendment Act 1996 (1996 No 1).
-- Subsection (1)(c) was substituted, as from 10 April 1990, and paragraph (ca) was inserted, as from 10 April 1990, by section 19(1) Conservation Law Reform Act 1990 (1990 No 31).
-- Subsection (1)(c) was repealed, as from 1 July 1996, by section 32(2)(a) Conservation Amendment Act 1996 (1996 No 1).
-- Subsection (1)(d) was repealed, as from 1 July 1996, by section 32(2)(a) Conservation Amendment Act 1996 (1996 No 1).
-- Subsection (4) was amended, as from 10 April 1990, by section 19(2) Conservation Law Reform Act 1990 (1990 No 31) by inserting the words conservation management strategy or conservation.
-- Subsection (5)(a) was substituted, as from 10 April 1990, by section 19(3) Conservation Law Reform Act 1990 (1990 No 31).
-- Subsection (5) was repealed, as from 1 July 1996, by section 32(2)(b) Conservation Amendment Act 1996 (1996 No 1).
-- Subsection (6) was inserted, as from 10 April 1990, by section 19(4) Conservation Law Reform Act 1990 (1990 No 31).
+- Section 30(1)(a): substituted, and subsection (1)(aa)inserted, on 1 July 1996, by section 32(1)of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 30(1)(c): substituted, on 10 April 1990, and Section 30(ca): inserted, on 10 April 1990, by section 19(1)of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 30(1)(c): repealed, on 1 July 1996, by section 32(2)(a)of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 30(1)(d): repealed, on 1 July 1996, by section 32(2)(a)of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 30(4): amended, on 10 April 1990, by section 19(2)of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 30(5)(a): substituted, on 10 April 1990, by section 19(3) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 30(5): repealed, on 1 July 1996, by section 32(2)(b) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 30(6): inserted, on 10 April 1990, by section 19(4) of the Conservation Law Reform Act 1990 (1990 No 31).

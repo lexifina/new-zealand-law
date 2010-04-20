@@ -10,5 +10,5 @@
 
 ## History
 
-- Subsection (1A) was inserted, as from 10 April 1990, by section 6(1) Conservation Law Reform Act 1990 (1990 No 31).
-- Subsection (3) was inserted, as from 10 April 1990, by section 6(2) Conservation Law Reform Act 1990 (1990 No 31).
+- Section 8(1A): inserted, on 10 April 1990, by section 6(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 8(3): inserted, on 10 April 1990, by section 6(2) of the Conservation Law Reform Act 1990 (1990 No 31).

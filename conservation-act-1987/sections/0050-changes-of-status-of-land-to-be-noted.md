@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (2) was inserted, as from 21 December 1988, by section 2(2) Conservation Amendment Act (No 2) 1988 (1988 No 237).
+- Section 50(2): inserted, on 21 December 1988, by section 2(2) of the Conservation Amendment Act (No 2) 1988 (1988 No 237).

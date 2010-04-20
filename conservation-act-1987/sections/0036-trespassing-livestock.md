@@ -18,4 +18,4 @@
 
 ## History
 
-- Subsection 5A was inserted, as from 10 April 1990, by section 21 Conservation Law Reform Act 1990 (1990 No 31).
+- Section 36(5A): inserted, on 10 April 1990, by section 21 of the Conservation Law Reform Act 1990 (1990 No 31).

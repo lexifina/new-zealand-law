@@ -4,12 +4,12 @@
 
 - **(2)** The Minister shall—
 
-  - **(a)** Approve the recommendations; or
+  - **(a)** approve the recommendations; or
 
-  - **(b)** Approve the recommendations with such changes as the Minister considers appropriate; or
+  - **(b)** approve the recommendations with such changes as the Minister considers appropriate; or
 
-  - **(c)** Decline to approve the recommendations.
+  - **(c)** decline to approve the recommendations.
 
 ## History
 
-- Part 5C (comprising sections 26ZS to 26ZZT) was inserted, as from 2 May 1996, by section 3 Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 26ZZE: inserted, on 2 May 1996, by section 3 of the Conservation Amendment Act (No 2) 1996 (1996 No 14).

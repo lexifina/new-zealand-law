@@ -1,110 +1,211 @@
 # Schedule 2: Enactments amended
 
-*Made under Section 65(1)*
+*Made under s 65(1)*
 
-| Enactment | Amendment |
-| --- | --- |
-| 1897, No 28-The Kapiti Island Public Reserve Act 1897 | By omitting from section 2 the words a Minister of the Crown and substituting the words the Minister of Conservation. |
-| 1908, No 169-The Sand Drift Act 1908 | By omitting from section 4 the word Lands, and substituting the word Conservation. |
-| 1920, No 57-The Rotorua Town Lands Act 1920 | By omitting from the definition in section 2 of the term *Commissioner* the words Commissioner of Crown Lands for the Auckland Land District, and substituting the words Director-General of Lands. |
-| 1921, No 12-The Hunter Gift for the Settlement of Discharged Soldiers Act 1921 | By omitting from section 7(2)(a) the words Commissioner of Crown lands for the time being of the Land District of Hawke's Bay, and substituting the words Director-General of Lands. |
-| 1926, No 64-The Maori Land Amendment and Maori Land Claims Adjustment Act 1926 | By omitting from section 14(4)(d) the words Under-Secretary of Internal Affairs, and substituting the words Director-General of Conservation. By omitting from section 14(6) the words Internal Affairs, and substituting the word Conservation. |
-| 1928, No 38-The Canterbury Provincial Buildings Vesting Act 1928 | By omitting from sections 3(a), 7(3) (as amended by section 6(3) of the Reserves and Other Lands Disposal Act 1971), and 12(3) the word Lands, and substituting, in each case, the word Conservation. By omitting from section 5(4)(b)(v) (as substituted by section 8 of the Reserves and Other Lands Disposal Act 1976) the words Lands and Survey and substituting the word Conservation. |
-| 1932-33, No 44-The Waitangi Endowment Act 1932-33 | By repealing the proviso to section 2. By repealing section 3, and substituting the following section:3Power to enter into management agreements1Subject to subsection (2) of this section, for the more effectual carrying out of the said trusts, the Minister may enter into an agreement with the New Zealand Forestry Corporation Limited, or after consultation with the Waitangi National Trust Board, with any other person or body, for the New Zealand Forestry Corporation Limited, or that person or body, to manage, on behalf of the Crown, afforestation and silvicultural operations upon the said lands, subject to the requirements of the trust described in section 2 of this Act.2It shall not be incumbent upon the Minister of Conservation so to administer the management of the said lands as would be necessary if the sole purpose of the said trust were the management of the said lands as a source of revenue; but regard shall be had to the obligation imposed by section 2 of this Act by maintaining the said lands as a scenic background for the lands of the Waitangi National Trust. By omitting from section 5 the word Forests as substituted by section 3(3) of the Forests Act 1949), and substituting the word Conservation. |
-| 1937, No 27-The Petroleum Act 1937 |  |
-| 1938, No 17-The Maori Housing Amendment Act 1938 | By omitting from sections 4(3) (as added by section 14(2) of the Maori Purposes Act 1961) and 23(5) the words Land Settlement Board (in the latter case, as substituted by section 39(9) of the Statutes Amendment Act 1941), and substituting, in each case, the words Director-General of Lands. |
-| 1948, No 64-The Land Act 1948 | By repealing section 23(2). By omitting from section 26, in both places where they appear, the words Commissioner or any other officer, and substituting, in each case, the words Director-General of lands or any person. By omitting from section 26(2) the words Commissioner or that officer, and substituting the words Director-General of Lands or any person so authorised. By inserting in section 58(1) after the word *Minister*, in both places where it appears, the words *of Conservation*. By inserting in subsections (1) and (6) of section 167, after the word *Minister* (in the case of subsection (1), where it first appears) the words *of Conservation*. |
-| 1950, No 334—The Harbours Act 1950 | By inserting in section 2(1), after the definition of *debentures*, the following definition:**Director-General** means the Director-General of Conservation. By inserting in section 2(1), after the definition of the term *pilot boat*, the following definition:**Port boundaries** means boundaries for the timebeing defined under section 5A of this Act By repealing the definitions in section 2(1) of the terms *Minister* and *Secretary*. By inserting in section 2, after subsection (1), the following subsection:1AIn this Act , unless the context otherwise requires,—**Minister**, when not immediately followed by the words of Conservation or of Transport, means—aThe Minister of Transport, if it relates to any power, function, duty, or authority, exercised, had or performed, in relation to any area within port boundaries; andbThe Minister of Conservation, in every other case; and**Secretary**, when not immediately followed by the words for Transport, means—aThe Secretary for Transport (and includes his deputy), if it relates to any power, function, duty, or authority, exercised, had, or performed, in relation to any area within port boundaries; andbThe Director-General, in every other case. By inserting in sections 3(1), 8A(10A), 8A(13), 15(3), 15(4), 19(3), 27, 29, 30(2), 30(3), 30(6), 33(2), 36(1A), 45(3), 113, 126, 139(1), 147(1), 148(1), 190(3), 197, 211(1), and 241(1), after the expression Governor-General, the words on the recommendation of the Minister of Transport. By inserting after section 5, the following section:5APort Boundaries1For the purpose of defining the jurisdiction under this Act of the Minister of Conservation and the Director-General of Conservation and the Minister of Transport and Secretary for Transport, the Governor-General may, by Order in Council made on the recommendation of the Ministers jointly, define the boundaries of any port, and may similarly amend or revoke any Order in Council made under this section.2Plans of every port boundary defined under subsection (1) of this section shall be held, and available for public inspection, at the offices of the Secretary for Transport and the Director-General of Conservation. By inserting in sections 8A(1), 8A(10A), 8A(13), 165(1), 165(10) and 165(10A), after the expression Governor-General the words on the recommendation of the Minister of Conservation. By inserting in sections 5(1), 6(1), 6(4), 7, 51(2), 99(1)(b), 113, 116, 140(3), 142A(2), 143, 143A, 143C, 145, 171(1)(a), 172(2), 172(3), 172(4), 202(2), 203(1), 203(2), 204, 205(1), 206(1), 206(2), 208(1)(f), 214A(1A), 214A(3), 214A(5), 215(5), 215(6), 216(3), 216(5), 218(1), 218(2), 219, 225, 232(50), 232(50A), 234, 240(2), 241(1)(b), 241(1)(j), 241A(1)(b), 241A(1)(bb), and 241A(3), after the word Minister, wherever it appears, the words of Transport. By omitting from sections 8A(8) and 164(c) the words Minister, and substituting the words Ministers of Conservation and Transport jointly. By omitting from section 8A(12)(iv) (as substituted by section 80(1) of the National Parks Act 1980) the word Lands and substituting the word Conservation. By omitting from section 8A(12)(vii) the words Commissioner of Crown Lands for the Land district in which the public reserve is situated, and, substituting the words Director-General of Conservation. By repealing section 146A(2) (as substituted by section 4 of the Harbours Amendment Act 1980), and substituting the following subsections:2No licence, permit, or other authority shall be granted under any enactment other than this Act, the Petroleum Act 1937, or the Iron and Steel Industry Act 1959, for the removal of any material specified in subsection (1) of this section from any area of a kind described in that subsection without the consent of—aThe Minister of Transport, given after consultation with the Minister of Conservation, where the material is to be removed from within port boundaries only:bSubject to subsection (2A) of this section, the Minister of Conservation, with the approval of the Minister of Transport, where the material is to be removed from outside port boundaries only:cThe Ministers of Conservation and Transport jointly, in every other case.2AThe Minister of Transport shall give, either unconditionally or subject to any conditions the Minister thinks fit, approval under subsection (2)(b) of this section if satisfied that the proposal concerned will not unduly interfere with or restrict any public right of navigation; but shall otherwise withhold approval.2BAny consent under subsection (2) of this section may be granted subject to any condition the Minister or Ministers concerned think necessary for the protection of any land from erosion or other damage, or for the preservation of aquatic life. By repealing section 162(1) (as substituted by section 32(1) of the Harbours Amendment Act 1977), and substituting the following subsections:1Any land to which this section applies may be licensed to be used or occupied for a term not exceeding 14 years for any of the purposes mentioned in section 156 of this Act, or for the erection and use of any kind of structure, or for the use of any structure erected, undertaken, or constructed on, in, over, through, or across it—aBy the Minister of Transport, after consultation with the Minister of Conservation, where the land is entirely within port boundaries:bSubject to subsection (1A) of this section, by the Minister of Conservation, with the approval of the Minister of Transport, where the land is entirely outside port boundaries:cBy the Ministers of Conservation and Transport jointly, in every other case.1AThe Minister of Transport shall give, either unconditionally or subject to any conditions the Minister thinks fit, approval under subsection (1)(b) of this section if satisfied that the proposal concerned will not unduly interfere with or restrict any public right of navigation; but shall otherwise withhold approval. By inserting in section 165, after subsection (3), the following subsection:3AIn circumstances where the word *Minister* in paragraph (a) or paragraph (b) of subsection (3) of this section means the Minister of Conservation, the Minister of Conservation shall not take any action under that paragraph in relation to the convenience of shipping without the approval of the Minister of Transport. By omitting from section 165(10)(b) (as substituted by section 33A of the Harbours Amendment Act 1977) the words Commissioner of Crown Lands for the land district in which the public reserve is situated, and substituting the words Director-General of Conservation. By inserting in section 175 (as substituted by section 13(1) of the Harbours Amendment Act 1968), after subsection (2), the following subsection:2ANo Order in Council shall be made under subsection (2) of this section except on the recommendation of the Minister of Transport; and no such recommendation shall be made unless the Minister of Transport is satisfied that the reclamation concerned will not unduly interfere with or restrict any public right of navigation. By repealing paragraphs (a) and (b) of the said section 175(3), and substituting the following paragraphs:aThe Order in Council is made on the recommendation of the Minister of Transport, after consultation with the Minister of Conservation, when the proposed reclamation is entirely within port boundaries:bThe Order in Council is made on the recommendation of the Ministers of Conservation and Transport jointly in every other case;—. By inserting in the said section 175, after subsection (3), the following subsection:3AThe Minister of Transport shall not make a recommendation under subsection (3) of this section unless satisfied that the reclamation concerned will not unduly interfere with or restrict any public right of navigation; and the Minister of Conservation shall not make such a recommendation unless satisfied that the reclamation concerned will not interfere with or adversely affect the interest of the public. By omitting from section 175B(3) (as substituted by section 38(1) of the Harbours Amendment Act 1977) the words duplicate at the Regional Office of the Ministry of Transport nearest to the area proposed to be reclaimed;, and substituting the words duplicates at the Regional Offices of the Department of Conservation and Ministry of Transport respectively nearest the area proposed to be reclaimed; and each. By omitting from sections 178(a) and 180 the words Ministry of Transport (as substituted by section 6(1) of the ministry of Transport Amendment Act 1972), and substituting the word Secretary. By adding to section 178, as subsection (2), the following subsection:2The Minister of Conservation shall not give an approval under paragraph (b) of subsection (1) of this section except with the approval of the Minister of Transport; the Minister of Transport shall not give an approval under that paragraph or this subsection unless satisfied that the proposed work concerned will not unduly interfere with or restrict any public right of navigation; and the Minister of Conservation shall not give an approval under that paragraph unless satisfied that the work will not unduly interfere with or adversely affect the interest of the public. By inserting in section 208(1)(e), after the word Minister where it first appears, the words of Transport, after consultation with the Minister of Conservation; and after the word Minister where it secondly appears, the words of Transport. By inserting in section 232(17), after the word Transport(as substituted by section 6(1) of the Ministry of Transport Amendment Act 1972), the words ,of the Department of Conservation,. By omitting from section 232A(1)(cb) (as inserted by section 65 of the Harbours Amendment Act 1977) the words a Commissioner of Crown Lands, and substituting the words the Director-General of Conservation. By inserting in sections 238(1), 241A(1), and 241B(1), after the expression Governor-General, the words on the general recommendation of the Minister of Conservation, made after consultation with the Minister of Transport. By inserting in section 241B(1)(a)(iii) (as inserted by section 71 of the Harbours Amendment Act 1977), after the word Minister, the words of Conservation or the Director-General of Conservation, after consultation with the Minister of Transport. By inserting in section 241C(2) (as inserted by section 71 of the Harbours Amendment Act 1977), after the word Minister the words of Transport after consultation with the Minister of Conservation,. By inserting in sections 244A(1), 244A(2), and 244A(3) (as inserted by section 2 of the Harbours Amendment Act 1975), after the word Minister, wherever it appears, the words of Conservation. By inserting in section 257, after the word Fisheries (as substituted by section 3(6)(b) of the Ministry of Agriculture and Fisheries Amendment Act 1972), the words , officers of the Department of Conservation. |
-| 1952, No 34—The Land Settlement Promotion and Land Acquisition Act 1952 |  |
-| 1952, No 52-The Land Transfer Act 1952 | By omitting from sections 50(a), 53(2), and 53(4) the words Commissioner of Crown Lands, from section 53(1) the words Commissioner of Crown Lands for the District of Canterbury, and from sections 90A(2), 90A(3), and 90E(1) the words Commissioner of Crown Lands for the land district in which the land is situated, and substituting, in each case, the words Director-General of Lands. By omitting from section 129(2) the words Commissioner of Crown Lands of the Land district where the reserve is situate, and substituting the words Director-General of Conservation. |
-| 1953, No 7-The Ministry of Agriculture and Fisheries Act 1953 | By omitting from section 3(2) (as substituted by section 3(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972) the word Acts, and substituting the word enactments. By omitting from the Schedule (as substituted by section 4(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972) the item The Fisheries Act 1908, and substituting the item The Fisheries Act 1983 (with the exception of Part V). By omitting from the Schedule the items The Marine Mammals Protection Act 1978 and The Marine Reserves Act 1971. |
-| 1953, No 31-The Wildlife Act 1953 | By inserting in section 2(1), after the definition of the term *Department*, the following definition:**Director-General** means the Director-General of Conservation. By repealing the definition in section 2(1) of the term *Secretary*. By omitting, wherever it appears, the word Secretary and substituting in each case the expression Director-General. By omitting, wherever they appear, the words Internal Affairs, and substituting, in each case, the word Conservation. By repealing paragraph (b) of section 9(1), and substituting the following paragraph:bA conservation area within the meaning of the Conservation Act 1987 and any foreshore adjacent to any such area and required for a wildlife sanctuary shall be reserved as such pursuant to section 18 of that Act, and thereupon shall be subject to the provisions of this Act relating to sanctuaries, but otherwise shall be subject to that Act:. By repealing section 9(1)(d). By omitting from section 14(1) the words Land Act 1948, and substituting the words Conservation Act 1987. By omitting from section 14(1) the words the Forests Act 1949. By repealing section 14(1)(c). By repealing paragraph (e) of section 14(1), and substituting the following paragraph:eA conservation area within the meaning of the Conservation Act 1987 and any foreshore adjacent to any such area, required for a wildlife refuge shall be reserved as such pursuant to section 18 of that Act, and thereupon shall be subject to any or all of the provisions of this Act relating to wildlife refuges, but otherwise shall be subject to the Reserves Act 1977:. By omitting from section 14A(1) the words Land Act 1948, and substituting the words Conservation Act 1987. By omitting from section 14A(1) the words Forests Act 1949. By repealing paragraph (e) of section 14A(1), and substituting the following paragraph:eA conservation area within the meaning of the Conservation Act 1987, and any foreshore adjacent to any such area, required for a wildlife management reserve shall be reserved as such pursuant to section 18 of that Act, and thereupon shall be subject to the provisions of this Act relating to wildlife management reserves, but otherwise shall be subject to that Act:. By omitting from section 14B(7) the words Crown Land, and substituting the words land of the Crown. By omitting from section 21(2)(a) the words appropriate Commissioner of Crown Lands, and substituting the expression Director-General. By omitting from Schedule 9 the items The Land Act 1948 and The Forests Act 1949. |
-| 1955, No 38-The Maori Reserved Land Act 1955 | By omitting from section 87(3) the word Lands, and substituting the word Conservation. |
-| 1956, No 53-The Reserves and Other Lands Disposal Act 1956 | By omitting from section 18(7) the word Lands, and substituting the word Conservation. By omitting from section 18(8)(d) the words Commissioner for Crown Lands for the Land District of Wellington, and substituting the words Director-General of Conservation. |
-| 1960, No 120-The Maori Purposes Act 1960 | By repealing section 11. |
-| 1962, No 24-The Nature Conservation Council Act 1962 | By omitting from the definition *Minister* the word Lands, and substituting the word Conservation. By omitting from section 10 the words Lands appointed under the Land Act 1948, and substituting the word Conservation. |
-| 1962, No 48-The Mining Tenures Registration Act 1962 | By omitting from the definitions in section 2(1) of the terms *Commissioner* and *Commissioner of Crown Lands*, the words Commissioner of Crown Lands for the land district within which any land to be dealt with or affected is situated, and substituting the words, Director-General of Lands. By omitting the words Land Settlement Board, wherever they appear, and substituting, in each case, the words Director-General of Lands. By omitting the words and Survey, wherever they appear. |
-| 1963, No 23-The Manapouri-Te Anau Development Act 1963 | By omitting from section 4A (as inserted by section 2(1) of the Manapouri-Te Anau, Development Amendment Act 1981) the words for the Environment, and substituting the words of Conservation. By omitting from section 5 the word Lands and the words Internal Affairs and substituting, in each case, the word Conservation. |
-| 1967, No 131-The Hauraki Gulf Maritime Park Act 1967 | By omitting from section 4(2)(a) the word Lands, and substituting the word Conservation. By repealing paragraph (a) of section 5(1), and substituting the following paragraph:aThe Director-General of Conservation or a nominee:. By omitting from subsections (1) and (3) of section 6 the words Commissioner of Crown Lands, and substituting, in each case, the words Director- General of Conservation or a nominee. By repealing subsections (6) and (7) of section 7. By omitting from section 10(2) the words by the Land Settlement Board. By omitting from section 10(3) the word Lands and substituting the word Conservation. |
-| 1967, No 135-The Water and Soil Conservation Act 1967 | By omitting from section 5(1)(c)(viii) the words Internal Affairs, and substituting the word Conservation. By omitting from section 5(1)(ix) the words Internal Affairs, and substituting the words Recreation and Sport, the Minister of Conservation. By omitting from section 5(1)(x) the word Fisheries, and substituting the word Conservation. By repealing the first proviso to section 21(3), and substituting the following proviso:Provided that, where the damming, diversion, taking, or discharge is to be on any conservation area within the meaning of the Conservation Act 1987 or within the boundaries of a National Park or a public reserve, or will affect the quantity or quality of the water in any river or stream where it is within or adjoining any conservation area or National Park or public reserve, the Board shall, before making any such grant, consult the Minister of Conservation or in the case of a public reserve, the administering body:. By omitting from subsections (1) and (2) of section 22 the word Lands, and substituting in each case, the word Conservation. By omitting from the first proviso to section 24H(3) the word Lands, and substituting the word Conservation. By omitting from the second proviso to section 24H(3) the words Internal Affairs, and substituting the word Conservation. By omitting from section 24H(4) the words Lands or the Minister of Internal Affairs and Lands or the Minister of Internal Affairs, as the case may be,, and substituting, in each case, the word Conservation. |
-| 1967, No 147-The Agricultural Pests Destruction Act 1967 | By omitting from section 4(2)(c) the word Lands, and substituting the word Conservation. By repealing section 31(1A) (as inserted by section 5(1) of the Agricultural Pests Destruction Amendment Act 1974), and substituting the following subsection:1AIf, in the Minister's opinion, the district of any Board includes large areas of land that is a conservation area (within the meaning of the Conservation Act 1987), an additional member of the Board, to represent the Department of Conservation, may be appointed by the Minister, on the recommendation of the Council given after consultation with the Board concerned. |
-| 1971, No 15-The Marine Reserves Act 1971 | By omitting from section 2 the definitions of the terms *Department* and *Director-General* (as inserted by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972), and substituting the following definitions:**Department** means the Department of Conservation**Director-General** means the Director-General of Conservation. By omitting from section 2 the definition of the term *Minister* (as amended by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1971), and substituting the following definition:**Minister** means the Minister of Conservation. By omitting from section 5(1)(a) the words or the Director-General of Lands. By omitting from section 5(1)(d)(i) the words or any land reserved from sale or other disposition pursuant to section 58 of the Land Act 1948 or the corresponding provisions of any former Act, and substituting the words or any marginal strip within the meaning of the Conservation Act 1987. By adding to section 5(1)(d) the following subparagraph:vThe Director-General of Agriculture and Fisheries:. By omitting from section 5(9) the words Minister of Transport concurs (as substituted by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972), and substituting the words Ministers of Transport and Fisheries concur. By adding to section 7(2) the following paragraph:cOne member, being an officer of the Ministry of Agriculture and Fisheries. |
-| 1971, No 29-The Marine Farming Act 1971 | By omitting from paragraph (a) of section 3(5) (as added by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972) the word Transport, and substituting the word Conservation. By adding to paragraph (b) of the said section 3(5) the words and the Minister of Conservation. By adding to section 5(2)(a) the words and the Director-General of Conservation. By adding to section 6(3) the following paragraph:gThe Director-General of Conservation. By inserting in section 13(5), before paragraph (d), the following paragraph:cbThe Director-General of Conservation:. By omitting from paragraph (a) of section 13(9) (as added by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972) the word Transport, and substituting the word Conservation. By adding to paragraph (b) of the said section 13(9) the words and the Minister of Conservation. By repealing paragraph (c) of section 22(2), and substituting the following paragraph:cThe Director-General of Conservation:. By omitting from paragraph (a) of section 28(3) (as substituted by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972) the word Transport, and substituting the word Conservation. By adding to paragraph (b) of the said section 28(3) the words and the Minister of Conservation. By omitting from section 28(5) the word Transport (as substituted by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972) where it first appears, and substituting the word Conservation. By inserting in section 28(5), after the word Transport (as so substituted) where it secondly appears the words and the Minister of Conservation. By inserting in section 29(3), before paragraph (b), the following paragraph:abThe Director-General of Conservation:. By inserting in section 47(1), after the word fisheries (as substituted by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972), the words the Minister of Conservation,. |
-| 1971, No 141-The Reserves and Other Lands Disposal Act 1971 | By omitting from the preamble to section 6 the word Lands, and substituting the word Conservation. |
-| 1971, No 14-Local -The Queenstown Reserves Vesting and Empowering Act 1971 | By omitting from the definition in section 2 of the term *Minister* the word Lands, and substituting the word Conservation. |
-| 1972, No 3-The Ministry of Agriculture and Fisheries Amendment Act 1972 | By repealing so much of Schedule 2 as relates to any of sections 2, 4, 12, 17, and 22 of the Marine Reserves Act 1971 or to the omission from section 5 of that Act of the words Secretary for Marine, and the substitution of 1972 the word Director-General. |
-| 1972, No 4-The Ministry of Transport Amendment Act 1972 | By repealing so much of Schedule 1 as relates to the definitions in section 2(1) of the Harbours Act 1950 of the terms *Minister* and *Secretary*. |
-| 1973, No 107-The Lake Wanaka Preservation Act 1973 | By omitting from sections 5, 8, and 11 the words for the Environment in each place where they occur, and substituting in each case, the words of Conservation. By omitting from section 9(2) the words Minister of Lands, and Director-General of Lands, and substituting, respectively, the words Minister of Conservation and Director-General of Conservation. |
-| 1974, No 62-The Agricultural Pests Destruction Amendment Act 1974 | By repealing section 5(1). |
-| 1974, No 66-The Local Government Act 1974 | By omitting from sections 289(1) and 290 the word Lands wherever it occurs, and substituting, in each case, the word Conservation. By repealing paragraph (b) of section 306(7), and substituting the following paragraph:bThe land shall thereupon be deemed to be subject to the Land Transfer Act 1952 and a certificate of title for the land may be issued by the District Land Registrar in the name of Her Majesty the Queen on the request of—iThe Director-General of Conservation, if the land is a conservation area within the meaning of the Conservation Act 1987; oriiThe Director-General of Lands, in every other case,—as if section 16 of the Land Transfer Act 1952 applied. By omitting from the proviso to section 345(3) the word Lands, and substituting the word Conservation. |
-| 1975, No 31-The New Zealand Walkways Act 1975 | By repealing the definitions in section 2 of the terms *Commissioner of Crown Lands*, *Conservancy*, and *Conservator of Forests*. By omitting from the definition of the term *Minister* in section 2 the word Lands, and substituting the word Conservation. By inserting in section 2, after the definition of the term *controlling authority*, the following definition:**Director-General** means the Director-General of Conservation. By repealing section 4(2)(b). By omitting from section 7(1) the words of Lands in both places where they occur. By repealing section 7(2). By repealing paragraph (d) of section 13(1), and substituting the following paragraph:dAny officer of those bodies or any officer of the Department of Conservation. By repealing paragraphs (a) and (b) of section 14(2) and substituting the following paragraph:aThe Director-General, or a nominee, who shall be the Chairman:. By omitting from section 17(1) the words Commissioner of Crown Lands, in both places where they appear, and substituting, in each case, the words Director-General or a nominee. By repealing section 17(2). By omitting from section 22(1) the words Commissioner of Crown Lands for the land district in which the land is situated, and substituting the word Director-General. By omitting from subsections (2) and (3) of section 22 the words Commissioner of Crown Lands, and substituting, in each case, the word Director- General. By omitting from sections 22(4), 30, 31(1), 34(2) and 34(3) the words to the services of Vote Lands and Survey. By repealing paragraph (b) of section 43(1), and substituting the following paragraph:bThe Director-General:. By omitting from sections 43(4) and 48 the words Lands and Survey, and substituting, in each case, the word Conservation. By omitting from section 47(4) the words Commissioner of Crown Lands, and substituting the word Director-General. By omitting from section 48 the words of Lands. |
-| 1975, No 42-The Fire Service Act 1975 | By omitting from sections 46B(4) and 46C(3) (as inserted by section 4 of the Fire Service Amendment Act 1986) the word Forests, and substituting, in each case, the word Conservation. |
-| 1977, No 52-The Forest and Rural Fires Act 1977 | By repealing the definition in section 2(1) of the term *Conservator of Forests*, and substituting the following definition.**Conservation area** has the same meaning as in the Conservation Act 1987. By omitting from paragraph (a) of the definition in section 2(1) of the term *Fire Authority*, and from section 38(6) the word Forests, and substituting, in each case, the word Conservation. By inserting in paragraphs (c) and (d) of the said definition of the term *Fire Authority*, and in the definition in section 2(1) of the term *fire safety margin*, and in sections 7(1), 11, 13(3), 14(5)(a), 14(5)(b), 21(3), 27(4), and 40(2), after the word Minister, wherever it appears, the words of Conservation. By omitting from paragraph (b) of the definition in section 2(1) of the term *open air*, the words relevant Commissioner of Crown Lands, and substituting the words Director-General of Conservation. By repealing paragraph (a) of the definition in section 2(1) of the term *State area* and substituting the following paragraphaAny conservation area; and. By repealing paragraph (h) of the said definition of the term *State area*, and substituting the following paragraph:hAny conservation area for the time being expressly excluded from any state area by notice published in the *Gazette* by the Director-General of or. By inserting in sections 11 and 15, after the expression Director-General, the words of Conservation. By omitting from section 13(3) the words Forest Officer under the Forests Act 1949, and substituting the words warranted officer appointed under section 59(1) of the Conservation Act 1987. By omitting from paragraphs (a)(ii) and (b)(ii) of section 23(1) the words or an authority or permit under the Forests Act 1949. By omitting from section 27(4) the words State forests, and substituting the words conservation areas. |
-| 1977, No 66-The Reserves Act 1977 | By omitting from the definition in section 2(1) of the term *Administering body* the word Lands, and substituting the word Conservation. By repealing the definition of the term *Commissioner* in section 2(1), and substituting the following definition:**Commissioner**, in relation to any reserve, means any officer designated by the Director-General for the purposes of this Act. By omitting from the definition of the term *Department* in section 2(1) the words Lands and Survey, and substituting the word Conservation. By repealing the definition of the term *Director- General* in section 2(1), and substituting the following definition:**Director-General** means the Director-General of Conservation. By omitting from the definition of the term *Minister* in section 2(1) the word Lands, and substituting the word Conservation. By omitting from section 3 the words Lands and Survey, and substituting the word Conservation. By omitting from sections 22(3), 62(3), 62(4), 72(3), 78(2), 78(3), 101(1)(c), 105(b), 122(1)(a), and 124(1)(a) the word Lands, and substituting, in each case, the word Conservation. By repealing the proviso to section 77(1), and substituting the following proviso:Provided that in the case of a Crown lease the consent of the Minister or the Minister of Lands, as the case may be, shall be required, and that Minister may give consent subject to the inclusion of any condition in the covenant or conditions, and may agree to a reduction in rent if, having regard to the basis for fixing the rent, it appears fair and equitable to do so. By omitting from section 95(2)(a) the words delivered to the Secretary for Internal Affairs and. By omitting from section 95(2)(b) and section 95(3)(b) the words of Lands. By omitting from section 95(4)(a) the words Secretary for Internal Affairs, and substituting the expression Director-General. |
-| 1977, No 102-The Queen Elizabeth the Second National Trust Act 1977 | By omitting from the definition in section 2 of the term *Minister* the word Lands, and substituting the word Conservation. |
-| 1977, No 111-The Wild Animal Control Act 1977 | By repealing the definitions in section 2 of the terms *Conservancy*, *Conservator*, *Director- General*, *Forest Officer*, *Forest Service*, and *Minister*. By inserting in section 2, in their appropriate alphabetical order, the following definitions:**Department** means the Department of Conservation**Director-general** means the Director-General of Conservation**Warranted officer** has the same meaning as in the Conservation Act 1987 By omitting the expressions Director-General of Forests, Forest Officer, Forest Service, and Minister of Forests, wherever they appear, and substituting, respectively, the expressions Director- General, warranted officer, Department, and Minister. By adding to section 2, as subsection (2), the following subsection:2Every reference in any regulations made under this Act to the Director-General of Forests, a Forest Officer, the Forest Service, the Minister of Forests, or State forest land, shall be read, respectively, as a reference to the Director-General, a warranted officer, the Department, the Minister of Conservation, or a conservation area within the meaning of the Conservation Act 1987. By repealing section 10(2). By repealing the proviso to section 21(7). |
-| 1977, No 121-The Town and Country Planning Act 1977 | By inserting in sections 96(1), 96(2), 96(3), 98(1), 98(3), 103(1), and 109(6), after the word Minister where it first appears, the words , the Minister of Conservation. |
-| 1978, No 15-The Noxious Plants Act 1978 | By inserting in the definition of the term *Crown land* in section 4(1), after the expression 1977, the words , all land that is a conservation area within the meaning of the Conservation Act 1987. By omitting from section 5(2)(f) and section 5(4) the word Lands, and substituting, in each case the word Conservation. By omitting from section 22(2)(b) the words The Commissioner of Crown Lands (or his nominee) for each land district or part thereof, and substituting the words An officer of the Department of Conservation, nominated by the Director-General of Conservation,. By omitting from section 25(1)(g) the words Lands and Survey, and substituting the word Conservation. By omitting from section 61(3)(e) the words Lands and Survey, and substituting the word Conservation. |
-| 1978, No 38-The Mount Egmont Vesting Act 1978 | By omitting from the definition in section 2 of the term *Minister* the word Lands and substituting the word Conservation. |
-| 1978, No 50-The Fencing Act 1978 | By repealing paragraph (d) of section 3(1), and substituting the following paragraph:dLand that is a marginal strip within the meaning of the Conservation Act 1987. |
-| 1978, No 80-The Marine Mammals Protection Act 1978 | By repealing the definitions of the terms *Director- General*, *Inspector of Sea Fishing*, and *Registrar* in section 2(1). By inserting in section 2(1), in their appropriate alphabetical order, the following definitions:**Director-General** means the Director-General of Conservation**Warranted officer** has the same meaning as in the Conservation Act 1987. By omitting from the definition in section 2(1) of the term *Minister* the word Fisheries, and substituting the word Conservation. By repealing section 4(4). By omitting from sections 4(5)(a), 16(1)(a), 16(1)(b), 16(2), and 18(1)(a) the words a Registrar or Inspector of Sea Fishing, and substituting the words the Director-General or an officer. By omitting from sections 4(5)(b), 18(1)(c), and 18(2) the words Inspector of Sea Fishing, and substituting, in each case, the word officer. By omitting from sections 4(5)(b), 23(1)(b), 23(1)(c), 29(2), in each place where they appear, the words Ministry of Agriculture and Fisheries, and substituting, in each case, the words Department of Conservation. By omitting from section 11(1) the words Every Inspector of Sea Fishing, and substituting the words Every warranted officer, and every Fisheries Officer appointed under section 76 of the Fisheries Act 1983. By omitting from section 11(7) the words Inspector of Sea Fishing has in relation to supervising, administering, and enforcing the provisions of Part I and Part III of the Fisheries Act 1908, and substituting the words warranted officer has in relation to supervising, administering, and enforcing the provisions of the Conservation Act 1987. By omitting from section 11(8) the words fishery officer pursuant to the Fisheries Act 1908, and substituting the words warranted officer. By omitting from section 11(10) the words or section 4 of the Fisheries Act 1908, and substituting the words or section 59 of the Conservation Act 1987 or section 76 of the Fisheries Act 1983. By omitting from section 13(1) the words Fisheries Act 1908, and substituting the words Conservation Act 1987. By omitting from section 21(6) the word Ministry, and substituting the word Department. By repealing so much of the Schedule as relates to the Ministry of Agriculture and Fisheries Act 1953. |
-| 1979, No 21-The Coal Mines Act 1979 |  |
-| 1979, No 41-The Litter Act 1979 | By repealing paragraph (g) of the definition in section 2(1) of the term *public place*, and substituting the following paragraph:gAny conservation area within the meaning of the Conservation Act 1987:. By repealing section 6(1)(c), and substituting the following paragraph:cEvery warranted officer within the meaning of the Conservation Act 1987:. By repealing section 6(1)(j). |
-| 1980, No 16-The Historic Places Act 1980 | By omitting from the definition in section 2 of the term *Minister* the words Internal Affairs, and substituting the word Conservation. By repealing paragraph (j) of section 7(1), and substituting the following paragraph:jThe Director-General of Conservation:. By omitting from section 11(3) the words Lands and Lands and Survey, and substituting, in each case, the word Conservation. By omitting from section 15(b) the words Commissioner of Crown Lands, and substituting the words Director-General of Conservation. By repealing the proviso to section 52(1), and substituting the following proviso:Provided that in the case of a lease or licence issued under the Conservation Act 1987, the consent of the Director-General of Conservation shall be required; and consent may be subject to inclusion in the heritage covenant of any conditions the Director-General thinks necessary. By omitting from section 55(1) the words Department of Internal Affairs and Secretary for Internal Affairs, and substituting, respectively, the words Department of Conservation and Director-General of Conservation. |
-| 1980, No 66-The National Parks Act 1980 | By inserting in section 2(1), after the definition of the term *Chief Surveyor*, the following definition:**Conservation area** has the same meaning as in the Conservation Act 1987. By repealing the definition in section 2 of the term *Commissioner*. By omitting from the definition in section 2 of the term *Director-General* the words of Lands appointed under the Land Act 1948; and includes his deputy, and substituting the words of Conservation. By omitting the word Commissioner wherever it appears, and substituting, in each case, the expression Director-General. By omitting from the definition in section 2 of the word *Department* the words Lands and Survey and substituting the word Conservation. By omitting from the definition in section 2 of the word *Minister* the word Lands, and substituting the word Conservation. By repealing subparagraphs (i) and (ii) of section 7(1)(a), and substituting the following subparagraph:iAny conservation area; or By repealing section 7(3). By omitting from subsections 3(c) and (8) of section 44 the words and at the office of every Commissioner of Crown Lands, and substituting, in each case, the words and at such other places as the Authority decides. By omitting from sections 47(2)(c) and 48(4) the words at the office of the Commissioner and, and substituting, in each case, the words at places decided by the Board, and. By omitting from section 61(3)(a) the words delivered to the Secretary of Internal Affairs and. |
-| 1981, No 35–The Public Works Act 1981 | By omitting from section 52(2) the word Lands, and substituting the word Conservation. By inserting in section 52(3)(b), after the word Transport, the words or the Minister of Conservation, as may be appropriate. By omitting from section 52(3)(c) the words Internal Affairs, and substituting the word Conservation. By omitting from sections 107A(6) (as substituted by section 5 of the Public Works Amendment Act 1983) and 117(8) the words Land Settlement Board, and substituting the words Director-General of Lands. By omitting from section 118 the word Lands, and substituting the word Conservation. By omitting from section 120(5) the words Commissioner of Crown Lands for the land district in which the land is situated, and substituting, in each case, the words Director-General of Lands. By omitting from section 191(7)(b) the words Minister of Lands or the. By repealing paragraph (c) of section 191(7), and substituting the following paragraph:cThe Director-General of Conservation:. |
-| 1983, No 14-The Fisheries Act 1983 | By omitting from the definition of *Acclimatisation Society* in section 2 the words Internal Affairs, and substituting the word Conservation. By inserting in section 12(1) after the words Board or, the words the Minister of Conservation and any. By inserting in section 30(1), after the word Board the words or, as the case requires, the Minister of Conservation. By omitting from section 77(6) the words prior authorisation has been given by the Director- General and where the expenses have subsequently been approved by the Director-General, and substituting the words the Director-General or the Director-General of Conservation has given prior authorisation and has subsequently approved the expenses. By inserting in section 78(3), after the word Ministry, the words or the Department of Conservation. By inserting in sections 85(1) and 85(2), after the word society, the words , and after consulting the Director-General of Conservation. By omitting from section 90(1)(g) the words Internal Affairs, and substituting the word Conservation. By inserting in section 90(3), after the expression Director-General, the words of Conservation. By inserting in section 90(4), after the word Minister and the expression Director-General (in both places where it appears), the words of Conservation. |
+### Agricultural Pests Destruction Act 1967 (1967 No 147)
 
-> Petroleum Act 1937: omitted by section 62(1) Health and Safety in Employment Act 1992 (1992 No 96).
+*Amendments incorporated in the Act.*
 
-> Land Settlement Promotion and Land Acquisition Act 1952: omitted, as from 1 January 1996, by section 15(2) Overseas Investment Amendment Act 1995 (1995 No 50). *See* regulation 2 Overseas Investment Amendment Act Commencement Order 1995 (SR 1995/293).
+### Agricultural Pests Destruction Amendment Act 1974 (1974 No 62)
 
-> Maori Affairs Act 1953: omitted (as from 1 July 1993) by section 362(2) Te Ture Whenua Maori/Maori Land Act 1993 (1993 No 4).
+*Amendment incorporated in the Act.*
 
-> Ministry of Agriculture and Fisheries Act 1953: This item was omitted, as from 3 July 1990, by section 2(4)(m) Ministry of Agriculture and Fisheries Amendment Act 1990 (1990 No 53).
+### Canterbury Provincial Buildings Vesting Act 1928 (1928 No 38)
 
-> Reserves and Other Lands Disposal Act 1954: omitted (as from 19 July 1990) by section 41(g) Reserves and Other Lands Disposal Amendment Act 1990 (1990 No 31).
+*Amendments incorporated in the Act.*
 
-> Mining Act 1971: omitted, as from 1 April 1993, by section 62(1) Health and Safety in Employment Act 1992 (1992 No 96).
+### Coal Mines Act 1979 (1979 No 21)
 
-> Marine Mammals Protection Act 1978: omitted (as from 1 April 1987) by section 11(1) State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+*Amendment incorporated in the Act.*
 
-> Coal Mines Act 1979: omitted by section 62(1) Health and Safety in Employment Act 1992 (1992 No 96).
+### Fencing Act 1978 (1978 No 50)
 
-> Hauraki Gulf Maritime Park Act 1967: amended (as from 1 April 1987) by section 11(1) State-Owned Enterprises Amendment Act 1987 (1987 No 117) by substituting the expression 10(3) for the expression 19(3).
+*Amendment incorporated in the Act.*
 
-> Harbours Act 1950: amended, as from 1 May 1988, by section 49 Harbours Amendment Act (No 2) 1988 (1988 No 92) by omitting the references to sections 203(1) and 203(3).
+### Fire Service Act 1975 (1975 No 42)
 
-> Harbours Act 1950: amended, as from 15 May 1991, by section 158(d) Employment Contracts Act 1991 (1991 No 22) by omitting the expression 45(3).
+*Amendment incorporated in the Act.*
 
-> Harbours Act 1950: this item was amended, as from 25 November 1994 by section 4 Foreshore and Seabed Endowment Revesting Amendment Act 1994 (1994 No 113) by omitting so much of the item as related to s 138 Harbours Act 1950.
+### Fisheries Act 1983 (1983 No 14)
 
-> Harbours Act 1950: this item was amended, as from 1 February 1995, by section 203 Maritime Transport Act 1994 (1994 No 104) by omitting so much of the item as related to the definition of the term harbour light in s 2(1) of that Act. *See* regulation 2 Maritime Transport Act Commencement Order 1994 (SR 1994/272).
+*Amendments incorporated in the Act.*
 
-> Sections 30(2) and 31(2) of the Marine Farming Act 1971: omitted (as from 1 April 1987) by section 11(1) State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+### Forest and Rural Fires Act 1977 (1977 No 52)
 
-> Section 14E(1) of the Marine Farming Act 1971: omitted (as from 7 July 1993) by section 2(2)(c) Marine Farming Amendment Act 1993 (1993 No 66).
+*Amendments incorporated in the Act.*
 
-> Section 23(3) Wild Animal Control Act 1977: this item was repealed, as from 1 October 1999, by section 15(d) Wild Animal Control Amendment Act 1997 (1997 No 80).
+### Harbours Act 1950 (1950 No 334)
 
-> Queen Elizabeth the Second National Trust Act 1977: this item was amended (as from 16 December 1988) by section 3(2) Queen Elizabeth the Second National Trust Amendment Act 1988 (1988 No 208) by omitting so much as relates to s 9(5). It was further amended as from 12 June 1991 by section 16(b) Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37) by omitting so much as relates to s 22(3).
+*Amendment incorporated in the Act.*
 
-> Noxious Plants Act 1978: this item was amended (as from 1 April 1987) by section 11(1) State-Owned Enterprises Amendment Act 1987 (1987 No 117) by omitting the expression 5(1)(f) and substituting the expression 5(2)(f).
+### Hauraki Gulf Maritime Park Act 1967 (1967 No 131)
 
-> National Parks Act 1980: this item was amended, as from 25 November 1994, by section 4(2) National Parks Amendment Act 1994 (1994 No 112) by omitting so much of the item as related to s 11(2) National Parks Act 1980 (1980 No 66).
+*Amendments incorporated in the Act.*
 
-> National Parks Act 1980: this item was amended, as from 1 July 1996, by section 8(2) National Parks Amendment Act 1996 (1996 No 4) by omitting so much as related to sections 52 and 54(2) of the National Parks Act 1980 (1980 No 66).
+### Historic Places Act 1980 (1980 No 16)
 
-> Sections 42(4)(b) and 42(5) Public Works Act 1981: this item was omitted, as from 1 July 1996, by section 7(e) Survey Amendment Act 1996 (1996 No 55).
+*Amendments incorporated in the Act.*
 
-> Section 52(3)(a) of the Public Works Act 1981: this item was omitted by section 15(2) Public Works Amendment Act 1988 (1988 No 43).
+### Hunter Gift for the Settlement of Discharged Soldiers Act 1921 (1921 No 12)
 
-> Section 114 of the Public Works Act 1981: this item was omitted by section 31(2) Public Works Amendment Act 1988 (1988 No 43).
+*Amendment incorporated in the Act.*
 
-> Section 136 of the Public Works Act 1981: this item was omitted by section 116(1) Transit New Zealand Act 1989 (1989 No 75).
+### Kapiti Island Public Reserve Act 1897 (1897 No 28)
 
-> Section 75A Fisheries Act 1983: this item was amended, as from 1 April 1987, by section 11(1) State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+*Amendments incorporated in the Act.*
 
-> Sections 6, 7, 8, 10A and 11 Fisheries Act 1983: these items were omitted, as from 1 October 1995, by section 9(4)(a) Fisheries Amendment Act 1995 (1995 No 51).
+### Lake Wanaka Preservation Act 1973 (1973 No 107)
 
-> Schedule 2 was amended, as from 1 February 1990, by section 8(c) Survey Amendment Act (No 3) 1989 (1989 No 139) by omitting so much as relates to the State-Owned Enterprises Act 1986.
+*Amendments incorporated in the Act.*
+
+### Land Act 1948 (1948 No 64)
+
+*Amendments incorporated in the Act.*
+
+### Land Settlement Promotion and Land Acquisition Act 1952 (1952 No 34
+
+*Amendments incorporated in the Act.*
+
+### Land Transfer Act 1952 (1952 No 52)
+
+*Amendments incorporated in the Act.*
+
+### Litter Act 1979 (1979 No 41)
+
+*Amendments incorporated in the Act.*
+
+### Local Government Act 1974 (1974 No 66)
+
+*Amendments incorporated in the Act.*
+
+### Manapouri-Te Anau Development Act 1963 (1963 No 23)
+
+*Amendments incorporated in the Act.*
+
+### Maori Housing Amendment Act 1938 (1938 No 17)
+
+*Amendments incorporated in the Act.*
+
+### Maori Land Amendment and Maori Land Claims Adjustment Act 1926 (1926 No 64)
+
+*Amendments incorporated in the Act.*
+
+### Maori Purposes Act 1960 (1960 No 120)
+
+*Amendment incorporated in the Act.*
+
+### Maori Reserved Land Act 1955 (1955 No 38)
+
+*Amendment incorporated in the Act.*
+
+### Marine Farming Act 1971 (1971 No 29)
+
+*Amendments incorporated in the Act.*
+
+### Marine Mammals Protection Act 1978 (1978 No 80)
+
+*Amendments incorporated in the Act.*
+
+### Marine Reserves Act 1971 (1971 No 15)
+
+*Amendments incorporated in the Act.*
+
+### Mining Tenures Registration Act 1962 (1962 No 48)
+
+*Amendments incorporated in the Act.*
+
+### Ministry of Agriculture and Fisheries Act 1953 (1953 No 7)
+
+*Amendments incorporated in the Act.*
+
+### Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3)
+
+*Amendments incorporated in the Act.*
+
+### Ministry of Transport Amendment Act 1972 (1972 No 4)
+
+*Amendment incorporated in the Act.*
+
+### Mount Egmont Vesting Act 1978 (1978 No 38)
+
+*Amendment incorporated in the Act.*
+
+### National Parks Act 1980 (1980 No 66)
+
+*Amendments incorporated in the Act.*
+
+### Nature Conservation Council Act 1962 (1962 No 24)
+
+*Amendments incorporated in the Act.*
+
+### New Zealand Walkways Act 1975 (1975 No 31)
+
+*Amendments incorporated in the Act.*
+
+### Noxious Plants Act 1978 (1978 No 15)
+
+*Amendments incorporated in the Act.*
+
+### Petroleum Act 1937 (1937 No 27)
+
+*Amendment incorporated in the Act.*
+
+### Public Works Act 1981 (1981 No 35)
+
+*Amendments incorporated in the Act.*
+
+### Queen Elizabeth the Second National Trust Act 1977 (1977 No 102)
+
+*Amendment incorporated in the Act.*
+
+### Queenstown Reserves Vesting and Empowering Act 1971 (1971 No 14(L))
+
+*Amendment incorporated in the Act.*
+
+### Reserves Act 1977 (1977 No 66)
+
+*Amendments incorporated in the Act.*
+
+### Reserves and Other Lands Disposal Act 1956 (1956 No 53)
+
+*Amendments incorporated in the Act.*
+
+### Reserves and Other Lands Disposal Act 1971 (1971 No 141)
+
+*Amendment incorporated in the Act.*
+
+### Rotorua Town Lands Act 1920 (1920 No 57)
+
+*Amendment incorporated in the Act.*
+
+### Sand Drift Act 1908 (1908 No 169)
+
+*Amendment incorporated in the Act.*
+
+### Town and Country Planning Act 1977 (1977 No 121)
+
+*Amendments incorporated in the Act.*
+
+### Waitangi Endowment Act 1932-33 (1932-33 No 44)
+
+*Amendments incorporated in the Act.*
+
+### Water and Soil Conservation Act 1967 (1967 No 135)
+
+*Amendments incorporated in the Act.*
+
+### Wildlife Act 1953 (1953 No 31)
+
+*Amendments incorporated in the Act.*
+
+### Wild Animal Control Act 1977 (1977 No 111)
+
+*Amendments incorporated in the Act.*
+
+> Maori Affairs Act 1953: omittedon 1 July 1993by section 362(2) of the Te Ture Whenua Maori/Maori Land Act 1993 (1993 No 4).
+
+> Reserves and Other Lands Disposal Act 1954 : omittedon 19 July 1990by section 41(g)of the Reserves and Other Lands Disposal Amendment Act 1990 (1990 No 31).
+
+> Mining Act 1971: omitted, on 1 April 1993, by section 62(1)of the Health and Safety in Employment Act 1992 (1992 No 96).
+
+> Schedule 2: amended, on 1 February 1990, by section 8(c) of the Survey Amendment Act (No 3) 1989 (1989 No 139).

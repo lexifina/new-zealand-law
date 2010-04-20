@@ -34,4 +34,4 @@
 
 ## History
 
-- Section 26ZQA was inserted, as from 15 November 2000, by section 4 Conservation Amendment Act 2000 (2000 No 56).
+- Section 26ZQA: inserted, on 15 November 2000, by section 4of the Conservation Amendment Act 2000 (2000 No 56).

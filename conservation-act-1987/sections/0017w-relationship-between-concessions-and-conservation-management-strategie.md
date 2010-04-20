@@ -4,9 +4,9 @@
 
 - **(2)** Where—
 
-  - **(a)** There is no conservation management strategy or conservation management plan for a conservation area; or
+  - **(a)** there is no conservation management strategy or conservation management plan for a conservation area; or
 
-  - **(b)** The relevant conservation management strategy or conservation management plan does not make any provision for the activity to which the application relates in a conservation area,—
+  - **(b)** the relevant conservation management strategy or conservation management plan does not make any provision for the activity to which the application relates in a conservation area,—
 
   the Minister, after complying with the provisions of sections 17S, 17T, and 17U of this Act, may grant a concession.
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Part 3B (comprising sections 17O to 17ZJ) was inserted, as from 1 July 1996, by section 7(1) Conservation Amendment Act 1996 (1996 No 1). *See* also section 7(2)-(4) and (6) of that Act, and section 47 of that Act as to the transitional provisions relating to existing leases.
+- Section 17W: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).

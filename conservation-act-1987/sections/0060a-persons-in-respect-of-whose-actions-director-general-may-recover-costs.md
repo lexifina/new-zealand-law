@@ -4,4 +4,4 @@ This section applies to the Minister, the Director-General, the holder of any of
 
 ## History
 
-- Sections 60A to 60E were inserted, as from 30 July 1988, by section 3 Conservation Amendment Act 1988 (1988 No 131).
+- Section 60A: inserted, on 30 July 1988, by section 3 of the Conservation Amendment Act 1988 (1988 No 131).

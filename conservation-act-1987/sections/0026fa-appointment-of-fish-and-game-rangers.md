@@ -6,9 +6,9 @@
 
 - **(3)** A fish and game ranger may be appointed—
 
-  - **(a)** For a particular region or area or areas or to act generally throughout New Zealand:
+  - **(a)** for a particular region or area or areas or to act generally throughout New Zealand:
 
-  - **(b)** For a particular purpose or general purposes specified in the warrant issued to that person.
+  - **(b)** for a particular purpose or general purposes specified in the warrant issued to that person.
 
 - **(4)** Every fish and game ranger appointed under subsection (2) of this section shall be appointed for a term not exceeding 3 years specified by the Director; but may be reappointed.
 
@@ -26,5 +26,5 @@
 
 ## History
 
-- Part 5A, comprising sections 26A to 26ZF, was inserted, as from 10 April 1990, by section 17 Conservation Law Reform Act 1990 (1990 No 31).
-- Sections 26FA to 26FC were inserted, as from 25 November 1994, by section 11(1) Conservation Amendment Act 1994 (1994 No 108). *See* section 11(2) of that Act as to persons holding warrants under section 59(2) of this Act or section 38(2) of the Wildlife Act 1953 being deemed to be appointed as a fish and game rangers under subsection (2).
+- Section 26FA: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26FA: inserted, on 25 November 1994, by section 11(1) of the Conservation Amendment Act 1994 (1994 No 108).

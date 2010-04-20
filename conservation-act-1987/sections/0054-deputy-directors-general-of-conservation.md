@@ -6,9 +6,9 @@
 
 - **(3)** On the occurrence from any cause of a vacancy in the office of Director-General (whether by reason of death or resignation, or otherwise), or in the case of absence (from whatever cause arising) of the Director-General, and for so long as the vacancy or absence continues,—
 
-  - **(a)** The Deputy Director-General if there is only one; or
+  - **(a)** the Deputy Director-General if there is only one; or
 
-  - **(b)** A Deputy Director-General authorised in writing in that behalf by the State Services Commission (before, on, or after the occurrence of the vacancy or absence) in every other case,—
+  - **(b)** a Deputy Director-General authorised in writing in that behalf by the State Services Commission (before, on, or after the occurrence of the vacancy or absence) in every other case,—
 
   shall have and may exercise and perform all the powers, functions, and duties of the Director-General (including any powers delegated by the Minister under section 57 of this Act).
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- The State Services Act 1962 was repealed, as from 1 April 1988, by section 90(a) State Sector Act 1988 (1988 No 22).
+- The State Services Act 1962: repealed, on 1 April 1988, by section 90(a) of the State Sector Act 1988 (1988 No 22).

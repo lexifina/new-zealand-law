@@ -12,12 +12,12 @@
 
 - **(6)** When in any proceedings under this Part of this Act—
 
-  - **(a)** A question arises as to whether any thing found in the possession of any person while that person is on or in the vicinity of any conservation area is the property of the Crown; and
+  - **(a)** a question arises as to whether any thing found in the possession of any person while that person is on or in the vicinity of any conservation area is the property of the Crown; and
 
-  - **(b)** There are reasonable grounds to believe that the person was in possession of the thing without a right, title, or licence,—
+  - **(b)** there are reasonable grounds to believe that the person was in possession of the thing without a right, title, or licence,—
 
   the thing shall be presumed to be the property of the Crown unless the contrary is proved.
 
 ## History
 
-- Subsection (3) was amended, as from 10 April 1990, by section 24 Conservation Law Reform Act 1990 (1990 No 31) by substituting the word may for the word shall.
+- Section 43(3): amended, on 10 April 1990, by section 24 of the Conservation Law Reform Act 1990 (1990 No 31).

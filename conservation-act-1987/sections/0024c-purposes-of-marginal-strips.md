@@ -2,20 +2,20 @@
 
 Subject to this Act and any other Act, all marginal strips shall be held under this Act—
 
-- **(a)** For conservation purposes, in particular—
+- **(a)** for conservation purposes, in particular—
 
-  - **(i)** The maintenance of adjacent watercourses or bodies of water; and
+  - **(i)** the maintenance of adjacent watercourses or bodies of water; and
 
-  - **(ii)** The maintenance of water quality; and
+  - **(ii)** the maintenance of water quality; and
 
-  - **(iii)** The maintenance of aquatic life and the control of harmful species of aquatic life; and
+  - **(iii)** the maintenance of aquatic life and the control of harmful species of aquatic life; and
 
-  - **(iv)** The protection of the marginal strips and their natural values; and
+  - **(iv)** the protection of the marginal strips and their natural values; and
 
-- **(b)** To enable public access to any adjacent watercourses or bodies of water; and
+- **(b)** to enable public access to any adjacent watercourses or bodies of water; and
 
-- **(c)** For public recreational use of the marginal strips and adjacent watercourses or bodies of water.
+- **(c)** for public recreational use of the marginal strips and adjacent watercourses or bodies of water.
 
 ## History
 
-- Part 5A, comprising sections 24 to 24J, was inserted, as from 10 April 1990, by section 15 Conservation Law Reform Act 1990 (1990 No 31).
+- Section 24C: inserted, on 10 April 1990, by section 15 of the Conservation Law Reform Act 1990 (1990 No 31).

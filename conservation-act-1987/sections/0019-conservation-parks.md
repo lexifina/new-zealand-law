@@ -2,9 +2,9 @@
 
 - **(1)** Every conservation park shall so be managed—
 
-  - **(a)** That its natural and historic resources are protected; and
+  - **(a)** that its natural and historic resources are protected; and
 
-  - **(b)** Subject to paragraph (a) of this subsection, to facilitate public recreation and enjoyment.
+  - **(b)** subject to paragraph (a) of this subsection, to facilitate public recreation and enjoyment.
 
 - **(2)** Where a committee is constituted by or under regulations made under subsection (3) of this section in respect of any conservation park, it may advise the Minister on the area's management.
 
@@ -12,6 +12,6 @@
 
 - **(4)** Regulations under subsection (3) of this section may be so made as to apply to—
 
-  - **(a)** All conservation parks, parks of any class or description, or to any specified conservation park or parks:
+  - **(a)** all conservation parks, parks of any class or description, or to any specified conservation park or parks:
 
-  - **(b)** All committees constituted by or under regulations made under subsection (3) of this section, or to any such committee or committees.
+  - **(b)** all committees constituted by or under regulations made under subsection (3) of this section, or to any such committee or committees.

@@ -4,4 +4,4 @@ No competition involving the taking of sports fish shall be held unless it confo
 
 ## History
 
-- Part 5B, comprising sections 26ZG to 26ZR, was inserted, as from 10 April 1990, by section 17 Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26ZK: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).

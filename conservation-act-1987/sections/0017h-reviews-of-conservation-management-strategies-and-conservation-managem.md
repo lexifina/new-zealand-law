@@ -8,14 +8,14 @@
 
 - **(4)** The following provisions shall also apply in relation to reviews under this section:
 
-  - **(a)** Any conservation management strategy or conservation management plan may be reviewed in whole or in part:
+  - **(a)** any conservation management strategy or conservation management plan may be reviewed in whole or in part:
 
-  - **(b)** A conservation management strategy or conservation management plan shall be reviewed as a whole by the Director-General not later than 10 years after the date of its approval:
+  - **(b)** a conservation management strategy or conservation management plan shall be reviewed as a whole by the Director-General not later than 10 years after the date of its approval:
 
-  - **(c)** In the case of a conservation management strategy, the Minister may, after consultation with the Authority, extend that period of review:
+  - **(c)** in the case of a conservation management strategy, the Minister may, after consultation with the Authority, extend that period of review:
 
-  - **(d)** In the case of a conservation management plan, the Minister may, after consultation with the Conservation Boards affected, extend that period of review.
+  - **(d)** in the case of a conservation management plan, the Minister may, after consultation with the Conservation Boards affected, extend that period of review.
 
 ## History
 
-- Part 3A, comprising sections 17A to 17N, was inserted, as from 10 April 1990, by section 13(1) Conservation Law Reform Act 1990 (1990 No 31).
+- Section 17H: inserted, on 10 April 1990, by section 13(1) of the Conservation Law Reform Act 1990 (1990 No 31).
