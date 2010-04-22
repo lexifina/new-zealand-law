@@ -2,9 +2,9 @@
 
 - **(1)** A chief technical officer or principal officer may, by notice in writing, give approval for a specified person or any specified class of persons to apply any article or substance to any place from the airspace above that place for the purposes of—
 
-  - **(a)** Eradicating or managing any pest or unwanted organism; or
+  - **(a)** eradicating or managing any pest or unwanted organism; or
 
-  - **(b)** Ascertaining the presence or absence of any pest or unwanted organism.
+  - **(b)** ascertaining the presence or absence of any pest or unwanted organism.
 
 - **(2)** An approval given under subsection (1) may be given subject to any conditions that the chief technical officer or principal officer thinks fit.
 
@@ -14,13 +14,13 @@
 
 - **(5)** Subject to subsection (6), public notice for the purposes of this section is given by publishing, at least 2 weeks before the intended date when the article or substance is to be applied, in a newspaper circulating in the area in which the place is situated, a notice specifying the following information:
 
-  - **(a)** The date on which, or as soon as practicable after which, it is intended to apply the article or substance:
+  - **(a)** the date on which, or as soon as practicable after which, it is intended to apply the article or substance:
 
-  - **(b)** The article or substance to be applied:
+  - **(b)** the article or substance to be applied:
 
-  - **(c)** A clear description by reference to its boundaries (including districts, roads, and other commonly known features) of the place to which the article or substance is to be applied:
+  - **(c)** a clear description by reference to its boundaries (including districts, roads, and other commonly known features) of the place to which the article or substance is to be applied:
 
-  - **(d)** The name and address of the person or body responsible for the application of the article or substance.
+  - **(d)** the name and address of the person or body responsible for the application of the article or substance.
 
 - **(6)** If the chief technical officer is satisfied that compliance with the 2 weeks' notice requirement under subsection (5) would significantly prejudice the chances of eradicating or containing an organism of a kind described in subsection (7),—
 

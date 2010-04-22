@@ -2,35 +2,35 @@
 
 - **(1)** Subject to subsections (2) and (3) of this section,—
 
-  - **(a)** An inspector may, at any reasonable time or times, enter and inspect any place for the purpose of confirming the presence, former presence, or absence of—
+  - **(a)** an inspector may, at any reasonable time or times, enter and inspect any place for the purpose of confirming the presence, former presence, or absence of—
 
-    - **(i)** Any pest, pest agent, or unwanted organism; or
+    - **(i)** any pest, pest agent, or unwanted organism; or
 
-    - **(ii)** Any unauthorised goods; or
+    - **(ii)** any unauthorised goods; or
 
-    - **(iii)** Any risk goods:
+    - **(iii)** any risk goods:
 
     - **(iv)**
 
-  - **(b)** An inspector or authorised person may, at any reasonable time or times, enter and inspect any place for the purpose of—
+  - **(b)** an inspector or authorised person may, at any reasonable time or times, enter and inspect any place for the purpose of—
 
-    - **(i)** Confirming the presence, former presence, or absence, of any pest, pest agent, or unwanted organism; or
+    - **(i)** confirming the presence, former presence, or absence, of any pest, pest agent, or unwanted organism; or
 
-    - **(ii)** Managing or eradicating any pest, pest agent, or unwanted organism.
+    - **(ii)** managing or eradicating any pest, pest agent, or unwanted organism.
 
   - **(c)** an inspector or authorised person may, at any reasonable time or times, enter and inspect any place for the purpose of determining whether or not any person is complying with this Act, the regulations, or any pest management strategy.
 
 - **(2)** An inspector or authorised person shall not enter and inspect a dwellinghouse, a marae, or a building associated with a marae, under subsection (1) of this section, except with—
 
-  - **(a)** The consent of an occupier; or
+  - **(a)** the consent of an occupier; or
 
-  - **(b)** A warrant issued under section 110 of this Act.
+  - **(b)** a warrant issued under section 110 of this Act.
 
 - **(3)** Where a warrant under section 110 of this Act has been issued to an inspector or authorised person subject to conditions, the inspector or authorised person—
 
-  - **(a)** Shall not enter the dwellinghouse, marae, or building associated with a marae, specified in the warrant otherwise than in accordance with the conditions; and
+  - **(a)** shall not enter the dwellinghouse, marae, or building associated with a marae, specified in the warrant otherwise than in accordance with the conditions; and
 
-  - **(b)** Shall in all other respects comply with the conditions.
+  - **(b)** shall in all other respects comply with the conditions.
 
 - **(4)** Subject to subsection (3) of this section, an inspector or authorised person exercising the powers of entry and inspection conferred by subsection (1)(a) and (b) of this section may use such force in going on, into, or under, the place concerned (whether by breaking down a door or otherwise), or in breaking open anything in the place, as is reasonable in the circumstances.
 

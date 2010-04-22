@@ -4,13 +4,13 @@
 
 - **(2)** Before granting an exemption under this section, the regional council must be satisfied in the circumstances of each case that—
 
-  - **(a)** The requirement has been substantially complied with and that further compliance is unnecessary; or
+  - **(a)** the requirement has been substantially complied with and that further compliance is unnecessary; or
 
-  - **(b)** The action taken or provision made in respect of the matter to which the requirement relates is as effective or more effective than actual compliance with the requirement; or
+  - **(b)** the action taken or provision made in respect of the matter to which the requirement relates is as effective or more effective than actual compliance with the requirement; or
 
-  - **(c)** The prescribed requirements are clearly unreasonable or inappropriate in the particular case; or
+  - **(c)** the prescribed requirements are clearly unreasonable or inappropriate in the particular case; or
 
-  - **(d)** Events have occurred that make the prescribed requirements unnecessary or inappropriate in the particular case,—
+  - **(d)** events have occurred that make the prescribed requirements unnecessary or inappropriate in the particular case,—
 
   and that the granting of the exemption will not significantly prejudice the attainment of the objectives of the strategy.
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Sections 80A to 80D were inserted, as from 26 November 1997, by section 51 Biosecurity Amendment Act 1997 (1997 No 89). *See* section 119 of that Act as to the transition for notified pest management strategies, section 120 of that Act as to the transition for specified notified pest management strategies, and section 121 of that Act as to the transition for approved pest management strategies.
+- Section 80D: inserted, on 26 November 1997, by section 51 of the Biosecurity Amendment Act 1997 (1997 No 89).

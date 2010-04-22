@@ -4,9 +4,9 @@
 
 - **(2)** A notice given under subsection (1) must—
 
-  - **(a)** Specify the steps that the Minister believes are necessary or desirable to provisionally control the spread or development of the suspected organism; and
+  - **(a)** specify the steps that the Minister believes are necessary or desirable to provisionally control the spread or development of the suspected organism; and
 
-  - **(b)** Authorise the chief technical officer to direct any inspector or authorised person to carry out the steps specified in the notice in such a manner as the chief technical officer thinks fit, and the inspector or authorised person may act accordingly.
+  - **(b)** authorise the chief technical officer to direct any inspector or authorised person to carry out the steps specified in the notice in such a manner as the chief technical officer thinks fit, and the inspector or authorised person may act accordingly.
 
 - **(3)** A provisional control programme declared in accordance with this section may remain in force for such period not exceeding 60 days as the Minister believes on reasonable grounds to be necessary and the Minister may extend the programme for 1 further period not exceeding 60 days.
 

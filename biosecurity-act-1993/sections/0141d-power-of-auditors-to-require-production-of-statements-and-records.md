@@ -4,11 +4,11 @@
 
 - **(2)** Every authorisation under subsection (1) must contain—
 
-  - **(a)** A reference to this section; and
+  - **(a)** a reference to this section; and
 
-  - **(b)** The full name of the Auditor; and
+  - **(b)** the full name of the Auditor; and
 
-  - **(c)** A statement of the powers conferred on the Auditor by subsection (1).
+  - **(c)** a statement of the powers conferred on the Auditor by subsection (1).
 
 - **(3)** Subject to section 141C(2), except in respect of a prosecution under this Act or an action for the recovery of any amount due under this Act, no Auditor who exercises powers under this section may disclose to any other person (other than a Minister or a person authorised in that behalf by a Minister) any information obtained by the Auditor as a result of the exercise of the power.
 

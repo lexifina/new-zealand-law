@@ -4,17 +4,17 @@
 
 - **(2)** The Director-General may approve identification systems under this section for any of the following purposes:
 
-  - **(a)** Facilitating pest management:
+  - **(a)** facilitating pest management:
 
-  - **(b)** Marking the presence or absence in organisms of particular qualities relating to the purposes of this Act:
+  - **(b)** marking the presence or absence in organisms of particular qualities relating to the purposes of this Act:
 
-  - **(c)** Meeting the certification requirements of overseas authorities in respect of New Zealand exports.
+  - **(c)** meeting the certification requirements of overseas authorities in respect of New Zealand exports.
 
 - **(3)** When considering the approval of an identification system under this section, the Director-General shall ensure that the identifications to be used—
 
-  - **(a)** Provide unique, clear, and lasting identification having regard to the purpose for which the identifications are needed; and
+  - **(a)** provide unique, clear, and lasting identification having regard to the purpose for which the identifications are needed; and
 
-  - **(b)** Do not create confusion with any other generally used system of identification.
+  - **(b)** do not create confusion with any other generally used system of identification.
 
 - **(4)** Regulations made under this Act may require persons of any kind or description to use 1 of any 1 or more identification systems approved under this section and notified in the *Gazette* in accordance with subsection (5).
 
@@ -22,5 +22,6 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 26 November 1997, by section 26(1) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (4) was substituted, and subsection (5) was inserted, as from 26 November 1997, by section 26(2) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 50(1): substituted, on 26 November 1997, by section 26(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 50(4): substituted, on 26 November 1997, by section 26(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 50(5): inserted, on 26 November 1997, by section 26(2) of the Biosecurity Amendment Act 1997 (1997 No 89).

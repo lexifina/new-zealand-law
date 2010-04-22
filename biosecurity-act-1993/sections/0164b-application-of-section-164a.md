@@ -2,11 +2,11 @@
 
 Section 164A—
 
-- **(a)** May, if the provisions of that section are consistent with a procedure specified in this Act for giving a direction or making a requirement, apply in addition to that procedure:
+- **(a)** may, if the provisions of that section are consistent with a procedure specified in this Act for giving a direction or making a requirement, apply in addition to that procedure:
 
-- **(b)** May apply where this Act does not specify any procedure for giving any direction or making any requirement:
+- **(b)** may apply where this Act does not specify any procedure for giving any direction or making any requirement:
 
-- **(c)** Does not require any direction to be given or requirement to be made in accordance with that section.
+- **(c)** does not require any direction to be given or requirement to be made in accordance with that section.
 
 ## History
 

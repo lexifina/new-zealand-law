@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 26 November 1997, by section 57 Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words a Minister for the words the responsible Minister. *See* section 119 of that Act as to the transition for notified pest management strategies, and section 120 of that Act as to the transition for specified notified pest management strategies.
+- Section 90(1): amended, on 26 November 1997, by section 57 of the Biosecurity Amendment Act 1997 (1997 No 89).

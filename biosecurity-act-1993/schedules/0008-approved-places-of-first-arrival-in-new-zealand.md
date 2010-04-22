@@ -1,8 +1,8 @@
 # Schedule 8: Approved places of first arrival in New Zealand
 
-*Made under Section 184*
+*Made under s 184*
 
-### Airports
+### *Airports*
 
 Auckland International Airport
 
@@ -14,7 +14,7 @@ Wellington International Airport
 
 Christchurch International Airport
 
-### Other ports
+### *Other ports*
 
 | Whangarei | Picton |
 | --- | --- |

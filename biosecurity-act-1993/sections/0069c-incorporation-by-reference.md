@@ -8,4 +8,4 @@
 
 ## History
 
-- Sections 69A to 69D were inserted, as from 26 November 1997, by section 42 Biosecurity Amendment Act 1997 (1997 No 89). *See* section 119 of that Act as to the transition for notified pest management strategies, section 120 of that Act as to the transition for specified notified pest management strategies, and section 121 of that Act as to the transition for approved pest management strategies.
+- Section 69C: inserted, on 26 November 1997, by section 42 of the Biosecurity Amendment Act 1997 (1997 No 89).

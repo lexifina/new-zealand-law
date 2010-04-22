@@ -2,7 +2,7 @@
 
 *[repealed]*
 
-*Made under Sections 60(2) and 76(2)*
+*Made under ss 60(2), 76(2)*
 
 ## History
 

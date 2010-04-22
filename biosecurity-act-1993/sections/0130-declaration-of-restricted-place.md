@@ -6,21 +6,21 @@
 
 - **(3)** A notice shall be given by serving a copy on the occupier of each place included in the area of the restricted place except that—
 
-  - **(a)** A copy need not be served on the occupier of any part of the place if the inspector or authorised person cannot with reasonable diligence discover an occupier of that place who can be found quickly; and
+  - **(a)** a copy need not be served on the occupier of any part of the place if the inspector or authorised person cannot with reasonable diligence discover an occupier of that place who can be found quickly; and
 
-  - **(b)** Notice may be given publicly if it is impractical to give notice in accordance with the preceding provisions of this subsection.
+  - **(b)** notice may be given publicly if it is impractical to give notice in accordance with the preceding provisions of this subsection.
 
 - **(4)** While a notice under subsection (1) of this section is in force, no person shall, without the permission of an inspector or authorised person,—
 
-  - **(a)** Remove—
+  - **(a)** remove—
 
-    - **(i)** Any organism, organic material, or risk goods; or
+    - **(i)** any organism, organic material, or risk goods; or
 
-    - **(ii)** Any other goods that may have been in contact with any organism, organic material, or risk goods,—
+    - **(ii)** any other goods that may have been in contact with any organism, organic material, or risk goods,—
 
     from the place to which the notice relates; or
 
-  - **(b)** Introduce any goods of any kind to the place.
+  - **(b)** introduce any goods of any kind to the place.
 
 - **(4A)** Where the agent or employee of an occupier to whom a notice has been given under subsection (1) acts in breach of subsection (4), that action is deemed to be an action of the occupier unless the occupier had given a copy of the notice under subsection (1) to that agent or employee before the agent or employee breached subsection (4).
 

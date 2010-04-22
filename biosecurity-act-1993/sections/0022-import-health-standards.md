@@ -10,23 +10,23 @@
 
 - **(4)** An import health standard issued under this section may apply to goods of a certain kind or description imported from—
 
-  - **(a)** A country or countries specified in the import health standard; or
+  - **(a)** a country or countries specified in the import health standard; or
 
-  - **(b)** Countries of a kind or description specified in the import health standard; or
+  - **(b)** countries of a kind or description specified in the import health standard; or
 
-  - **(c)** All countries; or
+  - **(c)** all countries; or
 
-  - **(d)** A location or locations specified in the import health standard.
+  - **(d)** a location or locations specified in the import health standard.
 
 - **(5)** When making a recommendation to the Director-General in accordance with this section, the chief technical officer must have regard to the following matters:
 
-  - **(a)** The likelihood that goods of the kind or description to be specified in the import health standard may bring organisms into New Zealand:
+  - **(a)** the likelihood that goods of the kind or description to be specified in the import health standard may bring organisms into New Zealand:
 
-  - **(b)** The nature and possible effect on people, the New Zealand environment, and the New Zealand economy of any organisms that goods of the kind or description specified in the import health standard may bring into New Zealand:
+  - **(b)** the nature and possible effect on people, the New Zealand environment, and the New Zealand economy of any organisms that goods of the kind or description specified in the import health standard may bring into New Zealand:
 
   - **(c)** New Zealand's international obligations:
 
-  - **(d)** Such other matters as the chief technical officer considers relevant to the purpose of this Part.
+  - **(d)** such other matters as the chief technical officer considers relevant to the purpose of this Part.
 
 - **(6)** Before making a recommendation to the Director-General on the issue or amendment of an import health standard, the chief technical officer must, unless the standard needs to be issued or amended urgently, or unless the chief technical officer considers that the amendment is minor, consult with those persons considered by the chief technical officer to be representative of the classes of persons having an interest in the standard.
 
@@ -40,5 +40,5 @@
 
 ## History
 
-- Section 22 was substituted, as from 26 November 1997, by section 13 Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 22: substituted, on 26 November 1997, by section 13 of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 22(1A): inserted, on 9 April 2008, by section 5 of the Biosecurity Amendment Act (No 2) 2008 (2008 No 21).

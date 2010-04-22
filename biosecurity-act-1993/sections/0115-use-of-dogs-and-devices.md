@@ -2,9 +2,9 @@
 
 Any person lawfully exercising a power under any of sections 109, 111, 113, 114, or 120 of this Act may—
 
-- **(a)** Be accompanied by a dog; or
+- **(a)** be accompanied by a dog; or
 
-- **(b)** Bring and use any thing,—
+- **(b)** bring and use any thing,—
 
 to assist in the exercise of the power.
 

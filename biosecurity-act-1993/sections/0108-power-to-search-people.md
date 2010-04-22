@@ -2,27 +2,27 @@
 
 - **(1)** Subject to subsections (2) and (3) of this section, a member of the Police who—
 
-  - **(a)** Suspects on reasonable grounds that a person to whom section 107(1) of this Act applies may be in possession of any uncleared risk goods; or
+  - **(a)** suspects on reasonable grounds that a person to whom section 107(1) of this Act applies may be in possession of any uncleared risk goods; or
 
-  - **(b)** Has been told by an inspector, and believes, that the inspector suspects on reasonable grounds that a person—
+  - **(b)** has been told by an inspector, and believes, that the inspector suspects on reasonable grounds that a person—
 
-    - **(i)** Is a person to whom section 107(1) of this Act applies; and
+    - **(i)** is a person to whom section 107(1) of this Act applies; and
 
-    - **(ii)** May be in possession of any uncleared risk goods; or
+    - **(ii)** may be in possession of any uncleared risk goods; or
 
-  - **(c)** Suspects on reasonable grounds that any person is in possession of any unauthorised goods; or
+  - **(c)** suspects on reasonable grounds that any person is in possession of any unauthorised goods; or
 
-  - **(d)** Has been told by an inspector, and believes, that the inspector suspects on reasonable grounds that any person is in possession of any unauthorised goods,—
+  - **(d)** has been told by an inspector, and believes, that the inspector suspects on reasonable grounds that any person is in possession of any unauthorised goods,—
 
   may search the person, and take possession of any uncleared risk goods or unauthorised goods found.
 
 - **(2)** No member of the Police shall search a person under the authority of subsection (1) of this section without first—
 
-  - **(a)** Telling the person that he or she proposes to do so under the authority of that subsection; and
+  - **(a)** telling the person that he or she proposes to do so under the authority of that subsection; and
 
-  - **(b)** Telling the person that he or she is a member of the Police; and
+  - **(b)** telling the person that he or she is a member of the Police; and
 
-  - **(c)** If not in uniform, producing to the person evidence that he or she is a member of the Police.
+  - **(c)** if not in uniform, producing to the person evidence that he or she is a member of the Police.
 
 - **(3)** Nothing in subsection (1) of this section authorises any member of the Police to conduct an internal search of any part of a person's body.
 

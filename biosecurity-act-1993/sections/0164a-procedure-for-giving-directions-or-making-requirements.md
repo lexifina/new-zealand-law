@@ -2,53 +2,53 @@
 
 - **(1)** A direction may be given or a requirement made under this Act by a written notice delivered—
 
-  - **(a)** To a natural person,—
+  - **(a)** to a natural person,—
 
-    - **(i)** By delivering the notice to the person; or
+    - **(i)** by delivering the notice to the person; or
 
-    - **(ii)** By delivering the notice to the person's usual or last known place of residence or business; or
+    - **(ii)** by delivering the notice to the person's usual or last known place of residence or business; or
 
-    - **(iii)** By sending the notice by pre-paid post to the person at the usual or last known place of residence or business of the person; or
+    - **(iii)** by sending the notice by pre-paid post to the person at the usual or last known place of residence or business of the person; or
 
-    - **(iv)** By sending the notice by facsimile to the person's usual or last known place of residence or business:
+    - **(iv)** by sending the notice by facsimile to the person's usual or last known place of residence or business:
 
-  - **(b)** To a body (whether incorporated or not),—
+  - **(b)** to a body (whether incorporated or not),—
 
-    - **(i)** By delivering the notice to an officer of the body; or
+    - **(i)** by delivering the notice to an officer of the body; or
 
-    - **(ii)** By delivering the notice to the usual or last known place of residence or business of an officer of the body; or
+    - **(ii)** by delivering the notice to the usual or last known place of residence or business of an officer of the body; or
 
-    - **(iii)** By sending the notice by pre-paid post to an officer of the body at the usual or last known place of residence or business of that person; or
+    - **(iii)** by sending the notice by pre-paid post to an officer of the body at the usual or last known place of residence or business of that person; or
 
-    - **(iv)** By delivery of the notice to the registered office of the body; or
+    - **(iv)** by delivery of the notice to the registered office of the body; or
 
-    - **(v)** By sending the notice by pre-paid post addressed to the body at the registered office of the body; or
+    - **(v)** by sending the notice by pre-paid post addressed to the body at the registered office of the body; or
 
-    - **(vi)** By sending the notice by facsimile to the registered office of the body:
+    - **(vi)** by sending the notice by facsimile to the registered office of the body:
 
-  - **(c)** To a partnership,—
+  - **(c)** to a partnership,—
 
-    - **(i)** By delivering the notice to any one of the partners; or
+    - **(i)** by delivering the notice to any one of the partners; or
 
-    - **(ii)** By delivering the notice to the usual or last known place of residence or business of any one of the partners; or
+    - **(ii)** by delivering the notice to the usual or last known place of residence or business of any one of the partners; or
 
-    - **(iii)** By sending the notice by pre-paid post to any one of the partners at the usual or last known place of residence or business of that person; or
+    - **(iii)** by sending the notice by pre-paid post to any one of the partners at the usual or last known place of residence or business of that person; or
 
-    - **(iv)** By delivery of the notice to the usual or last known place of business of the partnership; or
+    - **(iv)** by delivery of the notice to the usual or last known place of business of the partnership; or
 
-    - **(v)** By sending the notice by pre-paid post addressed to the usual or last known place of business of the partnership; or
+    - **(v)** by sending the notice by pre-paid post addressed to the usual or last known place of business of the partnership; or
 
-    - **(vi)** By sending the notice by facsimile to the usual or last known place of business of the partnership:
+    - **(vi)** by sending the notice by facsimile to the usual or last known place of business of the partnership:
 
-  - **(d)** To a Minister of the Crown,—
+  - **(d)** to a Minister of the Crown,—
 
-    - **(i)** By personal delivery to the chief executive of the appropriate department; or
+    - **(i)** by personal delivery to the chief executive of the appropriate department; or
 
-    - **(ii)** By delivery to the head office of the appropriate department; or
+    - **(ii)** by delivery to the head office of the appropriate department; or
 
-    - **(iii)** By sending the notice by pre-paid post addressed to the head office of the appropriate department; or
+    - **(iii)** by sending the notice by pre-paid post addressed to the head office of the appropriate department; or
 
-    - **(iv)** By sending the notice by facsimile to the head office of the appropriate department.
+    - **(iv)** by sending the notice by facsimile to the head office of the appropriate department.
 
 - **(2)** Where reasonable attempts have been made to find the occupier of a place and no occupier can be found, a written notice under this section may be delivered to the occupier of that place by affixing the notice in some conspicuous location in or on the place.
 

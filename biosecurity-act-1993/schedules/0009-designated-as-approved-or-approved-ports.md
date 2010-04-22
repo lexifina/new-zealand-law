@@ -2,9 +2,9 @@
 
 *Made under s 184A*
 
-### A
+### Part A
 
-### Airports
+### *Airports*
 
 Auckland International Airport
 
@@ -16,7 +16,7 @@ Wellington International Airport
 
 Whenuapai Airport (Royal New Zealand Air Force Base)
 
-### Other ports
+### *Other ports*
 
 Auckland
 
@@ -52,9 +52,9 @@ Westport
 
 Whangarei
 
-### B
+### Part B
 
-### Airports
+### *Airports*
 
 Dunedin Airport
 
@@ -66,7 +66,7 @@ Palmerston North Airport
 
 Queenstown Airport
 
-### Other ports
+### *Other ports*
 
 Tauranga
 

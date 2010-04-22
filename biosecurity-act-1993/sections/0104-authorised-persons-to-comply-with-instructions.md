@@ -4,7 +4,7 @@
 
 - **(2)** All authorised persons appointed by a principal officer must comply with any lawful direction or instruction given by that officer in relation to the exercise and performance of the powers, duties, and functions conferred or imposed on authorised persons by this Act.
 
-- **(3)** For the purposes of this section, **relevant chief technical officer** means any one or more of the chief technical officers appointed by the chief executive who appointed the chief technical officer responsible for the appointment of the inspector or authorised person.
+- **(3)** For the purposes of this section, **relevant chief technical officer** means any 1 or more of the chief technical officers appointed by the chief executive who appointed the chief technical officer responsible for the appointment of the inspector or authorised person.
 
 ## History
 

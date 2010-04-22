@@ -8,4 +8,4 @@ Section 28 does not apply to—
 
 ## History
 
-- Section 28B was inserted, as from 30 October 2003, by section 3 Biosecurity Amendment Act (No 2) 2003 (2003 No 57).
+- Section 28B: inserted, on 30 October 2003, by section 3 of the Biosecurity Amendment Act (No 2) 2003 (2003 No 57).

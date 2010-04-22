@@ -1,16 +1,16 @@
 # Schedule 2: Board of inquiry procedure
 
-*Made under Sections 66 and 80(1)*
+*Made under ss 66, 80(1)*
 
 ## 1: Summary of submissions and notification
 
 A board of inquiry shall in respect of a regional pest management strategy by publishing a notice in 1 or more daily newspapers circulating within the council's region, or, in respect of a national pest management strategy, by publishing a notice in 1 or more of the daily newspapers circulating in the main metropolitan areas, publicly notify—
 
-- **(a)** A summary of submissions received by it on a proposed pest management strategy; and
+- **(a)** a summary of submissions received by it on a proposed pest management strategy; and
 
-- **(b)** Where those submissions can be inspected; and
+- **(b)** where those submissions can be inspected; and
 
-- **(c)** The address for service of the board of inquiry.
+- **(c)** the address for service of the board of inquiry.
 
 > Clause 1 was amended, as from 26 November 1997, by section 126(a) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words in respect of a regional pest management strategy by publishing a notice in 1 or more daily newspapers circulating within the council's region, or, in respect of a national pest management strategy, by publishing a notice in 1 or more of the daily newspapers circulating in the main metropolitan areas, publicly notify— for the words publicly notify.
 
@@ -18,13 +18,13 @@ A board of inquiry shall in respect of a regional pest management strategy by pu
 
 A board of inquiry shall—
 
-- **(a)** Hold a hearing into submissions on a proposed pest management strategy; and
+- **(a)** hold a hearing into submissions on a proposed pest management strategy; and
 
-- **(b)** Publicly notify the dates, times, and places, where hearings will be held for a regional pest management strategy by publishing a notice in 1 or more of the daily newspapers circulating within the council's region, or, in respect of a national pest management strategy, by publishing a notice in 1 or more of the daily newspapers circulating in the main metropolitan areas; and
+- **(b)** publicly notify the dates, times, and places, where hearings will be held for a regional pest management strategy by publishing a notice in 1 or more of the daily newspapers circulating within the council's region, or, in respect of a national pest management strategy, by publishing a notice in 1 or more of the daily newspapers circulating in the main metropolitan areas; and
 
-- **(c)** Notify every person who made a submission and who requested to be heard, of the dates, times, and places of the hearings; and
+- **(c)** notify every person who made a submission and who requested to be heard, of the dates, times, and places of the hearings; and
 
-- **(d)** Give at least 10 working days' notice of every hearing to every person who made a submission and who requested to be heard.
+- **(d)** give at least 10 working days' notice of every hearing to every person who made a submission and who requested to be heard.
 
 > Clause 2(b) was substituted, as from 26 November 1997, by section 126(b) Biosecurity Amendment Act 1997 (1997 No 89).
 
@@ -34,13 +34,13 @@ A board of inquiry shall—
 
 - **(2)** In determining an appropriate procedure for the purposes of subclause (1) of this clause, the board of inquiry shall—
 
-  - **(a)** Avoid unnecessary formality; and
+  - **(a)** avoid unnecessary formality; and
 
-  - **(b)** Recognise tikanga Maori where appropriate, and receive evidence written or spoken in Maori; and the Maori Language Act 1987 shall apply accordingly; and
+  - **(b)** recognise tikanga Maori where appropriate, and receive evidence written or spoken in Maori; and the Maori Language Act 1987 shall apply accordingly; and
 
-  - **(c)** Not permit any person other than the chairperson or other member of the board of inquiry to question any person making a submission or a witness; and
+  - **(c)** not permit any person other than the chairperson or other member of the board of inquiry to question any person making a submission or a witness; and
 
-  - **(d)** Not permit cross-examination.
+  - **(d)** not permit cross-examination.
 
 ## 4: Persons who may be heard
 
@@ -52,17 +52,17 @@ A board of inquiry shall—
 
 - **(1)** The following provisions of the Commissions of Inquiry Act 1908 apply to every hearing conducted by a board of inquiry appointed under this Act:
 
-  - **(a)** Section 4, which gives power to maintain order:
+  - **(a)** section 4, which gives power to maintain order:
 
-  - **(b)** Section 4B, which relates to evidence:
+  - **(b)** section 4B, which relates to evidence:
 
-  - **(c)** Section 4D, which gives power to summon witnesses:
+  - **(c)** section 4D, which gives power to summon witnesses:
 
-  - **(d)** Section 5, which relates to the service of a summons:
+  - **(d)** section 5, which relates to the service of a summons:
 
-  - **(e)** Section 6, which relates to the protection of witnesses:
+  - **(e)** section 6, which relates to the protection of witnesses:
 
-  - **(f)** Section 7, which relates to allowances for witnesses.
+  - **(f)** section 7, which relates to allowances for witnesses.
 
 - **(2)** Every summons to a witness to appear at a hearing shall be in the prescribed form and be signed by the chairperson of the hearing.
 
@@ -72,23 +72,23 @@ A board of inquiry shall—
 
 - **(1)** A board of inquiry may, of its own motion or on the application of a person making a submission to a proceeding, make an order described in subclause (2) of this clause where it is satisfied that the order is necessary—
 
-  - **(a)** To avoid serious offence to tikanga Maori or to avoid the disclosure of the location of waahi tapu; or
+  - **(a)** to avoid serious offence to tikanga Maori or to avoid the disclosure of the location of waahi tapu; or
 
-  - **(b)** To avoid the disclosure of a trade secret or unreasonable prejudice to the commercial position of the person who supplied, or is the subject of, the information,—
+  - **(b)** to avoid the disclosure of a trade secret or unreasonable prejudice to the commercial position of the person who supplied, or is the subject of, the information,—
 
   and, in the circumstances of the particular proceeding, the importance of avoiding such offence, disclosure, or prejudice outweighs the public interest in making that information available.
 
 - **(2)** A board of inquiry may make an order for the purpose of subclause (1) of this clause—
 
-  - **(a)** That the whole or part of any hearing at which the information is likely to be referred to shall be held with the public excluded (which order shall, for the purposes of subsections (3) to (5) of section 48 of the Local Government Official Information and Meetings Act 1987, be deemed to be a resolution passed under that section):
+  - **(a)** that the whole or part of any hearing at which the information is likely to be referred to shall be held with the public excluded (which order shall, for the purposes of subsections (3) to (5) of section 48 of the Local Government Official Information and Meetings Act 1987, be deemed to be a resolution passed under that section):
 
-  - **(b)** Prohibiting or restricting the publication or communication of any information supplied to it, or obtained by it, in the course of any proceeding, whether or not the information may be material to any inquiry.
+  - **(b)** prohibiting or restricting the publication or communication of any information supplied to it, or obtained by it, in the course of any proceeding, whether or not the information may be material to any inquiry.
 
 - **(3)** An order made under subclause (2)(b) of this clause in relation to—
 
-  - **(a)** Any matter described in subclause (1)(a) of this clause may be expressed to have effect from the commencement of any proceeding to which it relates and for an indefinite period or until such date as the board of inquiry considers appropriate in the circumstances:
+  - **(a)** any matter described in subclause (1)(a) of this clause may be expressed to have effect from the commencement of any proceeding to which it relates and for an indefinite period or until such date as the board of inquiry considers appropriate in the circumstances:
 
-  - **(b)** Any matter described in subclause (1)(b) of this clause may be expressed to have effect from the commencement of any proceeding to which it relates but shall cease to have any effect at the conclusion of that proceeding—
+  - **(b)** any matter described in subclause (1)(b) of this clause may be expressed to have effect from the commencement of any proceeding to which it relates but shall cease to have any effect at the conclusion of that proceeding—
 
   and upon the date that such order ceases to have effect, the provisions of the Local Government Official Information and Meetings Act 1987 shall apply accordingly in respect of any information that was the subject of any such order.
 

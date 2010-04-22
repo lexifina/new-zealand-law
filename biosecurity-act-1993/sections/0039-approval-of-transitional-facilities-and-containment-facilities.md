@@ -6,17 +6,17 @@
 
 - **(2A)** The Director-General must consider every application for approval of a place as a containment facility made under subsection (2) and,—
 
-  - **(a)** If the application complies with the requirements of this Act; and
+  - **(a)** if the application complies with the requirements of this Act; and
 
-  - **(b)** If the place meets the relevant standards approved by the Authority in accordance with the Hazardous Substances and New Organisms Act 1996,—
+  - **(b)** if the place meets the relevant standards approved by the Authority in accordance with the Hazardous Substances and New Organisms Act 1996,—
 
   the Director-General may approve the place as a containment facility.
 
 - **(3)** The Director-General must consider every application for approval of a place as a transitional facility made under subsection (2) and—
 
-  - **(a)** If the application complies with the requirements of this Act; and
+  - **(a)** if the application complies with the requirements of this Act; and
 
-  - **(b)** If the place meets the relevant standards approved under subsection (1),—
+  - **(b)** if the place meets the relevant standards approved under subsection (1),—
 
   the Director-General may approve the place as a transitional facility for the purpose specified in the approval.
 
@@ -26,11 +26,11 @@
 
 - **(6)** A containment facility approval given in accordance with this section may specify the organisms that may be held in the facility.
 
-- **(7)** The Director-General may, by written notice to the operator of a transitional facility, or a containment facility, cancel an approval for a transitional facility, or a containment facility, or a part of an approval relating to one or more uses of a transitional facility, where—
+- **(7)** The Director-General may, by written notice to the operator of a transitional facility, or a containment facility, cancel an approval for a transitional facility, or a containment facility, or a part of an approval relating to 1 or more uses of a transitional facility, where—
 
-  - **(a)** The facility no longer complies with the relevant standards; or
+  - **(a)** the facility no longer complies with the relevant standards; or
 
-  - **(b)** The Director-General is satisfied that the facility is no longer used for the purpose or one or more of the purposes specified in the approval.
+  - **(b)** the Director-General is satisfied that the facility is no longer used for the purpose or 1 or more of the purposes specified in the approval.
 
 - **(8)** In exercising a power under subsection (7), the Director-General must observe the rules of natural justice.
 
@@ -38,7 +38,7 @@
 
 ## History
 
-- Section 39 was substituted, as from 26 November 1997, by section 20 Biosecurity Amendment Act 1997 (1997 No 89). *See* section 117 of that Act as to the transition for transitional facilities.
-- Subsection (1) was amended, as from 29 July 1998, with application to new organisms, by section 131(1)(a) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the words or for building, maintaining, or operating containment facilities. *See* clause 2 Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998 (SR 1998/220) which brought part of Schedule 4 of the Hazardous Substances and New Organisms Act 1996 into force.
-- Subsection (2A) was inserted, as from 29 July 1998, with application to new organisms, by section 131(2) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the words or for building, maintaining, or operating containment facilities. *See* clause 2 Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998 (SR 1998/220) which brought part of Schedule 4 of the Hazardous Substances and New Organisms Act 1996 into force.
-- Subsection (3) was amended, as from 29 July 1998, with application to new organisms, by section 131(1)(b) and (c) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words for approval of a place as a transitional facility, and by omitting the words or as a containment facility, as the case may be. *See* clause 2 Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998 (SR 1998/220) which brought part of Schedule 4 of the Hazardous Substances and New Organisms Act 1996 into force.
+- Section 39: substituted, on 26 November 1997, by section 20 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 39(1): amended, on 29 July 1998, with application to new organisms, by section 131(1)(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 39(2A): inserted, on 29 July 1998, with application to new organisms, by section 131(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 39(3): amended, on 29 July 1998, with application to new organisms, by section 131(1)(b) and (c) of the Biosecurity Amendment Act 1997 (1997 No 89).

@@ -6,5 +6,5 @@
 
 ## History
 
-- The original section 44 was repealed, as from 26 November 1997, by section 23 Biosecurity Amendment Act 1997 (1997 No 89).
-- A new section 44 was inserted, as from 8 July 2003, by section 6 Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 44: repealed, on 26 November 1997, by section 23 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 44: inserted, on 8 July 2003, by section 6 of the Biosecurity Amendment Act 2003 (2003 No 38).

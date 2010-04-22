@@ -2,9 +2,9 @@
 
 For the purpose of ascertaining whether or not an order under section 137 is being complied with, the order must provide for—
 
-- **(a)** The keeping of statements, accounts, and records of specified classes or descriptions by the Director-General, persons responsible for collecting the levy, and persons responsible for paying the levy concerned, or any of them; and
+- **(a)** the keeping of statements, accounts, and records of specified classes or descriptions by the Director-General, persons responsible for collecting the levy, and persons responsible for paying the levy concerned, or any of them; and
 
-- **(b)** Any such statements, accounts, or records to be retained for a specified period.
+- **(b)** any such statements, accounts, or records to be retained for a specified period.
 
 ## History
 

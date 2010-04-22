@@ -2,21 +2,21 @@
 
 Every order under section 137 of this Act shall provide for—
 
-- **(a)** The appointment of arbitrators to resolve disputes as to—
+- **(a)** the appointment of arbitrators to resolve disputes as to—
 
-  - **(i)** Whether or not any person is required to pay the levy concerned:
+  - **(i)** whether or not any person is required to pay the levy concerned:
 
-  - **(ii)** The amount of levy any person is required to pay; and
+  - **(ii)** the amount of levy any person is required to pay; and
 
-- **(b)** The procedures to be followed by arbitrators; and
+- **(b)** the procedures to be followed by arbitrators; and
 
-- **(c)** Remuneration of arbitrators; and
+- **(c)** remuneration of arbitrators; and
 
-- **(d)** The payment of arbitration costs; and
+- **(d)** the payment of arbitration costs; and
 
-- **(e)** A right of appeal to a District Court Judge against decisions of arbitrators and the procedures governing the exercise of that right; and
+- **(e)** a right of appeal to a District Court Judge against decisions of arbitrators and the procedures governing the exercise of that right; and
 
-- **(f)** Any other matters relating to the resolution of such disputes.
+- **(f)** any other matters relating to the resolution of such disputes.
 
 ## History
 

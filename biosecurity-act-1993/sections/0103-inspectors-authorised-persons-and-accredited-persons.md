@@ -2,15 +2,15 @@
 
 - **(1)** A chief technical officer appointed as such by the Director-General may from time to time—
 
-  - **(a)** Appoint inspectors and authorised persons for the purposes of administering and enforcing the provisions of this Act:
+  - **(a)** appoint inspectors and authorised persons for the purposes of administering and enforcing the provisions of this Act:
 
-  - **(b)** Appoint authorised persons for the purposes of a national pest management strategy.
+  - **(b)** appoint authorised persons for the purposes of a national pest management strategy.
 
 - **(2)** A chief technical officer appointed as such by the chief executive of a department may from time to time—
 
-  - **(a)** Appoint inspectors and authorised persons for the purposes of administering and enforcing all or any of the provisions of this Act except the provisions of Part 3:
+  - **(a)** appoint inspectors and authorised persons for the purposes of administering and enforcing all or any of the provisions of this Act except the provisions of Part 3:
 
-  - **(b)** Appoint authorised persons for the purposes of a national pest management strategy.
+  - **(b)** appoint authorised persons for the purposes of a national pest management strategy.
 
 - **(3)** The principal officer of a region may from time to time appoint authorised persons for the purpose of exercising functions, powers, and duties under this Act in relation to any regional pest management strategy in force in the region or any small-scale management programme declared by the council for that region, or to ascertain the presence or distribution of any pest, pest agent, or unwanted organism.
 

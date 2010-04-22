@@ -2,15 +2,15 @@
 
 - **(1)** The Governor-General may by Order in Council, prohibit any test, or control the use of any test by making that test subject to conditions imposed by a chief technical officer if the prohibition or control of that test is necessary for—
 
-  - **(a)** The effective management or eradication of any pest or unwanted organism; or
+  - **(a)** the effective management or eradication of any pest or unwanted organism; or
 
-  - **(b)** The provision of assurances and certificates in relation to exports of organisms and their products.
+  - **(b)** the provision of assurances and certificates in relation to exports of organisms and their products.
 
 - **(2)** No person may—
 
-  - **(a)** Carry out any test prohibited by an Order in Council made under this section:
+  - **(a)** carry out any test prohibited by an Order in Council made under this section:
 
-  - **(b)** Carry out any test controlled by an Order in Council made under this section other than in accordance with the conditions imposed by a chief technical officer.
+  - **(b)** carry out any test controlled by an Order in Council made under this section other than in accordance with the conditions imposed by a chief technical officer.
 
 - **(3)** No person may act in a manner that the person knows or suspects is likely to alter a response to a controlled test.
 

@@ -46,11 +46,11 @@
 
   - **(b)** the designation or approval ceases to have effect in the manner and at the time stated in the suspension or revocation.
 
-- **(7)** Subsections (1) to (6)—
+- **(7)** Subsections (1) to (6—
 
-  - **(a)** do not apply in civil proceedings commenced before 13 December 2005; and
+  - **(a)** do not apply in civil proceedings commenced before 13 December 2005; and
 
-  - **(b)** apply in civil proceedings commenced on or after 13 December 2005; and
+  - **(b)** apply in civil proceedings commenced on or after 13 December 2005; and
 
   - **(c)** do not apply to conduct that—
 

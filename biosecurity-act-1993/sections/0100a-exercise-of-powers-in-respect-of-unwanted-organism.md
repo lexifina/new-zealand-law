@@ -2,13 +2,13 @@
 
 - **(1)** The powers under Part 6 in relation to an unwanted organism may be exercised by—
 
-  - **(a)** The Director-General:
+  - **(a)** the Director-General:
 
-  - **(b)** A chief technical officer appointed by the Director-General, or the chief executive of any department:
+  - **(b)** a chief technical officer appointed by the Director-General, or the chief executive of any department:
 
-  - **(c)** An inspector or authorised person appointed under section 103(1)(a):
+  - **(c)** an inspector or authorised person appointed under section 103(1)(a):
 
-  - **(d)** An inspector or authorised person appointed under section 103(2)(a):
+  - **(d)** an inspector or authorised person appointed under section 103(2)(a):
 
 - **(2)** Where a small-scale management programme has been declared under section 100 by a regional council in respect of an organism, that declaration does not prevent the exercise of Part 6 powers by the persons specified in subsection (1) in relation to that organism.
 

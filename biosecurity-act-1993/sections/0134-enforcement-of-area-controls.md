@@ -2,7 +2,7 @@
 
 - **(1)** No person shall—
 
-  - **(a)** Resist or obstruct the performance of, or fail to comply with, any direction of a member of the Police who is acting in the performance of duties under section 132 of this Act; or
+  - **(a)** resist or obstruct the performance of, or fail to comply with, any direction of a member of the Police who is acting in the performance of duties under section 132 of this Act; or
 
   - **(b)** move, or direct or arrange the movement of, any organism, organic material, risk goods, or other goods in contravention of a notice under section 131(3), unless permitted by an inspector or authorised person.
 

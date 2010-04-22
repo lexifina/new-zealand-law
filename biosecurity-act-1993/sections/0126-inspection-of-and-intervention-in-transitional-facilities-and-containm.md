@@ -4,21 +4,21 @@
 
 - **(2)** An inspector may exercise a power described in subsection (3) if (and only if) the inspector has reasonable grounds to suspect that—
 
-  - **(a)** A transitional facility or containment facility does not comply with the standards approved for a facility of that type; or
+  - **(a)** a transitional facility or containment facility does not comply with the standards approved for a facility of that type; or
 
-  - **(b)** The operator of a transitional facility or containment facility is not complying with the standards approved for operating that facility; or
+  - **(b)** the operator of a transitional facility or containment facility is not complying with the standards approved for operating that facility; or
 
-  - **(c)** The terms (including any controls imposed under section 45(2) of the Hazardous Substances and New Organisms Act 1996) upon which an organism is confined to the facility are not being complied with.
+  - **(c)** the terms (including any controls imposed under section 45(2) of the Hazardous Substances and New Organisms Act 1996) upon which an organism is confined to the facility are not being complied with.
 
 - **(3)** An inspector may—
 
-  - **(a)** Give a direction in writing to the operator of the transitional facility or containment facility specifying the suspected failure to comply or unsatisfactory circumstances, stating what the operator is required to do to remedy the situation and specifying the time within which the direction must be complied with; or
+  - **(a)** give a direction in writing to the operator of the transitional facility or containment facility specifying the suspected failure to comply or unsatisfactory circumstances, stating what the operator is required to do to remedy the situation and specifying the time within which the direction must be complied with; or
 
-  - **(b)** If a chief technical officer considers that emergency or other special circumstances so require, intervene summarily in the management or operation of the transitional facility or containment facility to ensure—
+  - **(b)** if a chief technical officer considers that emergency or other special circumstances so require, intervene summarily in the management or operation of the transitional facility or containment facility to ensure—
 
-    - **(i)** Compliance with the standards for that facility; or
+    - **(i)** compliance with the standards for that facility; or
 
-    - **(ii)** Compliance with the terms (including any controls imposed under section 45(2) of the Hazardous Substances and New Organisms Act 1996) upon which the organism is confined to the facility.
+    - **(ii)** compliance with the terms (including any controls imposed under section 45(2) of the Hazardous Substances and New Organisms Act 1996) upon which the organism is confined to the facility.
 
 - **(4)** A direction given under this section may be cancelled or varied by a subsequent notice in writing.
 

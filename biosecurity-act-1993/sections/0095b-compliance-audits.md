@@ -2,9 +2,9 @@
 
 - **(1)** While an order under section 90 is in force, the Minister who recommended its making may, at the request of the management agency, appoint 1 or more Auditors to conduct an audit of the affairs of all or any of the following:
 
-  - **(a)** Some or all of the persons responsible for collecting the levy:
+  - **(a)** some or all of the persons responsible for collecting the levy:
 
-  - **(b)** Some or all of the persons responsible for paying the levy.
+  - **(b)** some or all of the persons responsible for paying the levy.
 
 - **(2)** While an order under section 90 is in force, the Minister who recommended its making may, if an arbitrator has been appointed to resolve a dispute, appoint an Auditor to conduct an audit of all or any of the persons involved in the dispute.
 
@@ -12,16 +12,16 @@
 
 - **(4)** No officer or employee of any of the following persons or organisations may be appointed an Auditor:
 
-  - **(a)** Any management agency:
+  - **(a)** any management agency:
 
-  - **(b)** Any person responsible for collecting the levy under the order concerned:
+  - **(b)** any person responsible for collecting the levy under the order concerned:
 
-  - **(c)** Any person responsible for paying the levy under the order concerned.
+  - **(c)** any person responsible for paying the levy under the order concerned.
 
 - **(5)** Every person appointed as an Auditor is entitled to remuneration (paid by the management agency concerned) as provided in the relevant levy order.
 
-- **(6)** For the purposes of sections 95C and 95D, **Auditor** means a person for the time being appointed under subsection (1) or subsection (2).
+- **(6)** For the purposes of sections 95C and 95D, **auditor** means a person for the time being appointed under subsection (1) or subsection (2).
 
 ## History
 
-- Sections 95A to 95D were inserted, as from 26 November 1997, by section 62 Biosecurity Amendment Act 1997 (1997 No 89). *See* section 119 of that Act as to the transition for notified pest management strategies, section 120 of that Act as to the transition for specified notified pest management strategies, and section 121 of that Act as to the transition for approved pest management strategies.
+- Section 95B: inserted, on 26 November 1997, by section 62 of the Biosecurity Amendment Act 1997 (1997 No 89).

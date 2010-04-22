@@ -2,17 +2,17 @@
 
 - **(1)** On the recommendation of a Minister, the Governor-General may, by Proclamation, declare a biosecurity emergency if satisfied on reasonable grounds after having regard to all available information that—
 
-  - **(a)** It is likely that—
+  - **(a)** it is likely that—
 
-    - **(i)** There has been an outbreak or occurrence in New Zealand of an organism (being an organism not previously known to be established in New Zealand) that has the potential to cause significant economic loss, significant environmental loss, or both, if it becomes established in New Zealand; or
+    - **(i)** there has been an outbreak or occurrence in New Zealand of an organism (being an organism not previously known to be established in New Zealand) that has the potential to cause significant economic loss, significant environmental loss, or both, if it becomes established in New Zealand; or
 
-    - **(ii)** There is established in part of New Zealand an organism (being an organism not previously known to be established in New Zealand) that has the potential to cause significant economic loss, significant environmental loss, or both, if it becomes established in other parts of New Zealand; or
+    - **(ii)** there is established in part of New Zealand an organism (being an organism not previously known to be established in New Zealand) that has the potential to cause significant economic loss, significant environmental loss, or both, if it becomes established in other parts of New Zealand; or
 
-    - **(iii)** An organism previously thought to be of restricted distribution or abundance (or both) in New Zealand is becoming or has become so distributed and abundant in New Zealand or any part of New Zealand that it has the potential to cause significant economic loss, significant environmental loss, or both; or
+    - **(iii)** an organism previously thought to be of restricted distribution or abundance (or both) in New Zealand is becoming or has become so distributed and abundant in New Zealand or any part of New Zealand that it has the potential to cause significant economic loss, significant environmental loss, or both; or
 
-    - **(iv)** A pest is, or threatens to be, beyond control by the application of the national pest management strategy for that pest; and
+    - **(iv)** a pest is, or threatens to be, beyond control by the application of the national pest management strategy for that pest; and
 
-  - **(b)** It is in the public interest that action be taken immediately to manage, or eradicate the organism and sufficient powers are not otherwise available to enable the organism to be effectively managed, or eradicated.
+  - **(b)** it is in the public interest that action be taken immediately to manage, or eradicate the organism and sufficient powers are not otherwise available to enable the organism to be effectively managed, or eradicated.
 
 - **(2)** The Minister shall, to the extent that is practical in the circumstances, consult such persons as the Minister believes on reasonable grounds are representative of interests involved in the emergency before recommending that the Governor-General declare a biosecurity emergency.
 

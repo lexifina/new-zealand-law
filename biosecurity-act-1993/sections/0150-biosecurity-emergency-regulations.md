@@ -6,13 +6,13 @@
 
 - **(3)** Without prejudice to the generality of subsection (1) of this section, biosecurity emergency regulations may do all or any of the following things:
 
-  - **(a)** Create offences in respect of the breach of a biosecurity emergency regulation or non-compliance with a direction given or requirement made under the authority of such a regulation:
+  - **(a)** create offences in respect of the breach of a biosecurity emergency regulation or non-compliance with a direction given or requirement made under the authority of such a regulation:
 
-  - **(b)** Prescribe as the penalty for an offence created by a biosecurity emergency regulation—
+  - **(b)** prescribe as the penalty for an offence created by a biosecurity emergency regulation—
 
-    - **(i)** Where the offence is committed by an individual, a fine not exceeding $15,000; and
+    - **(i)** where the offence is committed by an individual, a fine not exceeding $15,000; and
 
-    - **(ii)** Where the offence is committed by a body corporate, a fine not exceeding $75,000:
+    - **(ii)** where the offence is committed by a body corporate, a fine not exceeding $75,000:
 
   - **(c)**
 
@@ -20,7 +20,7 @@
 
   - **(e)**
 
-  - **(f)** Prescribe procedures for arbitration or resolution of disputes.
+  - **(f)** prescribe procedures for arbitration or resolution of disputes.
 
 - **(4)** A biosecurity emergency regulation comes into force at the time at which the regulation is made, or the time specified in the regulation, whichever is the later.
 

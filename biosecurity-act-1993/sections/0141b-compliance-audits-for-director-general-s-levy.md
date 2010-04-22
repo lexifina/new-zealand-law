@@ -1,10 +1,10 @@
 # Section 141B: Compliance audits for Director-General's levy
 
-- **(1)** While an order under section 137 is in force, the Minister may, at the request of the Director-General, appoint one or more Auditors to conduct an audit of the affairs of all or any of the following:
+- **(1)** While an order under section 137 is in force, the Minister may, at the request of the Director-General, appoint 1 or more Auditors to conduct an audit of the affairs of all or any of the following:
 
-  - **(a)** Some or all of the persons responsible for collecting the levy:
+  - **(a)** some or all of the persons responsible for collecting the levy:
 
-  - **(b)** Some or all of the persons responsible for paying the levy.
+  - **(b)** some or all of the persons responsible for paying the levy.
 
 - **(2)** While an order under section 137 is in force, the Minister may, if an arbitrator has been appointed to resolve a dispute, appoint an Auditor to conduct an audit of all or any of the persons involved in the dispute.
 
@@ -12,11 +12,11 @@
 
 - **(4)** No officer or employee of any of the following persons or organisations may be appointed an Auditor:
 
-  - **(a)** The Director-General:
+  - **(a)** the Director-General:
 
-  - **(b)** Any person responsible for collecting the levy under the order concerned:
+  - **(b)** any person responsible for collecting the levy under the order concerned:
 
-  - **(c)** Any person responsible for paying the levy under the order concerned.
+  - **(c)** any person responsible for paying the levy under the order concerned.
 
 - **(5)** Every person appointed as an Auditor is entitled to remuneration (paid by the Director-General) as provided in the relevant levy order.
 

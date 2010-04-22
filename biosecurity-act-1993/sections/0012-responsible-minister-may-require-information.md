@@ -2,9 +2,9 @@
 
 - **(1)** The responsible Minister may ask any regional council or management agency to give the responsible Minister, in a form the responsible Minister specifies, any information relating to the exercise or performance of any of its functions, powers, or duties under this Act or under any pest management strategy—
 
-  - **(a)** In the possession of the council or agency; or
+  - **(a)** in the possession of the council or agency; or
 
-  - **(b)** Capable of being obtained by the council or agency without unreasonable difficulty or expense,—
+  - **(b)** capable of being obtained by the council or agency without unreasonable difficulty or expense,—
 
   that the responsible Minister reasonably requires.
 

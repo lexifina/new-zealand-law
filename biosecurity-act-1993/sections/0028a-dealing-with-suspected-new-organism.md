@@ -10,12 +10,12 @@
 
 - **(5)** When the Director-General's custody of an organism ceases, the Director-General must calculate the actual and reasonable costs and expenses of holding the organism and, if those actual and reasonable costs—
 
-  - **(a)** Exceed the amount paid in accordance with subsection (4), the balance of the costs and expenses are recoverable as a debt due to the Crown from the importer:
+  - **(a)** exceed the amount paid in accordance with subsection (4), the balance of the costs and expenses are recoverable as a debt due to the Crown from the importer:
 
-  - **(b)** Are less than the amount paid in accordance with subsection (4), the overpayment must be refunded to the importer.
+  - **(b)** are less than the amount paid in accordance with subsection (4), the overpayment must be refunded to the importer.
 
 - **(6)** Where any organism held under subsection (3) is declared to be a new organism, the chief technical officer may, either generally or in any particular case, give any reasonable directions as to the disposal of, or any other dealing with, that organism, but must not give a biosecurity clearance for that organism.
 
 ## History
 
-- Section 28 was substituted, and section 28A was inserted, as from 29 July 1998, with application to new organisms, by section 130 Biosecurity Amendment Act 1997 (1997 No 89). *See* clause 2 Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998 (SR 1998/220) which brought part of Schedule 4 of the Hazardous Substances and New Organisms Act 1996 into force.
+- Section 28A: inserted, on 29 July 1998, with application to new organisms, by section 130 of the Biosecurity Amendment Act 1997 (1997 No 89).

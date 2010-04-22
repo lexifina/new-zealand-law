@@ -6,19 +6,19 @@
 
 - **(3)** The Director-General must consider every application made under subsection (1) and, if satisfied—
 
-  - **(a)** That the applicant is a fit and proper person to be the operator of the transitional facility or containment facility specified in the application; and
+  - **(a)** that the applicant is a fit and proper person to be the operator of the transitional facility or containment facility specified in the application; and
 
-  - **(b)** The applicant is able to comply with the operating standards for that facility,—
+  - **(b)** the applicant is able to comply with the operating standards for that facility,—
 
   may approve the applicant as the operator of that facility.
 
 - **(4)** The Director-General may, by written notice to a person, cancel that person's approval to operate a specified transitional facility or a specified containment facility where—
 
-  - **(a)** The person is no longer operating the facility in compliance with the operating standards for the facility; or
+  - **(a)** the person is no longer operating the facility in compliance with the operating standards for the facility; or
 
-  - **(b)** The person has ceased to act as operator of the facility; or
+  - **(b)** the person has ceased to act as operator of the facility; or
 
-  - **(c)** The person is no longer a fit and proper person to operate the facility.
+  - **(c)** the person is no longer a fit and proper person to operate the facility.
 
 - **(5)** In exercising a power under subsection (4), the Director-General must observe the rules of natural justice.
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 40 was substituted, as from 26 November 1997, by section 21 Biosecurity Amendment Act 1997 (1997 No 89). *See* section 118 of that Act as to the transition of facility operators.
+- Section 40: substituted, on 26 November 1997, by section 21 of the Biosecurity Amendment Act 1997 (1997 No 89).

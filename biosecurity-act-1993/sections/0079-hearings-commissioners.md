@@ -4,8 +4,8 @@
 
 - **(2)** The council shall pay the hearings commissioner—
 
-  - **(a)** Remuneration by way of fees, salary, or allowances; and
+  - **(a)** remuneration by way of fees, salary, or allowances; and
 
-  - **(b)** Travelling allowances and travelling expenses in respect of time spent travelling for the purposes of the inquiry,—
+  - **(b)** travelling allowances and travelling expenses in respect of time spent travelling for the purposes of the inquiry,—
 
   as the council agrees with the commissioner.

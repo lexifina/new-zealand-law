@@ -8,13 +8,13 @@
 
 - **(4)** The responsible Minister shall not recommend the making of an order under subsection (3) of this section, unless—
 
-  - **(a)** The regional council or regional councils concerned have asked the Minister to do so; and
+  - **(a)** the regional council or regional councils concerned have asked the Minister to do so; and
 
-  - **(b)** The Minister is satisfied that it is in the public interest to do so.
+  - **(b)** the Minister is satisfied that it is in the public interest to do so.
 
 - **(5)** The responsible Minister must not recommend the making of an order under subsection (2) in respect of any organism which has been approved for release in New Zealand by the Authority in accordance with the Hazardous Substances and New Organisms Act 1996 unless that Minister has first consulted with the Authority.
 
 ## History
 
-- Subsection (1) was repealed, as from 26 November 1997, by section 35(2)(b) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (5) was inserted, as from 29 July 1998, with application to new organisms, by section 132 Biosecurity Amendment Act 1997 (1997 No 89). *See* clause 2 Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998 (SR 1998/220) which brought part of Schedule 4 of the Hazardous Substances and New Organisms Act 1996 into force.
+- Section 45(1): repealed, on 26 November 1997, by section 35(2)(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 45(5): inserted, on 29 July 1998, with application to new organisms, by section 132 of the Biosecurity Amendment Act 1997 (1997 No 89).

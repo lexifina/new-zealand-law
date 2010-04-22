@@ -2,13 +2,13 @@
 
 - **(1)** Any inspector lawfully exercising a power under any of sections 19(2), 30A, 31, 34(5), 109, 111, 113, 114, or 120 may seize—
 
-  - **(a)** Any unauthorised goods:
+  - **(a)** any unauthorised goods:
 
-  - **(b)** Any goods where an inspector has reasonable grounds to suspect—
+  - **(b)** any goods where an inspector has reasonable grounds to suspect—
 
-    - **(i)** Those goods are in contact with, or have been in contact with, unauthorised goods; and
+    - **(i)** those goods are in contact with, or have been in contact with, unauthorised goods; and
 
-    - **(ii)** Pests or unwanted organisms could have been transmitted from the unauthorised goods to those goods.
+    - **(ii)** pests or unwanted organisms could have been transmitted from the unauthorised goods to those goods.
 
 - **(2)** A chief technical officer may, either generally or in any particular case, give any reasonable directions as to the disposal of, the treatment of, or any other dealing with, any goods seized in accordance with subsection (1); and any person may dispose of, treat, or otherwise deal with any such goods accordingly.
 

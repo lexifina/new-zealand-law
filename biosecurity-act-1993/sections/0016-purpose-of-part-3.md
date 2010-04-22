@@ -4,4 +4,4 @@ The purpose of this Part of this Act is to provide for the effective management 
 
 ## History
 
-- Section 16 was amended, as from 26 November 1997, by section 10 Biosecurity Amendment Act 1997 (1997 No 89) by omitting the words or introduction.
+- Section 16: amended, on 26 November 1997, by section 10 of the Biosecurity Amendment Act 1997 (1997 No 89).

@@ -35,7 +35,7 @@
 
 ### Part 3: Importation of risk goods
 
-> This heading was substituted for the heading Import Health Permits, as from 26 November 1997, by section 12(a) Biosecurity Amendment Act 1997 (1997 No 89).
+> Heading: substituted, on 26 November 1997, by section 12(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 - [Section 16: Purpose of Part 3](sections/0016-purpose-of-part-3.md)
 
@@ -275,8 +275,8 @@
 - [Section 156: Liability of principals and agents](sections/0156-liability-of-principals-and-agents.md)
 - [Section 157: Penalties](sections/0157-penalties.md)
 - [Section 158: Fines to be paid to management agency instituting prosecution](sections/0158-fines-to-be-paid-to-management-agency-instituting-prosecution.md)
-- [Section 159: Certain clearance offences may be proceeded with by way of infringement notice](sections/0159-certain-clearance-offences-may-be-proceeded-with-by-way-of-infringemen.md)
-- [Section 159A: Certain declaration offences may be proceeded with by way of accelerated infringement notice procedure](sections/0159a-certain-declaration-offences-may-be-proceeded-with-by-way-of-accelerat.md)
+- [Section 159: Proceedings for infringement offences](sections/0159-proceedings-for-infringement-offences.md)
+- [Section 159A: Accelerated infringement notice procedure for border infringement offences](sections/0159a-accelerated-infringement-notice-procedure-for-border-infringement-offe.md)
 - [Section 160: Payment of infringement fees](sections/0160-payment-of-infringement-fees.md)
 - [Section 160A: Procedure for certain declaration offences](sections/0160a-procedure-for-certain-declaration-offences.md) *(repealed)*
 - [Section 161: Evidence in proceedings](sections/0161-evidence-in-proceedings.md)

@@ -1,38 +1,38 @@
-# Section 159A: Certain declaration offences may be proceeded with by way of accelerated infringement notice procedure
+# Section 159A: Accelerated infringement notice procedure for border infringement offences
 
-- **(1)** If an inspector has reason to believe that a person (in this section referred to as the defendant) has committed an offence against section 154(s),—
+- **(1)** If an inspector has reason to believe that a person (in this section referred to as the defendant) has committed a border infringement offence,—
 
-  - **(a)** The defendant may be proceeded against for the alleged offence under the Summary Proceedings Act 1957; or
+  - **(a)** the defendant may be proceeded against for the alleged offence under the Summary Proceedings Act 1957; or
 
-  - **(b)** The inspector may issue an infringement notice in respect of the alleged offence.
+  - **(b)** the inspector may issue an infringement notice in respect of the alleged offence.
 
 - **(2)** Any employee of the Ministry (not necessarily the inspector who issued the notice)—
 
-  - **(a)** May deliver an infringement notice (or a copy of it) to the defendant personally; or
+  - **(a)** may deliver an infringement notice (or a copy of it) to the defendant personally; or
 
-  - **(b)** May send it (or a copy of it) to the defendant by post addressed to the defendant's last known place of residence or business.
+  - **(b)** may send it (or a copy of it) to the defendant by post addressed to the defendant's last known place of residence or business.
 
 - **(3)** For the purposes of subsection (6), an infringement notice sent to a person by post is deemed to have been served on the defendant when it was posted.
 
 - **(4)** An infringement notice under this section must be in the prescribed form, and must specify—
 
-  - **(a)** Sufficient details to inform the defendant fairly of the time, place, and nature of the offence alleged; and
+  - **(a)** sufficient details to inform the defendant fairly of the time, place, and nature of the offence alleged; and
 
-  - **(b)** That the infringement fee is $200; and
+  - **(b)** the amount of the infringement fee for the offence; and
 
-  - **(c)** Where the fee may be paid; and
+  - **(c)** where the fee may be paid; and
 
-  - **(d)** The time within which the fee may be paid; and
+  - **(d)** the time within which the fee may be paid; and
 
-  - **(e)** How and where payment may be made under subsection (5); and
+  - **(e)** how and where payment may be made under subsection (5); and
 
-  - **(f)** A summary of how the provisions of section 21(10) of the Summary Proceedings Act 1957 apply to the offence alleged; and
+  - **(f)** a summary of how the provisions of section 21(10) of the Summary Proceedings Act 1957 apply to the offence alleged; and
 
-  - **(g)** That the defendant has a right to request a hearing; and
+  - **(g)** that the defendant has a right to request a hearing; and
 
-  - **(h)** A statement of the consequences if the defendant neither pays the fee nor requests a hearing; and
+  - **(h)** a statement of the consequences if the defendant neither pays the fee nor requests a hearing; and
 
-  - **(i)** Such other particulars as are prescribed by regulations made under this Act.
+  - **(i)** such other particulars as are prescribed by regulations made under this Act.
 
 - **(5)** If the infringement notice is served by delivering it to a person at a port approved under section 37 or section 37A, that person may choose to pay immediately the infringement fee in the manner specified in the notice.
 
@@ -73,5 +73,8 @@
 ## History
 
 - Section 159A was inserted, section 160 was substituted, and section 160A was repealed, as from 7 May 1999, by section 4 Biosecurity Amendment Act 1999 (1999 No 29).
+- Section 159A heading: substituted, on 22 April 2010, by section 7(1) of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Section 159A(1): amended, on 22 April 2010, by section 7(2) of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Section 159A(4)(b): substituted, on 22 April 2010, by section 7(3) of the Biosecurity Amendment Act 2009 (2009 No 66).
 - Subsections (6) and (7) were substituted, as from 1 March 2007, by section 31 Summary Proceedings Amendment Act 2006 (2006 No 13). *See* section 39 of that Act for the transitional provision relating to filing of reminder notices.
 - Subsection (8) was repealed, as from 1 March 2007, by section 31 Summary Proceedings Amendment Act 2006 (2006 No 13). *See* section 39 of that Act for the transitional provision relating to filing of reminder notices.

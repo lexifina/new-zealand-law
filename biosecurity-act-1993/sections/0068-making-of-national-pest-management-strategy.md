@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 68 was substituted, as from 26 November 1997, by section 40 Biosecurity Amendment Act 1997 (1997 No 89). *See* section 119 of that Act as to the transition for notified pest management strategies. *See* section 120 of that Act as to the transition for specified notified pest management strategies. *See* section 121 of that Act as to the transition for approved pest management strategies.
+- Section 68: substituted, on 26 November 1997, by section 40 of the Biosecurity Amendment Act 1997 (1997 No 89).
