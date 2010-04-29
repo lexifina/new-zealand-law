@@ -241,6 +241,7 @@
 - [Section 77: Modification of rates of excise duty and excise-equivalent duty](sections/0077-modification-of-rates-of-excise-duty-and-excise-equivalent-duty.md)
 - [Section 78: Power to amend Excise and Excise-equivalent Duties Table for certain purposes](sections/0078-power-to-amend-excise-and-excise-equivalent-duties-table-for-certain-p.md)
 - [Section 79: Indexation of rates of excise duty and excise-equivalent duty on alcoholic beverages and tobacco products](sections/0079-indexation-of-rates-of-excise-duty-and-excise-equivalent-duty-on-alcoh.md)
+- [Section 79AA: Increases of 10% on 1 January 2011 and 2012 must be made in or by Excise and Excise-equivalent Duties Table (Tobacco Products Indexation or Other) Amendment Orders 2010 and 2011](sections/0079aa-increases-of-10-on-1-january-2011-and-2012-must-be-made-in-or-by-excis.md)
 - [Section 79A: Power to alter rates of excise duty and excise-equivalent duty on motor spirits by Order in Council](sections/0079a-power-to-alter-rates-of-excise-duty-and-excise-equivalent-duty-on-moto.md)
 - [Section 80: Certain Orders in Council subject to confirmation](sections/0080-certain-orders-in-council-subject-to-confirmation.md)
 - [Section 81: Power of Governor-General in Council to suspend, remit, refund, or create exemptions from excise duties and excise-equivalent duties on goods supplied to certain organisations and their members](sections/0081-power-of-governor-general-in-council-to-suspend-remit-refund-or-create.md)
