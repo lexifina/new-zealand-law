@@ -2,8 +2,8 @@
 
 The Tribunal must conduct any review with as little formality and technicality, and as much expedition, as is permitted by—
 
-- **(a)** The requirements of this Act; and
+- **(a)** the requirements of this Act; and
 
-- **(b)** A proper consideration of the review; and
+- **(b)** a proper consideration of the review; and
 
-- **(c)** The principles of natural justice.
+- **(c)** the principles of natural justice.

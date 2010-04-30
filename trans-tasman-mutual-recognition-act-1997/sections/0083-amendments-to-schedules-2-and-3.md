@@ -4,10 +4,10 @@
 
 - **(2)** The Minister must not make a recommendation under subsection (1) unless the Minister is satisfied either—
 
-  - **(a)** That all of the then participating jurisdictions have endorsed the terms of the proposed regulations; or
+  - **(a)** that all of the then participating jurisdictions have endorsed the terms of the proposed regulations; or
 
-  - **(b)** That—
+  - **(b)** that—
 
-    - **(i)** No fewer than two-thirds of the then participating jurisdictions have endorsed the terms of the proposed regulations; and
+    - **(i)** no fewer than two-thirds of the then participating jurisdictions have endorsed the terms of the proposed regulations; and
 
-    - **(ii)** A period of not less than 5 years has elapsed since section 81 came into force.
+    - **(ii)** a period of not less than 5 years has elapsed since section 81 came into force.

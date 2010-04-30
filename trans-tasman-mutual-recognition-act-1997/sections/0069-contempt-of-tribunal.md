@@ -2,10 +2,14 @@
 
 - **(1)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who—
 
-  - **(a)** Assaults, threatens, or intimidates, or intentionally insults, the Tribunal or any member of it or any special adviser to or officer of the Tribunal, during a sitting of the Tribunal, or in going to, or returning from, any sitting; or
+  - **(a)** assaults, threatens, or intimidates, or intentionally insults, the Tribunal or any member of it or any special adviser to or officer of the Tribunal, during a sitting of the Tribunal, or in going to, or returning from, any sitting; or
 
-  - **(b)** Intentionally interrupts the proceedings of the Tribunal or otherwise misbehaves while the Tribunal is sitting; or
+  - **(b)** intentionally interrupts the proceedings of the Tribunal or otherwise misbehaves while the Tribunal is sitting; or
 
-  - **(c)** Intentionally and without lawful excuse disobeys an order or direction of a member of the Tribunal in the course of any sitting.
+  - **(c)** intentionally and without lawful excuse disobeys an order or direction of a member of the Tribunal in the course of any sitting.
 
-- **(2)** A member of the Tribunal may order the exclusion from a sitting of the Tribunal of any individual whose behaviour, in that member's opinion, constitutes an offence against subsection (1), whether or not such individual is charged with the offence; and any member of the Police may take such steps as are reasonably necessary to enforce such an exclusion.
+- **(2)** A member of the Tribunal may order the exclusion from a sitting of the Tribunal of any individual whose behaviour, in that member's opinion, constitutes an offence against subsection (1), whether or not such individual is charged with the offence; and any constable may take such steps as are reasonably necessary to enforce such an exclusion.
+
+## History
+
+- Section 69(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

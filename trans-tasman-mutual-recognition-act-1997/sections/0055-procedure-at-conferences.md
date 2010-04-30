@@ -6,11 +6,11 @@
 
 - **(3)** The conference chairperson may allow the parties or their representatives or any other person invited to attend a conference to participate in the conference by—
 
-  - **(a)** Telephone; or
+  - **(a)** telephone; or
 
-  - **(b)** Closed-circuit television, if such a facility is available; or
+  - **(b)** closed-circuit television, if such a facility is available; or
 
-  - **(c)** Any other means of communication for which facilities are available.
+  - **(c)** any other means of communication for which facilities are available.
 
 - **(4)** Any conference may be adjourned from time to time and from place to place.
 

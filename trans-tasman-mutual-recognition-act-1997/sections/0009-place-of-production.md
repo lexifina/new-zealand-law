@@ -4,10 +4,10 @@
 
 - **(2)** Subsection (1) applies even though—
 
-  - **(a)** The process of production may be incomplete; or
+  - **(a)** the process of production may be incomplete; or
 
-  - **(b)** Some steps in the process have not yet been carried out; or
+  - **(b)** some steps in the process have not yet been carried out; or
 
-  - **(c)** Some steps in the process were carried out elsewhere; or
+  - **(c)** some steps in the process were carried out elsewhere; or
 
-  - **(d)** The goods or a component of the goods were imported into Australia.
+  - **(d)** the goods or a component of the goods were imported into Australia.

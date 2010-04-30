@@ -2,9 +2,9 @@
 
 - **(1)** If an individual's deemed registration or registration for an occupation in an Australian jurisdiction—
 
-  - **(a)** Is cancelled or suspended; or
+  - **(a)** is cancelled or suspended; or
 
-  - **(b)** Is subject to a condition—
+  - **(b)** is subject to a condition—
 
   on disciplinary grounds, or as a result of or in anticipation of criminal, civil, or disciplinary proceedings, then the individual's deemed registration or registration for the equivalent occupation in New Zealand is affected in the same way.
 

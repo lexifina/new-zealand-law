@@ -6,8 +6,8 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Meaning of *participating jurisdiction*](sections/0003-meaning-of-participating-jurisdiction.md)
-- [Section 4: Meaning of *registration*](sections/0004-meaning-of-registration.md)
+- [Section 3: Meaning of participating jurisdiction](sections/0003-meaning-of-participating-jurisdiction.md)
+- [Section 4: Meaning of registration](sections/0004-meaning-of-registration.md)
 
 ### Part 1: Preliminary provisions
 
@@ -120,8 +120,8 @@
 
 ### Part 5: Exclusions and exemptions
 
-- [Section 75: Meaning of *endorsed*](sections/0075-meaning-of-endorsed.md)
-- [Section 76: Interpretation of Schedules](sections/0076-interpretation-of-schedules.md)
+- [Section 75: Meaning of endorsed](sections/0075-meaning-of-endorsed.md)
+- [Section 76: Interpretation of schedules](sections/0076-interpretation-of-schedules.md)
 - [Section 77: Exclusions](sections/0077-exclusions.md)
 - [Section 78: Amendments to Schedule 1](sections/0078-amendments-to-schedule-1.md)
 - [Section 79: Permanent exemptions](sections/0079-permanent-exemptions.md)
@@ -136,13 +136,13 @@
 
 ### Part 6: Amendments to Law Practitioners Act 1982
 
-> Part 6: repealed, on 1 August 2008, by section 349 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+> Part 6: repealed, on 1 August 2008, by section 349 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 
 - [Section 88: Amendments to Law Practitioners Act 1982](sections/0088-amendments-to-law-practitioners-act-1982.md) *(repealed)*
 
 ### Schedules
 
 - [Schedule 1: Exclusions](schedules/0001-exclusions.md)
-- [Schedule 2: Permanent Exemptions](schedules/0002-permanent-exemptions.md)
+- [Schedule 2: Permanent exemptions](schedules/0002-permanent-exemptions.md)
 - [Schedule 3: Special exemptions](schedules/0003-special-exemptions.md)
 - [Schedule 4: Exempt laws relating to occupations](schedules/0004-exempt-laws-relating-to-occupations.md)

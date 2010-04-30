@@ -4,12 +4,12 @@
 
 - **(2)** The requirements referred to in subsection (1) are the following:
 
-  - **(a)** A requirement that the goods satisfy standards relating to their composition, performance, production, or quality, or relating to any other aspect of the goods themselves; or
+  - **(a)** a requirement that the goods satisfy standards relating to their composition, performance, production, or quality, or relating to any other aspect of the goods themselves; or
 
-  - **(b)** A requirement that the goods satisfy standards relating to their age, date stamping, labelling, or packaging, or relating to any other aspect of the way the goods are presented; or
+  - **(b)** a requirement that the goods satisfy standards relating to their age, date stamping, labelling, or packaging, or relating to any other aspect of the way the goods are presented; or
 
-  - **(c)** A requirement that the goods be inspected, passed, or similarly dealt with in or for the purposes of New Zealand; or
+  - **(c)** a requirement that the goods be inspected, passed, or similarly dealt with in or for the purposes of New Zealand; or
 
-  - **(d)** A requirement that any step in the production of the goods not occur outside New Zealand; or
+  - **(d)** a requirement that any step in the production of the goods not occur outside New Zealand; or
 
-  - **(e)** Any other requirement relating to sale that would prevent or restrict, or would have the effect of preventing or restricting, the sale of the goods in New Zealand.
+  - **(e)** any other requirement relating to sale that would prevent or restrict, or would have the effect of preventing or restricting, the sale of the goods in New Zealand.

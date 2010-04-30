@@ -4,14 +4,14 @@
 
 - **(2)** The witness summons must state—
 
-  - **(a)** The place where the person is to attend; and
+  - **(a)** the place where the person is to attend; and
 
-  - **(b)** The date and time when the person is to attend; and
+  - **(b)** the date and time when the person is to attend; and
 
-  - **(c)** The papers, documents, records, or things that the person is required to bring and produce to the Tribunal; and
+  - **(c)** the papers, documents, records, or things that the person is required to bring and produce to the Tribunal; and
 
-  - **(d)** The entitlement to be tendered or paid a sum in respect of allowances and travelling expenses; and
+  - **(d)** the entitlement to be tendered or paid a sum in respect of allowances and travelling expenses; and
 
-  - **(e)** The penalty for failing to attend.
+  - **(e)** the penalty for failing to attend.
 
 - **(3)** The power to issue a witness summons may be exercised by the Tribunal or the Chairperson, or by any officer of the Tribunal purporting to act by the direction or with the authority of the Tribunal or the Chairperson.

@@ -4,6 +4,6 @@
 
 - **(2)** Subsection (1) is subject to—
 
-  - **(a)** The fact that equivalence of occupations between New Zealand and an Australian jurisdiction may be achieved by the imposition of conditions on deemed registration or registration; and
+  - **(a)** the fact that equivalence of occupations between New Zealand and an Australian jurisdiction may be achieved by the imposition of conditions on deemed registration or registration; and
 
-  - **(b)** Any declaration made and in force under section 30 or section 31.
+  - **(b)** any declaration made and in force under section 30 or section 31.

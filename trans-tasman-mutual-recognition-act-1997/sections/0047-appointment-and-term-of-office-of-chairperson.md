@@ -13,14 +13,14 @@
 
 - **(6)** If the term for which the Chairperson has been appointed expires, the Chairperson, unless sooner vacating or removed from office under section 50, continues to hold office, by virtue of the appointment for the term that has expired, until—
 
-  - **(a)** Any review has concluded; and
+  - **(a)** any review has concluded; and
 
-  - **(b)** Either—
+  - **(b)** either—
 
-    - **(i)** The Chairperson is reappointed; or
+    - **(i)** the Chairperson is reappointed; or
 
-    - **(ii)** A successor to the Chairperson is appointed; or
+    - **(ii)** a successor to the Chairperson is appointed; or
 
-    - **(iii)** The Chairperson is informed in writing by the Minister of Justice that the Chairperson is not to be reappointed and that a successor to the Chairperson is not to be appointed.
+    - **(iii)** the Chairperson is informed in writing by the Minister of Justice that the Chairperson is not to be reappointed and that a successor to the Chairperson is not to be appointed.
 
 - **(7)** The expiry of the term of office of the Chairperson does not affect any service being performed by the Chairperson on the Australian Tribunal.

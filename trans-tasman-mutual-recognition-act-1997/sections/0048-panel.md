@@ -8,16 +8,16 @@
 
 - **(4)** The name of an individual must be removed from the panel if—
 
-  - **(a)** The individual dies or is, under the Insolvency Act 2006, adjudged bankrupt; or
+  - **(a)** the individual dies or is, under the Insolvency Act 2006, adjudged bankrupt; or
 
-  - **(b)** The Minister of Justice directs that the name of the individual be removed from the panel for disability affecting performance of duty, neglect of duty, or misconduct, proved to the satisfaction of the Minister of Justice; or
+  - **(b)** the Minister of Justice directs that the name of the individual be removed from the panel for disability affecting performance of duty, neglect of duty, or misconduct, proved to the satisfaction of the Minister of Justice; or
 
-  - **(c)** A period of 5 years has elapsed since the date on which the Minister of Justice last approved the entry of the individual's name; or
+  - **(c)** a period of 5 years has elapsed since the date on which the Minister of Justice last approved the entry of the individual's name; or
 
-  - **(d)** The individual requests by writing addressed to the Minister of Justice that his or her name be removed.
+  - **(d)** the individual requests by writing addressed to the Minister of Justice that his or her name be removed.
 
 - **(5)** If paragraph (c) or paragraph (d) of subsection (4) applies, the name of the individual must not be removed from the panel until any review in respect of which the individual was appointed to the Tribunal has concluded and until any service being performed by the individual on the Australian Tribunal has concluded.
 
 ## History
 
-- Section 48(4)(a): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 48(4)(a): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
