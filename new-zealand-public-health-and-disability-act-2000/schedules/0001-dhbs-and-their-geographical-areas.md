@@ -23,8 +23,11 @@
 | West Coast DHB |  | Buller District, Grey District, Westland District |
 | Canterbury DHB |  | Kaikoura District, Hurunui District, Waimakariri District, Banks Peninsula District, Selwyn District, Christchurch City, Ashburton District |
 | South Canterbury DHB |  | Timaru District, Mackenzie District, Waimate District |
-| Otago DHB |  | Waitaki District, Queenstown-Lakes District (Wanaka Ward only), Central Otago District, Dunedin City, Clutha District |
-| Southland DHB |  | Southland District, Gore District, Invercargill City, Queenstown-Lakes District (Arrowtown and Queenstown Wakatipu Wards only) |
+| Southern DHB |  | Waitaki District, Central Otago District, Dunedin City, Clutha District, Southland District, Gore District, Invercargill City, Queenstown-Lakes District |
+
+> Schedule 1: amended, on 1 May 2010, by clause 4(1) of the Health and Disability (Establishment of Southern DHB) Order 2010 (SR 2010/78).
+
+> Schedule 1: amended, on 1 May 2010, by clause 4(2) of the Health and Disability (Establishment of Southern DHB) Order 2010 (SR 2010/78).
 
 > Schedule 1: amended, on 6 August 2004, by clause 3 of the Health (Geographical Areas of District Health Boards) Order 2004 (SR 2004/227).
 
