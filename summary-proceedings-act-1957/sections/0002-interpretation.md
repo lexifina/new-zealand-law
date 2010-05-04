@@ -104,7 +104,7 @@
 
   - **(c)** Section 32A of the Weights and Measures Act 1987; or
 
-  - **(ca)**
+  - **(ca)** section 57C of the Gas Act 1992; or
 
   - **(d)** Section 58 of the Civil Aviation Act 1990; or
 
@@ -163,12 +163,9 @@
 - Section 2(1) *committal for trial*: inserted, on 1 May 1981, by section 3 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
 - Section 2(1) *committal for trial*: amended, on 29 June 2009, by section 15 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 2(1) *constable*: substituted, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Infringement notice: this definition was inserted, as from 1 November 1987, by section 2(3) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Infringement notice: this definition was amended, as from 1 July 1991, by section 21 Weights and Measures Amendment Act 1991 (1991 No 9) by inserting or section 32A of the Weights and Measures Act 1987.
-- Infringement notice: this definition was amended, as from 1 September 1993, by section 2 Summary Proceedings Amendment Act 1993 (1993 No 47) by inserting or section 58 of the Civil Aviation Act 1990 or any provision of any other Act providing for the use of the infringement notice procedure under s 21 of this Act.
-- Infringement notice: this definition was amended, as from 1 October 1993, by section 168(1) Biosecurity Act 1993 (1993 No 95) by inserting or section 159 of the Biosecurity Act 1993.
 - Infringement notice: this definition was substituted, as from 1 July 1996, by section 79 Dog Control Act 1996 (1996 No 13).
 - Infringement notice: paragraph (ba) of this definition was inserted, as from 18 June 2007, by section 22(2) Financial Reporting Amendment Act 2006 (2006 No 64). *See* section 23(3) and (4) of that Act regarding the accounting periods to which amendments apply. *See* clause 2(1) Financial Reporting Amendment Act 2006 Commencement Order 2007 (SR 2007/110).
+- Section 2(1) *infringement notice* paragraph (ca): inserted, on 4 May 2010, by section 18 of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *infringement notice* paragraph (da): inserted, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Infringement notice: paragraph (e) of this definition was substituted, as from 7 May 1999, by section 6 Biosecurity Amendment Act 1999 (1999 No 29).
 - Infringement notice: paragraph (f) of this definition was substituted, as from 9 October 2006, by section 4 Summary Proceedings Amendment Act 2006 (2006 No 13).
