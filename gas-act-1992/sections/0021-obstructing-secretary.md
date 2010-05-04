@@ -1,6 +1,6 @@
 # Section 21: Obstructing Secretary
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who—
+Every person commits an offence and is liable on summary conviction to a fine not exceeding $50,000 in the case of an individual, or $250,000 in the case of a body corporate, who—
 
 - **(a)** intentionally obstructs the Secretary when the Secretary is lawfully carrying out duties under this Act:
 
@@ -16,4 +16,9 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 - **(c)** intentionally damages or interferes with any property used by, or supplied for the use or in the possession of, the Secretary for the purposes of this Act:
 
-- **(d)** fails without reasonable excuse to report any accident to which section 17 of this Act applies when required to do so by subsection (3) of that section, or interferes in any way with the scene of any such accident otherwise than in accordance with section 18(1) of this Act, or, having interfered in any such scene in accordance with section 18(1) of this Act, fails without reasonable excuse to notify the Secretary of the steps he or she has taken as required by section 18(2) of this Act.
+- **(d)** fails without reasonable excuse to notify any accident to which section 17 of this Act applies when required to do so by subsection (3) of that section, or interferes in any way with the scene of any such accident otherwise than in accordance with section 18(1) of this Act, or, having interfered in any such scene in accordance with section 18(1) of this Act, fails without reasonable excuse to notify the Secretary of the steps he or she has taken as required by section 18(2) of this Act.
+
+## History
+
+- Section 21: amended, on 4 May 2010, by section 10(1) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 21(d): amended, on 4 May 2010, by section 10(2) of the Gas Amendment Act 2006 (2006 No 71).

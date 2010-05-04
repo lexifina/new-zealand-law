@@ -5,6 +5,7 @@
 ## Contents
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 1A: Purposes](sections/0001a-purposes.md)
 
 ### Part 1: Preliminary provisions
 
@@ -197,9 +198,11 @@
 - [Section 44: Gas suppliers](sections/0044-gas-suppliers.md)
 - [Section 45: Standards for gas supply](sections/0045-standards-for-gas-supply.md)
 - [Section 46: Safety requirements for distribution systems, etc](sections/0046-safety-requirements-for-distribution-systems-etc.md)
+- [Section 46A: Owners or operators of gas supply systems must have safety management system](sections/0046a-owners-or-operators-of-gas-supply-systems-must-have-safety-management.md)
+- [Section 46B: Offence to breach requirement to have safety management system](sections/0046b-offence-to-breach-requirement-to-have-safety-management-system.md)
 - [Section 47: Testing and inspection of gasfitting work](sections/0047-testing-and-inspection-of-gasfitting-work.md)
 - [Section 48: Power of entry](sections/0048-power-of-entry.md)
-- [Section 49: Power to require information](sections/0049-power-to-require-information.md)
+- [Section 49: Power to require information](sections/0049-power-to-require-information.md) *(repealed)*
 - [Section 50: Conditions relating to power to enter land or premises](sections/0050-conditions-relating-to-power-to-enter-land-or-premises.md)
 - [Section 51: Compensation for damage](sections/0051-compensation-for-damage.md)
 - [Section 52: Penalty for obstructing officers](sections/0052-penalty-for-obstructing-officers.md)
@@ -219,7 +222,14 @@
 
 *Miscellaneous provisions*
 
-- [Section 57: Offences](sections/0057-offences.md)
+- [Section 56B: Offences for actions or omissions likely to cause serious harm or significant property damage](sections/0056b-offences-for-actions-or-omissions-likely-to-cause-serious-harm-or-sign.md)
+- [Section 57: Other offences](sections/0057-other-offences.md)
+- [Section 57A: Time for laying information](sections/0057a-time-for-laying-information.md)
+- [Section 57B: Infringement offences](sections/0057b-infringement-offences.md)
+- [Section 57C: Infringement notices](sections/0057c-infringement-notices.md)
+- [Section 57D: Procedural requirements for infringement notices](sections/0057d-procedural-requirements-for-infringement-notices.md)
+- [Section 57E: Payment of infringement fee](sections/0057e-payment-of-infringement-fee.md)
+- [Section 57F: Effect of infringement notice](sections/0057f-effect-of-infringement-notice.md)
 - [Section 58: Repeals, revocations, and consequential amendments](sections/0058-repeals-revocations-and-consequential-amendments.md)
 - [Section 59: Savings](sections/0059-savings.md)
 

@@ -1,4 +1,4 @@
-# Section 57: Offences
+# Section 57: Other offences
 
 - **(1)** Every person commits an offence against this section who—
 
@@ -11,3 +11,7 @@
 - **(3)** Every person who commits an offence against subsection (1) of this section is liable on summary conviction to a fine not exceeding $200,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued.
 
 - **(4)** Every person who commits an offence against subsection (2) of this section is liable on summary conviction to a fine not exceeding $20,000.
+
+## History
+
+- Section 57 heading: substituted, on 4 May 2010, by section 16 of the Gas Amendment Act 2006 (2006 No 71).

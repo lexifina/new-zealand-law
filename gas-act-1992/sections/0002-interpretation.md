@@ -30,13 +30,15 @@
 
   **corporation** means the Natural Gas Corporation of New Zealand Limited
 
-  **distribution system** means all fittings, whether above or below ground, under the control of a gas distributor and used to distribute gas from—
+  **distribution system**—
 
-  - **(a)** the boundary of the gasworks or gate station outlet flange supplying gas for distribution; or
+  - **(a)** means all fittings, whether above or below ground, under the control of a gas distributor and used to distribute gas from—
 
-  - **(b)** the outlet of the container in which gas for distribution is stored—
+    - **(i)** the boundary of the gasworks or gate station outlet flange supplying gas for distribution to the point of supply of the place at which the gas is supplied to a consumer or gas refueller; or
 
-  to the outlet of the gas measurement system of the place at which the gas is supplied to a consumer or gas refueller (or, where no such gas measurement system is provided, to the custody transfer point of the place at which the gas is supplied to a consumer or gas refueller); and, for the purposes of any regulations made under section 54 of this Act relating to odorisation or the measurement of calorific value, includes a gas transmission system
+    - **(ii)** the outlet of the container in which gas for distribution is stored to the point of supply of the place at which the gas is supplied to a consumer or gas refueller; and
+
+  - **(b)** includes, for the purposes of any regulations made under section 54 relating to odorisation or the measurement of calorific value, a gas transmission system
 
   **document** has the same meaning as in section 2(1) of the Official Information Act 1982
 
@@ -63,8 +65,6 @@
   **gas code of practice** or **code** means a gas code of practice issued pursuant to section 37 of this Act
 
   **gas distributor** means any person who supplies line function services to any other person or persons
-
-  **gas inspector** has the same meaning as in section 2 of the Plumbers, Gasfitters, and Drainlayers Act 1976
 
   **gas installation** means an installation, including a gas appliance (other than a portable gas appliance that is designed to have within it, or attached to it, its own source of gas), that is connected or intended to be connected with any source (including any container) from which gas is supplied; and includes any associated fittings; but does not include any part of a distribution system
 
@@ -93,6 +93,16 @@
   - **(b)** includes any person any subsidiary of which is a gas wholesaler
 
   **gasfitting** has the same meaning as in section 4 of the Plumbers, Gasfitters, and Drainlayers Act 2006
+
+  **infringement fee**, in relation to an infringement offence, means the amount prescribed by regulations made under section 54 as the infringement fee for the offence
+
+  **infringement notice** means a notice given under section 57C
+
+  **infringement offence** means—
+
+  - **(a)** an offence against section 21(d) or section 27:
+
+  - **(b)** a breach of any regulation made under this Act that is prescribed as an infringement offence
 
   **level crossing** has the same meaning as in section 4(1) of the Railways Act 2005
 
@@ -124,13 +134,15 @@
 
   **place** means—
 
-  - **(a)** any land, house, shop, factory, premises, building, or any part of a building that is separately occupied:
+  - **(a)** the whole or any part of any land, house, shop, factory, premises, or building:
 
   - **(b)** any vessel within any harbour or inland waters:
 
   - **(c)** any aircraft, hovercraft, or vehicle
 
   **pleasure vessel** has the same meaning as in section 2(1) of the Shipping and Seamen Act 1952
+
+  **point of supply**, in relation to any place, means the point of supply of that place as prescribed by regulations made under section 54
 
   **price** includes valuable consideration in any form, whether direct or indirect; and also includes any consideration that in effect relates to the acquisition of goods or services or the acquisition or disposition of any interest in land, although ostensibly relating to any other matter or thing
 
@@ -154,7 +166,7 @@
 
   - **(a)** death; or
 
-  - **(b)** harm that incapacitates, or is likely to incapacitate, the person suffering harm for 48 hours or more; or
+  - **(b)** harm that incapacitates, or is likely to incapacitate, the person suffering harm for 48 hours or more; or
 
   - **(c)** harm that incapacitates, or is likely to incapacitate, the person suffering harm due to the inhalation of carbon monoxide; or
 
@@ -183,10 +195,17 @@
 - Section 2(1) *Board*: amended, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Section 2(1) *consumer* paragraph (b): amended, on 14 October 2008, by section 31(2)(a) of the Commerce Amendment Act 2008 (2008 No 70).
 - Section 2(1) *consumer* paragraph (b): amended, on 14 October 2008, by section 31(2)(b) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 2(1) *distribution system*: substituted, on 4 May 2010, by section 6(2) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 2(1) *gas inspector*: repealed, on 4 May 2010, by section 6(3) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *gas operator*: amended, on 22 October 2003, by section 3 of the Gas Amendment Act 2003 (2003 No 74).
 - Section 2(1) *gasfitting*: substituted, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
+- Section 2(1) *infringement fee*: inserted, on 4 May 2010, by section 6(5) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 2(1) *infringement notice*: inserted, on 4 May 2010, by section 6(5) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 2(1) *infringement offence*: inserted, on 4 May 2010, by section 6(5) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *level crossing*: substituted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) *place* paragraph (a): substituted, on 4 May 2010, by section 6(4) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 2(1) *point of supply*: inserted, on 4 May 2010, by section 6(5) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *road*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *road*: amended, on 28 July 1997, by section 2(1) of the Gas Amendment Act 1997 (1997 No 46).
 - Section 2(1) *road* paragraph (a): substituted, on 28 July 1997, by section 2(2) of the Gas Amendment Act 1997 (1997 No 46).

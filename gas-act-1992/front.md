@@ -1,3 +1,3 @@
 # Gas Act 1992: long title
 
-An Act to make better provision for the regulation, supply, and use of gas [and the gas industry] in New Zealand, and to repeal the Gas Act 1982
+> Title: repealed, on 4 May 2010, by section 4 of the Gas Amendment Act 2006 (2006 No 71).
