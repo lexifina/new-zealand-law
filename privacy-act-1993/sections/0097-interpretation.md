@@ -84,7 +84,9 @@ In this Part of this Act, unless the context otherwise requires,—
 
 - **(j)** any tertiary institution, secondary school, or private training establishment (as those terms are defined in the Education Act 1989) to which section 226A or section 238B of that Act applies, as from time to time notified to the Commissioner by the department for the time being responsible for the administration of the Social Security Act 1964.
 
-- **(k)** the Ministry of Education.
+- **(k)** the Ministry of Education:
+
+- **(l)** the New Zealand Teachers Council established under Part 10A of the Education Act 1989.
 
 ## History
 
@@ -104,3 +106,4 @@ In this Part of this Act, unless the context otherwise requires,—
 - Section 97 *specified agency* paragraph (gd): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 97 *specified agency* paragraph (ha): inserted, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Section 97 *specified agency* paragraph (k): added, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
+- Section 97 *specified agency* paragraph (l): added, on 20 May 2010, by section 78(2) of the Education Amendment Act 2010 (2010 No 25).
