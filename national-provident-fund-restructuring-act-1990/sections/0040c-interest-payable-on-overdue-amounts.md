@@ -10,4 +10,4 @@
 
 ## History
 
-- Sections 40B to 40D and the preceding heading were inserted, as from 29 October 1997, by section 5 National Provident Fund Restructuring Amendment Act 1997 (1997 No 83).
+- Section 40C: inserted, on 29 October 1997, by section 5 of the National Provident Fund Restructuring Amendment Act 1997 (1997 No 83).

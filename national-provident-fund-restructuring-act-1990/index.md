@@ -67,10 +67,14 @@
 - [Section 33: Registers](sections/0033-registers.md)
 - [Section 34: References in other enactments or instruments](sections/0034-references-in-other-enactments-or-instruments.md)
 - [Section 35: Taxes and duties](sections/0035-taxes-and-duties.md)
-- [Section 36: Protection of name *National Provident Fund*](sections/0036-protection-of-name-national-provident-fund.md)
+- [Section 36: Protection of name National Provident Fund](sections/0036-protection-of-name-national-provident-fund.md)
 - [Section 37: Final report and accounts](sections/0037-final-report-and-accounts.md)
 
 ### Part 4: Restructuring of National Provident schemes
+
+> Heading: inserted, on 29 October 1997, by section 4 of the National Provident Fund Restructuring Amendment Act 1997 (1997 No 83).
+
+> Heading: inserted, on 29 October 1997, by section 5 of the National Provident Fund Restructuring Amendment Act 1997 (1997 No 83).
 
 
 *Existing schemes closed to new members as at transfer day*
@@ -101,6 +105,7 @@
 - [Section 42: Provisions in trust deeds for DBP annuitants scheme and DBP contributors scheme](sections/0042-provisions-in-trust-deeds-for-dbp-annuitants-scheme-and-dbp-contributo.md)
 - [Section 43: Aircrew superannuation scheme](sections/0043-aircrew-superannuation-scheme.md)
 - [Section 44: Increased or decreased contributions by corporate contributors to certain existing schemes](sections/0044-increased-or-decreased-contributions-by-corporate-contributors-to-cert.md)
+- [Section 44A: Additional payments for period 1 October 2010 to 27 April 2011](sections/0044a-additional-payments-for-period-1-october-2010-to-27-april-2011.md)
 
 *New trust deeds*
 
@@ -130,7 +135,7 @@
 
 - [Section 60: Crown guarantee continued in respect of existing schemes](sections/0060-crown-guarantee-continued-in-respect-of-existing-schemes.md)
 - [Section 61: Crown guarantee continued in respect of existing investment arrangements](sections/0061-crown-guarantee-continued-in-respect-of-existing-investment-arrangemen.md)
-- [Section 62](sections/0062.md) *(repealed)*
+- [Section 62: Crown guarantee continued in respect of provident advantage account](sections/0062-crown-guarantee-continued-in-respect-of-provident-advantage-account.md) *(repealed)*
 - [Section 63: Application of withdrawals](sections/0063-application-of-withdrawals.md)
 - [Section 64: Minister may direct Board in respect of matters relating to Crown guarantees](sections/0064-minister-may-direct-board-in-respect-of-matters-relating-to-crown-guar.md)
 - [Section 65: Additional obligations of Board and powers of Minister](sections/0065-additional-obligations-of-board-and-powers-of-minister.md)
@@ -143,7 +148,7 @@
 
 - [Section 69: Consequences of removal of Crown subsidy of existing schemes on and after transfer day](sections/0069-consequences-of-removal-of-crown-subsidy-of-existing-schemes-on-and-af.md)
 - [Section 70: Continuation of Crown subsidy of existing schemes in certain cases where employer is a charity](sections/0070-continuation-of-crown-subsidy-of-existing-schemes-in-certain-cases-whe.md)
-- [Section 71: Contributions by Government Departments](sections/0071-contributions-by-government-departments.md)
+- [Section 71: Contributions by government departments](sections/0071-contributions-by-government-departments.md)
 - [Section 72: Crown payments to meet deficiencies](sections/0072-crown-payments-to-meet-deficiencies.md)
 - [Section 72A: No Crown subsidy](sections/0072a-no-crown-subsidy.md)
 
@@ -162,7 +167,7 @@
 
 *Amendment to Unit Trusts Act 1960*
 
-- [Section 77: Exclusion from definition of term *unit trust*](sections/0077-exclusion-from-definition-of-term-unit-trust.md)
+- [Section 77: Exclusion from definition of term unit trust](sections/0077-exclusion-from-definition-of-term-unit-trust.md)
 
 *General*
 
@@ -180,10 +185,10 @@
 ### Schedules
 
 - [Schedule 1](schedules/0001.md)
-- [Schedule 2: Matters to be provided for in proposal](schedules/0002-matters-to-be-provided-for-in-proposal.md)
+- [Schedule 2: Matters to be provided for in proposal](schedules/0002-matters-to-be-provided-for-in-proposal/index.md)
 - [Schedule 3: Groups to be consulted before appointment of members of Board](schedules/0003-groups-to-be-consulted-before-appointment-of-members-of-board.md)
-- [Schedule 4: Provisions applying in respect of Board](schedules/0004-provisions-applying-in-respect-of-board.md)
-- [Schedule 5: Provisions to be included in trust deeds for DBP annuitants scheme and DBP contributors scheme](schedules/0005-provisions-to-be-included-in-trust-deeds-for-dbp-annuitants-scheme-and.md)
+- [Schedule 4: Provisions applying in respect of Board](schedules/0004-provisions-applying-in-respect-of-board/index.md)
+- [Schedule 5: Provisions to be included in trust deeds for DBP annuitants scheme and DBP contributors scheme](schedules/0005-provisions-to-be-included-in-trust-deeds-for-dbp-annuitants-scheme-and/index.md)
 - [Schedule 6: Enactments consequentially amended](schedules/0006-enactments-consequentially-amended.md)
 - [Schedule 7: Enactments repealed](schedules/0007-enactments-repealed.md)
 - [Schedule 8: Regulations and notice revoked](schedules/0008-regulations-and-notice-revoked.md)

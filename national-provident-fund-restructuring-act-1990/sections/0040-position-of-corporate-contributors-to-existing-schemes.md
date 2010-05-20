@@ -2,11 +2,11 @@
 
 - **(1)** Every person who is a corporate contributor to an existing scheme—
 
-  - **(a)** Shall continue to be bound by the terms and conditions of that existing scheme; and
+  - **(a)** shall continue to be bound by the terms and conditions of that existing scheme; and
 
-  - **(b)** Shall continue to be liable to pay contributions to the Board in respect of that scheme; and
+  - **(b)** shall continue to be liable to pay contributions to the Board in respect of that scheme; and
 
-  - **(c)** Is hereby empowered to make the necessary deductions from the wages or salary of each person in respect of whom those contributions are made,—
+  - **(c)** is hereby empowered to make the necessary deductions from the wages or salary of each person in respect of whom those contributions are made,—
 
   in all respects as would have been required or authorised under the National Provident Fund Act 1950.
 
@@ -14,8 +14,8 @@
 
 - **(3)** Any person, whether currently required to contribute or not, who—
 
-  - **(a)** Is or becomes the employer of an employee who is entitled to contribute to an existing scheme after the transfer day; and
+  - **(a)** is or becomes the employer of an employee who is entitled to contribute to an existing scheme after the transfer day; and
 
-  - **(b)** Would, if the National Provident Fund Act 1950 had not been repealed by this Act, have been required by section 44 of that Act to contribute in respect of that employee,—
+  - **(b)** would, if the National Provident Fund Act 1950 had not been repealed by this Act, have been required by section 44 of that Act to contribute in respect of that employee,—
 
-  shall also be a corporate contributor for the purposes of this section, and section 38(3) of this Act shall apply to any such person as if they were required, rather than authorised, to so contribute.
+  shall also be a corporate contributor for the purposes of this section, and section 38(3) shall apply to any such person as if they were required, rather than authorised, to so contribute.

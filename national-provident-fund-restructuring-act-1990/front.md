@@ -2,12 +2,10 @@
 
 An Act to provide for—
 
-- **(a)** The continuation of the National Provident Fund Board as the Board of Trustees of the National Provident Fund; and
+- **(a)** the continuation of the National Provident Fund Board as the Board of Trustees of the National Provident Fund; and
 
-- **(b)** The restructuring of the National Provident Fund and its superannuation schemes and investment arrangements; and
+- **(b)** the restructuring of the National Provident Fund and its superannuation schemes and investment arrangements; and
 
-- **(c)** Other incidental matters; and
+- **(c)** other incidental matters; and
 
-- **(d)** The repeal of the National Provident Fund Act 1950
-
-BE IT ENACTED by the Parliament of New Zealand as follows:
+- **(d)** the repeal of the National Provident Fund Act 1950

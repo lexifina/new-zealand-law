@@ -4,18 +4,18 @@
 
 - **(2)** The information that the Board may require under subsection (1) may include any or all of the following:
 
-  - **(a)** Reconciliations showing how much has been contributed to that scheme by each employee of the person, and how much has been contributed by the person for each employee:
+  - **(a)** reconciliations showing how much has been contributed to that scheme by each employee of the person, and how much has been contributed by the person for each employee:
 
-  - **(b)** Confirmations from the person that the correct amounts required to be paid to the Board by the person (whether on its own behalf or on behalf of its employees or other persons) have been so paid:
+  - **(b)** confirmations from the person that the correct amounts required to be paid to the Board by the person (whether on its own behalf or on behalf of its employees or other persons) have been so paid:
 
-  - **(c)** Where the scheme is a defined benefit scheme, salary and employment information relating to the employees of the person who are members of that scheme.
+  - **(c)** where the scheme is a defined benefit scheme, salary and employment information relating to the employees of the person who are members of that scheme.
 
 - **(3)** The Board must not require a corporate contributor or other person to provide information under this section unless the Board has first advised the person in writing of—
 
-  - **(a)** The provisions of subsection (1); and
+  - **(a)** the provisions of subsection (1); and
 
-  - **(b)** If a person has been nominated by the Board under subsection (1), the name of that person.
+  - **(b)** if a person has been nominated by the Board under subsection (1), the name of that person.
 
 ## History
 
-- This section and the preceding heading were inserted, as from 29 October 1997, by section 4 National Provident Fund Restructuring Amendment Act 1997 (1997 No 83).
+- Section 40A: inserted, on 29 October 1997, by section 4 of the National Provident Fund Restructuring Amendment Act 1997 (1997 No 83).

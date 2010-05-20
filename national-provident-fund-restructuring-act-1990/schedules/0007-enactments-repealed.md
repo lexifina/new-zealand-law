@@ -1,73 +1,55 @@
 # Schedule 7: Enactments repealed
 
-*Made under Section 81(1)*
+*Made under s 81(1)*
 
-1950, No 55-The National Provident Fund Act 1950.
-(RS Vol 3,p 723.)
+### Fees and Travelling Allowances Act 1951 (1951 No 79) (RS Vol 6, p 403)
 
-1951, No 79-The Fees and Travelling Allowances Act 1951:
-So much of Schedule 1 as relates to the National Provident Fund Board.
-(RS Vol 6, p 403.)
+*Amendment(s) incorporated in the Act(s).*
 
-1954, No 68-The National Provident Fund Amendment Act 1954.
-(RS Vol 3, p 785.)
+### Income Tax Amendment Act 1989 (1989 No 7)
 
-1955, No 62-The National Provident Fund Amendment Act 1955.
-(RS Vol 3, p 785.)
+*Amendment(s) incorporated in the Act(s).*
 
-1956, No 90-The National Provident Fund Amendment Act 1956.
-(RS Vol 3, p 787.)
+### National Provident Fund Act 1950 (1950 No 55) (RS Vol 3, p 723)
 
-1957, No 94-The National Provident Fund Amendment Act 1957.
-(RS Vol 3, p 787.)
+### National Provident Fund Amendment Act 1954 (1954 No 68) (RS Vol 3, p 785)
 
-1958, No 105-The National Provident Fund Amendment Act 1958.
-(RS Vol 3, p 788.)
+### National Provident Fund Amendment Act 1955 (1955 No 62) (RS Vol 3, p 785)
 
-1959, No 44-The National Provident Fund Amendment Act 1959.
-(RS Vol 3, p 789.)
+### National Provident Fund Amendment Act 1956 (1956 No 90) (RS Vol 3, p 787)
 
-1960, No 75-The National Provident Fund Amendment Act 1960.
-(RS Vol 3, p 790.)
+### National Provident Fund Amendment Act 1957 (1957 No 94) (RS Vol 3, p 787)
 
-1961, No 110-The National Provident Fund Amendment Act 1961.
-(RS Vol 3, p 790.)
+### National Provident Fund Amendment Act 1958 (1958 No 105) (RS Vol 3, p 788)
 
-1962, No 122-The National Provident Fund Amendment Act 1962.
-(RS Vol 3, p 791.)
+### National Provident Fund Amendment Act 1959 (1959 No 44) (RS Vol 3, p 789)
 
-1963, No 122-The National Provident Fund Amendment Act 1963.
-(RS Vol 3, p 792.)
+### National Provident Fund Amendment Act 1960 (1960 No 75) (RS Vol 3, p 790)
 
-1964, No 26-The National Provident Fund Amendment Act 1964.
-(RS Vol 3, p 792.)
+### National Provident Fund Amendment Act 1961 (1961 No 110) (RS Vol 3, p 790)
 
-1965, No 99-The National Provident Fund Amendment Act 1965.
-(RS Vol 3, p 793.)
+### National Provident Fund Amendment Act 1962 (1962 No 122) (RS Vol 3, p 791)
 
-1966, No 77-The National Provident Fund Amendment Act 1966.
-(RS Vol 3, p 793.)
+### National Provident Fund Amendment Act 1963 (1963 No 122) (RS Vol 3, p 792)
 
-1967, No 99-The National Provident Fund Amendment Act 1967.
-(RS Vol 3, p 794.)
+### National Provident Fund Amendment Act 1964 (1964 No 26) (RS Vol 3, p 792)
 
-1971, No 116-The National Provident Fund Amendment Act 1971.
-(RS Vol 3, p 794.)
+### National Provident Fund Amendment Act 1965 (1965 No 99) (RS Vol 3, p 793)
 
-1972, No 88-The National Provident Fund Amendment Act 1972.
-(RS Vol 3, p 795.)
+### National Provident Fund Amendment Act 1966 (1966 No 77) (RS Vol 3, p 793)
 
-1976, No 28-The National Provident Fund Amendment Act 1976.
-(RS Vol 3, p 795.)
+### National Provident Fund Amendment Act 1967 (1967 No 99) (RS Vol 3, p 794)
 
-1977, No 165-The National Provident Fund Amendment Act 1977.
-(RS Vol 3, p 799.)
+### National Provident Fund Amendment Act 1971 (1971 No 116) (RS Vol 3, p 794)
 
-1982, No 114-The National Provident Fund Amendment Act 1982.
+### National Provident Fund Amendment Act 1972 (1972 No 88) (RS Vol 3, p 795)
 
-1983, No 118-The National Provident Fund Amendment Act 1983.
+### National Provident Fund Amendment Act 1976 (1976 No 28) (RS Vol 3, p 795)
 
-1988, No 136-The National Provident Fund Amendment Act 1988.
+### National Provident Fund Amendment Act 1977 (1977 No 165) (RS Vol 3, p 799)
 
-1989, No 7-The Income Tax Amendment Act 1989:
-Section 28.
+### National Provident Fund Amendment Act 1982 (1982 No 114)
+
+### National Provident Fund Amendment Act 1983 (1983 No 118)
+
+### National Provident Fund Amendment Act 1988 (1988 No 136)

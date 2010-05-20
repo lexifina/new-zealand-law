@@ -8,6 +8,6 @@
 
 - **(4)** The subsidy shall be paid to the Board as trustee of the existing scheme concerned.
 
-- **(5)** A statement of the amount so paid shall be included in the annual report supplied to the Minister pursuant to section 67 of this Act.
+- **(5)** A statement of the amount so paid shall be included in the annual report supplied to the Minister pursuant to section 67.
 
 - **(6)** For the purposes of this section, **charity** means any society or institution established exclusively for charitable purposes (whether relating to the relief of poverty, the advancement of education or religion, or any other matter beneficial to the community) and not carried on for the private pecuniary profit of any individual.

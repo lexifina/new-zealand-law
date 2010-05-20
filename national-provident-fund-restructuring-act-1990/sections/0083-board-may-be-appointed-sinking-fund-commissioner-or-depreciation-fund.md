@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 7 November 1991, by section 11 National Provident Fund Restructuring Amendment Act 1991 (1991 No 114) by inserting the words on such terms and conditions, including those as to fees and charges, as may be agreed,.
+- Section 83(1): amended, on 7 November 1991, by section 11 of the National Provident Fund Restructuring Amendment Act 1991 (1991 No 114).

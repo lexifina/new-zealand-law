@@ -1,9 +1,9 @@
 # Schedule 8: Regulations and notice revoked
 
-*Made under Section 81(2)*
+*Made under s 81(2)*
 
-| Title | Statutory Regulations Serial Number or *Gazette* Reference |
-| --- | --- |
-| The National Provident Fund Regulations 1943 | 1943/115 |
-| The National Provident Fund Regulations 1943, Amendment No 2 | 1953/172 |
-| The National Provident Fund (Scale of Contributions) Notice 1957 | *Gazette* 1957, Vol III, p 2225 |
+### National Provident Fund Regulations 1943 (SR 1943/115)
+
+### National Provident Fund Regulations 1943, Amendment No 2 (SR 1953/172)
+
+### National Provident Fund (Scale of Contributions) Notice 1957 (*Gazette* Vol III 1957, p 2225)

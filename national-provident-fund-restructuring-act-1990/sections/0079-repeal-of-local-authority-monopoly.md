@@ -2,8 +2,8 @@
 
 The following enactments are hereby repealed:
 
-- **(a)** Section 25 of the Finance Act (No 2) 1942:
+- **(a)** *Amendment(s) incorporated in the Act(s)*:
 
-- **(b)** Section 53 of the Finance Act (No 2) 1948:
+- **(b)** *Amendment(s) incorporated in the Act(s)*:
 
-- **(c)** Section 8(2) of the Finance Act 1956.
+- **(c)** *Amendment(s) incorporated in the Act(s)*.

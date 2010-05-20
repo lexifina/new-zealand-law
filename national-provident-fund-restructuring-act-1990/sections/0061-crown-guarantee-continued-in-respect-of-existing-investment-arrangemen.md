@@ -2,6 +2,6 @@
 
 The Crown hereby guarantees—
 
-- **(a)** The repayment of money that is deposited with the Board before the transfer day in accordance with any existing investment arrangement; and
+- **(a)** the repayment of money that is deposited with the Board before the transfer day in accordance with any existing investment arrangement; and
 
-- **(b)** The payment of all interest payable on that money by the Board.
+- **(b)** the payment of all interest payable on that money by the Board.

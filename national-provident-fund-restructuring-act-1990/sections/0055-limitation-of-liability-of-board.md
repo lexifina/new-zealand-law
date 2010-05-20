@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (2) was repealed, as from 7 September 1990, by section 9 National Provident Fund Restructuring Amendment Act 1991 (1991 No 114).
+- Section 55(2): repealed (with effect on 7 September 1990), on 7 November 1991, by section 9 of the National Provident Fund Restructuring Amendment Act 1991 (1991 No 114).
