@@ -208,7 +208,11 @@ The powers of a board are not affected by—
 
     by the principal.
 
-- **(3)** Where a casual vacancy occurs, the person for the time being appointed under clause 7 or, where there is no such person, the principal shall fix a time (being within 28 days of the occurrence of the vacancy) and place for a meeting of the board to deal with the vacancy.
+- **(3)** When a casual vacancy occurs, the person for the time being appointed under clause 7 or, where there is no such person, the principal must fix a place for a meeting of the board to deal with the vacancy, and a time for the meeting that is—
+
+  - **(a)** within 28 days of the vacancy occurring, if it occurs during any period of 6 months commencing on 1 October in a year before an election year; or
+
+  - **(b)** within 8 weeks of the vacancy occurring, if it occurs at any other time.
 
 - **(4)** No business shall be transacted at any meeting of a board unless more than half the trustees then holding office are present.
 
@@ -245,6 +249,8 @@ The powers of a board are not affected by—
 - **(11C)** The resolution may consist of several documents containing the same resolution, each signed or assented to in writing by 1 or more members.
 
 - **(12)** Except as provided in this Act, every board shall determine its own procedures.
+
+> Schedule 6 clause 8(3): substituted, on 20 May 2010, by section 72 of the Education Amendment Act 2010 (2010 No 25).
 
 > Schedule 6 clause 8(8): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 

@@ -1,6 +1,18 @@
-# Section 307: Recipients of allowances or student loans may be required to provide information
+# Section 307: Recipients of allowances or student loans, and other persons, may be required to provide information
 
-- **(1)** In this section,—
+- **(1)** In this section and sections 307AAA and 307AA,—
+
+  **change in the recipient's circumstances** includes a change in another person's circumstances that—
+
+  - **(a)** the recipient knows about; and
+
+  - **(b)** the recipient knows materially affects his or her entitlement to a statutory allowance or student loan, or a particular rate of statutory allowance or a particular amount of a student loan
+
+  **non-recipient** means a person who is not a recipient, and—
+
+  - **(a)** includes a person who is acting in his or her official capacity as an officer or employee of a department of State or public body; but
+
+  - **(b)** does not include a person acting in his or her capacity as an officer of a court
 
   **recipient** means a person who holds, has at any time held, or has at any time applied for, a statutory allowance or a student loan
 
@@ -44,22 +56,26 @@
 
   - **(b)** to be paid a statutory allowance at a particular rate or any amount of a student loan.
 
-- **(5)** A person (whether or not a recipient) who is asked questions during an investigation under subsection (4) must answer the questions.
+- **(5)** A recipient or non-recipient who is asked questions during an investigation under subsection (4) must answer the questions.
 
-- **(6)** If satisfied that a person has without reasonable cause failed or refused to comply with a requirement under subsection (3) or to comply with subsection (5), the Secretary may, as the case requires,—
+- **(6)** A recipient must notify the Secretary, as soon as practicable, of any change in the recipient's circumstances that materially affects his or her entitlement at any time—
 
-  - **(a)** suspend any statutory allowance held by the recipient (whether granted before or after the failure or refusal concerned); or
+  - **(a)** to a statutory allowance or student loan; or
 
-  - **(b)** refuse to grant any statutory allowance or student loan to the recipient (whether or not the recipient might appear to be entitled to be granted it).
+  - **(b)** to be paid a statutory allowance at a particular rate or a particular amount of a student loan.
 
-- **(6A)** However, where a person other than the recipient has without reasonable cause failed or refused to comply with subsection (5), the recipient must be given an opportunity to provide the information sought before any action is taken in respect of the recipient under subsection (6).
+- **(6A)**
 
-- **(7)** While a statutory allowance is suspended under subsection (6), no payments may be made under it.
+- **(7)**
 
 ## History
 
 - Section 307: substituted, on 19 December 1998, by section 53 of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 307 heading: amended, on 1 November 1999, by section 6(1) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307 heading: amended, on 20 May 2010, by section 64(1) of the Education Amendment Act 2010 (2010 No 25).
+- Section 307 heading: amended, on 1 November 1999, by section 6 of the Education Amendment Act 1999 (1999 No 107).
+- Section 307(1): amended, on 20 May 2010, by section 64(2) of the Education Amendment Act 2010 (2010 No 25).
+- Section 307(1) *change in the recipient's circumstances*: inserted, on 20 May 2010, by section 64(3) of the Education Amendment Act 2010 (2010 No 25).
+- Section 307(1) *non-recipient*: inserted, on 20 May 2010, by section 64(3) of the Education Amendment Act 2010 (2010 No 25).
 - Section 307(1) *recipient*: amended, on 1 November 1999, by section 6(1) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307(3)(a)(i): amended, on 1 November 1999, by section 6(2)(a) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307(3)(a)(ii): amended, on 1 November 1999, by section 6(2)(b) of the Education Amendment Act 1999 (1999 No 107).
@@ -68,5 +84,7 @@
 - Section 307(4)(a): amended, on 1 November 1999, by section 6(2)(a) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307(4)(b): amended, on 1 November 1999, by section 6(2)(b) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307(5): substituted, on 1 November 1999, by section 6(3) of the Education Amendment Act 1999 (1999 No 107).
-- Section 307(6)(b): amended, on 1 November 1999, by section 6(2)(a) of the Education Amendment Act 1999 (1999 No 107).
-- Section 307(6A): inserted, on 1 November 1999, by section 6(4) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307(5): amended, on 20 May 2010, by section 64(4) of the Education Amendment Act 2010 (2010 No 25).
+- Section 307(6): substituted, on 20 May 2010, by section 64(5) of the Education Amendment Act 2010 (2010 No 25).
+- Section 307(6A): repealed, on 20 May 2010, by section 64(5) of the Education Amendment Act 2010 (2010 No 25).
+- Section 307(7): repealed, on 20 May 2010, by section 64(5) of the Education Amendment Act 2010 (2010 No 25).

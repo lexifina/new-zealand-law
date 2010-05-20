@@ -100,3 +100,4 @@
 - Section 10(6)(b): amended, on 28 February 2002, pursuant to section 95(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 10(6)(ma): inserted, on 19 December 1998, by section 4(1) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 10(6)(n): amended, on 19 December 1998, by section 4(2) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 10 compare note: repealed, on 20 May 2010, by section 7 of the Education Amendment Act 2010 (2010 No 25).

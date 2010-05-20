@@ -8,8 +8,9 @@
 
   - **(b)** may exclude any area for which another school is also a reasonably convenient school for a student living in that area to attend; and
 
-  - **(c)** may exclude any area which it is desirable to exclude for the purpose of allowing the Secretary to make best use of the existing network of State schools in the area.
+  - **(c)** may exclude any area that it is desirable to exclude for the purpose of allowing the Secretary to make best use of the existing network of State schools in the area.
 
 ## History
 
 - Section 11E: substituted, on 8 July 2000, by section 4 of the Education Amendment Act 2000 (2000 No 21).
+- Section 11E(2)(c): amended, on 20 May 2010, by section 8 of the Education Amendment Act 2010 (2010 No 25).

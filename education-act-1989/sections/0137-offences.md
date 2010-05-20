@@ -61,3 +61,4 @@
 - Section 137(1)(i)(ii): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 137(1)(i)(iii): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 137(2): added, on 1 February 2002, by section 34(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 137 compare note: repealed, on 20 May 2010, by section 36 of the Education Amendment Act 2010 (2010 No 25).

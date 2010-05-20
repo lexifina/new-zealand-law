@@ -16,7 +16,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(c)** any other home nominated by the parents of the children
 
-**hospital-based education and care service** means the provision of education or care to 3 or more children under the age of 6 who are also receiving health services within premises under the control of the Ministry of Health or a district health board established by or under section 19 of the New Zealand Public Health and Disability Act 2000
+**hospital-based education and care service** means the provision of education or care to 3 or more children under the age of 6 who are receiving hospital care within the meaning of section 4(1) of the Health and Disability Services (Safety) Act 2001
 
 **licensed early childhood education and care centre** means an early childhood education and care centre in respect of which the service provider holds a current licence issued under regulations made under section 317
 
@@ -34,7 +34,9 @@ In this Part, unless the context otherwise requires,—
 
 - **(a)** no child attends for more than 4 hours on any day; and
 
-- **(b)** more than half the children attending on any occasion have a parent or caregiver present in the same play area at the same time
+- **(b)** more than half the children attending on any occasion have a parent or caregiver present in the same play area at the same time; and
+
+- **(c)** the total number of children attending on any occasion is not greater than 4 times the number of parents and caregivers present in the same play area at the same time
 
 **Secretary** means the chief executive of the Ministry
 
@@ -46,8 +48,19 @@ In this Part, unless the context otherwise requires,—
 
 - **(c)** in relation to a hospital-based education and care service, the body, agency, or person who or that provides that education or care:
 
-- **(d)** in relation to a playgroup, the person or persons who operate the playgroup.
+- **(d)** in relation to a playgroup, the person or persons who operate the playgroup
+
+**unsupervised access to children**, in relation to a licensed early childhood service, means access to any child that is not access by, or supervised by, or otherwise observed by, or able to be directed (if necessary) by, any 1 or more of the following:
+
+- **(a)** a registered teacher or holder of a limited authority to teach:
+
+- **(b)** an employee of the service on whom a satisfactory Police vet has been conducted within the last 3 years:
+
+- **(c)** a parent of the child.
 
 ## History
 
 - Section 309: substituted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+- Section 309 *hospital-based education and care service*: substituted, on 20 May 2010, by section 68(1) of the Education Amendment Act 2010 (2010 No 25).
+- Section 309 *playgroup*: substituted, on 20 May 2010, by section 68(2) of the Education Amendment Act 2010 (2010 No 25).
+- Section 309 *unsupervised access to children*: added, on 20 May 2010, by section 68(3) of the Education Amendment Act 2010 (2010 No 25).

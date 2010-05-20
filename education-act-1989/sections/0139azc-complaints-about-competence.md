@@ -22,15 +22,21 @@
 
 - **(7)** When a complaint about competence is made by a member of the Teachers Council, that member may not be involved in any investigation of the complaint.
 
-- **(8)** If, after investigation, the Teachers Council is satisfied that the teacher has not attained the required level of competence, it may—
+- **(8)** If, after investigation, the Teachers Council is satisfied that the teacher has not attained the required level of competence, it may do any of the following:
 
   - **(a)** impose conditions on the teacher's practising certificate or authority:
 
-  - **(b)** refer the teacher to an impairment process involving the assessment of, and (if necessary) assistance with, an impairment:
+  - **(b)** refer the teacher to an impairment process which may involve either or both of the following:
+
+    - **(i)** assessment of an impairment:
+
+    - **(ii)** assistance with an impairment:
 
   - **(c)** order that the teacher's registration or authority be cancelled (*see* section 129(1)).
 
 ## History
 
 - Section 139AZC: inserted, on 1 September 2004, by section 37(1) of the Education Standards Act 2001 (2001 No 88).
+- Section 139AZC(8): amended, on 20 May 2010, by section 42(1) of the Education Amendment Act 2010 (2010 No 25).
+- Section 139AZC(8)(b): substituted, on 20 May 2010, by section 42(2) of the Education Amendment Act 2010 (2010 No 25).
 - Section 139AZC(8)(c): substituted, on 17 May 2006, by section 35 of the Education Amendment Act 2006 (2006 No 19).

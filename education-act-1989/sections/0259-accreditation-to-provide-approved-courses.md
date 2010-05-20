@@ -2,7 +2,7 @@
 
 - **(1)** This section has effect subject to section 260.
 
-- **(1A)** In this section, **institution** means an institution, government training establishment, registered establishment, or secondary school.
+- **(1A)** In this section, **institution** means an institution, government training establishment, registered establishment, or relevant school.
 
 - **(2)** An institution that proposes to provide an approved course of study or training may apply to the Authority for the grant of accreditation to provide that course.
 
@@ -27,6 +27,7 @@
 - Section 259: added, on 23 July 1990, by section 42 of the Education Amendment Act 1990 (1990 No 60).
 - Section 259 heading: amended, on 25 October 2001, by section 54(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 259(1A): inserted, on 25 October 2001, by section 54(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 259(1A): amended, on 20 May 2010, by section 58 of the Education Amendment Act 2010 (2010 No 25).
 - Section 259(2): amended, on 25 October 2001, by section 54(3) of the Education Standards Act 2001 (2001 No 88).
 - Section 259(3): amended, on 25 October 2001, by section 54(4) of the Education Standards Act 2001 (2001 No 88).
 - Section 259(5): substituted, on 25 October 2001, by section 54(5) of the Education Standards Act 2001 (2001 No 88).

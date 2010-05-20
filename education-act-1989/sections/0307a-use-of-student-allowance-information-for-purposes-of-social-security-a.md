@@ -44,7 +44,7 @@
 
     - **(ii)** the amount of any allowance or benefit to which any person is or was entitled or for which any person is or was eligible:
 
-  - **(e)** allowance information, beneficiary information, and student loan information, about any person may be used by the department—
+  - **(e)** allowance information, beneficiary information, and student loan information about any person may be used by the department—
 
     - **(i)** for the purpose of recovering from that person any amount for which that person is indebted to the Crown; or
 
@@ -67,4 +67,5 @@
 - Section 307A(2)(d)(i): amended, on 1 November 1999, by section 8(1)(e) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307A(2)(d)(ii): amended, on 1 November 1999, by section 8(1)(e) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307A(2)(da): inserted, on 1 November 1999, by section 8(2) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307A(2)(e): amended, on 20 May 2010, by section 67 of the Education Amendment Act 2010 (2010 No 25).
 - Section 307A(2)(e): amended, on 1 November 1999, by section 8(1)(f) of the Education Amendment Act 1999 (1999 No 107).

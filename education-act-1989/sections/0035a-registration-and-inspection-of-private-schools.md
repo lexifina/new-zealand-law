@@ -40,15 +40,15 @@
 
 - **(8)** If satisfied, having considered the review officer's report, that a provisionally registered school is efficient, the Secretary shall fully register the school as a school of the description or descriptions concerned.
 
-- **(9)** The Chief Review Officer shall ensure that—
+- **(9)** The Chief Review Officer must ensure that—
 
-  - **(a)** while registered under this section, a school is reviewed in action by a review officer—
+  - **(a)** a school, while registered under this section, is reviewed in accordance with Part 28; and
 
-    - **(i)** before 1 January 1993 or the third anniversary of its registration (whichever is the later); and
+  - **(b)** the review officer who conducts a review—
 
-    - **(ii)** thereafter, at intervals of no more than 3 years; and
+    - **(i)** prepares a written report on the review; and
 
-  - **(b)** the review officer prepares a written report on the review and gives copies to the Secretary and the school's principal (or other chief executive) and managers.
+    - **(ii)** gives copies of it to the Secretary and the school's principal (or other chief executive) and managers.
 
 - **(10)** Subject to subsection (11), the Secretary may at any time cancel a school's registration under this section.
 
@@ -78,4 +78,5 @@
 
 - Section 35A: inserted, on 1 January 1990, by section 9(1) of the Education Amendment Act 1989 (1989 No 156).
 - Section 35A(1) *efficient* paragraph (b): amended, on 19 December 1998, by section 12 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 35A(9): substituted, on 20 May 2010, by section 15 of the Education Amendment Act 2010 (2010 No 25).
 - Section 35A(14): added, on 23 July 1990, by section 11 of the Education Amendment Act 1990 (1990 No 60).

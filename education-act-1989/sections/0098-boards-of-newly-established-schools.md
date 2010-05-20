@@ -1,6 +1,6 @@
 # Section 98: Boards of newly established schools
 
-- **(1)** Notwithstanding section 94, until a newly established State school is opened and the members described in paragraphs (a), (c), and (f) of that section have been elected, its members shall be—
+- **(1)** Notwithstanding section 94, until a newly established State school is opened and the members described in paragraphs (a), (c), and (f) of that section have been elected, its members are,—
 
   - **(a)** at the option of the Minister, either—
 
@@ -20,4 +20,5 @@
 
 ## History
 
+- Section 98(1): amended, on 20 May 2010, by section 25 of the Education Amendment Act 2010 (2010 No 25).
 - Section 98(2)(a): substituted, on 19 December 1998, by section 27 of the Education Amendment Act (No 2) 1998 (1998 No 118).

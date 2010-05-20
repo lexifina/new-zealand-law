@@ -62,7 +62,7 @@
 
 - **(8)** Information supplied by an institution under subsection (7) must be in a form previously agreed between the institution and the chief executive under the Privacy Act 1993 (or, where they are unable to agree, in a form settled by the Privacy Commissioner appointed under the Privacy Act 1993), and may include coded information.
 
-- **(9)** Section 104 of the Privacy Act 1993 applies as if subsection (1) of that section also provided that, in relation to the information matching programme in section 226A of the Education Act 1989, the Commissioner, before seeking a report on any of the matters in section 104(2)(a), (d), or (e) from a tertiary institution, must first seek a report on the matter from the department for the time being responsible for the administration of the Social Security Act 1964.
+- **(9)** Section 104 of the Privacy Act 1993 applies as if subsection (1) of that section also provided that, in relation to the information matching programme in this section, the Commissioner, before seeking a report on any of the matters in section 104(2)(a), (d), or (e) from a tertiary institution, must first seek a report on the matter from the department for the time being responsible for the administration of the Social Security Act 1964.
 
 ## History
 
@@ -77,3 +77,4 @@
 - Section 226A(6)(c): amended, on 1 November 1999, by section 2(2)(d) of the Education Amendment Act 1999 (1999 No 107).
 - Section 226A(6)(d): amended, on 1 November 1999, by section 2(2)(b) of the Education Amendment Act 1999 (1999 No 107).
 - Section 226A(6)(h): added, on 1 November 1999, by section 2(3) of the Education Amendment Act 1999 (1999 No 107).
+- Section 226A(9): amended, on 20 May 2010, by section 49 of the Education Amendment Act 2010 (2010 No 25).

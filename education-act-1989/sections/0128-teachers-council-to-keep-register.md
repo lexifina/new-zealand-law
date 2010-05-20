@@ -9,3 +9,4 @@
 - Section 128 heading: amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 128(1): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 128(2): added, on 17 May 2006, by section 22 of the Education Amendment Act 2006 (2006 No 19).
+- Section 128 compare note: repealed, on 20 May 2010, by section 34 of the Education Amendment Act 2010 (2010 No 25).

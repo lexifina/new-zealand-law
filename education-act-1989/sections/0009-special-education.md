@@ -39,3 +39,4 @@
 ## History
 
 - Section 9(2): amended, on 8 July 2000, by section 26(2) of the Education Amendment Act 2000 (2000 No 21).
+- Section 9 compare note: repealed, on 20 May 2010, by section 6 of the Education Amendment Act 2010 (2010 No 25).

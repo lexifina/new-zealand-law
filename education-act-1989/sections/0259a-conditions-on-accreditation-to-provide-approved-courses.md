@@ -1,5 +1,7 @@
 # Section 259A: Conditions on accreditation to provide approved courses
 
+- **(1AA)** In this section, **institution** means an institution, government training establishment, registered establishment, or relevant school.
+
 - **(1)** Every accreditation is subject to the condition that the institution will at all times comply with the relevant policies and criteria established by the Authority under section 253(1)(e) that are currently in force, except to the extent that the Authority exempts the institution, by a condition on the accreditation, from compliance.
 
 - **(2)** When granting accreditation to an institution to provide an approved course of study or training, the Authority may impose conditions on the accreditation that are specific to the accreditation.
@@ -19,3 +21,4 @@
 ## History
 
 - Section 259A: inserted, on 1 January 2003, by section 38 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 259A(1AA): inserted, on 20 May 2010, by section 59 of the Education Amendment Act 2010 (2010 No 25).

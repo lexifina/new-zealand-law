@@ -36,10 +36,11 @@
 
 - **(6)** When a commissioner is appointed under this section, the Minister must review the appointment at least once in every 12 months following the appointment.
 
-- **(7)** As soon as the Minister is satisfied (following an annual review or at any other time) that the risk that gave rise to the appointment of the commissioner has reduced to such an extent that is it appropriate that the institution be administered by a council, a new council must be appointed in accordance with the constitution of the council most recently notified in the *Gazette*.
+- **(7)** As soon as the Minister is satisfied (following an annual review or at any other time) that the risk that gave rise to the appointment of the commissioner has reduced to such an extent that it is appropriate that the institution be administered by a council, a new council must be appointed in accordance with the constitution of the council most recently notified in the *Gazette*.
 
 - **(8)** A commissioner's appointment ends on the close of the day before a new council takes office.
 
 ## History
 
 - Section 195D: inserted, on 25 October 2001, by section 47 of the Education Standards Act 2001 (2001 No 88).
+- Section 195D(7): amended, on 20 May 2010, by section 45 of the Education Amendment Act 2010 (2010 No 25).

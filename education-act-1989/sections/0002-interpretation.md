@@ -64,7 +64,7 @@
 
   **special education** means education or help from a special school, special class, special clinic, or special service
 
-  **State school** means a school that is a primary school, a composite school, or a secondary school
+  **State school** means a school that is a primary school, a composite school, a secondary school, or a special school
 
   **student**, in relation to a school or institution, means a person enrolled at the school or institution
 
@@ -80,7 +80,7 @@
 
     - **(iii)** every intermediate distance between one element of public transport and another
 
-- **(2)** In this Part, and Parts 2 and 3, unless the context otherwise requires, the terms *special class*, *special clinic*, *special school*, and *special service* have the meanings assigned to them by section 2 of the Education Act 1964.
+- **(2)** In this Part, and Parts 2 and 3, unless the context otherwise requires, a **special school**, **special class**, **special clinic**, or **special service** means a school, class, clinic, or service established under section 98(1) of the Education Act 1964 as a special school, special class, special clinic, or special service respectively.
 
 - **(3)** In the absence of proof to the contrary,—
 
@@ -121,7 +121,8 @@
 - Section 2(1) *primary school*: substituted, on 1 January 1990, by section 15(1) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) *registered school*: substituted, on 1 January 1990, by section 9(2) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) *secondary school*: substituted, on 1 January 1990, by section 15(1) of the Education Amendment Act 1989 (1989 No 156).
-- Section 2(2): amended, on 1 January 1990, by section 15(2) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) *State school*: amended, on 20 May 2010, by section 4(1) of the Education Amendment Act 2010 (2010 No 25).
+- Section 2(2): substituted, on 20 May 2010, by section 4(2) of the Education Amendment Act 2010 (2010 No 25).
 - Section 2(3): added, on 1 January 1990, by section 3(2) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(3)(a): amended, on 1 July 1993, pursuant to section 9(2) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Section 2(4): added, on 1 January 2003, by section 4(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

@@ -16,6 +16,13 @@
 
   - **(e)** it is impossible or impracticable to discover the results of an election of trustees.
 
+- **(4)** A notice under subsection (2) or (3) appointing a commissioner for a school may refer to the person appointed—
+
+  - **(a)** by his or her own name; and
+
+  - **(b)** as being of a named body corporate.
+
 ## History
 
 - Section 78N: inserted, on 25 October 2001, by section 20 of the Education Standards Act 2001 (2001 No 88).
+- Section 78N(4): added, on 20 May 2010, by section 23 of the Education Amendment Act 2010 (2010 No 25).

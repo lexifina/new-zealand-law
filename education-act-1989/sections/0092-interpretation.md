@@ -4,7 +4,7 @@
 
   **adult student** means a student who has turned 20
 
-  **board** means a board of trustees constituted under this Part; and—
+  **board** means a board of trustees constituted under this Part; and,—
 
   - **(a)** in relation to a school or institution, means the board of the school or institution; and
 
@@ -64,7 +64,7 @@
 
   **primary school** has the same meaning as in section 145(1)
 
-  **principal**, in relation to a school or institution, means the principal or other chief executive of the school or institution; and except in section 94(c) includes an acting principal
+  **principal**, in relation to a school or institution, means the principal or other chief executive of the school or institution; and except in section 94(1)(c) includes an acting principal
 
   **Review Office** means the Education Review Office
 
@@ -78,9 +78,9 @@
 
   - **(b)** a correspondence school; or
 
-  - **(c)** an institution (other than an institution that is part of a school) situated in a health camp, an institution under the control of the chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989, a hospital care institution within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001)
+  - **(c)** an institution (other than an institution that is part of a school) situated in a health camp, an institution under the control of the chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989, or a hospital care institution within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001)
 
-  **State school** means an institution that is a primary school, a composite school, or a secondary school; and—
+  **State school** means an institution that is a primary school, a composite school, or a secondary school; and,—
 
   - **(a)** in relation to a lone board that administers a school, means that school; and
 
@@ -114,6 +114,7 @@
 
 ## History
 
+- Section 92(1) *board*: amended, on 20 May 2010, by section 24(1) of the Education Amendment Act 2010 (2010 No 25).
 - Section 92(1) *composite school*: inserted, on 1 January 1990, by section 15(3) of the Education Amendment Act 1989 (1989 No 156).
 - Section 92(1) *correspondence school*: substituted, on 1 January 1990, by section 15(3) of the Education Amendment Act 1989 (1989 No 156).
 - Section 92(1) *immediate caregiver* paragraph (a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -123,9 +124,12 @@
 - Section 92(1) *Ministry*: inserted, on 1 January 1992, by section 2(4) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 92(1) *partner*: inserted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 92(1) *primary school*: inserted, on 1 January 1990, by section 15(3) of the Education Amendment Act 1989 (1989 No 156).
+- Section 92(1) *principal*: amended, on 20 May 2010, by section 24(2) of the Education Amendment Act 2010 (2010 No 25).
 - Section 92(1) *secondary school*: inserted, on 1 January 1990, by section 15(3) of the Education Amendment Act 1989 (1989 No 156).
 - Section 92(1) *Secretary*: substituted, on 1 January 1992, by section 2(4) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 92(1) *special institution* paragraph (c): amended, on 20 May 2010, by section 24(3) of the Education Amendment Act 2010 (2010 No 25).
 - Section 92(1) *special institution* paragraph (c): amended, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 92(1) *special institution* paragraph (c): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 92(1) *spouse*: repealed, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 92(1) *State school*: amended, on 20 May 2010, by section 24(4) of the Education Amendment Act 2010 (2010 No 25).
 - Section 92(2): repealed, on 1 January 1990, by section 15(5)(g) of the Education Amendment Act 1989 (1989 No 156).

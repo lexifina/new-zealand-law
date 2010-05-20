@@ -18,8 +18,9 @@
 
   - **(e)** meet and talk with any person to whom the educational service concerned is being provided.
 
-- **(2)** Nothing in this section confers on a review officer the power to enter any dwelling house without the consent of the owner or occupier.
+- **(2)** Nothing in this section confers on a review officer the power to enter any dwellinghouse without the consent of the owner or occupier.
 
 ## History
 
 - Sections 328C: inserted, on 19 December 1998, by section 58 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 328C(2): amended, on 20 May 2010, by section 70 of the Education Amendment Act 2010 (2010 No 25).

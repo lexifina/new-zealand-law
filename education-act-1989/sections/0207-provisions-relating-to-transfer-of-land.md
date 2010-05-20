@@ -28,8 +28,14 @@
 
   - **(d)** sections 6 and 8 of the Mining Act 1971:
 
-  - **(e)** sections 5 and 261 of the Coal Mines Act 1979.
+  - **(e)** sections 5 and 261 of the Coal Mines Act 1979:
+
+  - **(f)** sections 10 and 11 of the Crown Minerals Act 1991:
+
+  - **(g)** section 354 of the Resource Management Act 1991.
 
 ## History
 
 - Section 207: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 207(5)(f): added, on 20 May 2010, by section 47 of the Education Amendment Act 2010 (2010 No 25).
+- Section 207(5)(g): added, on 20 May 2010, by section 47 of the Education Amendment Act 2010 (2010 No 25).

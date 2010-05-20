@@ -1,5 +1,7 @@
 # Section 258A: Conditions on course approvals
 
+- **(1AA)** In this section, **institution** includes institutions, government training establishments, registered establishments, relevant schools, and other bodies.
+
 - **(1)** Every course approval is subject to the condition that the institution will at all times comply with the relevant policies and criteria established by the Authority under section 253(1)(d) that are currently in force, except to the extent that the Authority exempts the institution, by a condition on the approval, from compliance.
 
 - **(2)** When approving a course, the Authority may impose conditions on the approval that are specific to the approval for that particular course.
@@ -19,3 +21,4 @@
 ## History
 
 - Section 258A: inserted, on 1 January 2003, by section 36 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 258A(1AA): inserted, on 20 May 2010, by section 57 of the Education Amendment Act 2010 (2010 No 25).

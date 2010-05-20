@@ -1,6 +1,6 @@
 # Section 255: Power to obtain information
 
-- **(1AA)** In this section, **institution** includes institutions, government training establishments, registered establishments, secondary schools, and other bodies.
+- **(1AA)** In this section, **institution** includes institutions, government training establishments, registered establishments, relevant schools, and other bodies.
 
 - **(1)** Subject to subsection (2), the chief executive of the Authority or a person authorised by the chief executive of the Authority may—
 
@@ -14,3 +14,4 @@
 
 - Section 255: added, on 23 July 1990, by section 42 of the Education Amendment Act 1990 (1990 No 60).
 - Section 255(1AA): inserted, on 1 January 2008, by section 36 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 255(1AA): amended, on 20 May 2010, by section 54 of the Education Amendment Act 2010 (2010 No 25).

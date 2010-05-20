@@ -8,9 +8,15 @@
 
 - **(4)** Elections under subsection (3) must be held,—
 
-  - **(a)** in the case of a school that is not a correspondence school, on the second Tuesday in May, unless the board, before 1 February in that year, fixes an earlier date for the election (being a date after 1 February); and
+  - **(a)** in the case of a school that is not a correspondence school,—
+
+    - **(i)** on a date fixed by the board that is within the range of dates for those elections in that election year that is specified by the Minister by notice in the *Gazette*; or
+
+    - **(ii)** if the Minister has not, by notice in the *Gazette* published on or by 31 October in any year, specified a range of dates for those elections in that election year, on a date fixed by the board that is within the range of dates for those elections in the previous election year; and
 
   - **(b)** in the case of a correspondence school, on the second Tuesday in July, unless the board, before 1 April in that year, fixes an earlier date for the election (being a date after 1 April).
+
+- **(4A)** The notice referred to in subsection (4)(a) may specify different ranges of dates, for elections under subsection (3), for boards that have, and for schools that have not, adopted staggered election cycles under section 101A.
 
 - **(5)** If—
 
@@ -34,13 +40,16 @@
 
 - **(9)** The first elections (if any) for and first meeting of the board of a special institution (being a special institution that was established before the commencement of this section but that had not had a first election or meeting before that commencement) shall be held on a day or days specified by the Minister by notice in the *Gazette*.
 
-- **(10)** This section is subject to section 101A (which provides for the election of some parent representatives at the mid-point of an election cycle under this section).
+- **(10)** This section is subject to section 101A (which provides for the election of some parent representatives at the mid-point of an election cycle under this section), and to section 101AB (which provides that elections are not to be held when a school is under notice of closure).
 
 ## History
 
 - Section 101(1): substituted, on 8 July 2000, by section 14(1) of the Education Amendment Act 2000 (2000 No 21).
 - Section 101(2): substituted, on 8 July 2000, by section 14(1) of the Education Amendment Act 2000 (2000 No 21).
 - Section 101(4): substituted, on 17 May 2006, by section 12 of the Education Amendment Act 2006 (2006 No 19).
+- Section 101(4)(a): substituted, on 20 May 2010, by section 26(1) of the Education Amendment Act 2010 (2010 No 25).
+- Section 101(4A): inserted, on 20 May 2010, by section 26(2) of the Education Amendment Act 2010 (2010 No 25).
 - Section 101(5)(b): amended, on 25 October 2001, by section 82(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 101(6): amended, on 25 October 2001, by section 82(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 101(10): added, on 8 July 2000, by section 14(2) of the Education Amendment Act 2000 (2000 No 21).
+- Section 101(10): amended, on 20 May 2010, by section 26(3) of the Education Amendment Act 2010 (2010 No 25).

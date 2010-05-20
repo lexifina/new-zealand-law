@@ -16,6 +16,12 @@
 
   - **(b)** state the date on which the appointment takes effect.
 
+- **(3A)** A notice under subsection (3) appointing a person to be the limited statutory manager for the board may refer to the person appointed—
+
+  - **(a)** by his or her own name; and
+
+  - **(b)** as being of a named body corporate.
+
 - **(4)** On and from the date on which his or her appointment takes effect,—
 
   - **(a)** any functions, powers, or duties of the board specified in a notice under subsection (1) vest in the limited statutory manager; and
@@ -33,3 +39,4 @@
 ## History
 
 - Section 78M: inserted, on 25 October 2001, by section 20 of the Education Standards Act 2001 (2001 No 88).
+- Section 78M(3A): inserted, on 20 May 2010, by section 22 of the Education Amendment Act 2010 (2010 No 25).

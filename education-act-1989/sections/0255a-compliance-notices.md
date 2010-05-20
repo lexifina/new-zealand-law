@@ -1,6 +1,6 @@
 # Section 255A: Compliance notices
 
-- **(1)** In this section, **institution** includes institutions, government training establishments, registered establishments, secondary schools, and other bodies.
+- **(1)** In this section, **institution** includes institutions, government training establishments, registered establishments, relevant schools, and other bodies.
 
 - **(2)** The Authority may issue a compliance notice to an institution requiring the institution to do, or refrain from doing, a particular thing in relation to the institution's registration (in the case of an institution that is a registered establishment) or to the institution's course approvals or accreditations.
 
@@ -35,3 +35,4 @@
 ## History
 
 - Section 255A: inserted, on 1 January 2003, by section 34 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 255A(1): amended, on 20 May 2010, by section 55 of the Education Amendment Act 2010 (2010 No 25).

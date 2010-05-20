@@ -2,7 +2,7 @@
 
 - **(1)** This section has effect subject to section 260.
 
-- **(1A)** In this section, **institution** includes institutions, government training establishments, registered establishments, secondary schools, and other bodies.
+- **(1A)** In this section, **institution** includes institutions, government training establishments, registered establishments, relevant schools, and other bodies.
 
 - **(2)** An institution that proposes to provide a course of study or training may apply to the Authority for the grant of approval to the course.
 
@@ -42,6 +42,7 @@
 
 - Section 258: added, on 23 July 1990, by section 42 of the Education Amendment Act 1990 (1990 No 60).
 - Section 258(1A): inserted, on 25 October 2001, by section 53(1) of the Education Standards Act 2001 (2001 No 88).
+- Section 258(1A): amended, on 20 May 2010, by section 56 of the Education Amendment Act 2010 (2010 No 25).
 - Section 258(2): amended, on 25 October 2001, by section 53(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 258(6)(c): amended, on 25 June 1993, by section 17(1) of the Education Amendment Act 1993 (1993 No 51).
 - Section 258(8): substituted, on 25 October 2001, by section 53(3) of the Education Standards Act 2001 (2001 No 88).

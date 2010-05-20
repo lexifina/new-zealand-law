@@ -206,7 +206,9 @@
 - [Section 78B: Entry where school suspected of being unregistered](sections/0078b-entry-where-school-suspected-of-being-unregistered.md)
 - [Section 78C: Police vetting of non-teaching and unregistered employees at schools](sections/0078c-police-vetting-of-non-teaching-and-unregistered-employees-at-schools.md)
 - [Section 78CA: Police vetting of contractors and their employees who work at schools](sections/0078ca-police-vetting-of-contractors-and-their-employees-who-work-at-schools.md)
-- [Section 78CB: Internal procedures relating to Police vets](sections/0078cb-internal-procedures-relating-to-police-vets.md)
+- [Section 78CB: Police vet must be obtained before person has unsupervised access to students](sections/0078cb-police-vet-must-be-obtained-before-person-has-unsupervised-access-to-s.md)
+- [Section 78CC: Further Police vets to be obtained under this Part every 3 years](sections/0078cc-further-police-vets-to-be-obtained-under-this-part-every-3-years.md)
+- [Section 78CD: Procedures relating to Police vets](sections/0078cd-procedures-relating-to-police-vets.md)
 - [Section 78D: School risk management scheme](sections/0078d-school-risk-management-scheme.md)
 - [Section 78E: School risk management scheme fees](sections/0078e-school-risk-management-scheme-fees.md)
 - [Section 78F: Regulations relating to school risk management scheme](sections/0078f-regulations-relating-to-school-risk-management-scheme.md)
@@ -303,6 +305,7 @@
 - [Section 100: Availability of annual report](sections/0100-availability-of-annual-report.md)
 - [Section 101: Elections of trustees](sections/0101-elections-of-trustees.md)
 - [Section 101A: Staggered elections for parent representatives](sections/0101a-staggered-elections-for-parent-representatives.md)
+- [Section 101AB: Election not to be held when school under notice of closure](sections/0101ab-election-not-to-be-held-when-school-under-notice-of-closure.md)
 - [Section 101B: Consultation requirements for staggered elections of parent representatives](sections/0101b-consultation-requirements-for-staggered-elections-of-parent-representa.md)
 - [Section 102: Term of office](sections/0102-term-of-office.md)
 - [Section 103: Certain persons ineligible to be trustees](sections/0103-certain-persons-ineligible-to-be-trustees.md)
@@ -317,8 +320,10 @@
 - [Section 109: Commissioners](sections/0109-commissioners.md) *(repealed)*
 - [Section 109A: Provisions relating to board with staggered election cycle where commissioner appointed](sections/0109a-provisions-relating-to-board-with-staggered-election-cycle-where-commi.md)
 - [Section 110: Boards may combine](sections/0110-boards-may-combine.md)
+- [Section 110A: Minister may combine boards at establishment](sections/0110a-minister-may-combine-boards-at-establishment.md)
 - [Section 111: Restrictions on combining](sections/0111-restrictions-on-combining.md)
 - [Section 112: Minister may split combined board](sections/0112-minister-may-split-combined-board.md)
+- [Section 112A: Splitting boards that were combined at establishment](sections/0112a-splitting-boards-that-were-combined-at-establishment.md)
 - [Section 113: Property held in trust](sections/0113-property-held-in-trust.md)
 - [Section 114: Allocation of employees after combined board split](sections/0114-allocation-of-employees-after-combined-board-split.md)
 - [Section 115: Transfer of assets of split combined board](sections/0115-transfer-of-assets-of-split-combined-board.md)
@@ -358,6 +363,7 @@
 - [Section 127: Expiry of teacher registration](sections/0127-expiry-of-teacher-registration.md)
 - [Section 127A: Voluntary deregistration](sections/0127a-voluntary-deregistration.md)
 - [Section 128: Teachers Council to keep register](sections/0128-teachers-council-to-keep-register.md)
+- [Section 128A: Matching of register information and information about payment of teacher salaries at payrolled schools](sections/0128a-matching-of-register-information-and-information-about-payment-of-teac.md)
 - [Section 129: Cancellation of registration as teacher and cancellation of limited authority to teach](sections/0129-cancellation-of-registration-as-teacher-and-cancellation-of-limited-au.md)
 - [Section 129A: Reclassification of teacher's registration](sections/0129a-reclassification-of-teacher-s-registration.md)
 - [Section 130: Practising certificates](sections/0130-practising-certificates.md)
@@ -434,7 +440,8 @@
 - [Section 139AR: Complaints of misconduct](sections/0139ar-complaints-of-misconduct.md)
 - [Section 139AS: Complaints and reports relating to teacher conduct](sections/0139as-complaints-and-reports-relating-to-teacher-conduct.md)
 - [Section 139AT: Powers of Complaints Assessment Committee](sections/0139at-powers-of-complaints-assessment-committee.md)
-- [Section 139AU: Interim suspension to enable investigation](sections/0139au-interim-suspension-to-enable-investigation.md)
+- [Section 139AU: Interim suspension until complaint of possible serious misconduct concluded](sections/0139au-interim-suspension-until-complaint-of-possible-serious-misconduct-conc.md)
+- [Section 139AUA: Duration of interim suspension](sections/0139aua-duration-of-interim-suspension.md)
 - [Section 139AV: Investigation by Complaints Assessment Committee of reports of convictions](sections/0139av-investigation-by-complaints-assessment-committee-of-reports-of-convict.md)
 - [Section 139AW: Powers of Disciplinary Tribunal](sections/0139aw-powers-of-disciplinary-tribunal.md)
 - [Section 139AX: Evidence at hearings](sections/0139ax-evidence-at-hearings.md)
@@ -856,7 +863,7 @@
 
 > Part 16A heading: repealed, on 8 July 2000, by section 25 of the Education Amendment Act 2000 (2000 No 21).
 
-> Heading: inserted, on 11 August 1998, by section 5 of the Education (Tertiary Students Association Voluntary Membership) Amendment Act 1998 (1998 No 90).
+> Heading: repealed, on 20 May 2010, pursuant to section 50 of the Education Amendment Act 2010 (2010 No 25).
 
 - [Section 229A: Institutions at which membership of students association is compulsory](sections/0229a-institutions-at-which-membership-of-students-association-is-compulsory.md)
 - [Section 229B: Initiating change relating to compulsory membership of students association](sections/0229b-initiating-change-relating-to-compulsory-membership-of-students-associ.md)
@@ -1005,7 +1012,7 @@
 - [Section 283: Charter of Service](sections/0283-charter-of-service.md) *(repealed)*
 - [Section 283A: Minister may require Board to negotiate document of accountability](sections/0283a-minister-may-require-board-to-negotiate-document-of-accountability.md) *(repealed)*
 - [Section 283B: Minister may prepare document where no agreement reached](sections/0283b-minister-may-prepare-document-where-no-agreement-reached.md) *(repealed)*
-- [Section 283C: Contents of documents](sections/0283c-contents-of-documents.md)
+- [Section 283C: Contents of statement of intent](sections/0283c-contents-of-statement-of-intent.md)
 - [Section 283D: Amendments to documents](sections/0283d-amendments-to-documents.md) *(repealed)*
 - [Section 283E: Revocation of documents](sections/0283e-revocation-of-documents.md) *(repealed)*
 - [Section 283F: Board to comply with document of accountability](sections/0283f-board-to-comply-with-document-of-accountability.md) *(repealed)*
@@ -1061,7 +1068,8 @@
 - [Section 305: Appeals](sections/0305-appeals.md)
 - [Section 306: Procedures to be prescribed](sections/0306-procedures-to-be-prescribed.md)
 - [Section 306A: Disclosure of enrolment information by secondary schools](sections/0306a-disclosure-of-enrolment-information-by-secondary-schools.md)
-- [Section 307: Recipients of allowances or student loans may be required to provide information](sections/0307-recipients-of-allowances-or-student-loans-may-be-required-to-provide-i.md)
+- [Section 307: Recipients of allowances or student loans, and other persons, may be required to provide information](sections/0307-recipients-of-allowances-or-student-loans-and-other-persons-may-be-req.md)
+- [Section 307AAA: Suspension or refusal for not providing information](sections/0307aaa-suspension-or-refusal-for-not-providing-information.md)
 - [Section 307AA: Offences concerning allowances and student loans](sections/0307aa-offences-concerning-allowances-and-student-loans.md)
 - [Section 307AB: Allowances identified by *Gazette* notice](sections/0307ab-allowances-identified-by-gazette-notice.md)
 - [Section 307AC: Bonded scholarships](sections/0307ac-bonded-scholarships.md)
@@ -1085,6 +1093,10 @@
 > Heading: inserted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
 
 > Heading: inserted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+
+> Heading: inserted, on 20 May 2010, by section 69 of the Education Amendment Act 2010 (2010 No 25).
+
+> Heading: inserted, on 20 May 2010, by section 69 of the Education Amendment Act 2010 (2010 No 25).
 
 > Heading: inserted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
 
@@ -1130,7 +1142,18 @@
 
 - [Section 319D: Police vetting of non-teaching and unregistered employees at licensed early childhood services](sections/0319d-police-vetting-of-non-teaching-and-unregistered-employees-at-licensed.md)
 - [Section 319E: Police vetting of contractors and their employees who work at licensed early childhood services](sections/0319e-police-vetting-of-contractors-and-their-employees-who-work-at-licensed.md)
-- [Section 319F: Internal procedures relating to Police vets](sections/0319f-internal-procedures-relating-to-police-vets.md)
+- [Section 319F: Police vet must be obtained before person has unsupervised access to children](sections/0319f-police-vet-must-be-obtained-before-person-has-unsupervised-access-to-c.md)
+- [Section 319FA: Procedures relating to Police vets under section 319D or 319E](sections/0319fa-procedures-relating-to-police-vets-under-section-319d-or-319e.md)
+
+*Police vetting of household members for home-based services*
+
+- [Section 319FB: Police vetting of adult members of household where licensed home-based education and care service provided](sections/0319fb-police-vetting-of-adult-members-of-household-where-licensed-home-based.md)
+- [Section 319FC: When Police vet under section 319FB must be obtained](sections/0319fc-when-police-vet-under-section-319fb-must-be-obtained.md)
+- [Section 319FD: Procedures relating to Police vets under section 319FB](sections/0319fd-procedures-relating-to-police-vets-under-section-319fb.md)
+
+*Service provider to obtain further Police vets under this Part every 3 years*
+
+- [Section 319FE: Further Police vets to be obtained every 3 years](sections/0319fe-further-police-vets-to-be-obtained-every-3-years.md)
 
 *Miscellaneous*
 

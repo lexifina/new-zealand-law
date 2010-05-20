@@ -4,7 +4,7 @@
 
   - **(a)** shall not be enrolled at a State school without the board's consent; and
 
-  - **(b)** shall not be enrolled in special education without the consent of the person or body administering the institution or service concerned; but
+  - **(b)** shall not be enrolled in special education without the consent of the person or body administering the institution or service concerned.
 
 - **(2)** Subject to section 4B and to subsections (3) and (4) of this section, once enrolled at a State school or in special education a foreign student has the same rights to remain enrolled, and to tuition, at the school as a domestic student.
 
@@ -37,4 +37,5 @@
 ## History
 
 - Section 4: substituted, on 1 January 1992, by section 3(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 4(1)(b): amended, on 20 May 2010, by section 5 of the Education Amendment Act 2010 (2010 No 25).
 - Section 4(5): amended, on 1 July 1993, pursuant to section 9(2) of the Foreign Affairs Amendment Act 1993 (1993 No 48).

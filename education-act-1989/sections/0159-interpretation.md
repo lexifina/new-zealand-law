@@ -106,8 +106,6 @@
 
   **nationally recognised award** means an award granted under section 263 in respect of any approved nationally recognised course of study or training
 
-  **New Zealand apprenticeship committee** means an apprenticeship committee established under section 27 of the Apprenticeship Act 1983
-
   **personal property** includes money
 
   **plan** means a plan in relation to which funding approval has been given
@@ -214,6 +212,7 @@
 - Section 159(1) *institution* paragraph (ba): inserted, on 1 January 2003, by section 7(4) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) *Minister*: substituted, on 1 January 1992, by section 2(5) of the Education Amendment Act No (4) 1991 (1991 No 136).
 - Section 159(1) *Ministry*: substituted, on 1 January 1992, by section 2(5) of the Education Amendment Act No (4) 1991 (1991 No 136).
+- Section 159(1) *New Zealand apprenticeship committee*: repealed, on 20 May 2010, by section 44 of the Education Amendment Act 2010 (2010 No 25).
 - Section 159(1) *plan*: inserted, on 1 January 2008, by section 6(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) *polytechnic council*: inserted, on 18 December 2009, by section 4 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) *profile*: repealed, on 1 January 2008, by section 6(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
