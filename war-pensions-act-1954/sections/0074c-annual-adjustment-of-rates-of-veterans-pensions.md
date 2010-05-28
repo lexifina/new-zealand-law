@@ -10,6 +10,12 @@
 
 - **(2)** Subject to subsection (3), the rates of veterans’ pensions specified in clauses 1 and 2(b) of Schedule 11 must be adjusted, by Order in Council, as at 1 April each year so that in each case the new rate (after the deduction of standard tax) is the rate at that date (after the deduction of standard tax and before the adjustment under this section is made) adjusted by any percentage movement upwards in the CPI between the CPI for the quarter that ended with 31 December one year before the immediately preceding 31 December and the CPI for the quarter that ended with the immediately preceding 31 December.
 
+- **(2A)** The adjustments (by any percentage movements upwards in the CPI) required under subsection (2) as at 1 April 2011, 1 April 2012, and 1 April 2013 must, despite subsections (1) and (2), be calculated,—
+
+  - **(a)** if, and insofar as, they relate to movements during quarters that end before 29 April 2010, using index numbers for those quarters of the consumers price index-all groups published by Statistics New Zealand; and
+
+  - **(b)** if, and insofar as, they relate to movements during quarters that end after 28 April 2010, using index numbers for those quarters of the consumers price index-all groups excluding cigarettes and other tobacco products published by Statistics New Zealand.
+
 - **(3)** Every Order in Council made under subsection (2) must adjust the annual rates of the veterans’ pensions so that the weekly amount (before any abatement under section 74D but after the deduction of standard tax) payable to—
 
   - **(a)** a couple who are married or in a civil union or in a de facto relationship and who are both qualified to receive a veteran’s pension is not less than 65% or more than 72.5% of the average ordinary time weekly earnings (males and females combined) as determined by the last Quarterly Employment Survey of wages published by Statistics New Zealand before 1 March in each year (after the deduction of standard tax and the earner levy payable on those earnings):
@@ -30,6 +36,7 @@
 
 - Section 74C: inserted, on 15 April 2003, by section 8 of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 74C(1) *standard tax*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 74C(2A): inserted (with effect on 20 May 2010), on 28 May 2010, by section 3 of the War Pensions Amendment Act 2010 (2010 No 31).
 - Section 74C(3)(a): amended, on 1 April 2007, by section 5 of the War Pensions Amendment Act 2005 (2005 No 24).
 - Section 74C(3)(a): amended, on 26 April 2005, by section 3 of the War Pensions Amendment Act 2005 (2005 No 24).
 - Section 74C(3)(b): amended, on 1 April 2007, by section 5 of the War Pensions Amendment Act 2005 (2005 No 24).
