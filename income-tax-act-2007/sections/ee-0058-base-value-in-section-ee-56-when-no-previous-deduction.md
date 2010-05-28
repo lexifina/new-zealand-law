@@ -26,4 +26,8 @@
 
 - **(2)** **Base value** is the item’s market value when the person starts to use it, or to have it available for use, for the purpose of deriving assessable income or carrying on a business for the purpose of deriving assessable income.
 
-*Defined in this Act: acquire, amount, assessable income, business, deduction, depreciation loss, income year, petroleum-related depreciable property*
+*Defined in this Act: acquire, amount, assessable income, building, business, deduction, depreciation loss, income year, petroleum-related depreciable property*
+
+## History
+
+- Section EE 58 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).

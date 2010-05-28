@@ -40,4 +40,8 @@
 
 - **(3)** Subsection (1)(a), (c), and (d) are overridden by section EE 32.
 
-*Defined in this Act: depreciable property, economic rate, estimated residual market value, excluded depreciable property, fixed life intangible property*
+*Defined in this Act: building, depreciable property, economic rate, estimated residual market value, excluded depreciable property, fixed life intangible property*
+
+## History
+
+- Section EE 26 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).

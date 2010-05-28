@@ -48,4 +48,8 @@
 
 - **(6)** The item’s adjusted tax value at the end of the income year is zero.
 
-*Defined in this Act: adjusted tax value, amount, assessable income, associated person, business, depreciable property, depreciation loss, dispose, geothermal energy proving period, income year, pool method*
+*Defined in this Act: adjusted tax value, amount, assessable income, associated person, building, business, depreciable property, depreciation loss, dispose, geothermal energy proving period, income year, pool method*
+
+## History
+
+- Section EE 39 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).

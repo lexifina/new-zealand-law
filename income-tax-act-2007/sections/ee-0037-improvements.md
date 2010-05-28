@@ -16,9 +16,19 @@
 
 - **(3)** For income years following the income year in which the person makes the improvement,—
 
-  - **(a)** a person who uses the diminishing value method or the straight-line method for the item that was improved may choose to apply subsection (4) or (5):
+  - **(a)** a person who uses the diminishing value method or the straight-line method for the item that was improved may choose to apply subsection (4) or (5), if paragraph (ab) does not apply:
+
+  - **(ab)** a person who uses the diminishing value method or the straight-line method for the item that was improved must use subsection (3B) if––
+
+    - **(i)** the person makes the improvement, or enters into a binding contract for the purchase or construction of the improvement, after 20 May 2010; and
+
+    - **(ii)** the item that was improved is a grandparented structure, or is not a building, is not a used import car, is not an international aircraft, or has not been used or held for use in New Zealand as an item of depreciable property before the date on which the person acquires it:
 
   - **(b)** a person who uses the pool method for the item that was improved must apply subsections (6) and (7).
+
+### Improvement compulsorily treated as separate item
+
+- **(3B)** For the purposes of subsection (3)(ab), a person must treat the improvement as a separate item of depreciable property.
 
 ### Improvement treated as separate item
 
@@ -50,4 +60,17 @@
 
   - **(b)** the improvement’s adjusted tax value at the end of the previous income year is included in **starting adjusted tax value** in section EE 21(5).
 
-*Defined in this Act: adjusted tax value, depreciable property, diminishing value method, improvement, income year, maximum pooling value, pool, pool method, straight-line method*
+*Defined in this Act: adjusted tax value, building, depreciable property, diminishing value method, grandparented structure, improvement, income year, international aircraft, maximum pooling value, New Zealand, pool, pool method, straight-line method*
+
+## History
+
+- Section EE 37(3)(a): substituted (with effect on 20 May 2010), on 28 May 2010, by section 79(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37(3)(a): substituted (with effect on 30 July 2009), on 28 May 2010, by section 79(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37(3)(ab): substituted (with effect on 20 May 2010), on 28 May 2010, by section 79(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37(3)(ab): inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37(3B) heading: inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37(3B): inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37 list of defined terms *grandparented structure*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37 list of defined terms *international aircraft*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37 list of defined terms *New Zealand*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

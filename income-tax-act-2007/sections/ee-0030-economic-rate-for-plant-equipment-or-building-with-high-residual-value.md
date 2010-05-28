@@ -54,8 +54,9 @@
 
   - **(c)** **estimated useful life** is defined in section EE 63.
 
-*Defined in this Act: Commissioner, depreciable property, diminishing value rate, economic rate, estimated residual market value, estimated useful life, excluded depreciable property, fixed life intangible property*
+*Defined in this Act: building, Commissioner, depreciable property, diminishing value rate, economic rate, estimated residual market value, estimated useful life, excluded depreciable property, fixed life intangible property*
 
 ## History
 
 - Section EE 30(1)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 118 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EE 30 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).

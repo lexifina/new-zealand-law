@@ -12,11 +12,13 @@ To the extent to which a person does not have a basic rate under clauses 2 to 8,
 
 > | Row | Range of dollar in taxable income | Tax rate |
 > | --- | --- | --- |
-> | 1 | $0 – $14,000 | 0.125 |
-> | 2 | $14,001 – $48,000 | 0.210 |
-> | 3 | $48,001 – $70,000 | 0.330 |
-> | 4 | $70,001 upwards | 0.380 |
+> | 1 | $0 – $14,000 | 0.1150 |
+> | 2 | $14,001 – $48,000 | 0.1925 |
+> | 3 | $48,001 – $70,000 | 0.3150 |
+> | 4 | $70,001 upwards | 0.3550 |
 > | How to use this table:Find the range in the second column for each dollar in the person's taxable income, and apply the relevant rate for the dollar in the third column. |  |  |
+
+> Schedule 1 Part A table 1: substituted (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 71(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 > Schedule 1 Part A table 1: substituted, on 1 April 2009, by section 10(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
@@ -66,11 +68,13 @@ The basic rate of income tax for a person on each dollar of the person’s sched
 
 | Row | Range of dollar in all-inclusive pay | Tax rate |
 | --- | --- | --- |
-| 1 | $0 – $12,250 | 0.1429 |
-| 2 | $12,251 – $39,110 | 0.2658 |
-| 3 | $39,111 – $53,850 | 0.4925 |
-| 4 | $53,851 upwards | 0.6129 |
+| 1 | $0 – $12,390 | 0.1299 |
+| 2 | $12,391 – $39,845 | 0.2384 |
+| 3 | $39,846 – $54,915 | 0.4599 |
+| 4 | $54,916 upwards | 0.5504 |
 | How to use this table:Find the range in the second column for each dollar in the person's all-inclusive pay under section RD 51, and apply the relevant rate for the dollar in the third column. |  |  |
+
+> Schedule 1 Part C table 1: substituted (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 72(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 > Schedule 1 Part C table 1: substituted, on 1 April 2009, by section 11(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 

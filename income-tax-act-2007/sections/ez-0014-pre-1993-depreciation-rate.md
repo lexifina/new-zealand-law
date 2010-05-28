@@ -50,4 +50,8 @@
 
 - **(9)** **Section 113A rate** is the rate of supplementary deduction under section 113A of the Income Tax Act 1976 for which the item was eligible for the 1992–93 tax year.
 
-*Defined in this Act: Commissioner, diminishing value rate, income year, return of income, standard balance date, straight-line rate, tax year*
+*Defined in this Act: building, Commissioner, diminishing value rate, income year, return of income, standard balance date, straight-line rate, tax year*
+
+## History
+
+- Section EZ 14 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).

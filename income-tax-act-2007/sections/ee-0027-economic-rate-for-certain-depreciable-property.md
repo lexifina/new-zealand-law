@@ -38,4 +38,8 @@
 
 - **(6)** In the formula, **estimated useful life** is the estimated useful life of the item expressed in years.
 
-*Defined in this Act: Commissioner, depreciable property, diminishing value rate, economic rate, estimated useful life, excluded depreciable property, fixed life intangible property*
+*Defined in this Act: building, Commissioner, depreciable property, diminishing value rate, economic rate, estimated useful life, excluded depreciable property, fixed life intangible property*
+
+## History
+
+- Section EE 27 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).

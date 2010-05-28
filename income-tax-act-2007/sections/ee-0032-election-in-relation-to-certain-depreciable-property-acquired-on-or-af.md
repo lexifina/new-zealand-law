@@ -16,4 +16,8 @@
 
 - **(3)** The person must make an election under subsection (2) in the person’s return of income for the 2005–06 tax year.
 
-*Defined in this Act: depreciable property, depreciation loss, economic depreciation rate, income year, return of income, tax year*
+*Defined in this Act: building, depreciable property, depreciation loss, economic depreciation rate, income year, return of income, tax year*
+
+## History
+
+- Section EE 32 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).

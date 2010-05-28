@@ -332,6 +332,7 @@
 - [Section CG 5: Recoveries or receipts by employers from superannuation schemes](sections/cg-0005-recoveries-or-receipts-by-employers-from-superannuation-schemes.md)
 - [Section CG 6: Receipts from insurance, indemnity, or compensation for trading stock](sections/cg-0006-receipts-from-insurance-indemnity-or-compensation-for-trading-stock.md)
 - [Section CG 7: Recoveries after deduction of payments under lease](sections/cg-0007-recoveries-after-deduction-of-payments-under-lease.md)
+- [Section CG 8: Capital contributions](sections/cg-0008-capital-contributions.md)
 
 #### Subpart CH: Adjustments
 
@@ -812,6 +813,8 @@
 
 > Heading: added, on 1 April 2009, by section 4 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 
+> Heading: added (with effect on 20 May 2010), on 28 May 2010 (applying for capital contributions derived after 20 May 2010), by section 76(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
 
 *Taxes*
 
@@ -943,6 +946,10 @@
 *Legal expenses*
 
 - [Section DB 62: Deduction for legal expenses](sections/db-0062-deduction-for-legal-expenses.md)
+
+*Capital contributions*
+
+- [Section DB 64: Capital contributions](sections/db-0064-capital-contributions.md)
 
 #### Subpart DC: Employee or contractor expenditure
 
@@ -3772,6 +3779,8 @@
 - [Section MF 4: Requirements for calculating instalment of tax credit](sections/mf-0004-requirements-for-calculating-instalment-of-tax-credit.md)
 - [Section MF 4B: Calculation of instalments: 1 April 2008 to 30 September 2008](sections/mf-0004b-calculation-of-instalments-1-april-2008-to-30-september-2008.md)
 - [Section MF 4C: Calculation of instalments: 1 October 2008 to 31 March 2009](sections/mf-0004c-calculation-of-instalments-1-october-2008-to-31-march-2009.md)
+- [Section MF 4D: Calculation of instalments: 1 April 2010 to 30 September 2010](sections/mf-0004d-calculation-of-instalments-1-april-2010-to-30-september-2010.md)
+- [Section MF 4E: Calculation of instalments: 1 October 2010 to 31 March 2011](sections/mf-0004e-calculation-of-instalments-1-october-2010-to-31-march-2011.md)
 - [Section MF 5: Recovery of overpaid tax credit](sections/mf-0005-recovery-of-overpaid-tax-credit.md)
 - [Section MF 6: Overpayment or underpayment of tax credit](sections/mf-0006-overpayment-or-underpayment-of-tax-credit.md)
 - [Section MF 7: Orders in Council](sections/mf-0007-orders-in-council.md)

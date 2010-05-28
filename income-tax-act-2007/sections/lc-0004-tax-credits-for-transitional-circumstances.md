@@ -22,7 +22,7 @@
 
   - **(a)** **person’s net income** is—
 
-    - **(i)** $728, if the net income of the person for the tax year is less than $6,241; or
+    - **(i)** $669.76, if the net income of the person for the tax year is less than $6,241; or
 
     - **(ii)** an amount calculated using the formula in subsection (4), if the net income of the person for the tax year is $6,241 or more:
 
@@ -32,7 +32,7 @@
 
 - **(4)** The formula referred to in subsection (3)(a)(ii) is—
 
-> $728 − ((person’s net income − $6,240) × 0.20).
+> $669.76 − ((person’s net income − $6,240) × 0.184).
 
 ### Definition of item in formula
 
@@ -42,4 +42,7 @@
 
 ## History
 
+- Section LC 4(3)(a)(i): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 60(1)(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section LC 4(4) formula: amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 60(1)(b)(i) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section LC 4(4) formula: amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 60(1)(b)(ii) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section LC 4(4) formula: amended (with effect on 1 April 2008), on 6 October 2009, by section 317(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

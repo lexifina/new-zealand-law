@@ -28,4 +28,8 @@
 
 - **(6)** A person has the amount of depreciation loss calculated under section EE 50(9) for a disposal or event to which the subsection applies.
 
-*Defined in this Act: adjusted tax value, amount, business, depreciable property, depreciation loss, dispose, income year, petroleum-related depreciable property*
+*Defined in this Act: building, adjusted tax value, amount, business, depreciable property, depreciation loss, dispose, income year, petroleum-related depreciable property*
+
+## History
+
+- Section EE 11 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).

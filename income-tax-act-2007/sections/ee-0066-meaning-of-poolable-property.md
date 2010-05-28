@@ -26,4 +26,8 @@
 
   - **(b)** to the extent to which it is not wholly used or available for use by the person in deriving assessable income or carrying on a business for the purpose of deriving assessable income, is used in a way that is subject to fringe benefit tax.
 
-*Defined in this Act: acquire, adjusted tax value, assessable income, business, Commissioner, depreciable property, fringe benefit tax, income year, maximum pooling value, own, poolable property*
+*Defined in this Act: acquire, adjusted tax value, assessable income, building, business, Commissioner, depreciable property, fringe benefit tax, income year, maximum pooling value, own, poolable property*
+
+## History
+
+- Section EE 66 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).

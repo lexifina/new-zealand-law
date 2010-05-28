@@ -4,15 +4,17 @@
 
 - **(1)** The Governor-General may, by Order in Council,—
 
-  - **(a)** increase the amounts appearing as items in the formulas for family tax credit listed in section MD 3(3) (Calculation of family tax credit) and the amount of the threshold set out in MD 13(3) (Calculation of family credit abatement) by amounts that—
+  - **(a)** increase the amounts appearing as items in the formulas for family tax credit listed in section MD 3(3) (Calculation of family tax credit) by amounts that—
 
-    - **(i)** correspond to the movement in the quarterly all groups index number of the New Zealand Consumers Price Index:
+    - **(i)** correspond to the movement in the New Zealand Consumers Price Index:
 
     - **(ii)** are rounded up to the nearest whole dollar, without affecting the calculation of later increases made under this paragraph:
 
   - **(b)** increase the amounts appearing as items in the formula for the in-work tax credit set out in section MD 10(3) (Calculation of in-work tax credit):
 
   - **(c)** increase the amount appearing as an item in the formula for the parental tax credit set out in section MD 12(3) (Calculation of parental tax credit):
+
+  - **(cb)** increase the amounts appearing as the amount of the threshold set out in section MD 13(3):
 
   - **(d)** increase the amount appearing as an item in the formula for the minimum family tax credit in section ME 1(3) (minimum family tax credit):
 
@@ -22,9 +24,25 @@
 
 - **(2)** An Order in Council under subsection (1)(a),—
 
-  - **(a)** in the case of the first Order in Council made under subsection (1)(a), must be made when the total percentage increase in the movements in the quarterly all groups index number of the New Zealand Consumers Price Index measured from that applying on 1 October 2008 is 5% or more:
+  - **(a)** in the case of the first Order in Council made under subsection (1)(a), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on 1 October 2008 is 5% or more:
 
-  - **(b)** in the case of a subsequent Order in Council under subsection (1)(a), must be made when the total percentage increase in the movements in the quarterly all groups index number of the New Zealand Consumers Price Index measured from that applying on the date when the requirement to make the immediately preceding adjustment arose is 5% or more.
+  - **(b)** in the case of a subsequent Order in Council under subsection (1)(a), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on the date when the requirement to make the immediately preceding adjustment arose is 5% or more.
+
+### How movement in CPI determined
+
+- **(2B)** For the purposes of subsections (1)(a)(i) and (2)(a) and (b), a movement in the New Zealand Consumers Price Index over a period is determined by comparing the following numbers:
+
+  - **(a)** the number that, when the period started, was the most recent quarterly index number of—
+
+    - **(i)** the New Zealand Consumers Price Index all groups, if the period starts before 29 April 2010; and
+
+    - **(ii)** the New Zealand Consumers Price Index all groups excluding cigarettes and other tobacco products, if the period starts after 28 April 2010:
+
+  - **(b)** the number that, when the period ended, was the most recent quarterly index number of—
+
+    - **(i)** the New Zealand Consumers Price Index all groups, if the period ends before 29 April 2010; and
+
+    - **(ii)** the New Zealand Consumers Price Index all groups excluding cigarettes and other tobacco products, if the period ends after 28 April 2010.
 
 ### Timing of Order in Council
 
@@ -46,10 +64,17 @@
 
 ## History
 
+- Section MF 7(1)(a): amended (with effect on 20 May 2010), on 28 May 2010, by section 94(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)(a): amended, on 1 April 2008, by section 489(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 7(1)(a)(i): amended (with effect on 29 April 2010), on 28 May 2010 (applying for Working for Families entitlements for the 2011–12, 2012–13, and 2013–14 tax years), by section 94(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)(b): amended, on 1 April 2008, by section 489(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 7(1)(cb): inserted (with effect on 20 May 2010), on 28 May 2010, by section 94(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)(d): amended, on 1 April 2008, by section 489(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 7(2)(a): amended (with effect on 29 April 2010), on 28 May 2010 (applying for Working for Families entitlements for the 2011–12, 2012–13, and 2013–14 tax years), by section 94(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(2)(a): amended (with effect from 1 April 2008), on 29 May 2008, by section 35 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section MF 7(2)(b): amended (with effect on 29 April 2010), on 28 May 2010 (applying for Working for Families entitlements for the 2011–12, 2012–13, and 2013–14 tax years), by section 94(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section MF 7(2B) heading: inserted (with effect on 29 April 2010), on 28 May 2010 (applying for Working for Families entitlements for the 2011–12, 2012–13, and 2013–14 tax years), by section 94(5) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section MF 7(2B): inserted (with effect on 29 April 2010), on 28 May 2010 (applying for Working for Families entitlements for the 2011–12, 2012–13, and 2013–14 tax years), by section 94(5) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(4) heading: amended, on 1 April 2008, by section 489(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(4): amended, on 1 April 2008, by section 489(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7 list of defined terms *family support*: repealed, on 1 April 2008, by section 489(6)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

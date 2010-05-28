@@ -12,4 +12,8 @@
 
   - **(b)** the pre-1993 depreciation rate described in section EZ 14, if the person chooses it under that section.
 
-*Defined in this Act: annual rate, depreciable property, economic rate, excluded depreciable property, fixed life intangible property, income year*
+*Defined in this Act: annual rate, building, depreciable property, economic rate, excluded depreciable property, fixed life intangible property, income year*
+
+## History
+
+- Section EZ 13 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).

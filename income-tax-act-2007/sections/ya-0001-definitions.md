@@ -453,6 +453,8 @@ Australian wine producer rebate) for the purposes of that section
 
 **broodmare** means a broodmare that is bloodstock
 
+**building**, in subparts EE and EZ, does not include a grandparented structure
+
 **building society** is defined in section 2 of the Building Societies Act 1965
 
 **business**—
@@ -489,7 +491,19 @@ Australian wine producer rebate) for the purposes of that section
 
 **cancellation**, for a company and for a share, means the acquisition, redemption, or other cancellation of the whole share by the company, including on the liquidation of a company, and when a stapled debt security ceases to be a share
 
-**capital contribution** is defined in section HG 11(12) (Limitation on deductions by partners in limited partnerships) for the purposes of that section
+**capital contribution** —
+
+- **(a)** in sections CG 8, DB 64, and EE 48 (which relate to capital contributions), means an amount that––
+
+  - **(i)** is paid by a person (the *payer*) to a person (the *recipient*) under an agreement between them that is not a contract of insurance; and
+
+  - **(ii)** is paid by the payer other than in their capacity of settlor, partner, or shareholder of the recipient; and
+
+  - **(iii)** is not income of the recipient, ignoring section CG 8; and
+
+  - **(iv)** is paid, under the express terms and conditions of the agreement, as a contribution for depreciable property owned or to be acquired by the recipient:
+
+- **(b)** is defined in section HG 11(12) (Limitation on deductions by partners in limited partnerships) for the purposes of that section
 
 **capital limitation** is defined in section DA 2(1) (General limitations)
 
@@ -2230,6 +2244,20 @@ Australian wine producer rebate) for the purposes of that section
   - **(i)** zero, because no deductions are allocated to the previous income year; or
 
   - **(ii)** less than 50% of the company’s total deductions allocated to the previous income year, calculated as if the company were not part of the group and determined under section FM 3 (Liability of consolidated groups and group companies)
+
+**grandparented structure** means, for a person, any item on the following list, if the person acquired the item, or entered into a binding contract for the purchase or construction of the item, on or before 30 July 2009:
+
+- **(a)** barns, including barns (drying):
+
+- **(b)** carparks (buildings):
+
+- **(c)** chemical works:
+
+- **(d)** fertiliser works:
+
+- **(e)** powder drying buildings:
+
+- **(f)** site huts
 
 **grant-related suspensory loan** means a loan—
 
@@ -5860,8 +5888,10 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *boutique investor class*: inserted, on 1 April 2010, by section 557(21) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *branch equivalent income*: amended (with effect on 30 June 2009), on 6 October 2009, by section 557(22) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *branch equivalent loss*: amended (with effect on 30 June 2009), on 6 October 2009, by section 557(23) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 96(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 *calculation period*: inserted, on 1 April 2010, by section 557(24) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *cancellation*: amended (with effect on 1 April 2008), on 6 October 2009, by section 557(25) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *capital contribution*: substituted (with effect on 20 May 2010), on 28 May 2010, by section 96(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 *capital contribution*: inserted, on 1 April 2008, by section 23(2) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *charitable or other public benefit gift*: amended, on 6 January 2010, by section 557(26) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *charitable organisation* paragraph (a): amended, on 1 April 2008, by section 550(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -5966,6 +5996,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *general partner*: inserted, on 1 April 2008, by section 23(7) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *gifting settlor*: inserted, on 1 April 2008, by section 550(21) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *government screen production payment*: inserted, on 6 October 2009, by section 557(86) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *grandparented structure*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 96(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 *grey list company*: substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(88) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *grey list dividend*: repealed (with effect on 30 June 2008), on 6 October 2009, by section 557(89) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *group of companies*: amended, on 1 April 2008, by section 550(22) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

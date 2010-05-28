@@ -6,7 +6,25 @@
 
   - **(a)** the amount by which the consideration is more than the item’s adjusted tax value on the date on which the disposal or the event occurs; and
 
-  - **(b)** the total of the amounts of depreciation loss for which the person has been allowed deductions for the item including, for an item to which section CZ 11 (Recovery of deductions for software acquired before 1 April 1993) applies, any deduction allowed for its acquisition.
+  - **(b)** the amount given by subsections (1B) and (1C).
+
+### Amount for subsection (1)(b)
+
+- **(1B)** The amount for the purposes of subsection (1)(b) is given by the following formula:
+
+|  | item depreciation loss + CZ 11 item amount + DB 64 item amount. |  |
+| --- | --- | --- |
+|  |  |  |
+
+### Definition of items in formula
+
+- **(1C)** In the formula in subsection (1B),—
+
+  - **(a)** **item depreciation loss** is the total of the amounts of depreciation loss for which the person has been allowed deductions for the item:
+
+  - **(b)** **CZ 11 item amount** is the amount of any deduction allowed for the acquisition of the item, for the person, if the item is one to which section CZ 11 (Recovery of deductions for software acquired before 1 April 1993) applies:
+
+  - **(c)** **DB 64 item amount** is the amount of the capital contribution for the item, for the person, if the item is one to which section DB 64 (Capital contributions) applies.
 
 ### Amount of depreciation loss
 
@@ -28,4 +46,14 @@
 
   - **(c)** the damage is caused other than as a result of the action or failure to act of the person, an agent of the person, or an associated person.
 
-*Defined in this Act: acquire, adjusted tax value, amount, consideration, deduction, depreciation loss, depreciation recovery income, dispose, income, income year*
+*Defined in this Act: acquire, adjusted tax value, amount, building, capital contribution, consideration, deduction, depreciation loss, depreciation recovery income, dispose, income, income year*
+
+## History
+
+- Section EE 48(1)(b): substituted (with effect on 20 May 2010), on 28 May 2010, by section 80(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 48(1B) heading: inserted (with effect on 20 May 2010), on 28 May 2010, by section 80(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 48(1B): inserted (with effect on 20 May 2010), on 28 May 2010, by section 80(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 48(1C) heading: inserted (with effect on 20 May 2010), on 28 May 2010, by section 80(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 48(1C): inserted (with effect on 20 May 2010), on 28 May 2010, by section 80(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 48 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 48 list of defined terms *capital contribution*: inserted (with effect on 20 May 2010), on 28 May 2010, by section 80(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

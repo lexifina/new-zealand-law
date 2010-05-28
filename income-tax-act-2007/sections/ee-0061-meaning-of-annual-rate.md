@@ -7,7 +7,7 @@
 
 ### 1995–96 income year or later
 
-- **(2)** The rate is the rate set by section EE 31(2)(a) or (b) if both the following apply to the item:
+- **(2)** The rate is the rate set by section EE 31(2)(a) or (b), or by section EE 31(3)(a), as applicable, if both the following apply to the item:
 
   - **(a)** the person acquires it in their 1995–96 income year or a later income year; and
 
@@ -15,7 +15,7 @@
 
 ### 1995–96 income year or later: international aircraft
 
-- **(3)** The rate is the rate set by section EE 31(2)(c) if the item is an international aircraft that the person acquires in their 1995–96 income year or a later income year.
+- **(3)** The rate is the rate set by section EE 31(2)(c), or by section EE 31(3)(b), as applicable, if the item is an international aircraft that the person acquires in their 1995–96 income year or a later income year.
 
 ### Fixed life intangible property
 
@@ -47,9 +47,12 @@
 
 - **(8)** Section FA 11B(7) (Adjustments for certain operating leases) overrides this section.
 
-*Defined in this Act: acquire, annual rate, depreciable property, excluded depreciable property, fixed life intangible property, income year, international aircraft, own*
+*Defined in this Act: acquire, annual rate, building, depreciable property, excluded depreciable property, fixed life intangible property, income year, international aircraft, own*
 
 ## History
 
+- Section EE 61(2): amended (with effect on 20 May 2010), on 28 May 2010, by section 81(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 61(3): amended (with effect on 20 May 2010), on 28 May 2010, by section 81(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 61(8) heading: inserted, on 1 April 2008, by section 358 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EE 61(8): inserted, on 1 April 2008, by section 358 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EE 61 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).

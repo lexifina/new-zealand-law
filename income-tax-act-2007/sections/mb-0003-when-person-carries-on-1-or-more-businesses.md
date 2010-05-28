@@ -2,26 +2,22 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of determining the amount that represents the family scheme income of a person for an income year if—
+- **(1)** This section applies when a person carries on 1 or more businesses in the income year (each separate business, a single *family scheme activity*).
 
-  - **(a)** the person carries on 1 or more businesses in the income year; and
+### Ignore income and deductions for net loss activity
 
-  - **(b)** the person derives an amount of income that would be their net income or net loss for the income year if the carrying on of the business or businesses were their only source of assessable income.
+- **(2)** The income and deductions for a person's family scheme activity for an income year are ignored when calculating the person's family scheme income for the year if, treating the person as having only the income and deductions of that activity, the person would have a net loss for that year.
 
-### Calculation for each business
+### Modification of what counts as 1 family scheme activity
 
-- **(2)** The amount that would be the net income or the net loss of the person for the income year must be calculated for each business.
+- **(3)** For the purposes of applying subsection (2), and despite subsection (1), 2 or more family scheme activities may be treated as a single business activity, if the Commissioner considers that the 2 or more activities are of the kind that are normally carried on in association with each other.
 
-### Net loss
+### Apportionment of deductions between family scheme activities
 
-- **(3)** If a calculation referred to in subsection (2) is a net loss, the amount is treated as zero.
+- **(4)** For the purposes of applying subsection (2) as modified by subsection (3), deductions that relate to an asset used in carrying on 2 or more family scheme activities must be appropriately apportioned between the activities on the basis of the use of that asset in those 2 or more activities.
 
-### Depreciation of asset used in more than 1 business
+*Defined in this Act: business, deduction, family scheme income, income, income year, net loss*
 
-- **(4)** If, in the income year, an asset of the person is used in more than 1 business carried on by the person, the person must allocate expenditure or amounts of depreciation loss appropriately in relation to the use of the asset.
+## History
 
-### Businesses may be treated as single business
-
-- **(5)** The Commissioner may treat 2 or more businesses carried on by the person in the income year as a single business if the Commissioner considers that the businesses are of the kind that are normally carried on in association with each other.
-
-*Defined in this Act: amount, assessable income, business, Commissioner, depreciation loss, family scheme income, income, income year, net income, net loss*
+- Section MB 3: substituted (with effect on 1 April 2008), on 28 May 2010 (applying for the 2008–09 and later income years), by section 92(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
