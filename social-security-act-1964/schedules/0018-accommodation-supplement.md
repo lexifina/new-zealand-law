@@ -242,7 +242,7 @@ Woodend urban area
 
 > Auckland: this definition was repealed, as from 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
 
-**Base rate** means—
+**base rate** means, subject to clause 4A,—
 
 - **(a)** In relation to a single beneficiary under the age of 25 years, the maximum weekly rate of benefit he or she would have been entitled to receive, before any abatement or deduction, if he or she had attained the age of 25 years:
 
@@ -273,6 +273,8 @@ Woodend urban area
 **Wellington**
 
 > Wellington: this definition was repealed, as from 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+
+> Schedule 18 Part 1 clause 1 *base rate*: amended (with effect on 20 May 2010), on 28 May 2010, by section 3(1) of the Social Security Amendment Act 2010 (2010 No 30).
 
 > base rate: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting subpart KD of the Income Tax Act 2004 for Part KD of the Income Tax Act 1994 in both places they appear.
 
@@ -366,15 +368,21 @@ In assessing the income of a person in receipt of a widow's benefit or a domesti
 
 Every accommodation supplement assessed under this Schedule shall be rounded up to the complete dollar.
 
-### 2: Rates of accommodation supplement
+## 4A
 
-| 1. | To a person who has 1 or more dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 2 or more dependent children, whose accommodation costs are rent or payments for board and lodgings | 70 percent of the amount by which an applicant's weekly accommodation costs exceeds 25 percent of the base rate, but not more than-a$225 a week, if the applicant resides in Area 1:b$165 a week, if the applicant resides in Area 2:c$120 a week, if the applicant resides in Area 3:d$75 a week, if the applicant resides in Area 4. |
+In determining the base rate in relation to a person in respect of any period that is wholly or partly within the period commencing on 1 October 2010 and ending on the close of 31 March 2011, the chief executive must, under paragraph (b) or (d) or (e)(ii) or (g)(ii) of the definition of base rate in clause 1, use the applicable annual rate, or as the case requires, the maximum annual rate of family tax credit in force immediately before 1 October 2010 as if sections 61 to 63 of the Taxation (Budget Measures) Act 2010 had not been enacted.
+
+> Schedule 18 Part 1 clause 4A: added (with effect on 20 May 2010), on 28 May 2010, by section 3(2) of the Social Security Amendment Act 2010 (2010 No 30).
+
+### Part 2: Rates of accommodation supplement
+
+| 1. | To a person who has 1 or more dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 2 or more dependent children, whose accommodation costs are rent or payments for board and lodgings | 70 percent of the amount by which an applicant's weekly accommodation costs exceeds 25 percent of the base rate, but not more than- a$225 a week, if the applicant resides in Area 1: b $165 a week, if the applicant resides in Area 2: c $120 a week, if the applicant resides in Area 3:d $75 a week, if the applicant resides in Area 4. |
 | --- | --- | --- |
-| 2. | To a person who has no dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 1 dependent child, whose accommodation costs are rent or payments for board and lodgings | 70 percent of the amount by which an applicant's weekly accommodation costs exceeds 25 percent of the base rate, but not more than—a$160 a week, if the applicant resides in Area 1:b$125 a week, if the applicant resides in Area 2:c$75 a week, if the applicant resides in Area 3:d$55 a week, if the applicant resides in Area 4. |
-| 3. | To any other person whose accommodation costs are rent or payments for board and lodgings | 70 percent of the amount by which an applicant's weekly accommodation costs exceeds 25 percent of the base rate, but not more than—a$145 a week, if the applicant resides in Area 1:b$100 a week, if the applicant resides in Area 2:c$65 a week, if the applicant resides in Area 3:d$45 a week, if the applicant resides in Area 4. |
-| 4. | To a person who has 1 or more dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 2 or more dependent children, whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70 percent of the amount by which an applicant's weekly accommodation costs exceeds 30 percent of the base rate, but not more than—a$225 a week, if the applicant resides in Area 1:b$165 a week, if the applicant resides in Area 2:c$120 a week, if the applicant resides in Area 3:d$75 a week, if the applicant resides in Area 4. |
-| 5. | To a person who has no dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 1 dependent child, whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70 percent of the amount by which an applicant's weekly accommodation costs exceeds 30 percent of the base rate, but not more than-a$160 a week, if the applicant resides in Area 1:b$125 a week, if the applicant resides in Area 2:c$75 a week, if the applicant resides in Area 3:d$55 a week, if the applicant resides in Area 4. |
-| 6. | To any other person whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70 percent of the amount by which an applicant's weekly accommodation costs exceeds 30 percent of the base rate, but not more than—a$145 a week, if the applicant resides in Area 1:b$100 a week, if the applicant resides in Area 2:c$65 a week, if the applicant resides in Area 3:d$45 a week, if the applicant resides in Area 4. |
+| 2. | To a person who has no dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 1 dependent child, whose accommodation costs are rent or payments for board and lodgings | 70 percent of the amount by which an applicant's weekly accommodation costs exceeds 25 percent of the base rate, but not more than— a$160 a week, if the applicant resides in Area 1: b $125 a week, if the applicant resides in Area 2: c $75 a week, if the applicant resides in Area 3:d $55 a week, if the applicant resides in Area 4. |
+| 3. | To any other person whose accommodation costs are rent or payments for board and lodgings | 70 percent of the amount by which an applicant's weekly accommodation costs exceeds 25 percent of the base rate, but not more than— a$145 a week, if the applicant resides in Area 1: b $100 a week, if the applicant resides in Area 2: c $65 a week, if the applicant resides in Area 3:d $45 a week, if the applicant resides in Area 4. |
+| 4. | To a person who has 1 or more dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 2 or more dependent children, whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70 percent of the amount by which an applicant's weekly accommodation costs exceeds 30 percent of the base rate, but not more than— a$225 a week, if the applicant resides in Area 1: b $165 a week, if the applicant resides in Area 2: c $120 a week, if the applicant resides in Area 3:d $75 a week, if the applicant resides in Area 4. |
+| 5. | To a person who has no dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 1 dependent child, whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70 percent of the amount by which an applicant's weekly accommodation costs exceeds 30 percent of the base rate, but not more than- a$160 a week, if the applicant resides in Area 1: b $125 a week, if the applicant resides in Area 2: c $75 a week, if the applicant resides in Area 3:d $55 a week, if the applicant resides in Area 4. |
+| 6. | To any other person whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70 percent of the amount by which an applicant's weekly accommodation costs exceeds 30 percent of the base rate, but not more than— a$145 a week, if the applicant resides in Area 1: b $100 a week, if the applicant resides in Area 2: c $65 a week, if the applicant resides in Area 3:d $45 a week, if the applicant resides in Area 4. |
 
 > Part 2 of this Schedule was amended, as from 1 July 1995, by regulation 2 Social Security (Rates of Accommodation Supplement) Order 1995 (SR 1995/116) by substituting $115, $85, $70, $85, $65, $70, $60, $45, $115, $85, $70, $85, $65, $70, $60, and $45 for $100, $65, $55, $75, $60, $60, $50, $42, $100, $65, $55, $75, $60, $60, $50, and $42 respectively.
 
@@ -460,7 +468,7 @@ Every accommodation supplement assessed under this Schedule shall be rounded up 
 
 > Clause 6(d) was inserted, as from 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
 
-### 3: Average regional rental
+### Part 3: Average regional rental
 
 > Part 3 was amended, as from 1 April 1994, by regulation 4 Social Security (Rates of Benefits and Allowances) Order 1994 (SR 1994/38).
 
@@ -478,7 +486,7 @@ Every accommodation supplement assessed under this Schedule shall be rounded up 
 
 > Part 3 of Schedule 18 was repealed, as from 17 November 2000, by section 7(2) Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22). *See* clause 2 Housing Restructuring (Income-Related Rents) Amendment Act Commencement Order 2000 (SR 2000/189).
 
-### 4: Maximum additional amount payable to a beneficiary resident in an institution or home
+### Part4: Maximum additional amount payable to a beneficiary resident in an institution or home
 
 > Part 4 was repealed, as from 1 July 1995, by section 28(1) Social Security Amendment Act (No 4).
 
