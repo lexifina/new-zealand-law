@@ -7,6 +7,7 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Rates of contribution to Fund](sections/0002-rates-of-contribution-to-fund.md)
 - [Section 3: Adjustable retiring allowances, annual allowances, and annuities](sections/0003-adjustable-retiring-allowances-annual-allowances-and-annuities.md)
+- [Section 3A: Additional payments for period 1 October 2010 to 27 April 2011](sections/0003a-additional-payments-for-period-1-october-2010-to-27-april-2011.md)
 - [Section 4: Provision for annual adjustment](sections/0004-provision-for-annual-adjustment.md)
 - [Section 5: Percentage of annual adjustment](sections/0005-percentage-of-annual-adjustment.md)
 - [Section 6: Amount of annual adjustment](sections/0006-amount-of-annual-adjustment.md)
