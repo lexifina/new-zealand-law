@@ -116,6 +116,12 @@
 
   - **(lb)** communicating, to a person who is named under section RP 18 of the Income Tax Act 2007 by an intermediary as being connected with a deposit to a tax pooling account, the details of the deposit that are connected with the person in the Commissioner's records:
 
+  - **(lc)** communicating to a taxpayer whose return of income is being or has been prepared by another person as an agent of the taxpayer—
+
+    - **(i)** whether the person is listed as a tax agent:
+
+    - **(ii)** any decision of the Commissioner removing the person from the list of tax agents or refusing to list the person as a tax agent:
+
   - **(m)** publishing a product ruling issued under Part 5A.
 
   - **(mb)** publishing a list of organisations that are approved organisations:
@@ -189,6 +195,7 @@
 - Section 81(4)(lb): inserted, on 26 March 2003, by section 106 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 81(4)(lb): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 81(4)(lb): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 81(4)(lc): inserted, on 19 December 2007, by section 220(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 81(4)(m): inserted, on 10 April 1995, by section 9(2) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 81(4)(mb): inserted, on 1 October 2006, by section 230(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 81(4)(mc): inserted, on 1 April 2007, by section 189 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

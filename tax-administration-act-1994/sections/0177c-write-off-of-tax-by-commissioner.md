@@ -16,6 +16,12 @@
 
   - **(b)** is tax payable under section MF 5(2) or MF 6(2) of the Income Tax Act 2007, or is otherwise the result of WFF tax credit overpayment or overcrediting.
 
+- **(1D)** The Commissioner must write off an amount, not exceeding $30, of outstanding tax to the extent to which the amount––
+
+  - **(a)** is outstanding from the 2010–11 tax year; and
+
+  - **(b)** is tax payable under section MF 5(2) or MF 6(2) of the Income Tax Act 2007, or is otherwise the result of WFF tax credit overpayment or overcrediting.
+
 - **(2)** The Commissioner must write off outstanding tax that cannot be recovered in the following situations:
 
   - **(a)** bankruptcy:
@@ -55,6 +61,7 @@
 - Section 177C: inserted, by section 92(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application to tax that is outstanding on and after 1 December 2002.
 - Section 177C(1B): inserted (with effect from 1 April 2008), on 15 December 2008, by section 40 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 177C(1C): inserted (with effect from 1 April 2008), on 15 December 2008, by section 40 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 177C(1D): inserted (with effect on 1 April 2010), on 28 May 2010, by section 100 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 177C(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 177C(5B): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 177C(5C): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
