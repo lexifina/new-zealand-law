@@ -1,0 +1,3 @@
+# Section 13: Consequential amendments to other Acts
+
+The Acts specified in the Schedule are amended in the manner set out in that schedule.
