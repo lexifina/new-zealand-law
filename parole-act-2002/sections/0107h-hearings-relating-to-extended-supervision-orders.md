@@ -4,7 +4,7 @@
 
   - **(a)** an application for an extended supervision order:
 
-  - **(b)** an application for cancellation of an extended super-vision order:
+  - **(b)** an application for cancellation of an extended supervision order:
 
   - **(c)** an application for extension of an extended supervision order:
 
