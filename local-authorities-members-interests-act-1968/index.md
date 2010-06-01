@@ -11,7 +11,7 @@
 - [Section 5: Penalty for acting unlawfully](sections/0005-penalty-for-acting-unlawfully.md)
 - [Section 6: Member of local authority or committee not to discuss or vote on question in which he has pecuniary interest](sections/0006-member-of-local-authority-or-committee-not-to-discuss-or-vote-on-quest.md)
 - [Section 7: Penalty for discussing or voting when pecuniarily interested](sections/0007-penalty-for-discussing-or-voting-when-pecuniarily-interested.md)
-- [Section 8: Audit Office to institute proceedings](sections/0008-audit-office-to-institute-proceedings.md)
+- [Section 8: Auditor-General to institute proceedings](sections/0008-auditor-general-to-institute-proceedings.md)
 - [Section 9: Repeals, revocations, and amendment](sections/0009-repeals-revocations-and-amendment.md)
 
 ### Schedules

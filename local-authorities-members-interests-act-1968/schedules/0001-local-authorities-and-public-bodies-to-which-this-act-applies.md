@@ -1,478 +1,382 @@
 # Schedule 1: Local authorities and public bodies to which this Act applies
 
-*Made under Section 2(1)*
+*Made under s 2(1)*
 
 ### Part 1: Classes of local authorities or public bodies
 
-| Class of Local Authority or Public Body | Enactment Under Which Constituted |
-| --- | --- |
-| Administering bodies under the Reserves Act 1977 | 1977, No 66—The Reserves Act 1977. |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-| Catchment Boards | 1941, No 12—The Soil Conservation and Rivers Control Act 1941. |
-|  |  |
-| Cemetery trustees | 1964, No 75—The Burial and Cremation Act 1964. |
-|  |  |
-| Community Arts Councils | 1974, No 67—The Queen Elizabeth the Second Arts Council of New Zealand Act 1974. |
-| Community Board | 2002, No 84—The Local Government Act 2002. |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-| Domain Boards | 1953, No 69—The Reserves and Domains Act 1953. |
-| Drainage Boards | 1908, No 96—The Land Drainage Act 1908. |
-| Education Boards | 1964, No 135—The Education Act 1964. |
-|  |  |
-|  |  |
-| Governing bodies of community colleges | 1964, No 135—The Education Act 1964. |
-|  |  |
-| Governing bodies of teachers' colleges | 1964, No 135—The Education Act 1964. |
-| Governing bodies of technical institutes | 1964, No 135—The Education Act 1964. |
-| Harbour Boards | 1950, No 34—The Harbours Act 1950, and special Acts constituting individual Boards. |
-|  |  |
-| Industrial Training Boards | 1982, No 54—The Vocational Training Council Act 1982. |
-| Licensing Trusts | 1949, No 43—The Licensing Trusts Act 1949. |
-| Nassella Tussock Boards | 1978, No 15—The Noxious Plants Act 1978, Part 2. |
-|  |  |
-| Pest Destruction Boards | 1967, No 147—The Agricultural Pests Destruction Act 1967 |
-| Provincial Patriotic Councils | 1947, No 63—The Patriotic and Canteen Funds Act 1947. |
-|  |  |
-| Railway Boards | 1914, No 32—The Local Railways Act 1914. |
-| Regional Arts Councils | 1974, No 67—The Queen Elizabeth the Second Arts Council of New Zealand Act 1974. |
-| Regional councils | 2002, No 84—The Local Government Act 2002. |
-| Regional Employment and Access Councils | 1988, No 108—The Access Training Scheme Act 1988. |
-| Regional Planning Authorities | 1977, No 121—The Town and Country Planning Act 1977. |
-| Regional Water Boards | 1967, No 135—The Water and Soil Conservation Act 1967. |
-| River Boards | 1908, No 165—The River Boards Act 1908. |
-|  |  |
-| Secondary Schools Councils | 1964, No 135—The Education Act 1964. |
-|  |  |
-| Territorial authorities | 2002, No 84—The Local Government Act 2002. |
-| Town Councils | 1954, No 76—The Municipal Corporations Act 1954. |
-|  |  |
-|  |  |
-|  |  |
+|  |  |  |
+| --- | --- | --- |
+| *Class of local authority or public body* |  | *Enactment under which constituted* |
+|  |  |  |
+| Administering bodies under the Reserves Act 1977 |  | Reserves Act 1977 (1977 No 66) |
+|  |  |  |
+| Catchment Boards |  | Soil Conservation and Rivers Control Act 1941 (1941 No 12) |
+|  |  |  |
+| Cemetery trustees |  | Burial and Cremation Act 1964 (1964 No 75) |
+|  |  |  |
+| Community Arts Councils |  | Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19) |
+|  |  |  |
+| Community Boards |  | Local Government Act 2002 (2002 No 84) |
+|  |  |  |
+| Domain Boards |  | Reserves and Domains Act 1953 (1953 No 69) |
+|  |  |  |
+| Drainage Boards |  | Land Drainage Act 1908 (1908 No 96) |
+|  |  |  |
+| Education Boards |  | Education Act 1964 (1964 No 135) |
+|  |  |  |
+| Governing bodies of community colleges |  | Education Act 1964 (1964 No 135) |
+|  |  |  |
+| Governing bodies of teachers' colleges |  | Education Act 1964 (1964 No 135) |
+|  |  |  |
+| Governing bodies of technical institutes |  | Education Act 1964 (1964 No 135) |
+|  |  |  |
+| Harbour Boards |  | Harbours Act 1950 (1950 No 34), and special Acts constituting individual Boards |
+|  |  |  |
+| Industry Training Boards |  | Vocational Training Council Act 1982 (1982 No 54) |
+|  |  |  |
+| Licensing Trusts |  | Sale of Liquor Act 1989 (1989 No 63) |
+|  |  |  |
+| Nassella Tussock Boards |  | Noxious Plants Act 1978 (1978 No 15): Part 2 |
+|  |  |  |
+| Pest Destruction Boards |  | Agricultural Pests Destruction Act 1967 (1967 No 147) |
+|  |  |  |
+| Provincial Patriotic Councils |  | Patriotic and Canteen Funds Act 1947 (1947 No 63) |
+|  |  |  |
+| Railway Boards |  | Local Railways Act 1914 (1914 No 32) |
+|  |  |  |
+| Regional Arts Councils |  | The Queen Elizabeth the Second Arts Council of New Zealand Act 1974 (1974 No 67) |
+|  |  |  |
+| Regional councils |  | Local Government Act 2002 (2002 No 84) |
+|  |  |  |
+| Regional Employment and Access Councils |  | Access Training Scheme Act 1988 (1988 No 108) |
+|  |  |  |
+| Regional Planning Authorities |  | Town and Country Planning Act 1977 (1977 No 121) |
+|  |  |  |
+| Regional Water Boards |  | Water and Soil Conservation Act 1967 (1967 No 135) |
+|  |  |  |
+| River Boards |  | River Boards Act 1908 (1908 No 165) |
+|  |  |  |
+| Secondary Schools Councils |  | Education Act 1964 (1964 No 135) |
+|  |  |  |
+| Territorial authorities |  | Local Government Act 2002 (2002 No 84) |
+|  |  |  |
+| Town Councils |  | Local Government Act 1974 (1974 No 66) |
+|  |  |  |
 
-> PART 1:
+> Schedule 1 Part 1: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 
-> The reference to Administering bodies under the Reserves Act 1977 was substituted by section 124(2) of that Act for a reference to public reserves special Boards, Trusts, or Trust Boards under the Reserves and Domains Act 1953.
+> Schedule 1 Part 1: amended, on 25 October 2001, by section 17 of the Education Standards Act 2001 (2001 No 88).
 
-> The reference to Approved organisations under the Hydatids Act 1968 had been substituted for the repealed Hydatids Act 1959 and was repealed, as from 1 March 1983, by section 89(1) Dog Control and Hydatids Act 1982 (1982 No 42).
+> Schedule 1 Part 1: amended, on 7 October 1994, by section 96(1) of the Energy Companies Act 1992 (1992 No 56).
 
-> The reference to Area electricity authorities was inserted by Local Authorities (Members' Interests) Order 1971 (SR 1971/111/2(1)). This item is spent. *See* section 726(1) Local Government Act 1974 but as to the Rotorua Area Electricity Authority, see section 726(3) of that Act.
+> Schedule 1 Part 1: amended, on 1 July 1994, by section 34(3) of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
 
-> The reference to Area Electricity Authorities was omitted, as from 7 October 1994, by section 96(1) Energy Companies Act 1992 (1992 No 56).
+> Schedule 1 Part 1: amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 
-> The reference to Area Health Boards was inserted by section 98 Area Health Boards Act 1983.
+> Schedule 1 Part 1: amended, on 1 April 1990, pursuant to section 230(2) of the Sale of Liquor Act 1989 (1989 No 63).
 
-> The reference to Area Health Boards was repealed, as from 1 July 1993, by section 32 Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+> Schedule 1 Part 1: amended, on 18 May 1989, by section 24(2) of the School Trustees Act 1989 (1989 No 3).
 
-> The reference to Boards of trustees of schools was inserted, as from 18 May 1989, by section 24(2) School Trustees Act 1989 (1989 No 3).
+> Schedule 1 Part 1: amended, on 1 July 1988, by section 28 of the Access Training Scheme Act 1988 (1988 No 108).
 
-> The reference to Boards of Trustees of schools was repealed, as from 25 October 2001, by section 17 Education Standards Act 2001 (2001 No 88).
+> Schedule 1 Part 1: amended, on 1 April 1988, by section 43(5)(g) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
-> The reference to Boards of Trustees of separate institutions under Part 4 Hospitals Act 1957 was repealed, as from 17 July 1970, by section 14(5) Hospitals Amendment Act 1970 (1970 No 12).
+> Schedule 1 Part 1: amended, on 1 March 1983, by section 89(1) of the Dog Control and Hydatids Act 1982 (1982 No 42).
 
-> In the reference to Borough Councils, the Local Government Act 1974, has been substituted for the repealed Municipal Corporations Act 1954.
+> Schedule 1 Part 1: amended, on 16 November 1982, by section 49(2) of the Vocational Training Council Act 1982 (1982 No 54).
 
-> The reference to Borough Councils was repealed, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+> Schedule 1 Part 1: amended, on 5 November 1982, by section 4(2)(a) of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
 
-> The reference to Catchment Commissions was repealed, as from 16 December 1988, by section 43(5) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 212).
+> Schedule 1 Part 1: amended, on 5 November 1982, by section 4(2)(b) of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
 
-> The reference to Combined School Controlling Authorities was repealed, as from 23 October 1969, by section 2(2) Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
+> Schedule 1 Part 1: amended, on 5 November 1982, by section 4(2)(c) of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
 
-> The reference to Committees of management of secondary schools was inserted by section 2(1) Local Authorities (Members' Interests) Amendment Act 1969.
+> Schedule 1 Part 1: amended, on 1 April 1981, by section 80(1) of the National Parks Act 1980 (1980 No 66).
 
-> The reference to Committees of management of secondary schools was repealed, as from 18 May 1989, by section 24(2) School Trustees Act 1989 (1989 No 3).
+> Schedule 1 Part 1: amended, on 1 April 1979, pursuant to section 119(1) of the Noxious Plants Act 1978 (1978 No 15).
 
-> The reference to Community Arts Councils was inserted by section 44(1) Queen Elizabeth the Second Arts Council of New Zealand Act 1974.
+> Schedule 1 Part 1: amended, on 1 June 1978, pursuant to section 178(2) of the Town and Country Planning Act 1977 (1977 No 121).
 
-> The reference to Community Boards was inserted as a reference to community councils by section 725 Local Government Act 1974.
+> Schedule 1 Part 1: amended, on 1 April 1978, pursuant to section 8(1) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
 
-> The reference to Community Boards in double square brackets has been substituted for a reference to Community Councils pursuant to section 725 Local Government Act 1974.
+> Schedule 1 Part 1: amended, on 1 April 1978, by section 124(2) of the Reserves Act 1977 (1977 No 66).
 
-> The reference to Community Boards was substituted for a reference to community councils pursuant to section 2(3) Local Government Amendment Act (No 2) 1989, which repealed a definition of the term community council in s 2 Local Government Act 1974 and substituted a definition of the term community board.
+> Schedule 1 Part 1: amended, on 1 April 1975, by section 44(1) of the Queen Elizabeth the Second Arts Council of New Zealand Act 1974 (1974 No 67).
 
-> The reference to Community Boards was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+> Schedule 1 Part 1: amended, on 1 December 1974, by section 725 of the Local Government Act 1974 (1974 No 66).
 
-> The reference to County Town Committees was repealed by section 725 Local Government Act 1974.
+> Schedule 1 Part 1: amended, on 8 November 1974, by section 10(4) of the Education Amendment Act (No 2) 1974 (1974 No 136).
 
-> The reference to County Councils the Local Government Act 1974 has been substituted for the repealed Counties Act 1956.
+> Schedule 1 Part 1: amended, on 2 October 1973, by section 15(1) of the Water and Soil Conservation Amendment Act 1973 (1973 No 24).
 
-> The reference to County Councils was repealed, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+> Schedule 1 Part 1: amended, on 1 April 1973, by section 100(1) of the Fire Services Act 1972 (1972 No 119).
 
-> The reference to County Town Committees was repealed by section 725 Local Government Act 1974.
+> Schedule 1 Part 1: amended on 10 May 1971, by clause 2(2) of the Local Authorities (Members' Interests) Order 1971 (SR 1971/111).
 
-> The reference to District Community Councils was inserted by section 725 Local Government Act 1974.
+> Schedule 1 Part 1: amended, on 17 July 1970, by section 14(5) of the Hospitals Amendment Act 1970 (1970 No 12).
 
-> The reference to District Community Councils was repealed, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+> Schedule 1 Part 1: amended, on 23 October 1969, by section 2(1) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> The reference to District Councils was inserted by section 725 Local Government Act 1974.
+> Schedule 1 Part 1: amended, on 23 October 1969, by section 2(2)(a) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> The reference to District Councils was repealed, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-
-> The reference to Domain Boards is now obsolete. *See* the reference to administering bodies under the Reserves Act 1977.
-
-> The reference to Electric Power Boards was omitted, as from 7 October 1994, by section 96(1) Energy Companies Act 1992 (1992 No 56).
-
-> The reference to Fire Brigade Committees was repealed by section 100(1) Fire Services Act 1972.
-
-> The reference to Fire Committees was repealed by section 4(2)(a) Local Authorities (Members' Interests) Amendment Act 1982.
-
-> The reference to Governing Bodies of community colleges was inserted by section 10(4) Education Amendment (No 2) Act 1974.
-
-> The reference to the Governing Bodies of secondary schools was inserted by section 2(1) Local Authorities (Members' Interests) Amendment Act 1969.
-
-> The reference to the Governing Bodies of secondary schools was repealed, as from 18 May 1989, by section 24(2) Schools Trustees Act 1989 (1989 No 3).
-
-> The reference to Governing Bodies of teachers' colleges, was inserted by section 2(1) Local Authorities (Members' Interests) Amendment Act 1969.
-
-> The reference to Governing bodies of technical institutes was inserted by section 2(1) Local Authorities (Members' Interests) Amendment Act 1969.
-
-> The reference to Hospital Boards was repealed by section 32 Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-
-> The reference to Industrial Training Boards was inserted by section 49(2) Vocational Training Council Act 1982.
-
-> In the reference to Nassella Tussock Boards, Part 2 Noxious Plants Act 1978, has been substituted for the repealed Nassella Tussock Act 1946.
-
-> The reference to National Park Boards was repealed by section 80(1) National Parks Act 1980.
-
-> The reference to National Park local and other committees was repealed by section 80(1) National Parks Act 1980.
-
-> The reference to Public reserves special Boards, Trusts, or Trust Boards was replaced by a reference to Administering Authorities under the Reserves Act 1977.
-
-> The reference to Regional Arts Councils was inserted by section 44(1) Queen Elizabeth the Second Arts Council of New Zealand Act 1974.
-
-> The reference to Regional Councils was inserted by section 725 Local Government Act 1974.
-
-> The reference to Regional Councils was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-
-> The reference to the Regional Employment and Access Councils was inserted by section 28 Access Training Scheme Act 1988.
-
-> In the reference to the Regional Planning Authority, the Town and Country Planning Act 1977 has been substituted for the repealed Town and Country Planning Act 1953.
-
-> The reference to Road Boards was repealed by section 4(2) Local Authorities (Members' Interests) Amendment Act 1982.
-
-> The reference to Scenic Boards was repealed by section 124(2) Reserves Act 1977.
-
-> The reference to Secondary Schools Councils was inserted by Local Authorities (Members' Interests) Order 1971 (SR 1971/111/2(2).)
-
-> The reference to secondary schools governing bodies was repealed by section 2(2) Local Authorities (Members' Interests) Amendment Act 1969.
-
-> The reference to Territorial authorities was inserted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-
-> The reference to Underground Water Authorities was repealed by section 15(1) Water and Soil Conservation Amendment Act 1973.
-
-> The reference to United Councils was inserted by section 725 Local Government Act 1974.
-
-> The reference to United Councils was repealed, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-
-> The reference to Urban Fire Authorities was repealed by section 4(2) Local Authorities (Members' Interests) Amendment Act 1982.
+> Schedule 1 Part 1: amended, on 23 October 1969, by section 2(2)(b) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
 ### Part 2: Particular local authorities and public bodies
 
-| Name of Local Authority or Public Body | Enactment Under Which Constituted |
-| --- | --- |
-| The Aotea Centre Board of Management | 1985, No 9(Local)—The Auckland Aotea Centre Empowering Act 1985. |
-| The Arts Council of New Zealand Toi Aotearoa | 1994, No 19—The Arts Council of New Zealand Toi Aotearoa Act 1994 |
-|  |  |
-| The Auckland Regional Authority | 1963, No 18 (Local)—The Auckland Regional Authority Act 1963. |
-|  |  |
-| The board of directors of the Queen Elizabeth the Second National Trust | 1977, No 102—The Queen Elizabeth the Second National Trust Act 1977. |
-|  |  |
-| The Board of Trustees of the Pacific Islands Polynesian Education Foundation | 1972, No 138—The Pacific Islands Polynesian Education Foundation Act 1972. |
-| The Canterbury Museum Trust Board | 1947, No 3 (Local)—The Canterbury Museum Trust Board Act 1947. |
-| The Carter Observatory Board | 1938, No 9—The Carter Observatory Act 1938. |
-| The Chatham Islands Council | 1995, No 41—The Chatham Islands Council Act 1995. |
-|  |  |
-| The Christchurch Drainage Board | 1951, No 21 (Local)—The Christchurch District Drainage Act 1951. |
-| The Christchurch Town Hall Board of Management | 1976, No 2 (Local)—The Christchurch Town Hall Board of Management Act 1976. |
-| The Christchurch Transport Board | 1920, No 15 (Local)—The Christchurch Tramway District Act 1920. |
-| The Consumer Council | 1966, No 21—The Consumer Council Act 1966. |
-| The Council for Maori and South Pacific Arts | 1974, No 67—The Queen Elizabeth the Second Arts Council of New Zealand Act 1974. |
-| The Council of the Auckland Institute and Museum | 1979, No 1 (Local)—The Auckland War Memorial Museum Maintenance Act 1979. |
-| The Council of the Massey University | 1963, No 7—The Massey University Act 1963. |
-| The Council of the University of Albany | 1972, No 30—The University of Albany Act 1972. |
-| The Council of the University of Auckland | 1961, No 50—The University of Auckland Act 1961. |
-| The Council of the University of Canterbury | 1961, No 49—The University of Canterbury Act 1961. |
-| The Council of the University of Otago | 1961, No 48—The University of Otago Amendment Act 1961. |
-| The Council of the University of Waikato | 1963, No 8—The University of Waikato Act 1963. |
-| The Council of the Victoria University of Wellington | 1961, No 51—The Victoria University of Wellington Act 1961. |
-| The Dunedin Drainage and Sewerage Board | 1900, No 25 (Local)—The Dunedin District Drainage and Sewerage Act 1900. |
-| The New Zealand Fire Service Commission | 1975, No 42—The Fire Service Act 1975. |
-|  |  |
-| The Hauraki Gulf Maritime Park Board | 1967, No 131—The Hauraki Gulf Maritime Park Act 1967. |
-| The Hawke's Bay Crematorium Board | 1944, No 7 (Local)—The Hawke's Bay Crematorium Act 1944. |
-| The Health Research Council of New Zealand | 1990, No 68—The Health Research Council Act 1990. |
-| The Hutt Valley Drainage Board | 1967, No 3 (Local)—The Hutt Valley Drainage Act 1967. |
-| The Invercargill Licensing Trust | 1950, No 33—The Invercargill Licensing Trust Act 1950. |
-| The Lincoln College Council | 1961, No 52—The Lincoln College Act 1961. |
-| The Management Council for the National Art Gallery, the National Museum, and the National War Memorial | 1972, No 11—The National Art Gallery, Museum, and War Memorial Act 1972. |
-| The Marlborough Forestry Corporation | 1970, No 17 (Local)—The Marlborough Forestry Corporation Act 1970. |
-| The Masterton Licensing Trust | 1947, No 35—The Masterton Licensing Trust Act 1947. |
-| The Masterton Trust Lands Trust | 2003, No 1 (Local)—The Masterton Trust Lands Act 2003 |
-| The Museum of New Zealand Te Papa Tongarewa Board | 1992, No 19—Museum of New Zealand Te Papa Tongarewa Act 1992. |
-| The Museum of Transport and Technology Board | 2000, No 1(P)—The Museum of Transport and Technology Act 2000 |
-| The National Art Gallery Council | 1972, No 11—The National Art Gallery, Museum, and War Memorial Act 1972. |
-| The National Council of Adult Education | 1963, No 16—The Adult Education Act 1963. |
-| The National Museum Council | 1972, No 11—The National Art Gallery, Museum, and War Memorial Act 1972. |
-| The National War Memorial Council | 1972, No 11—The National Art Gallery, Museum, and War Memorial Act 1972. |
-|  |  |
-| New Zealand Antarctic Institute | 1996, No 38—The New Zealand Antarctic Institute Act 1996. |
-| The New Zealand Council for Educational Research | 1972, No 35—The New Zealand Council for Educational Research Act 1972. |
-| The New Zealand Historic Places Trust | 1980, No 16—The Historic Places Act 1980. |
-| The New Zealand Horticultural Export Authority | 1987, No 93—The New Zealand Horticultural Export Authority Act 1987. |
-|  |  |
-| The New Zealand Maori Arts and Crafts Institute | 1963, No 51—The New Zealand Maori Arts and Crafts Institute Act 1963. |
-|  |  |
-| The New Zealand Trades Certification Board | 1966, No 6—The Trades Certification Act 1966. |
-| The New Zealand Wheat Board | 1965, No 60—The Wheat Board Act 1965. |
-|  |  |
-| The Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Board | 1945, No 33—The Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Act 1945. |
-| The North Shore Drainage Board | 1963, No 15 (Local)—The North Shore Drainage Act 1963. |
-|  |  |
-| The Otago Museum Trust Board | 1955, No 6 (Local)—The Otago Museum Trust Board Act 1955. |
-| The Overseas Investment Commission | 1973, No 14—The Overseas Investment Act 1973. |
-|  |  |
-| The Plumbers, Gasfitters, and Drainlayers Board | Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74) |
-|  |  |
-|  |  |
-| The Rangitaiki Drainage Board | 1956, No 34—The Rangitaiki Land Drainage Act 1956. |
-| The Riccarton Bush Trustees | 1914, No 15 (Local)—The Riccarton Bush Act 1914. |
-|  |  |
-|  |  |
-| The South Canterbury Wallaby Board | 1971, No 74—The Agricultural Pests Destruction Amendment Act 1971. |
-|  |  |
-| The Standards Council | 1988, No 5—The Standards Act 1988. |
-| The Taratahi Agricultural Training Centre (Wairarapa) Trust Board | 1969, No 138—The Taratahi Agricultural Training Centre (Wairarapa) Act 1969. |
-|  |  |
-| The Testing Laboratory Registration Council | 1972, No 36—The Testing Laboratory Registration Act 1972. |
-|  |  |
-| The Tourist Hotel Corporation of New Zealand | 1974, No 59—The Tourist Hotel Corporation Act 1974. |
-|  |  |
-|  |  |
-| The University Grants Committee | 1961, No 54—The Universities Act 1961. |
-|  |  |
-|  |  |
-| The Wellington Regional Water Board | 1972, No 3 (Local)—The Wellington Regional Water Board Act 1972. |
-|  |  |
-| The Winston Churchill Memorial Trust Board | 1965, No 39—The Winston Churchill Memorial Trust Board Act 1965. |
+| *Name of local authority or public body* |  | *Enactment under which constituted* |
+| --- | --- | --- |
+|  |  |  |
+| The Aotea Centre Board of Management |  | Auckland Aotea Centre Empowering Act 1985 (1985 No 9 (L)) |
+|  |  |  |
+| The Auckland Museum Trust Board |  | Auckland War Memorial Museum Act 1996 (1996 No 4 (L)) |
+|  |  |  |
+| The Auckland Regional Authority |  | Auckland Regional Authority Act 1963 (1963 No 18 (L)) |
+|  |  |  |
+| The board of directors of the Queen Elizabeth the Second National Trust |  | Queen Elizabeth the Second National Trust Act 1977 (1977 No 102) |
+|  |  |  |
+| The Board of Trustees of the Pacific Islands Polynesian Education Foundation |  | Pacific Islands Polynesian Education Foundation Act 1972 (1972 No 138) |
+|  |  |  |
+| The Canterbury Museum Trust Board |  | Canterbury Museum Trust Board Act 1947 (1947 No 3 (L)) |
+|  |  |  |
+| The Chatham Islands Council |  | Chatham Islands Council Act 1995 (1995 No 41) |
+|  |  |  |
+| The Christchurch Drainage Board |  | Christchurch District Drainage Act 1951 (1951 No 21 (L)) |
+|  |  |  |
+| The Christchurch Town Hall Board of Management |  | Christchurch Town Hall Board of Management Act 1976 (1976 No 2 (L)) |
+|  |  |  |
+| The Christchurch Transport Board |  | Christchurch Tramway District Act 1920 (1920 No 15 (L)) |
+|  |  |  |
+| The Consumer Council |  | Consumer Council Act 1966 (1966 No 21) |
+|  |  |  |
+| The Council for Maori and South Pacific Arts |  | Queen Elizabeth the Second Arts Council of New Zealand Act 1974 (1974 No 67) |
+|  |  |  |
+| The Council of Lincoln University |  | Lincoln University Act 1961 (1961 No 52) |
+|  |  |  |
+| The Council of the Massey University |  | Massey University Act 1963 (1963 No 7) |
+|  |  |  |
+| The Council of the University of Auckland |  | University of Auckland Act 1961 (1961 No 50) |
+|  |  |  |
+| The Council of the University of Canterbury |  | University of Canterbury Act 1961 (1961 No 49) |
+|  |  |  |
+| The Council of the University of Otago |  | University of Otago Amendment Act 1961 (1961 No 48) |
+|  |  |  |
+| The Council of the University of Waikato |  | University of Waikato Act 1963 (1963 No 8) |
+|  |  |  |
+| The Council of the Victoria University of Wellington |  | Victoria University of Wellington Act 1961 (1961 No 51) |
+|  |  |  |
+| The Dunedin Drainage and Sewerage Board |  | Dunedin District Drainage and Sewerage Act 1900 (1900 No 25 (L)) |
+|  |  |  |
+| The Hauraki Gulf Maritime Park Board |  | Hauraki Gulf Maritime Park Act 1967 (1967 No 131) |
+|  |  |  |
+| The Hawke's Bay Crematorium Board |  | Hawke's Bay Crematorium Act 1944 (1944 No 7 (L)) |
+|  |  |  |
+| The Hutt Valley Drainage Board |  | Hutt Valley Drainage Act 1967 (1967 No 3 (L)) |
+|  |  |  |
+| The Invercargill Licensing Trust |  | Sale of Liquor Act 1989 (1989 No 63) |
+|  |  |  |
+| The Linen Flax Corporation of New Zealand |  | Linen Flax Corporation Act 1945 (1945 No 46) |
+|  |  |  |
+| The Management Council for the National Art Gallery, the National Museum, and the National War Memorial |  | National Art Gallery, Museum, and War Memorial Act 1972 (1972 No 11) |
+|  |  |  |
+| The Masterton Licensing Trust |  | Sale of Liquor Act 1989 (1989 No 63) |
+|  |  |  |
+| The Masterton Trust Lands Trust |  | Masterton Trust Lands Act 2003 (2003 No 1 (L)) |
+|  |  |  |
+| The Museum of Transport and Technology Board |  | Museum of Transport and Technology Act 2000 (2000 No 1 (P)) |
+|  |  |  |
+| The National Art Gallery Council |  | National Art Gallery, Museum, and War Memorial Act 1972 (1972 No 11) |
+|  |  |  |
+| The National Council of Adult Education |  | Adult Education Act 1963 (1963 No 16) |
+|  |  |  |
+| The National Museum Council |  | National Art Gallery, Museum, and War Memorial Act 1972 (1972 No 11) |
+|  |  |  |
+| The National War Memorial Council |  | National Art Gallery, Museum, and War Memorial Act 1972 (1972 No 11) |
+|  |  |  |
+| The Natural Gas Corporation of New Zealand |  | Natural Gas Corporation Act 1967 (1967 No 41) |
+|  |  |  |
+| The New Zealand Council for Educational Research |  | New Zealand Council for Educational Research Act 1972 (1972 No 35) |
+|  |  |  |
+| The New Zealand Horticulture Export Authority |  | New Zealand Horticulture Export Authority Act 1987 (1987 No 93) |
+|  |  |  |
+| The New Zealand Maori Arts and Crafts Institute |  | New Zealand Maori Arts and Crafts Institute Act 1963 (1963 No 51) |
+|  |  |  |
+| The New Zealand Trades Certification Board |  | Trades Certification Act 1966 (1966 No 6) |
+|  |  |  |
+| The New Zealand Wheat Board |  | Wheat Board Act 1965 (1965 No 60) |
+|  |  |  |
+| The Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Board |  | Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Act 1945 (1945 No 33) |
+|  |  |  |
+| The North Shore Drainage Board |  | North Shore Drainage Act 1963 (1963 No 15 (L)) |
+|  |  |  |
+| The Otago Museum Trust Board |  | Otago Museum Trust Board Act 1996 (1996 No 1 (L)) |
+|  |  |  |
+| The Overseas Investment Commission |  | Overseas Investment Act 1973 (1973 No 14) |
+|  |  |  |
+| The Plumbers, Gasfitters, and Drainlayers Board |  | Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74) |
+|  |  |  |
+| The Rangitaiki Drainage Board |  | Rangitaiki Land Drainage Act 1956 (1956 No 34) |
+|  |  |  |
+| The Riccarton Bush Trustees |  | Riccarton Bush Act 1914 (1914 No 15 (L)) |
+|  |  |  |
+| The South Canterbury Wallaby Board |  | Agricultural Pests Destruction Amendment Act 1971 (1971 No 74) |
+|  |  |  |
+| The Taratahi Agricultural Training Centre (Wairarapa) Trust Board |  | Taratahi Agricultural Training Centre (Wairarapa) Act 1969 (1969 No 138) |
+|  |  |  |
+| The Tourist Hotel Corporation of New Zealand |  | Tourist Hotel Corporation Act 1974 (1974 No 59) |
+|  |  |  |
+| The University Grants Committee |  | Universities Act 1961 (1961 No 54) |
+|  |  |  |
+| The Wellington Regional Water Board |  | Wellington Regional Water Board Act 1972 (1972 No 3 (L)) |
+|  |  |  |
+| The Winston Churchill Memorial Trust Board |  | Winston Churchill Memorial Trust Board Act 1965 (1965 No 39) |
+|  |  |  |
+
+> Schedule 1 Part 2: amended, on 1 June 2010, by section 12 of the Carter Observatory Act Repeal Act 2010 (2010 No 34).
 
 > Schedule 1 Part 2: amended, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 
-> The reference to the Aotea Centre Board of Management was inserted by section 19(4) Auckland Aotea Centre Empowering Act 1985.
+> Schedule 1 Part 2: amended, on 17 May 2005, by section 20 of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 
-> The reference to the Akaroa High School Board was repealed by section 2(3) Local Authorities (Members' Interests) Amendment Act 1969.
+> Schedule 1 Part 2: amended, on 25 January 2005, by section 180(2) of the Crown Entities Act 2004 (2004 No 115).
 
-> The reference to the Arts Council of New Zealand Toi Aotearoa was inserted, as from 1 July 1994, by section 34(3) Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
+> Schedule 1 Part 2: amended, on 6 May 2003, by section 47 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 No 19).
 
-> The reference to the Ashburton High School Board was repealed by section 2(3) Local Authorities (Members' Interests) Amendment Act 1969.
+> Schedule 1 Part 2: amended, on 6 May 2003, by section 36 of the Masterton Trust Lands Act 2003 (2003 No 1 (L)).
 
-> The reference to the Auckland Electric Power Board was repealed, as from 1 October 1993, by section 95(2) Energy Companies Act 1992 (1992 No 56).
+> Schedule 1 Part 2: amended, on 30 April 2003, by section 28(1) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
 
-> The reference to the Auckland Grammar Schools Board was repealed by section 2(3) Local Authorities (Members' Interests) Amendment Act 1969.
+> Schedule 1 Part 2: amended, on 1 October 2002, by section 5(3) of the Fishing Industry Board Repeal Act 2001 (2001 No 34).
 
-> The reference to the Auckland Harbour Bridge Authority was repealed by section 18(k) Auckland Harbour Bridge Authority Dissolution Act 1983.
+> Schedule 1 Part 2: amended, on 1 April 2000, by section 28(2) of the Museum of Transport and Technology Act 2000 (2000 No 1 (P)).
 
-> The reference to the Auckland Regional Planning Authority was repealed by section 2(3) Local Authorities (Members' Interests) Amendment Act 1969.
+> Schedule 1 Part 2: amended, on 1 April 2000, by section 7 of the Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
 
-> The reference to the Auckland War Memorial Museum Council was inserted by section 11 Auckland War Memorial Museum Maintenance Act 1979.
+> Schedule 1 Part 2: amended, on 8 October 1998, by section 20(2) of the Selwyn Plantation Board Empowering Act 1992 (1992 No 4 (L)).
 
-> The reference to the Auckland War Memorial Museum Council was repealed by section 2(1) Local Authorities (Members' Interests) Amendment Act 1988.
+> Schedule 1 Part 2: amended, on 17 July 1997, by clause 2 of the Local Authorities (Members' Interests) Order 1997 (SR 1997/112).
 
-> The reference to the board of directors of the Queen Elizabeth the Second National Trust was inserted by section 14(2) Queen Elizabeth the Second National Trust Act 1977.
+> Schedule 1 Part 2: amended, on 2 September 1996, by section 32(2) of the Auckland War Memorial Museum Act 1996 (1996 No 4 (L)).
 
-> The reference to the Board of Trustees of the National Art Gallery, the national Museum, and the National War Memorial was inserted by section 31 National Art Gallery, Museum, and War Memorial Act 1972.
+> Schedule 1 Part 2: amended, on 1 July 1996, by section 11(2) of the Marlborough Forestry Corporation Act Repeal Act 1996 (1996 No 2 (L)).
 
-> The reference to the Board of Trustees of the National Art Gallery, the national Museum, and the National War Memorial was repealed, as from 1 July 1992, by section 36 Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19).
+> Schedule 1 Part 2: amended, on 18 June 1996, pursuant to section 29(a) of the Otago Museum Trust Board Act 1996 (1996 No 1 (L)).
 
-> The reference to the Board of Trustees of the Pacific Islands Polynesian Education Foundation was inserted by section 14(6) Pacific Islands Polynesian Education Foundation Act 1972.
+> Schedule 1 Part 2: amended, on 26 October 1993, by section 79(2) of the Energy Companies Act 1992 (1992 No 56).
 
-> The reference to the Broadcasting Corporation of New Zealand was inserted by section 101(2) Broadcasting Act 1976.
+> Schedule 1 Part 2: amended, on 1 October 1993, by section 95(2) of the Energy Companies Act 1992 (1992 No 56).
 
-> The reference to the Broadcasting Corporation of New Zealand was repealed by section 15 Broadcasting Amendment Act (No 2) 1988.
+> Schedule 1 Part 2: amended, on 4 December 1992, by section 11 of the Union Representatives Education Leave Act Repeal Act 1992 (1992 No 102).
 
-> The reference to the Broadcasting Council of New Zealand was inserted by section 103(1) Broadcasting Act 1973.
+> Schedule 1 Part 2: amended, on 1 July 1991, by section 36 of the Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19).
 
-> The reference to the Broadcasting Council of New Zealand was repealed by section 101(2) Broadcasting Act 1976.
+> Schedule 1 Part 2: amended, on 1 January 1991, pursuant to section 165(1)(b) of the Education Act 1989 (1989 No 60).
 
-> The reference to the Canteen Fund Board was repealed by section 5(2) Patriotic and Canteen Funds Amendment Act 1987.
+> Schedule 1 Part 2: amended, on 1 October 1990, by section 53(2) of the Health Research Council Act 1990 (1990 No 68).
 
-> The reference to the Chatham Islands Council was inserted, as from 17 July 1997, by clause 2 Local Authorities (Members' Interests) Order 1997 (SR 1997/112).
+> Schedule 1 Part 2: amended, on 23 July 1990, pursuant to section 50(5) of the Education Amendment Act 1990 (1990 No 60).
 
-> The reference to the Children's Health Camps Board was inserted by section 43(2) Children's Health Camps Act 1972.
+> Schedule 1 Part 2: amended, on 1 April 1990, pursuant to section 230(2) of the Sale of Liquor Act 1989 (1989 No 63).
 
-> The reference to the Children's Health Camps Board was repealed, as from 1 April 2000, by section 7 Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
+> Schedule 1 Part 2: amended, on 19 March 1990, by section 4(d) of the New Zealand Council for Postgraduate Medical Education Act Repeal Act 1990 (1990 No 10).
 
-> The reference to the Christchurch Town Hall Board of Management was inserted by section 21(4) Christchurch Town Hall Board of Management Act 1976.
+> Schedule 1 Part 2: amended, on 1 January 1990, pursuant to section 49(6) of the Education Amendment Act 1989 (1989 No 156).
 
-> The reference to the Christchurch-Lyttelton Road Tunnel Authority was repealed by section 18(k) Auckland Harbour Bridge Authority Dissolution Act 1983.
+> Schedule 1 Part 2: amended, on 1 January 1989, by section 21 of the Wool Testing Authority Dissolution Act 1988 (1988 No 166).
 
-> The reference to the Council for Maori and South Pacific Arts was inserted by section 16 Queen Elizabeth the Second Arts Council of New Zealand Amendment Act 1978.
+> Schedule 1 Part 2: amended, on 16 December 1988, by section 2(1) of the Local Authorities (Members’ Interests) Amendment Act 1988 (1988 No 197).
 
-> The reference to the Council of the Auckland Institute and Museum was substituted by section 2(1) Local Authorities (Members' Interests) Amendment Act 1988.
+> Schedule 1 Part 2: amended, on 10 December 1988, by section 13 of the Testing Laboratory Registration Amendment Act 1988 (1988 No 167).
 
-> The reference to the Council of Governors of Nelson College was repealed by section 2(3) Local Authorities (Members' Interests) Amendment Act 1969.
+> Schedule 1 Part 2: amended, on 1 December 1988, by section 15 of the Broadcasting Amendment Act (No 2) 1988 (1988 No 161).
 
-> The reference to the Council of the University of Albany was inserted by section 53(2) University of Albany Act 1972, as substituted by section 8(1) University of Albany Amendment Act 1973.
+> Schedule 1 Part 2: amended, on 1 April 1988, by section 42(2)(d) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
-> The reference to the Fire Service Commission was inserted by section 3(8) Fire Services Act 1972.
+> Schedule 1 Part 2: amended, on 1 October 1987, by section 5(2) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
 
-> The reference to the Fire Service Commission was repealed by section 4(5) Fire Service Act 1975.
+> Schedule 1 Part 2: amended, on 16 July 1987, by section 64(3) of the New Zealand Horticulture Export Authority Act 1987 (1987 No 93).
 
-> The reference to the Fire Service Council was repealed by section 3(8) Fire Services Act 1972.
+> Schedule 1 Part 2: amended, on 1 April 1987, by section 40(1)(d) of the Sport, Fitness, and Leisure Act 1987 (1987 No 13).
 
-> The reference to the Fishing Industry Board was omitted, as from 1 October 2002, by section 5(3) Fishing Industry Board Repeal Act 2001 (2001 No 34).
+> Schedule 1 Part 2: amended, on 17 December 1985, by section 19(4) of the Auckland Aotea Centre Empowering Act 1985 (1985 No 9 (L)).
 
-> The reference to the Gisborne High School Board was repealed by section 2(3) Local Authorities (Members' Interests) Amendment Act 1969.
+> Schedule 1 Part 2: amended, on 1 April 1984, by section 18(k) of the Auckland Harbour Bridge Authority Dissolution Act 1983 (1983 No 153).
 
-> The reference to the Governors of the Wellington College and Girls' High School was repealed by section 2(3) Local Authorities (Members' Interests) Amendment Act 1969.
+> Schedule 1 Part 2: amended, on 22 October 1981, pursuant to section 2(3) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97).
 
-> The reference to the Greymouth High School Board was repealed by section 2(3) Local Authorities (Members' Interests) Amendment Act 1969.
+> Schedule 1 Part 2: amended, on 22 October 1981, pursuant to section 3(4) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97).
 
-> The reference to the Health Research Council of New Zealand was inserted, as from 1 October 1990, by section 53(1) Health Research Council Act 1990 (1990 No 68).
+> Schedule 1 Part 2: amended, on 13 January 1981, by section 3(2) of the New Zealand Film Commission Amendment Act 1980 (1980 No 125).
 
-> The reference to the Hutt Valley Joint Transit Housing Committee was repealed by section 22(3) Local Legislation Act 1973.
+> Schedule 1 Part 2: amended, on 1 December 1978, by section 4(8)(h) of the New Zealand Airways Corporation Dissolution Act 1978 (1978 No 48).
 
-> The reference to the Linen Flax Corporation of New Zealand was impliedly repealed by section 9(2) Finance Act 1977.
+> Schedule 1 Part 2: amended, on 12 October 1978, by section 16 of the Queen Elizabeth the Second Arts Council of New Zealand Amendment Act 1978 (1978 No 29).
 
-> The reference to the Management Council for the National Art Gallery, the National Museum, and the National War Memorial was inserted by section 31 National Art Gallery, Museum, and War Memorial Act 1972.
+> Schedule 1 Part 2: amended, on 21 December 1977, by section 14(2) of the Queen Elizabeth the Second National Trust Act 1977 (1977 No 102).
 
-> The reference to the Marlborough Forestry Corporation was inserted by section 4(4) Marlborough Forestry Corporation Act 1970.
+> Schedule 1 Part 2: amended, on 1 February 1977, by section 101(2) of the Broadcasting Act 1976 (1976 No 132).
 
-> The reference to the Marlborough Forestry Corporation was omitted, as from 1 July 1996, by section 11(2) Marlborough Forestry Corporation Act Repeal Act 1996 (1996 No 2 (L)).
+> Schedule 1 Part 2: amended, on 14 December 1976, by section 11(10) of the Development Finance Corporation Amendment Act 1976 (1976 No 133).
 
-> The reference to the Masterton Trust Lands Trust was substituted, as from 6 May 2003, by section 36 Masterton Trust Lands Act 2003 (2003 No 1(L)). *See* sections 39 and 40 of that Act as to the savings provisions.
+> Schedule 1 Part 2: amended, on 31 August 1976, by section 21(4) of the Christchurch Town Hall Board of Management Act 1976 (1976 No 2 (L)).
 
-> The reference to the Medical Research Council of New Zealand was repealed, as from 1 October 1990, by section 53(2) Health Research Council Act 1990 (1990 No 68).
+> Schedule 1 Part 2: amended, on 1 April 1975, by section 103(3) of the Broadcasting Act 1973 (1973 No 116).
 
-> The reference to the Museum of Transport and Technology Board was inserted, as from 1 April 2000, by section 28(2) Museum of Transport and Technology Act 2000 (2000 No 1(P)).
+> Schedule 1 Part 2: amended, on 8 November 1974, pursuant to section 23(1) of the Tourist Hotel Corporation Act 1974 (1974 No 59).
 
-> The reference to the Museum of New Zealand Te Papa Tongarewa Board was inserted, as from 1 July 1992, by section 36 Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19).
+> Schedule 1 Part 2: amended, on 18 December 1973, by section 103(2) of the Broadcasting Act 1973 (1973 No 116).
 
-> The reference to the Napier High School Board of Governors was repealed by section 2(3) Local Authorities (Members' Interests) Amendment Act 1969.
+> Schedule 1 Part 2: amended, on 23 November 1973, by section 22(3) of the Local Legislation Act 1973 (1973 No 109).
 
-> The reference to the National Art Gallery Council was inserted by section 31 National Art Gallery, Museum, and War Memorial Art 1972.
+> Schedule 1 Part 2: amended, on 30 July 1973, by section 12 of the Overseas Investment Act 1973 (1973 No 14).
 
-> The reference to the National Museum Council was inserted by section 31 National Art Gallery, Museum, and War Memorial Art 1972.
+> Schedule 1 Part 2: amended, on 1 April 1973, by section 31 of the National Art Gallery, Museum, and War Memorial Act 1972 (1972 No 11).
 
-> The reference to the National War Memorial Council was inserted by section 31 National Art Gallery, Museum, and War Memorial Art 1972.
+> Schedule 1 Part 2: amended, on 1 March 1973, by section 120(1) of the Wellington Regional Water Board Act 1972 (1972 No 3 (L)).
 
-> The reference to the Natural Gas Corporation of New Zealand was impliedly repealed by section 21(2) Ministry of Energy Act 1977.
+> Schedule 1 Part 2: amended, on 1 March 1973, by section 123(4) of the Wellington Regional Water Board Act 1972 (1972 No 3 (L)).
 
-> The reference to the New Plymouth High School Board was repealed by section 2(3) Local Authorities (Members' Interests) Amendment Act 1969.
+> Schedule 1 Part 2: amended, on 1 January 1973, by section 34(2) of the New Zealand Council for Educational Research Act 1972 (1972 No 35).
 
-> The reference to the New Zealand Antarctic Institute was inserted, as from 1 July 1996, by section 18 New Zealand Antarctic Institute Act 1996 (1996 No 38).
+> Schedule 1 Part 2: amended, on 20 October 1972, by section 14(6) of the Pacific Islands Polynesian Education Foundation Act 1972 (1972 No 138).
 
-> The reference to the New Zealand Broadcasting Authority was repealed by section 103(2) Broadcasting Act 1973.
+> Schedule 1 Part 2: amended, on 3 December 1971, by section 5(4) of the Agricultural Pests Destruction Amendment Act 1971 (1971 No 74).
 
-> The reference to the New Zealand Broadcasting Corporation was repealed by section 103(3) Broadcasting Act 1973.
+> Schedule 1 Part 2: amended, on 1 January 1970, by section 12(3) of the Taratahi Agricultural Training Centre (Wairarapa) Act 1969 (1969 No 138).
 
-> The reference to the New Zealand Council for Educational Research was substituted for the previous reference by section 34(2) New Zealand Council for Educational Research Act 1972.
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(a) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> The reference to the New Zealand Council for Postgraduate Medical Education was inserted by section 35 New Zealand Council for Postgraduate Medical Education Act 1978.
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(b) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> The reference to the New Zealand Council for Postgraduate Medical Education was repealed, as from 19 March 1990, by section 4(d) New Zealand Council for Postgraduate Medical Education Act Repeal Act 1990 (1990 No 10).
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(c) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> The reference to the New Zealand Council for Recreation and Sport was inserted by section 35(2) Recreation and Sport Act 1973.
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(d) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> The reference to the New Zealand Council for Recreation and Sport was repealed by section 40(1)(d) Recreation and Sport Act 1987.
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(e) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> The reference to the New Zealand Film Commission was inserted by section 35 New Zealand Film Commission Act 1978.
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(f) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> The reference to the New Zealand Film Commission was repealed by section 3(2) New Zealand Film Commission Amendment Act 1980.
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(g) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> The reference to the New Zealand Fire Service Commission was inserted by section 4(5) Fire Service Act 1975; and the Fire Services Act 1975 has been substituted for the repealed Fire Services Act 1949.
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(h) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> The reference to the New Zealand Industrial Design Council was repealed by section 13 Testing Laboratory Registration Amendment Act 1988.
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(i) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> The reference to the New Zealand Historic Places Trust, the Historic Places Act 1980 has been substituted for the repealed Historic Places Act 1954.
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(j) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> The reference to the New Zealand Horticulture Export Authority was inserted by section 64(3) New Zealand Horticulture Export Authority Act 1987.
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(k) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> The reference to the New Zealand Inventions Development Authority was repealed by section 11(10) Development Finance Corporation Amendment Act 1976.
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(l) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> The reference to the New Zealand National Airways Corporation was repealed by section 4(8)(h) New Zealand Airways Corporation Dissolution Act 1978.
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(m) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> The reference to the New Zealand Patriotic Fund Board was omitted by section 5(2) Patriotic and Canteen Funds Amendment Act 1987.
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(n) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> The reference to the New Zealand Wool Testing Authority was omitted by section 21 Wool Testing Authority Dissolution Act 1988.
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(o) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> The reference to the Otago Boys' and Girls' High Schools Board was repealed by section 2(3) Local Authorities (Members' Interests) Amendment Act 1969.
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(p) of the Local Authorities (Members' Interests) Amendment Act 1969(1969 No 90).
 
-> The reference to the Overseas Investment Commission was inserted by section 12 Overseas Investment Act 1973.
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(q) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> The reference to the Patriotic and Canteen Funds Board was inserted by section 5(2) Patriotic and Canteen Funds Amendment Act 1987.
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(r) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> The reference to the Patriotic and Canteen Funds Board was repealed by section 20 Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
-
-> The reference to the Plumbers, Gasfitters, and Drainlayers Board was inserted by section 19(2) Plumbers, Gasfitters, and Drainlayers Act 1976.
-
-> The reference to the Queen Elizabeth the Second Arts Council of New Zealand was substituted by section 44(2) Queen Elizabeth the Second Arts Council of New Zealand Act 1974.
-
-> The reference to the Queen Elizabeth the Second Arts Council of New Zealand was repealed, as from 1 July 1994, by section 34(3) Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
-
-> The reference to Radio New Zealand was inserted by section 103(1) Broadcasting Act 1973 and repealed by section 101(2) Broadcasting Act 1976.
-
-> The reference to the Rangiora High School Board was repealed by section 2(3) Local Authorities (Members' Interests) Amendment Act 1969.
-
-> The reference to the Royal New Zealand Foundation for the Blind the word Royal was inserted by section 3(3) Royal New Zealand Foundation for the Blind Amendment Act 1972.
-
-> The reference to the Royal New Zealand Foundation for the Blind was repealed, as from 30 April 2003, by section 28(1) Royal New Zealand Foundation of the Blind Act (2002 No 3(P)). *See* clause 2 Royal New Zealand Foundation of the Blind Act Commencement Order 2003 (SR 2003/56).
-
-> The reference to the Selwyn Plantation Board was repealed, as from 8 October 1998, by section 20(2) Selwyn Plantation Board Empowering Act 1992 (1992 No 4(L)). *See* the Selwyn Plantation Board Empowering Act Commencement Order 1998 (SR 1998/261).
-
-> The reference to the South Canterbury Wallaby Board was inserted by section 5(4) Agricultural Pests Destruction Amendment Act 1971.
-
-> The reference to the Southland Boys' and Girls' High Schools Board was repealed by section 2(3) Local Authorities (Members' Interests) Amendment Act 1969.
-
-> The reference to the Standards Council was substituted by section 29 Standards Act 1988.
-
-> The reference to the Taratahi Agricultural Training Centre (Wairarapa) Trust Board was substituted for a reference to the Wairarapa Cadet Training Farm Trust Board by section 3(4) Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981, and the words in double brackets where they secondly occur were substituted for the former words by section 2(3) of that Act.
-
-> The reference to Television Service One was inserted by section 103(1) Broadcasting Act 1973.
-
-> The reference to Television Service Two was inserted by section 103(1) Broadcasting Act 1973
-
-> The reference to Television Service One was repealed by section 101(2) Broadcasting Act 1976.
-
-> The reference to Television Service Two was repealed by section 101(2) Broadcasting Act 1976.
-
-> The reference to the Testing Laboratory Registration Council was inserted by section 28(2) Testing Laboratory Registration Act 1972.
-
-> The reference to the Thames High School Board was repealed by section 2(3) Local Authorities (Members' Interests) Amendment Act 1969.
-
-> The reference to the Timaru High School Board was repealed by section 2(3) Local Authorities (Members' Interests) Amendment Act 1969.
-
-> In the reference to the Tourist Hotel Corporation of New Zealand, the Tourist Hotel Corporation Act 1974 has been substituted for the repealed Tourist Hotel Corporation Act 1955.
-
-> The reference to the Trade Union Education Authority was inserted by section 73(3) Union Representatives Education Leave Act 1986.
-
-> The reference to the Trade Union Education Authority was repealed, as from 4 December 1992, by section 11 Union Representatives Education Leave Act Repeal Act 1992 (1992 No 102).
-
-> The reference to the Trustees of the National Library was repealed, as from 6 May 2003, by section 47 National Library of New Zealand (Te Puna Matauranga o Aotearoa) Act 2003 (2003 No 19).
-
-> The reference to the Waikato Electricity Authority was inserted by section 5(5) Waikato Electricity Authority Act 1988.
-
-> The reference to the Waikato Electricity Authority was repealed, as from 26 October 1993, by section 79(2) Energy Companies Act 1992 (1992 No 56).
-
-> The reference to the Waikato Valley Authority was repealed by section 42(2) Soil Conservation and Rivers Control Amendment Act 1988.
-
-> The reference to the Waimate High School Board was repealed by section 2(3) Local Authorities (Members' Interests) Amendment Act 1969.
-
-> The reference to the Wairarapa Cadet Training Farm Trust Board was inserted by section 12(3) Taratahi Agricultural Training Centre (Wairarapa) Act 1969.
-
-> The reference to the Wairarapa Cadet Training Farm Trust Board was repealed by section 3(4) Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981.
-
-> The reference to the Waitaki High School Board was repealed by section 2(3) Local Authorities (Members' Interests) Amendment Act 1969.
-
-> The reference to the Wellington City and Suburban Water-supply Board was repealed by section 120(1) Wellington Regional Water Board Act 1972.
-
-> The reference to the Wellington Regional Water Board was inserted by section 123(4) Wellington Regional Water Board Act 1972.
-
-> The reference to the Westland High School Board was repealed by section 2(3) Local Authorities (Members' Interests) Amendment Act 1969.
-
-> The reference to the Whangarei High School Board was repealed by section 2(3) Local Authorities (Members' Interests) Amendment Act 1969.
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(s) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).

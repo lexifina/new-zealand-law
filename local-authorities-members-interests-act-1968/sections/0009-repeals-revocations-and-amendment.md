@@ -1,8 +1,8 @@
 # Section 9: Repeals, revocations, and amendment
 
-- **(1)** The enactments specified in Schedule 2 to this Act are hereby repealed.
+- **(1)** The enactments specified in Schedule 2 are hereby repealed.
 
-- **(2)** The Orders specified in Schedule 3 to this Act are hereby revoked.
+- **(2)** The orders specified in Schedule 3 are hereby revoked.
 
 - **(3)**
 
@@ -10,4 +10,4 @@
 
 ## History
 
-- Subsection (3) was repealed, as from 1 December 1978, by section 4(8)(h) New Zealand National Airways Corporation Dissolution Act 1978 (1978 No 48).
+- Section 9(3): repealed, on 1 December 1978, by section 4(8)(h) of the New Zealand National Airways Corporation Dissolution Act 1978 (1978 No 48).
