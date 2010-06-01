@@ -14,7 +14,10 @@
 
   - **(c)** Being accessory after the fact to any indictable offence to which subsection (1) of this section applies (being any case to which section 312 of the Crimes Act 1961 applies).
 
+- **(3)** Despite this section, a Court does not have summary jurisdiction in respect of a stage-3 offence (within the meaning of section 86A of the Sentencing Act 2002).
+
 ## History
 
 - Subsection (2) was substituted by section 3(1) Summary Proceedings Amendment Act 1961 (1961 No 44).
 - Subsection (2)(aa) and (bb) were inserted respectively by section 4(1) and (2) Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 6(3): added, on 1 June 2010, by section 13 of the Sentencing and Parole Reform Act 2010 (2010 No 33).

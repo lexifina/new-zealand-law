@@ -20,6 +20,9 @@
 
 - **(6)** Nothing in this section applies to a proceeding involving a witness who is the subject of an anonymity order made under section 112 of the Evidence Act 2006.
 
+- **(7)** Nothing in this section applies to a proceeding where the defendant is charged with a stage-3 offence (within the meaning of section 86A of the Sentencing Act 2002).
+
 ## History
 
 - Section 184Q: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 184Q(7): added, on 1 June 2010, by section 13 of the Sentencing and Parole Reform Act 2010 (2010 No 33).
