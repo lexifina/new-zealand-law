@@ -13,17 +13,18 @@
 ### 1: General
 
 This is an eprint of the Public Bodies Contracts Act 1959.
-It incorporates all the amendments to the Act as at 1 April 2010.
+The eprint incorporates all the amendments to the Act as at 1 June 2010.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order.
-For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2: About this eprint
 
 This eprint has not been officialised.
-For more information about officialisation, please *see* Making online legislation official under Status of legislation on this site in the About section of this website.
+For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
+
+Carter Observatory Act Repeal Act 2010 (2010 No 34): section 12
 
 Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): section 185

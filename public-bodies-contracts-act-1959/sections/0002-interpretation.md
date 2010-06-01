@@ -8,7 +8,7 @@
 
 - **(2)** The Governor-General may from time to time, by Order in Council, amend Schedule 1 by including in it or omitting from it the name of any class of public bodies or the name of any specified public body.
 
-- **(3)** If, by any Order in Council under subsection (2), the name of any class of public body or the name of any specified public body is added to amend Schedule 1, the Act by or pursuant to which that class of public body or that public body was constituted must, so long as the name remains part of Schedule 1, be read subject to the provisions of this Act.
+- **(3)** If, by any Order in Council under subsection (2), the name of any class of public body or the name of any specified public body is added to Schedule 1, the Act by or pursuant to which that class of public body or that public body was constituted must, so long as the name remains part of Schedule 1, be read subject to the provisions of this Act.
 
 ## History
 
