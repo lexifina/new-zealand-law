@@ -1,0 +1,11 @@
+# Section 20: New section 19A inserted
+
+The following section is inserted after section 19:
+
+## 19A: Estimated local board funding allocation must be included in LTCCP and annual plan
+
+- **(1)** The LTCCP and each annual plan of the Auckland Council must include the estimated local board funding allocation for each local board for each year to which the plans relate.
+
+- **(2)** The Auckland Council must include its first estimated local board funding allocation under this section in the plans no later than the date that the LTCCP for the period commencing 1 July 2012 is adopted.
+
+- **(3)** In this section, **local board funding allocation** means the total funds in respect of which a local board has decision-making discretion, allocated in accordance with the Council's local boards funding policy adopted under section 19.

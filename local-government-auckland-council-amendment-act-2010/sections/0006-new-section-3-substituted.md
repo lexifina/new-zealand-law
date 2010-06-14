@@ -1,0 +1,21 @@
+# Section 6: New section 3 substituted
+
+Section 3 is repealed and the following section substituted:
+
+## 3: Purpose
+
+The purpose of this Act is—
+
+- **(a)** to establish the Auckland Council as a unitary authority for Auckland; and
+
+- **(b)** to set out the matters in relation to the Council's structure and functions, duties, and powers that differ from the general provisions applying to local authorities under the Local Government Act 2002 and certain other enactments; and
+
+- **(c)** to provide the Local Government Commission with the necessary functions and powers to determine certain matters in relation to the Council; and
+
+- **(d)** to establish arrangements for the management of transport and water supply and wastewater services for Auckland; and
+
+- **(e)** to require the Auckland Council to adopt a spatial plan for Auckland; and
+
+- **(f)** to establish arrangements to promote issues of significance for mana whenua groups and mataawaka for Tamaki Makaurau; and
+
+- **(g)** to set out requirements relating to substantive council-controlled organisations.
