@@ -9,9 +9,9 @@
 
 ### Part 1: Preliminary provisions
 
-- [Section 3: Purpose of Act](sections/0003-purpose-of-act.md)
+- [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
-- [Section 5: Relationship between this Act and Local Government Act 2002 and Local Electoral Act 2001](sections/0005-relationship-between-this-act-and-local-government-act-2002-and-local.md)
+- [Section 5: Relationship between this Act and Local Government Act 2002, Local Government Act 1974, Local Electoral Act 2001, and Land Transport Management Act 2003](sections/0005-relationship-between-this-act-and-local-government-act-2002-local-gove.md)
 
 ### Part 2: Auckland Council
 
@@ -75,6 +75,7 @@
 - [Section 33: Local Government Commission to determine boundaries of Auckland](sections/0033-local-government-commission-to-determine-boundaries-of-auckland.md)
 - [Section 34: Local Government Commission to determine local board areas and wards](sections/0034-local-government-commission-to-determine-local-board-areas-and-wards.md)
 - [Section 35: Order in Council to give effect to determinations](sections/0035-order-in-council-to-give-effect-to-determinations.md)
+- [Section 35A: Local Government (Auckland Wards and Local Boards) Determination 2010 amended](sections/0035a-local-government-auckland-wards-and-local-boards-determination-2010-am.md)
 
 #### Subpart 2: Consequential amendments
 

@@ -12,7 +12,7 @@
 
   - **(b)** determine all matters arising from the boundary adjustment it is required to make under paragraph (a) (for example, the transfer of responsibilities and assets); and
 
-  - **(c)** without limiting paragraphs (a) and (b), act in accordance with the Schedule.
+  - **(c)** without limiting paragraphs (a) and (b), act in accordance with Schedule 1.
 
 - **(3)** In making a determination in relation to the remaining boundaries of Auckland, the Local Government Commission must ensure that, so far as is practicable and consistent with the boundary determined under subsection (2), the boundaries follow the boundaries of the Auckland region.
 
@@ -30,7 +30,7 @@
 
 - **(6)** If the amendment relates to a map or plan, the Commission may amend the map or plan, without further authority than this subsection, but must give notice of the amendment in the *Gazette*.
 
-- **(7)** In this section, section 19, and the Schedule,—
+- **(7)** In this section and Schedule 1,—
 
   **Auckland region** means the area described as the Auckland region in the Local Government (Auckland Region) Reorganisation Order 1989 (*Gazette* 1989, p 2247)
 
@@ -41,3 +41,8 @@
   **Waikato district** means the area described as the Waikato district in the Local Government (Waikato Region) Reorganisation Order 1989 (*Gazette* 1989, p 2469)
 
   **Waikato region** means the area described as the Waikato region in the Local Government (Waikato Region) Reorganisation Order 1989 (*Gazette* 1989, p 2463).
+
+## History
+
+- Section 33(2)(c): amended, on 15 June 2010, by section 29(1) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 33(7): amended, on 15 June 2010, by section 29(2) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
