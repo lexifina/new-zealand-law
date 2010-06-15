@@ -21,12 +21,20 @@
 
 - **(7)** The purpose of this Act, therefore, is—
 
-  - **(a)** to establish a single unitary authority to govern the entire Auckland region on and from 1 November 2010; and
+  - **(a)**
 
-  - **(b)** to dissolve the existing local authorities that govern the Auckland region (being 1 regional and 7 territorial authorities) at the close of the preceding day; and
+  - **(b)** to dissolve the existing local authorities that govern the Auckland region (being 1 regional and 7 territorial authorities) on 1 November 2010; and
 
   - **(c)** to establish an entity to facilitate the transition to the new local government arrangements; and
 
   - **(d)** to require the existing local authorities and other local government organisations to support the reorganisation by both doing specified things and refraining from doing specified things; and
 
+  - **(da)** to provide for the Governor-General, Ministers, and other public officials and bodies to undertake specified duties to facilitate the reorganisation; and
+
   - **(e)** to make any necessary amendments to any other enactments.
+
+## History
+
+- Section 3(7)(a): repealed, on 15 June 2010, by section 6(1) of the Local Government (Tamaki Makaurau Reorganisation) Amendment Act 2010 (2010 No 35).
+- Section 3(7)(b): amended, on 15 June 2010, by section 6(2) of the Local Government (Tamaki Makaurau Reorganisation) Amendment Act 2010 (2010 No 35).
+- Section 3(7)(da): inserted, on 15 June 2010, by section 6(3) of the Local Government (Tamaki Makaurau Reorganisation) Amendment Act 2010 (2010 No 35).

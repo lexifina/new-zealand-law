@@ -6,12 +6,18 @@
 
   - **(a)** the matters that a local authority must consider in relation to appointing a chief executive under clause 33 of Schedule 7 of the Local Government Act 2002; and
 
-  - **(b)** the skills and experience required to—
+  - **(b)** the skills and experience required of a chief executive in order to—
 
     - **(i)** prepare for the establishment of the Auckland Council on 1 November 2010; and
 
-    - **(ii)** exercise the powers set out in section 18; and
+    - **(ii)** exercise the powers set out in sections 18, 18A, and 18B; and
 
     - **(iii)** provide effective leadership of the staff and management of the systems and resources of the Council during its infancy.
 
-- **(3)** For the purposes of this section, and to the extent necessary, the chief executive must exercise the powers and carry out the functions and duties of the position as if Part 2 of this Act were in force and the Auckland Council were established.
+- **(3)**
+
+## History
+
+- Section 17(2)(b): amended, on 15 June 2010, by section 13(1) of the Local Government (Tamaki Makaurau Reorganisation) Amendment Act 2010 (2010 No 35).
+- Section 17(2)(b)(ii): amended, on 15 June 2010, by section 13(2) of the Local Government (Tamaki Makaurau Reorganisation) Amendment Act 2010 (2010 No 35).
+- Section 17(3): repealed, on 15 June 2010, by section 13(3) of the Local Government (Tamaki Makaurau Reorganisation) Amendment Act 2010 (2010 No 35).

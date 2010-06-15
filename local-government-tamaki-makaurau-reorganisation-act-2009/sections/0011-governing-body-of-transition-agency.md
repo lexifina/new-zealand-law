@@ -6,4 +6,8 @@
 
 - **(3)** The Minister must notify appointments to the governing body in the *Gazette* as soon as practicable after making them.
 
-- **(4)** The Schedule applies to the members and procedure of the governing body.
+- **(4)** Schedule 1 applies to the members and procedure of the governing body.
+
+## History
+
+- Section 11(4): amended, on 15 June 2010, by section 10 of the Local Government (Tamaki Makaurau Reorganisation) Amendment Act 2010 (2010 No 35).

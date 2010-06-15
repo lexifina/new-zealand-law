@@ -1,4 +1,4 @@
-# Schedule : Provisions relating to members, meetings, conflicts of interest, and procedure of governing body of Auckland Transition Agency
+# Schedule 1: Provisions relating to members, meetings, conflicts of interest, and procedure of governing body of Auckland Transition Agency
 
 *Made under s 11(4)*
 
