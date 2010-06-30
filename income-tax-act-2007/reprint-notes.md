@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Income Tax Act 2007.
-The eprint incorporates all the amendments to the Act as at 28 May 2010.
+The eprint incorporates all the amendments to the Act as at 30 June 2010.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -33,7 +33,7 @@ Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 
 
 Income Tax (Minimum Family Tax Credit) Order 2009 (SR 2009/367): clause 3
 
-Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): sections 4–32, 34–48, 50–54, 56–93, 95–131, 132(2), (4), 133–184, 188, 191, 192, 195–198, 201–295, 296(2)-(4), (6), (8), (9), 297(2), (5), 298–306, 308, 309, 311–314, 318–324, 328, 329–371, 376–385, 387, 388(2), (5), 389–391, 393–395, 397, 398, 399(1)–(4), (6)–(8), 400(2), (3), (6), (7), 401, 403–409, 417, 419, 420(1), (3), 421–444, 445(1), (4), 446, 447(2), (5), 448, 452(3), (6), 453, 455–457, 459(1), (3), 460(2)–(4), (7), (8), 461(1), (3), 462–466, 468, 469(1), (3), 470–482, 485, 486, 488–556, 557(2)-(5), (7)–(11), (13)-(19), (21)- (26), (28)–(32), (34), (36)– (45), (47)–(55), (57)–(64), (66), (68)–(86), (88), (89), (91)–(111), (114)-(119), (121), (123), (125)-(150), (154)–(160), (164)–(167), (170), (171), (173)–(177), (179)–(188), (191), (193), (195)-(200), (202)–(204), (206), (208)–(217), (219)-(225), (227)-(229), 558–576, 577(2), 578–594
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): sections 4–32, 34–48, 50–54, 56–93, 95–131, 132(2), (4), 133–184, 188, 191, 192, 195–198, 201–295, 296(2)-(4), (6), (8), (9), 297(2), (5), 298–306, 308, 309, 311–314, 318–324, 328, 329–371, 376–385, 387, 388(2), (5), 389–391, 393–395, 397, 398, 399(1)–(4), (6)–(8), 200, 400(2), (3), (6), (7), 401, 403–409, 417, 419, 420(1), (3), 421–444, 445(1), (4), 446, 447(2), (5), 448, 452(3), (6), 453, 455–457, 459(1), (3), 460(2)–(4), (7), (8), 461(1), (3), 462–466, 468, 469(1), (3), 470–482, 485–556, 557(2)-(5), (7)–(11), (13)-(19), (21)- (26), (28)–(32), (34), (36)– (45), (47)–(55), (57)–(64), (66), (68)–(86), (88), (89), (91)–(111), (114)-(119), (121), (123), (125)-(150), (154)–(160), (164)–(167), (170), (171), (173)–(177), (179)–(188), (191), (193), (195)-(200), (202)–(204), (206), (208)–(217), (219)-(225), (227)-(229), 558–576, 577(2), 578–594
 
 Taxation (Business Tax Measures) Act 2009 (2009 No 5): sections 4–22, 29– 31
 

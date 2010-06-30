@@ -2215,6 +2215,7 @@
 - [Section EZ 51: Transitional adjustment when changing to financial arrangements rules](sections/ez-0051-transitional-adjustment-when-changing-to-financial-arrangements-rules.md)
 - [Section EZ 52: References to new rules include old rules](sections/ez-0052-references-to-new-rules-include-old-rules.md)
 - [Section EZ 52B: Consistency of use of IFRS method: *Determination G3* change allowed](sections/ez-0052b-consistency-of-use-of-ifrs-method-determination-g3-change-allowed.md)
+- [Section EZ 63: Disposal and acquisition upon entry](sections/ez-0063-disposal-and-acquisition-upon-entry.md)
 
 ### Part F: Recharacterisation of certain transactions
 
@@ -4618,6 +4619,7 @@
 - [Section OZ 15: Attaching imputation credits and notional distributions: modifying amounts](sections/oz-0015-attaching-imputation-credits-and-notional-distributions-modifying-amou.md)
 - [Section OZ 16: BETA reductions](sections/oz-0016-beta-reductions.md)
 - [Section OZ 17: CTRA reductions](sections/oz-0017-ctra-reductions.md)
+- [Section OZ 18: Credit-back of PCA balance](sections/oz-0018-credit-back-of-pca-balance.md)
 
 ### Part R: General collection rules
 
