@@ -12,6 +12,8 @@
 
   the Court may order the defendant to pay the fine immediately.
 
+- **(1A)** Where a levy is payable under section 105B of the Sentencing Act 2002, an order made under subsection (1) must require payment of the levy at the same time as any other amount payable under the order.
+
 - **(2)** Where any order under subsection (1) of this section is not complied with, the Court may—
 
   - **(a)** Direct that a warrant to seize property be issued in the prescribed form; or
@@ -37,6 +39,7 @@
 - Subsection (1) was substituted, as from 1 September 1993, by section 13(1) Summary Proceedings Amendment Act 1993 (1993 No 47).
 - Subsection (1)(b) was amended, as from 1 November 1998, by section 15 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91) by inserting the expression ; or.
 - Subsection (1)(c) was inserted, as from 1 November 1998, by section 15 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 83(1A): inserted, on 1 July 2010, by section 10 of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
 - Subsection (2)(b) was amended, as from 1 September 1993, by section 13(2) Summary Proceedings Amendment Act 1993 (1993 No 47) by substituting the words Subject to subsection (3A) of this section, direct for the word Direct.
 - Subsection (2)(b) was amended, as from 1 November 1998, by section 15 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91), by adding the expression ; or.
 - Subsection (2)(c) was inserted, as from 1 November 1998, by section 15 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
