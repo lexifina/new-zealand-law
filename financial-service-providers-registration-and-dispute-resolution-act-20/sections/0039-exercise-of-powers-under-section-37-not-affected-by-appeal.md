@@ -10,6 +10,6 @@
 
 - **(3)** If the appeal or application is allowed or granted,—
 
-  - **(a)** the Registrar must ensure that, as soon as is reasonably practicable after the Court’s decision is delivered, any copy of a document taken or retained under section 37 is destroyed; and
+  - **(a)** the Registrar must ensure that, as soon as is reasonably practicable after the court’s decision is delivered, any copy of a document taken or retained under section 37 is destroyed; and
 
-  - **(b)** no information acquired under section 37 is admissible in evidence in any proceedings unless the Court hearing the proceedings in which it is sought to adduce the evidence is satisfied it was not obtained unfairly.
+  - **(b)** no information acquired under section 37 is admissible in evidence in any proceedings unless the court hearing the proceedings in which it is sought to adduce the evidence is satisfied it was not obtained unfairly.

@@ -1,33 +1,35 @@
 # Section 7: Application of Act
 
-- **(1)** This Act applies to people who are in the business of providing a financial service.
+- **(1)** This Act applies to persons who are in the business of providing a financial service.
 
-- **(2)** The following people are not financial service providers to whom this Act applies:
+- **(2)** None of the following persons are in the business of providing a financial service for the purposes of this Act to the extent this subsection applies to them:
 
-  - **(a)** a lawyer in the course of that person’s professional practice as a lawyer if the financial service is a necessary incident of legal practice:
+  - **(a)** a lawyer, incorporated law firm, conveyancing practitioner, chartered accountant, tax agent, or real estate agent providing a service in the ordinary course of business of the relevant kind:
 
-  - **(b)** a chartered accountant in the course of that person’s professional practice as a chartered accountant if the financial service is a necessary incident of professional accounting practice:
+  - **(b)** a government department listed in Schedule 1 of the State Sector Act 1988:
 
-  - **(c)** a tax agent in the course of that person's professional practice as a tax agent if the financial service is a necessary incident of tax practice:
+  - **(c)** the Reserve Bank of New Zealand (and any subsidiaries):
 
-  - **(d)** a real estate agent in the course of that person's professional practice as a real estate agent if the financial service is a necessary incident of real estate practice:
+  - **(d)** the statutory entities listed in Schedule 1 of the Crown Entities Act 2004:
 
-  - **(e)** the government departments listed in Schedule 1 of the State Sector Act 1988:
+  - **(e)** a person engaged in terminating the business of a financial service provider after that provider has been deregistered:
 
-  - **(f)** the Reserve Bank of New Zealand (and any subsidiaries):
+  - **(f)** a non-profit organisation in respect of free financial services:
 
-  - **(g)** the statutory entities listed in Schedule 1 of the Crown Entities Act 2004:
+  - **(g)** an affiliated entity:
 
-  - **(h)** any person engaged in terminating the business of a financial service provider after that provider has been deregistered:
+  - **(h)** an executor, administrator, or trustee in respect of services provided in the administration of an estate or a trustee in respect of services provided to beneficiaries of a family trust:
 
-  - **(i)** a non-profit organisation in respect of free financial services:
+  - **(i)** a nominated representative (within the meaning of the Financial Advisers Act 2008) while acting in that capacity:
 
-  - **(j)** an affiliated entity (except to the extent that the entity may be required to be registered under the Financial Advisers Act 2008):
+  - **(j)** an employer while providing services to enable employees of the employer to obtain rights or benefits under a registered superannuation scheme (as defined in section 2(1) of the Superannuation Schemes Act 1989) or a KiwiSaver scheme (as defined in section 4(1) of the KiwiSaver Act 2006), being a scheme in which that employer participates for the benefit of its employees:
 
-  - **(k)** a trustee of a family trust in respect of financial services provided by the trustee to the beneficiaries of that trust:
+  - **(k)** any person exempted, under regulations made under this Act or by or under any other enactment, from the application of this Act or from the requirement to register under this Act (to the extent of the relevant exemption).
 
-  - **(l)** an employee, controlling owner, or director of a person listed in any of paragraphs (a) to (j) (while acting as an employee, controlling owner, or director):
+- **(3)** If subsection (2) applies to a person (*A*), it applies equally to any controlling owner, director, employee, agent, or other person while acting in the course of, and for the purposes of, A's business to the same extent as it applies to A.
 
-  - **(m)** an employee, controlling owner, or director of a registered financial service provider (while acting as an employee, controlling owner, or director).
+- **(4)** However, subsections (2) and (3) do not apply if, and to the extent that, any other enactment requires a person referred to in those subsections to be registered under this Act.
 
-- **(3)** This Act does not apply with respect to financial services provided between related companies.
+## History
+
+- Section 7: substituted, on 1 July 2010, by section 9 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).

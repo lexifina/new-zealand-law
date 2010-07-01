@@ -14,15 +14,7 @@ The person responsible for an approved dispute resolution scheme must issue rule
 
 - **(f)** that complaints about members must be investigated in a way that is consistent with the rules of natural justice:
 
-- **(g)** that complaints about members may be made relating to any of the following things:
-
-  - **(i)** breaches of contract by the member:
-
-  - **(ii)** breaches of statutory obligations by the member:
-
-  - **(iii)** breaches of industry codes by the member:
-
-  - **(iv)** any other matters provided for in the rules:
+- **(g)** that the scheme has jurisdiction in respect of a breach of contract, statutory obligation, or industry code, or any other matter provided for in the rules:
 
 - **(h)** that any information may be considered in relation to a complaint and any inquiry made that is fair and reasonable in the circumstances:
 
@@ -45,3 +37,7 @@ The person responsible for an approved dispute resolution scheme must issue rule
 - **(q)** that an independent review of the scheme must occur at least once every 5 years after the date of the scheme’s approval and must be supplied to the Minister within 3 months of completion:
 
 - **(r)** that the person responsible for the scheme and the scheme’s members must inform the people referred to in paragraph (c) about the scheme.
+
+## History
+
+- Section 63(g): substituted, on 1 July 2010, by section 28 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).

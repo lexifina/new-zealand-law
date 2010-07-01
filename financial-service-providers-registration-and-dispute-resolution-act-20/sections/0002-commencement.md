@@ -1,5 +1,13 @@
 # Section 2: Commencement
 
-- **(1)** Part 2 and section 48 come into force on a date to be appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made appointing different dates in respect of different types of financial service providers.
+- **(1)** Part 2 and section 48 come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more orders may be made that do either or both of the following:
+
+  - **(a)** bring different provisions into force on different dates:
+
+  - **(b)** bring provisions into force on different dates in respect of different types of financial service or financial service provider.
 
 - **(2)** The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+## History
+
+- Section 2(1): substituted, on 1 July 2010, by section 5 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).

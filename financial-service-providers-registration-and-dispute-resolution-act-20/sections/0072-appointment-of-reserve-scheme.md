@@ -4,7 +4,9 @@
 
   - **(a)** appoint a dispute resolution scheme to fulfil the functions of the reserve scheme (with or without conditions) for a term recommended by the Minister; and
 
-  - **(b)** prescribe rules about the functions of the reserve scheme.
+  - **(b)** prescribe rules about the functions of the reserve scheme; and
+
+  - **(c)** prescribe rules about the funding of the reserve scheme (*see* section 72A).
 
 - **(2)** Rules made under subsection (1)(b) must provide for equivalent matters to those required by section 63 to be provided for, or set out, in the rules of an approved dispute resolution scheme.
 
@@ -41,3 +43,8 @@
   - **(b)** other prescribed matters that relate to the principles listed in section 52(2).
 
 - **(8)** The Minister's first recommendation for an Order in Council referred to in subsection (1) must be made within 2 years of this section coming into force.
+
+## History
+
+- Section 72(1)(b): amended, on 1 July 2010, by section 30 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 72(1)(c): added, on 1 July 2010, by section 30 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).

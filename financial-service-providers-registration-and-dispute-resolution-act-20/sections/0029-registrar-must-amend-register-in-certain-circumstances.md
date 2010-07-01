@@ -10,4 +10,8 @@ The Registrar must amend the register if—
 
 - **(d)** the Registrar is satisfied at any time that the register contains a typographical error or a mistake, or omits information supplied to the Registrar; or
 
-- **(e)** any other information prescribed by regulations.
+- **(e)** regulations made under this Act require the Registrar to do so in circumstances specified by the regulations.
+
+## History
+
+- Section 29(e): substituted, on 1 July 2010, by section 22 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).

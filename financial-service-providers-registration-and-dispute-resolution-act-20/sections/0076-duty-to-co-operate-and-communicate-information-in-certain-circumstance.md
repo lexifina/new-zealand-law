@@ -6,4 +6,10 @@ The person responsible for a reserve scheme must—
 
 - **(b)** co-operate with the Registrar, including by communicating information to the Registrar in accordance with sections 17 and 34; and
 
-- **(c)** if there is a series of material complaints about a particular licensed provider or class of licensed provider, communicate that fact to the relevant licensing authority.
+- **(c)** if there is a series of material complaints about a particular licensed provider or class of licensed provider, communicate that fact to the relevant licensing authority:
+
+- **(d)** if there is a series of material complaints about a particular broker or class of broker, communicate that fact to the Securities Commission.
+
+## History
+
+- Section 76(d): added, on 1 July 2010, by section 32 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).

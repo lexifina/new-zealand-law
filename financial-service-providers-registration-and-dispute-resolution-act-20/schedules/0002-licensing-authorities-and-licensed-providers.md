@@ -12,10 +12,7 @@ This schedule identifies—
 
 | **Licensing authority** | *Licensed provider* | *Enactment* |
 | --- | --- | --- |
-| Government Actuary | Registered superannuation schemes | Superannuation Schemes Act 1989 |
-|  |  |  |
-| Government Actuary | Registered KiwiSaver schemes | KiwiSaver Act 2006 |
-|  |  |  |
 | Securities Commission | Authorised financial advisers and qualifying financial entities | Financial Advisers Act 2008 |
-|  |  |  |
 | Reserve Bank of New Zealand | Registered banks | Reserve Bank of New Zealand Act 1989 |
+
+> Schedule 2: amended, on 1 July 2010, by section 37 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).

@@ -1,12 +1,8 @@
 # Section 79: Regulations under this Part
 
-- **(1)** The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
-  - **(a)** prescribing, for the purposes of section 49(2)(b),—
-
-    - **(i)** persons, or classes of persons, that are connected to a financial service provider; or
-
-    - **(ii)** criteria that persons, or classes of persons, must meet:
+  - **(a)** exempting any person or class of persons from the obligation to be a member of either an approved dispute resolution scheme or the reserve scheme, and prescribing the terms and conditions (if any) of the exemption:
 
   - **(b)** prescribing the information or documents to be supplied to the Minister as part of an application under this Part:
 
@@ -24,6 +20,12 @@
 
   - **(g)** providing for any other matters contemplated by this Part, necessary for its administration, or necessary for giving it full effect.
 
+- **(1A)** The Minister must not recommend the making of regulations under subsection (1)(a), unless the Minister is satisfied that—
+
+  - **(a)** the exemption is consistent with the purposes of this Act; and
+
+  - **(b)** the costs of compliance with the obligation would be unreasonable or not justified by the benefits of compliance.
+
 - **(2)** The Minister may refuse to make a decision under this Part until the prescribed fee is paid.
 
 - **(3)** Any Order in Council made under subsection (1) may—
@@ -33,3 +35,9 @@
   - **(b)** authorise the Minister to refund or waive, in whole or in part and on any prescribed conditions, payment of a fee in relation to any person or class of persons.
 
 - **(4)** Any fee or amount payable under this Part is recoverable in any court of competent jurisdiction as a debt due to the Crown.
+
+## History
+
+- Section 79(1): amended, on 1 July 2010, by section 35(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 79(1)(a): substituted, on 1 July 2010, by section 35(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 79(1A): inserted, on 1 July 2010, by section 35(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).

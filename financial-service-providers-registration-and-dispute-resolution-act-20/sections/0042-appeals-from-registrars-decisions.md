@@ -8,9 +8,9 @@
 
   - **(c)** a decision of the Registrar or a person authorised by the Registrar under section 37.
 
-- **(2)** The time within which an appeal under subsection (1) may be made is 20 working days after the date of notification of the decision, or within any further time that the Court allows.
+- **(2)** The time within which an appeal under subsection (1) may be made is 20 working days after the date of notification of the decision, or within any further time that the court allows.
 
-- **(3)** On appeal, the Court may do any of the following:
+- **(3)** On appeal, the court may do any of the following:
 
   - **(a)** confirm, modify, or reverse the decision or any part of it:
 

@@ -1,8 +1,12 @@
 # Section 44: Regulations under Part 1 and this Part
 
-- **(1)** The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+- **(1)** The Governor-General may, by Order in Council on the recommendation of the Minister, make regulations for all or any of the following purposes:
+
+  - **(aa)** declaring a class of contract to be a contract of insurance for the purposes of this Act:
 
   - **(a)** prescribing a financial service for the purposes of section 5(n):
+
+  - **(ab)** exempting any service or person or class of service or persons from the application of this Act, and prescribing the terms and conditions (if any) of the exemption:
 
   - **(b)** specifying information or documents to be included in, or provided with, applications, and requiring documents to be signed by specified persons:
 
@@ -28,9 +32,15 @@
 
   - **(f)** providing for any other matters contemplated by Part 1 or by this Part, necessary for its administration, or necessary for giving it full effect.
 
+- **(1A)** The Minister must, in relation to a recommendation under subsection (1)(ab),—
+
+  - **(a)** before making a recommendation, have regard to New Zealand's obligations under the FATF Recommendations; and
+
+  - **(b)** not make the recommendation unless the Minister is satisfied that the costs of compliance with this Act would be unreasonable or not justified by the benefit of compliance.
+
 - **(2)** Without limiting subsection (1)(b), information or documents may be prescribed under that subsection for the purpose of assisting any person with the person’s powers, functions, or duties as a licensing authority under the relevant enactment identified in Schedule 2 (regardless of whether or not that information or documentation is collected for the purposes of this Part).
 
-- **(3)** The Registrar may refuse to perform a function or exercise a power until a prescribed fee is paid.
+- **(3)** The Registrar may refuse to perform a function or exercise a power until a prescribed fee or levy is paid.
 
 - **(4)** Any Order in Council made under subsection (1)(e) may—
 
@@ -39,3 +49,11 @@
   - **(b)** authorise the Registrar to refund or waive, in whole or in part and on any prescribed conditions, payment of a fee in relation to any person or class of persons.
 
 - **(5)** Any fee or amount payable to the Registrar is recoverable by the Registrar in any court of competent jurisdiction as a debt due to the Registrar.
+
+## History
+
+- Section 44(1): amended, on 1 July 2010, by section 24(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 44(1)(aa): inserted, on 1 July 2010, by section 24(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 44(1)(ab): inserted, on 1 July 2010, by section 24(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 44(1A): inserted, on 1 July 2010, by section 24(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 44(3): amended, on 1 July 2010, by section 24(5) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).

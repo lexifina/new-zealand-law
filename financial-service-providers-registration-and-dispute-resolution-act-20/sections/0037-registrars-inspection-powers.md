@@ -40,10 +40,14 @@
 
 - **(9)** In this section, **relevant document** means a document that contains information relating to whether a person—
 
-  - **(a)** is in the business of providing a financial service; or
+  - **(a)** is in the business of providing a financial service or a particular financial service; or
 
   - **(b)** is holding out or has held out that the person is in the business of providing a financial service in breach of section 12; or
 
   - **(c)** is qualified or has been qualified to be registered in accordance with section 13; or
 
   - **(d)** has made a false or misleading representation or omission in breach of section 41.
+
+## History
+
+- Section 37(9)(a): amended, on 1 July 2010, by section 23 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).

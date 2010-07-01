@@ -1,0 +1,9 @@
+# Section 49G: Offence to fail to comply with District Court order
+
+- **(1)** A member of an approved dispute resolution scheme or the reserve scheme who, knowing that the member is subject to an order made under section 49F, fails to comply with the order, or fails to comply with the order within the time or in the manner required by the order, commits an offence and is liable on summary conviction to a fine not exceeding $200,000.
+
+- **(2)** Nothing in this section applies to an order or part of an order of a District Court referred to in section 49F(4).
+
+## History
+
+- Section 49G: inserted, on 1 July 2010, by section 27 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).

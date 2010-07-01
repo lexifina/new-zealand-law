@@ -10,13 +10,27 @@ In this Act, unless the context otherwise requires,—
 
 **approved dispute resolution scheme** has the meaning given by section 50
 
+**broker** has the meaning given by section 77A of the Financial Advisers Act 2008
+
+**broking service** has the meaning given by section 77B of the Financial Advisers Act 2008
+
 **business** includes any profession, trade, or undertaking, whether or not carried on with the intention of making a pecuniary profit
+
+**chartered accountant** has the same meaning as in section 2 of the Institute of Chartered Accountants of New Zealand Act 1996
 
 **chief executive** means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **company** means a company, or an overseas company, within the meaning of section 2(1) of the Companies Act 1993
 
+**contract of insurance**—
+
+- **(a)** means every contract of insurance including a contract of life insurance (including endowment and annuity contracts) and reinsurance; but
+
+- **(b)** does not include a class of contract declared not to be a contract of insurance by regulations
+
 **controlling owner** means, in relation to a financial service provider that is not an individual, any person who beneficially owns 50% or more of that provider
+
+**conveyancing practitioner** has the meaning given by section 6 of the Lawyers and Conveyancers Act 2006
 
 **credit contract**—
 
@@ -58,7 +72,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** Special Recommendation IX on Terrorist Financing adopted by FATF at its plenary meeting between 20 and 22 October 2004
 
-**financial adviser service** has the meaning given by sections 10 and 12 of the Financial Advisers Act 2008
+**financial adviser service** has the meaning given by section 9 of the Financial Advisers Act 2008
 
 **financial service** has the meaning given by section 5
 
@@ -66,19 +80,13 @@ In this Act, unless the context otherwise requires,—
 
 **in the business of providing a financial service** has the meaning given by section 6
 
-**insurance business** includes—
+**incorporated law firm** has the meaning given by section 6 of the Lawyers and Conveyancers Act 2006
 
-- **(a)** mortgage guarantee insurance as defined in section 2 of the Insurance Companies' Deposits Act 1953:
-
-- **(b)** life insurance (including endowment and annuity contracts):
-
-- **(c)** reinsurance:
-
-- **(d)** every other class of insurance business
+**insurer** means a person by whom or on whose behalf the risk or part of the risk to which any contract of insurance relates is accepted
 
 **lawyer** has the meaning given by section 6 of the Lawyers and Conveyancers Act 2006
 
-**licensing authority** means a body, identified in Schedule 2, that licenses, registers, authorises, or otherwise approves a person to be a licensed provider
+**licensed** means licensed, registered, authorised, or otherwise approved by a licensing authority
 
 **licensed provider** means a person, identified in Schedule 2, who—
 
@@ -86,7 +94,15 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** is licensed, registered, authorised, or otherwise approved by a licensing authority
 
-**licensed service** means a financial service that is required by an enactment identified in Schedule 2 to be provided only by a person who is licensed, registered, authorised, or otherwise approved by a licensing authority
+**licensed service** means a financial service in respect of which a licensing enactment requires a person to be licensed (or to be exempt from that requirement) to—
+
+- **(a)** provide the service; or
+
+- **(b)** hold out that the person provides the service
+
+**licensing authority** means a body, identified in Schedule 2, that licenses, registers, authorises, or otherwise approves a person to be a licensed provider
+
+**licensing enactment** means an enactment identified in Schedule 2
 
 **member**, in relation to a dispute resolution scheme, has the meaning given by section 48(2)
 
@@ -100,7 +116,7 @@ In this Act, unless the context otherwise requires,—
 
 **Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**person** includes a corporation sole, a body corporate, an unincorporated body, and a superannuation scheme as defined in section 2A of the Superannuation Schemes Act 1989
+**person** includes a corporation sole, a body corporate, and an unincorporated body
 
 **prescribed** means prescribed by this Act or by any regulations made under this Act
 
@@ -116,6 +132,28 @@ In this Act, unless the context otherwise requires,—
 
 **responsible financial service provider** is a person declared to be a responsible financial service provider under section 23(1)
 
+**retail client** has the meaning set out in section 49
+
 **senior manager** means, in relation to a financial service provider, a person who is not a director but occupies a position that allows the person to exercise significant influence over the management or administration of that provider (for example, a chief executive or a chief financial officer)
 
-**tax agent** has the meaning given by section 3(1) of the Tax Administration Act 1994.
+**tax agent** has the meaning given by section 3(1) of the Tax Administration Act 1994
+
+**wholesale client** has the meaning set out in section 49.
+
+## History
+
+- Section 4 *broker*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *broking service*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *chartered accountant*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *contract of insurance*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *conveyancing practitioner*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *financial adviser service*: amended, on 1 July 2010, by section 7(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *incorporated law firm*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *insurance business*: repealed, on 1 July 2010, by section 7(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *insurer*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *licensed*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *licensed service*: substituted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *licensing enactment*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *person*: amended, on 1 July 2010, by section 7(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *retail client*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *wholesale client*: added, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).

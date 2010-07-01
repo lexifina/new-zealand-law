@@ -15,6 +15,7 @@
 - [Section 6: Meaning of in the business of providing a financial service](sections/0006-meaning-of-in-the-business-of-providing-a-financial-service.md)
 - [Section 7: Application of Act](sections/0007-application-of-act.md)
 - [Section 8: Act binds the Crown](sections/0008-act-binds-the-crown.md)
+- [Section 8A: Territorial scope](sections/0008a-territorial-scope.md)
 
 ### Part 2: Registration
 
@@ -100,7 +101,7 @@
 *Review and report on operation of this Part*
 
 - [Section 45: Ministry must review and report on operation of this Part](sections/0045-ministry-must-review-and-report-on-operation-of-this-part.md)
-- [Section 46: Territorial scope](sections/0046-territorial-scope.md)
+- [Section 46: Territorial scope](sections/0046-territorial-scope.md) *(repealed)*
 
 ### Part 3: Dispute resolution
 
@@ -109,7 +110,14 @@
 #### Subpart 1: Financial service provider must be member of dispute resolution scheme
 
 - [Section 48: Financial service provider must be member of dispute resolution scheme](sections/0048-financial-service-provider-must-be-member-of-dispute-resolution-scheme.md)
-- [Section 49: Meaning of reference to providing financial service to public](sections/0049-meaning-of-reference-to-providing-financial-service-to-public.md)
+- [Section 49: Who are retail clients](sections/0049-who-are-retail-clients.md)
+- [Section 49A: Who are eligible investors](sections/0049a-who-are-eligible-investors.md)
+- [Section 49B: Acceptance of certification](sections/0049b-acceptance-of-certification.md)
+- [Section 49C: Revocation of certification](sections/0049c-revocation-of-certification.md)
+- [Section 49D: How to opt out of being wholesale client](sections/0049d-how-to-opt-out-of-being-wholesale-client.md)
+- [Section 49E: Giving revocation of certification or notification of opt out](sections/0049e-giving-revocation-of-certification-or-notification-of-opt-out.md)
+- [Section 49F: Members of dispute resolution scheme must comply with rules and binding resolutions](sections/0049f-members-of-dispute-resolution-scheme-must-comply-with-rules-and-bindin.md)
+- [Section 49G: Offence to fail to comply with District Court order](sections/0049g-offence-to-fail-to-comply-with-district-court-order.md)
 
 #### Subpart 2: Approval of dispute resolution schemes
 
@@ -152,11 +160,14 @@
 
 #### Subpart 3: Reserve scheme
 
+> Heading: repealed, on 1 July 2010, by section 33 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+
 - [Section 71: Reserve scheme](sections/0071-reserve-scheme.md)
 
 *Appointment of reserve scheme*
 
 - [Section 72: Appointment of reserve scheme](sections/0072-appointment-of-reserve-scheme.md)
+- [Section 72A: Reserve scheme: rules about fees and charges](sections/0072a-reserve-scheme-rules-about-fees-and-charges.md)
 - [Section 73: Revocation of appointment as reserve scheme](sections/0073-revocation-of-appointment-as-reserve-scheme.md)
 - [Section 74: Notice of intention to recommend revocation of appointment as reserve scheme under section 73(2)(a) or (b)](sections/0074-notice-of-intention-to-recommend-revocation-of-appointment-as-reserve.md)
 - [Section 75: Objection to intended recommendation for revocation](sections/0075-objection-to-intended-recommendation-for-revocation.md)
@@ -164,18 +175,31 @@
 
 *Levy to fund reserve scheme*
 
-- [Section 77: Levy to fund reserve scheme](sections/0077-levy-to-fund-reserve-scheme.md)
+- [Section 77: Levy to fund reserve scheme](sections/0077-levy-to-fund-reserve-scheme.md) *(repealed)*
 
 #### Subpart 4: Miscellaneous
+
+> Heading: inserted, on 1 July 2010, by section 34 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+
+> Heading: inserted, on 1 July 2010, by section 36 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 
 *Publication of details relating to approved dispute resolution schemes and reserve scheme*
 
 - [Section 78: Publication of details relating to approved dispute resolution schemes and reserve scheme](sections/0078-publication-of-details-relating-to-approved-dispute-resolution-schemes.md)
 
+*Levy*
+
+- [Section 78A: Levy](sections/0078a-levy.md)
+
 *Regulations under this Part*
 
 - [Section 79: Regulations under this Part](sections/0079-regulations-under-this-part.md)
+
+*Pecuniary and compensatory orders for contravening wholesale certification requirement*
+
+- [Section 79A: Pecuniary order for contravening wholesale certification requirement](sections/0079a-pecuniary-order-for-contravening-wholesale-certification-requirement.md)
+- [Section 79B: Compensation for contravention of wholesale certification requirement](sections/0079b-compensation-for-contravention-of-wholesale-certification-requirement.md)
 
 *Review and report on operation of this Part*
 

@@ -4,6 +4,8 @@ In this Act, **financial service** means any of the following financial services
 
 - **(a)** a financial adviser service:
 
+- **(ab)** a broking service:
+
 - **(b)** acting as a deposit taker as defined in the Reserve Bank of New Zealand Act 1989:
 
 - **(c)** being a registered bank:
@@ -18,11 +20,21 @@ In this Act, **financial service** means any of the following financial services
 
 - **(h)** giving financial guarantees:
 
-- **(i)** participating in the offer of a security to the public as any of the following:
+- **(i)** participating in an offer of securities to the public in either of the following capacities (within the meaning of those terms under section 2(1) of the Securities Act 1978):
 
-  - **(i)** an issuer, a contributory mortgage broker, a trustee, a unit trustee, a superannuation trustee, a statutory supervisor, a promoter, or a manager within the meaning of those terms in section 2(1) of the Securities Act 1978:
+  - **(i)** as an issuer of the securities:
 
-  - **(ii)** a public issuer within the meaning of that term in section 2(1) of the Securities Markets Act 1988:
+  - **(ii)** as a promoter:
+
+- **(ia)** acting in any of the following capacities (within the meaning of those terms under section 2(1) of the Securities Act 1978) in respect of securities offered to the public:
+
+  - **(i)** as a trustee:
+
+  - **(ii)** as a unit trustee:
+
+  - **(iii)** as a superannuation trustee:
+
+  - **(iv)** as a manager:
 
 - **(j)** changing foreign currency:
 
@@ -30,6 +42,13 @@ In this Act, **financial service** means any of the following financial services
 
 - **(l)** providing forward foreign exchange contracts:
 
-- **(m)** carrying on insurance business:
+- **(m)** acting as an insurer:
 
 - **(n)** providing any other financial service that is prescribed for the purposes of New Zealand complying with the FATF Recommendations, other recommendations by FATF, or other similar international obligations that are consistent with the purpose of this Act.
+
+## History
+
+- Section 5(ab): inserted, on 1 July 2010, by section 8(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 5(i): substituted, on 1 July 2010, by section 8(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 5(ia): inserted, on 1 July 2010, by section 8(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 5(m): substituted, on 1 July 2010, by section 8(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
