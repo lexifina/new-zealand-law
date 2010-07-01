@@ -1,6 +1,6 @@
 # Section 122: Effect of Customs ruling
 
-- **(1)** Subject to section 125 of this Act, a Customs ruling in respect of particular goods is conclusive evidence for the purposes of this Act and, where applicable, the Tariff Act 1988, that the goods—
+- **(1)** Subject to section 125, a Customs ruling in respect of particular goods is conclusive evidence for the purposes of this Act and, where applicable, the Tariff Act 1988, that the goods—
 
   - **(a)** have a particular Tariff classification under Part 1 of the Tariff; or
 
@@ -10,7 +10,7 @@
 
   - **(d)** are or are not, as the case may be, subject to a specified duty concession under Part 2 of the Tariff.
 
-- **(2)** Subject to section 125 of this Act, a Customs ruling in respect of a particular matter in respect of which a ruling has been given under section 120(1)(b) of this Act is conclusive evidence for the purposes of this Act and, where applicable, the Tariff Act 1988, of the application of the regulation or regulations on which the ruling was made in relation to that matter.
+- **(2)** Subject to section 125, a Customs ruling in respect of a particular matter in respect of which a ruling has been given under section 120(1)(b) is conclusive evidence for the purposes of this Act and, where applicable, the Tariff Act 1988, of the application of the regulation or regulations on which the ruling was made in relation to that matter.
 
 ## History
 

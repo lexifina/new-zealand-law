@@ -42,10 +42,10 @@
 
   - **(c)** an employee or agent of a department of State
 
-  **detention** includes the delivery of a person to a police station or into the custody of a constable.
+  **detention** includes the delivery of a person to a Police station or into the custody of a constable.
 
 ## History
 
-- Section 148C: inserted, on 6 March 2007, by section 12 of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 148C *another officer* paragraph (a): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 148C *detention*: amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 148C: inserted, on 6 March 2007, by section 12 of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 148C(7) *another officer* paragraph (a): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 148C(7) *detention*: amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).

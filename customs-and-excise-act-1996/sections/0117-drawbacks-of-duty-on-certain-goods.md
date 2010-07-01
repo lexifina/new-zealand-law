@@ -12,23 +12,23 @@
 
 - **(2)** Where—
 
-  - **(a)** the Chief Executive is satisfied that goods have been shipped for export; or
+  - **(a)** the chief executive is satisfied that goods have been shipped for export; or
 
-  - **(b)** goods have been packed for export into a bulk cargo container in a Customs place or Customs controlled area and the container has been secured to the satisfaction of the Chief Executive; or
+  - **(b)** goods have been packed for export into a bulk cargo container in a Customs place or Customs controlled area and the container has been secured to the satisfaction of the chief executive; or
 
-  - **(c)** goods have been entered into an export warehouse and the Chief Executive is satisfied that they will be exported,—
+  - **(c)** goods have been entered into an export warehouse and the chief executive is satisfied that they will be exported,—
 
-  the Chief Executive may, for the purposes of this section, if he or she thinks fit, treat the goods as having been exported.
+  the chief executive may, for the purposes of this section, if he or she thinks fit, treat the goods as having been exported.
 
-- **(3)** Where drawback has been allowed on any goods so treated as exported or on goods consumed in the manufacture of those goods, the goods must not, without the permission of the Chief Executive, be unshipped or relanded or unpacked before export.
+- **(3)** Where drawback has been allowed on any goods so treated as exported or on goods consumed in the manufacture of those goods, the goods must not, without the permission of the chief executive, be unshipped or relanded or unpacked before export.
 
 - **(4)** Where drawback has been allowed on goods so treated as exported or on goods consumed in the manufacture of those goods and drawback has been paid in respect of any goods that are unshipped or relanded or unpacked before export, the amount of drawback allowed in respect of those goods or on goods consumed in the manufacture of those goods shall, immediately on their unshipment or relanding or unpacking, constitute a debt due to the Crown; and such debt shall immediately be payable by the owner of the goods at the time of their unshipment or relanding or unpacking.
 
-- **(5)** Such debt is recoverable by action at the suit of the Chief Executive on behalf of the Crown.
+- **(5)** Such debt is recoverable by action at the suit of the chief executive on behalf of the Crown.
 
 - **(6)** The right to recover drawback as a debt due to the Crown under this section is not affected by the fact that a bond or other security has been given in respect of the unshipment or relanding or unpacking of the goods before export.
 
-- **(7)** Where under this section drawback is allowed to any person, the Chief Executive may, in his or her discretion, apply the whole or any part of the sum allowed towards the payment of any duty that is payable by that person.
+- **(7)** Where under this section drawback is allowed to any person, the chief executive may, in his or her discretion, apply the whole or any part of the sum allowed towards the payment of any duty that is payable by that person.
 
 - **(8)** Except as the chief executive of the Ministry of Economic Development may permit, this section does not apply to duties imposed under the Dumping and Countervailing Duties Act 1988.
 
@@ -36,4 +36,4 @@
 
 ## History
 
-- Section 117(8): amended, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
+- Section 117(8): amended, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).

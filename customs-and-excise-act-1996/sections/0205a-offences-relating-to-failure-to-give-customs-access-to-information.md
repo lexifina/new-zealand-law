@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 205A: inserted, on 1 October 2004, by section 39 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 205A: inserted, on 1 October 2004, by section 39 of the Customs and Excise Amendment Act 2004 (2004 No 55).

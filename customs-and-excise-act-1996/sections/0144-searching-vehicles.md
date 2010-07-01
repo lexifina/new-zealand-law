@@ -12,7 +12,7 @@
 
 - **(2)** A Customs officer or constable who has reasonable grounds to believe that—
 
-  - **(a)** there are in, or on, any vehicle (not being a vehicle to which subsection (1) of this section applies) any goods that have been unlawfully imported or are in the process of being unlawfully exported; or
+  - **(a)** there are in, or on, any vehicle (not being a vehicle to which subsection (1) applies) any goods that have been unlawfully imported or are in the process of being unlawfully exported; or
 
   - **(b)** there is evidence relating to the unlawful importation of any goods or an attempt to unlawfully export any goods,—
 
@@ -34,9 +34,10 @@
 
 ## History
 
-- Section 144(1)(a): amended, on 2 July 2004, by section 24(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 144(1)(a): amended, on 2 July 2004, by section 24(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 144(2): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 144(2)(a): amended, on 2 July 2004, by section 24(2) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Sections 144(3) and (4): inserted, on 2 July 2004, by section 24(3) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 144(2)(a): amended, on 2 July 2004, by section 24(2) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 144(3): added, on 2 July 2004, by section 24(3) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 144(4): added, on 2 July 2004, by section 24(3) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 144(4): amended, on 8 December 2009, by section 4(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 144(5): added, on 8 December 2009, by section 18 of the Customs and Excise Amendment Act 2009 (2009 No 61).

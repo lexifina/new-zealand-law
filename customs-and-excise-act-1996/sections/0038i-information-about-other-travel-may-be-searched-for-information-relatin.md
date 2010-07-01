@@ -4,9 +4,9 @@
 
   - **(a)** to which access is given under section 38E; and
 
-  - **(b)** that is not information about travel within the 28-day period
+  - **(b)** that is not information about travel within the 28-day period.
 
-- **(2)** This section applies to the following situation:—
+- **(2)** This section applies to the following situation:
 
   - **(a)** the Customs, in considering information viewed under section 38H, finds information about travel within the 28-day period that relates to an arrival or departure, and to travel, by a person:
 
@@ -22,7 +22,7 @@
 
   - **(b)** view information in accordance with subsection (5).
 
-- **(4)** However, the search may be conducted only if it can be completed within 14 days after the arrival or departure to which the information about travel within the 28-day period relates (see section 38H(5)(a)).
+- **(4)** However, the search may be conducted only if it can be completed within 14 days after the arrival or departure to which the information about travel within the 28-day period relates (*see* section 38H(5)(a)).
 
 - **(5)** The Customs must not view information about other travel unless that information relates to the person and is found as a result of the search.
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Part 3A: inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 38I: inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).

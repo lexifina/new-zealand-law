@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 207(2): substituted, on 15 November 2000, by section 6 of the Customs and Excise Amendment Act (No 2) 2000 (2000 No 58).
+- Section 207(2): substituted, on 15 November 2000, by section 6 of the Customs and Excise Amendment Act (No 2) 2000 (2000 No 58).

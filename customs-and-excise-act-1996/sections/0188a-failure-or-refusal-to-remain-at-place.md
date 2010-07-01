@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 188A: inserted, on 8 January 2003, by section 19 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 188A: inserted, on 8 January 2003, by section 19 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).

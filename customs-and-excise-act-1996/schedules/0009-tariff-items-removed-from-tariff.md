@@ -2,7 +2,7 @@
 
 *[repealed]*
 
-*Made under s 308*
+*Made under s 308*
 
 ## History
 

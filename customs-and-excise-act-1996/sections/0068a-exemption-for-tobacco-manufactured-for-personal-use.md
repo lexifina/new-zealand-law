@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 68A: inserted, on 1 October 2008, by section 8 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+- Section 68A: inserted, on 1 October 2008, by section 8 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).

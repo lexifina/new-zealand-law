@@ -16,7 +16,7 @@
 
   shall be presumed to be true unless the contrary is proved.
 
-- **(2)** The presumption in subsection (1) of this section shall not be excluded by the fact that evidence is produced on behalf of the Crown in support of any such allegation.
+- **(2)** The presumption in subsection (1) shall not be excluded by the fact that evidence is produced on behalf of the Crown in support of any such allegation.
 
 - **(3)** The provisions of this section shall extend and apply to proceedings in which the existence of an intent to defraud the revenue of the Customs is in issue.
 

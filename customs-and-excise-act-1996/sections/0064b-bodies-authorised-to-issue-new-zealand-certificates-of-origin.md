@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 64B: inserted, on 29 July 2008, by section 5 of the Customs and Excise Amendment Act 2008 (2008 No 50).
+- Section 64B: inserted, on 29 July 2008, by section 5 of the Customs and Excise Amendment Act 2008 (2008 No 50).

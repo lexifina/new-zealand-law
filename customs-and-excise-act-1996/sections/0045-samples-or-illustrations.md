@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 45(2): inserted, on 27 September 2001, by section 4 of the Customs and Excise Amendment Act 2001 (2001 No 61).
+- Section 45(2): added, on 27 September 2001, by section 4 of the Customs and Excise Amendment Act 2001 (2001 No 61).

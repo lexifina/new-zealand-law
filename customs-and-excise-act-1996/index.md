@@ -16,15 +16,15 @@
 - [Section 7: Identity cards](sections/0007-identity-cards.md)
 - [Section 8: Customs flag](sections/0008-customs-flag.md)
 
-### Part 2: Customs places, Customs controlled areas, and Customs-approved areas for storing exports
+### Part 2: Customs places Customs controlled areas, and Customs-approved areas for storing exports
 
-> Part 2 heading: amended, on 2 July 2004, by section 4 Customs and Excise Amendment Act 2004 (2004 No 55).
+> Part 2 heading: amended, on 2 July 2004, by section 4 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
-> Heading: inserted, on 2 July 2004, by section 5of the Customs and Excise Amendment Act 2004 (2004 No 55).
+> Heading: inserted, on 2 July 2004, by section 5 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
-> Heading: inserted, on 2 July 2004, by section 6 Customs and Excise Amendment Act 2004 (2004 No 55).
+> Heading: inserted, on 2 July 2004, by section 6 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
-> Heading: inserted, on 2 July 2004, by section 8 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+> Heading: inserted, on 2 July 2004, by section 8 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 
 *Customs places*
@@ -57,7 +57,7 @@
 
 ### Part 3: Arrival and departure of goods, persons, and craft
 
-> Headinginserted, on 6 March 2007, by section 6 of the Customs and Excise Amendment Act 2007 (2007 No 9).
+> Heading: inserted, on 6 March 2007, by section 6 of the Customs and Excise Amendment Act 2007 (2007 No 9).
 
 - [Section 20: Goods subject to control of Customs](sections/0020-goods-subject-to-control-of-customs.md)
 
@@ -100,7 +100,19 @@
 
 ### Part 3A: Customs access to and use of information about border-crossing goods, persons, and craft
 
-> Part 3A: inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+> Part 3A: inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+
+> Heading: inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+
+> Heading: inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+
+> Heading: inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+
+> Heading: inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+
+> Heading: inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+
+> Heading: inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 
 *Preliminary provisions*
@@ -140,9 +152,9 @@
 
 ### Part 4: Entry and accounting for goods
 
-> Heading: inserted, on 2 July 2004, by section 19 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+> Heading: inserted, on 2 July 2004, by section 19 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
-> Heading: inserted, on 2 July 2004, by section 19 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+> Heading: inserted, on 2 July 2004, by section 19 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 
 *Importation of goods*
@@ -178,7 +190,7 @@
 
 *Customs-approved secure exports schemes*
 
-- [Section 53C: Chief Executive may approve secure exports scheme](sections/0053c-chief-executive-may-approve-secure-exports-scheme.md)
+- [Section 53C: Chief executive may approve secure exports scheme](sections/0053c-chief-executive-may-approve-secure-exports-scheme.md)
 - [Section 53D: Purpose of secure exports scheme](sections/0053d-purpose-of-secure-exports-scheme.md)
 - [Section 53E: Matters to be specified in secure exports scheme](sections/0053e-matters-to-be-specified-in-secure-exports-scheme.md)
 - [Section 53F: Matters to be acknowledged in secure exports scheme](sections/0053f-matters-to-be-acknowledged-in-secure-exports-scheme.md)
@@ -206,7 +218,7 @@
 - [Section 62: Foreign currency](sections/0062-foreign-currency.md)
 - [Section 63: Crown's right of compulsory acquisition](sections/0063-crown-s-right-of-compulsory-acquisition.md)
 
-*Origin and Preferential Tariff provisions*
+*Origin and preferential Tariff provisions*
 
 - [Section 64: Origin of fish or other produce of the sea](sections/0064-origin-of-fish-or-other-produce-of-the-sea.md)
 - [Section 64A: New Zealand certificates of origin for goods for export to party to free trade agreement](sections/0064a-new-zealand-certificates-of-origin-for-goods-for-export-to-party-to-fr.md)
@@ -250,7 +262,7 @@
 
 - [Section 82: Duty payable on goods consumed before removal from manufacturing area](sections/0082-duty-payable-on-goods-consumed-before-removal-from-manufacturing-area.md)
 - [Section 83: Excise duty and excise-equivalent duty on spirits and other alcoholic beverages if approval not complied with](sections/0083-excise-duty-and-excise-equivalent-duty-on-spirits-and-other-alcoholic.md)
-- [Section 84: Assessment of excise duty on beer otherwise exempt](sections/0084-assessment-of-excise-duty-on-beer-otherwise-exempt.md)
+- [Section 84: Assessment of excise duty on beer or wine otherwise exempt](sections/0084-assessment-of-excise-duty-on-beer-or-wine-otherwise-exempt.md)
 - [Section 85: Duty credits](sections/0085-duty-credits.md)
 
 ### Part 8: Assessment and recovery of duty
@@ -262,14 +274,14 @@
 - [Section 90: Due date for payment of duty](sections/0090-due-date-for-payment-of-duty.md)
 - [Section 91: Assessment presumed to be correct](sections/0091-assessment-presumed-to-be-correct.md)
 - [Section 92: Obligation to pay duty not suspended by appeal](sections/0092-obligation-to-pay-duty-not-suspended-by-appeal.md)
-- [Section 93: Chief Executive to pay interest on duty refunded on appeal](sections/0093-chief-executive-to-pay-interest-on-duty-refunded-on-appeal.md)
+- [Section 93: Chief executive to pay interest on duty refunded on appeal](sections/0093-chief-executive-to-pay-interest-on-duty-refunded-on-appeal.md)
 - [Section 94: Limitation of time for amendment of assessments](sections/0094-limitation-of-time-for-amendment-of-assessments.md)
 - [Section 95: Keeping of business records](sections/0095-keeping-of-business-records.md)
 - [Section 95A: Giving Customs access to business records](sections/0095a-giving-customs-access-to-business-records.md)
-- [Section 96: Meaning of *related*](sections/0096-meaning-of-related.md)
+- [Section 96: Meaning of related](sections/0096-meaning-of-related.md)
 - [Section 97: Duty a charge on goods](sections/0097-duty-a-charge-on-goods.md)
 - [Section 98: Application of section 99](sections/0098-application-of-section-99.md)
-- [Section 99: Rights and duties of Chief Executive in recovery of duty](sections/0099-rights-and-duties-of-chief-executive-in-recovery-of-duty.md)
+- [Section 99: Rights and duties of chief executive in recovery of duty](sections/0099-rights-and-duties-of-chief-executive-in-recovery-of-duty.md)
 - [Section 100: Application of section 101](sections/0100-application-of-section-101.md)
 - [Section 101: Ranking of duty](sections/0101-ranking-of-duty.md)
 - [Section 102: Release of goods subject to duty](sections/0102-release-of-goods-subject-to-duty.md)
@@ -284,7 +296,7 @@
 
 *Refunds, remissions, and drawbacks of duty*
 
-- [Section 111: Chief Executive may refund duty paid in error](sections/0111-chief-executive-may-refund-duty-paid-in-error.md)
+- [Section 111: Chief executive may refund duty paid in error](sections/0111-chief-executive-may-refund-duty-paid-in-error.md)
 - [Section 112: Refunds of duty on goods under Part 2 of Tariff](sections/0112-refunds-of-duty-on-goods-under-part-2-of-tariff.md)
 - [Section 113: Other refunds and remissions of duty](sections/0113-other-refunds-and-remissions-of-duty.md)
 - [Section 114: Power to apply refunds towards payment of other duties](sections/0114-power-to-apply-refunds-towards-payment-of-other-duties.md)
@@ -302,7 +314,7 @@
 - [Section 123: Confirmation of basis of Customs ruling](sections/0123-confirmation-of-basis-of-customs-ruling.md)
 - [Section 124: Amendment of Customs ruling](sections/0124-amendment-of-customs-ruling.md)
 - [Section 125: Cessation of Customs ruling](sections/0125-cessation-of-customs-ruling.md)
-- [Section 126: Appeal from decisions of Chief Executive](sections/0126-appeal-from-decisions-of-chief-executive.md)
+- [Section 126: Appeal from decisions of chief executive](sections/0126-appeal-from-decisions-of-chief-executive.md)
 - [Section 127: No liability where Customs ruling relied on](sections/0127-no-liability-where-customs-ruling-relied-on.md)
 
 ### Part 10: Administrative penalties
@@ -361,7 +373,7 @@
 - [Section 161: Further powers in relation to documents](sections/0161-further-powers-in-relation-to-documents.md)
 - [Section 162: Privilege in respect of confidential communications between legal practitioners and between legal practitioners and their clients](sections/0162-privilege-in-respect-of-confidential-communications-between-legal-prac.md)
 - [Section 163: Documents in foreign language](sections/0163-documents-in-foreign-language.md)
-- [Section 164: Chief Executive may take possession of and retain documents and records](sections/0164-chief-executive-may-take-possession-of-and-retain-documents-and-record.md)
+- [Section 164: Chief executive may take possession of and retain documents and records](sections/0164-chief-executive-may-take-possession-of-and-retain-documents-and-record.md)
 - [Section 165: Copying of documents obtained during search](sections/0165-copying-of-documents-obtained-during-search.md)
 - [Section 166: Retention of documents and goods obtained during search](sections/0166-retention-of-documents-and-goods-obtained-during-search.md)
 - [Section 166A: Detention of goods suspected to be instrument of crime or tainted property](sections/0166a-detention-of-goods-suspected-to-be-instrument-of-crime-or-tainted-prop.md)
@@ -387,7 +399,7 @@
 
 ### Part 13: Offences and penalties
 
-> Heading: amended, on 6 March 2007, by section 32 of the Customs and Excise Amendment Act 2007 (2007 No 9).
+> Heading: amended, on 6 March 2007, by section 32 of the Customs and Excise Amendment Act 2007 (2007 No 9).
 
 
 *Offences in relation to Customs*
@@ -433,7 +445,7 @@
 - [Section 199: Unloading goods without authorisation](sections/0199-unloading-goods-without-authorisation.md)
 - [Section 200: Offences in relation to manufacture, movement, and storage of goods](sections/0200-offences-in-relation-to-manufacture-movement-and-storage-of-goods.md)
 - [Section 201: Interference with goods](sections/0201-interference-with-goods.md)
-- [Section 202: Contravention of direction of Chief Executive under section 97](sections/0202-contravention-of-direction-of-chief-executive-under-section-97.md)
+- [Section 202: Contravention of direction of chief executive under section 97](sections/0202-contravention-of-direction-of-chief-executive-under-section-97.md)
 - [Section 203: Offences in relation to entries](sections/0203-offences-in-relation-to-entries.md)
 - [Section 204: Offences in relation to declarations and documents](sections/0204-offences-in-relation-to-declarations-and-documents.md)
 - [Section 205: Offences in relation to records](sections/0205-offences-in-relation-to-records.md)
@@ -462,13 +474,13 @@
 - [Section 220: Offences punishable on summary conviction](sections/0220-offences-punishable-on-summary-conviction.md)
 - [Section 221: Laying of information](sections/0221-laying-of-information.md)
 - [Section 222: Court may order payment of money in respect of duty](sections/0222-court-may-order-payment-of-money-in-respect-of-duty.md)
-- [Section 223: Power of Chief Executive to deal with petty offences](sections/0223-power-of-chief-executive-to-deal-with-petty-offences.md)
+- [Section 223: Power of chief executive to deal with petty offences](sections/0223-power-of-chief-executive-to-deal-with-petty-offences.md)
 
 ### Part 14: Forfeiture and seizure
 
-> Heading: substituted, on 24 September 2009, by section 16 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+> Heading: substituted, on 24 September 2009, by section 16 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
 
-> Heading: inserted, on 24 September 2009, by section 16 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+> Heading: inserted, on 24 September 2009, by section 16 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
 
 - [Section 224: Application of this Part](sections/0224-application-of-this-part.md)
 - [Section 225: Goods forfeited](sections/0225-goods-forfeited.md)
@@ -555,10 +567,10 @@
 - [Section 274B: Publication of details of arrangements for use of automated electronic systems](sections/0274b-publication-of-details-of-arrangements-for-use-of-automated-electronic.md)
 - [Section 274C: Variation and substitution of decisions made by automated electronic systems](sections/0274c-variation-and-substitution-of-decisions-made-by-automated-electronic-s.md)
 - [Section 274D: Appeals and reviews unaffected](sections/0274d-appeals-and-reviews-unaffected.md)
-- [Section 275: Payments by Chief Executive out of public money](sections/0275-payments-by-chief-executive-out-of-public-money.md)
+- [Section 275: Payments by chief executive out of public money](sections/0275-payments-by-chief-executive-out-of-public-money.md)
 - [Section 276: Application of Act to postal articles](sections/0276-application-of-act-to-postal-articles.md)
 - [Section 277: Declarations under this Act](sections/0277-declarations-under-this-act.md)
-- [Section 278: Power of Chief Executive to determine seals, etc](sections/0278-power-of-chief-executive-to-determine-seals-etc.md)
+- [Section 278: Power of chief executive to determine seals, etc](sections/0278-power-of-chief-executive-to-determine-seals-etc.md)
 - [Section 279: Arrival and departure information](sections/0279-arrival-and-departure-information.md)
 - [Section 280: Supply of arrival and departure information for benefit and benefit debt recovery purposes](sections/0280-supply-of-arrival-and-departure-information-for-benefit-and-benefit-de.md)
 - [Section 280A: Interpretation](sections/0280a-interpretation.md)
@@ -576,7 +588,7 @@
 - [Section 281: Disclosure of information overseas](sections/0281-disclosure-of-information-overseas.md)
 - [Section 282: Information that may be disclosed](sections/0282-information-that-may-be-disclosed.md)
 - [Section 282A: Customs may for certain purposes collect, use, or disclose certain information](sections/0282a-customs-may-for-certain-purposes-collect-use-or-disclose-certain-infor.md)
-- [Section 283: Chief Executive to give written reasons for decisions open to appeal to Customs Appeal Authority](sections/0283-chief-executive-to-give-written-reasons-for-decisions-open-to-appeal-t.md)
+- [Section 283: Chief executive to give written reasons for decisions open to appeal to Customs Appeal Authority](sections/0283-chief-executive-to-give-written-reasons-for-decisions-open-to-appeal-t.md)
 - [Section 284: Giving of notice](sections/0284-giving-of-notice.md)
 - [Section 285: Additional provision relating to notices under this Act](sections/0285-additional-provision-relating-to-notices-under-this-act.md)
 - [Section 286: Regulations](sections/0286-regulations.md)
@@ -587,7 +599,7 @@
 - [Section 287D: Access to provisions incorporated by reference](sections/0287d-access-to-provisions-incorporated-by-reference.md)
 - [Section 287E: Acts and Regulations Publication Act 1989 not applicable to provisions incorporated by reference](sections/0287e-acts-and-regulations-publication-act-1989-not-applicable-to-provisions.md)
 - [Section 287F: Application of Regulations (Disallowance) Act 1989 to provisions incorporated by reference](sections/0287f-application-of-regulations-disallowance-act-1989-to-provisions-incorpo.md)
-- [Section 288: Chief Executive may make rules for certain purposes](sections/0288-chief-executive-may-make-rules-for-certain-purposes.md)
+- [Section 288: Chief executive may make rules for certain purposes](sections/0288-chief-executive-may-make-rules-for-certain-purposes.md)
 - [Section 288A: Use of reasonable force must be reported](sections/0288a-use-of-reasonable-force-must-be-reported.md)
 - [Section 289: Acts and regulations amended](sections/0289-acts-and-regulations-amended.md)
 - [Section 290: Repeals and revocations](sections/0290-repeals-and-revocations.md)

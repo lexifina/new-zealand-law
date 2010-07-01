@@ -36,7 +36,7 @@
 
 ## History
 
-- Section 64A: inserted, on 29 July 2008, by section 5 of the Customs and Excise Amendment Act 2008 (2008 No 50).
+- Section 64A: inserted, on 29 July 2008, by section 5 of the Customs and Excise Amendment Act 2008 (2008 No 50).
 - Section 64A heading: amended, on 1 January 2010, by section 5(1) of the Customs and Excise (AANZFTA) Amendment Act 2009 (2009 No 21).
 - Section 64A(1): amended, on 1 January 2010, by section 5(2)(a) of the Customs and Excise (AANZFTA) Amendment Act 2009 (2009 No 21).
 - Section 64A(1): amended, on 1 January 2010, by section 5(2)(b) of the Customs and Excise (AANZFTA) Amendment Act 2009 (2009 No 21).

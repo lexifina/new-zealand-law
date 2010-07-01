@@ -1,6 +1,6 @@
 # Section 53B: Warning notices for packages in relation to which seal used
 
-A notice of appointment under section 53A must also require the officer or other person concerned, on using a Customs seal in relation to a package of goods that are not goods to be exported under a Customs-approved secure exports scheme, to ensure that there is attached to the package a warning notice that explains in terms approved by the Chief Executive—
+A notice of appointment under section 53A must also require the officer or other person concerned, on using a Customs seal in relation to a package of goods that are not goods to be exported under a Customs-approved secure exports scheme, to ensure that there is attached to the package a warning notice that explains in terms approved by the chief executive—
 
 - **(a)** that the goods in the package are, from the time when a Customs seal is first used in relation to the package until the exportation of the goods to a point outside New Zealand, goods subject to the control of the Customs:
 
@@ -26,7 +26,7 @@ A notice of appointment under section 53A must also require the officer or other
 
 ## History
 
-- Section 53B: inserted, on 2 July 2004, by section 19 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 53B: inserted, on 2 July 2004, by section 19 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 53B heading: amended, on 8 December 2009, by section 4(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 53B: amended, on 8 December 2009, by section 4(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 53B(a): amended, on 8 December 2009, by section 4(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).

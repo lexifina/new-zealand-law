@@ -8,13 +8,13 @@
 
   - **(c)** providing for the liability of any person to pay any actual and reasonable expenses incurred by any Customs officer in respect of any attendance by that officer for the purposes of this Act:
 
-  - **(d)** prescribing the person or persons or classes of persons by whom the charges or expenses referred to in paragraphs (b) and (c) of this subsection shall be paid, or authorising the Chief Executive to determine the person by whom they shall be paid.
+  - **(d)** prescribing the person or persons or classes of persons by whom the charges or expenses referred to in paragraphs (b) and (c) shall be paid, or authorising the chief executive to determine the person by whom they shall be paid.
 
-- **(2)** Different rates of fees or charges, or both, may be prescribed in accordance with subsection (1)(a) of this section in respect of different classes of persons, or different types of Customs controlled areas, or on any other differential basis.
+- **(2)** Different rates of fees or charges, or both, may be prescribed in accordance with subsection (1)(a) in respect of different classes of persons, or different types of Customs controlled areas, or on any other differential basis.
 
-- **(3)** Different rates of charges may be prescribed in accordance with subsection (1)(b) of this section in respect of attendances during the working hours of the Customs or attendances outside the working hours of the Customs, or on any other differential basis.
+- **(3)** Different rates of charges may be prescribed in accordance with subsection (1)(b) in respect of attendances during the working hours of the Customs or attendances outside the working hours of the Customs, or on any other differential basis.
 
-- **(4)** Any regulation made under subsection (1) of this section may—
+- **(4)** Any regulation made under subsection (1) may—
 
   - **(a)** prescribe the circumstances in which any fee, charge, or expense may be refunded, remitted, or waived, in whole or in part:
 

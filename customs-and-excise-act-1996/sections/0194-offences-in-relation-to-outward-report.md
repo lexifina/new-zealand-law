@@ -2,7 +2,7 @@
 
 - **(1)** If—
 
-  - **(a)** an outward report delivered pursuant to section 34 of this Act is erroneous, misleading, or defective in any material particular; or
+  - **(a)** an outward report delivered pursuant to section 34 is erroneous, misleading, or defective in any material particular; or
 
   - **(b)** any document delivered in support of the report is not genuine or is erroneous or misleading,—
 

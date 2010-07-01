@@ -16,7 +16,7 @@
 
   - **(g)** known currency and other financial transactions of relevant interest, including involvement in money laundering:
 
-  - **(h)** intelligence analysis assessments and reports:—
+  - **(h)** intelligence analysis assessments and reports:
 
   - **(i)** details of mail interceptions:
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 282: substituted, on 2 July 2004, by section 43 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 282: substituted, on 2 July 2004, by section 43 of the Customs and Excise Amendment Act 2004 (2004 No 55).

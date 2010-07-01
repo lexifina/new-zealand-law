@@ -6,4 +6,4 @@
 
   - **(b)** supplied solely for the use of persons temporarily resident in New Zealand for the purpose of serving as a member of any such approved organisation, expedition, or other body.
 
-- **(2)** The Chief Executive may at any time impose such conditions as he or she thinks fit in respect of goods or a class of goods to which an Order in Council made for the purposes of this section relates.
+- **(2)** The chief executive may at any time impose such conditions as he or she thinks fit in respect of goods or a class of goods to which an Order in Council made for the purposes of this section relates.

@@ -2,4 +2,4 @@
 
 - **(1)** *Amendment(s) incorporated in the Act(s).*
 
-- **(2)** This section shall apply to supplies made on or after the 1st day of October 1986.
+- **(2)** This section shall apply to supplies made on or after 1 October 1986.

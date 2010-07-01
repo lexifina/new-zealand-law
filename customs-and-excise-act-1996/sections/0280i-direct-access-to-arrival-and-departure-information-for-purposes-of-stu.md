@@ -2,7 +2,7 @@
 
 - **(1)** The purpose of this section is to facilitate the Department's access to information stored in a database for the purpose of assisting the Commissioner to verify—
 
-  - **(a)** borrowers' entitlements to a interest under section 38AA of the Student Loan Scheme Act 1992:
+  - **(a)** borrowers' entitlements to a full interest write-off under section 38AA of the Student Loan Scheme Act 1992:
 
   - **(b)** whether borrowers are New Zealand based or overseas based for the purposes of that Act:
 
@@ -10,7 +10,7 @@
 
   - **(d)** for the purposes of that Act, whether borrowers are in New Zealand.
 
-- **(2)** The Chief Executive may, for the purpose of this section, allow the Commissioner to access a database in accordance with a written agreement entered into by the Chief Executive and the Commissioner.
+- **(2)** The chief executive may, for the purpose of this section, allow the Commissioner to access a database in accordance with a written agreement entered into by the chief executive and the Commissioner.
 
 - **(3)** In accessing a database for the purpose of this section, the Commissioner—
 
@@ -48,4 +48,4 @@
 
 ## History
 
-- Section 280I: inserted, on 28 March 2007, by section 41of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 280I: inserted, on 28 March 2007, by section 41 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).

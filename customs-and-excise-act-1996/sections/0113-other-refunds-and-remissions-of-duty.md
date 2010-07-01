@@ -1,6 +1,6 @@
 # Section 113: Other refunds and remissions of duty
 
-- **(1)** Subject to any prescribed exceptions, restrictions, or conditions, the Chief Executive may refund or remit any duty where the Chief Executive is satisfied that imported goods, or goods manufactured in New Zealand, as the case may be,—
+- **(1)** Subject to any prescribed exceptions, restrictions, or conditions, the chief executive may refund or remit any duty where the chief executive is satisfied that imported goods, or goods manufactured in New Zealand, as the case may be,—
 
   - **(a)** have been damaged, destroyed, pillaged, or lost, or have diminished in value or deteriorated in condition, prior to their release from the control of the Customs; or
 
@@ -10,18 +10,17 @@
 
 - **(2)** Sample goods of such nature or value as may be prescribed and samples of the bulk of goods subject to the control of the Customs may, subject to such conditions as may be prescribed, be delivered free of duty.
 
-- **(3)** The Chief Executive may refund or remit any excise-equivalent duty imposed under section 75—
+- **(3)** The chief executive may refund or remit any excise-equivalent duty imposed under section 75—
 
   - **(a)** on goods of a class or kind that have been exempted from duty by the Minister of Commerce under section 8 of the Tariff Act 1988; or
 
-  - **(b)** on alcoholic beverages (except ethyl alcohol of Tariff items 2207.10.19, 2207.10.29, 2207.20.01, or 2207.20.39) for use by the persons, in the places, and in the quantities that the Chief Executive may approve, and subject to any conditions that the Chief Executive thinks fit in the manufacture of any products approved in writing by the Chief Executive.
+  - **(b)** on alcoholic beverages (except ethyl alcohol of Tariff items 2207.10.19, 2207.10.29, 2207.20.01, or 2207.20.39) for use by the persons, in the places, and in the quantities that the chief executive may approve, and subject to any conditions that the chief executive thinks fit in the manufacture of any products approved in writing by the chief executive.
 
-- **(4)** A person who is dissatisfied with a decision of the Chief Executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+- **(4)** A person who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
 - **(5)** Except as the chief executive of the Ministry of Economic Development may permit, this section does not apply to duties imposed under the Dumping and Countervailing Duties Act 1988.
 
 ## History
 
-- Section 113(3): amended, on 3 June 1998, by section 6 of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
-- Section 113(3): substituted, on 27 September 2001, by section 8 of the Customs and Excise Amendment Act 2001 (2001 No 61)
-- Section 113(5): amended, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
+- Section 113(3): substituted, on 27 September 2001, by section 8 of the Customs and Excise Amendment Act 2001 (2001 No 61).
+- Section 113(5): amended, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).

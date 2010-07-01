@@ -1,6 +1,6 @@
 # Section 260: Evidence
 
-- **(1)** An Authority may receive as evidence any statement, document, information, or matter that, in the opinion of the Authority, may assist the Authority to deal effectually with the proceedings, whether or not it would be admissible in a Court of law.
+- **(1)** An Authority may receive as evidence any statement, document, information, or matter that, in the opinion of the Authority, may assist the Authority to deal effectually with the proceedings, whether or not it would be admissible in a court of law.
 
 - **(2)** An Authority may take evidence on oath.
 

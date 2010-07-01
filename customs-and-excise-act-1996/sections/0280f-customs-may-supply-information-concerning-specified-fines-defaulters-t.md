@@ -34,4 +34,4 @@
 
 ## History
 
-- Section 280F: inserted, on 10 April 2006, by section 4of the Customs and Excise Amendment Act 2006 (2006 No 7).
+- Section 280F: inserted, on 10 April 2006, by section 4 of the Customs and Excise Amendment Act 2006 (2006 No 7).

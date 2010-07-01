@@ -9,5 +9,3 @@ An Act to—
 - **(c)** repeal the Customs Act 1966; and
 
 - **(d)** provide for related matters
-
-BE IT ENACTED by the Parliament of New Zealand as follows:

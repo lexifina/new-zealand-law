@@ -2,7 +2,7 @@
 
 - **(1)** This subsection applies to both of the following situations:
 
-  - **(a)** the 72-hour period referred to in section 38K(3) expires and the Chief Executive has not made the application required by that subsection:
+  - **(a)** the 72-hour period referred to in section 38K(3) expires and the chief executive has not made the application required by that subsection:
 
   - **(b)** the application required by section 38K(3) is made but, in response to it, either no warrant is granted under section 38J(4), or a warrant is granted under section 38J(4) authorising the doing of some only of the things done in reliance on section 38K(2).
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Part 3A: inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 38L: inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).

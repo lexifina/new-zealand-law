@@ -1,6 +1,6 @@
 # Section 76H: References to Schedule 3
 
-Every reference in the following to Schedule 3 of this Act must be read as if it were a reference to the Excise and Excise-equivalent Duties Table (as defined by section 76A of this Act):
+Every reference in the following to Schedule 3 must be read as if it were a reference to the Excise and Excise-equivalent Duties Table (as defined by section 76A):
 
 - **(a)** an enactment not added, amended, inserted, or substituted by the Customs and Excise Amendment Act 2009 and in force at the commencement of this section:
 

@@ -1,6 +1,6 @@
 # Section 222: Court may order payment of money in respect of duty
 
-- **(1)** Where any person is convicted of an offence against section 176, 177, 187, or 188 of this Act and the Court is of the opinion that the offence has been committed for the purpose of enabling the destruction or concealment of any evidence that would support a claim for duty under this Act, the Court may, in addition to any other penalty, order the defendant to pay to the Crown such further sum in respect of that claim as it thinks fit.
+- **(1)** Where any person is convicted of an offence against section 176, 177, 187, or 188 and the court is of the opinion that the offence has been committed for the purpose of enabling the destruction or concealment of any evidence that would support a claim for duty under this Act, the court may, in addition to any other penalty, order the defendant to pay to the Crown such further sum in respect of that claim as it thinks fit.
 
 - **(2)** Any order for payment under this section may be enforced in the same manner as a fine.
 

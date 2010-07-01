@@ -16,8 +16,8 @@ In sections 280K and 280L, unless the context otherwise requires,—
 
 **officer of the Department** has the meaning given to it by section 3(1) of the Tax Administration Act 1994
 
-**serious default** means the state of having an amount of financial support debt due and owing to the Commissioner of Inland Revenue and satisfying criteria agreed by the Commissioner and the Privacy Commissioner in consultation with the Chief Executive.
+**serious default** means the state of having an amount of financial support debt due and owing to the Commissioner of Inland Revenue and satisfying criteria agreed by the Commissioner and the Privacy Commissioner in consultation with the chief executive.
 
 ## History
 
-- Section 280J inserted, on 8 August 2008, by section 293 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 280J: inserted, on 8 August 2008, by section 293 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

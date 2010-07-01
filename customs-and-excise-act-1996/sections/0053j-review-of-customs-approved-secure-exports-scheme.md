@@ -1,7 +1,7 @@
 # Section 53J: Review of Customs-approved secure exports scheme
 
-The Chief Executive may, at any time, review the operation of any Customs-approved secure exports scheme.
+The chief executive may, at any time, review the operation of any Customs-approved secure exports scheme.
 
 ## History
 
-- Section 53J: inserted, on 2 July 2004, by section 19 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 53J: inserted, on 2 July 2004, by section 19 of the Customs and Excise Amendment Act 2004 (2004 No 55).

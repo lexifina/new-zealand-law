@@ -10,9 +10,9 @@
 
   - **(d)** the date on which any of the conditions to which the Customs ruling was made subject cease to be met or complied with; or
 
-  - **(e)** the date of a failure to satisfy the requirements of the Chief Executive under section 123 of this Act; or
+  - **(e)** the date of a failure to satisfy the requirements of the chief executive under section 123; or
 
-  - **(f)** the date of expiry of 3 years from the date that notice of the Customs ruling, or any amendment to that Customs ruling under section 124 of this Act, is given to the applicant.
+  - **(f)** the date of expiry of 3 years from the date that notice of the Customs ruling, or any amendment to that Customs ruling under section 124, is given to the applicant.
 
 - **(2)** A Customs ruling shall not come into effect if—
 

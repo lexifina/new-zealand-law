@@ -10,7 +10,7 @@
 
 ## History
 
-- Section 79A: substituted, on 1 August 2008, by section 49(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 79A: substituted, on 1 August 2008, by section 49(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 79A(1): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 79A(2) *financial year*: amended, on 8 December 2009, by section 13 of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 79A(2) *motor spirits*: substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).

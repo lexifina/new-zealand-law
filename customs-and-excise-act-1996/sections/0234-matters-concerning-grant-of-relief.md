@@ -1,6 +1,6 @@
 # Section 234: Matters concerning grant of relief
 
-The matters the Chief Executive may take into account when deciding whether or not to grant relief include, without limitation,—
+The matters the chief executive may take into account when deciding whether or not to grant relief include, without limitation,—
 
 - **(a)** the seriousness and nature of any act or omission giving rise to the seizure:
 
@@ -18,4 +18,4 @@ The matters the Chief Executive may take into account when deciding whether or n
 
 ## History
 
-- Section 234: substituted, on 24 September 2009, by section 16 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+- Section 234: substituted, on 24 September 2009, by section 16 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).

@@ -1,6 +1,6 @@
 # Section 170: Duty to inform owner where thing seized
 
-- **(1)** Except in any case to which section 169(3) of this Act applies and continues to apply following a ruling under section 169(3) of this Act or unless a Judge because of exceptional circumstances otherwise orders, the person executing the warrant must, within 7 days after the seizure of any thing, inform the owner or occupier of the place searched or the owner of the thing searched of the fact that any thing has been seized and of the place from where it was seized.
+- **(1)** Except in any case to which section 169(3) applies and continues to apply following a ruling under section 169(3) or unless a Judge because of exceptional circumstances otherwise orders, the person executing the warrant must, within 7 days after the seizure of any thing, inform the owner or occupier of the place searched or the owner of the thing searched of the fact that any thing has been seized and of the place from where it was seized.
 
 - **(2)** The person executing the warrant must inform the owner or occupier by—
 

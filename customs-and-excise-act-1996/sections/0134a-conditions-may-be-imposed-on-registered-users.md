@@ -1,6 +1,6 @@
 # Section 134A: Conditions may be imposed on registered users
 
-- **(1)** The Chief Executive may impose a condition on the registration of either or both of the following:—
+- **(1)** The chief executive may impose a condition on the registration of either or both of the following:
 
   - **(a)** a specified registered user or class of registered users:
 
@@ -10,7 +10,7 @@
 
   - **(a)** the 20th working day after the date of notification of the imposition of the condition on the registered user's registration; or
 
-  - **(b)** a later date specified by the Chief Executive.
+  - **(b)** a later date specified by the chief executive.
 
 - **(3)** A registered user who is dissatisfied with the imposition of a condition on his or her user registration under subsection (1) may appeal in writing to the Customs Appeal Authority within 20 working days after the date of notification of the imposition of the condition on the registered user's registration.
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 134A: inserted, on 2 July 2004, by section 22 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 134A: inserted, on 2 July 2004, by section 22 of the Customs and Excise Amendment Act 2004 (2004 No 55).

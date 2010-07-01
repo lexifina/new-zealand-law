@@ -14,10 +14,10 @@
 
 - **(5)** For the purposes of subsection (4), the Minister may take into account any relevant consultation undertaken by or on behalf of the Minister before this section comes into force.
 
-- **(6)** A failure to comply with subsection (4) does not affect the validity of any regulations of the kind described in subsection (1)
+- **(6)** A failure to comply with subsection (4) does not affect the validity of any regulations of the kind described in subsection (1).
 
 - **(7)** Subsection (1) does not limit section 287.
 
 ## History
 
-- Section 34A: inserted, on 2 July 2004, by section 13 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 34A: inserted, on 2 July 2004, by section 13 of the Customs and Excise Amendment Act 2004 (2004 No 55).

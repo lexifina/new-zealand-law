@@ -2,9 +2,9 @@
 
 - **(1)** A Customs officer may examine, weigh, analyse, or test, or cause to be examined, weighed, analysed, or tested goods subject to the control of the Customs or goods that the officer has reasonable cause to suspect are subject to the control of the Customs, and may, for that purpose, open or cause to be opened any packages in which the goods are contained or suspected to be contained.
 
-- **(2)** All reasonable expenses incurred by the Customs under subsection (1) of this section, are a debt due to the Crown by the importer or exporter or the owner of the goods, as the case may be, and are recoverable in the same manner as duty under this Act.
+- **(2)** All reasonable expenses incurred by the Customs under subsection (1), are a debt due to the Crown by the importer or exporter or the owner of the goods, as the case may be, and are recoverable in the same manner as duty under this Act.
 
-- **(3)** The powers conferred by subsection (1) of this section extend to the examination, weighing, analysing, or testing of a suitcase, pallet, bulk cargo container, or other package.
+- **(3)** The powers conferred by subsection (1) extend to the examination, weighing, analysing, or testing of a suitcase, pallet, bulk cargo container, or other package.
 
 - **(4)** The examination—
 
@@ -26,7 +26,8 @@
 
 ## History
 
-- Section 151(4): substituted, on 2 July 2004, by section 34(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 151(6): inserted, on 27 September 2001, by section 9 of the Customs and Excise Amendment Act 2001 (2001 No 61).
-- Section 151(7) and (8): inserted, on 2 July 2004, by section 34(4) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 151(4): substituted, on 2 July 2004, by section 34(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 151(6): added, on 27 September 2001, by section 9 of the Customs and Excise Amendment Act 2001 (2001 No 61).
+- Section 151(7): added, on 2 July 2004, by section 34(4) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 151(7)(b): amended, on 8 December 2009, by section 4(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 151(8): added, on 2 July 2004, by section 34(4) of the Customs and Excise Amendment Act 2004 (2004 No 55).

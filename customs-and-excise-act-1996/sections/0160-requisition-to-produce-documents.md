@@ -6,9 +6,9 @@
 
   - **(b)** goods have been seized under this Act,—
 
-  the Chief Executive may, by notice in writing, require that person or any person whom the officer suspects to be or to have been the owner or importer or exporter or manufacturer of those goods, or agent thereof, as the case may be, as and when required, to produce and deliver to that officer or any other specified Customs officer all books of account, invoice-books, or other books, records, or documents in which any entry or memorandum appears or may be supposed to appear in respect of the purchase, importation, exportation, manufacture, cost, or value of, or payment for, the goods and any other goods so imported or exported or manufactured or otherwise dealt with within a period of 7 years preceding the date of the notice.
+  the chief executive may, by notice in writing, require that person or any person whom the officer suspects to be or to have been the owner or importer or exporter or manufacturer of those goods, or agent thereof, as the case may be, as and when required, to produce and deliver to that officer or any other specified Customs officer all books of account, invoice-books, or other books, records, or documents in which any entry or memorandum appears or may be supposed to appear in respect of the purchase, importation, exportation, manufacture, cost, or value of, or payment for, the goods and any other goods so imported or exported or manufactured or otherwise dealt with within a period of 7 years preceding the date of the notice.
 
-- **(2)** In addition to the requirements of subsection (1) of this section, the Chief Executive may require the owner or importer or exporter or manufacturer of those goods, or agent thereof, as the case may be, as and when required, to—
+- **(2)** In addition to the requirements of subsection (1), the chief executive may require the owner or importer or exporter or manufacturer of those goods, or agent thereof, as the case may be, as and when required, to—
 
   - **(a)** produce for the inspection of the officer or any specified Customs officer, and allow the officer to make copies of or extracts from, any of the documents, books, or records referred to in that subsection; and
 

@@ -42,4 +42,4 @@
 
 ## History
 
-- Section 282A: inserted, on 2 July 2004, by section 43 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 282A: inserted, on 2 July 2004, by section 43 of the Customs and Excise Amendment Act 2004 (2004 No 55).

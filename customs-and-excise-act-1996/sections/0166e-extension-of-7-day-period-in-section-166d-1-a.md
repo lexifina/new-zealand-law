@@ -1,12 +1,12 @@
 # Section 166E: Extension of 7-day period in section 166D(1)(a)
 
-- **(1)** The 7-day period in section 166D(1)(a) may be extended (once only) by order of the High Court for a reasonable period up to a further 14 days if, on an application for the purpose made before the expiry of that 7-day period, that Court is satisfied—
+- **(1)** The 7-day period in section 166D(1)(a) may be extended (once only) by order of the High Court for a reasonable period up to a further 14 days if, on an application for the purpose made before the expiry of that 7-day period, that court is satisfied—
 
   - **(a)** that the good cause to suspect required by section 166A(c) exists; and
 
   - **(b)** that the extension to be granted is necessary to enable investigations in or outside New Zealand in relation to the goods to be completed.
 
-- **(2)** The application must be made in writing and served on the person from whom the goods were seized (if that person can be identified and located), and must include the following particulars:—
+- **(2)** The application must be made in writing and served on the person from whom the goods were seized (if that person can be identified and located), and must include the following particulars:
 
   - **(a)** a description of the goods detained:
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 166E: inserted, on 2 July 2004, by section 35 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 166E: inserted, on 2 July 2004, by section 35 of the Customs and Excise Amendment Act 2004 (2004 No 55).

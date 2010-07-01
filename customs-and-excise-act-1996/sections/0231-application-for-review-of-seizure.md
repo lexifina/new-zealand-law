@@ -1,12 +1,12 @@
 # Section 231: Application for review of seizure
 
-- **(1)** Any person who has an interest in goods that have been seized under section 226 may, within the time specified in subsection (2), apply in writing to the Chief Executive for a review of the seizure.
+- **(1)** Any person who has an interest in goods that have been seized under section 226 may, within the time specified in subsection (2), apply in writing to the chief executive for a review of the seizure.
 
 - **(2)** The time is—
 
   - **(a)** 20 working days after the date on which the notice of seizure is given to the applicant; or
 
-  - **(b)** any further time allowed by the Chief Executive if satisfied that the applicant did not receive the notice of seizure or that a further period is otherwise required in the interests of justice.
+  - **(b)** any further time allowed by the chief executive if satisfied that the applicant did not receive the notice of seizure or that a further period is otherwise required in the interests of justice.
 
 - **(3)** An application under this section may be made on either or both of the following grounds:
 
@@ -20,8 +20,8 @@
 
   - **(b)** give an address at which the applicant wishes to receive correspondence relating to the application; and
 
-  - **(c)** be sent to the Chief Executive.
+  - **(c)** be sent to the chief executive.
 
 ## History
 
-- Section 231: substituted, on 24 September 2009, by section 16 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+- Section 231: substituted, on 24 September 2009, by section 16 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).

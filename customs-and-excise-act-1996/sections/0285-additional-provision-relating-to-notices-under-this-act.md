@@ -1,6 +1,6 @@
 # Section 285: Additional provision relating to notices under this Act
 
-- **(1)** For the purposes of this Act, a notice is deemed to be given when it is deemed to be received in accordance with subsection (2) of this section.
+- **(1)** For the purposes of this Act, a notice is deemed to be given when it is deemed to be received in accordance with subsection (2).
 
 - **(2)** For the purposes of this Act,—
 
@@ -26,6 +26,6 @@
 
 ## History
 
-- Section 285(2)(b): amended, on 6 March 2007, by section 23(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 285(2)(c): amended, on 6 March 2007, by section 23(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 285(3): amended, on 6 March 2007, by section 23(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 285(2)(b): amended, on 6 March 2007, by section 23(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 285(2)(c): amended, on 6 March 2007, by section 23(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 285(3): amended, on 6 March 2007, by section 23(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).

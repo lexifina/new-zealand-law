@@ -6,4 +6,4 @@
 
   - **(b)** comply with any Customs direction relating to the movement of the baggage within the Customs place or Customs controlled area or from any craft to a Customs controlled area.
 
-- **(2)** Any person who is moving or handling the baggage referred to in subsection (1) of this section shall comply with any Customs direction relating to the movement of the baggage within the Customs place or Customs controlled area or from any craft to a Customs controlled area.
+- **(2)** Any person who is moving or handling the baggage referred to in subsection (1) shall comply with any Customs direction relating to the movement of the baggage within the Customs place or Customs controlled area or from any craft to a Customs controlled area.

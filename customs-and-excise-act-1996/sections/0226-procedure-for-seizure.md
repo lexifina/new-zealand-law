@@ -10,7 +10,7 @@
 
 - **(5)** A Customs officer or constable may use such force as is reasonably necessary for effecting the seizure and securing the goods.
 
-- **(6)** Except as provided in subsections (7) and (8) of this section, all goods seized shall be taken to such place of security as a Customs officer directs, and there detained.
+- **(6)** Except as provided in subsections (7) and (8), all goods seized shall be taken to such place of security as a Customs officer directs, and there detained.
 
 - **(7)** Where goods, including any craft, vehicle, or animal, have been seized under this section, any Customs officer may leave those goods in the custody of either—
 
@@ -18,7 +18,7 @@
 
   - **(b)** any other person authorised by the Customs officer and who consents to having such custody.
 
-- **(8)** Every person who has the custody of goods under subsection (7) of this section must hold them in safekeeping, without charge to the Crown and in accordance with any reasonable conditions that may be imposed by the Customs, until a final decision is made as to whether or not they are to remain forfeit, and must—
+- **(8)** Every person who has the custody of goods under subsection (7) must hold them in safekeeping, without charge to the Crown and in accordance with any reasonable conditions that may be imposed by the Customs, until a final decision is made as to whether or not they are to remain forfeit, and must—
 
   - **(a)** make the goods available to a Customs officer on request; and
 

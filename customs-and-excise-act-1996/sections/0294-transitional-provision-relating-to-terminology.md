@@ -4,7 +4,7 @@
 
 - **(2)** Subject to any other provisions of this Act, and unless the context otherwise requires, every reference in any enactment, regulation, rule, order, or in any document in force or existing immediately before the commencement of this Act to an officer of Customs shall, on and after the commencement of this Act, be read as a reference to a Customs officer appointed under this Act.
 
-- **(3)** Subject to any other provisions of this Act, and unless the context otherwise requires, every reference in any enactment, regulation, rule, order, or in any document in force or existing immediately before the commencement of this Act to the Comptroller of Customs shall, on and after the commencement of this Act, also be read as a reference to the Chief Executive of the New Zealand Customs Service.
+- **(3)** Subject to any other provisions of this Act, and unless the context otherwise requires, every reference in any enactment, regulation, rule, order, or in any document in force or existing immediately before the commencement of this Act to the Comptroller of Customs shall, on and after the commencement of this Act, also be read as a reference to the chief executive of the New Zealand Customs Service.
 
 - **(4)** On and after the commencement of this Act,—
 

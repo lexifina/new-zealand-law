@@ -1,6 +1,6 @@
-# Section 278: Power of Chief Executive to determine seals, etc
+# Section 278: Power of chief executive to determine seals, etc
 
-The Chief Executive may, from time to time, determine any seal, stamp, mark, marking, substance, or device for the use of the Customs.
+The chief executive may, from time to time, determine any seal, stamp, mark, marking, substance, or device for the use of the Customs.
 
 ## History
 

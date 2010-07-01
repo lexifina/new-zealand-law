@@ -18,7 +18,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(c)** as intending to arrive in, or depart from, New Zealand
 
-**person concerned in the movement of goods, persons, or craft** means any of the following:—
+**person concerned in the movement of goods, persons, or craft** means any of the following:
 
 - **(a)** an owner or an operator of a craft that carries or transports goods or persons, or both, from New Zealand to a point outside New Zealand, or from a point outside New Zealand to New Zealand, for commercial purposes, or the agent of an owner or an operator of that kind:
 
@@ -32,4 +32,4 @@ In this Part, unless the context otherwise requires,—
 
 ## History
 
-- Part 3A: inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 38A: inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).

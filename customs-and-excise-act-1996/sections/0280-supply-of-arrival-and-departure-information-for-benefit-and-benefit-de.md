@@ -4,7 +4,7 @@
 
   - **(a)** a lump sum payable under section 61DA or section 61DC or section 61DD of that Act:
 
-  - **(b)** any special assistance granted out of the Crown Bank Account from money appropriated by Parliament under section 124(1)(d) or (da) of that Act.
+  - **(b)** any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under section 124(1)(d) or (da) of that Act:
 
   - **(c)** an allowance established by regulations made under section 303 of the Education Act 1989.
 
@@ -16,7 +16,7 @@
 
   - **(c)** to enable the recovery of any debt due to the Crown in respect of any benefit.
 
-- **(3)** For the purposes of this section, the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 may from time to time, in accordance with arrangements made from time to time between that chief executive and the Chief Executive of the Customs, request the supply, in respect of persons who depart from New Zealand or persons who arrive in New Zealand from another country, or both, of the information specified in subsection (5).
+- **(3)** For the purposes of this section, the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 may from time to time, in accordance with arrangements made from time to time between that chief executive and the chief executive of the Customs, request the supply, in respect of persons who depart from New Zealand or persons who arrive in New Zealand from another country, or both, of the information specified in subsection (5).
 
 - **(4)** Nothing in subsection (3) applies in respect of persons who are exempted, by regulations made under the Immigration Act 1987 or by virtue of any special direction under that Act, from the requirement to surrender an arrival card pursuant to section 126(1)(a) of that Act, or, as the case may be, a departure card pursuant to section 126(2) of that Act.
 
@@ -38,13 +38,14 @@
 
   - **(h)** the date on which the person arrived in or, as the case may be, departed from New Zealand.
 
-- **(6)** On receipt of a request made under subsection (3), the Chief Executive of the Customs may supply the information requested to any officer or employee or agent of the other department who is authorised for the purpose by the chief executive of that department.
+- **(6)** On receipt of a request made under subsection (3), the chief executive of the Customs may supply the information requested to any officer or employee or agent of the other department who is authorised for the purpose by the chief executive of that department.
 
 - **(7)** Information supplied under a request made under subsection (3) may be supplied in such a form as is determined by agreement between those chief executives.
 
 ## History
 
-- Section 280: substituted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 280 heading: amended, on 9 April 2008, by section 5(1) of the Customs and Excise (Social Assistance) Amendment Act 2008 (2008 No 25).
-- Section 280(1)(c): inserted, on 6 March 2007, by section 22 of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 280(2): substituted, on 9 April 2008, by section 5(2) of the Customs and Excise (Social Assistance) Amendment Act 2008 (2008 No 25).
+- Section 280: substituted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 280 heading: amended, on 9 April 2008, by section 5(1) of the Customs and Excise (Social Assistance) Amendment Act 2008 (2008 No 25).
+- Section 280(1)(b): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
+- Section 280(1)(c): added, on 6 March 2007, by section 22 of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 280(2): substituted, on 9 April 2008, by section 5(2) of the Customs and Excise (Social Assistance) Amendment Act 2008 (2008 No 25).

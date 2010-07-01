@@ -10,7 +10,7 @@
 
     - **(ii)** to help to identify tampering or interference with the package after it is secured.
 
-- **(2)** A secure exports scheme must also specify any conditions required by the Chief Executive as to—
+- **(2)** A secure exports scheme must also specify any conditions required by the chief executive as to—
 
   - **(a)** the persons who are to pack the goods, and the security checks to be applied to those persons:
 
@@ -18,7 +18,7 @@
 
   - **(c)** any other requirements relating to how the goods are to be packed.
 
-- **(3)** A secure exports scheme must also specify how, on the completion of the packing of the goods, the goods are to be conveyed to the place of shipment and shipped, including any conditions required by the Chief Executive as to—
+- **(3)** A secure exports scheme must also specify how, on the completion of the packing of the goods, the goods are to be conveyed to the place of shipment and shipped, including any conditions required by the chief executive as to—
 
   - **(a)** the persons who are to convey the goods, and the security checks to be applied to those persons:
 
@@ -28,5 +28,5 @@
 
 ## History
 
-- Section 53E: inserted, on 2 July 2004, by section 19 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 53E: inserted, on 2 July 2004, by section 19 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 53E(1)(b): amended, on 8 December 2009, by section 4(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).

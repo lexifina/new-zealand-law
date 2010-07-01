@@ -4,4 +4,4 @@ Subject to section 37 and to such exemptions as may be prescribed or unless othe
 
 ## History
 
-- Section 30: amended, on 24 September 2009, by section 6 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+- Section 30: amended, on 24 September 2009, by section 6 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).

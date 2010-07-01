@@ -32,5 +32,5 @@
 
 ## History
 
-- Section 175C: inserted, on 6 March 2007, by section 16 of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 175C: inserted, on 6 March 2007, by section 16 of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 175C(4)(a): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).

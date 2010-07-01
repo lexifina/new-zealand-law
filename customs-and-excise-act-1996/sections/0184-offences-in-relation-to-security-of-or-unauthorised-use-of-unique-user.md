@@ -1,6 +1,6 @@
 # Section 184: Offences in relation to security of, or unauthorised use of, unique user identifiers
 
-- **(1)** A registered user of a Customs computerised entry processing system who fails to comply with or acts in contravention of any condition imposed by the Chief Executive relating to the security of that registered user's unique user identifier commits an offence.
+- **(1)** A registered user of a Customs computerised entry processing system who fails to comply with or acts in contravention of any condition imposed by the chief executive relating to the security of that registered user's unique user identifier commits an offence.
 
 - **(2)** A person who,—
 

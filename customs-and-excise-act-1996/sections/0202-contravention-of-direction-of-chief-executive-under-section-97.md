@@ -1,12 +1,12 @@
-# Section 202: Contravention of direction of Chief Executive under section 97
+# Section 202: Contravention of direction of chief executive under section 97
 
-- **(1)** Any purchaser who, except with the consent of the Chief Executive, takes any action in contravention of a direction given by the Chief Executive under section 97(5) of this Act, commits an offence and is liable on conviction,—
+- **(1)** Any purchaser who, except with the consent of the chief executive, takes any action in contravention of a direction given by the chief executive under section 97(5), commits an offence and is liable on conviction,—
 
   - **(a)** in the case of an individual, to a fine not exceeding $5,000:
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $15,000.
 
-- **(2)** Any purchaser who, knowingly and without the consent of the Chief Executive, takes any action in contravention of a direction given by the Chief Executive under section 97(5) of this Act, commits an offence and is liable on conviction,—
+- **(2)** Any purchaser who, knowingly and without the consent of the chief executive, takes any action in contravention of a direction given by the chief executive under section 97(5), commits an offence and is liable on conviction,—
 
   - **(a)** in the case of an individual, to a fine not exceeding $15,000; or
 

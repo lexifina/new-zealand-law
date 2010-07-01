@@ -8,6 +8,6 @@
 
   - **(c)** a sufferance wharf appointed by the Comptroller of Customs in accordance with section 29 of the Customs Act 1966—
 
-  shall be deemed for the purposes of this Act to be a Customs controlled area licensed under section 12 of this Act for the purpose described in section 10(c) of this Act.
+  shall be deemed for the purposes of this Act to be a Customs controlled area licensed under section 12 for the purpose described in section 10(c).
 
-- **(2)** Any place that was, immediately before the commencement of this Act, a wharf appointed by the Comptroller of Customs in accordance with section 28 of the Customs Act 1966 shall be deemed for the purposes of this Act to be a Customs controlled area licensed under section 12 of this Act for the purpose described in section 10(d) of this Act.
+- **(2)** Any place that was, immediately before the commencement of this Act, a wharf appointed by the Comptroller of Customs in accordance with section 28 of the Customs Act 1966 shall be deemed for the purposes of this Act to be a Customs controlled area licensed under section 12 for the purpose described in section 10(d).

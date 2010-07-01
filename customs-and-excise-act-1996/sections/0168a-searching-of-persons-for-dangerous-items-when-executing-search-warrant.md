@@ -20,8 +20,8 @@
 
 - **(4)** To avoid doubt, a search may be conducted under this section whether or not the person has earlier been the subject of a search under section 168.
 
-- **(5)** A Customs officer who undertakes a search under this section must, within 3 working days of the search, give the Chief Executive a written report of the search, the circumstances in which it was conducted, and the matters that gave rise to the reasonable grounds to believe required by subsection (2).
+- **(5)** A Customs officer who undertakes a search under this section must, within 3 working days of the search, give the chief executive a written report of the search, the circumstances in which it was conducted, and the matters that gave rise to the reasonable grounds to believe required by subsection (2).
 
 ## History
 
-- Section 168A: inserted, on 6 March 2007, by section 15 of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 168A: inserted, on 6 March 2007, by section 15 of the Customs and Excise Amendment Act 2007 (2007 No 9).

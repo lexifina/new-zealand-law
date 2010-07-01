@@ -6,7 +6,7 @@
 
   - **(b)** take appropriate debt recovery action against that person.
 
-- **(2)** The Chief Executive may, for the purpose of this section, allow the Commissioner to access a database in accordance with a written agreement entered into by the Chief Executive and the Commissioner.
+- **(2)** The chief executive may, for the purpose of this section, allow the Commissioner to access a database in accordance with a written agreement entered into by the chief executive and the Commissioner.
 
 - **(3)** In accessing a database for the purpose of this section, the Commissioner—
 
@@ -44,4 +44,4 @@
 
 ## History
 
-- Section 280L: inserted, on 8 August 2008, by section 293 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 280L: inserted, on 8 August 2008, by section 293 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

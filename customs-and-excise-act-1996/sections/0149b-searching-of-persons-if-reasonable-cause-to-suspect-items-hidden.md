@@ -40,7 +40,7 @@
 
 ## History
 
-- Section 149B: inserted, on 9 October 2002, by section 11 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 149B: inserted, on 9 October 2002, by section 11 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 149B(1): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 149B(2): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 149B(3): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).

@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to a person if the person is a person concerned in the movement of goods, persons, or craft (as defined in section 38A).
 
-- **(2)** The person must not disclose to another person who is not the Chief Executive, a Customs Officer, or an agent or employee of the person—
+- **(2)** The person must not disclose to another person who is not the chief executive, a Customs officer, or an agent or employee of the person—
 
   - **(a)** whether the person is a person to whom section 38D or section 38E applies; or
 
@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 205B: inserted, on 1 October 2004, by section 39 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 205B: inserted, on 1 October 2004, by section 39 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 205B(2): amended, on 8 December 2009, by section 5(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).

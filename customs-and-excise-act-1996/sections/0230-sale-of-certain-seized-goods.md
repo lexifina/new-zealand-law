@@ -4,12 +4,12 @@
 
   - **(a)** a living creature; or
 
-  - **(b)** any thing that, in the opinion of the Chief Executive, is of a perishable nature; or
+  - **(b)** any thing that, in the opinion of the chief executive, is of a perishable nature; or
 
-  - **(c)** any thing that, in the opinion of the Chief Executive, is likely to deteriorate or diminish in value by keeping; or
+  - **(c)** any thing that, in the opinion of the chief executive, is likely to deteriorate or diminish in value by keeping; or
 
-  - **(d)** any thing that, in the opinion of the Chief Executive, it is desirable to sell—
+  - **(d)** any thing that, in the opinion of the chief executive, it is desirable to sell—
 
-  has been seized as forfeited, the Chief Executive may sell the thing seized before its condemnation.
+  has been seized as forfeited, the chief executive may sell the thing seized before its condemnation.
 
-- **(2)** The net proceeds of sale are deemed to be substituted for the thing sold, and all the provisions of this Part of this Act so far as they are applicable extend and apply to those proceeds accordingly.
+- **(2)** The net proceeds of sale are deemed to be substituted for the thing sold, and all the provisions of this Part so far as they are applicable extend and apply to those proceeds accordingly.

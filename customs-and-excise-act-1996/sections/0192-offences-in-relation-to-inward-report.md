@@ -2,7 +2,7 @@
 
 - **(1)** If—
 
-  - **(a)** an inward report delivered pursuant to section 26 of this Act is erroneous, misleading, or defective in any material particular; or
+  - **(a)** an inward report delivered pursuant to section 26 is erroneous, misleading, or defective in any material particular; or
 
   - **(b)** a document delivered in support of the report is not genuine or is erroneous or misleading,—
 

@@ -1,6 +1,6 @@
 # Section 121: Notice of Customs ruling
 
-The Chief Executive shall promptly give notice in writing to the applicant of—
+The chief executive shall promptly give notice in writing to the applicant of—
 
 - **(a)** a Customs ruling, together with the reasons for the ruling, and the conditions (if any) to which it is subject; or
 

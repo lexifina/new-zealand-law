@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 212(2): amended, on 24 September 2009, by section 14(1) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
-- Section 212(3): added, on 24 September 2009, by section 14(2) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+- Section 212(2): amended, on 24 September 2009, by section 14(1) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+- Section 212(3): added, on 24 September 2009, by section 14(2) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).

@@ -1,6 +1,6 @@
 # Section 26: Inward report
 
-- **(1)** Unless otherwise approved by the Chief Executive, this section applies to a craft—
+- **(1)** Unless otherwise approved by the chief executive, this section applies to a craft—
 
   - **(a)** that arrives within New Zealand on a journey from a point outside New Zealand; or
 
@@ -14,12 +14,12 @@
 
 - **(2)** On the arrival at a Customs place of craft to which this section applies, the person in charge or the owner of the craft, as the case may be, must—
 
-  - **(a)** deliver to the Customs within such time or times as may be prescribed an inward report in such form and manner and containing such particulars verified by declaration as may be prescribed and accompanied by such supporting documents as the Chief Executive may require; and
+  - **(a)** deliver to the Customs within such time or times as may be prescribed an inward report in such form and manner and containing such particulars verified by declaration as may be prescribed and accompanied by such supporting documents as the chief executive may require; and
 
   - **(b)** comply with any Customs direction as to the movement of the craft within the Customs place, and as to the unloading of goods or the disembarkation of crew or passengers from the craft.
 
-- **(3)** The particulars and supporting documents referred to in subsection (2)(a) need not include information that has already been supplied to the Customs in any form and manner approved in writing by the Chief Executive under section 21(1)(a) or otherwise.
+- **(3)** The particulars and supporting documents referred to in subsection (2)(a) need not include information that has already been supplied to the Customs in any form and manner approved in writing by the chief executive under section 21(1)(a) or otherwise.
 
 ## History
 
-- Section 26(3): inserted, on 6 March 2007, by section 5 of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 26(3): added, on 6 March 2007, by section 5 of the Customs and Excise Amendment Act 2007 (2007 No 9).

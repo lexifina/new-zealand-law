@@ -12,7 +12,7 @@
 
   - **(b)** inspect the document and retain it for the length of the person's detention under section 148A:
 
-  - **(c)** inspect the document and retain it for as long as necessary to ascertain whether or not the Chief Executive wishes to exercise his or her power under section 164 to retain the document:
+  - **(c)** inspect the document and retain it for as long as necessary to ascertain whether or not the chief executive wishes to exercise his or her power under section 164 to retain the document:
 
   - **(d)** inspect the document and remove it for the purpose of making a copy under section 165:
 
@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 147A: inserted, on 2 July 2004, by section 28 of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 147A(3): inserted, on 6 March 2007, by section 27 of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 147A: inserted, on 2 July 2004, by section 28 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 147A(3): added, on 6 March 2007, by section 27 of the Customs and Excise Amendment Act 2007 (2007 No 9).

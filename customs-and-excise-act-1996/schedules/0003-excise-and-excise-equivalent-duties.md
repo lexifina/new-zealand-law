@@ -2,7 +2,7 @@
 
 *[repealed]*
 
-*Made under s 68, 70, 73, 75*
+*Made under ss 68, 70, 73, 75*
 
 ## History
 

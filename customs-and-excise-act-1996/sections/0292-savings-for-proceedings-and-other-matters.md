@@ -2,13 +2,13 @@
 
 - **(1)** The repeal of the Customs Act 1966 by section 290 of this Act does not affect—
 
-  - **(a)** proceedings commenced in any Court before the commencement of this Act:
+  - **(a)** proceedings commenced in any court before the commencement of this Act:
 
   - **(b)** the laying of any information pursuant to section 259 of the Customs Act 1966 by any person who was a Collector under that Act in respect of an alleged offence committed before the commencement of this Act:
 
-  - **(c)** an application under of section 19A of the Customs Act 1966 made before the commencement of this Act:
+  - **(c)** an application under subsection (1) of section 19A of the Customs Act 1966 made before the commencement of this Act:
 
-  - **(d)** any Tariff classification opinion given by a Collector of Customs under section 19A of the Customs Act 1966 on or after the 1st day of May 1994 or by the Comptroller of Customs on or after the 9th day of December 1994:
+  - **(d)** any Tariff classification opinion given by a Collector of Customs under section 19A of the Customs Act 1966 on or after 1 May 1994 or by the Comptroller of Customs on or after 9 December 1994:
 
   - **(e)** any referral under section 19B(2) of the Customs Act 1966 made before the commencement of this Act:
 
@@ -30,4 +30,4 @@
 
   - **(n)** the condemnation of any goods in accordance with section 283 of the Customs Act 1966.
 
-- **(2)** For the purposes of subsection (1) of this section, the provisions of the Customs Act 1966 referred to in that subsection shall continue in force as if that Act had not been repealed.
+- **(2)** For the purposes of subsection (1), the provisions of the Customs Act 1966 referred to in that subsection shall continue in force as if that Act had not been repealed.

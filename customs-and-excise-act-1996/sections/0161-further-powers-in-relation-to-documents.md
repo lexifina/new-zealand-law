@@ -1,8 +1,8 @@
 # Section 161: Further powers in relation to documents
 
-- **(1)** The Chief Executive may, by notice in writing, require a person, as and when specified in the notice,—
+- **(1)** The chief executive may, by notice in writing, require a person, as and when specified in the notice,—
 
-  - **(a)** to produce for inspection by a specified Customs officer documents or records that the Chief Executive considers necessary or relevant to—
+  - **(a)** to produce for inspection by a specified Customs officer documents or records that the chief executive considers necessary or relevant to—
 
     - **(i)** an investigation under this Act; or
 
@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 161: substituted, on 9 October 2002, by section 13 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Section 161(2): amended, on 1 August 2007, by section 216 of the Evidence Act 2006 (2006 No 69).
+- Section 161: substituted, on 9 October 2002, by section 13 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 161(2): amended, on 1 August 2007, by section 216 of the Evidence Act 2006 (2006 No 69).

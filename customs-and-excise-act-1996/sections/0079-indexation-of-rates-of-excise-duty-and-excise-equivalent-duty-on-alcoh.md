@@ -4,15 +4,15 @@
 
 - **(1A)** Subsection (1) is subject to subsections (2) to (4).
 
-- **(2)** Any change in the rates of excise duty and excise-equivalent duty made by Order in Council under subsection (1) of this section,—
+- **(2)** Any change in the rates of excise duty and excise-equivalent duty made by Order in Council under subsection (1),—
 
   - **(a)** shall be limited in accordance with this section having regard to movements in the Consumers Price Index All Groups excluding credit services; and
 
-  - **(b)** in the case of a change in the rates of excise duty and excise-equivalent duty for alcoholic beverages, may come into force only on the 1st day of July in any calendar year; and
+  - **(b)** in the case of a change in the rates of excise duty and excise-equivalent duty for alcoholic beverages, may come into force only on 1 July in any calendar year; and
 
-  - **(c)** in the case of a change in the rates of excise duty and excise-equivalent duty for tobacco products, may come into force only on the 1st day of January in any calendar year.
+  - **(c)** in the case of a change in the rates of excise duty and excise-equivalent duty for tobacco products, may come into force only on 1 January in any calendar year.
 
-- **(3)** No new rate of excise duty or excise-equivalent duty imposed on any goods under subsection (1) of this section shall exceed a rate calculated in accordance with the following formula:
+- **(3)** No new rate of excise duty or excise-equivalent duty imposed on any goods under subsection (1) shall exceed a rate calculated in accordance with the following formula:
 
 |  | a | × c |  |
 | --- | --- | --- | --- |
@@ -22,9 +22,9 @@
 
   - **(a)** is the Index number of the Consumers Price Index All Groups excluding credit services issued by the Government Statistician for—
 
-    - **(i)** the quarter ending on the 31st day of March in the calendar year in which the order is to come into force, in the case of an order relating to alcoholic beverages; or
+    - **(i)** the quarter ending on 31 March in the calendar year in which the order is to come into force, in the case of an order relating to alcoholic beverages; or
 
-    - **(ii)** the quarter ending on the 30th day of September immediately before the calendar year in which the order is to come into force, in the case of an order relating to tobacco products; and
+    - **(ii)** the quarter ending on 30 September immediately before the calendar year in which the order is to come into force, in the case of an order relating to tobacco products; and
 
   - **(b)** is the Index number of the quarterly Consumers Price Index All Groups excluding credit services issued by the Government Statistician for the quarter ending 12 months before, and expressed on the same base quarter as, the relevant quarter specified in item a of this formula; and
 
@@ -44,7 +44,7 @@
 
 - Section 79(1): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 79(1A): inserted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 79(2)(b): amended, on 6 March 2007, by section 10(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 79(2)(c): amended, on 6 March 2007, by section 10(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 79(3): amended, on 6 March 2007, by section 10(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 79(2)(b): amended, on 6 March 2007, by section 10(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 79(2)(c): amended, on 6 March 2007, by section 10(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 79(3): amended, on 6 March 2007, by section 10(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 79(4): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).

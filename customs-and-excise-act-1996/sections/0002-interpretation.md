@@ -12,9 +12,11 @@
 
   - **(a)** in relation to a craft, includes the arrival of the craft, whether lawfully or unlawfully, in New Zealand from a point outside New Zealand whether or not the craft lands at, hovers above, berths, moors, anchors, or stops at, or otherwise arrives at any place within New Zealand; and
 
-  - **(b)** in relation to a person, means the entry of the person by any means, whether lawfully or unlawfully, into New Zealand from a point outside New Zealand; and **arriving** and **arrived** have corresponding meanings
+  - **(b)** in relation to a person, means the entry of the person by any means, whether lawfully or unlawfully, into New Zealand from a point outside New Zealand;
 
-  **arrival hall** means a place licensed under section 12 of this Act for the processing of persons arriving in New Zealand
+  and **arriving** and **arrived** have corresponding meanings
+
+  **arrival hall** means a place licensed under section 12 for the processing of persons arriving in New Zealand
 
   **authorised person** means a person authorised under section 6
 
@@ -22,7 +24,7 @@
 
   **boat** means a vessel other than a ship
 
-  **Chief Executive** means the person holding office under the State Sector Act 1988 as the Chief Executive of the New Zealand Customs Service
+  **chief executive** means the person holding office under the State Sector Act 1988 as the chief executive of the New Zealand Customs Service
 
   **coastal cargo**, in relation to any ship, means goods loaded on the ship at any port in New Zealand for carriage to and unloading at any other port in New Zealand
 
@@ -34,9 +36,9 @@
 
   **the Customs** means the New Zealand Customs Service
 
-  **Customs airport** means an aerodrome designated as a Customs airport under section 9 of this Act
+  **Customs airport** means an aerodrome designated as a Customs airport under section 9
 
-  **Customs Appeal Authority** or **Authority** means an Authority established under section 244 of this Act
+  **Customs Appeal Authority** or **Authority** means an Authority established under section 244
 
   **Customs-approved area for storing exports** or **CASE** means an area—
 
@@ -44,7 +46,7 @@
 
   - **(b)** that is not required to be, but that is, licensed as a Customs-approved area for storing exports (or CASE) under section 12(1) (as applied by section 19C(2))
 
-  **Customs-approved secure exports scheme** means, in relation to goods that are to be exported (whether under drawback or not), a scheme, approved by the Chief Executive under section 53C,—
+  **Customs-approved secure exports scheme** means, in relation to goods that are to be exported (whether under drawback or not), a scheme, approved by the chief executive under section 53C,—
 
   - **(a)** for the packing of the goods, in a Customs-approved secure package, by approved persons, in approved conditions, and subject to approved requirements (including, without limitation, a requirement that a seal, marking, substance, or device in an approved form be applied to the package, as soon as it is secured,—
 
@@ -76,9 +78,9 @@
 
     - **(ii)** in a Customs-approved secure package
 
-  **Customs-approved secure package** means a package of a kind that is approved by the Chief Executive under section 53C for the purposes of a Customs-approved secure exports scheme
+  **Customs-approved secure package** means a package of a kind that is approved by the chief executive under section 53C for the purposes of a Customs-approved secure exports scheme
 
-  **Customs controlled area** means an area that is required, for one or more of the purposes described in section 10 of this Act, to be licensed and that is so licensed
+  **Customs controlled area** means an area that is required, for 1 or more of the purposes described in section 10, to be licensed and that is so licensed
 
   **Customs direction** means a lawful request, order, command, or instruction given by a Customs officer to any person to do or to refrain from doing an act or to submit to a procedure for the purposes of this Act; and includes any notice, poster, or sign publicly displayed in a Customs place or Customs controlled area; and includes a direction contained in a form prescribed under this Act
 
@@ -96,19 +98,19 @@
 
     - **(ii)** is therefore required by section 6(4) to be treated for the purposes of that provision as a Customs officer
 
-  **Customs place** means a Customs port or Customs airport designated under section 9 of this Act
+  **Customs place** means a Customs port or Customs airport designated under section 9
 
-  **Customs port** means a port of entry designated as a Customs port under section 9 of this Act
+  **Customs port** means a port of entry designated as a Customs port under section 9
 
   **Customs revenue** or **revenue of the Customs** means revenue managed by the Customs on behalf of the Crown
 
-  **Customs seal**, in relation to a package of goods to be exported, means a seal, marking, substance, or device approved by the Chief Executive for use in relation to the package, as soon as it is secured (and in accordance with a notice under section 53A), to fulfil either or both of the following purposes:
+  **Customs seal**, in relation to a package of goods to be exported, means a seal, marking, substance, or device approved by the chief executive for use in relation to the package, as soon as it is secured (and in accordance with a notice under section 53A), to fulfil either or both of the following purposes:
 
   - **(a)** to show that, when it was secured, the package contained only the goods, and was secured in an approved way:
 
   - **(b)** to help to identify interference or tampering with the package after it is secured
 
-  **Customs value** or **value**, in relation to goods, means the Customs value of those goods determined in accordance with Schedule 2 to this Act
+  **Customs value** or **value**, in relation to goods, means the Customs value of those goods determined in accordance with Schedule 2
 
   **dangerous item** means—
 
@@ -120,11 +122,11 @@
 
   - **(d)** any explosive substance or device, or any other injurious substance or device of any kind whatsoever that could be used to endanger a person's safety
 
-  **Defence area** has the meaning given to that term by section 2 of the Defence Act 1990
+  **defence area** has the meaning given to that term by section 2 of the Defence Act 1990
 
   **Defence Force** has the meaning given to that term by section 2 of the Defence Act 1990
 
-  **departure hall** means a place licensed under section 12 of this Act for the processing of persons departing from New Zealand
+  **departure hall** means a place licensed under section 12 for the processing of persons departing from New Zealand
 
   **document**—
 
@@ -140,7 +142,7 @@
 
     - **(iv)** a book, map, plan, graph, or drawing:
 
-    - **(v)** a photograph, film, negative, tape, or other device in which one or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
+    - **(v)** a photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
 
   **domestic cargo** means goods that, having been brought within a Customs controlled area at one Customs place for carriage by air or sea to any other Customs place in New Zealand on either—
 
@@ -148,15 +150,15 @@
 
     - **(i)** begins its journey outside New Zealand; and
 
-    - **(ii)** in the course of that journey, enters New Zealand and travels between at least two Customs places in New Zealand; or
+    - **(ii)** in the course of that journey, enters New Zealand and travels between at least 2 Customs places in New Zealand; or
 
   - **(b)** a craft that—
 
     - **(i)** begins its journey at a Customs place in New Zealand; and
 
-    - **(ii)** in the course of that journey, travels to at least one other Customs place in New Zealand before leaving New Zealand,—
+    - **(ii)** in the course of that journey, travels to at least 1 other Customs place in New Zealand before leaving New Zealand,—
 
-    are within that Customs controlled area or are being carried on such a craft from one Customs place to another Customs place or, having been so carried on such a craft, are awaiting removal from a Customs controlled area at a Customs place
+  are within that Customs controlled area or are being carried on such a craft from one Customs place to another Customs place or, having been so carried on such a craft, are awaiting removal from a Customs controlled area at a Customs place
 
   **domestic passenger** means a passenger, not being an internationally ticketed passenger, who has an entitlement to air or sea travel for a domestic sector on either—
 
@@ -170,7 +172,7 @@
 
     - **(i)** begins its journey at a Customs place in New Zealand; and
 
-    - **(ii)** in the course of that journey, travels to at least one other Customs place in New Zealand before leaving New Zealand
+    - **(ii)** in the course of that journey, travels to at least 1 other Customs place in New Zealand before leaving New Zealand
 
   **domestic sector** means a journey from one Customs place to another within New Zealand
 
@@ -178,7 +180,7 @@
 
   **duty** means a duty, additional duty, tax, fee, charge, or levy imposed on goods by any of the provisions of this Act, and includes—
 
-  - **(a)** excise duty and excise-equivalent duty imposed under Part 7 of this Act:
+  - **(a)** excise duty and excise-equivalent duty imposed under Part 7:
 
   - **(b)** a duty imposed under the Tariff Act 1988:
 
@@ -186,7 +188,7 @@
 
   - **(d)** a duty or tax imposed by section 12 of the Goods and Services Tax Act 1985:
 
-  - **(e)** levies imposed by section 213(2)(c) of the Injury Prevention, Rehabilitation, and Compensation Act 2001:
+  - **(e)** levies imposed by section 213(2)(c) of the Accident Compensation Act 2001:
 
   - **(f)** levies imposed by the Energy (Fuels, Levies, and References) Act 1989
 
@@ -202,6 +204,8 @@
 
   - **(b)** includes the heading to those excise items that appear in that Table and are identified in that way
 
+  **export warehouse** means a place licensed under section 12 for the purpose described in section 10(b)
+
   **exportation**,—
 
   - **(a)** except where otherwise expressly provided, means any shipment in any craft for transportation to a point outside New Zealand; and
@@ -210,13 +214,11 @@
 
   **exporter** means a person by or for whom goods are exported; and includes a person who is or becomes the owner of or entitled to the possession of or is beneficially interested in goods on or at any time after entry for export and before they are exported
 
-  **export warehouse** means a place licensed under section 12 of this Act for the purpose described in section 10(b) of this Act
-
-  **forfeited goods** means goods that are forfeited to the Crown under section 225 of this Act
+  **forfeited goods** means goods that are forfeited to the Crown under section 225
 
   **goods** means all kinds of movable personal property, including animals
 
-  **goods subject to the control of the Customs** has the meaning given to that term by section 20 of this Act
+  **goods subject to the control of the Customs** has the meaning given to that term by section 20
 
   **importation**,—
 
@@ -234,13 +236,13 @@
 
   - **(b)** began in New Zealand and is to continue outside New Zealand
 
-  **internationally ticketed passenger** means a person who has an entitlement to air or sea travel for a domestic sector, being a sector included in tickets for an international journey that—
+  **international passenger** means a person who has an entitlement to travel on a craft within New Zealand where that travel is part of an international journey that—
 
   - **(a)** began outside New Zealand; or
 
   - **(b)** began in New Zealand and is to continue outside New Zealand
 
-  **international passenger** means a person who has an entitlement to travel on a craft within New Zealand where that travel is part of an international journey that—
+  **internationally ticketed passenger** means a person who has an entitlement to air or sea travel for a domestic sector, being a sector included in tickets for an international journey that—
 
   - **(a)** began outside New Zealand; or
 
@@ -262,7 +264,7 @@
 
   **manufactured tobacco** means tobacco that has been manufactured or prepared for smoking or any other purpose
 
-  **manufacturing area** means a place licensed under section 12 of this Act for the purpose described in section 10(a) of this Act
+  **manufacturing area** means a place licensed under section 12 for the purpose described in section 10(a)
 
   **Minister** means the Minister of Customs
 
@@ -274,13 +276,13 @@
 
     - **(i)** sections 23(1) and (4) and 142; and
 
-    - **(ii)** sections 22(1)(c) and (d), 28(1), 139(1) and (2), 140(1), 143(1AA), 143(1), and 149(a) and (b) in relation to a craft that is a ship, boat, or other machine or vessel, used or capable of being used for the carriage or transportation of persons or goods, or both, by water or over or under water; and
+    - **(ii)** sections 22(1)(c) and (d), 28(1), 139(1) and (2), 140(1), 143(1AA), 143(1), and 149(a) and (b), in relation to a craft that is a ship, boat, or other machine or vessel, used or capable of being used for the carriage or transportation of persons or goods, or both, by water or over or under water; and
 
     - **(iii)** section 149(a) and (b) and 149B(2), in relation to a person who has entered into or has arrived in or is about to depart from New Zealand in a craft that is a ship, boat, or other machine or vessel, used or capable of being used for the carriage or transportation of persons or goods, or both, by water or over or under water; and
 
     - **(iv)** sections 166A and 226(2), in relation to goods found on a ship, boat, or other machine or vessel, used or capable of being used for the carriage or transportation of persons or goods, or both, by water or over or under water
 
-  **New Zealand Customs Service** means the department of State referred to in section 5 of this Act
+  **New Zealand Customs Service** means the department of State referred to in section 5
 
   **occupier**, in relation to land, means the owner; and includes a lessee or tenant, a licensee, or a person who has the right to occupy land under other authority
 
@@ -302,7 +304,7 @@
 
   **prescribed** means,—
 
-  - **(a)** in respect of the matters described in section 288 of this Act, prescribed by the Chief Executive; and
+  - **(a)** in respect of the matters described in section 288, prescribed by the chief executive; and
 
   - **(b)** in respect of all other matters, prescribed by regulations made under this Act
 
@@ -318,7 +320,7 @@
 
   **Research Octane Number (RON)** means the octane rating as measured by the standard method of test for knock characteristics of motor fuels below 100 octane rating by the research method currently designated ASTM D2699:79 as set out in the American Standards for Testing Material
 
-  **Responsible Minister of the Crown** means the Minister of the Crown who, under the authority of any enactment or a warrant signed by the Prime Minister, is responsible for a function or matter to which a provision in this Act refers
+  **responsible Minister of the Crown** means the Minister of the Crown who, under the authority of any enactment or a warrant signed by the Prime Minister, is responsible for a function or matter to which a provision in this Act refers
 
   **ship** means a vessel used in navigation, not being a vessel propelled only by oars; and includes a hovercraft or submarine
 
@@ -336,7 +338,7 @@
 
   **vehicle** means a conveyance for use on land, whether or not it is also capable of being used on or over water
 
-  **working day** means a day of the week other than Saturday, Sunday, Good Friday, Easter Monday, Christmas Day, Boxing Day, New Year's Day, Anzac Day, the Sovereign's Birthday, Labour Day, and Waitangi Day
+  **working day** means a day of the week other than Saturday, Sunday, Good Friday, Easter Monday, Christmas Day, Boxing Day, New Year's Day, Anzac Day, the Sovereign's birthday, Labour Day, and Waitangi Day.
 
 - **(2)** For the purposes of this Act,—
 
@@ -362,42 +364,41 @@
 
 - Section 2(1) *2010 Excise and Excise-equivalent Document*: inserted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) *authorised person*: amended, on 8 December 2009, by section 5(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Customs-approved area for storing exports or CASE: this definition: inserted, on 2 July 2004, by section 3(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Customs-approved secure exports scheme: this definition: inserted, on 2 July 2004, by section 3(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 2(1) *Customs-approved area for storing exports* or *CASE*: inserted, on 2 July 2004, by section 3(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 2(1) *Customs-approved secure exports scheme*: inserted, on 2 July 2004, by section 3(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 2(1) *Customs-approved secure exports scheme* paragraph (a): amended, on 8 December 2009, by section 4(1) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Customs-approved secure package: this definition: inserted, on 2 July 2004, by section 3(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 2(1) *Customs-approved secure package*: inserted, on 2 July 2004, by section 3(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 2(1) *Customs officer* or *officer*: substituted, on 8 December 2009, by section 5(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Customs seal: this definition: inserted, on 2 July 2004, by section 3(2) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 2(1) *Customs seal*: inserted, on 2 July 2004, by section 3(2) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 2(1) *Customs seal*: amended, on 8 December 2009, by section 4(2)(a) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) *Customs seal*: amended, on 8 December 2009, by section 4(2)(b) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) *Customs seal*: amended, on 8 December 2009, by section 4(2)(c) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) *Customs seal* paragraph (a): amended, on 8 December 2009, by section 4(2)(d) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- dangerous item: this definition: inserted, on 6 March 2007, by section 4(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- duty: paragraph (c)of this definition: amended, on 22 November 2006, by section 6(2) of the Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63).
-- duty: paragraph (e) of this definition: inserted, on 1 July 2003, by section 13(1) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
-- Section 2(1) *duty* paragraph (f): added, on 1 October 2008, by section 4(1) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
-- electronic publication: this definition: inserted, on 9 October 2002, by section 3(1) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- electronic publication: this definition: substituted, on 22 February 2005, by section 39 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 2(1) *dangerous item*: inserted, on 6 March 2007, by section 4(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 2(1) *duty* paragraph (c): amended, on 22 November 2006, by section 6(2) of the Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63).
+- Section 2(1) *duty* paragraph (e): added, on 1 July 2003, by section 13(1) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
+- Section 2(1) *duty* paragraph (e): amended, on 1 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 2(1) *duty* paragraph (f): added, on 1 October 2008, by section 4(1) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+- Section 2(1) *electronic publication*: substituted, on 22 February 2005, by section 39 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2(1) *excisable goods*: substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) *Excise and Excise-equivalent Duties Table*: inserted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) *excise item number*: inserted, on 1 January 2010, by section 11(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- exportation: this definition: substituted, on 22 February 2005, by section 39 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- exportation: paragraph (b) of this definition: amended, on 6 March 2007, by section 4(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- importation: this definition: substituted, on 9 October 2002, by section 3(2) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- manufacture: this definition: substituted, on 9 October 2002, by section 3(3) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 2(1) *exportation*: substituted, on 22 February 2005, by section 39 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 2(1) *exportation* paragraph (b): amended, on 6 March 2007, by section 4(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 2(1) *importation*: substituted, on 9 October 2002, by section 3(2) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 2(1) *manufacture*: substituted, on 9 October 2002, by section 3(3) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 2(1) *manufacture*: amended, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Minister: this definition: amended, on 1 October 1996, by section 2(1) of the Customs and Excise Amendment Act 1996 (1996 No 80).
-- New Zealand: this definition: substituted, on 1 October 1996, by section 2(2) of the Customs and Excise Amendment Act 1996 (1996 No 80).
-- New Zealand: this definition: substituted, on 3 June 1998, by section 2(1) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
-- New Zealand: paragraph (b)(ii) of this definition: amended, on 9 October 2002, by section 47(1)(a) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- New Zealand: paragraph (b)(ii) of this definition: amended, on 6 March 2007, by section 4(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- New Zealand: paragraph (b)(iii) of this definition: amended, on 9 October 2002, by section 47(1)(b) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- New Zealand: paragraph (b)(iv) of this definition: amended, on 2 July 2004, by section 3(3) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- prohibited exports: this definition: substituted, on 22 February 2005, by section 39 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- prohibited exports: this definition: amended, on 6 March 2007, by section 4(4) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- prohibited imports: this definition: substituted, on 22 February 2005, by section 39 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Secretary of Commerce: this definition: repealed, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
+- Section 2(1) *Minister*: amended, on 1 October 1996, by section 2(1) of the Customs and Excise Amendment Act 1996 (1996 No 80).
+- Section 2(1) *New Zealand*: substituted (with effect on 1 October 1996), on 3 June 1998, by section 2(1) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
+- Section 2(1) *New Zealand* paragraph (b)(ii): amended, on 6 March 2007, by section 4(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 2(1) *New Zealand* paragraph (b)(ii): amended (with effect on 9 October 2002), on 2 July 2004, by section 47(1)(a) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 2(1) *New Zealand* paragraph (b)(iii): amended (with effect on 9 October 2002), on 2 July 2004, by section 47(1)(b) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 2(1) *New Zealand* paragraph (b)(iv): amended, on 2 July 2004, by section 3(3) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 2(1) *prohibited exports*: substituted, on 22 February 2005, by section 39 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 2(1) *prohibited exports*: amended, on 6 March 2007, by section 4(4) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 2(1) *prohibited imports*: substituted, on 22 February 2005, by section 39 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 2(1) *Secretary of Commerce*: repealed, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
 - Section 2(2)(d): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(2)(e): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 2(3): inserted, on 9 October 2002, by section 3(4) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 2(3): added, on 9 October 2002, by section 3(4) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 2(3): amended, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).

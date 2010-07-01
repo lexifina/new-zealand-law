@@ -8,13 +8,13 @@
 
   - **(c)** produces or delivers to a Customs officer any document that is erroneous in any material particular.
 
-- **(2)** It is a defence to a prosecution for an offence against subsection (1) of this section if the person proves that the person took all reasonable steps to ensure—
+- **(2)** It is a defence to a prosecution for an offence against subsection (1) if the person proves that the person took all reasonable steps to ensure—
 
   - **(a)** that the declaration, statement, or document, as the case may be, was not erroneous; or
 
-  - **(b)** in the case of a prosecution for an offence against subsection (1)(b) of this section, that the document was genuine.
+  - **(b)** in the case of a prosecution for an offence against subsection (1)(b), that the document was genuine.
 
-- **(3)** Every person who commits an offence against subsection (1) of this section is liable on conviction,—
+- **(3)** Every person who commits an offence against subsection (1) is liable on conviction,—
 
   - **(a)** in the case of an individual, to a fine not exceeding $1,000:
 
@@ -28,7 +28,7 @@
 
   - **(c)** produces or delivers to a Customs officer any document that is erroneous in any material particular, knowing that it is erroneous.
 
-- **(5)** Every person who commits an offence against subsection (4) of this section is liable on conviction,—
+- **(5)** Every person who commits an offence against subsection (4) is liable on conviction,—
 
   - **(a)** in the case of an individual, to imprisonment for a term not exceeding 6 months or to a fine not exceeding $10,000; or
 

@@ -12,7 +12,7 @@
 
 - **(4)** The master of a ship within New Zealand must, if so directed by any Customs officer, cause that ship to leave New Zealand forthwith.
 
-- **(5)** A Customs officer who proposes to give a direction under subsection (4) of this section shall consult with the Chief Executive or a person authorised by the Chief Executive.
+- **(5)** A Customs officer who proposes to give a direction under subsection (4) shall consult with the chief executive or a person authorised by the chief executive.
 
 ## History
 

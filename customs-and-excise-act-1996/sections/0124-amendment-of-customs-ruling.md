@@ -1,10 +1,10 @@
 # Section 124: Amendment of Customs ruling
 
-- **(1)** The Chief Executive may from time to time amend a Customs ruling to correct any error contained in that ruling.
+- **(1)** The chief executive may from time to time amend a Customs ruling to correct any error contained in that ruling.
 
-- **(2)** The Chief Executive shall, promptly after making the amendment, give notice in writing to the applicant of the amended Customs ruling and, subject to subsection (3) of this section, the ruling as amended shall be applied to the applicant as from the date on which notice of the amendment was given to the applicant.
+- **(2)** The chief executive shall, promptly after making the amendment, give notice in writing to the applicant of the amended Customs ruling and, subject to subsection (3), the ruling as amended shall be applied to the applicant as from the date on which notice of the amendment was given to the applicant.
 
-- **(3)** Notwithstanding subsection (2) of this section, if the amendment to the ruling has the effect of increasing any duty liability in respect of any goods,—
+- **(3)** Notwithstanding subsection (2), if the amendment to the ruling has the effect of increasing any duty liability in respect of any goods,—
 
   - **(a)** where the goods are imported within 3 months of the date notice of the amendment is given, pursuant to a binding contract entered into before that date; or
 
@@ -14,4 +14,4 @@
 
   then the ruling as given prior to amendment under this section shall be applied to those goods.
 
-- **(4)** Notwithstanding subsection (2) of this section, if the amendment to the ruling has the effect of decreasing any duty liability in respect of any goods, then the provisions of section 111 of this Act shall apply as if the higher duty had been paid in error.
+- **(4)** Notwithstanding subsection (2), if the amendment to the ruling has the effect of decreasing any duty liability in respect of any goods, then the provisions of section 111 shall apply as if the higher duty had been paid in error.

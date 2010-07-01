@@ -1,6 +1,6 @@
 # Section 118: Regulations may prescribe minimum duty collectable or refundable and minimum drawback allowable
 
-Without limiting the power to make regulations conferred by section 286 of this Act, regulations made under that section may prescribe—
+Without limiting the power to make regulations conferred by section 286, regulations made under that section may prescribe—
 
 - **(a)** an amount of duty below which that duty need not be collected, and the circumstances in which that duty need not be collected; and
 

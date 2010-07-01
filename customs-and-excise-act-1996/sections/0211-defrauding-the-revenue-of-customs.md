@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 211(2): amended, on 24 September 2009, by section 13(1) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
-- Section 211(3): added, on 24 September 2009, by section 13(2) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
-- Section 211(4): added, on 24 September 2009, by section 13(2) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+- Section 211(2): amended, on 24 September 2009, by section 13(1) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+- Section 211(3): added, on 24 September 2009, by section 13(2) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+- Section 211(4): added, on 24 September 2009, by section 13(2) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).

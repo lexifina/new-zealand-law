@@ -1,6 +1,6 @@
 # Section 233: Decision on review
 
-- **(1)** The Chief Executive must dispose of the application for review by making 1 of the following decisions:
+- **(1)** The chief executive must dispose of the application for review by making one of the following decisions:
 
   - **(a)** to dismiss the application for review:
 
@@ -8,15 +8,15 @@
 
     - **(i)** the person from whom the goods were seized; or
 
-    - **(ii)** if the goods were not seized from a particular person, the person who, in the opinion of the Chief Executive, is entitled to possess the goods:
+    - **(ii)** if the goods were not seized from a particular person, the person who, in the opinion of the chief executive, is entitled to possess the goods:
 
   - **(c)** to grant relief by making any of the determinations described in section 235 (either unconditionally or subject to any conditions described in that section), if satisfied that it is equitable to do so, having regard to the matters specified in section 234.
 
-- **(2)** The Chief Executive must make his or her decision on the application within 20 working days after the day on which the Chief Executive receives the application.
+- **(2)** The chief executive must make his or her decision on the application within 20 working days after the day on which the chief executive receives the application.
 
-- **(3)** If, in the opinion of the Chief Executive, the circumstances of the case do not permit a decision to be made within the period specified in subsection (2), the Chief Executive may extend that period by a further period that is reasonable in the circumstances.
+- **(3)** If, in the opinion of the chief executive, the circumstances of the case do not permit a decision to be made within the period specified in subsection (2), the chief executive may extend that period by a further period that is reasonable in the circumstances.
 
-- **(4)** As soon as practicable after making a decision on the application, the Chief Executive must give written notice of the decision to—
+- **(4)** As soon as practicable after making a decision on the application, the chief executive must give written notice of the decision to—
 
   - **(a)** the applicant; and
 
@@ -26,8 +26,8 @@
 
 - **(5)** If the application for review is dismissed, the written notice must contain the reasons for the decision.
 
-- **(6)** The written notice must state that a person who is dissatisfied with the decision of the Chief Executive has a right to appeal to a Customs Appeal Authority against the decision.
+- **(6)** The written notice must state that a person who is dissatisfied with the decision of the chief executive has a right to appeal to a Customs Appeal Authority against the decision.
 
 ## History
 
-- Section 233: substituted, on 24 September 2009, by section 16 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+- Section 233: substituted, on 24 September 2009, by section 16 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).

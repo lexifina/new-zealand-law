@@ -1,7 +1,7 @@
 # Section 38P: Protection of persons acting under authority of Part
 
-Neither the Crown nor the Chief Executive or a Customs officer or an authorised person is liable for anything done or omitted to be done or purporting to have been done by a person in the exercise of a power conferred by this Part unless the person has not acted in good faith or has acted without reasonable care.
+Neither the Crown nor the chief executive or a Customs officer or an authorised person is liable for anything done or omitted to be done or purporting to have been done by a person in the exercise of a power conferred by this Part unless the person has not acted in good faith or has acted without reasonable care.
 
 ## History
 
-- Part 3A: inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 38P: inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).

@@ -12,4 +12,4 @@
 
 - **(3)** For the purposes of dealing with the matters before it, an Authority may of its own motion, or on application, order that any information or particulars, or a copy of the whole or any part of any paper, document, or record, furnished or produced to it be supplied to any person appearing before the Authority, and in the order impose such terms and conditions as it thinks fit in respect of such supply and of the use that is to be made of the information, particulars, or copy.
 
-- **(4)** Every person shall have the same privileges in relation to the giving of information to the Authority, the answering of questions put by the Authority, and the production of papers, documents, records, and things to the Authority as witnesses have in Courts of law.
+- **(4)** Every person shall have the same privileges in relation to the giving of information to the Authority, the answering of questions put by the Authority, and the production of papers, documents, records, and things to the Authority as witnesses have in courts of law.

@@ -1,8 +1,8 @@
 # Section 38J: Search and viewing warrants
 
-- **(1)** This section applies to the following situation:—
+- **(1)** This section applies to the following situation:
 
-  - **(a)** the Chief Executive considers, in the light of information of any kind that is available to the Customs, that there are reasonable grounds to suspect that—
+  - **(a)** the chief executive considers, in the light of information of any kind that is available to the Customs, that there are reasonable grounds to suspect that—
 
     - **(i)** there exists a risk or threat relevant to the purpose stated in section 38B(1); or
 
@@ -16,7 +16,7 @@
 
   - **(c)** the search cannot be conducted and the viewing done under section 38H or section 38I, or the Customs considers it would be inexpedient for those things to be done under section 38H or section 38I.
 
-- **(2)** In that situation, the Chief Executive may, by application in writing made on oath, apply to a District Court Judge for a search and viewing warrant authorising—
+- **(2)** In that situation, the chief executive may, by application in writing made on oath, apply to a District Court Judge for a search and viewing warrant authorising—
 
   - **(a)** the carrying out of the search within 14 days after the day on which the warrant is granted (or within any extension of that period granted by a District Court Judge on an application in writing for the purpose made within that period); and
 
@@ -36,4 +36,4 @@
 
 ## History
 
-- Part 3A: inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 38J: inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).

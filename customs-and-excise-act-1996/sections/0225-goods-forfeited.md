@@ -4,31 +4,31 @@
 
   - **(a)** goods in respect of which an offence has been committed under—
 
-    - **(i)** section 179 of this Act (which relates to counterfeit seals or marks):
+    - **(i)** section 179 (which relates to counterfeit seals or marks):
 
-    - **(ii)** section 203 of this Act (which relates to offences in relation to entries):
+    - **(ii)** section 203 (which relates to offences in relation to entries):
 
-    - **(iii)** section 204 of this Act (which relates to offences in relation to declarations and documents):
+    - **(iii)** section 204 (which relates to offences in relation to declarations and documents):
 
-    - **(iv)** section 206 of this Act (which relates to possession of incomplete documents):
+    - **(iv)** section 206 (which relates to possession of incomplete documents):
 
-    - **(v)** section 209 of this Act (which relates to offences in relation to importation or exportation of prohibited goods):
+    - **(v)** section 209 (which relates to offences in relation to importation or exportation of prohibited goods):
 
-    - **(vi)** section 210 of this Act (which relates to offences in relation to exportation of goods):
+    - **(vi)** section 210 (which relates to offences in relation to exportation of goods):
 
-    - **(vii)** section 211 of this Act (which relates to defrauding the revenue of Customs):
+    - **(vii)** section 211 (which relates to defrauding the revenue of Customs):
 
-    - **(viii)** section 212 of this Act (which relates to possession or custody of uncustomed goods or prohibited imports):
+    - **(viii)** section 212 (which relates to possession or custody of uncustomed goods or prohibited imports):
 
-    - **(ix)** section 213 of this Act (which relates to purchase, sale, exchange, etc of uncustomed goods or prohibited imports):
+    - **(ix)** section 213 (which relates to purchase, sale, exchange, etc of uncustomed goods or prohibited imports):
 
-    - **(x)** section 214 of this Act (which relates to possession or control of concealed goods):
+    - **(x)** section 214 (which relates to possession or control of concealed goods):
 
-  - **(b)** goods dealt with in contravention of section 41, 43, 46, or 47 of this Act:
+  - **(b)** goods dealt with in contravention of section 41, 43, 46, or 47:
 
-  - **(c)** dutiable or prohibited goods found in the possession of any person who, when questioned under section 145 or section 146 of this Act, denied or failed to disclose the possession of those goods:
+  - **(c)** dutiable or prohibited goods found in the possession of any person who, when questioned under section 145 or section 146, denied or failed to disclose the possession of those goods:
 
-  - **(d)** dutiable or prohibited goods found in the course of a search under section 144 or seized under section 149C(l) or section 149C(1A)(b):
+  - **(d)** dutiable or prohibited goods found in the course of a search under section 144 or seized under section 149C(1) or section 149C(1A)(b):
 
   - **(da)** dangerous items seized under section 149C(1A)(a) or section 149C(1)(b):
 
@@ -54,15 +54,15 @@
 
   - **(n)** all goods that have been unlawfully imported into New Zealand:
 
-  - **(o)** any goods, equipment, or apparatus used or intended for use in contravention of section 68 of this Act and any goods manufactured wholly or partly using such goods, equipment, or apparatus.
+  - **(o)** any goods, equipment, or apparatus used or intended for use in contravention of section 68 and any goods manufactured wholly or partly using such goods, equipment, or apparatus.
 
-- **(2)** Notwithstanding section 53 of this Act, for the purposes of subsection (1)(m) of this section, goods the exportation of which is prohibited under this Act are deemed to have been exported as soon as they are placed in or on any craft for exportation.
+- **(2)** Notwithstanding section 53, for the purposes of subsection (1)(m), goods the exportation of which is prohibited under this Act are deemed to have been exported as soon as they are placed in or on any craft for exportation.
 
 - **(3)** The forfeiture of goods extends to the forfeiture of the case, covering, or other enclosure, not being a bulk cargo container, pallet or a similar device, in or on which the goods are contained at the time of seizure, importation, or exportation.
 
-- **(4)** Notwithstanding subsection (3) of this section, forfeiture of goods extends to the forfeiture of a bulk cargo container, pallet or a similar device where that bulk cargo container, pallet, or other similar device has been adapted for the purpose of concealing goods.
+- **(4)** Notwithstanding subsection (3), forfeiture of goods extends to the forfeiture of a bulk cargo container, pallet or a similar device where that bulk cargo container, pallet, or other similar device has been adapted for the purpose of concealing goods.
 
-- **(5)** Every craft, vehicle, or any other thing, including any machinery or equipment on or in the craft or vehicle or thing, or any animal that is being or has been used for the carriage, handling, deposit, or concealment of any goods referred to in subsection (1) of this section, whether at or after the time of any alleged offence in relation to those goods, is also forfeited to the Crown.
+- **(5)** Every craft, vehicle, or any other thing, including any machinery or equipment on or in the craft or vehicle or thing, or any animal that is being or has been used for the carriage, handling, deposit, or concealment of any goods referred to in subsection (1), whether at or after the time of any alleged offence in relation to those goods, is also forfeited to the Crown.
 
 - **(6)** Without limiting subsection (5), a craft is also forfeited to the Crown if—
 
@@ -72,10 +72,10 @@
 
 ## History
 
-- Section 225(1)(d): substituted, on 9 October 2002, by section 47(2) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 225(1)(d): amended, on 6 March 2007, by section 21(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 225(1)(da): inserted, on 9 October 2002, by section 47(3) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 225(1)(da): amended, on 6 March 2007, by section 21(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 225(1)(l): amended, on 9 October 2002, by section 22(1) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Section 225(1)(la): inserted, on 9 October 2002, by section 22(2) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Section 225(6): inserted, on 2 July 2004, by section 42 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 225(1)(d): substituted (with effect on 9 October 2002), on 2 July 2004, by section 47(2) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 225(1)(d): amended, on 6 March 2007, by section 21(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 225(1)(da): inserted (with effect on 9 October 2002), on 2 July 2004, by section 47(3) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 225(1)(da): amended, on 6 March 2007, by section 21(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 225(1)(l): amended, on 9 October 2002, by section 22(1) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 225(1)(la): inserted, on 9 October 2002, by section 22(2) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 225(6): added, on 2 July 2004, by section 42 of the Customs and Excise Amendment Act 2004 (2004 No 55).

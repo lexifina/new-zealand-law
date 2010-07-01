@@ -8,7 +8,7 @@ In this section and in sections 76B to 76G, unless the context otherwise require
 
 - **(a)** means the table of excise and excise-equivalent duties as set out in the 2010 Excise and Excise-equivalent Duties Document; but
 
-- **(b)** if, and in so far as, the table specified in paragraph (a) is on or after 1 January 2010 from time to time amended, modified, or revoked and replaced, then despite paragraph (a) means that table as from time to time amended, modified, or revoked and replaced
+- **(b)** if, and in so far as, the table specified in paragraph (a) is on or after 1 January 2010 from time to time amended, modified, or revoked and replaced, then despite paragraph (a) means that table as from time to time amended, modified, or revoked and replaced
 
 **Working Excise and Excise-equivalent Duties Document** means the document maintained by the chief executive that sets out the excise and excise-equivalent duties.
 

@@ -16,16 +16,16 @@
 
   - **(c)** if the person is unable to produce the prescribed document specified, complete a declaration in the prescribed form.
 
-- **(3)** A demand under paragraph (b) or (c) of subsection (2) of this section may be made of a person only for the purpose of enabling the Customs officer to establish that person's identity or that person's travel movements or that person's entitlement to air or sea travel for a domestic sector, or all of those.
+- **(3)** A demand under paragraph (b) or (c) of subsection (2) may be made of a person only for the purpose of enabling the Customs officer to establish that person's identity or that person's travel movements or that person's entitlement to air or sea travel for a domestic sector, or all of those.
 
-- **(4)** A document produced by a person to a Customs officer under subsection (2)(b) of this section shall be either—
+- **(4)** A document produced by a person to a Customs officer under subsection (2)(b) shall be either—
 
   - **(a)** inspected immediately and returned to the person as soon as the inspection has concluded; or
 
-  - **(b)** retained by the Customs officer for as long as is necessary to ascertain whether or not the Chief Executive wishes to exercise his or her power under section 164 of this Act to retain the document.
+  - **(b)** retained by the Customs officer for as long as is necessary to ascertain whether or not the chief executive wishes to exercise his or her power under section 164 to retain the document.
 
 - **(5)** This section is subject to section 175B.
 
 ## History
 
-- Section 147(5): inserted, on 6 March 2007, by section 26 of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 147(5): added, on 6 March 2007, by section 26 of the Customs and Excise Amendment Act 2007 (2007 No 9).

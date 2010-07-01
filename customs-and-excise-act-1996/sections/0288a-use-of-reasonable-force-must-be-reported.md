@@ -1,6 +1,6 @@
 # Section 288A: Use of reasonable force must be reported
 
-A Customs officer must, within 5 working days of using reasonable force under any provision of this Act, give the Chief Executive a written report on—
+A Customs officer must, within 5 working days of using reasonable force under any provision of this Act, give the chief executive a written report on—
 
 - **(a)** the use of the force; and
 
@@ -8,4 +8,4 @@ A Customs officer must, within 5 working days of using reasonable force under an
 
 ## History
 
-- Section 288A: inserted, on 2 July 2004, by section 46 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 288A: inserted, on 2 July 2004, by section 46 of the Customs and Excise Amendment Act 2004 (2004 No 55).

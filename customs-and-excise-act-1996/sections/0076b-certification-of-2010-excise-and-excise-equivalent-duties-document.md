@@ -1,6 +1,6 @@
 # Section 76B: Certification of 2010 Excise and Excise-equivalent Duties Document
 
-- **(1)** The chief executive must, by the close of 31 December 2009,—
+- **(1)** The chief executive must, by the close of 31 December 2009,—
 
   - **(a)** certify a copy of the Working Excise and Excise-equivalent Duties Document; and
 

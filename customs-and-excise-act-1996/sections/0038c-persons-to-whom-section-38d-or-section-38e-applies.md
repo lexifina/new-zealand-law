@@ -4,8 +4,8 @@ Section 38D or section 38E applies to a person only if the person—
 
 - **(a)** is a person concerned in the movement of goods, persons, or craft; and
 
-- **(b)** has been required by the Chief Executive by notice in writing to comply with that section on and after a date specified in the notice in writing.
+- **(b)** has been required by the chief executive by notice in writing to comply with that section on and after a date specified in the notice in writing.
 
 ## History
 
-- Part 3A: inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 38C: inserted, on 1 October 2004, by section 15 of the Customs and Excise Amendment Act 2004 (2004 No 55).

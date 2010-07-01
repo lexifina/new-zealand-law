@@ -10,7 +10,7 @@ A secure exports scheme must include express acknowledgements by the exporter co
 
   - **(ii)** in a Customs-approved secure package:
 
-- **(c)** that a Customs officer may, under section 146(2), question any or all of the following persons about any cargo destined to be exported from New Zealand:—
+- **(c)** that a Customs officer may, under section 146(2), question any or all of the following persons about any cargo destined to be exported from New Zealand:
 
   - **(i)** a person who is the owner or operator of a vehicle that a Customs officer has reasonable cause to suspect has in or on it, or has within the previous 72 hours had in or on it, goods subject to the control of the Customs and in a Customs-approved secure package:
 
@@ -26,4 +26,4 @@ A secure exports scheme must include express acknowledgements by the exporter co
 
 ## History
 
-- Section 53F: inserted, on 2 July 2004, by section 19 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 53F: inserted, on 2 July 2004, by section 19 of the Customs and Excise Amendment Act 2004 (2004 No 55).

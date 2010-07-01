@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 75A: repealed, on 1 July 2003, by section 13(2) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
+- Section 75A: repealed, on 1 July 2003, by section 13(2) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).

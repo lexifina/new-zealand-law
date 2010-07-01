@@ -28,5 +28,4 @@
 
 ## History
 
-- Section 167(1): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 167(1): substituted, on 8 January 2003, by section 14 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 167(1): substituted, on 8 January 2003, by section 14 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).

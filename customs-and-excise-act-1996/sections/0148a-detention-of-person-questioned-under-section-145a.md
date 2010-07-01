@@ -1,6 +1,6 @@
 # Section 148A: Detention of person questioned under section 145A
 
-- **(1)** A Customs officer may detain a person to whom this section applies in accordance with section 145A for 1 or more of the following purposes:—
+- **(1)** A Customs officer may detain a person to whom this section applies in accordance with section 145A for 1 or more of the following purposes:
 
   - **(a)** to question him or her under section 145A:
 
@@ -40,10 +40,10 @@
 
 - **(8)** In this section, unless the context otherwise requires,—
 
-  **detain**, in relation to a person, includes to move the person to a Customs place or police station where the person may be, or may continue to be, questioned
+  **detain**, in relation to a person, includes to move the person to a Customs place or Police station where the person may be, or may continue to be, questioned
 
   **further reasonable period** means a period no longer than is necessary in the circumstances for a Customs officer to do what is specified in subsection (1).
 
 ## History
 
-- Section 148A: inserted, on 2 July 2004, by section 30 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 148A: inserted, on 2 July 2004, by section 30 of the Customs and Excise Amendment Act 2004 (2004 No 55).

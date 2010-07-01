@@ -24,7 +24,7 @@
 
 ## History
 
-- Section 210A: inserted, on 2 July 2004, by section 40 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 210A: inserted, on 2 July 2004, by section 40 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 210A(1)(a): amended, on 8 December 2009, by section 4(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 210A(1)(b): amended, on 8 December 2009, by section 4(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 210A(1)(c): amended, on 8 December 2009, by section 4(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).

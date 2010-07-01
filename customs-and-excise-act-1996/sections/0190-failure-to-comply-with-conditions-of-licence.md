@@ -1,6 +1,6 @@
 # Section 190: Failure to comply with conditions of licence
 
-- **(1)** Every person commits an offence who fails to comply with, or acts in contravention of, any term, condition, or restriction subject to which a licence has been granted under section 12 of this Act.
+- **(1)** Every person commits an offence who fails to comply with, or acts in contravention of, any term, condition, or restriction subject to which a licence has been granted under section 12.
 
 - **(2)** Every person who commits an offence against this section is liable on conviction,—
 

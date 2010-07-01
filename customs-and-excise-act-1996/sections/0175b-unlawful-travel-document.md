@@ -2,19 +2,19 @@
 
 - **(1)** In this section—
 
-  **false,** in relation to a travel document, means that the travel document contains information purporting to relate to the person to whom it was issued (being information supplied by or on behalf of the person as part of or in connection with the person's application for the document) that—
+  **false**, in relation to a travel document, means that the travel document contains information purporting to relate to the person to whom it was issued (being information supplied by or on behalf of the person as part of or in connection with the person's application for the document) that—
 
   - **(a)** is false; or
 
   - **(b)** relates in fact to some other person
 
-  **forged,** in relation to a travel document, means that the travel document—
+  **forged**, in relation to a travel document, means that the travel document—
 
   - **(a)** has not been issued by the government by which it purports to have been issued; or
 
   - **(b)** has been altered without authority
 
-  **misused,** in relation to a travel document, means that the travel document has been, is being, or is intended to be used for the purposes of identification by a person who is not the person in respect of whom the document was issued
+  **misused**, in relation to a travel document, means that the travel document has been, is being, or is intended to be used for the purposes of identification by a person who is not the person in respect of whom the document was issued
 
   **travel document** means any document that is or purports to be—
 
@@ -44,4 +44,4 @@
 
 ## History
 
-- Section 175B: inserted, on 6 March 2007, by section 16 of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 175B: inserted, on 6 March 2007, by section 16 of the Customs and Excise Amendment Act 2007 (2007 No 9).

@@ -16,19 +16,19 @@
 
   **authorised officer** means an officer authorised under the Immigration Act 1987 or the Biosecurity Act 1993
 
-  **designated place means**—
+  **designated place** means—
 
   - **(a)** a Customs controlled area; or
 
   - **(b)** a Customs place; or
 
-  - **(c)** a place approved by the Chief Executive for the purposes of—
+  - **(c)** a place approved by the chief executive for the purposes of—
 
     - **(i)** the arrival of a craft in New Zealand; or
 
     - **(ii)** the departure of a craft from New Zealand; or
 
-  - **(d)** a police station to which a person reports under section 27(1)
+  - **(d)** a Police station to which a person reports under section 27(1)
 
   **processing** includes—
 
@@ -42,7 +42,7 @@
 
     - **(ii)** may not be exercised or performed by any authorised officer present at the designated place at the time of the request; but
 
-    - **(iii)** may be exercised or performed by the authorised officer to whom that request is made
+    - **(iii)** may be exercised or performed by the authorised officer to whom that request is made.
 
 ## History
 

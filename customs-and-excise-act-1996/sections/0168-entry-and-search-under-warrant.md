@@ -2,7 +2,7 @@
 
 - **(1)** Every search warrant shall authorise the Customs officer executing the warrant—
 
-  - **(a)** to enter and search the place or thing on one occasion within 10 working days of the date of issue of the warrant at any time that is reasonable in the circumstances, but subject to any conditions imposed by the issuer under section 167(4) of this Act; and
+  - **(a)** to enter and search the place or thing on 1 occasion within 10 working days of the date of issue of the warrant at any time that is reasonable in the circumstances, but subject to any conditions imposed by the issuer under section 167(4); and
 
   - **(b)** to use such assistance as is reasonable in the circumstances; and
 
@@ -38,9 +38,9 @@
 
   - **(b)** to search a person under subsection (3)(b).
 
-- **(5)** A person to be searched shall be informed of his or her right to be taken, before being searched, before an officer nominated for that purpose by the Chief Executive, or before a Justice of the Peace or Community Magistrate.
+- **(5)** A person to be searched shall be informed of his or her right to be taken, before being searched, before an officer nominated for that purpose by the chief executive, or before a Justice of the Peace or Community Magistrate.
 
-- **(6)** Where a person to be searched asks to be taken before a nominated officer or a Justice of the Peace or Community Magistrate in accordance with subsection (5) of this section, the Customs officer or constable, as the case may be, must take the person forthwith before a nominated officer, or before a Justice of the Peace or Community Magistrate, as the case may be.
+- **(6)** Where a person to be searched asks to be taken before a nominated officer or a Justice of the Peace or Community Magistrate in accordance with subsection (5), the Customs officer or constable, as the case may be, must take the person forthwith before a nominated officer, or before a Justice of the Peace or Community Magistrate, as the case may be.
 
 - **(7)** The nominated officer or Justice of the Peace or Community Magistrate before whom the person is taken may,—
 
@@ -52,15 +52,21 @@
 
 - **(9)** A Customs officer or constable may seize any thing found in carrying out the search of the person that the Customs officer or constable has reasonable cause to believe is a thing referred to in the warrant, and reasonable force may be used to seize the thing.
 
-- **(10)** Every person called upon to assist the officer executing the warrant has, for that purpose, the powers referred to in subsections (1)(c) and (2) of this section.
+- **(10)** Every person called upon to assist the officer executing the warrant has, for that purpose, the powers referred to in subsections (1)(c) and (2).
 
 ## History
 
-- Section 168(2): substituted, on 6 March 2007, by section 14 of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 168(3): substituted, on 8 January 2003, by section 15 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 168(2): substituted, on 6 March 2007, by section 14 of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 168(3): substituted, on 8 January 2003, by section 15 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 168(3A): inserted, on 8 January 2003, by section 15 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 168(3B): inserted, on 8 January 2003, by section 15 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 168(3C): substituted, on 8 December 2009, by section 19(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 1683A to 3D: inserted, on 8 January 2003, by section 15 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Section 168(4): substituted, on 8 January 2003, by section 15 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 168(3D): inserted, on 8 January 2003, by section 15 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 168(4): substituted, on 8 January 2003, by section 15 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 168(5): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 168(6): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 168(5) to (7): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 168(6): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 168(7): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 168(7)(a): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 168(7)(b): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 168(9): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).

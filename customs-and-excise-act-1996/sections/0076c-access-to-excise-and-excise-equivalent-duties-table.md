@@ -8,11 +8,11 @@
 
 - **(2)** The documents are—
 
-  - **(a)** the Excise and Excise-equivalent Duties Table as from time to time amended, modified, or revoked and replaced on or after 1 January 2010; and
+  - **(a)** the Excise and Excise-equivalent Duties Table as from time to time amended, modified, or revoked and replaced on or after 1 January 2010; and
 
   - **(b)** the 2010 Excise and Excise-equivalent Duties Document; and
 
-  - **(c)** Orders in Council amending or modifying the Excise and Excise-equivalent Duties Table and made under section 77, 78, 79, 79AA(2), or 79A on or after 1 January 2010.
+  - **(c)** Orders in Council amending or modifying the Excise and Excise-equivalent Duties Table and made under section 77, 78, 79, 79AA(2), or 79A on or after 1 January 2010.
 
 - **(3)** Every version of the Excise and Excise-equivalent Duties Table referred to in subsection (2)(a) and published or made available under subsection (1) must—
 

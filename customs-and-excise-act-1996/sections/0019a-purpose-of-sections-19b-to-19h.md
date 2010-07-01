@@ -22,4 +22,4 @@ The purpose of sections 19B to 19H is to enable an area to be licensed as a CASE
 
 ## History
 
-- Section 19A : inserted, on 2 July 2004, by section 8 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 19A: inserted, on 2 July 2004, by section 8 of the Customs and Excise Amendment Act 2004 (2004 No 55).

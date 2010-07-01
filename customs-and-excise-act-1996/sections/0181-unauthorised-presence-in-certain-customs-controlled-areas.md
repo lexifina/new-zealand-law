@@ -2,7 +2,7 @@
 
 - **(1)** Every person commits an offence who, without the permission of a Customs officer, enters into, or remains in when directed by a Customs officer to leave, a Customs controlled area licensed for—
 
-  - **(a)** the temporary holding of imported goods for the purposes of the examination of those goods under section 151 of this Act (including the holding of the goods while they are awaiting examination); or
+  - **(a)** the temporary holding of imported goods for the purposes of the examination of those goods under section 151 (including the holding of the goods while they are awaiting examination); or
 
   - **(b)** the disembarkation, embarkation, or processing of persons arriving in or departing from New Zealand; or
 

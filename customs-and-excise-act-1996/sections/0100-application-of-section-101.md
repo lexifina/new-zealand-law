@@ -1,6 +1,6 @@
 # Section 100: Application of section 101
 
-Section 101 of this Act applies to the recovery of unpaid duty—
+Section 101 applies to the recovery of unpaid duty—
 
 - **(a)** that is owing by—
 
@@ -16,4 +16,4 @@ Section 101 of this Act applies to the recovery of unpaid duty—
 
   that does not constitute a charge on goods; or
 
-- **(b)** that the Chief Executive is entitled to claim under this section pursuant to section 99 of this Act.
+- **(b)** that the chief executive is entitled to claim under this section pursuant to section 99.

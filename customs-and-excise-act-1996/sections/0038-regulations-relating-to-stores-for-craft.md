@@ -1,6 +1,6 @@
 # Section 38: Regulations relating to stores for craft
 
-Without limiting the power to make regulations conferred by section 286 of this Act, the Governor-General may from time to time, by Order in Council, make regulations prescribing—
+Without limiting the power to make regulations conferred by section 286, the Governor-General may from time to time, by Order in Council, make regulations prescribing—
 
 - **(a)** the classes of goods that are, or are not, deemed to be stores for the use of passengers and crew or the service of craft about to depart from any Customs place; and
 

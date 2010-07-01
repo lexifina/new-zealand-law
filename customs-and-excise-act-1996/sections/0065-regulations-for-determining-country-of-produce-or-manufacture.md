@@ -10,11 +10,11 @@ Without limiting the power to make regulations conferred by section 286, the Gov
 
 - **(b)** prescribing the conditions to be fulfilled before goods are deemed to be the produce or manufacture of any country; and
 
-- **(c)** authorising the Chief Executive to determine (in relation to specific goods)—
+- **(c)** authorising the chief executive to determine (in relation to specific goods)—
 
   - **(i)** that the percentage of the goods' factory or works costs is to be increased or decreased:
 
-  - **(ii)** the valuation or method of valuation (including a reduced or zero valuation) if any material, labour, or overhead used in the goods production has been supplied free of charge or at a reduced cost:
+  - **(ii)** the valuation or method of valuation (including a reduced or zero valuation) if any material, labour, or overhead used in the goods' production has been supplied free of charge or at a reduced cost:
 
   - **(iii)** the required percentage of qualifying area content in case of unforeseen circumstances that are unlikely to continue:
 
@@ -22,4 +22,4 @@ Without limiting the power to make regulations conferred by section 286, the Gov
 
 ## History
 
-- Section 65: substituted, on 6 March 2007, by section 9 of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 65: substituted, on 6 March 2007, by section 9 of the Customs and Excise Amendment Act 2007 (2007 No 9).

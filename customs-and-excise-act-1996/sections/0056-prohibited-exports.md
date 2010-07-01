@@ -34,13 +34,13 @@
 
 - **(2A)** For the purposes of this section,—
 
-  **military** includes any armed force, paramilitary force, police force, or militia
+  **military** includes any armed force, paramilitary force, Police force, or militia
 
   **Secretary** means the Secretary of Foreign Affairs and Trade
 
   **software** is, depending on its form, either goods or an electronic publication
 
-  **strategic use**, in relation to goods or an electronic publication, means use of the goods or electronic publication for any or all of the following
+  **strategic use**, in relation to goods or an electronic publication, means use of the goods or electronic publication for any or all of the following:
 
   - **(a)** the development, production, or deployment of nuclear explosive devices (as defined in section 2 of the New Zealand Nuclear Free Zone, Disarmament, and Arms Control Act 1987) and their means of delivery:
 
@@ -58,7 +58,7 @@
 
 - **(2C)** The Secretary may determine that any goods or electronic publications are goods or electronic publications described by an order under subsection (2)(c).
 
-- **(2D)** As soon as practicable after making a determination under subsection (2C), the Secretary must give notice in writing (which includes, without limitation, by facsimile or electronic means) of the determination to the Chief Executive and to each relevant exporter.
+- **(2D)** As soon as practicable after making a determination under subsection (2C), the Secretary must give notice in writing (which includes, without limitation, by facsimile or electronic means) of the determination to the chief executive and to each relevant exporter.
 
 - **(2E)** The relevant exporter is deemed to have received the Secretary's notice under subsection (2D) in accordance with section 285.
 
@@ -68,7 +68,7 @@
 
 - **(2H)** The Secretary must make the list maintained under subsection (2G) available by—
 
-  - **(a)** notifying the Chief Executive of it; and
+  - **(a)** notifying the chief executive of it; and
 
   - **(b)** publishing it on the Internet (at all reasonable times) on a website maintained by, or on behalf of, the Secretary.
 
@@ -84,17 +84,17 @@
 
 - **(4)** A conditional prohibition may allow the exportation of goods or electronic publications—
 
-  - **(a)** under the authority of a licence, permit, or consent, to be granted by the Chief Executive or by any other person named in the Order in Council, on or subject to such terms or conditions (if any) not inconsistent with the provisions of the prohibition, as may be imposed by the Chief Executive or other person granting the licence, permit, or consent; or
+  - **(a)** under the authority of a licence, permit, or consent, to be granted by the chief executive or by any other person named in the Order in Council, on or subject to such terms or conditions (if any) not inconsistent with the provisions of the prohibition, as may be imposed by the chief executive or other person granting the licence, permit, or consent; or
 
   - **(b)** on or subject to any other prescribed conditions.
 
-- **(5)** An Order in Council made under subsection (2) of this section shall,—
+- **(5)** An Order in Council made under subsection (2) shall,—
 
-  - **(a)** if made on or before the 30th day of June in any year, expire on the close of the 31st day of December of that year except so far as it is expressly confirmed by Act of Parliament passed during that year; and
+  - **(a)** if made on or before 30 June in any year, expire on the close of 31 December of that year except so far as it is expressly confirmed by Act of Parliament passed during that year; and
 
-  - **(b)** if made on or after the 1st day of July in any year, expire on the close of the 31st day of December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
+  - **(b)** if made on or after 1 July in any year, expire on the close of 31 December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
 
-- **(6)** The expiry of an Order in Council under subsection (5) of this section shall not affect the validity of any act done pursuant to or in accordance with the provisions of that Order in Council before the date on which the Order in Council expires in accordance with that subsection.
+- **(6)** The expiry of an Order in Council under subsection (5) shall not affect the validity of any act done pursuant to or in accordance with the provisions of that Order in Council before the date on which the Order in Council expires in accordance with that subsection.
 
 - **(7)** No prohibition under this section applies to goods that are already loaded into the exporting craft at the time when the prohibition comes into force.
 
@@ -102,12 +102,20 @@
 
 ## History
 
-- Section 56(1): substituted, on 22 February 2005, by section 41 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Section 56(1)(b): substituted, on 6 March 2007, by section 8(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 56(1)(c): inserted, on 6 March 2007, by section 8(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 56(1A): inserted, on 22 February 2005, by section 41 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Section 56(1A): amended, on 6 March 2007, by section 8(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 56(2): substituted, on 6 March 2007, by section 8(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 56(2A) to (2I): inserted, on 6 March 2007, by section 8(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 56(3)(b): amended, on 6 March 2007, by section 8(4) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 56(4): amended, on 6 March 2007, by section 8(5) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(1): substituted, on 22 February 2005, by section 41 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 56(1)(b): substituted, on 6 March 2007, by section 8(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(1)(c): added, on 6 March 2007, by section 8(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(1A): inserted, on 22 February 2005, by section 41 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 56(1A): amended, on 6 March 2007, by section 8(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(2): substituted, on 6 March 2007, by section 8(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(2A): inserted, on 6 March 2007, by section 8(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(2B): inserted, on 6 March 2007, by section 8(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(2C): inserted, on 6 March 2007, by section 8(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(2D): inserted, on 6 March 2007, by section 8(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(2E): inserted, on 6 March 2007, by section 8(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(2F): inserted, on 6 March 2007, by section 8(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(2G): inserted, on 6 March 2007, by section 8(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(2H): inserted, on 6 March 2007, by section 8(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(2I): inserted, on 6 March 2007, by section 8(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(3)(b): amended, on 6 March 2007, by section 8(4) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(4): amended, on 6 March 2007, by section 8(5) of the Customs and Excise Amendment Act 2007 (2007 No 9).

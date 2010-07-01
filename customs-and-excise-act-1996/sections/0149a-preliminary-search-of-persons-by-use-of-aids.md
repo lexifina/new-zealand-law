@@ -12,7 +12,7 @@
 
 ## History
 
-- Section 149A: inserted, on 9 October 2002, by section 11 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 149A: inserted, on 9 October 2002, by section 11 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 149A(1): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 149A(2)(b): amended, on 2 July 2004, by section 34(2) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 149A(2)(b): amended, on 2 July 2004, by section 34(2) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 149A(3): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
