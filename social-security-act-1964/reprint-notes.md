@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Social Security Act 1964.
-The eprint incorporates all the amendments to the Act as at 28 May 2010.
+The eprint incorporates all the amendments to the Act as at 1 July 2010.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -27,7 +27,11 @@ For more information about eprints and officialisation, please *see* http://www.
 
 Social Security Amendment Act 2010
 
+Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2010
+
 Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21): clauses 4 and 5
+
+Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42): section 10
 
 War Pensions Amendment Act 2009 (2009 No 41): section 8
 

@@ -2,7 +2,7 @@
 
 *Made under Sections 60JA, 99*
 
-| 1. | (aa) | To a single beneficiary under the age of 20 who is—iLiving with a parent (as that term is defined in section 3(1)); and ii Whose benefit commenced on or after 1 July 1998. | $129.41 a week, subject to Income Test 3. |
+| 1. | (aa) | To a single beneficiary under the age of 20 who is— i Living with a parent (as that term is defined in section 3(1)); and ii Whose benefit commenced on or after 1 July 1998. | $129.41 a week, subject to Income Test 3. |
 | --- | --- | --- | --- |
 |  | (a) | To any other single beneficiary under the age of 25 years without dependent children | $161.76 a week, subject to Income Test 3. |
 |  | (b) | To any other single beneficiary without dependent children | $194.12 a week, subject to Income Test 3. |

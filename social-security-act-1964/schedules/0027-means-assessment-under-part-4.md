@@ -149,11 +149,11 @@ but does not include the following
 
 **income-from-assets exemption** means the amount of income derived from assets each year not exceeding the following (or such other amount or amounts as may be prescribed by regulations made under section 155)
 
-- **(a)** $879, if the person is single; or
+- **(a)** $897, if the person is single; or
 
-- **(b)** $1,758, if the person's spouse or partner is a resident assessed as requiring care; or
+- **(b)** $1,794, if the person's spouse or partner is a resident assessed as requiring care; or
 
-- **(c)** $2,636 if the person's spouse or partner is not a resident assessed as requiring care
+- **(c)** $2,690 if the person's spouse or partner is not a resident assessed as requiring care
 
 **personal allowance**
 
@@ -161,9 +161,15 @@ but does not include the following
 
 > income-from-assets exemption: this definition was substituted, as from 22 November 2006, by section 19(1) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 
+> Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (a): amended, on 1 July 2010, by regulation 3(a) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2010 (SR 2010/125).
+
 > Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (a): amended, on 1 July 2009, by regulation 3(a) of the Social Security (Long-Term Residential Care) Amendment Regulations (No 2) 2009 (SR 2009/145).
 
+> Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (b): amended, on 1 July 2010, by regulation 3(b) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2010 (SR 2010/125).
+
 > Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (b): amended, on 1 July 2009, by regulation 3(b) of the Social Security (Long-Term Residential Care) Amendment Regulations (No 2) 2009 (SR 2009/145).
+
+> Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (c): amended, on 1 July 2010, by regulation 3(c) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2010 (SR 2010/125).
 
 > Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (c): amended, on 1 July 2009, by regulation 3(c) of the Social Security (Long-Term Residential Care) Amendment Regulations (No 2) 2009 (SR 2009/145).
 
