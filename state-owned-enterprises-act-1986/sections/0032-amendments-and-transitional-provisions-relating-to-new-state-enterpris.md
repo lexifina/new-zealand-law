@@ -4,17 +4,17 @@
 
 - **(2)** During the period beginning on the 1st day of April 1987 and ending with the close of the 31st day of December 1987,—
 
-  - **(a)** The enactments specified in Schedule 4 to this Act shall have effect as stated in that Schedule; and
+  - **(a)** the enactments specified in Schedule 4 to this Act shall have effect as stated in that Schedule; and
 
-  - **(b)** The Town and Country Planning Act 1977 and the Public Works Act 1981 shall have effect as if every State enterprise named in Schedule 2 to this Act were the Crown and every work and every use of land which such a State enterprise constructs, undertakes, establishes, manages, operates, or maintains by virtue of any Act were a public work within the meaning of the Public Works Act 1981.
+  - **(b)** the Town and Country Planning Act 1977 and the Public Works Act 1981 shall have effect as if every State enterprise named in Schedule 2 to this Act were the Crown and every work and every use of land which such a State enterprise constructs, undertakes, establishes, manages, operates, or maintains by virtue of any Act were a public work within the meaning of the Public Works Act 1981.
 
   Provided that where any negotiations or action had been commenced before the close of the 31st day of December 1987 in respect of the taking or acquisition of any land that is to be transferred by the Crown to a State enterprise pursuant to section 23 of this Act, the taking or acquisition may be continued and concluded as if the land were required for a public work.
 
 - **(3)** Where, by virtue of subsection (2) of this section, a State enterprise has any power, right, or authority that it would not otherwise have, the responsible Minister may at any time or times, by notice in the *Gazette*,—
 
-  - **(a)** Direct the State enterprise not to exercise that power, right, or authority; or
+  - **(a)** direct the State enterprise not to exercise that power, right, or authority; or
 
-  - **(b)** Impose conditions on the exercise of that power, right, or authority,—
+  - **(b)** impose conditions on the exercise of that power, right, or authority,—
 
   either generally or in any particular case or cases.
 
@@ -28,8 +28,8 @@
 
 ## History
 
-- Subsection (2) Proviso was inserted, as from 1 April 1987, by section 9(1) State-Owned Enterprises Amendment Act 1987 (1987 No 117).
-- Subsection (5) was inserted, as from 1 April 1987, by section 9(2) State-Owned Enterprises Amendment Act 1987 (1987 No 117) and repealed, as from 1 February 1990, by section 8(b) Survey Amendment Act (No 3) 1989 (1989 No 139).
-- Subsection (6) was inserted, as from 1 April 1987, by section 9(2) State-Owned Enterprises Amendment Act 1987 (1987 No 117).
-- Subsection (7) was inserted, as from 10 December 1988, by section 2 State-Owned Enterprises Amendment Act 1988 (1988 No 169).
-- Subsection (7) was amended, as from 30 June 1989, by section 2 State-Owned Enterprises Amendment Act 1989 (1989 No 45) by substituting the expression 1990 for the expression 1989.
+- Section 32(2) proviso: inserted, on 1 April 1987, by section 9(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 32(5): repealed, on 1 February 1990, by section 8(b) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
+- Section 32(6): added, on 1 April 1987, by section 9(2) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 32(7): added, on 10 December 1988, by section 2 of the State-Owned Enterprises Amendment Act 1988 (1988 No 169).
+- Section 32(7): amended, on 30 June 1989, by section 2 of the State-Owned Enterprises Amendment Act 1989 (1989 No 45).

@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 10 was substituted, as from 1 April 1987, by section 3 State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 10: substituted, on 1 April 1987, by section 3 of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).

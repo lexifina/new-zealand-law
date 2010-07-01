@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 27C was inserted, as from 9 December 1987, by section 10(1) Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
+- Section 27C: inserted, on 9 December 1987, by section 10(1) of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).

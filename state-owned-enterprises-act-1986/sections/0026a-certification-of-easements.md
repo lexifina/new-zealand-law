@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 26A was inserted, as from 10 April 1992, by section 6 State-Owned Enterprises Amendment Act 1992 (1992 No 27).
-- Subsection (1) was further amended, as from 1 July 1996, by section 5 Survey Amendment Act 1996 (1996 No 55) by substituting the words Director-General within the meaning of section 2 of the Survey Act 1986 for the words Director-General of Survey and Land Information.
+- Section 26A: inserted, on 10 April 1992, by section 6 of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
+- Section 26A(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).

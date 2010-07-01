@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 27A was inserted, as from 9 December 1987, by section 10(1) Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
-- It was amended, as from 10 April 1992, by section 7 State-Owned Enterprises Amendment Act 1992 (1992 No 27) by inserting the words by a notice in the *Gazette* under section 24 of this Act or.
+- Section 27A: inserted, on 9 December 1987, by section 10(1) of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
+- Section 27A: amended, on 10 April 1992, by section 7 of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).

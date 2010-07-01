@@ -2,9 +2,9 @@
 
 - **(1)** A District Land Registrar shall, on written application by any person authorised by a Minister and on payment of the prescribed fee,—
 
-  - **(a)** Register a State enterprise as the proprietor, in substitution for the Crown, of the estate or the interest of the Crown in any land that is incorporated in the register or otherwise registered in the land registry office of the land registration district concerned and that is transferred to the State enterprise pursuant to this Act; and
+  - **(a)** register a State enterprise as the proprietor, in substitution for the Crown, of the estate or the interest of the Crown in any land that is incorporated in the register or otherwise registered in the land registry office of the land registration district concerned and that is transferred to the State enterprise pursuant to this Act; and
 
-  - **(b)** Make such entries in the register and on any outstanding documents of title and generally do all such things as may be necessary to give effect to this section.
+  - **(b)** make such entries in the register and on any outstanding documents of title and generally do all such things as may be necessary to give effect to this section.
 
 - **(1A)** The powers conferred by subsection (1) of this section may be exercised in respect of an estate or interest that is incorporated in the register by virtue of a lease or licence that has expired or has been determined.
 
@@ -16,6 +16,6 @@
 
 ## History
 
-- Subsection (1)(a) was amended, as from 31 July 1989, by section 2(1) State-Owned Enterprises Amendment Act 1989 (1989 No 57) by inserting the word the.
-- Subsection (1A) was inserted, as from 31 July 1989, by section 2(2) State-Owned Enterprises Amendment Act 1989 (1989 No 57).
-- Subsection (3) was substituted, as from 31 July 1989, by section 2(3) State-Owned Enterprises Amendment Act 1989 (1989 No 57).
+- Section 25(1)(a): amended, on 31 July 1989, by section 2(1) of the State-Owned Enterprises Amendment Act 1989 (1989 No 57).
+- Section 25(1A): inserted, on 31 July 1989, by section 2(2) of the State-Owned Enterprises Amendment Act 1989 (1989 No 57).
+- Section 25(3): substituted, on 31 July 1989, by section 2(3) of the State-Owned Enterprises Amendment Act 1989 (1989 No 57).

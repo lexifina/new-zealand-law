@@ -6,5 +6,4 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) 1994 (1994 No 16).
-- Section 19 was substituted, as from 1 July 2001, by section 53 Public Audit Act 2001 (2001 No 10).
+- Section 19: substituted, on 1 July 2001, by section 53 of the Public Audit Act 2001 (2001 No 10).

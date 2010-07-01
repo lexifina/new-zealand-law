@@ -8,9 +8,9 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 April 1987, by section 8 State-Owned Enterprises Amendment Act 1987 (1987 No 117) by inserting in both subsections the words or any Chief Surveyor.
-- Subsection (1) was further amended, as from 31 July 1989, by section 3 State-Owned Enterprises Amendment Act 1989 (1989 No 57) by inserting the words either receive under the hand of or.
-- Subsection (1) was further amended, as from 1 July 1996, by section 5 Survey Amendment Act 1996 (1996 No 55) by substituting the words Director-General within the meaning of section 2 of the Survey Act 1986 for the words Director-General of Survey and Land Information.
-- Subsection (2) was amended, as from 1 April 1987, by section 8 State-Owned Enterprises Amendment Act 1987 (1987 No 117) by inserting in both subsections the words or any Chief Surveyor.
-- Subsection (2) was further amended, as from 31 July 1989, by section 3 State-Owned Enterprises Amendment Act 1989 (1989 No 57) by inserting the words either receive under the hand of or.
-- Subsection (2) was further amended, as from 1 July 1996, by section 5 Survey Amendment Act 1996 (1996 No 55) by substituting the words Director-General within the meaning of section 2 of the Survey Act 1986 for the words Director-General of Survey and Land Information.
+- Section 26(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 26(1): amended, on 31 July 1989, by section 3 of the State-Owned Enterprises Amendment Act 1989 (1989 No 57).
+- Section 26(1): amended, on 1 April 1987, by section 8 of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 26(2): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 26(2): amended, on 31 July 1989, by section 3 of the State-Owned Enterprises Amendment Act 1989 (1989 No 57).
+- Section 26(2): amended, on 1 April 1987, by section 8 of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).

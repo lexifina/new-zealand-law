@@ -4,20 +4,20 @@
 
 - **(2)** The Minister shall not recommend the making of an order under subsection (1) of this section in respect of a State enterprise unless satisfied that—
 
-  - **(a)** There has been issued to it under section 23(3)(b) of the Companies Act 1993 or section 32A(2)(b) of the Companies Act 1955 a certificate of incorporation recording a change of its name to the name proposed to be substituted by the order; or
+  - **(a)** there has been issued to it under section 23(3)(b) of the Companies Act 1993 or section 32A(2)(b) of the Companies Act 1955 a certificate of incorporation recording a change of its name to the name proposed to be substituted by the order; or
 
-  - **(b)** There has been published in the *Gazette* under section 32(5) of the Companies Act 1955 a notice of the change of its name to the name proposed to be substituted by the order.
+  - **(b)** there has been published in the *Gazette* under section 32(5) of the Companies Act 1955 a notice of the change of its name to the name proposed to be substituted by the order.
 
-- **(3)** A State enterprise does not cease to be—
+- **(3)** a State enterprise does not cease to be—
 
-  - **(a)** A State enterprise; or
+  - **(a)** a State enterprise; or
 
-  - **(b)** A company named in a schedule to this Act; or
+  - **(b)** a company named in a schedule to this Act; or
 
-  - **(c)** A company with a name specified in a schedule to this Act,—
+  - **(c)** a company with a name specified in a schedule to this Act,—
 
   by reason only of changing its name.
 
 ## History
 
-- Section 30A was inserted, as from 9 December 1994, by section 3 State-Owned Enterprises Amendment Act 1994 (1994 No 140).
+- Section 30A: inserted, on 9 December 1994, by section 3 of the State-Owned Enterprises Amendment Act 1994 (1994 No 140).

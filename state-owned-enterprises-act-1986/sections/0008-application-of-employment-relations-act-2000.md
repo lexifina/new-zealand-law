@@ -10,8 +10,7 @@
 
 ## History
 
-- Section 8 was substituted, as from 1 April 1988, by section 2 State-Owned Enterprises Amendment Act (No 2) 1988 (1988 No 23).
-- Section 8 was substituted, as from 15 May 1991, by section 169(1) Employment Contracts Act 1991 (1991 No 22).
-- Section 8 was substituted, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24).
-- Subsection (2) was substituted, as from 25 January 2005, by section 3 State-Owned Enterprises Amendment Act 2004 (2004 No 116).
-- Subsections (3) and (4) were inserted, as from 25 January 2005, by section 3 State-Owned Enterprises Amendment Act 2004 (2004 No 116).
+- Section 8: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 8(2): substituted, on 25 January 2005, by section 3 of the State-Owned Enterprises Amendment Act 2004 (2004 No 116).
+- Section 8(3): added, on 25 January 2005, by section 3 of the State-Owned Enterprises Amendment Act 2004 (2004 No 116).
+- Section 8(4): added, on 25 January 2005, by section 3 of the State-Owned Enterprises Amendment Act 2004 (2004 No 116).

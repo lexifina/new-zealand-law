@@ -12,5 +12,6 @@
 
 ## History
 
-- Section 18 was substituted, as from 28 March 1990, by section 2(1) State-Owned Enterprises Amendment Act 1990 (1990 No 23).
-- Subsections (4) and (5) were amended, as from 1 December 2002, by section 30 Securities Markets Amendment Act 2002 (2002 No 44) by substituting the word Markets for the word Amendment.
+- Section 18: substituted, on 28 March 1990, by section 2(1) of the State-Owned Enterprises Amendment Act 1990 (1990 No 23).
+- Section 18(4): amended, on 1 December 2002, by section 30 of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 18(5): amended, on 1 December 2002, by section 30 of the Securities Markets Amendment Act 2002 (2002 No 44).

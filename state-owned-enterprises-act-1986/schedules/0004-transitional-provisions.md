@@ -22,35 +22,35 @@ Every reference in sections 11 and 27 of this Act to the Minister shall be deeme
 
 ## 2
 
-> Clause 2 was repealed, as from 1 April 1993, by section 173(2) Electricity Act 1992 (1992 No 122).
+> Schedule 4 clause 2: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 
 ## 3
 
-> Clause 3 was repealed, as from 1 April 1993, by section 173(2) Electricity Act 1992 (1992 No 122).
+> Schedule 4 clause 3: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 
 ## 4
 
-> Clause 4 was repealed, as from 1 April 1993, by section 173(2) Electricity Act 1992 (1992 No 122).
+> Schedule 4 clause 4: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 
 ## 5
 
-> Clause 5 was repealed, as from 1 April 1993, by section 173(2) Electricity Act 1992 (1992 No 122).
+> Schedule 4 clause 5: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 
 ## 6
 
-> Clause 6 was repealed, as from 1 April 1993, by section 173(2) Electricity Act 1992 (1992 No 122).
+> Schedule 4 clause 6: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 
 ## 7
 
-> Clause 7 was repealed, as from 1 April 1993, by section 173(2) Electricity Act 1992 (1992 No 122).
+> Schedule 4 clause 7: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 
 ## 8
 
-> Clause 8 was repealed, as from 1 April 1993, by section 173(2) Electricity Act 1992 (1992 No 122).
+> Schedule 4 clause 8: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 
 ## 9
 
-> Clause 9 was repealed, as from 1 April 1993, by section 173(2) Electricity Act 1992 (1992 No 122).
+> Schedule 4 clause 9: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 
 ### Other enactments
 
@@ -58,33 +58,33 @@ Every reference in sections 11 and 27 of this Act to the Minister shall be deeme
 
 The Manapouri-Te Anau Development Act 1963 shall have effect as if—
 
-- **(a)** For the word Minister wherever it occurs in section 4, there were substituted in each case the words Electricity Corporation of New Zealand Limited:
+- **(a)** for the word Minister wherever it occurs in section 4, there were substituted in each case the words Electricity Corporation of New Zealand Limited:
 
-- **(b)** After the words Guardians of Lakes Manapouri and Te Anau in section 4A(1), there were inserted the words and the Electricity Corporation of New Zealand Limited:
+- **(b)** after the words Guardians of Lakes Manapouri and Te Anau in section 4A(1), there were inserted the words and the Electricity Corporation of New Zealand Limited:
 
-- **(c)** For the words the Minister in section 5, there were substituted the words the Electricity Corporation of New Zealand Limited.
+- **(c)** for the words the Minister in section 5, there were substituted the words the Electricity Corporation of New Zealand Limited.
 
 ## 11
 
 The following enactments shall have effect as if, for every reference therein to a Minister of the Crown, there were substituted a reference to the Electricity Corporation of New Zealand Limited:
 
-- **(a)** Section 9 of the Southland Electric Power Supply Act 1936:
+- **(a)** section 9 of the Southland Electric Power Supply Act 1936:
 
-- **(b)** The Clutha Development (Clyde Dam) Empowering Act 1982:
+- **(b)** the Clutha Development (Clyde Dam) Empowering Act 1982:
 
-- **(c)** Subsections (1) to (4) of section 11 of the Geothermal Energy Act 1953.
+- **(c)** subsections (1) to (4) of section 11 of the Geothermal Energy Act 1953.
 
 ## 12
 
-> Clause 12 was repealed, as from 1 April 1993, by section 173(2) Electricity Act 1992 (1992 No 122).
+> Schedule 4 clause 12: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 
 ## 13
 
-> Clause 13 was repealed, as from 1 April 1993, by section 173(2) Electricity Act 1992 (1992 No 122).
+> Schedule 4 clause 13: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 
 ## 14
 
-> Clause 14 was repealed, as from 1 April 1993, by section 173(2) Electricity Act 1992 (1992 No 122).
+> Schedule 4 clause 14: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 
 ### 3
 
@@ -92,29 +92,29 @@ The following enactments shall have effect as if, for every reference therein to
 
 ## 15
 
-> Clause 15 was repealed, as from 1 February 1990, by section 8(b) Survey Amendment Act (No 3) 1989 (1989 No 139).
+> Schedule 4 clause 15: repealed, on 1 February 1990, by section 8(b) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 
 ## 16
 
-> Clause 16 was repealed, as from 1 February 1990, by section 8(b) Survey Amendment Act (No 3) 1989 (1989 No 139).
+> Schedule 4 clause 16: repealed, on 1 February 1990, by section 8(b) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 
 ## 17
 
 The Land Act 1948 shall have effect in respect of any land transferred to the Land Corporation Limited pursuant to the State-Owned Enterprises Act 1986 where at the date of transfer there is a lease, licence, permit, or tenancy in respect of that land to which any or all of the following provisions of the Land Act 1948 (or any corresponding provisions of any former Land Act, as the case may be) apply, and those provisions shall continue to apply to that lease, licence, permit, or tenancy (and any renewal thereof pursuant to a right expressly conferred thereby or by any Act) as if the land were still Crown land subject to this Act and every reference in those provisions to a Commissioner of Crown Lands, the Land Settlement Board, the Board, or the Department included a reference to the Land Corporation Limited:
 
-- **(a)** Sections 18, 50, 50A to 50F, 56, 60, 60A, 60B, and 65:
+- **(a)** sections 18, 50, 50A to 50F, 56, 60, 60A, 60B, and 65:
 
 - **(b)** Subsections (1), (2), and (4) of section 67:
 
-- **(c)** Sections 68, 68A, 69, and 81 to 85:
+- **(c)** sections 68, 68A, 69, and 81 to 85:
 
-- **(d)** Sections 86, 87, 87A, 88 to 91, 91A, and 92 to 105:
+- **(d)** sections 86, 87, 87A, 88 to 91, 91A, and 92 to 105:
 
-- **(e)** Sections 111 to 115, and 121:
+- **(e)** sections 111 to 115, and 121:
 
-- **(f)** Sections 122 to 124, 124A, 125, 126, 127, 131, 132, 132A, and 133 to 151:
+- **(f)** sections 122 to 124, 124A, 125, 126, 127, 131, 132, 132A, and 133 to 151:
 
-- **(g)** Sections 153 to 158, 160, 164A, 164B, 170, 170A, 170B, 171, 174, and 183.
+- **(g)** sections 153 to 158, 160, 164A, 164B, 170, 170A, 170B, 171, 174, and 183.
 
 ### 4
 
@@ -190,11 +190,11 @@ Section 106(3) of the Post Office Act 1959 shall have effect as if, before the w
 
 ## 32
 
-> Clause 32 was repealed, as from 1 April 1987, by section 7(2) Post Office Bank Act 1987 (1987 No 114).
+> Schedule 4 clause 32: repealed, on 1 April 1987, by section 7(2) of the Post Office Bank Act 1987 (1987 No 114).
 
 ## 33
 
-> Clause 33 was repealed, as from 1 April 1987, by section 7(2) Post Office Bank Act 1987 (1987 No 114).
+> Schedule 4 clause 33: repealed, on 1 April 1987, by section 7(2) of the Post Office Bank Act 1987 (1987 No 114).
 
 ## 34
 
@@ -202,7 +202,7 @@ Sections 85 and 111 of the Post Office Act 1959 shall have effect as if, after t
 
 ## 35
 
-> Clause 35 was repealed, as from 1 April 1987, by section 7(2) Post Office Bank Act 1987 (1987 No 114).
+> Schedule 4 clause 35: repealed, on 1 April 1987, by section 7(2) of the Post Office Bank Act 1987 (1987 No 114).
 
 ## 36
 
@@ -220,13 +220,13 @@ Sections 156 and 158 of the Post Office Act 1959 shall have effect as if every r
 
 Section 159 of the Post Office Act 1959 shall have effect as if—
 
-- **(a)** There were added to subsection (3) the following paragraph:
+- **(a)** there were added to subsection (3) the following paragraph:
 
-  - **(c)** Is of a kind specified by the Governor-General by Order in Council.
+  - **(c)** is of a kind specified by the Governor-General by Order in Council.
 
   :
 
-- **(b)** There were added the following subsection:
+- **(b)** there were added the following subsection:
 
   - **(8)** Nothing in this section shall apply to Telecom Corporation of New Zealand Limited.
 
@@ -242,26 +242,30 @@ This Part of this Act shall bind the Crown.
 
 Section 182 of the Post Office Act 1959 shall have effect—
 
-- **(a)** As if, after the words Post Office in subsections (1) and (3), there were inserted in each case the words or New Zealand Post Limited, Telecom Corporation of New Zealand Limited, or Post Office Bank Limited:
+- **(a)** as if, after the words Post Office in subsections (1) and (3), there were inserted in each case the words or New Zealand Post Limited, Telecom Corporation of New Zealand Limited, or Post Office Bank Limited:
 
-- **(b)** As if, for the words shall from time to time, without further appropriation than this section, pay out of the Post Office Account in subsection (2), there were substituted the words , New Zealand Post Limited, Telecom Corporation of New Zealand Limited, and Post Office Bank Limited shall pay:
+- **(b)** as if, for the words shall from time to time, without further appropriation than this section, pay out of the Post Office Account in subsection (2), there were substituted the words , New Zealand Post Limited, Telecom Corporation of New Zealand Limited, and Post Office Bank Limited shall pay:
 
-- **(c)** As if the words in accordance with regulations under this Act in subsection (3)(b) were omitted.
+- **(c)** as if the words in accordance with regulations under this Act in subsection (3)(b) were omitted.
 
 ## 42
 
 Section 245A of the Post Office Act 1959 (as inserted by section 11 of the Post Office Amendment Act 1978) shall have effect as if—
 
-- **(a)** After the words nor the Postmaster-General, there were inserted the words nor Telecom Corporation of New Zealand Limited; and
+- **(a)** after the words nor the Postmaster-General, there were inserted the words nor Telecom Corporation of New Zealand Limited; and
 
-- **(b)** After the words Post Office in both places where they occur, there were inserted in each case the words or Telecom Corporation of New Zealand Limited.
+- **(b)** after the words Post Office in both places where they occur, there were inserted in each case the words or Telecom Corporation of New Zealand Limited.
 
 ### Other enactments
 
 ## 43
 
-> Clause 43 was repealed, as from 1 April 1993, by section 173(2) Electricity Act 1992 (1992 No 122).
+> Schedule 4 clause 43: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 
 ## 44
 
-> Clause 44 was repealed, as from 1 April 1993, by section 173(2) Electricity Act 1992 (1992 No 122).
+> Schedule 4 clause 44: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
+
+## History
+
+- Schedule 4: repealed, on

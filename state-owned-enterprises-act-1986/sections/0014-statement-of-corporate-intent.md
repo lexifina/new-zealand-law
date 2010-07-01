@@ -4,25 +4,25 @@
 
 - **(2)** Each statement of corporate intent shall specify for the group comprising the State enterprise and its subsidiaries (if any), in respect of that financial year and each of the immediately following 2 financial years, the following information:
 
-  - **(a)** The objectives of the group:
+  - **(a)** the objectives of the group:
 
-  - **(b)** The nature and scope of the activities to be undertaken:
+  - **(b)** the nature and scope of the activities to be undertaken:
 
-  - **(c)** The ratio of consolidated shareholders' funds to total assets, and definitions of those terms:
+  - **(c)** the ratio of consolidated shareholders' funds to total assets, and definitions of those terms:
 
-  - **(d)** The accounting policies:
+  - **(d)** the accounting policies:
 
-  - **(e)** The performance targets and other measures by which the performance of the group may be judged in relation to its objectives:
+  - **(e)** the performance targets and other measures by which the performance of the group may be judged in relation to its objectives:
 
-  - **(f)** A statement of the principles adopted in determining the annual dividend together with an estimate of the amount or proportion of annual tax paid earnings (from both capital and revenue sources) that is intended to be distributed to the Crown:
+  - **(f)** a statement of the principles adopted in determining the annual dividend together with an estimate of the amount or proportion of annual tax paid earnings (from both capital and revenue sources) that is intended to be distributed to the Crown:
 
-  - **(g)** The kind of information to be provided to the shareholding Ministers by the State enterprise during the course of those financial years, including the information to be included in each half-yearly report:
+  - **(g)** the kind of information to be provided to the shareholding Ministers by the State enterprise during the course of those financial years, including the information to be included in each half-yearly report:
 
-  - **(h)** The procedures to be followed before any member of the group subscribes for, purchases, or otherwise acquires shares in any company or other organisation:
+  - **(h)** the procedures to be followed before any member of the group subscribes for, purchases, or otherwise acquires shares in any company or other organisation:
 
-  - **(i)** Any activities for which the board seeks compensation from the Crown (whether or not the Crown has agreed to provide such compensation):
+  - **(i)** any activities for which the board seeks compensation from the Crown (whether or not the Crown has agreed to provide such compensation):
 
-  - **(j)** Such other matters as are agreed by the shareholding Ministers and the board.
+  - **(j)** such other matters as are agreed by the shareholding Ministers and the board.
 
 - **(3)** Each statement of corporate intent shall also include the board's estimate of the current commercial value of the Crown's investment in the group and a statement of the manner in which that value was assessed.
 
@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 14 was substituted, as from 10 April 1992, by section 3(1) State-Owned Enterprises Amendment Act 1992 (1992 No 27).
+- Section 14: substituted, on 10 April 1992, by section 3(1) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
