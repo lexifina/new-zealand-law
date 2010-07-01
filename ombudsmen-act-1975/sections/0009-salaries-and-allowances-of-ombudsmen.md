@@ -2,9 +2,9 @@
 
 - **(1)** There shall be paid to each Ombudsman out of public money, without further appropriation than this section,—
 
-  - **(a)** A salary at such rate as the Remuneration Authority from time to time determines; and
+  - **(a)** a salary at such rate as the Remuneration Authority from time to time determines; and
 
-  - **(b)** Such allowances as are from time to time determined by the Remuneration Authority.
+  - **(b)** such allowances as are from time to time determined by the Remuneration Authority.
 
 - **(2)** In the case of the Chief Ombudsman, the rate of salary and the allowances determined may be higher than those of the other Ombudsmen.
 

@@ -10,17 +10,17 @@
 
 - **(5)** The power conferred by subsection (4) of this section shall not extend to—
 
-  - **(a)** Any matter that might prejudice—
+  - **(a)** any matter that might prejudice—
 
-    - **(i)** The security, defence, or international relations of New Zealand (including New Zealand's relations with the Government of any other country or with any international organisation); or
+    - **(i)** the security, defence, or international relations of New Zealand (including New Zealand's relations with the Government of any other country or with any international organisation); or
 
-    - **(ii)** Any interest protected by section 7 of the Official Information Act 1982; or
+    - **(ii)** any interest protected by section 7 of the Official Information Act 1982; or
 
-    - **(iii)** The prevention, investigation, or detection of offences; or
+    - **(iii)** the prevention, investigation, or detection of offences; or
 
-  - **(b)** Any matter that might involve the disclosure of the deliberations of Cabinet; or
+  - **(b)** any matter that might involve the disclosure of the deliberations of Cabinet; or
 
-  - **(c)** Any information, answer, document, paper, or thing obtained by an Ombudsman by reason only of compliance with a requirement made pursuant to subsection (3) of section 19 of this Act.
+  - **(c)** any information, answer, document, paper, or thing obtained by an Ombudsman by reason only of compliance with a requirement made pursuant to subsection (3) of section 19 of this Act.
 
 ## History
 

@@ -18,21 +18,21 @@
 
 - **(7)** Nothing in this Act shall authorise an Ombudsman to investigate—
 
-  - **(a)** Any decision, recommendation, act, or omission in respect of which there is, under the provisions of any Act or regulation, a right of appeal or objection, or a right to apply for a review, available to the complainant, on the merits of the case, to any Court, or to any tribunal constituted by or under any enactment, whether or not that right of appeal or objection or application has been exercised in the particular case, and whether or not any time prescribed for the exercise of that right has expired:
+  - **(a)** any decision, recommendation, act, or omission in respect of which there is, under the provisions of any Act or regulation, a right of appeal or objection, or a right to apply for a review, available to the complainant, on the merits of the case, to any Court, or to any tribunal constituted by or under any enactment, whether or not that right of appeal or objection or application has been exercised in the particular case, and whether or not any time prescribed for the exercise of that right has expired:
 
-    Provided that the Ombudsman may conduct an investigation (not being an investigation relating to any decision, recommendation, act, or omission to which any other paragraph of this subsection applies) notwithstanding that the complainant has or had such right if by reason of special circumstances it would be unreasonable to expect him to resort or have resorted to it:
+    provided that the Ombudsman may conduct an investigation (not being an investigation relating to any decision, recommendation, act, or omission to which any other paragraph of this subsection applies) notwithstanding that the complainant has or had such right if by reason of special circumstances it would be unreasonable to expect him to resort or have resorted to it:
 
-  - **(b)** Any decision, recommendation, act, or omission of any person in his capacity as a trustee within the meaning of the Trustee Act 1956:
+  - **(b)** any decision, recommendation, act, or omission of any person in his capacity as a trustee within the meaning of the Trustee Act 1956:
 
-  - **(c)** Any decision, recommendation, act, or omission of any person acting as legal adviser to the Crown pursuant to the rules for the time being approved by the Government for the conduct of Crown legal business, or acting as counsel for the Crown in relation to any proceedings:
+  - **(c)** any decision, recommendation, act, or omission of any person acting as legal adviser to the Crown pursuant to the rules for the time being approved by the Government for the conduct of Crown legal business, or acting as counsel for the Crown in relation to any proceedings:
 
-  - **(d)** Any decision, recommendation, act, or omission of any member of the Police, other than any matter relating to the terms and conditions of service of any person as a member of the Police.
+  - **(d)** any decision, recommendation, act, or omission of any member of the Police, other than any matter relating to the terms and conditions of service of any person as a member of the Police.
 
 - **(8)** Nothing in this Act shall authorise an Ombudsman to investigate any matter relating to any person who is or was a member of or provisional entrant to the New Zealand Naval Forces, the New Zealand Army, or the Royal New Zealand Air Force, so far as the matter relates to—
 
-  - **(a)** The terms and conditions of his service as such member or entrant; or
+  - **(a)** the terms and conditions of his service as such member or entrant; or
 
-  - **(b)** Any order, command, decision, penalty, or punishment given to or affecting him in his capacity as such member or entrant.
+  - **(b)** any order, command, decision, penalty, or punishment given to or affecting him in his capacity as such member or entrant.
 
 - **(9)** If any question arises whether an Ombudsman has jurisdiction to investigate any case or class of cases under this Act, he may, if he thinks fit, apply to the High Court for a declaratory order determining the question in accordance with the Declaratory Judgments Act 1908, and the provisions of that Act shall extend and apply accordingly.
 

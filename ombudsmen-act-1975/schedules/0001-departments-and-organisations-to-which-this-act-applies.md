@@ -68,8 +68,6 @@ The New Zealand Customs Service
 
 The New Zealand Defence Force.
 
-New Zealand Food Safety Authority
-
 The Office of the State Services Commission.
 
 The Parliamentary Counsel Office.
@@ -81,6 +79,8 @@ The Ministry of Social Development.
 Statistics New Zealand.
 
 The Treasury.
+
+> Schedule 1 Part 1: amended, on 1 July 2010, by clause 3 of the Ombudsmen Act (Schedule 1—New Zealand Food Safety Authority) Order 2010 (SR 2010/92).
 
 > The Ministry of Agriculture: this item was inserted, as from 1 July 1995, by section 5 Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
 
@@ -374,6 +374,8 @@ Law Commission
 
 Learning Media Limited
 
+Learning State Limited
+
 The Legal Services Agency
 
 The Maori Heritage Council
@@ -529,6 +531,8 @@ Veterans' Affairs New Zealand
 The Vice-Chancellors Committee.
 
 Te Waka Toi
+
+> Schedule 1 Part 2: amended, on 1 July 2010, by clause 3 of the Ombudsmen Act (Schedule 1—Learning State Limited) Order 2010 (SR 2010/132).
 
 > Schedule 1 Part 2: amended, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 

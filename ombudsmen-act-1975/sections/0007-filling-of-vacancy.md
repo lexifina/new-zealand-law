@@ -8,6 +8,6 @@
 
 - **(3)** If any such vacancy occurs at any time while Parliament is not in session, the following provisions shall apply:
 
-  - **(a)** The Governor-General in Council may appoint an Ombudsman to fill the vacancy, and the person so appointed shall, unless his office sooner becomes vacant, hold office until his appointment is confirmed by the House of Representatives:
+  - **(a)** the Governor-General in Council may appoint an Ombudsman to fill the vacancy, and the person so appointed shall, unless his office sooner becomes vacant, hold office until his appointment is confirmed by the House of Representatives:
 
-  - **(b)** If the appointment is not so confirmed within 2 months after the commencement of the next ensuing session, the appointment shall lapse and there shall be deemed to be a further vacancy in the office of an Ombudsman.
+  - **(b)** if the appointment is not so confirmed within 2 months after the commencement of the next ensuing session, the appointment shall lapse and there shall be deemed to be a further vacancy in the office of an Ombudsman.

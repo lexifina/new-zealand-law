@@ -5,11 +5,11 @@
 
 - **(2)** An Ombudsman may summon before him and examine on oath—
 
-  - **(a)** Any person who is an officer or employee or member of any Department or organisation named or specified in Schedule 1 to this Act and who in the Ombudsman's opinion is able to give any such information as aforesaid; or
+  - **(a)** any person who is an officer or employee or member of any Department or organisation named or specified in Schedule 1 to this Act and who in the Ombudsman's opinion is able to give any such information as aforesaid; or
 
-  - **(b)** Any complainant; or
+  - **(b)** any complainant; or
 
-  - **(c)** With the prior approval of the Attorney-General in each case, any other person who in the Ombudsman's opinion is able to give any such information—
+  - **(c)** with the prior approval of the Attorney-General in each case, any other person who in the Ombudsman's opinion is able to give any such information—
 
   and for that purpose may administer an oath.
   Every such examination by the Ombudsman shall be deemed to be a judicial proceeding within the meaning of section 108 of the Crimes Act 1961 (which relates to perjury).
@@ -22,25 +22,25 @@
 
 - **(5A)** In any investigation carried out under this Act pursuant to the Official Information Act 1982 or the Local Government Official Information and Meetings Act 1987, nothing in subsection (5) prevents an Ombudsman from—
 
-  - **(a)** Requiring, under subsection (1), the furnishing of any information or the production of any document, paper, or thing for which privilege is claimed by any person; and
+  - **(a)** requiring, under subsection (1), the furnishing of any information or the production of any document, paper, or thing for which privilege is claimed by any person; and
 
-  - **(b)** Considering the information or inspecting any such document, paper, or thing—
+  - **(b)** considering the information or inspecting any such document, paper, or thing—
 
   for the purpose of determining whether the information, document, paper, or thing would be properly withheld, but not so as to give the Ombudsman any information, or enable the Ombudsman to make any use of the information, document, paper, or thing that he or she would not, apart from this subsection, be entitled to.
 
 - **(5B)** On the production of any information, document, paper, or thing pursuant to subsection (5A), the Ombudsman—
 
-  - **(a)** Must not release the information, document, paper, or thing, or any information derived from the document, paper, or thing to any person other than—
+  - **(a)** must not release the information, document, paper, or thing, or any information derived from the document, paper, or thing to any person other than—
 
-    - **(i)** The producer of the information, document, paper, or thing; or
+    - **(i)** the producer of the information, document, paper, or thing; or
 
-    - **(ii)** Any barrister or solicitor engaged by the Ombudsman for the purpose of providing legal advice as to whether the information, document, paper, or thing would be properly withheld by that producer under subsection (5); or
+    - **(ii)** any barrister or solicitor engaged by the Ombudsman for the purpose of providing legal advice as to whether the information, document, paper, or thing would be properly withheld by that producer under subsection (5); or
 
-    - **(iii)** A court:
+    - **(iii)** a court:
 
-  - **(b)** May give his or her opinion only to the producer of the information, document, paper or thing and the complainant as to whether or not the claim of privilege is valid:
+  - **(b)** may give his or her opinion only to the producer of the information, document, paper or thing and the complainant as to whether or not the claim of privilege is valid:
 
-  - **(c)** Must not take into account the information or any information in the document, paper, or thing in forming any opinion concerning the release of any other information, unless the Ombudsman considers the claim of privilege is not valid and has notified the person concerned of that decision.
+  - **(c)** must not take into account the information or any information in the document, paper, or thing in forming any opinion concerning the release of any other information, unless the Ombudsman considers the claim of privilege is not valid and has notified the person concerned of that decision.
 
 - **(6)** Except on the trial of any person for perjury within the meaning of the Crimes Act 1961 in respect of his sworn testimony, no statement made or answer given by that or any other person in the course of any inquiry by or any proceedings before an Ombudsman shall be admissible in evidence against any person in any Court or at any inquiry or in any other proceedings, and no evidence in respect of proceedings before an Ombudsman shall be given against any person.
 
