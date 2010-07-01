@@ -11,6 +11,8 @@
 
   - **(a)** a refund of income tax paid for a period when the company was not an ICA company; or
 
+  - **(ab)** a refund of income tax paid by a life insurer to satisfy its schedular income tax liability for schedular policyholder base income; or
+
   - **(b)** a refund of income tax paid before a debit arises under section OB 41, but only to the extent to which the amount of the refund is less than the amount of the debit; or
 
   - **(c)** a refund under subpart LP (Tax credits for supplementary dividends) because the supplementary dividend generating the refund was paid before a debit arises under section OB 41, but only to the extent to which the amount of the refund is less than the amount of the debit.
@@ -45,9 +47,13 @@
 
 - **(7)** This section does not apply to an amount that gives rise to a debit under section OB 37.
 
-*Defined in this Act: amount, company, ICA company, imputation debit, income tax, pay, shareholder, supplementary dividend, tax year*
+*Defined in this Act: amount, company, ICA company, imputation debit, income tax, life insurer, pay, schedular income tax liability, schedular policyholder base income, shareholder, supplementary dividend, tax year*
 
 ## History
 
+- Section OB 32(2)(ab): inserted, on 1 July 2010, by section 388(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 32(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 388(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 32(7): added (with effect on 1 April 2008), on 6 October 2009, by section 388(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 32 list of defined terms *life insurer*: inserted, on 1 July 2010, by section 388(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 32 list of defined terms *schedular income tax liability*: inserted, on 1 July 2010, by section 388(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 32 list of defined terms *schedular policyholder base income*: inserted, on 1 July 2010, by section 388(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -2,8 +2,19 @@
 
 ### Meaning
 
-- **(1)** **Life reinsurance** means insurance provided to a life insurer by another person (**person C**), under which person C secures the life insurer, fully or partially, against the life insurer’s liability under a life insurance policy.
-  The words fully and partially describe the extent to which the life insurer is secured against the life insurer’s liability under the life insurance policy; they do not describe the term for which the reinsurance is provided.
+- **(1)** **Life reinsurance**—
+
+  - **(a)** means a contract of insurance between a life insurer and another person (*person C*) under which the life insurer is secured, fully or partially, against a risk by person C:
+
+  - **(b)** does not include a contract that—
+
+    - **(i)** secures against financial risk unless, in the contract, it is incidental to securing against life risk:
+
+    - **(ii)** is, or is part of, a tax avoidance arrangement.
+
+### Fully and partially
+
+- **(1B)** The words fully and partially describe the extent to which the life insurer is secured against life risk; they do not describe the term for which the reinsurance is provided.
 
 ### Full reinsurance
 
@@ -41,8 +52,42 @@
 
   - **(c)** the life insurer offered or was offered or entered into the life reinsurance policy or policies in New Zealand.
 
-### Life reinsurer
+### Exclusion: financial arrangements and general insurance
 
-- **(4)** **Life reinsurer** means a person in the position of person C.
+- **(4)** To the extent to which a contract is a financial arrangement or is insurance that secures a life insurer against liability that arises from insurable events other than death or survival of a human being, that contract is not life reinsurance.
 
-*Defined in this Act: business, full reinsurance, life insurance, life insurance policy, life insurer, life reinsurance, life reinsurance policy, life reinsurer, New Zealand business, offered or was offered or entered into, partial reinsurance, resident in New Zealand*
+### Other definitions
+
+- **(5)** In this Act,—
+
+  **life financial reinsurance** is a contract that may be life reinsurance under subsection (1)(a), but is not included under subsection (1)(b)
+
+  **financial risk**––
+
+  - **(a)** means risk, whether or not specific to a party to the relevant arrangement relating to risk, that is contingent on a valuation or disposal of financial arrangements, or contingent on profitability or creditworthiness, or contingent on a variable such as future expenditure:
+
+  - **(b)** does not include life risk
+
+  **life reinsurer** means a person in the position of person C.
+
+### Relationship with subject matter
+
+- **(6)** Section EZ 62 (Reinsurance transition: life financial reinsurance may be life reinsurance) overrides this section.
+
+*Defined in this Act: business, financial arrangement, financial risk, full reinsurance, life financial reinsurance, life insurance, life insurance policy, life insurer, life reinsurance, life reinsurance policy, life reinsurer, New Zealand business, offered or was offered or entered into, partial reinsurance, resident in New Zealand*
+
+## History
+
+- Section EY 12(1) heading: substituted, on 1 July 2010, by section 189(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(1): substituted, on 1 July 2010, by section 189(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(1B) heading: inserted, on 1 July 2010, by section 189(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(1B): inserted, on 1 July 2010, by section 189(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(4) heading: substituted, on 1 July 2010, by section 189(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(4): substituted, on 1 July 2010, by section 189(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(5) heading: added, on 1 July 2010, by section 189(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(5): added, on 1 July 2010, by section 189(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(6) heading: added, on 1 July 2010, by section 189(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(6): added, on 1 July 2010, by section 189(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12 list of defined terms *financial arrangement*: inserted, on 1 July 2010, by section 189(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12 list of defined terms *financial risk*: inserted, on 1 July 2010, by section 189(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12 list of defined terms *life financial reinsurance*: inserted, on 1 July 2010, by section 189(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -2,7 +2,7 @@
 
 ### Credit
 
-- **(1)** An ICA company has an imputation credit for resident withholding tax (RWT) that is treated under section RA 9(1)(b) (Treatment of amounts withheld as received) as derived by the company.
+- **(1)** An ICA company has an imputation credit for resident withholding tax (RWT) that is treated under section RA 9(1)(b) (Treatment of amounts withheld as received) as derived by the company other than as policyholder base income.
 
 ### Table reference
 
@@ -12,4 +12,9 @@
 
 - **(3)** The credit date is the day the amount of tax is withheld.
 
-*Defined in this Act: amount, amount of tax, ICA company, imputation credit, resident passive income, resident withholding tax, RWT*
+*Defined in this Act: amount, amount of tax, ICA company, imputation credit, policyholder base income, resident passive income, resident withholding tax, RWT*
+
+## History
+
+- Section OB 8(1): amended, on 1 July 2010, by section 382(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 8 list of defined terms *policyholder base income*: inserted, on 1 July 2010, by section 382(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

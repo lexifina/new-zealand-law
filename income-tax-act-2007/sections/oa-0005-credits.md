@@ -10,7 +10,9 @@
 
   - **(a)** set out in any of sections OA 7, OB 4 to OB 29, and OP 7 to OP 27:
 
-  - **(b)** described in a row of table O1: imputation credits or table O19: imputation credits of consolidated imputation groups.
+  - **(b)** described in a row of table O1: imputation credits or table O19: imputation credits of consolidated imputation groups:
+
+  - **(c)** credited under section OZ 18 (Credit-back of PCA balance).
 
 ### FDP credits
 
@@ -65,25 +67,7 @@
 
 ### Policyholder credits
 
-- **(7)** A credit is a **policyholder credit** if it is an amount,—
-
-  - **(a)** for a policyholder credit account (PCA) company,—
-
-    - **(i)** set out in any of sections OA 7 and OJ 3 to OJ 7:
-
-    - **(ii)** described in a row of table O13: policyholder credits:
-
-  - **(b)** for a PCA person,—
-
-    - **(i)** set out in any of sections OA 7, OJ 14, and OJ 15:
-
-    - **(ii)** described in a row of table O15: person’s policyholder credits:
-
-  - **(c)** for a consolidated group with a policyholder credit account,—
-
-    - **(i)** set out in any of sections OA 7 and OP 110 to OP 114:
-
-    - **(ii)** described in a row of table O27: policyholder credits of consolidated groups.
+- **(7)**
 
 ### Maori authority credits
 
@@ -94,4 +78,12 @@
   - **(b)** described in a row of table O17:
     Maori authority credits.
 
-*Defined in this Act: amount, ASC credit, BETA company, BETA person, branch equivalent tax credit, CTR credit, consolidated BETA group, consolidated FDP group, consolidated group, consolidated imputation group, FDP credit, imputation credit, Maori authority credit, memorandum account, PCA company, PCA person, policyholder credit*
+*Defined in this Act: amount, ASC credit, BETA company, BETA person, branch equivalent tax credit, CTR credit, consolidated BETA group, consolidated FDP group, consolidated group, consolidated imputation group, FDP credit, imputation credit, Maori authority credit, memorandum account, PCA company, PCA person*
+
+## History
+
+- Section OA 5(2)(b): amended, on 1 July 2010, by section 373(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 5(2)(c): added, on 1 July 2010, by section 373(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 5(7) heading: repealed, on 1 July 2010, pursuant to section 373(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 5(7): repealed, on 1 July 2010, by section 373(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 5 list of defined terms *policyholder credit*: repealed, on 1 July 2010, by section 373(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

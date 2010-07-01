@@ -17,7 +17,7 @@
 
   - **(b)** income tax paid on income derived when the company is not an ICA company; or
 
-  - **(c)** income tax paid by a life insurer to satisfy its policyholder base income tax liability; or
+  - **(c)** income tax paid by a life insurer to satisfy its schedular income tax liability for schedular policyholder base income; or
 
   - **(d)** income tax paid under sections LA 2 and LE 1 (which relate to tax credits for imputation credits and their use) by crediting an imputation credit; or
 
@@ -41,11 +41,15 @@
 
 - **(5)** No amount may give rise to more than 1 imputation credit.
 
-*Defined in this Act: amount, branch equivalent tax account, category A income, Commissioner, company, tax credit, FDP credit, further income tax, ICA company, imputation credit, imputation credit account, income, income tax, life insurer, pay, policyholder base income tax liability, provisional tax, tax account with the Commissioner, tax pooling account, tax year, trustee*
+*Defined in this Act: amount, branch equivalent tax account, category A income, Commissioner, company, tax credit, FDP credit, further income tax, ICA company, imputation credit, imputation credit account, income, income tax, life insurer, pay, provisional tax, schedular income tax liability, schedular policyholder base income, tax account with the Commissioner, tax pooling account, tax year, trustee*
 
 ## History
 
+- Section OB 4(3)(c): substituted, on 1 July 2010, by section 381(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4(3)(c): substituted (with effect on 1 April 2008), on 7 December 2009, by section 86 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section OB 4(3)(e): substituted (with effect on 1 April 2008), on 6 October 2009, by section 381(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4(3)(eb): substituted (with effect on 1 April 2008), on 6 October 2009, by section 381(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4(3)(eb): inserted, on 1 April 2008, by section 494 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 4 list of defined terms *policyholder base income tax liability*: repealed, on 1 July 2010, by section 381(3)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 4 list of defined terms *schedular income tax liability*: inserted, on 1 July 2010, by section 381(3)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 4 list of defined terms *schedular policyholder base income*: inserted, on 1 July 2010, by section 381(3)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

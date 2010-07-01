@@ -1,5 +1,7 @@
 # Section OP 109: Policyholder credit accounts of consolidated groups
 
-A consolidated group has a policyholder credit account if a group company is a policyholder credit account (PCA) company.
+*[repealed]*
 
-*Defined in this Act: company, consolidated group, PCA company, policyholder credit account*
+## History
+
+- Section OP 109: repealed, on 1 July 2010, by section 483(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

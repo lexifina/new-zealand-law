@@ -1,15 +1,7 @@
 # Section EY 34: Mortality profit formula: negative result
 
-### When this section applies
+*[repealed]*
 
-- **(1)** This section applies when a life insurer is allowed a deduction under section DR 1 (Mortality profit formula: negative result).
+## History
 
-### Amount of deduction
-
-- **(2)** The amount of the deduction is the negative result.
-
-### Timing of deduction
-
-- **(3)** The life insurer is allowed the deduction in the income year.
-
-*Defined in this Act: amount, deduction, income year, life insurer, mortality profit formula*
+- Section EY 34: repealed, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

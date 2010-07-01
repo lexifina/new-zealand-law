@@ -1,27 +1,24 @@
 # Section EY 1: What this subpart does
 
-### Life insurance rules
+### Two bases
 
-- **(1)** This subpart contains most of the life insurance rules.
+- **(1)** This subpart provides for the taxation of life insurers on 2 separate bases, the policyholder base and the shareholder base.
+  Sections EY 2 and EY 3 describe the general apportionment of income and deductions between the 2 bases under this Part.
+  Section LA 8B (General rules particular to life insurers) provides some general rules for tax credits relating to the 2 bases.
+  Parts L and O include tax credit rules and memorandum account rules specific to the 2 bases.
 
-### Meaning of life insurance rules
+### Schedular policyholder base income and PIE schedular income
 
-- **(2)** **Life insurance rules** means—
+- **(2)** Section EY 2 uses the assessable income in a life insurer's policyholder base income, and the life insurer's policyholder base allowable deductions, to calculate their schedular policyholder base income.
+  A life insurer's schedular income derived by their life fund PIE that is a multi-rate PIE is excluded from their schedular policyholder base income, along with deductions for that income.
 
-  - **(a)** the sections in this subpart; and
+### Counting once
 
-  - **(b)** subpart CR (Income from life insurance); and
+- **(3)** Income and deductions must be apportioned to either the policyholder base or the shareholder base.
+  There is no double-counting.
 
-  - **(c)** section CX 39 (Life insurers and fully reinsured persons); and
+*Defined in this Act: assessable income, deduction, income, life fund PIE, life insurance, life insurer, life reinsurance, memorandum account, multi-rate PIE, policyholder base, policyholder base income, schedular policyholder base income, shareholder base, tax credit*
 
-  - **(d)** subpart DR (Life insurance business expenditure); and
+## History
 
-  - **(e)** section DZ 2 (Life insurers acquiring property before 1 April 1988); and
-
-  - **(f)** section EZ 1 (Life insurers acquiring property before 1 April 1988); and
-
-  - **(g)** section GC 3 (Disposals by life insurers); and
-
-  - **(h)** section IT 1 (Life insurers’ policyholder net losses).
-
-*Defined in this Act: life insurance rules*
+- Section EY 1: substituted, on 1 July 2010, by section 185(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

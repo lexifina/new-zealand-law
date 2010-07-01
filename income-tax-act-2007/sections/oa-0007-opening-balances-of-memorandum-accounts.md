@@ -24,13 +24,7 @@
 
   - **(e)** for an ASC account, the first day of the tax year:
 
-  - **(f)** for a policyholder credit account—
-
-    - **(i)** of a PCA company, the first day of the tax year; or
-
-    - **(ii)** of a PCA person, the first day of the income year; or
-
-    - **(iii)** of a consolidated group, the first day of the tax year:
+  - **(f)**
 
   - **(g)** for a Maori authority credit account, the first day of the tax year.
 
@@ -45,4 +39,9 @@
 
   - **(c)** to a resident imputation subgroup associated with a trans-Tasman imputation group, for which *see*section OP 4 (Resident imputation subgroups).
 
-*Defined in this Act: ASC account, BETA company, BETA person, branch equivalent tax account, company, CTR account, consolidated BETA account, consolidated group, consolidated imputation group, FDP account, imputation credit account, imputation group, income year, Maori authority credit account, memorandum account, PCA company, PCA person, policyholder credit account, resident imputation subgroup, tax year, trans-Tasman imputation group*
+*Defined in this Act: ASC account, BETA company, BETA person, branch equivalent tax account, company, CTR account, consolidated BETA account, consolidated group, consolidated imputation group, FDP account, imputation credit account, imputation group, income year, Maori authority credit account, memorandum account, PCA company, PCA person, resident imputation subgroup, tax year, trans-Tasman imputation group*
+
+## History
+
+- Section OA 7(2)(f): repealed, on 1 July 2010, by section 375(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 7 list of defined terms *policyholder credit account*: repealed, on 1 July 2010, by section 375(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

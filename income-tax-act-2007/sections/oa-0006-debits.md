@@ -65,25 +65,7 @@
 
 ### Policyholder debits
 
-- **(7)** A debit is a **policyholder debit** if it is an amount,—
-
-  - **(a)** for a PCA company,—
-
-    - **(i)** set out in any of sections OA 7 and OJ 8 to OJ 11:
-
-    - **(ii)** described in a row of table O14: policyholder debits:
-
-  - **(b)** for a PCA person,—
-
-    - **(i)** set out in any of sections OA 7 and OJ 16 to OJ 18:
-
-    - **(ii)** described in a row of table O16: person’s policyholder debits:
-
-  - **(c)** for a consolidated group with a policyholder credit account,—
-
-    - **(i)** set out in any of sections OA 7, OP 115, and OP 116:
-
-    - **(ii)** described in a row of table O28: policyholder debits of consolidated groups.
+- **(7)**
 
 ### Maori authority debits
 
@@ -94,4 +76,10 @@
   - **(b)** described in a row of table O18:
     Maori authority debits.
 
-*Defined in this Act: amount, ASC debit, BETA company, BETA person, branch equivalent tax debit, CTR debit, consolidated BETA group, consolidated FDP group, consolidated group, consolidated imputation group, FDP debit, imputation debit, Maori authority debit, memorandum account, PCA company, PCA person, policyholder debit*
+*Defined in this Act: amount, ASC debit, BETA company, BETA person, branch equivalent tax debit, CTR debit, consolidated BETA group, consolidated FDP group, consolidated group, consolidated imputation group, FDP debit, imputation debit, Maori authority debit, memorandum account, PCA company, PCA person*
+
+## History
+
+- Section OA 6(7) heading: repealed, on 1 July 2010, pursuant to section 374(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 6(7): repealed, on 1 July 2010, by section 374(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 6 list of defined terms *policyholder debit*: repealed, on 1 July 2010, by section 374(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -395,8 +395,8 @@
 
 > Subpart CR heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 32 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-- [Section CR 1: Income of life insurer](sections/cr-0001-income-of-life-insurer.md)
-- [Section CR 2: Amount of income of life insurer](sections/cr-0002-amount-of-income-of-life-insurer.md)
+- [Section CR 1: Policyholder base income of life insurer](sections/cr-0001-policyholder-base-income-of-life-insurer.md)
+- [Section CR 2: Shareholder base income of life insurer](sections/cr-0002-shareholder-base-income-of-life-insurer.md)
 - [Section CR 3: Income of non-resident general insurer](sections/cr-0003-income-of-non-resident-general-insurer.md)
 - [Section CR 4: Income for general insurance outstanding claims reserve](sections/cr-0004-income-for-general-insurance-outstanding-claims-reserve.md)
 
@@ -611,6 +611,7 @@
 - [Section CW 58: Disposal of companies’ own shares](sections/cw-0058-disposal-of-companies-own-shares.md)
 - [Section CW 59: New Zealand companies operating in Niue](sections/cw-0059-new-zealand-companies-operating-in-niue.md)
 - [Section CW 59B: Income of and distributions by certain international funds](sections/cw-0059b-income-of-and-distributions-by-certain-international-funds.md)
+- [Section CW 59C: Life reinsurance outside New Zealand](sections/cw-0059c-life-reinsurance-outside-new-zealand.md)
 - [Section CW 60: Stake money](sections/cw-0060-stake-money.md)
 - [Section CW 61: Providing standard-cost household service](sections/cw-0061-providing-standard-cost-household-service.md)
 - [Section CW 62: Interest paid under the KiwiSaver Act 2006](sections/cw-0062-interest-paid-under-the-kiwisaver-act-2006.md)
@@ -687,7 +688,7 @@
 
 *Insurance*
 
-- [Section CX 39: Life insurers and fully reinsured persons](sections/cx-0039-life-insurers-and-fully-reinsured-persons.md)
+- [Section CX 39: Life insurers and fully reinsured persons](sections/cx-0039-life-insurers-and-fully-reinsured-persons.md) *(repealed)*
 - [Section CX 40: Superannuation fund deriving amount from life insurance policy](sections/cx-0040-superannuation-fund-deriving-amount-from-life-insurance-policy.md)
 - [Section CX 41: Resident insurance underwriters](sections/cx-0041-resident-insurance-underwriters.md)
 
@@ -1083,9 +1084,10 @@
 
 #### Subpart DR: Life insurance business expenditure
 
-- [Section DR 1: Mortality profit formula: negative result](sections/dr-0001-mortality-profit-formula-negative-result.md)
-- [Section DR 2: Disposal of property](sections/dr-0002-disposal-of-property.md)
-- [Section DR 3: Specific deductions denied to life insurers and fully reinsured persons](sections/dr-0003-specific-deductions-denied-to-life-insurers-and-fully-reinsured-person.md)
+- [Section DR 1: Policyholder base allowable deduction of life insurer](sections/dr-0001-policyholder-base-allowable-deduction-of-life-insurer.md)
+- [Section DR 2: Shareholder base allowable deduction of life insurer](sections/dr-0002-shareholder-base-allowable-deduction-of-life-insurer.md)
+- [Section DR 3: Life reinsurance outside New Zealand](sections/dr-0003-life-reinsurance-outside-new-zealand.md)
+- [Section DR 4: Life insurers' claims reserves](sections/dr-0004-life-insurers-claims-reserves.md)
 
 #### Subpart DS: Film industry expenditure
 
@@ -2056,15 +2058,33 @@
 
 #### Subpart EY: Life insurance rules
 
+> Heading: inserted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: substituted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 
 *Introductory provisions*
 
 - [Section EY 1: What this subpart does](sections/ey-0001-what-this-subpart-does.md)
-- [Section EY 2: Matters to which this subpart relates](sections/ey-0002-matters-to-which-this-subpart-relates.md)
-- [Section EY 3: Meaning of actuarial reserves](sections/ey-0003-meaning-of-actuarial-reserves.md)
-- [Section EY 4: Actuarial reserves: calculation](sections/ey-0004-actuarial-reserves-calculation.md)
-- [Section EY 5: Actuarial reserves: actuary’s declaration](sections/ey-0005-actuarial-reserves-actuarys-declaration.md)
-- [Section EY 6: Actuarial reserves: powers of Commissioner](sections/ey-0006-actuarial-reserves-powers-of-commissioner.md)
+- [Section EY 2: Policyholder base](sections/ey-0002-policyholder-base.md)
+- [Section EY 3: Shareholder base](sections/ey-0003-shareholder-base.md)
+- [Section EY 4: Apportionment of income of particular source or nature, and of tax credits](sections/ey-0004-apportionment-of-income-of-particular-source-or-nature-and-of-tax-cred.md)
+- [Section EY 5: Part-year tax calculations](sections/ey-0005-part-year-tax-calculations.md)
+- [Section EY 6: Actuarial advice and guidance](sections/ey-0006-actuarial-advice-and-guidance.md)
 - [Section EY 7: Meaning of claim](sections/ey-0007-meaning-of-claim.md)
 - [Section EY 8: Meaning of life insurance](sections/ey-0008-meaning-of-life-insurance.md)
 - [Section EY 9: Meaning of life insurance policy](sections/ey-0009-meaning-of-life-insurance-policy.md)
@@ -2074,55 +2094,67 @@
 - [Section EY 13: Meaning of life reinsurance policy](sections/ey-0013-meaning-of-life-reinsurance-policy.md)
 - [Section EY 14: Life insurance and life reinsurance: how sections relate](sections/ey-0014-life-insurance-and-life-reinsurance-how-sections-relate.md)
 
-*Premium loading*
+*Policyholder base*
 
-- [Section EY 15: How premium loading is calculated](sections/ey-0015-how-premium-loading-is-calculated.md)
-- [Section EY 16: Premium loading: when life insurers providing life insurance at start of income year](sections/ey-0016-premium-loading-when-life-insurers-providing-life-insurance-at-start-o.md)
-- [Section EY 17: Premium loading: when life insurers not providing life insurance at start of income year](sections/ey-0017-premium-loading-when-life-insurers-not-providing-life-insurance-at-sta.md)
-- [Section EY 18: Premium loading formulas](sections/ey-0018-premium-loading-formulas.md)
-- [Section EY 19: Premium loading formulas: when life insurers not providing life insurance at start of income year](sections/ey-0019-premium-loading-formulas-when-life-insurers-not-providing-life-insuran.md)
-- [Section EY 20: Premium loading formulas: option when more than 1 life insured](sections/ey-0020-premium-loading-formulas-option-when-more-than-1-life-insured.md)
-- [Section EY 21: Premium loading formula (life): when annuity payable on death](sections/ey-0021-premium-loading-formula-life-when-annuity-payable-on-death.md)
-- [Section EY 22: Premium loading formulas: when annuity payable on survival to date or age specified in policy](sections/ey-0022-premium-loading-formulas-when-annuity-payable-on-survival-to-date-or-a.md)
-- [Section EY 23: Premium loading formula (life): when partial reinsurance exists](sections/ey-0023-premium-loading-formula-life-when-partial-reinsurance-exists.md)
-- [Section EY 24: Premium loading formulas: individual result may never be negative](sections/ey-0024-premium-loading-formulas-individual-result-may-never-be-negative.md)
 
-*Mortality profit*
+*Non-participation policies*
 
-- [Section EY 25: How mortality profit is calculated](sections/ey-0025-how-mortality-profit-is-calculated.md)
-- [Section EY 26: Mortality profit: when life insurers providing life insurance at start of income year](sections/ey-0026-mortality-profit-when-life-insurers-providing-life-insurance-at-start.md)
-- [Section EY 27: Mortality profit: when life insurers not providing life insurance at start of income year](sections/ey-0027-mortality-profit-when-life-insurers-not-providing-life-insurance-at-st.md)
-- [Section EY 28: Mortality profit formula](sections/ey-0028-mortality-profit-formula.md)
-- [Section EY 29: Mortality profit formula: when life insurers not providing life insurance at start of income year](sections/ey-0029-mortality-profit-formula-when-life-insurers-not-providing-life-insuran.md)
-- [Section EY 30: Mortality profit formula: option when more than 1 life insured](sections/ey-0030-mortality-profit-formula-option-when-more-than-1-life-insured.md)
-- [Section EY 31: Mortality profit formula: when annuity payable on death](sections/ey-0031-mortality-profit-formula-when-annuity-payable-on-death.md)
-- [Section EY 32: Mortality profit formula: when partial reinsurance exists](sections/ey-0032-mortality-profit-formula-when-partial-reinsurance-exists.md)
-- [Section EY 33: Mortality profit formula: individual result may be negative only in some cases](sections/ey-0033-mortality-profit-formula-individual-result-may-be-negative-only-in-som.md)
-- [Section EY 34: Mortality profit formula: negative result](sections/ey-0034-mortality-profit-formula-negative-result.md)
+- [Section EY 15: Policyholder base income: non-participation policies](sections/ey-0015-policyholder-base-income-non-participation-policies.md)
+- [Section EY 16: Policyholder base allowable deductions: non-participation policies](sections/ey-0016-policyholder-base-allowable-deductions-non-participation-policies.md)
 
-*Discontinuance profit*
+*Profit participation policies*
 
-- [Section EY 35: How discontinuance profit is calculated](sections/ey-0035-how-discontinuance-profit-is-calculated.md)
-- [Section EY 36: Discontinuance profit for income year](sections/ey-0036-discontinuance-profit-for-income-year.md)
-- [Section EY 37: Discontinuance profit formula (existing policies)](sections/ey-0037-discontinuance-profit-formula-existing-policies.md)
-- [Section EY 38: Discontinuance profit formula (new policies)](sections/ey-0038-discontinuance-profit-formula-new-policies.md)
-- [Section EY 39: Discontinuance profit formula (existing policies): when partial reinsurance exists](sections/ey-0039-discontinuance-profit-formula-existing-policies-when-partial-reinsuran.md)
-- [Section EY 40: Discontinuance profit formula (new policies): when partial reinsurance exists](sections/ey-0040-discontinuance-profit-formula-new-policies-when-partial-reinsurance-ex.md)
-- [Section EY 41: Discontinuance profit formulas: individual result may never be negative](sections/ey-0041-discontinuance-profit-formulas-individual-result-may-never-be-negative.md)
+- [Section EY 17: Policyholder base income: profit participation policies](sections/ey-0017-policyholder-base-income-profit-participation-policies.md)
+- [Section EY 18: Policyholder base allowable deductions: profit participation policies](sections/ey-0018-policyholder-base-allowable-deductions-profit-participation-policies.md)
 
-*Policyholder income*
+*Shareholder base*
 
-- [Section EY 42: How policyholder income is calculated](sections/ey-0042-how-policyholder-income-is-calculated.md)
-- [Section EY 43: Policyholder income formula](sections/ey-0043-policyholder-income-formula.md)
-- [Section EY 43B: Policyholder income formula: FDR adjustment](sections/ey-0043b-policyholder-income-formula-fdr-adjustment.md)
-- [Section EY 43C: Policyholder income formula: PILF adjustment](sections/ey-0043c-policyholder-income-formula-pilf-adjustment.md)
-- [Section EY 44: Policyholder income formula: when partial reinsurance exists](sections/ey-0044-policyholder-income-formula-when-partial-reinsurance-exists.md)
-- [Section EY 45: Policyholder income formula: when life insurance business transferred](sections/ey-0045-policyholder-income-formula-when-life-insurance-business-transferred.md)
 
-*Disposal of property*
+*Non-participation policies*
 
-- [Section EY 46: Income from disposal of property](sections/ey-0046-income-from-disposal-of-property.md)
-- [Section EY 47: Deductions for disposal of property](sections/ey-0047-deductions-for-disposal-of-property.md)
+- [Section EY 19: Shareholder base income: non-participation policies](sections/ey-0019-shareholder-base-income-non-participation-policies.md)
+- [Section EY 20: Shareholder base allowable deductions: non-participation policies](sections/ey-0020-shareholder-base-allowable-deductions-non-participation-policies.md)
+
+*Profit participation policies*
+
+- [Section EY 21: Shareholder base income: profit participation policies](sections/ey-0021-shareholder-base-income-profit-participation-policies.md)
+- [Section EY 22: Shareholder base allowable deductions: profit participation policies](sections/ey-0022-shareholder-base-allowable-deductions-profit-participation-policies.md)
+
+*Non-participation policies: reserves*
+
+- [Section EY 23: Reserving amounts for life insurers: non-participation policies](sections/ey-0023-reserving-amounts-for-life-insurers-non-participation-policies.md)
+- [Section EY 24: Outstanding claims reserving amount: non-participation policies not annuities](sections/ey-0024-outstanding-claims-reserving-amount-non-participation-policies-not-ann.md)
+- [Section EY 25: Premium smoothing reserving amount: non-participation policies not annuities](sections/ey-0025-premium-smoothing-reserving-amount-non-participation-policies-not-annu.md)
+- [Section EY 26: Unearned premium reserving amount: non-participation policies not annuities](sections/ey-0026-unearned-premium-reserving-amount-non-participation-policies-not-annui.md)
+- [Section EY 27: Capital guarantee reserving amount: non-participation policies not annuities](sections/ey-0027-capital-guarantee-reserving-amount-non-participation-policies-not-annu.md)
+
+*Shareholder base other profit: profit participation policies*
+
+- [Section EY 28: Shareholder base other profit: profit participation policies that are existing business](sections/ey-0028-shareholder-base-other-profit-profit-participation-policies-that-are-e.md)
+- [Section EY 29: Shareholder base other profit: profit participation policies that are new business](sections/ey-0029-shareholder-base-other-profit-profit-participation-policies-that-are-n.md)
+
+*Transitional adjustments and annuities*
+
+- [Section EY 30: Transitional adjustments: life risk](sections/ey-0030-transitional-adjustments-life-risk.md)
+- [Section EY 31: Annuities](sections/ey-0031-annuities.md)
+- [Section EY 32: Mortality profit formula: when partial reinsurance exists](sections/ey-0032-mortality-profit-formula-when-partial-reinsurance-exists.md) *(repealed)*
+- [Section EY 33: Mortality profit formula: individual result may be negative only in some cases](sections/ey-0033-mortality-profit-formula-individual-result-may-be-negative-only-in-som.md) *(repealed)*
+- [Section EY 34: Mortality profit formula: negative result](sections/ey-0034-mortality-profit-formula-negative-result.md) *(repealed)*
+- [Section EY 35: How discontinuance profit is calculated](sections/ey-0035-how-discontinuance-profit-is-calculated.md) *(repealed)*
+- [Section EY 36: Discontinuance profit for income year](sections/ey-0036-discontinuance-profit-for-income-year.md) *(repealed)*
+- [Section EY 37: Discontinuance profit formula (existing policies)](sections/ey-0037-discontinuance-profit-formula-existing-policies.md) *(repealed)*
+- [Section EY 38: Discontinuance profit formula (new policies)](sections/ey-0038-discontinuance-profit-formula-new-policies.md) *(repealed)*
+- [Section EY 39: Discontinuance profit formula (existing policies): when partial reinsurance exists](sections/ey-0039-discontinuance-profit-formula-existing-policies-when-partial-reinsuran.md) *(repealed)*
+- [Section EY 40: Discontinuance profit formula (new policies): when partial reinsurance exists](sections/ey-0040-discontinuance-profit-formula-new-policies-when-partial-reinsurance-ex.md) *(repealed)*
+- [Section EY 41: Discontinuance profit formulas: individual result may never be negative](sections/ey-0041-discontinuance-profit-formulas-individual-result-may-never-be-negative.md) *(repealed)*
+- [Section EY 42: How policyholder income is calculated](sections/ey-0042-how-policyholder-income-is-calculated.md) *(repealed)*
+- [Section EY 43: Policyholder income formula](sections/ey-0043-policyholder-income-formula.md) *(repealed)*
+- [Section EY 43B: Policyholder income formula: FDR adjustment](sections/ey-0043b-policyholder-income-formula-fdr-adjustment.md) *(repealed)*
+- [Section EY 43C: Policyholder income formula: PILF adjustment](sections/ey-0043c-policyholder-income-formula-pilf-adjustment.md) *(repealed)*
+- [Section EY 44: Policyholder income formula: when partial reinsurance exists](sections/ey-0044-policyholder-income-formula-when-partial-reinsurance-exists.md) *(repealed)*
+- [Section EY 45: Policyholder income formula: when life insurance business transferred](sections/ey-0045-policyholder-income-formula-when-life-insurance-business-transferred.md) *(repealed)*
+- [Section EY 46: Income from disposal of property](sections/ey-0046-income-from-disposal-of-property.md) *(repealed)*
+- [Section EY 47: Deductions for disposal of property](sections/ey-0047-deductions-for-disposal-of-property.md) *(repealed)*
 
 *Non-resident life insurers*
 
@@ -2130,6 +2162,14 @@
 - [Section EY 49: Non-resident life insurer becoming resident](sections/ey-0049-non-resident-life-insurer-becoming-resident.md)
 
 #### Subpart EZ: Terminating provisions
+
+> Heading: inserted, on 1 July 2010, by section 199(1)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 July 2010, by section 199(1)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 July 2010, by section 199(1)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 July 2010, by section 199(1)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 
 *Life insurance*
@@ -2215,6 +2255,28 @@
 - [Section EZ 51: Transitional adjustment when changing to financial arrangements rules](sections/ez-0051-transitional-adjustment-when-changing-to-financial-arrangements-rules.md)
 - [Section EZ 52: References to new rules include old rules](sections/ez-0052-references-to-new-rules-include-old-rules.md)
 - [Section EZ 52B: Consistency of use of IFRS method: *Determination G3* change allowed](sections/ez-0052b-consistency-of-use-of-ifrs-method-determination-g3-change-allowed.md)
+
+**Life insurance transitional adjustment: expected death strain**
+
+
+*Expected death strain formulas*
+
+- [Section EZ 53: How expected death strain is calculated](sections/ez-0053-how-expected-death-strain-is-calculated.md)
+- [Section EZ 54: Expected death strain formulas](sections/ez-0054-expected-death-strain-formulas.md)
+- [Section EZ 55: Expected death strain formulas: option when more than 1 life insured](sections/ez-0055-expected-death-strain-formulas-option-when-more-than-1-life-insured.md)
+- [Section EZ 56: Expected death strain formula (life): when annuity payable on death](sections/ez-0056-expected-death-strain-formula-life-when-annuity-payable-on-death.md)
+- [Section EZ 57: Expected death strain formulas: when annuity payable on survival to date or age specified in policy](sections/ez-0057-expected-death-strain-formulas-when-annuity-payable-on-survival-to-dat.md)
+- [Section EZ 58: Expected death strain formula (life): when partial reinsurance exists](sections/ez-0058-expected-death-strain-formula-life-when-partial-reinsurance-exists.md)
+
+*Actuarial reserves*
+
+- [Section EZ 59: Meaning of actuarial reserves](sections/ez-0059-meaning-of-actuarial-reserves.md)
+- [Section EZ 60: Actuarial reserves: calculation](sections/ez-0060-actuarial-reserves-calculation.md)
+
+**Entry to new life insurance regime: transitional and miscellaneous provisions**
+
+- [Section EZ 61: Allowance for cancelled amount: spreading](sections/ez-0061-allowance-for-cancelled-amount-spreading.md)
+- [Section EZ 62: Reinsurance transition: life financial reinsurance may be life reinsurance](sections/ez-0062-reinsurance-transition-life-financial-reinsurance-may-be-life-reinsura.md)
 - [Section EZ 63: Disposal and acquisition upon entry](sections/ez-0063-disposal-and-acquisition-upon-entry.md)
 
 ### Part F: Recharacterisation of certain transactions
@@ -3381,9 +3443,12 @@
 - [Section IS 5: Petroleum miners’ tax losses](sections/is-0005-petroleum-miners-tax-losses.md)
 - [Section IS 6: When company stops being mining company](sections/is-0006-when-company-stops-being-mining-company.md)
 
-#### Subpart IT: Life insurers’ net losses
+#### Subpart IT: Cancellation of life insurer's losses
 
-- [Section IT 1: Life insurers’ policyholder net losses](sections/it-0001-life-insurers-policyholder-net-losses.md)
+> Subpart IT: substituted, on 1 July 2010, by section 307(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+- [Section IT 1: Cancellation of life insurer's policyholder net losses](sections/it-0001-cancellation-of-life-insurer-s-policyholder-net-losses.md)
+- [Section IT 2: Cancellation of life insurer's tax loss when allowed into policyholder base](sections/it-0002-cancellation-of-life-insurer-s-tax-loss-when-allowed-into-policyholder.md)
 
 #### Subpart IV: Treatment of certain supplementary dividends
 
@@ -3416,6 +3481,7 @@
 - [Section LA 6: Remaining refundable credits: PAYE, RWT, and certain other items](sections/la-0006-remaining-refundable-credits-paye-rwt-and-certain-other-items.md)
 - [Section LA 7: Remaining refundable credits: tax credits under social policy schemes](sections/la-0007-remaining-refundable-credits-tax-credits-under-social-policy-schemes.md)
 - [Section LA 8: Remaining refundable credits: non-resident withholding tax](sections/la-0008-remaining-refundable-credits-non-resident-withholding-tax.md)
+- [Section LA 8B: General rules particular to life insurers](sections/la-0008b-general-rules-particular-to-life-insurers.md)
 - [Section LA 9: Use of tax credits](sections/la-0009-use-of-tax-credits.md)
 - [Section LA 10: Meaning of tax credit](sections/la-0010-meaning-of-tax-credit.md)
 
@@ -3500,6 +3566,7 @@
 
 - [Section LE 1: Tax credits for imputation credits](sections/le-0001-tax-credits-for-imputation-credits.md)
 - [Section LE 2: Use of remaining credits by companies and trustees](sections/le-0002-use-of-remaining-credits-by-companies-and-trustees.md)
+- [Section LE 2B: Use of remaining credits by life insurer on policyholder base](sections/le-0002b-use-of-remaining-credits-by-life-insurer-on-policyholder-base.md)
 - [Section LE 3: Use of remaining credits by others](sections/le-0003-use-of-remaining-credits-by-others.md)
 - [Section LE 4: Trustees for minor beneficiaries](sections/le-0004-trustees-for-minor-beneficiaries.md)
 - [Section LE 5: Beneficiaries of trusts](sections/le-0005-beneficiaries-of-trusts.md)
@@ -3882,11 +3949,15 @@
 
 #### Subpart OB: Imputation credit accounts (ICA)
 
+> Table O2 row 7B: inserted, on 1 July 2010, by section 400(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 > Table O2 row 9: substituted (with effect on 1 April 2008), on 6 October 2009, by section 400(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Table O2 row 12: repealed (with effect on 30 June 2009), on 6 October 2009, by section 400(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Table O2 row 14: amended (with effect on 1 April 2008), on 7 December 2009, by section 88 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+> Table O2 row 20: substituted, on 1 July 2010, by section 400(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 
 *Introductory provisions*
@@ -3894,6 +3965,7 @@
 - [Section OB 1: General rules for companies with imputation credit accounts](sections/ob-0001-general-rules-for-companies-with-imputation-credit-accounts.md)
 - [Section OB 2: Australian companies with imputation credit accounts](sections/ob-0002-australian-companies-with-imputation-credit-accounts.md)
 - [Section OB 3: Imputation credit accounts](sections/ob-0003-imputation-credit-accounts.md)
+- [Section OB 3B: General rule for life insurer's policyholder base](sections/ob-0003b-general-rule-for-life-insurer-s-policyholder-base.md)
 
 *Imputation credits*
 
@@ -3913,7 +3985,7 @@
 - [Section OB 14: ICA payment of tax on leaving wholly-owned group](sections/ob-0014-ica-payment-of-tax-on-leaving-wholly-owned-group.md)
 - [Section OB 15: ICA payment of tax on joining wholly-owned group](sections/ob-0015-ica-payment-of-tax-on-joining-wholly-owned-group.md)
 - [Section OB 16: ICA attribution for personal services](sections/ob-0016-ica-attribution-for-personal-services.md)
-- [Section OB 17: ICA transfer from policyholder credit account](sections/ob-0017-ica-transfer-from-policyholder-credit-account.md)
+- [Section OB 17: ICA transfer from policyholder credit account](sections/ob-0017-ica-transfer-from-policyholder-credit-account.md) *(repealed)*
 - [Section OB 18: ICA transfer from ASC account](sections/ob-0018-ica-transfer-from-asc-account.md)
 - [Section OB 19: ICA transfer to master fund](sections/ob-0019-ica-transfer-to-master-fund.md)
 - [Section OB 20: ICA distribution with Maori authority credit](sections/ob-0020-ica-distribution-with-maori-authority-credit.md)
@@ -3935,6 +4007,7 @@
 - [Section OB 33: ICA amount applied to pay other taxes](sections/ob-0033-ica-amount-applied-to-pay-other-taxes.md)
 - [Section OB 34: ICA refund from tax pooling account](sections/ob-0034-ica-refund-from-tax-pooling-account.md)
 - [Section OB 35: ICA transfer within tax pooling account](sections/ob-0035-ica-transfer-within-tax-pooling-account.md)
+- [Section OB 35B: ICA debit for transfer from tax pooling account for policyholder base liability](sections/ob-0035b-ica-debit-for-transfer-from-tax-pooling-account-for-policyholder-base.md)
 - [Section OB 36: ICA refund of FDP](sections/ob-0036-ica-refund-of-fdp.md)
 - [Section OB 37: ICA refund of tax credit](sections/ob-0037-ica-refund-of-tax-credit.md)
 - [Section OB 38: ICA overpayment of FDP](sections/ob-0038-ica-overpayment-of-fdp.md)
@@ -3946,7 +4019,7 @@
 - [Section OB 44: ICA debit on leaving wholly-owned group](sections/ob-0044-ica-debit-on-leaving-wholly-owned-group.md)
 - [Section OB 45: ICA redemption debit](sections/ob-0045-ica-redemption-debit.md)
 - [Section OB 46: ICA transfer from member fund](sections/ob-0046-ica-transfer-from-member-fund.md)
-- [Section OB 47: ICA transfer to policyholder credit account](sections/ob-0047-ica-transfer-to-policyholder-credit-account.md)
+- [Section OB 47: Debit for policyholder base imputation credits](sections/ob-0047-debit-for-policyholder-base-imputation-credits.md)
 - [Section OB 48: ICA credit balance when Maori authority credit account starts](sections/ob-0048-ica-credit-balance-when-maori-authority-credit-account-starts.md)
 - [Section OB 49: ICA replacement payment by company under share-lending arrangement](sections/ob-0049-ica-replacement-payment-by-company-under-share-lending-arrangement.md)
 - [Section OB 50: ICA returning share transfer](sections/ob-0050-ica-returning-share-transfer.md)
@@ -4002,6 +4075,8 @@
 
 > Heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 412 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Heading: repealed, on 1 July 2010, by section 418(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 > Table O3 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by section 419(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Table O3 row 3: repealed (with effect on 30 June 2009), on 6 October 2009, by section 419(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -4014,6 +4089,8 @@
 
 > Table O4 row 5: substituted (with effect on 1 April 2008), on 6 October 2009, by section 420(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Table O4 row 9: substituted, on 1 July 2010, by section 420(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 > Table O4 row 13: amended (with effect on 1 April 2008), on 7 December 2009, by section 90 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 
@@ -4021,6 +4098,7 @@
 
 - [Section OC 1: General rules for companies with FDP accounts](sections/oc-0001-general-rules-for-companies-with-fdp-accounts.md)
 - [Section OC 2: FDP accounts](sections/oc-0002-fdp-accounts.md)
+- [Section OC 2B: General rule for life insurer's policyholder base](sections/oc-0002b-general-rule-for-life-insurer-s-policyholder-base.md)
 - [Section OC 3: Choosing to become FDPA company](sections/oc-0003-choosing-to-become-fdpa-company.md)
 - [Section OC 4: When company chooses to stop being FDPA company](sections/oc-0004-when-company-chooses-to-stop-being-fdpa-company.md)
 - [Section OC 5: When company emigrates](sections/oc-0005-when-company-emigrates.md)
@@ -4044,10 +4122,10 @@
 - [Section OC 17: FDPA credit transfer by company](sections/oc-0017-fdpa-credit-transfer-by-company.md)
 - [Section OC 18: FDPA transfer to imputation credit account](sections/oc-0018-fdpa-transfer-to-imputation-credit-account.md)
 - [Section OC 19: FDPA transfer to CTR account](sections/oc-0019-fdpa-transfer-to-ctr-account.md)
-- [Section OC 20: FDPA transfer to policyholder credit account](sections/oc-0020-fdpa-transfer-to-policyholder-credit-account.md)
+- [Section OC 20: Debit for policyholder base FDP credits](sections/oc-0020-debit-for-policyholder-base-fdp-credits.md)
 - [Section OC 21: FDPA transfer to group account](sections/oc-0021-fdpa-transfer-to-group-account.md)
 - [Section OC 22: FDPA breach of FDP ratio](sections/oc-0022-fdpa-breach-of-fdp-ratio.md)
-- [Section OC 23: FDPA breach of FDP ratio by PCA company](sections/oc-0023-fdpa-breach-of-fdp-ratio-by-pca-company.md)
+- [Section OC 23: FDPA breach of FDP ratio by PCA company](sections/oc-0023-fdpa-breach-of-fdp-ratio-by-pca-company.md) *(repealed)*
 - [Section OC 24: FDPA debit for loss of shareholder continuity](sections/oc-0024-fdpa-debit-for-loss-of-shareholder-continuity.md)
 - [Section OC 25: FDPA tax advantage arrangement](sections/oc-0025-fdpa-tax-advantage-arrangement.md)
 - [Section OC 26: FDPA final balance](sections/oc-0026-fdpa-final-balance.md)
@@ -4068,11 +4146,11 @@
 
 *Some definitions*
 
-- [Section OC 35: Meaning of FDP reference period](sections/oc-0035-meaning-of-fdp-reference-period.md)
-- [Section OC 36: Meaning of maximum deficit debit](sections/oc-0036-meaning-of-maximum-deficit-debit.md)
-- [Section OC 37: Meaning of policyholder FDP ratio](sections/oc-0037-meaning-of-policyholder-fdp-ratio.md)
-- [Section OC 38: Meaning of reduced deficit debit](sections/oc-0038-meaning-of-reduced-deficit-debit.md)
-- [Section OC 39: Meaning of shareholder FDP ratio](sections/oc-0039-meaning-of-shareholder-fdp-ratio.md)
+- [Section OC 35: Meaning of FDP reference period](sections/oc-0035-meaning-of-fdp-reference-period.md) *(repealed)*
+- [Section OC 36: Meaning of maximum deficit debit](sections/oc-0036-meaning-of-maximum-deficit-debit.md) *(repealed)*
+- [Section OC 37: Meaning of policyholder FDP ratio](sections/oc-0037-meaning-of-policyholder-fdp-ratio.md) *(repealed)*
+- [Section OC 38: Meaning of reduced deficit debit](sections/oc-0038-meaning-of-reduced-deficit-debit.md) *(repealed)*
+- [Section OC 39: Meaning of shareholder FDP ratio](sections/oc-0039-meaning-of-shareholder-fdp-ratio.md) *(repealed)*
 
 *Table O3: FDP credits*
 
@@ -4238,51 +4316,79 @@
 
 #### Subpart OJ: Policyholder credit accounts (PCA)
 
+> Subpart OJ: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O13: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O14: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O15: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O16: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 
 *Introductory provision*
 
-- [Section OJ 1: General rules for companies and other persons with policyholder credit accounts](sections/oj-0001-general-rules-for-companies-and-other-persons-with-policyholder-credit.md)
+- [Section OJ 1: General rules for companies and other persons with policyholder credit accounts](sections/oj-0001-general-rules-for-companies-and-other-persons-with-policyholder-credit.md) *(repealed)*
 
 *Companies with policyholder credit accounts*
 
 
 *Introductory provision*
 
-- [Section OJ 2: Policyholder credit accounts of companies](sections/oj-0002-policyholder-credit-accounts-of-companies.md)
+- [Section OJ 2: Policyholder credit accounts of companies](sections/oj-0002-policyholder-credit-accounts-of-companies.md) *(repealed)*
 
 *Policyholder credits of PCA company*
 
-- [Section OJ 3: PCA transfer from imputation credit account](sections/oj-0003-pca-transfer-from-imputation-credit-account.md)
-- [Section OJ 4: PCA transfer from FDP account](sections/oj-0004-pca-transfer-from-fdp-account.md)
-- [Section OJ 5: PCA transfer of life insurance business](sections/oj-0005-pca-transfer-of-life-insurance-business.md)
-- [Section OJ 6: PCA credit for maximum deficit in FDP account](sections/oj-0006-pca-credit-for-maximum-deficit-in-fdp-account.md)
-- [Section OJ 7: PCA credit for reduced deficit in FDP account](sections/oj-0007-pca-credit-for-reduced-deficit-in-fdp-account.md)
+- [Section OJ 3: PCA transfer from imputation credit account](sections/oj-0003-pca-transfer-from-imputation-credit-account.md) *(repealed)*
+- [Section OJ 4: PCA transfer from FDP account](sections/oj-0004-pca-transfer-from-fdp-account.md) *(repealed)*
+- [Section OJ 5: PCA transfer of life insurance business](sections/oj-0005-pca-transfer-of-life-insurance-business.md) *(repealed)*
+- [Section OJ 6: PCA credit for maximum deficit in FDP account](sections/oj-0006-pca-credit-for-maximum-deficit-in-fdp-account.md) *(repealed)*
+- [Section OJ 7: PCA credit for reduced deficit in FDP account](sections/oj-0007-pca-credit-for-reduced-deficit-in-fdp-account.md) *(repealed)*
 
 *Policyholder debits of PCA company*
 
-- [Section OJ 8: PCA payment of tax relating to policyholder base](sections/oj-0008-pca-payment-of-tax-relating-to-policyholder-base.md)
-- [Section OJ 9: PCA transfer to imputation credit account](sections/oj-0009-pca-transfer-to-imputation-credit-account.md)
-- [Section OJ 10: PCA transfer to group account](sections/oj-0010-pca-transfer-to-group-account.md)
-- [Section OJ 11: PCA company’s transfer of life insurance business](sections/oj-0011-pca-companys-transfer-of-life-insurance-business.md)
+- [Section OJ 8: PCA payment of tax relating to policyholder base](sections/oj-0008-pca-payment-of-tax-relating-to-policyholder-base.md) *(repealed)*
+- [Section OJ 9: PCA transfer to imputation credit account](sections/oj-0009-pca-transfer-to-imputation-credit-account.md) *(repealed)*
+- [Section OJ 10: PCA transfer to group account](sections/oj-0010-pca-transfer-to-group-account.md) *(repealed)*
+- [Section OJ 11: PCA company’s transfer of life insurance business](sections/oj-0011-pca-companys-transfer-of-life-insurance-business.md) *(repealed)*
 
 *Persons with policyholder credit accounts*
 
 
 *Introductory provisions*
 
-- [Section OJ 12: Choosing to become PCA person](sections/oj-0012-choosing-to-become-pca-person.md)
-- [Section OJ 13: Choosing to stop being PCA person](sections/oj-0013-choosing-to-stop-being-pca-person.md)
+- [Section OJ 12: Choosing to become PCA person](sections/oj-0012-choosing-to-become-pca-person.md) *(repealed)*
+- [Section OJ 13: Choosing to stop being PCA person](sections/oj-0013-choosing-to-stop-being-pca-person.md) *(repealed)*
 
 *Policyholder credits of PCA person*
 
-- [Section OJ 14: PCA person’s equivalent credit](sections/oj-0014-pca-persons-equivalent-credit.md)
-- [Section OJ 15: PCA person’s credit for transfer of life insurance business](sections/oj-0015-pca-persons-credit-for-transfer-of-life-insurance-business.md)
+- [Section OJ 14: PCA person’s equivalent credit](sections/oj-0014-pca-persons-equivalent-credit.md) *(repealed)*
+- [Section OJ 15: PCA person’s credit for transfer of life insurance business](sections/oj-0015-pca-persons-credit-for-transfer-of-life-insurance-business.md) *(repealed)*
 
 *Policyholder debits of PCA person*
 
-- [Section OJ 16: PCA person’s payment of tax relating to policyholder base](sections/oj-0016-pca-persons-payment-of-tax-relating-to-policyholder-base.md)
-- [Section OJ 17: PCA person’s equivalent debit](sections/oj-0017-pca-persons-equivalent-debit.md)
-- [Section OJ 18: PCA person’s debit for transfer of life insurance business](sections/oj-0018-pca-persons-debit-for-transfer-of-life-insurance-business.md)
+- [Section OJ 16: PCA person’s payment of tax relating to policyholder base](sections/oj-0016-pca-persons-payment-of-tax-relating-to-policyholder-base.md) *(repealed)*
+- [Section OJ 17: PCA person’s equivalent debit](sections/oj-0017-pca-persons-equivalent-debit.md) *(repealed)*
+- [Section OJ 18: PCA person’s debit for transfer of life insurance business](sections/oj-0018-pca-persons-debit-for-transfer-of-life-insurance-business.md) *(repealed)*
 
 *Table O13 policy holder credits*
 
@@ -4352,9 +4458,13 @@
 
 #### Subpart OP: Memorandum accounts of consolidated groups
 
+> Table O20 row 7B: inserted, on 1 July 2010, by section 460(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 > Table O20 row 9: substituted (with effect on 1 April 2008), on 6 October 2009, by section 460(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Table O20 row 12: repealed (with effect on 30 June 2009), on 6 October 2009, by section 460(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O20 row 18: substituted, on 1 July 2010, by section 460(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Table O20 row 18: amended (with effect on 1 April 2008), on 6 October 2009, by section 460(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -4372,6 +4482,8 @@
 
 > Table O22 row 11: amended (with effect on 1 April 2008), on 7 December 2009, by section 98 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
+> Table O22 row 12: substituted, on 1 July 2010, by section 469(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 > Table O23 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by section 476(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Table O23 row 3: repealed (with effect on 30 June 2009), on 6 October 2009, by section 476(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -4387,6 +4499,18 @@
 > Table O25 row 5: amended (with effect on 1 April 2008), on 7 December 2009, by section 100 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 > Table O26: repealed (with effect on 30 June 2009), on 6 October 2009, by section 482(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 July 2010, by section 483(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 July 2010, by section 483(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 July 2010, by section 483(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 July 2010, by section 483(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O27: repealed, on 1 July 2010, by section 484(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Table O28: repealed, on 1 July 2010, by section 484(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 
 *Introductory provisions*
@@ -4420,8 +4544,8 @@
 - [Section OP 17: Consolidated ICA resident withholding tax withheld](sections/op-0017-consolidated-ica-resident-withholding-tax-withheld.md)
 - [Section OP 18: Consolidated ICA transfer from group company’s FDP account](sections/op-0018-consolidated-ica-transfer-from-group-companys-fdp-account.md)
 - [Section OP 19: Consolidated ICA transfer from group’s FDP account](sections/op-0019-consolidated-ica-transfer-from-groups-fdp-account.md)
-- [Section OP 20: Consolidated ICA transfer from group company’s policyholder credit account](sections/op-0020-consolidated-ica-transfer-from-group-companys-policyholder-credit-acco.md)
-- [Section OP 21: Consolidated ICA transfer from group’s policyholder credit account](sections/op-0021-consolidated-ica-transfer-from-groups-policyholder-credit-account.md)
+- [Section OP 20: Consolidated ICA transfer from group company’s policyholder credit account](sections/op-0020-consolidated-ica-transfer-from-group-companys-policyholder-credit-acco.md) *(repealed)*
+- [Section OP 21: Consolidated ICA transfer from group’s policyholder credit account](sections/op-0021-consolidated-ica-transfer-from-groups-policyholder-credit-account.md) *(repealed)*
 - [Section OP 22: Consolidated ICA group company’s credit](sections/op-0022-consolidated-ica-group-companys-credit.md)
 - [Section OP 23: Consolidated ICA elimination of double debit](sections/op-0023-consolidated-ica-elimination-of-double-debit.md)
 - [Section OP 24: Consolidated ICA reversal of tax advantage arrangement](sections/op-0024-consolidated-ica-reversal-of-tax-advantage-arrangement.md)
@@ -4437,6 +4561,7 @@
 - [Section OP 31: Consolidated ICA amount applied to pay other taxes](sections/op-0031-consolidated-ica-amount-applied-to-pay-other-taxes.md)
 - [Section OP 32: Consolidated ICA refund from tax pooling account](sections/op-0032-consolidated-ica-refund-from-tax-pooling-account.md)
 - [Section OP 33: Consolidated ICA transfer to tax pooling account](sections/op-0033-consolidated-ica-transfer-to-tax-pooling-account.md)
+- [Section OP 33B: Consolidated ICA debit for transfer from tax pooling account for policyholder base liability](sections/op-0033b-consolidated-ica-debit-for-transfer-from-tax-pooling-account-for-polic.md)
 - [Section OP 34: Consolidated ICA refund of FDP](sections/op-0034-consolidated-ica-refund-of-fdp.md)
 - [Section OP 35: Consolidated ICA refund of tax credit](sections/op-0035-consolidated-ica-refund-of-tax-credit.md)
 - [Section OP 36: Consolidated ICA overpayment of FDP](sections/op-0036-consolidated-ica-overpayment-of-fdp.md)
@@ -4447,7 +4572,7 @@
 - [Section OP 41: Consolidated ICA credit transfer by company](sections/op-0041-consolidated-ica-credit-transfer-by-company.md)
 - [Section OP 42: Consolidated ICA debit for loss of shareholder continuity](sections/op-0042-consolidated-ica-debit-for-loss-of-shareholder-continuity.md)
 - [Section OP 43: Consolidated ICA breach of imputation ratio](sections/op-0043-consolidated-ica-breach-of-imputation-ratio.md)
-- [Section OP 44: Consolidated ICA transfer to policyholder credit account](sections/op-0044-consolidated-ica-transfer-to-policyholder-credit-account.md)
+- [Section OP 44: Consolidated ICA debit for policyholder base imputation credits](sections/op-0044-consolidated-ica-debit-for-policyholder-base-imputation-credits.md)
 - [Section OP 45: Consolidated ICA redemption debit](sections/op-0045-consolidated-ica-redemption-debit.md)
 - [Section OP 46: Consolidated ICA tax advantage arrangement](sections/op-0046-consolidated-ica-tax-advantage-arrangement.md)
 - [Section OP 47: Consolidated ICA final balance](sections/op-0047-consolidated-ica-final-balance.md)
@@ -4495,7 +4620,7 @@
 - [Section OP 71: Consolidated FDPA group company’s debit](sections/op-0071-consolidated-fdpa-group-companys-debit.md)
 - [Section OP 72: Consolidated FDPA breach of FDP ratio](sections/op-0072-consolidated-fdpa-breach-of-fdp-ratio.md)
 - [Section OP 73: Consolidated FDPA debit for loss of shareholder continuity](sections/op-0073-consolidated-fdpa-debit-for-loss-of-shareholder-continuity.md)
-- [Section OP 74: Consolidated FDPA transfer to policyholder credit account](sections/op-0074-consolidated-fdpa-transfer-to-policyholder-credit-account.md)
+- [Section OP 74: Consolidated FDPA debit for policyholder base FDP credits](sections/op-0074-consolidated-fdpa-debit-for-policyholder-base-fdp-credits.md)
 - [Section OP 75: Consolidated FDPA breach of FDP ratio by PCA company](sections/op-0075-consolidated-fdpa-breach-of-fdp-ratio-by-pca-company.md)
 - [Section OP 76: Consolidated FDPA tax advantage arrangement](sections/op-0076-consolidated-fdpa-tax-advantage-arrangement.md)
 - [Section OP 77: Consolidated FDPA final balance](sections/op-0077-consolidated-fdpa-final-balance.md)
@@ -4585,20 +4710,26 @@
 
 *Introductory provision*
 
-- [Section OP 109: Policyholder credit accounts of consolidated groups](sections/op-0109-policyholder-credit-accounts-of-consolidated-groups.md)
+- [Section OP 109: Policyholder credit accounts of consolidated groups](sections/op-0109-policyholder-credit-accounts-of-consolidated-groups.md) *(repealed)*
 
 *Policyholder credits of consolidated groups*
 
-- [Section OP 110: Consolidated PCA transfer from imputation credit account](sections/op-0110-consolidated-pca-transfer-from-imputation-credit-account.md)
-- [Section OP 111: Consolidated PCA transfer from FDP account](sections/op-0111-consolidated-pca-transfer-from-fdp-account.md)
-- [Section OP 112: Consolidated PCA group company’s credit](sections/op-0112-consolidated-pca-group-companys-credit.md)
-- [Section OP 113: Consolidated PCA maximum deficit debit in FDP account](sections/op-0113-consolidated-pca-maximum-deficit-debit-in-fdp-account.md)
-- [Section OP 114: Consolidated PCA reduced deficit debit in FDP account](sections/op-0114-consolidated-pca-reduced-deficit-debit-in-fdp-account.md)
+- [Section OP 110: Consolidated PCA transfer from imputation credit account](sections/op-0110-consolidated-pca-transfer-from-imputation-credit-account.md) *(repealed)*
+- [Section OP 111: Consolidated PCA transfer from FDP account](sections/op-0111-consolidated-pca-transfer-from-fdp-account.md) *(repealed)*
+- [Section OP 112: Consolidated PCA group company’s credit](sections/op-0112-consolidated-pca-group-companys-credit.md) *(repealed)*
+- [Section OP 113: Consolidated PCA maximum deficit debit in FDP account](sections/op-0113-consolidated-pca-maximum-deficit-debit-in-fdp-account.md) *(repealed)*
+- [Section OP 114: Consolidated PCA reduced deficit debit in FDP account](sections/op-0114-consolidated-pca-reduced-deficit-debit-in-fdp-account.md) *(repealed)*
 
 *Policyholder debits of consolidated groups*
 
-- [Section OP 115: Consolidated PCA payment of tax relating to policyholder base](sections/op-0115-consolidated-pca-payment-of-tax-relating-to-policyholder-base.md)
-- [Section OP 116: Consolidated PCA transfer to imputation credit account](sections/op-0116-consolidated-pca-transfer-to-imputation-credit-account.md)
+- [Section OP 115: Consolidated PCA payment of tax relating to policyholder base](sections/op-0115-consolidated-pca-payment-of-tax-relating-to-policyholder-base.md) *(repealed)*
+- [Section OP 116: Consolidated PCA transfer to imputation credit account](sections/op-0116-consolidated-pca-transfer-to-imputation-credit-account.md) *(repealed)*
+
+*Table O27: policyholder credits of consolidated groups*
+
+
+*Table O28: policyholder debits of consolidated groups*
+
 
 #### Subpart OZ: Terminating provisions
 

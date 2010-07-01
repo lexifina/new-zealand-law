@@ -8,16 +8,22 @@
 
 - **(2)** The life insurer’s income from the business of providing life insurance, as determined under this section, is income derived from New Zealand.
 
-### Underwriting result and policyholder income
+### Shareholder base and policyholder base
 
-- **(3)** The life insurer applies the items of the premium loading formula, the mortality profit formula, the discontinuance profit formula, and the policyholder income formula only to—
+- **(3)** The life insurer's income and deductions are apportioned between their policyholder base or shareholder base under the provisions of this subpart to the extent to which the income or deductions relate to—
 
-  - **(a)** the life insurance policies the life insurer, as insurer, offered or was offered or entered into in New Zealand; and
+  - **(a)** life insurance policies that the life insurer, as insurer, offered or was offered or entered into in New Zealand:
 
-  - **(b)** the life reinsurance policies held by the life insurer that relate exclusively to the life insurance policies the life insurer, as insurer, offered or was offered or entered into in New Zealand.
+  - **(b)** life reinsurance policies held by the life insurer that relate exclusively to life insurance policies described in paragraph (a).
 
 ### Other income
 
-- **(4)** The life insurer’s income from the business of providing life insurance, other than under a formula referred to in subsection (3), is determined only in relation to the life insurer’s New Zealand business.
+- **(4)** The life insurer’s income from the business of providing life insurance, other than under the provisions of this subpart, is determined only in relation to the life insurer’s New Zealand business.
 
 *Defined in this Act: business, discontinuance profit formula, income, income derived from New Zealand, life insurance, life insurance policy, life insurer, life reinsurance policy, mortality profit formula, New Zealand, New Zealand business, non-resident, offered or was offered or entered into, policyholder income formula, premium loading formula, resident in New Zealand*
+
+## History
+
+- Section EY 48(3) heading: substituted, on 1 July 2010, by section 193(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 48(3): substituted, on 1 July 2010, by section 193(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 48(4): amended, on 1 July 2010, by section 193(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -16,7 +16,7 @@
 
 - **(3)** Property that is an interest in a PIE that is not a listed PIE is excluded from the disposal and re-acquisition described in subsection (2).
 
-*Defined in this Act: actuarial reserves, amount, dispose, income year, life insurer, listed PIE, market value, PIE*
+*Defined in this Act: actuarial reserves, amount, dispose, early life regime application day, income year, life insurer, listed PIE, market value, PIE*
 
 ## History
 

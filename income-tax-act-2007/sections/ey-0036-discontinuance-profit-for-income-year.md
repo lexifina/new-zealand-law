@@ -1,15 +1,7 @@
 # Section EY 36: Discontinuance profit for income year
 
-### Calculation of discontinuance profit
+*[repealed]*
 
-- **(1)** A life insurer calculates the life insurer’s **discontinuance profit** for an income year by following the steps in subsection (2).
+## History
 
-### Steps
-
-- **(2)** The steps are,—
-
-  - **(a)** first, use the relevant discontinuance profit formula to calculate an amount for each life insurance policy existing at some time in the income year:
-
-  - **(b)** second, add all the amounts together.
-
-*Defined in this Act: amount, discontinuance profit, discontinuance profit formula, income year, life insurance policy, life insurer*
+- Section EY 36: repealed, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

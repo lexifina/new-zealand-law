@@ -1,21 +1,7 @@
 # Section EY 47: Deductions for disposal of property
 
-### When this section applies
+*[repealed]*
 
-- **(1)** This section applies when a life insurer is allowed a deduction under section DR 2 (Disposal of property).
+## History
 
-### Amount of deduction
-
-- **(2)** The amount of the deduction is—
-
-  - **(a)** the property’s acquisition value or cost; or
-
-  - **(b)** the amount described in section EZ 2(1) (Deductions for disposal of property: 1982–83 and 1989–90 income years); or
-
-  - **(c)** the amount described in section EZ 2(2).
-
-### Timing of deduction
-
-- **(3)** The life insurer is allowed the deduction in the income year in which they dispose of the property.
-
-*Defined in this Act: amount, deduction, income year, life insurer, property*
+- Section EY 47: repealed, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

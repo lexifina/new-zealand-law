@@ -56,9 +56,13 @@ To the extent to which a trustee does not have a basic rate under clause 4 or 5,
 
 The basic rate of income tax for a Maori authority on each dollar of the Maori authority’s taxable income is 0.195.
 
-## 8: Schedular taxable income: policyholder income
+## 8: Schedular taxable income: schedular policyholder base income
 
-The basic rate of income tax for a person on each dollar of the person’s schedular taxable income that is for policyholder income is 0.30.
+The basic rate of income tax for a person on each dollar of the person’s schedular taxable income that is for schedular policyholder base income is 0.30.
+
+> Schedule 1 part A clause 8 heading: amended, on 1 July 2010, by section 577(1)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 1 part A clause 8: amended, on 1 July 2010, by section 577(1)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ### Part B: Low income amount
 

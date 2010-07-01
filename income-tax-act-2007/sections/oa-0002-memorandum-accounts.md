@@ -4,19 +4,19 @@
 
 - **(1)** The following accounts are dealt with in this Part
 
-  - **(a)** an imputation credit account, *see*subparts OB and OP:
+  - **(a)** an imputation credit account, *see* subparts OB and OP:
 
-  - **(b)** a foreign dividend payment (FDP) account, *see*subparts OC and OP:
+  - **(b)** a foreign dividend payment (FDP) account, *see* subparts OC and OP:
 
-  - **(c)** a conduit tax relief (CTR) account, *see*subparts OD and OP:
+  - **(c)** a conduit tax relief (CTR) account, *see* subparts OD and OP:
 
-  - **(d)** a branch equivalent tax account, *see*subparts OE and OP:
+  - **(d)** a branch equivalent tax account, *see* subparts OE and OP:
 
-  - **(e)** an available subscribed capital (ASC) account, *see*subpart OF:
+  - **(e)** an available subscribed capital (ASC) account, *see* subpart OF:
 
-  - **(f)** a policyholder credit account, *see*subparts OJ and OP:
+  - **(f)**
 
-  - **(g)** a Maori authority credit account, *see*subpart OK.
+  - **(g)** a Maori authority credit account, *see* subpart OK.
 
 ### Role of accounts
 
@@ -43,3 +43,7 @@
   The determination may be reviewed in challenge proceedings under Part 8A of that Act.
 
 *Defined in this Act: ASC account, branch equivalent tax account, Commissioner, CTR account, FDP account, imputation credit account, Maori authority credit account, memorandum account, policyholder credit account, tax year*
+
+## History
+
+- Section OA 2(1)(f): repealed, on 1 July 2010, by section 372(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -6,7 +6,7 @@
 
   - **(a)** means the amount that a life insurer is liable to pay under a life insurance policy because the contingency against which the life insured is covered under the policy has occurred; subsections (2) to (5) expand on the amount that a life insurer is liable to pay:
 
-  - **(b)** includes a payment made by a life insurer on the transfer of some or all of its life insurance business:
+  - **(b)** excludes a payment made by a life insurer on the transfer of some or all of its life insurance business:
 
   - **(c)** in the expression claim arising, does not have the meaning given to the word claim in paragraph (a) or (b).
 
@@ -49,3 +49,7 @@
 - **(5)** For the purposes of subsection (1)(a), the amount that a life insurer is liable to pay may be zero.
 
 *Defined in this Act: actuarial reserves, amount, business, claim, interest, life insurance, life insurance policy, life insurance rules, life insured, life insurer, pay, premium*
+
+## History
+
+- Section EY 7(1)(b): amended, on 1 July 2010, by section 187(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

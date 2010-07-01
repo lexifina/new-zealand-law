@@ -36,6 +36,8 @@
 
   - **(d)** section OP 33, row 7 (transfer to tax pooling account):
 
+  - **(db)** section OP 33B, row 7B (debit for transfer from tax pooling account for policyholder base liability):
+
   - **(e)** section OP 34, row 8 (refund of FDP):
 
   - **(f)** section OP 35, row 9 (refund of tax credit):
@@ -48,7 +50,9 @@
 
   - **(j)** section OP 41, row 15 (credit transfer):
 
-  - **(k)** section OP 43, row 17 (breach of imputation ratio).
+  - **(k)** section OP 43, row 17 (breach of imputation ratio):
+
+  - **(l)** section OP 44, row 18 (debit for policyholder base imputation credits).
 
 *Defined in this Act: company, consolidated imputation group, imputation credit, imputation credit account, imputation debit*
 
@@ -57,3 +61,6 @@
 - Section OP 5(2)(bb): inserted, on 1 April 2008, by section 513 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OP 5(2)(d): amended (with effect on 1 April 2009), on 6 October 2009, by section 445(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 5(2)(e): repealed (with effect on 1 April 2009), on 6 October 2009, by section 445(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 5(4)(db): inserted, on 1 July 2010, by section 445(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 5(4)(k): amended, on 1 July 2010, by section 445(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 5(4)(l): added, on 1 July 2010, by section 445(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
