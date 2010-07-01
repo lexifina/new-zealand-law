@@ -12,5 +12,6 @@
 
 ## History
 
+- Section 1(3): section 16 brought into force, on 1 July 2010, by clause 2 of the State-Owned Enterprises Amendment Act 1992 (MCS Limited) Commencement Order 2010 (SR 2010/91).
 - Subsection (3) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the expression to 18 for the expression to 19.
 - Subsection (5) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
