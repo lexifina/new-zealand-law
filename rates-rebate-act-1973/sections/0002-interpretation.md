@@ -8,19 +8,19 @@
 
 > child: this definition was substituted, as from 1 July 2006, by section 5(1) Relationships (Statutory References) Act 2005 (2005 No 3).
 
-  **Dependant**, in relation to any ratepayer, means—
+  **dependant**, in relation to any ratepayer, means—
 
-  - **(a)** A child who, at the commencement of the rating year in respect of which an application for a rebate under this Act is made, is a child who ordinarily resides on the property in respect of which the rates are payable and is a child—
+  - **(a)** a child who, at the commencement of the rating year in respect of which an application for a rebate under this Act is made, is a child who ordinarily resides on the property in respect of which the rates are payable and is a child—
 
-    - **(i)** Whose care is primarily the responsibility of the ratepayer or his or her spouse or partner; and
+    - **(i)** whose care is primarily the responsibility of the ratepayer or his or her spouse or partner; and
 
-    - **(ii)** Who is being maintained as a member of the ratepayer's family; and
+    - **(ii)** who is being maintained as a member of the ratepayer's family; and
 
-    - **(iii)** Who is financially dependent on the ratepayer or his or her spouse or partner; and
+    - **(iii)** who is financially dependent on the ratepayer or his or her spouse or partner; and
 
-    - **(iv)** Who is not a person in respect of whom payments were being made under section 363 of the Children, Young Persons, and Their Families Act 1989; or
+    - **(iv)** who is not a person in respect of whom payments were being made under section 363 of the Children, Young Persons, and Their Families Act 1989; or
 
-  - **(b)** A relative of the ratepayer (other than a child to whom paragraph (a) of this definition applies or the spouse or partner of the ratepayer) by blood, marriage, by or through a civil union or de facto relationship, or by adoption who, at the commencement of the rating year in respect of which an application for a rebate under this Act is made, ordinarily resides on the property in respect of which the rates are payable and who, at the commencement of that year, receives a social security benefit under the Social Security Act 1964:
+  - **(b)** a relative of the ratepayer (other than a child to whom paragraph (a) of this definition applies or the spouse or partner of the ratepayer) by blood, marriage, by or through a civil union or de facto relationship, or by adoption who, at the commencement of the rating year in respect of which an application for a rebate under this Act is made, ordinarily resides on the property in respect of which the rates are payable and who, at the commencement of that year, receives a social security benefit under the Social Security Act 1964:
 
 > Dependant: this definition was substituted, as from 1 July 1994, by section 2(1) Rates Rebate Amendment Act 1994 (1994 No 58).
 
@@ -30,29 +30,29 @@
 
 > Dependant: paragraph (b) of this definition was amended, as from 1 July 2006, by section 5(3) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words by or through a civil union or de facto relationship, or by adoption for the words or adoption.
 
-  **Income**, in relation to any ratepayer and to any preceding tax year,—
+  **income**, in relation to any ratepayer and to any preceding tax year,—
 
-  - **(a)** Includes all money received by the ratepayer from any source for the use or advantage of the ratepayer; and
+  - **(a)** includes all money received by the ratepayer from any source for the use or advantage of the ratepayer; and
 
-  - **(b)** Includes all money received by the spouse of the ratepayer from any source (being a spouse who is ordinarily resident on the property in respect of which a rebate of rates is applied for under this Act) for the use or advantage of the spouse of the ratepayer; and
+  - **(b)** includes all money received by the spouse of the ratepayer from any source (being a spouse who is ordinarily resident on the property in respect of which a rebate of rates is applied for under this Act) for the use or advantage of the spouse of the ratepayer; and
 
-  - **(c)** Includes, in the case of a ratepayer who carries on any business as a self-employed person, the amount that would be the ratepayer's net income in the preceding tax year (within the meaning of the Income Tax Act 2007) if the only income for that year of the ratepayer was derived in carrying on that business; but
+  - **(c)** includes, in the case of a ratepayer who carries on any business as a self-employed person, the amount that would be the ratepayer's net income in the preceding tax year (within the meaning of the Income Tax Act 2007) if the only income for that year of the ratepayer was derived in carrying on that business; but
 
-  - **(d)** Does not include—
+  - **(d)** does not include—
 
-    - **(i)** Any capital money received from any source:
+    - **(i)** any capital money received from any source:
 
-    - **(ii)** Any war widows' pensions or war disablement pension:
+    - **(ii)** any war widows' pensions or war disablement pension:
 
-    - **(iii)** Any pension or periodical allowance or any part thereof received by any person from the Government of any Commonwealth country (other than New Zealand) which the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 determines is analogous to a payment described in subparagraph (ii) of this paragraph:
+    - **(iii)** any pension or periodical allowance or any part thereof received by any person from the Government of any Commonwealth country (other than New Zealand) which the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 determines is analogous to a payment described in subparagraph (ii) of this paragraph:
 
-    - **(iv)** Any money received as a grant to meet funeral expenses:
+    - **(iv)** any money received as a grant to meet funeral expenses:
 
-    - **(v)** Any money paid in respect of any military decoration and received by the recipient of such decoration:
+    - **(v)** any money paid in respect of any military decoration and received by the recipient of such decoration:
 
-    - **(vi)** Any family tax credit payable under the Income Tax Act 2007:
+    - **(vi)** any family tax credit payable under the Income Tax Act 2007:
 
-    - **(vii)** Any salary or wages of a person in receipt of a widow's, invalid's, domestic purposes, or related emergency benefit under the Social Security Act 1964 or a war veteran's pension under Part 6 of the War Pensions Act 1954 or a veteran's pension under the Social Welfare (Transitional Provisions) Act 1990, being salary or wages earned in respect of a period before the date of commencement of that benefit or pension:
+    - **(vii)** aAny salary or wages of a person in receipt of a widow's, invalid's, domestic purposes, or related emergency benefit under the Social Security Act 1964 or a war veteran's pension under Part 6 of the War Pensions Act 1954 or a veteran's pension under the Social Welfare (Transitional Provisions) Act 1990, being salary or wages earned in respect of a period before the date of commencement of that benefit or pension:
 
   **local authority** means a local authority within the meaning of the Local Government Act 2002
 
@@ -62,7 +62,7 @@
 
 > partner: this definition was inserted, as from 1 July 2006, by section 5(4) Relationships (Statutory References) Act 2005 (2005 No 3).
 
-  **Preceding tax year** means the period of 12 months ending with the 31st day of March preceding the commencement of the rating year in respect of which the application is made
+  **preceding tax year** means the period of 12 months ending with the 31st day of March preceding the commencement of the rating year in respect of which the application is made
 
 > Preceding income year: this definition was inserted, as from 1 July 1994, by section 2(1) Rates Rebate Amendment Act 1994 (1994 No 58).
 
@@ -100,7 +100,7 @@
 
 > Rates: paragraph (a) of this definition was repealed, as from 1 July 2006, by section 4(1)(b) Rates Rebate Amendment Act 2006 (2006 No 29).
 
-  **Rates rebate** or **rebate** includes a refund of rates under section 6 of this Act
+  **rates rebate** or **rebate** includes a refund of rates under section 6 of this Act
 
   **rating year** means a period of 12 months beginning on 1 July
 
@@ -108,7 +108,7 @@
 
 > rating year: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
-  **Residential property** means a rating unit under the Local Government (Rating) Act 2002 that is used as the usual place of residence of the ratepayer at the commencement of the rating year in respect of which an application for a rebate under this Act is made; but does not include any unit that is also used principally for commercial or industrial or business or farming purposes
+  **residential property** means a rating unit under the Local Government (Rating) Act 2002 that is used as the usual place of residence of the ratepayer at the commencement of the rating year in respect of which an application for a rebate under this Act is made; but does not include any unit that is also used principally for commercial or industrial or business or farming purposes
 
 > Residential property: this definition was amended, as from 1 April 1974, by section 2(3) Rates Rebate Amendment Act 1974 (1974 No 29) by inserting the word principally.
 
@@ -132,9 +132,9 @@
 
 - **(3)** For the purposes of the rating year commencing on the 1st day of July 1990, the expression immediately preceding rating year shall refer—
 
-  - **(a)** In sections 3(1)(a)(ii) and 4 of this Act, to the period of 12 months ending on the 30th day of June 1990:
+  - **(a)** in sections 3(1)(a)(ii) and 4 of this Act, to the period of 12 months ending on the 30th day of June 1990:
 
-  - **(b)** In section 8(1)(a)(i) and (ii), to the period of 12 months ending on the 31st day of March 1990.
+  - **(b)** in section 8(1)(a)(i) and (ii), to the period of 12 months ending on the 31st day of March 1990.
 
 ## History
 

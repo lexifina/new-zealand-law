@@ -10,11 +10,11 @@
 
 - **(5)** Where application is made to a territorial authority under subsection (2) of this section, and the chief executive of the territorial authority or other officer authorised by him for the purpose is satisfied that the application has been properly completed,—
 
-  - **(a)** A rebate of rates shall be granted to the applicant of the amount to which he is entitled on the basis of the information contained in his application; and
+  - **(a)** a rebate of rates shall be granted to the applicant of the amount to which he is entitled on the basis of the information contained in his application; and
 
-  - **(b)** The amount of that rebate shall be deducted from the total amount of the rates due and payable to that territorial authority in respect of the property for the rating year in which the application is made; and
+  - **(b)** the amount of that rebate shall be deducted from the total amount of the rates due and payable to that territorial authority in respect of the property for the rating year in which the application is made; and
 
-  - **(c)** The amount then remaining shall be deemed to be the amount of the rates payable in respect of the property to the territorial authority for that rating year:
+  - **(c)** the amount then remaining shall be deemed to be the amount of the rates payable in respect of the property to the territorial authority for that rating year:
 
   Provided that the amount of a penalty added under section 57 of the Local Government (Rating) Act 2002 must be calculated as if the rebate had not been granted.
 

@@ -4,13 +4,13 @@
 
 - **(2)** Every application under this section shall—
 
-  - **(a)** Be made on a form provided for the purpose by the Secretary for Local Government; and
+  - **(a)** be made on a form provided for the purpose by the Secretary for Local Government; and
 
-  - **(b)** Be verified by the declaration of the applicant; and
+  - **(b)** be verified by the declaration of the applicant; and
 
-  - **(c)** Be accompanied by the receipts for the rates in respect of which the refund is claimed; and
+  - **(c)** be accompanied by the receipts for the rates in respect of which the refund is claimed; and
 
-  - **(d)** Be left at the public office of the territorial authority in whose district the property is situated (whether the rates are payable to that territorial authority or to any other local authority), or sent by post addressed to that office.
+  - **(d)** be left at the public office of the territorial authority in whose district the property is situated (whether the rates are payable to that territorial authority or to any other local authority), or sent by post addressed to that office.
 
 - **(3)** Section 5(4) of this Act shall apply with respect to any application for a refund made under this section.
 
