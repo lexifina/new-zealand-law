@@ -5,9 +5,9 @@
 
 - **(2)** On and after the 1st day of January 1992, the chief executive of each tertiary education institution shall be responsible either—
 
-  - **(a)** Individually; or
+  - **(a)** individually; or
 
-  - **(b)** Jointly through any organisation of employers of persons employed in any tertiary education institution—
+  - **(b)** jointly through any organisation of employers of persons employed in any tertiary education institution—
 
   for negotiating under the Employment Relations Act 2000 collective agreements that are applicable to any group of employees in any tertiary education institution.
 
@@ -15,7 +15,10 @@
 
 ## History
 
-- Part 7 was substituted, as from 15 May 1991, by section 9 State Sector Amendment Act 1991 (1991 No 31).
-- Section 74C was amended, as from 25 January 2005, by section 17(b) State Sector Amendment Act (No 2) 2004 (2004 No 114) by substituting the words tertiary education institution for the words university, polytechnic, or college of education wherever they appear.
-- Subsection (2) was amended, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24) by substituting the words Employment Relations Act 2000 collective agreements for the words Employment Contracts Act 1991 collective employment contracts.
-- Subsection (3) was substituted, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24).
+- Section 74C: substituted, on 15 May 1991, by section 9 of the State Sector Amendment Act 1991 (1991 No 31).
+- Section 74C(1): amended, on 25 January 2005, by section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 74C(2): amended, on 25 January 2005, by section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 74C(2): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 74C(2)(b): amended, on 25 January 2005, by section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 74C(3): substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 74C(3): amended, on 25 January 2005, by section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

@@ -1,4 +1,4 @@
-# Section 30A: Amendment of First Schedule to reflect reorganisations within Public Service
+# Section 30A: Amendment of Schedule 1 to reflect reorganisations within Public Service
 
 - **(1)** The Governor-General may, by Order in Council, amend Schedule 1 if a Department is abolished or its name is changed or a new department is established.
 
@@ -6,4 +6,4 @@
 
 ## History
 
-- Sections 30A to 30L were inserted, as from 2 August 2003, by section 4 State Sector Amendment Act 2003 (2003 No 41).
+- Section 30A: inserted, on 2 August 2003, by section 4 of the State Sector Amendment Act 2003 (2003 No 41).

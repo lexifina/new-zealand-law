@@ -8,5 +8,6 @@
 
 ## History
 
-- Subsections (1) and (2) were repealed, as from 25 January 2005, by section 12(1) State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Subsection (3) was amended, as from 25 January 2005, by section 12(2) State Sector Amendment Act (No 2) 2004 (2004 No 114) by omitting the words this section and.
+- Section 58(1): repealed, on 25 January 2005, by section 12(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 58(2): repealed, on 25 January 2005, by section 12(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 58(3): amended, on 25 January 2005, by section 12(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

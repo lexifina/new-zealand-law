@@ -9,7 +9,7 @@
 
 ### Part 1: State Services Commissioner
 
-> Part 1, comprising sections 3 to 26, was substituted, as from 19 December 1989, by section 3 State Sector Amendment Act (No 2) 1989 (1989 No 136).
+> Part 1: substituted, on 19 December 1989, by section 3 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 - [Section 3: State Services Commissioner](sections/0003-state-services-commissioner.md)
 
@@ -45,7 +45,7 @@
 - [Section 28: Delegation of functions or powers of appropriate Minister](sections/0028-delegation-of-functions-or-powers-of-appropriate-minister.md)
 - [Section 29: Revocation of delegations](sections/0029-revocation-of-delegations.md)
 - [Section 30: Annual reports of Departments](sections/0030-annual-reports-of-departments.md) *(repealed)*
-- [Section 30A: Amendment of First Schedule to reflect reorganisations within Public Service](sections/0030a-amendment-of-first-schedule-to-reflect-reorganisations-within-public-s.md)
+- [Section 30A: Amendment of Schedule 1 to reflect reorganisations within Public Service](sections/0030a-amendment-of-schedule-1-to-reflect-reorganisations-within-public-servi.md)
 - [Section 30B: Effect of reorganisations within Public Service on employees](sections/0030b-effect-of-reorganisations-within-public-service-on-employees.md)
 - [Section 30C: Application of employee provisions to reorganisations between Departments](sections/0030c-application-of-employee-provisions-to-reorganisations-between-departme.md)
 - [Section 30D: Application of employee provisions to transfers from Crown entities to Departments](sections/0030d-application-of-employee-provisions-to-transfers-from-crown-entities-to.md)
@@ -78,7 +78,7 @@
 
 ### Part 4: Senior leadership and management capability in Public Service
 
-> Part 4 (comprising sections 46 to 55) was substituted by a new Part 4 (comprising sections 46 to 50), as from 25 January 2005, by section 9 State Sector Amendment Act (No 2) 2004 (2004 No 114). The previous heading read Senior executive service.
+> Part 4: substituted, on 25 January 2005, by section 9 of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 
 - [Section 46: Object](sections/0046-object.md)
 - [Section 47: Responsibilities of Commissioner](sections/0047-responsibilities-of-commissioner.md)
@@ -113,9 +113,7 @@
 
 ### Part 6: Application of Employment Relations Act 2000
 
-> This Part, comprising sections 67 to 72, was substituted, as from 15 May 1991, by section 7 State Sector Amendment Act 1991 (1991 No 31).
-
-> Sections 67 to 69 and the preceding heading were further substituted, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24).
+> Part 6: substituted, on 15 May 1991, by section 7 of the State Sector Amendment Act 1991 (1991 No 31).
 
 - [Section 67: Application to Public Service of Employment Relations Act 2000](sections/0067-application-to-public-service-of-employment-relations-act-2000.md)
 - [Section 68: Negotiation of conditions of employment](sections/0068-negotiation-of-conditions-of-employment.md)
@@ -126,9 +124,7 @@
 
 ### Part 7: Education service
 
-> Part 7 (comprising sections 73 to 77) was substituted, as from 1 October 1989, for the original Part 7 (comprising sections 73 to 81) by section 3 State Sector Amendment Act 1989 (1989 No 67). *See* section 9 State Sector Amendment Act 1989 (1989 No 67) for the transitional provisions.
-
-> Part 7 was substituted, as from 15 May 1991, by section 9 State Sector Amendment Act 1991 (1991 No 31).
+> Part 7: substituted, on 15 May 1991, by section 9 of the State Sector Amendment Act 1991 (1991 No 31).
 
 - [Section 73: Application of Employment Relations Act 2000](sections/0073-application-of-employment-relations-act-2000.md)
 - [Section 74: Negotiation of conditions of employment](sections/0074-negotiation-of-conditions-of-employment.md)
@@ -148,7 +144,7 @@
 
 ### Part 7A: Personnel provisions in relation to Education service
 
-> Part 7A, comprising sections 77A to 77I, was inserted, as from 1 October 1989, by section 3 State Sector Amendment Act 1989 (1989 No 67). *See* section 9 State Sector Amendment Act 1989 (1989 No 67) for the transitional provisions.
+> Part 7A: inserted, on 1 October 1989, by section 3 of the State Sector Amendment Act 1989 (1989 No 67).
 
 - [Section 77A: General principles](sections/0077a-general-principles.md)
 - [Section 77B: Code of conduct](sections/0077b-code-of-conduct.md)
@@ -164,9 +160,7 @@
 
 ### Part 7B: Senior appointments in Education service
 
-> Part 7B, comprising sections 77J to 77M, was inserted, as from 1 October 1989, by section 3 State Sector Amendment Act 1989 (1989 No 67). *See* section 9 of that Act for the transitional provisions.
-
-> Sections 77IA to 77IF were inserted, as from 19 December 1989, by section 22 State Sector Amendment Act (No 2) 1989 (1989 No 136). *See* sections 26 and 27 of that Act.
+> Part 7B: inserted, on 1 October 1989, by section 3 of the State Sector Amendment Act 1989 (1989 No 67).
 
 - [Section 77IA: Chief executives of institutions](sections/0077ia-chief-executives-of-institutions.md)
 - [Section 77IB: Appointment of chief executive](sections/0077ib-appointment-of-chief-executive.md)
@@ -185,6 +179,8 @@
 - [Section 81: Amendments to Education Act 1964](sections/0081-amendments-to-education-act-1964.md) *(repealed)*
 
 ### Part 8: Miscellaneous provisions
+
+> Heading: substituted, on 1 August 1990, by section 2 of the State Sector Amendment Act 1990 (1990 No 78).
 
 - [Section 82: Medical examinations](sections/0082-medical-examinations.md)
 - [Section 83: Instructions](sections/0083-instructions.md)

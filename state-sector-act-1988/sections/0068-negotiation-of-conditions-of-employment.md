@@ -30,6 +30,4 @@
 
 ## History
 
-- Subsection (1) of the original section 68 was substituted, as from 19 December 1989, by section 16 State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Part 6, comprising sections 67 to 72, was substituted, as from 15 May 1991, by section 7 State Sector Amendment Act 1991 (1991 No 31).
-- Section 68 was substituted, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24).
+- Section 68: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).

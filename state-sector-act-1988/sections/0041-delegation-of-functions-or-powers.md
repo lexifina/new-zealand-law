@@ -10,9 +10,9 @@
 
 - **(4)** The power of the chief executive to delegate under this section—
 
-  - **(a)** Is subject to any prohibitions, restrictions, or conditions contained in any other Act in relation to the delegation of the chief executive's functions or powers; but
+  - **(a)** is subject to any prohibitions, restrictions, or conditions contained in any other Act in relation to the delegation of the chief executive's functions or powers; but
 
-  - **(b)** Shall not limit any power of delegation conferred on the chief executive by any other Act.
+  - **(b)** shall not limit any power of delegation conferred on the chief executive by any other Act.
 
 - **(5)** Every person purporting to act pursuant to any delegation under this section shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
 
@@ -22,7 +22,7 @@
 
 ## History
 
-- Subsection (1) was amended, as from 19 December 1989, by section 8 State Sector Amendment Act (No 2) 1989 (1989 No 136) by inserting the words a chief executive or.
-- The word Commissioner in subsection (1) was substituted for the word Commission, as from 19 December 1989, pursuant to section 33(1) State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Subsection (1) was amended, as from 25 January 2005, by section 19(2) State Sector Amendment Act (No 2) 2004 (2004 No 114) by omitting the words or a member of the senior executive service.
-- Subsection (2) was amended, as from 25 January 2005, by section 19(2) State Sector Amendment Act (No 2) 2004 (2004 No 114) by omitting the words a member of the senior executive service or.
+- Section 41(1): amended, on 25 January 2005, by section 19(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 41(1): amended, on 19 December 1989, by section 8 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 41(1): amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 41(2): amended, on 25 January 2005, by section 19(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

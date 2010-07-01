@@ -4,4 +4,4 @@ In matters relating to decisions on individual employees (whether matters relati
 
 ## History
 
-- Part 7A, comprising sections 77A to 77I, was inserted, as from 1 October 1989, by section 3 State Sector Amendment Act 1989 (1989 No 67). *See* section 9 State Sector Amendment Act 1989 (1989 No 67) for the transitional provisions.
+- Section 77F: inserted, on 1 October 1989, by section 3 of the State Sector Amendment Act 1989 (1989 No 67).

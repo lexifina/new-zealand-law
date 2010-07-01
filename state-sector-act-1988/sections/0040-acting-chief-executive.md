@@ -2,17 +2,17 @@
 
 - **(1)** Where—
 
-  - **(a)** There is a vacancy in the position of a chief executive; or
+  - **(a)** there is a vacancy in the position of a chief executive; or
 
-  - **(b)** A chief executive is absent from duty (from whatever cause arising) and that chief executive is unable to delegate his or her responsibilities under this Act to any other person under section 41 of this Act,—
+  - **(b)** a chief executive is absent from duty (from whatever cause arising) and that chief executive is unable to delegate his or her responsibilities under this Act to any other person under section 41 of this Act,—
 
   all or any of the functions, powers, and duties of the chief executive or pertaining to the position may be exercised and performed by—
 
-  - **(c)** A chief executive of another Department; or
+  - **(c)** a chief executive of another Department; or
 
   - **(d)**
 
-  - **(e)** An employee,—
+  - **(e)** an employee,—
 
   for the time being directed by the Commissioner to exercise and perform them, whether the direction has been given before the absence or vacancy occurs or while it continues.
 
@@ -22,6 +22,6 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 19 December 1989, by section 7 State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Subsection (1)(d) was repealed, as from 25 January 2005, by section 19(2) State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- In subsection (3) the word Commissioner was substituted for the word Commission, as from 19 December 1989, pursuant to section 33(1) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 40(1): substituted, on 19 December 1989, by section 7 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 40(1)(d): repealed, on 25 January 2005, by section 19(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 40(3): amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).

@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 45 was repealed, as from 15 May 1991, by section 3 State Sector Amendment Act 1991 (1991 No 31).
+- Section 45: repealed, on 15 May 1991, by section 3 of the State Sector Amendment Act 1991 (1991 No 31).

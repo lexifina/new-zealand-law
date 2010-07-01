@@ -4,4 +4,4 @@ Each of sections 30E to 30G applies to a transfer of functions from Department A
 
 ## History
 
-- Sections 30A to 30L were inserted, as from 2 August 2003, by section 4 State Sector Amendment Act 2003 (2003 No 41).
+- Section 30C: inserted, on 2 August 2003, by section 4 of the State Sector Amendment Act 2003 (2003 No 41).

@@ -8,5 +8,5 @@
 
 ## History
 
-- Part 6, comprising sections 67 to 72, was substituted, as from 15 May 1991, by section 7 State Sector Amendment Act 1991 (1991 No 31).
-- Subsection (2) was substituted, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24).
+- Section 70: substituted, on 15 May 1991, by section 7 of the State Sector Amendment Act 1991 (1991 No 31).
+- Section 70(2): substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).

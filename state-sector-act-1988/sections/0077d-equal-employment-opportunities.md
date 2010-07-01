@@ -12,8 +12,7 @@
 
 ## History
 
-- Part 7A, comprising sections 77A to 77I, was inserted, as from 1 October 1989, by section 3 State Sector Amendment Act 1989 (1989 No 67). *See* section 9 State Sector Amendment Act 1989 (1989 No 67) for the transitional provisions.
-- Subsection (2) was repealed, as from 25 January 2005, by section 15 State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Subsection (3) was amended, as from 25 June 1993, by section 26(3) Education Amendment Act 1993 (1993 No 51) by inserting the words (other than the Council of an institution within the meaning of section 159 of the Education Act 1989).
-- Subsection (3) was amended, as from 1 February 2002, by section 83 Education Standards Act 2001 (2001 No 88) by inserting, after the words other than, the words a Board within the meaning of section 2(1) or. *See* clause 2(1)(g) Education Standards Act Commencement Order 2001 (SR 2001/384).
-- Subsections (3) and (4) were repealed, as from 25 January 2005, by section 15 State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 77D: inserted, on 1 October 1989, by section 3 of the State Sector Amendment Act 1989 (1989 No 67).
+- Section 77D(2): repealed, on 25 January 2005, by section 15 of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 77D(3): repealed, on 25 January 2005, by section 15 of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 77D(4): repealed, on 25 January 2005, by section 15 of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

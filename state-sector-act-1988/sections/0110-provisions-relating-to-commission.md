@@ -10,6 +10,7 @@
 
 ## History
 
-- In subsection (1) the words State Services Commission were substituted for the words Office of the State Services Commission, as from 19 December 1989, pursuant to section 33(2) State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- In subsections (1) and (2) the words State Services Commissioner were substituted for the words State Services Commission, as from 19 December 1989, pursuant to section 33(1) State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- In subsection (4) the words State Services Commissioner under section 3 of this Act were substituted for the words Chief Commissioner under section 12(2) of this Act, as from 19 December 1989, pursuant to section 34(2) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 110(1): amended, on 19 December 1989, pursuant to section 33(2) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 110(1): amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 110(2): amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 110(4): amended, on 19 December 1989, pursuant to section 34(2) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).

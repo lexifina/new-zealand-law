@@ -4,4 +4,4 @@ A chief executive may require any applicant for appointment to that Department, 
 
 ## History
 
-- Section 82 was amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word registered. *See* sections 178 to 227 of that Act as to the transitional provisions.
+- Section 82: amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

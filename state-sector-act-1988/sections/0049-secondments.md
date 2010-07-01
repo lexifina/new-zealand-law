@@ -6,5 +6,4 @@
 
 ## History
 
-- Sections 49 and 50 were repealed, as from 15 May 1991, by section 3 State Sector Amendment Act 1991 (1991 No 31).
-- Part 4 (comprising sections 46 to 55) was substituted by a new Part 4 (comprising sections 46 to 50), as from 25 January 2005, by section 9 State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 49: substituted, on 25 January 2005, by section 9 of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

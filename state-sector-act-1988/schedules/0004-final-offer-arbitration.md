@@ -6,4 +6,4 @@
 
 ## History
 
-- Schedule 4 was repealed as from May 1991, by section 13 State Sector Amendment Act 1991 (1991 No 31).
+- Schedule 4: repealed, on 15 May 1991, by section 13 of the State Sector Amendment Act 1991 (1991 No 31).

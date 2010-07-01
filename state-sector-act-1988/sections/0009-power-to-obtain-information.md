@@ -8,5 +8,4 @@
 
 ## History
 
-- Part 1, comprising sections 3 to 26, was substituted, as from 19 December 1989, by section 3 State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 9 was substituted, as from 25 January 2005, by section 7 State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 9: substituted, on 25 January 2005, by section 7 of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

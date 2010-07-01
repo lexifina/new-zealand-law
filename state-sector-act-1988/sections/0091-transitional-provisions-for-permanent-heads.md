@@ -6,9 +6,9 @@
 
 - **(3)** Subsections (1) and (2) of this section shall apply in relation to—
 
-  - **(a)** The person holding office immediately before the commencement of this Act (other than in an acting capacity) as Director of the Prime Minister's Office; and
+  - **(a)** the person holding office immediately before the commencement of this Act (other than in an acting capacity) as Director of the Prime Minister's Office; and
 
-  - **(b)** The person holding office immediately before the commencement of this Act (other than in an acting capacity) as the Secretary of the Cabinet,—
+  - **(b)** the person holding office immediately before the commencement of this Act (other than in an acting capacity) as the Secretary of the Cabinet,—
 
   as if they were each a permanent head of a Department of the Public Service under the State Services Act 1962.
 

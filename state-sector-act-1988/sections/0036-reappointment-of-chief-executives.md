@@ -6,4 +6,4 @@
 
 ## History
 
-- This section was substituted, as from 19 December 1989, by section 6 State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 36: substituted, on 19 December 1989, by section 6 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).

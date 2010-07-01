@@ -9,7 +9,6 @@
 
 ## History
 
-- Sections 61A to 61C were inserted, as from 19 December 1989, by section 14 State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- This section was substituted, as from 15 May 1991, by section 6 State Sector Amendment Act 1991 (1991 No 31).
-- Subsection (1) was amended, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24) by substituting the word agreements for the word contracts.
-- Subsection (2) was amended, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24) by substituting the word agreement for the word contract in both places it appears.
+- Section 61B: substituted, on 15 May 1991, by section 6 of the State Sector Amendment Act 1991 (1991 No 31).
+- Section 61B(1): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 61B(2): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).

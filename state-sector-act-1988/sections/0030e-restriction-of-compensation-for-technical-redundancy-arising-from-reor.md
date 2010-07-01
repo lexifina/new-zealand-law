@@ -24,5 +24,5 @@
 
 ## History
 
-- Sections 30A to 30L were inserted, as from 2 August 2003, by section 4 State Sector Amendment Act 2003 (2003 No 41).
-- Subsection (3) was inserted, as from 1 December 2004, by section 72 Employment Relations Amendment Act (No 2) 2004 (2004 No 86). *See* section 73 of that Act for the transitional provisions.
+- Section 30E: inserted, on 2 August 2003, by section 4 of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 30E(3): added, on 1 December 2004, by section 72 of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).

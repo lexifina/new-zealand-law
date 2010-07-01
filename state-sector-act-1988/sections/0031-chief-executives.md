@@ -4,6 +4,6 @@
 
 - **(2)** Each chief executive shall be known—
 
-  - **(a)** By the designation fixed by Act of Parliament in respect of that chief executive; or
+  - **(a)** by the designation fixed by Act of Parliament in respect of that chief executive; or
 
-  - **(b)** Where the designation of a chief executive is not fixed by Act of Parliament, by the designation given to that chief executive from time to time by the Prime Minister.
+  - **(b)** where the designation of a chief executive is not fixed by Act of Parliament, by the designation given to that chief executive from time to time by the Prime Minister.

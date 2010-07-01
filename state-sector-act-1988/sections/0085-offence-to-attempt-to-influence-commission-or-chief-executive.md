@@ -12,4 +12,4 @@
 
 ## History
 
-- The word Commissioner in subsection (1) was substituted, as from 19 December 1989, for the word Commission pursuant to section 33(1) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 85(1): amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).

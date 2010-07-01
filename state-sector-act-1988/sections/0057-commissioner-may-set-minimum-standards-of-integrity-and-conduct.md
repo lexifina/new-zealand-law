@@ -16,5 +16,4 @@
 
 ## History
 
-- The word Commissioner was substituted for the word Commission, as from 19 December 1989, pursuant to section 33(1) State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 57 was substituted, as from 25 January 2005, by section 11 State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 57: substituted, on 25 January 2005, by section 11 of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

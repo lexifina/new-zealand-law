@@ -6,11 +6,11 @@
 
 - **(3)** No delegation under this section shall include—
 
-  - **(a)** The power to delegate under this section; or
+  - **(a)** the power to delegate under this section; or
 
-  - **(b)** The Commissioner's powers under sections 35 and 36 of this Act (which relate to the appointment and reappointment of chief executives); or
+  - **(b)** the Commissioner's powers under sections 35 and 36 of this Act (which relate to the appointment and reappointment of chief executives); or
 
-  - **(c)** The Commissioner's powers under section 39 of this Act (which relates to the removal from office of a chief executive); or
+  - **(c)** the Commissioner's powers under section 39 of this Act (which relates to the removal from office of a chief executive); or
 
   - **(d)**
 
@@ -28,5 +28,6 @@
 
 ## History
 
-- Part 1, comprising sections 3 to 26, was substituted, as from 19 December 1989, by section 3 State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Subsection (3)(d) and (e) was repealed, as from 25 January 2005, by section 19(2) State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 23: substituted, on 19 December 1989, by section 3 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 23(3)(d): repealed, on 25 January 2005, by section 19(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 23(3)(e): repealed, on 25 January 2005, by section 19(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

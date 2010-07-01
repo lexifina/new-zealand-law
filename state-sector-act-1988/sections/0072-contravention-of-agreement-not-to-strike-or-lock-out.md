@@ -4,4 +4,4 @@
 
 ## History
 
-- Part 6, comprising sections 67 to 72, was substituted, as from 15 May 1991, by section 7 State Sector Amendment Act 1991 (1991 No 31).
+- Section 72: repealed, on 15 May 1991, by section 7 of the State Sector Amendment Act 1991 (1991 No 31).

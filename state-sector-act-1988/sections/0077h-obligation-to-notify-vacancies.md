@@ -4,5 +4,5 @@ Where an employer intends to fill a position that is vacant or is to become vaca
 
 ## History
 
-- Part 7A, comprising sections 77A to 77I, was inserted, as from 1 October 1989, by section 3 State Sector Amendment Act 1989 (1989 No 67). *See* section 9 State Sector Amendment Act 1989 (1989 No 67) for the transitional provisions.
-- Section 77H was amended, as from 19 December 1989, by section 21 State Sector Amendment Act (No 2) 1989 (1989 No 136) by substituting the word practicable for the word practical.
+- Section 77H: inserted, on 1 October 1989, by section 3 of the State Sector Amendment Act 1989 (1989 No 67).
+- Section 77H: amended, on 19 December 1989, by section 21 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).

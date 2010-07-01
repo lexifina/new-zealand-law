@@ -2,9 +2,9 @@
 
 - **(1)** The Commissioner may from time to time delegate, in writing, to—
 
-  - **(a)** An employer; or
+  - **(a)** an employer; or
 
-  - **(b)** Any organisation of employers of persons employed in the Education service—
+  - **(b)** any organisation of employers of persons employed in the Education service—
 
   any of the Commissioner's powers under section 74 of this Act.
 
@@ -18,6 +18,5 @@
 
 ## History
 
-- Section 74B was inserted, as from 19 December 1989, by section 17 State Sector Amendment Act (No 2) 1989 (1989 No 136). *See* sections 26 and 27 State Sector Amendment Act (No 2) 1989 (1989 No 136) for transitional provisions.
-- Part 7 was substituted, as from 15 May 1991, by section 9 State Sector Amendment Act 1991 (1991 No 31).
-- Subsection (2) was substituted, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24).
+- Section 74B: substituted, on 15 May 1991, by section 9 of the State Sector Amendment Act 1991 (1991 No 31).
+- Section 74B(2): substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).

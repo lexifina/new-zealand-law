@@ -4,4 +4,4 @@ Sections 60 to 61B and 65 do not apply to the appointment of an employee of Depa
 
 ## History
 
-- Sections 30A to 30L were inserted, as from 2 August 2003, by section 4 State Sector Amendment Act 2003 (2003 No 41).
+- Section 30F: inserted, on 2 August 2003, by section 4 of the State Sector Amendment Act 2003 (2003 No 41).

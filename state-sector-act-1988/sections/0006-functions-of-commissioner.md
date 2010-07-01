@@ -10,17 +10,17 @@ The principal functions of the Commissioner are—
 
   - **(iii)** the co-ordination of the activities of departments and other agencies:
 
-- **(b)** To review the performance of each Department, including the discharge by the chief executive of his or her functions:
+- **(b)** to review the performance of each Department, including the discharge by the chief executive of his or her functions:
 
-- **(c)** To appoint chief executives of departments and to negotiate their conditions of employment:
+- **(c)** to appoint chief executives of departments and to negotiate their conditions of employment:
 
 - **(d)** to promote and develop senior leadership and management capability for the Public Service:
 
-- **(e)** To negotiate conditions of employment of employees in the Public Service:
+- **(e)** to negotiate conditions of employment of employees in the Public Service:
 
-- **(f)** To promote and develop personnel policies and standards of personnel administration for the Public Service:
+- **(f)** to promote and develop personnel policies and standards of personnel administration for the Public Service:
 
-- **(g)** To promote, develop, and monitor equal employment opportunities policies and programmes for the Public Service:
+- **(g)** to promote, develop, and monitor equal employment opportunities policies and programmes for the Public Service:
 
 - **(h)** to provide advice on the training and career development of staff in the Public Service:
 
@@ -28,14 +28,14 @@ The principal functions of the Commissioner are—
 
 - **(i)** to provide advice on management systems, structures, and organisations in the Public Service and Crown entities:
 
-- **(j)** To exercise such other functions with respect to the administration and management of the Public Service as the Prime Minister from time to time directs (not being functions conferred by this Act or any other Act on a chief executive other than the Commissioner).
+- **(j)** to exercise such other functions with respect to the administration and management of the Public Service as the Prime Minister from time to time directs (not being functions conferred by this Act or any other Act on a chief executive other than the Commissioner).
 
 ## History
 
-- Part 1, comprising sections 3 to 26, was substituted, as from 19 December 1989, by section 3 State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- The heading to section 6 was amended, as from 25 January 2005, by section 5(1) State Sector Amendment Act (No 2) 2004 (2004 No 114) by omitting the words in relation to Public Service.
-- Paragraph (a) was substituted, as from 25 January 2005, by section 5(2) State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Paragraph (d) was substituted, as from 25 January 2005, by section 5(3) State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Paragraphs (h) was substituted, as from 25 January 2005, by section 5(4) State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Paragraphs (ha) was inserted, as from 25 January 2005, by section 5(4) State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Paragraphs (i) was substituted, as from 25 January 2005, by section 5(4) State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 6: substituted, on 19 December 1989, by section 3 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 6 heading: amended, on 25 January 2005, by section 5(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 6(a): substituted, on 25 January 2005, by section 5(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 6(d): substituted, on 25 January 2005, by section 5(3) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 6(h): substituted, on 25 January 2005, by section 5(4) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 6(ha): inserted, on 25 January 2005, by section 5(4) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 6(i): substituted, on 25 January 2005, by section 5(4) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

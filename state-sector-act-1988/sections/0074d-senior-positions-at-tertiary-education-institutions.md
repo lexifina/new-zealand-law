@@ -6,6 +6,7 @@
 
 ## History
 
-- Part 7 was substituted, as from 15 May 1991, by section 9 State Sector Amendment Act 1991 (1991 No 31).
-- Subsection (1) was amended, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24) by substituting the word agreement for the words employment contract.
-- Subsections (1) and (2) were amended, as from 25 January 2005, by section 17(b) State Sector Amendment Act (No 2) 2004 (2004 No 114) by substituting the words tertiary education institution for the words university, polytechnic, or college of education.
+- Section 74D: substituted, on 15 May 1991, by section 9 of the State Sector Amendment Act 1991 (1991 No 31).
+- Section 74D(1) : amended, on 25 January 2005, by section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 74D(1): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 74D(2) : amended, on 25 January 2005, by section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

@@ -8,9 +8,9 @@
 
 - **(4)** The power of the appropriate Minister to delegate under this section—
 
-  - **(a)** Is subject to any prohibitions, restrictions, or conditions contained in any other Act in relation to the delegation of the Minister's functions or powers; but
+  - **(a)** is subject to any prohibitions, restrictions, or conditions contained in any other Act in relation to the delegation of the Minister's functions or powers; but
 
-  - **(b)** Does not limit any power of delegation conferred on the Minister by any other Act.
+  - **(b)** does not limit any power of delegation conferred on the Minister by any other Act.
 
 - **(5)** Subject to any general or special directions given or conditions imposed by the appropriate Minister, the chief executive may exercise any functions or powers so delegated to the chief executive in the same manner and with the same effect as if they had been conferred on the chief executive directly by this section and not by delegation.
 

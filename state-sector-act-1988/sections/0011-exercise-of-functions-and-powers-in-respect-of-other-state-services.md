@@ -10,15 +10,15 @@
 
 - **(5)** Nothing in this section—
 
-  - **(a)** Limits or affects any provision of this or any other Act; or
+  - **(a)** limits or affects any provision of this or any other Act; or
 
-  - **(b)** Affects or prevents the exercise by any part of the State services that does not form part of the Public Service, or by any officer or employee of any such part of the State services, of any function or power conferred on or belonging to any such part of the State services or any such officer or employee.
+  - **(b)** affects or prevents the exercise by any part of the State services that does not form part of the Public Service, or by any officer or employee of any such part of the State services, of any function or power conferred on or belonging to any such part of the State services or any such officer or employee.
 
 - **(6)** The Commissioner may, if requested by the head of any part of the State services that does not form part of the Public Service, or of any corporation listed in the Schedule 1 of the State-Owned Enterprises Act 1986, provide assistance in respect of the conditions of employment of its employees.
 
 ## History
 
-- Part 1, comprising sections 3 to 26, was substituted, as from 19 December 1989, by section 3 State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Subsection (4) was substituted, as from 25 January 2005, by section 8(1) State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Subsection (5)(a) was amended, as from 25 January 2005, by section 8(2) State Sector Amendment Act (No 2) 2004 (2004 No 114) by inserting the words this or before the words any other Act.
-- Subsection (6) was inserted, as from 25 January 2005, by section 8(3) State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 11: substituted, on 19 December 1989, by section 3 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 11(4): substituted, on 25 January 2005, by section 8(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 11(5)(a): amended, on 25 January 2005, by section 8(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 11(6): added, on 25 January 2005, by section 8(3) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

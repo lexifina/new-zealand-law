@@ -4,4 +4,4 @@ The Commissioner may advise the responsible Minister if, in the opinion of the C
 
 ## History
 
-- Sections 57A to 57C were inserted, as from 25 January 2005, by section 11 State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 57B: inserted, on 25 January 2005, by section 11 of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

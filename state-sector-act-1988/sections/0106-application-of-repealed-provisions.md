@@ -2,15 +2,15 @@
 
 - **(1)** The following provisions of the State Services Act 1962, namely, the provisions of—
 
-  - **(a)** Sections 22 to 26; and
+  - **(a)** sections 22 to 26; and
 
-  - **(b)** Sections 28 to 31; and
+  - **(b)** sections 28 to 31; and
 
-  - **(c)** Sections 32 to 39; and
+  - **(c)** sections 32 to 39; and
 
-  - **(d)** Sections 44 to 49; and
+  - **(d)** sections 44 to 49; and
 
-  - **(e)** Sections 51 to 60; and
+  - **(e)** sections 51 to 60; and
 
   - **(f)** Parts 4 and 5—
 
