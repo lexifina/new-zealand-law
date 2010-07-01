@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Tax Administration Act 1994.
-The eprint incorporates all the amendments to the Act as at 28 May 2010.
+The eprint incorporates all the amendments to the Act as at 1 July 2010.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -33,7 +33,9 @@ Accident Compensation Amendment Act 2010 (2010 No 1): section 49
 
 Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): sections 128–143
 
-Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): sections 596–628, 630–702
+Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42): section 10
+
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): sections 596–702
 
 Criminal Proceeds (Recovery) Act 2009 (2009 No 8): sections 216, 217
 

@@ -38,7 +38,7 @@
 
   - **(d)** a fine to which any of sections 43 to 46 of the Misuse of Drugs Amendment Act 1978 applies
 
-> fines defaulter: this definition was substituted, as from 10 April 2006, by section 4(2) Tax Administration Amendment Act 2006 (2006 No 14).
+  - **(e)** a levy payable under section 105B of the Sentencing Act 2002
 
   **fines defaulter information**—
 
@@ -57,3 +57,5 @@
 - Section 85A: inserted, on 1 November 1998, by section 30 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 85A(4)(c): substituted, on 10 April 2006, by section 4(1) of the Tax Administration Amendment Act 2006 (2006 No 14).
 - Section 85A(4)(d) to (f): inserted, on 10 April 2006, by section 4(1) of the Tax Administration Amendment Act 2006 (2006 No 14).
+- fines defaulter: this definition was substituted, as from 10 April 2006, by section 4(2) Tax Administration Amendment Act 2006 (2006 No 14).
+- Section 85A(6) *fines defaulter* paragraph (e): added, on 1 July 2010, by section 10 of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).

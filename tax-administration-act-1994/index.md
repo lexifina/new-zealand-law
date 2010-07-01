@@ -277,7 +277,7 @@
 - [Section 63: Commissioner to be notified of bonus issue](sections/0063-commissioner-to-be-notified-of-bonus-issue.md)
 - [Section 64: Co-operative company to provide particulars of deemed dividend](sections/0064-co-operative-company-to-provide-particulars-of-deemed-dividend.md)
 - [Section 65: Information to be furnished with return by petroleum mining entity making dispositions of shares or trust interests](sections/0065-information-to-be-furnished-with-return-by-petroleum-mining-entity-mak.md)
-- [Section 66: Annual and other returns for PCA persons](sections/0066-annual-and-other-returns-for-pca-persons.md)
+- [Section 66: Annual and other returns for PCA persons](sections/0066-annual-and-other-returns-for-pca-persons.md) *(repealed)*
 - [Section 67: Company dividend statement when ICA company declares dividend](sections/0067-company-dividend-statement-when-ica-company-declares-dividend.md)
 - [Section 68: Statement when FDP credit attached to dividend](sections/0068-statement-when-fdp-credit-attached-to-dividend.md)
 - [Section 68A: Statement when CTR credit attached to dividend](sections/0068a-statement-when-ctr-credit-attached-to-dividend.md)
@@ -634,7 +634,7 @@
 - [Section 120C: Definitions](sections/0120c-definitions.md)
 - [Section 120D: Liability to pay interest](sections/0120d-liability-to-pay-interest.md)
 - [Section 120E: Amount of interest payable](sections/0120e-amount-of-interest-payable.md)
-- [Section 120EA: Amount of interest payable to or by life insurers](sections/0120ea-amount-of-interest-payable-to-or-by-life-insurers.md)
+- [Section 120EA: Amount of interest payable to or by life insurers](sections/0120ea-amount-of-interest-payable-to-or-by-life-insurers.md) *(repealed)*
 - [Section 120F: Interest priority and rights of Commissioner](sections/0120f-interest-priority-and-rights-of-commissioner.md)
 - [Section 120G: Payment date](sections/0120g-payment-date.md)
 - [Section 120H: Setting and varying interest rates](sections/0120h-setting-and-varying-interest-rates.md)
