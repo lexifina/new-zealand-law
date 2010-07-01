@@ -12,44 +12,91 @@
 - [Section 3: Purpose of Act](sections/0003-purpose-of-act.md)
 - [Section 4: Overview of Act](sections/0004-overview-of-act.md)
 - [Section 5: Interpretation](sections/0005-interpretation.md)
+- [Section 5A: Who are clients](sections/0005a-who-are-clients.md)
+- [Section 5B: Who are retail clients](sections/0005b-who-are-retail-clients.md)
+- [Section 5C: Who are wholesale clients](sections/0005c-who-are-wholesale-clients.md)
+- [Section 5D: Who are eligible investors](sections/0005d-who-are-eligible-investors.md)
+- [Section 5E: Acceptance of certification](sections/0005e-acceptance-of-certification.md)
+- [Section 5F: Revocation of certification](sections/0005f-revocation-of-certification.md)
+- [Section 5G: How to opt out of being wholesale client](sections/0005g-how-to-opt-out-of-being-wholesale-client.md)
+- [Section 5H: Giving revocation of certification or notification of opt out](sections/0005h-giving-revocation-of-certification-or-notification-of-opt-out.md)
+- [Section 5I: Meaning of acting on behalf of B's business and acting through A](sections/0005i-meaning-of-acting-on-behalf-of-b-s-business-and-acting-through-a.md)
 - [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
 
 ### Part 2: Financial advisers and their disclosure and conduct obligations
 
-- [Section 7: Outline of this Part](sections/0007-outline-of-this-part.md)
+- [Section 7: Outline](sections/0007-outline.md)
 
-#### Subpart 1: Who are financial advisers and what they can do
+#### Subpart 1: Key definitions for financial adviser services
+
+> Subpart 1: substituted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+> Heading: inserted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+> Heading: inserted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+
+*What are financial adviser services*
 
 - [Section 8: Who is financial adviser](sections/0008-who-is-financial-adviser.md)
-- [Section 9: Types of financial adviser](sections/0009-types-of-financial-adviser.md)
-- [Section 10: What is financial adviser service](sections/0010-what-is-financial-adviser-service.md)
-- [Section 11: When person gives financial advice](sections/0011-when-person-gives-financial-advice.md)
-- [Section 12: When advice or transaction by certain persons is not performing financial adviser service](sections/0012-when-advice-or-transaction-by-certain-persons-is-not-performing-financ.md)
-- [Section 13: Meaning of financial advice clarified](sections/0013-meaning-of-financial-advice-clarified.md)
+- [Section 9: What is financial adviser service](sections/0009-what-is-financial-adviser-service.md)
+- [Section 10: When person gives financial advice](sections/0010-when-person-gives-financial-advice.md)
+- [Section 11: When person provides investment planning service](sections/0011-when-person-provides-investment-planning-service.md)
+- [Section 12: When person provides discretionary investment management service](sections/0012-when-person-provides-discretionary-investment-management-service.md)
+- [Section 13: Exemption for incidental service](sections/0013-exemption-for-incidental-service.md)
+- [Section 14: Other exemptions](sections/0014-other-exemptions.md)
 
-*Restriction on performing financial adviser service*
+*When financial adviser service is personalised service or class service*
 
-- [Section 14: Who may perform financial adviser service](sections/0014-who-may-perform-financial-adviser-service.md)
-- [Section 15: Individual who is authorised financial adviser](sections/0015-individual-who-is-authorised-financial-adviser.md)
-- [Section 16: Individual who is registered](sections/0016-individual-who-is-registered.md)
-- [Section 17: Individual who is QFE employee or agent](sections/0017-individual-who-is-qfe-employee-or-agent.md)
+- [Section 15: When financial adviser service is personalised service or class service](sections/0015-when-financial-adviser-service-is-personalised-service-or-class-servic.md)
 
-*Provisions relating to employer or principal of financial adviser*
+#### Subpart 1A: Restrictions on providing financial adviser services
 
-- [Section 18: Employer or principal of financial adviser must be registered](sections/0018-employer-or-principal-of-financial-adviser-must-be-registered.md)
-- [Section 19: No requirement to be member of approved dispute resolution scheme if employer is member](sections/0019-no-requirement-to-be-member-of-approved-dispute-resolution-scheme-if-e.md)
-- [Section 20: Client’s rights preserved against employer or principal of financial adviser](sections/0020-clients-rights-preserved-against-employer-or-principal-of-financial-ad.md)
+> Subpart 1A: inserted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+> Heading: inserted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+> Heading: inserted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+> Heading: inserted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+- [Section 16: Types of financial adviser](sections/0016-types-of-financial-adviser.md)
+
+*Restrictions on providing financial adviser services*
+
+- [Section 17: Who may provide financial adviser service](sections/0017-who-may-provide-financial-adviser-service.md)
+- [Section 18: Who is permitted to provide personalised service to retail clients](sections/0018-who-is-permitted-to-provide-personalised-service-to-retail-clients.md)
+- [Section 19: Who is permitted to provide class service to retail clients](sections/0019-who-is-permitted-to-provide-class-service-to-retail-clients.md)
+- [Section 20: Who is permitted to provide financial adviser service to wholesale clients](sections/0020-who-is-permitted-to-provide-financial-adviser-service-to-wholesale-cli.md)
+
+*Restrictions on holding out*
+
+- [Section 20A: Who may hold themselves out as authorised financial adviser](sections/0020a-who-may-hold-themselves-out-as-authorised-financial-adviser.md)
+- [Section 20B: Who may hold themselves out as financial planner or investment planner](sections/0020b-who-may-hold-themselves-out-as-financial-planner-or-investment-planner.md)
+- [Section 20C: Who may hold themselves out as QFE or having QFE status](sections/0020c-who-may-hold-themselves-out-as-qfe-or-having-qfe-status.md)
+
+*Persons acting in course of business of employers and principals*
+
+- [Section 20D: Application of FSP Act to employees, etc](sections/0020d-application-of-fsp-act-to-employees-etc.md)
+- [Section 20E: Who must be member of dispute resolution scheme](sections/0020e-who-must-be-member-of-dispute-resolution-scheme.md)
+- [Section 20F: Who is responsible for financial adviser obligations](sections/0020f-who-is-responsible-for-financial-adviser-obligations.md)
 
 #### Subpart 2: Financial advisers’ disclosure and conduct obligations
 
+> Heading: substituted, on 1 July 2010, by section 11 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-*Disclosure obligations*
+> Heading: repealed, on 1 July 2010, by section 13 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-- [Section 21: What is disclosure obligation](sections/0021-what-is-disclosure-obligation.md)
-- [Section 22: Financial adviser must make disclosure before performing financial adviser service](sections/0022-financial-adviser-must-make-disclosure-before-performing-financial-adv.md)
-- [Section 23: Disclosure by authorised financial adviser](sections/0023-disclosure-by-authorised-financial-adviser.md)
-- [Section 24: How disclosure must be made by authorised financial adviser](sections/0024-how-disclosure-must-be-made-by-authorised-financial-adviser.md)
-- [Section 25: Disclosure by financial adviser performing financial adviser service in relation to category 2 product](sections/0025-disclosure-by-financial-adviser-performing-financial-adviser-service-i.md)
+> Heading: substituted, on 1 July 2010, by section 19 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+
+*Disclosure obligations for personalised services for retail clients*
+
+- [Section 21: What is disclosure obligation and when does it apply](sections/0021-what-is-disclosure-obligation-and-when-does-it-apply.md)
+- [Section 22: Financial adviser must make disclosure before providing personalised service to retail client](sections/0022-financial-adviser-must-make-disclosure-before-providing-personalised-s.md)
+- [Section 23: What financial adviser must disclose](sections/0023-what-financial-adviser-must-disclose.md)
+- [Section 24: Disclosure statement](sections/0024-disclosure-statement.md)
+- [Section 25: QFE must make disclosure before personalised service provided to retail client](sections/0025-qfe-must-make-disclosure-before-personalised-service-provided-to-retai.md)
 - [Section 26: Disclosure by qualifying financial entity](sections/0026-disclosure-by-qualifying-financial-entity.md)
 - [Section 27: Disclosure must not be misleading, deceptive, or confusing](sections/0027-disclosure-must-not-be-misleading-deceptive-or-confusing.md)
 - [Section 28: Disclosure of additional information](sections/0028-disclosure-of-additional-information.md)
@@ -59,32 +106,33 @@
 
 *Conduct obligations*
 
-- [Section 32: What is conduct obligation](sections/0032-what-is-conduct-obligation.md)
+- [Section 32: What is conduct obligation and when does it apply](sections/0032-what-is-conduct-obligation-and-when-does-it-apply.md)
 
 *Conduct obligations that apply to all financial advisers*
 
 - [Section 33: Financial adviser must exercise care, diligence, and skill](sections/0033-financial-adviser-must-exercise-care-diligence-and-skill.md)
 - [Section 34: Financial adviser must not engage in misleading or deceptive conduct](sections/0034-financial-adviser-must-not-engage-in-misleading-or-deceptive-conduct.md)
 - [Section 35: Advertisement by financial adviser must not be misleading, deceptive, or confusing](sections/0035-advertisement-by-financial-adviser-must-not-be-misleading-deceptive-or.md)
-- [Section 36: Restriction on use of term sharebroker](sections/0036-restriction-on-use-of-term-sharebroker.md)
+- [Section 36: Regulations may impose specific conduct obligations for class services to retail clients](sections/0036-regulations-may-impose-specific-conduct-obligations-for-class-services.md)
 
 *Conduct obligations that apply to authorised financial advisers only*
 
 - [Section 37: Authorised financial adviser must comply with code](sections/0037-authorised-financial-adviser-must-comply-with-code.md)
-- [Section 38: Authorised financial adviser must not recommend or receive money for acquisition of securities if offer for subscription illegal](sections/0038-authorised-financial-adviser-must-not-recommend-or-receive-money-for-a.md)
-- [Section 39: Authorised financial adviser must pay client’s money into separate trust account](sections/0039-authorised-financial-adviser-must-pay-clients-money-into-separate-trus.md)
-- [Section 40: Authorised financial adviser must account for client’s money or property](sections/0040-authorised-financial-adviser-must-account-for-clients-money-or-propert.md)
-- [Section 41: Authorised financial adviser must keep records of client’s money and other property](sections/0041-authorised-financial-adviser-must-keep-records-of-clients-money-and-ot.md)
-- [Section 42: Restrictions on use of client’s money or property](sections/0042-restrictions-on-use-of-clients-money-or-property.md)
-- [Section 43: Protection of client’s money or property held on trust](sections/0043-protection-of-clients-money-or-property-held-on-trust.md)
-- [Section 44: Meaning of received or held](sections/0044-meaning-of-received-or-held.md)
+- [Section 38: Authorised financial adviser must not recommend acquisition of securities if offer for subscription illegal](sections/0038-authorised-financial-adviser-must-not-recommend-acquisition-of-securit.md)
+- [Section 39: Authorised financial adviser must pay client’s money into separate trust account](sections/0039-authorised-financial-adviser-must-pay-clients-money-into-separate-trus.md) *(repealed)*
+- [Section 40: Authorised financial adviser must account for client’s money or property](sections/0040-authorised-financial-adviser-must-account-for-clients-money-or-propert.md) *(repealed)*
+- [Section 41: Authorised financial adviser must keep records of client’s money and other property](sections/0041-authorised-financial-adviser-must-keep-records-of-clients-money-and-ot.md) *(repealed)*
+- [Section 42: Restrictions on use of client’s money or property](sections/0042-restrictions-on-use-of-clients-money-or-property.md) *(repealed)*
+- [Section 43: Protection of client’s money or property held on trust](sections/0043-protection-of-clients-money-or-property-held-on-trust.md) *(repealed)*
+- [Section 44: Meaning of received or held](sections/0044-meaning-of-received-or-held.md) *(repealed)*
 - [Section 45: Authorised financial adviser must comply with terms and conditions of his or her authorisation](sections/0045-authorised-financial-adviser-must-comply-with-terms-and-conditions-of.md)
+- [Section 45A: Authorised financial adviser may report breach of Act to Commission](sections/0045a-authorised-financial-adviser-may-report-breach-of-act-to-commission.md)
 
-*Conduct obligations that apply to QFEs only*
+*Conduct obligations related to QFEs*
 
 - [Section 46: QFE must comply with terms and conditions of grant of QFE status](sections/0046-qfe-must-comply-with-terms-and-conditions-of-grant-of-qfe-status.md)
-- [Section 47: QFE must not engage in misleading or deceptive conduct in relation to financial adviser service by employee or agent](sections/0047-qfe-must-not-engage-in-misleading-or-deceptive-conduct-in-relation-to.md)
-- [Section 48: Advertisement by QFE of financial adviser service must not be misleading, deceptive, or confusing](sections/0048-advertisement-by-qfe-of-financial-adviser-service-must-not-be-misleadi.md)
+- [Section 47: QFE or member of QFE group must not engage in misleading or deceptive conduct in relation to financial adviser service by employee, agent, or nominated representative](sections/0047-qfe-or-member-of-qfe-group-must-not-engage-in-misleading-or-deceptive.md)
+- [Section 48: Advertisement by QFE or member of QFE group in relation to financial adviser service must not be misleading, deceptive, or confusing](sections/0048-advertisement-by-qfe-or-member-of-qfe-group-in-relation-to-financial-a.md)
 
 *Commission's direction in respect of breach of disclosure or conduct obligation*
 
@@ -101,6 +149,7 @@
 - [Section 53: Application to be authorised](sections/0053-application-to-be-authorised.md)
 - [Section 54: Eligibility to be authorised](sections/0054-eligibility-to-be-authorised.md)
 - [Section 55: Commission must approve or decline application for authorisation](sections/0055-commission-must-approve-or-decline-application-for-authorisation.md)
+- [Section 55A: Variation of terms and conditions and period of authorisation](sections/0055a-variation-of-terms-and-conditions-and-period-of-authorisation.md)
 - [Section 56: Commission must notify Registrar of authorisation](sections/0056-commission-must-notify-registrar-of-authorisation.md)
 - [Section 57: Termination of authorisation](sections/0057-termination-of-authorisation.md)
 - [Section 58: Renewal of authorisation](sections/0058-renewal-of-authorisation.md)
@@ -114,32 +163,108 @@
 
 #### Subpart 2: Qualifying financial entities
 
+> Heading: repealed, on 1 July 2010, by section 23 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+> Heading: repealed, on 1 July 2010, by section 23 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+> Heading: inserted, on 1 July 2010, by section 23 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
 - [Section 63: What is qualifying financial entity (QFE)](sections/0063-what-is-qualifying-financial-entity-qfe.md)
 - [Section 64: Who may apply for QFE status](sections/0064-who-may-apply-for-qfe-status.md)
 - [Section 65: Application for QFE status](sections/0065-application-for-qfe-status.md)
 - [Section 66: Eligibility for QFE status](sections/0066-eligibility-for-qfe-status.md)
 - [Section 67: Commission must approve or decline application for QFE status](sections/0067-commission-must-approve-or-decline-application-for-qfe-status.md)
-- [Section 68: Commission must notify Registrar of grant of QFE status](sections/0068-commission-must-notify-registrar-of-grant-of-qfe-status.md)
-- [Section 69: Termination of QFE status](sections/0069-termination-of-qfe-status.md)
-- [Section 70: Renewal of QFE status](sections/0070-renewal-of-qfe-status.md)
+- [Section 67A: Associated entities may be subject to special terms and conditions in certain cases](sections/0067a-associated-entities-may-be-subject-to-special-terms-and-conditions-in.md)
+- [Section 68: Determination of application](sections/0068-determination-of-application.md)
+- [Section 69: Name of QFE group](sections/0069-name-of-qfe-group.md)
+- [Section 70: Commission must notify Registrar of grant of QFE status](sections/0070-commission-must-notify-registrar-of-grant-of-qfe-status.md)
 
 *Commission’s powers in relation to default by QFE*
 
-- [Section 71: Commission’s powers in relation to QFE default](sections/0071-commissions-powers-in-relation-to-qfe-default.md)
-- [Section 72: Reasonable opportunity to be heard](sections/0072-reasonable-opportunity-to-be-heard.md)
-- [Section 73: Commission may give QFE direction](sections/0073-commission-may-give-qfe-direction.md)
-- [Section 74: Other provisions concerning Commission’s powers in relation to QFE default](sections/0074-other-provisions-concerning-commissions-powers-in-relation-to-qfe-defa.md)
+- [Section 71: Addition of associated entities](sections/0071-addition-of-associated-entities.md)
+- [Section 72: Termination of status of associated entity](sections/0072-termination-of-status-of-associated-entity.md)
+- [Section 73: Certification of QFE group](sections/0073-certification-of-qfe-group.md)
+- [Section 74: Nominated representatives of QFEs or partner entities](sections/0074-nominated-representatives-of-qfes-or-partner-entities.md)
 
 *Liability of employee or agent*
 
-- [Section 75: Exemption from liability for employee or agent of QFE](sections/0075-exemption-from-liability-for-employee-or-agent-of-qfe.md)
+- [Section 75: Variation of terms and conditions and period of grant of QFE status](sections/0075-variation-of-terms-and-conditions-and-period-of-grant-of-qfe-status.md)
+- [Section 75A: Termination of QFE status](sections/0075a-termination-of-qfe-status.md)
+- [Section 75B: Commission may designate certain QFE products as beyond scope of QFE advisers](sections/0075b-commission-may-designate-certain-qfe-products-as-beyond-scope-of-qfe-a.md)
+- [Section 75C: Renewal of QFE status](sections/0075c-renewal-of-qfe-status.md)
+
+*Commission's powers in relation to default by QFE or by members of QFE group*
+
+- [Section 75D: Commission’s powers in relation to QFE default](sections/0075d-commissions-powers-in-relation-to-qfe-default.md)
+- [Section 75E: Reasonable opportunity to be heard](sections/0075e-reasonable-opportunity-to-be-heard.md)
+- [Section 75F: Commission may give QFE direction](sections/0075f-commission-may-give-qfe-direction.md)
+- [Section 75G: Other provisions concerning Commission's powers in relation to QFE default](sections/0075g-other-provisions-concerning-commission-s-powers-in-relation-to-qfe-def.md)
 
 *QFE’s obligations*
 
-- [Section 76: QFE’s ongoing compliance obligations](sections/0076-qfes-ongoing-compliance-obligations.md)
+- [Section 76: Ongoing obligations of QFEs and of partner entities](sections/0076-ongoing-obligations-of-qfes-and-of-partner-entities.md)
 - [Section 77: QFE must provide annual report to Commission](sections/0077-qfe-must-provide-annual-report-to-commission.md)
 
-### Part 4: How financial advisers are regulated
+### Part 3A: Brokers' disclosure and conduct obligations
+
+> Part 3A: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+> Heading: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+> Heading: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+> Heading: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+> Heading: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+> Heading: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+> Heading: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+
+*Who is broker and what is broking service*
+
+- [Section 77A: Who is broker](sections/0077a-who-is-broker.md)
+- [Section 77B: What is broking service](sections/0077b-what-is-broking-service.md)
+- [Section 77C: Other exemptions](sections/0077c-other-exemptions.md)
+
+*Disclosure obligations for services for retail clients*
+
+- [Section 77D: What is disclosure obligation and when does it apply](sections/0077d-what-is-disclosure-obligation-and-when-does-it-apply.md)
+- [Section 77E: Broker must make disclosure before receiving client money or client property from retail client](sections/0077e-broker-must-make-disclosure-before-receiving-client-money-or-client-pr.md)
+- [Section 77F: What broker must disclose and form of disclosure](sections/0077f-what-broker-must-disclose-and-form-of-disclosure.md)
+- [Section 77G: Disclosure must not be misleading, deceptive, or confusing](sections/0077g-disclosure-must-not-be-misleading-deceptive-or-confusing.md)
+- [Section 77H: Disclosure of additional information](sections/0077h-disclosure-of-additional-information.md)
+- [Section 77I: No compliance with disclosure obligation if disclosure out of date](sections/0077i-no-compliance-with-disclosure-obligation-if-disclosure-out-of-date.md)
+
+*Brokers' conduct obligations*
+
+- [Section 77J: What is conduct obligation and when does it apply](sections/0077j-what-is-conduct-obligation-and-when-does-it-apply.md)
+- [Section 77K: Broker must exercise care, diligence, and skill](sections/0077k-broker-must-exercise-care-diligence-and-skill.md)
+- [Section 77L: Broker must not engage in misleading or deceptive conduct](sections/0077l-broker-must-not-engage-in-misleading-or-deceptive-conduct.md)
+- [Section 77M: Advertisement of broking services must not be misleading, deceptive, or confusing](sections/0077m-advertisement-of-broking-services-must-not-be-misleading-deceptive-or.md)
+- [Section 77N: Restriction on use of term sharebroker](sections/0077n-restriction-on-use-of-term-sharebroker.md)
+- [Section 77O: Broker must not receive client money if offer for subscription illegal](sections/0077o-broker-must-not-receive-client-money-if-offer-for-subscription-illegal.md)
+
+*Trust accounting obligations for services for retail clients*
+
+- [Section 77P: Broker must pay client money into separate trust account](sections/0077p-broker-must-pay-client-money-into-separate-trust-account.md)
+- [Section 77Q: Broker must account for client money and client property](sections/0077q-broker-must-account-for-client-money-and-client-property.md)
+- [Section 77R: Broker must keep records of client money and client property](sections/0077r-broker-must-keep-records-of-client-money-and-client-property.md)
+- [Section 77S: Restrictions on use of client money and client property](sections/0077s-restrictions-on-use-of-client-money-and-client-property.md)
+- [Section 77T: Protection of client money and client property held on trust](sections/0077t-protection-of-client-money-and-client-property-held-on-trust.md)
+
+*Persons acting in course of business of employers or principals*
+
+- [Section 77U: Who is responsible for broker obligations](sections/0077u-who-is-responsible-for-broker-obligations.md)
+
+*Commission's direction in respect of breach of disclosure or conduct obligation*
+
+- [Section 77V: Commission may give broker direction in respect of breach of disclosure or conduct obligation](sections/0077v-commission-may-give-broker-direction-in-respect-of-breach-of-disclosur.md)
+
+### Part 4: How financial advisers and brokers are regulated
+
+> Part 4 heading: amended, on 1 July 2010, by section 25 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
 - [Section 78: Outline of this Part](sections/0078-outline-of-this-part.md)
 
@@ -185,7 +310,7 @@
 
 *Complaint about authorised financial adviser*
 
-- [Section 98: Complaint about authorised financial adviser](sections/0098-complaint-about-authorised-financial-adviser.md)
+- [Section 98: Reference of complaint to disciplinary committee](sections/0098-reference-of-complaint-to-disciplinary-committee.md)
 - [Section 99: Disciplinary committee must give notice of complaint to financial adviser concerned](sections/0099-disciplinary-committee-must-give-notice-of-complaint-to-financial-advi.md)
 - [Section 100: Content of disciplinary committee's notice of complaint](sections/0100-content-of-disciplinary-committee-s-notice-of-complaint.md)
 - [Section 101: Disciplinary committee may discipline authorised financial adviser for breach of code](sections/0101-disciplinary-committee-may-discipline-authorised-financial-adviser-for.md)
@@ -207,42 +332,69 @@
 
 #### Subpart 3: Offences
 
+> Heading: substituted, on 1 July 2010, by section 29 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-*Offences: registration and authorisation*
+> Heading: amended, on 1 July 2010, by section 30 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-- [Section 114: Offence of performing financial adviser service without being registered](sections/0114-offence-of-performing-financial-adviser-service-without-being-register.md)
-- [Section 115: Offence of performing financial adviser service without being authorised](sections/0115-offence-of-performing-financial-adviser-service-without-being-authoris.md)
+> Heading: amended, on 1 July 2010, by section 32 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+> Heading: substituted, on 1 July 2010, by section 36 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+> Heading: inserted, on 1 July 2010, by section 37 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+> Heading: inserted, on 1 July 2010, by section 38(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+> Heading: repealed, on 1 July 2010, by section 38(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+
+*Offences: Restrictions on providing services and holding out*
+
+- [Section 114: Offence of providing financial adviser service without being permitted to do so](sections/0114-offence-of-providing-financial-adviser-service-without-being-permitted.md)
+- [Section 115: Offence of holding out as authorised financial adviser, financial planner, investment planner, or QFE](sections/0115-offence-of-holding-out-as-authorised-financial-adviser-financial-plann.md)
 - [Section 116: Offences in relation to employer or principal failing to maintain registration](sections/0116-offences-in-relation-to-employer-or-principal-failing-to-maintain-regi.md)
 
-*Disclosure offences: financial advisers and QFEs*
+*Disclosure offences: Financial advisers, QFEs, and brokers*
 
 - [Section 117: Failure to make disclosure under or in accordance with disclosure obligation](sections/0117-failure-to-make-disclosure-under-or-in-accordance-with-disclosure-obli.md)
 
-*Conduct offences: financial advisers*
+*Conduct offences: Financial advisers and brokers*
 
-- [Section 118: Offence of misleading or deceptive conduct by financial adviser](sections/0118-offence-of-misleading-or-deceptive-conduct-by-financial-adviser.md)
-- [Section 119: Offence of misleading, deceptive, or confusing advertisement by financial adviser](sections/0119-offence-of-misleading-deceptive-or-confusing-advertisement-by-financia.md)
-- [Section 120: Offence of contravening restriction on use of term sharebroker](sections/0120-offence-of-contravening-restriction-on-use-of-term-sharebroker.md)
+- [Section 118: Offence of misleading or deceptive conduct by financial adviser or broker](sections/0118-offence-of-misleading-or-deceptive-conduct-by-financial-adviser-or-bro.md)
+- [Section 119: Offence of misleading, deceptive, or confusing advertisement by financial adviser or broker](sections/0119-offence-of-misleading-deceptive-or-confusing-advertisement-by-financia.md)
+- [Section 120: Offence of contravening restrictions on use of term sharebroker](sections/0120-offence-of-contravening-restrictions-on-use-of-term-sharebroker.md)
 
-*Offences: authorised financial advisers only*
+*Offences: Authorised financial advisers only*
 
-- [Section 121: Offence of recommending or receiving money in connection with offer of securities when subscription illegal](sections/0121-offence-of-recommending-or-receiving-money-in-connection-with-offer-of.md)
-- [Section 122: Offence of contravening requirement that authorised financial adviser pay client’s money into separate trust account](sections/0122-offence-of-contravening-requirement-that-authorised-financial-adviser.md)
-- [Section 123: Offence of failing to account for client’s money or other property](sections/0123-offence-of-failing-to-account-for-clients-money-or-other-property.md)
-- [Section 124: Offence in relation to records of client’s money or property](sections/0124-offence-in-relation-to-records-of-clients-money-or-property.md)
-- [Section 125: Offence of breaching restrictions on use of client’s money or property](sections/0125-offence-of-breaching-restrictions-on-use-of-clients-money-or-property.md)
+- [Section 121: Offence of recommending offer of securities when subscription illegal](sections/0121-offence-of-recommending-offer-of-securities-when-subscription-illegal.md)
+- [Section 122: Offence of contravening requirement that authorised financial adviser pay client’s money into separate trust account](sections/0122-offence-of-contravening-requirement-that-authorised-financial-adviser.md) *(repealed)*
+- [Section 123: Offence of failing to account for client’s money or other property](sections/0123-offence-of-failing-to-account-for-clients-money-or-other-property.md) *(repealed)*
+- [Section 124: Offence in relation to records of client’s money or property](sections/0124-offence-in-relation-to-records-of-clients-money-or-property.md) *(repealed)*
+- [Section 125: Offence of breaching restrictions on use of client’s money or property](sections/0125-offence-of-breaching-restrictions-on-use-of-clients-money-or-property.md) *(repealed)*
 - [Section 126: Offence of failing to comply with terms and conditions of authorisation](sections/0126-offence-of-failing-to-comply-with-terms-and-conditions-of-authorisatio.md)
 - [Section 127: Offence of failing to comply with Commission’s direction](sections/0127-offence-of-failing-to-comply-with-commissions-direction.md)
 - [Section 128: Offence of contravening condition of disciplinary committee’s order](sections/0128-offence-of-contravening-condition-of-disciplinary-committees-order.md)
 
-*Offences: QFEs only*
+*Offences: QFEs and QFE groups only*
 
 - [Section 129: Offence of failing to comply with terms and conditions of QFE status](sections/0129-offence-of-failing-to-comply-with-terms-and-conditions-of-qfe-status.md)
-- [Section 130: Offence of misleading or deceptive conduct in relation to financial adviser service by employee or agent](sections/0130-offence-of-misleading-or-deceptive-conduct-in-relation-to-financial-ad.md)
-- [Section 131: Offence of misleading, etc, advertisement of financial adviser service by employee or agent](sections/0131-offence-of-misleading-etc-advertisement-of-financial-adviser-service-b.md)
+- [Section 130: Offence of misleading or deceptive conduct in relation to financial adviser service by employee, agent, or nominated representative](sections/0130-offence-of-misleading-or-deceptive-conduct-in-relation-to-financial-ad.md)
+- [Section 131: Offence of misleading, etc, advertisement of financial adviser service by employee, agent, or nominated representative](sections/0131-offence-of-misleading-etc-advertisement-of-financial-adviser-service-b.md)
 - [Section 132: Offence of failing to comply with Commission’s direction](sections/0132-offence-of-failing-to-comply-with-commissions-direction.md)
 - [Section 133: Offence of failing to comply with obligations in relation to authorised financial advisers](sections/0133-offence-of-failing-to-comply-with-obligations-in-relation-to-authorise.md)
 - [Section 134: Offence of failing to provide annual report](sections/0134-offence-of-failing-to-provide-annual-report.md)
+- [Section 134A: Defence to offences relating to entities in QFE groups](sections/0134a-defence-to-offences-relating-to-entities-in-qfe-groups.md)
+
+*Offences: Broking services only*
+
+- [Section 134B: Offence of receiving client money if offer for subscription illegal](sections/0134b-offence-of-receiving-client-money-if-offer-for-subscription-illegal.md)
+- [Section 134C: Offence of contravening requirement to pay client money into separate trust account](sections/0134c-offence-of-contravening-requirement-to-pay-client-money-into-separate.md)
+- [Section 134D: Offence of failing to account for client money and client property](sections/0134d-offence-of-failing-to-account-for-client-money-and-client-property.md)
+- [Section 134E: Offence in relation to records of client money and client property](sections/0134e-offence-in-relation-to-records-of-client-money-and-client-property.md)
+- [Section 134F: Offence of breaching restrictions on use of client money and client property](sections/0134f-offence-of-breaching-restrictions-on-use-of-client-money-and-client-pr.md)
+- [Section 134G: Offence of failing to comply with Commission’s direction](sections/0134g-offence-of-failing-to-comply-with-commissions-direction.md)
+
+*Miscellaneous offences*
+
 - [Section 135: Offence of failing to comply with Commission's direction in respect of breach of disclosure or conduct obligation](sections/0135-offence-of-failing-to-comply-with-commission-s-direction-in-respect-of.md)
 
 *Miscellaneous offences*
@@ -250,7 +402,58 @@
 - [Section 136: Offence of false declaration, etc, in support of application for authorisation or grant of QFE status](sections/0136-offence-of-false-declaration-etc-in-support-of-application-for-authori.md)
 - [Section 137: Failure to comply with summons by Commissioner to attend disciplinary committee hearing](sections/0137-failure-to-comply-with-summons-by-commissioner-to-attend-disciplinary.md)
 
+#### Subpart 4: Injunctions, banning orders, and other remedies
+
+> Subpart 4: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+> Heading: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+> Heading: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+> Heading: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+> Heading: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+> Heading: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+
+*Injunctions*
+
+- [Section 137A: Injunctions against contraventions](sections/0137a-injunctions-against-contraventions.md)
+- [Section 137B: Undertaking as to damages not required by Commission](sections/0137b-undertaking-as-to-damages-not-required-by-commission.md)
+- [Section 137C: When court may make banning order](sections/0137c-when-court-may-make-banning-order.md)
+- [Section 137D: Terms of banning orders](sections/0137d-terms-of-banning-orders.md)
+- [Section 137E: Offence of contravening banning order](sections/0137e-offence-of-contravening-banning-order.md)
+
+*Orders to preserve assets to satisfy claims*
+
+- [Section 137F: When High Court may prohibit payment or transfer of money, securities, or other property](sections/0137f-when-high-court-may-prohibit-payment-or-transfer-of-money-securities-o.md)
+- [Section 137G: What orders may be made](sections/0137g-what-orders-may-be-made.md)
+- [Section 137H: Interim orders](sections/0137h-interim-orders.md)
+- [Section 137I: Relationship with other law](sections/0137i-relationship-with-other-law.md)
+- [Section 137J: Offence of breaching orders](sections/0137j-offence-of-breaching-orders.md)
+
+*Pecuniary and compensatory orders for contravening wholesale certification requirement*
+
+- [Section 137K: Pecuniary order for contravening wholesale certification requirement](sections/0137k-pecuniary-order-for-contravening-wholesale-certification-requirement.md)
+- [Section 137L: Compensation for contravention of wholesale certification requirement](sections/0137l-compensation-for-contravention-of-wholesale-certification-requirement.md)
+
+*Temporary banning orders against financial adviser and broker*
+
+- [Section 137M: When Commission may make temporary banning orders for financial adviser services or broking services](sections/0137m-when-commission-may-make-temporary-banning-orders-for-financial-advise.md)
+- [Section 137N: Terms of temporary banning order](sections/0137n-terms-of-temporary-banning-order.md)
+
+*Process for Commission's orders*
+
+- [Section 137O: Commission must follow steps before making orders](sections/0137o-commission-must-follow-steps-before-making-orders.md)
+- [Section 137P: Commission may shorten steps for specified orders](sections/0137p-commission-may-shorten-steps-for-specified-orders.md)
+- [Section 137Q: Commission must give notice after making orders](sections/0137q-commission-must-give-notice-after-making-orders.md)
+- [Section 137R: General provisions on temporary banning orders](sections/0137r-general-provisions-on-temporary-banning-orders.md)
+- [Section 137S: Offence of failing to comply with Commission's orders](sections/0137s-offence-of-failing-to-comply-with-commission-s-orders.md)
+
 ### Part 5: General provisions
+
+> Heading: inserted, on 1 July 2010, by section 41 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
 
 *Appeal of decisions*
@@ -265,15 +468,25 @@
 - [Section 145: Orders as to publication of names](sections/0145-orders-as-to-publication-of-names.md)
 - [Section 146: Appeal on question of law](sections/0146-appeal-on-question-of-law.md)
 
-*Securities Commission: general powers*
+*Securities Commission: General powers*
 
 - [Section 147: Commission may exercise powers under Securities Act 1978](sections/0147-commission-may-exercise-powers-under-securities-act-1978.md)
+
+*Standard conditions for incorporation in authorisation and grants*
+
+- [Section 147A: Approval of standard conditions for incorporation in authorisations and grants of QFE status](sections/0147a-approval-of-standard-conditions-for-incorporation-in-authorisations-an.md)
+- [Section 147B: Requirement to consult on proposal to incorporate material by reference](sections/0147b-requirement-to-consult-on-proposal-to-incorporate-material-by-referenc.md)
+- [Section 147C: Variation or revocation of standard conditions](sections/0147c-variation-or-revocation-of-standard-conditions.md)
+- [Section 147D: When standard conditions come into force](sections/0147d-when-standard-conditions-come-into-force.md)
+- [Section 147E: Incorporation of changed standard conditions into existing authorisations or grants](sections/0147e-incorporation-of-changed-standard-conditions-into-existing-authorisati.md)
 
 *Exemptions*
 
 - [Section 148: Commission may grant exemptions](sections/0148-commission-may-grant-exemptions.md)
-- [Section 149: Commission must notify reasons for exemption](sections/0149-commission-must-notify-reasons-for-exemption.md)
-- [Section 150: Commission may vary or revoke exemption](sections/0150-commission-may-vary-or-revoke-exemption.md)
+- [Section 148A: Commission may vary or revoke exemption](sections/0148a-commission-may-vary-or-revoke-exemption.md)
+- [Section 148B: Status of exemptions, variations, or revocations](sections/0148b-status-of-exemptions-variations-or-revocations.md)
+- [Section 149: Commission must notify reasons for exemption other than class exemption](sections/0149-commission-must-notify-reasons-for-exemption-other-than-class-exemptio.md)
+- [Section 150: Commission may vary or revoke exemption](sections/0150-commission-may-vary-or-revoke-exemption.md) *(repealed)*
 
 *Information sharing*
 
@@ -282,7 +495,7 @@
 *Fees and levies*
 
 - [Section 152: Commission's fees, charges, and costs](sections/0152-commission-s-fees-charges-and-costs.md)
-- [Section 153: Operational levy](sections/0153-operational-levy.md)
+- [Section 153: Levy](sections/0153-levy.md)
 
 *Regulations*
 
@@ -294,7 +507,7 @@
 - [Section 156: No contracting out](sections/0156-no-contracting-out.md)
 - [Section 157: Territorial scope](sections/0157-territorial-scope.md)
 - [Section 158: Breach of exemption conditions](sections/0158-breach-of-exemption-conditions.md)
-- [Section 159: Exemption or regulation in respect of specified overseas jurisdictions](sections/0159-exemption-or-regulation-in-respect-of-specified-overseas-jurisdictions.md)
+- [Section 159: Exemption or regulation in respect of specified overseas jurisdictions](sections/0159-exemption-or-regulation-in-respect-of-specified-overseas-jurisdictions.md) *(repealed)*
 - [Section 160: Time for laying information for summary offences](sections/0160-time-for-laying-information-for-summary-offences.md)
 - [Section 161: Ministry must review and report on operation of Act](sections/0161-ministry-must-review-and-report-on-operation-of-act.md)
 
@@ -310,3 +523,4 @@
 *Transitional provisions*
 
 - [Section 167: Transitional provisions for existing offences and contravention under Securities Markets Act 1988](sections/0167-transitional-provisions-for-existing-offences-and-contravention-under.md)
+- [Section 168: Grant of authorisations in transitional period without prior inquiry into convictions](sections/0168-grant-of-authorisations-in-transitional-period-without-prior-inquiry-i.md)

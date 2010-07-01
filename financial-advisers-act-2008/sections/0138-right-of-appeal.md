@@ -10,7 +10,7 @@
 
     - **(iii)** take any action referred to in section 59(2) or 71(2); or
 
-    - **(iv)** give a direction under section 61 or 73; or
+    - **(iv)** give a direction under section 49, 61, 75F, or 77V; or
 
   - **(b)** the disciplinary committee to take any action referred to in section 101(3) or (5).
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 138(1)(a)(ii): amended, on 28 July 2009, by section 13 of the Financial Advisers Amendment Act 2009 (2009 No 24).
+- Section 138(1)(a)(iv): amended, on 1 July 2010, by section 40 of the Financial Advisers Amendment Act 2010 (2010 No 40).

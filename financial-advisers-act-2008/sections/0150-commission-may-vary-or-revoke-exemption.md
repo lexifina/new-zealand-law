@@ -1,5 +1,7 @@
 # Section 150: Commission may vary or revoke exemption
 
-- **(1)** The Commission may vary the exemption in the same way as it may grant the exemption under section 148.
+*[repealed]*
 
-- **(2)** The Commission may revoke the exemption by notice in the *Gazette*.
+## History
+
+- Section 150: repealed, on 1 July 2010, by section 44 of the Financial Advisers Amendment Act 2010 (2010 No 40).

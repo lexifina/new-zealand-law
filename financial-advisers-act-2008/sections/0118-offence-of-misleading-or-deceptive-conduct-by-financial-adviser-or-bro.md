@@ -1,0 +1,11 @@
+# Section 118: Offence of misleading or deceptive conduct by financial adviser or broker
+
+A person who knowingly or recklessly contravenes section 34(1) or section 77L commits an offence and is liable on summary conviction to a fine,—
+
+- **(a)** in the case of an individual, not exceeding $100,000:
+
+- **(b)** in the case of an entity, not exceeding $300,000.
+
+## History
+
+- Section 118: substituted, on 1 July 2010, by section 33 of the Financial Advisers Amendment Act 2010 (2010 No 40).

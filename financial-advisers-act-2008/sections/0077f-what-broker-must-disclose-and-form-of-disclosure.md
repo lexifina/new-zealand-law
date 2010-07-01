@@ -1,0 +1,33 @@
+# Section 77F: What broker must disclose and form of disclosure
+
+- **(1)** Regulations for the purposes of prescribing disclosure for brokers under section 77E may require disclosure in relation to any or all of the following matters:
+
+  - **(a)** contact details:
+
+  - **(b)** fees:
+
+  - **(c)** material interests, relationships, or associations:
+
+  - **(d)** remuneration:
+
+  - **(e)** dispute resolution arrangements:
+
+  - **(f)** in relation to the broker and, if the broker is an entity, each principal officer,—
+
+    - **(i)** criminal convictions:
+
+    - **(ii)** disciplinary proceedings:
+
+    - **(iii)** adverse findings by a court or the Commission:
+
+    - **(iv)** bankruptcy or other insolvency proceedings:
+
+  - **(g)** procedures for handling client money or client property:
+
+  - **(h)** indemnity insurance.
+
+- **(2)** Regulations for the purposes of this section may provide for the form that the disclosure must take.
+
+## History
+
+- Section 77F: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).

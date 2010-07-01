@@ -1,3 +1,7 @@
 # Section 123: Offence of failing to account for client’s money or other property
 
-A person who contravenes section 40(1) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+*[repealed]*
+
+## History
+
+- Section 123: repealed, on 1 July 2010, by section 35 of the Financial Advisers Amendment Act 2010 (2010 No 40).

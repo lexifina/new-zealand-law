@@ -2,13 +2,15 @@
 
 - **(1)** If an applicant for authorisation is eligible, the Commission must authorise that person in respect of 1 or more of the following for a specified period:
 
-  - **(a)** performing a financial adviser service in relation to a category 1 product:
+  - **(a)** providing any financial adviser service, or specified kinds of financial adviser services, in relation to any category 1 product, specified category 1 products, or specified classes of category 1 product:
 
-  - **(b)** making an investment transaction in relation to a category 1 product:
+  - **(b)** providing a discretionary investment management service on behalf of clients, generally or in specified cases, in relation to any category 1 product, specified category 1 products, or specified classes of category 1 product:
 
-  - **(c)** providing a financial planning service.
+  - **(c)** providing investment planning services generally or in specified cases:
 
-- **(2)** The authorisation may be subject to terms and conditions.
+  - **(d)** providing, in any case that is specified in the regulations for the purposes of this paragraph, services of the kind referred to in paragraph (a) or (b) or both, but in relation to any category 2 product, specified category 2 products, or specified classes of category 2 products.
+
+- **(2)** The authorisation may be subject to terms and conditions relating to financial adviser services or broking services or to both.
 
 - **(3)** If the Commission approves the application, the Commission must notify the applicant in writing of—
 
@@ -18,12 +20,20 @@
 
   - **(c)** the period of authorisation.
 
-- **(4)** If an applicant for authorisation is not eligible, the Commission must—
+- **(4)** The Commission may incorporate, with any modifications it considers appropriate, the standard conditions.
+
+- **(5)** If an applicant for authorisation is not eligible, the Commission must—
 
   - **(a)** decline the application; and
 
-  - **(b)** notify the applicant in writing—
+  - **(b)** notify the applicant in writing of—
 
-    - **(i)** of the decision and the reasons for it; and
+    - **(i)** the decision and the reasons for it; and
 
-    - **(ii)** of the applicant’s right of appeal against the decision.
+    - **(ii)** the applicant’s right of appeal against the decision.
+
+- **(6)** Subsection (1)(d) does not limit or affect anything in section 18.
+
+## History
+
+- Section 55: substituted, on 1 July 2010, by section 21 of the Financial Advisers Amendment Act 2010 (2010 No 40).

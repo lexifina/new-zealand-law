@@ -1,5 +1,11 @@
 # Section 133: Offence of failing to comply with obligations in relation to authorised financial advisers
 
-- **(1)** A QFE that contravenes section 76(1)(c) commits an offence and is liable on summary conviction to a fine not exceeding $50,000.
+If a QFE or a partner entity contravenes section 76(1)(e), each of the following persons commits an offence and is liable on summary conviction to a fine not exceeding $50,000:
 
-- **(2)** It is a defence to a charge under subsection (1) that a QFE has contravened section 76(1)(c) if the QFE proves on a balance of probabilities that the QFE believed on reasonable grounds that the financial adviser in question did not perform a financial adviser service that only an authorised financial adviser may perform.
+- **(a)** the QFE:
+
+- **(b)** every partner entity of the QFE.
+
+## History
+
+- Section 133: substituted, on 1 July 2010, by section 36 of the Financial Advisers Amendment Act 2010 (2010 No 40).

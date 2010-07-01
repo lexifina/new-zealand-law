@@ -1,3 +1,7 @@
 # Section 122: Offence of contravening requirement that authorised financial adviser pay client’s money into separate trust account
 
-A person who contravenes section 39(1) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+*[repealed]*
+
+## History
+
+- Section 122: repealed, on 1 July 2010, by section 35 of the Financial Advisers Amendment Act 2010 (2010 No 40).

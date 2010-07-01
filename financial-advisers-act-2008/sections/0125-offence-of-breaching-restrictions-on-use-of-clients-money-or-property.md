@@ -1,7 +1,7 @@
 # Section 125: Offence of breaching restrictions on use of client’s money or property
 
-A person who contravenes section 42(1) commits an offence and is liable on summary conviction to a fine, —
+*[repealed]*
 
-- **(a)** in the case of an individual, not exceeding $5,000:
+## History
 
-- **(b)** in the case of an entity, not exceeding $25,000.
+- Section 125: repealed, on 1 July 2010, by section 35 of the Financial Advisers Amendment Act 2010 (2010 No 40).

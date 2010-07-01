@@ -1,3 +1,13 @@
 # Section 129: Offence of failing to comply with terms and conditions of QFE status
 
-A QFE that contravenes section 46(1) commits an offence and is liable on summary conviction to a fine not exceeding $25,000.
+- **(1)** If a QFE contravenes section 46(1), each of the following persons commits an offence and is liable on summary conviction to a fine not exceeding $25,000:
+
+  - **(a)** the QFE:
+
+  - **(b)** every partner entity of the QFE.
+
+- **(2)** If a partner entity of a QFE contravenes section 46(1), every partner entity of the QFE commits an offence and is liable on summary conviction to a fine not exceeding $25,000.
+
+## History
+
+- Section 129: substituted, on 1 July 2010, by section 36 of the Financial Advisers Amendment Act 2010 (2010 No 40).

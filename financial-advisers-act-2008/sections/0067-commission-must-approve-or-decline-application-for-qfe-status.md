@@ -1,23 +1,27 @@
 # Section 67: Commission must approve or decline application for QFE status
 
-- **(1)** If an applicant for QFE status is eligible, the Commission must approve the application and grant the entity QFE status.
+- **(1)** If an applicant under section 64(a) is eligible, or if applicants under section 64(b) are eligible, for QFE status, the Commission must approve the application and grant the applicant or the applicants QFE status.
 
-- **(2)** The grant of QFE status may be subject to terms and conditions.
+- **(2)** The grant of QFE status is subject to the terms and conditions specified or incorporated in the grant.
 
-- **(3)** If the Commission approves the application, the Commission must notify the entity in writing of —
+- **(3)** The Commission may incorporate, with any modifications it considers appropriate, the standard conditions.
 
-  - **(a)** the grant of QFE status; and
+- **(4)** If the application also asks for the approval of 1 or more entities as associated entities of the QFE, the Commission may approve an entity as an associated entity of the QFE if that entity—
 
-  - **(b)** the terms and conditions (if any); and
+  - **(a)** is registered or is entitled to be registered; or
 
-  - **(c)** the period for which QFE status has been granted.
+  - **(b)** is, under the FSP Act, an affiliated entity of one of the applicants; or
 
-- **(4)** If an applicant for QFE status is not eligible, the Commission must—
+  - **(c)** is an exempt provider.
 
-  - **(a)** decline the application; and
+- **(5)** Even though an entity is eligible under subsection (4), the Commission may decline to approve the entity for any reason, including, without limitation,—
 
-  - **(b)** notify the entity in writing of—
+  - **(a)** the absence of a direct connection between the entity and the QFE or any of its partner entities; or
 
-    - **(i)** the decision and the reasons for it; and
+  - **(b)** concerns specified under section 67A(2) that cannot be adequately addressed by the imposition of terms and conditions under section 67A(4).
 
-    - **(ii)** the entity’s right of appeal against the decision.
+- **(6)** The Commission is not precluded from approving an entity as an associated entity of a QFE merely because the entity is, or is proposed to be, the associated entity of another QFE.
+
+## History
+
+- Section 67: substituted, on 1 July 2010, by section 23 of the Financial Advisers Amendment Act 2010 (2010 No 40).

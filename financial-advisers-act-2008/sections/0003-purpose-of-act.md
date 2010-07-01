@@ -1,9 +1,30 @@
 # Section 3: Purpose of Act
 
-The purpose of this Act is to promote the sound and efficient delivery of financial advice, and to encourage public confidence in the professionalism and integrity of financial advisers, by—
+- **(1)** The purpose of this Act is to promote the sound and efficient delivery of financial adviser and broking services, and to encourage public confidence in the professionalism and integrity of financial advisers and brokers.
 
-- **(a)** requiring disclosure by financial advisers, so ensuring that investors and consumers can make informed decisions about whether to use a financial adviser and whether to follow a financial adviser’s advice; and
+  - **(a)**
 
-- **(b)** requiring competency of financial advisers, so ensuring that there are available to investors and consumers financial advisers who have the experience, expertise, and integrity to match effectively a person to a financial product that best meets that person’s need and risk profile; and
+  - **(b)**
 
-- **(c)** ensuring that financial advisers are held accountable for any financial advice that they give and there are incentives for financial advisers to manage appropriately conflicts of interest.
+  - **(c)**
+
+- **(2)** To this end, the Act—
+
+  - **(a)** requires financial advisers and brokers to take an appropriate degree of care in providing services to investors and consumers and prohibits certain conduct by financial advisers and brokers; and
+
+  - **(b)** in addition,—
+
+    - **(i)** requires disclosure by financial advisers and brokers to retail clients, so ensuring that clients can make informed decisions about whether to use the financial adviser or broker and, in the case of an adviser, whether to follow a financial adviser's advice; and
+
+    - **(ii)** imposes competency requirements on certain financial advisers who deal with retail clients, so ensuring that there are available to retail clients financial advisers who have the experience, expertise, and integrity to match effectively a person to a financial product that best meets that person's need and risk profile; and
+
+    - **(iii)** ensures that financial advisers are held accountable for the services that they give to retail clients and that there are incentives for financial advisers to manage conflicts of interest appropriately.
+
+## History
+
+- Section 3(1): amended, on 1 July 2010, by section 6(1)(a) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 3(1): amended, on 1 July 2010, by section 6(1)(b) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 3(1)(a): repealed, on 1 July 2010, by section 6(1)(c) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 3(1)(b): repealed, on 1 July 2010, by section 6(1)(c) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 3(1)(c): repealed, on 1 July 2010, by section 6(1)(c) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 3(2): added, on 1 July 2010, by section 6(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).

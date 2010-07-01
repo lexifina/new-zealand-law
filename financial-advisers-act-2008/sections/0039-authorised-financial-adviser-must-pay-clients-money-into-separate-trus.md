@@ -1,5 +1,7 @@
 # Section 39: Authorised financial adviser must pay client’s money into separate trust account
 
-- **(1)** An authorised financial adviser who receives money on behalf of a client receives the money on trust and must ensure that the money is paid promptly into a separate trust account.
+*[repealed]*
 
-- **(2)** A person who contravenes subsection (1) commits an offence (*see* section 122).
+## History
+
+- Section 39: repealed, on 1 July 2010, by section 17 of the Financial Advisers Amendment Act 2010 (2010 No 40).
