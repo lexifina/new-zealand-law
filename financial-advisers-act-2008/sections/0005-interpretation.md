@@ -104,7 +104,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(l)** a renewal or variation of the terms or conditions of any existing category 2 product
 
-**chartered accountant** has the same meaning as in section 2 of the Institute of Chartered Accountants of New Zealand Act 1996
+**chartered accountant** has the same meaning as in section 2 of the New Zealand Institute of Chartered Accountants Act 1996
 
 **class of financial products** means a group of financial products with similar characteristics
 
@@ -371,6 +371,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *call debt security*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *category 1 product*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *category 2 product*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *chartered accountant*: amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Section 5 *class of financial products*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *class service*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *client*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
