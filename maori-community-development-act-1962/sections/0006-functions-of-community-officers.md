@@ -6,5 +6,7 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 January 1992, by section 9(1) Ministry of Maori Development Act 1991 (1991 No 145) by substituting the words chief executive for the words General Manager.
-- In subsections (1) and (2) the words Community Officers were substituted for the words Welfare Officers by section 1 of the Maori Purposes Act 1974.
+- Section 6 heading: amended, on 8 November 1974, pursuant to section 8(1) of the Maori Purposes Act 1974 (1974 No 144).
+- Section 6(1): amended, on 1 January 1992, by section 9(1) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 6(1): amended, on 8 November 1974, by section 8(1) of the Maori Purposes Act 1974 (1974 No 144).
+- Section 6(2): amended, on 8 November 1974, by section 8(1) of the Maori Purposes Act 1974 (1974 No 144).

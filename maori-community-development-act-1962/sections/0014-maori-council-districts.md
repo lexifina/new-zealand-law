@@ -10,5 +10,5 @@
 
 ## History
 
-- Subsection (1) was substituted by section 10(1) of the Maori Purposes Act 1971.
-- Subsection (4) was substituted by section 10(2) of the Maori Purposes Act 1971.
+- Section 14(1): replaced, on 17 December 1971, by section 10(1) of the Maori Purposes Act 1971 (1971 No 151).
+- Section 14(4): replaced, on 17 December 1971, by section 10(2) of the Maori Purposes Act 1971 (1971 No 151).

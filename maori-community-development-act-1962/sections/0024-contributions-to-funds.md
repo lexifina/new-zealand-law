@@ -4,4 +4,4 @@ Any local authority or other public body, corporation sole, company, or other co
 
 ## History
 
-- Section 24: amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 24: amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).

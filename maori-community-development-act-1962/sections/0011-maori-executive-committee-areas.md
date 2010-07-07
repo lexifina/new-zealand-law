@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 11(4) was amended, as from 1 January 1992, by section 9(1) Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 11(4): amended, on 1 January 1992, by section 9(1) of the Ministry of Maori Development Act 1991 (1991 No 145).

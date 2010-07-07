@@ -15,4 +15,4 @@
 
 ## History
 
-- Subsection (4) was substituted by section 6 of the Maori Community Development Amendment Act 1963.
+- Section 21(4): replaced, on 22 October 1963, by section 6 of the Maori Community Development Amendment Act 1963 (1963 No 53).

@@ -1,6 +1,6 @@
 # Section 15A: District Maori Councils may recognise Maori societies
 
-- **(1)** For the purposes of this section, the term **Maori society** means any club, board, society, committee, or other group or body of Maoris, whether incorporated or not, which in the opinion of the District Maori Council is comprised of members of, or democratically represents, or is involved with, any Maori tribe, sub-tribe, community, marae, religious congregation, school or other teaching institution, or has as members a significant number of Maori people having some common interest or interests.
+- **(1)** For the purposes of this section, the term **Maori society** means any club, board, society, committee, or other group or body of Maoris, whether incorporated or not, which in the opinion of the District Maori Council is comprised of members of, or democratically represents, or is involved with, any Maori tribe, subtribe, community, marae, religious congregation, school or other teaching institution, or has as members a significant number of Maori people having some common interest or interests.
 
 - **(2)** A District Maori Council may from time to time in its absolute discretion determine that any Maori society within its district be recognised as having the status of a Maori Committee, with the right to appoint members to the District Maori Council, and may in the same manner and in its absolute discretion at any time withdraw that recognition of any such Maori society.
 
@@ -11,4 +11,4 @@
 
 ## History
 
-- Section 15A was inserted by section 15 of the Maori Purposes Act 1975.
+- Section 15A: inserted, on 10 October 1975, by section 15 of the Maori Purposes Act 1975 (1975 No 135).
