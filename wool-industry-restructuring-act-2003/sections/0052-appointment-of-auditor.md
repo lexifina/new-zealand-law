@@ -2,7 +2,7 @@
 
 - **(1)** The Minister may appoint a person referred to in subsection (2) as an auditor to exercise the powers in section 51 if the company so requests.
 
-- **(2)** A person whom the Minister may appoint as an auditor under subsection (1) must be a chartered accountant (as defined in section 19 of the Institute of Chartered Accountants of New Zealand Act 1996).
+- **(2)** A person whom the Minister may appoint as an auditor under subsection (1) must be a chartered accountant (as defined in section 19 of the New Zealand Institute of Chartered Accountants Act 1996).
 
 - **(3)** However, the Minister must not appoint a person as an auditor who is an officer or employee of—
 
@@ -17,3 +17,7 @@
 - **(5)** An auditor who holds a warrant of authorisation issued under this section must, on the termination of that auditor's appointment, surrender that warrant to the Minister.
 
 - **(6)** A person appointed as an auditor is entitled to remuneration paid by the company.
+
+## History
+
+- Section 52(2): amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
