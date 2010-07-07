@@ -8,6 +8,7 @@
 | --- | --- | --- |
 |  |  | *Animal Welfare Act 1999* |
 | Wilful ill-treatment of animals |  | section 28 |
+| Reckless ill-treatment of animals |  | section 28A |
 |  |  | *Arms Act 1983* |
 | Carrying or possession of firearms, airguns, pistols, restricted weapons, or explosives, except for lawful, proper, and sufficient purpose |  | section 45 |
 | Unlawful possession of pistol or restricted weapon |  | section 50 |
@@ -31,3 +32,5 @@
 | Person in charge of motor vehicle causing injury or death |  | section 61 |
 |  |  | *Summary Offences Act 1981* |
 | Peeping or peering into dwellinghouse |  | section 30 |
+
+> Schedule: amended, on 7 July 2010, pursuant to section 10(2) of the Animal Welfare Amendment Act 2010 (2010 No 93).
