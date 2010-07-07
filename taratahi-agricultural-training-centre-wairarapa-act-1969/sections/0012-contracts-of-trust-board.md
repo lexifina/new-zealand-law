@@ -1,7 +1,7 @@
-# Section 12: Contracts of Trust Board
+# Section 12: Contracts of trust board
 
-- **(1)** The Trust Board is hereby declared to be a public body for the purposes of the Public Bodies Contracts Act 1959 and to be a local authority for the purposes of the Local Authorities (Members' Interests) Act 1968.
+- **(1)** The trust board is hereby declared to be a public body for the purposes of the Public Bodies Contracts Act 1959 and to be a local authority for the purposes of the Local Authorities (Members' Interests) Act 1968.
 
-- **(2)** This subsection amended Part 2 of Schedule 1 to the Public Bodies Contracts Act 1959.
+- **(2)** *Amendment(s) incorporated in the Act(s)*.
 
-- **(3)** This subsection amended Part 2 of Schedule 1 to the Local Authorities (Members' Interests) Act 1968.
+- **(3)** *Amendment(s) incorporated in the Act(s)*.

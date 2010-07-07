@@ -1,7 +1,8 @@
-# Section 10: Training Centre not to be sold or leased
+# Section 10: Training centre not to be sold or leased
 
-Except with the prior consent of the Minister, the Trust Board shall not sell, exchange, or lease the training centre or any part thereof.
+Except with the prior consent of the Minister, the trust board shall not sell, exchange, or lease the training centre or any part thereof.
 
 ## History
 
-- Section 10 was amended, as from 22 October 1981, by section 3(2)(a) Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97) by substituting the words training centre for the words training farm.
+- Section 10 heading: amended, on 22 October 1981, pursuant to section 3(2)(a) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97).
+- Section 10: amended, on 22 October 1981, pursuant to section 3(2)(a) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97).
