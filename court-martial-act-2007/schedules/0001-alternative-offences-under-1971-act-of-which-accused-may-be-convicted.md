@@ -17,7 +17,7 @@
 | 11 | Section 41(a) (striking another person subject to this Act who is of inferior rank). | Section 41(b) (ill-treating such a person otherwise than by striking him or her). |
 | 12 | Section 44(2)(a) (striking a member of the Armed Forces ordering offender into arrest). | aSection 44(2)(b) (using violence to a member of the Armed Forces ordering offender into arrest otherwise than by striking); orbSection 44(2)(c) (offering violence to any such member of the Armed Forces). |
 | 13 | Section 44(2)(b) (using violence to a member of the Armed Forces who has ordered offender into arrest). | Section 44(2)(c) (offering violence to any such member of the Armed Forces). |
-| 14 | Section 44(3)(a) (striking person who is apprehending an offender or who is holding him or her in custody). | aSection 22(3)(b) (using violence to any such person otherwise than by striking); orbSection 44(3)(c) (offering violence to any such person). |
+| 14 | Section 44(3)(a) (striking person who is apprehending an offender or who is holding him or her in custody). | aSection 44(3)(b) (using violence to any such person otherwise than by striking); orbSection 44(3)(c) (offering violence to any such person). |
 | 15 | Section 44(3)(b) (using violence to any person who is apprehending an offender or who is holding him or her in custody). | Section 44(3)(c) (offering violence to any such person). |
 | 16 | Section 46(1) (permitting the escape of prisoners and other persons in custody wilfully and without authority). | Section 46(2) (doing certain specified acts with intent to facilitate escape). |
 | 17 | Section 47 (desertion). | Section 48 (absence without leave). |
@@ -27,3 +27,5 @@
 | 21 | Section 61(1) (wilful destruction of or damage to property). | Section 61(2) (negligent destruction of or damage to property). |
 | 22 | Section 64(1) (losing or hazarding a ship, aircraft, or armoured fighting vehicle wilfully and without authority). | Section 64(2) (losing or hazarding a ship, aircraft, or armoured fighting vehicle negligently). |
 | 23 | Section 67(1)(a) (reckless or dangerous driving). | Section 67(2) (careless or inconsiderate driving). |
+
+> Schedule 1 item 14: amended, on 7 July 2010, by section 4 of the Court Martial Amendment Act 2010 (2010 No 57).
