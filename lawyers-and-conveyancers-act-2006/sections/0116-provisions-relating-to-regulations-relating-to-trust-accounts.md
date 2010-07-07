@@ -38,6 +38,10 @@
 
   - **(e)** provide that fees may be charged to any person applying for or undertaking the training required by regulations made under section 115(g).
 
-- **(5)** Regulations made under section 115 do not limit or derogate from the disciplinary powers of a Standards Committee or the Disciplinary Tribunal under this Act or of the Appeals Council under the Institute of Chartered Accountants of New Zealand Act 1996.
+- **(5)** Regulations made under section 115 do not limit or derogate from the disciplinary powers of a Standards Committee or the Disciplinary Tribunal under this Act or of the Appeals Council under the New Zealand Institute of Chartered Accountants Act 1996.
 
 - **(6)** Without prejudice to subsection (5), wilful failure to comply with any regulations made under section 115 is, if the High Court thinks fit, ground for the exercise of the High Court's summary jurisdiction under this Act.
+
+## History
+
+- Section 116(5): amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).

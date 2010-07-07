@@ -28,7 +28,7 @@
 
     - **(iii)** the Disciplinary Tribunal; or
 
-    - **(iv)** the Disciplinary Tribunal of the Institute of Chartered Accountants of New Zealand; or
+    - **(iv)** the Disciplinary Tribunal of the New Zealand Institute of Chartered Accountants; or
 
   - **(e)** to a Police employee or member of the Serious Fraud Office acting in the performance of his or her duty; or
 
@@ -44,4 +44,5 @@
 
 ## History
 
+- Section 188(2)(d)(iv): amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Section 188(2)(e): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

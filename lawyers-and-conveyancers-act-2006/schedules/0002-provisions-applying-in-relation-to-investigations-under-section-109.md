@@ -86,11 +86,13 @@ Where the New Zealand Law Society or the New Zealand Society of Conveyancers rec
 
 - **(c)** to any auditor of the trust account of the lawyer or conveyancing practitioner or firm or practice:
 
-- **(d)** to the Council of the Institute of Chartered Accountants of New Zealand:
+- **(d)** to the Council of the New Zealand Institute of Chartered Accountants:
 
 - **(e)** to a constable or member of the Serious Fraud Office acting in the performance of his or her duty:
 
 - **(f)** to the Registrar-General of Land if the society considers that the communication of the contents of the report, or of part of the contents of the report, to the Registrar-General of Land is relevant to the discharge by the Registrar-General of Land of his or her duties under the Land Transfer Act 1952 or any other enactment.
+
+> Schedule 2 clause 6(d): amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 
 > Schedule 2 clause 6(e): amended, on 1 October 2008, pursuant to section 116(a)(iii) of the Policing Act 2008 (2008 No 72).
 
@@ -98,8 +100,14 @@ Where the New Zealand Law Society or the New Zealand Society of Conveyancers rec
 
 Nothing in this schedule prevents the New Zealand Law Society or the New Zealand Society of Conveyancers, in its discretion, from giving to any client of a lawyer or firm of lawyers or of an incorporated law firm or of a conveyancing practitioner or firm of conveyancing practitioners or of an incorporated conveyancing firm any information disclosed in a report made to the society by a person appointed under section 109 so far as that report relates to the client's affairs and is required by that client.
 
-## 8: Restrictions on publication by Council of Institute of Chartered Accountants
+## 8: Restrictions on publication by Council of New Zealand Institute of Chartered Accountants
 
-- **(1)** If the contents, or any part of the contents, of any report made by a person appointed under section 109 are disclosed to the Council of the Institute of Chartered Accountants of New Zealand under clause 6, that Council must consider the information given in private and not otherwise.
+- **(1)** If the contents, or any part of the contents, of any report made by a person appointed under section 109 are disclosed to the Council of the New Zealand Institute of Chartered Accountants under clause 6, that Council must consider the information given in private and not otherwise.
 
-- **(2)** It is not lawful for any member of the Council of the Institute of Chartered Accountants of New Zealand or for any officer of the institute to publish to any person any information so disclosed except in evidence in disciplinary proceedings under the Institute of Chartered Accountants of New Zealand Act 1996.
+- **(2)** It is not lawful for any member of the Council of the New Zealand Institute of Chartered Accountants or for any officer of the institute to publish to any person any information so disclosed except in evidence in disciplinary proceedings under the New Zealand Institute of Chartered Accountants Act 1996.
+
+> Schedule 2 clause 8 heading: amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+
+> Schedule 2 clause 8(1): amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+
+> Schedule 2 clause 8(2): amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).

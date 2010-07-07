@@ -118,7 +118,7 @@ Every counsel appearing before the Legal Complaints Review Officer has the same 
 
     - **(iii)** the Disciplinary Tribunal; or
 
-    - **(iv)** the Disciplinary Tribunal of the Institute of Chartered Accountants of New Zealand; or
+    - **(iv)** the Disciplinary Tribunal of the New Zealand Institute of Chartered Accountants; or
 
   - **(c)** to a constable or member of the Serious Fraud Office acting in the performance of his or her duty; or
 
@@ -126,7 +126,9 @@ Every counsel appearing before the Legal Complaints Review Officer has the same 
 
   - **(e)** in evidence in any court.
 
-> Schedule 3 clause 10(c): amended, on 1 October 2008, pursuant to section 116(a)(iii) of the Policing Act 2008 (2008 No 72).
+> Schedule 3 clause 10(2)(b)(iv): amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+
+> Schedule 3 clause 10(2)(c): amended, on 1 October 2008, pursuant to section 116(a)(iii) of the Policing Act 2008 (2008 No 72).
 
 ## 11: Legal Complaints Review Officer not personally liable
 
