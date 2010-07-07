@@ -18,7 +18,7 @@
 
   - **(g)** fix a fee for the issue of a replacement registration label or disc for any dog.
 
-- **(3)** Any additional fee by way of penalty fixed under subsection (2)﻿(f) shall not exceed 50% of the fee that would have been payable if the dog had been registered on the first day of the registration year.
+- **(3)** Any additional fee by way of penalty fixed under subsection (2)(f) shall not exceed 50% of the fee that would have been payable if the dog had been registered on the first day of the registration year.
 
 - **(4)** In prescribing fees under this section, the territorial authority shall have regard to the relative costs of the registration and control of dogs in the various categories described in paragraphs (a) to (e) of subsection (2), and such other matters as the territorial authority considers relevant.
 

@@ -16,7 +16,7 @@
 
   - **(b)** the court may make an order for the destruction of the dog.
 
-- **(3)** A dog control officer or dog ranger who has reasonable grounds to believe that an offence has been committed under subsection (2)﻿(a) may, at any time before a decision of the court under that subsection, seize or take custody of the dog and may enter any land or premises (except a dwellinghouse) to do so.
+- **(3)** A dog control officer or dog ranger who has reasonable grounds to believe that an offence has been committed under subsection (2)(a) may, at any time before a decision of the court under that subsection, seize or take custody of the dog and may enter any land or premises (except a dwellinghouse) to do so.
 
 ## History
 

@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 14(3)﻿(a): substituted, on 28 June 2006, by section 7(1) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 14(3)(a): substituted, on 28 June 2006, by section 7(1) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 14(4): added, on 28 June 2006, by section 7(2) of the Dog Control Amendment Act 2006 (2006 No 23).

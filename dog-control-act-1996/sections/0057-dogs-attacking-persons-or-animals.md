@@ -39,4 +39,4 @@
 ## History
 
 - Section 57: substituted, on 1 December 2003, by section 35 of the Dog Control Amendment Act 2003 (2003 No 119).
-- Section 57(7): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 57(7): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

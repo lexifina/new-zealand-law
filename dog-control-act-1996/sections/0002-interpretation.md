@@ -78,7 +78,7 @@ but does not include any person who has seized or taken custody of the dog under
 
 - **(a)** means—
 
-  - **(i)** the Aviation Security Service established under section 72B(2)﻿(ca) of the Civil Aviation Act 1990:
+  - **(i)** the Aviation Security Service established under section 72B(2)(ca) of the Civil Aviation Act 1990:
 
   - **(ii)** the Department of Conservation:
 
@@ -104,7 +104,7 @@ but does not include any person who has seized or taken custody of the dog under
 
 - **(b)** any deer, goat, thar, rabbit, possum, or other animal that is kept within a fence or enclosure for domestic or farming purposes
 
-**territorial authority** has the same meaning as in the Local Government Act 2002; but, except for the purposes of section 7 of this Act, does not include any territorial authority that has united with any other territorial authority under clause 30(1)﻿(b) of Schedule 7 of the Local Government Act 2002
+**territorial authority** has the same meaning as in the Local Government Act 2002; but, except for the purposes of section 7 of this Act, does not include any territorial authority that has united with any other territorial authority under clause 30(1)(b) of Schedule 7 of the Local Government Act 2002
 
 **veterinarian** has the meaning given to it in section 4 of the Veterinarians Act 2005
 
@@ -126,7 +126,7 @@ but does not include any person who has seized or taken custody of the dog under
 
   - **(iva)** kept by the Department of Corrections or any officer or employee of that department solely or principally for the purposes of carrying out the functions, duties, and powers of that department; or
 
-  - **(ivb)** kept by the Aviation Security Service established under section 72B(2)﻿(ca) of the Civil Aviation Act 1990, or any officer or employee of that service solely or principally for the purposes of carrying out the functions, duties, and powers of that service; or
+  - **(ivb)** kept by the Aviation Security Service established under section 72B(2)(ca) of the Civil Aviation Act 1990, or any officer or employee of that service solely or principally for the purposes of carrying out the functions, duties, and powers of that service; or
 
   - **(ivc)** certified for use by the Director of Civil Defence Emergency Management for the purposes of carrying out the functions, duties, and powers conferred by the Civil Defence Emergency Management Act 2002; or
 
@@ -149,8 +149,8 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2 *veterinarian*: inserted, on 28 June 2006, by section 4(2) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 2 *working dog* paragraph (a): substituted, on 28 June 2006, by section 4(3) of the Dog Control Amendment Act 2006 (2006 No 23).
-- Section 2 *working dog* paragraph (b)﻿(i): amended, on 1 March 1998, pursuant to section 5(1)﻿(c) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
-- Section 2 *working dog* paragraph (b)﻿(i): amended, on 1 October 1996, pursuant to section 294(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 2 *working dog* paragraph (b)﻿(iva): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).
-- Section 2 *working dog* paragraph (b)﻿(ivb): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).
-- Section 2 *working dog* paragraph (b)﻿(ivc): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 2 *working dog* paragraph (b)(i): amended, on 1 March 1998, pursuant to section 5(1)(c) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
+- Section 2 *working dog* paragraph (b)(i): amended, on 1 October 1996, pursuant to section 294(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2 *working dog* paragraph (b)(iva): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 2 *working dog* paragraph (b)(ivb): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 2 *working dog* paragraph (b)(ivc): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).

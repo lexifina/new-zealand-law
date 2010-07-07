@@ -14,7 +14,7 @@
 
   - **(b)** the territorial authority will instead classify the person as a probationary owner under section 21.
 
-- **(2)** For the purposes of subsection (1)﻿(a), a person must be treated as having committed an infringement offence if—
+- **(2)** For the purposes of subsection (1)(a), a person must be treated as having committed an infringement offence if—
 
   - **(a)** the person has been ordered to pay a fine and costs under section 78A(1) of the Summary Proceedings Act 1957, or is deemed to have been ordered to do so under section 21(5) of that Act, in respect of the offence; or
 

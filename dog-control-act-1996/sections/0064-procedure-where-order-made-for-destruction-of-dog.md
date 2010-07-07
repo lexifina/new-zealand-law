@@ -19,5 +19,5 @@
 ## History
 
 - Section 64(1): substituted, on 1 December 2003, by section 40(1) of the Dog Control Amendment Act 2003 (2003 No 119).
-- Section 64(1)﻿(b): amended, on 28 June 2006, by section 29(8) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 64(1)(b): amended, on 28 June 2006, by section 29(8) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 64(6): added, on 1 December 2003, by section 40(2) of the Dog Control Amendment Act 2003 (2003 No 119).

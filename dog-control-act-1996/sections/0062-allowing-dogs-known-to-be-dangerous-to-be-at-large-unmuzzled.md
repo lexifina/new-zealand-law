@@ -10,7 +10,7 @@
 
   - **(a)** muzzled in such a manner as to prevent the dog from biting but to allow it to breathe and drink without obstruction; and
 
-  - **(b)** controlled on a leash (except when in a dog exercise area specified in a bylaw made under section 20(1)﻿(d)).
+  - **(b)** controlled on a leash (except when in a dog exercise area specified in a bylaw made under section 20(1)(d)).
 
 - **(3)** A person whose dog is in the possession of any other person for a period of less than 72 hours must advise that person of the requirement to comply with subsection (2).
 

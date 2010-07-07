@@ -2,7 +2,7 @@
 
 - **(1)** A territorial authority must classify a dog as a dangerous dog under section 31 or a menacing dog under section 33A if—
 
-  - **(a)** the owner of the dog has been convicted of an offence against section 57(2) or 57A(2)﻿(a); and
+  - **(a)** the owner of the dog has been convicted of an offence against section 57(2) or 57A(2)(a); and
 
   - **(b)** no destruction order for the dog has been made by the court concerned.
 

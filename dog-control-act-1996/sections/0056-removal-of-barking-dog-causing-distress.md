@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 56(3)﻿(a): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 56(3)(a): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).

@@ -8,7 +8,7 @@
 
   - **(b)** an exempting statutory declaration.
 
-- **(3)** The exempting statutory declaration required by subsection (2)﻿(b) must also be accompanied by a veterinarian's certificate in relation to the dog that—
+- **(3)** The exempting statutory declaration required by subsection (2)(b) must also be accompanied by a veterinarian's certificate in relation to the dog that—
 
   - **(a)** is issued—
 
@@ -49,4 +49,4 @@
 ## History
 
 - Section 30A: inserted, on 1 December 2003, by section 17 of the Dog Control Amendment Act 2003 (2003 No 119).
-- Section 30A(5)﻿(a): substituted, on 28 June 2006, by section 11 of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 30A(5)(a): substituted, on 28 June 2006, by section 11 of the Dog Control Amendment Act 2006 (2006 No 23).

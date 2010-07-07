@@ -12,7 +12,7 @@
 
   - **(d)** the age of the dog:
 
-  - **(da)** whether the dog is a working dog within the meaning of paragraph (b)﻿(ii) of the definition of working dog in section 2:
+  - **(da)** whether the dog is a working dog within the meaning of paragraph (b)(ii) of the definition of working dog in section 2:
 
   - **(e)** whether the dog is classified as a dangerous dog under section 31:
 
@@ -46,10 +46,10 @@
 
 ## History
 
-- Section 34(2)﻿(a): amended, on 28 June 2006, by section 15(1) of the Dog Control Amendment Act 2006 (2006 No 23).
-- Section 34(2)﻿(da): inserted, on 28 June 2006, by section 15(2) of the Dog Control Amendment Act 2006 (2006 No 23).
-- Section 34(2)﻿(ea): inserted, on 1 December 2003, by section 22(1) of the Dog Control Amendment Act 2003 (2003 No 119).
-- Section 34(2)﻿(g): substituted, on 1 December 2003, by section 22(2) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 34(2)(a): amended, on 28 June 2006, by section 15(1) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 34(2)(da): inserted, on 28 June 2006, by section 15(2) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 34(2)(ea): inserted, on 1 December 2003, by section 22(1) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 34(2)(g): substituted, on 1 December 2003, by section 22(2) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 34(2A): inserted, on 28 June 2006, by section 15(3) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 34(4): substituted, on 28 June 2006, by section 15(4) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 34(6): substituted, on 7 July 2004, by section 13 of the Dog Control Amendment Act 2004 (2004 No 61).

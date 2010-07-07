@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Dog Control Act 1996.
-The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,7 +80,9 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
-Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
+Dog Control Amendment Act 2010
+
+Policing Act 2008 (2008 No 72): section 116(a)(ii)
 
 Dog Control Amendment Act 2006
 
@@ -94,6 +96,6 @@ Animal Welfare Act 1999 (1999 No 142): sections 194, 198
 
 District Courts Amendment Act 1998 (1998 No 76): section 7
 
-Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): section 5(1)﻿(c)
+Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): section 5(1)(c)
 
 Customs and Excise Act 1996 (1996 No 27): section 294(1)

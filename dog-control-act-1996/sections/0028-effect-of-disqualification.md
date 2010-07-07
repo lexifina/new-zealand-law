@@ -10,7 +10,7 @@
 
     - **(ii)** returning, within 72 hours, a lost dog to the territorial authority for the purpose of restoring the dog to its owner.
 
-- **(2)** Every dog disposed of under subsection (1)﻿(a)—
+- **(2)** Every dog disposed of under subsection (1)(a)—
 
   - **(a)** shall be disposed of in a manner that does not constitute an offence against this or any other Act; and
 
