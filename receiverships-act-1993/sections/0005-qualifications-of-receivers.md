@@ -44,8 +44,8 @@
 
 ## History
 
-- Subsection (1)(ia) was inserted, as from 1 July 1994, by section 3(1) Receiverships Amendment Act 1994 (1994 No 14).
-- Subsection (1)(j) was amended, as from 1 July 1994, by section 3(2) Receiverships Amendment Act 1994 (1994 No 14) by inserting the words or would be so prohibited but for the repeal of that Act.
-- Subsection (1)(j) was repealed, as from 25 October 2006, by section 25 Securities Amendment Act 2006 (2006 No 46).
-- Subsection (1)(k) was substituted, as from 25 October 2006, by section 25 Securities Amendment Act 2006 (2006 No 46).
+- Section 5(1)(ia): inserted, on 1 July 1994, by section 3(1) of the Receiverships Amendment Act 1994 (1994 No 14).
+- Section 5(1)(j): amended, on 1 July 1994, by section 3(2) of the Receiverships Amendment Act 1994 (1994 No 14).
+- Section 5(1)(j): repealed, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
+- Section 5(1)(k): substituted, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
 - Section 5(1)(l): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

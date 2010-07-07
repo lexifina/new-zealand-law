@@ -86,4 +86,4 @@ Copies of the documents required by sections 8(3), 11(4), 28(1), and 29(1) to be
 
 ## History
 
-- Schedule 1 was inserted, as from 1 July 2003, by section 265 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+- Schedule 1: inserted, on 1 July 2003, by section 265 of the Local Government Act 2002 (2002 No 84).

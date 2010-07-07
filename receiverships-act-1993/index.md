@@ -49,9 +49,7 @@
 - [Section 39: Orders protecting property in receivership](sections/0039-orders-protecting-property-in-receivership.md)
 - [Section 40: Refusal to supply essential services prohibited](sections/0040-refusal-to-supply-essential-services-prohibited.md)
 
-### Part : Local authorities
-
-> This heading was inserted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+*Local authorities*
 
 - [Section 40A: Instrument may provide for appointment of receiver](sections/0040a-instrument-may-provide-for-appointment-of-receiver.md)
 - [Section 40B: Power of Court to appoint receiver](sections/0040b-power-of-court-to-appoint-receiver.md)

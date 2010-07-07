@@ -22,4 +22,4 @@
 
 ## History
 
-- Subsection (2)(d) was amended, as from 1 July 1994, by section 2 Receiverships Amendment Act 1994 (1994 No 14) by substituting the word report for the word notice.
+- Section 4(2)(d): amended, on 1 July 1994, by section 2 of the Receiverships Amendment Act 1994 (1994 No 14).

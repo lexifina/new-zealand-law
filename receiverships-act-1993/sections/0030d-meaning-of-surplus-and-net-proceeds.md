@@ -16,4 +16,4 @@
 
 ## History
 
-- Sections 30B to 30D were inserted, as from 15 December 2005, by section 4 Receiverships Amendment Act 2005 (2005 No 112). *See* section 5 of that Act for the transitional provisions.
+- Section 30D: inserted, on 15 December 2005, by section 4 of the Receiverships Amendment Act 2005 (2005 No 112).

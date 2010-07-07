@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 30A was inserted, as from 1 May 2002, by section 6 Receiverships Amendment Act 2001 (2001 No 24). *See* clause 2 Receiverships Amendment Act Commencement Order 2002 (SR 2002/62).
-- Subsection (2) was inserted, as from 15 December 2005, by section 3 Receiverships Amendment Act 2005 (2005 No 112). *See* section 5 of that Act for the transitional provisions.
+- Section 30A: inserted, on 1 May 2002, by section 6 of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 30A(2): inserted, on 15 December 2005, by section 3 of the Receiverships Amendment Act 2005 (2005 No 112).

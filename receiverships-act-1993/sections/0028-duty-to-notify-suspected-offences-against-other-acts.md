@@ -22,7 +22,7 @@
 
 ## History
 
-- Section 28 was substituted, as from 1 July 1994, by section 4 Receiverships Amendment Act 1994 (1994 No 14).
-- Subsection (1) was amended, as from 1 May 2002, by section 4(1) Receiverships Amendment Act 2001 (2001 No 24) by inserting, after the word offence, the words that is material to the receivership. *See* clause 2 Receiverships Amendment Act Commencement Order 2002 (SR 2002/62).
-- Subsection (1)(aa) was inserted, as from 1 May 2002, by section 4(2) Receiverships Amendment Act 2001 (2001 No 24). *See* clause 2 Receiverships Amendment Act Commencement Order 2002 (SR 2002/62).
-- Subsection (1A) was inserted, as from 1 May 2002, by section 4(3) Receiverships Amendment Act 2001 (2001 No 24). *See* clause 2 Receiverships Amendment Act Commencement Order 2002 (SR 2002/62).
+- Section 28: substituted, on 1 July 1994, by section 4 of the Receiverships Amendment Act 1994 (1994 No 14).
+- Section 28(1): amended, on 1 May 2002, by section 4(1) of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 28(1)(aa): inserted, on 1 May 2002, by section 4(2) of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 28(1A): inserted, on 1 May 2002, by section 4(3) of the Receiverships Amendment Act 2001 (2001 No 24).
