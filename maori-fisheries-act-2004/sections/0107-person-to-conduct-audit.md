@@ -8,7 +8,7 @@
 
 - **(2)** A person appointed to conduct an audit is not required to be—
 
-  - **(a)** a chartered accountant within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996; or
+  - **(a)** a chartered accountant within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996; or
 
   - **(b)** qualified to undertake financial audits.
 
@@ -19,3 +19,7 @@
   - **(b)** take all reasonable steps to ensure that his or her judgment is not impaired by any relationship with, or interest in, the entity subject to audit.
 
 - **(4)** The independence of a person appointed to conduct an audit is not compromised merely because that person has a beneficial interest under this Act.
+
+## History
+
+- Section 107(2)(a): amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
