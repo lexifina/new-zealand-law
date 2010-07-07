@@ -1,4 +1,4 @@
-# Institute of Chartered Accountants of New Zealand Act 1996
+# New Zealand Institute of Chartered Accountants Act 1996
 
 - Act 1996 No 39
 
@@ -8,7 +8,7 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 
-*Institute of Chartered Accountants of New Zealand*
+*New Zealand Institute of Chartered Accountants*
 
 - [Section 4: Continuation of Society as Institute](sections/0004-continuation-of-society-as-institute.md)
 - [Section 5: Functions of Institute](sections/0005-functions-of-institute.md)
@@ -37,6 +37,7 @@
 *Miscellaneous provisions*
 
 - [Section 18: References to Society](sections/0018-references-to-society.md)
+- [Section 18A: References to Institute of Chartered Accountants of New Zealand](sections/0018a-references-to-institute-of-chartered-accountants-of-new-zealand.md)
 - [Section 19: References to chartered accountants](sections/0019-references-to-chartered-accountants.md)
 - [Section 20: Fees payable to Registrar](sections/0020-fees-payable-to-registrar.md)
 - [Section 21: Fidelity fund](sections/0021-fidelity-fund.md)

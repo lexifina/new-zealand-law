@@ -18,7 +18,7 @@ In this Act, unless the context otherwise requires,—
 
 **document** includes any book or paper
 
-**Institute** means the Institute of Chartered Accountants of New Zealand constituted under this Act
+**Institute** means the New Zealand Institute of Chartered Accountants constituted under this Act
 
 **member** means a person who, under the rules of the Institute, is a full member or provisional member of the Institute
 
@@ -31,3 +31,7 @@ In this Act, unless the context otherwise requires,—
 **rules** means the rules of the Institute delivered to the Registrar under section 6
 
 **Society** means the New Zealand Society of Accountants constituted under the New Zealand Society of Accountants Act 1958.
+
+## History
+
+- Section 2 *Institute*: amended, on 7 July 2010, by section 6 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
