@@ -67,6 +67,7 @@
 *Ill-treatment of animals*
 
 - [Section 28: Wilful ill-treatment of animals](sections/0028-wilful-ill-treatment-of-animals.md)
+- [Section 28A: Reckless ill-treatment of animals](sections/0028a-reckless-ill-treatment-of-animals.md)
 - [Section 29: Further offences](sections/0029-further-offences.md)
 - [Section 30: Strict liability](sections/0030-strict-liability.md)
 
@@ -295,10 +296,12 @@
 - [Section 166: Evidence in proceedings](sections/0166-evidence-in-proceedings.md)
 - [Section 167: Time for laying information](sections/0167-time-for-laying-information.md)
 - [Section 168: Inspector may conduct proceedings](sections/0168-inspector-may-conduct-proceedings.md)
-- [Section 169: Power to disqualify persons from having custody of animals](sections/0169-power-to-disqualify-persons-from-having-custody-of-animals.md)
+- [Section 169: Court may disqualify person from owning or exercising authority in respect of animals](sections/0169-court-may-disqualify-person-from-owning-or-exercising-authority-in-res.md)
+- [Section 169A: Disqualified person may apply to court for removal or variation of disqualification](sections/0169a-disqualified-person-may-apply-to-court-for-removal-or-variation-of-dis.md)
+- [Section 169B: Offence of contravening disqualification order](sections/0169b-offence-of-contravening-disqualification-order.md)
 - [Section 170: Liability for damage](sections/0170-liability-for-damage.md)
 - [Section 171: Application of fines recovered in respect of offences](sections/0171-application-of-fines-recovered-in-respect-of-offences.md)
-- [Section 172: Power of court to order that certain animals be forfeited to the Crown](sections/0172-power-of-court-to-order-that-certain-animals-be-forfeited-to-the-crown.md)
+- [Section 172: Power of court to order that certain animals be forfeited to the Crown or approved organisation](sections/0172-power-of-court-to-order-that-certain-animals-be-forfeited-to-the-crown.md)
 - [Section 173: Expenses incurred by inspectors and territorial authorities](sections/0173-expenses-incurred-by-inspectors-and-territorial-authorities.md)
 - [Section 174: Certain offences against Dog Control Act 1996 to be treated as offences against this Act](sections/0174-certain-offences-against-dog-control-act-1996-to-be-treated-as-offence.md)
 
