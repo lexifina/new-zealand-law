@@ -1,6 +1,6 @@
 # Section 12: Auditors and auditing of accounts
 
-- **(1)** The association shall, at its annual general meeting, appoint a chartered accountant or chartered accountants (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996) to hold office until its next annual general meeting as its auditor or auditors for the purpose of auditing its accounts:
+- **(1)** The association shall, at its annual general meeting, appoint a chartered accountant or chartered accountants (within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996) to hold office until its next annual general meeting as its auditor or auditors for the purpose of auditing its accounts:
 
   Provided that no person who is an officer, member, or servant of the association shall be capable of being appointed as an auditor under this subsection.
 
@@ -20,6 +20,7 @@
 
 ## History
 
+- Section 12(1): amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Subsection (1) was amended, as from 1 October 1996, by section 23 Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39) by substituting the words chartered accountant or chartered accountants (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996) for the words member of members of the New Zealand Society of Accountants.
 - The words statement of financial position were substituted, as from 1 October 1997, for the words balance sheet pursuant to section 6(1) Financial Reporting Amendment Act 1997 (1997 No 17).
 - The words statement of financial performance were substituted, as from 1 October 1997, for the words profit and loss account pursuant to section 6(2) Financial Reporting Amendment Act 1997 (1997 No 17). (Also substituted for words profit and loss Account.)
