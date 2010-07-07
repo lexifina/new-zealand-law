@@ -20,9 +20,9 @@
 
   - **(c)** states the duties of an attorney (in addition to those set out in the enduring power of attorney):
 
-  - **(d)** sets out the Court's jurisdiction in respect of an enduring power of attorney:
+  - **(d)** sets out the court's jurisdiction in respect of an enduring power of attorney:
 
-  - **(e)** provides for the review by the Court of any decision of an attorney:
+  - **(e)** provides for the review by the court of any decision of an attorney:
 
   - **(f)** establishes the circumstances in which an enduring power of attorney may be suspended or revoked.
 

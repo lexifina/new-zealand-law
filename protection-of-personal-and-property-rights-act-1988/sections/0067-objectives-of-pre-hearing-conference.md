@@ -2,6 +2,6 @@
 
 The objectives of a pre-hearing conference shall be—
 
-- **(a)** To identify the problem for which an order of the Court is sought; and
+- **(a)** to identify the problem for which an order of the court is sought; and
 
-- **(b)** To reach agreement between the parties and the person in respect of whom the application is made on a solution for the problem.
+- **(b)** to reach agreement between the parties and the person in respect of whom the application is made on a solution for the problem.

@@ -12,10 +12,10 @@
 ### Part 1: Personal rights
 
 - [Section 5: Presumption of competence](sections/0005-presumption-of-competence.md)
-- [Section 6: Jurisdiction of Court under this Part](sections/0006-jurisdiction-of-court-under-this-part.md)
-- [Section 7: Persons who may apply for exercise of Court's jurisdiction](sections/0007-persons-who-may-apply-for-exercise-of-court-s-jurisdiction.md)
-- [Section 8: Primary objectives of Court in exercise of jurisdiction under this Part](sections/0008-primary-objectives-of-court-in-exercise-of-jurisdiction-under-this-par.md)
-- [Section 9: Course to be followed by Court](sections/0009-course-to-be-followed-by-court.md)
+- [Section 6: Jurisdiction of court under this Part](sections/0006-jurisdiction-of-court-under-this-part.md)
+- [Section 7: Persons who may apply for exercise of court's jurisdiction](sections/0007-persons-who-may-apply-for-exercise-of-court-s-jurisdiction.md)
+- [Section 8: Primary objectives of court in exercise of jurisdiction under this Part](sections/0008-primary-objectives-of-court-in-exercise-of-jurisdiction-under-this-par.md)
+- [Section 9: Course to be followed by court](sections/0009-course-to-be-followed-by-court.md)
 - [Section 10: Kinds of order](sections/0010-kinds-of-order.md)
 - [Section 11: Order to administer property](sections/0011-order-to-administer-property.md)
 - [Section 12: Court may appoint welfare guardian](sections/0012-court-may-appoint-welfare-guardian.md)
@@ -37,11 +37,11 @@
 ### Part 3: Property rights
 
 - [Section 24: Presumption of competence](sections/0024-presumption-of-competence.md)
-- [Section 25: Jurisdiction of Court under this Part](sections/0025-jurisdiction-of-court-under-this-part.md)
-- [Section 26: Persons who may apply for exercise of Court's jurisdiction](sections/0026-persons-who-may-apply-for-exercise-of-court-s-jurisdiction.md)
+- [Section 25: Jurisdiction of court under this Part](sections/0025-jurisdiction-of-court-under-this-part.md)
+- [Section 26: Persons who may apply for exercise of court's jurisdiction](sections/0026-persons-who-may-apply-for-exercise-of-court-s-jurisdiction.md)
 - [Section 27: Need for application in respect of hospital patient, etc, may be investigated](sections/0027-need-for-application-in-respect-of-hospital-patient-etc-may-be-investi.md)
-- [Section 28: Primary objectives of Court in exercise of jurisdiction under this Part](sections/0028-primary-objectives-of-court-in-exercise-of-jurisdiction-under-this-par.md)
-- [Section 29: Course to be followed by Court](sections/0029-course-to-be-followed-by-court.md)
+- [Section 28: Primary objectives of court in exercise of jurisdiction under this Part](sections/0028-primary-objectives-of-court-in-exercise-of-jurisdiction-under-this-par.md)
+- [Section 29: Course to be followed by court](sections/0029-course-to-be-followed-by-court.md)
 - [Section 30: Temporary orders](sections/0030-temporary-orders.md)
 - [Section 31: Appointment of manager](sections/0031-appointment-of-manager.md)
 - [Section 31A: Kai tiaki trusts](sections/0031a-kai-tiaki-trusts.md)
@@ -77,7 +77,7 @@
 - [Section 54: Testamentary powers of person subject to property order](sections/0054-testamentary-powers-of-person-subject-to-property-order.md)
 - [Section 55: Court may authorise manager to make testamentary disposition for person subject to property order](sections/0055-court-may-authorise-manager-to-make-testamentary-disposition-for-perso.md)
 - [Section 56: Testamentary law otherwise unaffected](sections/0056-testamentary-law-otherwise-unaffected.md)
-- [Section 57: Proceedings, execution, etc, not to proceed without leave of Court](sections/0057-proceedings-execution-etc-not-to-proceed-without-leave-of-court.md)
+- [Section 57: Proceedings, execution, etc, not to proceed without leave of court](sections/0057-proceedings-execution-etc-not-to-proceed-without-leave-of-court.md)
 - [Section 58: Notional preservation of character of assets converted](sections/0058-notional-preservation-of-character-of-assets-converted.md)
 - [Section 59: Notional preservation of character of money expended for certain purposes](sections/0059-notional-preservation-of-character-of-money-expended-for-certain-purpo.md)
 - [Section 60: Court may make orders for preserving nature and devolution of property](sections/0060-court-may-make-orders-for-preserving-nature-and-devolution-of-property.md)
@@ -88,7 +88,7 @@
 
 - [Section 63: Service of copy of application required](sections/0063-service-of-copy-of-application-required.md)
 - [Section 64: Applications may be joined, etc](sections/0064-applications-may-be-joined-etc.md)
-- [Section 65: Appointment of barrister or solicitor by Court or Registrar](sections/0065-appointment-of-barrister-or-solicitor-by-court-or-registrar.md)
+- [Section 65: Appointment of barrister or solicitor by court or Registrar](sections/0065-appointment-of-barrister-or-solicitor-by-court-or-registrar.md)
 
 *Pre-hearing conferences*
 
@@ -101,13 +101,13 @@
 - [Section 72: Privilege](sections/0072-privilege.md)
 - [Section 73: Presiding Judge may hear subsequent proceedings](sections/0073-presiding-judge-may-hear-subsequent-proceedings.md)
 
-*Proceedings before Court*
+*Proceedings before court*
 
 - [Section 74: Attendance of person in respect of whom application is made](sections/0074-attendance-of-person-in-respect-of-whom-application-is-made.md)
 - [Section 75: Right of person to be heard and call evidence](sections/0075-right-of-person-to-be-heard-and-call-evidence.md)
 - [Section 76: Court may call for report on person](sections/0076-court-may-call-for-report-on-person.md)
 - [Section 77: Evidence](sections/0077-evidence.md)
-- [Section 78: Power of Court to call witnesses](sections/0078-power-of-court-to-call-witnesses.md)
+- [Section 78: Power of court to call witnesses](sections/0078-power-of-court-to-call-witnesses.md)
 - [Section 79: Attendance at hearings](sections/0079-attendance-at-hearings.md)
 - [Section 80: Publication of reports of proceedings](sections/0080-publication-of-reports-of-proceedings.md)
 - [Section 81: Costs](sections/0081-costs.md)
@@ -150,9 +150,9 @@
 - [Section 99D: Medical certification of incapacity](sections/0099d-medical-certification-of-incapacity.md)
 - [Section 100: Enduring powers of attorney subject to personal order and property order](sections/0100-enduring-powers-of-attorney-subject-to-personal-order-and-property-ord.md)
 - [Section 100A: Suspension of attorney's power to act](sections/0100a-suspension-of-attorney-s-power-to-act.md)
-- [Section 101: Attorney may seek directions from Court](sections/0101-attorney-may-seek-directions-from-court.md)
+- [Section 101: Attorney may seek directions from court](sections/0101-attorney-may-seek-directions-from-court.md)
 - [Section 102: Court's jurisdiction in respect of an enduring power of attorney](sections/0102-court-s-jurisdiction-in-respect-of-an-enduring-power-of-attorney.md)
-- [Section 102A: Persons who may apply for exercise of Court's jurisdiction](sections/0102a-persons-who-may-apply-for-exercise-of-court-s-jurisdiction.md)
+- [Section 102A: Persons who may apply for exercise of court's jurisdiction](sections/0102a-persons-who-may-apply-for-exercise-of-court-s-jurisdiction.md)
 - [Section 103: Review of attorney's decisions](sections/0103-review-of-attorney-s-decisions.md)
 - [Section 103A: Validity of actions under power of attorney not meeting requirements of section 94A or 95](sections/0103a-validity-of-actions-under-power-of-attorney-not-meeting-requirements-o.md)
 - [Section 103B: Effect of attorney's decision on third parties](sections/0103b-effect-of-attorney-s-decision-on-third-parties.md)
@@ -167,7 +167,7 @@
 
 ### Part 9A: Payment of money or damages
 
-> Part 9A (comprising sections 108A to 108G) was inserted, as from 1 March 2002, by section 170(1) Public Trust Act 2001 (2001 No 100). *See* clause 2 Public Trust Act Commencement Order 2002 (SR 2002/11).
+> Part 9A: inserted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 
 - [Section 108A: Interpretation](sections/0108a-interpretation.md)
 - [Section 108B: Approval of court required to settle claims of specified persons](sections/0108b-approval-of-court-required-to-settle-claims-of-specified-persons.md)
@@ -182,11 +182,11 @@
 - [Section 109: Orders may be registered](sections/0109-orders-may-be-registered.md)
 - [Section 110: Remission of fees in cases of hardship](sections/0110-remission-of-fees-in-cases-of-hardship.md)
 - [Section 111: Rules of procedure](sections/0111-rules-of-procedure.md)
-- [Section 111A: Transitional provision relating to rules—](sections/0111a-transitional-provision-relating-to-rules.md)
+- [Section 111A: Transitional provision relating to rules](sections/0111a-transitional-provision-relating-to-rules.md)
 - [Section 112: Regulations](sections/0112-regulations.md)
 - [Section 113: Reference to Aged and Infirm Persons Protection Act 1912 and Part 7 of the Mental Health Act 1969 in other Acts](sections/0113-reference-to-aged-and-infirm-persons-protection-act-1912-and-part-7-of.md)
 - [Section 114: Savings](sections/0114-savings.md)
-- [Section 115](sections/0115.md) *(repealed)*
+- [Section 115: Maori Affairs Act 1953 amended](sections/0115-maori-affairs-act-1953-amended.md) *(repealed)*
 - [Section 116: Repeals](sections/0116-repeals.md)
 - [Section 117: Transitional provisions](sections/0117-transitional-provisions.md)
 

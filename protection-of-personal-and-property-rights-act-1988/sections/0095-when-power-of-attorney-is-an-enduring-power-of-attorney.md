@@ -10,9 +10,9 @@
 
 - **(3)** A power of attorney shall not have effect as an enduring power of attorney unless the attorney, when signing the instrument creating it, is—
 
-  - **(a)** An individual who is not less than 20 years of age, is not bankrupt, and is not subject to a personal order or a property order; or
+  - **(a)** an individual who is not less than 20 years of age, is not bankrupt, and is not subject to a personal order or a property order; or
 
-  - **(b)** A trustee corporation.
+  - **(b)** a trustee corporation.
 
 - **(4)** A power of attorney delegating trustee powers, authorities, and discretions under section 31 of the Trustee Act 1956 shall not have effect as an enduring power of attorney.
 
@@ -23,5 +23,4 @@
 ## History
 
 - Section 95(1): substituted, on 25 September 2008, by section 8(1) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
-- Subsection (1)(b) was amended, as from 1 July 1994, by section 10 Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54) by inserting the words , or by some other person in the presence of the donor and by the direction of the donor,.
 - Section 95(2): substituted, on 25 September 2008, by section 8(2) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).

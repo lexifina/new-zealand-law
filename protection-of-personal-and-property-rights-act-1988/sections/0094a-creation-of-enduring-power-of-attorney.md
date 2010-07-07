@@ -12,7 +12,7 @@
 
   - **(a)** by the donor, or by some other person in the presence of the donor and by the direction of the donor; and
 
-  - **(b)** by the attorney (or if more than one, by each attorney).
+  - **(b)** by the attorney (or if more than 1, by each attorney).
 
 - **(4)** The signature of the donor must be witnessed by a person who, subject to subsection (8), is independent of the attorney (or of each attorney) and who is—
 
@@ -21,6 +21,12 @@
   - **(b)** an officer or employee of a trustee corporation authorised by the corporation for the purposes of this subsection; or
 
   - **(c)** a legal executive who meets the requirements of subsection (9).
+
+- **(4A)** If 2 people appoint each other as attorney, a witness to the signature of one person as donor (*witness A*) does not fail to be independent for the purposes of subsection (4) by reason only that the witness of the other person as donor (witness B)—
+
+  - **(a)** is a lawyer or legal executive in the same firm as witness A; or
+
+  - **(b)** is an officer or employee of the same trustee corporation as witness A.
 
 - **(5)** The signature of an attorney must be witnessed by a person other than the donor or the donor's witness.
 
@@ -32,7 +38,7 @@
 
   - **(c)** in the case of a power of attorney in relation to property,—
 
-    - **(i)** the donor's right to appoint more than one attorney, or a trustee corporation, as attorney; and
+    - **(i)** the donor's right to appoint more than 1 attorney, or a trustee corporation, as attorney; and
 
     - **(ii)** the donor's right to stipulate whether and, if so, how the attorney's dealings with the donor's property are to be monitored.
 
@@ -63,3 +69,4 @@
 ## History
 
 - Section 94A: inserted, on 25 September 2008, by section 7 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 94A(4A): inserted, on 7 July 2010, by section 4 of the Protection of Personal and Property Rights Amendment Act 2010 (2010 No 77).

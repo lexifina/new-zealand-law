@@ -2,7 +2,7 @@
 
 *[repealed]*
 
-*Made under Section 95*
+*Made under s 95*
 
 ## History
 

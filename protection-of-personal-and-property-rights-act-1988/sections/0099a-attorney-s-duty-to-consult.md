@@ -12,7 +12,7 @@
 
 - **(4)** The attorney may apply to a court for directions under section 101 in respect of any advice given under subsection (1) or any advance directive given by the donor.
 
-- **(5)** The attorney is not liable in respect of anything done or omitted to be done in accordance with the Court's directions.
+- **(5)** The attorney is not liable in respect of anything done or omitted to be done in accordance with the court's directions.
 
 - **(6)** Nothing in subsection (4) obliges the attorney to apply to a court for directions.
 

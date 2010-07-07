@@ -4,9 +4,9 @@
 
   - **(a)** the donor has specified a power to so act in the enduring power of attorney; or
 
-  - **(b)** the Court authorises the attorney to so act in an order under section 102(2)(g) or (ga); or
+  - **(b)** the court authorises the attorney to so act in an order under section 102(2)(g) or (ga); or
 
-  - **(c)** the attorney's actions relate to one or more of the following matters and the enduring power of attorney does not expressly provide otherwise:
+  - **(c)** the attorney's actions relate to 1 or more of the following matters and the enduring power of attorney does not expressly provide otherwise:
 
     - **(i)** if the attorney and donor are married to, or in a civil union or de facto relationship with, each other, and are living together and sharing their incomes, any action taken by the attorney in respect of real or personal property that the donor and the attorney own jointly and not as tenants in common:
 

@@ -18,11 +18,11 @@
 
   - **(h)** a person authorised by a body or organisation contracted by the Government to provide elder abuse and neglect prevention services.
 
-- **(2)** Any other person may apply for a review if the Court gives leave to do so.
+- **(2)** Any other person may apply for a review if the court gives leave to do so.
 
 - **(3)** For the avoidance of doubt, an application for review may be made while the enduring power of attorney is in force or after it is revoked by the death of the donor or otherwise.
 
-- **(4)** The Court may, if it thinks it reasonable to do so in all the circumstances, review the decision and make any order it thinks fit.
+- **(4)** The court may, if it thinks it reasonable to do so in all the circumstances, review the decision and make any order it thinks fit.
 
 - **(5)** An order under subsection (4) has effect according to its tenor.
 

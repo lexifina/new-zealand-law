@@ -2,7 +2,7 @@
 
 - **(1)** The following persons may attend a hearing of an application under this Act:
 
-  - **(a)** officers of the Court:
+  - **(a)** officers of the court:
 
   - **(b)** parties to the proceedings:
 
@@ -12,7 +12,7 @@
 
   - **(e)** the lawyer representing the person in respect of whom the application is made:
 
-  - **(f)** a barrister or solicitor appointed under section 65(3) to assist the Court:
+  - **(f)** a barrister or solicitor appointed under section 65(3) to assist the court:
 
   - **(g)** witnesses:
 
@@ -34,13 +34,13 @@
 
   - **(c)** a support person whom the Judge permitted to be present under subsection (1)(i).
 
-- **(5)** Nothing in this section limits any other power of the Court—
+- **(5)** Nothing in this section limits any other power of the court—
 
   - **(a)** to hear proceedings in private; or
 
   - **(b)** to permit a McKenzie friend to be present; or
 
-  - **(c)** to exclude any person from the Court.
+  - **(c)** to exclude any person from the court.
 
 ## History
 

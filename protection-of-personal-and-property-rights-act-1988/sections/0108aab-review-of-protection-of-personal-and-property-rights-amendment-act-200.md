@@ -8,7 +8,7 @@
 
   - **(c)** prepare a report on the findings.
 
-- **(2)** The Minister must present a copy of the report to the House of Representatives no later than 6 years after the commencement of section 23 of the Protection of Personal and Property Rights Amendment Act 2007.
+- **(2)** The Minister must present a copy of the report to the House of Representatives no later than 6 years after the commencement of section 23 of the Protection of Personal and Property Rights Amendment Act 2007.
 
 ## History
 

@@ -2,7 +2,7 @@
 
 - **(1)** A donor of an enduring power of attorney who has been, but is no longer, mentally incapable may suspend the attorney's authority to act under the enduring power of attorney by giving written notice to the attorney.
 
-- **(2)** An attorney whose authority is suspended may not act under the enduring power of attorney unless a relevant health practitioner has certified, or the Court has determined, that the donor is mentally incapable.
+- **(2)** An attorney whose authority is suspended may not act under the enduring power of attorney unless a relevant health practitioner has certified, or the court has determined, that the donor is mentally incapable.
 
 - **(3)** The suspension does not revoke the enduring power of attorney.
 
