@@ -18,10 +18,11 @@
 
     - **(ii)** the Court is satisfied that the video record has been made, and is identified, in the prescribed manner and form.
 
-- **(2)** If the video record is shown at a committal hearing, only those persons specified in section 185C(1), and any witness involved in, and testifying about, the making of the video record, may be present in the courtroom.
+- **(2)** If the video record is shown at a committal hearing, only those persons specified in section 185C(2), and any witness involved in, and testifying about, the making of the video record, may be present in the courtroom.
 
 - **(3)** No report or account of any matters shown in the video record may be published, and every person who publishes a report or account of those matters commits an offence and is liable on summary conviction to a fine not exceeding $1,000.
 
 ## History
 
 - Section 185D: substituted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 185D(2): amended, on 7 July 2010, by section 9 of the Summary Proceedings Amendment Act 2010 (2010 No 87).

@@ -171,15 +171,12 @@
 
 ### Part 2: Indictable offences under other enactments
 
-> Schedule 1 Part 2: amended, on 1 December 2009, by section 214(1) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
-
-> Schedule 1 Part 2: amended, on 1 December 2009, by section 214(2) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
-
 | Title of Act | Section of Act | Offence |
 | --- | --- | --- |
 | The Accident Compensation Act 1972 |  |  |
 | Accident Rehabilitation and Compensation Insurance Act 1992 |  |  |
 | The Animal Welfare Act 1999 | 28 | Wilful ill-treatment of animals |
+|  | 28A | Reckless ill-treatment of animals |
 | The Animals Act 1967 |  |  |
 | The Antarctica (Environmental Protection) Act 1994 | Part 2 | Mineral resource activities in Antarctica |
 | The Area Health Board Act 1983 |  |  |
@@ -428,6 +425,12 @@
 | The Veterinary Surgeons Act 1956 | 22 | Offences as to registration |
 | The Wanganui Computer Centre Act 1976 |  |  |
 | The Water Supply Act |  |  |
+
+> Schedule 1 Part 2: amended, on 7 July 2010, by section 10(1) of the Animal Welfare Amendment Act 2010 (2010 No 93).
+
+> Schedule 1 Part 2: amended, on 1 December 2009, by section 214(1) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+
+> Schedule 1 Part 2: amended, on 1 December 2009, by section 214(2) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 
 > A reference to the Accident Compensation Act 1972 was inserted, as from 1 April 1974, by section 62 Accident Compensation Amendment Act (No 2) 1973.
 

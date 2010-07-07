@@ -18,14 +18,25 @@
 
   - **(b)** pending the defendant being brought up for sentence and during his or her sentencing.
 
-- **(3)** Despite subsection (2), the District Court may, instead of issuing a warrant under that subsection, make an order for the defendant's detention in a psychiatric hospital pending the defendant's trial if the District Court is satisfied of the matters in subsection (4).
+- **(3)** Despite subsection (2), the District Court may, instead of issuing a warrant under that subsection, make an order for the defendant's detention in a hospital or secure facility pending the defendant's trial if the District Court is satisfied of the matters in subsection (4).
 
-- **(4)** Before making an order under subsection (3), the District Court must be satisfied, on the production of a certificate or certificates by 2 medical practitioners, that—
+- **(4)** Before making an order under subsection (3), the District Court must be satisfied, on the production of a certificate or certificates by 2 health assessors, that—
 
-  - **(a)** the defendant is mentally disordered within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992; and
+  - **(a)** the defendant is mentally impaired; and
 
-  - **(b)** the defendant's mental condition requires that, in the defendant's own interest, the defendant be detained in a hospital, within the meaning of that Act, instead of in a prison.
+  - **(b)** the defendant's mental condition requires that, in the defendant's own interest, the defendant should be detained in a hospital or secure facility instead of in a prison.
+
+- **(5)** In subsections (3) and (4),—
+
+  - **(a)** **health assessor** has the same meaning as in section 4(1) of the Criminal Procedure (Mentally Impaired Persons) Act 2003:
+
+  - **(b)** **hospital** has the same meaning as in section 2(1) of the Mental Health (Compulsory Assessment and Treatment) Act 1992:
+
+  - **(c)** **secure facility** has the same meaning as in section 9(2) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003.
 
 ## History
 
 - Section 184T: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 184T(3): amended, on 7 July 2010, by section 8(1) of the Summary Proceedings Amendment Act 2010 (2010 No 87).
+- Section 184T(4): substituted, on 7 July 2010, by section 8(2) of the Summary Proceedings Amendment Act 2010 (2010 No 87).
+- Section 184T(5): added, on 7 July 2010, by section 8(2) of the Summary Proceedings Amendment Act 2010 (2010 No 87).

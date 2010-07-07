@@ -16,8 +16,9 @@
 
   - **(d)** section 40(1) (which relates to the power to order witnesses to remain outside the Court):
 
-  - **(e)** section 60 (which requires evidence to be given on oath).
+  - **(e)**
 
 ## History
 
 - Section 184: substituted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 184(2)(e): repealed, on 7 July 2010, by section 6 of the Summary Proceedings Amendment Act 2010 (2010 No 87).
