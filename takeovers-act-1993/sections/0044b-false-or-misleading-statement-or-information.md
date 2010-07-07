@@ -6,7 +6,7 @@
 
   - **(b)** the statement or information is likely to—
 
-    - **(i)** induce a person to trade, or hold, the securities of a specified company; or
+    - **(i)** induce a person to trade, or hold, the securities of a code company; or
 
     - **(ii)** have the effect of increasing, reducing, maintaining, or stabilising the price for trading in those securities; or
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 44B: inserted, on 29 February 2008, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44B(1)(b)(i): amended, on 7 July 2010, by section 18 of the Takeovers Amendment Act 2010 (2010 No 88).

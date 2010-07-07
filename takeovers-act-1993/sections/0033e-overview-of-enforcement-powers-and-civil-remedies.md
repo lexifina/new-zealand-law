@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 33E was substituted, and the preceding heading Enforcement by Court repealed, as from 25 October 2006, by section 16 Takeovers Amendment Act 2006 (2006 No 48). *See* sections 31 and 32 of that Act for the transitional provisions.
+- Section 33E: substituted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).

@@ -6,4 +6,4 @@
 
 ## History
 
-- Sections 31BA and 31BB were inserted, as from 1 December 2002, by section 22 Takeovers Amendment Act 2002 (2002 No 45).
+- Section 31BB: inserted, on 1 December 2002, by section 22 of the Takeovers Amendment Act 2002 (2002 No 45).

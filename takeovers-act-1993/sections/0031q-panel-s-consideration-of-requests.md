@@ -10,7 +10,7 @@
 
 - **(2)** The Minister's approval may relate to a particular request, or a class or classes of requests, specified by the Minister.
 
-- **(3)** The matters the Panel may take into account under subsection (1) include, without limitation,—
+- **(3)** The matters the Panel may take into account under subsection (1) include, without limitation,—
 
   - **(a)** whether the Panel is likely to be able to obtain the requested information, documents, or evidence:
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Sections 31L to 31X were inserted, as from 1 December 2002, by section 33 Takeovers Amendment Act 2002 (2002 No 45).
+- Section 31Q: inserted, on 1 December 2002, by section 33 of the Takeovers Amendment Act 2002 (2002 No 45).

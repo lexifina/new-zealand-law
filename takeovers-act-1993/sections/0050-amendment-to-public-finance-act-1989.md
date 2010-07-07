@@ -4,4 +4,4 @@
 
 ## History
 
-- Part 4 (comprising sections 47 to 50) was repealed, and a new Part 4 (comprising sections 47 to 49 was inserted, as from 1 July 2001, by section 12(1) Takeovers Amendment Act 2001 (2001 No 30).
+- Section 50: repealed, on 1 July 2001, by section 12(1) of the Takeovers Amendment Act 2001 (2001 No 30).

@@ -1,6 +1,6 @@
-# Section 33Q: Considerations for Court in determining pecuniary penalty
+# Section 33Q: Considerations for court in determining pecuniary penalty
 
-In determining an appropriate pecuniary penalty, the Court must have regard to all relevant matters, including—
+In determining an appropriate pecuniary penalty, the court must have regard to all relevant matters, including—
 
 - **(a)** the principles contained in the takeovers code; and
 
@@ -12,8 +12,8 @@ In determining an appropriate pecuniary penalty, the Court must have regard to a
 
 - **(e)** the circumstances in which the contravention took place; and
 
-- **(f)** whether or not the person in contravention has previously been found by the Court in proceedings under this Act to have engaged in any similar conduct.
+- **(f)** whether or not the person in contravention has previously been found by the court in proceedings under this Act to have engaged in any similar conduct.
 
 ## History
 
-- Sections 33F to 33R were inserted, as from 25 October 2006, by section 16 Takeovers Amendment Act 2006 (2006 No 48). *See* sections 31 and 32 of that Act for the transitional provisions.
+- Section 33Q: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).

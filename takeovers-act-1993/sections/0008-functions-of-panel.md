@@ -2,15 +2,15 @@
 
 - **(1)** The Panel has the following functions:
 
-  - **(a)** to keep under review the law relating to takeovers of specified companies and to recommend to the Minister any changes to that law that it considers necessary:
+  - **(a)** to keep under review the law relating to takeovers of code companies and to recommend to the Minister any changes to that law that it considers necessary:
 
   - **(b)**
 
-  - **(c)** for the purposes of paragraph (a), to keep under review practices relating to takeovers of specified companies:
+  - **(c)** for the purposes of paragraph (a), to keep under review practices relating to takeovers of code companies:
 
-  - **(d)** to investigate any act or omission or practice for the purpose of exercising its powers and functions under Part 3 of this Act:
+  - **(d)** to investigate any act or omission or practice for the purpose of exercising its powers and functions under Parts 3 and 4:
 
-  - **(e)** to make determinations and orders and make applications to the Court in accordance with Part 3 of this Act:
+  - **(e)** to make determinations and orders and make applications to the court in accordance with Part 3:
 
   - **(ea)** to co-operate with any overseas regulator and, for that purpose (but without limiting this function), to communicate, or make arrangements for communicating, to that overseas regulator information obtained by the Panel in the performance of its functions and powers (whether or not confidential) that the Panel considers may assist that overseas regulator in the performance of its functions:
 
@@ -18,7 +18,7 @@
 
   - **(g)** to perform such other functions as are conferred on it by this Act.
 
-- **(2)** In the exercise of its functions and powers under Part 3 of this Act and the takeovers code, the Panel shall comply with the principles of natural justice.
+- **(2)** In the exercise of its functions and powers under Parts 3 and 4 and the takeovers code, the Panel shall comply with the principles of natural justice.
 
 - **(3)** Except as expressly provided otherwise in this or any other Act, the Panel must act independently in performing its statutory functions and duties, and exercising its statutory powers, under—
 
@@ -28,8 +28,12 @@
 
 ## History
 
-- Subsection (1)(a) was substituted, as from 1 December 2002, by section 11(1) Takeovers Amendment Act 2002 (2002 No 45).
-- Subsection (1)(b) was repealed, as from 1 December 2002, by section 11(1) Takeovers Amendment Act 2002 (2002 No 45).
-- Subsection (1)(c) was amended, as from 1 December 2002, by section 11(2) Takeovers Amendment Act 2002 (2002 No 45) by substituting the words paragraph (a) for the words paragraphs (a) and (b) of this section.
-- Subsection (1)(ea) was inserted, as from 1 December 2002, by section 11(3) Takeovers Amendment Act 2002 (2002 No 45).
-- Subsection (3) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 8(1)(a): substituted, on 1 December 2002, by section 11(1) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 8(1)(a): amended, on 7 July 2010, by section 6(1) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 8(1)(b): repealed, on 1 December 2002, by section 11(1) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 8(1)(c): amended, on 7 July 2010, by section 6(1) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 8(1)(c): amended, on 1 December 2002, by section 11(2) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 8(1)(d): amended, on 7 July 2010, by section 6(2) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 8(1)(ea): inserted, on 1 December 2002, by section 11(3) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 8(2): amended, on 7 July 2010, by section 6(3) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 8(3): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

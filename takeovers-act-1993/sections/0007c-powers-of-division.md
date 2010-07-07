@@ -1,6 +1,6 @@
 # Section 7C: Powers of division
 
-- **(1)** For the purposes of determining any matter or class of matter specified in a determination under section 7A,—
+- **(1)** For the purposes of determining any matter or class of matter specified in a determination under section 7A,—
 
   - **(a)** the Panel consists of the division of the Panel specified in the determination; and
 
@@ -10,6 +10,7 @@
 
 ## History
 
-- Sections 7A to 7C were inserted, as from 1 June 2001, by section 5(1) Takeovers Amendment Act 2001 (2001 No 30).
-- Subsection (1) was amended, as from 1 December 2002, by section 10(1) Takeovers Amendment Act 2002 (2002 No 45) by substituting the word determination for the word direction in both places it occurs.
-- Subsection (1)(a) was amended, as from 1 December 2002, by section 10(2) Takeovers Amendment Act 2002 (2002 No 45) by substituting the word consists for the words is deemed to consist.
+- Section 7C: inserted, on 1 June 2001, by section 5(1) of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 7C(1): amended, on 1 December 2002, by section 10(1) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 7C(1)(a): amended, on 1 December 2002, by section 10(1) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 7C(1)(a): amended, on 1 December 2002, by section 10(2) of the Takeovers Amendment Act 2002 (2002 No 45).

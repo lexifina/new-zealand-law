@@ -12,9 +12,9 @@
 
     - **(iii)** any class of offers.
 
-- **(2)** An exemption under subsection (1)(a) may be granted in respect of past or proposed acts or omissions.
+- **(2)** An exemption under subsection (1)(a) may be granted in respect of past or proposed acts or omissions.
 
-- **(2A)** An exemption under subsection (1)(b) may be granted in respect of proposed acts or omissions.
+- **(2A)** An exemption under subsection (1)(b) may be granted in respect of proposed acts or omissions.
 
 - **(3)** An exemption shall have effect according to its tenor.
 
@@ -36,8 +36,10 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 1 June 2001, by section 10(1) Takeovers Amendment Act 2001 (2001 No 30).
-- Subsection (1)(a) and (b) was amended, as from 1 December 2002, by section 37 Takeovers Amendment Act 2002 (2002 No 45) by substituting the words takeovers code for the words Takeovers Code.
-- Subsection (2) was amended, as from 1 June 2001, by section 10(2) Takeovers Amendment Act 2001 (2001 No 30) by inserting after the words An exemption the words under subsection (1)(a).
-- Subsections (2A) and (4A) were inserted, as from 1 June 2001, by section 10(3) and 10(4) Takeovers Amendment Act 2001 (2001 No 30).
-- Subsection (4A) was amended, as from 1 December 2002, by section 37 Takeovers Amendment Act 2002 (2002 No 45) by substituting the words takeovers code for the words Takeovers Code.
+- Section 45(1): substituted, on 1 June 2001, by section 10(1) of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 45(1)(a): amended, on 1 December 2002, by section 37 of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 45(1)(b): amended, on 1 December 2002, by section 37 of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 45(2): amended, on 1 June 2001, by section 10(2) of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 45(2A): inserted, on 1 June 2001, by section 10(3) of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 45(4A): inserted, on 1 June 2001, by section 10(4) of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 45(4A)(b): amended, on 1 December 2002, by section 37 of the Takeovers Amendment Act 2002 (2002 No 45).

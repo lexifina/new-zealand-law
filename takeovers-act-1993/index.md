@@ -15,7 +15,7 @@
 - [Section 6: Membership of Panel](sections/0006-membership-of-panel.md)
 - [Section 7: Associate members](sections/0007-associate-members.md) *(repealed)*
 - [Section 7A: Panel may act by divisions](sections/0007a-panel-may-act-by-divisions.md)
-- [Section 7B: Membership and Chairperson of division](sections/0007b-membership-and-chairperson-of-division.md)
+- [Section 7B: Membership and chairperson of division](sections/0007b-membership-and-chairperson-of-division.md)
 - [Section 7C: Powers of division](sections/0007c-powers-of-division.md)
 - [Section 8: Functions of Panel](sections/0008-functions-of-panel.md)
 - [Section 9: Powers of Panel to take evidence](sections/0009-powers-of-panel-to-take-evidence.md) *(repealed)*
@@ -50,32 +50,32 @@
 
 ### Part 3: Investigation and enforcement
 
-> Part 2A Registrar's powers of inspection (comprising sections 31A to 31K) was inserted, as from 1 June 2001, by section 9 Takeovers Amendment Act 2001 (2001 No 30).
+> Part 3: inserted, as Part 2A, on 1 June 2001, by section 9 of the Takeovers Amendment Act 2001 (2001 No 30).
 
-> Part 3 Investigation and enforcement was substituted for Part 2A, as from 1 December 2002, by section 22 Takeovers Amendment Act 2002 (2002 No 45).
+> Part 3 Part number and heading: substituted, on 1 December 2002, by section 22 of the Takeovers Amendment Act 2002 (2002 No 45).
 
 
 #### Subpart 1: Investigation and enforcement by Panel
 
-> This heading was inserted, as from 25 October 2006, by section 8 Takeovers Amendment Act 2006 (2006 No 48). *See* sections 31 and 32 of that Act for the transitional provisions.
+> Subpart 1 heading: inserted, on 25 October 2006, by section 8 of the Takeovers Amendment Act 2006 (2006 No 48).
 
-> Part 2A (comprising sections 31A to 31K) was inserted, as from 1 June 2001, by section 9 Takeovers Amendment Act 2001 (2001 No 30).
+> Heading: substituted, on 1 December 2002, by section 22 of the Takeovers Amendment Act 2002 (2002 No 45).
 
-> The Part label and headings were substituted, as from 1 December 2002, by section 22 Takeovers Amendment Act 2002 (2002 No 45). The previous Part label and headings read as Part 2A, Registrar's powers of inspection, and Inspection.
+> Heading: repealed, on 1 December 2002, by section 27 of the Takeovers Amendment Act 2002 (2002 No 45).
 
-> This heading was repealed, as from 1 December 2002, by section 27 Takeovers Amendment Act 2002 (2002 No 45).
+> Heading: repealed, on 1 December 2002, by section 29 of the Takeovers Amendment Act 2002 (2002 No 45).
 
-> This heading was repealed, as from 1 December 2002, by section 29 Takeovers Amendment Act 2002 (2002 No 45).
+> Heading: inserted, on 1 December 2002, by section 33 of the Takeovers Amendment Act 2002 (2002 No 45).
 
-> This heading was inserted, as from 1 December 2002, by section 33 Takeovers Amendment Act 2002 (2002 No 45).
+> Heading: inserted, on 1 December 2002, by section 33 of the Takeovers Amendment Act 2002 (2002 No 45).
 
-> This heading was inserted, as from 1 December 2002, by section 33 Takeovers Amendment Act 2002 (2002 No 45).
+> Heading: inserted, on 1 December 2002, by section 33 of the Takeovers Amendment Act 2002 (2002 No 45).
 
-> This heading was inserted, as from 1 December 2002, by section 33 Takeovers Amendment Act 2002 (2002 No 45).
+> Heading: inserted, on 1 December 2002, by section 33 of the Takeovers Amendment Act 2002 (2002 No 45).
 
-> This heading was inserted, as from 1 December 2002, by section 33 Takeovers Amendment Act 2002 (2002 No 45).
+> Heading: substituted, on 1 December 2002, by section 34 of the Takeovers Amendment Act 2002 (2002 No 45).
 
-> This heading was inserted, as from 1 December 2002, by section 34(2) Takeovers Amendment Act 2002 (2002 No 45).
+> Heading: inserted, on 1 December 2002, by section 36 of the Takeovers Amendment Act 2002 (2002 No 45).
 
 
 *Panel's powers of inspection*
@@ -131,29 +131,31 @@
 *Enforcement of takeovers code by Panel*
 
 - [Section 32: Panel's powers in respect of compliance with takeovers code](sections/0032-panel-s-powers-in-respect-of-compliance-with-takeovers-code.md)
-- [Section 33: *Temporary restraining* orders](sections/0033-temporary-restraining-orders.md)
+- [Section 33: Temporary restraining orders](sections/0033-temporary-restraining-orders.md)
 - [Section 33AA: Permanent compliance orders](sections/0033aa-permanent-compliance-orders.md)
 
 *Miscellaneous provisions for investigation and enforcement by Panel*
 
-- [Section 33A: Witnesses and counsel to have privileges of witnesses and counsel in Court](sections/0033a-witnesses-and-counsel-to-have-privileges-of-witnesses-and-counsel-in-c.md)
+- [Section 33A: Witnesses and counsel to have privileges of witnesses and counsel in court](sections/0033a-witnesses-and-counsel-to-have-privileges-of-witnesses-and-counsel-in-c.md)
 - [Section 33B: No privilege against self-incrimination](sections/0033b-no-privilege-against-self-incrimination.md)
 - [Section 33C: Restrictions on use of self-incriminating statements obtained by summons](sections/0033c-restrictions-on-use-of-self-incriminating-statements-obtained-by-summo.md)
 - [Section 33D: Limitation on disclosure of information obtained in Panel's operations](sections/0033d-limitation-on-disclosure-of-information-obtained-in-panel-s-operations.md)
 
-#### Subpart 2: Enforcement by Court
+#### Subpart 2: Enforcement by court
 
-> This heading was inserted, as from 25 October 2006, by section 16 Takeovers Amendment Act 2006 (2006 No 48). *See* sections 31 and 32 of that Act for the transitional provisions.
+> Subpart 2 heading: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
 
-> This heading was inserted, as from 25 October 2006, by section 16 Takeovers Amendment Act 2006 (2006 No 48).
+> Heading: substituted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
 
-> This heading was inserted, as from 25 October 2006, by section 16 Takeovers Amendment Act 2006 (2006 No 48).
+> Heading: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
 
-> This heading was inserted, as from 25 October 2006, by section 16 Takeovers Amendment Act 2006 (2006 No 48).
+> Heading: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
 
-> This heading was inserted, as from 25 October 2006, by section 16 Takeovers Amendment Act 2006 (2006 No 48).
+> Heading: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
 
-> This heading was inserted, as from 25 October 2006, by section 16 Takeovers Amendment Act 2006 (2006 No 48).
+> Heading: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
+
+> Heading: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
 
 
 *Overview of enforcement powers and civil remedies*
@@ -162,27 +164,27 @@
 
 *Injunctions*
 
-- [Section 33F: What Court may injunct](sections/0033f-what-court-may-injunct.md)
-- [Section 33G: When Court may grant injunctions and interim injunctions](sections/0033g-when-court-may-grant-injunctions-and-interim-injunctions.md)
+- [Section 33F: What court may injunct](sections/0033f-what-court-may-injunct.md)
+- [Section 33G: When court may grant injunctions and interim injunctions](sections/0033g-when-court-may-grant-injunctions-and-interim-injunctions.md)
 - [Section 33H: Undertaking as to damages not required by Panel](sections/0033h-undertaking-as-to-damages-not-required-by-panel.md)
 
 *Various civil remedy orders*
 
-- [Section 33I: When Court may make various civil remedy orders](sections/0033i-when-court-may-make-various-civil-remedy-orders.md)
+- [Section 33I: When court may make various civil remedy orders](sections/0033i-when-court-may-make-various-civil-remedy-orders.md)
 - [Section 33J: Terms of various civil remedy orders](sections/0033j-terms-of-various-civil-remedy-orders.md)
 
 *Compensatory orders*
 
-- [Section 33K: When Court may make compensatory orders](sections/0033k-when-court-may-make-compensatory-orders.md)
+- [Section 33K: When court may make compensatory orders](sections/0033k-when-court-may-make-compensatory-orders.md)
 - [Section 33L: Terms of compensatory orders](sections/0033l-terms-of-compensatory-orders.md)
 
 *Pecuniary penalty orders and declarations of contravention*
 
-- [Section 33M: When Court may make pecuniary penalty orders and declarations of contravention](sections/0033m-when-court-may-make-pecuniary-penalty-orders-and-declarations-of-contr.md)
+- [Section 33M: When court may make pecuniary penalty orders and declarations of contravention](sections/0033m-when-court-may-make-pecuniary-penalty-orders-and-declarations-of-contr.md)
 - [Section 33N: Purpose and effect of declarations of contravention](sections/0033n-purpose-and-effect-of-declarations-of-contravention.md)
 - [Section 33O: What declarations of contravention must state](sections/0033o-what-declarations-of-contravention-must-state.md)
 - [Section 33P: Maximum amount of pecuniary penalty](sections/0033p-maximum-amount-of-pecuniary-penalty.md)
-- [Section 33Q: Considerations for Court in determining pecuniary penalty](sections/0033q-considerations-for-court-in-determining-pecuniary-penalty.md)
+- [Section 33Q: Considerations for court in determining pecuniary penalty](sections/0033q-considerations-for-court-in-determining-pecuniary-penalty.md)
 - [Section 33R: Court must order that recovery from pecuniary penalty be applied to Panel's actual costs](sections/0033r-court-must-order-that-recovery-from-pecuniary-penalty-be-applied-to-pa.md)
 
 *General*
@@ -196,18 +198,18 @@
 - [Section 40: Revocation, variation, and suspension of orders](sections/0040-revocation-variation-and-suspension-of-orders.md) *(repealed)*
 - [Section 41: Court may excuse contravention](sections/0041-court-may-excuse-contravention.md)
 - [Section 42: Court may require person to give evidence or produce documents relating to interests in securities](sections/0042-court-may-require-person-to-give-evidence-or-produce-documents-relatin.md)
-- [Section 43: More than 1 civil remedy order may be made for same conduct](sections/0043-more-than-1-civil-remedy-order-may-be-made-for-same-conduct.md)
+- [Section 43: More than 1 civil remedy order may be made for same conduct](sections/0043-more-than-1-civil-remedy-order-may-be-made-for-same-conduct.md)
 - [Section 43A: Only 1 pecuniary penalty order may be made for same conduct](sections/0043a-only-1-pecuniary-penalty-order-may-be-made-for-same-conduct.md)
 - [Section 43B: Standard of proof for civil remedies](sections/0043b-standard-of-proof-for-civil-remedies.md)
 - [Section 43C: Time limit for applying for civil remedies](sections/0043c-time-limit-for-applying-for-civil-remedies.md)
 
 #### Subpart 3: Offences
 
-> Subpart 3 was inserted by section 24 Takeovers Amendment Act 2006 (2006 No 48).
+> Subpart 3 heading: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
 
-> This heading was inserted, as from 25 October 2006, by section 24 Takeovers Amendment Act 2006 (2006 No 48).
+> Heading: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
 
-> This heading was inserted, as from 25 October 2006, by section 24 Takeovers Amendment Act 2006 (2006 No 48).
+> Heading: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
 
 
 *General offences*
@@ -222,27 +224,27 @@
 - [Section 44D: Exception for disclosure by investment advisers or brokers](sections/0044d-exception-for-disclosure-by-investment-advisers-or-brokers.md)
 - [Section 44E: Fair Trading Act 1986 excluded](sections/0044e-fair-trading-act-1986-excluded.md)
 
-#### Subpart 4: Other Court orders
+#### Subpart 4: Other court orders
 
-> Subpart 4 (comprising sections 44F to 44P) was inserted, as from 25 October 2006, by section 24 Takeovers Amendment Act 2006 (2006 No 48). *See* sections 31 and 32 of that Act for the transitional provisions.
+> Subpart 4 heading: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
 
-> This heading was inserted, as from 25 October 2006, by section 24 Takeovers Amendment Act 2006 (2006 No 48).
+> Heading: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
 
-> This heading was inserted, as from 25 October 2006, by section 24 Takeovers Amendment Act 2006 (2006 No 48).
+> Heading: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
 
 
 *Management bans*
 
-- [Section 44F: When Court may make management banning orders](sections/0044f-when-court-may-make-management-banning-orders.md)
+- [Section 44F: When court may make management banning orders](sections/0044f-when-court-may-make-management-banning-orders.md)
 - [Section 44G: Terms of management banning orders](sections/0044g-terms-of-management-banning-orders.md)
 - [Section 44H: Offence of contravening management banning order](sections/0044h-offence-of-contravening-management-banning-order.md)
-- [Section 44I: Only one management banning order may be made for same conduct](sections/0044i-only-one-management-banning-order-may-be-made-for-same-conduct.md)
+- [Section 44I: Only 1 management banning order may be made for same conduct](sections/0044i-only-1-management-banning-order-may-be-made-for-same-conduct.md)
 - [Section 44J: Persons automatically banned from management](sections/0044j-persons-automatically-banned-from-management.md)
 - [Section 44K: General provisions for bans and banning orders](sections/0044k-general-provisions-for-bans-and-banning-orders.md)
 
 *Orders to preserve assets to satisfy claims*
 
-- [Section 44L: When Court may prohibit payment or transfer of money, securities, or other property](sections/0044l-when-court-may-prohibit-payment-or-transfer-of-money-securities-or-oth.md)
+- [Section 44L: When court may prohibit payment or transfer of money, securities, or other property](sections/0044l-when-court-may-prohibit-payment-or-transfer-of-money-securities-or-oth.md)
 - [Section 44M: What orders may be made](sections/0044m-what-orders-may-be-made.md)
 - [Section 44N: Interim orders](sections/0044n-interim-orders.md)
 - [Section 44O: Relationship with other law](sections/0044o-relationship-with-other-law.md)
@@ -250,20 +252,20 @@
 
 #### Subpart 5: General
 
-> Subpart 5 (comprising sections 44Q to 44X) was inserted, as from 25 October 2006, by section 24 Takeovers Amendment Act 2006 (2006 No 48). *See* sections 31 and 32 of that Act for the transitional provisions.
+> Subpart 5 heading: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
 
-- [Section 44Q: Jurisdiction of Courts in New Zealand](sections/0044q-jurisdiction-of-courts-in-new-zealand.md)
+- [Section 44Q: Jurisdiction of courts in New Zealand](sections/0044q-jurisdiction-of-courts-in-new-zealand.md)
 - [Section 44R: Court may order payment of Panel's costs](sections/0044r-court-may-order-payment-of-panel-s-costs.md)
 - [Section 44S: Orders to secure compliance](sections/0044s-orders-to-secure-compliance.md)
-- [Section 44T: Giving notice of applications for Court orders](sections/0044t-giving-notice-of-applications-for-court-orders.md)
-- [Section 44U: General provisions as to Court's orders](sections/0044u-general-provisions-as-to-court-s-orders.md)
-- [Section 44V: Persons entitled to appear before Court](sections/0044v-persons-entitled-to-appear-before-court.md)
+- [Section 44T: Giving notice of applications for court orders](sections/0044t-giving-notice-of-applications-for-court-orders.md)
+- [Section 44U: General provisions as to court's orders](sections/0044u-general-provisions-as-to-court-s-orders.md)
+- [Section 44V: Persons entitled to appear before court](sections/0044v-persons-entitled-to-appear-before-court.md)
 - [Section 44W: Knowledge of matters presumed if employee or agent knows matters](sections/0044w-knowledge-of-matters-presumed-if-employee-or-agent-knows-matters.md)
 - [Section 44X: No pecuniary penalty and fine for same conduct](sections/0044x-no-pecuniary-penalty-and-fine-for-same-conduct.md)
 
 ### Part 4: Miscellaneous
 
-> This Part 4 heading was substituted, as from 25 October 2006, by section 25 Takeovers Amendment Act 2006 (2006 No 48). The previous cross-heading read *Miscellaneous provisions*. *See* sections 31 and 32 of that Act for the transitional provisions.
+> Part 4 heading: substituted, on 25 October 2006, by section 25 of the Takeovers Amendment Act 2006 (2006 No 48).
 
 - [Section 45: Panel may grant exemptions](sections/0045-panel-may-grant-exemptions.md)
 - [Section 46: Regulations](sections/0046-regulations.md)

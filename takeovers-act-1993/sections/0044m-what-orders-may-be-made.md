@@ -16,13 +16,13 @@
 
   - **(g)** an order appointing,—
 
-    - **(i)** if the relevant person is a natural person, a receiver or trustee, having any powers that the Court orders, of the property or of part of the property of that person; or
+    - **(i)** if the relevant person is a natural person, a receiver or trustee, having any powers that the court orders, of the property or of part of the property of that person; or
 
-    - **(ii)** if the relevant person is a body corporate, a receiver or receiver and manager, having any powers that the Court orders, of the property or of part of the property of that person:
+    - **(ii)** if the relevant person is a body corporate, a receiver or receiver and manager, having any powers that the court orders, of the property or of part of the property of that person:
 
-  - **(h)** if the relevant person is a natural person, an order requiring that person to deliver up to the Court his or her passport and any other documents that the Court thinks fit:
+  - **(h)** if the relevant person is a natural person, an order requiring that person to deliver up to the court his or her passport and any other documents that the court thinks fit:
 
-  - **(i)** if the relevant person is a natural person, an order prohibiting that person from leaving New Zealand, without the consent of the Court.
+  - **(i)** if the relevant person is a natural person, an order prohibiting that person from leaving New Zealand, without the consent of the court.
 
 - **(2)** A reference in subsection (1)(e) or (g) to property of a person includes a reference to property that the person holds otherwise than as sole beneficial owner, for example,—
 
@@ -34,4 +34,4 @@
 
 ## History
 
-- Subpart 4 (comprising sections 44F to 44P) was inserted, as from 25 October 2006, by section 24 Takeovers Amendment Act 2006 (2006 No 48). *See* sections 31 and 32 of that Act for the transitional provisions.
+- Section 44M: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).

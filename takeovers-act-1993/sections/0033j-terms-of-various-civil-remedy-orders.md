@@ -14,13 +14,13 @@ A civil remedy order under section 33I may—
 
 - **(f)** cancel an agreement for the acquisition or disposal of securities or interests in or rights relating to them:
 
-- **(g)** vest securities or interests in or rights relating to them in a trustee for sale on the terms and conditions the Court thinks fit:
+- **(g)** vest securities or interests in or rights relating to them in a trustee for sale on the terms and conditions the court thinks fit:
 
 - **(h)** declare an agreement for the acquisition of securities or interests in or rights relating to them to be voidable at the option of the person from whom the securities or interests or rights were acquired:
 
 - **(i)** if a contract is entered into in contravention of the takeovers code, or a contract contains a provision which, if given effect to, would contravene the takeovers code,—
 
-  - **(i)** vary the contract, in such manner as the Court thinks fit:
+  - **(i)** vary the contract, in such manner as the court thinks fit:
 
   - **(ii)** cancel the contract:
 
@@ -36,4 +36,4 @@ A civil remedy order under section 33I may—
 
 ## History
 
-- Sections 33F to 33R were inserted, as from 25 October 2006, by section 16 Takeovers Amendment Act 2006 (2006 No 48). *See* sections 31 and 32 of that Act for the transitional provisions.
+- Section 33J: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).

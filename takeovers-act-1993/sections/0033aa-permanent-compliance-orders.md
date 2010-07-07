@@ -1,6 +1,6 @@
 # Section 33AA: Permanent compliance orders
 
-For the purposes of section 32, a permanent compliance order is an order for one or more of the following:
+For the purposes of section 32, a permanent compliance order is an order for 1 or more of the following:
 
 - **(a)** prohibiting or restricting a person from making any statement or distributing any document that is or that may reasonably be expected to constitute a contravention of the takeovers code (*see* section 2(2) for the definition of contravention of the takeovers code):
 
@@ -12,4 +12,4 @@ For the purposes of section 32, a permanent compliance order is an order for one
 
 ## History
 
-- Section 33AA was inserted, as from 25 October 2006, by section 13 Takeovers Amendment Act 2006 (2006 No 48). *See* sections 31 and 32 of that Act for the transitional provisions.
+- Section 33AA: inserted, on 25 October 2006, by section 13 of the Takeovers Amendment Act 2006 (2006 No 48).

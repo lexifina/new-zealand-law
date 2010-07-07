@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 15A was inserted, as from 1 June 2001, by section 7 Takeovers Amendment Act 2001 (2001 No 30).
+- Section 15A: inserted, on 1 June 2001, by section 7 of the Takeovers Amendment Act 2001 (2001 No 30).

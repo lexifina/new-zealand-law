@@ -1,4 +1,4 @@
-# Section 44L: When Court may prohibit payment or transfer of money, securities, or other property
+# Section 44L: When court may prohibit payment or transfer of money, securities, or other property
 
 - **(1)** This section applies if—
 
@@ -8,7 +8,7 @@
 
   - **(c)** a civil proceeding has begun against a person under this Act.
 
-- **(2)** The Court may, on application by the Panel or by an aggrieved person, make 1 or more of the orders listed in section 44M if the Court considers it necessary or desirable to do so for the purpose of protecting the interests of an aggrieved person.
+- **(2)** The court may, on application by the Panel or by an aggrieved person, make 1 or more of the orders listed in section 44M if the court considers it necessary or desirable to do so for the purpose of protecting the interests of an aggrieved person.
 
 - **(3)** In this section and section 44M,—
 
@@ -32,5 +32,5 @@
 
 ## History
 
-- Subpart 4 (comprising sections 44F to 44P) was inserted, as from 25 October 2006, by section 24 Takeovers Amendment Act 2006 (2006 No 48). *See* sections 31 and 32 of that Act for the transitional provisions.
-- Section 44L(3) *associated persons* paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 44L: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44L(3) *associated persons* paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

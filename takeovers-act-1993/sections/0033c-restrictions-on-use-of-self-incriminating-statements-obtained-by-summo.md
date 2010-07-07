@@ -2,7 +2,7 @@
 
 - **(1)** A self-incriminating statement made orally by a person summoned under section 31N (whether or not the statement is recorded in writing) in the course of answering any question before, or providing any information or document to, the Panel, or a member, officer, or employee of the Panel,—
 
-  - **(a)** subject to paragraph (b), is not admissible in—
+  - **(a)** subject to paragraph (b), is not admissible in—
 
     - **(i)** criminal proceedings against that person; or
 
@@ -18,5 +18,4 @@
 
 ## History
 
-- Sections 33A to 33E and the preceding headings were inserted, as from 1 December 2002, by section 36 Takeovers Amendment Act 2002 (2002 No 45).
-- Section 33C was substituted, as from 25 October 2006, by section 14 Takeovers Amendment Act 2006 (2006 No 48). *See* sections 31 and 32 of that Act for the transitional provisions.
+- Section 33C: substituted, on 25 October 2006, by section 14 of the Takeovers Amendment Act 2006 (2006 No 48).

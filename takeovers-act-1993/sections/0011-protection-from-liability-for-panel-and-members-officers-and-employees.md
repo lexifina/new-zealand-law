@@ -4,7 +4,7 @@
 
 - **(2)** No proceedings, civil or criminal, lie against any member of the Panel, or any officer or employee of the Panel, or any member of a committee of the Panel, for anything that person may do or say or fail to do or say in the course of the operations of the Panel, unless it is shown by the Panel that the person acted in bad faith.
 
-- **(3)** Nothing in subsections (1) and (2) of this section applies in respect of proceedings for—
+- **(3)** Nothing in subsections (1) and (2) applies in respect of proceedings for—
 
   - **(a)** an offence against section 78 or section 78A or section 105 or section 105A of the Crimes Act 1961; or
 
@@ -30,15 +30,21 @@
 
 - **(9)**
 
-- **(10)** For the purposes of clause 3 of Part 2 of Schedule 1 to the Defamation Act 1992, any statement, document, determination, order, or decision made by the Panel in the exercise or intended exercise of any of its functions or powers shall be deemed to be an official report made by a person holding an inquiry under the authority of the Parliament of New Zealand.
+- **(10)** For the purposes of clause 3 of Part 2 of Schedule 1 of the Defamation Act 1992, any statement, document, determination, order, or decision made by the Panel in the exercise or intended exercise of any of its functions or powers shall be deemed to be an official report made by a person holding an inquiry under the authority of the Parliament of New Zealand.
 
 - **(11)**
 
 ## History
 
-- The heading to section 11 was substituted, as from 1 December 2002, by section 13(1) Takeovers Amendment Act 2002 (2002 No 45).
-- Subsection 2 was amended, as from 1 December 2002, by section 11(2) Takeovers Amendment Act 2002 (2002 No 45) by omitting the words or associate member.
-- Subsection (2) was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsections (3A) to (3C) were inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsections (4) to (9) were repealed, as from 1 December 2002, by section 13(3) Takeovers Amendment Act 2002 (2002 No 45).
-- Subsection (11) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 11 heading: substituted, on 1 December 2002, by section 13(1) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 11(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 11(3A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 11(3B): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 11(3C): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 11(4): repealed, on 1 December 2002, by section 13(3) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 11(5): repealed, on 1 December 2002, by section 13(3) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 11(6): repealed, on 1 December 2002, by section 13(3) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 11(7): repealed, on 1 December 2002, by section 13(3) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 11(8): repealed, on 1 December 2002, by section 13(3) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 11(9): repealed, on 1 December 2002, by section 13(3) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 11(11): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

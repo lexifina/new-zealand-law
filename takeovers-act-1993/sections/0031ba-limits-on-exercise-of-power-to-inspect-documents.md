@@ -12,4 +12,4 @@ The Panel may only carry out an inspection under section 31A, or request or appr
 
 ## History
 
-- Sections 31BA and 31BB were inserted, as from 1 December 2002, by section 22 Takeovers Amendment Act 2002 (2002 No 45).
+- Section 31BA: inserted, on 1 December 2002, by section 22 of the Takeovers Amendment Act 2002 (2002 No 45).

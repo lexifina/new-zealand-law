@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 49 was substituted, as from 1 July 2001, by section 12(1) Takeovers Amendment Act 2001 (2001 No 30).
+- Section 49: substituted, on 1 July 2001, by section 12(1) of the Takeovers Amendment Act 2001 (2001 No 30).

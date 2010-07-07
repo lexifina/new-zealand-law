@@ -4,7 +4,7 @@
 
   - **(a)** encouraging the efficient allocation of resources:
 
-  - **(b)** encouraging competition for the control of specified companies:
+  - **(b)** encouraging competition for the control of code companies:
 
   - **(c)** assisting in ensuring that the holders of securities in a takeover are treated fairly:
 
@@ -22,6 +22,8 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 December 2002, by section 17(1) Takeovers Amendment Act 2002 (2002 No 45) by substituting the words recommendations concerning a takeovers code, the Minister for the word a takeovers code the Panel. *See* section 38 Takeovers Amendment Act 2002 (2002 No 45) as to a transitional provision relating to the existing takeovers code.
-- Subsection (2) was substituted, as from 1 December 2002, by section 17(2) Takeovers Amendment Act 2002 (2002 No 45). *See* section 38 Takeovers Amendment Act 2002 (2002 No 45) as to a transitional provision relating to the existing takeovers code.
-- Subsections (3) and (4) were repealed, as from 1 December 2002, by section 17(2) Takeovers Amendment Act 2002 (2002 No 45). *See* section 38 Takeovers Amendment Act 2002 (2002 No 45) as to a transitional provision relating to the existing takeovers code.
+- Section 20(1): amended, on 1 December 2002, by section 17(1) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 20(1)(b): amended, on 7 July 2010, by section 9 of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 20(2): substituted, on 1 December 2002, by section 17(2) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 20(3): repealed, on 1 December 2002, by section 17(2) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 20(4): repealed, on 1 December 2002, by section 17(2) of the Takeovers Amendment Act 2002 (2002 No 45).

@@ -20,13 +20,13 @@
 
 - **(3)** A summons may be served,—
 
-  - **(a)** in the case of a natural person, by delivering it personally to the person summoned or by leaving it at his or her usual place of residence or business at least 24 hours before his or her attendance is required:
+  - **(a)** in the case of a natural person, by delivering it personally to the person summoned or by leaving it at his or her usual place of residence or business at least 24 hours before his or her attendance is required:
 
-  - **(b)** in the case of a body corporate, by leaving it at the body corporate's usual place of business at least 24 hours before its attendance is required.
+  - **(b)** in the case of a body corporate, by leaving it at the body corporate's usual place of business at least 24 hours before its attendance is required.
 
 ## History
 
-- Sections 31L to 31X were inserted, as from 1 December 2002, by section 33 Takeovers Amendment Act 2002 (2002 No 45).
-- Subsection (1) was substituted, as from 25 October 2006, by section 10(1) Takeovers Amendment Act 2006 (2006 No 48). *See* sections 31 and 32 of that Act for the transitional provisions.
-- Subsection (2)(c) was amended, as from 25 October 2006, by section 10(2) Takeovers Amendment Act 2006 (2006 No 48) by substituting the words the person for the words he or she. *See* sections 31 and 32 of that Act for the transitional provisions.
-- Subsection (3) was substituted, as from 25 October 2006, by section 10(3) Takeovers Amendment Act 2006 (2006 No 48). *See* sections 31 and 32 of that Act for the transitional provisions.
+- Section 31N: inserted, on 1 December 2002, by section 33 of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 31N(1): substituted, on 25 October 2006, by section 10(1) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 31N(2)(c): amended, on 25 October 2006, by section 10(2) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 31N(3): substituted, on 25 October 2006, by section 10(3) of the Takeovers Amendment Act 2006 (2006 No 48).

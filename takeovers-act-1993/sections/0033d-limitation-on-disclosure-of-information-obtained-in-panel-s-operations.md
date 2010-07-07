@@ -18,10 +18,10 @@
 
     - **(ii)** the offence of conspiring to commit an offence against section 78 or section 78A(1) or section 105 or section 105A or section 105B of the Crimes Act 1961; or
 
-    - **(iii)** the offence of attempting to commit an offence against section 78 or section 78A(1) or section 105 or section 105A or section 105B of the Crimes Act 1961.
+    - **(iii)** the offence of attempting to commit an offence against section 78 or section 78A(1) or section 105 or section 105A or section 105B of the Crimes Act 1961.
 
 - **(3)** This section does not limit the application of the Official Information Act 1982.
 
 ## History
 
-- Sections 33A to 33E and the preceding headings were inserted, as from 1 December 2002, by section 36 Takeovers Amendment Act 2002 (2002 No 45).
+- Section 33D: inserted, on 1 December 2002, by section 36 of the Takeovers Amendment Act 2002 (2002 No 45).
