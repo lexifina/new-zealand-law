@@ -10,6 +10,8 @@
 
   - **(d)** For the purposes of making records thereof, take possession of and remove from the premises where they are kept, for such period of time as is reasonable in the circumstances, any such registers, records, accounts, books, or papers.
 
+- **(1A)** To avoid doubt, in subsection (1) *registers, records, accounts, books, or papers* includes any of those things in an electronic form.
+
 - **(2)** Nothing in subsection (1) of this section limits or affects the Tax Administration Act 1994 or the Statistics Act 1975.
 
 - **(3)**
@@ -46,6 +48,7 @@
 
 - Sections 34A and 34B were inserted, as from 14 October 1981, by section 5 Incorporated Societies Amendment Act 1981 (1981 No 41).
 - Section 34A was substituted, as from 6 December 1983, by section 2 Incorporated Societies Amendment Act 1983 (1983 No 54).
+- Section 34(1A): inserted, on 7 July 2010, by section 6 of the Incorporated Societies Amendment Act 2010 (2010 No 68).
 - Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words Tax Administration Act 1994 for the words Inland Revenue Department Act 1974.
 - Subsection (3) was repealed, as from 1 April 1987, by section 25(1) Official Information Amendment Act 1987 (1987 No 8).
 - Subsection (5)(a) and (b) were substituted, as from 1 October 1995, by section 10(3) Department of Justice (Restructuring) Act 1995 (1995 No 39).
