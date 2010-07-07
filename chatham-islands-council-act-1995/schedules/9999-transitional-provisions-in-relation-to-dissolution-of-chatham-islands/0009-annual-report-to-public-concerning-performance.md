@@ -1,0 +1,5 @@
+# Clause 9: Annual report to public concerning performance
+
+- **(1)** Notwithstanding section 11(11), where the former council has not, at the close of 31 October 1995, adopted the report required to be adopted, under section 223E(1) of the Local Government Act 1974, in respect of the financial year that ended with 30 June 1995, the Chatham Islands Council shall, as if it were the former council, prepare and adopt, under section 223E(1) of the Local Government Act 1974, a report in respect of that financial year.
+
+- **(2)** Notwithstanding anything in section 3 or section 6, the annual report prepared and adopted by the Chatham Islands Council under section 11 for the year ending with 30 June 1996 shall assess the performance of both the former council and the Chatham Islands Council over the whole of the period of 12 months ending with 30 June 1996 and, for the purposes of that report, section 11 shall be read as if the references to the report adopted in respect of that financial year under section 10 were references to the report to which clause 8 refers.

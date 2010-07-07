@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 35 was repealed, as from 7 July 2004, by section 4 Chatham Islands Council Amendment Act 2004 (2004 No 60).
+- Section 35: repealed, on 7 July 2004, by section 4 of the Chatham Islands Council Amendment Act 2004 (2004 No 60).

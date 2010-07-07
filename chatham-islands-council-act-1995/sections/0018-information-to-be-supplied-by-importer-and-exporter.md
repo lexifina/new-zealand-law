@@ -4,12 +4,12 @@
 
 - **(2)** Every such bill of lading, freight list, manifest, or other account—
 
-  - **(a)** Shall contain full particulars of the number of items, weights, or measurements of the goods, according as freight is payable thereon by number, weight, or measurement; and
+  - **(a)** shall contain full particulars of the number of items, weights, or measurements of the goods, according as freight is payable thereon by number, weight, or measurement; and
 
-  - **(b)** Shall show the amount of the freight charge.
+  - **(b)** shall show the amount of the freight charge.
 
 - **(3)** Every person exporting goods from the Chatham Islands Territory shall, before the goods are loaded on the ship or aircraft, deliver to the chief executive of the Chatham Islands Council, or other person nominated by the Chatham Islands Council, a true and full account of all the goods, containing full particulars of the number of items, weights, or measurements of the goods as required by the Chatham Islands Council (which account shall include the amount of the freight charge).
 
 ## History
 
-- Subsection (3) was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84) by substituting the words chief executive for the words principal administrative officer. *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+- Section 18(3): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
