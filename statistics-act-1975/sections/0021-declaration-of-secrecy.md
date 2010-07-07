@@ -2,11 +2,11 @@
 
 - **(1)** Every employee of the Department, before entering on his duties, shall take and subscribe a statutory declaration in the following form:
 
-  I, ........., solemnly and sincerely declare that I will faithfully and honestly fulfil my duties as an employee of Statistics New Zealand in conformity with the requirements of the Statistics Act 1975 and of all regulations thereunder, and that any information acquired by me as an employee of that Department will—
+  I, ______, solemnly and sincerely declare that I will faithfully and honestly fulfil my duties as an employee of Statistics New Zealand in conformity with the requirements of the Statistics Act 1975 and of all regulations thereunder, and that any information acquired by me as an employee of that Department will—
 
-  - **(a)** During my employment in that Department, be disclosed by me only in accordance with my official duty; and
+  - **(a)** during my employment in that Department, be disclosed by me only in accordance with my official duty; and
 
-  - **(b)** After I cease to be an employee of that Department, be disclosed by me only with the authority of the Department.
+  - **(b)** after I cease to be an employee of that Department, be disclosed by me only with the authority of the Department.
 
 - **(2)** Any employee of any Government Department, if engaged in the collection and processing of official statistics, and if the information so collected is primarily for statistical purposes and the respondent has been so informed shall, subject to agreement with an appropriate officer of the Department concerned, if required to do so by the Statistician, make a similar statutory declaration of secrecy, regardless of whether he has made a declaration of secrecy under any other Act.
 
@@ -14,9 +14,9 @@
 
 - **(3)** An employee who has made a statutory declaration of secrecy under subsection (2) of this section or subsection (2)(b) of section 37C of this Act shall be deemed to be an employee of the Department for the purposes of—
 
-  - **(a)** Subsection (1) of this section; and
+  - **(a)** subsection (1) of this section; and
 
-  - **(b)** Subsections (2) and (3) of section 37 of this Act.
+  - **(b)** subsections (2) and (3) of section 37 of this Act.
 
 - **(3A)** In respect of subsections (2) and (3) of section 37 of this Act, subsection (3) of this section shall relate only to the statistical collections with which the employee is associated.
 
@@ -24,9 +24,9 @@
 
 - **(3C)** A person who has made a statutory declaration of secrecy under subsection (3B) of this section shall be deemed to be an employee of the Department for the purposes of—
 
-  - **(a)** Subsection (1) of this section; and
+  - **(a)** subsection (1) of this section; and
 
-  - **(b)** Subsections (2) and (3) of section 37 of this Act.
+  - **(b)** subsections (2) and (3) of section 37 of this Act.
 
 - **(4)** A statutory declaration for the purposes of this section may be made before any person authorised for that purpose by or under the Oaths and Declarations Act 1957 or before any other person authorised for that purpose by the Statistician; and the provisions of that Act shall apply in relation to any such declaration as if any person so authorised by the Statistician were so authorised by that Act.
 

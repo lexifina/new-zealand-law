@@ -4,11 +4,11 @@
 
 - **(2)** No individual schedule shall be disclosed pursuant to this section unless—
 
-  - **(a)** The name and address of the person or undertaking by whom the schedule was supplied is deleted; and
+  - **(a)** the name and address of the person or undertaking by whom the schedule was supplied is deleted; and
 
-  - **(b)** Every person involved in the research or statistical project makes a statutory declaration similar to the declaration of secrecy prescribed by section 21 of this Act; and
+  - **(b)** every person involved in the research or statistical project makes a statutory declaration similar to the declaration of secrecy prescribed by section 21 of this Act; and
 
-  - **(c)** The Statistician is satisfied that the security of the schedules and any information contained in them will not be impaired.
+  - **(c)** the Statistician is satisfied that the security of the schedules and any information contained in them will not be impaired.
 
 - **(3)** The published results of any such research or statistical project shall not divulge any more information than the Statistician could publish under this Part of this Act.
 

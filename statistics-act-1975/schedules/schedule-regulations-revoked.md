@@ -1,8 +1,7 @@
 # Schedule: Regulations revoked
 
-*Made under Section 50(2)*
+*Made under s 50(2)*
 
-| Title | Published in Statutory Regulations |
-| --- | --- |
-| The Census Regulations 1951 | 1951/61 |
-| The Distribution Statistics Regulations 1954 | 1954/18 |
+### Census Regulations 1951 (SR 1951/61)
+
+### Distribution Statistics Regulations 1954 (SR 1954/18)

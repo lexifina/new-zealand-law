@@ -2,17 +2,17 @@
 
 Notwithstanding section 37 of this Act, the Statistician may disclose the following information—
 
-- **(a)** Information supplied by a person or undertaking in respect of which disclosure is consented to in writing by the person, or a competent officer of the undertaking, who or which supplied it:
+- **(a)** information supplied by a person or undertaking in respect of which disclosure is consented to in writing by the person, or a competent officer of the undertaking, who or which supplied it:
 
-- **(b)** Information available to the public under any Act or public document:
+- **(b)** information available to the public under any Act or public document:
 
-- **(c)** Information in the form of an index or list of the names and addresses of individual undertakings, together with the industrial classification allotted to them and the number of persons engaged:
+- **(c)** information in the form of an index or list of the names and addresses of individual undertakings, together with the industrial classification allotted to them and the number of persons engaged:
 
-- **(d)** Details of external trade, movement of ships, and cargo handled at ports:
+- **(d)** details of external trade, movement of ships, and cargo handled at ports:
 
-- **(e)** With the approval of the Minister, such particulars respecting individual fire, accident, and life insurance offices as are desirable in the public interest, not being information received through the Inland Revenue Department:
+- **(e)** with the approval of the Minister, such particulars respecting individual fire, accident, and life insurance offices as are desirable in the public interest, not being information received through the Inland Revenue Department:
 
-- **(f)** Information supplied by a local authority.
+- **(f)** information supplied by a local authority.
 
 ## History
 

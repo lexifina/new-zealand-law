@@ -4,8 +4,14 @@
 
 - **(2)** The day on which the census of population shall be taken and the time with reference to which the particulars shall relate shall be appointed by the Governor-General by Proclamation.
 
-- **(3)** At a suitable time after the Proclamation made under subsection (2) of this section the Statistician shall publish, by advertisement in such newspapers as may appear to the Statistician to be sufficient for notifying the public of New Zealand, the date of the census, the place where advice and guidance related to the census may be sought, and the names and addresses of census district supervisors in the vicinity from whom schedules may be obtained if they have not been delivered.
+- **(3)** At a suitable time after the Proclamation made under subsection (2), the Statistician must publish, in whichever newspapers and by whichever other means the Statistician considers sufficient for notifying the public of New Zealand, the following information about the census:
+
+  - **(a)** the date of the census:
+
+  - **(b)** details of where to seek advice and guidance related to the census:
+
+  - **(c)** details of how to obtain a schedule if one has not been received.
 
 ## History
 
-- Subsection (3) was amended, as from 14 August 1985, by section 4 Statistics Amendment Act 1985 (1985 No 119) by substituting the words census district supervisors for the words enumerators and sub-enumerators.
+- Section 23(3): substituted, on 7 July 2010, by section 6 of the Statistics Amendment Act 2010 (2010 No 86).

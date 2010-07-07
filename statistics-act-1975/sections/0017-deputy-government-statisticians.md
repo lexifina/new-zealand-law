@@ -11,4 +11,4 @@
 ## History
 
 - This section was substituted, as from 19 October 1978, by section 2 Statistics Amendment Act 1978 (1978 No 126).
-- Subsection (1): the reference to the State Sector Act 1988 was substituted, as from 1 April 1988, for a reference to the State Services Act 1962 pursuant to section 90)a) State Sector Act 1988 (1988 No 20).
+- Subsection (1): the reference to the State Sector Act 1988 was substituted, as from 1 April 1988, for a reference to the State Services Act 1962 pursuant to section 90(a) State Sector Act 1988 (1988 No 20).
