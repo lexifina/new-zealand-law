@@ -1,4 +1,4 @@
-# Clause : Term of appointment
+# Clause 2: Term of appointment
 
 The chairperson and the deputy chairperson each hold that office until—
 

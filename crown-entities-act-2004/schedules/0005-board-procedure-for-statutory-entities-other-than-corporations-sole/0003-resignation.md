@@ -1,4 +1,4 @@
-# Clause : Resignation
+# Clause 3: Resignation
 
 - **(1)** A chairperson or deputy chairperson may, without resigning as a member, resign from that office by written notice to the responsible Minister (with a copy to the board).
 

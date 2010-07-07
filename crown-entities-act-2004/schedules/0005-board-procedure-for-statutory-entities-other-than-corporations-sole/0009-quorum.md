@@ -1,4 +1,4 @@
-# Clause : Quorum
+# Clause 9: Quorum
 
 - **(1)** A quorum for a meeting of the board is the number that is—
 

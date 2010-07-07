@@ -1,4 +1,4 @@
-# Clause : Voting at meetings
+# Clause 12: Voting at meetings
 
 - **(1)** Each member has 1 vote.
 

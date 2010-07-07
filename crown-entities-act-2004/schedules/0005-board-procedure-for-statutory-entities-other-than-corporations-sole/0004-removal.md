@@ -1,4 +1,4 @@
-# Clause : Removal
+# Clause 4: Removal
 
 - **(1)** The responsible Minister may, after consultation with the person concerned, remove a chairperson or deputy chairperson of the board of a Crown agent or an autonomous Crown entity from that office by written notice to the person (with a copy to the board).
 

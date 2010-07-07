@@ -1,4 +1,4 @@
-# Clause : Presiding at meetings
+# Clause 11: Presiding at meetings
 
 - **(1)** At a meeting of the board, the following person presides:
 

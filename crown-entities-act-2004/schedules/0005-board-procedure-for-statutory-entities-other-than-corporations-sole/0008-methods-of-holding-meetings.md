@@ -1,4 +1,4 @@
-# Clause : Methods of holding meetings
+# Clause 8: Methods of holding meetings
 
 A meeting of the board may be held—
 

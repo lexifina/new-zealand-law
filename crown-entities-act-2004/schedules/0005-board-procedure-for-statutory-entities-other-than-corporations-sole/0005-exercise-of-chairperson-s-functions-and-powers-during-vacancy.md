@@ -1,4 +1,4 @@
-# Clause : Exercise of chairperson's functions and powers during vacancy
+# Clause 5: Exercise of chairperson's functions and powers during vacancy
 
 - **(1)** The deputy chairperson of a statutory entity has and may exercise all of the functions and powers of the chairperson in relation to a matter if—
 

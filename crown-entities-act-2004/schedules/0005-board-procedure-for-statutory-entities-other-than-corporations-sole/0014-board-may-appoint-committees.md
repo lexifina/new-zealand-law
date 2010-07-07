@@ -1,4 +1,4 @@
-# Clause : Board may appoint committees
+# Clause 14: Board may appoint committees
 
 - **(1)** The board may, by resolution, appoint committees—
 

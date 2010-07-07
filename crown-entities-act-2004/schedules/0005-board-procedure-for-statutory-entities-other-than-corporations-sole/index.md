@@ -7,21 +7,21 @@
 
 *Chairperson and deputy chairperson of board*
 
-- [Clause : Appointment](9999-appointment.md)
-- [Clause : Term of appointment](9999-term-of-appointment.md)
-- [Clause : Resignation](9999-resignation.md)
-- [Clause : Removal](9999-removal.md)
-- [Clause : Exercise of chairperson's functions and powers during vacancy](9999-exercise-of-chairperson-s-functions-and-powers-during-vacancy.md)
+- [Clause 1: Appointment](0001-appointment.md)
+- [Clause 2: Term of appointment](0002-term-of-appointment.md)
+- [Clause 3: Resignation](0003-resignation.md)
+- [Clause 4: Removal](0004-removal.md)
+- [Clause 5: Exercise of chairperson's functions and powers during vacancy](0005-exercise-of-chairperson-s-functions-and-powers-during-vacancy.md)
 
 *Procedure of board*
 
-- [Clause : Procedure generally](9999-procedure-generally.md)
-- [Clause : Notice of meetings](9999-notice-of-meetings.md)
-- [Clause : Methods of holding meetings](9999-methods-of-holding-meetings.md)
-- [Clause : Quorum](9999-quorum.md)
-- [Clause : Special provisions for boards with only 1 member available to act](9999-special-provisions-for-boards-with-only-1-member-available-to-act.md)
-- [Clause : Presiding at meetings](9999-presiding-at-meetings.md)
-- [Clause : Voting at meetings](9999-voting-at-meetings.md)
-- [Clause : Unanimous written resolutions](9999-unanimous-written-resolutions.md)
-- [Clause : Board may appoint committees](9999-board-may-appoint-committees.md)
-- [Clause : Provisions relating to committee members](9999-provisions-relating-to-committee-members.md)
+- [Clause 6: Procedure generally](0006-procedure-generally.md)
+- [Clause 7: Notice of meetings](0007-notice-of-meetings.md)
+- [Clause 8: Methods of holding meetings](0008-methods-of-holding-meetings.md)
+- [Clause 9: Quorum](0009-quorum.md)
+- [Clause 10: Special provisions for boards with only 1 member available to act](0010-special-provisions-for-boards-with-only-1-member-available-to-act.md)
+- [Clause 11: Presiding at meetings](0011-presiding-at-meetings.md)
+- [Clause 12: Voting at meetings](0012-voting-at-meetings.md)
+- [Clause 13: Unanimous written resolutions](0013-unanimous-written-resolutions.md)
+- [Clause 14: Board may appoint committees](0014-board-may-appoint-committees.md)
+- [Clause 15: Provisions relating to committee members](0015-provisions-relating-to-committee-members.md)

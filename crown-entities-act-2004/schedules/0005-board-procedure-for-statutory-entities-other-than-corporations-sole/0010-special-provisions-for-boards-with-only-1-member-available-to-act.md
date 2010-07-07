@@ -1,4 +1,4 @@
-# Clause : Special provisions for boards with only 1 member available to act
+# Clause 10: Special provisions for boards with only 1 member available to act
 
 - **(1)** This section applies while a board has only 1 member who is available (for example, because of a vacancy or because section 66, but not section 68, applies to 1 or more members).
 

@@ -1,4 +1,4 @@
-# Clause : Notice of meetings
+# Clause 7: Notice of meetings
 
 - **(1)** The board or the chairperson must appoint the times and places of ordinary meetings of the board, and give notice of those meetings to each member not present when the appointment is made.
 
