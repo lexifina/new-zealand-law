@@ -26,9 +26,9 @@
 
 ## History
 
-- Section 64(4): substituted and Section 64A was inserted, on 10 April 1990, by section 33of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 64(4): substituted and Section 64A was inserted, on 10 April 1990, by section 33 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 64(4)(b): amended, on 13 March 1996, by section 45(1)(a) of the Conservation Amendment Act 1996 (1996 No 1) .
-- Section 64(4A): amended, on 13 March 1996, by section 45(1)(a)of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 64(4A): amended, on 13 March 1996, by section 45(1)(a) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 64(4A): further amended, on 13 March 1996, by section 45(2) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 64(4A): amended, on 12 April 2001, by clause 4 of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
-- Section 64(5): inserted, on 13 March 1996, by section 45(2)of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 64(5): inserted, on 13 March 1996, by section 45(2) of the Conservation Amendment Act 1996 (1996 No 1).

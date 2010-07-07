@@ -25,6 +25,6 @@
 ## History
 
 - Section 59(1) and Section 59(3)(c): amended, on 1 April 1988, by section 90(a) of the State Sector Act 1988 (1988 No 22).
-- Section 59(3A): inserted, on 10 April 1990, by section 31(1)of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 59(7): amended, on 1 April 1988, by section 90(a)of the State Sector Act 1988 (1988 No 22).
-- Section 59(9): amended, on 10 April 1990, by section 31(2)of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 59(3A): inserted, on 10 April 1990, by section 31(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 59(7): amended, on 1 April 1988, by section 90(a) of the State Sector Act 1988 (1988 No 22).
+- Section 59(9): amended, on 10 April 1990, by section 31(2) of the Conservation Law Reform Act 1990 (1990 No 31).

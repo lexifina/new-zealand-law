@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 26ZQ: inserted, on 10 April 1990, by section 17of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26ZQ: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26ZQ(1A): inserted, on 13 March 1996, by section 29 of the Conservation Amendment Act 1996 (1996 No 1).

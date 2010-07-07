@@ -13,4 +13,4 @@
 ## History
 
 - Section 26ZN: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 26ZN: substituted, on 13 March 1996, by section 27of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26ZN: substituted, on 13 March 1996, by section 27 of the Conservation Amendment Act 1996 (1996 No 1).

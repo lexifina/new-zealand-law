@@ -36,9 +36,9 @@
 
 ## History
 
-- Section 46(5)(a): amended, on 10 April 1990, by section 26(1)(a)of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 46(5)(b): amended, on 10 April 1990, by section 26(1)(b)of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 46(6): amended, on 1 November 2006, by section 35of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 46(6)(b)(ii): amended, on 1 November 2006, by section 35of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 46(7A): inserted, on 10 April 1990, by section 26(2)of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 46(5)(a): amended, on 10 April 1990, by section 26(1)(a) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 46(5)(b): amended, on 10 April 1990, by section 26(1)(b) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 46(6): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 46(6)(b)(ii): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 46(7A): inserted, on 10 April 1990, by section 26(2) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 46(7A)(b): amended, on 13 March 1996, by section 35 of the Conservation Amendment Act 1996 (1996 No 1).

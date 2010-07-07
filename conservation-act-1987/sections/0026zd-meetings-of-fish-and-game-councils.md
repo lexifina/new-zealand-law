@@ -12,11 +12,12 @@
 
 - **(6)** The powers of a Fish and Game Council shall not be affected by any vacancy in its membership, nor shall the proceedings of the Council be invalidated merely because of the subsequent discovery that some defect existed in the appointment of any member.
 
-- **(7)** As soon as practicable after the end of its financial year and not later than 3 months thereafter, in every year of its operation, each Fish and Game Council shall call a public annual general meeting at which the Council shall present its annual report and financial statement for the period of 12 months that ended on that day.
+- **(7)** As soon as practicable after the end of its financial year and not later than 4 months thereafter, in every year of its operation, each Fish and Game Council shall call a public annual general meeting at which the Council shall present its annual report and financial statement for the period of 12 months that ended on that day.
 
 - **(8)** Subject to the provisions of this Act, a Fish and Game Council may regulate its procedure in such manner as it thinks fit.
 
 ## History
 
 - Section 26ZD: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26ZD(7): amended, on 7 July 2010, by section 4 of the Conservation Amendment Act (No 2) 2010 (2010 No 54).
 - Section 26ZD(7): amended, on 25 November 1994, by section 16 of the Conservation Amendment Act 1994 (1994 No 108).

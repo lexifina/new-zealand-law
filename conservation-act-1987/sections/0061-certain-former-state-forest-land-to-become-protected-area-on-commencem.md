@@ -83,6 +83,6 @@
 - Section 61(4)(d): substituted, on 30 July 1988, by section 2(4) of the Conservation Amendment Act 1988 (1988 No 131).
 - Section 61(6): amended, on 30 July 1988, by section 2(5) of the Conservation Amendment Act 1988 (1988 No 131).
 - Section 616(d): substituted, on 30 July 1988, by section 2(5) of the Conservation Amendment Act 1988 (1988 No 131).
-- Section 61(6A) and Section 61(6B): inserted, on 25 October 1989, by section 44(3)of the Crown Forest Assets Act 1989 (1989 No 99).
+- Section 61(6A) and Section 61(6B): inserted, on 25 October 1989, by section 44(3) of the Crown Forest Assets Act 1989 (1989 No 99).
 - Section 61(9) and Section 61(10): inserted, on 30 July 1988, by section 2(6) of the Conservation Amendment Act 1988 (1988 No 131).
 - Section 61(10): amended, on 1 July 1996, by section 42 of the Conservation Amendment Act 1996 (1996 No 1).

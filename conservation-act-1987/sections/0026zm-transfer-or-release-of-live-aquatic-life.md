@@ -34,6 +34,6 @@
 
 - Section 26ZM: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26ZM(4)(b): amended, on 17 May 2005, by section 3 of the Conservation Amendment Act 2005 (2005 No 47).
-- Section 26ZM(5): substituted, on 13 March 1996, by section 26(1)of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 26ZM(5A): inserted, on 13 March 1996, by section 26(1)of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26ZM(5): substituted, on 13 March 1996, by section 26(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26ZM(5A): inserted, on 13 March 1996, by section 26(1) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 26ZM(7): inserted, on 13 March 1996, by section 26(2) of the Conservation Amendment Act 1996 (1996 No 1).

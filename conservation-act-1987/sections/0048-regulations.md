@@ -50,4 +50,4 @@
 
 - Section 48: substituted, on 10 April 1990, by section 27 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 48(1)(m): amended, on 15 November 2000, by section 5 of the Conservation Amendment Act 2000 (2000 No 56).
-- Section 48(2): amended, on 25 November 1994, by section 22of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 48(2): amended, on 25 November 1994, by section 22 of the Conservation Amendment Act 1994 (1994 No 108).

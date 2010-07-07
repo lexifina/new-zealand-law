@@ -202,10 +202,10 @@
 
 *Amendments incorporated in the Act.*
 
-> Maori Affairs Act 1953: omittedon 1 July 1993by section 362(2) of the Te Ture Whenua Maori/Maori Land Act 1993 (1993 No 4).
+> Maori Affairs Act 1953: omittedon 1 July 1993 by section 362(2) of the Te Ture Whenua Maori/Maori Land Act 1993 (1993 No 4).
 
-> Reserves and Other Lands Disposal Act 1954 : omittedon 19 July 1990by section 41(g)of the Reserves and Other Lands Disposal Amendment Act 1990 (1990 No 31).
+> Reserves and Other Lands Disposal Act 1954: omittedon 19 July 1990 by section 41(g) of the Reserves and Other Lands Disposal Amendment Act 1990 (1990 No 31).
 
-> Mining Act 1971: omitted, on 1 April 1993, by section 62(1)of the Health and Safety in Employment Act 1992 (1992 No 96).
+> Mining Act 1971: omitted, on 1 April 1993, by section 62(1) of the Health and Safety in Employment Act 1992 (1992 No 96).
 
 > Schedule 2: amended, on 1 February 1990, by section 8(c) of the Survey Amendment Act (No 3) 1989 (1989 No 139).

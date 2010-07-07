@@ -21,5 +21,5 @@
 - Section 26ZL: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26ZL(1): amended, on 3 June 1998, by section 3(1) of the Conservation Amendment Act 1998 (1998 No 33).
 - Section 26ZL(2): amended, on 15 November 2000, by section 3 of the Conservation Amendment Act 2000 (2000 No 56).
-- Section 26ZL(2A): inserted, on 3 June 1998, by section 3(2)of the Conservation Amendment Act 1998 (1998 No 33).
+- Section 26ZL(2A): inserted, on 3 June 1998, by section 3(2) of the Conservation Amendment Act 1998 (1998 No 33).
 - Section 26ZL(3): amended, on 13 March 1996, by section 25 of the Conservation Amendment Act 1996 (1996 No 1).

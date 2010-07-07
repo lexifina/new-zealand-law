@@ -58,10 +58,10 @@
 
 - Section 53(2): amended, on 15 November 2000, by section 6 of the Conservation Amendment Act 2000 (2000 No 56).
 - Section 53(2)(e): amended, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117) .
-- Section 53(2)(j): repealed, on 13 March 1996, by section 38(1)of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 53(3): inserted, on 10 April 1990, by section 29of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 53(3)(a): amended, on 13 March 1996, by section 38(2)of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 53(3)(ea): inserted, on 13 March 1996, by section 38(3)of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 53(2)(j): repealed, on 13 March 1996, by section 38(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 53(3): inserted, on 10 April 1990, by section 29 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 53(3)(a): amended, on 13 March 1996, by section 38(2) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 53(3)(ea): inserted, on 13 March 1996, by section 38(3) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 53(3)(g): substituted, on 26 August 1993, by section 2 of the Conservation Amendment Act (No 2) 1993 (1993 No 97).
 - Section 53(4): inserted, on 10 April 1990, by section 29 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 53(4): substituted, on 13 March 1996, by section 38(4) of the Conservation Amendment Act 1996 (1996 No 1).

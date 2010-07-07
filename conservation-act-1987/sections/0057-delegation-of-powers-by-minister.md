@@ -26,6 +26,6 @@
 
 ## History
 
-- Section 57(1): substituted, and Section 57(1A): inserted, on 1 April 1987, by section 30(1)of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 57(2): amended, on 1 April 1987, by section 30(2)of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 57(1): substituted, and Section 57(1A): inserted, on 1 April 1987, by section 30(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 57(2): amended, on 1 April 1987, by section 30(2) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 57(3)(c): amended, on 1 April 1988, by section 90(a) of the State Sector Act 1988 (1988 No 22).

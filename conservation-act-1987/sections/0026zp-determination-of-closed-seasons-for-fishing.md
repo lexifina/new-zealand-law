@@ -13,4 +13,4 @@
 ## History
 
 - Section 26ZP: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 26ZP(1): amended, on 3 June 1998, by section 3(1)of the Conservation Amendment Act 1998 (1998 No 33).
+- Section 26ZP(1): amended, on 3 June 1998, by section 3(1) of the Conservation Amendment Act 1998 (1998 No 33).

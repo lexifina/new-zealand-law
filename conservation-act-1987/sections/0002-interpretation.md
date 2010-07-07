@@ -84,8 +84,6 @@
 
   **Director-General** means the Director-General of Conservation
 
-  **District Anglers Notice**
-
   **effect** has the same meaning as it has in the Resource Management Act 1991
 
   **Fish and Game Council** means a Fish and Game Council established under section 26P of this Act
@@ -181,8 +179,6 @@
     and **licensee** has a corresponding meaning
 
   **livestock** means any ass, cattle, or other browsing animal (not being a deer or goat or a marine mammal, fish, or shellfish), horse, mule, sheep, or swine, of whatever age or sex and whether or not neutered; and includes any animal, of whatever age or sex and whether or not neutered, of a class declared to be livestock for the purposes of this Act by the Governor-General by Order in Council
-
-  **Management plan**
 
   **manawhenua** means customary authority exercised by an iwi or hapu or individual in an identified area
 
@@ -345,7 +341,7 @@
 - Section 2(1) *aircraft*: the Civil Aviation Act 1990 was substituted, on 1 September 1990, for the repealed Civil Aviation Act 1964 pursuant to section 101(1) of the Civil Aviation Act 1990 (1990 No 98).
 - Section 2(1) *activity*: inserted, on 13 March 1996, by section 2(4) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) *amend*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *anglers notice*: inserted, on 13 March 1996, by section 2(3) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) *Anglers Notice*: inserted, on 13 March 1996, by section 2(3) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) *aquatic life*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *bed*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *certified aerodrome*: inserted, on 13 March 1996, by section 2(4) of the Conservation Amendment Act 1996 (1996 No 1).
@@ -358,10 +354,10 @@
 - Section 2(1) *conservation management strategy*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *contaminant*: inserted, on 13 March 1996, by section 2(3) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) *controlled dog area*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
-- Section 2(1) *day*: inserted,on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 2(1) *day*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) *Director*: inserted, on 25 November 1994, by section 2(1) of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 2(1) *District Anglers Notice*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *District Anglers Notice*: omitted,on 13 March 1996, by section 2(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) *District Anglers Notice*: omitted, on 13 March 1996, by section 2(1) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) *effect*: inserted, on 13 March 1996, by section 2(4) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) *Fish and Game Council*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *fish and game ranger*: inserted, on 25 November 1994, by section 2(2) of the Conservation Amendment Act 1994 (1994 No 108).
@@ -371,7 +367,7 @@
 - Section 2(1) *foreshore*: substituted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *freshwater*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *freshwater fish*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *freshwater fisheries management plan*: inserted,on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *freshwater fisheries management plan*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *game*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *game bird habitat stamp*: inserted, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 2(1) *game hunting guide*: inserted, on 13 March 1996, by section 2(3) of the Conservation Amendment Act 1996 (1996 No 1).
@@ -397,7 +393,7 @@
 - Section 2(1) *owner*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) *owner*: amended, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
 - Section 2(1) *permit*: inserted, on 13 March 1996, by section 2(4) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 2(1) *private land*: Te Ture Whenua Maori Act 1993 substituted, on1 July 1993, for the repealed Maori Affairs Act 1993.
+- Section 2(1) *private land*: Te Ture Whenua Maori Act 1993 substituted, on 1 July 1993, for the repealed Maori Affairs Act 1993.
 - Section 2(1) *protected wildlife*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) *protected wildlife vulnerable to dogs*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) *review*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).

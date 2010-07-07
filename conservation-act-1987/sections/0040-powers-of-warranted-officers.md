@@ -36,9 +36,9 @@
 
 ## History
 
-- Section 40(1)(a): amended, on 10 April 1990, by section 23(1)(a)of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 40(1)(a): amended, on 10 April 1990, by section 23(1)(a) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 40(1)(b): amended, on 10 April 1990, by section 23(1)(b) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 40(1)(c): amended, on 10 April 1990, by section 23(1)(c)of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 40(1)(c): amended, on 10 April 1990, by section 23(1)(c) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 40(4A): inserted, on 10 April 1990, by section 23(2) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 40(4B): inserted, on 10 April 1990, by section 23(2) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 40(5): amended, on 10 April 1990, by section 23(3) of the Conservation Law Reform Act 1990 (1990 No 31).

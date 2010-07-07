@@ -1,6 +1,6 @@
 # Section 6X: Guardians of Lakes Manapouri, Monowai, and Te Anau
 
-- **(1)** The Minister may, on such terms and conditions as the Minister may from time to time specify, appoint suitable persons to be the Guardians of Lakes Manapouri, Monowai, and Te Anau.
+- **(1)** The Minister may, on such terms and conditions as the Minister may from time to time specify, appoint suitable persons to be the Guardians of Lakes Manapouri, Monowai, and Te Anau.
 
 - **(1A)** The persons appointed to be Guardians must include at least 1 person nominated by Te Runanga o Ngai Tahu (as established by Te Runanga o Ngai Tahu Act 1996).
 

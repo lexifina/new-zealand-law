@@ -12,7 +12,7 @@ Every person commits an offence who—
 
 ## History
 
-- Section 41: Title: amended, on 25 November 1994, by section 19of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 41: Title: amended, on 25 November 1994, by section 19 of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 41: amended, on 25 November 1994, by section 19(a) of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 41(a): amended, on 25 November 1994, by section 19(b) of the Conservation Amendment Act 1994 (1994 No 108).
-- Section 41(d): amended, on 25 November 1994, by section 19(d)of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 41(d): amended, on 25 November 1994, by section 19(d) of the Conservation Amendment Act 1994 (1994 No 108).

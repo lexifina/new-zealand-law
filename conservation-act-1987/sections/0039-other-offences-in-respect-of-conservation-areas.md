@@ -38,19 +38,19 @@
 
 ## History
 
-- Section 39(1): amended, on 1 July 1996, by section 34(1)of the Conservation Amendment act 1996 (1996 No 1).
-- Section 39(1)(b): amended, on 13 March 1996, by section 34(2)(a)of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 39(1): amended, on 1 July 1996, by section 34(1) of the Conservation Amendment act 1996 (1996 No 1).
+- Section 39(1)(b): amended, on 13 March 1996, by section 34(2)(a) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(1)(ba): inserted, on 1 July 1996, by section 34(3) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(1)(ca): inserted, on 1 July 1996, by section 34(4) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(1)(ga): inserted, on 30 July 1988, by section 2(2) of the Conservation Amendment Act 1988 (1988 No 131).
 - Section 39(1)(ga): substituted on 13 March 1996, by section 34(5) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(1)(h) : amended, on 13 March 1996, by section 34(2)(b) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 39(3): amended, on 13 March 1996, by section 34(6)of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 39(3): amended, on 13 March 1996, by section 34(6) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(4): inserted, on 10 April 1990, by section 22 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 39(4): amended, on 13 March 1996, by section 34(7) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(5): inserted, on 10 April 1990, by section 22of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 39(5): substituted, on 13 March 1996, by section 34(8) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(6): inserted, on 10 April 1990, by section 22 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 39(6): amended, on 13 March 1996, by section 34(9)of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 39(6): amended, on 1 October 1991, by section 362of the Resource Management Act 1991 (1991 No 69).
+- Section 39(6): amended, on 13 March 1996, by section 34(9) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 39(6): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 39(7): inserted, on 10 April 1990, by section 22 of the Conservation Law Reform Act 1990 (1990 No 31).

@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 37: amended, on 1 July 1996, by section 33of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 37: amended, on 1 July 1996, by section 33 of the Conservation Amendment Act 1996 (1996 No 1).

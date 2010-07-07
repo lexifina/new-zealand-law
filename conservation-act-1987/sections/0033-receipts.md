@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 33(1): amended, on 1 July 1989, by section 86(1)of the Public Finance Act 1989 (1989 No 44).
-- Section 33(3): amended, on 1 July 1989, by section 86(1)of the Public Finance Act 1989 (1989 No 44).
+- Section 33(1): amended, on 1 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
+- Section 33(3): amended, on 1 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).

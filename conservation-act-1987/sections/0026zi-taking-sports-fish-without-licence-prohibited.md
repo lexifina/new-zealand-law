@@ -6,7 +6,7 @@
 
   - **(b)** has in his or her possession any sports fish taken from any freshwater, unless the fish have been taken lawfully.
 
-- **(2)** nothing in subsection (1) of this section shall apply to the taking of sports fish for the purposes of scientific investigation or data collection, under a permit or authority under this Act, and in accordance with any conditions imposed by such permit or authority.
+- **(2)** Nothing in subsection (1) of this section shall apply to the taking of sports fish for the purposes of scientific investigation or data collection, under a permit or authority under this Act, and in accordance with any conditions imposed by such permit or authority.
 
 - **(3)** Every person commits an offence and is liable to a fine not exceeding $5,000 who establishes, manages, or operates any fish hatchery for sports fish except pursuant to regulations made under this Act; but nothing in this subsection shall apply in relation to any hatchery for sports fish that is established or is being established at the commencement of this Part of this Act.
 

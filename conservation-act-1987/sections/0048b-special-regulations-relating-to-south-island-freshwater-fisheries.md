@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 48B: inserted, on 1 October 1998, by section 305(2)of the Ngai Tahu Claims Settlement Act 1998 (1998 No 97)..
+- Section 48B: inserted, on 1 October 1998, by section 305(2) of the Ngai Tahu Claims Settlement Act 1998 (1998 No 97).

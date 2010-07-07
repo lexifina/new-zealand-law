@@ -10,7 +10,7 @@
 
   - **(c)**
 
-  - **(ca)** Pursuant to subsection (5) or subsection (6) of section 24H of this Act; or
+  - **(ca)** pursuant to subsection (5) or subsection (6) of section 24H of this Act; or
 
   - **(d)**
 
@@ -30,11 +30,10 @@
 
 ## History
 
-- Section 30(1)(a): substituted, and subsection (1)(aa)inserted, on 1 July 1996, by section 32(1)of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 30(1)(c): substituted, on 10 April 1990, and Section 30(ca): inserted, on 10 April 1990, by section 19(1)of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 30(1)(c): repealed, on 1 July 1996, by section 32(2)(a)of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 30(1)(d): repealed, on 1 July 1996, by section 32(2)(a)of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 30(4): amended, on 10 April 1990, by section 19(2)of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 30(5)(a): substituted, on 10 April 1990, by section 19(3) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 30(1)(a): substituted, and subsection (1)(aa)inserted, on 1 July 1996, by section 32(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 30(1)(c): substituted, on 10 April 1990, and Section 30(ca): inserted, on 10 April 1990, by section 19(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 30(1)(c): repealed, on 1 July 1996, by section 32(2)(a) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 30(1)(d): repealed, on 1 July 1996, by section 32(2)(a) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 30(4): amended, on 10 April 1990, by section 19(2) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 30(5): repealed, on 1 July 1996, by section 32(2)(b) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 30(6): inserted, on 10 April 1990, by section 19(4) of the Conservation Law Reform Act 1990 (1990 No 31).

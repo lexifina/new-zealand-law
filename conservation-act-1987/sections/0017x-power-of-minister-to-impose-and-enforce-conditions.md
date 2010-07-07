@@ -6,7 +6,7 @@ In granting any concession, the Minister may impose such conditions as he or she
 
 - **(b)** the name and full address of every person or body to whom the concession is granted and who may carry out the activity:
 
-- **(c)** The payment of rent, fees, and royalties as provided in section 17Y of this Act:
+- **(c)** the payment of rent, fees, and royalties as provided in section 17Y of this Act:
 
 - **(d)** the payment of compensation for any adverse effects of the activity on the Crown's or public interest in the land concerned, unless such compensation has been provided for in the setting of rent:
 

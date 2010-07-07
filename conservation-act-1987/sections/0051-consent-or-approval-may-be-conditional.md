@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 51: substituted, on 1 July 1996, by section 37of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 51: substituted, on 1 July 1996, by section 37 of the Conservation Amendment Act 1996 (1996 No 1).

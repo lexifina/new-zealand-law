@@ -23,5 +23,4 @@
 
 - Section 26F: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26F(2)(d): amended, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
-- Section 26F(4) and Section 26F(5): inserted, on 25 November 1994, by section 10 of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 26F(4) and Section 26F(5): repealed, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

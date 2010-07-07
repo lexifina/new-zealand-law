@@ -37,5 +37,4 @@
 ## History
 
 - Section 26S: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 26S(9) and (10): inserted, on 25 November 1994, by section 14 of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 26S(9) and (10): repealed, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

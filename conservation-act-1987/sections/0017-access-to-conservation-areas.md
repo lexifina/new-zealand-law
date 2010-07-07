@@ -20,8 +20,4 @@
 
 ## History
 
-- Section 17: inserted, on 30 July 1988, by section 2(1) of the Conservation Amendment Act 1988 (1988 No 131).
-- Section 17(2): amended, on 10 April 1990, by section 12(a) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 17(2): amended, on 10 April 1990, by section 12(b) of the Conservation Law Reform Act 1990 (1990 No 31)
-- Section 17(8): amended, on 10 April 1990, by section 12(c) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 17: substituted, on 1 July 1996, by section 3(1) of the Conservation Amendment Act 1996 (1996 No 1).

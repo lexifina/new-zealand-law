@@ -74,14 +74,14 @@
 
 ## History
 
-- Section 48A: inserted, on 10 April 1990, by section 27of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 48A(1)(c): amended, on 13 March 1996, by section 36(1)of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 48A(1)(d): amended, on 13 March 1996, by section 26(1)(b)of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 48A(1)(e): amended, on 13 March 1996, by section 26(1)(c)of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 48A(1)(f): amended, on 13 March 1996, by section 26(1)(d)of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 48A: inserted, on 10 April 1990, by section 27 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 48A(1)(c): amended, on 13 March 1996, by section 36(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 48A(1)(d): amended, on 13 March 1996, by section 26(1)(b) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 48A(1)(e): amended, on 13 March 1996, by section 26(1)(c) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 48A(1)(f): amended, on 13 March 1996, by section 26(1)(d) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 48A(1)(i): amended, on 13 March 1996, by section 26(1)(e) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 48A(1)(l): substituted, on 1 April 1993, by section 173(2)of the Electricity Act 1992 (1992 No 122).
-- Section 48A(1)(l)(iv): substituted, on 25 November 1994, by section 23of the Conservation Amendment Act 1994 (1994 No 108).
-- Section 48A(1)(q): substituted, on 13 March 1996, by section 26(2)of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 48A(2A) : inserted, on 2 September 1996, by section 2 of the Conservation Amendment Act (No 3) 1996 (1996 No 116).
-- Section 48A(2B) : inserted, on 2 September 1996, by section 2 of the Conservation Amendment Act (No 3) 1996 (1996 No 116).
+- Section 48A(1)(l): substituted, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
+- Section 48A(1)(l)(iv): substituted, on 25 November 1994, by section 23 of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 48A(1)(q): substituted, on 13 March 1996, by section 26(2) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 48A(2A): inserted, on 2 September 1996, by section 2 of the Conservation Amendment Act (No 3) 1996 (1996 No 116).
+- Section 48A(2B): inserted, on 2 September 1996, by section 2 of the Conservation Amendment Act (No 3) 1996 (1996 No 116).

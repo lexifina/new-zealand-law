@@ -1,8 +1,8 @@
 # Schedule 4: Land that may be protected area
 
-*Made under Section 46*
+*Made under s 46*
 
-| Land | Category A or B | Proposed Purpose | Boundary documents |
+| *Land* | *Category A or B* | *Proposed purpose* | *Boundary documents* |
 | --- | --- | --- | --- |
 | Ngakawau Ecological Area and two extensions | Ngakawau Ecological Area: Category A Two extensions: Category B | Ecological Area | S.O. Plan 15258, Nelson Land District |
 | Rahui Ecological Area | Category A | Ecological Area |  |
@@ -71,7 +71,6 @@
 | Pye Creek Wildlife Management Reserve | Category B | Wildlife Management Area |  |
 | Wanganui River Flat Wildlife Management Reserve | Category B | Wildlife Management Area |  |
 
-## History
+> Schedule 4: inserted, on 13 March 1996, by section 46 of the Conservation Amendment Act 1996 (1996 No 1).
 
-- Schedule 4 was inserted, on 13 March 1996, by section 46 of the Conservation Amendment Act 1996 (1996 No 1).
-- The heading to Schedule 4 was amended, on 21 October 2000, by section 22 of the Forests (West Coast Accord) Act 2000 (2000 No 45) by substituting the words Land that may be protected area for the words Land subject to the West Coast accord.
+> The heading to Schedule 4: amended, on 21 October 2000, by section 22 of the Forests (West Coast Accord) Act 2000 (2000 No 45) .

@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 17O: inserted, on 1 July 1996, by section 7(1)of the of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 17O: inserted, on 1 July 1996, by section 7(1)of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 17O(7): added, on 21 October 2000, by section 22 of the Forests (West Coast Accord) Act 2000 (2000 No 45).
