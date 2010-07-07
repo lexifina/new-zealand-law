@@ -4,7 +4,7 @@
 
 - **(2)** The Director-General may, for the purpose of examining, controlling, or disposing of any material that he or she has reason to believe is being or has been misrepresented as being animal product, or as being suitable for inclusion in or processing into animal product when it is not, issue a notice in writing directing the recall of animal material and requiring it to be taken to a place specified in the notice, or a place agreed to between the Director-General and the recipient of the notice.
 
-- **(3)** A notice under this section (a *recall notice*) may also specify any requirements that may be imposed under section 90 or section 91.
+- **(3)** A notice under this section (a **recall notice**) may also specify any requirements that may be imposed under section 90 or section 91.
 
 - **(4)** A recall notice may be directed to any 1 or more persons who own or have control over the animal material or product in question.
 

@@ -47,7 +47,7 @@
 - [Section 26: Updates of minor amendments to risk management programmes](sections/0026-updates-of-minor-amendments-to-risk-management-programmes.md)
 - [Section 27: Suspension of operations under registered programme](sections/0027-suspension-of-operations-under-registered-programme.md)
 - [Section 28: Deregistration of risk management programme](sections/0028-deregistration-of-risk-management-programme.md)
-- [Section 28A: Removal of business operator from coverage of wider risk management programme](sections/0028a-removal-of-business-operator-from-coverage-of-wider-risk-management-pr.md)
+- [Section 28A: Removal of animal product business from coverage of wider risk management programme](sections/0028a-removal-of-animal-product-business-from-coverage-of-wider-risk-managem.md)
 - [Section 29: Surrender of registration](sections/0029-surrender-of-registration.md)
 - [Section 30: Risk management programme in conflict with regulations or specifications](sections/0030-risk-management-programme-in-conflict-with-regulations-or-specificatio.md)
 
@@ -303,4 +303,4 @@
 
 ### Schedules
 
-- [Schedule](schedules/schedule.md)
+- [Schedule](schedules/9999.md)

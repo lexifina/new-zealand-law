@@ -26,4 +26,4 @@
 
   - **(b)** that permits the information so recorded to be readily inspected or reproduced in usable form; and
 
-  - **(c)** that permits the information in the register to be accessed by electronic means, including (without limitation) by means of remote log-on access.
+  - **(c)** that permits the information in the register to be accessed by electronic means, including (without limitation) by means of remote logon access.

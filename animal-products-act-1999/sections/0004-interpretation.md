@@ -292,7 +292,7 @@
 
   **verification** includes the ongoing checks carried out by recognised persons to determine whether—
 
-  - **(a)** operations that are subject to a risk management programme or a regulated control scheme are in compliance with the requirements of the programme or of this Act:
+  - **(a)** operations that are subject to a risk management programme or a regulated control scheme are in compliance with the requirements of the programme or the scheme or of this Act:
 
   - **(b)** animal material or products for whose export an official assurance is required have been produced or processed in a way that meets the requirements for the official assurance
 
@@ -343,3 +343,4 @@
 - Section 4(1) *risk factors*: amended, on 26 September 2002, by section 5(8) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) *verification*: amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) *verification*: amended, on 26 September 2002, by section 5(9) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 4(1) *verification* paragraph (a): amended, on 7 July 2010, by section 4 of the Animal Products Amendment Act 2010 (2010 No 47).

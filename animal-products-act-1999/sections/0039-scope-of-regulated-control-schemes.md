@@ -18,7 +18,7 @@
 
   - **(a)** is satisfied that any 1 or more of the criteria specified in section 38(1) apply; and
 
-  - **(b)** has carried out appropriate consultation in accordance with section 163.
+  - **(b)** is satisfied that appropriate consultation has been carried out in accordance with section 163.
 
 - **(4)** In determining whether or not to recommend the making of a regulated control scheme, or the content of such a scheme, the Minister is to have regard to—
 
@@ -35,3 +35,7 @@
   - **(f)** whether the scheme option proposed or selected is the most cost effective way of achieving its prime purpose:
 
   - **(g)** such other matters as the Minister considers relevant.
+
+## History
+
+- Section 39(b): substituted, on 7 July 2010, by section 7 of the Animal Products Amendment Act 2010 (2010 No 47).
