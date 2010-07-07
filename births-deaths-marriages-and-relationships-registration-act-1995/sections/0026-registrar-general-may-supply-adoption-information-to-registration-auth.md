@@ -2,10 +2,10 @@
 
 If satisfied that—
 
-- **(a)** An authority constituted in a state outside New Zealand has the function of recording information relating to births within the state; and
+- **(a)** an authority constituted in a State outside New Zealand has the function of recording information relating to births within the State; and
 
-- **(b)** A person who has been adopted in New Zealand was born in the state; and
+- **(b)** a person who has been adopted in New Zealand was born in the State; and
 
-- **(c)** The authority has so requested,—
+- **(c)** the authority has so requested,—
 
 the Registrar-General may supply to the authority any information relating to the adoption.

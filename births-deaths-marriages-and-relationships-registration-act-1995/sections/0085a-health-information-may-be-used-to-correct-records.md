@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 85A: inserted, on 24 January 2009, by section 35 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 85A: inserted, on 24 January 2009, by section 35 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

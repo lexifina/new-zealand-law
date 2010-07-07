@@ -20,8 +20,8 @@
 
   - **(c)** the New Zealand Security Intelligence Service if it requires the information for the exercise of its security-related functions:
 
-  - **(d)** the police so they can notify next of kin of a person’s death.
+  - **(d)** the Police so they can notify next of kin of a person’s death.
 
 ## History
 
-- Section 75F: inserted, on 24 January 2009, by section 27 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 75F: inserted, on 24 January 2009, by section 27 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

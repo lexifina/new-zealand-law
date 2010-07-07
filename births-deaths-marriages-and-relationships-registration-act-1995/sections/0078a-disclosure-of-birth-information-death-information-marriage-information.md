@@ -12,16 +12,16 @@
 
 - **(5)** In this section, **specified agency** has the meaning given to it by section 97 of the Privacy Act 1993.
 
-- **(6)** In this section, a reference to the chief executive of a specified agency means, in the case of the Government Superannuation Fund Authority or the National Provident Fund, a reference to the Board of the Government Superannuation Fund Authority or, as the context requires, the Board of Trustees of the National Provident Fund.
+- **(6)** In this section, a reference to the **chief executive of a specified agency** means, in the case of the Government Superannuation Fund Authority or the National Provident Fund, a reference to the Board of the Government Superannuation Fund Authority or, as the context requires, the Board of Trustees of the National Provident Fund.
 
 ## History
 
-- Section 78A was inserted, as from 27 September 2001, by section 3 Births, Deaths, and Marriages Registration Amendment Act 2001 (2001 No 56).
-- Section 78A heading: amended, on 24 January 2009, by section 29(1) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- The heading to section 78A was amended, as from 26 April 2005, by section 46 Civil Union Act 2004 (2004 No 102) by substituting the words marriage information, and civil union information for the words and marriage information.
-- Section 78A(1): amended, on 24 January 2009, by section 29(2) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Subsection (1) was amended, as from 26 April 2005, by section 46 Civil Union Act 2004 (2004 No 102) by substituting the words marriage information, and civil union information for the words and marriage information.
-- Section 78A(4): amended, on 24 January 2009, by section 29(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Subsection (4) was amended, as from 26 April 2005, by section 46 Civil Union Act 2004 (2004 No 102) by substituting the words marriage information, and civil union information for the words and marriage information.
-- Section 78A(4A): inserted, on 24 January 2009, by section 29(4) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 78A(6): added, on 24 January 2009, by section 29(5) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78A: inserted, on 27 September 2001, by section 3 of the Births, Deaths, and Marriages Registration Amendment Act 2001 (2001 No 56).
+- Section 78A heading: amended, on 24 January 2009, by section 29(1) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78A heading: amended, on 26 April 2005, by section 46 of the Civil Union Act 2004 (2004 No 102).
+- Section 78A(1): amended, on 24 January 2009, by section 29(2) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78A(1): amended, on 26 April 2005, by section 46 of the Civil Union Act 2004 (2004 No 102).
+- Section 78A(4): amended, on 24 January 2009, by section 29(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78A(4): amended, on 26 April 2005, by section 46 of the Civil Union Act 2004 (2004 No 102).
+- Section 78A(4A): inserted, on 24 January 2009, by section 29(4) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78A(6): added, on 24 January 2009, by section 29(5) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

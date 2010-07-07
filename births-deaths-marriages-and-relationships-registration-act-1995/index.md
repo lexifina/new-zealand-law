@@ -71,7 +71,7 @@
 - [Section 40: Transfer of charge of body](sections/0040-transfer-of-charge-of-body.md) *(repealed)*
 - [Section 41: Medical certificate or coroner's order to be obtained before body disposed of](sections/0041-medical-certificate-or-coroner-s-order-to-be-obtained-before-body-disp.md) *(repealed)*
 - [Section 42: Registrar to be notified when body disposed of or removed](sections/0042-registrar-to-be-notified-when-body-disposed-of-or-removed.md)
-- [Section 43: Notification of death where Court gives leave to swear to death](sections/0043-notification-of-death-where-court-gives-leave-to-swear-to-death.md)
+- [Section 43: Notification of death where court gives leave to swear to death](sections/0043-notification-of-death-where-court-gives-leave-to-swear-to-death.md)
 - [Section 44: Notification of death reported to coroner where body destroyed or irrecoverable](sections/0044-notification-of-death-reported-to-coroner-where-body-destroyed-or-irre.md)
 - [Section 45: Notification of death reported to coroner in other cases](sections/0045-notification-of-death-reported-to-coroner-in-other-cases.md)
 - [Section 46: Other person may be authorised to notify](sections/0046-other-person-may-be-authorised-to-notify.md)
@@ -92,12 +92,12 @@
 - [Section 58: Overseas ceremony where New Zealand representative attends](sections/0058-overseas-ceremony-where-new-zealand-representative-attends.md)
 - [Section 59: Dissolutions to be recorded](sections/0059-dissolutions-to-be-recorded.md)
 - [Section 60: Convictions for bigamy to be recorded](sections/0060-convictions-for-bigamy-to-be-recorded.md)
-- [Section 61: Celebrants and Registrars to be notified](sections/0061-celebrants-and-registrars-to-be-notified.md)
+- [Section 61: Celebrants and Registrars to be notified](sections/0061-celebrants-and-registrars-to-be-notified.md) *(repealed)*
 - [Section 62: Recording new names in relation to marriages](sections/0062-recording-new-names-in-relation-to-marriages.md)
 
 ### Part 7A: Civil unions
 
-> Part 7A (comprising sections 62A to 62G) was inserted, as from 26 April 2005, by section 38(3) Civil Union Act 2004 (2004 No 102).
+> Part 7A: inserted, on 26 April 2005, by section 39 of the Civil Union Act 2004 (2004 No 102).
 
 - [Section 62A: Civil unions under Civil Union Act 2004 to be registered](sections/0062a-civil-unions-under-civil-union-act-2004-to-be-registered.md)
 - [Section 62B: Civil unions solemnised by celebrant](sections/0062b-civil-unions-solemnised-by-celebrant.md)
@@ -124,7 +124,7 @@
 
 ### Part 9: Searches and disclosure of information
 
-> Part 9 heading: substituted, on 24 January 2009, by section 26 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+> Part 9 heading: substituted, on 24 January 2009, by section 26 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 - [Section 73: Definitions for sections 74 to 75G](sections/0073-definitions-for-sections-74-to-75g.md)
 - [Section 74: Access to birth information, death information, marriage information, civil union information, or name change information](sections/0074-access-to-birth-information-death-information-marriage-information-civ.md)
@@ -158,7 +158,7 @@
 
 ### Part 11: Powers of inquiry and correction and updating of records
 
-> Part 11 heading: substituted, on 24 January 2009, by section 32 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+> Part 11 heading: substituted, on 24 January 2009, by section 32 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 - [Section 82: Registrar-General's powers of inquiry](sections/0082-registrar-general-s-powers-of-inquiry.md)
 - [Section 83: Registrars must decline to record certain information](sections/0083-registrars-must-decline-to-record-certain-information.md)
@@ -170,7 +170,7 @@
 
 ### Part 11A: Miscellaneous provisions
 
-> Part 11A heading: inserted, on 24 January 2009, by section 36 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+> Part 11A heading: added, on 24 January 2009, by section 36 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 - [Section 86: Entries relating to illegitimate children](sections/0086-entries-relating-to-illegitimate-children.md)
 - [Section 87: Statutory declarations](sections/0087-statutory-declarations.md)

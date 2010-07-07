@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 34 was substituted, as from 1 July 2004, by section 26 Visiting Forces Act 2004 (2004 No 59).
+- Section 34: substituted, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).

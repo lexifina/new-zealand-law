@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 62: substituted, on 24 January 2009, by section 20 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 62: substituted, on 24 January 2009, by section 20 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

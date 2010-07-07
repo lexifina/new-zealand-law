@@ -4,4 +4,4 @@ The Registrar-General and every Registrar shall, in respect of any statutory dec
 
 ## History
 
-- Section 87 was amended, as from 26 April 2005, by section 46 Civil Union Act 2004 (2004 No 102) by substituting the words , the Marriage Act 1955, or the Civil Union Act 2004 for the words or the Marriage Act 1955.
+- Section 87: amended, on 26 April 2005, by section 46 of the Civil Union Act 2004 (2004 No 102).

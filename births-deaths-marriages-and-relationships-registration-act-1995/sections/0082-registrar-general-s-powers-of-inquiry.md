@@ -16,5 +16,4 @@
 
 ## History
 
-- Section 82: substituted, on 24 January 2009, by section 33 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 82 was amended, as from 26 April 2005, by section 46 Civil Union Act 2004 (2004 No 102) by substituting the words marriage, or civil union for the words or marriage,.
+- Section 82: substituted, on 24 January 2009, by section 33 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

@@ -4,4 +4,4 @@ Every civil union certificate must contain as much information (being informatio
 
 ## History
 
-- Section 70A was inserted, as from 26 April 2005, by section 46 Civil Union Act 2004 (2004 No 102).
+- Section 70A: inserted, on 26 April 2005, by section 46 of the Civil Union Act 2004 (2004 No 102).

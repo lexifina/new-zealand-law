@@ -1,6 +1,6 @@
 # Section 62F: Convictions for bigamy to be recorded
 
-- **(1)** When a person who is a party to a civil union is convicted of bigamy, the Registrar of the Court concerned must immediately send to the Registrar-General a certificate of the conviction specifying—
+- **(1)** When a person who is a party to a civil union is convicted of bigamy, the Registrar of the court concerned must immediately send to the Registrar-General a certificate of the conviction specifying—
 
   - **(a)** the names of the parties to the bigamous marriage or civil union; and
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Part 7A (comprising sections 62A to 62G) was inserted, as from 26 April 2005, by section 38(3) Civil Union Act 2004 (2004 No 102).
+- Section 62F: inserted, on 26 April 2005, by section 39 of the Civil Union Act 2004 (2004 No 102).

@@ -8,7 +8,7 @@
 
       - **(A)** a witness in any proceeding; or
 
-      - **(B)** an undercover police officer:
+      - **(B)** an undercover Police officer:
 
     - **(ii)** needs protection because of his or her relationship to a person who is, has been, or will be a witness in any proceeding:
 
@@ -40,8 +40,8 @@
 
   **employee** and **officer** have the same meaning as in section 2 of the New Zealand Security Intelligence Service Act 1969
 
-  **undercover police officer** means a person who is a member of the police or a corresponding overseas law enforcement agency and whose identity is concealed for the purpose of an undercover investigation approved by the Commissioner of Police.
+  **undercover Police officer** means a person who is a member of the Police or a corresponding overseas law enforcement agency and whose identity is concealed for the purpose of an undercover investigation approved by the Commissioner of Police.
 
 ## History
 
-- Section 65: substituted, on 24 January 2009, by section 23 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 65: substituted, on 24 January 2009, by section 23 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

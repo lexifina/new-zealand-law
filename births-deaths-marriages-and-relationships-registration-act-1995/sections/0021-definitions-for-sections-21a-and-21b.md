@@ -20,4 +20,4 @@ In sections 21A and 21B,—
 
 ## History
 
-- Section 21: substituted, on 24 January 2009, by section 13 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 21: substituted, on 24 January 2009, by section 13 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

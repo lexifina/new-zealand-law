@@ -4,13 +4,19 @@
 
   - **(a)** jointly notify a Registrar of the birth in accordance with this Act; and
 
-  - **(b)** in the case of a child born on or after 1 January 2006, inform the Registrar whether or not, to the best of their knowledge, either or both of the child's parents are New Zealand citizens or persons entitled, under the Immigration Act 1987, to be in New Zealand indefinitely.
+  - **(b)** in the case of a child born on or after 1 January 2006, inform the Registrar whether or not, to the best of their knowledge, either or both of the child's parents are New Zealand citizens or persons entitled, under the Immigration Act 1987, to be in New Zealand indefinitely.
 
 - **(2)** However, a Registrar may accept the form signed by only 1 parent if he or she is satisfied that—
 
   - **(a)** the child has only 1 parent at law; or
 
   - **(b)** the other parent is unavailable; or
+
+  - **(ba)** it is not reasonably practicable to obtain the other parent's signature because—
+
+    - **(i)** he or she is overseas; and
+
+    - **(ii)** he or she cannot be contacted within a period of time that is reasonable in the circumstances; or
 
   - **(c)** requiring the other parent to sign the form would cause unwarranted distress to either of the parents.
 
@@ -24,5 +30,5 @@
 
 ## History
 
-- Section 9: substituted, on 24 January 2009, by section 10 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Subsections (1) and (2) were substituted, as from 21 April 2005, by section 16 Citizenship Amendment Act 2005 (2005 No 43).
+- Section 9: substituted, on 24 January 2009, by section 10 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 9(2)(ba): inserted, on 7 July 2010, by section 6 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 (2010 No 49).

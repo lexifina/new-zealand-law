@@ -8,4 +8,4 @@ A guardian of a child other than a parent, or a person authorised by the Registr
 
 ## History
 
-- Section 10: substituted, on 24 January 2009, by section 10 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 10: substituted, on 24 January 2009, by section 10 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

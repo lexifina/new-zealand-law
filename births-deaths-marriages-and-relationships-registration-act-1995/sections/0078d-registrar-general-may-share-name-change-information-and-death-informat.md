@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 78D: added, on 24 January 2009, by section 30 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78D: inserted, on 24 January 2009, by section 30 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

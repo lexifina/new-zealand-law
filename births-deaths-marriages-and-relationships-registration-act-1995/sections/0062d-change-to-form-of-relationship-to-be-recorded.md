@@ -10,4 +10,4 @@ If the Registrar-General or a Registrar receives information that the parties to
 
 ## History
 
-- Part 7A (comprising sections 62A to 62G) was inserted, as from 26 April 2005, by section 38(3) Civil Union Act 2004 (2004 No 102).
+- Section 62D: inserted, on 26 April 2005, by section 39 of the Civil Union Act 2004 (2004 No 102).

@@ -2,8 +2,8 @@
 
 A coroner who has established—
 
-- **(a)** That a person (being a person whose body is destroyed, impossible or impracticable to recover, or lost) has died; and
+- **(a)** that a person (being a person whose body is destroyed, impossible or impracticable to recover, or lost) has died; and
 
-- **(b)** The person's identity,—
+- **(b)** the person's identity,—
 
 shall notify a Registrar of the person's death.

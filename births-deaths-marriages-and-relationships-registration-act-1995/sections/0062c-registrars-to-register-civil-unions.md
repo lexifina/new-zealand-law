@@ -16,6 +16,6 @@
 
 ## History
 
-- Part 7A (comprising sections 62A to 62G) was inserted, as from 26 April 2005, by section 38(3) Civil Union Act 2004 (2004 No 102).
-- Section 62C(1)(a): amended, on 24 January 2009, by section 46 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 62C(2)(a): amended, on 24 January 2009, by section 46 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 62C: inserted, on 26 April 2005, by section 39 of the Civil Union Act 2004 (2004 No 102).
+- Section 62C(1)(a): amended, on 24 January 2009, by section 46 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 62C(2)(a): amended, on 24 January 2009, by section 46 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

@@ -10,11 +10,11 @@
 
 - **(3)** The Family Court must, when considering an appeal,—
 
-  - **(a)** give every person the Court thinks has an interest in the matter an opportunity to be heard; and
+  - **(a)** give every person the court thinks has an interest in the matter an opportunity to be heard; and
 
-  - **(b)** receive any evidence the Court thinks fit.
+  - **(b)** receive any evidence the court thinks fit.
 
-- **(4)** The Court must then—
+- **(4)** The court must then—
 
   - **(a)** either confirm the Registrar-General's decision or make a decision that it thinks fit; and
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 15A: inserted, on 24 January 2009, by section 11 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 15A: inserted, on 24 January 2009, by section 11 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

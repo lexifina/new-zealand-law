@@ -28,9 +28,4 @@
 
 ## History
 
-- Section 74: substituted, on 24 January 2009, by section 27 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Subsection (1A) was inserted, as from 28 July 1997, by section 4(1) Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35). *See* section 4(3) and (4) of that Act as to the effects of subsections (1A) and (1B) in regard to the Registrar-General's indexes.
-- Subsection (1A) was amended, as from 26 April 2005, by section 46 Civil Union Act 2004 (2004 No 102) by inserting the words civil unions, after the expression marriages,.
-- Subsection (1A)(a) was amended, as from 26 April 2005, by section 46 Civil Union Act 2004 (2004 No 102) by inserting the words civil union, after the expression marriage,.
-- Subsection (1A)(a)(ii) was amended, as from 26 April 2005, by section 46 Civil Union Act 2004 (2004 No 102) by inserting the words the names of the people who entered into a civil union, after the expression married,.
-- Subsection (1B) was inserted, as from 28 July 1997, by section 4(1) Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35). *See* section 4(3) and (4) of that Act as to the effects of subsections (1A) and (1B) in regard to the Registrar-General's indexes.
+- Section 74: substituted, on 24 January 2009, by section 27 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

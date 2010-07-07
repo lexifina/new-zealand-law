@@ -28,13 +28,4 @@
 
 ## History
 
-- Section 15: substituted, on 24 January 2009, by section 11 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- The heading to section 15 was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words , or in civil union with, after the words married to.
-- The heading to section 15 was amended, as from 1 July 2005, by section 151 Care of Children Act 2004 (2004 No 90) by inserting the words or de facto relationship after the words in civil union.
-- Subsection (1) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words , or in a civil union with, after the words married to.
-- Subsection (1) was amended, as from 1 July 2005, by section 151 Care of Children Act 2004 (2004 No 90) by inserting the words or de facto relationship after the words civil union.
-- Subsection (1A) was inserted, as from 1 July 2005, by section 151 Care of Children Act 2004 (2004 No 90).
-- Subsection (3)(b)(iv) was amended, as from 1 July 2005, by section 15(1) Status of Children Amendment Act 2004 (2004 No 91) by inserting the words a Family Court or before the words the High Court.
-- Subsection (3)(b)(vi) was amended, as from 1 July 2005, by section 151 Care of Children Act 2004 (2004 No 90) by substituting the words section 19 or section 20 of the Care of Children Act 2004 for the words section 6(3) or section 6A of the Guardianship Act 1968.
-- Subsection (6) was amended, as from 1 July 2005, by section 15(2) Status of Children Amendment Act 2004 (2004 No 91) by inserting the words a Family Court or by after the words declaration made by.
-- Subsection (8) was incorrectly numbered as (7) in the original act. This was corrected, as from 28 July 1997, by section 2 Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
+- Section 15: substituted, on 24 January 2009, by section 11 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

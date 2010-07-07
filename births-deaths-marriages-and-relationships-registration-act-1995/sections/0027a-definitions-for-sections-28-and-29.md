@@ -36,4 +36,4 @@ In sections 28 and 29,—
 
 ## History
 
-- Section 27A: inserted, on 24 January 2009, by section 15 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 27A: inserted, on 24 January 2009, by section 15 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

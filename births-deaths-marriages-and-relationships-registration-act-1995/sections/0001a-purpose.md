@@ -14,4 +14,4 @@ The purposes of this Act are—
 
 ## History
 
-- Section 1A: inserted, on 24 January 2009, by section 6 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 1A: inserted, on 24 January 2009, by section 6 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

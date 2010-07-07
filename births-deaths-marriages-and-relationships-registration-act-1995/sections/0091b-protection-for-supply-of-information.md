@@ -4,4 +4,4 @@ No civil or criminal proceedings may be brought against the Crown, a Registrar, 
 
 ## History
 
-- Section 91B: inserted, on 24 January 2009, by section 42 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 91B: inserted, on 24 January 2009, by section 42 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

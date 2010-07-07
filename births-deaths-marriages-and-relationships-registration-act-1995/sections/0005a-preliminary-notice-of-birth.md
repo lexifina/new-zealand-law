@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 5A: inserted, on 24 January 2009, by section 9 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 5A: inserted, on 24 January 2009, by section 9 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

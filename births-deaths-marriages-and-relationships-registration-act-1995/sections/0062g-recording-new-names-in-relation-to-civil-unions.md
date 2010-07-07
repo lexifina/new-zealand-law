@@ -10,5 +10,4 @@
 
 ## History
 
-- Section 62G: substituted, on 24 January 2009, by section 21 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Part 7A (comprising sections 62A to 62G) was inserted, as from 26 April 2005, by section 38(3) Civil Union Act 2004 (2004 No 102).
+- Section 62G: substituted, on 24 January 2009, by section 21 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

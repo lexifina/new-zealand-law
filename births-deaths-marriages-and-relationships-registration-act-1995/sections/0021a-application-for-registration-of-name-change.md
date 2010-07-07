@@ -12,9 +12,9 @@
 
   - **(a)** a statutory declaration made, in accordance with subsection (3), by an eligible person or the guardian of an eligible person on a form provided by the Registrar-General for the purpose (accompanied by the eligible person’s written consent if the eligible person is 16 years of age or older and the application was made by the eligible person’s guardian); or
 
-  - **(b)** a deed poll executed before 1 September 1995, evidencing any change in the eligible person’s names; or
+  - **(b)** a deed poll executed before 1 September 1995, evidencing any change in the eligible person’s names; or
 
-  - **(c)** a copy of a deed poll executed and filed in an office of the High Court before 1 September 1995 and certified by a Registrar of the Court in which it was filed.
+  - **(c)** a copy of a deed poll executed and filed in an office of the High Court before 1 September 1995 and certified by a Registrar of the court in which it was filed.
 
 - **(3)** The eligible person or the guardian of the eligible person must declare, in the statutory declaration provided under subsection (2)(a),—
 
@@ -40,4 +40,4 @@
 
 ## History
 
-- Section 21A: inserted, on 24 January 2009, by section 13 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 21A: inserted, on 24 January 2009, by section 13 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
