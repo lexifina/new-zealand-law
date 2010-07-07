@@ -8,4 +8,4 @@ To the extent that an appeal in respect of an act or decision of the Commission 
 
 ## History
 
-- The headings to the new Part 3, and sections 67 to 68K, were substituted for sections 67 to 68, as from 1 December 2002, by section 21 Securities Amendment Act 2002 (2002 No 43).
+- Section 68K: inserted, on 1 December 2002, by section 21 of the Securities Amendment Act 2002 (2002 No 43).

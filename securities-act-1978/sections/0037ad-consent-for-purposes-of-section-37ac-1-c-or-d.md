@@ -32,7 +32,7 @@
 
 ## History
 
-- Sections 37AA to 37AL were inserted, as from 15 April 2004, by section 12 Securities Amendment Act 2004 (2004 No 31).
+- Section 37AD: inserted, on 15 April 2004, by section 12 of the Securities Amendment Act 2004 (2004 No 31).
 - Section 37AD(1)(b)(iii): amended, on 9 April 2008, by section 5(3) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
 - Section 37AD(1)(b)(vii): added, on 28 July 2009, by section 10(1) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 37AD(1A): inserted, on 28 July 2009, by section 10(2) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).

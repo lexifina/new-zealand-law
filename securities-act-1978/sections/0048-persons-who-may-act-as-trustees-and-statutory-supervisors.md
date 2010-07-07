@@ -4,9 +4,9 @@
 
 - **(2)** No trustee or statutory supervisor shall, without the consent of the Court, be discharged or retire from that position until—
 
-  - **(a)** All functions and duties of that position have been fulfilled and performed; or
+  - **(a)** all functions and duties of that position have been fulfilled and performed; or
 
-  - **(b)** The issuer of the securities has appointed another person as a trustee or statutory supervisor, as the case may be, in its place, and that person has accepted appointment as such.
+  - **(b)** the issuer of the securities has appointed another person as a trustee or statutory supervisor, as the case may be, in its place, and that person has accepted appointment as such.
 
 - **(3)** The Commission may from time to time, by notice in the Gazette, approve any person or persons, or class or classes of persons, to act as a trustee or statutory supervisor for the purposes of this Act.
   Any such approval may be in respect of specified securities, or a specified class or classes of securities only, or in respect of all securities; and may be on such terms and conditions as the Commission thinks fit.

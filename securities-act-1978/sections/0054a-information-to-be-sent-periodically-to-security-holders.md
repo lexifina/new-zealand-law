@@ -4,4 +4,4 @@ Every issuer of securities offered to the public for subscription shall send, or
 
 ## History
 
-- Sections 54A and 54B were inserted, as from 1 October 1997, by section 27 Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
+- Section 54A: inserted, on 1 October 1997, by section 27 of the Securities Amendment Act 1996 (1996 No 100).

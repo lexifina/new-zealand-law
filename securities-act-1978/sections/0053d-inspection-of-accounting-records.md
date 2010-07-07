@@ -4,4 +4,4 @@ Every issuer shall make the accounting records required to be kept under section
 
 ## History
 
-- Sections 53A to 53F were inserted, as from 1 October 1997, by section 24 Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
+- Section 53D: inserted, on 1 October 1997, by section 24 of the Securities Amendment Act 1996 (1996 No 100).

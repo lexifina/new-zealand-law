@@ -30,6 +30,7 @@
 
 ## History
 
-- Section 59A was inserted, as from 1 December 2002, by section 18 Securities Amendment Act 2002 (2002 No 43).
-- Subsection (1)(b) and (c) was substituted, as from 25 October 2006, by section 12(1) Securities Amendment Act 2006 (2006 No 46). *See* section 23 of that Act as to the transitional validation for small employer superannuation schemes. *See* section 24 of that Act as to the transitional provision for existing offences and contraventions.
-- Subsection (1A) was inserted, as from 25 October 2006, by section 12(2) Securities Amendment Act 2006 (2006 No 46). *See* section 23 of that Act as to the transitional validation for small employer superannuation schemes. *See* section 24 of that Act as to the transitional provision for existing offences and contraventions.
+- Section 59A: inserted, on 1 December 2002, by section 18 of the Securities Amendment Act 2002 (2002 No 43).
+- Section 59A(1)(b): substituted, on 25 October 2006, by section 12(1) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 59A(1)(c): substituted, on 25 October 2006, by section 12(1) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 59A(1A): inserted, on 25 October 2006, by section 12(2) of the Securities Amendment Act 2006 (2006 No 46).

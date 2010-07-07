@@ -8,4 +8,4 @@ The Commission may receive in evidence, whether admissible in a court of law or 
 
 ## History
 
-- Section 69BA was inserted, as from 25 October 2006, by section 17 Securities Amendment Act 2006 (2006 No 46). *See* section 23 of that Act as to the transitional validation for small employer superannuation schemes. *See* section 24 of that Act as to the transitional provision for existing offences and contraventions.
+- Section 69BA: inserted, on 25 October 2006, by section 17 of the Securities Amendment Act 2006 (2006 No 46).

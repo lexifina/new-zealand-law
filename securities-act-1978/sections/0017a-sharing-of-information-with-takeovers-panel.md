@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 17A was inserted, as from 1 June 2001, by section 5 Securities Amendment Act (No 2) 2001 (2001 No 29).
+- Section 17A: inserted, on 1 June 2001, by section 5 of the Securities Amendment Act (No 2) 2001 (2001 No 29).

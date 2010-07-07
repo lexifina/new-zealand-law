@@ -6,7 +6,7 @@
 
 ## History
 
-- Subsection (1) was amended, as from 3 May 2001, pursuant to section 5(c) Securities Amendment Act 2001 (2001 No 25), by inserting after the word he the words or she.
-- Subsection (2) was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Subsection (2) was amended, as from 15 April 2004, by section 24(1) Securities Amendment Act 2004 (2004 No 31) by substituting the words Sections 360, 361, and 363 of the Companies Act 1993 for the words Sections 7 and 9 of the Companies Act 1955 and sections 360, 361, and 363 of the Companies Act 1993, as the case may be, shall.
-- Subsection (2) was amended, as from 15 April 2004, by section 24(2) Securities Amendment Act 2004 (2004 No 31) by substituting the words that Act for the words those Acts.
+- Section 66(1): amended, on 3 May 2001, pursuant to section 5(c) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 66(2): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 66(2): amended, on 15 April 2004, by section 24(1) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 66(2): amended, on 15 April 2004, by section 24(2) of the Securities Amendment Act 2004 (2004 No 31).

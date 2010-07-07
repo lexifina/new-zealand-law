@@ -28,5 +28,5 @@
 
 ## History
 
-- Sections 37AA to 37AL were inserted, as from 15 April 2004, by section 12 Securities Amendment Act 2004 (2004 No 31).
+- Section 37AC: inserted, on 15 April 2004, by section 12 of the Securities Amendment Act 2004 (2004 No 31).
 - Section 37AC(1)(e)(i): amended, on 9 April 2008, by section 5(2) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).

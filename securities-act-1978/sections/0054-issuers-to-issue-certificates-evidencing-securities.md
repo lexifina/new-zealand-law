@@ -20,6 +20,6 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 October 1997, by section 26 Securities Amendment Act 1996 (1996 No 100) by substituting the words an equity security, a debt security, a unit, or a participatory security for the words a security. *See* section 2 of that Act for transitional provisions relating to its application.
+- Section 54(1): amended, on 1 October 1997, by section 26 of the Securities Amendment Act 1996 (1996 No 100).
 - Section 54(3): substituted, on 24 November 2009, by section 10 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 54(4): substituted, on 24 November 2009, by section 10 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).

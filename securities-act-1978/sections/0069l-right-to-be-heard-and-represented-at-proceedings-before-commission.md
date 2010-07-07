@@ -26,6 +26,6 @@
 
 ## History
 
-- Sections 69B to 69V were inserted, as from 1 December 2002, by section 23 Securities Amendment Act 2002 (2002 No 43).
+- Section 69L: inserted, on 1 December 2002, by section 23 of the Securities Amendment Act 2002 (2002 No 43).
 - Section 69L(1)(g): substituted, on 29 February 2008, by section 19 of the Securities Amendment Act 2006 (2006 No 46).
 - Section 69L(1)(h): repealed, on 29 February 2008, by section 19 of the Securities Amendment Act 2006 (2006 No 46).

@@ -13,3 +13,7 @@ In this subpart, unless the context requires otherwise,—
 **place of rendition**, in relation to a judgment, means the country in which the court of rendition is established
 
 **registered judgment** means a judgment that is registered under section 83.
+
+## History
+
+- Section 82: added, on 1 December 2002, by section 26 of the Securities Amendment Act 2002 (2002 No 43).

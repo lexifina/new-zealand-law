@@ -2,17 +2,17 @@
 
 - **(1)** In this Act, unless the context otherwise requires, the term **security** means any interest or right to participate in any capital, assets, earnings, royalties, or other property of any person; and includes—
 
-  - **(a)** An equity security; and
+  - **(a)** an equity security; and
 
-  - **(b)** A debt security; and
+  - **(b)** a debt security; and
 
-  - **(c)** A unit in a unit trust; and
+  - **(c)** a unit in a unit trust; and
 
-  - **(d)** An interest in a superannuation scheme; and
+  - **(d)** an interest in a superannuation scheme; and
 
-  - **(e)** A life insurance policy; and
+  - **(e)** a life insurance policy; and
 
-  - **(f)** Any interest or right that is declared by regulations to be a security for the purposes of this Act; and
+  - **(f)** any interest or right that is declared by regulations to be a security for the purposes of this Act; and
 
   - **(g)** Any renewal or variation of the terms or conditions of any such interest or right;—
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Sections 2A to 2D were inserted, as from 1 October 1997, by section 4 Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
+- Section 2D: inserted, on 1 October 1997, by section 4 of the Securities Amendment Act 1996 (1996 No 100).

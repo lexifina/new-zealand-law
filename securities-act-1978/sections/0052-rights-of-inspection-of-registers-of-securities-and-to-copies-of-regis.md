@@ -14,6 +14,5 @@
 
 ## History
 
-- The original subsection (5) was amended, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by inserting the words or the Companies Act 1993.
-- Sections 51 to 53 were substituted, as from 1 October 1997, by section 24 Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
-- Subsection (6) was amended, as from 15 April 2004, by section 19 Securities Amendment Act 2004 (2004 No 31) by omitting the words or the Companies Act 1955.
+- Section 52: substituted, on 1 October 1997, by section 24 of the Securities Amendment Act 1996 (1996 No 100).
+- Section 52(6): amended, on 15 April 2004, by section 19 of the Securities Amendment Act 2004 (2004 No 31).

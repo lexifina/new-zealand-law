@@ -18,12 +18,12 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 6 November 1986, by section 2 Securities Amendment Act 1986 (1986 No 109).
-- The words High Court in subsection (2) were substituted, as from 1 April 1980, for the words Supreme Court pursuant to section 12 Judicature Amendment Act 1979 (1979 No 124).
-- Section 11 was substituted, as from 3 May 2001, by section 3 Securities Amendment Act 2001 (2001 No 25).
+- Section 11: substituted, on 3 May 2001, by section 3 of the Securities Amendment Act 2001 (2001 No 25).
 - Section 11(1): amended, on 5 December 2008, by section 163(5) of the Financial Advisers Act 2008 (2008 No 91).
-- Subsections (2) and (3) were substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsections (3A) and (3B) were inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 11(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 11(3): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 11(3A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 11(3B): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 11(3C): inserted, on 5 December 2008, by section 163(6) of the Financial Advisers Act 2008 (2008 No 91).
-- Subsection (4) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words The Minister must not recommend a person for the words No person may be recommended.
-- Subsection (5) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 11(4): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 11(5): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

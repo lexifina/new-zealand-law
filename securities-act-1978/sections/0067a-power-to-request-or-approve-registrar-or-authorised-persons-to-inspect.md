@@ -10,7 +10,5 @@
 
 ## History
 
-- Section 67A was inserted, as from 1 April 1987, by section 25(1) Official Information Amendment Act 1987 (1987 No 8).
-- Section 67A was substituted, as from 21 December 1988, by section 50 Securities Amendment Act 1988 (1988 No 234).
-- The headings to the new Part 3, and sections 67 to 68K, were substituted for sections 67 to 68, as from 1 December 2002, by section 21 Securities Amendment Act 2002 (2002 No 43).
-- Subsection (4) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 67A: substituted, on 1 December 2002, by section 21 of the Securities Amendment Act 2002 (2002 No 43).
+- Section 67A(4): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

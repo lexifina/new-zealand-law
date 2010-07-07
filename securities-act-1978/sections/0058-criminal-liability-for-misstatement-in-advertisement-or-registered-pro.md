@@ -2,9 +2,9 @@
 
 - **(1)** Subject to subsection (2) of this section, where an advertisement that includes any untrue statement is distributed,—
 
-  - **(a)** The issuer of the securities referred to in the advertisement, if an individual; or
+  - **(a)** the issuer of the securities referred to in the advertisement, if an individual; or
 
-  - **(b)** If the issuer of the securities is a body, every director thereof at the time the advertisement is distributed—
+  - **(b)** if the issuer of the securities is a body, every director thereof at the time the advertisement is distributed—
 
   commits an offence.
 
@@ -30,6 +30,5 @@
 
 ## History
 
-- Section 58 was substituted, as from 1 September 1983, by section 30 Securities Amendment Act 1982 (1982 No 147).
-- Section 58 was substituted, as from 15 December 1994, by section 2(1) Securities Amendment Act (No 2) 1994 (1994 No 158). See section 2(2) and (3) Securities Amendment Act (No 2) 1994 relating to proceedings commenced but not completed before 15 December 1994.
-- Subsection (5) was substituted, as from 1 December 2002, by section 16 Securities Amendment Act 2002 (2002 No 43).
+- Section 58: substituted, on 15 December 1994, by section 2(1) of the Securities Amendment Act (No 2) 1994 (1994 No 158).
+- Section 58(5): substituted, on 1 December 2002, by section 16 of the Securities Amendment Act 2002 (2002 No 43).

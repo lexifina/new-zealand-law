@@ -48,16 +48,16 @@
 ## History
 
 - Section 70(1): amended, on 12 March 2009, by section 25(1) of the Securities Amendment Act 2002 (2002 No 43).
-- Subsection (1)(b) was substituted, as from 16 December 1982, by section 35 Securities Amendment Act 1982 (1982 No 147).
-- Subsection (1)(b) was amended, as from 2 September 1996, by section 37(1) Securities Amendment Act 1996 (1996 No 100) by inserting, after the word advertisements, in each place where it occurs, the words investment statements.
-- Subsection (1)(b)(ii) was amended, as from 2 September 1996, by section 37(2) Securities Amendment Act 1996 (1996 No 100) by inserting, after the word advertisement the words investment statement.
-- Subsection (1)(c) was substituted, as from 16 December 1982, by section 35 Securities Amendment Act 1982 (1982 No 147).
-- Subsection (1)(c) was amended, as from 2 September 1996, by section 37(3) Securities Amendment Act 1996 (1996 No 100) by inserting, after the word advertisement, in each place where it occurs, the words , investment statement,.
-- Subsection (1)(ca) was inserted, as from 2 September 1996, by section 37(4) Securities Amendment Act 1996 (1996 No 100).
-- Section 70(1)(d): substituted, on 28 July 2009, by section 15 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
-- Subsection (1)(d) to (f) was repealed, as from 16 December 1982, by section 35 Securities Amendment Act 1982 (1982 No 147).
+- Section 70(1)(b): substituted, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 70(1)(b): amended, on 2 September 1996, by section 37(1) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 70(1)(b)(ii): amended, on 2 September 1996, by section 37(2) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 70(1)(c): substituted, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 70(1)(c): amended, on 2 September 1996, by section 37(3) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 70(1)(ca): inserted, on 2 September 1996, by section 37(4) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 70(1)(d): repealed, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 70(1)(e): repealed, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 70(1)(f): repealed, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 70(2): amended, on 12 March 2009, by section 25(2) of the Securities Amendment Act 2002 (2002 No 43).
 - Section 70(3): substituted, on 12 March 2009, by section 25(3) of the Securities Amendment Act 2002 (2002 No 43).
-- Subsection (3A) was inserted, as from 6 November 1986, by section 12 Securities Amendment Act 1986 (1986 No 109).
-- Subsection (3A) was repealed, as from 21 December 1988, by section 51(1) Securities Amendment Act 1988 (1988 No 234).
-- Subsection (4) was repealed, as from 21 December 1988, by section 51(1) Securities Amendment Act 1988 (1988 No 234).
+- Section 70(3A): repealed, on 21 December 1988, by section 51(1) of the Securities Amendment Act 1988 (1988 No 234).
+- Section 70(4): repealed, on 21 December 1988, by section 51(1) of the Securities Amendment Act 1988 (1988 No 234).

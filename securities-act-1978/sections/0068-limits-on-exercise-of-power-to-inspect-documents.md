@@ -12,7 +12,4 @@ The Commission may carry out an inspection under section 67, or request or appro
 
 ## History
 
-- Subsection (1) was amended, as from 1 October 1997, by section 34 Securities Amendment Act 1996 (1996 No 100) by substituting the expression 15 working for the expression 21. *See* section 2 of that Act for transitional provisions relating to its application.
-- Subsections (1) and (3) were amended, as from 3 May 2001, pursuant to section 5(e) Securities Amendment Act 2001 (2001 No 25), by inserting after every occurrence of the word him the words or her.
-- Subsection (3) was amended, as from 3 May 2001, pursuant to section 5(d) Securities Amendment Act 2001 (2001 No 25), by inserting after the word his the words or her.
-- The headings to the new Part 3, and sections 67 to 68K, were substituted for sections 67 to 68, as from 1 December 2002, by section 21 Securities Amendment Act 2002 (2002 No 43).
+- Section 68: substituted, on 1 December 2002, by section 21 of the Securities Amendment Act 2002 (2002 No 43).

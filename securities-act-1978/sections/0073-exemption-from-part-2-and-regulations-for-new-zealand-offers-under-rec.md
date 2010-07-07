@@ -18,6 +18,4 @@
 
 ## History
 
-- The original section 73 was repealed, as from 6 December 1983, by section 26(g) Companies Amendment Act (No 2) 1983 (No 53).
-- The original Part 3 (relating to amendments to other Acts; and comprising sections 71 to 76) was repealed, as from 1 December 2002, by section 27 Securities Amendment Act 2002 (2002 No 43).
-- Part 5 (comprising new sections 71 to 90) was inserted, as from 1 December 2002, by section 26 Securities Amendment Act 2002 (2002 No 43).
+- Section 73: substituted, on 1 December 2002, by section 26 of the Securities Amendment Act 2002 (2002 No 43).

@@ -12,10 +12,10 @@
 
 ## History
 
-- Section 13 was substituted, as from 6 November 1986, by section 4 Securities Act 1986 (1986 No 109).
-- Subsections (1) and (3) were amended, as from 3 May 2001, pursuant to section 5(d) Securities Amendment Act 2001 (2001 No 25), by inserting after each occurrence of the word his the words or her.
-- Subsection (3) was amended, as from 1 January 2002, by section 70(1) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words inability to perform the functions of the office for the word disability.
-- Subsections (1) to (3) were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (4) was amended, as from 3 May 2001, pursuant to section 5(d) Securities Amendment Act 2001 (2001 No 25), by inserting after the word his the words or her.
-- Subsection (4) was amended, as from 3 May 2001, pursuant to section 5(c) Securities Amendment Act 2001 (2001 No 25), by inserting after the word he the words or she.
-- Subsection (5) was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 13: substituted, on 6 November 1986, by section 4 of the Securities Act 1986 (1986 No 109).
+- Section 13(1): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 13(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 13(3): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 13(4): amended, on 3 May 2001, pursuant to section 5(d) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 13(4): amended, on 3 May 2001, pursuant to section 5(c) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 13(5): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

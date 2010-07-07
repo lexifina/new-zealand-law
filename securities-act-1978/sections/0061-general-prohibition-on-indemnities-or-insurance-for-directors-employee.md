@@ -10,8 +10,4 @@
 
 ## History
 
-- Section 61 was amended, as from 1 October 1997, by section 32 Securities Amendment Act 1996 (1996 No 100) by inserting the words or constitution. *See* section 2 of that Act for transitional provisions relating to its application.
-- Section 61 was amended, as from 3 May 2001, pursuant to section 5(c) Securities Amendment Act 2001 (2001 No 25), by inserting after the word he the words or she.
-- Section 61 was amended, as from 3 May 2001, pursuant to section 5(d) Securities Amendment Act 2001 (2001 No 25), by inserting after the word his the words or her.
-- Section 61 was amended, as from 3 May 2001, pursuant to section 5(e) Securities Amendment Act 2001 (2001 No 25), by inserting after the word him the words or her.
-- Section 61 was substituted, as from 15 April 2004, by section 23 Securities Amendment Act 2004 (2004 No 31).
+- Section 61: substituted, on 15 April 2004, by section 23 of the Securities Amendment Act 2004 (2004 No 31).

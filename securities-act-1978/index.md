@@ -68,47 +68,51 @@
 
 ### Part 2: Restrictions on offer and allotment of securities to the public
 
-> This heading was inserted, as from 15 April 2004, by section 12 Securities Amendment Act 2004 (2004 No 31).
+> Heading: inserted, on 15 April 2004, by section 12 of the Securities Amendment Act 2004 (2004 No 31).
 
-> This heading was inserted, as from 15 April 2004, by section 12 Securities Amendment Act 2004 (2004 No 31).
+> Heading: inserted, on 15 April 2004, by section 12 of the Securities Amendment Act 2004 (2004 No 31).
 
-> This heading was inserted, as from 15 April 2004, by section 12 Securities Amendment Act 2004 (2004 No 31).
+> Heading: inserted, on 15 April 2004, by section 12 of the Securities Amendment Act 2004 (2004 No 31).
 
-> This heading was inserted, as from 15 April 2004, by section 12 Securities Amendment Act 2004 (2004 No 31).
+> Heading: inserted, on 15 April 2004, by section 12 of the Securities Amendment Act 2004 (2004 No 31).
 
-> This heading was inserted, as from 15 April 2004, by section 12 Securities Amendment Act 2004 (2004 No 31).
+> Heading: inserted, on 15 April 2004, by section 12 of the Securities Amendment Act 2004 (2004 No 31).
 
-> This heading was inserted, as from 15 April 2004, by section 12 Securities Amendment Act 2004 (2004 No 31).
+> Heading: inserted, on 15 April 2004, by section 12 of the Securities Amendment Act 2004 (2004 No 31).
 
-> This heading was inserted, as from 15 April 2004, by section 14 Securities Amendment Act 2004 (2004 No 31).
+> Heading: inserted, on 15 April 2004, by section 14 of the Securities Amendment Act 2004 (2004 No 31).
 
-> This heading was inserted, as from 15 April 2004, by section 14 Securities Amendment Act 2004 (2004 No 31).
+> Heading: inserted, on 15 April 2004, by section 14 of the Securities Amendment Act 2004 (2004 No 31).
 
-> This heading was inserted, as from 15 April 2004, by section 14 Securities Amendment Act 2004 (2004 No 31).
+> Heading: inserted, on 15 April 2004, by section 14 of the Securities Amendment Act 2004 (2004 No 31).
 
-> This heading was inserted, as from 15 April 2004, by section 14 Securities Amendment Act 2004 (2004 No 31).
+> Heading: inserted, on 15 April 2004, by section 14 of the Securities Amendment Act 2004 (2004 No 31).
 
-> This heading was inserted, as from 15 April 2004, by section 14 Securities Amendment Act 2004 (2004 No 31).
+> Heading: amended, on 15 April 2004, by section 14 of the Securities Amendment Act 2004 (2004 No 31).
 
-> The heading *Authorised advertisements* was substituted, as from 1 October 1997, by section 16(1) Securities Amendment Act 1996 (1996 No 100).
+> Heading: amended, on 1 October 1997, by section 16(1) of the Securities Amendment Act 1996 (1996 No 100).
+
+> Heading: inserted, on 1 October 1997, by section 17 of the Securities Amendment Act 1996 (1996 No 100).
 
 > Heading: inserted, on 28 July 2009, by section 12 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 
-> The heading Contributory Mortgages was inserted, as from 1 October 1997, by section 21 Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
+> Heading: inserted, on 1 October 1997, by section 21 of the Securities Amendment Act 1996 (1996 No 100).
 
-> The heading Duties of Auditors was inserted, as from 1 October 1997, by section 24 Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
+> Heading: inserted, on 1 October 1997, by section 24 of the Securities Amendment Act 1996 (1996 No 100).
 
-> This heading was inserted, as from 25 October 2006, by section 6(1) Securities Amendment Act 2006 (2006 No 46). *See* section 23 of that Act as to the transitional validation for small employer superannuation schemes. *See* section 24 of that Act as to the transitional provision for existing offences and contraventions.
+> Heading: inserted, on 1 October 1997, by section 24 of the Securities Amendment Act 1996 (1996 No 100).
 
-> This heading was inserted, as from 25 October 2006, by section 10 Securities Amendment Act 2006 (2006 No 46). *See* section 23 of that Act as to the transitional validation for small employer superannuation schemes. *See* section 24 of that Act as to the transitional provision for existing offences and contraventions.
+> Heading: inserted, on 25 October 2006, by section 6(1) of the Securities Amendment Act 2006 (2006 No 46).
 
-> This heading was inserted, as from 25 October 2006, by section 11 Securities Amendment Act 2006 (2006 No 46). *See* section 23 of that Act as to the transitional validation for small employer superannuation schemes. *See* section 24 of that Act as to the transitional provision for existing offences and contraventions.
+> Heading: inserted, on 25 October 2006, by section 10 of the Securities Amendment Act 2006 (2006 No 46).
 
-> This heading was inserted, as from 25 October 2006, by section 13 Securities Amendment Act 2006 (2006 No 46). *See* section 23 of that Act as to the transitional validation for small employer superannuation schemes. *See* section 24 of that Act as to the transitional provision for existing offences and contraventions.
+> Heading: inserted, on 25 October 2006, by section 11 of the Securities Amendment Act 2006 (2006 No 46).
 
-> This heading was inserted, as from 25 October 2006, by section 13 Securities Amendment Act 2006 (2006 No 46). *See* section 23 of that Act as to the transitional validation for small employer superannuation schemes. *See* section 24 of that Act as to the transitional provision for existing offences and contraventions.
+> Heading: inserted, on 25 October 2006, by section 13 of the Securities Amendment Act 2006 (2006 No 46).
 
-> This heading was substituted, as from 25 October 2006, by section 15 Securities Amendment Act 2006 (2006 No 46). It previously read General provisions. *See* section 23 of that Act as to the transitional validation for small employer superannuation schemes. *See* section 24 of that Act as to the transitional provision for existing offences and contraventions.
+> Heading: inserted, on 25 October 2006, by section 13 of the Securities Amendment Act 2006 (2006 No 46).
+
+> Heading: substituted, on 25 October 2006, by section 15 of the Securities Amendment Act 2006 (2006 No 46).
 
 - [Section 33: Restrictions on offer of securities to the public](sections/0033-restrictions-on-offer-of-securities-to-the-public.md)
 - [Section 34: Restrictions on distribution of prospectuses](sections/0034-restrictions-on-distribution-of-prospectuses.md)
@@ -308,9 +312,9 @@
 
 ### Part 3: General investigation and enforcement powers
 
-> The headings to the new Part 3, and sections 67 to 68K, were substituted for sections 67 to 68, as from 1 December 2002, by section 21 Securities Amendment Act 2002 (2002 No 43).
+> Part 3 heading: substituted, on 1 December 2002, by section 21 of the Securities Amendment Act 2002 (2002 No 43).
 
-> This heading was inserted, as from 1 December 2002, by section 23 Securities Amendment Act 2002 (2002 No 43).
+> Heading: inserted, on 1 December 2002, by section 23 of the Securities Amendment Act 2002 (2002 No 43).
 
 
 *Powers of inspection*
@@ -374,7 +378,7 @@
 
 ### Part 4: Regulations
 
-> The heading to Part 4 was inserted, as from 1 December 2002, by section 24 Securities Amendment Act 2002 (2002 No 43).
+> Part 4 heading: inserted, on 1 December 2002, by section 24 of the Securities Amendment Act 2002 (2002 No 43).
 
 - [Section 70: Regulations and Orders in Council](sections/0070-regulations-and-orders-in-council.md)
 - [Section 70AA: Regulations may require compliance with generally accepted accounting practice and incorporate financial reporting standards by reference](sections/0070aa-regulations-may-require-compliance-with-generally-accepted-accounting.md)
@@ -387,17 +391,19 @@
 
 ### Part 5: Recognition and application regimes
 
-> The original Part 3 (relating to amendments to other Acts; and comprising sections 71 to 76) was repealed, as from 1 December 2002, by section 27 Securities Amendment Act 2002 (2002 No 43).
-
-> Part 5 (comprising new sections 71 to 90) was inserted, as from 1 December 2002, by section 26 Securities Amendment Act 2002 (2002 No 43).
+> Part 5 heading: inserted, on 1 December 2002, by section 26 of the Securities Amendment Act 2002 (2002 No 43).
 
 
 #### Subpart 1: Preliminary
+
+> Subpart 1 heading: inserted, on 1 December 2002, by section 26 of the Securities Amendment Act 2002 (2002 No 43).
 
 - [Section 71: Purpose of this Part](sections/0071-purpose-of-this-part.md)
 - [Section 72: Definition of country in this Part](sections/0072-definition-of-country-in-this-part.md)
 
 #### Subpart 2: Exemption from Part 2 and Regulations for New Zealand offers under recognition regime
+
+> Subpart 2 heading: inserted, on 1 December 2002, by section 26 of the Securities Amendment Act 2002 (2002 No 43).
 
 - [Section 73: Exemption from Part 2 and Regulations for New Zealand offers under recognition regime](sections/0073-exemption-from-part-2-and-regulations-for-new-zealand-offers-under-rec.md)
 - [Section 74: Power to exempt from Part 2 and Regulations under recognition regime](sections/0074-power-to-exempt-from-part-2-and-regulations-under-recognition-regime.md)
@@ -406,11 +412,15 @@
 
 #### Subpart 3: Extension of Part 2 and Regulations to overseas offers under application regime
 
+> Subpart 3 heading: inserted, on 1 December 2002, by section 26 of the Securities Amendment Act 2002 (2002 No 43).
+
 - [Section 77: Extension of Part 2 and Regulations to overseas offers under application regime](sections/0077-extension-of-part-2-and-regulations-to-overseas-offers-under-applicati.md)
 - [Section 78: Power to extend Part 2 and Regulations under application regime](sections/0078-power-to-extend-part-2-and-regulations-under-application-regime.md)
 - [Section 79: Matters that must be stated in regulations implementing application regime](sections/0079-matters-that-must-be-stated-in-regulations-implementing-application-re.md)
 
 #### Subpart 4: Enforcement of overseas pecuniary penalties under application regime
+
+> Subpart 4 heading: inserted, on 1 December 2002, by section 26 of the Securities Amendment Act 2002 (2002 No 43).
 
 - [Section 80: Enforcement of overseas pecuniary penalties under application regime](sections/0080-enforcement-of-overseas-pecuniary-penalties-under-application-regime.md)
 - [Section 81: Power to enforce overseas pecuniary penalties under application regime](sections/0081-power-to-enforce-overseas-pecuniary-penalties-under-application-regime.md)

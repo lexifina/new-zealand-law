@@ -26,7 +26,7 @@
 
 ## History
 
-- Sections 69B to 69V were inserted, as from 1 December 2002, by section 23 Securities Amendment Act 2002 (2002 No 43).
-- Subsection (1) was substituted, as from 25 October 2006, by section 18(1) Securities Amendment Act 2006 (2006 No 46). *See* section 23 of that Act as to the transitional validation for small employer superannuation schemes. *See* section 24 of that Act as to the transitional provision for existing offences and contraventions.
-- Subsection (2)(c) was substituted, as from 25 October 2006, by section 18(2) Securities Amendment Act 2006 (2006 No 46). *See* section 23 of that Act as to the transitional validation for small employer superannuation schemes. *See* section 24 of that Act as to the transitional provision for existing offences and contraventions.
-- Subsection (3) was substituted, as from 25 October 2006, by section 18(3) Securities Amendment Act 2006 (2006 No 46). *See* section 23 of that Act as to the transitional validation for small employer superannuation schemes. *See* section 24 of that Act as to the transitional provision for existing offences and contraventions.
+- Section 69D: inserted, on 1 December 2002, by section 23 of the Securities Amendment Act 2002 (2002 No 43).
+- Section 69D(1): substituted, on 25 October 2006, by section 18(1) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 69D(2)(c): substituted, on 25 October 2006, by section 18(2) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 69D(3): substituted, on 25 October 2006, by section 18(3) of the Securities Amendment Act 2006 (2006 No 46).

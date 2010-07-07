@@ -12,11 +12,11 @@
 
 ## History
 
-- Subsection (1) (as amended, from 13 December 1979, by section 2(1) Securities Amendment Act 1979 (No 109)) was substituted, as from 1 April 1991, by section 80 National Provident Fund Restructuring Act 1990 (No 126).
-- Subsection (1) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by omitting the words officers or employees or.
-- Subsection (1A) was inserted, from 13 December 1979, by section 2(2) Securities Amendment Act 1979 (No 109).
-- Subsection (2) was amended, from 13 December 1979, by section 2(1)(b) Securities Amendment Act 1979 (No 109) by inserting the words or member.
-- Subsection (2) was amended, as from 3 May 2001, pursuant to section 5(c) Securities Amendment Act 2001 (2001 No 25), by inserting after the word he the words or she.
-- Subsection (2) was amended, as from 3 May 2001, pursuant to section 5(d) Securities Amendment Act 2001 (2001 No 25), by inserting after the word his the words or her.
-- Subsection (2) was amended, as from 3 May 2001, pursuant to section 5(e) Securities Amendment Act 2001 (2001 No 25), by inserting after the word him the words or her.
-- Subsection (4) was amended, from 13 December 1979, by section 2(1)(c) Securities Amendment Act 1979 (No 109) by inserting the words or as a member.
+- Section 22(1): substituted, on 1 April 1991, by section 80 of the National Provident Fund Restructuring Act 1990 (No 126).
+- Section 22(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 22(1A): inserted, on 13 December 1979, by section 2(2) of the Securities Amendment Act 1979 (No 109).
+- Section 22(2): amended, on 13 December 1979, by section 2(1)(b) of the Securities Amendment Act 1979 (No 109).
+- Section 22(2): amended, on 3 May 2001, pursuant to section 5(c) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 22(2): amended, on 3 May 2001, pursuant to section 5(d) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 22(2): amended, on 3 May 2001, pursuant to section 5(e) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 22(4): amended, on 13 December 1979, by section 2(1)(c) of the Securities Amendment Act 1979 (No 109).

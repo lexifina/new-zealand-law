@@ -28,4 +28,4 @@
 
 ## History
 
-- Sections 37B to 37G were inserted, as from 15 April 2004, by section 14 Securities Amendment Act 2004 (2004 No 31).
+- Section 37F: inserted, on 15 April 2004, by section 14 of the Securities Amendment Act 2004 (2004 No 31).

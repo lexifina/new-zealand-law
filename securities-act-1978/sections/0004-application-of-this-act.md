@@ -12,10 +12,10 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 September 1983, by section 4(a) Securities Amendment Act 1982 (1982 No 147) by inserting the words registered prospectus,.
-- Subsection (2) was amended, as from 1 September 1983, by section 4(b) Securities Amendment Act 1982 (1982 No 147) by inserting the words or registered prospectus.
-- Subsection (2) was amended, as from 3 May 2001, pursuant to section 5(e) Securities Amendment Act 2001 (2001 No 25), by inserting after the word him the words or her.
-- Subsection (3) was amended, as from 1 October 1997, by section 5(1) Securities Amendment Act 1996 (1996 No 100) by inserting the words , superannuation trustee, unit trustee,. *See* section 2 of that Act for transitional provisions relating to its application.
-- Subsection (4) was inserted, as from 1 October 1997, by section 5(2) Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
-- Subsection (5) was inserted, as from 15 April 2004, by section 6 Securities Amendment Act 2004 (2004 No 31).
-- Subsection (7) was inserted, as from 1 September 1983, by section 3(2) Securities Amendment Act 1982 (1982 No 147).
+- Section 4(1): amended, on 1 September 1983, by section 4(a) of the Securities Amendment Act 1982 (1982 No 147).
+- Section 4(2): amended, on 1 September 1983, by section 4(b) of the Securities Amendment Act 1982 (1982 No 147).
+- Section 4(2): amended, on 3 May 2001, pursuant to section 5(e) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 4(3): amended, on 1 October 1997, by section 5(1) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 4(4): inserted, on 1 October 1997, by section 5(2) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 4(5): inserted, on 15 April 2004, by section 6 of the Securities Amendment Act 2004 (2004 No 31).
+- Section 4(7): inserted, on 1 September 1983, by section 3(2) of the Securities Amendment Act 1982 (1982 No 147).

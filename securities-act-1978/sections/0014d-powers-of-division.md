@@ -10,4 +10,4 @@
 
 ## History
 
-- Sections 14B to 14C were inserted, as from 1 December 2002, by section 10 Securities Amendment Act 2002 (2002 No 43).
+- Section 14D: inserted, on 1 December 2002, by section 10 of the Securities Amendment Act 2002 (2002 No 43).

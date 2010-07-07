@@ -1,6 +1,6 @@
 # Section 68B: Disclosure of information from inspection
 
-- **(1)** On the direction of the Commission or Registrar, a person who has made an inspection under section 67 must give all records and disclose all information acquired in the course of the inspection to any person specified by the Commission or Registrar for the purposes of—
+- **(1)** On the direction of the Commission or Registrar, a person who has made an inspection under section 67A must give all records and disclose all information acquired in the course of the inspection to any person specified by the Commission or Registrar for the purposes of—
 
   - **(a)** this Act, the Securities Markets Act 1988, the Takeovers Act 1993, or any of the other Acts listed in Schedule 1:
 
@@ -18,5 +18,6 @@
 
 ## History
 
-- The headings to the new Part 3, and sections 67 to 68K, were substituted for sections 67 to 68, as from 1 December 2002, by section 21 Securities Amendment Act 2002 (2002 No 43).
-- Subsection (2A) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 68B: inserted, on 1 December 2002, by section 21 of the Securities Amendment Act 2002 (2002 No 43).
+- Section 68B(1): amended, on 7 July 2010, by section 4 of the Securities Amendment Act 2010 (2010 No 83).
+- Section 68B(2A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

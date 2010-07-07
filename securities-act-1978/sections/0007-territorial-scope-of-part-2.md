@@ -22,6 +22,4 @@
 
 ## History
 
-- The original subsection (2)(b) was amended, as from 3 May 2001, pursuant to section 5(c) Securities Amendment Act 2001 (2001 No 25), by inserting after the word he the words or she.
-- The original subsection (2)(b) was amended, as from 3 May 2001, pursuant to section 5(e) Securities Amendment Act 2001 (2001 No 25), by inserting after the word him the words or her.
-- Section 7 was substituted, as from 1 December 2002, by section 7 Securities Amendment Act 2002 (2002 No 43).
+- Section 7: substituted, on 1 December 2002, by section 7 of the Securities Amendment Act 2002 (2002 No 43).

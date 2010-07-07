@@ -8,9 +8,9 @@
 
 - **(2)** No person shall be liable under subsection (1) of this section if he or she proves that—
 
-  - **(a)** Having given his or her consent to the distribution of the advertisement or registered prospectus, he or she withdrew it in writing before distribution of the advertisement or registered prospectus; or
+  - **(a)** having given his or her consent to the distribution of the advertisement or registered prospectus, he or she withdrew it in writing before distribution of the advertisement or registered prospectus; or
 
-  - **(b)** After distribution of the advertisement or registered prospectus and before the securities were subscribed for, he or she, on becoming aware of the untrue statement or omission, withdrew his or her consent in writing and gave notice to the trustee or statutory supervisor or unit trustee (if any), the Registrar, and the Commission of the withdrawal and of the reason therefor, and also gave reasonable public notice of the withdrawal; or
+  - **(b)** after distribution of the advertisement or registered prospectus and before the securities were subscribed for, he or she, on becoming aware of the untrue statement or omission, withdrew his or her consent in writing and gave notice to the trustee or statutory supervisor or unit trustee (if any), the Registrar, and the Commission of the withdrawal and of the reason therefor, and also gave reasonable public notice of the withdrawal; or
 
   - **(ba)** (in the case of liability for a pecuniary penalty order) he or she was competent to make the statement and that he or she had reasonable grounds to believe and did, up to the time of the distribution of the advertisement or registered prospectus, believe that the statement was true; or
 
@@ -20,14 +20,14 @@
 
 ## History
 
-- Section 57 was substituted, as from 1 September 1983, by section 28 Securities Amendment Act 1982 (1982 No 147).
-- The heading to section 57 was substituted, as from 25 October 2006, by section 8(1) Securities Amendment Act 2006 (2006 No 46). *See* section 23 of that Act as to the transitional validation for small employer superannuation schemes. *See* section 24 of that Act as to the transitional provision for existing offences and contraventions.
-- Subsection (1) was amended, as from 3 May 2001, pursuant to section 5(e) Securities Amendment Act 2001 (2001 No 25), by inserting after the word him the words or her.
-- Subsection (1) was substituted, as from 25 October 2006, by section 8(2) Securities Amendment Act 2006 (2006 No 46). *See* section 23 of that Act as to the transitional validation for small employer superannuation schemes. *See* section 24 of that Act as to the transitional provision for existing offences and contraventions.
-- Subsection (2) was amended, as from 3 May 2001, pursuant to section 5(c) Securities Amendment Act 2001 (2001 No 25), by inserting after every occurrence of the word he the words or she.
-- Subsection (2) was amended, as from 3 May 2001, pursuant to section 5(d) Securities Amendment Act 2001 (2001 No 25), by inserting after every occurrence of the word his the words or her.
-- Subsection (2)(b) was amended, as from 1 October 1997, by section 30 Securities Amendment Act 1996 (1996 No 100) by inserting the words or unit trustee. *See* section 2 of that Act for transitional provisions relating to its application.
-- Subsection (2)(ba) was inserted, as from 25 October 2006, by section 8(3) Securities Amendment Act 2006 (2006 No 46). *See* section 23 of that Act as to the transitional validation for small employer superannuation schemes. *See* section 24 of that Act as to the transitional provision for existing offences and contraventions.
-- Subsection (2)(c) was amended, as from 25 October 2006, by section 8(4) Securities Amendment Act 2006 (2006 No 46) by inserting the words (in the case of liability for compensation) before the words he or she was competent. *See* section 23 of that Act as to the transitional validation for small employer superannuation schemes. *See* section 24 of that Act as to the transitional provision for existing offences and contraventions.
-- Subsection (3) was amended, as from 3 May 2001, pursuant to section 5(c) Securities Amendment Act 2001 (2001 No 25), by inserting after every occurrence of the word he the words or she.
-- Subsection (3) was amended, as from 3 May 2001, pursuant to section 5(d) Securities Amendment Act 2001 (2001 No 25), by inserting after every occurrence of the word his the words or her.
+- Section 57: substituted, on 1 September 1983, by section 28 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 57 heading: substituted, on 25 October 2006, by section 8(1) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 57(1): amended, on 3 May 2001, pursuant to section 5(e) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 57(1): substituted, on 25 October 2006, by section 8(2) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 57(2): amended, on 3 May 2001, pursuant to section 5(c) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 57(2): amended, on 3 May 2001, pursuant to section 5(d) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 57(2)(b): amended, on 1 October 1997, by section 30 of the Securities Amendment Act 1996 (1996 No 100).
+- Section 57(2)(ba): inserted, on 25 October 2006, by section 8(3) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 57(2)(c): amended, on 25 October 2006, by section 8(4) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 57(3): amended, on 3 May 2001, pursuant to section 5(c) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 57(3): amended, on 3 May 2001, pursuant to section 5(d) of the Securities Amendment Act 2001 (2001 No 25).

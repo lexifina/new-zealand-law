@@ -4,25 +4,25 @@
 
   - **(a)**
 
-  - **(b)** Any estate or interest in land for which a separate certificate of title can be issued under the Land Transfer Act 1952 or the Unit Titles Act 1972, other than any such estate or interest that—
+  - **(b)** any estate or interest in land for which a separate certificate of title can be issued under the Land Transfer Act 1952 or the Unit Titles Act 1972, other than any such estate or interest that—
 
-    - **(i)** Forms part of a contributory scheme; and
+    - **(i)** forms part of a contributory scheme; and
 
-    - **(ii)** Does not entitle the holder to a right in respect of a specified part of the land for which a separate certificate of title can be so issued; or
+    - **(ii)** does not entitle the holder to a right in respect of a specified part of the land for which a separate certificate of title can be so issued; or
 
-  - **(c)** Any proprietary right to chattels (other than any such right that forms part of a contributory scheme); or
+  - **(c)** any proprietary right to chattels (other than any such right that forms part of a contributory scheme); or
 
-  - **(d)** Any share in the share capital of a flat or office owning company (as defined in section 121A(1) of the Land Transfer Act 1952); or
+  - **(d)** any share in the share capital of a flat or office owning company (as defined in section 121A(1) of the Land Transfer Act 1952); or
 
-  - **(e)** Any interest or right to participate in the capital, assets, earnings, royalties, or other property of any company, partnership, or other person whose sole undertaking is the practice, conduct, or operation of any one or more of the professions, occupations, or businesses that may in law be practised, conducted, or operated only by persons having or possessing qualifications specified in Schedule 2 to this Act; or
+  - **(e)** any interest or right to participate in the capital, assets, earnings, royalties, or other property of any company, partnership, or other person whose sole undertaking is the practice, conduct, or operation of any one or more of the professions, occupations, or businesses that may in law be practised, conducted, or operated only by persons having or possessing qualifications specified in Schedule 2 to this Act; or
 
-  - **(f)** A mortgage of land other than a contributory mortgage; or
+  - **(f)** a mortgage of land other than a contributory mortgage; or
 
   - **(g)**
 
   - **(h)** a share purchased or subscribed for by an employee of a company under a share purchase scheme as defined in section YA 1 of the Income Tax Act 2007; or
 
-  - **(i)** An interest in the Government Superannuation Fund; or
+  - **(i)** an interest in the Government Superannuation Fund; or
 
   - **(j)**
 
@@ -158,11 +158,11 @@
 
 - **(2D)** Nothing in sections 37A(1)(a) and 38C to 38F of this Act shall apply in respect of—
 
-  - **(a)** An interest in a call debt security as defined in regulations made under this Act; or
+  - **(a)** an interest in a call debt security as defined in regulations made under this Act; or
 
-  - **(b)** An interest in a call building society share as defined in regulations made under this Act; or
+  - **(b)** an interest in a call building society share as defined in regulations made under this Act; or
 
-  - **(c)** An interest in a bonus bond.
+  - **(c)** an interest in a bonus bond.
 
 - **(2E)**
 
@@ -208,7 +208,7 @@
 
   - **(a)** Part 2 of this Act; or
 
-  - **(b)** Any regulations made under section 70(1) of this Act; or
+  - **(b)** any regulations made under section 70(1) of this Act; or
 
   - **(c)**
 
@@ -225,30 +225,22 @@
 
 ## History
 
-- Subsection (1)(a) was repealed, as from 21 December 1988, by section 43(1) Securities Amendment Act 1988 (1988 No 234).
-- Subsection (1)(d) was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 5(1)(a): repealed, on 21 December 1988, by section 43(1) of the Securities Amendment Act 1988 (1988 No 234).
+- Section 5(1)(d): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 5(1)(d): amended, on 28 July 2009, by section 7(1) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
-- Subsection (1)(g) was repealed, as from 1 September 1983, by section 5(1) Securities Amendment Act 1982 (1982 No 147).
+- Section 5(1)(g): repealed, on 1 September 1983, by section 5(1) of the Securities Amendment Act 1982 (1982 No 147).
 - Section 5(1)(h): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1)(h) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section OB 1 of the Income Tax Act 1994 for the words section 166 of the Income Tax Act 1976.
-- Subsection (1)(h) was amended, as from 15 April 2004, by section 7(1) Securities Amendment Act 2004 (2004 No 31) by omitting the words a labour share or.
-- Subsection (1)(h) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a share purchase scheme as defined in section OB 1 of the Income Tax Act 2004 for the words an employee share purchase scheme (as defined in section OB 1 of the Income Tax Act 1994).
-- Subsection (1)(j) was repealed, as from 1 September 1983, by section 5(1) Securities Amendment Act 1982 (1982 No 147).
-- Subsection (1)(k) was inserted, as from 1 May 2007, by section 110 Retirement Villages Act 2003 (2003 No 112). *See* clause 2(d) Retirement Villages Act Commencement Order (No 2) 2006 (SR 2006/296).
-- Subsection (2) was substituted, as from 1 February 1990, by section 181(1) Reserve Bank of New Zealand Act 1989 (1989 No 157).
-- Subsection (2) was repealed, as from 1 October 1997, by section 6(1) Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application. Subsection (2) was previously proposed to be repealed by section 22(1) Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21), but that change was not formally enacted until 22 May 1998, pursuant to clause 2 Private Savings Banks (Transfer of Undertakings) Act Commencement Order 1998.
-- Subsection (2A) was substituted, as from 1 February 1990, by section 181(1) Reserve Bank of New Zealand Act 1989 (1989 No 157).
-- Subsection (2A) was repealed, as from 1 October 1997, by section 6(1) Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
-- Subsection (2B) was repealed, as from 1 February 1990, by section 181(1) Reserve Bank of New Zealand Act 1989 (1989 No 157).
-- The former subsection (2B) was inserted, as from 1 February 1990, by section 181(2) Reserve Bank of New Zealand Act 1989 (1989 No 157).
-- The former subsection (2B) expired, as from 31 March 1990, pursuant to section 181(3) Reserve Bank of New Zealand Act 1989 (1989 No 157).
-- A new subsection (2B) was inserted, as from 1 April 1990, by section 181(4) Reserve Bank of New Zealand Act 1989 (1989 No 157).
-- Subsection (2B) was repealed, as from 1 October 1997, section 6(2) Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
-- The original subsection (2C) was substituted, as from 1 February 1990, by section 181(1) and (6) Reserve Bank of New Zealand Act 1989 (1989 No 157).
-- Subsection (2C) expired, as from 30 June 1996, pursuant to section 181(7) Reserve Bank of New Zealand Act 1989 (1989 No 157). *See* clause 2 Reserve Bank of New Zealand Commencement Order 1995 (SR 1995/249).
-- A new subsection (2C) was inserted, as from 1 July 1996, by section 181(8) Reserve Bank of New Zealand Amendment Act 1989 (1989 No 157) (as substituted by section 11 Reserve Bank of New Zealand Amendment Act 1995). *See* clause 3 Reserve Bank of New Zealand Commencement Order 1995 (SR 1995/249).
-- Subsection (2C) was substituted, as from 1 October 1997, by section 6(3) Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
-- Subsections (2CA) to (2CG) were inserted, as from 15 April 2004, by section 7(2) Securities Amendment Act 2004 (2004 No 31).
+- Section 5(1)(h): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 5(1)(h): amended, on 15 April 2004, by section 7(1) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 5(1)(h): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 5(1)(j): repealed, on 1 September 1983, by section 5(1) of the Securities Amendment Act 1982 (1982 No 147).
+- Section 5(1)(k): inserted, on 1 May 2007, by section 110 of the Retirement Villages Act 2003 (2003 No 112).
+- Section 5(2): repealed, on 1 October 1997, by section 6(1) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 5(2A): substituted, on 1 February 1990, by section 181(1) of the Reserve Bank of New Zealand Act 1989 (1989 No 157).
+- Section 5(2A): repealed, on 1 October 1997, by section 6(1) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 5(2B): repealed, on 1 October 1997, section 6(2) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 5(2C): substituted, on 1 October 1997, by section 6(3) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 5(2CA) to (2CG): inserted, on 15 April 2004, by section 7(2) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 5(2CA)(a)(ii): amended, on 28 July 2009, by section 7(2) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 5(2CB)(a): amended, on 28 July 2009, by section 7(3) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 5(2CBA): inserted, on 28 July 2009, by section 7(4) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
@@ -257,23 +249,26 @@
 - Section 5(2CDA): inserted, on 28 July 2009, by section 7(7) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 5(2CE)(c): substituted, on 28 July 2009, by section 7(8) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 5(2CF) *investment advice*: amended, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
-- Subsections (2D) to (2F) were inserted, as from 1 October 1997, by section 6(3) Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
-- Subsections (2E) and (2F) were repealed, as from 15 April 2004, by section 7(3) Securities Amendment Act 2004 (2004 No 31).
-- Subsection (3) was amended, as from 1 September 1983, by section 5(4) Securities Amendment Act 1982 (1982 No 147) by substituting the expression sections 33(2), 33(3), 34 to 37, 37A, 39 to 44, 44B to 54, and 57A to 69 for the expression sections 33 to 35 and 37 to 69.
-- Subsection (3) was amended, as from 1 October 1997, by section 6(4) Securities Amendment Act 1996 (1996 No 100) by substituting the expression 37A(1)(c) and (d) and (2) for the expression 37A. *See* section 2 of that Act for transitional provisions relating to its application.
-- Subsection (3)(b) was repealed, as from 1 July 1998, by section 13(1) Local Government Amendment Act (No 3) 1996 (1996 No 83).
-- Subsection (3)(e) was amended, as from 1 July 2001, by section 24(1) Housing Corporation Amendment Act 2001 (2001 No 37) by substituting the words Housing New Zealand Corporation for the words The Housing Corporation of New Zealand.
-- Subsection (3)(f) was repealed, as from 9 October 1989, by section 20 Rural Banking and Finance Corporation of New Zealand Act 1989 (1989 No 81).
+- Section 5(2D): inserted, on 1 October 1997, by section 6(3) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 5(2E): repealed, on 15 April 2004, by section 7(3) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 5(2F): repealed, on 15 April 2004, by section 7(3) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 5(3): amended, on 1 September 1983, by section 5(4) of the Securities Amendment Act 1982 (1982 No 147).
+- Section 5(3): amended, on 1 October 1997, by section 6(4) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 5(3)(b): repealed, on 1 July 1998, by section 13(1) of the Local Government Amendment Act (No 3) 1996 (1996 No 83).
+- Section 5(3)(e): amended, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 5(3)(f): repealed, on 9 October 1989, by section 20 of the Rural Banking and Finance Corporation of New Zealand Act 1989 (1989 No 81).
 - Section 5(3A): inserted, on 9 April 2008, by section 5(1) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
 - Section 5(3B): inserted, on 9 April 2008, by section 5(1) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
 - Section 5(3C): inserted, on 9 April 2008, by section 5(1) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
 - Section 5(3D): inserted, on 9 April 2008, by section 5(1) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
-- Subsection (4) was substituted, as from 1 September 1983, by section 5(5) Securities Amendment Act 1982 (1982 No 147).
-- Subsection (4) was amended, as from 1 October 1997, by section 6(5) Securities Amendment Act 1996 (1996 No 100) by inserting the expression 38C to 38F. *See* section 2 of that Act for transitional provisions relating to its application.
+- Section 5(4): substituted, on 1 September 1983, by section 5(5) of the Securities Amendment Act 1982 (1982 No 147).
+- Section 5(4): amended, on 1 October 1997, by section 6(5) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 5(4A): inserted, on 1 October 2007, by section 233 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 5(4B): inserted, on 1 October 2007, by section 233 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Subsection (5) was substituted, as from 21 December 1988, by section 43(2) Securities Amendment Act 1988 (1988 No 234).
-- Subsection (5) was amended, as from 15 April 2004, by section 7(4) Securities Amendment Act 2004 (2004 No 31) by inserting the words or any transaction or class of transactions after the words person or class of persons.
-- Subsection (5)(c) and (d) was repealed, as from 1 December 2002, by section 4(1) Securities Amendment Act 2002 (2002 No 43).
-- Subsections (5A) and (5B) were inserted, as from 15 April 2004, by section 7(5) Securities Amendment Act 2004 (2004 No 31).
-- Subsection 6 was inserted, as from 1 December 2002, by section 4(2) Securities Amendment Act 2002 (2002 No 43).
+- Section 5(5): substituted, on 21 December 1988, by section 43(2) of the Securities Amendment Act 1988 (1988 No 234).
+- Section 5(5): amended, on 15 April 2004, by section 7(4) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 5(5)(c): repealed, on 1 December 2002, by section 4(1) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 5(5)(d): repealed, on 1 December 2002, by section 4(1) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 5(5A): inserted, on 15 April 2004, by section 7(5) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 5(5B): inserted, on 15 April 2004, by section 7(5) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 5(6): inserted, on 1 December 2002, by section 4(2) of the Securities Amendment Act 2002 (2002 No 43).

@@ -6,6 +6,6 @@
 
 ## History
 
-- Section 16 was amended, as from 28 July 1997, by section 3 Securities Amendment Act (No 2) 1997 (1997 No 54) by substituting the words , telex message, facsimile, electronic mail, or other similar means of communication by 3 for the words or telex message by all the.
-- Subsection (1) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words in writing (whether sent by post, delivery, or electronic communication) for the words by letter, telegram, cable, telex message, facsimile, electronic mail, or other similar means of communication.
-- Subsection (2) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 16(1): amended, on 28 July 1997, by section 3 of the Securities Amendment Act (No 2) 1997 (1997 No 54).
+- Section 16(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 16(2): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

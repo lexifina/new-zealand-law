@@ -18,13 +18,9 @@
 
   - **(b)** in respect of which that employer is required to incur in any financial year costs (by way of contributions, expense payments, or both) at least equal to the amount of the costs of administering the scheme in respect of that financial year that are not met in that year from any excess in the value of the scheme's assets over the value of the members' accrued benefits
 
-> employer superannuation scheme: paragraph (a)(ii) of this definition was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by omitting the words de facto.
-
   **manager** means an administration manager or an investment manager (as those terms are defined in section 2(1) of the Superannuation Schemes Act 1989)
 
   **partner** means a civil union partner or de facto partner.
-
-> partner: this definition was inserted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).
 
   **specified date** means, in relation to an annual report for a financial year, the date on which the financial year ends
 
@@ -34,4 +30,6 @@
 
 ## History
 
-- Sections 5A to 5C were inserted, as from 15 April 2004, by section 8 Securities Amendment Act 2004 (2004 No 31).
+- Section 5C *employer superannuation scheme* paragraph (a)(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 5C *partner*: inserted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 5C: inserted, on 15 April 2004, by section 8 of the Securities Amendment Act 2004 (2004 No 31).

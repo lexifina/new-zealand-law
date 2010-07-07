@@ -4,4 +4,4 @@ In any proceedings for an offence against this Act, a certificate purporting to 
 
 ## History
 
-- The word Chairperson was substituted, as from 3 May 2001, for the word Chairman pursuant to section 5(a) Securities Amendment Act 2001 (2001 No 25).
+- Section 29: amended, on 3 May 2001, pursuant to section 5(a) of the Securities Amendment Act 2001 (2001 No 25).

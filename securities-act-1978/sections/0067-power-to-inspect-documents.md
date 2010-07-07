@@ -14,11 +14,4 @@
 
 ## History
 
-- Subsection (1)(a) and (b) were substituted, as from 1 October 1997, by section 33(1) Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
-- Subsection (1)(c) and (d) were amended, as from 1 October 1997, by section 33(2) Securities Amendment Act 1996 (1996 No 100) by omitting the words book or paper or other. *See* section 2 of that Act for transitional provisions relating to its application.
-- Subsections (1) and (2) were amended, as from 3 May 2001, pursuant to section 5(e) Securities Amendment Act 2001 (2001 No 25), by inserting after every occurrence of the word him the words or her.
-- Subsection (3) was repealed, as from 1 April 1987, by section 25(1) Official Information Amendment Act 1987 (1987 No 8).
-- Subsection (4) was amended, as from 3 May 2001, pursuant to section 5(e) Securities Amendment Act 2001 (2001 No 25), by inserting after the word him the words or her.
-- Subsection (5) was amended, as from 3 May 2001, pursuant to section 5(c) Securities Amendment Act 2001 (2001 No 25), by inserting after the word he the words or she.
-- Subsection (7) was amended, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the words or the Companies Act 1993 for the words the Companies Act 1955.
-- The headings to the new Part 3, and sections 67 to 68K, were substituted for sections 67 to 68, as from 1 December 2002, by section 21 Securities Amendment Act 2002 (2002 No 43).
+- Section 67: substituted, on 1 December 2002, by section 21 of the Securities Amendment Act 2002 (2002 No 43).

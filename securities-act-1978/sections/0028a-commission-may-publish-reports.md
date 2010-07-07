@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 28A was inserted, as from 16 December 1982, by section 11 Securities Amendment Act 1982 (1982 No 147).
+- Section 28A: inserted, on 16 December 1982, by section 11 of the Securities Amendment Act 1982 (1982 No 147).

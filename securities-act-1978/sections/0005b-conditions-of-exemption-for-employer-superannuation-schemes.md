@@ -20,4 +20,4 @@ The exemption in section 5A is subject to the conditions that—
 
 ## History
 
-- Sections 5A to 5C were inserted, as from 15 April 2004, by section 8 Securities Amendment Act 2004 (2004 No 31).
+- Section 5B: inserted, on 15 April 2004, by section 8 of the Securities Amendment Act 2004 (2004 No 31).

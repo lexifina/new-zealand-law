@@ -12,4 +12,4 @@ A declaration of civil liability must state the following:
 
 ## History
 
-- Sections 55A to 55G were inserted, as from 25 October 2006, by section 6(1) Securities Amendment Act 2006 (2006 No 46). *See* section 23 of that Act as to the transitional validation for small employer superannuation schemes. *See* section 24 of that Act as to the transitional provision for existing offences and contraventions.
+- Section 55E: inserted, on 25 October 2006, by section 6(1) of the Securities Amendment Act 2006 (2006 No 46).
