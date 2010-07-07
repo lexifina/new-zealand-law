@@ -6,7 +6,7 @@
 
   where—
 
-  - **(a)** is 1.5 percent of the gross income of the incumbent for the year ending on 31 December 1991, being gross income in respect of the provision of any services that involve the exercise of the rights conferred by any spectrum licence granted pursuant to the incumbent's management rights in relation to any frequency to which section 155 applies; and
+  - **(a)** is 1.5% of the gross income of the incumbent for the year ending on 31 December 1991, being gross income in respect of the provision of any services that involve the exercise of the rights conferred by any spectrum licence granted pursuant to the incumbent's management rights in relation to any frequency to which section 155 applies; and
 
   - **(b)** is 4.87.
 
@@ -18,7 +18,7 @@
 
   whichever is the smaller.
 
-- **(3)** The amount referred to in subsection (2)(b) is the amount that is 50 percent of the total amount payable to the Secretary by way of consideration for the management rights in relation to the frequencies of the AMPS A Band that are disposed of by the Crown by way of competitive tender before 1 January 1992.
+- **(3)** The amount referred to in subsection (2)(b) is the amount that is 50% of the total amount payable to the Secretary by way of consideration for the management rights in relation to the frequencies of the AMPS A Band that are disposed of by the Crown by way of competitive tender before 1 January 1992.
 
 - **(4)** For the purposes of subsections (2) and (3), the frequencies of the AMPS A Band are as follows:
 

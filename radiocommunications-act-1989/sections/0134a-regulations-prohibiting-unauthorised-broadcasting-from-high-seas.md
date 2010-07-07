@@ -16,7 +16,7 @@
 
 - **(3)** Regulations made under subsection (1) may prescribe fines, not exceeding $20,000 in any case, for any breach of the regulations and provide for the detention of any ship or installation on which a breach of the regulations is alleged to have occurred or has occurred, pending the institution and determination of proceedings in respect of the breach and pending the recovery of any fine imposed in respect of the breach.
 
-- **(4)** Notwithstanding anything in any other enactment, proceedings for the trial and punishment of any person charged with having committed an offence against regulations made under subsection (1) shall not be instituted in any Court except with the consent of the Attorney-General and on the Attorney-General's certificate that it is expedient that the proceedings should be instituted.
+- **(4)** Notwithstanding anything in any other enactment, proceedings for the trial and punishment of any person charged with having committed an offence against regulations made under subsection (1) shall not be instituted in any court except with the consent of the Attorney-General and on the Attorney-General's certificate that it is expedient that the proceedings should be instituted.
 
 - **(5)** A person alleged to have committed an offence against regulations made under subsection (1) may be arrested or a warrant for the person's arrest may be issued and executed, and the person may be remanded in custody or on bail, notwithstanding that the consent of the Attorney-General to the institution of proceedings for the offence has not been obtained; but no further or other proceedings shall be taken until that consent has been obtained.
 

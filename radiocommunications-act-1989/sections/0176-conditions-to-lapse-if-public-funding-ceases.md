@@ -4,7 +4,7 @@
 
   - **(a)** the conditions deemed by section 175 to be incorporated in every radio licence or spectrum licence that relates to any frequency used for the purpose of the operation of the service shall lapse; and
 
-  - **(b)** there shall be payable to the Secretary, in respect of each such licence (being a licence granted pursuant to section 174), by the holder of the licence, the annual levy referred to in section 149(1)(a) , and the provisions of sections 149, 150, and 153 shall apply, as if the licence had been granted to the rightholder pursuant to section 145.
+  - **(b)** there shall be payable to the Secretary, in respect of each such licence (being a licence granted pursuant to section 174), by the holder of the licence, the annual levy referred to in section 149(1)(a), and the provisions of sections 149, 150, and 153 shall apply, as if the licence had been granted to the rightholder pursuant to section 145.
 
 - **(2)** For the purposes of subsection (1), the specified date shall be either—
 

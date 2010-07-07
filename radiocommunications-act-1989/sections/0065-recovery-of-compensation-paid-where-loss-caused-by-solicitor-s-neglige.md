@@ -6,4 +6,8 @@
 
 - **(3)** A certificate signed by the Minister of Finance, verifying the fact of the payment of compensation out of public money, shall, for the purposes of this section, be prima facie proof that such payment was made.
 
-- **(4)** All money recovered in any action pursuant to subsection (1) shall be paid to the credit of the Crown Bank Account.
+- **(4)** All money recovered in any action pursuant to subsection (1) shall be paid to the credit of a Crown Bank Account.
+
+## History
+
+- Section 65(4): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).

@@ -4,7 +4,7 @@
 
   - **(a)** in relation to any other licence that is granted pursuant to any provision of this Part, be deemed to have been granted at the same time as that other licence:
 
-  - **(b)** in relation to any licence granted other than pursuant to any provision of this Part of this Act, be deemed to have been granted before that other licence.
+  - **(b)** in relation to any licence granted other than pursuant to any provision of this Part, be deemed to have been granted before that other licence.
 
 - **(2)** Where,—
 

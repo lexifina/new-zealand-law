@@ -1,8 +1,8 @@
 # Section 28: Register to be open for search
 
-- **(1)** Any person may, upon payment of the prescribed fee, have access to the Register for the purpose of determining whether or not any radio frequency is subject to a record of management rights, a spectrum licence, or a radio licence and determining the identity of the owner of a management right, a rightholder, or the holder of a radio licence.
+- **(1)** Any person may, upon payment of the prescribed fee, have access to the register for the purpose of determining whether or not any radio frequency is subject to a record of management rights, a spectrum licence, or a radio licence and determining the identity of the owner of a management right, a rightholder, or the holder of a radio licence.
 
-- **(2)** The Register must be so arranged that it may be searched by—
+- **(2)** The register must be so arranged that it may be searched by—
 
   - **(a)** reference number; or
 

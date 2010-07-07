@@ -12,8 +12,8 @@
 
     - **(i)** be entitled to transfer, in accordance with subsections (1) and (2), the transferee's rights as the incumbent in relation to the frequency; and
 
-    - **(ii)** perform the obligations imposed on the incumbent by this Part of this Act.
+    - **(ii)** perform the obligations imposed on the incumbent by this Part.
 
 ## History
 
-- Section 146A: inserted, on 31 August 1990, by section 10 of the Radiocommunications Amendment Act (No 2) 1990 (1990 No 104).
+- Section 146A: inserted, on 28 August 1990, by section 10 of the Radiocommunications Amendment Act (No 2) 1990 (1990 No 104).

@@ -8,4 +8,4 @@
 
 - Section 135(1): amended, on 19 December 2002, by section 7 of the Radiocommunications Amendment Act 2002 (2002 No 74).
 - Section 135(1): amended, on 12 October 2001, by section 48 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 135(1): amended, on 31 August 1990, by section 8(2) of the Radiocommunications Amendment Act (No 2) 1990 (1990 No 104).
+- Section 135(1): amended, on 28 August 1990, by section 8(2) of the Radiocommunications Amendment Act (No 2) 1990 (1990 No 104).

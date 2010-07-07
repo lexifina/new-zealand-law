@@ -1,6 +1,6 @@
 # Section 5: Register of Radio Frequencies
 
-The Registrar must establish and maintain a Register for the purpose of maintaining records of interests or uses relating to radio frequencies.
+The Registrar must establish and maintain a register for the purpose of maintaining records of interests or uses relating to radio frequencies.
 
 ## History
 

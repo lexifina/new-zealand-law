@@ -6,6 +6,10 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-> Schedule 2: amended, on 1 May 2002, by section 192(1) of the Personal Property Securities Act 1999 (1999 No 126).
+### Companies Act 1955 (1955 No 63) (RS Vol 15, p 89)
 
-> Schedule 2: amended, on 1 July 1997, by section 2(2) of the Companies Act Repeal Act 1993 (1993 No 126).
+*Amendment(s) incorporated in the Act(s).*
+
+### Industrial and Provident Societies Amendment Act 1952 (1952 No 45) (RS Vol 7, p 445)
+
+*Amendment(s) incorporated in the Act(s).*

@@ -6,7 +6,7 @@
 
   - **(a)** below the power floor specified for that record of management rights; or
 
-  - **(b)** if no power floor is specified in the record of management rights, below -50dbw.
+  - **(b)** if no power floor is specified in the record of management rights, below –50dBW.
 
 - **(3)** This Part does not apply to—
 

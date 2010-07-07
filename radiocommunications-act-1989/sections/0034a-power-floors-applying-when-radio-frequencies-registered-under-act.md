@@ -2,7 +2,7 @@
 
 - **(1)** Unless section 34B or section 34C applies, the power floor relating to each frequency to which each record of management rights relates is the power floor specified on the application under which the record of management rights is recorded on the register.
 
-- **(2)** Where no power floor is specified in an application for management rights for a frequency, the power floor is -50dbw.
+- **(2)** Where no power floor is specified in an application for management rights for a frequency, the power floor is –50dBW.
 
 ## History
 

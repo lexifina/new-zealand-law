@@ -1,6 +1,6 @@
 # Section 39: Adjacent frequencies emission limits applying when radio frequencies registered under Act
 
-- **(1)** The adjacent frequencies emission limits relating to the range of frequencies to which each record of management rights relates shall be the adjacent frequencies emission limits specified in the application pursuant to which the record of management rights was recorded on the Register.
+- **(1)** The adjacent frequencies emission limits relating to the range of frequencies to which each record of management rights relates shall be the adjacent frequencies emission limits specified in the application pursuant to which the record of management rights was recorded on the register.
 
 - **(2)**
 

@@ -12,4 +12,4 @@
 
 - **(4)** Every warrant issued under section 120 to search any box or receptacle shall authorise any person named in the warrant or any constable to break open the box or receptacle, by force if necessary.
 
-- **(5)** The power to enter and search any premises, building, aircraft, ship, carriage, vehicle, box, receptacle, or place pursuant to a warrant issued under section 120 may be exercised on one occasion only.
+- **(5)** The power to enter and search any premises, building, aircraft, ship, carriage, vehicle, box, receptacle, or place pursuant to a warrant issued under section 120 may be exercised on 1 occasion only.

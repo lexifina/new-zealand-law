@@ -1,6 +1,6 @@
 # Section 91: Effect of caveat
 
-- **(1)** Subject to subsections (2) to (4), so long as a caveat remains in force, the Registrar shall not make any entry on the Register having the effect of—
+- **(1)** Subject to subsections (2) to (4), so long as a caveat remains in force, the Registrar shall not make any entry on the register having the effect of—
 
   - **(a)** charging or transferring the management rights to which the caveat relates, or creating or modifying any spectrum licence under those management rights; or
 
@@ -22,16 +22,17 @@
 
   - **(d)** the Registrar is not satisfied from the particulars stated in the caveat that, on the assumption that the caveator is able to prove the caveator's claim, the caveator would be entitled to—
 
-    - **(i)** an order of the Court that the registration of the empowering mortgage be cancelled; or
+    - **(i)** an order of the court that the registration of the empowering mortgage be cancelled; or
 
     - **(ii)** the registration of any instrument that would have the effect of making the mortgagee's interest under the empowering mortgage subject to the interest claimed by the caveator.
 
-- **(4)** In any case to which subsection (3) applies, the caveat shall, upon the registration of the transfer, be deemed to have lapsed and the interest of the mortgagor expressed in that transfer to be transferred shall pass to and vest in the purchaser freed and discharged of the interest claimed by the caveator; and the Registrar may make on the Register any entry necessary to show that the caveat has lapsed.
+- **(4)** In any case to which subsection (3) applies, the caveat shall, upon the registration of the transfer, be deemed to have lapsed and the interest of the mortgagor expressed in that transfer to be transferred shall pass to and vest in the purchaser freed and discharged of the interest claimed by the caveator; and the Registrar may make on the register any entry necessary to show that the caveat has lapsed.
 
 ## History
 
 - Section 91(1)(a): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 91(1)(a): amended, on 31 August 1990, by section 7 of the Radiocommunications Amendment Act 1990 (1990 No 104).
+- Section 91(1)(a): amended, on 28 August 1990, by section 7(a) of the Radiocommunications Amendment Act (No 2) 1990 (1990 No 104).
 - Section 91(1)(b): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 91(1)(b): amended, on 31 August 1990, by section 7 of the Radiocommunications Amendment Act 1990 (1990 No 104).
+- Section 91(1)(b): amended, on 28 August 1990, by section 7(b) of the Radiocommunications Amendment Act (No 2) 1990 (1990 No 104).
 - Section 91(3): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 91(3)(a): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).

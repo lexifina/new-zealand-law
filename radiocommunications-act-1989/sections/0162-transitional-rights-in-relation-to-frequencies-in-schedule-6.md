@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to any frequency that is within any of the ranges of frequencies specified in Schedule 6.
 
-- **(1A)** For the purposes of this section and section 168, channel means a pair of frequencies that are designated to be used together for the purposes of a service of the type known as Land Mobile.
+- **(1A)** For the purposes of this section and section 168, **channel** means a pair of frequencies that are designated to be used together for the purposes of a service of the type known as land mobile.
 
 - **(2)** Subject to section 169, where,—
 
@@ -30,7 +30,7 @@
 
   that person shall have the right to be registered as manager of the frequencies of which that channel is comprised.
 
-- **(5)** Where, but for this subsection, the expiry date of any record of management rights relating to any frequency in relation to which a spectrum licence is granted pursuant to subsection (2) or, as the case may be, any person is registered as manager pursuant to subsection (4) is earlier than the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under section 10(2), the expiry date of that record of management rights shall be deemed to be the date of the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under that section, and the Registrar shall amend the Register accordingly.
+- **(5)** Where, but for this subsection, the expiry date of any record of management rights relating to any frequency in relation to which a spectrum licence is granted pursuant to subsection (2) or, as the case may be, any person is registered as manager pursuant to subsection (4) is earlier than the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under section 10(2), the expiry date of that record of management rights shall be deemed to be the date of the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under that section, and the Registrar shall amend the register accordingly.
 
 ## History
 

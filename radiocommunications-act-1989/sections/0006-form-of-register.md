@@ -1,10 +1,10 @@
-# Section 6: Form of Register
+# Section 6: Form of register
 
-- **(1)** Subject to this Act, the Register shall be kept in such form as the Registrar considers appropriate.
+- **(1)** Subject to this Act, the register shall be kept in such form as the Registrar considers appropriate.
 
-- **(2)** The Register may be in the form of information stored by means of a computer.
+- **(2)** The register may be in the form of information stored by means of a computer.
 
-- **(3)** The Register shall contain—
+- **(3)** The register shall contain—
 
   - **(a)** each record of management rights; and
 

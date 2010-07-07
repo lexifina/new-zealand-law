@@ -2,7 +2,7 @@
 
 Every record of management rights shall specify—
 
-- **(a)** the name and address of the manager; and:
+- **(a)** the name and address of the manager; and
 
 - **(b)** the range of frequencies to which the record of management rights relates; and
 
@@ -10,11 +10,11 @@ Every record of management rights shall specify—
 
 - **(d)** the protection limit applying to the frequencies to which the record of management rights relates; and
 
-- **(da)** the power floor applying to the frequencies to which the record of management rights relates; and:
+- **(da)** the power floor applying to the frequencies to which the record of management rights relates; and
 
 - **(e)** any conditions applying to the spectrum licences created in relation to the record of management rights, being,—
 
-  - **(i)** in the case of a record of management rights entered on the Register pursuant to section 10(2), any conditions specified in the application pursuant to which the record of management rights was recorded on the Register; or
+  - **(i)** in the case of a record of management rights entered on the register pursuant to section 10(2), any conditions specified in the application pursuant to which the record of management rights was recorded on the register; or
 
   - **(ii)** in the case of a record of management rights that is created pursuant to section 45(1) upon the cancellation of a record of management rights pursuant to section 44, any conditions specified on the cancelled record of management rights; or
 
@@ -22,11 +22,11 @@ Every record of management rights shall specify—
 
   - **(iv)** in the case of a record of management rights that is created under section 47B(1) on the cancellation of 2 records of management rights under section 47A, any conditions specified on the cancelled records of management rights; and
 
-- **(ea)** any variation, addition, or removal of a condition that applies to the spectrum licences created in relation to the record of management rights; and.
+- **(ea)** any variation, addition, or removal of a condition that applies to the spectrum licences created in relation to the record of management rights; and
 
 - **(f)** the commencement date of the record of management rights, being,—
 
-  - **(i)** in the case of a record of management rights constituted under section 10(2), the commencement date specified on the application pursuant to which the record of management rights was recorded on the Register; or
+  - **(i)** in the case of a record of management rights constituted under section 10(2), the commencement date specified on the application pursuant to which the record of management rights was recorded on the register; or
 
   - **(ii)** in the case of a record of management rights that is created pursuant to section 45(1) upon the cancellation of a record of management rights pursuant to section 44, the commencement date specified on the notice of transfer pursuant to which the new record of management rights was created; or
 
@@ -36,7 +36,7 @@ Every record of management rights shall specify—
 
 - **(g)** the expiry date applying to the record of management rights, being,—
 
-  - **(i)** in the case of a record of management rights constituted under section 10(2), the expiry date specified on the application pursuant to which the record of management rights was recorded on the Register, which expiry date shall in no case be later than the date of the expiry of the period of 20 years from the commencement date of the record of management rights; or
+  - **(i)** in the case of a record of management rights constituted under section 10(2), the expiry date specified on the application pursuant to which the record of management rights was recorded on the register, which expiry date shall in no case be later than the date of the expiry of the period of 20 years from the commencement date of the record of management rights; or
 
   - **(ii)** in the case of a record of management rights that is created pursuant to section 45(1) upon the cancellation of a record of management rights pursuant to section 44, the expiry date specified on the cancelled record of management rights; or
 

@@ -1,6 +1,6 @@
 # Section 170: Bodies specified in Schedule 7 entitled to licence
 
-- **(1)** Notwithstanding anything in any of sections 144 to 153, where a record of management rights is recorded under section 10(2) in relation to any frequency specified in Schedule 7, the body or organisation specified in that Schedule as the operator on that frequency shall have the right to be granted, without payment, a spectrum licence pursuant to section 48 entitling that body or organisation to transmit radio waves on that frequency from the location specified, in relation to that body or organisation, in that Schedule.
+- **(1)** Notwithstanding anything in any of sections 144 to 153, where a record of management rights is recorded under section 10(2) in relation to any frequency specified in Schedule 7, the body or organisation specified in that schedule as the operator on that frequency shall have the right to be granted, without payment, a spectrum licence pursuant to section 48 entitling that body or organisation to transmit radio waves on that frequency from the location specified, in relation to that body or organisation, in that schedule.
 
 - **(2)** Nothing in subsection (1) exempts any body or organisation from liability for any fee payable, pursuant to any regulations made under section 135, in respect of any spectrum licence granted pursuant to that subsection.
 
@@ -28,7 +28,6 @@
 - Section 170(3): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 170(3): amended, on 12 October 2001, by section 63 of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 170(3)(a): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 170(3)(b): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 170(3)(b)(ii): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 170(4): amended, on 12 October 2001, by section 52 of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 170(4): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).

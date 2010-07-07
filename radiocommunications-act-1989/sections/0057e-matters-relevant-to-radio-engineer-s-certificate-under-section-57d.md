@@ -10,7 +10,7 @@ A radio engineer issuing a certificate under section 57D—
 
   - **(iii)** the ITU-R reports and recommendations; and
 
-  - **(iv)** Annex 10 to the Convention on International Civil Aviation; and
+  - **(iv)** Annex 10 of the Convention on International Civil Aviation; and
 
   - **(v)** the International Convention for the Safety of Life at Sea; and
 
@@ -22,4 +22,4 @@ A radio engineer issuing a certificate under section 57D—
 
 ## History
 
-- Section 57E: added, on 31 October 2006, by section 22 of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 57E: inserted, on 31 October 2006, by section 22 of the Radiocommunications Amendment Act 2006 (2006 No 54).

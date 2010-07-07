@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to the following licences in any case where the licence was or is granted for the purposes of the television service known as TV3:
 
-  - **(a)** a radio licence granted under the Telecommunications Act 1987 that is deemed, on the commencement of this Act, to be a licence granted under Part 13 of this Act:
+  - **(a)** a radio licence granted under the Telecommunications Act 1987 that is deemed, on the commencement of this Act, to be a licence granted under Part 13:
 
   - **(b)** a radio licence granted after the commencement of this Act:
 
@@ -16,11 +16,11 @@
 
   - **(c)** that TV3 shall ensure that not less than the following percentages of its total programming (excluding advertising and other promotional programmes) in any year consists of programmes that reflect and develop a New Zealand identity and culture or are specifically targeted at a New Zealand audience:
 
-    - **(i)** in its first year of broadcasting, 26.5 percent:
+    - **(i)** in its first year of broadcasting, 26.5%:
 
-    - **(ii)** in its second year of broadcasting, 36.5 percent:
+    - **(ii)** in its second year of broadcasting, 36.5%:
 
-    - **(iii)** in its third year of broadcasting, 37.9 percent.
+    - **(iii)** in its third year of broadcasting, 37.9%.
 
 - **(3)** The conditions deemed by subsection (2) to be incorporated in every licence to which this section applies shall lapse at the close of 31 December 1992.
 

@@ -4,7 +4,7 @@
 
 - **(2)** The incumbent shall also specify in that notice whether the incumbent elects to pay, in respect of that person's registration as manager,—
 
-  - **(a)** an annual levy in accordance with paragraph (a) of subsection (1) of section 157 of this Act; or
+  - **(a)** an annual levy in accordance with paragraph (a) of subsection (1) of section 157; or
 
   - **(b)** the amount referred to in paragraph (b) of that subsection,—
 

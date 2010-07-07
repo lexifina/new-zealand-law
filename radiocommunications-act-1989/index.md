@@ -12,7 +12,7 @@
 
 - [Section 4: Appointment of Registrar and Deputy Registrars](sections/0004-appointment-of-registrar-and-deputy-registrars.md)
 - [Section 5: Register of Radio Frequencies](sections/0005-register-of-radio-frequencies.md)
-- [Section 6: Form of Register](sections/0006-form-of-register.md)
+- [Section 6: Form of register](sections/0006-form-of-register.md)
 - [Section 6A: Documents to be received in evidence](sections/0006a-documents-to-be-received-in-evidence.md)
 - [Section 7: Registrar to have and use seal of office](sections/0007-registrar-to-have-and-use-seal-of-office.md) *(repealed)*
 - [Section 8: Sealed documents to be received in evidence](sections/0008-sealed-documents-to-be-received-in-evidence.md) *(repealed)*
@@ -24,7 +24,7 @@
 - [Section 11: Record of management rights](sections/0011-record-of-management-rights.md)
 - [Section 11A: Creation of successive records of management rights](sections/0011a-creation-of-successive-records-of-management-rights.md)
 - [Section 11B: Variation of conditions in record of management rights](sections/0011b-variation-of-conditions-in-record-of-management-rights.md)
-- [Section 12: Part 13 of this Act to cease to apply to frequencies registered under this Act](sections/0012-part-13-of-this-act-to-cease-to-apply-to-frequencies-registered-under.md) *(repealed)*
+- [Section 12: Part 13 to cease to apply to frequencies registered under this Act](sections/0012-part-13-to-cease-to-apply-to-frequencies-registered-under-this-act.md) *(repealed)*
 
 ### Part 3: Registration
 
@@ -38,8 +38,8 @@
 - [Section 20: Fees in relation to defective applications](sections/0020-fees-in-relation-to-defective-applications.md)
 - [Section 21: Copies of documents and requisitions](sections/0021-copies-of-documents-and-requisitions.md)
 - [Section 22: Returned instrument deemed not to have been presented for registration](sections/0022-returned-instrument-deemed-not-to-have-been-presented-for-registration.md)
-- [Section 23: Application for correction of Register](sections/0023-application-for-correction-of-register.md)
-- [Section 24: Correction of Register](sections/0024-correction-of-register.md)
+- [Section 23: Application for correction of register](sections/0023-application-for-correction-of-register.md)
+- [Section 24: Correction of register](sections/0024-correction-of-register.md)
 - [Section 24A: Duty to notify change of name or address](sections/0024a-duty-to-notify-change-of-name-or-address.md)
 - [Section 25: Registrar's duties in relation to registration of spectrum licences](sections/0025-registrar-s-duties-in-relation-to-registration-of-spectrum-licences.md)
 - [Section 25A: Matters relevant to radio engineer's certificate under section 25](sections/0025a-matters-relevant-to-radio-engineer-s-certificate-under-section-25.md)
@@ -47,12 +47,12 @@
 - [Section 27: Instruments not effectual until registered](sections/0027-instruments-not-effectual-until-registered.md)
 - [Section 28: Register to be open for search](sections/0028-register-to-be-open-for-search.md)
 - [Section 29: Registrar to issue search copies](sections/0029-registrar-to-issue-search-copies.md)
-- [Section 30: Certified copies of Register to be evidence](sections/0030-certified-copies-of-register-to-be-evidence.md)
+- [Section 30: Certified copies of register to be evidence](sections/0030-certified-copies-of-register-to-be-evidence.md)
 - [Section 31: High Court may investigate cases of lost instruments](sections/0031-high-court-may-investigate-cases-of-lost-instruments.md)
 - [Section 32: Court may order registration of interest](sections/0032-court-may-order-registration-of-interest.md)
 - [Section 33: Expiry of registration](sections/0033-expiry-of-registration.md)
 
-### Part 4: Record of Management Rights
+### Part 4: Record of management rights
 
 > Heading: inserted, on 12 October 2001, by section 17 of the Radiocommunications Amendment Act 2000 (2000 No 8).
 
@@ -158,7 +158,7 @@
 
 *Miscellaneous provisions*
 
-- [Section 71: Registrar not bound to attend Court or produce Register without Court order](sections/0071-registrar-not-bound-to-attend-court-or-produce-register-without-court.md)
+- [Section 71: Registrar not bound to attend court or produce register without court order](sections/0071-registrar-not-bound-to-attend-court-or-produce-register-without-court.md)
 - [Section 72: Liability of officers](sections/0072-liability-of-officers.md)
 - [Section 72A: Matters relevant to radio engineer's certificate](sections/0072a-matters-relevant-to-radio-engineer-s-certificate.md) *(repealed)*
 
@@ -211,8 +211,6 @@
 
 ### Part 12: Interference
 
-> Heading: repealed, on 12 October 2001, by section 35 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-
 
 *Interference to receivers*
 
@@ -220,11 +218,8 @@
 
 *Interference caused by lawful transmission and reception*
 
-- [Section 106: Definitions for sections 108–109C](sections/0106-definitions-for-sections-108109c.md)
-- [Section 107: Sections 106–109C apply where transmissions not commenced](sections/0107-sections-106109c-apply-where-transmissions-not-commenced.md)
-
-*Interference from lawful transmission and reception involving holder of radio apparatus licence*
-
+- [Section 106: Definitions for sections 108 to 109C](sections/0106-definitions-for-sections-108-to-109c.md)
+- [Section 107: Sections 106 to 109C apply where transmissions not commenced](sections/0107-sections-106-to-109c-apply-where-transmissions-not-commenced.md)
 - [Section 108: Notice of harmful interference](sections/0108-notice-of-harmful-interference.md)
 - [Section 109: Reference to arbitration by Secretary](sections/0109-reference-to-arbitration-by-secretary.md)
 - [Section 109A: Matters relevant to arbitration](sections/0109a-matters-relevant-to-arbitration.md)
@@ -331,7 +326,7 @@
 - [Section 152: Return to accompany lump sum payment](sections/0152-return-to-accompany-lump-sum-payment.md)
 - [Section 153: Transferee liable for payments](sections/0153-transferee-liable-for-payments.md)
 
-*Transitional rights in relation to AMPS B band*
+*Transitional rights in relation to AMPS B Band*
 
 - [Section 154: Interpretation](sections/0154-interpretation.md)
 - [Section 155: Transitional rights in relation to AMPS B Band](sections/0155-transitional-rights-in-relation-to-amps-b-band.md)
@@ -391,7 +386,7 @@
 - [Schedule 2: Enactments consequentially amended](schedules/0002-enactments-consequentially-amended.md)
 - [Schedule 3: Regulations deemed to have been made pursuant to this Act](schedules/0003-regulations-deemed-to-have-been-made-pursuant-to-this-act.md)
 - [Schedule 4: Frequencies to which section 145 applies](schedules/0004-frequencies-to-which-section-145-applies.md)
-- [Schedule 5: AMPS B band](schedules/0005-amps-b-band.md)
+- [Schedule 5: AMPS B Band](schedules/0005-amps-b-band.md)
 - [Schedule 6: 2 frequency land mobile frequencies](schedules/0006-2-frequency-land-mobile-frequencies.md)
 - [Schedule 7: Entitlements to specific licences](schedules/0007-entitlements-to-specific-licences.md)
 - [Schedule 8: General provisions relating to material incorporated by reference in regulations](schedules/0008-general-provisions-relating-to-material-incorporated-by-reference-in-r/index.md)

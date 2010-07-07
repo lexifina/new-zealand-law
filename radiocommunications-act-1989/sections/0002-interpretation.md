@@ -22,7 +22,7 @@
 
   **co-channel emissions** means emissions (other than unwanted emissions) produced by 2 or more radio transmitters transmitting, in part or in whole, on frequencies in the same frequency band
 
-  **Convention on International Civil Aviation** means the Convention on International Civil Aviation signed on behalf of the Government of New Zealand in Chicago on 7 December 1944; and includes—
+  **Convention on International Civil Aviation** means the Convention on International Civil Aviation signed on behalf of the Government of New Zealand in Chicago on 7 December 1944; and includes—
 
   - **(a)** any amendment to the Convention which has entered into force under Article 94(a) of the Convention and has been ratified by New Zealand; and
 
@@ -30,21 +30,21 @@
 
   - **(c)** the international standards and recommended practices from time to time accepted and amended by the International Civil Aviation organisation under Article 37 of the Convention, to the extent adopted by New Zealand
 
-  **Court Registrar** means the Registrar of a court; and includes any Deputy Registrar of a court
+  **court Registrar** means the Registrar of a court; and includes any Deputy Registrar of a court
 
   **current management rights** has the meaning given to it by section 47A(1)
 
-  **eirp** means equivalent isotropically radiated power, being the power supplied to an antenna by a radio transmitter multiplied by the antenna gain of the antenna in a given direction relative to an isotropic antenna
+  **e.i.r.p.** means equivalent isotropically radiated power, being the power supplied to an antenna by a radio transmitter multiplied by the antenna gain of the antenna in a given direction relative to an isotropic antenna
 
   **emission** means radiation produced, or the production of radiation, by a radio transmitter
 
-  **financial year** means the period of 12 months ending on 30 June
+  **financial year** means the period of 12 months ending on 30 June
 
   **harmful interference** means interference which endangers the functioning of a radionavigation service, or of other safety services, or seriously degrades, obstructs, or repeatedly interrupts radiocommunications
 
   **inappropriate receiver** means a receiver prescribed as an inappropriate receiver by regulations made under section 134(1B)
 
-  **induction** means the process by which 1 electrical conductor having electrical or magnetic properties causes like properties in another electrical conductor, either with or without direct conduct with that other electrical conductor
+  **induction** means the process by which one electrical conductor having electrical or magnetic properties causes like properties in another electrical conductor, either with or without direct conduct with that other electrical conductor
 
   **infringement fee**, in relation to an infringement offence, means the amount fixed by regulations made under section 134(1)(jb) as the infringement fee for the offence
 
@@ -92,7 +92,7 @@
 
   **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-  **power floor** means the minimum level of emissions, expressed in terms of eirp, specified in a record of management rights
+  **power floor** means the minimum level of emissions, expressed in terms of e.i.r.p., specified in a record of management rights
 
   **programme** has the meaning given to that term by section 2 of the Broadcasting Act 1989
 
@@ -114,7 +114,7 @@
 
   **radio transmitter** means apparatus designed to produce radio waves for the purpose of radiocommunications
 
-  **radio waves** means electromagnetic waves of frequencies lower than 3000 gigahertz, propagated in space without artificial guide
+  **radio waves** means electromagnetic waves of frequencies lower than 3 000 gigahertz, propagated in space without artificial guide
 
   **record of management rights**—
 
@@ -124,11 +124,11 @@
 
   **reference standard** means a standard or specification issued under section 133
 
-  **Register**—
+  **register**—
 
   - **(a)** when used as a noun, means the Register of Radio Frequencies established under section 5:
 
-  - **(b)** when used as a verb, means to record on the Register
+  - **(b)** when used as a verb, means to record on the register
 
   **Registrar** means the Registrar of Radio Frequencies appointed under section 4; and includes a Deputy Registrar of Radio Frequencies appointed under that section
 
@@ -160,7 +160,7 @@
 
   - **(b)** frequencies that are not within the frequency band specified in the spectrum licence.
 
-- **(2)** For the purposes of this Act, information is deemed to be recorded in the Register when it has been entered and recorded in the computer (including ancillary devices used for the purpose of recording information in electronic form) for the time being used for the purpose of keeping the Register.
+- **(2)** For the purposes of this Act, information is deemed to be recorded in the register when it has been entered and recorded in the computer (including ancillary devices used for the purpose of recording information in electronic form) for the time being used for the purpose of keeping the register.
 
 ## History
 
@@ -170,9 +170,6 @@
 - Section 2(1) *inappropriate receiver*: inserted, on 31 October 2006, by section 5(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 2(1) *infringement offence*: substituted, on 31 October 2006, by section 5(3) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 2(1) *interference*: substituted, on 31 October 2006, by section 5(4) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 2(1) *interfering equipment*: amended, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
-- Section 2(1) *mobile transmitter*: inserted, on 31 August 1990, by section 2 of the Radiocommunications Amendment Act 1990 (1990 No 104).
-- Section 2(1) *Radio New Zealand*: substituted, on 1 December 1995, by section 20 of the Radio New Zealand Act 1995 (1995 No 52).
 - Section 2(1) *record of management rights*: substituted, on 31 October 2006, by section 5(5) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 2(1) *Registrar*: amended, on 20 September 2007, by section 4 of the Radiocommunications Amendment Act 2007 (2007 No 75).
 - Section 2(1) *Secretary*: substituted, on 31 October 2006, by section 5(6) of the Radiocommunications Amendment Act 2006 (2006 No 54).

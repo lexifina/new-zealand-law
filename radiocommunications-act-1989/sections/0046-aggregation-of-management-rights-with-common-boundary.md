@@ -1,6 +1,6 @@
 # Section 46: Aggregation of management rights with common boundary
 
-- **(1)** Subject to subsection (3), where a manager has the management rights in respect of ranges of frequencies that share a common boundary, the manager may request that the Registrar cancel the records of management rights relating to those ranges of frequencies, and create one record of management rights relating to all of those ranges of frequencies.
+- **(1)** Subject to subsection (3), where a manager has the management rights in respect of ranges of frequencies that share a common boundary, the manager may request that the Registrar cancel the records of management rights relating to those ranges of frequencies, and create 1 record of management rights relating to all of those ranges of frequencies.
 
 - **(2)** If, upon receipt of a request under subsection (1), the Registrar is satisfied—
 

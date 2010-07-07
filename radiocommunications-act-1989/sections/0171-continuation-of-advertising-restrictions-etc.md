@@ -1,6 +1,6 @@
 # Section 171: Continuation of advertising restrictions, etc
 
-Where any body or organisation is specified in Schedule 7 as the operator on a frequency specified in that Schedule, there shall be deemed to be incorporated into every radio licence that is held by that body or organisation in relation to that frequency—
+Where any body or organisation is specified in Schedule 7 as the operator on a frequency specified in that schedule, there shall be deemed to be incorporated into every radio licence that is held by that body or organisation in relation to that frequency—
 
 - **(a)** the restrictions that applied in relation to—
 

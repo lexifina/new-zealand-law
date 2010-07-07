@@ -1,6 +1,6 @@
 # Section 29: Registrar to issue search copies
 
-- **(1)** The Registrar shall, upon application and payment of the prescribed fee, furnish to any person a copy of any record in the Register.
+- **(1)** The Registrar shall, upon application and payment of the prescribed fee, furnish to any person a copy of any record in the register.
 
 - **(2)** Nothing in subsection (1) requires the Registrar to furnish to any person a copy of any record if permission to search that record has been or could be declined to that person pursuant to section 28(3).
 

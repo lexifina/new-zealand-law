@@ -1,6 +1,6 @@
 # Section 130: Approval of radio engineers
 
-- **(1)** The Secretary may from time to time, on application made on the form provided for the purpose by the Secretary, grant to an applicant an approval authorising the applicant to give certificates for the purposes of sections 25, 39, 40, and 57(d).
+- **(1)** The Secretary may from time to time, on application made on the form provided for the purpose by the Secretary, grant to an applicant an approval authorising the applicant to give certificates for the purposes of sections 25, 39, 40, and 57D.
 
 - **(2)** The Secretary shall not approve a person under subsection (1) unless the person is, by reason of his or her qualifications and experience in radio engineering, a suitable person to give certificates for the purposes of sections 25, 39, 40, and 57D.
 

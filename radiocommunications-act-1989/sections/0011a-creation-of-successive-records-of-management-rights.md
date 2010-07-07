@@ -4,4 +4,4 @@ A record of management rights may be created at any time and from time to time, 
 
 ## History
 
-- Section 11A: inserted, on 12 October 2001, by section 7 of the Radiocommunications Amendment Act 2000 (2000 No 83).
+- Section 11A: inserted, on 12 October 2001, by section 7 of the Radiocommunications Amendment Act 2000 (2000 No 8).

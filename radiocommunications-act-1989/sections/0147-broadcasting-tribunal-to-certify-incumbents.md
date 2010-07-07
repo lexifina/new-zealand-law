@@ -12,7 +12,7 @@
 
   - **(b)** is or was entitled, pursuant to section 95(2) of the Broadcasting Act 1989, to be granted a radio licence in relation to any such frequency.
 
-- **(3)** Notwithstanding the repeals and revocations effected by the Broadcasting Act 1989, and without limiting section 93 of that Act, the Broadcasting Tribunal shall remain in office until the close of 31 of March 1990 for the purpose of carrying out the function conferred on it by subsection (2).
+- **(3)** Notwithstanding the repeals and revocations effected by the Broadcasting Act 1989, and without limiting section 93 of that Act, the Broadcasting Tribunal shall remain in office until the close of 31 March 1990 for the purpose of carrying out the function conferred on it by subsection (2).
 
 ## History
 

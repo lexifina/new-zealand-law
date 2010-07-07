@@ -6,7 +6,7 @@
 
 - **(3)** Nothing in this section exempts any person from liability for any fee payable, pursuant to any regulations made under section 135, in respect of any spectrum licence granted, in accordance with subsection (1), under section 48(b).
 
-- **(4)** Where, but for this subsection, the expiry date of any record of management rights relating to any frequency in relation to which a spectrum licence is granted pursuant to subsection (1) is earlier than the expiry of the period of 5 years commencing on the date on which that record of management rights was recorded under section 10(2), the expiry date of that record of management rights shall be deemed to be the date of the expiry of the period of 5 years commencing on the date on which that record of management rights was recorded under that section, and the Registrar shall amend the Register accordingly.
+- **(4)** Where, but for this subsection, the expiry date of any record of management rights relating to any frequency in relation to which a spectrum licence is granted pursuant to subsection (1) is earlier than the expiry of the period of 5 years commencing on the date on which that record of management rights was recorded under section 10(2), the expiry date of that record of management rights shall be deemed to be the date of the expiry of the period of 5 years commencing on the date on which that record of management rights was recorded under that section, and the Registrar shall amend the register accordingly.
 
 - **(5)** Nothing in this section applies in respect of any radio frequency that is within any of the ranges of frequencies specified in Schedule 4 or Schedule 5 or Schedule 6.
 

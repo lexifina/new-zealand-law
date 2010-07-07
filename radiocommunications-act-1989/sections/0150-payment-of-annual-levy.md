@@ -4,7 +4,7 @@
 
   - **(a)** shall be payable in respect of each financial year during which that person holds that spectrum licence; and
 
-  - **(b)** shall be an amount equal to 1.5 percent of the gross income of that person in the financial year in respect of which the levy is payable; and
+  - **(b)** shall be an amount equal to 1.5% of the gross income of that person in the financial year in respect of which the levy is payable; and
 
   - **(c)** shall be paid not later than 6 months after the end of the financial year to which it relates.
 

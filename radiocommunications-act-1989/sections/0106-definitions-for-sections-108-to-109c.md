@@ -1,4 +1,4 @@
-# Section 106: Definitions for sections 108–109C
+# Section 106: Definitions for sections 108 to 109C
 
 - **(1)** For the purposes of sections 108 to 109C,—
 

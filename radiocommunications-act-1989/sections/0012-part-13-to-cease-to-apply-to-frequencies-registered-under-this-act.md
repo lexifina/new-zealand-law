@@ -1,4 +1,4 @@
-# Section 12: Part 13 of this Act to cease to apply to frequencies registered under this Act
+# Section 12: Part 13 to cease to apply to frequencies registered under this Act
 
 *[repealed]*
 

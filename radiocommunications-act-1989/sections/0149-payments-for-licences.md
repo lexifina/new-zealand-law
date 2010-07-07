@@ -10,7 +10,7 @@
 
 - **(3)** The payment required by subsection (1)(b) shall be payable,—
 
-  - **(a)** in the case of any spectrum licence issued in relation to a frequency to which section 146(1)(b) of this Act applies, on 30 June 1992:
+  - **(a)** in the case of any spectrum licence issued in relation to a frequency to which section 146(1)(b) applies, on 30 June 1992:
 
   - **(b)** in the case of any spectrum licence issued in relation to a frequency to which section 146(1)(a) applies, on 30 September 1995.
 
@@ -18,6 +18,6 @@
 
 - Section 149(1): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 149(2): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 149(3): substituted, on 30 June 1995, by section 3 of the Radiocommunications Amendment Act 1995 (1995 No 38).
+- Section 149(3): substituted, on 30 June 1995, by section 4 of the Radiocommunications Amendment Act 1995 (1995 No 38).
 - Section 149(3)(a): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 149(3)(b): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).

@@ -4,7 +4,7 @@
 
 - **(1A)** The Secretary may make applications for successive management rights in respect of a radio frequency, but the commencement date specified in each successive application must not be earlier than the day after the expiry date of the preceding management right.
 
-- **(2)** Subject to section 38, on receipt of an application that complies with this section, the Registrar shall record the frequencies to which the application relates in the Register, and every such entry shall constitute a record of management rights in relation to those frequencies.
+- **(2)** Subject to section 38, on receipt of an application that complies with this section, the Registrar shall record the frequencies to which the application relates in the register, and every such entry shall constitute a record of management rights in relation to those frequencies.
 
 ## History
 

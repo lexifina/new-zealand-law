@@ -16,7 +16,7 @@
 
   - **(g)** prescribing offences in respect of contraventions of any regulations made under this section.
 
-- **(2)** Without limiting the Acts Interpretation Act 1924, no regulation made under this section shall be invalid because it leaves any matter to the discretion of the Secretary or any other person or because it authorises the Secretary or any other person to give any consent or approval or to set any standard on or subject to conditions to be approved by the Secretary.
+- **(2)** Without limiting the Interpretation Act 1999, no regulation made under this section shall be invalid because it leaves any matter to the discretion of the Secretary or any other person or because it authorises the Secretary or any other person to give any consent or approval or to set any standard on or subject to conditions to be approved by the Secretary.
 
 ## History
 
@@ -25,3 +25,4 @@
 - Section 116(1)(b): substituted, on 31 October 2006, by section 28(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 116(1)(e): substituted, on 31 October 2006, by section 28(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 116(1)(f): substituted, on 31 October 2006, by section 28(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 116(2): amended, on 1 November 1999, pursuant to section 38(1) of the Interpretation Act 1999 (1999 No 85).

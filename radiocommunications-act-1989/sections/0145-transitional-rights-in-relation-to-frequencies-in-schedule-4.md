@@ -14,11 +14,12 @@
 
   - **(b)** shall have an expiry date that is the expiry date of that record of management rights.
 
-- **(4)** Where, but for this subsection, the expiry date of any record of management rights relating to any frequency in relation to which a spectrum licence is granted pursuant to subsection (2) is earlier than the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under section 10(2), the expiry date of that record of management rights shall be deemed to be the date of the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under that section, and the Registrar shall amend the Register accordingly.
+- **(4)** Where, but for this subsection, the expiry date of any record of management rights relating to any frequency in relation to which a spectrum licence is granted pursuant to subsection (2) is earlier than the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under section 10(2), the expiry date of that record of management rights shall be deemed to be the date of the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under that section, and the Registrar shall amend the register accordingly.
 
 ## History
 
 - Section 145(2): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 145(3): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 145(3)(a): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 145(3)(a)(i): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 145(3)(a)(ii): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 145(4): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).

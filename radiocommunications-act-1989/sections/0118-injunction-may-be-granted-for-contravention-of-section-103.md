@@ -18,6 +18,6 @@
 
   - **(a)** if it is satisfied that the person has engaged in conduct of that kind, grant an injunction restraining the person from engaging in conduct of that kind; or
 
-  - **(b)** if in the opinion of the Court it is desirable to do so, grant an interim injunction restraining the person from engaging in conduct of that kind,—
+  - **(b)** if in the opinion of the court it is desirable to do so, grant an interim injunction restraining the person from engaging in conduct of that kind,—
 
-  whether or not it appears to the Court that the person intends to engage again, or to continue to engage, in conduct of that kind.
+  whether or not it appears to the court that the person intends to engage again, or to continue to engage, in conduct of that kind.

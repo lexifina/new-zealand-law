@@ -18,7 +18,7 @@
 
     as each such service is for the time being required to be operated in accordance with the conditions on which funds are made available for that purpose by the Broadcasting Commission under section 36 of the Broadcasting Act 1989:
 
-  - **(b)** That no advertising programme shall be broadcast on the frequency to which the licence relates when that frequency is used for the purposes of any service referred to in paragraph (a) or paragraph (b) of section 174(1).
+  - **(b)** that no advertising programme shall be broadcast on the frequency to which the licence relates when that frequency is used for the purposes of any service referred to in paragraph (a) or paragraph (b) of section 174(1).
 
 - **(3)** Nothing in subsection (2)(b) prevents the inclusion in any programme of a credit in respect of a sponsorship or underwriting arrangement entered into in relation to that programme.
 

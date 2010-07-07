@@ -12,7 +12,7 @@
 
     - **(iii)** the ITU-R reports and recommendations; and
 
-    - **(iv)** Annex 10 to the Convention on International Civil Aviation; and
+    - **(iv)** Annex 10 of the Convention on International Civil Aviation; and
 
     - **(v)** the International Convention for the Safety of Life at Sea; and
 
@@ -34,6 +34,6 @@
 
 ## History
 
-- Section 109A: added, on 12 October 2001, by section 35 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 109A: inserted, on 12 October 2001, by section 35 of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 109A(1): substituted, on 31 October 2006, by section 27 of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 109A(1A): added, on 31 October 2006, by section 27 of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 109A(1A): inserted, on 31 October 2006, by section 27 of the Radiocommunications Amendment Act 2006 (2006 No 54).

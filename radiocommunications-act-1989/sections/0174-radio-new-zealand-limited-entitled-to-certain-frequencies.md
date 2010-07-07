@@ -14,7 +14,7 @@
 
 - **(3)** Every spectrum licence to which Radio New Zealand is entitled pursuant to subsection (2) in relation to any frequency shall have an expiry date that is the expiry date of the record of management rights to which the spectrum licence relates.
 
-- **(4)** Where, but for this subsection, the expiry date of any record of management rights relating to any frequency in relation to which a spectrum licence is granted pursuant to subsection (2) is earlier than the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under section 10(2), the expiry date of that record of management rights shall be deemed to be the date of the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under that section, and the Registrar shall amend the Register accordingly.
+- **(4)** Where, but for this subsection, the expiry date of any record of management rights relating to any frequency in relation to which a spectrum licence is granted pursuant to subsection (2) is earlier than the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under section 10(2), the expiry date of that record of management rights shall be deemed to be the date of the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under that section, and the Registrar shall amend the register accordingly.
 
 - **(5)** Nothing in subsection (2) exempts Radio New Zealand from liability for any fee payable, pursuant to any regulations made under section 135, in respect of any spectrum licence granted pursuant to that subsection.
 

@@ -30,7 +30,7 @@
 
   - **(c)** what action the claimant desires to be taken by the respondent to remedy the harmful interference; and
 
-  - **(d)** that the respondent has 10 working days following the receipt of the notice within which to take 1 of the actions referred to in subsection (5) and that, if the action the claimant wishes to be taken to remedy the harmful interference is not taken within 10 working days following the receipt of the notice, the matter may be referred to arbitration under this section.
+  - **(d)** that the respondent has 10 working days following the receipt of the notice within which to take one of the actions referred to in subsection (5) and that, if the action the claimant wishes to be taken to remedy the harmful interference is not taken within 10 working days following the receipt of the notice, the matter may be referred to arbitration under this section.
 
 - **(5)** Every respondent who receives a notice properly given under subsection (1) must, within 10 working days of receiving that notice,—
 
@@ -50,7 +50,7 @@
 
   - **(c)** the claimant and the respondent have not agreed on a method of reaching an agreement to deal with the harmful interference or to refer the matter to arbitration,—
 
-  the claimant may, following the expiry of that 10-working day period, by notice in the prescribed form to the Secretary, request the Secretary to refer the matter to arbitration under section 109.
+  the claimant may, following the expiry of that 10-working-day period, by notice in the prescribed form to the Secretary, request the Secretary to refer the matter to arbitration under section 109.
 
 - **(7)** Where the claimant and the respondent agree on a method of reaching an agreement to deal with the harmful interference under subsection (5)(c), but no agreement is reached within 20 working days of a notice properly given under subsection (1), the claimant may, following the expiry of that 20-working day period, by notice in the prescribed form to the Secretary, request the Secretary to refer the matter to arbitration under section 109.
 

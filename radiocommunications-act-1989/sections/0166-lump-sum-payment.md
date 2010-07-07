@@ -8,7 +8,7 @@
 
   whichever is the smaller.
 
-- **(2)** The amount referred to in subsection (1)(b) is the amount that is 50 percent of the average amount payable to the Secretary by way of consideration for all comparable licences that are disposed of by the Crown before 1 January 1992 by way of competitive tender.
+- **(2)** The amount referred to in subsection (1)(b) is the amount that is 50% of the average amount payable to the Secretary by way of consideration for all comparable licences that are disposed of by the Crown before 1 January 1992 by way of competitive tender.
 
 - **(3)** For the purposes of subsection (2), a comparable spectrum licence, in relation to the spectrum licence granted to the incumbent pursuant to section 162, is a spectrum licence—
 

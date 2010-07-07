@@ -14,7 +14,7 @@
 
   - **(a)** shall be payable in respect of each financial year during which the rightholder holds any spectrum licence to which this section applies; and
 
-  - **(b)** shall be an amount equal to 1.5 percent of the gross income of the rightholder in the financial year in respect of which the levy is payable, being gross income derived from the provision of all services involving the exercise of the rights conferred by any spectrum licence to which this section applies (other than income derived from the provision of any service referred to in paragraph (a) of subsection (2)); and
+  - **(b)** shall be an amount equal to 1.5% of the gross income of the rightholder in the financial year in respect of which the levy is payable, being gross income derived from the provision of all services involving the exercise of the rights conferred by any spectrum licence to which this section applies (other than income derived from the provision of any service referred to in paragraph (a) of subsection (2)); and
 
   - **(c)** shall be paid not later than 6 months after the end of the financial year to which it relates.
 
