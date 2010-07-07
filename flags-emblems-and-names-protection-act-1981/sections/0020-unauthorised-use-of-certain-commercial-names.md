@@ -50,7 +50,11 @@
 
   - **(p)** the word MAF:
 
-  - **(q)** the name New Zealand Communicable Disease Centre.
+  - **(q)** the name New Zealand Communicable Disease Centre:
+
+  - **(r)** the name New Zealand Food Safety Authority:
+
+  - **(s)** the word NZFSA.
 
 - **(4)** Subsections (1) and (2) do not apply to the use of any word or name where that use is expressly authorised by or under any other Act or by the Governor-General by Order in Council.
 
@@ -67,3 +71,5 @@
 ## History
 
 - Section 20: substituted, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).
+- Section 20(3)(r): added, on 7 July 2010, by section 4 of the Flags, Emblems, and Names Protection Amendment Act 2010 (2010 No 66).
+- Section 20(3)(s): added, on 7 July 2010, by section 4 of the Flags, Emblems, and Names Protection Amendment Act 2010 (2010 No 66).
