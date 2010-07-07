@@ -1,6 +1,6 @@
 # Section 83B: Audit of other trust estates
 
-- **(1)** Subject to the provisions of any regulations made under this Act, and unless the Court otherwise orders, the condition and accounts of any trust estate (being an estate which is not being administered by a trustee corporation) shall, on an application being made and notice thereof being given in the prescribed manner by or on behalf of any trustee or beneficiary in that estate, be investigated and audited by such solicitor or such chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996) as may be agreed on between the applicant trustee and his co-trustees and Public Trust, or between the applicant beneficiary and the trustees and Public Trust, as the case may be, or, in default of any such agreement, by a solicitor or a chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996) appointed by Public Trust:
+- **(1)** Subject to the provisions of any regulations made under this Act, and unless the Court otherwise orders, the condition and accounts of any trust estate (being an estate which is not being administered by a trustee corporation) shall, on an application being made and notice thereof being given in the prescribed manner by or on behalf of any trustee or beneficiary in that estate, be investigated and audited by such solicitor or such chartered accountant (within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996) as may be agreed on between the applicant trustee and his co-trustees and Public Trust, or between the applicant beneficiary and the trustees and Public Trust, as the case may be, or, in default of any such agreement, by a solicitor or a chartered accountant (within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996) appointed by Public Trust:
 
   Provided that—
 
@@ -37,6 +37,7 @@
 ## History
 
 - Sections 83A and 83B were inserted by section 10(1) of the Trustee Amendment Act 1957.
+- Section 83B(1): amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Subsection (1) was amended, as from 1 October 1996, by section 23 Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39) by substituting the words chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996) for the words member of the New Zealand Society of Accountants in each place where they appeared.
 - Subsection (1) was amended, as from 1 March 2002, by section 170(1) Public Trust Act 2001 (2001 No 100) by substituting the words Public Trust for the words the Public Trustee (or The Public Trustee).
 - Subsection (1)(c) was amended, as from 1 March 2002, by section 170(1) Public Trust Act 2001 (2001 No 100) by substituting the words Public Trust's for the words the Public Trustee's. *See* clause 2 Public Trust Act Commencement Order 2002 (SR 2002/11).
