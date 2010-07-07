@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 21E: inserted, on 1 October 2006, by section 8 of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section 21E: inserted, on 1 October 2006, by section 8 of the Fire Service Amendment Act 2005 (2005 No 52).

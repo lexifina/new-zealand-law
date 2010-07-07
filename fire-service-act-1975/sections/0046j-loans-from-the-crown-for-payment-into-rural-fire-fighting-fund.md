@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 46J: inserted (with effect from 1 October 1990), on 1 January 1991, by section 31(1) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 46J: inserted (with effect from 1 October 1990), on 1 January 1991, by section 31(1) of the Fire Service Amendment Act 1990 (1990 No 136).
 - Section 46J(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

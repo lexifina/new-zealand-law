@@ -10,4 +10,4 @@ There shall be paid into the Rural Fire Fighting Fund, in any financial year,—
 
 ## History
 
-- Section 46H: inserted (with effect from 1 October 1990), on 1 January 1991, by section 31(1) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 46H: inserted (with effect from 1 October 1990), on 1 January 1991, by section 31(1) of the Fire Service Amendment Act 1990 (1990 No 136).

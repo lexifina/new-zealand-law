@@ -4,4 +4,4 @@ The chief executive, acting in accordance with the policy of the Commission, sha
 
 ## History
 
-- Section 17E: inserted, on 1 January 1991, by section 15 of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 17E: inserted, on 1 January 1991, by section 15 of the Fire Service Amendment Act 1990 (1990 No 136).

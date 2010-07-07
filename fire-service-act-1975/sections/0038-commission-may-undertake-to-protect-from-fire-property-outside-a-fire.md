@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 38(2): repealed, on 1 January 1991, by section 26 of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 38(2): repealed, on 1 January 1991, by section 26 of the Fire Service Amendment Act 1990 (1990 No 136).

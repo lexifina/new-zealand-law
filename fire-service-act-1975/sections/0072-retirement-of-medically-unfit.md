@@ -17,8 +17,8 @@
 
 ## History
 
-- Section 72(1): amended, on 1 January 1991, by section 53 of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 72(2) proviso: amended, on 1 January 1991, by section 53 of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 72(4): amended, on 1 January 1991, by section 53 of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 72(1): amended, on 1 January 1991, by section 53 of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 72(2) proviso: amended, on 1 January 1991, by section 53 of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 72(4): amended, on 1 January 1991, by section 53 of the Fire Service Amendment Act 1990 (1990 No 136).
 - Section 72(5): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 72(5): amended, on 1 January 1991, by section 53 of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 72(5): amended, on 1 January 1991, by section 53 of the Fire Service Amendment Act 1990 (1990 No 136).

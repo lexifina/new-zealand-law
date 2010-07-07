@@ -54,15 +54,15 @@
 
 ## History
 
-- Section 28(1): substituted, on 1 January 1991, by section 21(1) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 28(2): substituted, on 1 January 1991, by section 21(1) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 28(3): substituted, on 1 January 1991, by section 21(1) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 28(3A): inserted, on 1 January 1991, by section 21(1) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 28(3B): inserted, on 1 January 1991, by section 21(1) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 28(3B): amended, on 17 May 2005, by section 9 of the Fire Service Amendment Act 2005 (2005 No 52).
-- Section 28(3B): amended, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 28(1): substituted, on 1 January 1991, by section 21(1) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 28(2): substituted, on 1 January 1991, by section 21(1) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 28(3): substituted, on 1 January 1991, by section 21(1) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 28(3A): inserted, on 1 January 1991, by section 21(1) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 28(3B): inserted, on 1 January 1991, by section 21(1) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 28(3B): amended, on 17 May 2005, by section 9 of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section 28(3B): amended, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Section 28(4)(a): amended, on 20 October 1978, by section 8 of the Fire Service Amendment Act 1978 (1978 No 49).
-- Section 28(4)(h): substituted, on 1 January 1991, by section 21(2) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 28(4)(na): added, on 1 January 1991, by section 21(3) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 28(6A): inserted, on 1 January 1991, by section 21(4) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 28(7): repealed, on 1 January 1991, by section 3(2) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 28(4)(h): substituted, on 1 January 1991, by section 21(2) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 28(4)(na): added, on 1 January 1991, by section 21(3) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 28(6A): inserted, on 1 January 1991, by section 21(4) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 28(7): repealed, on 1 January 1991, by section 3(2) of the Fire Service Amendment Act 1990 (1990 No 136).

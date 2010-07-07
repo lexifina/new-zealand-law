@@ -10,6 +10,6 @@
 
 ## History
 
-- Section 17(1): amended, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 17(1): amended, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
 - Section 17(3): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
 - Section 17(4): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

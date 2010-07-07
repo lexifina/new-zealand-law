@@ -4,4 +4,4 @@ Section 72C shall apply in respect of every person who is a member of the New Ze
 
 ## History
 
-- Section 72B: inserted, on 1 January 1991, by section 54 of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 72B: inserted, on 1 January 1991, by section 54 of the Fire Service Amendment Act 1990 (1990 No 136).

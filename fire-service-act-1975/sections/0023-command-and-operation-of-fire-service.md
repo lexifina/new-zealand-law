@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 23: substituted, on 1 January 1991, by section 17 of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 23(2): amended, on 19 December 2002, by section 4 of the Fire Service Amendment Act 2002 (2002 No 65).
+- Section 23: substituted, on 1 January 1991, by section 17 of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 23(2): amended, on 19 December 2002, by section 4 of the Fire Service Amendment Act 2002 (2002 No 65).

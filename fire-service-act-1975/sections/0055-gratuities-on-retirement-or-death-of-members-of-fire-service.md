@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 55: substituted, on 1 January 1991, by section 41(1) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 55: substituted, on 1 January 1991, by section 41(1) of the Fire Service Amendment Act 1990 (1990 No 136).

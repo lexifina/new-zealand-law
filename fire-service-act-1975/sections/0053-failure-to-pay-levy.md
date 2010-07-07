@@ -9,4 +9,4 @@
 
 ## History
 
-- Section 53: substituted, on 1 July 1986, by section 15(1) of the Fire Service Amendment Act 1986 (1986 No 18).
+- Section 53: substituted, on 1 July 1986, by section 15(1) of the Fire Service Amendment Act 1986 (1986 No 18).

@@ -66,22 +66,22 @@
 
 ## History
 
-- Section 92(2)(a): repealed, on 1 January 1991, by section 63(1) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 92(2)(d): repealed, on 1 January 1991, by section 63(2) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 92(2)(da): inserted, on 1 January 1991, by section 63(3) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 92(2)(f): repealed, on 1 January 1991, by section 63(4) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 92(2)(g): substituted, on 1 January 1991, by section 63(5) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 92(2)(h): repealed, on 1 January 1991, by section 34(2)(b) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 92(2)(i): substituted, on 1 July 1986, by section 16 of the Fire Service Amendment Act 1986 (1986 No 18).
-- Section 92(2)(i): amended, on 1 January 1991, by section 38(4) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 92(2)(j): repealed, on 1 January 1991, by section 34(2)(b) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 92(2)(k): repealed, on 1 January 1991, by section 34(2)(b) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 92(2)(na): inserted, on 1 January 1991, by section 63(6) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 92(2)(nb): inserted, on 1 January 1991, by section 63(6) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section (2)(nc): inserted, on 1 October 2006, by section 11(1) of the Fire Service Amendment Act 2005 (2005 No 52).
-- Section (2)(nd): inserted, on 1 October 2006, by section 11(1) of the Fire Service Amendment Act 2005 (2005 No 52).
-- Section (2)(ne): inserted, on 1 October 2006, by section 11(1) of the Fire Service Amendment Act 2005 (2005 No 52).
-- Section (2)(nf): inserted, on 1 October 2006, by section 11(1) of the Fire Service Amendment Act 2005 (2005 No 52).
-- Section 92(3): repealed, on 1 October 2006, by section 11(2) of the Fire Service Amendment Act 2005 (2005 No 52).
-- Section 92(4): repealed, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 92(2)(a): repealed, on 1 January 1991, by section 63(1) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 92(2)(d): repealed, on 1 January 1991, by section 63(2) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 92(2)(da): inserted, on 1 January 1991, by section 63(3) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 92(2)(f): repealed, on 1 January 1991, by section 63(4) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 92(2)(g): substituted, on 1 January 1991, by section 63(5) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 92(2)(h): repealed, on 1 January 1991, by section 34(2)(b) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 92(2)(i): substituted, on 1 July 1986, by section 16 of the Fire Service Amendment Act 1986 (1986 No 18).
+- Section 92(2)(i): amended, on 1 January 1991, by section 38(4) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 92(2)(j): repealed, on 1 January 1991, by section 34(2)(b) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 92(2)(k): repealed, on 1 January 1991, by section 34(2)(b) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 92(2)(na): inserted, on 1 January 1991, by section 63(6) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 92(2)(nb): inserted, on 1 January 1991, by section 63(6) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section (2)(nc): inserted, on 1 October 2006, by section 11(1) of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section (2)(nd): inserted, on 1 October 2006, by section 11(1) of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section (2)(ne): inserted, on 1 October 2006, by section 11(1) of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section (2)(nf): inserted, on 1 October 2006, by section 11(1) of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section 92(3): repealed, on 1 October 2006, by section 11(2) of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section 92(4): repealed, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 - Section 92(6): repealed, on 10 December 1976, by section 2 of the Fire Service Amendment Act 1976 (1976 No 90).

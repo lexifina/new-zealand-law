@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 17R: inserted, on 1 January 1991, by section 15 of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 17R: inserted, on 1 January 1991, by section 15 of the Fire Service Amendment Act 1990 (1990 No 136).

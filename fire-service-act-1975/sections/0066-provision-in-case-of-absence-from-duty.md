@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 66(1): amended, on 1 January 1991, by section 50 of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 66(3): amended, on 1 January 1991, by section 50 of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 66(1): amended, on 1 January 1991, by section 50 of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 66(3): amended, on 1 January 1991, by section 50 of the Fire Service Amendment Act 1990 (1990 No 136).

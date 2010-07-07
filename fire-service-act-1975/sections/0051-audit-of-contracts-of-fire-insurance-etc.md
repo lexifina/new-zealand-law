@@ -8,7 +8,7 @@
 
 ## History
 
-- Section 51: substituted, on 1 July 1986, by section 13(1) of the Fire Service Amendment Act 1986 (1986 No 18).
-- Section 51(2): amended, on 1 January 1991, by section 37(a)(i) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 51(2): amended, on 1 January 1991, by section 37(a)(ii) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 51(3): amended, on 1 January 1991, by section 37(b) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 51: substituted, on 1 July 1986, by section 13(1) of the Fire Service Amendment Act 1986 (1986 No 18).
+- Section 51(2): amended, on 1 January 1991, by section 37(a)(i) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 51(2): amended, on 1 January 1991, by section 37(a)(ii) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 51(3): amended, on 1 January 1991, by section 37(b) of the Fire Service Amendment Act 1990 (1990 No 136).

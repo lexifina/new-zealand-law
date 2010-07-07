@@ -16,7 +16,7 @@
 ## History
 
 - Section 30 heading: substituted, on 1 January 1991, by section 24 of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 30(1): amended, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 30(1): amended, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
 - Section 30(1): amended, on 20 October 1978, by section 9(a) of the Fire Service Amendment Act 1978 (1978 No 49).
 - Section 30(1)(a): amended, on 1 January 1991, by section 24(1) of the Fire Service Amendment Act 1990 (1990 No 136).
 - Section 30(1)(a) proviso: amended, on 20 October 1978, by section 9(b) of the Fire Service Amendment Act 1978 (1978 No 49).

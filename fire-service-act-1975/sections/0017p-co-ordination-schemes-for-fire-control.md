@@ -30,6 +30,6 @@
 
 ## History
 
-- Section 17P: inserted, on 1 January 1991, by section 15 of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 17P(1)(c): substituted, on 1 December 2002 by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
-- Section 17P(3): substituted, on 1 December 2002 by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 17P: inserted, on 1 January 1991, by section 15 of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 17P(1)(c): substituted, on 1 December 2002 by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 17P(3): substituted, on 1 December 2002 by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).

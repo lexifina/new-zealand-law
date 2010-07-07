@@ -162,7 +162,7 @@
 
 ### Part 5: Personnel administration
 
-> Heading: repealed, on 1 January 1991, by section 58(1) of the Fire Service Amendment Act 1990 (1990 No 136).
+> Heading: repealed, on 1 January 1991, by section 58(1) of the Fire Service Amendment Act 1990 (1990 No 136).
 
 - [Section 63: Obligation to constitute brigades or to attach executive officers and firefighters to operational brigades](sections/0063-obligation-to-constitute-brigades-or-to-attach-executive-officers-and.md)
 - [Section 64: General instructions](sections/0064-general-instructions.md) *(repealed)*

@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 63: substituted, on 1 January 1991, by section 47 of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 63: substituted, on 1 January 1991, by section 47 of the Fire Service Amendment Act 1990 (1990 No 136).

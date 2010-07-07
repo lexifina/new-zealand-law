@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 51A: inserted, on 1 January 1991, by section 38(1) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 51A(1): amended, on 19 December 2002, by section 15 of the Fire Service Amendment Act 2002 (2002 No 65).
+- Section 51A: inserted, on 1 January 1991, by section 38(1) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 51A(1): amended, on 19 December 2002, by section 15 of the Fire Service Amendment Act 2002 (2002 No 65).

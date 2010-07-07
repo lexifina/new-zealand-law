@@ -4,5 +4,5 @@ Every person who makes a delegation under section 73 of the Crown Entities Act 2
 
 ## History
 
-- Section 17ZE: inserted, on 1 January 1991, by section 15 of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 17ZE: inserted, on 1 January 1991, by section 15 of the Fire Service Amendment Act 1990 (1990 No 136).
 - Section 17ZE: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

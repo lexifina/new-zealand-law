@@ -6,4 +6,4 @@ provided that nothing in this section shall prohibit publication of the gross am
 
 ## History
 
-- Section 51B: inserted, on 1 January 1991, by section 38(1) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 51B: inserted, on 1 January 1991, by section 38(1) of the Fire Service Amendment Act 1990 (1990 No 136).

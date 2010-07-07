@@ -44,8 +44,8 @@
 
 - **(21)** Any pipeline, electricity cable, or telecommunications cable which is located on the sea floor.
 
-> Schedule 3 item 15: substituted, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+> Schedule 3 item 15: substituted, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 
 ## History
 
-- Schedule 3: inserted, on 1 July 1986, by section 7(2) of the Fire Service Amendment Act 1986 (1986 No 18).
+- Schedule 3: added, on 1 July 1986, by section 7(2) of the Fire Service Amendment Act 1986 (1986 No 18).

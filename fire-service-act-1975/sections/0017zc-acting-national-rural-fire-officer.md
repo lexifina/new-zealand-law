@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 17ZC: inserted, on 1 January 1991, by section 15 of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 17ZC: inserted, on 1 January 1991, by section 15 of the Fire Service Amendment Act 1990 (1990 No 136).
 - Section 17ZC(3): amended, on 2 September 1996, by section 3 of the Fire Service Amendment Act 1996 (1996 No 122).

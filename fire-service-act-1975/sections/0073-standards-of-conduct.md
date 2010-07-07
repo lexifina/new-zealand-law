@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 73: substituted, on 1 January 1991, by section 55 of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 73: substituted, on 1 January 1991, by section 55 of the Fire Service Amendment Act 1990 (1990 No 136).

@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 17S: inserted, on 1 January 1991, by section 15 of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 17S: inserted, on 1 January 1991, by section 15 of the Fire Service Amendment Act 1990 (1990 No 136).
 - Section 17S(3): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

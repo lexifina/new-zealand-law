@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 72A: inserted, on 1 January 1991, by section 54 of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 72A: inserted, on 1 January 1991, by section 54 of the Fire Service Amendment Act 1990 (1990 No 136).

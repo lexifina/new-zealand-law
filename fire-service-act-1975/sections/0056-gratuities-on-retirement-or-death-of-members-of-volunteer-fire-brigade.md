@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 56: substituted, on 1 January 1991, by section 41(1) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 56: substituted, on 1 January 1991, by section 41(1) of the Fire Service Amendment Act 1990 (1990 No 136).
 - Section 56(1): amended, on 1 January 1994, by section 2(1) of the Fire Service Amendment Act 1995 (1995 No 37).
 - Section 56(2): amended, on 1 January 1994, by section 2(2) of the Fire Service Amendment Act 1995 (1995 No 37).
 - Section 56(4): amended, on 1 January 1994, by section 2(3) of the Fire Service Amendment Act 1995 (1995 No 37).

@@ -14,9 +14,9 @@
 
 ## History
 
-- Section 47B: inserted, on 1 July 1986, by section 7(1) of the Fire Service Amendment Act 1986 (1986 No 18).
-- Section 47B(1): amended, on 1 January 1991, by section 38(3) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 47B(1): amended, on 1 April 1991, by section 39(2) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 47B(1) *motor vehicle*: inserted, on 1 January 1994, by section 2 of the Fire Service Amendment Act 1993 (1993 No 85).
-- Section 47B(2): repealed, on 1 January 1991, by section 34(2)(a) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 47B(3): repealed, on 1 January 1991, by section 34(2)(a) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 47B: inserted, on 1 July 1986, by section 7(1) of the Fire Service Amendment Act 1986 (1986 No 18).
+- Section 47B(1): amended, on 1 January 1991, by section 38(3) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 47B(1): amended, on 1 April 1991, by section 39(2) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 47B(1) *motor vehicle*: inserted, on 1 January 1994, by section 2 of the Fire Service Amendment Act 1993 (1993 No 85).
+- Section 47B(2): repealed, on 1 January 1991, by section 34(2)(a) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 47B(3): repealed, on 1 January 1991, by section 34(2)(a) of the Fire Service Amendment Act 1990 (1990 No 136).

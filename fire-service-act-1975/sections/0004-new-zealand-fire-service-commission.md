@@ -22,7 +22,7 @@
 
 - Section 4(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 4(2A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 4(6): repealed, on 1 January 1991, by section 4 of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 4(6): repealed, on 1 January 1991, by section 4 of the Fire Service Amendment Act 1990 (1990 No 136).
 - Section 4(7): substituted, on 20 October 1978, by section 3 of the Fire Service Amendment Act 1978 (1978 No 49).
 - Section 4(7): amended, on 1 July 2001, by section 53 of the Public Audit Act 2001 (2001 No 10).
 - Section 4(7): amended, on 1 July 1998, by section 2(1) of the Fire Service Amendment Act 1998 (1998 No 13).

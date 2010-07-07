@@ -4,7 +4,7 @@ The Commission may from time to time enter into an agreement with the owner or o
 
 ## History
 
-- Section 39 heading: amended, on 19 December 2002, by section 7(1) of the Fire Service Amendment Act 2002 (2002 No 65).
-- Section 39: amended, on 19 December 2002, by section 7(2)(a) of the Fire Service Amendment Act 2002 (2002 No 65).
-- Section 39: amended, on 19 December 2002, by section 7(2)(b) of the Fire Service Amendment Act 2002 (2002 No 65).
+- Section 39 heading: amended, on 19 December 2002, by section 7(1) of the Fire Service Amendment Act 2002 (2002 No 65).
+- Section 39: amended, on 19 December 2002, by section 7(2)(a) of the Fire Service Amendment Act 2002 (2002 No 65).
+- Section 39: amended, on 19 December 2002, by section 7(2)(b) of the Fire Service Amendment Act 2002 (2002 No 65).
 - Section 39: amended, on 1 April 1979, pursuant to section 70(a) of the Forest and Rural Fires Act 1977 (1977 No 52).

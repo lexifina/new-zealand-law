@@ -45,13 +45,13 @@
 ## History
 
 - Section 21(1): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
-- Section 21(1): amended, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
-- Section 21(1): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 21(1): amended, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 21(1): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 - Section 21(3): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
-- Section 21(3): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
-- Section 21(4): amended, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
-- Section 21(4A): inserted, as section 21(5), on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
-- Section 21(4A) subsection number: substituted, on 17 May 2005, by section 7 of the Fire Service Amendment Act 2005 (2005 No 52).
-- Section 21(5): added, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
-- Section 21(6): added, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 21(3): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 21(4): amended, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 21(4A): inserted, as section 21(5), on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 21(4A) subsection number: substituted, on 17 May 2005, by section 7 of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section 21(5): added, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 21(6): added, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 - Section 21(6): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).

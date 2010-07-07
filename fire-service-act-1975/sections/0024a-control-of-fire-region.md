@@ -20,6 +20,6 @@
 
 ## History
 
-- Section 24A: inserted, on 1 January 1991, by section 18 of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 24A(1): amended, on 19 December 2002, by section 5(1) of the Fire Service Amendment Act 2002 (2002 No 65).
-- Section 24A(2)(d): amended, on 19 December 2002, by section 5(2) of the Fire Service Amendment Act 2002 (2002 No 65).
+- Section 24A: inserted, on 1 January 1991, by section 18 of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 24A(1): amended, on 19 December 2002, by section 5(1) of the Fire Service Amendment Act 2002 (2002 No 65).
+- Section 24A(2)(d): amended, on 19 December 2002, by section 5(2) of the Fire Service Amendment Act 2002 (2002 No 65).

@@ -8,6 +8,6 @@
 
 ## History
 
-- Section 50: substituted, on 1 July 1986, by section 12(1) of the Fire Service Amendment Act 1986 (1986 No 18).
-- Section 50(1): amended, on 1 January 1991, by section 36 of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 50(2): amended, on 19 December 2002, by section 14 of the Fire Service Amendment Act 2002 (2002 No 65).
+- Section 50: substituted, on 1 July 1986, by section 12(1) of the Fire Service Amendment Act 1986 (1986 No 18).
+- Section 50(1): amended, on 1 January 1991, by section 36 of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 50(2): amended, on 19 December 2002, by section 14 of the Fire Service Amendment Act 2002 (2002 No 65).

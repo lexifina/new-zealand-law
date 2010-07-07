@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 25A: inserted, on 1 January 1991, by section 18 of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 25A(2)(d): amended, on 19 December 2002, by section 6 of the Fire Service Amendment Act 2002 (2002 No 65).
+- Section 25A: inserted, on 1 January 1991, by section 18 of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 25A(2)(d): amended, on 19 December 2002, by section 6 of the Fire Service Amendment Act 2002 (2002 No 65).
