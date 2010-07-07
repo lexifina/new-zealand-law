@@ -24,10 +24,11 @@
 
   - **(b)** confirm or quash the finding relating to the appellant’s fitness to stand trial.
 
-- **(7)** If the result of the appeal is that the appellant is fit to stand trial, the court must give written notice of that fact to the Director of Military Prosecutions, who may then lay before the Registrar the charge sheet that, in accordance with section 101E(c) of the Armed Forces Discipline Act 1971, he or she has previously certified in respect of the appellant.
+- **(7)** If the result of the appeal is that the appellant is fit to stand trial, the court must give written notice of that fact to the Director of Military Prosecutions, who may then lay before the Registrar the charge sheet that, in accordance with section 101F(c) of the Armed Forces Discipline Act 1971, he or she has previously certified in respect of the appellant.
 
 ## History
 
 - Section 9EA: substituted, on 1 September 2004, by section 49(1) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 9EA(1): amended, on 1 July 2009, by section 15(1) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 9EA(7): substituted, on 1 July 2009, by section 15(2) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 9EA(7): amended, on 7 July 2010, by section 5 of the Court Martial Appeals Amendment Act 2010 (2010 No 58).
