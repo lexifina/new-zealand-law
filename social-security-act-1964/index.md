@@ -86,6 +86,7 @@
 - [Section 12P: Notice of decision](sections/0012p-notice-of-decision.md)
 - [Section 12Q: Appeals to High Court on questions of law only](sections/0012q-appeals-to-high-court-on-questions-of-law-only.md)
 - [Section 12R: Appeals to Court of Appeal](sections/0012r-appeals-to-court-of-appeal.md)
+- [Section 12S: Appeals to Supreme Court](sections/0012s-appeals-to-supreme-court.md)
 
 *National superannuation*
 
@@ -338,7 +339,7 @@
 
 *Miscellaneous provisions as to monetary benefits*
 
-- [Section 62: Grant or renewal of benefit after death of applicant](sections/0062-grant-or-renewal-of-benefit-after-death-of-applicant.md)
+- [Section 62: Grant of benefit after death of applicant](sections/0062-grant-of-benefit-after-death-of-applicant.md)
 - [Section 63: Conjugal status for benefit purposes](sections/0063-conjugal-status-for-benefit-purposes.md)
 - [Section 63A: Provisions relating to children who continue education](sections/0063a-provisions-relating-to-children-who-continue-education.md)
 - [Section 64: Mode of ascertaining income for benefit purposes](sections/0064-mode-of-ascertaining-income-for-benefit-purposes.md)
@@ -369,7 +370,7 @@
 - [Section 71: Special provisions where compensation or damages recoverable by applicant](sections/0071-special-provisions-where-compensation-or-damages-recoverable-by-applic.md)
 - [Section 71A: Deduction of weekly compensation from income-tested benefits](sections/0071a-deduction-of-weekly-compensation-from-income-tested-benefits.md)
 - [Section 72: Limitation where applicant receiving another benefit or war pension](sections/0072-limitation-where-applicant-receiving-another-benefit-or-war-pension.md)
-- [Section 73: Limitation where applicant entitled to claim under Family Protection Act 1955 or Maori Affairs Act 1953](sections/0073-limitation-where-applicant-entitled-to-claim-under-family-protection-a.md)
+- [Section 73: Limitation where applicant entitled to claim under Family Protection Act 1955](sections/0073-limitation-where-applicant-entitled-to-claim-under-family-protection-a.md)
 - [Section 74: Limitation in certain other cases](sections/0074-limitation-in-certain-other-cases.md)
 - [Section 74AA: Residential requirements for certain benefits](sections/0074aa-residential-requirements-for-certain-benefits.md)
 - [Section 74A: Persons unlawfully resident or present in New Zealand](sections/0074a-persons-unlawfully-resident-or-present-in-new-zealand.md)
@@ -415,11 +416,13 @@
 > This Part, comprising sections 86A to 86P, was inserted, as from 21 November 1984, by section 9 of 1984 No 8 and repealed, as from 1 October 1986, by section 17(1)(a) Social Security Amendment Act 1986 (1986 No 39).
 
 
-### Part 2: Community wage
+### Part 2: Unemployment benefit and work testing
 
 > Part 2 (comprising sections 87 to 123A) was repealed, as from 1 July 1993, by section 24(1) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
 
 > A new Part 2 (comprising sections 87 to 100) was inserted, as from 1 October 1998, by section 53 Social Security Amendment Act 1998 (1998 No 19). *See* section 54 of that Act as to the transfer of existing beneficiaries to the community wage.
+
+> Part 2 heading: substituted, on 1 July 2001, by section 19 of the Social Security Amendment Act 2001 (2001 No 1).
 
 > The heading Unemployment benefit was inserted, as from 1 July 2001, by section 19 Social Security Amendment Act 2001 (2001 No 1).
 

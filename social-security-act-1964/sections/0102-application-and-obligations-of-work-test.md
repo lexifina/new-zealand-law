@@ -26,7 +26,7 @@
 
     - **(iii)** to undertake and complete any other activities set out in the agreement; and
 
-  - **(h)** in the case of a beneficiary to whom subsection (2B) applies, to undertake, when required by the chief executive, any activity (including rehabilitation but not medical treatment) the chief executive considers suitable for the beneficiary to improve the beneficiary's work-readiness or prospects for employment.
+  - **(h)** in the case of a beneficiary to whom subsection (2C) applies, to undertake, when required by the chief executive, any activity (including rehabilitation but not medical treatment) the chief executive considers suitable for the beneficiary to improve the beneficiary's work-readiness or prospects for employment.
 
 - **(2A)** A person—
 
@@ -68,6 +68,7 @@
 - Section 102(2)(f): substituted, on 24 September 2007, by section 40(1) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 102(2)(g): substituted, on 24 September 2007, by section 40(1) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 102(2)(h): added, on 24 September 2007, by section 40(1) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 102(2)(h): amended, on 7 July 2010, by section 15 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 102(2A): inserted, on 24 September 2007, by section 40(2) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 102(2B): inserted, on 24 September 2007, by section 40(2) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 102(2C): inserted, on 24 September 2007, by section 40(2) of the Social Security Amendment Act 2007 (2007 No 20).

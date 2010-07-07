@@ -6,7 +6,7 @@
 
   - **(b)** an applicant, beneficiary, or other person in respect of whom a person makes any decision in the exercise of a power under section 19D(1)(a) of the Social Welfare (Transitional Provisions) Act 1990 conferred on the decision-making person by delegation , against which the applicant or beneficiary or other person has a right of appeal under section 12J.
 
-- **(1A)** A person to whom this section applies may apply in writing for a review of the decision to the appropriate district review committee established under this section.
+- **(1A)** A person to whom this section applies may apply in writing for a review of the decision to the appropriate benefits review committee established under this section.
 
 - **(1B)** The application must be made—
 
@@ -63,6 +63,7 @@
 - Subsection (1)(b) was amended, as from 26 September 2002, by section 5(b) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28) by omitting under that Act. *See* section 31 of that Act for transitional provisions relating to review of decisions. The words under that Act were also repealed by section 12(1) War Pensions Amendment Act 2003 (2003 No 18) but the words had already been repealed.
 - Subsection (1)(c) was inserted, as from 1 July 2005, by section 13(1) Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101). *See* sections 7 to 11 of that Act for the transitional provisions.
 - Subsections (1A) and (1B) were inserted, as from 23 November 2000, by section 8(1) Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
+- Section 10A(1A): amended, on 7 July 2010, by section 4 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Subsection (2) was substituted, as from 1 August 1991, by section 3 Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Subsection (2) was amended, as from 1 April 1992, by section 4(e) Social Security Amendment Act 1992 (1992 No 15) by substituting office of the Department where decisions or recommendations in relation to the matter or matters to which the Act applies are being made or was taken or made for district of the Department.
 - Subsection (3)(a) was substituted, as from 1 April 1991, by section 3 Social Welfare (Transitional Provisions) Amendment Act 1991 (1991 No 4).

@@ -108,7 +108,7 @@
 
   - **(a)** The total amount of a person's accommodation costs for a 12-month period divided by 52; or
 
-  - **(b)** The amount which, at the time of application or subsequent renewal, the person is required to pay weekly for accommodation costs or may reasonably be required to set aside weekly to pay accommodation costs.
+  - **(b)** The amount which, at the time of application or any subsequent review, the person is required to pay weekly for accommodation costs or may reasonably be required to set aside weekly to pay accommodation costs.
 
 - **(2)** While a person is not entitled to an accommodation supplement under section 80C of this Act, the accommodation costs of that person shall be considered to be the accommodation costs of that person's spouse or partner for the purposes of—
 
@@ -132,6 +132,7 @@
 - The words Director-General were substituted for Commission, as from 23 June 1987, pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
 - Sections 61E to 61F were substituted by sections 61E to 61EC, as from 1 July 1993, by section 10(1) Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Subsection (1) was amended, as from 17 November 2000, by section 7(1) Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22) by substituting and 61EC for 61EC, 61FA, 61FB, 61FC, and 61FD. *See* clause 2 Housing Restructuring (Income-Related Rents) Amendment Act Commencement Order 2000 (SR 2000/189). See also section 7(6) Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22), which states that until the first day on or after 17 November 2000 that is the first day of a rent period, sections 61E to 61EC, 61FC, 61FD, and Schedule 18 of this Act, continue to apply to a tenant of HNZ housing as if they were still in force in relation to the tenant. *See* section 7(7) of that Act which states that in section 7(6), terms defined in section 42(1) of this Act have the meanings given to them by that section.
+- Section 61E(1) *weekly accommodation costs* paragraph (b): amended, on 7 July 2010, by section 6 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Subsections (2) and (3) were inserted, as from 1 October 1995, by section 29(1) Social Security Amendment Act 1996 (1996 No 20).
 - As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Subsection (2) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.

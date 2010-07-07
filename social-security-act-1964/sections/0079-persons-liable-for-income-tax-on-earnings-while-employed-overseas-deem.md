@@ -1,10 +1,10 @@
 # Section 79: Persons liable for income tax on earnings while employed overseas deemed to be resident in New Zealand
 
-- **(1)** Where any person has been employed outside New Zealand and while so employed was liable for the payment of income tax on earnings from that employment, then, for the purposes of satisfying the residential qualification for any benefit after the return to New Zealand of that person or the spouse or partner or any child of that person,—
+- **(1)** Where any person has been employed outside New Zealand and while so employed was liable for the payment of income tax on earnings from that employment, then, for the purposes of satisfying the residential qualification for any benefit after the return, on or after 23 June 1987, to New Zealand of that person or the spouse or partner or any child of that person,—
 
-  - **(a)** That person shall be deemed to have been resident in New Zealand during the period of such employment outside New Zealand:
+  - **(a)** That person shall be deemed to have been resident and present in New Zealand during the period of such employment outside New Zealand:
 
-  - **(b)** If the spouse or partner or any child of that person was with the person during that period or any part of it, the spouse or partner or child shall be deemed to have been resident in New Zealand during that period or that part of it, as the case may be:
+  - **(b)** If the spouse or partner or any child of that person was with the person during that period or any part of it, the spouse or partner or child shall be deemed to have been resident and present in New Zealand during that period or that part of it, as the case may be:
 
   - **(c)** Any child of that person born out of New Zealand during that period shall be deemed to have been born in New Zealand.
 
@@ -13,4 +13,7 @@
 ## History
 
 - Section 79 was substituted, as from 12 December 1985, by section 18 Social Security Amendment Act 1985 (1985 No 159).
+- Section 79(1): amended, on 7 July 2010, by section 12(1) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Subsection (1) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse wherever it appears.
+- Section 79(1)(a): amended, on 7 July 2010, by section 12(2) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
+- Section 79(1)(b): amended, on 7 July 2010, by section 12(2) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).

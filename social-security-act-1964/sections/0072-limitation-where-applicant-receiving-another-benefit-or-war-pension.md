@@ -2,7 +2,7 @@
 
 Notwithstanding anything to the contrary in this Act,—
 
-- **(a)** No person is entitled to receive more than 1 benefit in his or her own right, except as provided in sections 39D, 61EA,, 61G, and 69C:
+- **(a)** No person is entitled to receive more than 1 benefit in his or her own right, except as provided in sections 39D, 61EA,, 61G, 61GA, and 69C, and section 23 of the Social Security (Working for Families) Amendment Act 2004:
 
 - **(b)** No person who is granted a pension or allowance under the War Pensions Act 1954 or in respect of whom such a pension or allowance is payable, other than—
 
@@ -25,11 +25,8 @@ Notwithstanding anything to the contrary in this Act,—
 ## History
 
 - Section 72 was amended, as from 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
-- Paragraph (a) was substituted, as from 11 October 1978, by section 21(1) Social Security Amendment Act 1978 (1978 No 58).
-- Paragraph (a) was amended, as from 1 October 1986, by section 14(4) Social Security Amendment Act 1986 (1986 No 39) by omitting the expression 61A.
-- Paragraph (a) was amended, as from 1 April 1991, by section 26 Social Security Amendment Act 1991 (1991 No 1) by omitting the proviso.
-- Paragraph (a) was amended, as from 26 October 1992, by section 5 Social Security Amendment Act (No 3) 1992 (1992 No 80) by inserting the expression 61FA. *See* regulation 2 Social Security Amendment Act Commencement Order 1992 (SR 1992/295) as to that section coming into force on 26 October 1992.
 - Paragraph (a) was substituted, as from 3 June 1998, by section 7 Social Security Amendment Act (No 2) 1998 (1998 No 60).
+- Section 72(a): amended, on 7 July 2010, by section 9 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Paragraph (a) was amended, as from 17 November 2000, by section 7(1) Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22) by omitting the expression 61FA, 61FC. *See* clause 2 Housing Restructuring (Income-Related Rents) Amendment Act Commencement Order 2000 (SR 2000/189).
 - Paragraph (b)(i) was amended, as from 1 April 1990, by section 14(11)(a) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26) by omitting (as amended by s 16(a) War Pensions Amendment Act (No 2) 1970) (not being an economic pension or a war service pension or a war veteran's allowance).
 - Paragraph (b)(ia) was inserted, as from 15 April 2003, by section 12(1) War Pensions Amendment Act 2003 (2003 No 18).

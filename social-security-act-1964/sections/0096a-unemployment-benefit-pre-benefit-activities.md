@@ -20,7 +20,7 @@
 
 - **(7)** If the person fails to undertake any required pre-benefit activities within 20 working days after the date of first contact, any application for an unemployment benefit the person has made lapses.
 
-- **(8)** Subsection (7) overrides section 11D(5).
+- **(8)** Subsection (7) overrides section 11D(7).
 
 - **(9)** This subsection applies to a person if the chief executive considers that he or she has, without a good and sufficient reason, failed to comply with a requirement under paragraph (b) or (c) of subsection (2).
 
@@ -59,3 +59,4 @@
 ## History
 
 - Section 96A: inserted, on 24 September 2007, by section 38 of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 96A(8): amended, on 7 July 2010, by section 14 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).

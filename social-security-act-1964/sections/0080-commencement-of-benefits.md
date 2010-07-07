@@ -62,7 +62,11 @@
 
   - **(b)** The benefit was cancelled or suspended because of the employment; and
 
-  - **(c)** The employment was temporary employment, whether or not the person was aware it would be temporary employment when accepting the offer; and
+  - **(c)** the employment—
+
+    - **(i)** was temporary employment, whether or not the person was aware it would be temporary employment when accepting the offer; or
+
+    - **(ii)** was part-time work for a period of less than 26 weeks, whether or not the person was aware it would be part-time work for a period of less than 26 weeks when accepting the offer; and
 
   - **(d)** The person applies for a benefit following the termination of the employment.
 
@@ -126,6 +130,7 @@
 - Subsections (6) and (7) were repealed, as from 1 July 2001, by section 43(2)(b) Social Security Amendment Act 2001 (2001 No 1).
 - Subsection (8) was amended, as from 3 June 1998, by section 8(3) Social Security Amendment Act (No 2) 1998 (1998 No 60) by substituting or the date of the application for the benefit, for , or the day after the date of application for the benefit,.
 - Subsection (8)(b) was amended, as from 1 July 2001, by section 43(2)(c) Social Security Amendment Act 2001 (2001 No 1) by inserting or suspended after was cancelled.
+- Section 80(8)(c): substituted, on 7 July 2010, by section 13 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Subsections (9), (11), and (12) were repealed, as from 2 July 2007, by section 11(4) Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people. *See* section 21 of that Act for the commencement of benefits.
 - Subsection (14)(a) was amended, as from 1 October 1998, by section 49(1)(d) Social Security Amendment Act 1998 (1998 No 19) by substituting a community wage granted on the grounds of sickness, injury, or disability for a sickness benefit.
 - Subsection (14)(a) was amended, as from 1 July 2001, by section 15(10)(b) Social Security Amendment Act 2001 (2001 No 1) by substituting sickness benefit for community wage granted on the grounds of sickness, injury, or disability.

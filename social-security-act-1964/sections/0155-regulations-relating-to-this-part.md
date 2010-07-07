@@ -26,7 +26,7 @@
 
   - **(l)** providing for any other matters contemplated by this Part, necessary for its administration, or necessary for giving it full effect.
 
-- **(2)** The income-from-assets exemption (as defined in Part 3 of Schedule 27) must be increased on 1 July 2007, and on every following 1 July, by an amount that reflects the movement in the All Groups index number of the New Zealand Consumers Price Index (published by Statistics New Zealand) for the year ending on the previous 1 March.
+- **(2)** The income-from-assets exemption (as defined in Part 3 of Schedule 27) must be increased on 1 July 2007, and on every following 1 July, by an amount that reflects the movement in the All Groups index number of the New Zealand Consumers Price Index (published by Statistics New Zealand) for the year ending on the previous 31 March.
 
 - **(3)** If the adjusted amount of income-from-assets exemption is not a whole number of dollars—
 
@@ -44,4 +44,5 @@
 - Subsection (1)(a) was repealed, as from 1 July 2006, by section 9 War Pensions Amendment Act 2006 (2006 No 32).
 - Subsection (1)(e) was amended, as from 22 November 2006, by section 18(1) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67) by substituting section 147A for means assessment.
 - Subsection (1)(k) was amended, as from 22 November 2006, by section 18(2) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67) by omitting , as defined in Part 3 of Schedule 27.
+- Section 155(2): amended, on 7 July 2010, by section 17 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Subsection (2) was amended, as from 22 November 2006, by section 18(3) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67) by substituting 2007 for 2006.

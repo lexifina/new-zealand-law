@@ -46,13 +46,13 @@
 
   - **(a)** A person who is married or in a civil union or in a de facto relationship (the **recipient**) is in receipt of New Zealand superannuation or a veteran's pension, or of an invalid's benefit, or an unemployment benefit or a sickness benefit, or a related emergency benefit; and
 
-  - **(b)** The spouse or partner of the recipient is either—
+  - **(b)** the recipient's spouse or partner is either—
 
-    - **(i)** A patient in a hospital as defined in section 75(1) of this Act; or
+    - **(i)** a patient in a hospital (as defined in section 75(1)) who is in receipt of a reduced benefit under section 75(3) or (4); or
 
-    - **(ii)** a resident assessed as requiring care (as defined in section 136) in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under section 141 or section 142; and
+    - **(ii)** a resident assessed as requiring care (as defined in section 136), and in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under section 141 or 142,—
 
-  - **(c)** That spouse or partner is in receipt of a reduced benefit under section 75(3) or (4) of this Act—
+  - **(c)**
 
   the chief executive shall grant a special disability allowance at the rate specified in Schedule 19 to this Act to the recipient for the purpose of defraying expenses arising from the hospitalisation of the spouse or partner.
 
@@ -137,12 +137,8 @@
 - Subsection (5)(a) was amended, as from 15 April 2005, by section 6(2) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30) by omitting or a transitional retirement benefit.
 - Subsection (5)(a) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting person who is married or in a civil union (the recipient) for married person.
 - Subsection (5)(a) was amended, as from 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21) by inserting or in a de facto relationship after union.
-- Subsection (5)(b) was substituted, as from 30 June 1993, by section 14 Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Subsection (5)(b) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
-- Subsection (5)(b)(ii) was amended, as from 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting that are wholly or partly funded under the New Zealand Public Health and Disability Act 2000 for purchased by or with the assistance of a purchaser.
-- Subsection (5)(b)(ii) was substituted, as from 1 July 2005, by section 4(2) Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101). *See* sections 7 to 11 of that Act for the transitional provisions.
-- Subsection (5)(c) was substituted, as from 1 April 1990, by section 14(10)(a) and (b) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
-- Subsection (5)(c) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
+- Section 69C(5)(b): substituted, on 7 July 2010, by section 8 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
+- Section 69C(5)(c): repealed, on 7 July 2010, by section 8 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Subsections (6) to (8) were inserted, as from 1 July 1995, by section 18(3) Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - The words Director-General were substituted, as from 23 June 1987, for the words Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
 - The words in the Director-General's discretion were substituted, as from 23 June 1987, for the words in its discretion pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
