@@ -1,12 +1,37 @@
 # Section 26: Dissolution by Registrar
 
-- **(1)** If at any time the Registrar is satisfied that a Board is no longer carrying on its operations or has been registered by reason of a mistake of fact or law, he may make under his seal a declaration that the Board is dissolved as from the date of the declaration, and shall thereupon publish the declaration in the *Gazette*, and make in the register an entry of the dissolution of the Board.
+- **(1)** The Registrar may make a declaration (a **declaration of dissolution**) that a board is dissolved, if the Registrar is satisfied that the board—
 
-- **(2)** On the making of that entry the incorporation of the Board shall cease as from the date of the declaration.
+  - **(a)** is no longer carrying on its operations; or
 
-- **(3)** At any time thereafter the Registrar, on being satisfied that the declaration was made in error and ought to be revoked, may revoke the same by a declaration in the *Gazette*, and shall thereupon make an entry of that revocation in the register, and the Board shall thereupon be revived from the date of the dissolution thereof as if no such dissolution had taken place.
+  - **(b)** has been registered because of a mistake of fact or law.
 
-- **(4)** The Registrar may at any time send to any Board, by registered letter addressed to it at its registered office, an inquiry as to whether or not the Board is still carrying on its operations.
-  If no reply is received to that letter within 6 months after the date of the posting thereof, or if the letter is not delivered and is returned to the Registrar, that shall be sufficient to satisfy the Registrar that the Board is no longer carrying on its operations:
+- **(2)** The Registrar must ensure that, as soon as practicable after it is made, the declaration of dissolution is—
 
-  Provided that nothing in this subsection shall prevent the Registrar from satisfying himself to that effect in any other manner.
+  - **(a)** recorded in the register; and
+
+  - **(b)** published—
+
+    - **(i)** in the *Gazette*; and
+
+    - **(ii)** on an Internet site maintained by, or on behalf of, the Registrar, at all reasonable times, for a period of not less than 20 working days.
+
+- **(3)** A society is dissolved at the time the declaration of dissolution is recorded in the register, with effect from the date of the declaration.
+
+- **(4)** If the Registrar is satisfied that a declaration of dissolution was made in error and should be revoked, the Registrar may make a declaration (a **declaration of revocation**) that the declaration of dissolution is revoked.
+
+- **(5)** The Registrar must ensure that, as soon as practicable after it is made, the declaration of revocation is—
+
+  - **(a)** recorded in the register; and
+
+  - **(b)** published—
+
+    - **(i)** in the *Gazette*; and
+
+    - **(ii)** on an Internet site maintained by, or on behalf of, the Registrar, at all reasonable times, for a period of not less than 20 working days.
+
+- **(6)** At the time the declaration of revocation is recorded in the register the society is revived, as if no dissolution had taken place, with effect from the time that the society was dissolved.
+
+## History
+
+- Section 26: replaced, on 7 July 2010, by section 4 of the Charitable Trusts Amendment Act 2010 (2010 No 51).

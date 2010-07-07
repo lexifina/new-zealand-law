@@ -2,12 +2,14 @@
 
 In this Act, unless the context otherwise requires,—
 
-**Charitable purpose** means every purpose which in accordance with the law of New Zealand is charitable; and, for the purposes of Parts 1 and 2 of this Act, includes every purpose that is religious or educational, whether or not it is charitable according to the law of New Zealand
+**charitable purpose** means every purpose which in accordance with the law of New Zealand is charitable; and, for the purposes of Parts 1 and 2, includes every purpose that is religious or educational, whether or not it is charitable according to the law of New Zealand:
 
-Provided that in Part 4 of this Act the term **charitable purpose** has the meaning specified in section 38 of this Act:
+provided that in Part 4 the term charitable purpose has the meaning specified in section 38
 
-**Court** means the High Court of New Zealand, and includes a Judge of that Court
+**court** means the High Court of New Zealand, and includes a Judge of that court
 
-> The words Supreme Court have been changed to High Court pursuant to section 12 Judicature Amendment Act 1979 (1979 No 124).
+**property** means real and personal property of every kind, and includes money.
 
-**Property** means real and personal property of every kind, and includes money.
+## History
+
+- Section 2 *court*: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).

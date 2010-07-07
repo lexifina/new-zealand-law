@@ -6,7 +6,7 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 2A: Act to bind the Crown](sections/0002a-act-to-bind-the-crown.md)
+- [Section 2A: Principal Act to bind the Crown](sections/0002a-principal-act-to-bind-the-crown.md)
 
 ### Part 1: Vesting of property
 
@@ -21,24 +21,25 @@
 - [Section 8: Society may apply for incorporation](sections/0008-society-may-apply-for-incorporation.md)
 - [Section 9: Manner in which society may authorise application](sections/0009-manner-in-which-society-may-authorise-application.md)
 - [Section 10: Applications for incorporation](sections/0010-applications-for-incorporation.md)
-- [Section 11: Registration of Boards](sections/0011-registration-of-boards.md)
+- [Section 11: Registration of boards](sections/0011-registration-of-boards.md)
 - [Section 12: Evidence of incorporation](sections/0012-evidence-of-incorporation.md)
 - [Section 13: Effect of incorporation](sections/0013-effect-of-incorporation.md)
 - [Section 14: Vesting of property](sections/0014-vesting-of-property.md)
-- [Section 15: Name of Board](sections/0015-name-of-board.md)
+- [Section 15: Name of board](sections/0015-name-of-board.md)
 - [Section 16: Change of name](sections/0016-change-of-name.md)
-- [Section 17: Right to appeal to Court](sections/0017-right-to-appeal-to-court.md)
-- [Section 18: Service on a Board](sections/0018-service-on-a-board.md)
+- [Section 17: Right to appeal to court](sections/0017-right-to-appeal-to-court.md)
+- [Section 18: Service on a board](sections/0018-service-on-a-board.md)
 - [Section 19: Form of contracts](sections/0019-form-of-contracts.md)
 - [Section 20: Presumption of validity of acts of trustees, etc](sections/0020-presumption-of-validity-of-acts-of-trustees-etc.md)
 - [Section 21: Powers in respect of property](sections/0021-powers-in-respect-of-property.md)
 - [Section 22: Power to incorporate for charitable purposes under other Acts](sections/0022-power-to-incorporate-for-charitable-purposes-under-other-acts.md)
 - [Section 23: New trusts, and alterations of rules, trusts, or registered office](sections/0023-new-trusts-and-alterations-of-rules-trusts-or-registered-office.md)
-- [Section 24: Voluntary liquidation of society as a Board](sections/0024-voluntary-liquidation-of-society-as-a-board.md)
-- [Section 25: Liquidation of a Board by Court](sections/0025-liquidation-of-a-board-by-court.md)
+- [Section 24: Voluntary liquidation of society as a board](sections/0024-voluntary-liquidation-of-society-as-a-board.md)
+- [Section 25: Liquidation of a board by court](sections/0025-liquidation-of-a-board-by-court.md)
 - [Section 26: Dissolution by Registrar](sections/0026-dissolution-by-registrar.md)
+- [Section 26A: Registrar may inquire whether board still carrying on operations](sections/0026a-registrar-may-inquire-whether-board-still-carrying-on-operations.md)
 - [Section 27: Distribution of surplus assets](sections/0027-distribution-of-surplus-assets.md)
-- [Section 28: Register of Boards and seal of Registrar](sections/0028-register-of-boards-and-seal-of-registrar.md)
+- [Section 28: Register of boards and seal of Registrar](sections/0028-register-of-boards-and-seal-of-registrar.md)
 - [Section 29: Inspection, production, and evidence of documents kept by Registrar](sections/0029-inspection-production-and-evidence-of-documents-kept-by-registrar.md)
 - [Section 30: Exemption from fees](sections/0030-exemption-from-fees.md)
 
@@ -54,11 +55,11 @@
 
 ### Part 4: Schemes in respect of charitable funds raised by voluntary contribution
 
-- [Section 38: Meaning of term *charitable purpose* in this Part of Act](sections/0038-meaning-of-term-charitable-purpose-in-this-part-of-act.md)
-- [Section 39: Funds to which this Part of Act applies](sections/0039-funds-to-which-this-part-of-act-applies.md)
+- [Section 38: Meaning of term charitable purpose in this Part](sections/0038-meaning-of-term-charitable-purpose-in-this-part.md)
+- [Section 39: Funds to which this Part applies](sections/0039-funds-to-which-this-part-applies.md)
 - [Section 40: Property may be disposed of for other charitable purposes](sections/0040-property-may-be-disposed-of-for-other-charitable-purposes.md)
 - [Section 41: Extension of powers or alteration of mode of administration of trust](sections/0041-extension-of-powers-or-alteration-of-mode-of-administration-of-trust.md)
-- [Section 42: Contributor or money holder may proceed under this Part of Act](sections/0042-contributor-or-money-holder-may-proceed-under-this-part-of-act.md)
+- [Section 42: Contributor or money holder may proceed under this Part](sections/0042-contributor-or-money-holder-may-proceed-under-this-part.md)
 - [Section 43: Convening meeting of contributors](sections/0043-convening-meeting-of-contributors.md)
 - [Section 44: Subsequent advertisement or notice of other newly proposed purpose](sections/0044-subsequent-advertisement-or-notice-of-other-newly-proposed-purpose.md)
 - [Section 45: Proceedings at meetings](sections/0045-proceedings-at-meetings.md)
@@ -66,14 +67,14 @@
 - [Section 47: Scheme, etc, to be laid before the Attorney-General](sections/0047-scheme-etc-to-be-laid-before-the-attorney-general.md)
 - [Section 48: Powers and duties of Attorney-General](sections/0048-powers-and-duties-of-attorney-general.md)
 - [Section 49: Contributor may get back money before date fixed for first meeting of contributors](sections/0049-contributor-may-get-back-money-before-date-fixed-for-first-meeting-of.md)
-- [Section 50: Attorney-General or Court may dispense with meeting of contributors](sections/0050-attorney-general-or-court-may-dispense-with-meeting-of-contributors.md)
+- [Section 50: Attorney-General or court may dispense with meeting of contributors](sections/0050-attorney-general-or-court-may-dispense-with-meeting-of-contributors.md)
 
 ### Part 5: Miscellaneous provisions
 
 - [Section 51: Administration of schemes](sections/0051-administration-of-schemes.md)
 - [Section 52: Expenses of scheme](sections/0052-expenses-of-scheme.md)
-- [Section 53: Jurisdiction of Court in respect of schemes](sections/0053-jurisdiction-of-court-in-respect-of-schemes.md)
-- [Section 54: Approval of scheme or refusal by Court to approve scheme to be gazetted](sections/0054-approval-of-scheme-or-refusal-by-court-to-approve-scheme-to-be-gazette.md)
+- [Section 53: Jurisdiction of court in respect of schemes](sections/0053-jurisdiction-of-court-in-respect-of-schemes.md)
+- [Section 54: Approval of scheme or refusal by court to approve scheme to be gazetted](sections/0054-approval-of-scheme-or-refusal-by-court-to-approve-scheme-to-be-gazette.md)
 - [Section 55: Power to waive non-compliance with procedural requirements](sections/0055-power-to-waive-non-compliance-with-procedural-requirements.md)
 - [Section 56: Restrictions on approval of schemes](sections/0056-restrictions-on-approval-of-schemes.md)
 - [Section 57: No fee payable to Registrar](sections/0057-no-fee-payable-to-registrar.md)
@@ -84,7 +85,7 @@
 - [Section 61A: Trusts for recreational and similar purposes](sections/0061a-trusts-for-recreational-and-similar-purposes.md)
 - [Section 61B: Inclusion of non-charitable and invalid purposes not to invalidate a trust](sections/0061b-inclusion-of-non-charitable-and-invalid-purposes-not-to-invalidate-a-t.md)
 - [Section 62: Regulations](sections/0062-regulations.md)
-- [Section 63: Repeals, amendments, and savings](sections/0063-repeals-amendments-and-savings.md)
+- [Section 63: Repeals, amendment, and savings](sections/0063-repeals-amendment-and-savings.md)
 
 ### Schedules
 

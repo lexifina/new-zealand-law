@@ -6,18 +6,18 @@
 
 - **(3)** Every trust under which property is to be held or applied in accordance with an imperfect trust provision shall be construed and given effect to in the same manner in all respects as if—
 
-  - **(a)** The trust property could be used exclusively for charitable purposes; and
+  - **(a)** the trust property could be used exclusively for charitable purposes; and
 
-  - **(b)** No holding or application of the trust property or any part thereof to or for any such non-charitable and invalid purpose had been or could be deemed to have been so directed or allowed.
+  - **(b)** no holding or application of the trust property or any part thereof to or for any such non-charitable and invalid purpose had been or could be deemed to have been so directed or allowed.
 
 - **(4)** This section shall apply to every trust under which property is to be held or applied in accordance with an imperfect trust provision, whether the trust is declared before or after the commencement of this section:
 
-  Provided that this section shall not apply to any trust declared by the will of any testator dying before, or to any other trust declared before, the 26th day of October 1935 (being the date of the passing of the Trustee Amendment Act 1935), if before the 1st day of January 1957 (being the date of the commencement of the Trustee Act 1956)—
+  provided that this section shall not apply to any trust declared by the will of any testator dying before, or to any other trust declared before, 26 October 1935 (being the date of the passing of the Trustee Amendment Act 1935), if before 1 January 1957 (being the date of the commencement of the Trustee Act 1956)—
 
-  - **(a)** The trust has been declared to be invalid by any order or judgment made or given in any legal proceedings; or
+  - **(a)** the trust has been declared to be invalid by any order or judgment made or given in any legal proceedings; or
 
-  - **(b)** Property subject to the imperfect trust provision or income therefrom has been paid or conveyed to, or applied for the benefit of, or set apart for, the persons entitled by reason of the invalidity of the trust.
+  - **(b)** property subject to the imperfect trust provision or income therefrom has been paid or conveyed to, or applied for the benefit of, or set apart for, the persons entitled by reason of the invalidity of the trust.
 
 ## History
 
-- This section was inserted by section 4(1) of the Charitable Trusts Amendment Act 1963.
+- Section 61B: inserted, on 2 October 1963, by section 4(1) of the Charitable Trusts Amendment Act 1963 (1963 No 21).
