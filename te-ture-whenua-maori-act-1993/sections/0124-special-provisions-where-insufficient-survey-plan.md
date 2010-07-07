@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 124 was substituted, as from 28 September 1993, by section 2 Te Ture Whenua Maori Amendment Act (No 2) 1993/Maori Land Amendment Act (No 2) 1993 (1993 No 104).
+- Section 124: substituted, on 28 September 1993, by section 2 of the Te Ture Whenua Maori Amendment Act (No 2) 1993/Maori Land Amendment Act (No 2) 1993 (1993 No 104).

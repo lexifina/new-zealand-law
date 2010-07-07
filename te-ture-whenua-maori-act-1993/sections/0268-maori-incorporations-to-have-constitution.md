@@ -10,19 +10,19 @@
 
 - **(5)** Every Maori incorporation shall transmit to the Registrar of the Maori Land District who maintains, under section 279 of this Act, the register of Maori incorporations in which particulars of that Maori incorporation are kept a copy of every special resolution made under subsection (3) of this section, together with—
 
-  - **(a)** Particulars of the date on which and the place at which the meeting of shareholders was held; and
+  - **(a)** particulars of the date on which and the place at which the meeting of shareholders was held; and
 
-  - **(b)** A copy of the constitution or alteration or addition to the constitution or other document to which the special resolution relates.
+  - **(b)** a copy of the constitution or alteration or addition to the constitution or other document to which the special resolution relates.
 
 - **(6)** Every special resolution, constitution, alteration or addition to a constitution, or other document transmitted to the Registrar under subsection (5) of this section shall be—
 
-  - **(a)** Annexed to the order incorporating the owners; and
+  - **(a)** annexed to the order incorporating the owners; and
 
-  - **(b)** Noted in the incorporation register by the Registrar; and
+  - **(b)** noted in the incorporation register by the Registrar; and
 
-  - **(c)** Noted in the register of the incorporation concerned by the secretary of that incorporation.
+  - **(c)** noted in the register of the incorporation concerned by the secretary of that incorporation.
 
 ## History
 
-- Subsection (2) was amended, as from 28 September 1993, by section 12 Te Ture Whenua Maori Amendment Act (No 2) 1993/Maori Land Amendment Act (No 2) 1993 (1993 No 104) by inserting the expression subject to section 253A of this Act,.
-- Section 268 was substituted, as from 1 July 1994, by section 17 Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
+- Section 268(2): amended, on 28 September 1993, by section 12 of the Te Ture Whenua Maori Amendment Act (No 2) 1993/Maori Land Amendment Act (No 2) 1993 (1993 No 104).
+- Section 268: substituted, on 1 July 1994, by section 17 of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).

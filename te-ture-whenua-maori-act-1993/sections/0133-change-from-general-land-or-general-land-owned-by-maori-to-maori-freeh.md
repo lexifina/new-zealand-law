@@ -6,19 +6,19 @@
 
 - **(3)** The Court shall not make a status order under this section unless it is satisfied that—
 
-  - **(a)** The land is beneficially owned by one or more Maori; and
+  - **(a)** the land is beneficially owned by one or more Maori; and
 
-  - **(b)** The owners have had adequate opportunity to consider the proposed change of status; and
+  - **(b)** the owners have had adequate opportunity to consider the proposed change of status; and
 
-  - **(c)** Either—
+  - **(c)** either—
 
-    - **(i)** All the owners agree to the proposed change of status; or
+    - **(i)** all the owners agree to the proposed change of status; or
 
-    - **(ii)** The land can be managed or utilised effectively as Maori freehold land and a sufficient proportion of the owners agree to the proposed change of status; and
+    - **(ii)** the land can be managed or utilised effectively as Maori freehold land and a sufficient proportion of the owners agree to the proposed change of status; and
 
-  - **(d)** It is desirable that the land become Maori freehold land having regard to the history of the land, and to the identity of the owners and their personal association with the land.
+  - **(d)** it is desirable that the land become Maori freehold land having regard to the history of the land, and to the identity of the owners and their personal association with the land.
 
 ## History
 
-- The heading was amended, as from 1 July 2002, by section 20(2) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16) by inserting the words or General land owned by Maori after the words General land.
-- Subsection (1) was amended, as from 1 July 2002, by section 20(1) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16) by inserting the words or General land owned by Maori after the words General land.
+- Heading: amended, on 1 July 2002, by section 20(2) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 133(1): amended, on 1 July 2002, by section 20(1) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).

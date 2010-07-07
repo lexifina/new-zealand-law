@@ -2,11 +2,11 @@
 
 - **(1)** There shall be paid to the Chief Judge, to the Deputy Chief Judge, and to the other Judges, out of public money, without further appropriation than this section,—
 
-  - **(a)** Salaries at such rates as the Remuneration Authority from time to time determines; and
+  - **(a)** salaries at such rates as the Remuneration Authority from time to time determines; and
 
-  - **(b)** Such allowances as are from time to time determined by the Remuneration Authority; and
+  - **(b)** such allowances as are from time to time determined by the Remuneration Authority; and
 
-  - **(c)** Such additional allowances, being travelling allowances or other incidental or minor allowances, as may be determined from time to time by the Governor-General.
+  - **(c)** such additional allowances, being travelling allowances or other incidental or minor allowances, as may be determined from time to time by the Governor-General.
 
 - **(2)** The salary of a Judge shall not be diminished during the continuance of the Judge's appointment.
 
@@ -20,5 +20,6 @@
 
 ## History
 
-- Section 13 was amended, as from 1 April 2003, by section 4(1) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the words Remuneration Authority for the words Higher Salaries Commission wherever they appear.
-- Subsections (2A) and (2B) were inserted, as from 20 May 2004, by section 6 Te Ture Whenua Maori Amendment Act 2004/Maori Land Amendment Act 2004 (2004 No 48).
+- Section 13: amended, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 13(2A): inserted, on 20 May 2004, by section 6 of the Te Ture Whenua Maori Amendment Act 2004/Maori Land Amendment Act 2004 (2004 No 48).
+- Section 13(2B): inserted, on 20 May 2004, by section 6 of the Te Ture Whenua Maori Amendment Act 2004/Maori Land Amendment Act 2004 (2004 No 48).

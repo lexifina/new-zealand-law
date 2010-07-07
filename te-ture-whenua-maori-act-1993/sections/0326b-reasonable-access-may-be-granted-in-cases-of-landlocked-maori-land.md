@@ -36,6 +36,6 @@
 
 ## History
 
-- Sections 326A to 326D were inserted, as from 1 July 2002, by section 51 Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Subsection (4)(f) was amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by substituting the words rail operator for the words rail service operator.
-- Subsection (5)(b) was amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by substituting the words section 75 of the Railways Act 2005 for the words section 12 of the Railway Safety and Corridor Management Act 1992. *See* sections 105 to 111 of that Act as to the transitional provisions.
+- Section 326B: inserted, on 1 July 2002, by section 51 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 326B(4)(f): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 326B(5)(b): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).

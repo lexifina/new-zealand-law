@@ -8,5 +8,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 11 April 2001, by section 6(2) Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11) by inserting the expression or section 30A.
-- Subsection (1) was substituted, as from 1 July 2002, by section 12(1) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 33(1): amended, on 11 April 2001, by section 6(2) of the Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11).
+- Section 33(1): substituted, on 1 July 2002, by section 12(1) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).

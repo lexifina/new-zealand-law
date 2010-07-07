@@ -16,4 +16,4 @@
 
 ## History
 
-- Sections 26O to 26ZB were inserted, as from 1 January 2005, by section 3 Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
+- Section 26S: inserted, on 1 January 2005, by section 3 of the Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).

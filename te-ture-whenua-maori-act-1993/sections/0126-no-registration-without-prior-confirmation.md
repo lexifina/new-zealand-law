@@ -4,4 +4,4 @@ The District Land Registrar shall not register any instrument affecting Maori la
 
 ## History
 
-- Section 126 was amended, as from 28 September 1993, by section 3 Te Ture Whenua Maori Amendment Act (No 2) 1993/Maori Land Amendment Act (No 2) 1993 (1993 No 104) by inserting the words an instrument not required to be confirmed or.
+- Section 126: amended, on 28 September 1993, by section 3 of the Te Ture Whenua Maori Amendment Act (No 2) 1993/Maori Land Amendment Act (No 2) 1993 (1993 No 104).

@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (3) was repealed, as from 1 July 1994, by section 10(1) Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
+- Section 169(3): repealed, on 1 July 1994, by section 10(1) of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).

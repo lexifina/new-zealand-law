@@ -22,14 +22,17 @@
 
   - **(a)** the Court must not impose any condition requiring a contribution of land for reserve purposes or in lieu of reserves from land that is of special historical significance or spiritual or emotional association with the Maori people or any group or section of the Maori people, which includes all land that is a wahi tapu; and
 
-  - **(b)** Any condition imposed by the Court requiring a contribution of land for reserve purposes or in lieu of reserves may only require any such land to be set aside from that part of the land that is to be sold.
+  - **(b)** any condition imposed by the Court requiring a contribution of land for reserve purposes or in lieu of reserves may only require any such land to be set aside from that part of the land that is to be sold.
 
 - **(7)**
 
 ## History
 
-- Subsection (2) was amended, as from 1 July 2002, by section 48(1) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16) by substituting the word sold for the word alienated.
-- Subsection (3) was amended, as from 23 July 1993, by section 4(1) Maori Land Amendment Act 1993 (1993 No 70) by inserting the words Part 2, and by substituting the expression 237H for the expression 237.
-- Subsections (3) to (6) were substituted, as from 1 July 2002, by section 48(2) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Subsection (7) was amended, as from 23 July 1993, by section 4(2) Maori Land Amendment Act 1993 (1993 No 70) by inserting the words ; and includes any agreement to alienate by way of transfer;.
-- Subsection (7) was repealed, as from 1 July 2002, by section 48(3) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 304(2): amended, on 1 July 2002, by section 48(1) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 304(3): amended, on 23 July 1993, by section 4(1) of the Maori Land Amendment Act 1993 (1993 No 70).
+- Section 304(3): substituted, on 1 July 2002, by section 48(2) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 304(4): substituted, on 1 July 2002, by section 48(2) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 304(5): substituted, on 1 July 2002, by section 48(2) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 304(6): substituted, on 1 July 2002, by section 48(2) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 304(7): amended, on 23 July 1993, by section 4(2) of the Maori Land Amendment Act 1993 (1993 No 70).
+- Section 304(7): repealed, on 1 July 2002, by section 48(3) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).

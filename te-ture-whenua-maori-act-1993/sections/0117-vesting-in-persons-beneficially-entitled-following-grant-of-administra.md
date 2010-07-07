@@ -6,11 +6,11 @@
 
 - **(3)** In disposing of any interest of a deceased owner under this section, the Court may exercise all or any of the following powers:
 
-  - **(a)** The Court may exercise with respect to the whole or any part of the interest any jurisdiction that it would have had authority to exercise under any of the provisions of this Act, if application had been duly made in accordance with this Act and with the rules of Court:
+  - **(a)** the Court may exercise with respect to the whole or any part of the interest any jurisdiction that it would have had authority to exercise under any of the provisions of this Act, if application had been duly made in accordance with this Act and with the rules of Court:
 
-  - **(b)** The Court may, with the consent of a beneficiary, vest the whole or any part of the interest of that beneficiary in any other person who is entitled to acquire or succeed to that interest:
+  - **(b)** the Court may, with the consent of a beneficiary, vest the whole or any part of the interest of that beneficiary in any other person who is entitled to acquire or succeed to that interest:
 
-  - **(c)** The Court may give effect to any arrangement or agreement whereby the interest of any beneficiary is to be vested in any other beneficiary or in any other person who is entitled to acquire or succeed to that interest, but no person shall be excluded from any interest to which that person is entitled without that person's consent.
+  - **(c)** the Court may give effect to any arrangement or agreement whereby the interest of any beneficiary is to be vested in any other beneficiary or in any other person who is entitled to acquire or succeed to that interest, but no person shall be excluded from any interest to which that person is entitled without that person's consent.
 
 - **(4)** For the purposes of subsection (3)(c) of this section, any agreement or arrangement may, in the case of a person under disability, be entered into or made on behalf of that person by a trustee appointed under Part 12 of this Act, or, if no such trustee is appointed, by any other responsible person.
 

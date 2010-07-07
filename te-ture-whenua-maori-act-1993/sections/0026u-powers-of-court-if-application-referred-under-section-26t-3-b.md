@@ -32,7 +32,7 @@
 
 ## History
 
-- Sections 26O to 26ZB were inserted, as from 1 January 2005, by section 3 Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
-- The heading to section 26U was substituted, as from 13 December 2006, by section 9(1) Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76).
-- Subsection (1) was substituted, as from 13 December 2006, by section 9(2) Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76).
-- Subsection (1A) was inserted, as from 13 December 2006, by section 9(2) Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76).
+- Section 26U: inserted, on 1 January 2005, by section 3 of the Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
+- Heading to section 26U: substituted, on 13 December 2006, by section 9(1) of the Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76).
+- Section 26U(1): substituted, on 13 December 2006, by section 9(2) of the Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76).
+- Section 26U(1A): inserted, on 13 December 2006, by section 9(2) of the Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76).

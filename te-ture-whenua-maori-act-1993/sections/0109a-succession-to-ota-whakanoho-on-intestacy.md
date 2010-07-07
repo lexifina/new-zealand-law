@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 109A was inserted, as from 1 July 2002, by section 16 Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 109A: inserted, on 1 July 2002, by section 16 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).

@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 July 2002, by section 4 Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16) by inserting the words , and that protects wahi tapu.
+- Section 2(2): amended, on 1 July 2002, by section 4 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).

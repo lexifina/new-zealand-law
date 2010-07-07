@@ -2,9 +2,9 @@
 
 - **(1)** The Governor-General may from time to time, by Order in Council,—
 
-  - **(a)** Divide New Zealand into Maori Land Court districts, and declare the name by which each such district shall be designated; or
+  - **(a)** divide New Zealand into Maori Land Court districts, and declare the name by which each such district shall be designated; or
 
-  - **(b)** Abolish any such district, or alter the limits or the designation of any such district, as the Governor-General thinks fit.
+  - **(b)** abolish any such district, or alter the limits or the designation of any such district, as the Governor-General thinks fit.
 
 - **(2)** The Chief Judge shall from time to time assign a Judge to each district, or to 2 or more districts, as the Chief Judge thinks fit.
 

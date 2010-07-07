@@ -2,13 +2,13 @@
 
 - **(1)** Without limiting anything in section 81 of this Act, for the purpose of enforcing any order made by the Court for the payment of money, a Judge may, on the application of any party or of the Judge's own motion, order that the money payable or to become payable under the order shall be a charge on—
 
-  - **(a)** Any Maori land; or
+  - **(a)** any Maori land; or
 
-  - **(b)** Any legal or equitable interest in any Maori land; or
+  - **(b)** any legal or equitable interest in any Maori land; or
 
-  - **(c)** Any revenues derived from any Maori land; or
+  - **(c)** any revenues derived from any Maori land; or
 
-  - **(d)** The proceeds of the alienation of any Maori land,—
+  - **(d)** the proceeds of the alienation of any Maori land,—
 
   to which the person liable to pay the money is entitled.
 
@@ -28,5 +28,5 @@
 
 ## History
 
-- Subsection (5) was substituted, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
-- Subsection (5) was substituted, as from 1 April 2002, by section 337(1) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49). *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
+- Section 82(5): substituted, on 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
+- Section 82(5): substituted, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).

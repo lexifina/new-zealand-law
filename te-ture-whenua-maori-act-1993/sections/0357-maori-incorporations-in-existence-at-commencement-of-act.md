@@ -4,11 +4,11 @@
 
 - **(2)** Notwithstanding anything in subsection (1) of this section,—
 
-  - **(a)** The legal estate in fee simple in all land vested in any such Maori incorporation on the commencement of this Act (including the Maori freehold land) shall, subject to the provisions of this Act, remain vested in the Maori incorporation; and
+  - **(a)** the legal estate in fee simple in all land vested in any such Maori incorporation on the commencement of this Act (including the Maori freehold land) shall, subject to the provisions of this Act, remain vested in the Maori incorporation; and
 
-  - **(b)** The estate of the incorporation in all land vested in any such Maori incorporation on the commencement of this Act (including the Maori freehold land) shall be subject to all leases, mortgages, charges, or other interests to which the title of the incorporation was subject on the commencement of this Act; and
+  - **(b)** the estate of the incorporation in all land vested in any such Maori incorporation on the commencement of this Act (including the Maori freehold land) shall be subject to all leases, mortgages, charges, or other interests to which the title of the incorporation was subject on the commencement of this Act; and
 
-  - **(c)** Every Maori incorporation to which subsection (1) of this section applies shall, subject to the provisions of this Act, hold the land and other assets belonging to it in trust for the shareholders in the Maori incorporation in proportion to their several interests in the land.
+  - **(c)** every Maori incorporation to which subsection (1) of this section applies shall, subject to the provisions of this Act, hold the land and other assets belonging to it in trust for the shareholders in the Maori incorporation in proportion to their several interests in the land.
 
 - **(3)** Subsections (1) and (2) of this section shall, subject to the provisions of this Act, have effect notwithstanding anything in the order by which the Maori incorporation was established or in the Act under which that order was made.
 

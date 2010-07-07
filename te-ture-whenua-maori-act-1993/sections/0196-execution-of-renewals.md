@@ -2,9 +2,9 @@
 
 - **(1)** The lessee under any lease of Maori freehold land (whether granted before or after the commencement of this Act) who claims to be entitled to a renewal of the lease may apply—
 
-  - **(a)** To the Maori Trustee, if no other person has been appointed by the Court under section 185 of this Act to represent the owners in such matters; or
+  - **(a)** to the Maori Trustee, if no other person has been appointed by the Court under section 185 of this Act to represent the owners in such matters; or
 
-  - **(b)** If some other person has been so appointed, to that other person—
+  - **(b)** if some other person has been so appointed, to that other person—
 
   to execute an instrument of renewal in accordance with the terms of the lease.
 

@@ -8,6 +8,6 @@
 
 - **(4)** Notwithstanding the provisions of the enactment under which notice is so given in any such case, any period fixed by or under the enactment for anything to be done by the owners by way of lodging an objection, a claim, or an appeal shall—
 
-  - **(a)** Not begin to run until the Court has appointed an agent to represent the owners under section 183 of this Act or, where no agent is appointed, until the date of the Court's decision under that section; and
+  - **(a)** not begin to run until the Court has appointed an agent to represent the owners under section 183 of this Act or, where no agent is appointed, until the date of the Court's decision under that section; and
 
-  - **(b)** Be extended by 14 days.
+  - **(b)** ne extended by 14 days.

@@ -2,9 +2,9 @@
 
 - **(1)** Any Judge conducting or presiding over any hearing may—
 
-  - **(a)** Apply to the hearing such rules of marae kawa as the Judge considers appropriate:
+  - **(a)** apply to the hearing such rules of marae kawa as the Judge considers appropriate:
 
-  - **(b)** Make any ruling on the use of te reo Maori during the hearing, additional to the rights provided by section 68 of this Act.
+  - **(b)** make any ruling on the use of te reo Maori during the hearing, additional to the rights provided by section 68 of this Act.
 
 - **(2)** Proceedings before the Court shall be conducted in such a way as, in the opinion of the Judge conducting or presiding over the proceedings, will best avoid unnecessary formality.
 

@@ -6,4 +6,4 @@ In this Part of this Act the term **land to which this Part of this Act applies*
 
 - **(b)** General land owned by Maori; and
 
-- **(c)** Any other land that is for the time being subject to Part 2 of the Maori Affairs Restructuring Act 1989.
+- **(c)** any other land that is for the time being subject to Part 2 of the Maori Affairs Restructuring Act 1989.

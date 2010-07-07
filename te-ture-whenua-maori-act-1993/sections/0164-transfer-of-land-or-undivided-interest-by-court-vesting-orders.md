@@ -4,11 +4,11 @@
 
 - **(2)** An application for a vesting order may be made by—
 
-  - **(a)** A party to a contract or arrangement relating to the proposed transfer; or
+  - **(a)** a party to a contract or arrangement relating to the proposed transfer; or
 
-  - **(b)** A donor of the land or interest; or
+  - **(b)** a donor of the land or interest; or
 
-  - **(c)** A trustee for a person entitled to the land or interest.
+  - **(c)** a trustee for a person entitled to the land or interest.
 
 - **(3)** The provisions of sections 152 and 158 of this Act, so far as they are applicable and with any necessary modifications, shall apply to an application for a vesting order as if it were an application for confirmation of an instrument of alienation.
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Subsection (3) was amended, as from 1 July 2002, by section 28 Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16) by omitting the expression to 154.
+- Section 164(3): amended, on 1 July 2002, by section 28 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).

@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 227A was inserted, as from 1 July 2002, by section 33 Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 227A: inserted, on 1 July 2002, by section 33 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).

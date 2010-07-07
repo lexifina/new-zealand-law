@@ -6,9 +6,9 @@
 
 - **(3)** The Court may from time to time make orders for the payment from the Fund of the reasonable legal costs or the reasonable out-of-pocket expenses or both of—
 
-  - **(a)** Any person or class of person heard or represented in any proceedings before the Court:
+  - **(a)** any person or class of person heard or represented in any proceedings before the Court:
 
-  - **(b)** Any barrister or solicitor appointed to assist the Court under section 70(3)(a) of this Act.
+  - **(b)** any barrister or solicitor appointed to assist the Court under section 70(3)(a) of this Act.
 
   - **(c)** an amicus curiae appointed under the Foreshore and Seabed Act 2004.
 
@@ -26,15 +26,15 @@
 
 - **(9)** Except as the Court may otherwise order, there shall also be paid out of the Fund—
 
-  - **(a)** The reasonable fees and reasonable expenses of any accountant to whom a Judge refers a matter under section 40(3) of this Act; and
+  - **(a)** the reasonable fees and reasonable expenses of any accountant to whom a Judge refers a matter under section 40(3) of this Act; and
 
   - **(aa)** the reasonable fees and reasonable expenses of any person the Registrar is directed, by the Judge, to engage to assist with an inquiry and report under section 40; and
 
   - **(ab)** the reasonable fees and reasonable expenses of a mediator to whom a Judge refers matters under section 30B(3)(c), section 30C(3)(d), section 30G(3)(a), or section 30I(2); and
 
-  - **(b)** All reasonable costs and reasonable out-of-pocket expenses of any person called by the Court as a witness under section 69(2) of this Act; and
+  - **(b)** all reasonable costs and reasonable out-of-pocket expenses of any person called by the Court as a witness under section 69(2) of this Act; and
 
-  - **(c)** The reasonable fees and reasonable expenses of any barrister or solicitor appointed under section 70(3) of this Act; and
+  - **(c)** the reasonable fees and reasonable expenses of any barrister or solicitor appointed under section 70(3) of this Act; and
 
   - **(d)** The reasonable fees and reasonable expenses of any person appointed as a receiver under section 83 of this Act; and
 
@@ -42,8 +42,8 @@
 
 ## History
 
-- Subsection (3)(c) was inserted, as from 17 January 2005, by section 103(1) Foreshore and Seabed Act 2004 (2004 No 93).
-- Subsection (3A) was inserted, as from 17 January 2005, by section 103(1) Foreshore and Seabed Act 2004 (2004 No 93).
-- Subsection (4) was amended, as from 1 February 2000, by section 128 Legal Services Act 2000 (2000 No 42) by substituting the words Legal Services Agency for the words appropriate District Legal Services Committee.
-- Subsection (5) was amended, as from 1 February 2000, by section 128 Legal Services Act 2000 (2000 No 42) by substituting the expression 2000 for the expression 1991.
-- Subsection (9)(aa) and (ab) were inserted, as from 1 July 2002, by section 13 Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 98(3)(c): inserted, on 17 January 2005, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 98(3A): inserted, on 17 January 2005, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 98(4): amended, on 1 February 2000, by section 128 of the Legal Services Act 2000 (2000 No 42).
+- Section 98(5): amended, on 1 February 2000, by section 128 of the Legal Services Act 2000 (2000 No 42).
+- Section 98(9)(aa): inserted, on 1 July 2002, by section 13 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).

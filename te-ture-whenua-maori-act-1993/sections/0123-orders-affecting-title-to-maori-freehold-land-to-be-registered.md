@@ -22,7 +22,7 @@
 
 ## History
 
-- Subsection (1) was amended, as from 24 June 1996, by section 2(1) Te Ture Whenua Maori Amendment Act 1996/Maori Land Amendment Act 1996 (1996 No 35) by inserting the words Subject to subsection (7A) of this section,.
-- Subsection (6A) was inserted, as from 1 July 1994, by section 4 Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
-- Subsection (7A) was inserted, as from 24 June 1996, by section 2(2) Te Ture Whenua Maori Amendment Act 1996/Maori Land Amendment Act 1996 (1996 No 35).
-- Subsection (7A) was amended, as from 2 September 1996, by section 2 Te Ture Whenua Maori Amendment/Maori Land Amendment Act (No 2) 1996 (1996 No 153) by omitting the words made under section 128 of this Act.
+- Section 123(1): amended, on 24 June 1996, by section 2(1) of the Te Ture Whenua Maori Amendment Act 1996/Maori Land Amendment Act 1996 (1996 No 35).
+- Section 123(6A): inserted, on 1 July 1994, by section 4 of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
+- Section 123(7A): inserted, on 24 June 1996, by section 2(2) of the Te Ture Whenua Maori Amendment Act 1996/Maori Land Amendment Act 1996 (1996 No 35).
+- Section 123(7A): amended, on 2 September 1996, by section 2 of the Te Ture Whenua Maori Amendment/Maori Land Amendment Act (No 2) 1996 (1996 No 153).

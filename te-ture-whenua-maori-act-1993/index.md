@@ -12,13 +12,13 @@
 
 ### Part 1: The Maori Land Court
 
-> This heading was inserted, as from 26 September 2004, by section 3 Te Ture Whenua Maori Amendment Act (No 2) 2004/Maori Land Amendment Act (No 2) 2004 (2004 No 79).
+> Heading: inserted, on 26 September 2004, by section 3 of the Te Ture Whenua Maori Amendment Act (No 2) 2004/Maori Land Amendment Act (No 2) 2004 (2004 No 79).
 
-> This heading was inserted, as from 1 January 2005, by section 3 Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
+> Heading: inserted, on 1 January 2005, by section 3 of the Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
 
-> This heading was inserted, as from 13 December 2006, by section 10 Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76).
+> Heading: inserted, on 13 December 2006, by section 10 of the Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76).
 
-> This heading was inserted, as from 13 December 2006, by section 11 Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76).
+> Heading: inserted, on 13 December 2006, by section 11 of the Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76).
 
 
 *Constitution of Court*
@@ -254,7 +254,7 @@
 - [Section 118B: Circumstances when certain transfers and payments must be held in trust](sections/0118b-circumstances-when-certain-transfers-and-payments-must-be-held-in-trus.md)
 - [Section 119: Court's powers in relation to whanau and putea trusts](sections/0119-court-s-powers-in-relation-to-whanau-and-putea-trusts.md)
 - [Section 119A: Vesting of ota whakanoho](sections/0119a-vesting-of-ota-whakanoho.md)
-- [Section 120: Special succession fee where death occurred before 1 April 1968](sections/0120-special-succession-fee-where-death-occurred-before-1-april-1968.md)
+- [Section 120: Special succession fee where death occurred before 1 April 1968](sections/0120-special-succession-fee-where-death-occurred-before-1-april-1968.md)
 - [Section 121: Special provisions relating to succession to shares in Maori incorporations](sections/0121-special-provisions-relating-to-succession-to-shares-in-maori-incorpora.md)
 
 ### Part 5: Recording of ownership
@@ -490,7 +490,7 @@
 
 ### Part 14: Title reconstruction and improvement
 
-> The heading Landlocked Maori land was inserted, as from 1 July 2002, by section 51 Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+> The heading Landlocked Maori land: inserted, on 1 July 2002, by section 51 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
 
 - [Section 285: Interpretation](sections/0285-interpretation.md)
 - [Section 286: Purpose of this Part](sections/0286-purpose-of-this-part.md)

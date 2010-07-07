@@ -4,31 +4,31 @@
 
 - **(2)** An agent may be appointed under this section for any one or more of the following purposes:
 
-  - **(a)** To receive the proceeds of any alienation of the land, not being an alienation by way of mortgage:
+  - **(a)** to receive the proceeds of any alienation of the land, not being an alienation by way of mortgage:
 
-  - **(b)** To carry into effect a resolution of the assembled owners:
+  - **(b)** to carry into effect a resolution of the assembled owners:
 
-  - **(c)** To act on behalf of the owners of the reversion where a lease of the land is granted, and, in particular,—
+  - **(c)** to act on behalf of the owners of the reversion where a lease of the land is granted, and, in particular,—
 
-    - **(i)** Where the lease provides for a renewal, to execute a renewal of the lease; and
+    - **(i)** where the lease provides for a renewal, to execute a renewal of the lease; and
 
-    - **(ii)** Where the lease provides for the appointment of an arbitrator or an umpire or a valuer, to make any such appointment; and
+    - **(ii)** where the lease provides for the appointment of an arbitrator or an umpire or a valuer, to make any such appointment; and
 
-    - **(iii)** To accept a surrender of the lease; and
+    - **(iii)** to accept a surrender of the lease; and
 
-    - **(iv)** To consent to an assignment, subletting, mortgage, or other parting with possession of the land; and
+    - **(iv)** to consent to an assignment, subletting, mortgage, or other parting with possession of the land; and
 
-    - **(v)** To enforce the covenants of the lease and to exercise in the agent's own name the rights and remedies that the owners of the reversion would be entitled to exercise under the lease.
+    - **(v)** to enforce the covenants of the lease and to exercise in the agent's own name the rights and remedies that the owners of the reversion would be entitled to exercise under the lease.
 
 - **(3)** The Court shall not make any appointment under this section unless it is satisfied—
 
-  - **(a)** That the proposed appointment is necessary or desirable in the interests of the owners; and
+  - **(a)** that the proposed appointment is necessary or desirable in the interests of the owners; and
 
-  - **(b)** That the proposed appointee has sufficient ability, experience, and knowledge to carry out satisfactorily the duties involved; and
+  - **(b)** that the proposed appointee has sufficient ability, experience, and knowledge to carry out satisfactorily the duties involved; and
 
-  - **(c)** That the appointment of that body or person would be broadly acceptable to the owners; and
+  - **(c)** that the appointment of that body or person would be broadly acceptable to the owners; and
 
-  - **(d)** That the proposed appointee consents to the appointment.
+  - **(d)** that the proposed appointee consents to the appointment.
 
 - **(4)** No person other than the Maori Trustee may be appointed under this section in respect of any alienation by way of a lease if the lease contains provision for the payment of compensation for lessee's improvements.
 

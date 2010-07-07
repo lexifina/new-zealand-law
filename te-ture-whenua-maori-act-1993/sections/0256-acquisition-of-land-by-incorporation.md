@@ -2,9 +2,9 @@
 
 - **(1)** Where a Maori incorporation acquires any land, the incorporation shall determine whether—
 
-  - **(a)** To retain the land as an investment; or
+  - **(a)** to retain the land as an investment; or
 
-  - **(b)** To apply to the Court for an order declaring that the land shall form part of the corpus of the incorporation.
+  - **(b)** to apply to the Court for an order declaring that the land shall form part of the corpus of the incorporation.
 
 - **(2)** Where the Maori incorporation applies to the Court for an order that the land shall form part of the corpus of the incorporation, the Court may make an order to that effect.
 
@@ -12,17 +12,17 @@
 
 - **(4)** Where the Maori incorporation determines that land shall be retained as an investment, the Court may, on application made by that incorporation, make an order—
 
-  - **(a)** Authorising the Maori incorporation to hold the whole or any part of that land as an investment; and
+  - **(a)** authorising the Maori incorporation to hold the whole or any part of that land as an investment; and
 
-  - **(b)** Declaring that any land authorised pursuant to paragraph (a) of this subsection to be held as an investment—
+  - **(b)** declaring that any land authorised pursuant to paragraph (a) of this subsection to be held as an investment—
 
-    - **(i)** Shall not form part of the corpus of the incorporation; and
+    - **(i)** shall not form part of the corpus of the incorporation; and
 
-    - **(ii)** Shall cease to be Maori freehold land; and
+    - **(ii)** shall cease to be Maori freehold land; and
 
-  - **(c)** Declaring that the beneficial interests in any land authorised pursuant to paragraph (a) of this subsection to be held as an investment shall cease to be vested in the shareholders and shall vest in the incorporation; and
+  - **(c)** declaring that the beneficial interests in any land authorised pursuant to paragraph (a) of this subsection to be held as an investment shall cease to be vested in the shareholders and shall vest in the incorporation; and
 
-  - **(d)** Making such other provision in relation to the change in the status of the whole or any part of that land as the Court thinks just.
+  - **(d)** making such other provision in relation to the change in the status of the whole or any part of that land as the Court thinks just.
 
 - **(4A)** No restrictions on alienation imposed by any of the provisions of this Act shall apply in respect of any land acquired by the incorporation and retained by it as an investment pursuant to an order made under subsection (4) of this section.
 
@@ -34,6 +34,8 @@
 
 ## History
 
-- Subsection (4) was substituted, as from 1 July 1994, by section 15(1) Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
-- Subsections (4A) to (4C) were inserted, as from 1 July 1994, by section 15(1) Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
-- Subsection (5) was amended, as from 1 July 1994, by section 15(2) Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69) by substituting the word land for the word assets.
+- Section 256(4): substituted, on 1 July 1994, by section 15(1) of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
+- Section 256(4A): inserted, on 1 July 1994, by section 15(1) of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
+- Section 256(4B): inserted, on 1 July 1994, by section 15(1) of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
+- Section 256(4C): inserted, on 1 July 1994, by section 15(1) of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
+- Section 256(5): amended, on 1 July 1994, by section 15(2) of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).

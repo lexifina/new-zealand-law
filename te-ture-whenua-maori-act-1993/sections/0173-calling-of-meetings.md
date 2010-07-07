@@ -2,9 +2,9 @@
 
 - **(1)** The Court may call, or direct the Registrar to call, a meeting of owners—
 
-  - **(a)** On formal application by any person interested, where it is intended to put one or more specific resolutions to the meeting; or
+  - **(a)** on formal application by any person interested, where it is intended to put one or more specific resolutions to the meeting; or
 
-  - **(b)** Of its own motion or at the request of any owners, where it is proposed to discuss any matter referred to in section 172(h) of this Act.
+  - **(b)** of its own motion or at the request of any owners, where it is proposed to discuss any matter referred to in section 172(h) of this Act.
 
 - **(2)** Every application made for the purposes of this section shall specify the purpose or the several purposes for which a meeting of owners is sought; and, where appropriate, shall be accompanied by a copy of the resolution or the several resolutions, whether alternative or concurrent, proposed to be submitted to the meeting.
 

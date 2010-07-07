@@ -8,9 +8,9 @@
 
 - **(4)** Subject to subsection (5), the Court may at any time cancel any aggregation order made under this section or under the corresponding provisions of any former enactment, whether or not that order has been registered under the Land Transfer Act 1952; and, in every such case,—
 
-  - **(a)** Each area of the land comprised in the order shall be deemed to be held by those persons who held it at the time of the making of the order or by their successors in title, and in the same relative shares; and
+  - **(a)** each area of the land comprised in the order shall be deemed to be held by those persons who held it at the time of the making of the order or by their successors in title, and in the same relative shares; and
 
-  - **(b)** Section 306(5) of this Act shall apply, with any necessary modifications, as if the aggregation order were a partition order.
+  - **(b)** section 306(5) of this Act shall apply, with any necessary modifications, as if the aggregation order were a partition order.
 
 - **(5)** Despite subsection (4), but subject to subsections (6) and (7), the provisions of section 293 relating to the Court's power to award, in a partition order, compensation for improvements effected on the land to which the order relates apply, with any necessary modifications, to the cancellation of any aggregation order under this section.
 
@@ -26,5 +26,7 @@
 
 ## History
 
-- Subsection (4) was amended, as from 11 April 2001, by section 15(1) Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11) by substituting the words Subject to subsection (5), the for the word The.
-- Subsections (5), (6) and (7) were inserted, as from 11 April 2001, by section 15(2) Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11).
+- Section 308(4): amended, on 11 April 2001, by section 15(1) of the Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11).
+- Sections 308(5): inserted, on 11 April 2001, by section 15(2) of the Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11).
+- Sections 308(6): inserted, on 11 April 2001, by section 15(2) of the Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11).
+- Sections 308(7): inserted, on 11 April 2001, by section 15(2) of the Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11).

@@ -4,8 +4,8 @@
 
 - **(2)** In any such case, the following provisions shall apply:
 
-  - **(a)** The secretary shall, as soon as practicable, amend the share register in accordance with the terms of the order:
+  - **(a)** the secretary shall, as soon as practicable, amend the share register in accordance with the terms of the order:
 
-  - **(b)** The title to the shares, and the right to any dividend, or to attend or vote at any meeting, shall not pass until the share register is so amended:
+  - **(b)** the title to the shares, and the right to any dividend, or to attend or vote at any meeting, shall not pass until the share register is so amended:
 
-  - **(c)** Neither the incorporation nor any officer of the incorporation shall be liable for anything done or omitted to be done in reliance on the share register before receipt of the copy of the order.
+  - **(c)** neither the incorporation nor any officer of the incorporation shall be liable for anything done or omitted to be done in reliance on the share register before receipt of the copy of the order.

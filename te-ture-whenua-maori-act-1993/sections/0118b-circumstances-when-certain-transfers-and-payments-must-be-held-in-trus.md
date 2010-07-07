@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 118B was inserted, as from 1 January 2005, by section 4 Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
+- Section 118B: inserted, on 1 January 2005, by section 4 of the Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).

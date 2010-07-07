@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 11 April 2001, by section 14 Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11) by inserting the words (including any term or terms of renewal).
+- Section 283(2): amended, on 11 April 2001, by section 14 of the Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11).

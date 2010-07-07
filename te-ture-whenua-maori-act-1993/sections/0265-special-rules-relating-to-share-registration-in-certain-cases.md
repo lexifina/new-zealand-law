@@ -4,8 +4,8 @@
 
 - **(2)** Where any freehold interest in Maori freehold land of which the owners are incorporated under this Part of this Act is held in the name of any person for life or other limited period, with remainder over to named persons, the following provisions shall apply:
 
-  - **(a)** The shares attributable to the entire interest may be transferred by the holder of the limited interest and the persons entitled in remainder acting together:
+  - **(a)** the shares attributable to the entire interest may be transferred by the holder of the limited interest and the persons entitled in remainder acting together:
 
-  - **(b)** On production to the incorporation of satisfactory evidence of the termination of the limited interest and on written application by the persons entitled in remainder or any of them, the register shall be amended to show those persons as shareholders.
+  - **(b)** on production to the incorporation of satisfactory evidence of the termination of the limited interest and on written application by the persons entitled in remainder or any of them, the register shall be amended to show those persons as shareholders.
 
 - **(3)** A trustee of a kai tiaki trust constituted under Part 12 of this Act for a person under disability in respect of a freehold interest in Maori freehold land shall be deemed to have been appointed and shall, so long as the person remains under disability, be and have all the powers of a trustee for that person in respect of his or her shares in any incorporation in which the Maori freehold land has, by virtue of the provisions of this Part of this Act, become vested.

@@ -16,4 +16,4 @@
 
 ## History
 
-- Subsection (6) was substituted, as from 1 July 1994, by section 14 Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
+- Section 250(6): substituted, on 1 July 1994, by section 14 of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).

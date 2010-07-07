@@ -12,6 +12,6 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 July 1994, by section 20 Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69) by substituting the words owned by the bankrupt whether solely or in severalty or jointly for the words owned by the bankrupt in severalty or owned jointly.
+- Section 343(1): amended, on 1 July 1994, by section 20 of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
 - Section 343(4): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Section 343(5): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

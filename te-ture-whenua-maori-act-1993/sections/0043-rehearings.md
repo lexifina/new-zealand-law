@@ -16,5 +16,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 17 January 2005, by section 103(1) Foreshore and Seabed Act 2004 (2004 No 93) by omitting the words to be had.
-- Subsection (7) was inserted, as from 17 January 2005, by section 103(1) Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 43(1): amended, on 17 January 2005, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 43(7): inserted, on 17 January 2005, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).

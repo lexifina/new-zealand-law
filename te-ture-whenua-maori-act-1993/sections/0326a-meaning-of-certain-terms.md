@@ -20,18 +20,18 @@ In this section and sections 326B, 326C, and 326D, unless the context otherwise 
 
 **rail operator** has the same meaning as in section 4(1) of the Railways Act 2005
 
-> rail operator: this definition was inserted, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37). *See* sections 105 to 111 of that Act as to the transitional provisions.
-
 **rail service operator**
-
-> rail service operator: this definition was repealed, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37). *See* sections 105 to 111 of that Act as to the transitional provisions.
 
 **railway line** has the same meaning as in section 4(1) of the Railways Act 2005
 
-> railway line: this definition was substituted, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37). *See* sections 105 to 111 of that Act as to the transitional provisions.
-
 **reasonable access** means physical access of the nature and quality that may be reasonably necessary to enable the occupier for the time being of the landlocked land to use and enjoy that land.
+
+> Section 326A *rail operator*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37)..
+
+> Section 326A *rail service operator*: repealed, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37)..
+
+> Section 326A *railway line*: substituted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 
 ## History
 
-- Sections 326A to 326D were inserted, as from 1 July 2002, by section 51 Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 326A: inserted, on 1 July 2002, by section 51 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).

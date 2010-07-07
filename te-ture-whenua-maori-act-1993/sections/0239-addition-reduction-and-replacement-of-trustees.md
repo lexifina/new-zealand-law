@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 239 was amended, as from 1 July 1994, by section 22 Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69) by substituting the word Part for the word section.
-- Section 239 was substituted, as from 1 July 2002, by section 35 Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 239: amended, on 1 July 1994, by section 22 of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
+- Section 239: substituted, on 1 July 2002, by section 35 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).

@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 July 2002, by section 57 Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16) by inserting the words or as wahi tapu after the words marae or meeting place where they first occur.
+- Section 341(1): amended, on 1 July 2002, by section 57 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).

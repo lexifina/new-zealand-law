@@ -4,21 +4,21 @@
 
 - **(2)** Nothing in this section shall apply to the proceeds of any alienation that—
 
-  - **(a)** Is effected by a vesting order under this Part of this Act; or
+  - **(a)** is effected by a vesting order under this Part of this Act; or
 
-  - **(b)** Relates to an equitable interest in Maori land that is vested in the Māori Trustee under the Maori Vested Lands Administration Act 1954 or the Maori Reserved Land Act 1955; or
+  - **(b)** relates to an equitable interest in Maori land that is vested in the Māori Trustee under the Maori Vested Lands Administration Act 1954 or the Maori Reserved Land Act 1955; or
 
-  - **(c)** Is effected by the Official Assignee or by any person as the trustee, executor, or administrator of an owner, otherwise than by an instrument separately executed by more than one person in respect of the several interests in the same land of more than one owner in common; or
+  - **(c)** is effected by the Official Assignee or by any person as the trustee, executor, or administrator of an owner, otherwise than by an instrument separately executed by more than one person in respect of the several interests in the same land of more than one owner in common; or
 
-  - **(d)** Is effected by a Maori incorporation; or
+  - **(d)** is effected by a Maori incorporation; or
 
-  - **(e)** Is effected by the trustees of a trust constituted under Part 12 of this Act; or
+  - **(e)** is effected by the trustees of a trust constituted under Part 12 of this Act; or
 
-  - **(ea)** Is effected by the sole owner of the interest in the land; or
+  - **(ea)** is effected by the sole owner of the interest in the land; or
 
-  - **(eb)** Is an alienation by way of sublease or by way of assignment of a lease, sublease, licence, or easement; or
+  - **(eb)** is an alienation by way of sublease or by way of assignment of a lease, sublease, licence, or easement; or
 
-  - **(f)** Is an alienation by way of mortgage.
+  - **(f)** is an alienation by way of mortgage.
 
 - **(3)** When all money payable in respect of an alienation has been paid to, or secured to the satisfaction of, the Māori Trustee or Court appointed agent or trustees, the Māori Trustee or Court appointed agent or trustees shall file in the Court a certificate to that effect.
 
@@ -35,7 +35,8 @@
 - Section 159 heading: amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 159(1): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 159(2)(b): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Subsection (2)(ea) and (eb) were inserted, as from 1 July 1994, by section 7 Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
+- Section 159(2)(ea): inserted, on 1 July 1994, by section 7 of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
+- Section 159(2)(eb): inserted, on 1 July 1994, by section 7 of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
 - Section 159(3): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 159(4): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 159(5): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).

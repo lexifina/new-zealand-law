@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 8A was inserted, as from 13 December 2006, by section 5 Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76).
+- Section 8A: inserted, on 13 December 2006, by section 5 of the Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76).

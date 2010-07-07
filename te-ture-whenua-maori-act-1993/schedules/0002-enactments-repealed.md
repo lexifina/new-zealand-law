@@ -1,161 +1,165 @@
 # Schedule 2: Enactments repealed
 
-*Made under Section 362(2)*
+*Made under s 362(2)*
 
-1953, No 94—The Maori Affairs Act 1953.
-(RS Vol 8, p 13.)
+### The Maori Affairs Act 1953 (1953 No 94)
 
-1955, No 106—The Maori Purposes Act 1955:
-Sections 3, 4, and 6 to 8.
-(RS Vol 8, p 250.)
+### Maori Purposes Act 1955 (1955 No 106)
 
-1956, No 43—The Maori Purposes Act 1956:
-Sections 3 and 4.
-(RS Vol 8, p 251.)
+*Amendment(s) incorporated in the Act(s).*
 
-1957, No 81—The Maori Purposes Act 1957:
-Sections 2, 6, and 7.
-(RS Vol 8, p 251.)
+### Maori Purposes Act 1957 (1957 No 81)
 
-1958, No 41—The Maori Purposes Act 1958:
-Sections 4 and 8.
-(RS Vol 8, p 252.)
+*Amendment(s) incorporated in the Act(s).*
 
-1959, No 90—The Maori Purposes Act 1959:
-Sections 21, 26, 27, 28, and 30.
-(RS Vol 8, p 253.)
+### Maori Purposes Act 1958 (1958 No 41)
 
-1960, No 120—The Maori Purposes Act 1960:
-Sections 3, 5, 6, 7, 15, and 16.
-(RS Vol 8, p 255.)
+*Amendment(s) incorporated in the Act(s).*
 
-1961, No 129—The Maori Purposes Act 1961:
-Sections 4, 5, 7, 8, 10, 12, and 13.
-(RS Vol 8, p 256.)
+### Maori Purposes Act 1959 (1959 No 90)
 
-1962, No 45—The Maori Affairs Amendment Act 1962.
-(RS Vol 8, p 258.)
+*Amendment(s) incorporated in the Act(s).*
 
-1963, No 123—The Maori Purposes Act 1963:
-Part 1.
-(RS Vol 8, p 260.)
+### Maori Purposes Act 1960 (1960 No 120)
 
-1964, No 46—The Maori Purposes Act 1964:
-Part 1.
-(RS Vol 8, p 262.)
+*Amendment(s) incorporated in the Act(s).*
 
-1965, No 121—The Maori Purposes Act 1965:
-Part 1.
-(RS Vol 8, p 263.)
+### Maori Purposes Act 1961 (1961 No 129)
 
-1966, No 106—The Maori Purposes Act 1966:
-Part 1.
-(RS Vol 8, p 264.)
+*Amendment(s) incorporated in the Act(s).*
 
-1967, No 124—The Maori Affairs Amendment Act 1967:
-Parts 2, 3, 4, 5 (except section 89(4), (6)), 6, 7 (except section 130(2)), sections 132 to 135, 137 to 145, and 147.
-(RS Vol 8, p 265.)
+### Maori Affairs Amendment Act 1962 (1962 No 45)
 
-1967, No 145—The Maori Purposes Act 1967:
-Sections 2 and 4.
-(RS Vol 8, p 324.)
+### Maori Purposes Act 1963 (1963 No 123)
 
-1968, No 127—The Maori Purposes Act 1968:
-Part 1.
-(RS Vol 8, p 325.)
+*Amendment(s) incorporated in the Act(s).*
 
-1969, No 127—The Maori Purposes Act 1969:
-Part 1.
-(RS Vol 8, p 326.)
+### Maori Purposes Act 1964 (1964 No 46)
 
-1970, No 120—The Maori Purposes Act 1970:
-Part 1 and section 14(2).
-(RS Vol 8, p 327.)
+*Amendment(s) incorporated in the Act(s).*
 
-1971, No 151—The Maori Purposes Act 1971:
-Section 2.
-(RS Vol 8, p 328.)
+### Maori Purposes Act 1965 (1965 No 121)
 
-1972, No 135—The Maori Purposes Act 1972:
-Part 1.
-(RS Vol 8, p 329.)
+*Amendment(s) incorporated in the Act(s).*
 
-1973, No 106—The Maori Purposes Act (No 2) 1973:
-Part 1.
-(RS Vol 8, p 331.)
+### Maori Purposes Act 1966 (1966 No 106)
 
-1974, No 73—The Maori Affairs Amendment Act 1974.
-(RS Vol 8, p 332.)
+*Amendment(s) incorporated in the Act(s).*
 
-1974, No 144—The Maori Purposes Act 1974:
-Part 1.
-(RS Vol 8, p 350.)
+### Maori Affairs Amendment Act 1967 (1967 No 124)
 
-1975, No 135—The Maori Purposes Act 1975:
-Part 1, and so much of Schedule 1 as relates to the Maori Affairs Act 1953, the Rating Act 1967, the Maori Affairs Amendment Act 1967, and the Maori Affairs Amendment Act 1974.
-(RS Vol 8, p 351.)
+*Amendment(s) incorporated in the Act(s).*
 
-1976, No 148—The Maori Purposes Act 1976:
-Part 1.
-(RS Vol 8, p 353.)
+### Maori Purposes Act 1967 (1967 No 145)
 
-1977, No 103—The Maori Purposes Act 1977:
-Part 1.
-(RS Vol 8, p 356.)
+*Amendment(s) incorporated in the Act(s).*
 
-1978, No 70—The Maori Purposes Act 1978:
-Section 9.
-(RS Vol 8, p 356.)
+### Maori Purposes Act 1968 (1968 No 127)
 
-1979, No 136—The Maori Purposes Act 1979:
-Part 1.
-(RS Vol 8, p 357.)
+*Amendment(s) incorporated in the Act(s).*
 
-1980, No 67—The Maori Purposes Act 1980:
-Part 1.
-(RS Vol 8, p 359.)
+### Maori Purposes Act 1969 (1969 No 127)
 
-1981, No 112—The Maori Purposes Act 1981:
-Part 1.
-(RS Vol 8, p 359.)
+*Amendment(s) incorporated in the Act(s).*
 
-1982, No 124—The Maori Purposes Act 1982:
-Part 1.
+### Maori Purposes Act 1970 (1970 No 120)
 
-1983, No 146—The Maori Purposes Act 1983:
-Part 1.
+*Amendment(s) incorporated in the Act(s).*
 
-1985, No 139—The Maori Affairs Amendment Act (No 2) 1985.
+### Maori Purposes Act 1971 (1971 No 151)
 
-1987, No 65—The Conservation Act 1987:
-So much of Schedule 2 as relates to the Maori Affairs Act 1953.
+*Amendment(s) incorporated in the Act(s).*
 
-1987, No 73—The Maori Affairs Amendment Act 1987.
+### Maori Purposes Act 1972 (1972 No 135)
 
-1987, No 117—The State-Owned Enterprises Amendment Act 1987:
-So much of Schedule 1 as relates to the Maori Affairs Act 1953.
+*Amendment(s) incorporated in the Act(s).*
 
-1988, No 4—The Protection of Personal and Property Rights Act 1988:
-Section 115.
+### Maori Purposes Act (No 2) 1973 (1973 No 106)
 
-1988, No 73—The Maori Affairs Amendment Act 1988.
+*Amendment(s) incorporated in the Act(s).*
 
-1989, No 44—The Public Finance Act 1989:
-So much of Schedule 1 as relates to the Maori Affairs Act 1953.
+### Maori Affairs Amendment Act 1974 (1974 No 73)
 
-1989, No 68—The Maori Affairs Restructuring Act 1989:
-Section 9(1).
+### Maori Purposes Act 1974 (1974 No 144)
 
-1989, No 99—The Crown Forests Assets Act 1989:
-Section 42.
+*Amendment(s) incorporated in the Act(s).*
 
-1991, No 39—The Maori Affairs Amendment Act 1991.
+### Maori Purposes Act 1975 (1975 No 135)
 
-1991, No 69—The Resource Management Act 1991:
-So much of Schedule 8 as relates to the Maori Affairs Act 1953.
+*Amendment(s) incorporated in the Act(s).*
 
-1991, No 71—The Legal Services Act 1991:
-So much of Schedule 2 as relates to the Maori Affairs Act 1953.
+### Maori Purposes Act 1976 (1976 No 148)
 
-1991, No 145—The Ministry of Maori Development Act 1991:
-So much of the Schedule as relates to the Maori Affairs Act 1953.
+*Amendment(s) incorporated in the Act(s).*
+
+### Maori Purposes Act 1977 (1977 No 103)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Maori Purposes Act 1978 (1978 No 70)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Maori Purposes Act 1979 (1979 No 136)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Maori Purposes Act 1980 (1980 No 67)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Maori Purposes Act 1981 (1981 No 112)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Maori Purposes Act 1982 (1982 No 124)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Maori Purposes Act 1983 (1983 No 146)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Maori Affairs Amendment Act (No 2) 1985 (1985 No 139)
+
+### Conservation Act 1987 (1987 No 65)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Maori Affairs Amendment Act 1987 (1987 No 73)
+
+### State-Owned Enterprises Amendment Act 1987 (1987 No 117)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Protection of Personal and Property Rights Act 1988 (1988 No 4)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Maori Affairs Amendment Act 1988 (1988 No 73)
+
+### Public Finance Act 1989 (1989 No 44)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Maori Affairs Restructuring Act 1989 (1989 No 68)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Crown Forests Assets Act 1989 (1989 No 99)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Maori Affairs Amendment Act 1991 (1991 No 39)
+
+### Resource Management Act 1991 (1991 No 69)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Legal Services Act 1991 (1991 No 71)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Ministry of Maori Development Act 1991 (1991 No 145)
+
+*Amendment(s) incorporated in the Act(s).*

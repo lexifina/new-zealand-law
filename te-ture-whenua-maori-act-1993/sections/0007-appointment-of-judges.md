@@ -26,9 +26,9 @@
 
 ## History
 
-- Subsection (2) was substituted, as from 25 November 2004, by section 103(1) Foreshore and Seabed Act 2004 (2004 No 93).
-- Subsection (2) was amended, as from 13 December 2006, by section 4 Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76) by substituting 14 for 8.
-- Subsection (2AA) was inserted, as from 20 May 2004, by section 3(1) Te Ture Whenua Maori Amendment Act 2004/Maori Land Amendment Act 2004 (2004 No 48).
-- Subsection (2A) was inserted, as from 1 July 2002, by section 6 Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Subsection (4) was amended, as from 6 March 2007, by section 4 Te Ture Whenua Maori Amendment Act 2007/Maori Land Amendment Act 2007 (2007 No 4) by substituting 70 for 68.
-- Subsection (6) was substituted, as from 20 May 2004, by section 3(2) Te Ture Whenua Maori Amendment Act 2004/Maori Land Amendment Act 2004 (2004 No 48).
+- Section 7(2): substituted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 7(2): amended, on 13 December 2006, by section 4 of the Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76).
+- Section 7(2AA): inserted, on 20 May 2004, by section 3(1) of the Te Ture Whenua Maori Amendment Act 2004/Maori Land Amendment Act 2004 (2004 No 48).
+- Section 7(2A): inserted, on 1 July 2002, by section 6 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 7(4): amended, on 6 March 2007, by section 4 of the Te Ture Whenua Maori Amendment Act 2007/Maori Land Amendment Act 2007 (2007 No 4).
+- Section 7(6): substituted, on 20 May 2004, by section 3(2) of the Te Ture Whenua Maori Amendment Act 2004/Maori Land Amendment Act 2004 (2004 No 48).

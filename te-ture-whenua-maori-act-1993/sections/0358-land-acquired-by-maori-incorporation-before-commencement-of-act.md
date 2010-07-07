@@ -2,17 +2,17 @@
 
 - **(1)** Where a Maori incorporation to which section 357(1) of this Act applies holds, at the commencement of this Act, land that that Maori incorporation acquired after the date on which that Maori incorporation was established, the Court may, on application made by that Maori incorporation at any time before the 1st day of July 1996, make an order—
 
-  - **(a)** Authorising the Maori incorporation to hold the whole or any part of that land as an investment; and
+  - **(a)** authorising the Maori incorporation to hold the whole or any part of that land as an investment; and
 
-  - **(b)** Declaring that, notwithstanding section 357 of this Act, any land authorised pursuant to paragraph (a) of this subsection to be held as an investment—
+  - **(b)** declaring that, notwithstanding section 357 of this Act, any land authorised pursuant to paragraph (a) of this subsection to be held as an investment—
 
-    - **(i)** Shall not form part of the corpus of the incorporation; and
+    - **(i)** shall not form part of the corpus of the incorporation; and
 
-    - **(ii)** Shall cease to be Maori freehold land; and
+    - **(ii)** shall cease to be Maori freehold land; and
 
-  - **(c)** Declaring that, notwithstanding section 357(1) of this Act, the beneficial interests in any land authorised pursuant to paragraph (a) of this subsection to be held as an investment shall cease to be vested in the persons in whom those beneficial interests were vested by section 357(1) of this Act; and
+  - **(c)** declaring that, notwithstanding section 357(1) of this Act, the beneficial interests in any land authorised pursuant to paragraph (a) of this subsection to be held as an investment shall cease to be vested in the persons in whom those beneficial interests were vested by section 357(1) of this Act; and
 
-  - **(d)** Making such other provision in relation to the change in the status of the whole or any part of that land as the Court thinks just.
+  - **(d)** making such other provision in relation to the change in the status of the whole or any part of that land as the Court thinks just.
 
 - **(1A)** Any reference in subsection (1) of this section to land that a Maori incorporation acquired after the date on which that Maori incorporation was established includes, in the case of a Maori incorporation that has amalgamated, land acquired after the date on which the original, or one of the original, Maori incorporations was established.
 
@@ -30,6 +30,6 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 July 1994, by section 21(1) Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69) by substituting the words 1st day of July 1996 for the words 1st day of July 1994.
-- Subsection (1A) was inserted, as from 1 July 1994, by section 21(2) Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
-- Subsection (3) was amended, as from 28 September 1993, by section 17 Te Ture Whenua Maori Amendment Act (No 2) 1993/Maori Land Amendment Act (No 2) 1993 (1993 No 104) by substituting the word land for the word assets.
+- Section 358(1): amended, on 1 July 1994, by section 21(1) of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
+- Section 358(1A): inserted, on 1 July 1994, by section 21(2) of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
+- Section 358(3): amended, on 28 September 1993, by section 17 of the Te Ture Whenua Maori Amendment Act (No 2) 1993/Maori Land Amendment Act (No 2) 1993 (1993 No 104).

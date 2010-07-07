@@ -2,21 +2,21 @@
 
 - **(1)** For the purposes of section 95 of this Act, there shall be a Rules Committee, to consist of—
 
-  - **(a)** The Chief Judge:
+  - **(a)** the Chief Judge:
 
-  - **(b)** One other Judge appointed by the Chief Judge:
+  - **(b)** 1 other Judge appointed by the Chief Judge:
 
-  - **(c)** A person nominated by the New Zealand Maori Council and appointed by the Chief Judge:
+  - **(c)** a person nominated by the New Zealand Maori Council and appointed by the Chief Judge:
 
-  - **(d)** The chief executive of the Department for Courts or a person nominated by that chief executive:
+  - **(d)** the chief executive of the Department for Courts or a person nominated by that chief executive:
 
-  - **(e)** The Chief Executive or a person nominated by the Chief Executive:
+  - **(e)** the Chief Executive or a person nominated by the Chief Executive:
 
-  - **(f)** A person appointed by the Minister of Maori Affairs and the Minister of the Crown who is responsible for the Department for Courts:
+  - **(f)** a person appointed by the Minister of Maori Affairs and the Minister of the Crown who is responsible for the Department for Courts:
 
-  - **(g)** A barrister or solicitor of the High Court nominated by the Council of the New Zealand Law Society and appointed by the Chief Judge:
+  - **(g)** a barrister or solicitor of the High Court nominated by the Council of the New Zealand Law Society and appointed by the Chief Judge:
 
-  - **(h)** Not more than 2 other persons appointed by the Minister.
+  - **(h)** not more than 2 other persons appointed by the Minister.
 
 - **(2)** Each appointed member shall hold office for such term, not exceeding 3 years, as may be specified in his or her instrument of appointment, but may from time to time be reappointed.
 
@@ -26,5 +26,5 @@
 
 ## History
 
-- Subsection (1)(d) was substituted, as from 1 October 1995, by section 10(3) Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Subsection (1)(f) was substituted, as from 1 October 1995, by section 10(3) Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 92(1)(d): substituted, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 92(1)(f): substituted, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).

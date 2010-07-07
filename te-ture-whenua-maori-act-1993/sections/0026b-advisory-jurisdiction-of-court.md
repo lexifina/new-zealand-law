@@ -8,4 +8,4 @@ The Court has exclusive jurisdiction to advise on disputes referred to it—
 
 ## History
 
-- Sections 26A to 26N were inserted, as from 26 September 2004, by section 3 Te Ture Whenua Maori Amendment Act (No 2) 2004/Maori Land Amendment Act (No 2) 2004 (2004 No 79).
+- Section 26B: inserted, on 26 September 2004, by section 3 of the Te Ture Whenua Maori Amendment Act (No 2) 2004/Maori Land Amendment Act (No 2) 2004 (2004 No 79).

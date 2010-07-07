@@ -8,11 +8,11 @@
 
 - **(4)** Any shareholder may at any time apply to the Court for the removal from office of any member of the committee of management on the ground that—
 
-  - **(a)** The member has failed to carry out his or her duties satisfactorily; or
+  - **(a)** the member has failed to carry out his or her duties satisfactorily; or
 
-  - **(b)** The member has contravened any of the provisions of this Part of this Act or of the constitution of the incorporation, or has otherwise acted in a manner that is incompatible with membership of the committee; or
+  - **(b)** the member has contravened any of the provisions of this Part of this Act or of the constitution of the incorporation, or has otherwise acted in a manner that is incompatible with membership of the committee; or
 
-  - **(c)** It is otherwise in the best interests of the incorporation that the member be removed from office,—
+  - **(c)** it is otherwise in the best interests of the incorporation that the member be removed from office,—
 
   and the Court, on being satisfied that sufficient cause has been shown, may remove that member from office accordingly.
 
@@ -20,8 +20,8 @@
 
 - **(6)** The Court may, on the application of any shareholder or officer of the incorporation, investigate the conduct of any election of a member or members to the committee of management, and may either—
 
-  - **(a)** Confirm the appointment of the person or persons elected; or
+  - **(a)** confirm the appointment of the person or persons elected; or
 
-  - **(b)** Declare the election invalid and order a new election to be held.
+  - **(b)** declare the election invalid and order a new election to be held.
 
 - **(7)** Except as may be provided by the incorporation's constitution, and subject to any conditions that may be imposed on the committee by resolution passed at a general meeting of shareholders, the committee may regulate its procedures as it thinks fit.

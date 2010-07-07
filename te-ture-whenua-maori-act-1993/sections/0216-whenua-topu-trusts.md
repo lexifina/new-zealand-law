@@ -6,15 +6,15 @@
 
 - **(3)** An application for the constitution of a whenua topu trust under this section—
 
-  - **(a)** Shall be made in respect of all the beneficial interests in 1 block or in 2 or more blocks of land; and
+  - **(a)** shall be made in respect of all the beneficial interests in 1 block or in 2 or more blocks of land; and
 
-  - **(b)** May be made by or on behalf of any of the owners or the Registrar of the Court.
+  - **(b)** may be made by or on behalf of any of the owners or the Registrar of the Court.
 
 - **(4)** The Court shall not grant an application made under this section unless it is satisfied—
 
-  - **(a)** That the owners of the land to which the application relates have had sufficient notice of the application and sufficient opportunity to discuss and consider it; and
+  - **(a)** that the owners of the land to which the application relates have had sufficient notice of the application and sufficient opportunity to discuss and consider it; and
 
-  - **(b)** That there is no meritorious objection to the application among the owners, having regard to the nature and importance of the matter.
+  - **(b)** that there is no meritorious objection to the application among the owners, having regard to the nature and importance of the matter.
 
 - **(5)** The land, money, and other assets of a whenua topu trust shall be held for Maori community purposes, or for such Maori community purposes as the Court may specify either on the constitution of the trust or on application at any time thereafter, and shall be applied by the trustees in accordance with section 218 of this Act or as otherwise ordered by the Court for the general benefit of the members of the iwi or hapu named in the order.
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 July 2002, by section 29 Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16) by omitting the words that the interests in land to which the application relates constitute the whole or a substantial part of the total interests in land owned by the members of any iwi or hapu, and.
+- Section 216(2): amended, on 1 July 2002, by section 29 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).

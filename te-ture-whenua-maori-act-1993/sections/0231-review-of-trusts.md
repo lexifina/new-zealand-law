@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 231 was substituted, as from 1 July 2002, by section 34 Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 231: substituted, on 1 July 2002, by section 34 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).

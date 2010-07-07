@@ -4,10 +4,10 @@
 
 - **(2)** Notwithstanding anything in subsection (1) of this section, in respect of any money to which that subsection applies, the Court may direct that it be applied wholly or partly in or towards any of the following purposes:
 
-  - **(a)** The maintenance, education, or advancement of any person beneficially entitled to the money:
+  - **(a)** the maintenance, education, or advancement of any person beneficially entitled to the money:
 
-  - **(b)** The payment of rates or charges in respect of any land:
+  - **(b)** the payment of rates or charges in respect of any land:
 
-  - **(c)** The payment of any legal costs, survey costs, funeral expenses, tangi expenses, costs of headstones, or other disbursements, or the reimbursement of any person who has already paid any such costs, expenses, or disbursements.
+  - **(c)** the payment of any legal costs, survey costs, funeral expenses, tangi expenses, costs of headstones, or other disbursements, or the reimbursement of any person who has already paid any such costs, expenses, or disbursements.
 
 - **(3)** The Court may exercise any powers conferred on it by this section in respect of any money to which subsection (1) of this section will apply when it is received by any person or body specified in that subsection; but no such order shall have effect until that money is so received.

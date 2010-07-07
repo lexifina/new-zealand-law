@@ -12,7 +12,8 @@
 
 ## History
 
-- Subsection (2)(a) was amended, as from 23 July 1993, by section 2(1) Maori Land Amendment Act 1993 (1993 No 70) by inserting or spiritual.
-- Subsections (2)(a) and (b) were substituted, as from 1 July 2002, by section 46(1) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Subsection (3) was inserted, as from 23 July 1993, by section 2(1) Maori Land Amendment Act 1993 (1993 No 70).
-- Subsection (3) was repealed, as from 1 July 2002, by section 46(2) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 302(2)(a): amended, on 23 July 1993, by section 2(1) of the Maori Land Amendment Act 1993 (1993 No 70).
+- Section 302(2)(a): substituted, on 1 July 2002, by section 46(1) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 302(2)(b): substituted, on 1 July 2002, by section 46(1) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 302(3) was inserted, as from 23 July 1993, by section 2(1) Maori Land Amendment Act 1993 (1993 No 70).
+- Section 302(3): repealed, on 1 July 2002, by section 46(2) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).

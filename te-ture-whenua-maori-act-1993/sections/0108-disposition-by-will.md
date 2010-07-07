@@ -4,17 +4,17 @@
 
 - **(2)** An owner of a beneficial interest in Maori freehold land may leave that interest by will to any person who belongs to any one or more of the following classes:
 
-  - **(a)** Children and remoter issue of the testator:
+  - **(a)** children and remoter issue of the testator:
 
-  - **(b)** Any other persons who would be entitled under section 109(1) of this Act to succeed to the interest if the testator died intestate:
+  - **(b)** any other persons who would be entitled under section 109(1) of this Act to succeed to the interest if the testator died intestate:
 
-  - **(c)** Any other persons who are related by blood to the testator and are members of the hapu associated with the land:
+  - **(c)** any other persons who are related by blood to the testator and are members of the hapu associated with the land:
 
-  - **(d)** Other owners of the land who are members of the hapu associated with the land:
+  - **(d)** other owners of the land who are members of the hapu associated with the land:
 
-  - **(e)** Whangai of the testator:
+  - **(e)** whangai of the testator:
 
-  - **(f)** Trustees of persons referred to in any of paragraphs (a) to (e) of this section.
+  - **(f)** trustees of persons referred to in any of paragraphs (a) to (e) of this section.
 
 - **(2A)** A person in whom an occupation order has been vested may leave the occupation order by will to any 1 or more persons who come within subsection (2).
 
@@ -36,5 +36,7 @@
 
 ## History
 
-- Subsections (2A) to (2C) were inserted, as from 1 July 2002, by section 15 Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Subsection (4) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words , civil union partner, or de facto partner after the word spouse.
+- Section 108(2A): inserted, on 1 July 2002, by section 15 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 108(2B): inserted, on 1 July 2002, by section 15 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 108(2C): inserted, on 1 July 2002, by section 15 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 108(4): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 July 1998, by section 54(1) Ratings Valuations Act 1998 (1998 No 69) by substituting the words Rating Valuations Act 1998 for the words Valuation of Land Act 1951. *See* sections 55 to 63 for the savings and transitional provisions.
+- Section 309(2): amended, on 1 July 1998, by section 54(1) of the Ratings Valuations Act 1998 (1998 No 69).

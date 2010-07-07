@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 July 1994, by section 22 Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69) by substituting the word Part for the word section.
+- Section 237(1): amended, on 1 July 1994, by section 22 of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).

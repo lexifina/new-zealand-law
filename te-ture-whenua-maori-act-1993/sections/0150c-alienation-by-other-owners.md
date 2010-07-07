@@ -30,4 +30,4 @@
 
 ## History
 
-- Sections 150A to 150D were inserted, as from 1 July 2002, by section 24 Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 150C: inserted, on 1 July 2002, by section 24 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).

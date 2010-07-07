@@ -4,6 +4,6 @@
 
 - **(2)** Where a putea trust is constituted in respect of shares in a Maori incorporation,—
 
-  - **(a)** The shareholders and not the trustees of the putea trust shall be entitled to exercise the voting powers conferred by the shareholding; but
+  - **(a)** the shareholders and not the trustees of the putea trust shall be entitled to exercise the voting powers conferred by the shareholding; but
 
-  - **(b)** The Maori incorporation shall give to the trustees of the putea trust and not to the shareholders any notices issued by the Maori incorporation to shareholders.
+  - **(b)** the Maori incorporation shall give to the trustees of the putea trust and not to the shareholders any notices issued by the Maori incorporation to shareholders.

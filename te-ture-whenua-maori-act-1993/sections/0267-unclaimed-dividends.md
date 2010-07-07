@@ -2,9 +2,9 @@
 
 - **(1)** In this section, unless the context otherwise requires,—
 
-  **Dividends** means money payable to any shareholder of a Maori incorporation by way of dividend; and includes any money that is, by this Part of this Act, required to be treated as an amount payable to a shareholder by way of dividend; and also includes any money that, pursuant to section 15A(6) of the Maori Reserved Land Act 1955, has been paid to the incorporation by the Maori Trustee on behalf of an individual beneficial owner to whom it has been allocated
+  **dividends** means money payable to any shareholder of a Maori incorporation by way of dividend; and includes any money that is, by this Part of this Act, required to be treated as an amount payable to a shareholder by way of dividend; and also includes any money that, pursuant to section 15A(6) of the Maori Reserved Land Act 1955, has been paid to the incorporation by the Maori Trustee on behalf of an individual beneficial owner to whom it has been allocated
 
-  **Unclaimed dividends** means dividends in the hands of an incorporation that have been held by it or by a preceding incorporation or body corporate (including the Maori Trustee) for at least 10 years without payment to the shareholder or other person entitled.
+  **unclaimed dividends** means dividends in the hands of an incorporation that have been held by it or by a preceding incorporation or body corporate (including the Maori Trustee) for at least 10 years without payment to the shareholder or other person entitled.
 
 - **(2)** Every Maori incorporation holding dividends that, at any time after the commencement of this Act, become unclaimed dividends, shall, within 12 months after the dividends have become unclaimed dividends, compile a list of the shareholders to whom those dividends are payable, setting out the amount of unclaimed dividends held for each shareholder, and shall transmit the list to the Registrar of the Maori Land Court District who maintains, under section 279 of this Act, the Register of Maori Incorporations in which particulars of that Maori incorporation are included.
 

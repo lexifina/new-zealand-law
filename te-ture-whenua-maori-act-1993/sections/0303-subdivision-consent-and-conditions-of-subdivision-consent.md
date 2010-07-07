@@ -14,7 +14,7 @@
 
   - **(a)** as if it were land set apart under section 338(1) and section 340(1); and
 
-  - **(b)** As if the procedural requirements of those subsections had been satisfied.
+  - **(b)** as if the procedural requirements of those subsections had been satisfied.
 
 - **(5)** The Court may declare that any land set apart under subsection (3) be dedicated for the construction of roads, if the Court considers that to be necessary to satisfy a condition or requirement of a subdivision consent.
 
@@ -28,9 +28,12 @@
 
 ## History
 
-- Subsection (2)(b)(i) was amended, as from 23 July 1993, by section 3 Maori Land Amendment Act 1993 (1993 No 70) by substituting the expression 231 for the expression 230 in paragraph (b)(i).
-- Subsection (2)(b)(ii) was amended, as from 23 July 1993, by section 3 Maori Land Amendment Act 1993 (1993 No 70) by inserting, after the word Crown, the words or the territorial authority, and by substituting the expression 237A for the expression 235.
-- Subsection (2) (that part after paragraph (b)) was amended, as from 23 July 1993, by section 3 Maori Land Amendment Act 1993 (1993 No 70) by substituting the expression 237H for the expression 237.
-- Subsections (2) to (5) were substituted, as from 1 July 2002, by section 47(1) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Subsection (8) was repealed, as from 1 July 2002, by section 47(2) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Subsection (9) was substituted, as from 1 July 2002, by section 47(3) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 303(2)(b)(i): amended, on 23 July 1993, by section 3 of the Maori Land Amendment Act 1993 (1993 No 70).
+- Section 303(2)(b)(ii): amended, on 23 July 1993, by section 3 of the Maori Land Amendment Act 1993 (1993 No 70).
+- Section 303(2) (that part after paragraph (b)): amended, on 23 July 1993, by section 3 of the Maori Land Amendment Act 1993 (1993 No 70).
+- Section 303(2): substituted, on 1 July 2002, by section 47(1) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 303(3): substituted, on 1 July 2002, by section 47(1) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 303(4): substituted, on 1 July 2002, by section 47(1) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 303(5): substituted, on 1 July 2002, by section 47(1) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 303(8): repealed, on 1 July 2002, by section 47(2) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 303(9): substituted, as from 1 July 2002, by section 47(3) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).

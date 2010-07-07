@@ -4,4 +4,4 @@ A person referred to in section 147 who seeks to alienate any Maori freehold lan
 
 ## History
 
-- Section 147A was inserted, as from 1 July 2002, by section 22 Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 147A: inserted, on 1 July 2002, by section 22 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).

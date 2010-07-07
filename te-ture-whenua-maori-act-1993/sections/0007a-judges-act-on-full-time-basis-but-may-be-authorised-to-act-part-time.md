@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 7A was inserted, as from 20 May 2004, by section 4 Te Ture Whenua Maori Amendment Act 2004/Maori Land Amendment Act 2004 (2004 No 48).
+- Section 7A: inserted, on 20 May 2004, by section 4 of the Te Ture Whenua Maori Amendment Act 2004/Maori Land Amendment Act 2004 (2004 No 48).

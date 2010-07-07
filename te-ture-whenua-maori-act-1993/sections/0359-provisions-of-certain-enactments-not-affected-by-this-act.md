@@ -4,10 +4,10 @@
 
 - **(2)** The enactments referred to in subsection (1) of this section are the following:
 
-  - **(a)** The Maori Reserved Land Act 1955:
+  - **(a)** Maori Reserved Land Act 1955:
 
-  - **(b)** The Kapiti Island Public Reserve Act 1897:
+  - **(b)** Kapiti Island Public Reserve Act 1897:
 
-  - **(c)** The Crown Minerals Act 1991:
+  - **(c)** Crown Minerals Act 1991:
 
   - **(d)** Part 4 of the Maori Purposes Act 1931.

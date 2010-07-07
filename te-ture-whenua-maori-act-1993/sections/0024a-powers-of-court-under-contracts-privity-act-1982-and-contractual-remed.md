@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 24A was inserted, as from 11 April 2001, by section 4 Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11).
+- Section 24A: inserted, on 11 April 2001, by section 4 of the Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11).

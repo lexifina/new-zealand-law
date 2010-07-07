@@ -2,9 +2,9 @@
 
 - **(1)** Notwithstanding anything in any other provision of this Act, where any case is stated under section 61(1)(b) of this Act, for the opinion of the Maori Appellate Court, the Chief Judge may, if any party to the proceeding so requests, direct that, for the purpose of the hearing of that case, the Maori Appellate Court shall consist of—
 
-  - **(a)** Three Judges of the Maori Land Court; and
+  - **(a)** 3 Judges of the Maori Land Court; and
 
-  - **(b)** One or two other members (not being Judges of the Maori Land Court) to be appointed by the Chief Judge.
+  - **(b)** 1 or 2 other members (not being Judges of the Maori Land Court) to be appointed by the Chief Judge.
 
 - **(2)** Each person appointed under subsection (1)(b) of this section shall possess knowledge and experience of tikanga Maori.
 

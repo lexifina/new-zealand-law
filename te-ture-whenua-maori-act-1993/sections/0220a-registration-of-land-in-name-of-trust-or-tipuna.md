@@ -10,7 +10,7 @@
 
     - **(ii)** a tipuna; or
 
-  - **(b)** No longer be registered in the name of the trust applying to that land, or a tipuna, and instead be registered in the names of the trustees.
+  - **(b)** no longer be registered in the name of the trust applying to that land, or a tipuna, and instead be registered in the names of the trustees.
 
 - **(3)** The Registrar-General of Land must implement a direction under subsection (2) if the Registrar-General of Land receives—
 
@@ -56,4 +56,4 @@
 
 ## History
 
-- Section 220A was inserted, as from 1 July 2002, by section 31 Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 220A: inserted, on 1 July 2002, by section 31 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).

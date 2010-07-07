@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (3) was amended, as from 1 August 2007, by section 216 Evidence Act 2006 (2006 No 69) by substituting Evidence Act 2006 for Evidence Act 1908. *See* clause 2(2) Evidence Act 2006 Commencement Order 2007 (2007/190).
+- Section 69(3): amended, on 1 August 2007, by section 216 of the Evidence Act 2006 (2006 No 69).

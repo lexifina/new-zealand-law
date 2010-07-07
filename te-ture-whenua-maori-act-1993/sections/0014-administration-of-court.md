@@ -4,4 +4,4 @@ The Department for Courts shall be responsible for all matters relating to the a
 
 ## History
 
-- Section 14 was amended, as from 1 October 1995, by section 10(3) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words Department for Courts for the words Department of Justice.
+- Section 14: amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).

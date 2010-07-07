@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 278A was inserted, as from 1 July 1994, by section 18 Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
+- Section 278A: inserted, on 1 July 1994, by section 18 of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).

@@ -6,15 +6,15 @@
 
 - **(3)** An application for the constitution of an ahu whenua trust under this section—
 
-  - **(a)** Shall be made in respect of all the beneficial interests in 1 block or in 2 or more blocks of land; and
+  - **(a)** shall be made in respect of all the beneficial interests in 1 block or in 2 or more blocks of land; and
 
-  - **(b)** May be made by or on behalf of any of the owners or the Registrar of the Court.
+  - **(b)** may be made by or on behalf of any of the owners or the Registrar of the Court.
 
 - **(4)** The Court shall not grant an application made under this section unless it is satisfied—
 
-  - **(a)** That the owners of the land to which the application relates have had sufficient notice of the application and sufficient opportunity to discuss and consider it; and
+  - **(a)** that the owners of the land to which the application relates have had sufficient notice of the application and sufficient opportunity to discuss and consider it; and
 
-  - **(b)** That there is no meritorious objection to the application among the owners, having regard to the nature and importance of the matter.
+  - **(b)** that there is no meritorious objection to the application among the owners, having regard to the nature and importance of the matter.
 
 - **(5)** The land, money, and other assets of an ahu whenua trust shall be held in trust for the persons beneficially entitled to the land in proportion to their several interests in the land.
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Subsection (5) was amended, as from 1 July 1994, by section 12 Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69) by omitting the words Subject to any determination made under section 243 of this Act,
+- Section 215(5): amended, on 1 July 1994, by section 12 of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).

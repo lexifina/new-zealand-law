@@ -8,4 +8,4 @@
 
 ## History
 
-- Sections 58A and 58B were inserted, as from 1 January 2004, by section 46 Supreme Court Act 2003 (2003 No 53). *See* sections 50 to 55 of that Act for the transitional and savings provisions.
+- Section 58B: inserted, on 1 January 2004, by section 46 of the Supreme Court Act 2003 (2003 No 53).

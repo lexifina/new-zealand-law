@@ -4,8 +4,8 @@
 
 - **(2)** The provisions of sections 207 to 209 of this Act shall not apply to any lease granted—
 
-  - **(a)** Under Part 25 of the Maori Affairs Act 1953 (before the repeal of that Part by section 6 of the Maori Purposes Act 1970); or
+  - **(a)** under Part 25 of the Maori Affairs Act 1953 (before the repeal of that Part by section 6 of the Maori Purposes Act 1970); or
 
-  - **(b)** Under Part 2 of the Maori Affairs Restructuring Act 1989 or any corresponding former enactment,—
+  - **(b)** under Part 2 of the Maori Affairs Restructuring Act 1989 or any corresponding former enactment,—
 
   except so far as they are expressly incorporated in or applied by the lease.

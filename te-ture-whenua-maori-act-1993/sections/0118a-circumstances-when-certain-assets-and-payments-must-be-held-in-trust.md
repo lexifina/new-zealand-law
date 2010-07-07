@@ -12,8 +12,8 @@
 
   - **(b)** the mandated iwi organisation is entitled to receive any income earned from those assets for the period that they are held in trust, except that Te Ohu Kai Moana Trustee Limited is entitled to deduct the reasonable costs of administering the assets.
 
-- **(2)** In this section, **mandated iwi organisation** and **Te Ohu Kai Moana Trustee Limited** have the meaning set out in section 26A.
+- **(2)** In this section, *mandated iwi organisation* and *Te Ohu Kai Moana Trustee Limited* have the meaning set out in section 26A.
 
 ## History
 
-- Section 118A was inserted, as from 26 September 2004, by section 4 Te Ture Whenua Maori Amendment Act (No 2) 2004/Maori Land Amendment Act (No 2) 2004 (2004 No 79).
+- Section 118A: inserted, on 26 September 2004, by section 4 of the Te Ture Whenua Maori Amendment Act (No 2) 2004/Maori Land Amendment Act (No 2) 2004 (2004 No 79).

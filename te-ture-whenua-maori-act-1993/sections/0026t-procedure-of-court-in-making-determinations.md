@@ -36,5 +36,5 @@
 
 ## History
 
-- Sections 26O to 26ZB were inserted, as from 1 January 2005, by section 3 Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
-- Subsection (3)(a) was amended, as from 13 December 2006, by section 8 Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76) by inserting the words without a full or any hearing after the word issue.
+- Section 26T: inserted, on 1 January 2005, by section 3 of the Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
+- Section 26T(3)(a): amended, on 13 December 2006, by section 8 of the Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76).

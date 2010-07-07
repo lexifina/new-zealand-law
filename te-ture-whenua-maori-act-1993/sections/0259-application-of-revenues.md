@@ -2,13 +2,13 @@
 
 - **(1)** The revenues derived from its operations by any Maori incorporation may be applied as follows:
 
-  - **(a)** Generally towards the costs and outgoings involved in doing anything that the incorporation is empowered to do, including any capital works or capital investments, and expenditure of any other kind that would usually be charged in the administration of a trust to capital rather than income:
+  - **(a)** generally towards the costs and outgoings involved in doing anything that the incorporation is empowered to do, including any capital works or capital investments, and expenditure of any other kind that would usually be charged in the administration of a trust to capital rather than income:
 
-  - **(b)** In setting aside reserves for contingencies or for capital expenditure or for expansion in accordance with the objects of the incorporation, or in retaining in an accumulated profit account any portion of the profits that the committee of management thinks it prudent not to distribute to shareholders:
+  - **(b)** in setting aside reserves for contingencies or for capital expenditure or for expansion in accordance with the objects of the incorporation, or in retaining in an accumulated profit account any portion of the profits that the committee of management thinks it prudent not to distribute to shareholders:
 
-  - **(c)** In payment, in accordance with subsection (2) of this section, of an amount by way of dividend to the shareholders:
+  - **(c)** in payment, in accordance with subsection (2) of this section, of an amount by way of dividend to the shareholders:
 
-  - **(d)** As authorised by a resolution of the shareholders for such purposes (not being purposes for which money may otherwise be applied under this subsection) as are specified in the resolution.
+  - **(d)** as authorised by a resolution of the shareholders for such purposes (not being purposes for which money may otherwise be applied under this subsection) as are specified in the resolution.
 
 - **(2)** No payment made under paragraph (c) or paragraph (d) of subsection (1) of this section shall be made otherwise than from profits (including accumulated profits and realised capital profits), and in accordance with an express resolution or resolutions passed at a general meeting of shareholders.
 

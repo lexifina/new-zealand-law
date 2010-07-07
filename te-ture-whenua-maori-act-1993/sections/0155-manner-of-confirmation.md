@@ -10,5 +10,5 @@
 
 ## History
 
-- Subsection (1)(a) was amended, as from 1 July 1994, by section 22 Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69) by substituting the word confirmation for the word alienation.
-- Section 155 was substituted, as from 1 July 2002, by section 26 Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 152(1)(a): amended, on 1 July 1994, by section 22 of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
+- Section 155: substituted, on 1 July 2002, by section 26 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).

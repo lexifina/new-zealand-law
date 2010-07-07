@@ -6,6 +6,6 @@
 
 - **(3)** Where an order has been made subject to the performance of any conditions, the Court may, without further application but subject to the giving of such notices (if any) as the Court may direct,—
 
-  - **(a)** Amend or cancel the order on the failure to comply with the condition within the specified period; or
+  - **(a)** amend or cancel the order on the failure to comply with the condition within the specified period; or
 
-  - **(b)** Extend that period for such further time as the Court thinks fit.
+  - **(b)** extend that period for such further time as the Court thinks fit.

@@ -2,17 +2,17 @@
 
 - **(1)** Where—
 
-  - **(a)** The Court is of the opinion that a survey of any Maori land is necessary or expedient for the completion of any order of the Court or for the exercise of any powers or jurisdiction of the Court in relation to that land; or
+  - **(a)** the Court is of the opinion that a survey of any Maori land is necessary or expedient for the completion of any order of the Court or for the exercise of any powers or jurisdiction of the Court in relation to that land; or
 
-  - **(b)** The Court, on the application of any owner of any Maori land, makes an order requiring a survey of any Maori land to be made for any purpose,—
+  - **(b)** the Court, on the application of any owner of any Maori land, makes an order requiring a survey of any Maori land to be made for any purpose,—
 
   the Court or the Registrar may transmit to the Chief Surveyor of the district in which the land is situated a requisition for such a survey, together with such particulars as to the nature or purpose of the survey as may be necessary.
 
 - **(2)** The Court shall not make an order under subsection (1)(b) of this section unless it is satisfied that—
 
-  - **(a)** The owners of the land have had sufficient opportunity to discuss and consider the proposal that the survey be made; and
+  - **(a)** the owners of the land have had sufficient opportunity to discuss and consider the proposal that the survey be made; and
 
-  - **(b)** There is a sufficient degree of support among the owners for the making of the survey.
+  - **(b)** there is a sufficient degree of support among the owners for the making of the survey.
 
 - **(3)** In any requisition transmitted under subsection (1) of this section the Court or the Registrar may nominate a duly authorised surveyor to make the required survey.
 

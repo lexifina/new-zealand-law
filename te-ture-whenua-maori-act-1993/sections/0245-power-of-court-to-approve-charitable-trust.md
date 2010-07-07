@@ -4,10 +4,10 @@
 
 - **(2)** The Court shall not make an order under subsection (1) of this section unless it is satisfied—
 
-  - **(a)** That the beneficiaries of the trust have had sufficient notice of the proposal to apply for the order and sufficient opportunity to discuss and consider it; and
+  - **(a)** that the beneficiaries of the trust have had sufficient notice of the proposal to apply for the order and sufficient opportunity to discuss and consider it; and
 
-  - **(b)** That there is a sufficient degree of support for the proposal among the beneficiaries.
+  - **(b)** that there is a sufficient degree of support for the proposal among the beneficiaries.
 
 ## History
 
-- Subsection (1) was amended, as from 1 July 1994, by section 22 Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69) by substituting the word Part for the word section.
+- Section 245(1): amended, on 1 July 1994, by section 22 of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).

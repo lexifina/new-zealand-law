@@ -16,4 +16,4 @@
 
 ## History
 
-- Subsection (3) was substituted, as from 1 July 1998, by section 54(1) Ratings Valuations Act 1998 (1998 No 69). *See* sections 55 to 63 for the savings and transitional provisions.
+- Section 209(3): substituted, on 1 July 1998, by section 54(1) of the Ratings Valuations Act 1998 (1998 No 69).

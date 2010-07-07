@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (3) was amended, as from 1 July 1994, by section 22 Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69) by omitting the word other.
+- Section 187(3): amended, on 1 July 1994, by section 22 of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).

@@ -4,5 +4,5 @@ There shall be paid to any additional member of the Maori Land Court or Maori Ap
 
 ## History
 
-- Section 35 was amended, as from 26 September 2004, by section 5(6) Te Ture Whenua Maori Amendment Act (No 2) 2004/Maori Land Amendment Act (No 2) 2004 (2004 No 79) by inserting the words section 26E(4) or section 26F(4) or section 26G(5) or after the words appointed under.
-- Section 35 was amended, as from 1 January 2005, by section 5(3) Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108) by inserting the words section 26S(4) or section 26T(4) or section 26U(5) or after the words section 26G(5) or.
+- Section 35: amended, on 26 September 2004, by section 5(6) of the Te Ture Whenua Maori Amendment Act (No 2) 2004/Maori Land Amendment Act (No 2) 2004 (2004 No 79).
+- Section 35: amended, on 1 January 2005, by section 5(3) of the Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).

@@ -2,13 +2,13 @@
 
 - **(1)** When, by or pursuant to this Act or any other enactment, any charge has been imposed upon—
 
-  - **(a)** Any Maori land; or
+  - **(a)** any Maori land; or
 
-  - **(b)** Any legal or equitable interest in any Maori land; or
+  - **(b)** any legal or equitable interest in any Maori land; or
 
-  - **(c)** The revenue derived from any Maori land; or
+  - **(c)** the revenue derived from any Maori land; or
 
-  - **(d)** The proceeds of the alienation of any Maori land,—
+  - **(d)** the proceeds of the alienation of any Maori land,—
 
   the Court may at any time and from time to time, for the purpose of enforcing that charge, appoint the Maori Trustee or any other fit person to be a receiver in respect of the property so charged.
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Subsection (6) was amended, as from 11 April 2001, by section 8 Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11) by inserting the words (including any term or terms of renewal).
+- Section 83(6): amended, on 11 April 2001, by section 8 of the Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11).

@@ -12,4 +12,4 @@ The Court has exclusive jurisdiction to hear and determine, and make orders acco
 
 ## History
 
-- Sections 26A to 26N were inserted, as from 26 September 2004, by section 3 Te Ture Whenua Maori Amendment Act (No 2) 2004/Maori Land Amendment Act (No 2) 2004 (2004 No 79).
+- Section 26C: inserted, on 26 September 2004, by section 3 of the Te Ture Whenua Maori Amendment Act (No 2) 2004/Maori Land Amendment Act (No 2) 2004 (2004 No 79).

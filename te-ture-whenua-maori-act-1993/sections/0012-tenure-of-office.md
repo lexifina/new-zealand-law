@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 6 March 2007, by section 6 Te Ture Whenua Maori Amendment Act 2007/Maori Land Amendment Act 2007 (2007 No 4) by substituting 70 for 68.
+- Section 12(2): amended, on 6 March 2007, by section 6 of the Te Ture Whenua Maori Amendment Act 2007/Maori Land Amendment Act 2007 (2007 No 4).

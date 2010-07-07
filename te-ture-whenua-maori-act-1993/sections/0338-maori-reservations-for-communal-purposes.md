@@ -14,13 +14,13 @@
 
 - **(5)** On the recommendation of the Court, the Chief Executive, by notice in the *Gazette*, may, in respect of any Maori reservation made under this section, do any one or more of the following things:
 
-  - **(a)** Exclude from the reservation any part of the land comprised in it:
+  - **(a)** exclude from the reservation any part of the land comprised in it:
 
-  - **(b)** Cancel the reservation:
+  - **(b)** cancel the reservation:
 
-  - **(c)** Redefine the purposes for which the reservation is made:
+  - **(c)** redefine the purposes for which the reservation is made:
 
-  - **(d)** Redefine the persons or class of persons for whose use or benefit the reservation is made.
+  - **(d)** redefine the persons or class of persons for whose use or benefit the reservation is made.
 
 - **(6)** No notice under this section shall affect any lease or licence, but no land shall be set apart as a Maori reservation while it is subject to any mortgage or charge.
 
@@ -52,8 +52,8 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 1 July 2002, by section 55 Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Subsection (8) was amended, as from 11 April 2001, by section 17(1) Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11) by inserting the words , and be subject to,.
-- Subsection (12) was amended, as from 11 April 2001, by section 16(1) Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11) by inserting the words (including any term or terms of renewal).
-- Subsection (14) was amended, as from 11 April 2001, by section 16(2) Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11) by inserting the words (including any term or terms of renewal).
-- Subsection (17) was substituted, as from 11 April 2001, by section 17(2) Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11).
+- Section 337(1): substituted, on 1 July 2002, by section 55 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 337(8): amended, on 11 April 2001, by section 17(1) of the Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11).
+- Section 337(12): amended, on 11 April 2001, by section 16(1) of the Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11).
+- Section 337(14): amended, on 11 April 2001, by section 16(2) of the Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11).
+- Section 337(17): substituted, on 11 April 2001, by section 17(2) of the Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11).

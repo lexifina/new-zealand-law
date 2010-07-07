@@ -16,16 +16,17 @@
 
 - **(8)** All objections made in the manner prescribed by this section are to be heard and determined in similar manner to objections made to valuations under the Rating Valuations Act 1998, and sections 34, 35, 36, and 38 of that Act (and any regulations made under that Act relating to reviews and objections), as far as they are applicable and with all necessary modifications, are to apply to the objection as if—
 
-  - **(a)** The registered valuer had been appointed by a territorial authority to review the objection; and
+  - **(a)** the registered valuer had been appointed by a territorial authority to review the objection; and
 
-  - **(b)** The review had been made under section 34 of that Act; and
+  - **(b)** the review had been made under section 34 of that Act; and
 
-  - **(c)** The references to a territorial authority in sections 34(4), 35, and 36 of that Act were references to the registered valuer.
+  - **(c)** the references to a territorial authority in sections 34(4), 35, and 36 of that Act were references to the registered valuer.
 
 - **(9)** If, on the hearing of any objection, any alteration in the valuation is made, the registered valuer shall amend the certificate of valuation accordingly.
 
 ## History
 
-- Subsections (1) and (6) were amended, as from 1 July 1998, by section 54(1) Ratings Valuations Act 1998 (1998 No 69) by substituting the words registered valuer for the word Valuer-General. *See* sections 55 to 63 for the savings and transitional provisions.
-- Subsection (8) was substituted, as from 1 July 1998, by section 54(1) Ratings Valuations Act 1998 (1998 No 69). *See* sections 55 to 63 for the savings and transitional provisions.
-- Subsection (9) was amended, as from 1 July 1998, by section 54(1) Ratings Valuations Act 1998 (1998 No 69) by substituting the words registered valuer for the word Valuer-General. *See* sections 55 to 63 for the savings and transitional provisions.
+- Section 209(1): amended, on 1 July 1998, by section 54(1) of the Ratings Valuations Act 1998 (1998 No 69).
+- Section 209(6): amended, on 1 July 1998, by section 54(1) of the Ratings Valuations Act 1998 (1998 No 69).
+- Section 209(8): substituted, on 1 July 1998, by section 54(1) of the Ratings Valuations Act 1998 (1998 No 69).
+- Section 209(9): amended, 1 July 1998, by section 54(1) of the Ratings Valuations Act 1998 (1998 No 69).

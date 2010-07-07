@@ -4,9 +4,9 @@
 
 - **(2)** The Court shall not make an order incorporating the owners under this section unless—
 
-  - **(a)** The assembled owners of the land have, in accordance with Part 9 of this Act, passed a resolution for their incorporation under this Part of this Act; or
+  - **(a)** the assembled owners of the land have, in accordance with Part 9 of this Act, passed a resolution for their incorporation under this Part of this Act; or
 
-  - **(b)** In any case to which paragraph (a) of this subsection does not apply, the Court is satisfied that the owners of not less than 15 percent of the aggregate shares in each area of land (or their trustees in the case of disability) consent to the making of the order.
+  - **(b)** in any case to which paragraph (a) of this subsection does not apply, the Court is satisfied that the owners of not less than 15 percent of the aggregate shares in each area of land (or their trustees in the case of disability) consent to the making of the order.
 
 - **(3)** An order incorporating any owners under this Part of this Act may be made in respect of the whole area of the land owned in common by the owners or in respect of any defined part of it.
 

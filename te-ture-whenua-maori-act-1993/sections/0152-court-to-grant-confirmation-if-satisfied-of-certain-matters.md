@@ -14,7 +14,7 @@
 
   - **(d)** that, having regard to the relationship (if any) of the parties and to any other special circumstances of the case, the consideration (if any) is adequate; and
 
-  - **(e))** that the purchase money (if any) has been paid to, or secured to the satisfaction of, the Maori Trustee or Court appointed agent or trustees in accordance with section 159; and
+  - **(e)** that the purchase money (if any) has been paid to, or secured to the satisfaction of, the Maori Trustee or Court appointed agent or trustees in accordance with section 159; and
 
   - **(f)** that, if section 147A applies to the alienation, the alienating owners have discharged the obligation in that section.
 
@@ -24,10 +24,10 @@
 
 ## History
 
-- Subsection (1)(c) was repealed, as from 15 January 1996, by section 16(1) Overseas Investment Amendment Act 1995 (1995 No 50). *See* section 17 of that Act as to the transitional provisions. *See* clause 2 Overseas Investment Amendment Act Commencement Order 1995 (SR 1995/293).
-- Subsection (1)(f) was substituted, as from 28 September 1993, as from 28 September 1993, by section 7 Te Ture Whenua Maori Amendment Act (No 2) 1993/Maori Land Amendment Act (No 2) 1993 (1993 No 104).
-- Subsection (1A) was inserted, as from 28 September 1993, by section 7 Te Ture Whenua Maori Amendment Act (No 2) 1993/Maori Land Amendment Act (No 2) 1993 (1993 No 104).
-- Subsection (2) was repealed, as from 15 January 1996, by section 16(2) Overseas Investment Amendment Act 1995 (1995 No 50). *See* section 17 of that Act as to the transitional provisions. *See* clause 2 Overseas Investment Amendment Act Commencement Order 1995 (SR 1995/293).
-- Subsection (3) was substituted, as from 15 January 1996, by section 16(3) Overseas Investment Amendment Act 1995 (1995 No 50). *See* section 17 of that Act as to the transitional provisions. *See* clause 2 Overseas Investment Amendment Act Commencement Order 1995 (SR 1995/293).
-- Section 152 was substituted, as from 1 July 2002, by section 25 Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Subsection (3) was substituted, as from 25 August 2005, by section 74 Overseas Investment Act 2005 (2005 No 82). *See* sections 76 to 79 of that Act as to the transitional provisions. See clause 2 Overseas Investment Act Commencement Order 2005 (SR 2005/219).
+- Section 152(1)(c): repealed, on 15 January 1996, by section 16(1) of the Overseas Investment Amendment Act 1995 (1995 No 50)..
+- Section 152(1)(f): substituted, on 28 September 1993, as from 28 September 1993, by section 7 of the Te Ture Whenua Maori Amendment Act (No 2) 1993/Maori Land Amendment Act (No 2) 1993 (1993 No 104).
+- Section 152(1A): inserted, on 28 September 1993, by section 7 of the Te Ture Whenua Maori Amendment Act (No 2) 1993/Maori Land Amendment Act (No 2) 1993 (1993 No 104).
+- Section 152(2): repealed, on 15 January 1996, by section 16(2) of the Overseas Investment Amendment Act 1995 (1995 No 50).
+- Section 152(3): substituted, on 15 January 1996, by section 16(3) of the Overseas Investment Amendment Act 1995 (1995 No 50).
+- Section 152: substituted, on 1 July 2002, by section 25 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 152(3): substituted, on 25 August 2005, by section 74 of the Overseas Investment Act 2005 (2005 No 82).

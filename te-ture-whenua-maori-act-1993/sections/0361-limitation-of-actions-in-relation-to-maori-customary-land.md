@@ -2,7 +2,7 @@
 
 The Limitation Act 1950 is hereby further amended by inserting, after section 7, the following section:
 
-## 7A
+## 7A: Limitation of actions in relation to Maori customary land
 
 - **(1)** No action to which this Act applies by virtue of subsection (1A)(a) of section 6 of this Act shall be brought after the expiration of 12 years from the date on which the right of action accrued to the person bringing the action or to some other person through whom the person bringing the action claims.
 

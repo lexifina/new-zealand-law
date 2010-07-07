@@ -12,5 +12,7 @@
 
 ## History
 
-- Subsection (2) was substituted, as from 1 July 1998, by section 54(1) Ratings Valuations Act 1998 (1998 No 69). *See* sections 55 to 63 for the savings and transitional provisions.
-- Subsections (3) to (5) were amended, as from 1 July 1998, by section 54(1) Ratings Valuations Act 1998 (1998 No 69) by substituting the words registered valuer for the words Valuer-General. *See* sections 55 to 63 for the savings and transitional provisions.
+- Section 158(2): substituted, on 1 July 1998, by section 54(1) of the Ratings Valuations Act 1998 (1998 No 69).
+- Section 158(3): amended, on 1 July 1998, by section 54(1) of the Ratings Valuations Act 1998 (1998 No 69).
+- Section 158(4): amended, on 1 July 1998, by section 54(1) of the Ratings Valuations Act 1998 (1998 No 69).
+- Section 158(5): amended, on 1 July 1998, by section 54(1) of the Ratings Valuations Act 1998 (1998 No 69).

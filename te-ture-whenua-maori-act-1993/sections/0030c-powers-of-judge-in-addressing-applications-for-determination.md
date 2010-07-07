@@ -34,5 +34,5 @@
 
 ## History
 
-- Sections 30B to 30J were inserted, as from 1 July 2002, by section 11 Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Subsection (2) was substituted, as from 26 September 2004, by section 5(4) Te Ture Whenua Maori Amendment Act (No 2) 2004/Maori Land Amendment Act (No 2) 2004 (2004 No 79).
+- Section 30C: inserted, on 1 July 2002, by section 11 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 30C(2): substituted, on 26 September 2004, by section 5(4) of the Te Ture Whenua Maori Amendment Act (No 2) 2004/Maori Land Amendment Act (No 2) 2004 (2004 No 79).

@@ -6,5 +6,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 13 December 2006, by section 12(1) Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76) by inserting the words or the Deputy Chief Judge after the words Chief Judge.
-- Subsection (2) was amended, as from 13 December 2006, by section 12(2) Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76) by substituting the words under section 45 for the words to the Chief Judge under this section.
+- Section 49(1): amended, on 13 December 2006, by section 12(1) of the Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76).
+- Section 49(2): amended, on 13 December 2006, by section 12(2) of the Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76).

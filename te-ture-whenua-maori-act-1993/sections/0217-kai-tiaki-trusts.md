@@ -14,11 +14,11 @@
 
 - **(7)** Where that disability is the minority of the person concerned, the following provisions shall apply:
 
-  - **(a)** The order shall state the date of birth of that person:
+  - **(a)** the order shall state the date of birth of that person:
 
-  - **(b)** Subject to paragraph (c) of this subsection, the powers of the trustees shall cease and determine, without any order in that behalf, on the expiry of the day before the date on which that person attains the age of 20 years:
+  - **(b)** subject to paragraph (c) of this subsection, the powers of the trustees shall cease and determine, without any order in that behalf, on the expiry of the day before the date on which that person attains the age of 20 years:
 
-  - **(c)** If it appears to the Court, on application made to it before that person attains that age, that, on attaining that age, that person will still be under disability (of some other nature), the Court may, by order, continue the trust in existence beyond the date on which that person will attain that age.
+  - **(c)** if it appears to the Court, on application made to it before that person attains that age, that, on attaining that age, that person will still be under disability (of some other nature), the Court may, by order, continue the trust in existence beyond the date on which that person will attain that age.
 
 - **(8)** The land, money, and other assets of a kai tiaki trust shall be held in trust for the person under disability.
 

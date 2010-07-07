@@ -8,7 +8,7 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 July 2002, by section 56(1)(a) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16) by inserting the words (that is not a wahi tapu) after the words Maori reservation.
-- Subsection (1) was amended, as from 1 July 2002, by section 56(1)(b) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16) by inserting the words (that is not a wahi tapu) after the word reservation in both places that it occurs.
-- Subsection (2) was amended, as from 1 July 2002, by section 56(2) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16) by inserting the words (that is not a wahi tapu) after the words Maori reservation.
-- Subsection (3) was amended, as from 1 July 2002, by section 56(3) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16) by inserting the words that is not a wahi tapu after the words Maori reservation.
+- Section 340(1): amended, on 1 July 2002, by section 56(1)(a) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 340(1): amended, on 1 July 2002, by section 56(1)(b) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 340(2): amended, on 1 July 2002, by section 56(2) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 340(3): amended, on 1 July 2002, by section 56(3) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).

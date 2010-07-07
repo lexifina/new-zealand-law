@@ -16,14 +16,14 @@
 
 - **(8)** An amalgamation order shall state upon its face the status of the land comprised in it as from the making of the order, in accordance with the following provisions:
 
-  - **(a)** If any part of the land was formerly Maori freehold land, the whole of the land comprised in the order shall be Maori freehold land:
+  - **(a)** if any part of the land was formerly Maori freehold land, the whole of the land comprised in the order shall be Maori freehold land:
 
-  - **(b)** If no part of the land was Maori freehold land, but part was General land, the whole of the land comprised in the order shall be General land:
+  - **(b)** if no part of the land was Maori freehold land, but part was General land, the whole of the land comprised in the order shall be General land:
 
-  - **(c)** In any other case, the whole of the land comprised in the order shall be Crown land.
+  - **(c)** in any other case, the whole of the land comprised in the order shall be Crown land.
 
 - **(9)** The provisions of section 299 of this Act relating to the registration of partition orders, so far as they are applicable and with any necessary modifications, shall apply to the registration of amalgamation orders made under this section.
 
 ## History
 
-- Subsection (1) was amended, as from 1 July 1994, by section 22 Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69) by substituting the words an amalgamation for the words a consolidation.
+- Section 307(1): amended, on 1 July 1994, by section 22 of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).

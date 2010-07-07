@@ -2,11 +2,11 @@
 
 - **(1)** Where, in any proceedings for the partition of any area of Maori freehold land, it is proved to the satisfaction of the Court that any owner of an undivided interest in the land—
 
-  - **(a)** Has paid any survey charge or rates due in respect of the land; or
+  - **(a)** has paid any survey charge or rates due in respect of the land; or
 
-  - **(b)** Has effected improvements on the land; or
+  - **(b)** has effected improvements on the land; or
 
-  - **(c)** Has expended money for any purpose that, in the opinion of the Court, is for the benefit of all the owners of the land,—
+  - **(c)** has expended money for any purpose that, in the opinion of the Court, is for the benefit of all the owners of the land,—
 
   the Court, on partitioning the land, may award to that owner such an area, in addition to the area to which that owner would otherwise be entitled, as in its opinion would be adequate to recompense that owner for the money so paid or expended or the improvements so effected by that owner.
 

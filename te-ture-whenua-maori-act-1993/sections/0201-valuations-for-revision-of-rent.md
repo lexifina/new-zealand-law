@@ -4,9 +4,9 @@
 
 - **(2)** The Maori Trustee, the lessor, or a person acting on behalf of the lessor must, whether of their own motion or at the request of the lessee,—
 
-  - **(a)** Nominate a registered valuer to conduct a valuation for the purposes of this section; and
+  - **(a)** nominate a registered valuer to conduct a valuation for the purposes of this section; and
 
-  - **(b)** Notify the lessee in writing of the name of the valuer.
+  - **(b)** notify the lessee in writing of the name of the valuer.
 
 - **(2A)** If the lessee does not object to the registered valuer within 14 days after being notified of the nomination, that valuer may conduct the valuation.
 
@@ -22,6 +22,7 @@
 
 ## History
 
-- Subsection (2) was substituted, as from 1 July 1998, by section 54(1) Ratings Valuations Act 1998 (1998 No 69).
-- Subsections (2A) and (2B) were inserted, as from 1 July 1998, by section 54(1) Ratings Valuations Act 1998 (1998 No 69).
-- Subsection (3) was substituted, as from 1 July 1998, by section 54(1) Ratings Valuations Act 1998 (1998 No 69). *See* sections 55 to 63 for the savings and transitional provisions.
+- Section 202(2): substituted, on 1 July 1998, by section 54(1) of the Ratings Valuations Act 1998 (1998 No 69).
+- Sections 202(2A): inserted, on 1 July 1998, by section 54(1) of the Ratings Valuations Act 1998 (1998 No 69).
+- Sections 202(2B): inserted, on 1 July 1998, by section 54(1) of the Ratings Valuations Act 1998 (1998 No 69).
+- Section 202(3): substituted, on 1 July 1998, by section 54(1) of the Ratings Valuations Act 1998 (1998 No 69).

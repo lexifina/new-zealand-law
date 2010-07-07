@@ -6,31 +6,31 @@
 
 - **(2)** At any annual general meeting a retiring auditor, however appointed, shall be reappointed without any resolution being passed unless—
 
-  - **(a)** He or she is not qualified for reappointment; or
+  - **(a)** he or she is not qualified for reappointment; or
 
-  - **(b)** A resolution has been passed at that meeting appointing somebody instead of him or her, or providing expressly that he or she shall not be reappointed; or
+  - **(b)** a resolution has been passed at that meeting appointing somebody instead of him or her, or providing expressly that he or she shall not be reappointed; or
 
-  - **(c)** He or she has given the incorporation notice in writing of his or her unwillingness to be reappointed.
+  - **(c)** he or she has given the incorporation notice in writing of his or her unwillingness to be reappointed.
 
 - **(3)** Notwithstanding subsection (2) of this section, where notice is given of an intended resolution to appoint some person or persons in place of a retiring auditor, and by reason of the death, incapacity, or disqualification of that person or of all those persons, as the case may be, the resolution cannot be proceeded with, the retiring auditor shall not be automatically reappointed.
 
-- **(4)** No person shall be appointed as auditor of a Maori incorporation unless that person is a chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996), or a member, fellow, or associate of an association of accountants constituted in some part of the Commonwealth outside New Zealand and, by notice in the *Gazette*, for the time being approved for the purpose of the audit of company accounts by the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Companies Act 1993.
+- **(4)** No person shall be appointed as auditor of a Maori incorporation unless that person is a chartered accountant (within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996), or a member, fellow, or associate of an association of accountants constituted in some part of the Commonwealth outside New Zealand and, by notice in the *Gazette*, for the time being approved for the purpose of the audit of company accounts by the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Companies Act 1993.
 
 - **(5)** The appointment of a partnership by the firm name to be the auditors of a Maori incorporation shall be deemed to be the appointment of all the persons who are partners in the firm at the time of the appointment.
 
 - **(6)** The auditor shall make a report to the shareholders on the accounts examined by the auditor, and on every statement of financial position and every statement of financial performance submitted to the shareholders in a general meeting during the auditor's tenure of office, and the report shall state—
 
-  - **(a)** Whether or not the auditor has obtained all the information and explanations that the auditor has required; and
+  - **(a)** whether or not the auditor has obtained all the information and explanations that the auditor has required; and
 
-  - **(b)** Whether or not, in the auditor's opinion, proper books of account have been kept by the incorporation so far as appears from the auditor's examination of those books; and
+  - **(b)** whether or not, in the auditor's opinion, proper books of account have been kept by the incorporation so far as appears from the auditor's examination of those books; and
 
-  - **(c)** Whether or not, in the auditor's opinion, according to the best of the auditor's information and the explanations given to the auditor, and as shown by the books of the incorporation,—
+  - **(c)** whether or not, in the auditor's opinion, according to the best of the auditor's information and the explanations given to the auditor, and as shown by the books of the incorporation,—
 
-    - **(i)** The statement of financial position and any statement required by section 276(4)(c) of this Act are properly drawn up so as to give a true and fair view of the state of the incorporation's affairs as at the end of its financial year; and
+    - **(i)** the statement of financial position and any statement required by section 276(4)(c) of this Act are properly drawn up so as to give a true and fair view of the state of the incorporation's affairs as at the end of its financial year; and
 
-    - **(ii)** The statement of financial performance is properly drawn up so as to give a true and fair view of the results of the business of the incorporation for its financial year; and
+    - **(ii)** the statement of financial performance is properly drawn up so as to give a true and fair view of the results of the business of the incorporation for its financial year; and
 
-  - **(d)** Whether or not the share register and index of shareholders required by section 263 of this Act to be kept by the incorporation have been duly and correctly kept.
+  - **(d)** whether or not the share register and index of shareholders required by section 263 of this Act to be kept by the incorporation have been duly and correctly kept.
 
 - **(7)** The auditor's report shall be read before the general meeting of the shareholders and shall be open to inspection by any shareholder.
 
@@ -40,10 +40,11 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 July 2002, by section 40(1) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16) by inserting the words (except the Maori incorporations referred to in subsection (1A)) after the words Maori incorporation.
-- Section 277(1A): inserted, on 23 May 2008, by section 6 of Te Ture Whenua Maori Amendment Act 2008 (2008 No 35).
-- Subsection (1A) was inserted, as from 1 July 2002, by section 40(2) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Subsection (4) was substituted, as from 1 October 1995, by section 10(3) Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Subsection (4) was amended, as from 1 October 1996, by section 23 Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39) by substituting the words chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996) for the words member of the New Zealand Society of Accountants.
-- Subsection (6) was amended, as from 1 October 1997, pursuant to section 6(1) Financial Reporting Amendment Act 1997 (1997 No 17) by substituting statement of financial position for balance sheet wherever they occur.
-- Subsection (6) was amended, as from 13 December 2006, by section 14 Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76) by substituting statement of financial performance for profit and loss account.
+- Section 277(1): amended, on 1 July 2002, by section 40(1) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 277(1A): inserted, on 23 May 2008, by section 6 of the Te Ture Whenua Maori Amendment Act 2008 (2008 No 35).
+- Section 277(1A): inserted, on 1 July 2002, by section 40(2) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 277(4): substituted, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 277(4): amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Section 277(4): amended, on 1 October 1996, by section 23 of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
+- Section 277(6): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 277(6): amended, on 13 December 2006, by section 14 of the Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76).

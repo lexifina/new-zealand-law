@@ -2,11 +2,11 @@
 
 - **(1)** Every person commits an offence who, after being summoned to attend to give evidence before the Court or to produce to the Court any papers, documents, records, or things, without sufficient cause—
 
-  - **(a)** Fails to attend in accordance with the summons; or
+  - **(a)** fails to attend in accordance with the summons; or
 
-  - **(b)** Refuses to be sworn or to give evidence, or, having been sworn, refuses to answer any question that the person is lawfully required by the Court to answer; or
+  - **(b)** refuses to be sworn or to give evidence, or, having been sworn, refuses to answer any question that the person is lawfully required by the Court to answer; or
 
-  - **(c)** Fails to produce any such paper, document, record, or thing.
+  - **(c)** fails to produce any such paper, document, record, or thing.
 
 - **(2)** Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $300.
 

@@ -10,5 +10,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 17 January 2005, by section 103(1) Foreshore and Seabed Act 2004 (2004 No 93) by inserting the words (other than proceedings under the Foreshore and Seabed Act 2004), after the words proceedings before it.
-- Subsection (4) was repealed, as from 1 January 2004, by section 48(2) Supreme Court Act 2003 (2003 No 53). *See* sections 50 to 55 of that Act for the transitional and savings provisions.
+- Section 72(1): amended, on 17 January 2005, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 72(4): repealed, on 1 January 2004, by section 48(2) of the Supreme Court Act 2003 (2003 No 53).

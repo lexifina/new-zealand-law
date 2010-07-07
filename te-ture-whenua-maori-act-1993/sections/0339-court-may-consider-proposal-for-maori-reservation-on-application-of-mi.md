@@ -4,10 +4,10 @@
 
 - **(2)** A recommendation of the Court under this section may be to the effect—
 
-  - **(a)** That the land should not be set aside as a reservation; or
+  - **(a)** that the land should not be set aside as a reservation; or
 
-  - **(b)** That the land should be set aside as a reservation; or
+  - **(b)** that the land should be set aside as a reservation; or
 
-  - **(c)** If the land is not Crown land or Maori land, that it be acquired by the Crown for the purpose of constituting it a reservation; or
+  - **(c)** if the land is not Crown land or Maori land, that it be acquired by the Crown for the purpose of constituting it a reservation; or
 
-  - **(d)** That some other course be followed.
+  - **(d)** that some other course be followed.

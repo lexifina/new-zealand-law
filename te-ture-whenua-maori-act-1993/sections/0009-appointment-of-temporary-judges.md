@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 9 was substituted, as from 25 November 2004, by section 103(1) Foreshore and Seabed Act 2004 (2004 No 93).
-- Subsection (5) was amended, as from 6 March 2007, by section 5 Te Ture Whenua Maori Amendment Act 2007/Maori Land Amendment Act 2007 (2007 No 4) by substituting 70 for 68.
+- Section 9: substituted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 9(5): amended, on 6 March 2007, by section 5 of the Te Ture Whenua Maori Amendment Act 2007/Maori Land Amendment Act 2007 (2007 No 4).

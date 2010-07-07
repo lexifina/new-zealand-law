@@ -1,4 +1,4 @@
-# Section 120: Special succession fee where death occurred before 1 April 1968
+# Section 120: Special succession fee where death occurred before 1 April 1968
 
 - **(1)** This section applies to interests in Maori land of a person who died before the 1st day of April 1968.
 

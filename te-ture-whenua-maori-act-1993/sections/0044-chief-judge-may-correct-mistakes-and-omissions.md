@@ -12,5 +12,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 11 April 2001, by section 7(1) Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11) by inserting the words or a Registrar (including an order made by a Registrar before the commencement of this Act).
-- Subsection (4) was amended, as from 11 April 2001, by section 7(2) Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11) by substituting the expression Part 6 for the expression Part 5.
+- Section 44(1): amended, on 11 April 2001, by section 7(1) of the Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11).
+- Section 44(4): amended, on 11 April 2001, by section 7(2) of the Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11).
