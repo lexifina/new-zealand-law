@@ -10,15 +10,15 @@
 
   - **(aa)** that—
 
-    - **(i)** within the previous 12 months; or
+    - **(i)** within the previous 12 months; or
 
-    - **(ii)** within the previous 18 months, and before the commencement of the Commodity Levies Amendment Act 1993,—
+    - **(ii)** within the previous 18 months, and before the commencement of the Commodity Levies Amendment Act 1993,—
 
     the organisation has held a support referendum in relation to a proposal that the levy, payable to the organisation, should be imposed on the commodity; and
 
   - **(ab)** that the support referendum was competently devised; and
 
-  - **(ac)** that the ballot paper described the proposal clearly, specifying in relation to it all the matters required by section 6(1) to be specified in a levy order, and (in particular) indicated that the imposition of the levy was proposed to be on the basis of 1 of the following:
+  - **(ac)** that the ballot paper described the proposal clearly, specifying in relation to it all the matters required by section 6(1) to be specified in a levy order, and (in particular) indicated that the imposition of the levy was proposed to be on the basis of one of the following:
 
     - **(i)** production of the commodity:
 
@@ -38,7 +38,7 @@
 
   - **(ae)** that the support referendum was so held that potential levy payers were given a reasonable opportunity to participate in it; and
 
-  - **(af)** that the voting in the support referendum was conducted on the basis of 1 of the matters specified in subparagraphs (i) to (iv) of paragraph (ac) (but not necessarily the matter that the ballot paper indicated was the proposed basis of the levy's imposition); and
+  - **(af)** that the voting in the support referendum was conducted on the basis of one of the matters specified in subparagraphs (i) to (iv) of paragraph (ac) (but not necessarily the matter that the ballot paper indicated was the proposed basis of the levy's imposition); and
 
   - **(ag)** that more than half of the participants in the support referendum were supporters; and
 

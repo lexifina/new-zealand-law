@@ -16,6 +16,6 @@
 
   the Minister may appoint any person to conduct an assessment of, and report to the Minister on, that performance.
 
-- **(3)** For the purpose of conducting an assessment, a person appointed under subsection (2) has, and may exercise and perform, all the powers of an Auditor under section 17; and sections 15(5) and 24 shall apply accordingly.
+- **(3)** For the purpose of conducting an assessment, a person appointed under subsection (2) has, and may exercise and perform, all the powers of an auditor under section 17; and sections 15(5) and 24 shall apply accordingly.
 
 - **(4)** Within 28 days of receiving a report under subsection (2), the Minister shall give a copy to the industry organisation concerned.

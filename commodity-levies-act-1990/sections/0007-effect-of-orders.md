@@ -8,7 +8,7 @@ Where a levy order has been made imposing on any commodity a levy payable to any
 
   - **(i)** by deducting it from any amount the organisation owes the person; or
 
-  - **(ii)** as a debt due in any Court of competent jurisdiction:
+  - **(ii)** as a debt due in any court of competent jurisdiction:
 
 - **(c)** where a person responsible for paying the levy to the organisation—
 
@@ -32,4 +32,4 @@ Where a levy order has been made imposing on any commodity a levy payable to any
 
   - **(i)** by deducting it from any amount the former owes the latter; or
 
-  - **(ii)** as a debt due in any Court of competent jurisdiction.
+  - **(ii)** as a debt due in any court of competent jurisdiction.

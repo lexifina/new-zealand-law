@@ -2,7 +2,7 @@
 
 - **(1)** A warrant issued under section 19 authorises the person named in it—
 
-  - **(a)** to enter and search the place specified in the warrant on one occasion within 30 days of the date of issue of the warrant at a time that is reasonable in the circumstances; and
+  - **(a)** to enter and search the place specified in the warrant on 1 occasion within 30 days of the date of issue of the warrant at a time that is reasonable in the circumstances; and
 
   - **(b)** to use any assistance that is reasonable in the circumstances; and
 

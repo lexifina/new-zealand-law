@@ -26,7 +26,7 @@
 - [Section 14: Levy orders to provide for records to be kept](sections/0014-levy-orders-to-provide-for-records-to-be-kept.md)
 - [Section 15: Compliance audits](sections/0015-compliance-audits.md)
 - [Section 16: Purpose of compliance audits](sections/0016-purpose-of-compliance-audits.md)
-- [Section 17: Power of Auditors to require production of records](sections/0017-power-of-auditors-to-require-production-of-records.md)
+- [Section 17: Power of auditors to require production of records](sections/0017-power-of-auditors-to-require-production-of-records.md)
 - [Section 18: Assessment of performance of industry organisations](sections/0018-assessment-of-performance-of-industry-organisations.md)
 - [Section 19: Power of search](sections/0019-power-of-search.md)
 - [Section 20: Powers conferred by warrant](sections/0020-powers-conferred-by-warrant.md)

@@ -26,7 +26,7 @@
 
     - **(ix)** any other purpose the Minister thinks fit.
 
-- **(3)** Subsection (2)(b) does not limit the generality of section 6(2)(a).
+- **(3)** Subsection (2)(b) of this section does not limit the generality of section 6(2)(a).
 
 - **(4)** An industry organisation may, with the written approval of a Minister, and subject to the conditions (if any) subject to which the approval was given, spend any amount of a levy it has imposed pursuant to a levy order for a purpose prohibited by subsection (1) or by the order.
 
@@ -40,9 +40,9 @@
 
 - **(6)** Nothing in subsection (1) prevents an industry organisation from—
 
-  - **(a)** using any part of a levy for buying limited quantities of the commodity or commodities concerned, or of any product made from it or them, if those quantities are bought for one or more of the following purposes: promotion, research, education, product development, and market development; or
+  - **(a)** using any part of a levy for buying limited quantities of the commodity or commodities concerned, or of any product made from it or them, if those quantities are bought for 1 or more of the following purposes: promotion, research, education, product development, and market development; or
 
-  - **(b)** reselling (with or without modification or processing) all or any part of any limited quantity of the commodity or commodities bought for one or more of those purposes.
+  - **(b)** reselling (with or without modification or processing) all or any part of any limited quantity of the commodity or commodities bought for 1 or more of those purposes.
 
 - **(7)** Nothing in subsection (1) prevents an industry organisation from—
 

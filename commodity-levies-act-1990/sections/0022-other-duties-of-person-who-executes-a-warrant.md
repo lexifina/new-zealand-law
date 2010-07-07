@@ -12,7 +12,7 @@
 
 - **(2)** If it is not practicable to prepare a schedule before completing the search, or if the owner, occupier, or person in charge of the place searched consents, the person executing the warrant—
 
-  - **(a)** may, instead of leaving a schedule, leave a notice stating that documents, articles, or things have been removed during the search and that, within 7 days of the search, a schedule will be delivered, left, or sent stating which documents, articles, and things have been removed; and
+  - **(a)** may, instead of leaving a schedule, leave a notice stating that documents, articles, or things have been removed during the search and that, within 7 days of the search, a schedule will be delivered, left, or sent stating which documents, articles, and things have been removed; and
 
   - **(b)** shall, within 7 days of the search,—
 
