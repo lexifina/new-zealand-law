@@ -1,6 +1,6 @@
 # Section 6: Delegation of Minister's powers
 
-- **(1)** Subject to subsection (1A), the Minister may from time to time delegate in writing to the Director-General, or to any officer or employee of the Department, or to any local authority or statutory Board, or to any officer or class of officers employed in any Department of State that has control of any Crown-owned land, all or any of his powers under this Act, but not including this present power of delegation.
+- **(1)** Subject to subsection (1A), the Minister may from time to time delegate in writing to the Director-General, or to any officer or employee of the Department, or to any local authority or statutory board, or to any officer or class of officers employed in any department of State that has control of any Crown-owned land, all or any of his powers under this Act, but not including this present power of delegation.
 
 - **(1A)** The Minister must not delegate the power to grant concessions under Part 2 other than to the Director-General or to any other officer or employee of the Department.
 
@@ -16,6 +16,6 @@
 
 ## History
 
-- The words Director-General and Department in subsection (1) were substituted, as from 1 April 1987, for the words Director-General of Forests and Forest Service respectively, pursuant to section 65(1) Conservation Act 1987 (1987 No 65). *See* also section 2(2) Forests Act 1949 (1949 No 19) as to an earlier amendment of these terms.
-- Subsection (1) was amended, as from 1 October 1999, by section 4(1) Wild Animal Control Amendment Act 1997 (1997 No 80) by inserting, at the beginning of that subsection, the words Subject to subsection (1A),.
-- Subsection (1A) was inserted, as from 1 October 1999, by section 4(2) Wild Animal Control Amendment Act 1997 (1997 No 80).
+- Section 6(1): amended, on 1 October 1999, by section 4(1) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
+- Section 6(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 6(1A): inserted, on 1 October 1999, by section 4(2) of the Wild Animal Control Amendment Act 1997 (1997 No 80).

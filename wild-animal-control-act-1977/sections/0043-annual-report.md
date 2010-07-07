@@ -4,4 +4,4 @@ The Director-General shall, in his annual report with respect to all operations 
 
 ## History
 
-- Section 43 was amended, as from 1 April 1987, by section 11(1) State-Owned Enterprises Amendment Act 1987 (1987 No 117) by substituting the words Conservation Act 1987 for the words Forests Act 1949.
+- Section 43: amended (with effect on 1 April 1987), on 1 July 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).

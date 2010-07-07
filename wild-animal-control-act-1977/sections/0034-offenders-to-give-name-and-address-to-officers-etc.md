@@ -8,6 +8,7 @@
 
 ## History
 
-- Subsection (1) was amended, as from 14 December 1979, by section 10(1) Wild Animal Control Amendment Act 1979 (1979 No 146) by inserting the words Forest Officer.
-- Subsection (1A) was inserted, as from 14 December 1979, by section 10(2) Wild Animal Control Amendment Act 1979 (1979 No 146).
-- The words warranted officer and Department were substituted, as from 1 April 1987, for the words Forest Officer and Forest Service respectively, pursuant to section 65(1) Conservation Act 1987 (1987 No 65). *See* also section 2(2) Forests Act 1949 (1949 No 19) as to an earlier amendment of these terms.
+- Section 34(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 34(1): amended, on 14 December 1979, by section 10(1) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
+- Section 34(1A): inserted, on 14 December 1979, by section 10(2) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
+- Section 34(1A): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

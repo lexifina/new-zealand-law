@@ -2,20 +2,20 @@
 
 - **(1)** In order to secure concerted and simultaneous action the following provisions shall apply:
 
-  - **(a)** The Minister may from time to time, by notice in the *Gazette*, divide the whole or any portion of New Zealand into districts, with such names and boundaries as he thinks fit:
+  - **(a)** the Minister may from time to time, by notice in the *Gazette*, divide the whole or any portion of New Zealand into districts, with such names and boundaries as he thinks fit:
 
-  - **(b)** The Minister may from time to time—
+  - **(b)** the Minister may from time to time—
 
-    - **(i)** Appoint such persons as he thinks fit as a committee to ensure concerted action or to carry out any function that aids the attainment of concerted action:
+    - **(i)** appoint such persons as he thinks fit as a committee to ensure concerted action or to carry out any function that aids the attainment of concerted action:
 
-    - **(ii)** Dissolve or reconstitute any such committee:
+    - **(ii)** dissolve or reconstitute any such committee:
 
-  - **(c)** In appointing any committee the Minister shall nominate the chairman and any other officers he wishes, provide the terms of reference of the committee, and prescribe such other conditions relating to the functions of the committee as he thinks fit:
+  - **(c)** in appointing any committee the Minister shall nominate the chairman and any other officers he wishes, provide the terms of reference of the committee, and prescribe such other conditions relating to the functions of the committee as he thinks fit:
 
-  - **(d)** All persons appointed to any such committees shall hold office at the pleasure of the Minister.
+  - **(d)** all persons appointed to any such committees shall hold office at the pleasure of the Minister.
 
 - **(2)**
 
 ## History
 
-- Subsection (2) was repealed, as from 1 April 1987, by section 65(1) Conservation Act 1987 (1987 No 65).
+- Section 10(2): repealed, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

@@ -24,8 +24,8 @@
 - [Section 12A: Deer farms](sections/0012a-deer-farms.md)
 - [Section 12B: Safari parks](sections/0012b-safari-parks.md)
 - [Section 12C: Powers of Director-General in relation to deer farms and safari parks](sections/0012c-powers-of-director-general-in-relation-to-deer-farms-and-safari-parks.md)
-- [Section 13: Powers of Warranted Officers](sections/0013-powers-of-warranted-officers.md)
-- [Section 14: Warranted Officers' powers of inspection of occupied Crown-owned land](sections/0014-warranted-officers-powers-of-inspection-of-occupied-crown-owned-land.md)
+- [Section 13: Powers of warranted officers](sections/0013-powers-of-warranted-officers.md)
+- [Section 14: Warranted officers' powers of inspection of occupied Crown-owned land](sections/0014-warranted-officers-powers-of-inspection-of-occupied-crown-owned-land.md)
 - [Section 15: Obligations of lessees of Crown-owned land](sections/0015-obligations-of-lessees-of-crown-owned-land.md)
 - [Section 16: Entry on land for purposes of Act](sections/0016-entry-on-land-for-purposes-of-act.md)
 - [Section 17: Wild animals on land administered by the Department of Conservation under the Conservation Act 1987 or any other enactment](sections/0017-wild-animals-on-land-administered-by-the-department-of-conservation-un.md)
@@ -35,10 +35,10 @@
 
 ### Part 2: Concessions for wild animal recovery operations on certain Crown-owned and other land
 
-> Part 2 (comprising sections 21 to 23) was substituted, as from 1 October 1999, for the previous Part 2 (comprising sections 21 to 26) by section 9 Wild Animal Control Amendment Act 1997 (1997 No 80). The previous Part title read WILD ANIMAL RECOVERY BY AIRCRAFT ON CROWN-OWNED LAND, INCLUDING NATIONAL PARK LAND AND MARITIME PARK LAND, AND ON CERTAIN OTHER LAND.
+> Part 2: substituted, on 1 October 1999, by section 9 of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 
 - [Section 21: Purpose of this Part](sections/0021-purpose-of-this-part.md)
-- [Section 22: Consultation with authority or person in control of land](sections/0022-consultation-with-authority-or-person-in-control-of-land.md)
+- [Section 22: Power to grant concessions for wild animal recovery operations on certain Crown-owned and other land](sections/0022-power-to-grant-concessions-for-wild-animal-recovery-operations-on-cert.md)
 - [Section 23: Matters to which Minister to have regard in considering application for concession](sections/0023-matters-to-which-minister-to-have-regard-in-considering-application-fo.md)
 - [Section 24: Licensing of operators for wild animal recovery services](sections/0024-licensing-of-operators-for-wild-animal-recovery-services.md) *(repealed)*
 - [Section 25: Obligations of holders of permits](sections/0025-obligations-of-holders-of-permits.md) *(repealed)*

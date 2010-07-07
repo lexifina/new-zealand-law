@@ -4,5 +4,5 @@ Subject to the Residential Tenancies Act 1986, the Minister may grant tenancies 
 
 ## History
 
-- The word Department was substituted, as from 1 April 1987, for the words Forest Service pursuant to section 65(1) Conservation Act 1987 (1987 No 65). *See* also section 2(2) Forests Act 1949 (1949 No 19) as to an earlier amendment of this term.
-- The reference to the Residential Tenancies Act 1986 replaced an earlier reference to the Tenancy Act 1955, pursuant to section 144(1) Residential Tenancies Act 1986 (1986 No 120).
+- Section 19: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 19: amended, on 1 February 1987, pursuant to section 144(1) of the Residential Tenancies Act 1986 (1986 No 120).

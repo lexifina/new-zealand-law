@@ -1,8 +1,8 @@
 # Section 7: Director-General may delegate certain powers
 
-- **(1)** The Director-General may from time to time, by writing under his hand, either generally or particularly, delegate to any officer or employee of the Department, or any officer or class of officers employed in any Department of State that has control of any Crown-owned land, or the Commissioner of Police, as he thinks fit, all or any of the powers conferred on him by or under this Act, but not including this present power of delegation:
+- **(1)** The Director-General may from time to time, by writing under his hand, either generally or particularly, delegate to any officer or employee of the Department, or any officer or class of officers employed in any department of State that has control of any Crown-owned land, or the Commissioner of Police, as he thinks fit, all or any of the powers conferred on him by or under this Act, but not including this present power of delegation:
 
-  Provided that the Director-General shall not delegate any power delegated to him by the Minister without the written consent of the Minister.
+  provided that the Director-General shall not delegate any power delegated to him by the Minister without the written consent of the Minister.
 
 - **(2)** Subject to any general or special directions given or conditions attached by the Director-General, the officer or employee to whom any powers are delegated under this section may exercise those powers in the same manner and with the same effect as if they had been conferred on him directly by this section and not by delegation.
 
@@ -16,5 +16,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 12 October 1982, by section 3(2) Wild Animal Control Amendment Act 1982 (1982 No 26) by inserting the words or the Commissioner of Police,.
-- The word Department was substituted, as from 1 April 1987, for the words Forest Service, pursuant to section 65(1) Conservation Act 1987 (1987 No 65). *See* also section 2(2) Forests Act 1949 (1949 No 19) as to an earlier amendment of this term.
+- Section 7(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 7(1): amended, on 12 October 1982, by section 3(2) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
