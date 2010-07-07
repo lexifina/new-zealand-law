@@ -17,9 +17,10 @@
 ### 1: General
 
 This is a reprint of the Coroners Act 2006.
-The reprint incorporates all the amendments to the Act as at 23 March 2010, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
+For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2: Status of reprints
 
@@ -77,18 +78,20 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 - **(•)** format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
-### 5: List of amendments incorporated in this reprint(most recent first)
+### 5: List of amendments incorporated in this reprint(most recent first)
 
-Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2008 No 5): section 15(2)
+Coroners Amendment Act 2010
 
-Policing Act 2008 (2008 No 72): section 130(1)
+Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5): section 15(2)
 
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
+Policing Act 2008 (2008 No 72): section 130(1)
 
-Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
 
-Human Tissue Act 2008 (2008 No 28): section 92
+Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
 
-Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): section 26
+Human Tissue Act 2008 (2008 No 28): section 92
+
+Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): section 26
 
 Coroners Act 2006 Amendment Act 2007

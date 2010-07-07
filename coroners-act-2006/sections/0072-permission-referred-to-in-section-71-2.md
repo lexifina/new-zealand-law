@@ -10,4 +10,4 @@ For the purposes of section 71(2), this section gives permission for—
 
 ## History
 
-- Section 72(a): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 72(a): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
