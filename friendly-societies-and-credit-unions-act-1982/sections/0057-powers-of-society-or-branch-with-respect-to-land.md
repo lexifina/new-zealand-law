@@ -2,17 +2,17 @@
 
 - **(1)** Subject to this Act, a registered society or branch may (if its rules so provide)—
 
-  - **(a)** Hold, purchase, acquire by gift, devise, bequest, or otherwise, or take on lease, any land in the names of the trustees of the society or branch:
+  - **(a)** hold, purchase, acquire by gift, devise, bequest, or otherwise, or take on lease, any land in the names of the trustees of the society or branch:
 
-  - **(b)** Sell, exchange, mortgage, or lease that land:
+  - **(b)** sell, exchange, mortgage, or lease that land:
 
-  - **(c)** Erect, alter, pull down, or rebuild buildings on that land:
+  - **(c)** erect, alter, pull down, or rebuild buildings on that land:
 
-  - **(d)** Provide, equip, furnish, and maintain on any such land holiday accommodation for its members and their families:
+  - **(d)** provide, equip, furnish, and maintain on any such land holiday accommodation for its members and their families:
 
-  - **(e)** Establish and conduct convalescent homes for the aged.
+  - **(e)** establish and conduct convalescent homes for the aged.
 
-  - **(f)** Establish and conduct retirement villages and day care centres for persons who are aged, sick, or infirm.
+  - **(f)** establish and conduct retirement villages and day care centres for persons who are aged, sick, or infirm.
 
 - **(2)** A registered society or branch may (if its rules so provide) enter into any arrangement by which it may purchase, build, take on lease, or otherwise provide, and equip, furnish, alter, and maintain such building or part of a building as is sufficient for the purpose of conducting its business therein.
 

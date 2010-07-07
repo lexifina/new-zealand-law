@@ -2,9 +2,9 @@
 
 - **(1)** Subject to this section, a credit union, or any 2 or more credit unions, or any Association of credit unions on behalf of its constituent members may enter into arrangements with a person carrying on the business of insurance, for the purpose of making funds available—
 
-  - **(a)** To assist any credit union that is a party to the arrangements and which, in the opinion of the Registrar, is in financial difficulties:
+  - **(a)** to assist any credit union that is a party to the arrangements and which, in the opinion of the Registrar, is in financial difficulties:
 
-  - **(b)** To meet losses incurred by members of a credit union which is a party to the arrangements.
+  - **(b)** to meet losses incurred by members of a credit union which is a party to the arrangements.
 
 - **(2)** Any 2 or more credit unions together or any Association of credit unions on behalf of its constituent members may enter into any other kind of arrangements for the purposes specified in subsection (1) of this section.
 

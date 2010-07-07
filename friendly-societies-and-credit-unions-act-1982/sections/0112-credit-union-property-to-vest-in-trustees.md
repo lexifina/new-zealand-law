@@ -8,15 +8,15 @@
 
 - **(3)** For the purposes of this Part of this Act, the following provisions of this Act shall, as far as they are applicable and with any necessary modification, apply in respect of credit unions as if they were societies registered under Part 2 of this Act:
 
-  - **(a)** Section 29(4) (which relates to the denoting of trustees by their official titles); and
+  - **(a)** section 29(4) (which relates to the denoting of trustees by their official titles); and
 
-  - **(b)** Section 30 (which relates to trustees under a disability); and
+  - **(b)** section 30 (which relates to trustees under a disability); and
 
-  - **(c)** Section 31 (which relates to the delegation of duties by a trustee); and
+  - **(c)** section 31 (which relates to the delegation of duties by a trustee); and
 
-  - **(d)** Section 32 (which requires a District Land Registrar to be advised of the names of trustees); and
+  - **(d)** section 32 (which requires a District Land Registrar to be advised of the names of trustees); and
 
-  - **(e)** Section 33 (which relates to dealing with land under the Land Transfer Act 1952).
+  - **(e)** section 33 (which relates to dealing with land under the Land Transfer Act 1952).
 
 ## History
 

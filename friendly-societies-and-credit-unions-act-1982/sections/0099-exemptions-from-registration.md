@@ -2,15 +2,15 @@
 
 - **(1)** Section 98 of this Act shall not apply to—
 
-  - **(a)** Any person, society, or body of persons (whether corporate or unincorporate) specified in Schedule 5 to this Act; or
+  - **(a)** any person, society, or body of persons (whether corporate or unincorporate) specified in Schedule 5 to this Act; or
 
-  - **(b)** Any person, society, or body of persons (whether corporate or unincorporate) lawfully carrying on the business of banking; or
+  - **(b)** any person, society, or body of persons (whether corporate or unincorporate) lawfully carrying on the business of banking; or
 
-  - **(c)** Any building society registered under the Building Societies Act 1965; or
+  - **(c)** any building society registered under the Building Societies Act 1965; or
 
-  - **(d)** Any unit trust within the meaning of the Unit Trusts Act 1960; or
+  - **(d)** any unit trust within the meaning of the Unit Trusts Act 1960; or
 
-  - **(e)** The members of any fund in existence as at the commencement of this Act, being a fund which may otherwise be trading or carrying on business as a credit union but which is an integral part of an associated commercial or trading activity involving those members.
+  - **(e)** the members of any fund in existence as at the commencement of this Act, being a fund which may otherwise be trading or carrying on business as a credit union but which is an integral part of an associated commercial or trading activity involving those members.
 
 - **(2)** Schedule 5 to this Act may, from time to time by the Governor-General by Order in Council, be amended by adding, omitting, or amending the name of any person, society, or body of persons (whether corporate or unincorporate).
 

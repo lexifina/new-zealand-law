@@ -4,17 +4,17 @@
 
 - **(2)** Where an officer of a registered society or branch is required to give security in accordance with subsection (1) of this section, he shall do so either—
 
-  - **(a)** By becoming bound with at least one sufficient surety in such form of bond as may from time to time be prescribed by the Registrar for the purpose; or
+  - **(a)** by becoming bound with at least one sufficient surety in such form of bond as may from time to time be prescribed by the Registrar for the purpose; or
 
-  - **(b)** By giving the security of a guarantee society—
+  - **(b)** by giving the security of a guarantee society—
 
   in such sum as the Registrar may from time to time recommend or, in the absence of such a recommendation, as the society or branch directs.
 
 - **(3)** In this section the term **guarantee society** means—
 
-  - **(a)** Any incorporated company carrying on the business of insurance in New Zealand; or
+  - **(a)** any incorporated company carrying on the business of insurance in New Zealand; or
 
-  - **(b)** Any society registered under this Part of this Act as a specially authorised society and duly authorised to guarantee the fidelity of officers of registered societies or branches.
+  - **(b)** any society registered under this Part of this Act as a specially authorised society and duly authorised to guarantee the fidelity of officers of registered societies or branches.
 
 - **(4)** In the case of any registered friendly society which makes provision by its rules in accordance with clause 8 of Schedule 1 to this Act for guaranteeing the performance of their duties by officers of the society or its branches, it shall be a sufficient compliance with this section if any officer of the society or of any branch thereof gives the security of the society in accordance with those rules.
 

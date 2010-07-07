@@ -2,9 +2,9 @@
 
 Every credit union shall keep available for inspection (without charge) by a member or person interested in its funds at its office during ordinary office hours,—
 
-- **(a)** In the case of a credit union that is not an issuer within the meaning of section 4 of the Financial Reporting Act 1993, a copy of the last statement of financial position for the time being, including the income and expenditure account for the year to which the statement of financial position relates, together with the report of the auditor or auditors; or
+- **(a)** in the case of a credit union that is not an issuer within the meaning of section 4 of the Financial Reporting Act 1993, a copy of the last statement of financial position for the time being, including the income and expenditure account for the year to which the statement of financial position relates, together with the report of the auditor or auditors; or
 
-- **(b)** In the case of a credit union that is an issuer within the meaning of section 4 of the Financial Reporting Act 1993, a copy of the last financial statements completed and signed in accordance with that Act, together with the auditor's report.
+- **(b)** in the case of a credit union that is an issuer within the meaning of section 4 of the Financial Reporting Act 1993, a copy of the last financial statements completed and signed in accordance with that Act, together with the auditor's report.
 
 ## History
 

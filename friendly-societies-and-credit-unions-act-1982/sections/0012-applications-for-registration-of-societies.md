@@ -6,9 +6,9 @@
 
 - **(3)** The rules of the society so sent shall either—
 
-  - **(a)** Contain provisions in respect of the matters mentioned in Schedule 2 to this Act; or
+  - **(a)** contain provisions in respect of the matters mentioned in Schedule 2 to this Act; or
 
-  - **(b)** Accord with any model rules applicable to the society as produced by the Registrar pursuant to section 9 of this Act.
+  - **(b)** accord with any model rules applicable to the society as produced by the Registrar pursuant to section 9 of this Act.
 
 - **(4)** If the list so sent is signed by the secretary and every other person named, it shall on the registration of the society be evidence that the persons so named have been duly appointed to their office.
 
@@ -16,9 +16,9 @@
 
 - **(6)** If—
 
-  - **(a)** Through inadvertence or otherwise, a society at its first registration, or on its registration by a new name, is registered by a name which is in contravention of subsection (5) of this section, or of any enactment (other than this Act), relating to restrictions on the use of any name; or
+  - **(a)** through inadvertence or otherwise, a society at its first registration, or on its registration by a new name, is registered by a name which is in contravention of subsection (5) of this section, or of any enactment (other than this Act), relating to restrictions on the use of any name; or
 
-  - **(b)** A society is for the time being registered by a name which, in the opinion of the Registrar, is undesirable,—
+  - **(b)** a society is for the time being registered by a name which, in the opinion of the Registrar, is undesirable,—
 
   the society shall, within a period of 4 weeks from the date of its being required by the Registrar to do so, or such longer period as he may allow, change its name to a name that is not in contravention as aforesaid and is not, in the opinion of the Registrar, undesirable.
 

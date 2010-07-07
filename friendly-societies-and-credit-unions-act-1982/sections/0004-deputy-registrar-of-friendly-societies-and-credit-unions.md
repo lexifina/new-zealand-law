@@ -1,6 +1,6 @@
 # Section 4: Deputy Registrar of Friendly Societies and Credit Unions
 
-- **(1)** There may from time to time be appointed, pursuant to the State Sector Act 1988, one or more Deputy Registrars of Friendly Societies and Credit Unions.
+- **(1)** There may from time to time be appointed, pursuant to the State Sector Act 1988, 1 or more Deputy Registrars of Friendly Societies and Credit Unions.
 
 - **(2)** Nothing in subsection (1) of this section shall prevent the Government Actuary or the Deputy Government Actuary from being appointed as a Deputy Registrar.
 

@@ -4,11 +4,11 @@
 
 - **(2)** Without limiting the matters to which a trustee may have regard pursuant to Part 2 of the Trustee Act 1956, in the exercise of his powers of investment a trustee of a registered society or branch shall have regard—
 
-  - **(a)** To the need to ensure that sufficient funds are readily available to meet the operating expenses and other outgoings of the society or branch:
+  - **(a)** to the need to ensure that sufficient funds are readily available to meet the operating expenses and other outgoings of the society or branch:
 
-  - **(b)** To a consideration of whether or not any investment is consistent with the objectives of the society or branch and is within its rules:
+  - **(b)** to a consideration of whether or not any investment is consistent with the objectives of the society or branch and is within its rules:
 
-  - **(c)** To the need for diversification and balance in the investments, both as to the nature of the investments and to the time elapsing before maturity or realisation, in so far as is appropriate having regard to the circumstances of the society or branch,—
+  - **(c)** to the need for diversification and balance in the investments, both as to the nature of the investments and to the time elapsing before maturity or realisation, in so far as is appropriate having regard to the circumstances of the society or branch,—
 
   but shall not be obliged to make any investment that he considers to be of an undesirable nature or that he would otherwise regard as being imprudent.
 

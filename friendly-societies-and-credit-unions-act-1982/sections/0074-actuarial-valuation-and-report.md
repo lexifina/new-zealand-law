@@ -2,9 +2,9 @@
 
 - **(1)** Every registered society shall—
 
-  - **(a)** At least once in every 5 years; or
+  - **(a)** at least once in every 5 years; or
 
-  - **(b)** Sooner, if requested by the Registrar in writing and within the time specified by him,—
+  - **(b)** sooner, if requested by the Registrar in writing and within the time specified by him,—
 
   cause its assets and liabilities (including the assets and liabilities of its branches) to be valued by an actuary and the financial condition of the society and branches reported on to the Registrar within the time specified.
 

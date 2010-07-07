@@ -2,15 +2,15 @@
 
 - **(1)** On the application of a member or person interested in its funds a registered society or branch shall supply to him without charge either—
 
-  - **(a)** A copy of the last annual return of the society or branch; or
+  - **(a)** a copy of the last annual return of the society or branch; or
 
-  - **(b)** A statement of financial position or other document duly audited containing the same particulars relating to the affairs of the society or branch as are contained in the annual return.
+  - **(b)** a statement of financial position or other document duly audited containing the same particulars relating to the affairs of the society or branch as are contained in the annual return.
 
 - **(2)** Together with every copy of an annual return supplied in accordance with paragraph (a) of subsection (1) of this section, a registered society or branch shall provide—
 
-  - **(a)** In the case of a society or branch that is not an issuer within the meaning of section 4 of the Financial Reporting Act 1993, a copy of the report of the auditors on the accounts and statement of financial position contained in the return; or
+  - **(a)** in the case of a society or branch that is not an issuer within the meaning of section 4 of the Financial Reporting Act 1993, a copy of the report of the auditors on the accounts and statement of financial position contained in the return; or
 
-  - **(b)** In the case of a society or branch that is an issuer within the meaning of section 4 of the Financial Reporting Act 1993, a copy of the report of the auditors on the financial statements contained in the return.
+  - **(b)** in the case of a society or branch that is an issuer within the meaning of section 4 of the Financial Reporting Act 1993, a copy of the report of the auditors on the financial statements contained in the return.
 
 - **(3)** Together with every statement of financial position or other document supplied in accordance with paragraph (b) of subsection (1) of this section, a registered society or branch shall provide a copy of the report of the auditors on the statement of financial position or document.
 

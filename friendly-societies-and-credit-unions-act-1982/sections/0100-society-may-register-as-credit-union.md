@@ -10,9 +10,9 @@ Subject to this Act, a society may apply for registration as a credit union unde
 
   - **(iii)** incorporated societies registered under the Incorporated Societies Act 1908; and
 
-- **(b)** The rules of the society comply with section 104 of this Act; and
+- **(b)** the rules of the society comply with section 104 of this Act; and
 
-- **(c)** The Registrar is satisfied that the only objects of the society are those of a credit union specified in section 101 of this Act; and
+- **(c)** the Registrar is satisfied that the only objects of the society are those of a credit union specified in section 101 of this Act; and
 
 - **(d)** the rules of the society specify a common bond (as defined in section 102).
 

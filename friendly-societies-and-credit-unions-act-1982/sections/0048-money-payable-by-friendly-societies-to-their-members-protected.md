@@ -4,10 +4,10 @@
 
 - **(2)** Nothing in this section shall apply to—
 
-  - **(a)** Any money which is paid or payable by a registered friendly society or branch to any member otherwise than in his capacity as a member; or
+  - **(a)** any money which is paid or payable by a registered friendly society or branch to any member otherwise than in his capacity as a member; or
 
-  - **(b)** Any money which is paid or payable by a registered friendly society or branch to a member, or on the death of a member, by virtue of that member's membership of a credit union; or
+  - **(b)** any money which is paid or payable by a registered friendly society or branch to a member, or on the death of a member, by virtue of that member's membership of a credit union; or
 
-  - **(c)** Any money paid or payable under any agreement or transaction whereby the member has attempted to defeat or delay his creditors.
+  - **(c)** any money paid or payable under any agreement or transaction whereby the member has attempted to defeat or delay his creditors.
 
 - **(3)** This section shall bind the Crown.

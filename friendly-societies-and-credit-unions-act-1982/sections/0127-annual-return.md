@@ -6,25 +6,25 @@
 
 - **(3)** Every annual return—
 
-  - **(a)** Shall be made up for the financial year to which the return relates; and
+  - **(a)** shall be made up for the financial year to which the return relates; and
 
-  - **(b)** Shall contain,—
+  - **(b)** shall contain,—
 
-    - **(i)** In the case of a credit union that is not an issuer within the meaning of section 4 of the Financial Reporting Act 1993, the income and expenditure account or accounts of the credit union prepared in accordance with section 61(1) (as applied by section 121) of this Act for the financial year to which the return relates and a statement of financial position as at the end of that year; or
+    - **(i)** in the case of a credit union that is not an issuer within the meaning of section 4 of the Financial Reporting Act 1993, the income and expenditure account or accounts of the credit union prepared in accordance with section 61(1) (as applied by section 121) of this Act for the financial year to which the return relates and a statement of financial position as at the end of that year; or
 
-    - **(ii)** In the case of a credit union which is an issuer within the meaning of section 4 of the Financial Reporting Act 1993, the financial statements required to be completed in respect of the issuer under that Act for the financial year to which the return relates; and
+    - **(ii)** in the case of a credit union which is an issuer within the meaning of section 4 of the Financial Reporting Act 1993, the financial statements required to be completed in respect of the issuer under that Act for the financial year to which the return relates; and
 
-  - **(c)** Shall not contain any other accounts unless they have been audited by the auditors for the credit union; and
+  - **(c)** shall not contain any other accounts unless they have been audited by the auditors for the credit union; and
 
-  - **(d)** Shall have attached a list containing the names, addresses, and designations of the committee of management, the secretary, treasurer, and other principal officers, the trustees, and those persons who are authorised to sue and be sued on behalf of the credit union; and
+  - **(d)** shall have attached a list containing the names, addresses, and designations of the committee of management, the secretary, treasurer, and other principal officers, the trustees, and those persons who are authorised to sue and be sued on behalf of the credit union; and
 
-  - **(e)** Shall be accompanied by a statement giving details of the total number of members in each category of member as recorded in the register kept pursuant to section 130 of this Act.
+  - **(e)** shall be accompanied by a statement giving details of the total number of members in each category of member as recorded in the register kept pursuant to section 130 of this Act.
 
 - **(4)** The annual return to the Registrar shall be accompanied,—
 
-  - **(a)** In the case of a credit union that is not an issuer within the meaning of section 4 of the Financial Reporting Act 1993, by the report of the auditors on the income and expenditure account or accounts and statement of financial position contained in the annual return; or
+  - **(a)** in the case of a credit union that is not an issuer within the meaning of section 4 of the Financial Reporting Act 1993, by the report of the auditors on the income and expenditure account or accounts and statement of financial position contained in the annual return; or
 
-  - **(b)** In the case of a credit union that is an issuer within the meaning of section 4 of the Financial Reporting Act 1993, by the report of the auditors on the financial statements contained in the annual return.
+  - **(b)** in the case of a credit union that is an issuer within the meaning of section 4 of the Financial Reporting Act 1993, by the report of the auditors on the financial statements contained in the annual return.
 
 ## History
 

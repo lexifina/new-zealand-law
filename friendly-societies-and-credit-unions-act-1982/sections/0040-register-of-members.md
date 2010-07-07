@@ -2,11 +2,11 @@
 
 - **(1)** Every registered society or branch shall set up and maintain an indexed register for each separate category of its members showing—
 
-  - **(a)** The name and address of each member:
+  - **(a)** the name and address of each member:
 
-  - **(b)** The date on which the member joined the society or branch:
+  - **(b)** the date on which the member joined the society or branch:
 
-  - **(c)** The date on which any person ceased to be a member.
+  - **(c)** the date on which any person ceased to be a member.
 
 - **(2)** The register of members shall also show such other particulars as may from time to time be prescribed by the Registrar.
 

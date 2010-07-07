@@ -2,19 +2,19 @@
 
 - **(1)** Subject to this section, where the Registrar is satisfied that, having regard to the interests of all the members of the credit union or in the interests of potential members of the credit union it is expedient to do so, he may give a direction prohibiting the credit union to such extent and subject to such conditions as may be specified in the direction from carrying on all or any of the following activities:
 
-  - **(a)** Borrowing money:
+  - **(a)** borrowing money:
 
-  - **(b)** Accepting a payment representing the whole or any part of an amount due by way of subscription for a share in the credit union other than a payment which fell due before the making of the order:
+  - **(b)** accepting a payment representing the whole or any part of an amount due by way of subscription for a share in the credit union other than a payment which fell due before the making of the order:
 
-  - **(c)** Lending money:
+  - **(c)** lending money:
 
-  - **(d)** Repaying share capital:
+  - **(d)** repaying share capital:
 
-  - **(e)** Accepting new members.
+  - **(e)** accepting new members.
 
-- **(2)** Not less than one month before giving a direction under subsection (1) of this section, the Registrar shall give the credit union notice in writing that he proposes to give such a direction, and shall set out in the notice his reasons for doing so.
+- **(2)** Not less than 1 month before giving a direction under subsection (1) of this section, the Registrar shall give the credit union notice in writing that he proposes to give such a direction, and shall set out in the notice his reasons for doing so.
 
-- **(3)** The Registrar shall consider any representations with respect to a notice under subsection (2) of this section which may be made to him by the credit union within such period (being not less than one month) as he may allow from the date on which the credit union is given the notice or such further period as he may allow; and, if the credit union so requests, shall afford it an opportunity of being heard by him within that period or further period.
+- **(3)** The Registrar shall consider any representations with respect to a notice under subsection (2) of this section which may be made to him by the credit union within such period (being not less than 1 month) as he may allow from the date on which the credit union is given the notice or such further period as he may allow; and, if the credit union so requests, shall afford it an opportunity of being heard by him within that period or further period.
 
 - **(4)** Where the Registrar gives a direction under subsection (1) of this section he shall give the credit union notice in writing of it setting out his reasons for doing so; but he shall not give such a direction under the said subsection (1) unless all the reasons set out were those, or were among those, which were set out in the notice given to the credit union under subsection (2) of this section.
 
@@ -30,4 +30,4 @@
 
 - **(10)** Subject to subsection (9) of this section, any obligation to make to a credit union a payment which the credit union is prohibited from accepting by a direction under this section shall be wholly rescinded.
 
-- **(11)** A credit union may, within one month after the date of publication of a direction in the *Gazette* under subsection (5) of this section, appeal to the High Court against the whole or any part of the direction; but, until the appeal is determined, the direction shall have effect according to its tenor.
+- **(11)** A credit union may, within 1 month after the date of publication of a direction in the *Gazette* under subsection (5) of this section, appeal to the High Court against the whole or any part of the direction; but, until the appeal is determined, the direction shall have effect according to its tenor.

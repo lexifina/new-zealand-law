@@ -1,62 +1,48 @@
 # Schedule 7: Enactments repealed
 
-*Made under Section 161(2)*
+*Made under s 161(2)*
 
-1909, No 12-The Friendly Societies Act 1909.
-(RS Vol 6, p 417.)
+### Age of Majority Act 1970 (1970 No 137)
 
-1911, No 5-The Friendly Societies Amendment Act 1911.
-(RS Vol 6, p 474.)
+So much of Schedule 1 as relates to the Friendly Societies Act 1909
 
-1915, No 64-The Friendly Societies Amendment Act 1915.
-(RS Vol 6, p 475.)
+### Crown Proceedings Act 1950 (1950 No 54)
 
-1922, No 56-The Friendly Societies Amendment Act 1922.
-(RS Vol 6, p 476.)
-
-1942, No 18-The Statutes Amendment Act 1942:
-Section 7.
-(RS Vol 6, p 478.)
-
-1948, No 23-The Friendly Societies Amendment Act 1948.
-(RS Vol 6, p 479.)
-
-1949, No 30-The Friendly Societies Amendment Act 1949.
-(RS Vol 6, p 479.)
-
-1950, No 54-The Crown Proceedings Act 1950:
 So much of Schedule 1 as relates to the Friendly Societies Act 1909.
 (RS Vol 2, p 51.)
 
-1953, No 62-The Friendly Societies Amendment Act 1953.
-(RS Vol 6, p 480.)
+### Friendly Societies Act 1909 (1909 No 12) (RS Vol 6, p 417)
 
-1959, No 64-The Friendly Societies Amendment Act 1959.
-(RS Vol 6, p 481.)
+### Friendly Societies Amendment Act 1911 (1911 No 5) (RS Vol 6, p 474)
 
-1961, No 112-The Friendly Societies Amendment Act 1961.
-(RS Vol 6, p 481.)
+### Friendly Societies Amendment Act 1915 (1915 No 64) (RS Vol 6, p 475)
 
-1962, No 70-The Friendly Societies Amendment Act 1962.
-(RS Vol 6, p 482.)
+### Friendly Societies Amendment Act 1922 (1922 No 56) (RS Vol 6, p 476)
 
-1963, No 89-The Friendly Societies Amendment Act 1963.
-(RS Vol 6, p 482.)
+### Friendly Societies Amendment Act 1948 (1948 No 23) (RS Vol 6, p 479)
 
-1968, No 83-The Friendly Societies Amendment Act 1968.
-(RS Vol 6, p 482.)
+### Friendly Societies Amendment Act 1949 (1949 No 30) (RS Vol 6, p 479)
 
-1970, No 63-The Friendly Societies Amendment Act 1970.
-(RS Vol 6, p 483.)
+### Friendly Societies Amendment Act 1953 (1953 No 62) (RS Vol 6, p 480)
 
-1970, No 137-The Age of Majority Act 1970:
-So much of Schedule 1 as relates to the Friendly Societies Act 1909.
+### Friendly Societies Amendment Act 1959 (1959 No 64) (RS Vol 6, p 481)
 
-1972, No 61-The Friendly Societies Amendment Act 1972.
-(RS Vol 6, p 483.)
+### Friendly Societies Amendment Act 1961 (1961 No 112) (RS Vol 6, p 481)
 
-1975, No 21-The Friendly Societies Amendment Act 1975.
-(RS Vol 6, p 484.)
+### Friendly Societies Amendment Act 1962 (1962 No 70) (RS Vol 6, p 482)
 
-1977, No 152-The Friendly Societies Amendment Act 1977.
-(RS Vol 6, p 485.)
+### Friendly Societies Amendment Act 1963 (1963 No 89) (RS Vol 6, p 482)
+
+### Friendly Societies Amendment Act 1968 (1968 No 83) (RS Vol 6, p 482)
+
+### Friendly Societies Amendment Act 1970 (1970 No 63) (RS Vol 6, p 483)
+
+### Friendly Societies Amendment Act 1972 (1972 No 61) (RS Vol 6, p 483)
+
+### Friendly Societies Amendment Act 1975 (1975 No 21) (RS Vol 6, p 484)
+
+### Friendly Societies Amendment Act 1977 (1977 No 152) (RS Vol 6, p 485)
+
+### Statutes Amendment Act 1942 (1942 No 18) (RS Vol 6, p 478)
+
+*Amendment(s) incorporated in the Act(s).*

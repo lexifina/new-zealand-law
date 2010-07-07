@@ -10,9 +10,9 @@
 
 - **(5)** Registration of a registered society as a company shall not affect any right or claim subsisting against the society or any penalty incurred by the society, and—
 
-  - **(a)** For the purpose of enforcing any such right, claim, or penalty, the society may be sued and proceeded against in the same manner as if it had not become registered as a company:
+  - **(a)** for the purpose of enforcing any such right, claim, or penalty, the society may be sued and proceeded against in the same manner as if it had not become registered as a company:
 
-  - **(b)** Every such right or claim, or the liability to any such penalty, shall have priority as against the property of the company over all other rights or claims against or liabilities of the company.
+  - **(b)** every such right or claim, or the liability to any such penalty, shall have priority as against the property of the company over all other rights or claims against or liabilities of the company.
 
 ## History
 

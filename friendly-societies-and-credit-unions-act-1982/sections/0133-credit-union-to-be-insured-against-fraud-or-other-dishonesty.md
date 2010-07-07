@@ -4,13 +4,13 @@
 
 - **(2)** In order to comply with this section, a policy of insurance—
 
-  - **(a)** Subject to such exceptions as may be prescribed, shall insure the credit union in respect of every description of loss suffered or liability incurred by reason of the fraud or other dishonesty of any of its officers or employees; and
+  - **(a)** subject to such exceptions as may be prescribed, shall insure the credit union in respect of every description of loss suffered or liability incurred by reason of the fraud or other dishonesty of any of its officers or employees; and
 
-  - **(b)** Shall so insure the credit union up to a limit of not less than such amount as may be prescribed in respect of any one claim, except that the liability of the insurer may be restricted to a prescribed amount in respect of the total of the claims made in any one year; and
+  - **(b)** shall so insure the credit union up to a limit of not less than such amount as may be prescribed in respect of any one claim, except that the liability of the insurer may be restricted to a prescribed amount in respect of the total of the claims made in any 1 year; and
 
-  - **(c)** Shall not, except with the consent in writing of the Registrar, provide in relation to any claim for any amount greater than one percent of the limit referred to in paragraph (b) of this subsection to be met by the credit union; and
+  - **(c)** shall not, except with the consent in writing of the Registrar, provide in relation to any claim for any amount greater than 1 percent of the limit referred to in paragraph (b) of this subsection to be met by the credit union; and
 
-  - **(d)** Shall comply with such other conditions as may be prescribed.
+  - **(d)** shall comply with such other conditions as may be prescribed.
 
 - **(3)** In this section, **prescribed** means prescribed from time to time by the Governor-General by Order in Council; and different exceptions, amounts, limits, and conditions may be prescribed in respect of different credit unions or classes of credit union.
 

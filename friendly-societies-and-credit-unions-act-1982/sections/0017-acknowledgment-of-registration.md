@@ -2,7 +2,7 @@
 
 - **(1)** On being satisfied that the society or branch has complied with the provisions of this Part of this Act as to registration, the Registrar shall—
 
-  - **(a)** Issue to that society or branch an acknowledgment of registration which, in the case of a society, shall specify the designation of that society according to the classification set out in section 11(1) of this Act; and
+  - **(a)** issue to that society or branch an acknowledgment of registration which, in the case of a society, shall specify the designation of that society according to the classification set out in section 11(1) of this Act; and
 
   - **(b)**
 
@@ -10,9 +10,9 @@
 
 - **(3)** If—
 
-  - **(a)** Through inadvertence or otherwise, a society at its registration is wrongly designated according to the classification set out in section 11(1) of this Act; or
+  - **(a)** through inadvertence or otherwise, a society at its registration is wrongly designated according to the classification set out in section 11(1) of this Act; or
 
-  - **(b)** A society is for the time being designated in a classification which, in the opinion of the Registrar, is incorrect for that society—
+  - **(b)** a society is for the time being designated in a classification which, in the opinion of the Registrar, is incorrect for that society—
 
   the Registrar may, after considering any representations of the society made within 4 weeks from the date of its being requested by the Registrar to do so, amend the designation.
 

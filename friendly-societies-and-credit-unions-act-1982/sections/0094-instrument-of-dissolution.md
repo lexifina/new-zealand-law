@@ -2,13 +2,13 @@
 
 - **(1)** When a registered society or branch is terminated by an instrument of dissolution, the instrument shall set forth—
 
-  - **(a)** The liabilities and assets of the society or branch in detail:
+  - **(a)** the liabilities and assets of the society or branch in detail:
 
-  - **(b)** The number of members, and the nature of their interests in the society or branch:
+  - **(b)** the number of members, and the nature of their interests in the society or branch:
 
-  - **(c)** The claims of creditors (if any), and the provision to be made for their payment:
+  - **(c)** the claims of creditors (if any), and the provision to be made for their payment:
 
-  - **(d)** The intended appropriation or division of the funds and property of the society or branch, unless it is expressly stated in the instrument that the appropriation or division shall be left to the award of the Registrar.
+  - **(d)** the intended appropriation or division of the funds and property of the society or branch, unless it is expressly stated in the instrument that the appropriation or division shall be left to the award of the Registrar.
 
 - **(2)** Alterations in the instrument of dissolution may be made with the consent in writing of not less than 75 percent of the members of the society or branch and also, in the case of a branch of a society or in the case of a society with branches, with the consent of the central body of the society.
 
@@ -20,8 +20,8 @@
 
 - **(6)** The Registrar shall, as soon as practicable, cause a notice of the dissolution to be advertised at the expense of the society or branch in the *Gazette* and in some newspaper in general circulation in the neighbourhood of the registered office of the society or branch; and unless—
 
-  - **(a)** Within 3 months from the date of the *Gazette* in which that advertisement appears a member or other person interested in or having any claim on the funds of the society or branch commences proceedings to set aside the dissolution of the society or branch; and
+  - **(a)** within 3 months from the date of the *Gazette* in which that advertisement appears a member or other person interested in or having any claim on the funds of the society or branch commences proceedings to set aside the dissolution of the society or branch; and
 
-  - **(b)** That dissolution is set aside accordingly,—
+  - **(b)** that dissolution is set aside accordingly,—
 
   the society or branch shall, subject to section 97 of this Act, be legally dissolved from the date of the advertisement in the *Gazette*, and the requisite consents to the instrument of dissolution shall be deemed to have been duly obtained without proof of the signatures thereto.

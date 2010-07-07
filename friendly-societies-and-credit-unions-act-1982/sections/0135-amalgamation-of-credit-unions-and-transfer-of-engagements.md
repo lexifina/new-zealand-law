@@ -6,9 +6,9 @@
 
 - **(3)** A credit union shall not amalgamate with or transfer its engagements to or accept a transfer of engagements from—
 
-  - **(a)** Any society which is not a credit union:
+  - **(a)** any society which is not a credit union:
 
-  - **(b)** Any Association of credit unions,—
+  - **(b)** any Association of credit unions,—
 
   and an Association shall only amalgamate with or transfer its engagements to another Association of credit unions.
 

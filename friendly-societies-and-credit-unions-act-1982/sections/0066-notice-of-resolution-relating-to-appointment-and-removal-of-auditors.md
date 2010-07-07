@@ -2,9 +2,9 @@
 
 - **(1)** For the purposes of section 65(1)(a) of this Act, a resolution at a general meeting of a registered society or branch—
 
-  - **(a)** Appointing another auditor or auditors in place of a retiring qualified auditor; or
+  - **(a)** appointing another auditor or auditors in place of a retiring qualified auditor; or
 
-  - **(b)** Providing expressly that a retiring qualified auditor shall not be reappointed,—
+  - **(b)** providing expressly that a retiring qualified auditor shall not be reappointed,—
 
   shall not be effective unless notice of the intention to move the resolution has been given to the society or branch not less than 28 days before the meeting at which it is moved.
 
@@ -14,9 +14,9 @@
 
 - **(4)** Where—
 
-  - **(a)** For any of the reasons mentioned in section 65(2) of this Act, an intended resolution to appoint another auditor or auditors in place of a retiring qualified auditor cannot be proceeded with at the meeting; and
+  - **(a)** for any of the reasons mentioned in section 65(2) of this Act, an intended resolution to appoint another auditor or auditors in place of a retiring qualified auditor cannot be proceeded with at the meeting; and
 
-  - **(b)** By the rules of the registered society or branch an auditor can only be appointed by a resolution passed at a general meeting after notice of the intended resolution has been given to the society or branch before the meeting,—
+  - **(b)** by the rules of the registered society or branch an auditor can only be appointed by a resolution passed at a general meeting after notice of the intended resolution has been given to the society or branch before the meeting,—
 
   a resolution passed at that meeting reappointing the retiring auditor or appointing an auditor in place of the retiring auditor shall be effective notwithstanding that no notice of that resolution has been given to the society or branch under its rules.
 

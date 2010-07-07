@@ -6,13 +6,13 @@
 
 - **(3)** The objects of an Association shall be such of the following, as may be authorised by the rules of the Association—
 
-  - **(a)** To promote the interests of and strengthen co-operation among credit unions:
+  - **(a)** to promote the interests of and strengthen co-operation among credit unions:
 
-  - **(b)** To render services to, and to act on behalf of, its component members in such ways as may be specified in or authorised by the rules of the Association:
+  - **(b)** to render services to, and to act on behalf of, its component members in such ways as may be specified in or authorised by the rules of the Association:
 
-  - **(c)** To encourage the formulation, adoption, and observance by credit unions of standards and conditions governing the carrying on of their business:
+  - **(c)** to encourage the formulation, adoption, and observance by credit unions of standards and conditions governing the carrying on of their business:
 
-  - **(d)** To supervise and examine the affairs of its component members, as may be provided for in the rules of the Association:
+  - **(d)** to supervise and examine the affairs of its component members, as may be provided for in the rules of the Association:
 
   - **(e)** to provide any other services specified in subsection (4).
 

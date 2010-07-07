@@ -4,9 +4,9 @@
 
 - **(2)** Subsection (1) of this section shall not apply to a change in the situation of the registered office of a society or branch; but—
 
-  - **(a)** Notice of any change in the situation of the registered office of a society or branch shall be sent to the Registrar and, in the case of a change in the situation of the registered office of a branch, shall be sent to the Registrar through the secretary of the society of which the branch forms part; and
+  - **(a)** notice of any change in the situation of the registered office of a society or branch shall be sent to the Registrar and, in the case of a change in the situation of the registered office of a branch, shall be sent to the Registrar through the secretary of the society of which the branch forms part; and
 
-  - **(b)** Where notice of such a change is sent to the Registrar under paragraph (a) of this subsection, he shall register it as an amendment of the rules of the society or branch concerned.
+  - **(b)** where notice of such a change is sent to the Registrar under paragraph (a) of this subsection, he shall register it as an amendment of the rules of the society or branch concerned.
 
 - **(3)** No amendment of the rules of a society or branch shall be registered unless the rules as amended contain all the provisions that would be required, in accordance with the Second or Schedule 3 of this Act or any model rules produced by the Registrar, as the case may be, on an application for the registration of the society or branch.
 

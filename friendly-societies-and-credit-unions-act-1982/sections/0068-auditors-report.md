@@ -4,19 +4,19 @@
 
 - **(2)** The report shall state whether the income and expenditure account or accounts and the statement of financial position for that year comply with the requirements of this Act and whether, in the opinion of the auditors,—
 
-  - **(a)** The income and expenditure account or accounts give a true and fair view, in accordance with section 61 of this Act, of the income and expenditure of the society or branch as a whole for that financial year and, in the case of each such account which deals with a particular business or activity conducted by the society or branch, a true and fair view in accordance with that section of the income and expenditure of the society or branch in respect of that business or activity for that year; and
+  - **(a)** the income and expenditure account or accounts give a true and fair view, in accordance with section 61 of this Act, of the income and expenditure of the society or branch as a whole for that financial year and, in the case of each such account which deals with a particular business or activity conducted by the society or branch, a true and fair view in accordance with that section of the income and expenditure of the society or branch in respect of that business or activity for that year; and
 
-  - **(b)** The statement of financial position gives a true and fair view, in accordance with that section, of the state of the affairs of the society or branch as at the end of that financial year.
+  - **(b)** the statement of financial position gives a true and fair view, in accordance with that section, of the state of the affairs of the society or branch as at the end of that financial year.
 
 - **(3)** Where the report of the auditors relates to any accounts other than the income and expenditure account or accounts for the financial year in respect of which they are appointed, that report shall state whether those accounts give a true and fair view of any matter to which they relate.
 
 - **(4)** It shall be the duty of the auditors of a registered society or branch, in preparing their report under this section, to carry out such investigations and make such enquiries as will enable them to form an opinion of the following matters:
 
-  - **(a)** Whether the society or branch has kept proper accounting records in accordance with section 60(1)(a) and (2) of this Act; and
+  - **(a)** whether the society or branch has kept proper accounting records in accordance with section 60(1)(a) and (2) of this Act; and
 
-  - **(b)** Whether the society or branch has maintained a satisfactory system of control over its transactions in accordance with section 60(1)(b) and section 60(4) of this Act; and
+  - **(b)** whether the society or branch has maintained a satisfactory system of control over its transactions in accordance with section 60(1)(b) and section 60(4) of this Act; and
 
-  - **(c)** Whether the income and expenditure account or accounts, the other accounts (if any) to which the report relates, and the statement of financial position are in agreement with the accounting records of the society or branch,—
+  - **(c)** whether the income and expenditure account or accounts, the other accounts (if any) to which the report relates, and the statement of financial position are in agreement with the accounting records of the society or branch,—
 
   and, if the auditors are of opinion that the society or branch has failed to comply with paragraph (a) or paragraph (b) of section 60(1) or, as the case may be, section 60(4) of this Act, or if the income and expenditure account or accounts, the other accounts (if any) and the statement of financial position are not in agreement with the accounting records of the society or branch, the auditors shall state that fact in their report.
 

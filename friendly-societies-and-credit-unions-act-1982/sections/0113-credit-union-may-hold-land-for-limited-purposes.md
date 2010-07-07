@@ -2,9 +2,9 @@
 
 - **(1)** A credit union may, in the name of its trustees, for the purpose of conducting its business thereon or therein but, subject to subsection (4) of this section, for no other purpose, purchase, hold, take on lease, or otherwise provide—
 
-  - **(a)** Any land, and may sell, exchange, mortgage, or lease any such land, and erect, equip, furnish, alter, and maintain, or pull down buildings on it:
+  - **(a)** any land, and may sell, exchange, mortgage, or lease any such land, and erect, equip, furnish, alter, and maintain, or pull down buildings on it:
 
-  - **(b)** Any building or part of a building, and equip, furnish, alter, and maintain, or pull down any such building.
+  - **(b)** any building or part of a building, and equip, furnish, alter, and maintain, or pull down any such building.
 
 - **(2)** A credit union shall have power to hold any interest in land so far as is necessary for the purpose of making loans to its members on the security of an interest in land and of enforcing any such security.
 

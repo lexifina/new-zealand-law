@@ -4,13 +4,13 @@
 
 - **(2)** Any society or branch registered or deemed to be registered under the Friendly Societies Act 1909 as at the commencement of this Act and any separate loan fund of such a society or branch, being in each case a society, branch, or loan fund that would, under this Act, be a credit union (which, in the case of a loan fund, shall have as its first trustees and other officers the trustees and other officers of the society or branch of which it is a loan fund), shall be deemed to be registered under Part 3 of this Act and shall—
 
-  - **(a)** Comply with all financial limits imposed in respect of credit unions on and from the day of commencement of this Act in relation to any new business entered into on and after that day; and
+  - **(a)** comply with all financial limits imposed in respect of credit unions on and from the day of commencement of this Act in relation to any new business entered into on and after that day; and
 
-  - **(b)** Comply with the provisions of section 133 of this Act (which provides for credit unions to be insured against fraud or other dishonesty) within 6 months after the commencement of this Act or within such further period as the Registrar may allow in a particular case; and
+  - **(b)** comply with the provisions of section 133 of this Act (which provides for credit unions to be insured against fraud or other dishonesty) within 6 months after the commencement of this Act or within such further period as the Registrar may allow in a particular case; and
 
-  - **(c)** In relation to any interest in land held in contravention of section 113 of this Act, dispose of that interest within 6 months after the commencement of this Act; and
+  - **(c)** in relation to any interest in land held in contravention of section 113 of this Act, dispose of that interest within 6 months after the commencement of this Act; and
 
-  - **(d)** Comply with any other relevant provisions of this Act within 2 years after its commencement or within such further period as the Registrar may allow in a particular case.
+  - **(d)** comply with any other relevant provisions of this Act within 2 years after its commencement or within such further period as the Registrar may allow in a particular case.
 
 - **(3)** Every society or body of persons which, as at the commencement of this Act, is a credit union but which is registered or incorporated under any other enactment, shall, within 2 years after the commencement of this Act, apply for registration as a credit union under this Act.
 

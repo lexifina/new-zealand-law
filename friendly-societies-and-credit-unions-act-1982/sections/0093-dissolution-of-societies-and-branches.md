@@ -2,11 +2,11 @@
 
 - **(1)** Subject to this section, a registered society or branch may terminate or be dissolved in any of the following ways:
 
-  - **(a)** Upon the happening of any event declared by the rules to lead to the termination of the society or branch; or
+  - **(a)** upon the happening of any event declared by the rules to lead to the termination of the society or branch; or
 
-  - **(b)** By the consent of not less than 75 percent of the members of the society or banch testified by their signatures to the instrument of dissolution and also, in the case of a branch of a society, with the consent of the central body of the society and in accordance with the society's rules; or
+  - **(b)** by the consent of not less than 75 percent of the members of the society or banch testified by their signatures to the instrument of dissolution and also, in the case of a branch of a society, with the consent of the central body of the society and in accordance with the society's rules; or
 
-  - **(c)** By the award of the Registrar under section 95 of this Act.
+  - **(c)** by the award of the Registrar under section 95 of this Act.
 
 - **(2)** A society which has branches shall not be dissolved except with the consent of the central body of the society.
 

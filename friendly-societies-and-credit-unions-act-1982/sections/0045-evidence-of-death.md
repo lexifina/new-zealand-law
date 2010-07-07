@@ -6,7 +6,7 @@
 
   - **(ab)** of a doctor's certificate (within the meaning of section 2(1) of the Burial and Cremation Act 1964) relating to the death of the member or other person; or
 
-  - **(b)** Of the grant of probate of the will of the member or other person or of letters of administration to his estate.
+  - **(b)** of the grant of probate of the will of the member or other person or of letters of administration to his estate.
 
 - **(2)** Subsection (1)(a) of this section shall not apply to deaths at sea or out of New Zealand, nor to a death where the body cannot be found, nor to any death certified by a Coroner to be the subject of a pending inquiry, nor to any case where the Registrar, on being satisfied of the fact of death, grants an exemption from this section.
 

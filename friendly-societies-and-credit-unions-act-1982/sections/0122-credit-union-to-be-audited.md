@@ -4,9 +4,9 @@
 
 - **(2)** Subsection (1) of this section shall not apply to a credit union if—
 
-  - **(a)** The receipts and payments of that credit union in respect of the preceding financial year did not, in the aggregate, exceed $20,000; and
+  - **(a)** the receipts and payments of that credit union in respect of the preceding financial year did not, in the aggregate, exceed $20,000; and
 
-  - **(b)** The value of its assets at the end of that year did not, in the aggregate, exceed $20,000.
+  - **(b)** the value of its assets at the end of that year did not, in the aggregate, exceed $20,000.
 
 - **(3)** A credit union to which, by virtue of subsection (2) of this section, subsection (1) of this section does not apply in respect of any financial year shall, in this Part of this Act, be referred to as an exempt credit union in respect of that financial year.
 
@@ -14,9 +14,9 @@
 
 - **(5)** The Governor-General, from time to time by Order in Council, may—
 
-  - **(a)** Substitute for any sum for the time being specified in this section, such sum as may be specified in the order; and
+  - **(a)** substitute for any sum for the time being specified in this section, such sum as may be specified in the order; and
 
-  - **(b)** Prescribe what receipts and payments of a credit union shall be taken into account for the purpose of subsection (2) of this section,—
+  - **(b)** prescribe what receipts and payments of a credit union shall be taken into account for the purpose of subsection (2) of this section,—
 
   and any such order may make different provision in relation to different cases or different circumstances.
 

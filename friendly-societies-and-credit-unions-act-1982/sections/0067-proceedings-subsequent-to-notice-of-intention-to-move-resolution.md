@@ -4,17 +4,17 @@
 
 - **(2)** On receipt of a copy of such a notice, the retiring auditor may at any time before the date of the general meeting make concise representations in writing to the society or branch with respect to the intended resolution and may also—
 
-  - **(a)** Notify the society or branch that he intends to make such representations; and
+  - **(a)** notify the society or branch that he intends to make such representations; and
 
-  - **(b)** Request that notice of his intention, or of any such representations made by him and received by the society or branch before notice of the intended resolution is given to its members, shall be given to members of the society or branch.
+  - **(b)** request that notice of his intention, or of any such representations made by him and received by the society or branch before notice of the intended resolution is given to its members, shall be given to members of the society or branch.
 
 - **(3)** Subject to subsection (5) of this section, a society or branch which receives such representations or such a notification before the date when notice of the intended resolution is required by subsection (2) or (as the case may be) subsection (3) of section 66 of this Act is to be given to its members shall—
 
-  - **(a)** In any notice of the resolution given to its members, state that it has received those representations or that notification (as the case may be); and
+  - **(a)** in any notice of the resolution given to its members, state that it has received those representations or that notification (as the case may be); and
 
-  - **(b)** In any such notice, state that any member may receive on demand made before the date of the general meeting a copy of any representations which have been or may be received by the society or branch before that date; and
+  - **(b)** in any such notice, state that any member may receive on demand made before the date of the general meeting a copy of any representations which have been or may be received by the society or branch before that date; and
 
-  - **(c)** Send a copy of any representations received by the society or branch before the date of the meeting to any member on demand made before that date.
+  - **(c)** send a copy of any representations received by the society or branch before the date of the meeting to any member on demand made before that date.
 
 - **(4)** Without prejudice either to subsection (3) of this section or to any right to be heard orally, the retiring auditor may also require that any representations made by him before the date of the general meeting shall be read out at the meeting.
 

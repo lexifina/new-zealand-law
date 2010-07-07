@@ -10,9 +10,9 @@
 
 - **(5)** If a withdrawal of shares would reduce a member's paid-up shareholding in the credit union to less than his total liability (including any contingent liability) to the credit union whether as borrower, guarantor, or otherwise, then—
 
-  - **(a)** In the case of a non-qualifying member, the withdrawal shall not be permitted; and
+  - **(a)** in the case of a non-qualifying member, the withdrawal shall not be permitted; and
 
-  - **(b)** In any other case, the withdrawal shall be permitted only at the discretion of the committee of management of the credit union.
+  - **(b)** in any other case, the withdrawal shall be permitted only at the discretion of the committee of management of the credit union.
 
 ## History
 

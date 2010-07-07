@@ -6,12 +6,12 @@
 
 - **(3)** The following Orders in Council are hereby revoked:
 
-  - **(a)** The Order in Council made on the 16th day of May 1911 authorising a special purpose under section 11(1)(d) of the Friendly Societies Act 1909 and published in the *Gazette* of the 25th day of May 1911 at page 1754:
+  - **(a)** the Order in Council made on the 16th day of May 1911 authorising a special purpose under section 11(1)(d) of the Friendly Societies Act 1909 and published in the *Gazette* of the 25th day of May 1911 at page 1754:
 
-  - **(b)** The Friendly Societies (Financial Limits) Order 1979.
+  - **(b)** the Friendly Societies (Financial Limits) Order 1979.
 
 - **(4)** The following regulations are hereby revoked:
 
-  - **(a)** Regulations under the Friendly Societies Act 1909 made on the 14th day of March 1910 and published in the *Gazette* of the 21st day of March 1910 at page 873; and
+  - **(a)** regulations under the Friendly Societies Act 1909 made on the 14th day of March 1910 and published in the *Gazette* of the 21st day of March 1910 at page 873; and
 
-  - **(b)** Regulations amending those regulations made on the 2nd day of June 1919 and published in the *Gazette* of the 5th day of June 1919 at page 1750.
+  - **(b)** regulations amending those regulations made on the 2nd day of June 1919 and published in the *Gazette* of the 5th day of June 1919 at page 1750.

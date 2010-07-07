@@ -4,7 +4,7 @@
 
   - **(a)** Public Trust or the trustee company agrees to the transfer; and
 
-  - **(b)** Rules of the society or branch are being, or have been, made for the purpose.
+  - **(b)** rules of the society or branch are being, or have been, made for the purpose.
 
 - **(2)** Public Trust or the trustee company shall invest, in accordance with the rules, any funds so transferred and shall pay the interest on any stocks, shares, or securities acquired by or transferred pursuant to this section to the trustees of the society or branch, and shall, where the trustees so require, transfer the capital of the stocks, shares, or securities to them, or realise the same and transfer the proceeds to them.
 

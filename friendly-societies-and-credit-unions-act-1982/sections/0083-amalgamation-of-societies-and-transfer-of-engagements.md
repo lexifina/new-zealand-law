@@ -10,19 +10,19 @@
 
 - **(5)** Before a society amalgamates or transfers its engagements pursuant to this section, information relating to the terms of the proposed amalgamation or transfer shall be given to the members of the society—
 
-  - **(a)** By sending to each member of the society, not less than 14 days before the date of the general meeting at which the resolution for the amalgamation or transfer is to be proposed, a notice the contents of which have been approved for the purpose by the Registrar; or
+  - **(a)** by sending to each member of the society, not less than 14 days before the date of the general meeting at which the resolution for the amalgamation or transfer is to be proposed, a notice the contents of which have been approved for the purpose by the Registrar; or
 
-  - **(b)** If the Registrar so allows in the case of all or any of the members of the society, by placing an advertisement, the contents of which have been approved for the purpose by him, in such newspaper or newspapers, and at such time or times, as he may specify.
+  - **(b)** if the Registrar so allows in the case of all or any of the members of the society, by placing an advertisement, the contents of which have been approved for the purpose by him, in such newspaper or newspapers, and at such time or times, as he may specify.
 
 - **(6)** For the purposes of subsection (5) of this section, the information to be given to members shall relate, at the least, to—
 
-  - **(a)** The financial position of the relevant society and that of the other society or societies or company concerned:
+  - **(a)** the financial position of the relevant society and that of the other society or societies or company concerned:
 
-  - **(b)** The interest of the officers of the relevant society and of the other society or societies or company concerned in the union or transfer:
+  - **(b)** the interest of the officers of the relevant society and of the other society or societies or company concerned in the union or transfer:
 
-  - **(c)** The compensation or other consideration (if any) proposed to be paid to the officers of the relevant society, and of the other society or societies or company concerned:
+  - **(c)** the compensation or other consideration (if any) proposed to be paid to the officers of the relevant society, and of the other society or societies or company concerned:
 
-  - **(d)** The payments (if any) to be made to the members of the relevant society, and of the other society or societies concerned, in consideration of the union or transfer of engagements.
+  - **(d)** the payments (if any) to be made to the members of the relevant society, and of the other society or societies concerned, in consideration of the union or transfer of engagements.
 
 - **(7)** Subject to section 97 of this Act, where a registered society transfers all its engagements to a company registered under the Companies Act 1955 or the Companies Act 1993, as the case may be, the registration of that society under this Act and the registration of its branches shall thereupon become void and shall be cancelled by the Registrar.
 

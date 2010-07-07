@@ -2,17 +2,17 @@
 
 - **(1)** Where a trustee of a registered society or branch—
 
-  - **(a)** Is absent from New Zealand or is about to depart therefrom; or
+  - **(a)** is absent from New Zealand or is about to depart therefrom; or
 
-  - **(b)** Is by reason of illness or of any other cause unable to perform his duties as trustee,—
+  - **(b)** is by reason of illness or of any other cause unable to perform his duties as trustee,—
 
   he may, by an instrument in writing sent to and registered by the Registrar, delegate his duties as trustee.
 
 - **(2)** A trustee may not delegate his duties under subsection (1) of this section unless—
 
-  - **(a)** His co-trustees and the committee of management of the registered society or branch consent to the delegation; and
+  - **(a)** his co-trustees and the committee of management of the registered society or branch consent to the delegation; and
 
-  - **(b)** The delegation is to a person residing in New Zealand who is a co-trustee or is capable of being appointed a trustee of the registered society or branch.
+  - **(b)** the delegation is to a person residing in New Zealand who is a co-trustee or is capable of being appointed a trustee of the registered society or branch.
 
 - **(3)** A delegation may be made under this section in respect of the whole or any part of the duties of the trustee.
 

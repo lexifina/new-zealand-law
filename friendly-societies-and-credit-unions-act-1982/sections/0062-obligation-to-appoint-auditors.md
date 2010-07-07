@@ -4,17 +4,17 @@
 
 - **(2)** Subsection (1) of this section shall not apply to a society or branch if—
 
-  - **(a)** The receipts and payments of that society or branch in respect of the preceding financial year did not, in the aggregate, exceed $20,000; and
+  - **(a)** the receipts and payments of that society or branch in respect of the preceding financial year did not, in the aggregate, exceed $20,000; and
 
-  - **(b)** The value of its assets at the end of that year did not, in the aggregate, exceed $20,000.
+  - **(b)** the value of its assets at the end of that year did not, in the aggregate, exceed $20,000.
 
 - **(3)** Subsection (1) of this section shall not apply to a registered branch if—
 
-  - **(a)** The conditions specified in subsection (2)(a) of this section are satisfied in respect of that branch; and
+  - **(a)** the conditions specified in subsection (2)(a) of this section are satisfied in respect of that branch; and
 
-  - **(b)** At the end of the preceding financial year at least 75 percent of its assets had been transferred to the society of which it is a branch or to another registered branch of that society for the purpose of being invested, in accordance with section 50 of this Act, by that society or other branch, and the value of its assets not so transferred did not, in the aggregate, exceed $20,000; and
+  - **(b)** at the end of the preceding financial year at least 75 percent of its assets had been transferred to the society of which it is a branch or to another registered branch of that society for the purpose of being invested, in accordance with section 50 of this Act, by that society or other branch, and the value of its assets not so transferred did not, in the aggregate, exceed $20,000; and
 
-  - **(c)** The society or branch to which the assets were transferred is one to which subsection (1) of this section applies in the financial year in question.
+  - **(c)** the society or branch to which the assets were transferred is one to which subsection (1) of this section applies in the financial year in question.
 
 - **(4)** A registered society or branch to which, by virtue of subsection (2) or subsection (3) of this section, subsection (1) of this section does not apply in respect of any financial year shall, in this Act, be referred to as an exempt society or, as the case may be, an exempt branch, in respect of that financial year.
 
@@ -24,9 +24,9 @@
 
 - **(7)** The Governor-General, from time to time by Order in Council, may—
 
-  - **(a)** Substitute for any sum or percentage for the time being specified in this section, such sum or percentage as may be specified in the order; and
+  - **(a)** substitute for any sum or percentage for the time being specified in this section, such sum or percentage as may be specified in the order; and
 
-  - **(b)** Prescribe what receipts and payments of a society shall be taken into account for the purposes of subsection (2) or subsection (3) of this section,—
+  - **(b)** prescribe what receipts and payments of a society shall be taken into account for the purposes of subsection (2) or subsection (3) of this section,—
 
   and any such order may make different provision in relation to different cases or different circumstances.
 

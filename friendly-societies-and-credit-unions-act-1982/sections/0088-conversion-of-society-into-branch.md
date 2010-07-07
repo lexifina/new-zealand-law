@@ -8,15 +8,15 @@
 
 - **(4)** Where a resolution under this section has been passed at a general meeting of a registered society, there shall be sent to the Registrar—
 
-  - **(a)** A copy of the rules of the society marked to show the amendments (if any) made at the meeting; and
+  - **(a)** a copy of the rules of the society marked to show the amendments (if any) made at the meeting; and
 
   - **(b)** a copy of the resolution and of any such amendment of rules, each being signed by the chairman of the meeting and by the secretary of the society and countersigned by the secretary of the society or branch of which it is to become a branch.
 
 - **(5)** If the Registrar finds that the rules of a society, with or without any such amendment, comply with the provisions of this Part of this Act, he shall—
 
-  - **(a)** Without further request or notice, cancel the registration of the society and register it as a branch of the other society referred to in the resolution and also, if it is so specified in that resolution, of any branch of that other society; and
+  - **(a)** without further request or notice, cancel the registration of the society and register it as a branch of the other society referred to in the resolution and also, if it is so specified in that resolution, of any branch of that other society; and
 
-  - **(b)** Without further application or evidence, register any such amendment of rules,—
+  - **(b)** without further application or evidence, register any such amendment of rules,—
 
   and until such registration the resolution shall not take effect.
 

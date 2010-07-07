@@ -4,7 +4,7 @@
 
 - **(2)** Any bank carrying on business in New Zealand may grant, and any credit union may receive, accommodation by way of overdraft in aid of any account established with that bank by that credit union, and that account may be overdrawn accordingly for a term not exceeding 6 months at any one time unless a longer term or an extension of an existing term is authorised in writing by the Registrar.
 
-- **(3)** A credit union may also borrow money from another credit union or credit unions or an Association of credit unions or, where the common bond for membership of the credit union is membership of a registered friendly society, that friendly society if its rules so provide, for any continuous period not exceeding one year at any one time unless a longer term or an extension of an existing term is authorised in writing by the Registrar.
+- **(3)** A credit union may also borrow money from another credit union or credit unions or an Association of credit unions or, where the common bond for membership of the credit union is membership of a registered friendly society, that friendly society if its rules so provide, for any continuous period not exceeding 1 year at any one time unless a longer term or an extension of an existing term is authorised in writing by the Registrar.
 
 - **(4)** Every credit union which has borrowed (for purposes other than for the provision of assets of a capital nature pursuant to section 113 of this Act) and not repaid any amount or amounts which at any time exceeds in the aggregate 30 percent of its paid-up capital or, in the case of an Association of credit unions, its deposits, commits an offence against this Act.
 

@@ -2,13 +2,13 @@
 
 - **(1)** The Registrar or any person authorised by him may, for the purpose of ascertaining whether a registered society, branch (whether registered or not), or credit union, or any officer or trustee of any such registered society, branch, or credit union is complying or has complied with this Act or of ascertaining whether the Registrar should exercise any of his functions, duties, or powers under this Act, or of detecting offences against this Act—
 
-  - **(a)** Require a registered society, branch (whether registered or not), or credit union, or any officer or trustee of any such registered society, branch, or credit union to produce for inspection any accounting records or documents that are kept by the registered society, branch, or credit union; and
+  - **(a)** require a registered society, branch (whether registered or not), or credit union, or any officer or trustee of any such registered society, branch, or credit union to produce for inspection any accounting records or documents that are kept by the registered society, branch, or credit union; and
 
-  - **(b)** In any case where the Registrar or the person authorised by him considers that the aforesaid purpose cannot be achieved by inspecting only the accounting records or documents specified in paragraph (a) of this subsection, require any person (including a bank or receiver or assignee) to produce for inspection any accounting records or documents that contain information relating to any money or other property that is managed, supervised, controlled or held in trust by or for the registered society, branch, or credit union; and
+  - **(b)** in any case where the Registrar or the person authorised by him considers that the aforesaid purpose cannot be achieved by inspecting only the accounting records or documents specified in paragraph (a) of this subsection, require any person (including a bank or receiver or assignee) to produce for inspection any accounting records or documents that contain information relating to any money or other property that is managed, supervised, controlled or held in trust by or for the registered society, branch, or credit union; and
 
-  - **(c)** Inspect and make records of any such accounting records or documents; and
+  - **(c)** inspect and make records of any such accounting records or documents; and
 
-  - **(d)** For the purpose of making records thereof, take possession of and remove from the premises where they are kept, for such period of time as is reasonable in the circumstances, any such accounting records or documents.
+  - **(d)** for the purpose of making records thereof, take possession of and remove from the premises where they are kept, for such period of time as is reasonable in the circumstances, any such accounting records or documents.
 
 - **(2)**
 

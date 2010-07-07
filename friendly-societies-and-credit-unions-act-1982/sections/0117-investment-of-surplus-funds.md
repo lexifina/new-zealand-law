@@ -8,9 +8,9 @@
 
 - **(4)** Any surplus funds of a credit union which are not either—
 
-  - **(a)** Invested in accordance with subsection (2) or subsection (3) of this section; or
+  - **(a)** invested in accordance with subsection (2) or subsection (3) of this section; or
 
-  - **(b)** Kept in cash in the custody of officers of the credit union,—
+  - **(b)** kept in cash in the custody of officers of the credit union,—
 
   shall be kept by the credit union on current account with, or otherwise on loan to, any bank carrying on business in New Zealand.
 

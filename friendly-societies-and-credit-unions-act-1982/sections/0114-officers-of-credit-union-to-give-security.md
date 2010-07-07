@@ -4,21 +4,21 @@
 
 - **(2)** Where an officer of a credit union is required to give security in accordance with subsection (1) of this section, he shall do so—
 
-  - **(a)** By becoming bound with at least one sufficient surety in such form of bond as may from time to time be prescribed by the Registrar for the purpose; or
+  - **(a)** by becoming bound with at least one sufficient surety in such form of bond as may from time to time be prescribed by the Registrar for the purpose; or
 
-  - **(b)** By giving the security of a guarantee society—
+  - **(b)** by giving the security of a guarantee society—
 
   in such sum as the Registrar may from time to time recommend or, in the absence of such a recommendation, as the credit union directs; or
 
-  - **(c)** With the approval of the Registrar and in such sum as he may agree, by including that sum within the risks insured by the policy of insurance required to be in force in respect of the credit union pursuant to section 133 of this Act.
+  - **(c)** with the approval of the Registrar and in such sum as he may agree, by including that sum within the risks insured by the policy of insurance required to be in force in respect of the credit union pursuant to section 133 of this Act.
 
 - **(3)** In this section the term **guarantee society** means—
 
-  - **(a)** Any incorporated company carrying on the business of insurance in New Zealand; or
+  - **(a)** any incorporated company carrying on the business of insurance in New Zealand; or
 
-  - **(b)** Any society registered under Part 2 of this Act as a specially authorised society and duly authorised to guarantee the fidelity of officers of societies or branches registered under the said Part 2 or credit unions; or
+  - **(b)** any society registered under Part 2 of this Act as a specially authorised society and duly authorised to guarantee the fidelity of officers of societies or branches registered under the said Part 2 or credit unions; or
 
-  - **(c)** An Association of credit unions authorised under section 143(4)(e) of this Act to offer fidelity insurance.
+  - **(c)** an Association of credit unions authorised under section 143(4)(e) of this Act to offer fidelity insurance.
 
 - **(4)** Where any registered friendly society makes provision by its rules in accordance with clause 8 of Schedule 1 to this Act for guaranteeing the performance of their duties by officers of the society or its branches and membership of that friendly society is the common bond for the membership of a credit union, then the society may resolve to extend the effect of the guarantee to cover officers of the credit union to the same extent as if they were officers of the society, and it shall be a sufficient compliance with this section if any officer of the society or of any branch thereof gives the security of the society in accordance with those rules as extended.
 

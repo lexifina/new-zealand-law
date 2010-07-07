@@ -2,15 +2,15 @@
 
 - **(1)** Every registered society or branch or credit union, or officer or member thereof, commits an offence against this Act who—
 
-  - **(a)** Without reasonable excuse, acts in contravention of or fails to comply in any respect with any provision of this Act or any notice, direction, restriction, requirement, or condition given, made or imposed under this Act or any regulations made under it:
+  - **(a)** without reasonable excuse, acts in contravention of or fails to comply in any respect with any provision of this Act or any notice, direction, restriction, requirement, or condition given, made or imposed under this Act or any regulations made under it:
 
-  - **(b)** With intent to deceive, makes any false or misleading statement or any material omission in any communication or application or return for the purposes of this Act or of any regulations made under it.
+  - **(b)** with intent to deceive, makes any false or misleading statement or any material omission in any communication or application or return for the purposes of this Act or of any regulations made under it.
 
 - **(2)** Every person commits an offence against this Act who—
 
-  - **(a)** Without reasonable excuse where a dispute is referred under this Act to the Registrar, that person refuses to attend, or to produce any accounting records or documents, or to give evidence before the Registrar:
+  - **(a)** without reasonable excuse where a dispute is referred under this Act to the Registrar, that person refuses to attend, or to produce any accounting records or documents, or to give evidence before the Registrar:
 
-  - **(b)** With intent to deceive, makes, or orders or allows to be made, any false entry or erasure in or omission from any accounting records or documents of a registered society or branch or credit union.
+  - **(b)** with intent to deceive, makes, or orders or allows to be made, any false entry or erasure in or omission from any accounting records or documents of a registered society or branch or credit union.
 
 - **(3)** Every default under this Act constituting an offence shall constitute a new offence in every week during which the default continues.
 

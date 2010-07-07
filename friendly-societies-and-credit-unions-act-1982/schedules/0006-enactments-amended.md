@@ -1,14 +1,18 @@
 # Schedule 6: Enactments amended
 
-*Made under Section 161(1)*
+*Made under s 161(1)*
 
-| Enactment | Amendment |
-| --- | --- |
-| 1908, No 196-The Trade Unions Act 1908 (1957 Reprint, Vol 15, p 827) | By repealing paragraph (c) of section 6 (1) (as substituted by section 2(1) of the Trade Unions Amendment Act 1979), and substituting the following paragraph:cThe Friendly Societies and Credit Unions Act 1982:. By repealing section 33. |
-|  |  |
-| 1960, No 99-The Unit Trusts Act 1960 | By repealing paragraph (e) of the definition of the term *unit trust* in section 2(1), and substituting the following paragraph:eAny friendly society or credit union registered or deemed to be registered under the Friendly Societies and Credit Unions Act 1982:. |
-| 1969, No 52–The Administration Act 1969 | By omitting from the definition of the term *society* in section 65(1) the words registered or deemed to be registered under the Friendly Societies Act 1909, and substituting the words or credit union registered or deemed to be registered under the Friendly Societies and Credit Unions Act 1982. |
-|  |  |
+### Administration Act 1969 (1969 No 52)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Trade Unions Act 1908 (1908 No 196) (1957 Reprint, Vol 15, p 827)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Unit Trusts Act 1960 (1960 No 99)
+
+*Amendment(s) incorporated in the Act(s).*
 
 > This Schedule was amended by omitting the following items:
 
