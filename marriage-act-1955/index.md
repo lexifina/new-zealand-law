@@ -20,7 +20,7 @@
 - [Section 8: Marriage celebrants of specified religious bodies](sections/0008-marriage-celebrants-of-specified-religious-bodies.md)
 - [Section 9: Approval of organisations](sections/0009-approval-of-organisations.md)
 - [Section 10: Marriage celebrants from approved organisations](sections/0010-marriage-celebrants-from-approved-organisations.md)
-- [Section 11: Justices of the Peace, etc, may be marriage celebrants](sections/0011-justices-of-the-peace-etc-may-be-marriage-celebrants.md)
+- [Section 11: Other persons may be marriage celebrants](sections/0011-other-persons-may-be-marriage-celebrants.md)
 - [Section 12: Renewal of list](sections/0012-renewal-of-list.md)
 - [Section 13: Removal of names from list](sections/0013-removal-of-names-from-list.md)
 - [Section 14: Evidence of list or correction to list](sections/0014-evidence-of-list-or-correction-to-list.md)
