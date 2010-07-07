@@ -46,7 +46,7 @@
 
 - **(10)** The appropriate service authority may from time to time vary the objects of any such fund, or abolish any such fund and transfer its assets to any other such fund, having due regard to the purposes for which the varied or abolished fund was established and to any conditions specifically imposed by any person from whom any money in the fund was received.
 
-- **(11)** Notwithstanding anything in the Public Finance Act 1989, the assets of any fund established under this section shall be deemed not to be public money within the meaning of that Act, except that the accounts of any such fund may, if considered desirable by the Controller and Auditor-General, be audited by the Auditor-General, which for that purpose shall have all such powers as it has under that Act in respect of public money.
+- **(11)** Notwithstanding anything in the Public Finance Act 1989, the assets of any fund established under this section shall be deemed not to be public money within the meaning of that Act, except that the accounts of any such fund may, if considered desirable by the Controller and Auditor-General, be audited by the Auditor-General, who for that purpose has all of the powers that he or she has under the Public Audit Act 2001 for the purposes of exercising or performing his or her functions, duties, or powers.
 
 - **(12)** The Crown shall not be liable in respect of any loss sustained by any fund established under this section, whether arising out of any act or omission of an employee of the Crown or by reason of any other cause.
 
@@ -69,4 +69,5 @@
 - Section 58(5): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
 - Section 58(5): amended, on 17 May 2005, by section 7(4) of the Defence Amendment Act 2005 (2005 No 49).
 - Section 58(5)(b): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
+- Section 58(11): amended, on 7 July 2010, by section 4 of the Defence Amendment Act 2010 (2010 No 61).
 - Section 58(11): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
