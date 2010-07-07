@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 13 heading: amended, on 10 September 2008, by section 6(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
-- Section 13(2): amended, on 10 September 2008, by section 6(4) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 13 heading: amended, on 10 September 2008, by section 6(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 13(2): amended, on 10 September 2008, by section 6(4) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
