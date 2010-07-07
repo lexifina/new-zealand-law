@@ -6,12 +6,12 @@
 
 - **(3)** A declaration under subsection (2) of this section shall have effect according to its tenor subject to the following provisions:
 
-  - **(a)** The Director-General (in preparing the first management plan for the area) and the Board (in considering that plan) and the Authority (before approving that plan) shall consider whether or not the area should continue to be a wilderness area and whether or not any boundary adjustments should be made to the area:
+  - **(a)** the Director-General (in preparing the first management plan for the area) and the Board (in considering that plan) and the Authority (before approving that plan) shall consider whether or not the area should continue to be a wilderness area and whether or not any boundary adjustments should be made to the area:
 
-  - **(b)** The Authority shall make a recommendation on the matter to the Minister:
+  - **(b)** the Authority shall make a recommendation on the matter to the Minister:
 
-  - **(c)** After receipt of a recommendation under paragraph (b) of this subsection, the Minister may, by notice in the *Gazette*, make such further declarations or provisions with respect to the status of the area as a wilderness area as he or she considers appropriate; and that notice shall have effect according to its tenor.
+  - **(c)** after receipt of a recommendation under paragraph (b) of this subsection, the Minister may, by notice in the *Gazette*, make such further declarations or provisions with respect to the status of the area as a wilderness area as he or she considers appropriate; and that notice shall have effect according to its tenor.
 
 ## History
 
-- Section 14A was inserted, as from 13 March 1996, by section 3 National Parks Amendment Act 1996 (1996 No 4).
+- Section 14A: inserted, on 13 March 1996, by section 3 of the National Parks Amendment Act 1996 (1996 No 4).

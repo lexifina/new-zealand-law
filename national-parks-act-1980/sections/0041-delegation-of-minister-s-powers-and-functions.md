@@ -4,11 +4,11 @@
 
 - **(2)** The Minister shall not delegate—
 
-  - **(a)** His powers and functions under sections 7, 10, and 12 of this Act; or
+  - **(a)** his powers and functions under sections 7, 10, and 12 of this Act; or
 
-  - **(b)** His power to consent to any action of the Director-General taken under this Act where that consent is required by this Act; or
+  - **(b)** his power to consent to any action of the Director-General taken under this Act where that consent is required by this Act; or
 
-  - **(c)** His power to make bylaws under section 56 of this Act.
+  - **(c)** his power to make bylaws under section 56 of this Act.
 
 - **(3)** The officer or officers referred to in subsection (1) of this section may be an officer or officers referred to by name or the officer or officers who for the time being and from time to time hold specified positions in the Department.
 

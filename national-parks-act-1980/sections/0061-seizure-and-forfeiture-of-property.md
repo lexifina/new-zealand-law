@@ -6,27 +6,27 @@
 
 - **(3)** If no proceedings are taken in respect of that offence within 6 months after that seizure, or if in proceedings taken within that period the information is dismissed, then,—
 
-  - **(a)** In any case where the item seized is protected wildlife or the nest or egg of any protected wildlife or the body of any protected wildlife, or any part thereof, it shall be dealt with under the Wildlife Act 1953:
+  - **(a)** in any case where the item seized is protected wildlife or the nest or egg of any protected wildlife or the body of any protected wildlife, or any part thereof, it shall be dealt with under the Wildlife Act 1953:
 
-  - **(b)** In any case where the item seized is a protected New Zealand object, it shall be dealt with as follows:
+  - **(b)** in any case where the item seized is a protected New Zealand object, it shall be dealt with as follows:
 
-    - **(i)** Where, under the Protected Objects Act 1975, it is the property of the Crown, it shall be delivered to the Secretary for Internal Affairs or, with his consent, kept in the custody of the Director-General:
+    - **(i)** where, under the Protected Objects Act 1975, it is the property of the Crown, it shall be delivered to the Secretary for Internal Affairs or, with his consent, kept in the custody of the Director-General:
 
-    - **(ii)** In any other case, it shall be delivered to the person who is entitled to its custody under the Protected Objects Act 1975:
+    - **(ii)** in any other case, it shall be delivered to the person who is entitled to its custody under the Protected Objects Act 1975:
 
-  - **(c)** In any other case, the item seized shall be returned to the person from whom it was seized.
+  - **(c)** in any other case, the item seized shall be returned to the person from whom it was seized.
 
 - **(4)** Where in proceedings taken within that period in respect of that offence against the person from whom the property was seized, the defendant is convicted of the offence in respect of which the property was seized, then—
 
-  - **(a)** In any case where that property is protected wildlife or the nest or egg of any protected wildlife or the body of any protected wildlife, or any part thereof, it shall be forfeited to the Crown and shall be dealt with under the Wildlife Act 1953:
+  - **(a)** in any case where that property is protected wildlife or the nest or egg of any protected wildlife or the body of any protected wildlife, or any part thereof, it shall be forfeited to the Crown and shall be dealt with under the Wildlife Act 1953:
 
-  - **(b)** In any case where the item seized is a protected New Zealand object, it shall be dealt with as follows:
+  - **(b)** in any case where the item seized is a protected New Zealand object, it shall be dealt with as follows:
 
-    - **(i)** Where, under the Protected Objects Act 1975, it is the property of the Crown, it shall be delivered to the Secretary for Internal Affairs or, with his consent, kept in the custody of the Director-General:
+    - **(i)** where, under the Protected Objects Act 1975, it is the property of the Crown, it shall be delivered to the Secretary for Internal Affairs or, with his consent, kept in the custody of the Director-General:
 
-    - **(ii)** In any other case, it shall be delivered to the person who is entitled to its custody under the Protected Objects Act 1975:
+    - **(ii)** in any other case, it shall be delivered to the person who is entitled to its custody under the Protected Objects Act 1975:
 
-  - **(c)** In the case of any other item, it shall be forfeited to the Crown.
+  - **(c)** in the case of any other item, it shall be forfeited to the Crown.
 
 - **(5)** All buildings, signs, hoardings, fences, or apparatus erected in any park without the written consent of the Minister shall be forfeited to the Crown.
 
@@ -42,10 +42,10 @@
 
 ## History
 
-- Subsection (3)(a) was amended, as from 1 April 1987, by section 65(1) Conservation Act 1987 (1987 No 65) by omitting the words delivered to the Secretary of Internal Affairs and.
-- Subsection (3)(b) was amended, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37) by substituting the words a protected New Zealand object for the words an antiquity.
-- Subsection (3)(b)(i) was amended, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37) by substituting the words Protected Objects for the word Antiquities.
-- Subsection (3)(b)(ii) was amended, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37) by substituting the words Protected Objects for the word Antiquities.
-- Subsection (4)(b) was amended, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37) by substituting the words a protected New Zealand object for the words an antiquity.
-- Subsection (4)(b)(i) was amended, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37) by substituting the words Protected Objects for the word Antiquities.
-- Subsection (4)(b)(ii) was amended, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37) by substituting the words Protected Objects for the word Antiquities.
+- Section 61(3)(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 61(3)(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 61(3)(b)(i): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 61(3)(b)(ii): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 61(4)(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 61(4)(b)(i): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 61(4)(b)(ii): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).

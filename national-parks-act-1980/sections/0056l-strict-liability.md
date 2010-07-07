@@ -4,14 +4,14 @@
 
 - **(2)** It shall be a defence in any such prosecution if the defendant proves—
 
-  - **(a)** That the defendant did not intend to commit the offence; and
+  - **(a)** that the defendant did not intend to commit the offence; and
 
-  - **(b)** That—
+  - **(b)** that—
 
-    - **(i)** In any case where it is alleged that anything required to be done was not done, the defendant took all reasonable steps to ensure that it was done; or
+    - **(i)** in any case where it is alleged that anything required to be done was not done, the defendant took all reasonable steps to ensure that it was done; or
 
-    - **(ii)** In any case where it is alleged that anything prohibited was done, that the defendant took all reasonable steps to ensure that it was not done.
+    - **(ii)** in any case where it is alleged that anything prohibited was done, that the defendant took all reasonable steps to ensure that it was not done.
 
 ## History
 
-- Part 5A, comprising sections 56A to 56L, was inserted, as from 2 May 1996, by section 3 National Parks Amendment Act (No 2) 1996 (1996 No 15).
+- Section 56L: inserted, on 2 May 1996, by section 3 of the National Parks Amendment Act (No 2) 1996 (1996 No 15).

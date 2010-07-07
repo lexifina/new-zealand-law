@@ -2,248 +2,215 @@
 
 In this Act, unless the context otherwise requires,—
 
-**Activity** includes a trade, business, or occupation
+**activity** includes a trade, business, or occupation
 
-> Activity: this definition was inserted, as from 1 July 1996, by section 2 National Parks Amendment Act 1996 (1996 No 4).
+**aircraft** has the same meaning as in the Civil Aviation Act 1964
 
-**Aircraft** has the same meaning as in the Civil Aviation Act 1964
-
-**Animal** means any mammal, bird, reptile, amphibian, fish (including shellfish) or related organism, insect, crustacean, or organism of every kind; but does not include a human being
+**animal** means any mammal, bird, reptile, amphibian, fish (including shellfish) or related organism, insect, crustacean, or organism of every kind; but does not include a human being
 
 **Authority** means the New Zealand Conservation Authority established under section 6A of the Conservation Act 1987
 
-> Authority: this definition was inserted, as from 10 April 1990, by section 109(2) Conservation Law Reform Act 1990 (1990 No 31).
-
 **Board** means a Conservation Board established under section 6L of the Conservation Act 1987
 
-> Board: this definition was inserted, as from 10 April 1990, by section 109(2) Conservation Law Reform Act 1990 (1990 No 31).
+**boat** means every description of vessel (including barges, rafts, lighters, and like vessels) however propelled; and includes a hovercraft
 
-**Boat** means every description of vessel (including barges, rafts, lighters, and like vessels) however propelled; and includes a hovercraft
-
-**Certified aerodrome** means an aerodrome licensed under the Civil Aviation Regulations 1953 or certificated under rules made under the Civil Aviation Act 1990
-
-> Certified aerodrome: this definition was inserted, as from 1 July 1996, by section 2 National Parks Amendment Act 1996 (1996 No 4).
+**certified aerodrome** means an aerodrome licensed under the Civil Aviation Regulations 1953 or certificated under rules made under the Civil Aviation Act 1990
 
 **Chief Surveyor**, means the Chief Surveyor for each land district in which the park or any part of the park is situated
 
-**Commissioner**
+**companion dog** means a dog certified by the Top Dog Companion Trust as being a companion dog or a dog under training as a companion dog
 
-> Commissioner: this definition was repealed, as from 1 April 1987, by section 65(1) Conservation Act 1987 (1987 No 65).
+**concession** or **concession document**—
 
-**Companion dog** means a dog certified by the Top Dog Companion Trust as being a companion dog or a dog under training as a companion dog
+- **(a)** means—
 
-> Companion dog: this definition was inserted, as from 2 May 1996, by section 2(1) National Parks Amendment Act (No 2) 1996 (1996 No 15).
+  - **(i)** a lease; or
 
-**Concession** or **concession document**—
+  - **(ii)** a licence; or
 
-- **(a)** Means—
+  - **(iii)** a permit; or
 
-  - **(i)** A lease; or
-
-  - **(ii)** A licence; or
-
-  - **(iii)** A permit; or
-
-  - **(iv)** An easement—
+  - **(iv)** an easement—
 
   granted under section 49 of this Act; and
 
-- **(b)** Includes any activity authorised by the concession document:
+- **(b)** includes any activity authorised by the concession document:
 
-> Concession or concession document: this definition was inserted, as from 1 July 1996, by section 2 National Parks Amendment Act 1996 (1996 No 4).
+**concessionaire** means a person who is—
 
-**Concessionaire** means a person who is—
+- **(a)** a lessee; or
 
-- **(a)** A lessee; or
+- **(b)** a licensee; or
 
-- **(b)** A licensee; or
+- **(c)** a permit holder; or
 
-- **(c)** A permit holder; or
-
-- **(d)** The grantee of an easement—
+- **(d)** the grantee of an easement—
 
 under section 49 of this Act
 
-> Concessionaire: this definition was inserted, as from 1 July 1996, by section 2 National Parks Amendment Act 1996 (1996 No 4).
+**conservation area** has the same meaning as in the Conservation Act 1987
 
-**Conservation area** has the same meaning as in the Conservation Act 1987
+**conservation management strategy** means a conservation management strategy approved under section 17F of the Conservation Act 1987
 
-> Conservation area: this definition was inserted, as from 1 April 1987, by section 65(1) Conservation Act 1987 (1987 No 65).
-
-**Conservation management strategy** means a conservation management strategy approved under section 17F of the Conservation Act 1987
-
-> Conservation management strategy: this definition was inserted, as from 1 April 1987, by section 109(2) Conservation Law Reform Act 1990 (1990 No 31).
-
-**Day** means a period of 24 hours beginning at midnight and ending with the following midnight
-
-> Day: this definition was inserted, as from 2 May 1996, by section 2(1) National Parks Amendment Act (No 2) 1996 (1996 No 15).
+**day** means a period of 24 hours beginning at midnight and ending with the following midnight
 
 **Department** means the Department of Conservation:
 
-> Department: this definition was amended, as from 1 April 1987, by section 65(1) Conservation Act 1987 (1987 No 65) by substituting the words Conservation for the words Lands and Survey.
-
 **Director-General** means the Director-General of Conservation:
 
-> Director-General: this definition was amended, as from 1 April 1987, by section 65(1) Conservation Act 1987 (1987 No 65) by substituting the words of Conservation for the words of Lands appointed under the Land Act 1948; and includes his deputy.
+**firearm** means any gun, rifle, or airgun; and includes any kind of weapon or device from which any shot, bullet, arrow, spear, stone, other missile, or noxious or poisonous substance can be discharged in the air or water; and also includes any part of a firearm and any firearm that is dismantled or otherwise inoperative
 
-**Firearm** means any gun, rifle, or airgun; and includes any kind of weapon or device from which any shot, bullet, arrow, spear, stone, other missile, or noxious or poisonous substance can be discharged in the air or water; and also includes any part of a firearm and any firearm that is dismantled or otherwise inoperative
+**foreshore** means any land covered and uncovered by the flow and ebb of the tide at mean spring tides
 
-**Foreshore** has the same meaning as in the Harbours Act 1950
+**guide dog** means a dog certified by the Royal New Zealand Foundation of the Blind as being a guide dog or a dog under training as a guide dog
 
-**Guide dog** means a dog certified by the Royal New Zealand Foundation of the Blind as being a guide dog or a dog under training as a guide dog
+**indigenous animal** means a native animal
 
-> Guide dog: this definition was inserted, as from 2 May 1996, by section 2(1) National Parks Amendment Act (No 2) 1996 (1996 No 15).
+**land district** means a land district constituted under section 22 of the Land Act 1948
 
-> Guide dog: this definition was amended, as from 30 April 2003, by section 28(1) Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3(P)) by substituting the words Royal New Zealand Foundation of the Blind for the words Royal New Zealand Foundation for the Blind. *See* clause 2 Royal New Zealand Foundation of the Blind Act Commencement Order 2003 (SR 2003/56).
+**lease**—
 
-**Indigenous animal** means a native animal
+- **(a)** means—
 
-> Indigenous animal: this definition was inserted, as from 25 November 1994, by section 2(1) National Parks Amendment Act 1994 (1994 No 112).
+  - **(i)** a grant of an interest in land that—
 
-**Land district** means a land district constituted under section 22 of the Land Act 1948
+    - **(A)** gives exclusive possession of the land; and
 
-**Lease**—
+    - **(B)** makes provision for any activity on the land that the lessee is permitted to carry out:
 
-- **(a)** Means—
+  - **(ii)** any document purporting to be a lease (whether or not the document gives the lessee exclusive possession of the land concerned) and issued under any enactment passed before the commencement of section 2 of the National Parks Amendment Act 1996:
 
-  - **(i)** A grant of an interest in land that—
+  - **(iii)** any document purporting to be a lease (whether or not the document gives the lessee exclusive possession of the land concerned) and issued under this Act before the commencement of the said section 2; but
 
-    - **(A)** Gives exclusive possession of the land; and
-
-    - **(B)** Makes provision for any activity on the land that the lessee is permitted to carry out:
-
-  - **(ii)** Any document purporting to be a lease (whether or not the document gives the lessee exclusive possession of the land concerned) and issued under any enactment passed before the commencement of section 2 of the National Parks Amendment Act 1996:
-
-  - **(iii)** Any document purporting to be a lease (whether or not the document gives the lessee exclusive possession of the land concerned) and issued under this Act before the commencement of the said section 2; but
-
-- **(b)** Does not include a licence referred to in paragraph (b)(ii) of the definition of the term *licence*;—
+- **(b)** does not include a licence referred to in paragraph (b)(ii) of the definition of the term *licence*;—
 
 and **lessee** has a corresponding meaning
 
-> Lease: this definition was inserted, as from 1 July 1996, by section 2 National Parks Amendment Act 1996 (1996 No 4).
+**licence**—
 
-**Licence**—
+- **(a)** means—
 
-- **(a)** Means—
+  - **(i)** a *profit à prendre* or any other grant that gives a non-exclusive interest in land; or
 
-  - **(i)** A *profit à prendre* or any other grant that gives a non-exclusive interest in land; or
+  - **(ii)** a grant that makes provision for any activity on the land that the licensee is permitted to carry out; and
 
-  - **(ii)** A grant that makes provision for any activity on the land that the licensee is permitted to carry out; and
+- **(b)** includes—
 
-- **(b)** Includes—
+  - **(i)** any document purporting to be a licence (whether or not the licence gives an interest, or makes any provision, referred to in paragraph (a) of this definition) and issued under any enactment relating to national parks that was passed before the commencement of section 2 of the National Parks Amendment Act 1996; and
 
-  - **(i)** Any document purporting to be a licence (whether or not the licence gives an interest, or makes any provision, referred to in paragraph (a) of this definition) and issued under any enactment relating to national parks that was passed before the commencement of section 2 of the National Parks Amendment Act 1996; and
+  - **(ii)** any document purporting to be a licence and purporting to grant an exclusive interest in land, and issued under this Act before the date of commencement of the said section 2 or issued under any other enactment relating to national parks that was passed before that date; and
 
-  - **(ii)** Any document purporting to be a licence and purporting to grant an exclusive interest in land, and issued under this Act before the date of commencement of the said section 2 or issued under any other enactment relating to national parks that was passed before that date; and
-
-  - **(iii)** Any document purporting to be a licence (whether or not the licence gives an interest, or makes any provision, referred to in paragraph (a) of this definition) and issued under this Act before the commencement of the said section 2;—
+  - **(iii)** any document purporting to be a licence (whether or not the licence gives an interest, or makes any provision, referred to in paragraph (a) of this definition) and issued under this Act before the commencement of the said section 2;—
 
   and **licensee** has a corresponding meaning:
 
-> Licence: this definition was inserted, as from 1 July 1996, by section 2 National Parks Amendment Act 1996 (1996 No 4).
-
 **local authority** means a local authority within the meaning of the Local Government Act 2002.
 
-> Local authority: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-
-**Management plan**, in relation to any park, means a management plan prepared and approved for that park in accordance with sections 45 to 48 of this Act
+**management plan**, in relation to any park, means a management plan prepared and approved for that park in accordance with sections 45 to 48 of this Act
 
 **Minister** means the Minister of Conservation
 
-> Minister: this definition was amended, as from 1 April 1987, by section 65(1) Conservation Act 1987 (1987 No 65) by substituting the word Conservation for the word Lands.
+**motor vehicle** has the same meaning as in the Land Transport Act 1998; and includes any motor vehicle from which the wheels have been removed
 
-**Motor vehicle** has the same meaning as in the Land Transport Act 1998; and includes any motor vehicle from which the wheels have been removed
+**national park** or **park** means a national park constituted under this Act
 
-> Motor vehicle: this definition was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110) by substituting the words the Land Transport Act 1998 for the words the Transport Act 1962.
+**native plants and animals** means flora and fauna that are indigenous to New Zealand
 
-**National park** or **park** means a national park constituted under this Act
+**owner**, in relation to any dog, means every person who—
 
-**National Parks and Reserves Authority** or **Authority**
+- **(a)** owns the dog; or
 
-> National Parks and Reserves Authority or Authority: this definition was repealed, as from 10 April 1990, by section 109(1) Conservation Law Reform Act 1990 (1990 No 31).
+- **(b)** has the dog in his or her possession, whether the dog is at large or in confinement, otherwise than for the purpose of preventing the dog causing injury, damage, or distress, or for the sole purpose of restoring a lost dog to its owner; or
 
-**National Parks and Reserves Board** or **Board**
+- **(c)** the parent or guardian of a person under the age of 16 years who—
 
-> National Parks and Reserves Board or Board: this definition was repealed, as from 10 April 1990, by section 109(1) Conservation Law Reform Act 1990 (1990 No 31).
+  - **(i)** is the owner or the dog pursuant to paragraph (a) or paragraph (b) of this definition; and
 
-**Native plants and animals** means flora and fauna that are indigenous to New Zealand
-
-> Native plants and animals: this definition was inserted, as from 25 November 1994, by section 2(2) National Parks Amendment Act 1994 (1994 No 112).
-
-**Owner**, in relation to any dog, means every person who—
-
-- **(a)** Owns the dog; or
-
-- **(b)** Has the dog in his or her possession, whether the dog is at large or in confinement, otherwise than for the purpose of preventing the dog causing injury, damage, or distress, or for the sole purpose of restoring a lost dog to its owner; or
-
-- **(c)** The parent or guardian of a person under the age of 16 years who—
-
-  - **(i)** Is the owner or the dog pursuant to paragraph (a) or paragraph (b) of this definition; and
-
-  - **(ii)** Is a member of the parent or guardian's household living with and dependent on the parent or guardian;—
+  - **(ii)** is a member of the parent or guardian's household living with and dependent on the parent or guardian;—
 
   but does not include any person who has seized or taken custody of the dog under this Act or the Conservation Act 1987 or the Animal Welfare Act 1999 or the Dog Control Act 1996 or any order made under the Dog Control Act 1996 or the Animal Welfare Act 1999:
 
-> Owner: this definition was inserted, as from 2 May 1996, by section 2(1) National Parks Amendment Act (No 2) 1996 (1996 No 15).
+**permit**—
 
-> Owner: this definition was amended, as from 1 January 2000, by section 194 Animal Welfare Act 1999 (1999 No 142) by substituting the words Animal Welfare Act 1999 for the words Animals Protection Act 1960.
+- **(a)** means a grant of rights to carry out an activity for a purpose referred to in section 49 of this Act that does not require an interest in land; and
 
-**Permit**—
-
-- **(a)** Means a grant of rights to carry out an activity for a purpose referred to in section 49 of this Act that does not require an interest in land; and
-
-- **(b)** Includes any authorisation or licence granted before the commencement of this definition that granted similar rights;—
+- **(b)** includes any authorisation or licence granted before the commencement of this definition that granted similar rights;—
 
 and **permit holder** has a corresponding meaning
 
-> Permit: this definition was inserted, as from 1 July 1996, by section 2 National Parks Amendment Act 1996 (1996 No 4).
+**plant** means any angiosperm, gymnosperm, fern or fern ally; and includes any moss, liverwort, alga, fungus, or related organism
 
-**Plant** means any angiosperm, gymnosperm, fern or fern ally; and includes any moss, liverwort, alga, fungus, or related organism
+**private land** means any land that is for the time being held in fee simple by any person other than Her Majesty; and includes any Maori land within the meaning of the Maori Affairs Act 1953
 
-**Private land** means any land that is for the time being held in fee simple by any person other than Her Majesty; and includes any Maori land within the meaning of the Maori Affairs Act 1953
+**protected wildlife** means—
 
-**Protected wildlife** means—
+- **(a)** any animal for the time being absolutely protected pursuant to section 3 of the Wildlife Act 1953:
 
-- **(a)** Any animal for the time being absolutely protected pursuant to section 3 of the Wildlife Act 1953:
+- **(b)** any animal for the time being partially protected pursuant to section 5 of the Wildlife Act 1953, other than an animal in such circumstances that it may be hunted or killed under the authority of subsection (2) of that section:
 
-- **(b)** Any animal for the time being partially protected pursuant to section 5 of the Wildlife Act 1953, other than an animal in such circumstances that it may be hunted or killed under the authority of subsection (2) of that section:
+- **(c)** any animal that is a marine mammal within the meaning of the Marine Mammals Protection Act 1978:
 
-- **(c)** Any animal that is a marine mammal within the meaning of the Marine Mammals Protection Act 1978:
+**protected wildlife vulnerable to dogs** means—
 
-> Protected wildlife: this definition was inserted, as from 2 May 1996, by section 2(1) National Parks Amendment Act (No 2) 1996 (1996 No 15).
+- **(a)** any flightless protected wildlife:
 
-**Protected wildlife vulnerable to dogs** means—
+- **(b)** any limited-flight protected wildlife:
 
-- **(a)** Any flightless protected wildlife:
+- **(c)** any protected wildlife that nests (including moulting or breeding) or roosts, upon or in close proximity to the ground:
 
-- **(b)** Any limited-flight protected wildlife:
+- **(d)** any protected wildlife that feeds upon or in close proximity to the ground:
 
-- **(c)** Any protected wildlife that nests (including moulting or breeding) or roosts, upon or in close proximity to the ground:
+- **(e)** any animal that is a marine mammal within the meaning of the Marine Mammals Protection Act 1978:
 
-- **(d)** Any protected wildlife that feeds upon or in close proximity to the ground:
+**ranger** means any ranger referred to in section 40 of this Act; and, for the purposes of Part 5A of this Act, includes a person—
 
-- **(e)** Any animal that is a marine mammal within the meaning of the Marine Mammals Protection Act 1978:
+- **(a)** who—
 
-> Protected wildlife vulnerable to dogs: this definition was inserted, as from 2 May 1996, by section 2(1) National Parks Amendment Act (No 2) 1996 (1996 No 15).
+  - **(i)** is a warranted officer appointed under section 59 of the Conservation Act 1987; or
 
-**Ranger** means any ranger referred to in section 40 of this Act; and, for the purposes of Part 5A of this Act, includes a person—
+  - **(ii)** is a person deemed, by section 59(2) or section 59(9) of the Conservation Act 1987, to be a warranted officer for the purposes of that Act; and
 
-- **(a)** Who—
+- **(b)** is acting on or in respect of any matter or thing arising, situated, or formerly situated, in the district, area, or areas for which the person is appointed or is deemed to be a warranted officer:
 
-  - **(i)** Is a warranted officer appointed under section 59 of the Conservation Act 1987; or
+**reserve** has the same meaning as in the Reserves Act 1977
 
-  - **(ii)** Is a person deemed, by section 59(2) or section 59(9) of the Conservation Act 1987, to be a warranted officer for the purposes of that Act; and
+**specially protected area** means any part of a national park set apart as a specially protected area under section 12 of this Act
 
-- **(b)** Is acting on or in respect of any matter or thing arising, situated, or formerly situated, in the district, area, or areas for which the person is appointed or is deemed to be a warranted officer:
+**vehicle** has the same meaning as in the Land Transport Act 1998; and includes any vehicle from which the wheels have been removed
 
-> Ranger: this definition was substituted, as from 2 May 1996, by section 2(2) National Parks Amendment Act (No 2) 1996 (1996 No 15).
+**wilderness area** means any part of a national park set apart as a wilderness area under section 14 of this Act.
 
-**Reserve** has the same meaning as in the Reserves Act 1977
+## History
 
-**Specially protected area** means any part of a national park set apart as a specially protected area under section 12 of this Act
-
-**Vehicle** has the same meaning as in the Land Transport Act 1998; and includes any vehicle from which the wheels have been removed
-
-> Vehicle: this definition was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110) by substituting the words the Transport Act 1998 for the words the Transport Act 1962.
-
-**Wilderness area** means any part of a national park set apart as a wilderness area under section 14 of this Act.
+- Section 2 *activity*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 2 *authority*: inserted, on 10 April 1990, by section 109(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2 *Board*: inserted, on 10 April 1990, by section 109(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2 *certified aerodrome*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 2 *Commissioner*: repealed, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 2 *companion dog*: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
+- Section 2 *concession* or *concession document*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 2 *concessionaire*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 2 *conservation area*: inserted, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 2 *conservation management strategy*: inserted, on 1 April 1987, by section 109(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2 *day*: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
+- Section 2 *Department*: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 2 *Director-General*: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 2 *foreshore*: substituted, on 7 July 2010, by section 4 of the National Parks Amendment Act 2010 (2010 No 73).
+- Section 2 *guide dog*: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
+- Section 2 *guide dog*: amended, on 30 April 2003, by section 28(1) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3(P)).
+- Section 2 *indigenous animal*: inserted, on 25 November 1994, by section 2(1) of the National Parks Amendment Act 1994 (1994 No 112).
+- Section 2 *lease*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 2 *licence*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 2 *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2 *Minister*: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 2 *motor vehicle*: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
+- Section 2 *National Parks and Reserves Authority* or *Authority*: repealed, on 10 April 1990, by section 109(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2 *National Parks and Reserves Board* or *Board*: repealed, on 10 April 1990, by section 109(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2 *native plants and animals*: inserted, on 25 November 1994, by section 2(2) of the National Parks Amendment Act 1994 (1994 No 112).
+- Section 2 *owner*: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
+- Section 2 *owner*: amended, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
+- Section 2 *permit*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 2 *protected wildlife*: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
+- Section 2 *protected wildlife vulnerable to dogs*: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
+- Section 2 *ranger*: substituted, on 2 May 1996, by section 2(2) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
+- Section 2 *vehicle*: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).

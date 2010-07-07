@@ -6,5 +6,5 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 April 1987, by section 65(1) Conservation Act 1987 (1987 No 65) by substituting the words a conservation area for the words Crown land subject to the Land Act 1948.
-- Subsection (2) was amended, as from 25 November 1994, by section 4(1) National Parks Amendment Act 1994 (1994 No 112) by substituting the words disposed of in the manner specified in that Act for the words deemed to be a conservation area.
+- Section 11(2): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 11(2): amended, on 25 November 1994, by section 4(1) of the National Parks Amendment Act 1994 (1994 No 112).

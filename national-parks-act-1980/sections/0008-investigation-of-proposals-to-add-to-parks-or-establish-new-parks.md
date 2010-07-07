@@ -4,8 +4,8 @@
 
 - **(2)** Unless the Authority otherwise agrees, the Director-General shall, on receiving any such request—
 
-  - **(a)** Give notice of the proposal under investigation by advertisement published in daily newspapers circulating in the cities of Auckland, Hamilton, Wellington, Christchurch, and Dunedin, and in the area affected; and
+  - **(a)** give notice of the proposal under investigation by advertisement published in daily newspapers circulating in the cities of Auckland, Hamilton, Wellington, Christchurch, and Dunedin, and in the area affected; and
 
-  - **(b)** In that notice invite persons and organisations interested to send to the Director-General written suggestions on the proposal under investigation.
+  - **(b)** in that notice invite persons and organisations interested to send to the Director-General written suggestions on the proposal under investigation.
 
 - **(3)** The Director-General shall, on receiving any such request, give notice to the Minister of Energy of the proposal under investigation.

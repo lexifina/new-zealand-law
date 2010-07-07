@@ -34,7 +34,7 @@
 
 ### Part 2: National Parks and Reserves Authority
 
-> The heading above section 17 was repealed, as from 10 April 1990, by section 112(2) Conservation Law Reform Act 1990 (1990 No 31).
+> Heading: repealed, on 10 April 1990, by section 112(2) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 - [Section 17: National Parks and Reserves Authority](sections/0017-national-parks-and-reserves-authority.md) *(repealed)*
 - [Section 18: Functions of Authority](sections/0018-functions-of-authority.md)
@@ -52,7 +52,7 @@
 
 ### Part 3: National Parks and Reserves Boards
 
-> The heading above section 29 was repealed, as from 10 April 1990, by section 114(2) Conservation Law Reform Act 1990 (1990 No 31).
+> Heading: repealed, on 10 April 1990, by section 114(2) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 - [Section 29: National parks and reserves boards](sections/0029-national-parks-and-reserves-boards.md) *(repealed)*
 - [Section 30: Functions of Boards](sections/0030-functions-of-boards.md)
@@ -74,7 +74,7 @@
 
 ### Part 5: Control and management of national parks
 
-> The heading Conservation management strategies was inserted, as from 10 April 1990, by section 117 Conservation Law Reform Act 1990 (1990 No 31).
+> Heading: inserted, on 10 April 1990, by section 117 of the Conservation Law Reform Act 1990 (1990 No 31).
 
 
 *Administration of parks*
@@ -101,6 +101,7 @@
 - [Section 49: Concessions](sections/0049-concessions.md)
 - [Section 50: Accommodation within parks](sections/0050-accommodation-within-parks.md)
 - [Section 51: Farming within parks](sections/0051-farming-within-parks.md)
+- [Section 51A: Other activities in parks](sections/0051a-other-activities-in-parks.md)
 - [Section 52: Conservation Act 1987 to apply to leases and licences](sections/0052-conservation-act-1987-to-apply-to-leases-and-licences.md) *(repealed)*
 - [Section 53: Powers of Minister where services provided by the Crown](sections/0053-powers-of-minister-where-services-provided-by-the-crown.md) *(repealed)*
 - [Section 54: Minister may grant easements](sections/0054-minister-may-grant-easements.md) *(repealed)*
@@ -109,7 +110,7 @@
 
 ### Part 5A: Control of dogs
 
-> Part 5A, comprising sections 56A to 56J, was inserted, as from 2 May 1996, by section 3 National Parks Amendment Act (No 2) 1996 (1996 No 15).
+> Part 5A: inserted, on 2 May 1996, by section 3 of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
 
 - [Section 56A: Restrictions in relation to dogs](sections/0056a-restrictions-in-relation-to-dogs.md)
 - [Section 56B: Dog control permits](sections/0056b-dog-control-permits.md)

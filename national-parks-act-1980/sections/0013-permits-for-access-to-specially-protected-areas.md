@@ -10,6 +10,6 @@
 
 - **(5)** Every person commits an offence against this Act who,—
 
-  - **(a)** Enters or remains in any specially protected area, except under the authority of a permit issued under this section; or
+  - **(a)** enters or remains in any specially protected area, except under the authority of a permit issued under this section; or
 
-  - **(b)** Fails to comply with any condition contained in any such permit.
+  - **(b)** fails to comply with any condition contained in any such permit.

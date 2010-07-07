@@ -2,25 +2,25 @@
 
 - **(1)** The following national parks as they exist at the commencement of this Act are hereby declared to be national parks under and subject to the provisions of this Act:
 
-  - **(a)** The Tongariro National Park:
+  - **(a)** the Tongariro National Park:
 
-  - **(b)** The Egmont National Park:
+  - **(b)** the Egmont National Park:
 
-  - **(c)** The Arthur's Pass National Park:
+  - **(c)** the Arthur's Pass National Park:
 
-  - **(d)** The Abel Tasman National Park:
+  - **(d)** the Abel Tasman National Park:
 
-  - **(e)** The Fiordland National Park:
+  - **(e)** the Fiordland National Park:
 
-  - **(f)** The Mount Cook National Park:
+  - **(f)** the Mount Cook National Park:
 
-  - **(g)** The Urewera National Park:
+  - **(g)** the Urewera National Park:
 
-  - **(h)** The Nelson Lakes National Park:
+  - **(h)** the Nelson Lakes National Park:
 
-  - **(i)** The Westland National Park:
+  - **(i)** the Westland National Park:
 
-  - **(j)** The Mount Aspiring National Park.
+  - **(j)** the Mount Aspiring National Park.
 
 - **(2)** The Arthur's Pass National Park named in subsection (1)(c) of this section is the same national park as the Arthur Pass National Park existing immediately before the commencement of this Act.
 
@@ -30,5 +30,5 @@
 
 ## History
 
-- Subsection (3) was inserted, as from 1 October 1998, by section 162(3) Ngai Tahu Claims Settlement Act 1998 (1998 No 97). *See* clause 2 Ngai Tahu Claims Settlement Act Commencement Order 1998 (SR 1998/295).
-- Subsection (4) was inserted, as from 27 September 2001, by section 3 National Parks Amendment Act 2001 (2001 No 73).
+- Section 6(3): inserted, on 1 October 1998, by section 162(3) of the Ngai Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 6(4): added, on 27 September 2001, by section 3 of the National Parks Amendment Act 2001 (2001 No 73).

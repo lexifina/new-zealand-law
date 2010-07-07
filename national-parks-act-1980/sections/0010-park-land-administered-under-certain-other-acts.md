@@ -8,12 +8,15 @@
 
 - **(4)** The Minister shall consult with the Minister of Tourism before—
 
-  - **(a)** Making any decision or taking any action under this Act that affects the administration of the Tourist and Health Resorts Control Act 1908; or
+  - **(a)** making any decision or taking any action under this Act that affects the administration of the Tourist and Health Resorts Control Act 1908; or
 
-  - **(b)** Making any bylaw under section 56 of this Act that affects the administration of the Tourist and Health Resorts Control Act 1908.
+  - **(b)** making any bylaw under section 56 of this Act that affects the administration of the Tourist and Health Resorts Control Act 1908.
 
 ## History
 
-- Subsections (1) and (2) were amended by section 21(2) Tourist Hotel Corporation of New Zealand 1989 (1989 No 130) by omitting the words or the Tourist Hotel Corporation Act 1974.
-- Subsection (2) was amended by section 21(1) Tourist Hotel Corporation of New Zealand 1989 (1989 No 130) by substituting the words the Act for the words either of those Acts.
-- Subsections (3), and (4)(a) and (b) were amended, as from 23 March 1990, by section 21(2) Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130) by omitting the words or the Tourist Hotel Corporation Act 1974. *See* clause 3 Tourist Hotel Corporation of New Zealand Act (Vesting and Commencement) Order 1990 (SR 1990/60).
+- Section 10(1): amended, by section 21(2) of the Tourist Hotel Corporation of New Zealand 1989 (1989 No 130).
+- Section 10(2): amended, by section 21(1) of the Tourist Hotel Corporation of New Zealand 1989 (1989 No 130).
+- Section 10(2): amended, by section 21(2) of the Tourist Hotel Corporation of New Zealand 1989 (1989 No 130).
+- Section 10(3): amended, on 23 March 1990, by section 21(2) of the Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130).
+- Section 10(4)(a): amended, on 23 March 1990, by section 21(2) of the Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130).
+- Section 10(4)(b): amended, on 23 March 1990, by section 21(2) of the Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130).

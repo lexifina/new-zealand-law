@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 34 was repealed, as from 19 July 1990, by section 114 Conservation Law Reform 1990 (1990 No 31).
+- Section 34: repealed, on 19 July 1990, by section 114 of the Conservation Law Reform Act 1990 (1990 No 31).

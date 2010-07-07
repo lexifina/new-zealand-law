@@ -8,19 +8,19 @@
 
 - **(4)** Unless, within 2 months after the date on which a vehicle is removed under subsection (1) or subsection (2) of this section, the owner or some other person removes the vehicle from the park or other place where it is stored and pays to the Minister on behalf of the Crown the cost of removing and storing it under subsection (1) of this section or, as the case may be, the cost of removing it under subsection (2) of this section and the parking charges payable under that subsection, then,—
 
-  - **(a)** If the vehicle—
+  - **(a)** if the vehicle—
 
-    - **(i)** Is not a motor vehicle; or
+    - **(i)** is not a motor vehicle; or
 
-    - **(ii)** Is a motor vehicle and no licence to use the vehicle for the current licensing year is affixed to it,—
+    - **(ii)** is a motor vehicle and no licence to use the vehicle for the current licensing year is affixed to it,—
 
     the Minister may give not less than 14 days' notice by advertisement in 2 issues of a newspaper circulating in the district in which the park is situated, of his intention to sell or destroy the vehicle:
 
-  - **(b)** If—
+  - **(b)** if—
 
-    - **(i)** The vehicle is a motor vehicle; and
+    - **(i)** the vehicle is a motor vehicle; and
 
-    - **(ii)** A licence to use the vehicle for the current licensing year is affixed to it,—
+    - **(ii)** a licence to use the vehicle for the current licensing year is affixed to it,—
 
     the Minister may give not less than 14 days' notice to the last registered owner of the vehicle of his intention to sell or destroy the vehicle.
 
@@ -28,9 +28,9 @@
 
 - **(6)** Unless, before the expiry of the notice given under subsection (4) of this section, the owner of the vehicle—
 
-  - **(a)** Pays to the Minister on behalf of the Crown the cost of removing and storing the vehicle under subsection (1) of this section, or, as the case may be, the cost of removing it under subsection (2) of this section and the parking charges payable under that subsection, and, in either case, the cost of any advertisements published under this section; and
+  - **(a)** pays to the Minister on behalf of the Crown the cost of removing and storing the vehicle under subsection (1) of this section, or, as the case may be, the cost of removing it under subsection (2) of this section and the parking charges payable under that subsection, and, in either case, the cost of any advertisements published under this section; and
 
-  - **(b)** Removes the vehicle from the park or other place to which it was removed,—
+  - **(b)** removes the vehicle from the park or other place to which it was removed,—
 
   the Minister may, at any time after the expiry of the notice, sell the vehicle to any person who shall thereupon become the lawful owner of the vehicle, or the Minister may cause the vehicle to be destroyed.
 
@@ -42,4 +42,4 @@
 
 ## History
 
-- Subsection (9) was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110), by substituting the words the Transport (Vehicle and Driver Registration and Licensing) Act 1986 for the words the Transport Act 1962.
+- Section 71(9): amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).

@@ -14,8 +14,8 @@
 
 - **(7)** No person appointed to be an honorary ranger shall, by virtue of that appointment, be deemed to be employed in the service of Her Majesty for the purposes of the State Sector Act 1988 or of the Government Superannuation Fund Act 1956.
 
-- **(8)** Every constable, every warranted officer appointed under subsection (1) or deemed to have been appointed by subsection (9) of section 59 of the Conservation Act 1987, and every ranger appointed under the Wildlife Act 1953, shall, by virtue of his office, have all the powers of a ranger under this Act.
+- **(8)** Every constable, every warranted officer appointed under subsection (1) or deemed to have been appointed by subsection (9) of section 59of the Conservation Act 1987, and every ranger appointed under the Wildlife Act 1953, shall, by virtue of his office, have all the powers of a ranger under this Act.
 
 ## History
 
-- Subsection (8) was amended, as from 10 April 1990, by section 115 Conservation Law Reform 1990 (1990 No 31) by inserting the words every warranted officer appointed by subsection (1) or deemed to have been appointed by subsection (9) of section 59 of the Conservation Act 1987,.
+- Section 40(8): amended, on 10 April 1990, by section 115 of the Conservation Law Reform Act 1990 (1990 No 31).

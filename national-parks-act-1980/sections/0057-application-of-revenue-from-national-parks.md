@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 July 1989, by section 86(1) Public Finance Act 1989 (1989 No 44) by substituting the words in accordance with . . . Trust Bank Account for the words into the Public Account to the credit of the Trust Account constituted under section 42 of the Public Finance Act 1977.
+- Section 57(1): amended, on 1 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).

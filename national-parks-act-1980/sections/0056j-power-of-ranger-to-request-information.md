@@ -6,14 +6,14 @@
 
 - **(3)** Any ranger who is a constable and who—
 
-  - **(a)** Has good cause to suspect that an offence against subsection (2) of this section has been committed by any person; and
+  - **(a)** has good cause to suspect that an offence against subsection (2) of this section has been committed by any person; and
 
-  - **(b)** Has warned that person of the provisions of this subsection; and
+  - **(b)** has warned that person of the provisions of this subsection; and
 
-  - **(c)** Has good cause to suspect that a further offence against subsection (2) of this section has been committed by that person subsequent to the warning,—
+  - **(c)** has good cause to suspect that a further offence against subsection (2) of this section has been committed by that person subsequent to the warning,—
 
   may arrest that person without a warrant.
 
 ## History
 
-- Part 5A, comprising sections 56A to 56L, was inserted, as from 2 May 1996, by section 3 National Parks Amendment Act (No 2) 1996 (1996 No 15).
+- Section 56J: inserted, on 2 May 1996, by section 3 of the National Parks Amendment Act (No 2) 1996 (1996 No 15).

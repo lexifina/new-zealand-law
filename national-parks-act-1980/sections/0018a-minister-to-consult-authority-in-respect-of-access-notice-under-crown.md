@@ -4,4 +4,4 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 ## History
 
-- Section 18A was inserted, as from 1 October 1991, by section 121 Crown Minerals Act 1991 (1991 No 70).
+- Section 18A: inserted, on 1 October 1991, by section 121 of the Crown Minerals Act 1991 (1991 No 70).

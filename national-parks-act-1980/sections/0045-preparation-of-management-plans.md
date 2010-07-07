@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (4) was substituted, as from 23 November 1982, by section 2 National Parks Amendment Act 1982 (1982 No 86).
+- Section 45(4): substituted, on 23 November 1982, by section 2 of the National Parks Amendment Act 1982 (1982 No 86).

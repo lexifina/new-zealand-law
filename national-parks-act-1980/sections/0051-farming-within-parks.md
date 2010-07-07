@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 51 was substituted, as from 1 July 1996, by section 7 National Parks Amendment Act 1996 (1996 No 4).
+- Section 51: substituted, on 1 July 1996, by section 7 of the National Parks Amendment Act 1996 (1996 No 4).
