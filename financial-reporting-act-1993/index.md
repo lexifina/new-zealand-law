@@ -9,8 +9,8 @@
 ### Part 1: Interpretation and application
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Meaning of *generally accepted accounting practice*](sections/0003-meaning-of-generally-accepted-accounting-practice.md)
-- [Section 4: Meaning of *issuer*](sections/0004-meaning-of-issuer.md)
+- [Section 3: Meaning of generally accepted accounting practice](sections/0003-meaning-of-generally-accepted-accounting-practice.md)
+- [Section 4: Meaning of issuer](sections/0004-meaning-of-issuer.md)
 - [Section 4A: Recipients of money from conduit issuers](sections/0004a-recipients-of-money-from-conduit-issuers.md)
 - [Section 4B: Exemption from being issuer under section 4(1)(ba)](sections/0004b-exemption-from-being-issuer-under-section-4-1-ba.md)
 - [Section 4C: Exemption may apply to accounting period before exemption is granted](sections/0004c-exemption-may-apply-to-accounting-period-before-exemption-is-granted.md)
@@ -18,9 +18,9 @@
 - [Section 5: Persons ceasing to be issuers during accounting period](sections/0005-persons-ceasing-to-be-issuers-during-accounting-period.md)
 - [Section 6: Certain persons not issuers](sections/0006-certain-persons-not-issuers.md)
 - [Section 6A: Meaning of exempt company](sections/0006a-meaning-of-exempt-company.md)
-- [Section 7: Meaning of *balance date*](sections/0007-meaning-of-balance-date.md)
-- [Section 8: Meaning of *financial statements*](sections/0008-meaning-of-financial-statements.md)
-- [Section 9: Meaning of *group financial statements*](sections/0009-meaning-of-group-financial-statements.md)
+- [Section 7: Meaning of balance date](sections/0007-meaning-of-balance-date.md)
+- [Section 8: Meaning of financial statements](sections/0008-meaning-of-financial-statements.md)
+- [Section 9: Meaning of group financial statements](sections/0009-meaning-of-group-financial-statements.md)
 - [Section 9A: Application to certain issuers](sections/0009a-application-to-certain-issuers.md)
 
 ### Part 2: Financial statements
@@ -59,10 +59,6 @@
 - [Section 27: Approval of financial reporting standards](sections/0027-approval-of-financial-reporting-standards.md)
 - [Section 28: Revocation of approval](sections/0028-revocation-of-approval.md)
 - [Section 29: Public notice](sections/0029-public-notice.md)
-- [Section 29A: Board may grant exemptions](sections/0029a-board-may-grant-exemptions.md) *(repealed)*
-- [Section 29B: Exemption may apply to accounting period before exemption is granted](sections/0029b-exemption-may-apply-to-accounting-period-before-exemption-is-granted.md) *(repealed)*
-- [Section 29C: Failure to comply with applicable financial reporting standard must be disregarded if directors of reporting entity are exempt](sections/0029c-failure-to-comply-with-applicable-financial-reporting-standard-must-be.md) *(repealed)*
-- [Section 29D: Board must notify reasons for exemption](sections/0029d-board-must-notify-reasons-for-exemption.md) *(repealed)*
 - [Section 30: Consultation](sections/0030-consultation.md)
 - [Section 31: Annual reports](sections/0031-annual-reports.md) *(repealed)*
 - [Section 32: Further provisions applying to Board](sections/0032-further-provisions-applying-to-board.md)
@@ -81,7 +77,7 @@
 - [Section 36A: Content of statements that contain prospective, summary, or interim financial information](sections/0036a-content-of-statements-that-contain-prospective-summary-or-interim-fina.md)
 - [Section 37: Offences by directors of exempt companies](sections/0037-offences-by-directors-of-exempt-companies.md)
 - [Section 38: Offences by directors of issuers](sections/0038-offences-by-directors-of-issuers.md)
-- [Section 39: Offences by directors of overseas companies and *other companies to which section 19 applies*](sections/0039-offences-by-directors-of-overseas-companies-and-other-companies-to-whi.md)
+- [Section 39: Offences by directors of overseas companies and other companies to which section 19 applies](sections/0039-offences-by-directors-of-overseas-companies-and-other-companies-to-whi.md)
 - [Section 40: Defences](sections/0040-defences.md)
 - [Section 41: False statements](sections/0041-false-statements.md)
 - [Section 41A: Infringement offences](sections/0041a-infringement-offences.md)
@@ -96,7 +92,7 @@
 - [Section 45: Repeals and revocations](sections/0045-repeals-and-revocations.md)
 - [Section 46: Amendment to Summary Proceedings Act 1957](sections/0046-amendment-to-summary-proceedings-act-1957.md)
 - [Section 47: Amendment to Securities Act 1978](sections/0047-amendment-to-securities-act-1978.md)
-- [Section 48: Amendments to Public Finance Act 1989](sections/0048-amendments-to-public-finance-act-1989.md)
+- [Section 48: Amendments to Public Finance Act 1989](sections/0048-amendments-to-public-finance-act-1989.md) *(repealed)*
 - [Section 49: Amendments to other Acts](sections/0049-amendments-to-other-acts.md)
 
 ### Schedules

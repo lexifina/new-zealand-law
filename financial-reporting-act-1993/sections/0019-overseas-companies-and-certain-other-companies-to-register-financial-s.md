@@ -36,5 +36,4 @@
 
 ## History
 
-- Subsection (6) was inserted, as from 1 July 1994, by section 8 Financial Reporting Amendment Act 1994 (1994 No 11).
-- Section 19 was substituted, as from 21 January 2007, by section 11 Financial Reporting Amendment Act 2006 (2006 No 64). *See* section 23(1) and (2) of that Act regarding the accounting periods to which amendments apply.
+- Section 19: substituted, on 21 January 2007, by section 11 of the Financial Reporting Amendment Act 2006 (2006 No 64).

@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 36A was inserted, as from 15 April 2004, by section 6 Financial Reporting Amendment Act 2004 (2004 No 27).
+- Section 36A: inserted, on 15 April 2004, by section 6 of the Financial Reporting Amendment Act 2004 (2004 No 27).

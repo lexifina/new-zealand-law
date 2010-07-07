@@ -4,4 +4,4 @@ The disclosure of personal information (as defined in section 2 of the Privacy A
 
 ## History
 
-- Section 42A was inserted, as from 3 May 2001, by section 9 Financial Reporting Amendment Act 2001 (2001 No 21).
+- Section 42A: inserted, on 3 May 2001, by section 9 of the Financial Reporting Amendment Act 2001 (2001 No 21).

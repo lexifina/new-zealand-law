@@ -18,4 +18,4 @@
 
 ## History
 
-- Sections 35A to 35E were inserted, as from 18 June 2007, by section 18 Financial Reporting Amendment Act 2006 (2006 No 64). *See* clause 2(1) Financial Reporting Amendment Act 2006 Commencement Order 2007 (SR 2007/110).
+- Section 35B: inserted, on 18 June 2007, by section 18 of the Financial Reporting Amendment Act 2006 (2006 No 64).

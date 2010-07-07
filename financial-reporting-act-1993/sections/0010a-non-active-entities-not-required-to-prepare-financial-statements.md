@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 10A was inserted, as from 18 June 2007, by section 9 Financial Reporting Amendment Act 2006 (2006 No 64). *See* clause 2(1) Financial Reporting Amendment Act 2006 Commencement Order 2007 (SR 2007/110).
+- Section 10A: inserted, on 18 June 2007, by section 9 of the Financial Reporting Amendment Act 2006 (2006 No 64).

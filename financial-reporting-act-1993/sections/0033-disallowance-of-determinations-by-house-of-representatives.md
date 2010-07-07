@@ -10,4 +10,4 @@ The Regulations (Disallowance) Act 1989 applies to the following determinations 
 
 ## History
 
-- Section 33 was substituted, as from 3 May 2001, by section 7 Financial Reporting Amendment Act 2001 (2001 No 21).
+- Section 33: substituted, on 3 May 2001, by section 7 of the Financial Reporting Amendment Act 2001 (2001 No 21).

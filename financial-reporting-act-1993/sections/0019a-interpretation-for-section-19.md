@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 19A was inserted, as from 21 January 2007, by section 11 Financial Reporting Amendment Act 2006 (2006 No 64). *See* section 23(1) and (2) of that Act regarding the accounting periods to which amendments apply.
+- Section 19A: inserted, on 21 January 2007, by section 11 of the Financial Reporting Amendment Act 2006 (2006 No 64).

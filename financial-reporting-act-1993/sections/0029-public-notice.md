@@ -2,22 +2,22 @@
 
 - **(1)** The Board must give notice of—
 
-  - **(a)** The approval of a financial reporting standard and of any amendment to an approved financial reporting standard; and
+  - **(a)** the approval of a financial reporting standard and of any amendment to an approved financial reporting standard; and
 
-  - **(b)** Any determination made under section 27(3A) of this Act; and
+  - **(b)** any determination made under section 27(3A); and
 
-  - **(c)** The revocation of any approval of a financial reporting standard and of any amendment to an approved financial reporting standard—
+  - **(c)** the revocation of any approval of a financial reporting standard and of any amendment to an approved financial reporting standard—
 
   in the *Gazette* and in such publications as it considers appropriate for that purpose.
 
 - **(2)** A notice under this section must—
 
-  - **(a)** Identify the financial reporting standard approved or the amendment to the approved financial reporting standard, as the case may be, but need not incorporate it in the notice:
+  - **(a)** identify the financial reporting standard approved or the amendment to the approved financial reporting standard, as the case may be, but need not incorporate it in the notice:
 
-  - **(b)** Identify the financial reporting standard to which the determination relates, but need not incorporate it in the notice:
+  - **(b)** identify the financial reporting standard to which the determination relates, but need not incorporate it in the notice:
 
-  - **(c)** Identify the approved financial reporting standard revoked or the amendment to an approved financial reporting standard revoked, as the case may be, but need not incorporate it in the notice.
+  - **(c)** identify the approved financial reporting standard revoked or the amendment to an approved financial reporting standard revoked, as the case may be, but need not incorporate it in the notice.
 
 ## History
 
-- Section 29 was substituted, as from 1 July 1994, by section 11 Financial Reporting Amendment Act 1994 (1994 No 11).
+- Section 29: substituted, on 1 July 1994, by section 11 of the Financial Reporting Amendment Act 1994 (1994 No 11).

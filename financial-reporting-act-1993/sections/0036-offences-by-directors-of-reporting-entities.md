@@ -2,9 +2,9 @@
 
 - **(1)** Where—
 
-  - **(a)** Financial statements in relation to a reporting entity are not completed and signed within the time specified in section 10 of this Act; or
+  - **(a)** financial statements in relation to a reporting entity are not completed and signed within the time specified in section 10; or
 
-  - **(b)** Group financial statements in relation to a group comprising a reporting entity and its subsidiaries are not completed and signed within the time specified in section 13 of this Act,—
+  - **(b)** group financial statements in relation to a group comprising a reporting entity and its subsidiaries are not completed and signed within the time specified in section 13,—
 
   every director of the reporting entity commits an offence and is liable on summary conviction to a fine not exceeding $100,000.
 

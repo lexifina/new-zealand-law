@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (2) was inserted, as from 11 August 2007, by section 7 Financial Reporting Amendment Act 2006 (2006 No 64). *See* section 23(3) and (4) of that Act regarding the accounting periods to which amendments apply. *See* clause 2(2) Financial Reporting Amendment Act 2006 Commencement Order 2007 (SR 2007/110).
+- Section 5(2): added, on 11 August 2007, by section 7 of the Financial Reporting Amendment Act 2006 (2006 No 64).

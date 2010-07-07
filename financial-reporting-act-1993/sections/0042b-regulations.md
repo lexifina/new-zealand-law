@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 42B was inserted, as from 22 November 2006, by section 21 Financial Reporting Amendment Act 2006 (2006 No 64).
+- Section 42B: inserted, on 22 November 2006, by section 21 of the Financial Reporting Amendment Act 2006 (2006 No 64).

@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 6A was inserted, as from 22 November 2006, by section 8 Financial Reporting Amendment Act 2006 (2006 No 64). *See* section 23(1) and (2) of that Act regarding the accounting periods to which amendments apply.
+- Section 6A: inserted, on 22 November 2006, by section 8 of the Financial Reporting Amendment Act 2006 (2006 No 64).

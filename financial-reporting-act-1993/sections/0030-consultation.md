@@ -8,12 +8,8 @@
 
   - **(c)** revoke the approval of any approved financial reporting standard.
 
-  - **(d)**
-
-- **(1A)**
-
 - **(2)** This section does not limit section 26 of this Act or section 16 or section 17 of the Crown Entities Act 2004.
 
 ## History
 
-- Section 30 was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 30: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

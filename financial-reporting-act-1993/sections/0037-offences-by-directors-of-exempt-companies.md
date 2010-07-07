@@ -2,8 +2,8 @@
 
 Where—
 
-- **(a)** Financial statements in relation to an exempt company are not completed and signed within the time specified in section 10 of this Act; or
+- **(a)** financial statements in relation to an exempt company are not completed and signed within the time specified in section 10; or
 
-- **(b)** Financial statements in relation to an exempt company do not comply with section 12 of this Act,—
+- **(b)** financial statements in relation to an exempt company do not comply with section 12,—
 
 every director of the exempt company commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
