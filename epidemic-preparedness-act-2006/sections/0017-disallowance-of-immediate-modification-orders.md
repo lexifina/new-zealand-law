@@ -1,5 +1,7 @@
 # Section 17: Disallowance of immediate modification orders
 
-- **(1)** A member of Parliament may give a notice of motion under this section to disallow an immediate modification order within 6 sitting days after the day on which it was made.
+*[repealed]*
 
-- **(2)** Subsection (1) applies whether or not the order has been presented to the House of Representatives.
+## History
+
+- Section 17: repealed, on 7 July 2010, by section 4 of the Epidemic Preparedness Amendment Act 2010 (2010 No 64).

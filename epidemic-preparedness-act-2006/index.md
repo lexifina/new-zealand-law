@@ -32,10 +32,10 @@
 *Parliamentary scrutiny of immediate modifications*
 
 - [Section 16: Immediate modification orders to be presented to House of Representatives promptly](sections/0016-immediate-modification-orders-to-be-presented-to-house-of-representati.md)
-- [Section 17: Disallowance of immediate modification orders](sections/0017-disallowance-of-immediate-modification-orders.md)
+- [Section 17: Disallowance of immediate modification orders](sections/0017-disallowance-of-immediate-modification-orders.md) *(repealed)*
 - [Section 18: When immediate modification orders disallowed](sections/0018-when-immediate-modification-orders-disallowed.md)
 - [Section 19: Disallowance has effect of revocation](sections/0019-disallowance-has-effect-of-revocation.md)
-- [Section 20: Lapse of notice of motion to disallow immediate modification order](sections/0020-lapse-of-notice-of-motion-to-disallow-immediate-modification-order.md)
+- [Section 20: Lapse of notice of motion to disallow immediate modification order](sections/0020-lapse-of-notice-of-motion-to-disallow-immediate-modification-order.md) *(repealed)*
 - [Section 21: Notice of resolution to disallow immediate modification order](sections/0021-notice-of-resolution-to-disallow-immediate-modification-order.md)
 - [Section 22: Application of Regulations (Disallowance) Act 1989](sections/0022-application-of-regulations-disallowance-act-1989.md)
 
