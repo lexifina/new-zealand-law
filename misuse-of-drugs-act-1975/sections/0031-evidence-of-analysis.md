@@ -6,7 +6,7 @@
 
   - **(b)** any person who works in an approved laboratory and who is authorised, by the analyst in charge of that laboratory, to act as an analyst for the purposes of this Act, either generally or in any particular case.
 
-- **(2)** Subject to subsections (3) and (4), in any proceedings for an offence against this Act, a certificate purporting to be signed by an analyst, and certifying that, on a date stated in the certificate, the substance, preparation, mixture, or article to which the certificate relates was received by the signatory personally in any case or (where the substance, preparation, mixture, or article was delivered in a sealed package or by registered post) by any other person (being a person who works in an approved laboratory and who is authorised, by the analyst in charge of that laboratory, to receive it), from the member of the Police or employee of the Police Department or officer of Customs named in the certificate, and that upon analysis that substance, preparation, mixture, or article was found to be or to contain a particular controlled drug or precursor substance (whether of a specified or an unspecified weight) or a particular prohibited plant, or a particular part of a particular prohibited plant, or a seed or fruit of a particular prohibited plant, specified or described in the certificate, shall until the contrary is proved be sufficient evidence—
+- **(2)** Subject to subsections (3) and (4), in any proceedings for an offence against this Act, a certificate purporting to be signed by an analyst, and certifying that, on a date stated in the certificate, the substance, preparation, mixture, or article to which the certificate relates was received by the signatory personally in any case or (where the substance, preparation, mixture, or article was delivered in a sealed package using a traceable system) by any other person (being a person who works in an approved laboratory and who is authorised, by the analyst in charge of that laboratory, to receive it), from the member of the Police or employee of the Police Department or officer of Customs named in the certificate, and that upon analysis that substance, preparation, mixture, or article was found to be or to contain a particular controlled drug or precursor substance (whether of a specified or an unspecified weight) or a particular prohibited plant, or a particular part of a particular prohibited plant, or a seed or fruit of a particular prohibited plant, specified or described in the certificate, shall until the contrary is proved be sufficient evidence—
 
   - **(a)** of the qualifications and authority of the person by whom the analysis was carried out; and
 
@@ -14,7 +14,7 @@
 
   - **(c)** of the facts stated in the certificate.
 
-- **(2A)** Where the substance, preparation, mixture, or article was delivered in a sealed package or by registered post and received by any person (not being the person who signed the certificate but being a person who works in an approved laboratory and who is authorised, by the analyst in charge of that laboratory, to receive it) from any person referred to in subsection (2),—
+- **(2A)** Where the substance, preparation, mixture, or article was delivered in a sealed package using a traceable system and received by any person (not being the person who signed the certificate but being a person who works in an approved laboratory and who is authorised, by the analyst in charge of that laboratory, to receive it) from any person referred to in subsection (2),—
 
   - **(a)** the person who made the analysis may give evidence of receipt by that other person of the substance, preparation, mixture, or article that is the subject of the analysis; and
 
@@ -48,9 +48,11 @@
 
 - Section 31(1): substituted, on 1 July 1992, by section 5(1) of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
 - Section 31(2): substituted, on 13 January 1988, by section 6(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+- Section 31(2): amended, on 7 July 2010, by section 4(1) of the Misuse of Drugs Amendment Act 2010 (2010 No 72).
 - Section 31(2): amended, on 12 May 1998, by section 8 of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
 - Section 31(2): amended, on 1 July 1992, by section 5(2) of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
 - Section 31(2A): substituted, on 1 July 1992, by section 5(3) of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
+- Section 31(2A): amended, on 7 July 2010, by section 4(2) of the Misuse of Drugs Amendment Act 2010 (2010 No 72).
 - Section 31(5): added, on 7 January 1981, by section 3(2) of the Misuse of Drugs Amendment Act 1980 (1980 No 64).
 - Section 31(5) *member of the Police*: substituted, on 22 October 2003, by section 5 of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
 - Section 31(5) *member of the Police* paragraph (c): substituted, on 27 March 2008, by section 4 of the Misuse of Drugs Amendment Act 2008 (2008 No 13).
