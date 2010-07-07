@@ -56,7 +56,7 @@
 - [Section 29: Reassessment of trade name products](sections/0029-reassessment-of-trade-name-products.md)
 - [Section 30: Reassessment of provisional registration](sections/0030-reassessment-of-provisional-registration.md)
 - [Section 30A: Suspension of registration](sections/0030a-suspension-of-registration.md)
-- [Section 31: Director-General may prohibit or restrict product](sections/0031-director-general-may-prohibit-or-restrict-product.md)
+- [Section 31: Director-General may prohibit or restrict product or group of products](sections/0031-director-general-may-prohibit-or-restrict-product-or-group-of-products.md)
 - [Section 32: Meaning of new information](sections/0032-meaning-of-new-information.md)
 - [Section 33: No compensation or damages following reassessment of trade name product or revocation or amendment of approval](sections/0033-no-compensation-or-damages-following-reassessment-of-trade-name-produc.md)
 - [Section 34: Transfer and surrender of registration](sections/0034-transfer-and-surrender-of-registration.md)
