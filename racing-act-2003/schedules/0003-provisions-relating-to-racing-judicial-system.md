@@ -120,9 +120,11 @@ The Authority may, with the prior written approval of the Board, borrow money by
 
 - **(2)** At the end of every racing year, the Authority must cause to be prepared full and true statements and accounts of all its income and expenditure in that year, together with a balance sheet as at the last day of that year.
 
-- **(3)** The statement and balance sheet must be audited by a chartered accountant (within the meaning of the Institute of Chartered Accountants of New Zealand Act 1996).
+- **(3)** The statement and balance sheet must be audited by a chartered accountant (within the meaning of the New Zealand Institute of Chartered Accountants Act 1996).
 
 - **(4)** No person who is an officer, agent, employee, or member of the Authority may be appointed as an auditor under subclause (3).
+
+> Schedule 3 clause 13(3): amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 
 ## 14: Annual report
 
