@@ -1,12 +1,16 @@
-# Section 112: Charge must be certified if disciplinary officer may impose certain punishments
+# Section 112: Charge must be certified if disciplinary officer may impose certain punishments or make certain compensation orders
 
-- **(1)** A disciplinary officer must, after a charge is referred to him or her under section 109 or 110 but before the accused is brought before him or her, consider whether he or she may, if the accused were found guilty, impose a punishment consisting of or including 1 or more of the following:
+- **(1)** A disciplinary officer must, after a charge is referred to him or her under section 109 or 110 but before the accused is brought before him or her, consider whether he or she may, if the accused were found guilty,—
 
-  - **(a)** detention:
+  - **(a)** impose a punishment consisting of or including 1 or more of the following:
 
-  - **(b)** reduction in rank:
+    - **(i)** detention:
 
-  - **(c)** a fine.
+    - **(ii)** reduction in rank:
+
+    - **(iii)** a fine of an amount that exceeds the accused's basic pay for a period of 7 days; or
+
+  - **(b)** order the accused to pay an amount by way of compensation that exceeds the accused's basic pay for a period of 7 days.
 
 - **(2)** In considering the matter under subsection (1), the disciplinary officer—
 
@@ -16,7 +20,11 @@
 
 - **(3)** The disciplinary officer must stay the proceedings until a specified certificate is received if—
 
-  - **(a)** he or she considers that, if the accused were found guilty, a punishment consisting of or including 1 or more of the punishments referred to in subsection (1) may be imposed; and
+  - **(a)** he or she considers that, if the accused were found guilty,—
+
+    - **(i)** a punishment consisting of or including 1 or more of the punishments referred to in subsection (1)(a) may be imposed; or
+
+    - **(ii)** an order for compensation referred to in subsection (1)(b) may be made; and
 
   - **(b)** he or she has not yet received a specified certificate.
 
@@ -37,3 +45,6 @@
 ## History
 
 - Section 112: substituted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 112 heading: amended, on 7 July 2010, by section 6(1) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
+- Section 112(1): substituted, on 7 July 2010, by section 6(2) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
+- Section 112(3)(a): substituted, on 7 July 2010, by section 6(3) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).

@@ -22,7 +22,7 @@ The Governor-General may, by Order in Council, make rules of procedure for all o
 
 - **(j)** providing for adequate disclosure to be made to an accused or an appellant in connection with a proceeding before a military tribunal:
 
-- **(k)** providing for the expenses of members of the Court Martial and of witnesses giving evidence before the Court Martial and other proceedings under this Act:
+- **(k)** providing for the payment of fees, allowances, and expenses of witnesses and interpreters giving evidence before a military tribunal or a court of inquiry and prescribing the amount of the fees, allowances, and expenses payable or the method by which they are to be calculated:
 
 - **(l)** providing for the procedure to be observed in proceedings before the Summary Appeal Court:
 
@@ -38,10 +38,12 @@ The Governor-General may, by Order in Council, make rules of procedure for all o
 
 - **(r)** specifying any matter referred to in section 87A(1) in relation to the suspension of orders for restitution and the suspension in certain cases of the provisions of section 26(1) of the Sale of Goods Act 1908; and providing for the retention and safe custody of any property to which any order for restitution or those provisions apply while the order or the operation of those provisions is suspended:
 
-- **(s)** providing for the remuneration and expenses of members and witnesses attending a court of inquiry:
+- **(s)**
 
 - **(t)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect, in relation to the investigation, trial, and punishment of offences against this Act.
 
 ## History
 
 - Section 150: substituted, on 1 July 2009, by section 43 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 150(k): substituted, on 7 July 2010, by section 9(1) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
+- Section 150(s): repealed, on 7 July 2010, by section 9(2) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).

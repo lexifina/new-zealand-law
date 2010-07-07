@@ -235,7 +235,7 @@
 
 *Certification and amendment of charges*
 
-- [Section 112: Charge must be certified if disciplinary officer may impose certain punishments](sections/0112-charge-must-be-certified-if-disciplinary-officer-may-impose-certain-pu.md)
+- [Section 112: Charge must be certified if disciplinary officer may impose certain punishments or make certain compensation orders](sections/0112-charge-must-be-certified-if-disciplinary-officer-may-impose-certain-pu.md)
 - [Section 113: Amendment of charge](sections/0113-amendment-of-charge.md)
 
 *Assignment of defending and presenting officers*
@@ -596,8 +596,6 @@
 - [Section 198: Powers of reviewing authority if person found unfit to stand trial](sections/0198-powers-of-reviewing-authority-if-person-found-unfit-to-stand-trial.md) *(repealed)*
 
 ### Part 11: Miscellaneous provisions
-
-> 
 
 > Heading: substituted, on 28 July 1997, by section 3 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 

@@ -84,6 +84,8 @@
 
   - **(a)** means every superior commander; and
 
+  - **(ab)** includes every Judge; and
+
   - **(b)** includes any officer, not below the rank of lieutenant commander in the Navy, major in the Army, or squadron leader in the Air Force, appointed as a competent service authority by a superior commander; but
 
   - **(c)** does not include any chaplain
@@ -178,7 +180,7 @@
 
   **non-commissioned officer** has the meaning assigned to that term by section 2(1) of the Defence Act 1990
 
-  **oath** includes an *affirmation*; and references to swearing shall be construed accordingly
+  **oath** includes an **affirmation**; and references to swearing shall be construed accordingly
 
   **officer** has the meaning assigned to that term by section 2(1) of the Defence Act 1990
 
@@ -332,6 +334,7 @@
 - Section 2(1) *colour of right*: repealed, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) *commanding officer*: substituted, on 1 July 2009, by section 4(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 2(1) *competent service authority*: substituted, on 1 July 2009, by section 4(3) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *competent service authority* paragraph (ab): inserted, on 7 July 2010, by section 4 of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
 - Section 2(1) *constable*: repealed, on 27 May 1988, by section 2(1) of the Armed Forces Discipline Amendment Act 1988 (1988 No 89).
 - Section 2(1) *controlled drug*: inserted, on 1 January 1986, by section 2(4) of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
 - Section 2(1) *convening officer*: repealed, on 1 July 2009, by section 4(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
