@@ -58,7 +58,7 @@ Layout Designs Act 1994
 
 Patents Act 1953
 
-Plant Variety Rights Act 1981
+Plant Variety Rights Act 1987
 
 Trade Marks Act 1953
 
@@ -93,3 +93,5 @@ Gaming Duties Act 1971
 Goods and Services Tax Act 1985
 
 Stamp and Cheque Duties Act 1971
+
+> Schedule 1: amended, on 7 July 2010, by section 4 of the Trans-Tasman Mutual Recognition Amendment Act 2010 (2010 No 91).
