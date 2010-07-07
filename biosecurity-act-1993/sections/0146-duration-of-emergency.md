@@ -4,4 +4,4 @@
 
 - **(2)** The House of Representatives may from time to time by resolution extend any declaration of biosecurity emergency for such period as the resolution may state.
 
-- **(3)** A resolution under subsection (2) of this section shall be published in the manner provided in section 144(5) of this Act.
+- **(3)** A resolution under subsection (2) shall be published in the manner provided in section 144(5).

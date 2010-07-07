@@ -56,4 +56,4 @@
 
 ## History
 
-- Sections 164A and 164B were inserted, as from 26 November 1997, by section 107 Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 164A: inserted, on 26 November 1997, by section 107 of the Biosecurity Amendment Act 1997 (1997 No 89).

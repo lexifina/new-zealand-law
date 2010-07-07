@@ -16,13 +16,13 @@
 
   - **(b)** a certificate purporting to be signed by the Director-General stating that a person specified in the certificate is—
 
-    - **(i)** a chief technical officer appointed under section 101(1); or
+    - **(i)** a chief technical officer appointed under section 101(1); or
 
     - **(ii)** a deputy chief technical officer appointed under section 102:
 
   - **(c)** a certificate purporting to be signed by the chief executive of a department stating that a person specified in the certificate is—
 
-    - **(i)** a chief technical officer appointed under section 101(2); or
+    - **(i)** a chief technical officer appointed under section 101(2); or
 
     - **(ii)** a deputy chief technical officer appointed under section 102:
 
@@ -68,11 +68,11 @@
 
   - **(a)** at least 14 days before the hearing at which the certificate is to be tendered, a copy is served, by or on behalf of the prosecutor, on the defendant or the defendant's agent or counsel, and that person is at the same time informed in writing that the prosecutor does not propose to call the person who signed the certificate as a witness at the hearing; and
 
-  - **(b)** the Court has not, on the application of the defendant made not less than 7 days before the hearing, ordered, not less than 4 days before the hearing (or such lesser period as the Court in the special circumstances of the case thinks fit), that the certificate should not be admissible as evidence in the proceedings.
+  - **(b)** the court has not, on the application of the defendant made not less than 7 days before the hearing, ordered, not less than 4 days before the hearing (or such lesser period as the court in the special circumstances of the case thinks fit), that the certificate should not be admissible as evidence in the proceedings.
 
-- **(5)** The Court must not make an order under subsection (4)(b) unless it is satisfied that there is a reasonable doubt as to the accuracy or validity of a certificate.
+- **(5)** The court must not make an order under subsection (4)(b) unless it is satisfied that there is a reasonable doubt as to the accuracy or validity of a certificate.
 
 ## History
 
-- Section 161 was substituted, as from 26 November 1997, by section 105 Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (2)(g) was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84) by substituting the words Local Government Act 2002 for the words Local Govrnment Act 1974. *See* sections 273 to 314 of that Act for the savings and transitional provisions.
+- Section 161: substituted, on 26 November 1997, by section 105 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 161(2)(g): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

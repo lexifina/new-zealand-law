@@ -1,6 +1,6 @@
 # Section 92: Restrictions on levies
 
-- **(1)** A Minister shall not recommend the making of an order under section 90(1) of this Act in respect of the management agency under any pest management strategy unless the Minister is satisfied, on the basis of information and evidence that the Minister regards as satisfactory, that—
+- **(1)** A Minister shall not recommend the making of an order under section 90(1) in respect of the management agency under any pest management strategy unless the Minister is satisfied, on the basis of information and evidence that the Minister regards as satisfactory, that—
 
   - **(a)** persons likely to be affected by the payment or collection of the levy have been consulted; and
 

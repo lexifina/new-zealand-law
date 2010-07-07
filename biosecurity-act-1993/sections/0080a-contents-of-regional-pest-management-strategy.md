@@ -25,4 +25,4 @@ A regional pest management strategy must specify the following matters:
 ## History
 
 - Section 80A: inserted, on 26 November 1997, by section 51 of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 80A(b): substituted by section 8(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 80A(b): substituted, on 8 July 2003, by section 8(1) of the Biosecurity Amendment Act 2003 (2003 No 38).

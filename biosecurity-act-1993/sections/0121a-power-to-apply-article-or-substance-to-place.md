@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 121A was inserted, as from 26 November 1997, by section 81 Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (1) was amended, as from 8 July 2003, by section 20 Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words or of assessing measures taken to manage or eradicate any pest or unwanted organism, after the words unwanted organism,.
+- Section 121A: inserted, on 26 November 1997, by section 81 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 121A(1): amended, on 8 July 2003, by section 20 of the Biosecurity Amendment Act 2003 (2003 No 38).

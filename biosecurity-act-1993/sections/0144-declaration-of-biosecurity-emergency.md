@@ -20,10 +20,12 @@
 
 - **(4)** A declaration of a biosecurity emergency comes into force when it is declared or at any later time stipulated in the Proclamation declaring it.
 
-- **(5)** The Minister shall publish notice of the declaration not later than 24 hours after it is made by such means as the Minister considers practical and appropriate and shall cause the Proclamation to be published in the *Gazette* without delay.
+- **(5)** The Minister shall publish notice of the declaration not later than 24 hours after it is made by such means as the Minister considers practical and appropriate and shall cause the Proclamation to be published in the *Gazette* without delay.
 
-- **(6)** On the recommendation of the Minister, the Governor-General may by further Proclamation amend or revoke a Proclamation under this section and the Minister shall publish notice of an amendment or revocation in the manner provided by subsection (5) of this section.
+- **(6)** On the recommendation of the Minister, the Governor-General may by further Proclamation amend or revoke a Proclamation under this section and the Minister shall publish notice of an amendment or revocation in the manner provided by subsection (5).
 
 ## History
 
-- Subsection (1) was amended, as from 26 November 1997, by section 97(1) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words a Minister for the words the Minister. Subsection (1)(b) was amended by section 97(2) of that Act by omitting the word prevent, and the word prevented,.
+- Section 144(1): amended, on 26 November 1997, by section 97(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 144(1)(b): amended, on 26 November 1997, by section 97(2)(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 144(1)(b): amended, on 26 November 1997, by section 97(2)(b) of the Biosecurity Amendment Act 1997 (1997 No 89).

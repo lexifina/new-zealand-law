@@ -24,7 +24,7 @@
 
   - **(a)** that are consequential upon the exercise of powers under this Act by an inspector or authorised person; or
 
-  - **(b)** that may be conferred on or may be performed by accredited persons under regulations made under this Act;
+  - **(b)** that may be conferred on or may be performed by accredited persons under regulations made under this Act;—
 
   but may not accredit a person for a particular function unless satisfied that the person has appropriate experience, technical competence, and qualifications relevant to the function.
 
@@ -32,9 +32,10 @@
 
 ## History
 
-- Subsections (1) and (2) were substituted, as from 26 November 1997, by section 68(1) Biosecurity Amendment Act 1997 (1997 No 89). *See* section 124 of that Act as to the transition for inspectors and authorised persons.
-- Subsection (3) was amended, as from 26 November 1997, by section 68(2)(a) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words or any small-scale management programme declared by the council for that region, or to ascertain the presence or distribution of any pest, pest agent, or unwanted organism.
-- Subsection (4) was amended, as from 8 July 2003, by section 13(1)(a) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words an inspector or before the words an authorised person. *See* section 13(3) of that Act as to the savings provision.
-- Subsection (5) was amended, as from 8 July 2003, by section 13(1)(b) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words Inspectors or. *See* section 13(3) of that Act as to the savings provision.
-- Subsection (6) was amended, as from 26 November 1997, by section 68(2)(b) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words or the regulations for the words the regulations, or a pest management strategy.
-- Subsection (7) was substituted, as from 8 July 2003, by section 13(2) Biosecurity Amendment Act 2003 (2003 No 38). *See* section 13(3) of that Act as to the savings provision.
+- Section 103(1): substituted, on 26 November 1997, by section 68(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 103(2): substituted, on 26 November 1997, by section 68(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 103(3): amended, on 26 November 1997, by section 68(2)(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 103(4): amended, on 8 July 2003, by section 13(1)(a) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 103(5): amended, on 8 July 2003, by section 13(1)(b) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 103(6): amended, on 26 November 1997, by section 68(2)(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 103(7): substituted, on 8 July 2003, by section 13(2) of the Biosecurity Amendment Act 2003 (2003 No 38).

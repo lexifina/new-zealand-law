@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 164C was inserted, as from 26 November 1997, by section 108 Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 164C: inserted, on 26 November 1997, by section 108 of the Biosecurity Amendment Act 1997 (1997 No 89).

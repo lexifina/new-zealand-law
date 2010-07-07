@@ -1,6 +1,6 @@
-# Section 72: Prerequisites for proposal
+# Section 72: Notification of proposal by regional council
 
-- **(1)** A regional council may notify, in accordance with section 78 of this Act, a proposal for a regional pest management strategy only if it is of the opinion that—
+- **(1)** A regional council may notify, in accordance with section 78, a proposal for a regional pest management strategy only if it is of the opinion that—
 
   - **(a)** the benefits of having a regional pest management strategy in relation to each organism to which the strategy would apply outweigh the costs, after taking account of the likely consequences of inaction or alternative courses of action; and
 
@@ -14,7 +14,7 @@
 
   - **(c)** each organism in respect of which the strategy is under consideration is capable of causing at some time a serious adverse and unintended effect in relation to the region on 1 or more of the following:
 
-    - **(i)** economic wellbeing; or
+    - **(i)** economic well-being; or
 
     - **(ii)** the viability of threatened species of organisms, the survival and distribution of indigenous plants or animals, or the sustainability of natural and developed ecosystems, ecological processes, and biological diversity; or
 
@@ -30,6 +30,7 @@
 
 ## History
 
+- Section 72 heading: amended, on 26 November 1997, by section 44 of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 72(1): amended, on 26 November 1997, by section 44(1)(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 72(1)(a): amended, on 26 November 1997, by section 44(1)(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 72(1)(ba): inserted, on 26 November 1997, by section 44(1)(c) of the Biosecurity Amendment Act 1997 (1997 No 89).

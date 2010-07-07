@@ -24,7 +24,7 @@
 
   - **(d)** the time within which the fee may be paid; and
 
-  - **(e)** how and where payment may be made under subsection (5); and
+  - **(e)** how and where payment may be made under subsection (5); and
 
   - **(f)** a summary of how the provisions of section 21(10) of the Summary Proceedings Act 1957 apply to the offence alleged; and
 
@@ -46,9 +46,9 @@
 
   - **(a)** the reference in section 21(1)(b) to providing particulars of a reminder notice under that section were a reference to providing particulars of the infringement notice under subsection (6) of this section; and
 
-  - **(b)** subsection (6) of this section were in the place of section 21(3); and
+  - **(b)** subsection (6) were in the place of section 21(3); and
 
-  - **(c)** the reference in section 21(3A) to the particulars of a reminder notice not having been provided under section 21(3) were a reference to the particulars of the infringement notice not having been provided under subsection (6) of this section; and
+  - **(c)** the reference in section 21(3A) to the particulars of a reminder notice not having been provided under section 21(3) were a reference to the particulars of the infringement notice not having been provided under subsection (6) of this section; and
 
   - **(d)** every reference in section 21(4), (4A), and (4B) to particulars of a reminder notice were a reference to the particulars of an infringement notice and every reference to the contents of a reminder notice were a reference to the contents of an infringement notice; and
 
@@ -58,13 +58,13 @@
 
   - **(g)** the reference in section 21(4C) to the reminder notice were a reference to the infringement notice; and
 
-  - **(h)** the reference in section 21(5) to the verification of particulars of a reminder notice provided under section 21(3) were a reference to the verification of particulars of an infringement notice provided under subsection (6) of this section; and
+  - **(h)** the reference in section 21(5) to the verification of particulars of a reminder notice provided under section 21(3) were a reference to the verification of particulars of an infringement notice provided under subsection (6) of this section; and
 
-  - **(i)** the reference in section 21(6)(b) and in section 21(10)(a) to a period of 28 days after the service of a reminder notice were a reference to the period of 14 days after the service of the infringement notice; and
+  - **(i)** the reference in section 21(6)(b) and in section 21(10)(a) to a period of 28 days after the service of a reminder notice were a reference to the period of 14 days after the service of the infringement notice; and
 
   - **(j)** each reference in section 21A and section 78B to a reminder notice were a reference to an infringement notice and each reference in section 21A and section 78B to the reminder notice were a reference to the infringement notice; and
 
-  - **(k)** the references to reminder notices in the definition of *defendant* in section 2(1), and in section 212, and in any other relevant provisions of that Act or regulations made under that Act, were references to the infringement notice.
+  - **(k)** the references to reminder notices in the definition of defendant in section 2(1), and in section 212, and in any other relevant provisions of that Act or regulations made under that Act, were references to the infringement notice.
 
 - **(8)**
 
@@ -72,9 +72,10 @@
 
 ## History
 
-- Section 159A was inserted, section 160 was substituted, and section 160A was repealed, as from 7 May 1999, by section 4 Biosecurity Amendment Act 1999 (1999 No 29).
+- Section 159A: inserted, on 7 May 1999, by section 4 of the Biosecurity Amendment Act 1999 (1999 No 29).
 - Section 159A heading: substituted, on 22 April 2010, by section 7(1) of the Biosecurity Amendment Act 2009 (2009 No 66).
 - Section 159A(1): amended, on 22 April 2010, by section 7(2) of the Biosecurity Amendment Act 2009 (2009 No 66).
 - Section 159A(4)(b): substituted, on 22 April 2010, by section 7(3) of the Biosecurity Amendment Act 2009 (2009 No 66).
-- Subsections (6) and (7) were substituted, as from 1 March 2007, by section 31 Summary Proceedings Amendment Act 2006 (2006 No 13). *See* section 39 of that Act for the transitional provision relating to filing of reminder notices.
-- Subsection (8) was repealed, as from 1 March 2007, by section 31 Summary Proceedings Amendment Act 2006 (2006 No 13). *See* section 39 of that Act for the transitional provision relating to filing of reminder notices.
+- Section 159A(6): substituted, on 1 March 2007, by section 31 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 159A(7): substituted, on 1 March 2007, by section 31 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 159A(8): repealed, on 1 March 2007, by section 31 of the Summary Proceedings Amendment Act 2006 (2006 No 13).

@@ -8,5 +8,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 26 November 1997, by section 87(a) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words , a principal officer.
-- Subsection (3) was amended, as from 26 November 1997, by section 87(b) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words , principal officer.
+- Section 128(1): amended, on 26 November 1997, by section 87(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 128(3): amended, on 26 November 1997, by section 87(b) of the Biosecurity Amendment Act 1997 (1997 No 89).

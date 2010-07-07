@@ -42,6 +42,6 @@
 - Section 93(1)(g): substituted, on 26 November 1997, by section 59(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 93(1)(h): substituted, on 26 November 1997, by section 59(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 93(1)(ha): inserted, on 26 November 1997, by section 59(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 93(2): amended, on 26 November 1997, by section 59(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 93(2)(d): inserted, on 26 November 1997, by section 59(4) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 93(2)(e): inserted, on 8 July 2003, by section 10 of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 93(2): amended, on 26 November 1997, by section 59(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 93(2)(d): added, on 26 November 1997, by section 59(4) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 93(2)(e): added, on 8 July 2003, by section 10 of the Biosecurity Amendment Act 2003 (2003 No 38).

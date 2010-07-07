@@ -8,7 +8,7 @@
 
   - **(b)** any mark that is likely to be mistaken for or confused with an identification forming part of an approved identification system.
 
-- **(3)** No person required by regulations made under this Act to use 1 of any 1 or more identification systems notified in the *Gazette* shall fail to do so.
+- **(3)** No person required by regulations made under this Act to use one of any 1 or more identification systems notified in the *Gazette* shall fail to do so.
 
 ## History
 

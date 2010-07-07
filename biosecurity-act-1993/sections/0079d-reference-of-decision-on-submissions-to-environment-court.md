@@ -16,7 +16,7 @@
 
   - **(c)** any other matters required by regulations.
 
-- **(3)** A person who makes a reference to the Environment Court under this section must serve a copy of the notice within 5 working days after the reference is lodged with the Environment Court, on—
+- **(3)** A person who makes a reference to the Environment Court under this section must serve a copy of the notice within 5 working days after the reference is lodged with the Environment Court, on—
 
   - **(a)** the regional council; and
 

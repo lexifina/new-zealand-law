@@ -6,4 +6,4 @@
 
 ## History
 
-- Schedule 1 was repealed, as from 26 November 1997, by section 35(2)(a) Biosecurity Amendment Act 1997 (1997 No 89).
+- Schedule 1: repealed, on 26 November 1997, by section 35(2)(a) of the Biosecurity Amendment Act 1997 (1997 No 89).

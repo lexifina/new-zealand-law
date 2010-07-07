@@ -12,4 +12,4 @@
 
     - **(ii)** the financial results of all of the management agency's activities involving the use of the money paid to the agency as levy, or the use of assets acquired or built up with or out of, or by virtue of spending, money paid as levy.
 
-- **(2)** A management agency shall ensure that the statements required to be prepared by subsection (1) of this section are audited within 5 months of the end of the year.
+- **(2)** A management agency shall ensure that the statements required to be prepared by subsection (1) are audited within 5 months of the end of the year.

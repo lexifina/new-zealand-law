@@ -8,7 +8,7 @@ Every person commits an offence against this Act who—
 
   - **(ii)** an assistant of an inspector, authorised person, or accredited person,—
 
-  in the exercise or performance of a function, power or duty under this Act, the regulations, a pest management strategy, or a declaration of emergency under section 144 of this Act:
+  in the exercise or performance of a function, power or duty under this Act, the regulations, a pest management strategy, or a declaration of emergency under section 144:
 
 - **(b)** in connection with the purposes of this Act,—
 
@@ -52,7 +52,7 @@ Every person commits an offence against this Act who—
 
 - **(k)** without the permission of an inspector or authorised person, exhumes the carcass of any organism or any other risk goods, knowing it or them to have been buried as required by a direction given under this Act:
 
-- **(l)** knowing that a notice under section 130(1) of this Act is in force in relation to a place, without the permission of an inspector or authorised person,—
+- **(l)** knowing that a notice under section 130(1) is in force in relation to a place, without the permission of an inspector or authorised person,—
 
   - **(i)** removes any organism, organic material, or risk goods from the place; or
 
@@ -62,11 +62,11 @@ Every person commits an offence against this Act who—
 
   - **(iv)** removes, alters, or defaces any identification that an inspector or authorised person has directed be used to identify any organism, risk goods, or other goods in the place:
 
-- **(m)** fails or refuses to comply with any of sections 29, 46, 52, 53, and 134 of this Act:
+- **(m)** fails or refuses to comply with any of sections 29, 46, 52, 53, and 134:
 
 - **(ma)** fails to comply with section 44 (duty to inform Ministry of organism not normally seen or otherwise detected in New Zealand), if the person knows or could reasonably be expected to know that the organism is not normally seen or otherwise detected in New Zealand:
 
-- **(n)** fails or refuses to comply with any of sections 17, 18, 25, 30, 31, 41(5), 51(1), 51(2) and 121B(2) of this Act:
+- **(n)** fails or refuses to comply with any of sections 17, 18, 25, 30, 31, 41(5), 51(1), 51(2) and 121B(2):
 
 - **(o)** fails or refuses to comply with any of sections 19, 34, 35, 36, 37C, 40(6), 43, 48, 51(3), 121(2), 121A(3), and 132(9):
 
@@ -76,7 +76,7 @@ Every person commits an offence against this Act who—
 
   - **(ii)** fails or refuses to answer it completely within a reasonable time of its being asked; or
 
-  - **(iii)** wilfully gives a false or misleading answer.
+  - **(iii)** wilfully gives a false or misleading answer:
 
 - **(q)** without reasonable excuse, fails to comply with a strategy rule included in a national pest management strategy where that rule specifies that a breach of the rule creates an offence under this paragraph:
 
@@ -92,9 +92,14 @@ Every person commits an offence against this Act who—
 
 ## History
 
-- Paragraph (l)(iii) was amended, as from 8 July 2003, by section 26(1) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the expression ; or.
-- Paragraph (l)(iv) was inserted, as from 8 July 2003, by section 26(1) Biosecurity Amendment Act 2003 (2003 No 38).
-- Paragraph (ma) was inserted, as from 8 July 2003, by section 26(2) Biosecurity Amendment Act 2003 (2003 No 38).
-- Paragraph (n) was amended, as from 26 November 1997, by section 101(1) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the expression 51(2) and 121B(2) for the expression and 51(2).
-- Paragraph (o) was substituted, as from 26 November 1997, by section 101(2) Biosecurity Amendment Act 1997 (1997 No 89).
-- Paragraphs (q) to (v) were inserted, as from 26 November 1997, by section 101(3) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 154(l)(iii): amended, on 8 July 2003, by section 26(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 154(l)(iv): added, on 8 July 2003, by section 26(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 154(ma): inserted, on 8 July 2003, by section 26(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 154(n): amended, on 26 November 1997, by section 101(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 154(o): substituted, on 26 November 1997, by section 101(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 154(q): added, on 26 November 1997, by section 101(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 154(r): added, on 26 November 1997, by section 101(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 154(s): added, on 26 November 1997, by section 101(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 154(t): added, on 26 November 1997, by section 101(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 154(u): added, on 26 November 1997, by section 101(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 154(v): added, on 26 November 1997, by section 101(3) of the Biosecurity Amendment Act 1997 (1997 No 89).

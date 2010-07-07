@@ -2,7 +2,7 @@
 
 *Made under s 184*
 
-### *Airports*
+### Airports
 
 Auckland International Airport
 
@@ -14,15 +14,38 @@ Wellington International Airport
 
 Christchurch International Airport
 
-### *Other ports*
+### Other ports
 
-| Whangarei | Picton |
-| --- | --- |
-| Opua | Nelson |
-| Auckland | Lyttelton |
-| Onehunga | Westport |
-| Taharoa | Timaru |
-| Gisborne | Dunedin |
-| Napier | Port Chalmers |
-| New Plymouth | Bluff |
-| Wellington |  |
+Whangarei
+
+Opua
+
+Auckland
+
+Onehunga
+
+Taharoa
+
+Gisborne
+
+Napier
+
+New Plymouth
+
+Wellington
+
+Picton
+
+Nelson
+
+Lyttelton
+
+Westport
+
+Timaru
+
+Dunedin
+
+Port Chalmers
+
+Bluff

@@ -10,7 +10,7 @@
 
   - **(b)** notice may be given publicly if it is impractical to give notice in accordance with the preceding provisions of this subsection.
 
-- **(4)** While a notice under subsection (1) of this section is in force, no person shall, without the permission of an inspector or authorised person,—
+- **(4)** While a notice under subsection (1) is in force, no person shall, without the permission of an inspector or authorised person,—
 
   - **(a)** remove—
 
@@ -32,7 +32,7 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 26 November 1997, by section 89(1) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (2) was amended, as from 26 November 1997, by section 89(1) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words , a principal officer,.
-- Subsection (4A) was inserted, as from 26 November 1997, by section 89(3) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (5) was substituted, as from 8 July 2003, by section 22 Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 130(1): substituted, on 26 November 1997, by section 89(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 130(2): amended, on 26 November 1997, by section 89(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 130(4A): inserted, on 26 November 1997, by section 89(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 130(5): substituted, on 8 July 2003, by section 22 of the Biosecurity Amendment Act 2003 (2003 No 38).

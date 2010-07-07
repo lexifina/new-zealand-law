@@ -10,5 +10,4 @@ A regional council is not capable of delegating (whether under clause 32 of Sche
 
 ## History
 
-- Section 82(2)(b): substituted, on 26 November 1997, by section 52 of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 82: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

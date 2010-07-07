@@ -8,4 +8,4 @@
 
   that the responsible Minister reasonably requires.
 
-- **(2)** A regional council or management agency shall give the responsible Minister any information the responsible Minister has asked for under subsection (1) of this section as soon as is reasonably practicable after being asked to do so.
+- **(2)** A regional council or management agency shall give the responsible Minister any information the responsible Minister has asked for under subsection (1) as soon as is reasonably practicable after being asked to do so.

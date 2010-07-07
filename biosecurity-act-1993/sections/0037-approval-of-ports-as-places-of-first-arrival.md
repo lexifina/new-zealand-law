@@ -30,5 +30,4 @@
 
 ## History
 
-- Section 37(7)(a) of the original section 37: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 37: substituted, on 26 November 1997, by section 19 of the Biosecurity Amendment Act 1997 (1997 No 89).

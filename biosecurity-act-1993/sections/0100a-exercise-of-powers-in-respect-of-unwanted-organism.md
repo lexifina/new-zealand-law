@@ -8,10 +8,10 @@
 
   - **(c)** an inspector or authorised person appointed under section 103(1)(a):
 
-  - **(d)** an inspector or authorised person appointed under section 103(2)(a):
+  - **(d)** an inspector or authorised person appointed under section 103(2)(a).
 
 - **(2)** Where a small-scale management programme has been declared under section 100 by a regional council in respect of an organism, that declaration does not prevent the exercise of Part 6 powers by the persons specified in subsection (1) in relation to that organism.
 
 ## History
 
-- Section 100 was substituted, and section 100A was inserted, as from 26 November 1997, by section 65 Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 100A: inserted, on 26 November 1997, by section 65 of the Biosecurity Amendment Act 1997 (1997 No 89).

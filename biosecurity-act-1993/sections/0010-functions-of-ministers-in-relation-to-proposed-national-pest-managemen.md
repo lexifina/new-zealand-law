@@ -16,9 +16,9 @@
 
     - **(iv)** considering under section 69(1)(a)(i) the report made by the board under section 67(2) on the proposed strategy:
 
-  - **(d)** considering whether or not to recommend to the Governor-General under section 68, the making of an Order making the strategy concerned, and if so, doing so:
+  - **(d)** considering whether or not to recommend to the Governor-General under section 68, the making of an order making the strategy concerned, and if so, doing so:
 
-  - **(e)** if an Order under section 68 has been made that makes the proposed strategy,—
+  - **(e)** if an order under section 68 has been made that makes the proposed strategy,—
 
     - **(i)** laying a copy before the House of Representatives under section 70; and
 

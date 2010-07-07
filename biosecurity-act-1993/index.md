@@ -130,7 +130,7 @@
 *Regional pest management strategies*
 
 - [Section 71: Preparation of regional pest management strategy](sections/0071-preparation-of-regional-pest-management-strategy.md)
-- [Section 72: Prerequisites for proposal](sections/0072-prerequisites-for-proposal.md)
+- [Section 72: Notification of proposal by regional council](sections/0072-notification-of-proposal-by-regional-council.md)
 - [Section 73: Consultation](sections/0073-consultation.md)
 - [Section 74: Request to notify regional proposal](sections/0074-request-to-notify-regional-proposal.md)
 - [Section 75: Council may refuse to notify suggested strategy in certain circumstances](sections/0075-council-may-refuse-to-notify-suggested-strategy-in-certain-circumstanc.md)
@@ -175,7 +175,7 @@
 - [Section 95A: Orders to provide for statements, accounts, and records to be kept](sections/0095a-orders-to-provide-for-statements-accounts-and-records-to-be-kept.md)
 - [Section 95B: Compliance audits](sections/0095b-compliance-audits.md)
 - [Section 95C: Purpose of compliance audits](sections/0095c-purpose-of-compliance-audits.md)
-- [Section 95D: Power of Auditors to require production of statements, accounts, and records](sections/0095d-power-of-auditors-to-require-production-of-statements-accounts-and-rec.md)
+- [Section 95D: Power of auditors to require production of statements, accounts, and records](sections/0095d-power-of-auditors-to-require-production-of-statements-accounts-and-rec.md)
 - [Section 96: Resolution of disputes](sections/0096-resolution-of-disputes.md)
 - [Section 97: Regional strategy to be funded by rates](sections/0097-regional-strategy-to-be-funded-by-rates.md)
 - [Section 97A: Approval of regional pest management strategy](sections/0097a-approval-of-regional-pest-management-strategy.md) *(repealed)*
@@ -234,7 +234,7 @@
 
 - [Section 130: Declaration of restricted place](sections/0130-declaration-of-restricted-place.md)
 - [Section 131: Declaration of controlled area](sections/0131-declaration-of-controlled-area.md)
-- [Section 132: Road blocks, cordons, check-points, etc](sections/0132-road-blocks-cordons-check-points-etc.md)
+- [Section 132: Road blocks, cordons, checkpoints, etc](sections/0132-road-blocks-cordons-checkpoints-etc.md)
 - [Section 133: Duration of place and area declarations](sections/0133-duration-of-place-and-area-declarations.md)
 - [Section 134: Enforcement of area controls](sections/0134-enforcement-of-area-controls.md)
 
@@ -251,12 +251,12 @@
 - [Section 141A: Orders to provide for records to be kept for Director-General's levy](sections/0141a-orders-to-provide-for-records-to-be-kept-for-director-general-s-levy.md)
 - [Section 141B: Compliance audits for Director-General's levy](sections/0141b-compliance-audits-for-director-general-s-levy.md)
 - [Section 141C: Purpose of compliance audits for Director-General's levy](sections/0141c-purpose-of-compliance-audits-for-director-general-s-levy.md)
-- [Section 141D: Power of Auditors to require production of statements and records](sections/0141d-power-of-auditors-to-require-production-of-statements-and-records.md)
+- [Section 141D: Power of auditors to require production of statements and records](sections/0141d-power-of-auditors-to-require-production-of-statements-and-records.md)
 - [Section 142: Resolution of disputes](sections/0142-resolution-of-disputes.md)
 
 ### Part 7: Exigency actions
 
-- [Section 143: Purpose Of Part 7](sections/0143-purpose-of-part-7.md)
+- [Section 143: Purpose of Part 7](sections/0143-purpose-of-part-7.md)
 - [Section 144: Declaration of biosecurity emergency](sections/0144-declaration-of-biosecurity-emergency.md)
 - [Section 145: Emergency powers](sections/0145-emergency-powers.md)
 - [Section 146: Duration of emergency](sections/0146-duration-of-emergency.md)
@@ -325,6 +325,6 @@
 - [Schedule 4: Enactments amended](schedules/0004-enactments-amended.md)
 - [Schedule 5: Regulations amended](schedules/0005-regulations-amended.md)
 - [Schedule 6: Orders in Council and notices revoked](schedules/0006-orders-in-council-and-notices-revoked.md)
-- [Schedule 7: Regulations and orders continuing in force](schedules/0007-regulations-and-orders-continuing-in-force.md)
+- [Schedule 7: Regulations and orders continuing in force](schedules/0007-regulations-and-orders-continuing-in-force.md) *(repealed)*
 - [Schedule 8: Approved places of first arrival in New Zealand](schedules/0008-approved-places-of-first-arrival-in-new-zealand.md)
 - [Schedule 9: Designated as approved, or approved, ports](schedules/0009-designated-as-approved-or-approved-ports.md)

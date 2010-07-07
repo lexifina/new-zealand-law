@@ -2,15 +2,15 @@
 
 - **(1)** For the ports specified in Part A of Schedule 9, the following provisions apply:
 
-  - **(a)** for the period between 1 July 1995 and 25 November 1997, each port is treated as having been designated as approved under section 37; and
+  - **(a)** for the period between 1 July 1995 and 25 November 1997, each port is treated as having been designated as approved under section 37; and
 
-  - **(b)** for the period between 26 November 1997 and the date after 26 November 1997 on which the Director-General approves the port under section 37, each port is treated as having been approved under section 37; and
+  - **(b)** for the period between 26 November 1997 and the date after 26 November 1997 on which the Director-General approves the port under section 37, each port is treated as having been approved under section 37; and
 
-  - **(c)** for the period between 1 July 1995 and the date after 1 July 1995 on which the Director-General approves a port under section 37, every requirement of section 37 concerning the port is treated as having been satisfied.
+  - **(c)** for the period between 1 July 1995 and the date after 1 July 1995 on which the Director-General approves a port under section 37, every requirement of section 37 concerning the port is treated as having been satisfied.
 
 - **(2)** The effect of subsection (1) is that a biosecurity control area existed at each port specified in Part A of Schedule 9 for the time to which both the following apply:
 
-  - **(a)** the time occurred in the period between 1 July 1995 and the date after 1 July 1995 on which the Director-General approves the port under section 37; and
+  - **(a)** the time occurred in the period between 1 July 1995 and the date after 1 July 1995 on which the Director-General approves the port under section 37; and
 
   - **(b)** throughout the time, the port had a place that—
 
@@ -18,7 +18,7 @@
 
     - **(ii)** was, by written agreement with the port's operator, under the control of the Director-General for the purposes of this Act.
 
-- **(3)** For the ports specified in Part B of Schedule 9, the following provisions apply for the period between 25 May 1998 and the date after 25 May 1998 on which the Director-General approves each port under section 37:
+- **(3)** For the ports specified in Part B of Schedule 9, the following provisions apply for the period between 25 May 1998 and the date after 25 May 1998 on which the Director-General approves each port under section 37:
 
   - **(a)** each port is treated as having been approved under section 37; and
 
@@ -26,7 +26,7 @@
 
 - **(4)** The effect of subsection (3) is that a biosecurity control area existed at each port specified in Part B of Schedule 9 for the time to which both the following apply:
 
-  - **(a)** the time occurred in the period between 25 May 1998 and the date after 25 May 1998 on which the Director-General approves the port under section 37; and
+  - **(a)** the time occurred in the period between 25 May 1998 and the date after 25 May 1998 on which the Director-General approves the port under section 37; and
 
   - **(b)** throughout the time, the port had a place that—
 
@@ -46,7 +46,7 @@
 
   - **(b)** the designation or approval ceases to have effect in the manner and at the time stated in the suspension or revocation.
 
-- **(7)** Subsections (1) to (6—
+- **(7)** Subsections (1) to (6)—
 
   - **(a)** do not apply in civil proceedings commenced before 13 December 2005; and
 
@@ -62,18 +62,18 @@
 
 - **(8)** The periods are,—
 
-  - **(a)** for each port specified in Part A of Schedule 9, the period that starts on 1 July 1995 and ends on the earlier of the following dates:
+  - **(a)** for each port specified in Part A of Schedule 9, the period that starts on 1 July 1995 and ends on the earlier of the following dates:
 
-    - **(i)** the date after 1 July 1995 on which the Director-General approves the port under section 37; and
+    - **(i)** the date after 1 July 1995 on which the Director-General approves the port under section 37; and
 
     - **(ii)** the date on which the Biosecurity (Status of Specified Ports) Amendment Act 2005 receives the Royal assent; and
 
-  - **(b)** for each port specified in Part B of Schedule 9, the period that starts on 25 May 1998 and ends on the earlier of the following dates:
+  - **(b)** for each port specified in Part B of Schedule 9, the period that starts on 25 May 1998 and ends on the earlier of the following dates:
 
-    - **(i)** the date after 25 May 1998 on which the Director-General approves the port under section 37; and
+    - **(i)** the date after 25 May 1998 on which the Director-General approves the port under section 37; and
 
     - **(ii)** the date on which the Biosecurity (Status of Specified Ports) Amendment Act 2005 receives the Royal assent.
 
 ## History
 
-- Section 184A was inserted, as from 13 December 2005, by section 4 Biosecurity (Status of Specified Ports) Amendment Act 2005 (2005 No 124).
+- Section 184A: inserted, on 13 December 2005, by section 4 of the Biosecurity (Status of Specified Ports) Amendment Act 2005 (2005 No 124).

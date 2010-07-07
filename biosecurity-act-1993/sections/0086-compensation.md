@@ -10,7 +10,7 @@
 
 - **(2)** A pest management strategy may provide for or permit the payment of compensation to a person who at the time an organism is declared to be a pest is deriving income from domesticated organisms of the species whose feral or wild population is a pest and whose organisms are necessarily destroyed in the course of implementing the strategy.
 
-- **(3)** Subject to subsection (4) of this section, where—
+- **(3)** Subject to subsection (4), where—
 
   - **(a)** any person owns domesticated organisms—
 
@@ -24,7 +24,7 @@
 
   - **(c)** there are net proceeds available from the disposal of the organisms destroyed,—
 
-  subsection (4) of this section applies to those net proceeds.
+  subsection (4) applies to those net proceeds.
 
 - **(4)** Net proceeds to which this subsection applies—
 
@@ -32,6 +32,6 @@
 
   - **(b)** if the compensation payable to the owner under the strategy is less than those proceeds, shall be paid to the owner instead of compensation:
 
-  - **(c)** except as provided in paragraphs (a) and (b) of this subsection, shall be retained by the management agency concerned.
+  - **(c)** except as provided in paragraphs (a) and (b), shall be retained by the management agency concerned.
 
 - **(5)** Any dispute concerning the eligibility for or amount of compensation shall be submitted to arbitration.

@@ -1,6 +1,6 @@
 # Section 142: Resolution of disputes
 
-Every order under section 137 of this Act shall provide for—
+Every order under section 137 shall provide for—
 
 - **(a)** the appointment of arbitrators to resolve disputes as to—
 
@@ -20,4 +20,8 @@ Every order under section 137 of this Act shall provide for—
 
 ## History
 
-- Section 142 amended, as from 26 November 1997, by section 96(1) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the word arbitrators for the word mediators. Paragraph (d) was amended by section 96(2) of that Act by substituting the word arbitration for the word mediation.
+- Section 142(a): amended, on 26 November 1997, by section 96(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 142(b): amended, on 26 November 1997, by section 96(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 142(c): amended, on 26 November 1997, by section 96(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 142(d): amended, on 26 November 1997, by section 96(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 142(e): amended, on 26 November 1997, by section 96(1) of the Biosecurity Amendment Act 1997 (1997 No 89).

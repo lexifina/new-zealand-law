@@ -38,4 +38,4 @@
 
 ## History
 
-- Section 100 was substituted, and section 100A was inserted, as from 26 November 1997, by section 65 Biosecurity Amendment Act 1997 (1997 No 89). *See* section 119 of that Act as to the transition for notified pest management strategies, section 120 of that Act as to the transition for specified notified pest management strategies, section 121 of that Act as to the transition for approved pest management strategies, and section 122 of that Act as to the transition for small-scale management of unwanted organisms.
+- Section 100: substituted, on 26 November 1997, by section 65 of the Biosecurity Amendment Act 1997 (1997 No 89).

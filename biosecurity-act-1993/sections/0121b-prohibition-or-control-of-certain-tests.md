@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 121B was inserted, as from 26 November 1997, by section 82 Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 121B: inserted, on 26 November 1997, by section 82 of the Biosecurity Amendment Act 1997 (1997 No 89).

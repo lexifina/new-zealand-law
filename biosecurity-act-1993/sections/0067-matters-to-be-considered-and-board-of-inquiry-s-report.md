@@ -4,7 +4,7 @@
 
   - **(a)** all submissions; and
 
-  - **(b)** all relevant provisions of this Part of this Act; and
+  - **(b)** all relevant provisions of this Part; and
 
   - **(c)** any other matters it thinks fit.
 

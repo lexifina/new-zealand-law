@@ -12,7 +12,7 @@
 
 - **(2)** Where—
 
-  - **(a)** any person in charge of any craft has given the Director-General notice under subsection (1) of this section or this subsection; and
+  - **(a)** any person in charge of any craft has given the Director-General notice under subsection (1) or this subsection; and
 
   - **(b)** the craft has not arrived in New Zealand since the notice was given; and
 
@@ -40,4 +40,4 @@
 
 ## History
 
-- Section (3): inserted, on 26 November 1997, by section 11 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 17(3): added, on 26 November 1997, by section 11 of the Biosecurity Amendment Act 1997 (1997 No 89).

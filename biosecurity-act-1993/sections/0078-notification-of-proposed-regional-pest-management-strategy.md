@@ -45,7 +45,7 @@
 ## History
 
 - Section 78(1): substituted, on 26 November 1997, by section 49(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 78(2):substituted, on 26 November 1997, by section 49(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 78(2): substituted, on 26 November 1997, by section 49(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 78(2A): inserted, on 26 November 1997, by section 49(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 78(3)(a): amended, on 26 November 1997, by section 49(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 78(4): amended, on 26 November 1997, by section 49(3) of the Biosecurity Amendment Act 1997 (1997 No 89).

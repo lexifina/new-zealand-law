@@ -1,6 +1,6 @@
 # Section 31: Boarding of craft
 
-- **(1)** Subject to subsection (2) of this section, an inspector may, for the purpose of ascertaining the presence of risk goods, require the person in charge of—
+- **(1)** Subject to subsection (2), an inspector may, for the purpose of ascertaining the presence of risk goods, require the person in charge of—
 
   - **(a)** any craft, used for the transportation of people or goods, or both, by air, that is within New Zealand territory; or
 

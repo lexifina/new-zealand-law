@@ -2,7 +2,7 @@
 
 Any inspector or authorised person who believes on reasonable grounds that—
 
-- **(a)** any of sections 25, 130, 131, 132, or 134(1) of this Act has been contravened in respect of any risk goods; and
+- **(a)** any of sections 25, 130, 131, 132, or 134(1) has been contravened in respect of any risk goods; and
 
 - **(b)** any bag, baggage, box, container, conveyance, craft, mail, parcel, receptacle, or thing contains, or is likely to contain, those risk goods (or any of them or any part of them),—
 

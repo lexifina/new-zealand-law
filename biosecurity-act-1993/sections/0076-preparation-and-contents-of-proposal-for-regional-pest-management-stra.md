@@ -44,7 +44,7 @@
 
 - **(2)**
 
-- **(3)** A proposal for a regional pest management strategy may provide that the regional council shall itself be the management agency for the strategy, or may specify a Department, body, or other authority as the management agency.
+- **(3)** A proposal for a regional pest management strategy may provide that the regional council shall itself be the management agency for the strategy, or may specify a department, body, or other authority as the management agency.
 
 - **(4)** A proposal for a regional pest management strategy shall not be inconsistent with—
 

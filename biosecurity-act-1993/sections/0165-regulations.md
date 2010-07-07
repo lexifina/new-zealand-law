@@ -10,7 +10,7 @@
 
   - **(d)** providing for and prescribing conditions that shall or may be attached to permits, registrations, approvals, and exemptions issued under this Act:
 
-  - **(e)** requiring persons to whom or which section 43(2) of this Act applies (or any of them) to make returns of information to the Director-General:
+  - **(e)** requiring persons to whom or which section 43(2) applies (or any of them) to make returns of information to the Director-General:
 
   - **(f)** prescribing standards for places that are required to be designated, registered, or approved under this Act or the regulations:
 
@@ -18,7 +18,7 @@
 
   - **(ga)** prescribing technical standards for the construction, equipping, maintenance, and operation of places referred to in paragraph (g) whether required to be registered or not:
 
-  - **(h)** prescribing standards relating to the operators of any of the places referred to in paragraphs (f) and (g) of this section:
+  - **(h)** prescribing standards relating to the operators of any of the places referred to in paragraphs (f) and (g):
 
   - **(i)** prescribing technical standards to be met by persons involved in the handling of diseased or pestiferous organic material:
 
@@ -62,7 +62,7 @@
 
   - **(vd)** prescribing the form of, and any additional particulars required in, an infringement notice for a border infringement offence or an infringement offence:
 
-  - **(w)** prescribing transitional and savings provisions relating to the coming into force of this Act, which may be in addition to or in place of any of the provisions of Part 10 of this Act; and, without limiting the generality of the preceding power, any such regulations may provide that, subject to such conditions as are specified in the regulations, specified provisions of this Act shall not apply, or specified provisions of Acts repealed or amended by this Act, or of regulations, Orders in Council, notices, licences, permits, approvals, authorisations, or consents made or given shall continue to apply during a specified transitional period:
+  - **(w)** prescribing transitional and savings provisions relating to the coming into force of this Act, which may be in addition to or in place of any of the provisions of Part 10; and, without limiting the generality of the preceding power, any such regulations may provide that, subject to such conditions as are specified in the regulations, specified provisions of this Act shall not apply, or specified provisions of Acts repealed or amended by this Act, or of regulations, Orders in Council, notices, licences, permits, approvals, authorisations, or consents made or given shall continue to apply during a specified transitional period:
 
   - **(x)** providing for such matters as may be contemplated by or necessary for giving full effect to this Act and for its administration.
 
@@ -70,20 +70,20 @@
 
 ## History
 
-- Subsection (1) was amended, as from 26 November 1997, by section 109(1)(a) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the words made on the recommendation of the Minister after consulting such persons as the Minister has reason to believe are representative of interests affected by the regulations.
-- Subsection (1)(b) was amended, as from 26 November 1997, by section 109(1)(b) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the word licences..
-- Subsection (1)(f) was amended, as from 1 January 2005, by section 4(1) Biosecurity Amendment Act 2004 (2004 No 106) by substituting the word places for the word premises.
-- Subsection (1)(g) was amended, as from 1 January 2005, by section 4(2)(a) Biosecurity Amendment Act 2004 (2004 No 106) by substituting the word places for the word premises where it first occurs.
-- Subsection (1)(g) was amended, as from 1 January 2005, by section 4(2)(b) Biosecurity Amendment Act 2004 (2004 No 106) by omitting the words , and prescribing technical standards for the construction, equipping, maintenance, and operation of such premises.
-- Subsection (1)(ga) was inserted, as from 1 January 2005, by section 4(3) Biosecurity Amendment Act 2004 (2004 No 106).
-- Subsection (1)(h) was amended, as from 1 January 2005, by section 4(4) Biosecurity Amendment Act 2004 (2004 No 106) by substituting the word places for the word premises.
-- Subsection (1)(k) was substituted, as from 26 November 1997, by section 109(2) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (1)(ra) was inserted, as from 26 November 1997, by section 109(3) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (1)(s) was amended, as from 26 November 1997, by section 109(5)(a) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words and any pest management strategy.
-- Subsection (1)(t) was amended, as from 1 January 2005, by section 4(5) Biosecurity Amendment Act 2004 (2004 No 106) by inserting the words or any other chief executive.
-- Subsection (1)(u) was repealed, as from 26 November 1997, by section 109(5)(b) Biosecurity Amendment Act 1997 (1997 No 89)
+- Section 165(1): amended, on 26 November 1997, by section 109(1)(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 165(1)(b): amended, on 26 November 1997, by section 109(1)(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 165(1)(f): amended, on 1 January 2005, by section 4(1) of the Biosecurity Amendment Act 2004 (2004 No 106).
+- Section 165(1)(g): amended, on 1 January 2005, by section 4(2)(a) of the Biosecurity Amendment Act 2004 (2004 No 106).
+- Section 165(1)(g): amended, on 1 January 2005, by section 4(2)(b) of the Biosecurity Amendment Act 2004 (2004 No 106).
+- Section 165(1)(ga): inserted, on 1 January 2005, by section 4(3) of the Biosecurity Amendment Act 2004 (2004 No 106).
+- Section 165(1)(h): amended, on 1 January 2005, by section 4(4) of the Biosecurity Amendment Act 2004 (2004 No 106).
+- Section 165(1)(k): substituted, on 26 November 1997, by section 109(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 165(1)(ra): inserted, on 26 November 1997, by section 109(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 165(1)(s): amended, on 26 November 1997, by section 109(5)(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 165(1)(t): amended, on 1 January 2005, by section 4(5) of the Biosecurity Amendment Act 2004 (2004 No 106).
+- Section 165(1)(u): repealed, on 26 November 1997, by section 109(5)(b) of the Biosecurity Amendment Act 1997 (1997 No 89)
 - Section 165(1)(va): inserted, on 22 April 2010, by section 8 of the Biosecurity Amendment Act 2009 (2009 No 66).
 - Section 165(1)(vb): inserted, on 22 April 2010, by section 8 of the Biosecurity Amendment Act 2009 (2009 No 66).
 - Section 165(1)(vc): inserted, on 22 April 2010, by section 8 of the Biosecurity Amendment Act 2009 (2009 No 66).
 - Section 165(1)(vd): inserted, on 22 April 2010, by section 8 of the Biosecurity Amendment Act 2009 (2009 No 66).
-- Subsection (2) was inserted, as from 26 November 1997, by section 109(4) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 165(2): added, on 26 November 1997, by section 109(4) of the Biosecurity Amendment Act 1997 (1997 No 89).

@@ -8,4 +8,4 @@ For the purpose of ascertaining whether or not an order under section 137 is bei
 
 ## History
 
-- Sections 141A to 141D were inserted, as from 26 November 1997, by section 95 Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 141A: inserted, on 26 November 1997, by section 95 of the Biosecurity Amendment Act 1997 (1997 No 89).

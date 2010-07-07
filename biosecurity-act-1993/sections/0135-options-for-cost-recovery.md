@@ -1,6 +1,6 @@
 # Section 135: Options for cost recovery
 
-- **(1)** The Director-General, every other chief executive, and every management agency, (hereafter in this section and in section 136 of this Act referred to as a recovering authority) shall take all reasonable steps to ensure that so much of the costs of administering this Act, including costs incurred as the management agency of a pest management strategy, as are not provided for by money appropriated by Parliament for the purpose are recovered in accordance with the principles of equity and efficiency in accordance with this section and the regulations.
+- **(1)** The Director-General, every other chief executive, and every management agency, (hereafter in this section and in section 136 referred to as a recovering authority) shall take all reasonable steps to ensure that so much of the costs of administering this Act, including costs incurred as the management agency of a pest management strategy, as are not provided for by money appropriated by Parliament for the purpose are recovered in accordance with the principles of equity and efficiency in accordance with this section and the regulations.
 
 - **(2)** In determining appropriate mechanisms for the recovery of costs of a particular function or service, a recovering authority shall ensure that there is recovered any amount by which—
 

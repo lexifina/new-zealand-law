@@ -14,7 +14,7 @@
 
   - **(c)** each organism in respect of which the strategy is under consideration is capable of causing at some time a serious adverse and unintended effect in relation to New Zealand on 1 or more of the following:
 
-    - **(i)** economic wellbeing; or
+    - **(i)** economic well-being; or
 
     - **(ii)** the viability of threatened species of organisms, the survival and distribution of indigenous plants or animals, or the sustainability of natural and developed ecosystems, ecological processes, and biological diversity; or
 
@@ -26,7 +26,7 @@
 
   - **(d)** the implementation of the proposed strategy would not be contrary to New Zealand's international obligations.
 
-- **(2)** In addition to the requirements in subsection (1) of this section, a Minister may notify, in accordance with section 62, a proposal for a national pest management strategy only if the Minister is of the opinion that each organism in respect of which the strategy is under consideration—
+- **(2)** In addition to the requirements in subsection (1), a Minister may notify, in accordance with section 62, a proposal for a national pest management strategy only if the Minister is of the opinion that each organism in respect of which the strategy is under consideration—
 
   - **(a)** is not known to be established in New Zealand, but if the organism were so established, it would have the potential to cause significant economic loss or environmental degradation, or both, and it could be eradicated or effectively managed; or
 
@@ -40,9 +40,11 @@
 
 ## History
 
-- Section 57(1) (that part before paragraph (a)): amended, on26 November 1997, by section 32(1)(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 57 heading: substituted, on 26 November 1997, by section 32 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 57(1): amended, on 26 November 1997, by section 32(1)(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 57(1)(a): amended, on 26 November 1997, by section 32(1)(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 57(1)(ba): inserted, on 26 November 1997, by section 32(1)(c) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 57(1)(c): amended, on 26 November 1997, by section 32(1)(d) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 57(1)(c)(ii): amended, on 26 November 1997, by section 32(1)(e) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 57(2) (that part before paragraph (a)): amended, on 26 November 1997, by section 32(2)(a) and (b) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 57(2): amended, on 26 November 1997, by section 32(2)(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 57(2): amended, on 26 November 1997, by section 32(2)(b) of the Biosecurity Amendment Act 1997 (1997 No 89).

@@ -2,7 +2,7 @@
 
 - **(1)** Any person may, by notice in writing to a Minister whose responsibilities might be adversely affected by an organism, request that Minister to notify in accordance with section 62 a proposal for a national pest management strategy in relation to that organism.
 
-- **(2)** Where a Minister is requested to notify a proposal in accordance with this section, the Minister must do so unless section 59 applies, and if,—
+- **(2)** Where a Minister is requested to notify a proposal in accordance with this section, the Minister must do so unless section 59 applies, and if,—
 
   - **(a)** in the Minister's opinion, the proposal complies with section 57; and
 

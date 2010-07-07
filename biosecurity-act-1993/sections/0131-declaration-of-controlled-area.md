@@ -20,9 +20,9 @@
 
   - **(b)** the organisms, organic material, risk goods, or other goods within the controlled area that are specified in the notice, must be subject to such treatment and procedures as are specified in the notice.
 
-- **(4)** A notice given under subsection (3) of this section may be revoked or may from time to time be replaced or amended.
+- **(4)** A notice given under subsection (3) may be revoked or may from time to time be replaced or amended.
 
 ## History
 
-- Subsection (2) was amended, as from 8 July 2003, by section 23 Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words (which may be the whole or any specified part or parts of New Zealand) after the words specified area.
-- Subsection (3)(b) was substituted, as from 26 November 1997, by section 90 Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 131(2): amended, on 8 July 2003, by section 23 of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 131(3)(b): substituted, on 26 November 1997, by section 90 of the Biosecurity Amendment Act 1997 (1997 No 89).

@@ -4,7 +4,7 @@
 
 ### Part A
 
-### *Airports*
+### Airports
 
 Auckland International Airport
 
@@ -16,7 +16,7 @@ Wellington International Airport
 
 Whenuapai Airport (Royal New Zealand Air Force Base)
 
-### *Other ports*
+### Other ports
 
 Auckland
 
@@ -54,7 +54,7 @@ Whangarei
 
 ### Part B
 
-### *Airports*
+### Airports
 
 Dunedin Airport
 
@@ -66,10 +66,10 @@ Palmerston North Airport
 
 Queenstown Airport
 
-### *Other ports*
+### Other ports
 
 Tauranga
 
 ## History
 
-- Schedule 9 was inserted, as from 13 December 2005, by section 5 Biosecurity (Status of Specified Ports) Amendment Act 2005 (2005 No 124).
+- Schedule 9: added, on 13 December 2005, by section 5 of the Biosecurity (Status of Specified Ports) Amendment Act 2005 (2005 No 124).

@@ -18,7 +18,7 @@
 
 - **(3)** The Director-General must receive any report from an independent review panel and, as soon as is reasonably practicable, determine the issue in dispute after taking into account the findings and recommendations of the independent review panel, giving reasons for that determination.
 
-- **(4)** The Director-General must issue a notice under subsection (1) not later than 1 July 2008.
+- **(4)** The Director-General must issue a notice under subsection (1) not later than 1 July 2008.
 
 ## History
 

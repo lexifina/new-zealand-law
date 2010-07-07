@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 152 was substituted, as from 26 November 1997, by section 100 Biosecurity Amendment Act 1997 (1997 No 89). *See* section 125 of that Act as to the transition for provisional controls.
+- Section 152: substituted, on 26 November 1997, by section 100 of the Biosecurity Amendment Act 1997 (1997 No 89).

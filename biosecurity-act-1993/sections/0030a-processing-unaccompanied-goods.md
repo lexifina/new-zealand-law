@@ -12,8 +12,8 @@
 
 ## History
 
-- Section 30A(2): amended, on 20 September 2007, by section 4 of the Biosecurity Amendment Act 2007 (2007 No 41).
 - Section 30A: inserted, on 26 November 1997, by section 17 of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 30A(1): amended, on 8 July 2003, by section 5 of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 30A(2): amended, on 20 September 2007, by section 4 of the Biosecurity Amendment Act 2007 (2007 No 41).
 - Section 30A(2): amended, on 8 July 2003, by section 5 of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 30A(3): amended, on 8 July 2003, by section 5 of the Biosecurity Amendment Act 2003 (2003 No 38).

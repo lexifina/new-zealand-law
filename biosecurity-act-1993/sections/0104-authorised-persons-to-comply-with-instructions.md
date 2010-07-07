@@ -8,7 +8,7 @@
 
 ## History
 
-- Section 104 was substituted, as from 26 November 1997, by section 69 Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 104 was amended, as from 8 July 2003, by section 14(a) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words inspectors and after the word All.
-- Section 104 was amended, as from 8 July 2003, by section 14(b) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words inspectors or after the words conferred or imposed on.
-- Section 104 was amended, as from 8 July 2003, by section 14(c) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words inspector or after the words appointment of the.
+- Section 104: substituted, on 26 November 1997, by section 69 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 104(1): amended, on 8 July 2003, by section 14(a) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 104(1): amended, on 8 July 2003, by section 14(b) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 104(3): amended, on 8 July 2003, by section 14(c) of the Biosecurity Amendment Act 2003 (2003 No 38).

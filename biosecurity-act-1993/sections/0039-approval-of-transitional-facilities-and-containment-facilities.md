@@ -40,5 +40,6 @@
 
 - Section 39: substituted, on 26 November 1997, by section 20 of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 39(1): amended, on 29 July 1998, with application to new organisms, by section 131(1)(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 39(2A): inserted, on 29 July 1998, with application to new organisms, by section 131(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 39(3): amended, on 29 July 1998, with application to new organisms, by section 131(1)(b) and (c) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 39(2A): inserted, on 29 July 1998, by section 131(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 39(3): amended, on 29 July 1998, by section 131(1)(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 39(3): amended, on 29 July 1998, by section 131(1)(c) of the Biosecurity Amendment Act 1997 (1997 No 89).

@@ -1,6 +1,6 @@
 # Section 35: Duties of people in biosecurity control areas
 
-Every person who is at any time in a biosecurity control area shall, for the purposes of this Part of this Act,—
+Every person who is at any time in a biosecurity control area shall, for the purposes of this Part,—
 
 - **(a)** obey any reasonable direction of an inspector in relation to risk goods; and
 

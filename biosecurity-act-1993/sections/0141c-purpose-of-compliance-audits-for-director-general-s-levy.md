@@ -1,6 +1,6 @@
 # Section 141C: Purpose of compliance audits for Director-General's levy
 
-- **(1)** The purpose of an audit conducted by an Auditor appointed under section 141B(1) is (so far as is practicable) to ascertain in respect of the affairs of the persons whose affairs are to be audited, and report to the Minister responsible for the order on, as many of the following matters as are relevant to those affairs:
+- **(1)** The purpose of an audit conducted by an auditor appointed under section 141B(1) is (so far as is practicable) to ascertain in respect of the affairs of the persons whose affairs are to be audited, and report to the Minister responsible for the order on, as many of the following matters as are relevant to those affairs:
 
   - **(a)** the extent to which persons responsible for paying the levy concerned are doing and have done so:
 
@@ -14,8 +14,8 @@
 
   - **(f)** the extent to which statements, accounts, and records that are being and have been kept are being and have been properly kept.
 
-- **(2)** The purpose of an audit conducted by an Auditor appointed under section 141B(2) is (so far as is practicable) to ascertain in respect of the affairs of the parties to the dispute, and report to the arbitrator concerned, the Minister responsible for the order, and those parties, on the matters of fact that are in dispute.
+- **(2)** The purpose of an audit conducted by an auditor appointed under section 141B(2) is (so far as is practicable) to ascertain in respect of the affairs of the parties to the dispute, and report to the arbitrator concerned, the Minister responsible for the order, and those parties, on the matters of fact that are in dispute.
 
 ## History
 
-- Sections 141A to 141D were inserted, as from 26 November 1997, by section 95 Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 141C: inserted, on 26 November 1997, by section 95 of the Biosecurity Amendment Act 1997 (1997 No 89).

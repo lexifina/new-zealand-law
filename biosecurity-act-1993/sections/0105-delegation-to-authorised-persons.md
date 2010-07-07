@@ -16,6 +16,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 26 November 1997, by section 70(a) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words Subject to sections 9, 10, and 11.
-- Subsection (1)(b), (d), and (e) were repealed, as from 26 November 1997, by section 70(b) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (1) was substituted, as from 15 December 2005, by section 5 Biosecurity Amendment Act 2005 (2005 No 91).
+- Section 105(1): substituted, on 15 December 2005, by section 5 of the Biosecurity Amendment Act 2005 (2005 No 91).

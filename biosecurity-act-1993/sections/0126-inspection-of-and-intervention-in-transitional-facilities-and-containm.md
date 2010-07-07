@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 126 was substituted, as from 26 November 1997, by section 85 Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (2)(c) was amended, as from 8 July 2003, by section 21(1) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words (including any controls imposed under section 45(2) of the Hazardous Substances and New Organisms Act 1996) after the word terms.
-- Subsection (3)(b)(ii) was amended, as from 8 July 2003, by section 21(2) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words (including any controls imposed under section 45(2) of the Hazardous Substances and New Organisms Act 1996) after the word terms.
+- Section 126: substituted, on 26 November 1997, by section 85 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 126(2)(c): amended, on 8 July 2003, by section 21(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 126(3)(b)(ii): amended, on 8 July 2003, by section 21(2) of the Biosecurity Amendment Act 2003 (2003 No 38).

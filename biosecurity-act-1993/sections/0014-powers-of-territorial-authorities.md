@@ -2,7 +2,7 @@
 
 Every territorial authority has power to—
 
-- **(a)** take any action any natural person could take under Part 5 of this Act:
+- **(a)** take any action any natural person could take under Part 5:
 
 - **(b)** act as a management agency under a pest management strategy:
 
@@ -30,7 +30,7 @@ Every territorial authority has power to—
 
 - **(e)** gather information, keep records, undertake research, or do any other similar thing, if doing so is necessary or desirable to enable it to act effectively under this Act:
 
-- **(f)** perform or exercise any function, power, or duty whose performance or exercise is for the time being transferred to it under section 15 of this Act:
+- **(f)** perform or exercise any function, power, or duty whose performance or exercise is for the time being transferred to it under section 15:
 
 - **(g)** perform or exercise any other function, power, or duty conferred on it by this Act.
 
@@ -38,5 +38,4 @@ Every territorial authority has power to—
 
 - Section 14(d): substituted, on 1 July 1994, by section 3 of the Biosecurity Amendment Act 1994 (1994 No 24).
 - Section 14(da): inserted, on 1 July 1994, by section 3 of the Biosecurity Amendment Act 1994 (1994 No 24).
-- Section 14(db): inserted, on 1 July 1994, by section 3 of the Biosecurity Amendment Act 1994 (1994 No 24).
 - Section 14(db): substituted, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).

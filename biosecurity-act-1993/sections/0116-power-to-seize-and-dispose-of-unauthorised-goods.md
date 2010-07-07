@@ -22,5 +22,5 @@
 
 ## History
 
+- Section 116: substituted, on 26 November 1997, by section 80 of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 116(1): amended, on 20 September 2007, by section 5 of the Biosecurity Amendment Act 2007 (2007 No 41).
-- Section 116 was substituted, as from 26 November 1997, by section 80 Biosecurity Amendment Act 1997 (1997 No 89).

@@ -12,7 +12,7 @@
 
   - **(c)** recommend to the Governor-General the making of Orders in Council under section 45(3):
 
-  - **(d)** recommend to the Governor-General under section 137(1) the making of Orders in Council imposing levies, and perform other functions in relation to levies:
+  - **(d)** recommend to the Governor-General under section 137(1) the making of Orders in Council imposing levies, and perform other functions in relation to levies:
 
   - **(e)** recommend to the Governor-General under section 165 the making of regulations.
 

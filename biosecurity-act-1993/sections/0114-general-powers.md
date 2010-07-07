@@ -4,4 +4,4 @@ An inspector or authorised person who has lawfully entered a place under section
 
 ## History
 
-- Section 114 was substituted, as from 26 November 1997, by section 77 Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 114: substituted, on 26 November 1997, by section 77 of the Biosecurity Amendment Act 1997 (1997 No 89).

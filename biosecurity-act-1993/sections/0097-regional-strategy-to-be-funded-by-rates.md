@@ -12,7 +12,7 @@
 
   - **(a)** the extent (if any) to which it should fund a regional pest management strategy from the proceeds of a general rate; or
 
-  - **(b)** the extent (if any) to which it should fund a regional pest management strategy from the proceeds of a targeted rates rate; or
+  - **(b)** the extent (if any) to which it should fund a regional pest management strategy from the proceeds of a targeted rate; or
 
   - **(c)** how to set and assess a works and services rate from the proceeds of which a regional pest management strategy is to be funded,—
 
@@ -28,7 +28,7 @@
 
 ## History
 
-- Section 97 was substituted, as from 1 July 1996, by section 2 Biosecurity Amendment Act 1996 (1996 No 23).
-- Subsection 1 was substituted, as from 1 July 2003, by section 137(1) Local Government (Rating) Act 2002 (2002 No 6).
-- Subsection (2)(b) was amended, as from 1 July 2003, by section 137(1) Local Government (Rating) Act 2002 (2002 No 6) by substituting the words targeted rate for the words works and services rate.
-- Subsection (2)(c) was amended, as from 1 July 2003, by section 137(1) Local Government (Rating) Act 2002 (2002 No 6) by substituting the words set and assess for the words make and levy.
+- Section 97: substituted, on 1 July 1996, by section 2 of the Biosecurity Amendment Act 1996 (1996 No 23).
+- Section 97(1): substituted, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 97(2)(b): amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 97(2)(c): amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).

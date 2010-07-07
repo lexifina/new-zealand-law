@@ -1,8 +1,8 @@
 # Section 59: Minister may refuse to notify suggested strategy in certain circumstances
 
-The Minister may refuse to notify a proposal under section 62 of this Act, if satisfied on reasonable grounds that—
+The Minister may refuse to notify a proposal under section 62, if satisfied on reasonable grounds that—
 
-- **(a)** it does not comply with this Part of this Act; or
+- **(a)** it does not comply with this Part; or
 
 - **(b)** it has not been described clearly enough to be readily understood; or
 
@@ -10,7 +10,7 @@ The Minister may refuse to notify a proposal under section 62 of this Act, if sa
 
 - **(d)** both—
 
-  - **(i)** at a time within the 3 years before the proposal was submitted to the Minister, a board of inquiry completed an inquiry under this Part of this Act into a proposal whose substance was broadly the same as its substance; and
+  - **(i)** at a time within the 3 years before the proposal was submitted to the Minister, a board of inquiry completed an inquiry under this Part into a proposal whose substance was broadly the same as its substance; and
 
   - **(ii)** there is not available any significant evidence relating to it that was not available at that time; or
 

@@ -2,11 +2,11 @@
 
 *Made under s 167(3)*
 
-### Agricultural Pests Destruction Amendment Act Commencement Order 1981 (SR 1981/73)
-
 ### Agricultural Pest Destruction Boards Accounting Regulations 1981 (SR 1981/74)
 
 ### Agricultural Pest Destruction Boards (Chairmen's Allowances) Notice 1981 (SR 1981/79)
+
+### Agricultural Pests Destruction Amendment Act Commencement Order 1981 (SR 1981/73)
 
 ### Agricultural Pests (Exemption of Domestic Rabbits) Order 1985 (SR 1985/97)
 

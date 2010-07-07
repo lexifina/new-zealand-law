@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 122 was substituted, as from 26 November 1997, by section 83 Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 122: substituted, on 26 November 1997, by section 83 of the Biosecurity Amendment Act 1997 (1997 No 89).

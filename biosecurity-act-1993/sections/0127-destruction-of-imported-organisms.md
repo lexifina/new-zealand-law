@@ -12,10 +12,12 @@
 
 - **(3)**
 
-- **(4)** The costs and expenses of seizure and destruction of an organism under subsection (2) of this section shall be the responsibility of the owner of the organism and may be recovered as a debt due to the Crown.
+- **(4)** The costs and expenses of seizure and destruction of an organism under subsection (2) shall be the responsibility of the owner of the organism and may be recovered as a debt due to the Crown.
 
 ## History
 
-- Subsections (1) and (2) were amended, as from 26 November 1997, by section 86(a) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words transitional facility for the words quarantine facility.
-- Subsection (1) was further amended, as from 26 November 1997, by section 86(b) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words that facility for the word quarantine.
-- Subsection (3) was repealed, as from 1 October 1998, by section 106(2) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 127(1): amended, on 26 November 1997, by section 86(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 127(1): amended, on 26 November 1997, by section 86(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 127(1)(a): amended, on 26 November 1997, by section 86(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 127(2): amended, on 26 November 1997, by section 86(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 127(3): repealed, on 1 October 1998, by section 106(2) of the Biosecurity Amendment Act 1997 (1997 No 89).

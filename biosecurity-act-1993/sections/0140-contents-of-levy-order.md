@@ -1,6 +1,6 @@
 # Section 140: Contents of levy order
 
-- **(1)** Every order under section 137 of this Act shall specify—
+- **(1)** Every order under section 137 shall specify—
 
   - **(a)** the persons primarily responsible for paying the levy; and
 
@@ -34,4 +34,4 @@
 
 ## History
 
-- Subsection (2)(d) was inserted, as from 26 November 1997, by section 93 Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 140(2)(d): added, on 26 November 1997, by section 93 of the Biosecurity Amendment Act 1997 (1997 No 89).

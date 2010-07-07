@@ -2,7 +2,7 @@
 
 - **(1)** Every pest management strategy shall specify the management agency that is to have responsibility for implementation of the strategy.
 
-- **(2)** A management agency may be a Department, a regional council, a territorial authority, or a body corporate.
+- **(2)** A management agency may be a department, a regional council, a territorial authority, or a body corporate.
 
 - **(3)** In determining who shall be the management agency for a pest management strategy, the Minister or regional council, as the case may be, shall take into consideration—
 

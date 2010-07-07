@@ -12,7 +12,7 @@
 
 - **(4)** Nothing in this section derogates from any provision of the Civil Aviation Act 1990 or any rule or regulation made under that Act.
 
-- **(5)** Subject to subsection (6), public notice for the purposes of this section is given by publishing, at least 2 weeks before the intended date when the article or substance is to be applied, in a newspaper circulating in the area in which the place is situated, a notice specifying the following information:
+- **(5)** Subject to subsection (6), public notice for the purposes of this section is given by publishing, at least 2 weeks before the intended date when the article or substance is to be applied, in a newspaper circulating in the area in which the place is situated, a notice specifying the following information:
 
   - **(a)** the date on which, or as soon as practicable after which, it is intended to apply the article or substance:
 
@@ -44,6 +44,7 @@
 
 ## History
 
-- Section 114A was inserted, as from 26 November 1997, by section 78 Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (5) was amended, as from 8 July 2003, by section 18(1) Biosecurity Amendment Act 2003 (2003 No 38) by substituting the words Subject to subsection (6), public notice for the purposes of this section is given for the words For the purposes of this section, public notice is given.
-- Subsections (6) and (7) were inserted, as from 8 July 2003, by section 18(2) Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 114A: inserted, on 26 November 1997, by section 78 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 114A(5): amended, on 8 July 2003, by section 18(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 114A(6): added, on 8 July 2003, by section 18(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 114A(7): added, on 8 July 2003, by section 18(2) of the Biosecurity Amendment Act 2003 (2003 No 38).

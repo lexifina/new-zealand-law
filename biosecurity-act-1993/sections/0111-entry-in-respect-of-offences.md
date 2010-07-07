@@ -1,6 +1,6 @@
 # Section 111: Entry in respect of offences
 
-- **(1)** Subject to subsection (2) of this section, a District Court Judge, a Justice of the Peace, a Community Magistrate, or a Registrar (not being a member of the Police), who, on the written application (made on oath) of an inspector or authorised person, is satisfied that there is reasonable ground for believing that there is on or in any place specified in the application any thing—
+- **(1)** Subject to subsection (2), a District Court Judge, a Justice of the Peace, a Community Magistrate, or a Registrar (not being a constable), who, on the written application (made on oath) of an inspector or authorised person, is satisfied that there is reasonable ground for believing that there is on or in any place specified in the application any thing—
 
   - **(a)** in respect of which an offence against this Act punishable by imprisonment has been or may have been committed; or
 
@@ -10,7 +10,7 @@
 
   may issue, unconditionally or subject to conditions, a warrant (in the prescribed form) authorising the entry and search of the place, at any reasonable time on 1 occasion within 14 days of the issue of the warrant.
 
-- **(2)** The inspector or authorised person applying for a warrant under subsection (1) of this section—
+- **(2)** The inspector or authorised person applying for a warrant under subsection (1)—
 
   - **(a)** shall first make reasonable inquiries as to whether any other applications for such a warrant (or a similar warrant under a provision of any enactment repealed by this Act) have been made in respect of the place concerned, and (if so) the following matters:
 
@@ -20,26 +20,34 @@
 
   - **(b)** shall disclose on the application for the warrant the results of the inquiries.
 
-- **(3)** Every warrant under subsection (1) of this section shall be directed to and exercisable only by—
+- **(3)** Every warrant under subsection (1) shall be directed to and exercisable only by—
 
-  - **(a)** a member of the Police specified in the warrant; or
+  - **(a)** a constable specified in the warrant; or
 
-  - **(b)** an inspector or authorised person specified in the warrant, if accompanied by a member of the Police; or
+  - **(b)** an inspector or authorised person specified in the warrant, if accompanied by a constable; or
 
-  - **(c)** any member of the Police; or
+  - **(c)** any constable; or
 
-  - **(d)** any inspector or authorised person, if accompanied by a member of the Police.
+  - **(d)** any inspector or authorised person, if accompanied by a constable.
 
-- **(4)** Where a warrant under subsection (1) of this section has been issued subject to conditions, the person exercising it—
+- **(4)** Where a warrant under subsection (1) has been issued subject to conditions, the person exercising it—
 
   - **(a)** shall not enter or search the place specified in it otherwise than in accordance with the conditions; and
 
   - **(b)** shall in all other respects comply with the conditions.
 
-- **(5)** Subject to subsection (4) of this section, a person exercising a warrant under subsection (1) of this section may use such force in entering the place specified in it (whether by breaking down a door or otherwise), or in breaking open anything in the place, as is reasonable in the circumstances.
+- **(5)** Subject to subsection (4), a person exercising a warrant under subsection (1) may use such force in entering the place specified in it (whether by breaking down a door or otherwise), or in breaking open anything in the place, as is reasonable in the circumstances.
 
 ## History
 
-- Section 111 was amended, as from 26 November 1997, by section 75(1) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words or authorised person.
-- Subsection (1) was amended, as from 26 November 1997, by section 75(2) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words Justice of the Peace for the words duly authorised Justice.
-- Subsection (1) was further amended, as from 30 June 1998, by section 7 District Courts Amendment Act 1998 (1998 No 76), by inserting the words a Community Magistrate.
+- Section 111(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 111(1): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 111(1): amended, on 26 November 1997, by section 75(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 111(1): amended, on 26 November 1997, by section 75(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 111(2): amended, on 26 November 1997, by section 75(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 111(3)(a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 111(3)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 111(3)(b): amended, on 26 November 1997, by section 75(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 111(3)(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 111(3)(d): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 111(3)(d): amended, on 26 November 1997, by section 75(1) of the Biosecurity Amendment Act 1997 (1997 No 89).

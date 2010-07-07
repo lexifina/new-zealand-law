@@ -4,4 +4,4 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 
 ## History
 
-- Section 155 was amended, as from 26 November 1997, by section 102 Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words authorised person for the words authorised officer.
+- Section 155: amended, on 26 November 1997, by section 102 of the Biosecurity Amendment Act 1997 (1997 No 89).

@@ -34,7 +34,7 @@
 
   - **(b)** the review may be processed only so far as the costs of the review are met by that person.
 
-- **(6)** Where a pest management strategy has been in force for 5 years or more and it is more than 5 years since the strategy has been reviewed in accordance with this section, the Minister or regional council must proceed to review the strategy in accordance with this section and may, following the review, amend or revoke the strategy in accordance with this section, or leave the strategy unchanged; and this review is a cost of the strategy.
+- **(6)** Where a pest management strategy has been in force for 5 years or more and it is more than 5 years since the strategy has been reviewed in accordance with this section, the Minister or regional council must proceed to review the strategy in accordance with this section and may, following the review, amend or revoke the strategy in accordance with this section, or leave the strategy unchanged; and this review is a cost of the strategy.
 
 - **(7)** A review of a national pest management strategy is commenced by a proposal notified in accordance with section 62 and the provisions of sections 63 to 70 apply to that review with any necessary modifications.
 

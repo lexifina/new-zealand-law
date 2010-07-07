@@ -1,3 +1,3 @@
-# Section 143: Purpose Of Part 7
+# Section 143: Purpose of Part 7
 
-The purpose of this Part of this Act is to provide for the effective prevention, management, or eradication of unwanted organisms if emergencies or other exigencies occur.
+The purpose of this Part is to provide for the effective prevention, management, or eradication of unwanted organisms if emergencies or other exigencies occur.

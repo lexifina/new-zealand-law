@@ -1,8 +1,8 @@
 # Section 75: Council may refuse to notify suggested strategy in certain circumstances
 
-A regional council may refuse to notify a proposal for a strategy under section 78 of this Act, if satisfied on reasonable grounds that—
+A regional council may refuse to notify a proposal for a strategy under section 78, if satisfied on reasonable grounds that—
 
-- **(a)** it does not comply with this Part of this Act; or
+- **(a)** it does not comply with this Part; or
 
 - **(b)** it has not been described clearly enough to be readily understood; or
 

@@ -34,8 +34,4 @@
 
 ## History
 
-- Section 13(1)(e): of the original section 13 repealed, on 1 July 1994, by section 2(1) of the Biosecurity Amendment Act 1994 (1994 No 24).
-- Section 13(1)(ff): of the original section 13 inserted, on 1 July 1994, by section 2(2) of the Biosecurity Amendment Act 1994 (1994 No 24).
-- Section 13(2): of the original section 13 inserted, on 1 July 1994, by section 2(3) of the Biosecurity Amendment Act 1994 (1994 No 24).
-- Section 13(e): repealed, on 1 July 1994, by section 2(1) of the Biosecurity Amendment Act 1994 (1994 No 24).
 - Section 13: substituted, on 26 November 1997, by section 8 of the Biosecurity Amendment Act 1997 (1997 No 89).

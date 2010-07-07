@@ -4,4 +4,5 @@ An inspector may by notice in writing direct that any risk goods specified in th
 
 ## History
 
-- Section 125 was amended, as from 26 November 1997, by section 84 Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words transitional facility for the words quarantine facility.
+- Section 125 heading: amended, on 26 November 1997, by section 84 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 125: amended, on 26 November 1997, by section 84 of the Biosecurity Amendment Act 1997 (1997 No 89).

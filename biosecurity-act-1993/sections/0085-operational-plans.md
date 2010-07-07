@@ -10,13 +10,13 @@
 
   - **(d)** make copies of the operational plan and report on its implementation available to the public at cost.
 
-- **(2)** The report required by subsection (1)(c) of this section to be prepared in respect of an operational plan may form part of a regional council's annual report; but in that case—
+- **(2)** The report required by subsection (1)(c) to be prepared in respect of an operational plan may form part of a regional council's annual report; but in that case—
 
   - **(a)** the council may make it available to the public by supplying only an extract from the annual report; and
 
   - **(b)** whatever form it may be made available in, the council shall charge the public no more than the cost of supplying such an extract.
 
-- **(3)** The management agency for a pest management strategy shall supply copies of every operational plan prepared under subsection (1)(a) of this section, every operational plan amended under subsection (1)(b) of this section, and every report prepared under subsection (1)(c) of this section, to—
+- **(3)** The management agency for a pest management strategy shall supply copies of every operational plan prepared under subsection (1)(a), every operational plan amended under subsection (1)(b), and every report prepared under subsection (1)(c), to—
 
   - **(a)** the responsible Minister; and
 
@@ -36,8 +36,8 @@
 
 ## History
 
-- Section 85(1): amended, on 26 November 1997, by section 54(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 85(3)(b): substituted, on 26 November 1997, by section 54(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 85(3)(c): amended, on 26 November 1997, by section 54(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 85(4): substituted, on 26 November 1997, by section 54(3) and (4) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 85(5): substituted, on 26 November 1997, by section 54(3) and (4) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 85(1)(a): amended, on 26 November 1997, by section 54(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 85(3)(b): substituted, on 26 November 1997, by section 54(2)(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 85(3)(c): amended, on 26 November 1997, by section 54(2)(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 85(4): substituted, on 26 November 1997, by section 54(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 85(5): substituted, on 26 November 1997, by section 54(4) of the Biosecurity Amendment Act 1997 (1997 No 89).

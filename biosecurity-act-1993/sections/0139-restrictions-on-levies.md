@@ -1,6 +1,6 @@
 # Section 139: Restrictions on levies
 
-The Minister shall not recommend the making of an order under section 137 of this Act unless the Director-General has satisfied the Minister that—
+The Minister shall not recommend the making of an order under section 137 unless the Director-General has satisfied the Minister that—
 
 - **(a)** the imposition of a levy recovering the costs of providing or performing a particular service or function is in accordance with the principles of equity and efficiency; and
 

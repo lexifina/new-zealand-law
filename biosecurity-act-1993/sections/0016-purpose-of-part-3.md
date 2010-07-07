@@ -1,6 +1,6 @@
 # Section 16: Purpose of Part 3
 
-The purpose of this Part of this Act is to provide for the effective management of risks associated with the importation of risk goods.
+The purpose of this Part is to provide for the effective management of risks associated with the importation of risk goods.
 
 ## History
 

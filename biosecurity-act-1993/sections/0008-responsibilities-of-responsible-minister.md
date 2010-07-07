@@ -8,4 +8,4 @@
 
   - **(c)** managing appropriate responses to such reports.
 
-- **(2)** Section 9 of this Act does not limit or affect the generality of subsection (1) of this section.
+- **(2)** Section 9 does not limit or affect the generality of subsection (1).

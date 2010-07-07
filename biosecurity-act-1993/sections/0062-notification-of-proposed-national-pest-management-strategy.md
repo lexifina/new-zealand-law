@@ -38,7 +38,7 @@
 
 ## History
 
-- Section 62: amended, on 26 November 1997, by section 37(1)(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 62(1)(aa): inserted, on 26 November 1997, by section 37(1)(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 62(1)(c): amended, on 26 November 1997, by section 37(1)(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 62(2): substituted, on 26 November 1997, by section 37(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 62(3): inserted, on 26 November 1997, by section 37(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 62(3): added, on 26 November 1997, by section 37(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
