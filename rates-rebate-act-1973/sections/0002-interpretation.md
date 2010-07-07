@@ -34,7 +34,7 @@
 
   - **(a)** includes all money received by the ratepayer from any source for the use or advantage of the ratepayer; and
 
-  - **(b)** includes all money received by the spouse of the ratepayer from any source (being a spouse who is ordinarily resident on the property in respect of which a rebate of rates is applied for under this Act) for the use or advantage of the spouse of the ratepayer; and
+  - **(b)** includes all money received by the spouse or partner of the ratepayer from any source (being a spouse or partner who is ordinarily resident on the property in respect of which a rebate of rates is applied for under this Act) for the use or advantage of the spouse or partner of the ratepayer; and
 
   - **(c)** includes, in the case of a ratepayer who carries on any business as a self-employed person, the amount that would be the ratepayer's net income in the preceding tax year (within the meaning of the Income Tax Act 2007) if the only income for that year of the ratepayer was derived in carrying on that business; but
 
@@ -138,9 +138,8 @@
 
 ## History
 
-- Income: paragraph (h) of this definition was inserted, as from 1 April 1974, by section 2(1) Rates Rebate Amendment Act 1974 (1974 No 29).
 - Income: this definition was substituted, as from 1 July 1994, by section 2(1) Rates Rebate Amendment Act 1994 (1994 No 58).
-- Income: paragraph (c) of this definition was amended, as from 1 April 1995, by section YB 1 of the Income Tax Amendment Act 1994 (1994 No 164) by substituting the words Income Tax Act 1994 for the words Income Tax Act 1976.
+- Section 2(1) *income* paragraph (b): amended, on 7 July 2010, by section 4 of the Rates Rebate Amendment Act 2010 (2010 No 81).
 - Income: paragraph (c) of this definition was substituted by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
 - Section 2(1) *income* paragraph (c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Income: paragraph (d)(iii) of this definition was amended, as from 1 October 1998, by section 11 Employment Services and Income Support (integrated Administration) Act 1998 (1998 No 96) by substituting the words chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 for the words Director-General of Social Welfare.
