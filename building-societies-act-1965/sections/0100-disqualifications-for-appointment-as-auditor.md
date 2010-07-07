@@ -2,7 +2,7 @@
 
 - **(1)** Subject to subsection (2) of this section, no person shall be qualified for appointment as auditor of a society unless he is—
 
-  - **(a)** A chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996):
+  - **(a)** A chartered accountant (within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996):
 
   - **(b)** A member, fellow, or associate of an association of accountants constituted outside New Zealand which is for the time being approved for the purposes of section 199 of the Companies Act 1993.
 
@@ -31,4 +31,5 @@
 ## History
 
 - Subsection (1)(a) was substituted, as from 1 October 1996, by section 23 Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
+- Section 100(1)(a): amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Subsection (1)(b) was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
