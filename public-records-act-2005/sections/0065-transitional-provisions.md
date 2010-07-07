@@ -6,7 +6,7 @@
 
   - **(a)** an agreement made under section 8(2)(a) or (b) of the Archives Act 1957, for the term of the agreement, as if it were made under section 22(1)(b) of this Act:
 
-  - **(b)** an agreement made under section 11 of the Archives Act 1957, for the term of the agreement, as if it were made under section 42(2)(a)(iii) of this Act:
+  - **(b)** an agreement made under section 11 of the Archives Act 1957, for the term of the agreement, as if it were made under section 42(3)(c) of this Act:
 
   - **(c)** an agreement made under section 13 of the Archives Act 1957, as if it were made under section 24 of this Act:
 
@@ -33,3 +33,7 @@
   - **(b)** section 10(2) of the Archives Act 1957 on public archives that have been in existence for less than 25 years:
 
   - **(c)** section 16(7) of the Archives Act 1957.
+
+## History
+
+- Section 65(2)(b): amended, on 7 July 2010, by section 5 of the Public Records Amendment Act 2010 (2010 No 79).

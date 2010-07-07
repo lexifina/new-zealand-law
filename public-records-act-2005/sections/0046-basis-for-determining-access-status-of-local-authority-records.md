@@ -6,7 +6,7 @@
 
   - **(b)** another enactment requires the local authority record to be withheld from public access.
 
-- **(2)** If there are no good reasons to restrict public access under subsection (1)(a), or if no enactment requires a local authority record to be withheld from public access, the administrative head of the controlling public office must classify the record as an open access record.
+- **(2)** If there are no good reasons to restrict public access under subsection (1)(a), or if no enactment requires a local authority record to be withheld from public access, the administrative head of the controlling local authority must classify the record as an open access record.
 
 - **(3)** However, if there are good reasons to restrict public access under subsection (1)(a), or if another enactment requires a local authority record to be withheld from public access, the administrative head of the controlling local authority must, having regard to any relevant standard or advice issued by the Chief Archivist,—
 
@@ -23,3 +23,7 @@
 - **(5)** At any time, the administrative head of the controlling local authority, having regard to any relevant standard or advice issued by the Chief Archivist, may vary or withdraw a condition imposed under subsection (3)(b).
 
 - **(6)** A local authority record subject to a restriction under subsection (3)(a)(i) becomes an open access record on the withdrawal of the restriction.
+
+## History
+
+- Section 46(2): amended, on 7 July 2010, by section 4 of the Public Records Amendment Act 2010 (2010 No 79).
