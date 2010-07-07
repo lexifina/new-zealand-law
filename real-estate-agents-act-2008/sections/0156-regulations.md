@@ -20,7 +20,7 @@
 
   - **(i)** prescribing the form in which a client’s consent must be given for the purposes of section 134:
 
-  - **(j)** prescribing any form of proof of identity that is acceptable for the purposes of section 138:
+  - **(j)**
 
   - **(k)** prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Act, and setting the maximum penalty for each offence, which—
 
@@ -45,3 +45,7 @@
     - **(ii)** there are sufficient processes in place to ensure competent and ethical conduct on the part of that person or those persons; and
 
   - **(b)** has consulted with representatives of organisations that, in the opinion of the Minister, have an interest in the proposed exemption.
+
+## History
+
+- Section 156(1)(j): repealed, on 7 July 2010, by section 5 of the Real Estate Agents Amendment Act 2010 (2010 No 82).
