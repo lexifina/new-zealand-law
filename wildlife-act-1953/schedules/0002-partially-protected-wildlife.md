@@ -2,23 +2,15 @@
 
 *Made under Section 5*
 
-Gull—
-
-Sea hawk (*Catharacta lonnbergi*).
-
-Hawk—
-
-Harrier hawk (*Circus approximans*)
+Brown skua (*Catharacta antarctica lonnbergi*): on Chatham Islands only
 
 Little owl (*Athene noctua*).
 
-Shag—
+Silvereye (*Zosterops lateralis*)
 
-Black shag (*Phalacrocorax carbo*)
+> Schedule 2: amended, on 8 July 2010, by clause 3 of the Wildlife Order 2010 (SR 2010/159).
 
-White eye (*Zosterops*).
-
-> SCHEDULE 2 REFER: to the enactments listed for the following amendments:—
+> Schedule 2—
 
 > Insert:
 

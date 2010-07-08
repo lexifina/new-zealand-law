@@ -2,104 +2,120 @@
 
 *Made under Sections 2, 7B*
 
-ARTHROPODA
+### ARTHROPODA
 
 INSECTA (INSECTS)
 
 Orthoptera:
 
-Stenopelmatidae (Bush and Ground Wetas)—
+Acrididae (grasshoppers)—
 
-*Deinacrida carinata* Salmon
+*Brachaspis robustus* Bigelow 1967 (robust grasshopper)
 
-*Deinacrida fallai* Salmon commonly known as the Poor Knights weta
+*Sigaus childi* Jamieson 1999
 
-*Deinacrida heteracantha* White commonly known as wetapunga
+Anostostomatidae (giant, ground, tree, and tusked weta)—
 
-*Deinacrida rugosa* Buller commonly known as the Stephens Island weta
+*Deinacrida* (giant weta)—
 
-*Deinacrida parva* Buller
+all species
 
-*Deinacrida tibiospina* Salmon
+*Hemideina ricta* (Hutton 1897) (Banks Peninsula tree weta)
 
-*Hemideina ricta* Hutton
-
-Acrididae (Grasshoppers)—
-
-*Brachaspis robustus* Bigelow
+*Motuweta isolata* Johns 1997 (Mercury Islands tusked weta)
 
 Coleoptera:
 
-Carabidae (Ground or Carab Beetles)—
+Carabidae (ground or carab beetles)—
 
-*Megadromus sp.*—Picton and Port Underwood Saddle area, Arapawa Island only
+*Mecodema laeviceps* Broun 1904 (Ida Valley carabid beetle)
 
-Lucanidae (Stag Beetles)—
+*Megadromus speciosis* Johns 2007 (Eastern Sounds ground beetle)
 
-*Dorcus auriculatus* (Broun)
+Cerambycidae (longhorn beetles)—
 
-*Dorcus ithaginus* (Broun)
+*Xylotoles costatus* Pascoe 1875 (Pitt Island longhorn beetle)
 
-Scarabaeidae (Scarab Beetles)—
+Curculionidae (weevils)—
 
-*Prodontria lewisi* Broun commonly known as the Cromwell chafer
+*Anagotus fairburni* Brookes 1932 (flax weevil)
 
-Elateridae (Click Beetles)—
+*Anagotus stephenensis* Kuschel 1982 (Stephens Island weevil)
 
-*Amychus granulatus* Broun
+*Anagotus turbotti* (Spiller 1942) (Turbott's weevil)
 
-*Amychus candezei* Pascoe
+*Hadramphus spinipennis* Broun 1911 (coxella weevil)
 
-Cerambycidae (Longhorn Beetles)—
+*Hadramphus stilbocarpae* Kuschel 1971 (knobbled weevil)
 
-*Xylotoles costulatus* Pascoe
+*Hadramphus tuberculatus* (Pascoe 1877) (Canterbury knobbled weevil)
 
-Curculionidae (Weevils)—
+*Heterexis seticostatus* Brookes 1951 (Campbell Island ribbed weevil)
 
-*Anagotus turbotti* Spiller
+*Lyperobius huttoni* Pascoe 1876 (speargrass weevil)
 
-*Anagotus fairburni* Brookes
+*Lyperobius nesidiotes* Kuschel 1987 (Broughton Island weevil)
 
-*Hadramphus spinipennis* Broun
+*Megacolabus sculpturatus* Broun 1893 (Akaroa weevil)
 
-*Hadramphus stilbocarpae* Kuschel
+*Nothaldonis peacei* Broun 1880 (Peace's weevil)
 
-*Hadramphus tuberculatus* Pascoe
+*Oclandius laeviusculus* Broun 1902
 
-*Heterexis seticostatus* Brookes
+Elateridae (click beetles)—
 
-*Megacolabus sculpturatus* Broun
+*Amychus candezei* Pascoe 1876 (Chatham Islands click beetle)
 
-*Nothaldonis peacei* Broun
+*Amychus granulatus* Broun 1886 (Cook Strait click beetle)
 
-*Oclandius laeviusculus* Broun
+Lucanidae (stag beetles)—
 
-*Lyperobius huttoni* Pascoe commonly known as the speargrass weevil
+*Geodorcus*—
+
+all species
+
+Scarabaeidae (scarab beetles)—
+
+*Prodontria bicolorata* Given 1964 (Alexandra chafer beetle)
+
+*Prodontria lewisii* Broun 1904 (Cromwell chafer beetle)
 
 ARACHNIDA
 
-Araneae (Spiders):
+Araneae (spiders)—
 
-Gradungulidae—Nelson Cave Spiders only
+Gradungulidae—
 
-MOLLUSCA
+*Spelungula cavernicola*Forster 1987 (Nelson cave spider)
 
-Gastropoda (Snails)—
+Theridiidae—
 
-*Placostylus*—All New Zealand species commonly known as flax snails
+*Latrodectus atritus* Urquhart 1890 (black katipo spider)
 
-*Paryphanta busbyi busbyi* (commonly known as the Kauri snail).
+*Latrodectus katipo* Powell 1871 (red katipo spider)
 
-*Paryphanta busbyi watti* Powell
+### MOLLUSCA
 
-*Powelliphanta*—All species
+Gastropoda (snails)—
 
-*Cytora hirsutissima* Powell
+*Cytora hirsutissima* (Powell 1951)
 
-*Cytora tepakiensis* Gardner
+*Cytora tepakiensis* Gardner 1967
 
-> SCHEDULE 7 MOLLUSCA REFER: R 6 of Regulations 1986/7. This part of this Schedule has been amended by adding a new item Paryphanta busbyi busbyi (commonly known as the Kauri snail).
+*Paryphanta*(kauri snails)—
 
-## History
+all species
 
-- This Schedule was inserted by section 3(3) Wildlife Amendment Act 1980.
+*Placostylus* (flax snails)—
+
+all native New Zealand species
+
+*Powelliphanta* (large land snails)—
+
+all species
+
+*Rhytidarex buddlei* (Powell 1948)
+
+> Schedule 7: amended, on 8 July 2010, by clause 3 of the Wildlife Order 2010 (SR 2010/159).
+
+> Schedule 7 MOLLUSCA REFER: R 6 of Regulations 1986/7. This part of this Schedule has been amended by adding a new item Paryphanta busbyi busbyi (commonly known as the Kauri snail).

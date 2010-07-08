@@ -1,14 +1,56 @@
 # Schedule 7A: Marine species declared to be animals
 
-Black coral: all species in the Order Antipatharia.
+### CNIDARIA
 
-Red coral: all species
+Anthozoa (corals and sea anemones)—
 
-Spotted black grouper (*Epinephelus daemelii*)
+Black corals—
+
+all species in the order Antipatharia
+
+Gorgonian corals—
+
+all species in the order Gorgonacea
+
+Stony corals—
+
+all species in the order Scleractinia
+
+Hydrozoa (hydra-like animals)—
+
+Hydrocorals—
+
+all species in the family Stylasteridae
+
+### CHORDATA
+
+Chondrichthyes (cartilaginous fishes)—
+
+Lamniformes (mackerel sharks)—
+
+Deepwater nurse shark (*Odontaspis ferox*)
 
 White pointer shark (*Carcharodon carcharias*)
 
-> Schedule 7A was amended, as from 1 April 2007, by clause 3 Wildlife (White Pointer Shark) Order 2007 (SR 2007/42) by adding White pointer shark (*Carcharodon carcharias*).
+Orectolobiformes (carpet sharks)—
+
+Whale shark (*Rhincodon typus*)
+
+Rajiformes (skates and rays)—
+
+Manta ray (*Manta birostris*)
+
+Spinetail devil ray (spinetail mobula) (*Mobula japanica*)
+
+Osteichthyes (bony fishes)—
+
+Perciformes (perch-like fishes)—
+
+Giant grouper (Queensland grouper) (*Epinephelus lanceolatus*)
+
+Spotted black grouper (*Epinephelus daemelii*)
+
+> Schedule 7A: amended, on 8 July 2010, by clause 3 of the Wildlife Order 2010 (SR 2010/159).
 
 ## History
 

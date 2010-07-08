@@ -41,11 +41,13 @@ Cirl bunting (*Emberiza cirlus*).
 
 Cape Barren goose (*Cereopsis novaehollandiae*).
 
+Chicken (junglefowl)—
+
+any bird of the genus *Gallus*
+
 Dove—
 
-Indian (or Malayan) dove (*Streptopelia*).
-
-Feral goose (*Anser*).
+all species of the genus *Streptopelia*
 
 Finch—
 
@@ -53,9 +55,17 @@ Chaffinch (*Fringilla coelebs*).
 
 Goldfinch (*Carduelis carduelis*).
 
-Greenfinch (*Chloris chloris*).
+Greenfinch (*Carduelis chloris*)
 
-Guinea fowl (*Numida*).
+Lesser redpoll (*Carduelis cabaret*)
+
+Goose—
+
+any bird of the genus *Anser*
+
+Canada goose (*Branta canadensis*): on Chatham Islands only
+
+Guineafowl (*Numida meleagris*)
 
 Gull—
 
@@ -63,7 +73,9 @@ Black-backed gull (*Larus dominicanus*).
 
 Hawk—
 
-Kookaburra (*Dacelo*).
+Kookaburra—
+
+any bird of the genus *Dacelo*
 
 Magpie (Australian)—
 
@@ -71,33 +83,37 @@ Black backed magpie (*Gymnorhina tibecen*).
 
 White backed magpie (*Gymnorhina leuconota*).
 
+Muscovy duck (*Cairina moschata*)
+
 Mynah (*Acridotheres tristis*).
 
 Parrot—
 
 Budgerigar (*Melopsittacus undulatus*).
 
-Galah (*Kakatoë roseicapilla*).
+Crimson rosella (*Platycercus elegans*)
 
-Rosella (*Platycercus eximius*).
+Eastern rosella (*Platycercus eximius*)
 
-White (or sulphur crested) cockatoo (*Kakatoë galerita*).
+Galah (*Eolophus roseicapilla*)
+
+Rainbow lorikeet (*Trichoglossus haematodus*)
+
+Ring-necked parakeet (*Psittacula krameri*)
+
+White (or sulphur-crested) cockatoo (*Cacatua galerita*)
+
+Peafowl (*Pavo cristatus*)
 
 Pigeon—
 
 Rock pigeon (*Columba livia*).
 
-Rainbow lorikeet (*Trichoglossus haematodus*).
-
-Redpoll—
-
-Lesser redpoll (*Carduelis flammea*).
-
 Rook (*Corvus frugilegus*).
 
-Shag—
-
 Skylark (*Alauda arvensis*).
+
+Song thrush (*Turdus philomelos*)
 
 Sparrow—
 
@@ -105,27 +121,35 @@ Hedge sparrow (*Prunella modularis*).
 
 House sparrow (*Passer domesticus*).
 
+Spur-winged plover (*Vanellus miles*)
+
 Starling (*Sturnus vulgaris*).
 
-Thrush—
+Turkey—
 
-Song thrush (*Turdus ericetorum*).
+any bird of the genus *Meleagris*
 
-Turkey (*Meleagris*).
-
-Yellow hammer (*Emberiza citrinella*).
+Yellowhammer (*Emberiza citrinella*)
 
 Amphibians—
 
-Green frog (*Hyla*).
+Green and golden bell frog (*Litoria aurea*)
 
-Whistling frog (*Hyla*).
+Southern bell frog (*Litoria raniformis*)
+
+Whistling frog (*Litoria ewingii*)
 
 Reptiles—
 
 Lizards—
 
-> SCHEDULE 5 REFER: to the enactments listed for the following amendments:—
+Rainbow skink (*Lampropholis delicata*)
+
+Red-eared slider turtle (*Trachemys scripta elegans*)
+
+> Schedule 5: amended, on 8 July 2010, by clause 3 of the Wildlife Order 2010 (SR 2010/159).
+
+> Schedule 2—
 
 > Add (in item relating to Birds):
 

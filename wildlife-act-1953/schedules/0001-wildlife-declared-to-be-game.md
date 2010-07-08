@@ -4,35 +4,41 @@
 
 Black swan (*Cygnus atratus*) (except on Chatham Islands).
 
-Canada goose (*Branta canadensis*).
+Canada goose (*Branta canadensis*): except on Chatham Islands
 
-Chukar (*Alectoris graeca chukar*).
+Chukar (*Alectoris chukar*): except on Chatham Islands
 
 Duck—
+
+Australasian shoveler (*Anas rhynchotis*)
 
 Grey duck (*Anas superciliosa*) and any cross of that species with any other species, variety, or kind of duck (except on Chatham Islands).
 
 Mallard duck (*Anas platyrhynchos*) and any cross of that species with any other species, variety, or kind of duck (except on Chatham Islands).
 
-Paradise duck (*Casarca variegata*).
+Paradise shelduck (*Tadorna variegata*)
 
-Spoonbill duck (New Zealand shoveler) (*Anas rhynchotis*).
+Partridge—
 
-Partridge (*Perdix perdix*).
+Grey partridge (*Perdix perdix*): except on Chatham Islands
 
-Red-legged partridge (*Alectoris rufa rufa*).
+Red-legged partridge (*Alectoris rufa rufa*): except on Chatham Islands
 
-Pheasant (any bird, not being a domestic bird, of the genus *Phasianus* and any cross of any such bird with any other species, variety, or kind of pheasant).
+Pheasant—
+
+any bird, not being a domestic bird, of the genus *Phasianus* and any cross of any such bird with any other species, variety, or kind of pheasant: except on Chatham Islands
 
 Pukeko (*Porphyrio melanotus*) (except on Chatham Islands).
 
 Quail—
 
-Australian quail (brown quail) (*Synoicus*).
+Bobwhite quail (*Colinus virginianus*): except on Chatham Islands
 
-Californian quail (*Lophortyx californica*).
+Brown quail (*Coturnix ypsilophora*): except on Chatham Islands
 
-Virginian quail (*Colinus virginianus*).
+California quail (*Callipepla californica*): except on Chatham Islands
+
+> Schedule 1: amended, on 8 July 2010, by clause 3 of the Wildlife Order 2010 (SR 2010/159).
 
 > SCHEDULE 1: R 3 of Regulations 1986/7. This Schedule has been amended by adding a new item relating to red-legged partridge (Alectoris rufa rufa).
 

@@ -1,4 +1,4 @@
-# Section 68: Offences to be tried summarily to offences in respect of marine wildlife
+# Section 68: Offences to be tried summarily
 
 - **(1)** Every offence against this Act or against any regulations under this Act shall be punishable on summary conviction before a District Court Judge alone.
 
@@ -10,6 +10,5 @@
 
 ## History
 
-- The heading of section 68 was amended, as from 15 October 2000, by section 8 Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43) by adding the words to offences in respect of marine wildlife.
 - Subsection (1) was amended by section 18(2) District Courts Amendment Act 1979 by substituting the words District Court Judge for the word Magistrate.
 - Subsection (2) was amended, as from 25 November 1994, by section 6 Wildlife Amendment Act 1994 (1994 No 109) by inserting the words and any fish and game ranger,.

@@ -8,6 +8,8 @@ Deer—
 
 Axis deer (*Axis axis*).
 
+Chamois (*Rupicapra rupicapra*).
+
 Fallow deer (*Dama dama*).
 
 Japanese deer (*Sika nippon*).
@@ -26,17 +28,17 @@ Wapiti (*Cervus canadensis*).
 
 Any other member of the family Cervidae.
 
-Chamois (*Rupicapra rupicapra*).
-
 Goat (*Capra*).
 
-Opossum (family Phalangeridae).
+Himalayan tahr (*Hemitragus jemlahicus*)
 
 Pig (*Sus*).
 
-Thar (*Hemitragus jemlaicus*).
+Possum (family Phalangeridae)
 
 Wallaby (family Macropodidae).
+
+> Schedule 6: amended, on 8 July 2010, by clause 3 of the Wildlife Order 2010 (SR 2010/159).
 
 > The Noxious Animals Act 1956 was repealed and replaced by the Wild Animal Control Act 1977 which does not contain any reference to noxious animals. *See* however, the definition of wild animal in section 2 of that Act.
 
