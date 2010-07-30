@@ -4,6 +4,6 @@
 
 - **(2)** The Governor-General may from time to time, by Order in Council, amend Part 2 or Part 3 of Schedule 1 to this Act by—
 
-  - **(a)** Including therein the name of any local organisation or other organisation or the description of any class of local organisations or other organisations:
+  - **(a)** including therein the name of any local organisation or other organisation or the description of any class of local organisations or other organisations:
 
-  - **(b)** Omitting from the said Part 2 or Part 3 the name of any local organisation or other organisation or the description of any class of local organisations or other organisations, whether that name or description appeared in that Part as initially enacted or was included therein by any other Act or any Order in Council.
+  - **(b)** omitting from the said Part 2 or Part 3 the name of any local organisation or other organisation or the description of any class of local organisations or other organisations, whether that name or description appeared in that Part as initially enacted or was included therein by any other Act or any Order in Council.

@@ -1,6 +1,6 @@
 # Schedule 1: Departments and organisations to which this Act applies
 
-*Made under Section 13*
+*Made under s 13*
 
 ### Part 1: Government departments
 
@@ -354,6 +354,8 @@ The Guardians of New Zealand Superannuation and any subsidiary of the Guardians 
 
 The Health and Disability Commissioner
 
+Health Benefits Limited
+
 Health Research Council of New Zealand
 
 The Health Sponsorship Council
@@ -531,6 +533,8 @@ Veterans' Affairs New Zealand
 The Vice-Chancellors Committee.
 
 Te Waka Toi
+
+> Schedule 1 Part 2: amended, on 30 July 2010, by clause 3 of the Ombudsmen Act (Schedule 1—Health Benefits Limited) Order 2010 (SR 2010/211).
 
 > Schedule 1 Part 2: amended, on 1 July 2010, by clause 3 of the Ombudsmen Act (Schedule 1—Learning State Limited) Order 2010 (SR 2010/132).
 

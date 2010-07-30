@@ -2,17 +2,17 @@
 
 - **(1)** Subject to subsection (2) of this section,—
 
-  - **(a)** No proceedings, civil or criminal, shall lie against any Ombudsman, or against any person holding any office or appointment under the Chief Ombudsman, for anything he may do or report or say in the course of the exercise or intended exercise of his functions under this Act or the Official Information Act 1982 or the Local Government Official Information and Meetings Act 1987 or the Protected Disclosures Act 2000, unless it is shown that he acted in bad faith:
+  - **(a)** no proceedings, civil or criminal, shall lie against any Ombudsman, or against any person holding any office or appointment under the Chief Ombudsman, for anything he may do or report or say in the course of the exercise or intended exercise of his functions under this Act or the Official Information Act 1982 or the Local Government Official Information and Meetings Act 1987 or the Protected Disclosures Act 2000, unless it is shown that he acted in bad faith:
 
-  - **(b)** No Ombudsman, and no such person as aforesaid, shall be called to give evidence in any Court, or in any proceedings of a judicial nature, in respect of anything coming to his knowledge in the exercise of his functions under this Act or the Official Information Act 1982 or the Local Government Official Information and Meetings Act 1987 or the Protected Disclosures Act 2000.
+  - **(b)** no Ombudsman, and no such person as aforesaid, shall be called to give evidence in any Court, or in any proceedings of a judicial nature, in respect of anything coming to his knowledge in the exercise of his functions under this Act or the Official Information Act 1982 or the Local Government Official Information and Meetings Act 1987 or the Protected Disclosures Act 2000.
 
 - **(2)** Nothing in subsection (1) of this section applies in respect of proceedings for—
 
-  - **(a)** An offence against section 78 or section 78A(1) or section 105 or section 105A or section 105B of the Crimes Act 1961; or
+  - **(a)** an offence against section 78 or section 78A(1) or section 105 or section 105A or section 105B of the Crimes Act 1961; or
 
-  - **(b)** The offence of conspiring to commit an offence against section 78 or section 78A(1) or section 105 or section 105A or section 105B of the Crimes Act 1961; or
+  - **(b)** the offence of conspiring to commit an offence against section 78 or section 78A(1) or section 105 or section 105A or section 105B of the Crimes Act 1961; or
 
-  - **(c)** The offence of attempting to commit an offence against section 78 or section 78A(1) or section 105 or section 105A or section 105B of the Crimes Act 1961.
+  - **(c)** the offence of attempting to commit an offence against section 78 or section 78A(1) or section 105 or section 105A or section 105B of the Crimes Act 1961.
 
 - **(3)** Anything said or any information supplied or any document, paper, or thing produced by any person in the course of any inquiry by or proceedings before an Ombudsman under this Act or the Official Information Act 1982 or the Local Government Official Information and Meetings Act 1987 or the Protected Disclosures Act 2000 shall be privileged in the same manner as if the inquiry or proceedings were proceedings in a Court.
 
