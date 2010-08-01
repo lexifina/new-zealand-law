@@ -9,4 +9,3 @@ The Minister may extend a transitional safeguard measure applied under section 1
 ## History
 
 - Section 15G: substituted, on 1 October 2008, by section 10 of the Tariff Amendment Act 2008 (2008 No 49).
-- Sections 15A to 15H were inserted, as from 1 July 2005, by section 7 Tariff (New Zealand-Thailand Closer Economic Partnership) Act 2005 (2005 No 78).

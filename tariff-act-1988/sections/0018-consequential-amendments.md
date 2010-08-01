@@ -12,4 +12,5 @@
 
 ## History
 
-- Subsections (3) and (4) were repealed, as from 1 January 1995, by section 2(2) General Agreement on Tariffs and Trade Act Repeal Act 1994 (1994 No 132). *See* regulation 2 General Agreement on Tariffs and Trade Act Repeal Act Commencement Order 1994 (SR 1994/315).
+- Section 18(3): repealed, on 1 January 1995, by section 2(2) of the General Agreement on Tariffs and Trade Act Repeal Act 1994 (1994 No 132).
+- Section 18(4): repealed, on 1 January 1995, by section 2(2) of the General Agreement on Tariffs and Trade Act Repeal Act 1994 (1994 No 132).

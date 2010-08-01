@@ -6,11 +6,11 @@
 
   - **(b)** include the following matters:
 
-  - **(i)** the provision of public notice of the investigation; and
+    - **(i)** the provision of public notice of the investigation; and
 
-  - **(ii)** an opportunity for interested parties to respond to submissions of other parties; and
+    - **(ii)** an opportunity for interested parties to respond to submissions of other parties; and
 
-  - **(iii)** the treatment of confidential material provided by interested parties.
+    - **(iii)** the treatment of confidential material provided by interested parties.
 
 - **(2)** The chief executive may amend the procedures specified under subsection (1).
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Sections 15A to 15H were inserted, as from 1 July 2005, by section 7 Tariff (New Zealand-Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
+- Section 15C: inserted, on 1 July 2005, by section 7 of the Tariff (New Zealand-Thailand Closer Economic Partnership) Act 2005 (2005 No 78).

@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (2) was substituted, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27).
+- Section 4(2): substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).

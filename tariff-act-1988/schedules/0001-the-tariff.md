@@ -2,7 +2,7 @@
 
 *[repealed]*
 
-*Made under Section 3*
+*Made under s 3*
 
 > Schedule 1: repealed, on 1 January 2010, by section 9(1) of the Tariff Amendment Act 2009 (2009 No 62).
 

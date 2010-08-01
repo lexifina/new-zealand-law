@@ -12,7 +12,7 @@
 
     - **(i)** in relation to a provisional transitional safeguard measure to be applied under the Thai FTA, highly unusual and critical circumstances; or
 
-    - **(ii)** in relation to a provisional transitional safeguard measure to be applied under the China FTA or the AANZFTA, critical circumstances; and
+    - **(ii)** in relation to a provisional transitional safeguard measure to be applied under the China FTA, the AANZFTA, or the Malaysia FTA, critical circumstances; and
 
   - **(c)** the delay in applying a transitional safeguard measure under section 15F would cause serious injury to the industry which would be difficult to repair.
 
@@ -50,9 +50,10 @@
 
 ## History
 
-- Sections 15A to 15H were inserted, as from 1 July 2005, by section 7 Tariff (New Zealand-Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
+- Section 15H: inserted, on 1 July 2005, by section 7 of the Tariff (New Zealand-Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
 - Section 15H(1)(a): amended, on 1 October 2008, by section 11(1) of the Tariff Amendment Act 2008 (2008 No 49).
 - Section 15H(1)(b): substituted, on 1 October 2008, by section 11(2) of the Tariff Amendment Act 2008 (2008 No 49).
-- Section 15H(1)(b)(ii): amended, on 1 January 2010, by section 9 of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
+- Section 15H(1)(b)(ii): amended, on 1 August 2010, by section 5 of the Tariff (Malaysia Free Trade Agreement) Amendment Act 2010 (2010 No 45).
 - Section 15H(4)(b): amended, on 1 October 2008, by section 11(3) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15H(1)(b)(ii): amended, on 1 January 2010, by section 9 of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 15H(4)(c): amended, on 1 October 2008, by section 11(4) of the Tariff Amendment Act 2008 (2008 No 49).

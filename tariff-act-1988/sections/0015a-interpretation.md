@@ -12,7 +12,9 @@ In this section and sections 15B to 15H, unless the context otherwise requires,�
 
 - **(b)** the China FTA; or
 
-- **(c)** the AANZFTA and AANZFTA side instruments that relate to safeguards
+- **(c)** the AANZFTA and AANZFTA side instruments that relate to safeguards; or
+
+- **(d)** the Malaysia FTA
 
 **industry**, in relation to any goods, means—
 
@@ -26,6 +28,8 @@ In this section and sections 15B to 15H, unless the context otherwise requires,�
 
 - **(b)** in the absence of goods referred to in paragraph (a), goods that have characteristics closely resembling those goods
 
+**Malaysia FTA** means the Malaysia–New Zealand Free Trade Agreement done at Kuala Lumpur on 26 October 2009
+
 **provisional transitional safeguard measure** means a provisional transitional safeguard measure applied under section 15H
 
 **serious injury** means a significant overall impairment in the position of a domestic industry
@@ -36,9 +40,12 @@ In this section and sections 15B to 15H, unless the context otherwise requires,�
 
 ## History
 
-- Sections 15A to 15H were inserted, as from 1 July 2005, by section 7 Tariff (New Zealand-Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
+- Section 15A: inserted, on 1 July 2005, by section 7 of the Tariff (New Zealand-Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
 - Section 15A *China FTA*: inserted, on 1 October 2008, by section 7(2) of the Tariff Amendment Act 2008 (2008 No 49).
 - Section 15A *free trade agreement*: substituted, on 1 October 2008, by section 7(1) of the Tariff Amendment Act 2008 (2008 No 49).
 - Section 15A *free trade agreement* paragraph (b): amended, on 1 January 2010, by section 8 of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 15A *free trade agreement* paragraph (c): added, on 1 January 2010, by section 8 of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
+- Section 15A *free trade agreement* paragraph (c): amended, on 1 August 2010, by section 4(1) of the Tariff (Malaysia Free Trade Agreement) Amendment Act 2010 (2010 No 45).
+- Section 15A *free trade agreement* paragraph (d): added, on 1 August 2010, by section 4(1) of the Tariff (Malaysia Free Trade Agreement) Amendment Act 2010 (2010 No 45).
+- Section 15A *Malaysia FTA*: inserted, on 1 August 2010, by section 4(2) of the Tariff (Malaysia Free Trade Agreement) Amendment Act 2010 (2010 No 45).
 - Section 15A *Thai FTA*: inserted, on 1 October 2008, by section 7(2) of the Tariff Amendment Act 2008 (2008 No 49).

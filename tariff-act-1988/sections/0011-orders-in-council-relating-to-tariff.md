@@ -12,5 +12,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 28 July 1989, by section 2(2) Tariff Amendment Act 1989 (1989 No 48) by inserting the words or section 9A.
-- Subsection (1) was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27) by omitting the words or section 9A.
+- Section 11(1): amended, on 28 July 1989, by section 2(2) of the Tariff Amendment Act 1989 (1989 No 48).
+- Section 11(1): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).

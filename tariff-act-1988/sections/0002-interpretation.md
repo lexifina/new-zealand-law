@@ -10,53 +10,27 @@
 
   **chief executive** means the chief executive of the Ministry of Economic Development
 
-> Chief executive: this definition was inserted, as from 7 September 2000, by section 8(1) Ministry of Economic Development Act 2000 (2000 No 28).
-
-  **Collector**
-
-> Collector: this definition was omitted, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27).
-
-  **Comptroller**
-
-> Comptroller: this definition was omitted, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27).
-
-  **Customs**
-
-> Customs: this definition was omitted, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27).
-
   **Customs** or **the Customs** has the meaning given to it by section 2(1) of the Customs and Excise Act 1996
-
-> Customs or the Customs: this definition was inserted, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27).
 
   **Customs value** or **value**, in relation to any goods, means the Customs value of those goods, determined in accordance with the provisions set out in Schedule 2 to the Customs and Excise Act 1996
 
-> Customs value: this definition was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27) by substituting the words Schedule 2 to the Customs and Excise Act 1996 for the words Schedule 9 to the Customs Act 1966.
+  **duty** means any duty imposed on goods under any of the provisions of this Act
 
-  **Duty** means any duty imposed on goods under any of the provisions of this Act
+  **goods** means all kinds of movable personal property, including animals
 
-  **Goods** means all kinds of movable personal property, including animals
+  **imported** has the meaning given to it by section 2(1) of the Customs and Excise Act 1996
 
-  **Imported** has the meaning given to it by section 2(1) of the Customs and Excise Act 1996
-
-> Imported: this definition was inserted, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27).
-
-  **Importer** means any person by or for whom any goods are imported; and includes the consignee of any goods and any person who is or becomes the owner of or entitled to the possession of or beneficially interested in any goods on or at any time after their importation and before they have ceased to be subject to the control of the Customs
+  **importer** means any person by or for whom any goods are imported; and includes the consignee of any goods and any person who is or becomes the owner of or entitled to the possession of or beneficially interested in any goods on or at any time after their importation and before they have ceased to be subject to the control of the Customs
 
   **least developed country** means any country for the time being declared by Order in Council, under section 7A(1)(c), to be a least developed country for the purposes of this Act
 
   **less developed country** means any country for the time being declared by an Order in Council, under section 7A(1)(d), to be a less developed country for the purposes of this Act
 
-  **Manufacturing area** has the meaning given to it by section 2(1) of the Customs and Excise Act 1996
-
-> Manufacturing area: this definition was substituted, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27).
+  **manufacturing area** has the meaning given to it by section 2(1) of the Customs and Excise Act 1996
 
   **Minister** means the Minister of Commerce
 
   **Normal Tariff** means the rates of duty and the exemptions from duty specified in the column headed Normal Tariff in the Tariff; and includes any modification or amendment thereof that may hereafter be made
-
-> Normal Tariff: this definition was amended, as from 7 October 1998, by section 3(1) Tariff (Zero Duty) Amendment Act 1998 (1998 No 100) by inserting the words , subject to sections 3A and 3B,.
-
-> Normal Tariff: this definition was amended, as from 1 June 2000, by section 3(2)(a) Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15) by repealing the words , subject to sections 3A and 3B,.
 
   **preferential abbreviation** has the meaning given to it by section 7(3)
 
@@ -64,37 +38,21 @@
 
   **Preferential Tariff** means the rates of duty and the exemptions from duty specified in the column headed Preferential Tariff in the Tariff; and includes any modification or amendment thereof that may hereafter be made
 
-> Preferential Tariff: this definition was amended, as from 7 October 1998, by section 3(1) Tariff (Zero Duty) Amendment Act 1998 (1998 No 100) by inserting the words , subject to sections 3A and 3B,.
+  **prescribed** in relation to forms includes prescribed by the chief executive
 
-> Preferential Tariff: this definition was amended, as from 1 June 2000, by section 3(2)(a) Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15) by repealing the words , subject to sections 3A and 3B,.
+  **rate of duty** includes the term *Free*
 
-  **Prescribed** in relation to forms includes prescribed by the chief executive
+  **ship** means any kind of vessel used in navigation, not propelled by oars only
 
-> Prescribed: this definition was amended, as from 7 September 2000, by section 8(1) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words chief executive for the word Secretary.
-
-  **Rate of duty** includes the term *Free*
-
-  **Secretary**
-
-> Secretary: this definition was repealed, as from 7 September 2000, by section 8(1) Ministry of Economic Development Act 2000 (2000 No 28).
-
-  **Ship** means any kind of vessel used in navigation, not propelled by oars only
-
-  **Shipment** includes loading into an aircraft; and to ship and cognate expressions have corresponding meanings
+  **shipment** includes loading into an aircraft; and to ship and cognate expressions have corresponding meanings
 
   **South Pacific Regional Trade and Economic Co-operation Agreement** means the agreement of that name done at Tarawa on the 14th day of July 1980; and includes any modification or amendment of it made after that day
-
-> South Pacific Regional Trade and Economic Co-operation Agreement: this definition was inserted, as from 23 February 1995, by section 2 Tariff Amendment Act 1994 (1994 No 163). *See* regulation 2 Tariff Trade Commencement Order 1995 (SR 1995/2).
 
   **specified AANZFTA party** means a country that is for the time being declared by Order in Council under section 7A(1)(a) to be a specified AANZFTA party for the purposes of this Act
 
   **specified TPA party** means a country that is for the time being declared by Order in Council under section 7A(1)(b) to be a specified TPA party for the purposes of this Act
 
   **Standard Tariff** means Standard Tariff comprised in Part 1 of the Tariff; and includes any modification or amendment thereof that may hereafter be made
-
-> Standard Tariff: this definition was amended, as from 7 October 1998, by section 3(1) Tariff (Zero Duty) Amendment Act 1998 (1998 No 100) by inserting the words , subject to sections 3A and 3B,.
-
-> Standard Tariff: this definition was amended, as from 1 June 2000, by section 3(2)(a) Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15) by repealing the words , subject to sections 3A and 3B,.
 
   **Statistical key** means the code number and unit identified by 2 numeric and one alphabetical digits shown under the heading Statistical Key in the Standard Tariff and includes all the descriptions shown beside such numbers preceded by dots
 
@@ -112,8 +70,6 @@
 
   **TPA** means the Trans-Pacific Strategic Economic Partnership Agreement that was opened for signature by Brunei Darussalam, Chile, New Zealand, and Singapore on 15 June 2005.
 
-> TPA: this definition was inserted, as from 1 May 2006, by section 5 Tariff (Trans-Pacific Strategic Economic Partnership) Amendment Act 2006 (2006 No 4).
-
   **Working Tariff Document** means the document maintained under that name by the person holding office under the State Sector Act 1988 as the Chief Executive of the New Zealand Customs Service
 
 - **(2)**
@@ -123,13 +79,31 @@
 - Section 2(1) *2010 Tariff Document*: inserted, on 8 December 2009, by section 6(2) of the Tariff Amendment Act 2009 (2009 No 62).
 - Section 2(1) *AANZFTA*: inserted, on 1 January 2010, by section 5(4) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) *ASEAN*: inserted, on 1 January 2010, by section 5(4) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
+- Section 2(1) *Chief executive*: inserted, as from 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
+- Section 2(1) *Collector*: omitted, as from 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *Comptroller*: omitted, as from 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *Customs*: omitted, as from 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *Customs or the Customs*: this definition was inserted, as from 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *Customs value*: amended, as from 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *Imported*: inserted, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) *least developed country*: amended, on 1 January 2010, by section 5(1) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) *less developed country*: amended, on 1 January 2010, by section 5(2) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
+- Section 2(1) *Manufacturing area*: substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *Normal Tariff*: amended, on 7 October 1998, by section 3(1) of the Tariff (Zero Duty) Amendment Act 1998 (1998 No 100).
+- Section 2(1) *Normal Tariff*: amended, on 1 June 2000, by section 3(2)(a) of the Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15).
 - Section 2(1) *preferential abbreviation*: inserted, on 1 January 2010, by section 5(4) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) *preferential country*: inserted, on 1 January 2010, by section 5(4) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
+- Section 2(1) *Preferential Tariff*: amended, on 7 October 1998, by section 3(1) of the Tariff (Zero Duty) Amendment Act 1998 (1998 No 100).
+- Section 2(1) *Preferential Tariff*: amended, on 1 June 2000, by section 3(2)(a) of the Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15).
+- Section 2(1) *prescribed*: amended, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
+- Section 2(1) *secretary*: repealed, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
+- Section 2(1) *South Pacific Regional Trade and Economic Co-operation Agreement*: inserted, on 23 February 1995, by section 2 of the Tariff Amendment Act 1994 (1994 No 163).
 - Section 2(1) *specified AANZFTA party*: inserted, on 1 January 2010, by section 5(4) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
-- specified TPA party: this definition was inserted, as from 1 May 2006, by section 5 Tariff (Trans-Pacific Strategic Economic Partnership) Amendment Act 2006 (2006 No 4).
+- Section 2(1) *specified TPA party*: inserted, on 1 May 2006, by section 5 of the Tariff (Trans-Pacific Strategic Economic Partnership) Amendment Act 2006 (2006 No 4).
 - Section 2(1) *specified TPA party*: amended, on 1 January 2010, by section 5(3) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
+- Section 2(1) *Standard Tariff*: amended, on 1 June 2000, by section 3(2)(a) of the Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15).
+- Section 2(1) *Standard Tariff*: amended, on 7 October 1998, by section 3(1) of the Tariff (Zero Duty) Amendment Act 1998 (1998 No 100).
 - Section 2(1) *Tariff*: substituted, on 1 January 2010, by section 6(1) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 2(1) *TPA*: inserted, on 1 May 2006, by section 5 of the Tariff (Trans-Pacific Strategic Economic Partnership) Amendment Act 2006 (2006 No 4).
 - Section 2(1) *Working Tariff Document*: inserted, on 8 December 2009, by section 6(2) of the Tariff Amendment Act 2009 (2009 No 62).
-- Subsection (2) was repealed, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27).
+- Section 2(2): repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
