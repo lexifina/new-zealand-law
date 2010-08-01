@@ -6,9 +6,9 @@
 
 - **(3)** Without limiting subsection (2) of this section, the Director shall—
 
-  - **(a)** Exercise control over entry into the civil aviation system through the granting of aviation documents under this Act; and
+  - **(a)** exercise control over entry into the civil aviation system through the granting of aviation documents under this Act; and
 
-  - **(b)** Take such action as may be appropriate in the public interest to enforce the provisions of this Act and of regulations and rules made under this Act, including the carrying out or requiring of inspections and monitoring; and
+  - **(b)** take such action as may be appropriate in the public interest to enforce the provisions of this Act and of regulations and rules made under this Act, including the carrying out or requiring of inspections and monitoring; and
 
   - **(c)** monitor adherence, within the civil aviation system, to any regulatory requirements relating to—
 
@@ -26,9 +26,9 @@
 
 - **(3A)** Without limiting subsection (2) of this section, where the Director believes on reasonable grounds—
 
-  - **(a)** That an unsafe condition exists in any aircraft or aeronautical product; and
+  - **(a)** that an unsafe condition exists in any aircraft or aeronautical product; and
 
-  - **(b)** That condition is likely to exist or develop in any other aircraft or aeronautical products of the same design,—
+  - **(b)** that condition is likely to exist or develop in any other aircraft or aeronautical products of the same design,—
 
   the Director may, by notice in writing, issue an airworthiness directive in respect of aircraft or aeronautical products, as the case may be, of that design.
 
@@ -46,32 +46,33 @@
 
 - **(4)** In performing or exercising any functions or powers in relation to—
 
-  - **(a)** The granting of aviation documents; or
+  - **(a)** the granting of aviation documents; or
 
   - **(aa)** the issue, suspension, or revocation of medical certificates; or
 
-  - **(b)** The suspension of aviation documents; or
+  - **(b)** the suspension of aviation documents; or
 
-  - **(c)** The revocation of aviation documents; or
+  - **(c)** the revocation of aviation documents; or
 
-  - **(d)** The granting of exemptions; or
+  - **(d)** the granting of exemptions; or
 
-  - **(e)** The enforcement of the provisions of this Act or any other Act, or of rules or regulations made under any such Act,—
+  - **(e)** the enforcement of the provisions of this Act or any other Act, or of rules or regulations made under any such Act,—
 
   in respect of any particular case, the Director shall act independently and shall not be responsible to the Minister or the Authority for the performance or exercise of such functions or powers.
 
 ## History
 
-- Sections 72A to 72K were inserted, as from 10 August 1992, by section 31 Civil Aviation Amendment Act 1992 (1992 No 75).
-- Subsection (2) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting under section 73 of the Crown Entities Act 2004 for under section 23 of this Act.
-- Subsection (3)(b) was amended, as from 1 June 2002, by section 16(1) Civil Aviation Amendment Act 2002 (2002 No 15), by substituting monitoring for audits.
-- Subsection (3)(b) was amended, as from 1 December 2004, by section 9 Civil Aviation Amendment Act (No 2) 2004 (2004 No 95) by inserting ; and. *See* section 13 of that Act for the transitional provisions relating to rules.
-- Subsection (3)(c) and (d) was inserted, as from 1 December 2004, by section 9 Civil Aviation Amendment Act (No 2) 2004 (2004 No 95). *See* section 13 of that Act for the transitional provisions relating to rules.
-- Subsection (3A) was inserted, as from 13 August 1996, by section 26 Civil Aviation Amendment Act 1996 (1996 No 91).
-- Subsection (3A) was amended, as from 1 June 2002, by section 16(2) Civil Aviation Amendment Act 2002 (2002 No 15), by substituting writing for the *Gazette*.
-- Subsection (3B) was inserted, as from 13 August 1996, by section 26 Civil Aviation Amendment Act 1996 (1996 No 91).
-- Subsection (3B) was substituted, as from 1 June 2002, by section 16(3) Civil Aviation Amendment Act 2002 (2002 No 15).
-- Subsection (3C) was inserted, as from 1 June 2002, by section 16(3) Civil Aviation Amendment Act 2002 (2002 No 15).
-- Subsection (3D) was inserted, as from 30 March 2007, by section 32 Civil Aviation Amendment Act 2004 (2004 No 8). *See* clause 2(o) Civil Aviation Amendment Act 2004 Commencement Order 2007 (SR 2007/84).
-- Subsection (4) was substituted, as from 20 August 1993, by section 12 Civil Aviation Amendment Act 1993 (1993 No 90).
-- Subsection (4)(aa) was inserted, as from 1 April 2002, by section 10(2) Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 72I: inserted, on 10 August 1992, by section 31 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 72I(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 72I(3)(b): amended, on 1 June 2002, by section 16(1) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 72I(3)(b): amended, on 1 December 2004, by section 9 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 72I(3)(c): added, on 1 December 2004, by section 9 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 72I(3)(d): added, on 1 December 2004, by section 9 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 72I(3A): inserted, on 13 August 1996, by section 26 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 72I(3A): amended, on 1 June 2002, by section 16(2) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 72I(3B): inserted, on 13 August 1996, by section 26 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 72I(3B): substituted, on 1 June 2002, by section 16(3) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 72I(3C): inserted, on 1 June 2002, by section 16(3) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 72I(3D): inserted, on 30 March 2007, by section 32 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 72I(4): substituted, on 20 August 1993, by section 12 of the Civil Aviation Amendment Act 1993 (1993 No 90).
+- Section 72I(4)(aa): inserted, on 1 April 2002, by section 10(2) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).

@@ -6,4 +6,4 @@
 
 ## History
 
-- Sections 77A to 77C were inserted, as from 1 June 2002, by section 18 Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 77C: inserted, on 1 June 2002, by section 18 of the Civil Aviation Amendment Act 2002 (2002 No 15).

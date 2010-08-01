@@ -4,4 +4,4 @@ Without limiting the power conferred by section 28 of this Act, the Minister may
 
 ## History
 
-- Sections 29A and 29B were inserted, as from 13 August 1996, by section 12 Civil Aviation Amendment Act 1996 (1996 No 91)
+- Section 29B: inserted, on 13 August 1996, by section 12 of the Civil Aviation Amendment Act 1996 (1996 No 91)

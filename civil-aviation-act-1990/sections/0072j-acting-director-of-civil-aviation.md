@@ -2,9 +2,9 @@
 
 - **(1)** In the case of absence from duty of the Director (from whatever cause arising) or on the occurrence from any cause of a vacancy in that position (whether by reason of death, resignation, or otherwise) and from time to time while the absence or vacancy continues, all or any of the powers and duties of the Director or pertaining to the position may be exercised and performed by—
 
-  - **(a)** Any other employee for the time being directed by the Authority to exercise and perform them; or
+  - **(a)** any other employee for the time being directed by the Authority to exercise and perform them; or
 
-  - **(b)** Any other person for the time being appointed by the Authority to exercise and perform them,—
+  - **(b)** any other person for the time being appointed by the Authority to exercise and perform them,—
 
   whether the direction has been given or the appointment has been made before the absence or vacancy occurs or while the absence or vacancy continues.
 
@@ -14,5 +14,5 @@
 
 ## History
 
-- Sections 72A to 72K were inserted, as from 10 August 1992, by section 31 Civil Aviation Amendment Act 1992 (1992 No 75).
-- Subsection (3) was inserted, as from 20 August 1993, by section 13 Civil Aviation Amendment Act 1993 (1993 No 90).
+- Section 72J: inserted, on 10 August 1992, by section 31 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 72J(3): inserted, on 20 August 1993, by section 13 of the Civil Aviation Amendment Act 1993 (1993 No 90).

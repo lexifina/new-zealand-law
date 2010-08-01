@@ -8,13 +8,13 @@
 
 - **(4)** Every participant who holds an aviation document that authorises the provision of a service within the civil aviation system—
 
-  - **(a)** Shall, if so required by rules made under this Act, establish and follow a management system that will ensure compliance with the relevant prescribed safety standards and the conditions attached to the document; and
+  - **(a)** shall, if so required by rules made under this Act, establish and follow a management system that will ensure compliance with the relevant prescribed safety standards and the conditions attached to the document; and
 
-  - **(b)** Shall provide training and supervision to all employees of the participant who are engaged in doing anything to which the document relates, so as to maintain compliance with the relevant prescribed safety standards and the conditions attached to the document and to promote safety; and
+  - **(b)** shall provide training and supervision to all employees of the participant who are engaged in doing anything to which the document relates, so as to maintain compliance with the relevant prescribed safety standards and the conditions attached to the document and to promote safety; and
 
-  - **(c)** Shall provide sufficient resources to ensure compliance with the relevant prescribed safety standards and the conditions attached to the document.
+  - **(c)** shall provide sufficient resources to ensure compliance with the relevant prescribed safety standards and the conditions attached to the document.
 
 ## History
 
-- Section 12(2): amended, on 11 April 2008, by section 5 of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Subsection (4)(c) was amended, as from 28 November 1991, by section 3 Civil Aviation Amendment Act 1991 (1991 No 116) by substituting the conditions attached to the document for any relevant prescribed conditions.
+- Section 12(2): amended, on 11 April 2008, by section 5 of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 12(4)(c): amended, on 28 November 1991, by section 3 of the Civil Aviation Amendment Act 1991 (1991 No 116).

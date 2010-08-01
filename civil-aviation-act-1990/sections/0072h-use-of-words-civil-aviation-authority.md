@@ -6,4 +6,4 @@
 
 ## History
 
-- Sections 72A to 72K were inserted, as from 10 August 1992, by section 31 Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 72H: inserted, on 10 August 1992, by section 31 of the Civil Aviation Amendment Act 1992 (1992 No 75).

@@ -46,5 +46,7 @@
 
 ## History
 
-- Part 2A (sections 27A to 27R) was inserted, as from 1 April 2002, by section 5 Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Subsections (3), (4), and (5)(b) were amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting registered wherever it appeared. *See* sections 178 to 227 of that Act as to the transitional provisions.
+- Section 27C: inserted, on 1 April 2002, by section 5 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 27C(3): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 27C(4): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 27C(5)(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

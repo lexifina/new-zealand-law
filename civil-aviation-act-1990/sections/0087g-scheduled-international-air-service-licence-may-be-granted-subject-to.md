@@ -6,12 +6,12 @@
 
 - **(3)** Without prejudice to the generality of subsection (1) of this section, the Minister, in granting any scheduled international air service licence, may prescribe, in respect of the scheduled international air service,—
 
-  - **(a)** The countries or territories, or points within those countries or territories, that may be served and the route or routes that may be followed:
+  - **(a)** the countries or territories, or points within those countries or territories, that may be served and the route or routes that may be followed:
 
-  - **(b)** The maximum capacity that may be provided:
+  - **(b)** the maximum capacity that may be provided:
 
-  - **(c)** A date not later than which the service shall be commenced.
+  - **(c)** a date not later than which the service shall be commenced.
 
 ## History
 
-- Part 8A (sections 87A to 87ZG) was inserted, as from 13 August 1996, by section 28 Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 87G: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).

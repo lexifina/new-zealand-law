@@ -6,9 +6,9 @@
 
 - **(3)** Where any proposed variation involves—
 
-  - **(a)** A change or addition to the route or routes to be operated; or
+  - **(a)** a change or addition to the route or routes to be operated; or
 
-  - **(b)** An increase in the capacity of the service to be provided—
+  - **(b)** an increase in the capacity of the service to be provided—
 
   pursuant to the licence, the Secretary shall, by notice in the *Gazette*, give not less than 21 clear days' notice of the Minister's intention to consider exercising the power conferred on the Minister by this section.
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Part 8A (sections 87A to 87ZG) was inserted, as from 13 August 1996, by section 28 Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 87J: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).

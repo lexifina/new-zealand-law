@@ -4,9 +4,9 @@
 
 - **(1A)** Every person who—
 
-  - **(a)** Operates, maintains, or services, or does any other act in respect of any aircraft, aeronautical product, or aviation related service; and
+  - **(a)** operates, maintains, or services, or does any other act in respect of any aircraft, aeronautical product, or aviation related service; and
 
-  - **(b)** Is involved in an incident,—
+  - **(b)** is involved in an incident,—
 
   shall, where required to do so under rules made under this Act, notify the incident to the Authority.
 
@@ -18,8 +18,9 @@
 
 ## History
 
-- Subsection (1) was substituted, and subsection (1A) inserted, as from 10 August 1992, by section 16(1) Civil Aviation Amendment Act 1992 (1992 No 75).
-- Subsection (3) was substituted, as from 10 August 1992, by section 16(2) Civil Aviation Amendment Act 1992 (1992 No 75).
-- Subsection (4) was amended, as from 10 August 1992, by section 16(3) Civil Aviation Amendment Act 1992 (1992 No 75) by inserting or subsection (1A).
-- The words Authority in subsection (4), were substituted, as from 10 August 1992, for Secretary pursuant to section 40 Civil Aviation Amendment Act 1992 (1992 No 75).
-- Subsection (4) was amended, as from 13 August 1996, by section 9 Civil Aviation Amendment Act 1996 (1996 No 91) by substituting the Authority for he or she.
+- Section 26(1): substituted, on 10 August 1992, by section 16(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 26(1A): inserted, on 10 August 1992, by section 16(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 26(3): substituted, on 10 August 1992, by section 16(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 26(4): amended, on 13 August 1996, by section 9 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 26(4): amended, on 10 August 1992, by section 16(3) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 26(4): amended, on 10 August 1992, pursuant to section 40 of the Civil Aviation Amendment Act 1992 (1992 No 75).

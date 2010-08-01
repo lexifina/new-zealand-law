@@ -21,7 +21,11 @@
 
 ### Part 1A: ANZA mutual recognition
 
-> Part 1A (sections 11A to 11J) was inserted, as from 30 March 2007, by section 8 Civil Aviation Amendment Act 2004 (2004 No 8). *See* clause 2(d) Civil Aviation Amendment Act 2004 Commencement Order 2007 (SR 2007/84).
+> Part 1A: inserted, on 30 March 2007, by section 8 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+
+> Heading: inserted, on 30 March 2007, by section 8 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+
+> Heading: inserted, on 30 March 2007, by section 8 of the Civil Aviation Amendment Act 2004 (2004 No 8).
 
 
 *Preliminary provisions*
@@ -73,7 +77,7 @@
 
 ### Part 2A: Medical certification
 
-> Part 2A (sections 27A to 27R) was inserted, as from 1 April 2002, by section 5 Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+> Part 2A: inserted, on 1 April 2002, by section 5 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 
 - [Section 27A: Interpretation](sections/0027a-interpretation.md)
 - [Section 27B: Power of Director to issue medical certificate](sections/0027b-power-of-director-to-issue-medical-certificate.md)
@@ -105,13 +109,14 @@
 - [Section 32: Procedures relating to rules](sections/0032-procedures-relating-to-rules.md)
 - [Section 33: Matters to be taken into account in making rules](sections/0033-matters-to-be-taken-into-account-in-making-rules.md)
 - [Section 34: Procedure for making ordinary rules](sections/0034-procedure-for-making-ordinary-rules.md)
+- [Section 34A: Governor-General may make ordinary rules](sections/0034a-governor-general-may-make-ordinary-rules.md)
 - [Section 35: Procedure for making emergency rules](sections/0035-procedure-for-making-emergency-rules.md)
 - [Section 36: Incorporation by reference](sections/0036-incorporation-by-reference.md)
 - [Section 37: Exemption power of Director](sections/0037-exemption-power-of-director.md)
 
 ### Part 4: Fees and charges
 
-> This heading was inserted, as from 10 August 1992, by section 22 Civil Aviation Amendment Act 1992 (1992 No 75).
+> Heading: inserted, on 10 August 1992, by section 22 of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 - [Section 38: Fees and charges](sections/0038-fees-and-charges.md)
 - [Section 39: Rebates](sections/0039-rebates.md)
@@ -187,14 +192,14 @@
 
 ### Part 5A: Unruly passenger offences
 
-> Part 5A (sections 65A to 65T) was inserted, as from 1 June 2004, by section 28 Civil Aviation Amendment Act 2004 (2004 No 8).
+> Part 5A: inserted, on 1 June 2004, by section 28 of the Civil Aviation Amendment Act 2004 (2004 No 8).
 
 
 *Preliminary provisions*
 
 - [Section 65A: Application of this Part](sections/0065a-application-of-this-part.md)
 - [Section 65B: Liability for offences against this Part despite extraterritoriality](sections/0065b-liability-for-offences-against-this-part-despite-extraterritoriality.md)
-- [Section 65C: Liability for offences under Summary Offences Act 1981 despite extraterritoriality](sections/0065c-liability-for-offences-under-summary-offences-act-1981-despite-extrate.md)
+- [Section 65C: Liability for offences underSummary Offences Act 1981 despite extraterritoriality](sections/0065c-liability-for-offences-undersummary-offences-act-1981-despite-extrater.md)
 - [Section 65D: Foreign aircraft outside New Zealand](sections/0065d-foreign-aircraft-outside-new-zealand.md)
 - [Section 65E: Proceedings for offences](sections/0065e-proceedings-for-offences.md)
 
@@ -228,7 +233,7 @@
 
 ### Part 6A: Civil Aviation Authority of New Zealand
 
-> Part 6A (sections 72A to 72K) was inserted, as from 10 August 1992, by section 31 Civil Aviation Amendment Act 1992 (1992 No 75).
+> Part 6A: inserted, on 10 August 1992, by section 31 of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 - [Section 72A: Civil Aviation Authority of New Zealand established](sections/0072a-civil-aviation-authority-of-new-zealand-established.md)
 - [Section 72AA: Objective of Authority](sections/0072aa-objective-of-authority.md)
@@ -289,7 +294,19 @@
 
 ### Part 8A: International air services licensing
 
-> Part 8A (sections 87A to 87ZG) was inserted, as from 13 August 1996, by section 28 Civil Aviation Amendment Act 1996 (1996 No 91).
+> Part 8A: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+
+> Heading: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+
+> Heading: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+
+> Heading: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+
+> Heading: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+
+> Heading: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+
+> Heading: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 
 - [Section 87A: Interpretation](sections/0087a-interpretation.md)
 - [Section 87B: Scheduled international air service not to be carried on except pursuant to licence](sections/0087b-scheduled-international-air-service-not-to-be-carried-on-except-pursua.md)
@@ -355,7 +372,7 @@
 
 ### Part 9A: International carriage by air
 
-> Part 9A (sections 91A to 91T) was inserted, as from 1 December 1999, by section 3 Civil Aviation Amendment Act 1999 (1999 No 70). *See* clause 2 Civil Aviation Amendment Act 1999 Commencement Order 1999 (1999/280).
+> Part 9A: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).
 
 - [Section 91A: Interpretation](sections/0091a-interpretation.md)
 - [Section 91B: Application of Guadalajara Convention](sections/0091b-application-of-guadalajara-convention.md)
@@ -385,7 +402,7 @@
 
 ### Part 9B: Domestic carriage by air
 
-> Part 9B (sections 91U to 91ZM) was inserted, as from 1 June 2004, by section 37 Civil Aviation Amendment Act 2004 (2004 No 8).
+> Part 9B: inserted, on 1 June 2004, by section 37 of the Civil Aviation Amendment Act 2004 (2004 No 8).
 
 - [Section 91U: Interpretation](sections/0091u-interpretation.md)
 - [Section 91V: Application of this Part](sections/0091v-application-of-this-part.md)
@@ -409,7 +426,7 @@
 
 ### Part 10: Aerodromes, facilities, and joint venture airports
 
-- [Section 92: Definition of *joint venture airport*](sections/0092-definition-of-joint-venture-airport.md)
+- [Section 92: Definition of joint venture airport](sections/0092-definition-of-joint-venture-airport.md)
 - [Section 93: Powers of Minister in respect of aerodromes and facilities](sections/0093-powers-of-minister-in-respect-of-aerodromes-and-facilities.md)
 - [Section 94: Joint ventures](sections/0094-joint-ventures.md)
 - [Section 95: Retention of Crown money in joint venture airport accounts](sections/0095-retention-of-crown-money-in-joint-venture-airport-accounts.md)

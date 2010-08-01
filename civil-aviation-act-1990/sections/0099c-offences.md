@@ -2,9 +2,9 @@
 
 - **(1)** Every person commits an offence against this section who—
 
-  - **(a)** Fails, without reasonable excuse, to comply with any information disclosure requirements prescribed in regulations made under section 99A of this Act; or
+  - **(a)** fails, without reasonable excuse, to comply with any information disclosure requirements prescribed in regulations made under section 99A of this Act; or
 
-  - **(b)** Fails, without reasonable excuse, to comply with the requirements of paragraph (a) or paragraph (b) of section 99B(1) of this Act.
+  - **(b)** fails, without reasonable excuse, to comply with the requirements of paragraph (a) or paragraph (b) of section 99B(1) of this Act.
 
 - **(2)** Every person commits an offence against this section who makes a false declaration when supplying any statement, report, agreement, particulars, or information pursuant to section 99B of this Act.
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Sections 99A, 99B, 99C, and 99D were inserted, as from 10 August 1992, by section 36 Aviation Amendment Act 1992 (1992 No 75).
+- Section 99C: inserted, on 10 August 1992, by section 36 of the Civil Aviation Amendment Act 1992 (1992 No 75).

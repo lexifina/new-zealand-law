@@ -2,9 +2,9 @@
 
 - **(1)** The Director may in writing require any person who—
 
-  - **(a)** Holds an aviation document or an Australian AOC with ANZA privileges; or
+  - **(a)** holds an aviation document or an Australian AOC with ANZA privileges; or
 
-  - **(b)** Operates, maintains, or services, or does any other act in respect of any aircraft, aeronautical product, aviation related service, air traffic service, or aeronautical procedure or,—
+  - **(b)** operates, maintains, or services, or does any other act in respect of any aircraft, aeronautical product, aviation related service, air traffic service, or aeronautical procedure or,—
 
   - **(c)** is designated as an aviation examiner or medical examiner under Part 2A
 
@@ -20,10 +20,9 @@
 
 ## History
 
-- Section 15 was substituted, as from 10 August 1992, by section 10 Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 15 was substituted, as from 13 August 1996, by section 10 Civil Aviation Amendment Act 1996 (1996 No 91).
-- Subsection (1)(a) was amended, as from 30 March 2007, by section 9(1) Civil Aviation Amendment Act 2004 (2004 No 8) by inserting or an Australian AOC with ANZA privileges after aviation document. *See* clause 2(e) Civil Aviation Amendment Act 2004 Commencement Order 2007 (SR 2007/84).
-- Subsection (1)(b) was amended, as from 1 April 2002, by section 11 Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87) by inserting or after procedure.
-- Subsection (1)(c) was inserted, as from 1 April 2002, by section 11 Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Subsection (1A) was inserted, as from 30 March 2007, by section 9(2) Civil Aviation Amendment Act 2004 (2004 No 8). *See* clause 2(e) Civil Aviation Amendment Act 2004 Commencement Order 2007 (SR 2007/84).
-- Subsection (2A) was inserted, as from 30 March 2007, by section 9(3) Civil Aviation Amendment Act 2004 (2004 No 8). *See* clause 2(e) Civil Aviation Amendment Act 2004 Commencement Order 2007 (SR 2007/84).
+- Section 15: substituted, on 13 August 1996, by section 10 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 15(1)(a): amended, on 30 March 2007, by section 9(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 15(1)(b): amended, on 1 April 2002, by section 11 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 15(1)(c): added, on 1 April 2002, by section 11 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 15(1A): inserted, on 30 March 2007, by section 9(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 15(2A): inserted, on 30 March 2007, by section 9(3) of the Civil Aviation Amendment Act 2004 (2004 No 8).

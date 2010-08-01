@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 91RA was inserted, as from 4 November 2003, by section 35 Civil Aviation Amendment Act 2002 (2002 No 15). *See* section 38 of that Act as to amendments made by sections 25 to 37 not applying so as to affect rights or liabilities arising out of an occurrence before the commencement of those sections. See clause 2 Civil Aviation Amendment Act 2002 Commencement Order 2003 (SR 2003/287).
+- Section 91RA: inserted, on 4 November 2003, by section 35 of the Civil Aviation Amendment Act 2002 (2002 No 15).

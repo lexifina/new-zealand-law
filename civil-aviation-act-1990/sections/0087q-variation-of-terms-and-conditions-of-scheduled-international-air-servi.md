@@ -6,9 +6,9 @@
 
 - **(3)** Where any application under subsection (1) of this section seeks approval for—
 
-  - **(a)** A change or addition to the route or routes to be operated; or
+  - **(a)** a change or addition to the route or routes to be operated; or
 
-  - **(b)** An increase in the capacity of the service to be provided—
+  - **(b)** an increase in the capacity of the service to be provided—
 
   pursuant to the licence, the Secretary shall take into account all the matters referred to in section 87M of this Act as if the application were an application for a new licence.
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Part 8A (sections 87A to 87ZG) was inserted, as from 13 August 1996, by section 28 Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 87Q: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).

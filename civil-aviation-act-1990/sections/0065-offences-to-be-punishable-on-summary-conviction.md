@@ -6,5 +6,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 June 2004, by section 27 Civil Aviation Amendment Act 2004 (2004 No 8) by substituting and Part 5A for of this Act.
-- Subsection (2) was inserted, as from 13 August 1996, by section 22 Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 65(1): amended, on 1 June 2004, by section 27 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65(2): inserted, on 13 August 1996, by section 22 of the Civil Aviation Amendment Act 1996 (1996 No 91).

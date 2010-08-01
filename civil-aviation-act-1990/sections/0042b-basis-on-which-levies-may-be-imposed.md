@@ -4,32 +4,32 @@
 
 - **(2)** The rate of any levy imposed or varied under section 42A of this Act may be calculated according to any one of, or any combination of one or more of, the following factors:
 
-  - **(a)** The quantity of aviation fuel purchased by any person:
+  - **(a)** the quantity of aviation fuel purchased by any person:
 
-  - **(b)** The number of passengers able to be carried on any aircraft:
+  - **(b)** the number of passengers able to be carried on any aircraft:
 
-  - **(c)** The number of passengers actually carried on any aircraft:
+  - **(c)** the number of passengers actually carried on any aircraft:
 
-  - **(d)** The amount of freight able to be carried on any aircraft:
+  - **(d)** the amount of freight able to be carried on any aircraft:
 
-  - **(e)** The amount of freight actually carried on any aircraft:
+  - **(e)** the amount of freight actually carried on any aircraft:
 
-  - **(f)** The distance flown by any aircraft:
+  - **(f)** the distance flown by any aircraft:
 
-  - **(g)** Aircraft size or capacity:
+  - **(g)** aircraft size or capacity:
 
-  - **(h)** The purpose for which any aircraft or aeronautical product is used or for which an aviation related service is supplied:
+  - **(h)** the purpose for which any aircraft or aeronautical product is used or for which an aviation related service is supplied:
 
-  - **(i)** Any other basis whatever that relates to the use, capacity, or size of—
+  - **(i)** any other basis whatever that relates to the use, capacity, or size of—
 
-    - **(i)** Any aircraft; or
+    - **(i)** any aircraft; or
 
-    - **(ii)** Any aeronautical product; or
+    - **(ii)** any aeronautical product; or
 
-    - **(iii)** Any aviation related service; or
+    - **(iii)** any aviation related service; or
 
-    - **(iv)** Any privileges exercisable under any aviation document.
+    - **(iv)** any privileges exercisable under any aviation document.
 
 ## History
 
-- Sections 42A to 42D were inserted, as from 10 August 1992, by section 22 Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 42B: inserted, on 10 August 1992, by section 22 of the Civil Aviation Amendment Act 1992 (1992 No 75).

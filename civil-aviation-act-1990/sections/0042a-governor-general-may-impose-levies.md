@@ -4,18 +4,18 @@
 
 - **(2)** A levy may be imposed under subsection (1) of this section on—
 
-  - **(a)** The holders of aviation documents of any class or classes specified in the order:
+  - **(a)** the holders of aviation documents of any class or classes specified in the order:
 
-  - **(b)** Persons who, but for an exemption granted under this Act, would be required by this Act to hold an aviation document of the class or classes specified in the order.
+  - **(b)** persons who, but for an exemption granted under this Act, would be required by this Act to hold an aviation document of the class or classes specified in the order.
 
 - **(3)** The Minister shall not make any recommendation under subsection (1) of this section unless—
 
-  - **(a)** The recommendation has been made at the request and with the concurrence of the Authority; and
+  - **(a)** the recommendation has been made at the request and with the concurrence of the Authority; and
 
-  - **(b)** He or she is satisfied that the Authority's income from other sources is not or will not be sufficient to enable it to perform its functions under this Act without the imposition of a levy at the rate recommended; and
+  - **(b)** he or she is satisfied that the Authority's income from other sources is not or will not be sufficient to enable it to perform its functions under this Act without the imposition of a levy at the rate recommended; and
 
-  - **(c)** He or she is satisfied that the Authority has consulted with such persons, representative groups within the aviation industry or elsewhere, Government departments, and Crown agencies as he or she considers appropriate.
+  - **(c)** he or she is satisfied that the Authority has consulted with such persons, representative groups within the aviation industry or elsewhere, Government departments, and Crown agencies as he or she considers appropriate.
 
 ## History
 
-- Sections 42A to 42D were inserted, as from 10 August 1992, by section 22 Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 42A: inserted, on 10 August 1992, by section 22 of the Civil Aviation Amendment Act 1992 (1992 No 75).

@@ -2,13 +2,13 @@
 
 - **(1)** The Director may suspend any aviation document issued under this Act or rules made under this Act or impose conditions in respect of any such document, if he or she considers such action necessary in the interests of safety, and if he or she—
 
-  - **(a)** Considers such action necessary to ensure compliance with this Act or rules made under this Act; or
+  - **(a)** considers such action necessary to ensure compliance with this Act or rules made under this Act; or
 
-  - **(b)** Is satisfied that the holder has failed to comply with any conditions of an aviation document or with the requirements of section 12 of this Act; or
+  - **(b)** is satisfied that the holder has failed to comply with any conditions of an aviation document or with the requirements of section 12 of this Act; or
 
-  - **(c)** Is satisfied the holder has contravened or failed to comply with section 49 of this Act; or
+  - **(c)** is satisfied the holder has contravened or failed to comply with section 49 of this Act; or
 
-  - **(d)** Considers that the privileges or duties for which the document has been granted are being carried out by the holder in a careless or incompetent manner; or
+  - **(d)** considers that the privileges or duties for which the document has been granted are being carried out by the holder in a careless or incompetent manner; or
 
   - **(e)** in the case of a holder of a New Zealand AOC with ANZA privileges, has received from the Director of CASA a copy of an Australian temporary stop notice given to the holder.
 
@@ -38,12 +38,13 @@
 
 ## History
 
-- Subsection (1)(c) was substituted, as from 10 August 1992, by section 11 Civil Aviation Act 1992 (1992 No 75).
-- Subsection (1)(d) was amended, as from 30 March 2007, by section 10(1) Civil Aviation Amendment Act 2004 (2004 No 8) by adding ; or. *See* clause 2(f) Civil Aviation Amendment Act 2004 Commencement Order 2007 (SR 2007/84).
-- Subsection (1)(e) was inserted, as from 30 March 2007, by section 10(1) Civil Aviation Amendment Act 2004 (2004 No 8). *See* clause 2(f) Civil Aviation Amendment Act 2004 Commencement Order 2007 (SR 2007/84).
-- Subsections (3) and (4) were substituted, as from 1 June 2002, by section 6(1) Civil Aviation Amendment Act 2002 (2002 No 15).
-- Subsection (4)(e) was inserted, as from 1 June 2004, by section 10(2) Civil Aviation Amendment Act 2004 (2004 No 8).
-- Subsection (4A) was inserted, as from 1 June 2002, by section 6(1) Civil Aviation Amendment Act 2002 (2002 No 15).
-- Subsection (4A) was amended, as from 1 June 2004, by section 10(3)(a) Civil Aviation Amendment Act 2004 (2004 No 8) by inserting , or notice of the proposed imposition of permanent conditions, after aviation document.
-- Subsection (4A) was amended, as from 1 June 2004, by section 10(3)(b) Civil Aviation Amendment Act 2004 (2004 No 8) by inserting or to impose permanent conditions on the document after document in the last place where it appears.
-- Subsection (5) was amended, as from 1 June 2002, by section 6(2) Civil Aviation Amendment Act 2002 (2002 No 15), by substituting subsection (4) for this section.
+- Section 17(1)(c): substituted, on 10 August 1992, by section 11 of the Civil Aviation Act 1992 (1992 No 75).
+- Section 17(1)(d): amended, on 30 March 2007, by section 10(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 17(1)(e): added, on 30 March 2007, by section 10(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 17(3): substituted, on 1 June 2002, by section 6(1) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 17(4): substituted, on 1 June 2002, by section 6(1) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 17(4)(e): added, on 1 June 2004, by section 10(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 17(4A): inserted, on 1 June 2002, by section 6(1) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 17(4A): amended, on 1 June 2004, by section 10(3)(a) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 17(4A): amended, on 1 June 2004, by section 10(3)(b) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 17(5): amended, on 1 June 2002, by section 6(2) of the Civil Aviation Amendment Act 2002 (2002 No 15).

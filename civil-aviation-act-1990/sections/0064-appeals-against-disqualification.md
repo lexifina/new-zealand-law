@@ -15,4 +15,4 @@
 
 ## History
 
-- Subsection (5) was amended, as from 10 August 1992, by section 40 Civil Aviation Amendment Act 1992 (1992 No 75) by substituting Director for Secretary.
+- Section 64(5): amended, on 10 August 1992, by section 40 of the Civil Aviation Amendment Act 1992 (1992 No 75).

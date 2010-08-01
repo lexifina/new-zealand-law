@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 26A was inserted, as from 1 June 2002, by section 10 Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 26A: inserted, on 1 June 2002, by section 10 of the Civil Aviation Amendment Act 2002 (2002 No 15).

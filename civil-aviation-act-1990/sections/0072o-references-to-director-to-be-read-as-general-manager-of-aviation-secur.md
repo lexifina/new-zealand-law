@@ -8,4 +8,4 @@
 
 ## History
 
-- Sections 72L, 72M, 72N and 72O were inserted, as from 20 August 1993, by section 14 Civil Aviation Amendment Act 1993 (1993 No 90).
+- Section 72O: inserted, on 20 August 1993, by section 14 of the Civil Aviation Amendment Act 1993 (1993 No 90).

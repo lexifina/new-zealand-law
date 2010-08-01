@@ -6,4 +6,4 @@
 
 ## History
 
-- Part 9A (sections 91A to 91T) was inserted, as from 1 December 1999, by section 3 Civil Aviation Amendment Act 1999 (1999 No 70). *See* clause 2 Civil Aviation Amendment Act 1999 Commencement Order 1999 (1999/280).
+- Section 91R: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).

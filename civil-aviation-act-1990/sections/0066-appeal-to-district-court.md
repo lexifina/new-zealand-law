@@ -40,8 +40,10 @@
 
 ## History
 
-- Section 66 was substituted, as from 28 November 1991, by section 5(1) Civil Aviation Amendment Act 1991 (1991 No 116). *See* also section 5(2) of that Act as to exercising the right of appeal immediately before the commencement of that Act.
-- Subsection (2) was substituted, as from 10 August 1992, by section 29 Civil Aviation Amendment 1992 (1992 No 75).
-- Section 66 was substituted, as from 1 June 2002, by section 14 Civil Aviation Amendment Act 2002 (2002 No 15).
-- Subsection (5)(e) to (i) was inserted, as from 24 February 2006, by section 29(1) Civil Aviation Amendment Act 2004 (2004 No 8). *See* clause 2 Civil Aviation Amendment Act 2004 Commencement Order 2006 (SR 2006/22).
-- Subsection (5)(j) was inserted, as from 30 March 2007, by section 29(2) Civil Aviation Amendment Act 2004 (2004 No 8). *See* clause 2(n) Civil Aviation Amendment Act 2004 Commencement Order 2007 (SR 2007/84).
+- Section 66: substituted, on 1 June 2002, by section 14 of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 66(5)(e): inserted, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 66(5)(f): inserted, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 66(5)(g): inserted, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 66(5)(h): inserted, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 66(5)(i): inserted, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 66(5)(j): added, on 30 March 2007, by section 29(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).

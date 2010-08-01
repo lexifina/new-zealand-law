@@ -10,10 +10,10 @@
 
 - **(5)** Despite subsection (2), if Additional Protocol No 1 applies to carriage by air where that subsection applies, the applicable law includes—
 
-  - **(a)** The provisions of Article 22 of the Warsaw Convention as substituted by Additional Protocol No 1; and
+  - **(a)** the provisions of Article 22 of the Warsaw Convention as substituted by Additional Protocol No 1; and
 
-  - **(b)** The provisions of section 91H of this Act.
+  - **(b)** the provisions of section 91H of this Act.
 
 ## History
 
-- Part 9A (sections 91A to 91T) was inserted, as from 1 December 1999, by section 3 Civil Aviation Amendment Act 1999 (1999 No 70). *See* clause 2 Civil Aviation Amendment Act 1999 Commencement Order 1999 (1999/280).
+- Section 91O: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).

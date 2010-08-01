@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 10 August 1992, by section 25 Civil Aviation Amendment 1992 (1992 No 75) by inserting or section 44A.
+- Section 47(1): amended, on 10 August 1992, by section 25 of the Civil Aviation Amendment 1992 (1992 No 75).

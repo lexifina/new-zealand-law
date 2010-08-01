@@ -4,5 +4,4 @@
 
 ## History
 
-- Subsections (1) and (2) were amended, as from 10 August 1992, by section 40 Civil Aviation Amendment Act 1992 (1992 No 75) by omitting the Secretary or.
-- Section 68 was repealed, as from 1 June 2002, by section 15 Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 68: repealed, on 1 June 2002, by section 15 of the Civil Aviation Amendment Act 2002 (2002 No 15).

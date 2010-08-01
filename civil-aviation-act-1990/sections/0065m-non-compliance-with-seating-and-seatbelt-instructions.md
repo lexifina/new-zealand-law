@@ -10,4 +10,4 @@
 
 ## History
 
-- Part 5A (sections 65A to 65T) was inserted, as from 1 June 2004, by section 28 Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65M: inserted, on 1 June 2004, by section 28 of the Civil Aviation Amendment Act 2004 (2004 No 8).

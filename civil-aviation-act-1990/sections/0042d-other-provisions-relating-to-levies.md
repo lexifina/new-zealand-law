@@ -4,11 +4,11 @@
 
 - **(2)** An Order in Council made under section 42A of this Act may—
 
-  - **(a)** Specify the persons by whom any levy is payable and the place at which it is payable:
+  - **(a)** specify the persons by whom any levy is payable and the place at which it is payable:
 
-  - **(b)** Prescribe a date by which any levy is payable or authorise the Authority to fix the date by which the levy is payable:
+  - **(b)** prescribe a date by which any levy is payable or authorise the Authority to fix the date by which the levy is payable:
 
-  - **(c)** Require returns to be made by persons by whom any levy is payable, and prescribe conditions relating to the making of such returns.
+  - **(c)** require returns to be made by persons by whom any levy is payable, and prescribe conditions relating to the making of such returns.
 
 - **(3)** Every levy imposed under section 42A of this Act is hereby deemed for the purposes of section 41 of this Act to be a charge payable under this Act.
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Sections 42A to 42D were inserted, as from 10 August 1992, by section 22 Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 42D: inserted, on 10 August 1992, by section 22 of the Civil Aviation Amendment Act 1992 (1992 No 75).

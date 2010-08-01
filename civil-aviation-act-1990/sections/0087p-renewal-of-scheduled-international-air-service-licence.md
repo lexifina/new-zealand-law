@@ -12,5 +12,5 @@
 
 ## History
 
-- Part 8A (sections 87A to 87ZG) was inserted, as from 13 August 1996, by section 28 Civil Aviation Amendment Act 1996 (1996 No 91).
-- Subsection (2) was amended, as from 1 June 2002, by section 24 Civil Aviation Amendment Act 2002 (2002 No 15) by substituting 1 month for 3 months.
+- Section 87P: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 87P(2): amended, on 1 June 2002, by section 24 of the Civil Aviation Amendment Act 2002 (2002 No 15).

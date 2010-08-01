@@ -10,7 +10,7 @@
 
   - **(a)**
 
-  - **(b)** The power under section 18 of this Act to revoke an aviation document.
+  - **(b)** the power under section 18 of this Act to revoke an aviation document.
 
 - **(5)** The provisions of sections 73(4) and 74 to 76 of the Crown Entities Act 2004 apply as if references to the board were references to the Director, with all necessary modifications.
 
@@ -22,7 +22,10 @@
 
 ## History
 
-- Sections 23A and 23B were inserted, as from 10 August 1992, by section 15 Civil Aviation Amendment Act 1992 (1992 No 75).
-- Subsections (3) and (4)(a) were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (5) was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsections (6) to (8) were inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 23A: inserted, on 10 August 1992, by section 15 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 23A(3): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 23A(4)(a): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 23A(5): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 23A(6): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 23A(7): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 23A(8): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

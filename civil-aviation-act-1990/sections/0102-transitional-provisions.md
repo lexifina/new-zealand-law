@@ -6,9 +6,9 @@
 
 - **(3)** Unless the context otherwise requires, in any Act, regulation, rule, order, other enactment, agreement, deed, instrument, application, notice, or other document whatsoever in force at the commencement of this Act,—
 
-  - **(a)** Every reference to the Office of Air Accidents Investigation shall be read as a reference to the Transport Accident Investigation Commission:
+  - **(a)** every reference to the Office of Air Accidents Investigation shall be read as a reference to the Transport Accident Investigation Commission:
 
-  - **(b)** Every reference to the Chief Inspector of Air Accidents or an Inspector of Air Accidents shall be read as a reference to a person appointed by the Transport Accident Investigation Commission to investigate any matter under the Transport Accident Investigation Commission Act 1990.
+  - **(b)** every reference to the Chief Inspector of Air Accidents or an Inspector of Air Accidents shall be read as a reference to a person appointed by the Transport Accident Investigation Commission to investigate any matter under the Transport Accident Investigation Commission Act 1990.
 
 - **(4)**
 
@@ -20,6 +20,6 @@
 
 ## History
 
-- Subsection (2) was repealed, as from 10 August 1992, by section 37 Civil Aviation Amendment Act 1992 (1992 No 75).
-- Subsection (4) was repealed, as from 10 August 1992, by section 37 Civil Aviation Amendment Act 1992 (1992 No 75).
-- Subsection (7) was repealed, as from 10 August 1992, by section 37 Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 102(2): repealed, on 10 August 1992, by section 37 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 102(4): repealed, on 10 August 1992, by section 37 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 102(7): repealed, on 10 August 1992, by section 37 of the Civil Aviation Amendment Act 1992 (1992 No 75).

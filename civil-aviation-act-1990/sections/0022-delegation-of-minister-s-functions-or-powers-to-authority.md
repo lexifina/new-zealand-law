@@ -8,9 +8,9 @@
 
 - **(4)** The power of the Minister to delegate under this section—
 
-  - **(a)** Is subject to section 28(9) of this Act and to any prohibitions, restrictions, or conditions contained in any other Act in relation to the delegation of the Minister's functions or powers; but
+  - **(a)** is subject to section 28(9) of this Act and to any prohibitions, restrictions, or conditions contained in any other Act in relation to the delegation of the Minister's functions or powers; but
 
-  - **(b)** Does not limit any power of delegation conferred on the Minister by any other Act.
+  - **(b)** does not limit any power of delegation conferred on the Minister by any other Act.
 
 - **(5)** Subject to any general or special directions given or conditions imposed by the Minister, the Authority may exercise any functions or powers so delegated to the Authority in the same manner and with the same effect as if they had been conferred on the Authority directly by this section and not by delegation.
 
@@ -22,5 +22,5 @@
 
 ## History
 
-- Sections 22 and 23 were substituted, as from 10 August 1992, by section 15 Civil Aviation Amendment Act 1992 (1992 No 75).
-- Subsection (8) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 22: substituted, on 10 August 1992, by section 15 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 22(8): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -12,5 +12,6 @@
 
 ## History
 
-- Sections 96A to 96C were inserted, as from 13 August 1996, by section 31 Civil Aviation Amendment Act 1996 (1996 No 91).
-- Subsections (3) and (5) were repealed, as from 1 June 2004, by section 40(1) Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 96B: inserted, on 13 August 1996, by section 31 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 96B(3): repealed, on 1 June 2004, by section 40(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 96B(5): repealed, on 1 June 2004, by section 40(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).

@@ -4,8 +4,8 @@
 
 - **(2)** Every rebate of fees or charges granted under subsection (1) of this section shall—
 
-  - **(a)** Be based on the quantity of services used by the person liable to pay the fees or charges; and
+  - **(a)** be based on the quantity of services used by the person liable to pay the fees or charges; and
 
-  - **(b)** Be offered on an equal percentage basis to any other person using a similar quantity of such services; and
+  - **(b)** be offered on an equal percentage basis to any other person using a similar quantity of such services; and
 
-  - **(c)** Be granted in accordance with regulations made under this Act.
+  - **(c)** be granted in accordance with regulations made under this Act.

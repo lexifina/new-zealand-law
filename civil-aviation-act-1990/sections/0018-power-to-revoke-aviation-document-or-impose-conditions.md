@@ -22,8 +22,5 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 10 August 1992, by section 12(1) Civil Aviation Amendment Act 1992 (1992 No 75).
-- Subsection (2) was amended, as from 10 August 1992, by section 12(2) Civil Aviation Amendment Act 1992 (1992 No 75) by omitting section 9(1)(b)(ii) of.
-- Subsections (2) and (3) were amended, as from 10 August 1992, by section 40 Civil Aviation Amendment Act 1992 (1992 No 75) by substituting Director for Secretary.
-- Section 18 was substituted, as from 1 June 2002, by section 7 Civil Aviation Amendment Act 2002 (2002 No 15).
-- Subsection (1A) was inserted, as from 30 March 2007, by section 11 Civil Aviation Amendment Act 2004 (2004 No 8). *See* clause 2(g) Civil Aviation Amendment Act 2004 Commencement Order 2007 (SR 2007/84).
+- Section 18: substituted, on 1 June 2002, by section 7 of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 18(1A): inserted, on 30 March 2007, by section 11 of the Civil Aviation Amendment Act 2004 (2004 No 8).

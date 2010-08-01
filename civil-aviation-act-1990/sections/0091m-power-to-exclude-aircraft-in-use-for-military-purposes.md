@@ -6,5 +6,5 @@
 
 ## History
 
-- Part 9A (sections 91A to 91T) was inserted, as from 1 December 1999, by section 3 Civil Aviation Amendment Act 1999 (1999 No 70). *See* clause 2 Civil Aviation Amendment Act 1999 Commencement Order 1999 (1999/280).
-- Subsection (2) was amended, as from 4 November 2003, by section 34 Civil Aviation Amendment Act 2002 (2002 No 15) by substituting The Montreal Convention or the amended Convention do for The amended Convention does. *See* section 38 of that Act as to amendments made by sections 25 to 37 not applying so as to affect rights or liabilities arising out of an occurrence before the commencement of those sections. See clause 2 Civil Aviation Amendment Act 2002 Commencement Order 2003 (SR 2003/287).
+- Section 91M: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).
+- Section 91M(2): amended, on 4 November 2003, by section 34 of the Civil Aviation Amendment Act 2002 (2002 No 15).

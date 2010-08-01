@@ -4,39 +4,39 @@
 
   - **(a)** New Zealand registered aircraft:
 
-  - **(b)** Aircraft pilots:
+  - **(b)** aircraft pilots:
 
-  - **(c)** Flight crew members:
+  - **(c)** flight crew members:
 
-  - **(d)** Air traffic service personnel:
+  - **(d)** air traffic service personnel:
 
-  - **(e)** Aviation security service personnel:
+  - **(e)** aviation security service personnel:
 
-  - **(f)** Aircraft maintenance personnel:
+  - **(f)** aircraft maintenance personnel:
 
-  - **(g)** Air services:
+  - **(g)** air services:
 
-  - **(h)** Air traffic services:
+  - **(h)** air traffic services:
 
-  - **(i)** Aerodromes and aerodrome operators:
+  - **(i)** aerodromes and aerodrome operators:
 
-  - **(j)** Navigation installation providers:
+  - **(j)** navigation installation providers:
 
-  - **(k)** Aviation training organisations:
+  - **(k)** aviation training organisations:
 
-  - **(l)** Aircraft design, manufacture, and maintenance organisations:
+  - **(l)** aircraft design, manufacture, and maintenance organisations:
 
-  - **(m)** Aeronautical procedures:
+  - **(m)** aeronautical procedures:
 
-  - **(n)** Aviation security services:
+  - **(n)** aviation security services:
 
-  - **(o)** Aviation meteorological services:
+  - **(o)** aviation meteorological services:
 
-  - **(p)** Aviation communications services:
+  - **(p)** aviation communications services:
 
-  - **(q)** Any persons, services, or things within any of the classes specified in paragraphs (a) to (p) of this subsection:
+  - **(q)** any persons, services, or things within any of the classes specified in paragraphs (a) to (p) of this subsection:
 
-  - **(r)** Such other persons, aircraft, aeronautical products, aviation related services, facilities, and equipment operated in support of the civil aviation system, or classes of such persons, aircraft, aeronautical products, aviation related services, facilities, and equipment operated in support of the civil aviation system, as may, in the interests of safety or security, be specified in the rules.
+  - **(r)** such other persons, aircraft, aeronautical products, aviation related services, facilities, and equipment operated in support of the civil aviation system, or classes of such persons, aircraft, aeronautical products, aviation related services, facilities, and equipment operated in support of the civil aviation system, as may, in the interests of safety or security, be specified in the rules.
 
   - **(s)** any person who is an aviation examiner or medical examiner.
 
@@ -48,5 +48,5 @@
 
 ## History
 
-- Subsection (3) was amended, as from 10 August 1992, by section 40 Civil Aviation Amendment Act 1992 (1992 No 75) by substituting Director for Secretary.
-- Subsection (1)(s) was inserted, as from 1 April 2002, by section 6 Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 7(3): amended, on 10 August 1992, by section 40 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 7(1)(s): added, on 1 April 2002, by section 6 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).

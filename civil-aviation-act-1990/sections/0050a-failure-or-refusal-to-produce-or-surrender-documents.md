@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 50A was inserted, as from 13 August 1996, by section 20 Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 50A: inserted, on 13 August 1996, by section 20 of the Civil Aviation Amendment Act 1996 (1996 No 91).

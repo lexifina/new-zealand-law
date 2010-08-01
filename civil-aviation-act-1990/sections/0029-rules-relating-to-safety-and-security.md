@@ -4,24 +4,24 @@ Without limiting the power conferred by section 28 of this Act, in the interests
 
 - **(a)**
 
-- **(b)** Rules providing for the use of aerodromes and other aviation related facilities, including but not limited to the following:
+- **(b)** rules providing for the use of aerodromes and other aviation related facilities, including but not limited to the following:
 
-  - **(i)** The provision of identification procedures for persons, aircraft, and any other aviation related things:
+  - **(i)** the provision of identification procedures for persons, aircraft, and any other aviation related things:
 
-  - **(ii)** The prevention of interference with aerodromes and other aviation related facilities:
+  - **(ii)** the prevention of interference with aerodromes and other aviation related facilities:
 
-- **(c)** General operating rules, air traffic rules, and flight rules, including but not limited to the following:
+- **(c)** general operating rules, air traffic rules, and flight rules, including but not limited to the following:
 
-  - **(i)** The conditions under which aircraft may be used or operated, or under which any act may be performed in or from an aircraft:
+  - **(i)** the conditions under which aircraft may be used or operated, or under which any act may be performed in or from an aircraft:
 
-  - **(ii)** The prevention of aircraft endangering persons or property:
+  - **(ii)** the prevention of aircraft endangering persons or property:
 
-- **(d)** Rules providing for the control of things likely to be hazardous to aviation safety, including but not limited to the following:
+- **(d)** rules providing for the control of things likely to be hazardous to aviation safety, including but not limited to the following:
 
-  - **(i)** The safe carriage of firearms and other dangerous or hazardous goods or substances by air:
+  - **(i)** the safe carriage of firearms and other dangerous or hazardous goods or substances by air:
 
-  - **(ii)** The construction, use, or operation of anything likely to be hazardous to aviation safety.
+  - **(ii)** the construction, use, or operation of anything likely to be hazardous to aviation safety.
 
 ## History
 
-- Paragraph (a) was repealed, as from 13 August 1996, by section 11 Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 29(a): repealed, on 13 August 1996, by section 11 of the Civil Aviation Amendment Act 1996 (1996 No 91).

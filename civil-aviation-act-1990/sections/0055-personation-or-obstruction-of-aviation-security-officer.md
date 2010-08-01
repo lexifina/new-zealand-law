@@ -2,8 +2,8 @@
 
 - **(1)** Every person commits an offence who, not being an aviation security officer,—
 
-  - **(a)** By words, conduct, demeanor, or the assumption of the dress, name, designation, or description of an aviation security officer, holds himself or herself out as being an aviation security officer; or
+  - **(a)** by words, conduct, demeanor, or the assumption of the dress, name, designation, or description of an aviation security officer, holds himself or herself out as being an aviation security officer; or
 
-  - **(b)** Wilfully obstructs, or incites or encourages any person to obstruct an aviation security officer in the execution of his or her duty.
+  - **(b)** wilfully obstructs, or incites or encourages any person to obstruct an aviation security officer in the execution of his or her duty.
 
 - **(2)** Every person who commits an offence against subsection (1) of this section is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000.

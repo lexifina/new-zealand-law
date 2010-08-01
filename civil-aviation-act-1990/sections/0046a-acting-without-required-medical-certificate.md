@@ -12,4 +12,4 @@
 
 ## History
 
-- Sections 46A to 46C were inserted, as from 1 April 2002, by section 9 Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 46A: inserted, on 1 April 2002, by section 9 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).

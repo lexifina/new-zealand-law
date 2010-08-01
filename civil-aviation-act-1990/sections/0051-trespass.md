@@ -4,4 +4,4 @@ Every person commits an offence and is liable to imprisonment for a term not exc
 
 ## History
 
-- Section 51 was amended, as from 20 August 1993, by section 17 Civil Aviation Amendment Act 1993 (1993 No 90) by substituting Director for Secretary.
+- Section 51: amended, on 20 August 1993, by section 17 of the Civil Aviation Amendment Act 1993 (1993 No 90).

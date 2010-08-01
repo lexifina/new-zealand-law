@@ -86,10 +86,10 @@
 
 ## History
 
-- Sections 77A to 77C were inserted, as from 1 June 2002, by section 18 Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 77A heading: amended, on 18 January 2008, by section 9(1) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 77A(1): substituted, on 18 January 2008, by section 9(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 77A(1A): inserted, on 18 January 2008, by section 9(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 77A(2): amended, on 18 January 2008, by section 9(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 77A(2)(b): amended, on 18 January 2008, by section 9(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Subsection (5A) was inserted, as from 1 June 2004, by section 34 Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 77A: inserted, on 1 June 2002, by section 18 of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 77A heading: amended, on 18 January 2008, by section 9(1) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77A(1): substituted, on 18 January 2008, by section 9(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77A(1A): inserted, on 18 January 2008, by section 9(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77A(2): amended, on 18 January 2008, by section 9(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77A(2)(b): amended, on 18 January 2008, by section 9(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77A(5A): inserted, on 1 June 2004, by section 34 of the Civil Aviation Amendment Act 2004 (2004 No 8).

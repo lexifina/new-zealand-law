@@ -8,4 +8,4 @@ This Part does not—
 
 ## History
 
-- Part 9B (sections 91U to 91ZM) was inserted, as from 1 June 2004, by section 37 Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 91ZK: inserted, on 1 June 2004, by section 37 of the Civil Aviation Amendment Act 2004 (2004 No 8).

@@ -4,4 +4,4 @@ If carriage is performed or is to be performed by successive carriers, the contr
 
 ## History
 
-- Part 9B (sections 91U to 91ZM) was inserted, as from 1 June 2004, by section 37 Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 91Y: inserted, on 1 June 2004, by section 37 of the Civil Aviation Amendment Act 2004 (2004 No 8).

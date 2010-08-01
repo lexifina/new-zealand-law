@@ -10,17 +10,17 @@
 
   - **(c)**
 
-  - **(ca)** To establish and continue a service to be called the Aviation Security Service:
+  - **(ca)** to establish and continue a service to be called the Aviation Security Service:
 
-  - **(d)** To investigate and review civil aviation accidents and incidents in its capacity as the responsible safety and security authority, subject to the limitations set out in section 14(3) of the Transport Accident Investigation Commission Act 1990:
+  - **(d)** to investigate and review civil aviation accidents and incidents in its capacity as the responsible safety and security authority, subject to the limitations set out in section 14(3) of the Transport Accident Investigation Commission Act 1990:
 
-  - **(e)** To notify the Transport Accident Investigation Commission in accordance with section 27 of this Act of accidents and incidents notified to the Authority:
+  - **(e)** to notify the Transport Accident Investigation Commission in accordance with section 27 of this Act of accidents and incidents notified to the Authority:
 
-  - **(f)** To maintain and preserve records and documents relating to activities within the civil aviation system, and in particular to maintain the New Zealand Register of Aircraft and the Civil Aviation Registry:
+  - **(f)** to maintain and preserve records and documents relating to activities within the civil aviation system, and in particular to maintain the New Zealand Register of Aircraft and the Civil Aviation Registry:
 
-  - **(g)** To ensure the collection, publication, and provision of charts and aeronautical information, and to enter into arrangements with any other person or organisation to collect, publish, and distribute such charts and information:
+  - **(g)** to ensure the collection, publication, and provision of charts and aeronautical information, and to enter into arrangements with any other person or organisation to collect, publish, and distribute such charts and information:
 
-  - **(h)** To provide to the Minister such information and advice as the Minister may from time to time require:
+  - **(h)** to provide to the Minister such information and advice as the Minister may from time to time require:
 
   - **(i)** to co-operate with, or to provide advice and assistance to, any government agency or local government agency when requested to do so by the Minister, but only if the Minister and the Authority are satisfied that the performance of the functions and duties of the Authority will not be compromised:
 
@@ -52,18 +52,19 @@
 
 ## History
 
-- Sections 72A to 72K were inserted, as from 10 August 1992, by section 31 Civil Aviation Amendment Act 1992 (1992 No 75).
-- Subsection (1) was repealed, as from 1 December 2004, by section 8(1) Civil Aviation Amendment Act (No 2) 2004 (2004 No 95). *See* section 13 of that Act for the transitional provisions relating to rules.
-- Subsection (2) was amended, as from 1 December 2004, by section 8(2) Civil Aviation Amendment Act (No 2) 2004 (2004 No 95) by substituting The Authority has the following functions: for In furtherance of its principal function, the Authority shall also have the following functions:. *See* section 13 of that Act for the transitional provisions relating to rules.
-- Subsection (2)(a) and (b) was substituted, as from 1 December 2004, by section 8(3) Civil Aviation Amendment Act (No 2) 2004 (2004 No 95). *See* section 13 of that Act for the transitional provisions relating to rules.
-- Subsection (2)(c) was repealed, as from 1 December 2004, by section 8(3) Civil Aviation Amendment Act (No 2) 2004 (2004 No 95). *See* section 13 of that Act for the transitional provisions relating to rules.
-- Subsection (2)(ca) was inserted, as from 20 August 1993, by section 8(1) Civil Aviation Amendment Act 1993 (1993 No 90).
-- Subsection (2)(i) was substituted, as from 1 December 2004, by section 8(4) Civil Aviation Amendment Act (No 2) 2004 (2004 No 95). *See* section 13 of that Act for the transitional provisions relating to rules.
-- Subsection (2)(ia) was inserted, as from 1 December 2004, by section 8(4) Civil Aviation Amendment Act (No 2) 2004 (2004 No 95). *See* section 13 of that Act for the transitional provisions relating to rules.
-- Subsection (2)(j) was inserted, as from 24 February 2006, by section 31 Civil Aviation Amendment Act 2004 (2004 No 8). *See* clause 2 Civil Aviation Amendment Act 2004 Commencement Order 2006 (SR 2006/22).
-- Subsection (2A) was inserted, as from 13 August 1996, by section 24 Civil Aviation Amendment Act 1996 (1996 No 91).
-- Subsection (2A) was substituted, as from 1 December 2004, by section 8(5) Civil Aviation Amendment Act (No 2) 2004 (2004 No 95). *See* section 13 of that Act for the transitional provisions relating to rules.
-- Subsection (3) was substituted, as from 1 December 2004, by section 8(6) Civil Aviation Amendment Act (No 2) 2004 (2004 No 95). *See* section 13 of that Act for the transitional provisions relating to rules.
-- Subsection (3)(b) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting direct in accordance with section 112 of the Crown Entities Act 2004 for prescribe by notice in the *Gazette*.
-- Subsections (3A) and (3B) were inserted, as from 20 August 1993, by section 8(2) of the Civil Aviation Amendment Act 1993 (1993 No 90).
-- Subsection (4) was repealed, as from 1 December 2004, by section 8(1) Civil Aviation Amendment Act (No 2) 2004 (2004 No 95). *See* section 13 of that Act for the transitional provisions relating to rules.
+- Section 72B: inserted, on 10 August 1992, by section 31 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 72B(1): repealed, on 1 December 2004, by section 8(1) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 72B(2): amended, on 1 December 2004, by section 8(2) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 72B(2)(a): substituted, on 1 December 2004, by section 8(3) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 72B(2)(b): substituted, on 1 December 2004, by section 8(3) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 72B(2)(c): repealed, on 1 December 2004, by section 8(3) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 72B(2)(ca): inserted, on 20 August 1993, by section 8(1) of the Civil Aviation Amendment Act 1993 (1993 No 90).
+- Section 72B(2)(i): substituted, on 1 December 2004, by section 8(4) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 72B(2)(ia): inserted, on 1 December 2004, by section 8(4) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 72B(2)(j): added, on 24 February 2006, by section 31 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 72B(2A): substituted, on 1 December 2004, by section 8(5) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 72B(3): substituted, on 1 December 2004, by section 8(6) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 72B(3)(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 72B(3A): inserted, on 20 August 1993, by section 8(2) of the Civil Aviation Amendment Act 1993 (1993 No 90).
+- Section 72B(3B): inserted, on 20 August 1993, by section 8(2) of the Civil Aviation Amendment Act 1993 (1993 No 90).
+- Section 72B(4): repealed, on 1 December 2004, by section 8(1) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).

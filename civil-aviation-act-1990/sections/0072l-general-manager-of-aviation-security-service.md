@@ -8,5 +8,5 @@
 
 ## History
 
-- Sections 72L, 72M, 72N and 72O were inserted, as from 20 August 1993, by section 14 Civil Aviation Amendment Act 1993 (1993 No 90).
-- Subsection (2) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting under section 73 of the Crown Entities Act 2004 for under section 23 of this Act.
+- Section 72L: inserted, on 20 August 1993, by section 14 of the Civil Aviation Amendment Act 1993 (1993 No 90).
+- Section 72L(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

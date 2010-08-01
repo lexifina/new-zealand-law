@@ -4,11 +4,11 @@
 
 - **(2)** For the purposes of subsection (1), the period of 2 years is calculated from the earliest of the following dates:
 
-  - **(a)** The date of arrival at the destination:
+  - **(a)** the date of arrival at the destination:
 
-  - **(b)** The date the aircraft ought to have arrived:
+  - **(b)** the date the aircraft ought to have arrived:
 
-  - **(c)** The date carriage stopped.
+  - **(c)** the date carriage stopped.
 
 - **(3)** Neither Article 35 of the Montreal Convention nor Article 29 of the amended Convention applies to any proceedings for contribution between tortfeasors.
 
@@ -18,7 +18,7 @@
 
 ## History
 
-- Part 9A (sections 91A to 91T) was inserted, as from 1 December 1999, by section 3 Civil Aviation Amendment Act 1999 (1999 No 70). *See* clause 2 Civil Aviation Amendment Act 1999 Commencement Order 1999 (1999/280).
-- Subsection (3) was substituted, as from 4 November 2003, by section 31(1) Civil Aviation Amendment Act 2002 (2002 No 15). *See* section 38 of that Act as to amendments made by sections 25 to 37 not applying so as to affect rights or liabilities arising out of an occurrence before the commencement of those sections. See clause 2 Civil Aviation Amendment Act 2002 Commencement Order 2003 (SR 2003/287).
-- Subsection (4) was amended, as from 4 November 2003, by section 31(2) Civil Aviation Amendment Act 2002 (2002 No 15) by substituting Article 35 of the Montreal Convention or Article 29 of the amended Convention for Article 29. *See* section 38 of that Act as to amendments made by sections 25 to 37 not applying so as to affect rights or liabilities arising out of an occurrence before the commencement of those sections. See clause 2 Civil Aviation Amendment Act 2002 Commencement Order 2003 (SR 2003/287).
-- Subsection (5) was amended, as from 4 November 2003, by section 31(3) Civil Aviation Amendment Act 2002 (2002 No 15) by substituting Article 35 of the Montreal Convention and Article 29 of the amended Convention for Article 29. *See* section 38 of that Act as to amendments made by sections 25 to 37 not applying so as to affect rights or liabilities arising out of an occurrence before the commencement of those sections. See clause 2 Civil Aviation Amendment Act 2002 Commencement Order 2003 (SR 2003/287).
+- Section 91I: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).
+- Section 91I(3): substituted, on 4 November 2003, by section 31(1) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91I(4): amended, on 4 November 2003, by section 31(2) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91I(5): amended, on 4 November 2003, by section 31(3) of the Civil Aviation Amendment Act 2002 (2002 No 15).

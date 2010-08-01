@@ -10,4 +10,4 @@
 
 ## History
 
-- Sections 46D and 46E were inserted, as from 30 March 2007, by section 20 Civil Aviation Amendment Act 2004 (2004 No 8). *See* clause 2(m) Civil Aviation Amendment Act 2004 Commencement Order 2007 (SR 2007/84).
+- Section 46E: inserted, on 30 March 2007, by section 20 of the Civil Aviation Amendment Act 2004 (2004 No 8).

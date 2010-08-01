@@ -26,5 +26,5 @@
 
 ## History
 
-- Part 5A (sections 65A to 65T) was inserted, as from 1 June 2004, by section 28 Civil Aviation Amendment Act 2004 (2004 No 8).
-- Subsection (3)(a) was substituted, as from 1 March 2007, by section 32(1) Summary Proceedings Amendment Act 2006 (2006 No 13). *See* section 39 of that Act for the transitional provision relating to filing of reminder notices.
+- Section 65D: inserted, on 1 June 2004, by section 28 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65D(3)(a): substituted, on 1 March 2007, by section 32(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).

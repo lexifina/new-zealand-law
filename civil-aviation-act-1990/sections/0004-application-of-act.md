@@ -2,21 +2,21 @@
 
 - **(1)** Except as provided in section 53A, Part 5A, and section 96A of this Act, this Act and all regulations and rules made under this Act shall apply to the following:
 
-  - **(a)** Every person, aircraft, aerodrome, aeronautical product, air service, and aviation related service, in New Zealand:
+  - **(a)** every person, aircraft, aerodrome, aeronautical product, air service, and aviation related service, in New Zealand:
 
-  - **(b)** Every New Zealand registered aircraft whether within or outside New Zealand:
+  - **(b)** every New Zealand registered aircraft whether within or outside New Zealand:
 
-  - **(c)** Every holder of an aviation document while outside New Zealand and exercising or purporting to exercise privileges accorded by that document:
+  - **(c)** every holder of an aviation document while outside New Zealand and exercising or purporting to exercise privileges accorded by that document:
 
-  - **(d)** Every foreign registered aircraft operating in New Zealand.
+  - **(d)** every foreign registered aircraft operating in New Zealand.
 
 - **(2)** Notwithstanding subsection (1) of this section, the Minister, acting on the recommendation of the Authority or the Director, as the case may require, may, by agreement with the appropriate foreign aeronautical authority,—
 
-  - **(a)** Transfer to the aeronautical authority in the country of a foreign operator all or part of the responsibility for a New Zealand registered aircraft operated by that foreign operator that the Authority or the Director has under this Act or regulations or rules made under this Act:
+  - **(a)** transfer to the aeronautical authority in the country of a foreign operator all or part of the responsibility for a New Zealand registered aircraft operated by that foreign operator that the Authority or the Director has under this Act or regulations or rules made under this Act:
 
-  - **(b)** Vest in the Authority or the Director, as the case may require, all or part of the responsibility for foreign registered aircraft operated by a New Zealand operator that arises under this Act or regulations or rules made under this Act:
+  - **(b)** vest in the Authority or the Director, as the case may require, all or part of the responsibility for foreign registered aircraft operated by a New Zealand operator that arises under this Act or regulations or rules made under this Act:
 
-  - **(c)** Grant exemptions from this Act, and from regulations and rules made under this Act, relevant to any exercise of the Minister's powers under this subsection.
+  - **(c)** grant exemptions from this Act, and from regulations and rules made under this Act, relevant to any exercise of the Minister's powers under this subsection.
 
 - **(2A)** Every New Zealand registered aircraft shall, while being operated over the high seas, be operated in a manner that complies with the Rules of the Air contained in Annex 2 of the Convention.
 
@@ -26,13 +26,13 @@
 
 - **(5)** Nothing in this Act shall be interpreted as limiting the privileges or immunities of—
 
-  - **(a)** Any foreign military aircraft; or
+  - **(a)** any foreign military aircraft; or
 
-  - **(b)** The officers and crew of any foreign military aircraft.
+  - **(b)** the officers and crew of any foreign military aircraft.
 
 ## History
 
-- Subsection (1) was amended, as from 13 August 1996, by section 3 Civil Aviation Amendment Act 1996 (1996 No 91) by inserting Except as provided in section 53A and section 96A of this Act,.
-- Subsection (1) was amended, as from 1 June 2004, by section 5 Civil Aviation Amendment Act 2004 (2004 No 8) by inserting , Part 5A, after section 53A.
-- Subsection (2) was substituted, as from 10 August 1992, by section 3 Civil Aviation Amendment Act 1992 (1992 No 75).
-- Subsection (2A) was inserted, as from 10 August 1992, by section 3 Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 4(1): amended, on 1 June 2004, by section 5 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 4(1): amended, on 13 August 1996, by section 3 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 4(2): substituted, on 10 August 1992, by section 3 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 4(2A): inserted, on 10 August 1992, by section 3 of the Civil Aviation Amendment Act 1992 (1992 No 75).

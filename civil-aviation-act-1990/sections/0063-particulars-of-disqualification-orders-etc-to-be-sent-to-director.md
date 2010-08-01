@@ -4,4 +4,4 @@ Where a Court makes an order disqualifying a person from holding or obtaining an
 
 ## History
 
-- Section 63 was amended, as from 10 August 1992, by section 40 Civil Aviation Amendment Act 1992 (1992 No 75) by substituting Director for Secretary.
+- Section 63: amended, on 10 August 1992, by section 40 of the Civil Aviation Amendment Act 1992 (1992 No 75).

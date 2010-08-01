@@ -26,4 +26,4 @@
 
 ## History
 
-- Sections 14A to 14C were inserted, as from 1 December 2004, by section 4 Civil Aviation Amendment Act (No 2) 2004 (2004 No 95). *See* section 13 of that Act for the transitional provisions relating to rules.
+- Section 14B: inserted, on 1 December 2004, by section 4 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).

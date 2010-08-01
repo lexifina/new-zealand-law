@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 8 was substituted, as from 10 August 1992, by section 5 Civil Aviation Amendment Act 1992 (1992 No 75).
-- Subsection (2) was substituted, as from 13 August 1996, by section 5 Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 8: substituted, on 10 August 1992, by section 5 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 8(2): substituted, on 13 August 1996, by section 5 of the Civil Aviation Amendment Act 1996 (1996 No 91).

@@ -18,8 +18,6 @@
 
   - **(b)** recognised by the Director under the rules
 
-> medical certificate: this definition was substituted, as from 1 June 2004, by section 15 Civil Aviation Amendment Act 2004 (2004 No 8).
-
   **operator** includes an air traffic service provider.
 
 - **(2)** A medical certificate is not an aviation document.
@@ -32,4 +30,5 @@
 
 ## History
 
-- Part 2A (sections 27A to 27R) was inserted, as from 1 April 2002, by section 5 Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 27A: inserted, on 1 April 2002, by section 5 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 27A(1) *medical certificate*: substituted, on 1 June 2004, by section 15 of the Civil Aviation Amendment Act 2004 (2004 No 8).

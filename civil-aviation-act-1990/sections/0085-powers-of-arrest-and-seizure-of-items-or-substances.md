@@ -2,9 +2,9 @@
 
 - **(1)** Every aviation security officer is justified in arresting without warrant any person on or in the vicinity of any security designated aerodrome or security designated navigation installation if he or she has reasonable grounds to believe that an offence has been or is being committed by that person against any of the following enactments:
 
-  - **(a)** Sections 3, 4, 5, 5A, and 11 of the Aviation Crimes Act 1972:
+  - **(a)** sections 3, 4, 5, 5A, and 11 of the Aviation Crimes Act 1972:
 
-  - **(b)** Section 45 of the Arms Act 1983 (which relates to unlawful carriage of firearms, ammunition, or explosives).
+  - **(b)** section 45 of the Arms Act 1983 (which relates to unlawful carriage of firearms, ammunition, or explosives).
 
 - **(1A)** An aviation security officer may—
 
@@ -38,11 +38,11 @@
 
 ## History
 
-- Section 85 heading: amended, on 26 September 2007, by section 16(1) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 85(1)(a): amended, on 26 September 2007, by section 16(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 85(1A): inserted, on 26 September 2007, by section 16(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 85(1B): inserted, on 26 September 2007, by section 16(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 85(1C): inserted, on 26 September 2007, by section 16(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 85(1D): inserted, on 26 September 2007, by section 16(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 85(3): amended, on 26 September 2007, by section 16(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 85(4): added, on 26 September 2007, by section 16(5) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 85 heading: amended, on 26 September 2007, by section 16(1) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 85(1)(a): amended, on 26 September 2007, by section 16(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 85(1A): inserted, on 26 September 2007, by section 16(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 85(1B): inserted, on 26 September 2007, by section 16(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 85(1C): inserted, on 26 September 2007, by section 16(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 85(1D): inserted, on 26 September 2007, by section 16(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 85(3): amended, on 26 September 2007, by section 16(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 85(4): added, on 26 September 2007, by section 16(5) of the Civil Aviation Amendment Act 2007 (2007 No 89).

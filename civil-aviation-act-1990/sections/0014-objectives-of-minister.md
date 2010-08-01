@@ -8,4 +8,4 @@ The objectives of the Minister under this Act are—
 
 ## History
 
-- Section 14 was substituted, as from 1 December 2004, by section 4 Civil Aviation Amendment Act (No 2) 2004 (2004 No 95). *See* section 13 of that Act for the transitional provisions relating to rules.
+- Section 14: substituted, on 1 December 2004, by section 4 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).

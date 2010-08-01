@@ -8,9 +8,9 @@
 
 - **(4)** Where damage or loss is caused in the manner described in subsection (3) of this section and in circumstances in which—
 
-  - **(a)** Damages are recoverable from the owner of the aircraft in respect of the damage or loss by virtue only of the provisions of subsection (3) of this section; and
+  - **(a)** damages are recoverable from the owner of the aircraft in respect of the damage or loss by virtue only of the provisions of subsection (3) of this section; and
 
-  - **(b)** Some person other than the owner is liable to pay damages in respect of the damage or loss,—
+  - **(b)** some person other than the owner is liable to pay damages in respect of the damage or loss,—
 
   the owner shall be entitled to be indemnified by that other person against any claim in respect of the damage or loss.
 

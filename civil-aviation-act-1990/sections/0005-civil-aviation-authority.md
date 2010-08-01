@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 5 was repealed, as from 10 August 1992, by section 4 Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 5: repealed, on 10 August 1992, by section 4 of the Civil Aviation Amendment Act 1992 (1992 No 75).

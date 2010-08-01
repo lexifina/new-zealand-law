@@ -10,16 +10,16 @@
 
   - **(b)** Additional Protocol No 2:
 
-  - **(c)** The Guadalajara Convention:
+  - **(c)** the Guadalajara Convention:
 
-  - **(d)** The Hague Protocol:
+  - **(d)** the Hague Protocol:
 
   - **(e)** Protocol No 4:
 
-  - **(f)** The Warsaw Convention.
+  - **(f)** the Warsaw Convention.
 
 - **(4)** Any certificate given under subsection (3) must be received in evidence in any proceedings and, in the absence of proof to the contrary, is sufficient evidence of the matters stated in the certificate.
 
 ## History
 
-- Part 9A (sections 91A to 91T) was inserted, as from 1 December 1999, by section 3 Civil Aviation Amendment Act 1999 (1999 No 70). *See* clause 2 Civil Aviation Amendment Act 1999 Commencement Order 1999 (1999/280).
+- Section 91D: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).

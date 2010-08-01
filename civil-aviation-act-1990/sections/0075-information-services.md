@@ -6,4 +6,5 @@
 
 ## History
 
-- Subsections (1) and (2) were amended, as from 10 August 1992, by section 40 Civil Aviation Amendment Act 1992 (1992 No 75) by substituting Authority for Secretary.
+- Section 75(1): amended, on 10 August 1992, by section 40 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 75(2): amended, on 10 August 1992, by section 40 of the Civil Aviation Amendment Act 1992 (1992 No 75).
