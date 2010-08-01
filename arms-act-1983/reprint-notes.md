@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Arms Act 1983.
-The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 August 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -79,7 +79,9 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
-Policing Act 2008 (2008 No 72): section 130(1)
+Cluster Munitions Prohibition Act 2009 (2009 No 68): section 20
+
+Policing Act 2008 (2008 No 72): section 130(1)
 
 Visiting Forces Act 2004 (2004 No 59): section 26
 

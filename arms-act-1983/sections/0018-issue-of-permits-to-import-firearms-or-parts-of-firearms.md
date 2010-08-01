@@ -22,9 +22,10 @@
 
 - **(4)** Any permit issued for the purposes of section 16(1) may be at any time revoked by a commissioned officer of Police.
 
-- **(5)** A permit for the purposes of section 16(1) is in no case to be granted in respect of an anti-personnel mine.
+- **(5)** A permit for the purposes of section 16(1) is in no case to be granted in respect of an anti-personnel mine or a cluster munition.
 
 ## History
 
 - Section 18: substituted, on 1 November 1992, by section 6 of the Arms Amendment Act 1992 (1992 No 95).
 - Section 18(5): added, on 9 December 1998, by section 30(2) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
+- Section 18(5): amended, on 1 August 2010, by section 20(5) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).

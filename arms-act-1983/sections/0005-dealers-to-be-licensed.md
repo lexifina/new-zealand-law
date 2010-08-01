@@ -12,10 +12,11 @@
 
 - **(3)** A dealer's licence shall be issued if the commissioned officer of Police to whom the application is made is satisfied that the applicant is a fit and proper person to carry on the business of a dealer in, or manufacturer for sale of, firearms, airguns, pistols, and restricted weapons.
 
-- **(3A)** Despite subsections (1) to (3), no dealer's licence is to be issued for the carrying on of business as a dealer in, or manufacturer for sale of, anti-personnel mines.
+- **(3A)** Despite subsections (1) to (3), no dealer's licence is to be issued for the carrying on of business as a dealer in, or manufacturer for sale of, anti-personnel mines or cluster munitions.
 
 - **(4)** Every person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $1,000 who contravenes subsection (1).
 
 ## History
 
 - Section 5(3A): inserted, on 9 December 1998, by section 30(1) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
+- Section 5(3A): amended, on 1 August 2010, by section 20(4) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).

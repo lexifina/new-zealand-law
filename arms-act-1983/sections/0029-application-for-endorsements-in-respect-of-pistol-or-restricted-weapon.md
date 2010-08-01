@@ -8,7 +8,7 @@
 
   may apply at an Arms Office to a member of the Police for an endorsement permitting that person to have possession of that kea gun.
 
-- **(2)** Any person, being an applicant for a firearms licence or a holder of a firearms licence, may apply at an Arms Office to a member of the Police for an endorsement permitting that person to have possession of a pistol or a restricted weapon (other than an anti-personnel mine) in his capacity as—
+- **(2)** Any person, being an applicant for a firearms licence or a holder of a firearms licence, may apply at an Arms Office to a member of the Police for an endorsement permitting that person to have possession of a pistol or a restricted weapon (other than an anti-personnel mine or a cluster munition) in his capacity as—
 
   - **(a)** a member of an incorporated pistol shooting club for the time being recognised by the Commissioner for the purposes of this section; or
 
@@ -34,5 +34,6 @@
 
 ## History
 
+- Section 29(2): amended, on 1 August 2010, by section 20(6) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
 - Section 29(2): amended, on 9 December 1998, by section 30(3) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
 - Section 29(2)(e): substituted, on 1 November 1992, by section 11 of the Arms Amendment Act 1992 (1992 No 95).

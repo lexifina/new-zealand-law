@@ -16,6 +16,8 @@
 
     - **(iv)** an officer as defined by section 4 of the Anti-Personnel Mines Prohibition Act 1998; or
 
+    - **(iva)** an officer as defined by section 7 of the Cluster Munitions Prohibition Act 2009; or
+
     - **(v)** a person authorised by the Commissioner to provide training to members of the Police in the use of a restricted weapon that is a gas or some other disabling substance, or a device designed to discharge such a substance; or
 
     - **(vi)** an employee of the body that, immediately before the commencement of the Arms Amendment Act 2000 was known as the Institute of Environmental Science and Research Ltd; or
@@ -34,3 +36,4 @@
 
 - Section 3(2)(a): substituted, on 15 November 2000, by section 3 of the Arms Amendment Act 2000 (2000 No 53).
 - Section 3(2)(a)(ia): inserted, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).
+- Section 3(2)(a)(iva): inserted, on 1 August 2010, by section 20(3) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).

@@ -24,6 +24,8 @@ In this Act, unless the context otherwise requires,—
 
 **arms office** means any Police station or Police office appointed as such by the Commissioner
 
+**cluster munition** has the meaning given to it by section 6 of the Cluster Munitions Prohibition Act 2009
+
 **Commissioner** means the Commissioner of Police
 
 **explosive**—
@@ -116,8 +118,9 @@ In this Act, unless the context otherwise requires,—
 
 - Section 2 *anti-personnel mine*: inserted, on 9 December 1998, by section 28 of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
 - Section 2 *antique firearm*: substituted, on 1 November 1992, by section 2(1) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 2 *cluster munition*: inserted, on 1 August 2010, by section 20(2) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
 - Section 2 *explosive* paragraph (d): substituted, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
-- Section 2 *member of the Police*: substituted, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 2 *member of the Police*: substituted, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Section 2 *military style semi-automatic firearm*: inserted, on 1 November 1992, by section 2(2) of the Arms Amendment Act 1992 (1992 No 95).
 - Section 2 *part*: inserted, on 1 November 1992, by section 2(2) of the Arms Amendment Act 1992 (1992 No 95).
 - Section 2 *sporting configuration*: added, on 1 November 1992, by section 2(3) of the Arms Amendment Act 1992 (1992 No 95).
