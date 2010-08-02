@@ -12,5 +12,6 @@
 
 ## History
 
+- Section 2(3): section 477 brought into force, on 2 August 2010, by clause 2(1) of the Immigration Act 2009 Commencement Order 2010 (SR 2010/185).
 - Section 2(1): amended, on 9 April 2010, by section 4(1) of the Immigration Act 2009 Amendment Act 2010 (2010 No 10).
 - Section 2(5): added, on 9 April 2010, by section 4(2) of the Immigration Act 2009 Amendment Act 2010 (2010 No 10).
