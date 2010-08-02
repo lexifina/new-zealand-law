@@ -15,4 +15,4 @@
 
 ## History
 
-- Section 93A was inserted, as from 17 December 2002, by section 53 Victims' Rights Act 2002 (2002 No 39).
+- Section 93A: inserted, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).

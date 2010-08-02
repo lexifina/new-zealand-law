@@ -17,5 +17,5 @@
 
 ## History
 
-- Sections 18A to 18F were inserted, as from 18 November 1991, by section 9 Immigration Amendment Act 1991 (1991 No 113).
-- Section 18B was substituted, as from 9 September 2003, by section 12(1) Immigration Amendment Act (No 2) 2003 (2003 No 47).
+- Section 18B: inserted, on 18 November 1991, by section 9 of the Immigration Amendment Act 1991 (1991 No 113).
+- Section 18B: substituted, on 9 September 2003, by section 12(1) of the Immigration Amendment Act (No 2) 2003 (2003 No 47).

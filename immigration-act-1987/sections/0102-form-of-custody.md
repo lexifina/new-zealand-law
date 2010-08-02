@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting a prison for a penal institution, and shall be treated for the purposes of the Penal Institution Act 1954 as if that person were an inmate awaiting trial. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 102(2): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

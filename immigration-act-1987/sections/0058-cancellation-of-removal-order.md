@@ -35,9 +35,10 @@
 
 ## History
 
-- Subsections (1)(a)(i) and (2)(a)(i) were amended, as from 1 November 1989, by section 449 Children, Young Persons, and Their Families Act 1989 (1989 No 24) by substituting section 2(1) of the Children, Young Persons, and Their Families Act 1989 for section 2 of the Children and Young Persons Act 1974.
-- Subsection (2)(b) was amended, as from 18 November 1991, by section 23(2) Immigration Amendment Act 1991 (1991 No 113) by substituting on whom a removal order has not been served for in respect of whom a removal warrant has not been issued.
-- Part 2 (comprising sections 45 to 70) was substituted for the old Part 2 (comprising sections 45 to 71), as from 1 October 1999, by section 34 Immigration Amendment Act 1999 (1999 No 16).
+- Section 58: substituted, on 1 October 1999, by section 34 of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 58(1)(a)(i): amended, on 1 November 1989, by section 449 of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).
+- Section 58(2)(a)(i): amended, on 1 November 1989, by section 449 of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).
+- Section 58(2)(b): amended, on 18 November 1991, by section 23(2) of the Immigration Amendment Act 1991 (1991 No 113).
 - Section 58(5): substituted, on 17 November 2009, by section 476 of the Immigration Act 2009 (2009 No 51).
 - Section 58(6): added, on 17 November 2009, by section 476 of the Immigration Act 2009 (2009 No 51).
 - Section 58(7): added, on 17 November 2009, by section 476 of the Immigration Act 2009 (2009 No 51).

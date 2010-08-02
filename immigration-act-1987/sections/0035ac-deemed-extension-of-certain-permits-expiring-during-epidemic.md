@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 35AC was inserted, as from 19 December 2006, by section 5 Immigration Amendment Act (No 2) 2006 (2006 No 87).
+- Section 35AC: inserted, on 19 December 2006, by section 5 of the Immigration Amendment Act (No 2) 2006 (2006 No 87).

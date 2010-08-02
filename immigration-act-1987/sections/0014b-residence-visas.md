@@ -2,11 +2,11 @@
 
 - **(1)** Every person who—
 
-  - **(a)** Is outside New Zealand; and
+  - **(a)** is outside New Zealand; and
 
-  - **(b)** Wishes to come to New Zealand and be granted a residence permit; and
+  - **(b)** wishes to come to New Zealand and be granted a residence permit; and
 
-  - **(c)** Will not be exempt under this Act from the requirement to hold a permit,—
+  - **(c)** will not be exempt under this Act from the requirement to hold a permit,—
 
   shall, before proceeding to New Zealand, apply in the prescribed manner for, and obtain, a residence visa, unless the person is exempt from this requirement by virtue of any regulations or any special direction made under this Act.
 
@@ -20,9 +20,9 @@
 
 - **(3)** It is the responsibility of the applicant to ensure that all information, evidence, and submissions that the applicant wishes to have considered in support of the application are provided when the application is made, and the Minister or visa officer considering the application—
 
-  - **(a)** Is not obliged to seek any further information, evidence, or submissions; and
+  - **(a)** is not obliged to seek any further information, evidence, or submissions; and
 
-  - **(b)** May determine the application on the basis of the information, evidence, and submissions provided.
+  - **(b)** may determine the application on the basis of the information, evidence, and submissions provided.
 
 - **(4)** Nothing in subsection (3) of this section prevents the Minister or visa officer from taking into account when determining the application any information, evidence, or submissions provided by the applicant at any time before the decision on the application is made.
 
@@ -34,5 +34,5 @@
 
 ## History
 
-- Sections 14A to 14E were inserted, as from 18 November 1991, by section 8 Immigration Amendment Act 1991 (1991 No 113).
-- Subsection (1A) was inserted, as from 9 September 2003, by section 10 Immigration Amendment Act (No 2) 2003 (2003 No 47).
+- Section 14B: inserted, on 18 November 1991, by section 8 of the Immigration Amendment Act 1991 (1991 No 113).
+- Section 14B(1A): inserted, on 9 September 2003, by section 10 of the Immigration Amendment Act (No 2) 2003 (2003 No 47).

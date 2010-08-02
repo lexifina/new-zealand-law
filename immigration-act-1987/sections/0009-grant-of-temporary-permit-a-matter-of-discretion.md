@@ -2,17 +2,17 @@
 
 - **(1)** Except as provided in section 23(2) or section 52 or section 127(1) of this Act,—
 
-  - **(a)** No person is entitled as of right to a temporary permit; and
+  - **(a)** no person is entitled as of right to a temporary permit; and
 
-  - **(b)** Any question whether or not—
+  - **(b)** any question whether or not—
 
-    - **(i)** To grant a temporary permit to any person and (if so) for what period; or
+    - **(i)** to grant a temporary permit to any person and (if so) for what period; or
 
-    - **(ii)** To impose any condition on a temporary permit (other than a condition imposed by section 27(1) of this Act); or
+    - **(ii)** to impose any condition on a temporary permit (other than a condition imposed by section 27(1) of this Act); or
 
-    - **(iii)** To vary or cancel any condition of a temporary permit; or
+    - **(iii)** to vary or cancel any condition of a temporary permit; or
 
-    - **(iv)** To revoke any temporary permit—
+    - **(iv)** to revoke any temporary permit—
 
     is a matter for the discretion of the Minister or, subject to any special direction given under this Act, the appropriate immigration officer.
 
@@ -22,5 +22,5 @@
 
 ## History
 
-- Sections 8, 9 and 10 were substituted, as from 18 November 1991, by section 5 Immigration Amendment Act 1991 (1991 No 113).
-- Subsection (1) was amended, as from 1 October 1999, by section 7 Immigration Amendment Act 1999 (1999 No 16) by substituting the expression section 52 for the expression section 63E(c).
+- Section 9: substituted, on 18 November 1991, by section 5 of the Immigration Amendment Act 1991 (1991 No 113).
+- Section 9(1): amended, on 1 October 1999, by section 7 of the Immigration Amendment Act 1999 (1999 No 16).

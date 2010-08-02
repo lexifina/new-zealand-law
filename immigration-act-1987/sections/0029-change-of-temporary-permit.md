@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 April 1993, by section 3(5) Immigration Amendment Act 1992 (1992 No 88) by inserting (other than a temporary permit that is subject to the condition specified in section 27A(2) of this Act).
+- Section 29(1): amended, on 1 April 1993, by section 3(5) of the Immigration Amendment Act 1992 (1992 No 88).

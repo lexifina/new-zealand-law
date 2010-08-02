@@ -4,15 +4,15 @@
 
 - **(2)** Every such entry must specify the following information:
 
-  - **(a)** The name of the visa or permit holder:
+  - **(a)** the name of the visa or permit holder:
 
-  - **(b)** The passport number of the visa or permit holder or, where the holder is accepted without a passport, the holder's date of birth and nationality (if known):
+  - **(b)** the passport number of the visa or permit holder or, where the holder is accepted without a passport, the holder's date of birth and nationality (if known):
 
-  - **(c)** The date on which the visa or permit is issued or granted:
+  - **(c)** the date on which the visa or permit is issued or granted:
 
-  - **(d)** Either the date on which the visa or permit will expire, or the period for which it is granted:
+  - **(d)** either the date on which the visa or permit will expire, or the period for which it is granted:
 
-  - **(e)** Such other matters, including conditions, as may apply in respect of the visa or permit.
+  - **(e)** such other matters, including conditions, as may apply in respect of the visa or permit.
 
 - **(3)** Where a visa or permit is issued or granted in the manner set out in subsection (1), then in the absence of evidence to the contrary the information so entered and retained in the records of the Department of Labour is to be presumed to be correct for the purposes of this Act, notwithstanding any differences between that information and any information contained in any copy of the permit later given to the permit holder.
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 35AB was inserted, as from 1 October 1999, by section 29 Immigration Amendment Act 1999 (1999 No 16).
+- Section 35AB: inserted, on 1 October 1999, by section 29 of the Immigration Amendment Act 1999 (1999 No 16).

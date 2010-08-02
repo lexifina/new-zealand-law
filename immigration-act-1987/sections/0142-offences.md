@@ -2,19 +2,19 @@
 
 - **(1)** Every person commits an offence against this Act who—
 
-  - **(a)** Makes any statement, or provides any information, evidence, or submission, knowing that it is false or misleading in any material respect, in support of—
+  - **(a)** makes any statement, or provides any information, evidence, or submission, knowing that it is false or misleading in any material respect, in support of—
 
-    - **(i)** Any application or request (whether by that person or by another person) for a visa or permit, or any expression of interest in residence under section 13D; or
+    - **(i)** any application or request (whether by that person or by another person) for a visa or permit, or any expression of interest in residence under section 13D; or
 
-    - **(ii)** Any claim to an exemption; or
+    - **(ii)** any claim to an exemption; or
 
-    - **(iii)** Any request for variation of the conditions of a permit; or
+    - **(iii)** any request for variation of the conditions of a permit; or
 
-    - **(iv)** Any appeal or application in the nature of an appeal to the Minister, the Residence Review Board, the Removal Review Authority, or the Tribunal; or
+    - **(iv)** any appeal or application in the nature of an appeal to the Minister, the Residence Review Board, the Removal Review Authority, or the Tribunal; or
 
-  - **(b)** Without reasonable excuse, refuses or fails to produce or surrender any document or to supply any information when required to do so by an immigration officer in accordance with any of the provisions of this Act; or
+  - **(b)** without reasonable excuse, refuses or fails to produce or surrender any document or to supply any information when required to do so by an immigration officer in accordance with any of the provisions of this Act; or
 
-  - **(c)** Without reasonable excuse, produces or surrenders any document or supplies any information to an immigration officer or visa officer or refugee status officer knowing that it is false or misleading in any material respect; or
+  - **(c)** without reasonable excuse, produces or surrenders any document or supplies any information to an immigration officer or visa officer or refugee status officer knowing that it is false or misleading in any material respect; or
 
   - **(d)** whether within or outside New Zealand, produces or surrenders or passes off a passport, certificate of identity, visa, permit, invitation to apply for residence, or certificate of citizenship, or anything purporting to be a passport, certificate of identity, visa, permit, invitation to apply for residence, or certificate of citizenship,—
 
@@ -50,11 +50,11 @@
 
   - **(fa)**
 
-  - **(g)** Resists or intentionally obstructs any visa officer or immigration officer or member of the Police in the exercise of the powers of that officer or member under this Act; or
+  - **(g)** resists or intentionally obstructs any visa officer or immigration officer or member of the Police in the exercise of the powers of that officer or member under this Act; or
 
-  - **(h)** Not being a visa officer or an immigration officer or a refugee status officer, personates or pretends to be a visa officer or immigration officer or refugee status officer; or
+  - **(h)** not being a visa officer or an immigration officer or a refugee status officer, personates or pretends to be a visa officer or immigration officer or refugee status officer; or
 
-  - **(i)** For the purpose of encouraging, inducing, deterring, or preventing immigration to New Zealand of any person or class of persons, publishes, disseminates, or causes or procures the publication of any information or representations knowing that the information is, or the representations are, false or misleading; or
+  - **(i)** for the purpose of encouraging, inducing, deterring, or preventing immigration to New Zealand of any person or class of persons, publishes, disseminates, or causes or procures the publication of any information or representations knowing that the information is, or the representations are, false or misleading; or
 
   - **(j)**
 
@@ -80,22 +80,25 @@
 
 ## History
 
-- Subsection (1)(a) was substituted, as from 18 November 1991, by section 45 Immigration Amendment Act 1991 (1991 No 113).
-- Subsection (1)(a)(i) was amended, as from 9 September 2003, by section 17(1)(a) Immigration Amendment Act (No 2) 2003 (2003 No 47) by inserting , or any expression of interest in residence under section 13D after visa or permit.
-- Subsection (1)(a)(iv) was amended, as from 9 September 2003, by section 12(2) Immigration Amendment Act (No 2) 2003 (2003 No 47) by substituting Residence Review Board for Residence Appeal Authority.
-- Subsection (1)(c) was amended, as from 1 October 1999, by section 50(1) Immigration Amendment Act 1999 (1999 No 16) by inserting or visa officer or refugee status officer.
-- Subsection (1)(d) was substituted, as from 18 June 2002, by section 15(1) Immigration Amendment Act 2002 (2002 No 22).
-- Subsection (1)(d) was amended, as from 9 September 2003, by section 17(1)(b) Immigration Amendment Act (No 2) 2003 (2003 No 47) by inserting invitation to apply for residence, after the expression permit,, where it twice occurs.
-- Subsection (1)(e) was substituted, as from 18 June 2002, by section 15(1) Immigration Amendment Act 2002 (2002 No 22).
-- Subsection (1)(e) was amended, as from 9 September 2003, by section 17(1)(c) Immigration Amendment Act (No 2) 2003 (2003 No 47) by inserting invitation to apply for residence, after the expression permit,, where it twice occurs.
-- Subsection (1)(ea) to (ec) were inserted, as from 18 June 2002, by section 15(1) Immigration Amendment Act 2002 (2002 No 22).
-- Subsection (1)(f) was substituted, as from 18 June 2002, by section 15(1) Immigration Amendment Act 2002 (2002 No 22).
-- Subsection (1)(fa) was inserted, as from 16 June 1999, by section 50(2) Immigration Amendment Act 1999 (1999 No 16).
-- Subsection (1)(fa) was repealed, as from 18 June 2002, by section 15(1) Immigration Amendment Act 2002 (2002 No 22).
-- Subsection (1)(h) was amended, as from 1 October 1999, by section 50(3)(a) Immigration Amendment Act 1999 (1999 No 16) by inserting or a refugee status officer.
-- Subsection (1)(h) was amended, as from 1 October 1999, by section 50(3)(b) Immigration Amendment Act 1999 (1999 No 16) by inserting or refugee status officer.
-- Subsection (1)(i) was amended, as from 1 October 1999, by section 50(4) Immigration Amendment Act 1999 (1999 No 16) by inserting the expression ; or.
+- Section 142(1)(a): substituted, on 18 November 1991, by section 45 of the Immigration Amendment Act 1991 (1991 No 113).
+- Section 142(1)(a)(i): amended, on 9 September 2003, by section 17(1)(a) of the Immigration Amendment Act (No 2) 2003 (2003 No 47).
+- Section 142(1)(a)(iv): amended, on 9 September 2003, by section 12(2) of the Immigration Amendment Act (No 2) 2003 (2003 No 47).
+- Section 142(1)(c): amended, on 1 October 1999, by section 50(1) of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 142(1)(d): substituted, on 18 June 2002, by section 15(1) of the Immigration Amendment Act 2002 (2002 No 22).
+- Section 142(1)(d): amended, on 9 September 2003, by section 17(1)(b) of the Immigration Amendment Act (No 2) 2003 (2003 No 47).
+- Section 142(1)(e): substituted, on 18 June 2002, by section 15(1) of the Immigration Amendment Act 2002 (2002 No 22).
+- Section 142(1)(e): amended, on 9 September 2003, by section 17(1)(c) of the Immigration Amendment Act (No 2) 2003 (2003 No 47).
+- Section 142(1)(ea): inserted, on 18 June 2002, by section 15(1) of the Immigration Amendment Act 2002 (2002 No 22).
+- Section 142(1)(eb): inserted, on 18 June 2002, by section 15(1) of the Immigration Amendment Act 2002 (2002 No 22).
+- Section 142(1)(ec): inserted, 18 June 2002, by section 15(1) of the Immigration Amendment Act 2002 (2002 No 22).
+- Section 142(1)(f): substituted, on 18 June 2002, by section 15(1) of the Immigration Amendment Act 2002 (2002 No 22).
+- Section 142(1)(fa): inserted, on 16 June 1999, by section 50(2) of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 142(1)(fa): repealed, on 18 June 2002, by section 15(1) of the Immigration Amendment Act 2002 (2002 No 22).
+- Section 142(1)(h): amended, on 1 October 1999, by section 50(3)(a) of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 142(1)(h): amended, on 1 October 1999, by section 50(3)(b) of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 142(1)(i): amended, on 1 October 1999, by section 50(4) of the Immigration Amendment Act 1999 (1999 No 16).
 - Section 142(1)(j): repealed, on 4 May 2008, by section 95 of the Immigration Advisers Licensing Act 2007 (2007 No 15).
-- Subsection (1)(j) was inserted, as from 1 October 1999, by section 50(4) Immigration Amendment Act 1999 (1999 No 16).
-- Subsection (1)(j) was substituted, as from 9 September 2003, by section 17(2) Immigration Amendment Act (No 2) 2003 (2003 No 47).
-- Subsections (2) and (3) were inserted, as from 18 June 2002, by section 15(2) Immigration Amendment Act 2002 (2002 No 22).
+- Section 142(1)(j): inserted, on 1 October 1999, by section 50(4) of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 142(1)(j): substituted, on 9 September 2003, by section 17(2) of the Immigration Amendment Act (No 2) 2003 (2003 No 47).
+- Section (2): inserted, on 18 June 2002, by section 15(2) of the Immigration Amendment Act 2002 (2002 No 22).
+- Section (3): inserted, on 18 June 2002, by section 15(2) of the Immigration Amendment Act 2002 (2002 No 22).

@@ -4,9 +4,9 @@
 
 - **(2)** Without limiting subsection (1), the Authority may direct an immigration officer to grant the successful appellant—
 
-  - **(a)** A residence permit subject to such requirements (if any) as the Authority may determine; or
+  - **(a)** a residence permit subject to such requirements (if any) as the Authority may determine; or
 
-  - **(b)** A temporary permit for such period and subject to such conditions (if any) as the Authority may determine.
+  - **(b)** a temporary permit for such period and subject to such conditions (if any) as the Authority may determine.
 
 - **(3)** For the avoidance of doubt, the Authority may direct an immigration officer to grant the successful applicant a permit, and an immigration officer must accordingly grant the permit, even though the applicant is a person who would normally be prohibited from being granted a permit under section 7(1).
 
@@ -18,5 +18,5 @@
 
 ## History
 
-- Sections 50 to 52 and heading were substituted, as from 18 November 1991, and section 52A inserted, as from 18 November 1991, by section 23(1) Immigration Amendment Act 1991 (1991 No 113).
-- Part 2 (comprising sections 45 to 70) was substituted for the old Part 2 (comprising sections 45 to 71), as from 1 October 1999, by section 34 Immigration Amendment Act 1999 (1999 No 16).
+- Section 52: substituted, on 1 October 1999, by section 34 of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 52: substituted, on 18 November 1991, on 18 November 1991, by section 23(1)of the Immigration Amendment Act 1991 (1991 No 113).

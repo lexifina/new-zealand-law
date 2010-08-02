@@ -4,17 +4,17 @@
 
 - **(2)** Every pre-cleared permit shall specify—
 
-  - **(a)** The name of the permit holder:
+  - **(a)** the name of the permit holder:
 
-  - **(b)** The passport number of the permit holder or, where the person is accepted for travel without a passport, the permit holder's date of birth and nationality (if known):
+  - **(b)** the passport number of the permit holder or, where the person is accepted for travel without a passport, the permit holder's date of birth and nationality (if known):
 
-  - **(c)** The date on which the permit is granted (being that date in the country in which it is granted):
+  - **(c)** the date on which the permit is granted (being that date in the country in which it is granted):
 
-  - **(d)** Either—
+  - **(d)** either—
 
-    - **(i)** The date on which it will expire; or
+    - **(i)** the date on which it will expire; or
 
-    - **(ii)** The period for which it is granted.
+    - **(ii)** the period for which it is granted.
 
 - **(3)** Where a pre-cleared temporary permit specifies the period for which it is granted, rather than the date on which it will expire, that period shall commence to run on and from the date specified in the permit under subsection (2)(c) of this section as if the permit had been granted on that specified date in New Zealand, notwithstanding any date or time differences between New Zealand and the country in which the permit was granted.
 
@@ -26,5 +26,5 @@
 
 ## History
 
-- Sections 35B to 35I were inserted, as from 15 November 1993, by section 2 Immigration Amendment Act 1993 (1993 No 100).
-- Subsection (5) was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27) by substituting arrival hall for examination station.
+- Section 35E: inserted, on 15 November 1993, by section 2 of the Immigration Amendment Act 1993 (1993 No 100).
+- Section 35E(5): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).

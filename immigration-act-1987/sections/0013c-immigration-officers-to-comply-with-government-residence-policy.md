@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 13A to 13C were inserted, as from 18 November 1991, by section 7 Immigration Amendment Act 1991 (1991 No 113).
+- Section 13C: inserted, on 18 November 1991, by section 7 of the Immigration Amendment Act 1991 (1991 No 113).

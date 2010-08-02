@@ -1,6 +1,6 @@
 # Schedule 2: Provisions relating to Deportation Review Tribunal
 
-*Made under Section 103(6)*
+*Made under s 103(6)*
 
 ## 1: Term of office
 
@@ -10,6 +10,8 @@
 
 - **(3)** Notwithstanding that the term of office of a member of the Tribunal has expired or that a member of the Tribunal has resigned, the member shall be deemed to continue a member of the Tribunal for the purpose of deciding any appeal that was wholly heard before the expiry of the term of office or before the resignation took effect, as the case may be.
 
+> Clause 1(1): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+
 ## 2: Extraordinary vacancies
 
 - **(1)** Any member of the Tribunal may at any time be removed from office by the Minister of Justice for inability to perform the functions of the office, bankruptcy, neglect of duty, or misconduct, proved to the satisfaction of the Minister, or may at any time resign the office by writing addressed to the Minister.
@@ -17,8 +19,6 @@
 - **(2)** If any member of the Tribunal dies or resigns or is removed from office, the office shall become vacant and the vacancy shall be deemed to be an extraordinary vacancy.
 
 - **(3)** The Minister of Justice may appoint any person to fill an extraordinary vacancy for the residue of any period for which the vacating member was appointed.
-
-> Subclause (1) was amended, as from 1 January 2002, by section 70(1) Human Rights Amendment Act 2001 (2001 No 96), by substituting inability to perform the functions of the office for disability.
 
 ## 3: Fees and allowances
 
@@ -72,4 +72,4 @@ No member of the Tribunal shall be personally liable for any act done or omitted
 
 - **(2)** Subject to subclause (1) of this clause, the Evidence Act 2006 shall apply to the Tribunal in the same manner as if the Tribunal were a *Court* within the meaning of that Act.
 
-> Clause 11(2) was amended, as from 1 August 2007, by section 216 Evidence Act 2006 (2006 No 69) by substituting Evidence Act 2006 for Evidence Act 1908. *See* clause 2(2) Evidence Act 2006 Commencement Order 2007 (SR 2007/190).
+> Clause 11(2): amended, on 1 August 2007, by section 216 of the Evidence Act 2006 (2006 No 69).

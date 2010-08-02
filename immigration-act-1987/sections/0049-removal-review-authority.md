@@ -16,6 +16,6 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 18 November 1991, by section 23(2) Immigration Amendment Act 1991 (1991 No 113).
-- Subsection (2) was amended, as from 18 November 1991, by section 23(2) Immigration Amendment Act 1991 (1991 No 113) by substituting removal order has been served for application for a removal warrant has been made.
-- Part 2 (comprising sections 45 to 70) was substituted for the old Part 2 (comprising sections 45 to 71), as from 1 October 1999, by section 34 Immigration Amendment Act 1999 (1999 No 16).
+- Section 49: substituted, on 1 October 1999, by section 34 of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 49(1): substituted, on 18 November 1991, by section 23(2) of the Immigration Amendment Act 1991 (1991 No 113).
+- Section 49(2): amended, on 18 November 1991, by section 23(2) of the Immigration Amendment Act 1991 (1991 No 113).

@@ -14,6 +14,7 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 18 November 1991, by section 41 Immigration Amendment Act 1991 (1991 No 113).
-- Subsection (1) was substituted, as from 1 October 1999, by section 42(1) Immigration Amendment Act 1999 (1999 No 16).
-- Subsections (2) and (6) were amended, as from 1 October 1999, by section 42(2) Immigration Amendment Act 1999 (1999 No 16) by inserting or visa officer.
+- Section 131(1): substituted, on 18 November 1991, by section 41 of the Immigration Amendment Act 1991 (1991 No 113).
+- Section 131(1): substituted, on 1 October 1999, by section 42(1) of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 131(2): amended, on 1 October 1999, by section 42(2) of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 131(6): amended, on 1 October 1999, by section 42(2) of the Immigration Amendment Act 1999 (1999 No 16).

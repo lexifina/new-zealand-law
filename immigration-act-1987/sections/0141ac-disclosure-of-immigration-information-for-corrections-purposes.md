@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 141AC was inserted, as from 1 June 2005, by section 204 Corrections Act 2004 (2004 No 50). *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 141AC: inserted, on 1 June 2005, by section 204 of the Corrections Act 2004 (2004 No 50).

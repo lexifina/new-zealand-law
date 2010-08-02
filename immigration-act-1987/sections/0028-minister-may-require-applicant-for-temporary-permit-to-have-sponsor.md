@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 18 November 1991, by section 15 Immigration Amendment Act 1991 (1991 No 113) by inserting (including the costs of any social services of a kind for which benefits are provided by the State).
+- Section 28(1): amended, on 18 November 1991, by section 15 of the Immigration Amendment Act 1991 (1991 No 113).

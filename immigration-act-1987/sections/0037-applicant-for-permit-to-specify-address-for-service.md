@@ -8,5 +8,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 18 November 1991, by section 20(1) Immigration Amendment Act 1991 (1991 No 113), by inserting , or to any requirements that may be imposed on the person under section 18A of this Act if a residence permit is granted pursuant to the application,.
-- Subsection (2) was amended, as from 18 November 1991, by section 20(2) Immigration Amendment Act 1991 (1991 No 113) by omitting temporary.
+- Section 37(1): amended, on 18 November 1991, by section 20(1) of the Immigration Amendment Act 1991 (1991 No 113).
+- Section 37(2): amended, on 18 November 1991, by section 20(2) of the Immigration Amendment Act 1991 (1991 No 113).

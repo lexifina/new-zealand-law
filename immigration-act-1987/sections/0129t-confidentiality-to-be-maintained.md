@@ -6,17 +6,17 @@
 
 - **(3)** Subsection (1) does not apply to prevent the disclosure of particulars—
 
-  - **(a)** To a person necessarily involved in determining the relevant claim or matters; or
+  - **(a)** to a person necessarily involved in determining the relevant claim or matters; or
 
-  - **(b)** To an officer or employee of a Government department or other Crown agency whose functions in relation to the claimant or other person require knowledge of those particulars; or
+  - **(b)** to an officer or employee of a Government department or other Crown agency whose functions in relation to the claimant or other person require knowledge of those particulars; or
 
-  - **(c)** To the United Nations High Commissioner for Refugees or a representative of the High Commissioner; or
+  - **(c)** to the United Nations High Commissioner for Refugees or a representative of the High Commissioner; or
 
-  - **(d)** In dealings with other countries for the purpose of determining the matters specified in section 129L(d) and (e) (whether at first instance or on any appeal); or
+  - **(d)** in dealings with other countries for the purpose of determining the matters specified in section 129L(d) and (e) (whether at first instance or on any appeal); or
 
-  - **(e)** To the extent that the particulars are published in a manner that is unlikely to allow identification of the person concerned, whether in a published decision of the Authority under clause 12 of Schedule 3C or otherwise; or
+  - **(e)** to the extent that the particulars are published in a manner that is unlikely to allow identification of the person concerned, whether in a published decision of the Authority under clause 12 of Schedule 3C or otherwise; or
 
-  - **(f)** If there is no serious possibility that the safety of the claimant or any other person would be endangered by the disclosure in the particular circumstances of the case.
+  - **(f)** if there is no serious possibility that the safety of the claimant or any other person would be endangered by the disclosure in the particular circumstances of the case.
 
 - **(4)** Nor does subsection (1) apply to prevent the disclosure of particulars in relation to a particular claimant or other person to the extent that the claimant or person has, whether expressly or impliedly by their words or actions, waived his or her right to confidentiality under this section.
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Part 6A (comprising sections 129B to 129ZB) was inserted, as from 1 October 1999, by section 40 Immigration Amendment Act 1999 (1999 No 16).
+- Section 129T: inserted, on 1 October 1999, by section 40 of the Immigration Amendment Act 1999 (1999 No 16).

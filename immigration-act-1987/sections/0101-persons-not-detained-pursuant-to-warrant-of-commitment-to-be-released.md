@@ -6,11 +6,11 @@
 
 - **(3)** Any conditions imposed on a person under subsection (1) of this section, and any variation of such conditions under subsection (2) of this section, shall be notified in writing to the person on that person's release or, as the case may require, as soon as possible after the variation is made, and the written notice shall—
 
-  - **(a)** Specify the address at which the person is to reside; and
+  - **(a)** specify the address at which the person is to reside; and
 
-  - **(b)** Set out any reporting or other conditions imposed; and
+  - **(b)** set out any reporting or other conditions imposed; and
 
-  - **(c)** Include a warning that, if the person fails to reside at the specified address or breaches any reporting or other condition, the person is liable to be arrested without warrant and placed in custody.
+  - **(c)** include a warning that, if the person fails to reside at the specified address or breaches any reporting or other condition, the person is liable to be arrested without warrant and placed in custody.
 
 - **(4)** A breach of any condition imposed under subsection (1) of this section or varied under subsection (2) of this section shall nullify the order for release, and thereafter the person is liable to be arrested by any member of the Police without warrant and placed in custody.
 

@@ -1,6 +1,6 @@
 # Schedule 3B: Provisions relating to Removal Review Authority
 
-*Made under Section 63(6)*
+*Made under s 63(6)*
 
 ## 1: Term of office
 
@@ -10,7 +10,7 @@
 
 - **(3)** Notwithstanding that the term of office of a member of the Authority has expired or that a member of the Authority has resigned, the member shall be deemed to continue as a member of the Authority for the purpose of deciding any appeal that was wholly heard before the expiry of the term of office or before the resignation took effect, as the case may be.
 
-> Subclause (2) was amended, as from 1 January 2002, by section 70(1) Human Rights Amendment Act 2001 (2001 No 96), by substituting inability to perform the functions of the office for disability.
+> Clause 1(2): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96).
 
 ## 1A: Chairperson
 
@@ -20,13 +20,13 @@
 
 - **(3)** Any member holding the office of chairperson of the Authority may—
 
-  - **(a)** At any time be removed from the office of chairperson by the Minister:
+  - **(a)** at any time be removed from the office of chairperson by the Minister:
 
-  - **(b)** At any time resign the office of chairperson by notice in writing addressed to the Minister.
+  - **(b)** at any time resign the office of chairperson by notice in writing addressed to the Minister.
 
 - **(4)** If the person holding the office of chairperson of the Authority ceases to be a member of the Authority, he or she shall immediately vacate the office of chairperson.
 
-> Clauses 1A and 1B were inserted, as from 2 September 1996, by section 3(1) Immigration Amendment Act (No 2) 1996 (1996 No 129).
+> Clause 1A: inserted, on 2 September 1996, by section 3(1) of the Immigration Amendment Act (No 2) 1996 (1996 No 129).
 
 ## 1B: Deputy Chairperson
 
@@ -36,7 +36,7 @@
 
 - **(3)** The fact that any person for the time being designated pursuant to subclause (1) of this clause acts as chairperson of the Authority shall be conclusive evidence of that person's authority to do so.
 
-> Clauses 1A and 1B were inserted, as from 2 September 1996, by section 3(1) Immigration Amendment Act (No 2) 1996 (1996 No 129).
+> Clause 1B: inserted, on 2 September 1996, by section 3(1) of the Immigration Amendment Act (No 2) 1996 (1996 No 129).
 
 ## 2: Fees and allowances
 
@@ -44,15 +44,15 @@
 
 - **(2)** Without limiting subclause (1) of this clause, the remuneration paid to the chairperson may be at a rate which is different from the rate of remuneration paid to the other members of the Authority.
 
-> Clause (2) was amended, as from 2 September 1996, by section 3(2) Immigration Amendment Act (No 2) 1996 (1996 No 129) by substituting the chairperson (if any) and to the other members for the members.
+> Clause 2(2): amended, on 2 September 1996, by section 3(2) of the Immigration Amendment Act (No 2) 1996 (1996 No 129).
 
-> Clause (2)(2) was inserted, as from 2 September 1996, by section 3(3) Immigration Amendment Act (No 2) 1996 (1996 No 129).
+> Clause 2(2): inserted, on 2 September 1996, by section 3(3) of the Immigration Amendment Act (No 2) 1996 (1996 No 129).
 
 ## 3: Staffing
 
 The Authority shall be serviced by employees of the Department of Labour, not being employees who are also currently designated for the purposes of section 54 as immigration officers who may make removal orders, and the Department shall provide such other resources as may be necessary to enable the Authority to carry out its functions under this Act.
 
-> Clause 3 was amended, as from 1 October 1999, by section 58(1)(a) Immigration Amendment Act 1999 (1999 No 16) by substituting the expression section 54 for the expression section 50 of this Act.
+> Clause 3: amended, on 1 October 1999, by section 58(1)(a) of the Immigration Amendment Act 1999 (1999 No 16).
 
 ## 4: Authority to have seal
 
@@ -74,20 +74,20 @@ No member of the Authority shall be personally liable for any act done or omitte
 
 - **(2)** Any such report must include the following information:
 
-  - **(a)** The number of appeals lodged with the Authority under section 47:
+  - **(a)** the number of appeals lodged with the Authority under section 47:
 
-  - **(b)** The number of cases in which an appeal against the requirement to leave New Zealand is upheld by the Authority:
+  - **(b)** the number of cases in which an appeal against the requirement to leave New Zealand is upheld by the Authority:
 
-  - **(c)** The number and type of permits granted in accordance with directions given by the Authority under section 52(2):
+  - **(c)** the number and type of permits granted in accordance with directions given by the Authority under section 52(2):
 
-  - **(d)** The number of appeals withdrawn or not proceeded with.
+  - **(d)** the number of appeals withdrawn or not proceeded with.
 
-> Clause 7(1) was amended, as from 2 September 1996, by section 3(4) Immigration Amendment Act (No 2) 1996 (1996 No 129) by substituting The chairperson of the Authority for The Authority.
+> Clause 7(1): amended, on 2 September 1996, by section 3(4) of the Immigration Amendment Act (No 2) 1996 (1996 No 129).
 
-> Clause 7(1) was amended, as from 1 October 1999, by section 58(1)(b) Immigration Amendment Act 1999 (1999 No 16) by inserting in respect of the financial year ending in that year.
+> Clause 7(1): amended, on 1 October 1999, by section 58(1)(b) of the Immigration Amendment Act 1999 (1999 No 16).
 
-> Clause 7(2) was substituted, as from 1 October 1999, by section 58(2) Immigration Amendment Act 1999 (1999 No 16).
+> Clause 7(2): substituted, on 1 October 1999, by section 58(2) of the Immigration Amendment Act 1999 (1999 No 16).
 
 ## History
 
-- Schedule 3B was inserted, as from 18 November 1991, by section 49 Immigration Amendment Act 1991 (1991 No 113).
+- Schedule 3B: inserted, on 18 November 1991, by section 49 of the Immigration Amendment Act 1991 (1991 No 113).

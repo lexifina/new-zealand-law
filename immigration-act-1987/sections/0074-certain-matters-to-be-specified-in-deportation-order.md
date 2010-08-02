@@ -4,8 +4,8 @@
 
 - **(2)** Every deportation order made under section 73 of this Act—
 
-  - **(a)** Shall state the provision pursuant to which it is made; and
+  - **(a)** shall state the provision pursuant to which it is made; and
 
-  - **(b)** Shall state the ground or grounds on which it is made; and
+  - **(b)** shall state the ground or grounds on which it is made; and
 
-  - **(c)** Shall include notice of the right of appeal conferred by section 81 of this Act and the manner in which that right is to be exercised.
+  - **(c)** shall include notice of the right of appeal conferred by section 81 of this Act and the manner in which that right is to be exercised.

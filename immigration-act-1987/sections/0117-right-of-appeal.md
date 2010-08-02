@@ -6,27 +6,27 @@
 
 - **(3)**
 
-- **(4)** On any such appeal, the High Court shall hear and determine the question or questions of law arising in the proceedings, and shall thereupon do any one or more of the following things:
+- **(4)** On any such appeal, the High Court shall hear and determine the question or questions of law arising in the proceedings, and shall thereupon do any 1 or more of the following things:
 
-  - **(a)** Reverse, confirm, or amend the decision in respect of which the appeal has been brought:
+  - **(a)** reverse, confirm, or amend the decision in respect of which the appeal has been brought:
 
-  - **(b)** Remit the matter to the Tribunal with the opinion of the High Court thereon:
+  - **(b)** remit the matter to the Tribunal with the opinion of the High Court thereon:
 
-  - **(c)** Make such other order in relation to the matter as it thinks fit.
+  - **(c)** make such other order in relation to the matter as it thinks fit.
 
 - **(5)** Where the High Court reverses a decision of the Tribunal not to quash a deportation order, the following provisions shall apply:
 
-  - **(a)** If the person to whom the deportation order applied is in custody pursuant to a warrant of commitment issued under section 99 of this Act, the High Court shall order that person's release from custody forthwith:
+  - **(a)** if the person to whom the deportation order applied is in custody pursuant to a warrant of commitment issued under section 99 of this Act, the High Court shall order that person's release from custody forthwith:
 
-  - **(b)** If that person has been released on conditions in accordance with section 101 of this Act, the High Court shall order that the person shall cease to be bound by those conditions, and the Registrar shall forthwith notify the person accordingly:
+  - **(b)** if that person has been released on conditions in accordance with section 101 of this Act, the High Court shall order that the person shall cease to be bound by those conditions, and the Registrar shall forthwith notify the person accordingly:
 
-  - **(c)** If the person is in custody under Part 4 of this Act otherwise than pursuant to a warrant of commitment, the person shall be released from custody forthwith:
+  - **(c)** if the person is in custody under Part 4 of this Act otherwise than pursuant to a warrant of commitment, the person shall be released from custody forthwith:
 
-  - **(d)** If the person is subject to residence or reporting requirements under section 98 of this Act, the person shall cease to be bound by those requirements, and an immigration officer shall forthwith notify the person accordingly.
+  - **(d)** if the person is subject to residence or reporting requirements under section 98 of this Act, the person shall cease to be bound by those requirements, and an immigration officer shall forthwith notify the person accordingly.
 
 - **(6)** The decision of the High Court on any such appeal shall be final.
 
 ## History
 
-- Subsection (3) was repealed, as from 15 August 1991, by section 3(4) Judicature Amendment Act 1991 (1991 No 60).
-- Subsection (6) was inserted, as from 15 August 1991, by section 3(4) Judicature Amendment Act 1991 (1991 No 60).
+- Section 117(3): repealed, on 15 August 1991, by section 3(4) of the Judicature Amendment Act 1991 (1991 No 60).
+- Section 117(6): inserted, on 15 August 1991, by section 3(4) of the Judicature Amendment Act 1991 (1991 No 60).

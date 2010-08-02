@@ -10,33 +10,33 @@
 
 - **(5)** Without limiting subsection (4), the fees prescribed may—
 
-  - **(a)** Differ depending on whether or not a special or urgent service is provided:
+  - **(a)** differ depending on whether or not a special or urgent service is provided:
 
-  - **(b)** Include more than 1 level of fee for the same service provided in different ways, or provided in or in respect of difference places:
+  - **(b)** include more than 1 level of fee for the same service provided in different ways, or provided in or in respect of difference places:
 
-  - **(c)** Differ for otherwise similar services provided in different ways:
+  - **(c)** differ for otherwise similar services provided in different ways:
 
-  - **(d)** Differ for otherwise similar services provided to different categories of person:
+  - **(d)** differ for otherwise similar services provided to different categories of person:
 
-  - **(e)** Differ depending on the amount of service required or the components of the service required for the particular person or class of person:
+  - **(e)** differ depending on the amount of service required or the components of the service required for the particular person or class of person:
 
-  - **(f)** Differ depending on whether a group of people (including a family group) are requesting or obtaining the services in question:
+  - **(f)** differ depending on whether a group of people (including a family group) are requesting or obtaining the services in question:
 
-  - **(g)** Differ depending on whether an agent is used to deliver or help deliver the service concerned.
+  - **(g)** differ depending on whether an agent is used to deliver or help deliver the service concerned.
 
 - **(6)** Without limiting the way in which fees may be set, a fee may be set at a level or in a way that—
 
-  - **(a)** Is determined by calculations that involve an averaging of costs or potential costs:
+  - **(a)** is determined by calculations that involve an averaging of costs or potential costs:
 
-  - **(b)** Takes into account costs or potential costs of services that are not directly to be provided to the person who pays the fee but which are an indirect or potential cost arising from the delivery of the service in question to a class of persons or all persons who use the service.
+  - **(b)** takes into account costs or potential costs of services that are not directly to be provided to the person who pays the fee but which are an indirect or potential cost arising from the delivery of the service in question to a class of persons or all persons who use the service.
 
 - **(7)** A fee is payable at such time as is prescribed in respect of a particular service, whether that time be before, during, or after completion of the relevant service.
 
 - **(8)** In the case of services to be provided outside New Zealand or in respect of a person outside New Zealand,—
 
-  - **(a)** A fee may be set in New Zealand dollars or in a foreign currency; and
+  - **(a)** a fee may be set in New Zealand dollars or in a foreign currency; and
 
-  - **(b)** If the fee is set in New Zealand dollars, the method of determining the amount payable at any time in currency other than New Zealand dollars is to be determined from time to time by the chief executive of the Department of Labour.
+  - **(b)** if the fee is set in New Zealand dollars, the method of determining the amount payable at any time in currency other than New Zealand dollars is to be determined from time to time by the chief executive of the Department of Labour.
 
 - **(9)** A fee may also be required by the regulations in question to be paid in New Zealand dollars only.
 
@@ -44,4 +44,4 @@
 
 ## History
 
-- Sections 148A to 148C were inserted, and section 149 was substituted, as from 1 October 1999, by section 54 Immigration Amendment Act 1999 (1999 No 16).
+- Section 148A: inserted, on 1 October 1999, by section 54 of the Immigration Amendment Act 1999 (1999 No 16).

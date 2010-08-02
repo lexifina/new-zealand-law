@@ -2,13 +2,13 @@
 
 - **(1)** No person is entitled as of right to a limited purpose permit, and any question whether or not—
 
-  - **(a)** To grant a limited purpose permit to any person and (if so) for what purpose and for what period; or
+  - **(a)** to grant a limited purpose permit to any person and (if so) for what purpose and for what period; or
 
-  - **(b)** To impose any condition on a limited purpose permit (other than a condition imposed by section 27(1)); or
+  - **(b)** to impose any condition on a limited purpose permit (other than a condition imposed by section 27(1)); or
 
-  - **(c)** To vary or cancel any condition of a limited purpose permit; or
+  - **(c)** to vary or cancel any condition of a limited purpose permit; or
 
-  - **(d)** To revoke any limited purpose permit—
+  - **(d)** to revoke any limited purpose permit—
 
   is a matter for the discretion of the Minister or the appropriate immigration officer, subject to any special direction given under this Act.
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 9A was inserted, as from 1 October 1999, by section 8 Immigration Amendment Act 1999 (1999 No 16).
+- Section 9A: inserted, on 1 October 1999, by section 8 of the Immigration Amendment Act 1999 (1999 No 16).

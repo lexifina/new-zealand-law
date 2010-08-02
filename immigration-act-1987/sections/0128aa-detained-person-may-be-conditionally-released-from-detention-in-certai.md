@@ -74,5 +74,5 @@
 
 ## History
 
-- Sections 128AA to 128AD were inserted, as from 18 June 2002, by section 10 Immigration Amendment Act 2002 (2002 No 22).
-- Subsection (8)(a) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 128AA: inserted, on 18 June 2002, by section 10 of the Immigration Amendment Act 2002 (2002 No 22).
+- Section 128AA(8)(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

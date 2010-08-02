@@ -10,5 +10,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 15 September 1993, by section 10 Immigration Amendment Act 1993 (1993 No 100) by inserting , other than a pre-cleared permit,.
-- Subsection (1) was amended, as from 1 October 1999, by section 32 Immigration Amendment Act 1999 (1999 No 16) by inserting or a permit granted electronically in accordance with section 35AB.
+- Section 38(1): amended, on 15 September 1993, by section 10 of the Immigration Amendment Act 1993 (1993 No 100).
+- Section 38(1): amended, on 1 October 1999, by section 32 of the Immigration Amendment Act 1999 (1999 No 16).

@@ -10,4 +10,4 @@
 
 ## History
 
-- Sections 129ZC to 129ZG were inserted, as from 19 December 2006, by section 6 Immigration Amendment Act (No 2) 2006 (2006 No 87).
+- Section 129ZF: inserted, on 1 October 1999, by section 40 of the Immigration Amendment Act 1999 (1999 No 16).

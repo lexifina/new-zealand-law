@@ -8,9 +8,9 @@
 
 - **(4)** A notice given under subsection (2) of this section shall—
 
-  - **(a)** Give the reasons for the revocation of the permit; and
+  - **(a)** give the reasons for the revocation of the permit; and
 
-  - **(b)** Specify a date by which the holder of the permit is required to leave New Zealand.
+  - **(b)** specify a date by which the holder of the permit is required to leave New Zealand.
 
 - **(5)** The date required to be specified by subsection (4) of this section shall not be earlier than 7 days after the date on which the notice is served on the holder of the permit, and the revocation shall become effective on the date so specified.
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 33A was inserted, as from 1 April 1993, by section 4 Immigration Amendment Act 1992 (1992 No 88).
+- Section 33A: inserted, on 1 April 1993, by section 4 of the Immigration Amendment Act 1992 (1992 No 88).

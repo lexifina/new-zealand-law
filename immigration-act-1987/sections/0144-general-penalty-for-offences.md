@@ -12,18 +12,18 @@
 
 - **(4)** For the purposes of subsection (3) of this section, the costs incurred or likely to be incurred in removing a person include—
 
-  - **(a)** The costs of locating, detaining, and maintaining that person; and
+  - **(a)** the costs of locating, detaining, and maintaining that person; and
 
-  - **(b)** Internal travel costs for that person,—
+  - **(b)** internal travel costs for that person,—
 
   incurred or likely to be incurred pending the person's removal from New Zealand.
 
 ## History
 
-- Subsection (1) was amended, as from 18 November 1991, by section 47(a) Immigration Amendment Act 1991 (1991 No 113) by substituting the expression $5,000 for the expression $2,000.
-- Subsection (1) was amended, as from 1 October 1999, by section 52(1) Immigration Amendment Act 1999 (1999 No 16) by substituting the expression 142(g), and 142(j) for the expression and 142(g).
-- Subsection (1) was substituted, as from 18 June 2002, by section 16 Immigration Amendment Act 2002 (2002 No 22).
-- Subsection (1A) was inserted, as from 16 June 1999, by section 52(2) Immigration Amendment Act 1999 (1999 No 16).
-- Subsection (1A) was substituted, as from 18 June 2002, by section 16 Immigration Amendment Act 2002 (2002 No 22).
-- Subsection (1B) was inserted, as from 18 June 2002, by section 16 Immigration Amendment Act 2002 (2002 No 22).
-- Subsection (2) was amended, as from 18 November 1991, by section 47(b) Immigration Amendment Act 1991 (1991 No 113) by substituting the expression $2,000 for the expression $1,000.
+- Section 144(1): amended, on 18 November 1991, by section 47(a) of the Immigration Amendment Act 1991 (1991 No 113).
+- Section 144(1): amended, on 1 October 1999, by section 52(1) of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 144(1): substituted, on 18 June 2002, by section 16 of the Immigration Amendment Act 2002 (2002 No 22).
+- Section 144(1A): inserted, on 16 June 1999, by section 52(2) of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 144(1A): substituted, on 18 June 2002, by section 16 of the Immigration Amendment Act 2002 (2002 No 22).
+- Section 144(1B): inserted, on 18 June 2002, by section 16 of the Immigration Amendment Act 2002 (2002 No 22).
+- Section 144(2): amended, on 18 November 1991, by section 47(b) of the Immigration Amendment Act 1991 (1991 No 113).

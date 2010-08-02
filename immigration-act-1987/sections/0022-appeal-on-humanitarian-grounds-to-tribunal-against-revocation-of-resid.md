@@ -12,44 +12,45 @@
 
 - **(6)** In determining any appeal under this section, the Tribunal shall have regard to the following matters:
 
-  - **(a)** The appellant's age:
+  - **(a)** the appellant's age:
 
-  - **(b)** The length of time during which the appellant has been in New Zealand lawfully:
+  - **(b)** the length of time during which the appellant has been in New Zealand lawfully:
 
-  - **(c)** The appellant's personal and domestic circumstances:
+  - **(c)** the appellant's personal and domestic circumstances:
 
-  - **(d)** The appellant's work record:
+  - **(d)** the appellant's work record:
 
-  - **(e)** The grounds on which the permit was revoked:
+  - **(e)** the grounds on which the permit was revoked:
 
-  - **(f)** The interests of the appellant's family:
+  - **(f)** the interests of the appellant's family:
 
-  - **(g)** Such other matters as the Tribunal considers relevant.
+  - **(g)** such other matters as the Tribunal considers relevant.
 
 - **(7)** In any case where the Tribunal confirms the revocation of a residence permit, it may, if it considers in all the circumstances that it should do so, direct that a temporary permit be granted to the appellant to enable the appellant to remain in New Zealand for such period, commencing with the date of the Tribunal's decision and not exceeding 12 months, as the Tribunal may specify.
 
 - **(8)** Where the Tribunal gives any such direction, it shall notify the appellant, in writing, of—
 
-  - **(a)** The terms of the direction; and
+  - **(a)** the terms of the direction; and
 
-  - **(b)** The right of the appellant to the grant of a temporary permit to enable the appellant to remain in New Zealand for the period specified by the Tribunal or such longer period as the Minister may determine, on production to an immigration officer of the appellant's passport or certificate of identity within 21 days after the date on which the appellant is notified of the Tribunal's decision; and
+  - **(b)** the right of the appellant to the grant of a temporary permit to enable the appellant to remain in New Zealand for the period specified by the Tribunal or such longer period as the Minister may determine, on production to an immigration officer of the appellant's passport or certificate of identity within 21 days after the date on which the appellant is notified of the Tribunal's decision; and
 
-  - **(c)** The consequences of failing to produce the passport or certificate of identity within the required time, as provided in section 23(3) of this Act.
+  - **(c)** the consequences of failing to produce the passport or certificate of identity within the required time, as provided in section 23(3) of this Act.
 
 - **(9)** Subject to section 117 of this Act, the decision of the Tribunal on any appeal under this section shall be final and conclusive.
 
 - **(10)** Where a person has appealed under this section and the Tribunal confirms the revocation of the permit,—
 
-  - **(a)** The person has no right to appeal to the Removal Review Authority under section 47; and
+  - **(a)** the person has no right to appeal to the Removal Review Authority under section 47; and
 
-  - **(b)** Unless the Tribunal directs that a temporary permit be granted under subsection (7), the person is liable to removal from New Zealand in accordance with the other provisions of Part 2.
+  - **(b)** unless the Tribunal directs that a temporary permit be granted under subsection (7), the person is liable to removal from New Zealand in accordance with the other provisions of Part 2.
 
 - **(11)** If the Tribunal has directed that a temporary permit be granted under subsection (7) to an unsuccessful appellant, and the person is subsequently in New Zealand unlawfully,—
 
-  - **(a)** The person has no right to appeal to the Removal Review Authority under section 47; and
+  - **(a)** the person has no right to appeal to the Removal Review Authority under section 47; and
 
-  - **(b)** The person is liable to removal from New Zealand in accordance with the other provisions of Part 2 at any time after the expiry of the period of 7 days from when the person became unlawfully in New Zealand.
+  - **(b)** the person is liable to removal from New Zealand in accordance with the other provisions of Part 2 at any time after the expiry of the period of 7 days from when the person became unlawfully in New Zealand.
 
 ## History
 
-- Subsections (10) and (11) were inserted, as from 1 October 1999, by section 20 Immigration Amendment Act 1999 (1999 No 16).
+- Section 22(10): inserted, on 1 October 1999, by section 20 of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 22(11): inserted, on 1 October 1999, by section 20 of the Immigration Amendment Act 1999 (1999 No 16).

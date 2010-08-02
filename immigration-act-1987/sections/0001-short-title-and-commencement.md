@@ -6,4 +6,4 @@
 
 ## History
 
-- This Act was brought into force on 1 November 1987 pursuant to regulation 2 Immigration Act Commencement Order 1987 (SR 1987/300).
+- This Act was brought into force on 1 November 1987 pursuant to regulation 2 of the Immigration Act Commencement Order 1987 (SR 1987/300).

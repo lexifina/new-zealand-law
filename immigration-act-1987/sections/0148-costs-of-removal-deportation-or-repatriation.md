@@ -18,9 +18,9 @@
 
 - **(5)** For the purposes of this section, the costs incurred or likely to be incurred in removing, deporting, or repatriating any person include—
 
-  - **(a)** The costs of locating, detaining, and maintaining that person; and
+  - **(a)** the costs of locating, detaining, and maintaining that person; and
 
-  - **(b)** Internal travel costs for that person,—
+  - **(b)** internal travel costs for that person,—
 
   incurred or likely to be incurred pending the person's removal, deportation, or repatriation from New Zealand.
 
@@ -28,5 +28,5 @@
 
 ## History
 
-- The words Crown Bank Account were substituted, as from 1 July 1989, for Public Account pursuant to section 114(6) Public Finance Act 1977 (1977 No 65) pursuant to section 83(7) Public Finance Act 1989 (1989 No 44).
-- Subsection (2) was substituted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 148: substituted, on 1 July 1989, by section 114(6) of the Public Finance Act 1977 (1977 No 65).
+- Section 148(2): substituted, on 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).

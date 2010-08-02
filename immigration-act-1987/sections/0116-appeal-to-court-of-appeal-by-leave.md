@@ -7,7 +7,3 @@
 - **(3)** The Court granting leave under this section may in its discretion impose such conditions as it thinks fit, whether as to costs or otherwise.
 
 - **(4)** The decision of the Court of Appeal on any appeal under this section shall be final.
-
-## History
-
-- Sections 115, 116 and heading From the Residence Appeal Authority and the Removal Review Authority were substituted, and section 115A inserted, as from 18 November 1991, by section 35 Immigration Amendment 1991 (1991 No 113).

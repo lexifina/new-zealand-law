@@ -32,4 +32,4 @@
 
 ## History
 
-- Sections 141AA and 141AB were inserted, as from 18 June 2002, by section 14 Immigration Amendment Act 2002 (2002 No 22).
+- Section 141AB: inserted, on 18 June 2002, by section 14 of the Immigration Amendment Act 2002 (2002 No 22).

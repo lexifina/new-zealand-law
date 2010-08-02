@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 145 was substituted, as from 18 June 2002, by section 17(1) Immigration Amendment Act 2002 (2002 No 22).
+- Section 145: substituted, on 18 June 2002, by section 17(1) of the Immigration Amendment Act 2002 (2002 No 22).

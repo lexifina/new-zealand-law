@@ -8,4 +8,4 @@
 
 ## History
 
-- Part 4A (comprising sections 114A to 114R) was inserted, as from 1 April 1999, by section 35 Immigration Amendment Act 1999 (1999 No 16).
+- Section 114M: inserted, on 1 April 1999, by section 35 of the Immigration Amendment Act 1999 (1999 No 16).

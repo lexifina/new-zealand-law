@@ -14,4 +14,4 @@
 
 ## History
 
-- Sections 14A to 14E were inserted, as from 18 November 1991, by section 8 Immigration Amendment Act 1991 (1991 No 113).
+- Section 14C: inserted, on 18 November 1991, by section 8 of the Immigration Amendment Act 1991 (1991 No 113).

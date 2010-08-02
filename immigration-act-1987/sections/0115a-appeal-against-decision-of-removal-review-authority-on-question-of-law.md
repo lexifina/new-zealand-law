@@ -6,11 +6,11 @@
 
 - **(3)** On any such appeal the High Court is to determine the question or questions of law and do any 1 or more of the following things:
 
-  - **(a)** Confirm the decision in respect of which the appeal has been brought:
+  - **(a)** confirm the decision in respect of which the appeal has been brought:
 
-  - **(b)** Remit the matter to the Removal Review Authority with the opinion of the High Court on it, together with any directions as to how the matter should be dealt with:
+  - **(b)** remit the matter to the Removal Review Authority with the opinion of the High Court on it, together with any directions as to how the matter should be dealt with:
 
-  - **(c)** Make such other orders in relation to the matter as it thinks fit.
+  - **(c)** make such other orders in relation to the matter as it thinks fit.
 
 - **(4)**
 
@@ -18,6 +18,6 @@
 
 ## History
 
-- Sections 115, 116 and heading From the Residence Appeal Authority and the Removal Review Authority were substituted, and section 115A inserted, as from 18 November 1991, by section 35 Immigration Amendment 1991 (1991 No 113).
-- Subsection (3) was substituted, as from 1 October 1999, by section 36(1) Immigration Amendment Act 1999 (1999 No 16).
-- Subsection (4) was repealed, as from 1 October 1999, by section 36(2) Immigration Amendment Act 1999 (1999 No 16).
+- Section 115A: inserted, on 18 November 1991, by section 35 of the Immigration Amendment 1991 (1991 No 113).
+- Section 115A(3): substituted, on 1 October 1999, by section 36(1) of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 115A(4): repealed, on 1 October 1999, by section 36(2) of the Immigration Amendment Act 1999 (1999 No 16).

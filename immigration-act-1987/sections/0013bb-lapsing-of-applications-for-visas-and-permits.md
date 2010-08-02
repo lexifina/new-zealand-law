@@ -38,4 +38,4 @@
 
 ## History
 
-- Section 13BB was inserted, as from 9 September 2003, by section 8 Immigration Amendment Act (No 2) 2003 (2003 No 47).
+- Section 13BB: inserted, on 9 September 2003, by section 8 of the Immigration Amendment Act (No 2) 2003 (2003 No 47).

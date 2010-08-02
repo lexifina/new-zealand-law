@@ -10,15 +10,9 @@
 
 ### Part 1: Exemptions, visas, and permits
 
-> The heading Policy was inserted, as from 18 November 1991, by section 7 Immigration Amendment Act 1991 (1991 No 113).
+> Section 13A heading: inserted, on 18 November 1991, by section 7 of the Immigration Amendment Act 1991 (1991 No 113).
 
-> The heading Residence by invitation was inserted, as from 9 September 2003, by section 9 Immigration Amendment Act (No 2) 2003 (2003 No 47).
-
-> The heading Revocation of residence permits and returning residents' visas was inserted, as from 18 November 1991, by section 9 Immigration Amendment Act 1991 (1991 No 113).
-
-> The heading Limited purpose permits was inserted, as from 1 October 1999, by section 25 Immigration Amendment Act 1999 (1999 No 16).
-
-> The heading Special provisions applying to pre-cleared permits was inserted, as from 15 November 1993, by section 2 Immigration Amendment Act 1993 (1993 No 100).
+> Section 13D heading: inserted, on 9 September 2003, by section 9 of the Immigration Amendment Act (No 2) 2003 (2003 No 47).
 
 
 *Basic rules*
@@ -148,7 +142,7 @@
 
 ### Part 2: Persons in New Zealand unlawfully
 
-> Part 2 (comprising sections 45 to 70) was substituted for the old Part 2 (comprising sections 45 to 71), as from 1 October 1999, by section 34 Immigration Amendment Act 1999 (1999 No 16).
+> Part 2: substituted, on 1 October 1999, by section 34 of the Immigration Amendment Act 1999 (1999 No 16).
 
 
 *Obligation of persons unlawfully in New Zealand to leave*
@@ -259,7 +253,7 @@
 
 ### Part 4A: Special procedures in cases involving security concerns
 
-> Part 4A (comprising sections 114A to 114R) was inserted, as from 1 April 1999, by section 35 Immigration Amendment Act 1999 (1999 No 16).
+> Part 4A: inserted, on 1 April 1999, by section 35 of the Immigration Amendment Act 1999 (1999 No 16).
 
 - [Section 114A: Object of Part](sections/0114a-object-of-part.md)
 - [Section 114B: Definitions](sections/0114b-definitions.md)
@@ -282,9 +276,9 @@
 
 ### Part 5: Appeals
 
-> The heading From the Residence Appeal Authority and the Removal Review Authority was substituted, as from 18 November 1991, by section 35 Immigration Amendment 1991 (1991 No 113).
+> Heading: substituted, on 18 November 1991, by section 35 of the Immigration Amendment 1991 (1991 No 113).
 
-> The heading From the Residence Appeal Authority and the Removal Review Authority was amended, as from 9 September 2003, by section 12(2) Immigration Amendment Act (No 2) 2003 (2003 No 47) by substituting Residence Review Board for Residence Appeal Authority.
+> Heading: amended, on 9 September 2003, by section 12(2) of the Immigration Amendment Act (No 2) 2003 (2003 No 47).
 
 
 *From the Residence Review Board and the Removal Review Authority*
@@ -327,7 +321,7 @@
 
 ### Part 6A: Refugee determinations
 
-> Part 6A (comprising sections 129B to 129ZB) was inserted, as from 1 October 1999, by section 40 Immigration Amendment Act 1999 (1999 No 16).
+> Part 6A: inserted, on 1 October 1999, by section 40 of the Immigration Amendment Act 1999 (1999 No 16).
 
 - [Section 129A: Object of this Part](sections/0129a-object-of-this-part.md)
 - [Section 129B: Definitions](sections/0129b-definitions.md)
@@ -409,6 +403,7 @@
 - [Section 141AF: No Crown liability to third parties for fines enforcement action](sections/0141af-no-crown-liability-to-third-parties-for-fines-enforcement-action.md)
 - [Section 141AG: Chief executive of Department of Labour may supply information concerning specified fines defaulters to commercial carriers](sections/0141ag-chief-executive-of-department-of-labour-may-supply-information-concern.md)
 - [Section 141A: Disclosure of immigration information](sections/0141a-disclosure-of-immigration-information.md)
+- [Section 141ABA: Disclosure of information to employers](sections/0141aba-disclosure-of-information-to-employers.md)
 - [Section 141B: Children to have responsible adult to represent their interests, etc](sections/0141b-children-to-have-responsible-adult-to-represent-their-interests-etc.md)
 - [Section 141C: Role and rights of responsible adult](sections/0141c-role-and-rights-of-responsible-adult.md)
 - [Section 141D: Views of minor to be considered](sections/0141d-views-of-minor-to-be-considered.md)

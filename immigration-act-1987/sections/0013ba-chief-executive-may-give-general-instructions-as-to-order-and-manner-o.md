@@ -34,5 +34,5 @@
 
 ## History
 
-- Section 13BA was inserted, as from 2 July 2003, by section 4 Immigration Amendment Act 2003 (2003 No 30). *See* Part 2 of that Act as to the validation of processing, and lapsing, of applications.
-- Subsection (7)(a) was amended, as from 9 September 2003, by section 12(2) Immigration Amendment Act (No 2) 2003 (2003 No 47) by inserting the Board, after an Authority,.
+- Section 13BA: inserted, on 2 July 2003, by section 4 of the Immigration Amendment Act 2003 (2003 No 30).
+- Section 13BA(7)(a): amended, on 9 September 2003, by section 12(2) of the Immigration Amendment Act (No 2) 2003 (2003 No 47).

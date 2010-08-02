@@ -2,19 +2,19 @@
 
 - **(1)** This section applies to every person (other than a person to whom section 128B or section 129 of this Act applies) who—
 
-  - **(a)** Arrives in New Zealand from another country; and
+  - **(a)** arrives in New Zealand from another country; and
 
-  - **(b)** Is not exempt under this Act from the requirement to hold a permit; and
+  - **(b)** is not exempt under this Act from the requirement to hold a permit; and
 
-  - **(c)** Either—
+  - **(c)** either—
 
-    - **(i)** Fails to apply in the prescribed manner for a permit; or
+    - **(i)** fails to apply in the prescribed manner for a permit; or
 
-    - **(ii)** Is refused a permit; or
+    - **(ii)** is refused a permit; or
 
-    - **(iii)** Is a stowaway; or
+    - **(iii)** is a stowaway; or
 
-    - **(iv)** Is a person whose pre-cleared permit has been revoked by an immigration officer pursuant to section 35F of this Act.
+    - **(iv)** is a person whose pre-cleared permit has been revoked by an immigration officer pursuant to section 35F of this Act.
 
 - **(2)** For the purposes of this section, a stowaway shall be deemed to arrive in New Zealand at the time when the craft on which the stowaway is travelling crosses into the territorial limits of New Zealand, and, subject to subsections (3), (13) and (14) of this section, this section shall apply to the stowaway while the stowaway remains within those limits.
 
@@ -26,17 +26,17 @@
 
 - **(6)** Every person who is placed in custody under subsection (5) of this section and is to be detained overnight shall be detained,—
 
-  - **(a)** In the case of a person under 17 years of age who is not married or in a civil union, in—
+  - **(a)** in the case of a person under 17 years of age who is not married or in a civil union, in—
 
-    - **(i)** Any residence (within the meaning of section 2 of the Children, Young Persons, and Their Families Act 1989) or other premises under the control of, or approved by, the chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989; or
+    - **(i)** any residence (within the meaning of section 2 of the Children, Young Persons, and Their Families Act 1989) or other premises under the control of, or approved by, the chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989; or
 
-    - **(ii)** Any other premises agreed to by the parent or guardian of that person and an immigration officer; or
+    - **(ii)** any other premises agreed to by the parent or guardian of that person and an immigration officer; or
 
-  - **(b)** In any other case, in—
+  - **(b)** in any other case, in—
 
-    - **(i)** Any premises approved by the chief executive of the Department of Labour; or
+    - **(i)** any premises approved by the chief executive of the Department of Labour; or
 
-    - **(ii)** A Police station.
+    - **(ii)** a Police station.
 
 - **(7)** Where a person to whom this section applies is to be detained for more than 48 hours after the time of that person's detention by a member of the Police under subsection (5) of this section, an immigration officer or a member of the Police shall apply to the Registrar (or, in the Registrar's absence, the Deputy Registrar) of a District Court for a warrant of commitment in the prescribed form authorising the detention for a period not exceeding 28 days of that person in a prison or some other premises approved for the purpose by the Registrar (or Deputy Registrar), and the Registrar (or Deputy Registrar) shall issue such a warrant accordingly.
 
@@ -44,9 +44,9 @@
 
 - **(9)** Every such warrant of commitment shall authorise the manager of the prison or the person in charge of the other premises to detain the person named in it until—
 
-  - **(a)** Required by a member of the Police to deliver up that person in accordance with subsection (11) of this section; or
+  - **(a)** required by a member of the Police to deliver up that person in accordance with subsection (11) of this section; or
 
-  - **(b)** The release of the person in accordance with subsection (14)(a); or
+  - **(b)** the release of the person in accordance with subsection (14)(a); or
 
   - **(c)** the expiry of the period for which detention is then authorised by the warrant (as determined having regard to any extension or further extension of the warrant granted under subsection (13B) of this section, and to subsection (16) of this section, and, where appropriate, to—
 
@@ -64,37 +64,37 @@
 
 - **(13)** Where it becomes apparent to an immigration officer that a person detained in custody under a warrant of commitment issued under subsection (7) is, or is likely to be, unable to leave New Zealand before the expiry of the period for which detention is then authorised by the warrant (as determined having regard to the matters referred to in subsection (9)(c)), the immigration officer may either—
 
-  - **(a)** Apply to a District Court Judge for an extension, or further extension, of the warrant; or
+  - **(a)** apply to a District Court Judge for an extension, or further extension, of the warrant; or
 
-  - **(b)** Notify in writing the manager of the prison or person in charge of the other premises in which the person is detained that the person should be released.
+  - **(b)** notify in writing the manager of the prison or person in charge of the other premises in which the person is detained that the person should be released.
 
 - **(13A)** An application for extension or further extension of a warrant under subsection (13)(a) must—
 
-  - **(a)** Be made on oath; and
+  - **(a)** be made on oath; and
 
-  - **(b)** Include a statement of the reasons why the extension or further extension is requested.
+  - **(b)** include a statement of the reasons why the extension or further extension is requested.
 
 - **(13B)** On an application for the extension or further extension of a warrant of commitment under subsection (13)(a), the Judge may, if satisfied that the person is still a person to whom this section applies, extend or further extend the warrant—
 
-  - **(a)** For a further period not exceeding 7 days; or
+  - **(a)** for a further period not exceeding 7 days; or
 
-  - **(b)** For such longer period as the Judge thinks necessary in the circumstances to allow all the persons in the group concerned to be properly dealt with, in any case where the person detained under the warrant is a member of a group of people—
+  - **(b)** for such longer period as the Judge thinks necessary in the circumstances to allow all the persons in the group concerned to be properly dealt with, in any case where the person detained under the warrant is a member of a group of people—
 
-    - **(i)** Who arrived in New Zealand on the same ship or aircraft; and
+    - **(i)** who arrived in New Zealand on the same ship or aircraft; and
 
-    - **(ii)** All or most of whom are persons to whom this section applies.
+    - **(ii)** all or most of whom are persons to whom this section applies.
 
 - **(14)** The manager of the prison or person in charge of the other premises in which a person is detained under a warrant of commitment must release the person from custody—
 
-  - **(a)** On receiving written notification from an immigration officer under subsection (13)(b) that the person should be released; or
+  - **(a)** on receiving written notification from an immigration officer under subsection (13)(b) that the person should be released; or
 
-  - **(b)** If not earlier released, on the expiry of the period for which detention is authorised under the warrant (as determined having regard to section 128A(2)(a) and (12), where appropriate, and to any extension or further extension of the warrant granted under subsection (13B)).
+  - **(b)** if not earlier released, on the expiry of the period for which detention is authorised under the warrant (as determined having regard to section 128A(2)(a) and (12), where appropriate, and to any extension or further extension of the warrant granted under subsection (13B)).
 
 - **(14A)** On the release of a person under subsection (14),—
 
   - **(a)** Part 2 applies in respect of the person; and
 
-  - **(b)** This section ceases to apply in respect of the person.
+  - **(b)** this section ceases to apply in respect of the person.
 
 - **(15)** A person who is detained under this section must not be granted bail, but may be released under section 128AA or section 128A.
 
@@ -102,31 +102,33 @@
 
 ## History
 
-- Subsection (1) was amended, as from 18 November 1991, by section 37(1) Immigration Amendment Act 1991 (1991 No 113) by inserting section 128B or.
-- Subsection (1)(c)(iii) was substituted, as from 15 September 1993, by section 13 Immigration Amendment Act 1993 (1993 No 100).
-- Subsection (1)(c)(iv) was inserted, as from 15 September 1993, by section 13 Immigration Amendment Act 1993 (1993 No 100).
-- Subsection (3) was amended, as from 18 June 2002, by section 9(1) Immigration Amendment Act 2002 (2002 No. 22), by substituting that person first reports or presents to an immigration officer after arriving in New Zealand from another country for the craft on which that person was travelling berths, lands, or otherwise arrives in New Zealand.
-- Subsection (5) was substituted, as from 18 June 2002, by section 9(2) Immigration Amendment Act 2002 (2002 No 22).
-- The first reference to the Children, Young Persons, and Their Families Act 1989 in subsection (6)(a)(i) was substituted, as from 1 November 1989, for a reference to the Children and Young Persons Act 1974 pursuant to section 456(1) Children, Young Persons, and Their Families Act 1989 (1989 No 24).
-- The words chief executive of the Department of Labour in subsection (6)(b)(i) were substituted, as from 16 October 1989, for the Secretary of Labour pursuant to section 2(8)(a) Labour Department Act Repeal Act 1989 (1989 No 82).
-- Subsection (6)(a) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by substituting a person under 17 years of age who is not married or in a civil union for an unmarried person who is under 17 years of age.
-- Subsection (6)(a)(i) was amended, as from 1 October 1999, by section 13 Department of Child, Youth and Family Services Act 1999 (1999 No 82) by substituting chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989 for Director-General of Social Welfare.
-- Subsection (7) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting manager for superintendent. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (9) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting manager for superintendent. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (9)(c) was amended, as from 18 November 1991, by section 37(2) Immigration Amendment Act 1991 (1991 No 113) by inserting Subject to subsections (2)(a) and (12) of section 128A of this Act.
-- Subsection (9)(b) and (c) were substituted, as from 16 June 1999, by section 37(1) Immigration Amendment Act 1999 (1999 No 16).
-- Subsection (9)(c) was substituted, as from 18 June 2002, by section 9(3) Immigration Amendment Act 2002 (2002 No 22).
-- Subsection (10) was repealed, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50). *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (11) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting manager for superintendent. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (13) was amended, as from 18 November 1991, by section 37(3) Immigration Amendment Act 1991 (1991 No 113) by inserting or such longer period as may … of section 128A of this Act.
-- Subsection (13) was substituted, as from 16 June 1999, by section 37(2) Immigration Amendment Act 1999 (1999 No 16).
-- Subsection (13) was amended, as from 18 June 2002, by section 9(4) Immigration Amendment Act 2002 (2002 No 22), by substituting then authorised by the warrant (as determined having regard to the matters referred to in subsection (9)(c)) for authorised by the warrant under subsection (9)(c).
-- Subsection (13)(b) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting manager for Superintendent. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsections (13A) and (13B) were inserted, as from 16 June 1999, by section 37(2) Immigration Amendment Act 1999 (1999 No 16).
-- Subsection (14) was amended, as from 18 November 1991, by section 37(3) Immigration Amendment Act 1991 (1991 No 113) by inserting or such longer period as may … of section 128A of this Act.
-- Subsection (14) was substituted, as from 16 June 1999, by section 37(2) Immigration Amendment Act 1999 (1999 No 16).
-- Subsection (14) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting manager for Superintendent. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (14A) was inserted, as from 16 June 1999, by section 37(2) Immigration Amendment Act 1999 (1999 No 16).
-- Subsection (15) was inserted, as from 18 November 1991, by section 37(4) Immigration Amendment Act 1991 (1991 No 113).
-- Subsection (15) was substituted, as from 18 June 2002, by section 9(5) Immigration Amendment Act 2002 (2002 No 22).
-- Subsection (16) was inserted, as from 18 June 2002, by section 9(5) Immigration Amendment Act 2002 (2002 No 22).
+- Section 128(1): amended, on 18 November 1991, by section 37(1) of the Immigration Amendment Act 1991 (1991 No 113).
+- Section 128(1)(c)(iii): substituted, on 15 September 1993, by section 13 of the Immigration Amendment Act 1993 (1993 No 100).
+- Section 128(1)(c)(iv): inserted, on 15 September 1993, by section 13 of the Immigration Amendment Act 1993 (1993 No 100).
+- Section 128(3): amended, on 18 June 2002, by section 9(1) of the Immigration Amendment Act 2002 (2002 No. 22).
+- Section 128(5): substituted, on 18 June 2002, by section 9(2) of the Immigration Amendment Act 2002 (2002 No 22).
+- Section 128(6)(a)(i): substituted, on 1 November 1989, by section 456(1) of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).
+- Section 128(6)(b)(i): substituted, on 16 October 1989, by section 2(8)(a) of the Labour Department Act Repeal Act 1989 (1989 No 82).
+- Section 128(6)(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 128(6)(a)(i): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 128(7): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 128(9): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 128(9)(c): amended, on 18 November 1991, by section 37(2) of the Immigration Amendment Act 1991 (1991 No 113).
+- Section 128(9)(b): substituted, on 16 June 1999, by section 37(1) of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 128(9)(c): substituted, on 16 June 1999, by section 37(1) of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 128(9)(c): substituted, on 18 June 2002, by section 9(3) of the Immigration Amendment Act 2002 (2002 No 22).
+- Section 128(10): repealed, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 128(11): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 128(13): amended, on 18 November 1991, by section 37(3) of the Immigration Amendment Act 1991 (1991 No 113).
+- Section 128(13): substituted, on 16 June 1999, by section 37(2) of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 128(13): amended, on 18 June 2002, by section 9(4) of the Immigration Amendment Act 2002 (2002 No 22).
+- Section 128(13)(b): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 128(13A): inserted, on 16 June 1999, by section 37(2) of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 128(13B): inserted, on 16 June 1999, by section 37(2) of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 128(14): amended, on 18 November 1991, by section 37(3) of the Immigration Amendment Act 1991 (1991 No 113).
+- Section 128(14): substituted, on 16 June 1999, by section 37(2) of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 128(14): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 128(14A): inserted, on 16 June 1999, by section 37(2) of the Immigration Amendment Act 1999 (1999 No 16).
+- Subsection 128(15): inserted, on 18 November 1991, by section 37(4) of the Immigration Amendment Act 1991 (1991 No 113).
+- Section 128(15): substituted, on 18 June 2002, by section 9(5) of the Immigration Amendment Act 2002 (2002 No 22).
+- Section 128(16): inserted, on 18 June 2002, by section 9(5) of the Immigration Amendment Act 2002 (2002 No 22).

@@ -2,13 +2,13 @@
 
 - **(1)** Where a person is arrested and detained under section 59 and it becomes apparent that—
 
-  - **(a)** No craft will be available within the 72-hour period specified in that section; or
+  - **(a)** no craft will be available within the 72-hour period specified in that section; or
 
-  - **(b)** A craft that was available is no longer available; or
+  - **(b)** a craft that was available is no longer available; or
 
-  - **(c)** It is not practicable for the person to be placed on a craft within the 72-hour period; or
+  - **(c)** it is not practicable for the person to be placed on a craft within the 72-hour period; or
 
-  - **(d)** For some other reason the person is unable to leave New Zealand within the 72-hour period,—
+  - **(d)** for some other reason the person is unable to leave New Zealand within the 72-hour period,—
 
   then, unless the person is released, an immigration officer must arrange for the person to be brought before a District Court Judge for the purpose of obtaining a warrant of commitment.
 
@@ -16,21 +16,21 @@
 
 - **(3)** A Judge may issue a warrant of commitment on the application of an immigration officer if satisfied on the balance of probabilities that the person in custody is the person named in the removal order and that any of the following applies:
 
-  - **(a)** A craft is likely to be available, within the proposed period of the warrant of commitment, to take the person from New Zealand:
+  - **(a)** a craft is likely to be available, within the proposed period of the warrant of commitment, to take the person from New Zealand:
 
-  - **(b)** The practical difficulties that meant that the person could not be placed on an available craft within 72 hours are continuing and are likely to continue, but not for an unreasonable period:
+  - **(b)** the practical difficulties that meant that the person could not be placed on an available craft within 72 hours are continuing and are likely to continue, but not for an unreasonable period:
 
-  - **(c)** The other reasons the person was not able to leave New Zealand within the 72-hour period are still in existence and are likely to remain in existence, but not for an unreasonable period:
+  - **(c)** the other reasons the person was not able to leave New Zealand within the 72-hour period are still in existence and are likely to remain in existence, but not for an unreasonable period:
 
-  - **(d)** In all the circumstances it is in the public interest to make a warrant of commitment.
+  - **(d)** in all the circumstances it is in the public interest to make a warrant of commitment.
 
 - **(4)** If at the expiry of a warrant of commitment made under this section the person has still not left New Zealand, then, unless released, the person must be again brought before a Judge for an extension of the warrant of commitment, in which case subsections (2) and (3) (and, if appropriate, subsection (6A)) apply.
 
 - **(5)** If a person is brought before a Judge under subsection (4) for a second or subsequent time the Judge may, where it seems likely that the detention may need to be extended a number of times, and where satisfied that the person is unlikely to abscond otherwise than by leaving New Zealand, instead of extending the warrant of commitment for a further period of up to 7 days, order that the person be released subject to—
 
-  - **(a)** Such conditions as to the person's place of residence or as to reporting at specified intervals to an office of the Department of Labour or a Police station as the Judge think fits; and
+  - **(a)** such conditions as to the person's place of residence or as to reporting at specified intervals to an office of the Department of Labour or a Police station as the Judge think fits; and
 
-  - **(b)** Such other conditions as the Judge may think fit to impose for the purpose of ensuring compliance with the residence and reporting conditions.
+  - **(b)** such other conditions as the Judge may think fit to impose for the purpose of ensuring compliance with the residence and reporting conditions.
 
 - **(6)** Unless the Judge considers that there are exceptional circumstances that justify the person's release, a Judge may not order the release of a person under subsection (5) if—
 
@@ -56,12 +56,13 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 18 November 1991, by section 28(1) Immigration Amendment 1991 (1991 No 113).
-- Subsections (4) and (5) were substituted, as from 18 November 1991, by section 28(2) Immigration Amendment 1991 (1991 No 113).
-- Subsection (6) was amended, as from 18 November 1991, by section 28(3) Immigration Amendment 1991 (1991 No 113) by substituting be notified to that adult for be served on that adult by registered post.
-- Part 2 (comprising sections 45 to 70) was substituted for the old Part 2 (comprising sections 45 to 71), as from 1 October 1999, by section 34 Immigration Amendment Act 1999 (1999 No 16).
-- Subsection (2) was amended, as from 9 September 2003, by section 16(1) Immigration Amendment Act (No 2) 2003 (2003 No 47) by substituting Subject to any extension of it under subsection (4) or subsection (6A), a warrant for A warrant. *See* section 16(4) of that Act for the savings provision.
-- Subsection (4) was amended, as from 9 September 2003, by section 16(2) Immigration Amendment Act (No 2) 2003 (2003 No 47) by inserting (and, if appropriate, subsection (6A)) after subsections (2) and (3). *See* section 16(4) of that Act for the savings provision.
-- Subsection (6) was substituted, as from 9 September 2003, by section 16(3) Immigration Amendment Act (No 2) 2003 (2003 No 47). *See* section 16(4) of that Act for the savings provision.
-- Subsection (6A) was inserted, as from 9 September 2003, by section 16(3) Immigration Amendment Act (No 2) 2003 (2003 No 47). *See* section 16(4) of that Act for the savings provision.
-- Subsection (7) was substituted, as from 9 September 2003, by section 16(3) Immigration Amendment Act (No 2) 2003 (2003 No 47). *See* section 16(4) of that Act for the savings provision.
+- Section 60: substituted, on 1 October 1999, by section 34 of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 60(1): substituted, on 18 November 1991, by section 28(1) of the Immigration Amendment 1991 (1991 No 113).
+- Section 60(4): substituted, on 18 November 1991, by section 28(2) of the Immigration Amendment 1991 (1991 No 113).
+- Section 60(5): substituted, on 18 November 1991, by section 28(2) of the Immigration Amendment 1991 (1991 No 113).
+- Section 60(6): amended, on 18 November 1991, by section 28(3) of the Immigration Amendment 1991 (1991 No 113).
+- Section 60(2): amended, on 9 September 2003, by section 16(1) of the Immigration Amendment Act (No 2) 2003 (2003 No 47).
+- Section 60(4): amended, on 9 September 2003, by section 16(2) of the Immigration Amendment Act (No 2) 2003 (2003 No 47).
+- Section 60(6): substituted, on 9 September 2003, by section 16(3) of the Immigration Amendment Act (No 2) 2003 (2003 No 47)..
+- Section 60(6A): inserted, on 9 September 2003, by section 16(3) of the Immigration Amendment Act (No 2) 2003 (2003 No 47).
+- Section 60(7): substituted, on 9 September 2003, by section 16(3) of the Immigration Amendment Act (No 2) 2003 (2003 No 47).

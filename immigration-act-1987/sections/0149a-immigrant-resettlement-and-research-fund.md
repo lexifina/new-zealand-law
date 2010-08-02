@@ -4,19 +4,19 @@
 
   **Departmental Bank Account** means such Departmental Bank Account operated by the Department of Labour as the Minister of Finance from time to time determines
 
-  **Fund** means the Immigrant Resettlement and Research Fund established under this section.
+  **fund** means the Immigrant Resettlement and Research Fund established under this section.
 
 - **(2)** There is hereby established a Fund to be known as the Immigrant Resettlement and Research Fund, which shall comprise a credit sum within the Departmental Bank Account.
 
 - **(3)** The Fund shall be applied for the purposes of—
 
-  - **(a)** Funding programmes for the resettlement of immigrants in New Zealand:
+  - **(a)** funding programmes for the resettlement of immigrants in New Zealand:
 
-  - **(b)** Funding research into—
+  - **(b)** funding research into—
 
-    - **(i)** The social and economic effects of immigration to New Zealand:
+    - **(i)** the social and economic effects of immigration to New Zealand:
 
-    - **(ii)** The circumstances and experiences of immigrants after their settlement in New Zealand.
+    - **(ii)** the circumstances and experiences of immigrants after their settlement in New Zealand.
 
 - **(4)** There shall be paid into the Departmental Bank Account, to the credit of the Fund, such amounts of public money as Parliament appropriates from time to time for the purpose, and such amounts shall be separately accounted for.
 
@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 149A was inserted, as from 9 August 1990, by section 2 Immigration Amendment Act 1990 (1990 No 90).
-- Subsection (3)(a) was amended, as from 22 May 1998, by section 2 Immigration (Migrant Levy) Amendment Act 1998 (1998 No 23) by omitting , particularly those programmes that have an emphasis on the development of language skills.
-- Subsection (5) was amended, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113) by substituting the expression section 65I for the expression section 23.
+- Section 149A: inserted, on 9 August 1990, by section 2 of the Immigration Amendment Act 1990 (1990 No 90).
+- Section 149A(3)(a): amended, on 22 May 1998, by section 2 of the Immigration (Migrant Levy) Amendment Act 1998 (1998 No 23).
+- Section 149A(5): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

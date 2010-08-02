@@ -11,6 +11,8 @@
 
 ## History
 
-- Subsection (1) was amended, as from 18 November 1991, by section 25 Immigration Amendment Act 1991 (1991 No 113) by substituting after a removal warrant has been served for on or after the issue of a removal warrant.
-- Subsections (1), (2), and (3) were amended, as from 18 November 1991, by section 25 Immigration Amendment Act 1991 (1991 No 113) by substituting order for warrant.
-- Part 2 (comprising sections 45 to 70) was substituted for the old Part 2 (comprising sections 45 to 71), as from 1 October 1999, by section 34 Immigration Amendment Act 1999 (1999 No 16).
+- Section 54: substituted, on 1 October 1999, by section 34 of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 54(1): amended, on 18 November 1991, by section 25 of the Immigration Amendment Act 1991 (1991 No 113).
+- Section 54(1): amended, on 18 November 1991, by section 25 of the Immigration Amendment Act 1991 (1991 No 113).
+- Section 54(2): amended, on 18 November 1991, by section 25 of the Immigration Amendment Act 1991 (1991 No 113).
+- Section 54(3): amended, on 18 November 1991, by section 25 of the Immigration Amendment Act 1991 (1991 No 113).

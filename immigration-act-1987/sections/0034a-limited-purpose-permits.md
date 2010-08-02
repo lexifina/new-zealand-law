@@ -4,4 +4,5 @@ A limited purpose permit is a permit granted to allow its holder to be in New Ze
 
 ## History
 
-- Sections 34A to 34F were inserted, as from 1 October 1999, by section 25 Immigration Amendment Act 1999 (1999 No 16).
+- Section 34A heading: inserted, on 1 October 1999, by section 25 of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 34A: inserted, on 1 October 1999, by section 25 of the Immigration Amendment Act 1999 (1999 No 16).

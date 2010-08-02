@@ -6,13 +6,13 @@
 
 - **(3)** As soon as possible after reaching a decision on the review, the Inspector-General must notify the decision—
 
-  - **(a)** To the person who sought the review, by way of personal service in the case of a person in New Zealand; and
+  - **(a)** to the person who sought the review, by way of personal service in the case of a person in New Zealand; and
 
-  - **(b)** To the Minister; and
+  - **(b)** to the Minister; and
 
-  - **(c)** By personal service to the chief executive of the Department of Labour or to such other officer of the Department of Labour as the chief executive has notified to the Director-General under section 114I(7) as a person who can accept service on behalf of the chief executive; and
+  - **(c)** by personal service to the chief executive of the Department of Labour or to such other officer of the Department of Labour as the chief executive has notified to the Director-General under section 114I(7) as a person who can accept service on behalf of the chief executive; and
 
-  - **(d)** To the Director of Security.
+  - **(d)** to the Director of Security.
 
 - **(4)** The decision of the Inspector-General must be accompanied by reasons, except to the extent that the giving of reasons would itself be likely to prejudice the interests that this Part seeks to protect in relation to the classified security information.
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Part 4A (comprising sections 114A to 114R) was inserted, as from 1 April 1999, by section 35 Immigration Amendment Act 1999 (1999 No 16).
+- Section 114J: inserted, on 1 April 1999, by section 35 of the Immigration Amendment Act 1999 (1999 No 16).

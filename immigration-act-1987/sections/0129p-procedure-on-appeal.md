@@ -4,11 +4,11 @@
 
 - **(2)** The Authority—
 
-  - **(a)** May seek information from any source; but
+  - **(a)** may seek information from any source; but
 
-  - **(b)** Is not obliged to seek any information, evidence, or submissions further to that provided by the appellant; and
+  - **(b)** is not obliged to seek any information, evidence, or submissions further to that provided by the appellant; and
 
-  - **(c)** May determine the appeal on the basis of the information, evidence, and submissions provided by the appellant.
+  - **(c)** may determine the appeal on the basis of the information, evidence, and submissions provided by the appellant.
 
 - **(3)** An appellant must provide the Authority with a current address in New Zealand to which communications relating to the appeal may be sent and a current residential address in New Zealand, and must notify the Authority in timely manner of a change in either of those addresses.
   The Authority may rely on the latest address so provided for the purpose of communications under this Part.
@@ -17,9 +17,9 @@
 
 - **(5)** The Authority may dispense with an interview of the appellant or other affected person only if both—
 
-  - **(a)** The appellant or other affected person has been interviewed by a refugee status officer in the course of determining the relevant matter at first instance or, having been given an opportunity to be interviewed, failed to take that opportunity; and
+  - **(a)** the appellant or other affected person has been interviewed by a refugee status officer in the course of determining the relevant matter at first instance or, having been given an opportunity to be interviewed, failed to take that opportunity; and
 
-  - **(b)** The Authority considers that the appeal or other contention of the person affected is prima facie manifestly unfounded or clearly abusive.
+  - **(b)** the Authority considers that the appeal or other contention of the person affected is prima facie manifestly unfounded or clearly abusive.
 
 - **(6)** Despite subsection (5), the Authority may determine an appeal or other matter without an interview if the appellant or other person affected fails without reasonable excuse to attend a notified interview with the Authority.
 
@@ -31,6 +31,6 @@
 
 ## History
 
-- Part 6A (comprising sections 129B to 129ZB) was inserted, as from 1 October 1999, by section 40 Immigration Amendment Act 1999 (1999 No 16).
-- Subsection (7) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (7) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting manager for Superintendent. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 129P: inserted, on 1 October 1999, by section 40 of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 129P(7): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 129P(7): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

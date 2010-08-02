@@ -2,11 +2,11 @@
 
 - **(1)** Every person who—
 
-  - **(a)** Is outside New Zealand; and
+  - **(a)** is outside New Zealand; and
 
-  - **(b)** Wishes to come to New Zealand for any purpose for which a temporary permit may be granted; and
+  - **(b)** wishes to come to New Zealand for any purpose for which a temporary permit may be granted; and
 
-  - **(c)** Will not be exempt under this Act from the requirement to hold a permit,—
+  - **(c)** will not be exempt under this Act from the requirement to hold a permit,—
 
   shall, before proceeding to New Zealand, apply in the prescribed manner for, and obtain, a temporary visa, unless that person is exempt from this requirement by virtue of any special direction or any regulations made under this Act.
 
@@ -16,19 +16,21 @@
 
 - **(4)** Nothing in this section—
 
-  - **(a)** Requires a person to apply for a temporary visa if that person instead applies for a limited purpose visa:
+  - **(a)** requires a person to apply for a temporary visa if that person instead applies for a limited purpose visa:
 
-  - **(b)** Prevents a visa officer from issuing a limited purpose visa, to a person who has applied for a temporary visa, if the circumstances specified in section 14DA(2) apply.
+  - **(b)** prevents a visa officer from issuing a limited purpose visa, to a person who has applied for a temporary visa, if the circumstances specified in section 14DA(2) apply.
 
 - **(5)** It may be a precondition to the issue of a temporary visa that a bond be paid in accordance with section 148B.
 
 - **(6)** In the case of a bond of a kind that is intended to manage the risk of an applicant remaining in New Zealand beyond the expiry of his or her permit, the relevant visa officer or immigration officer may impose such a bond if, and only if,—
 
-  - **(a)** The officer identifies such a risk in the particular case; and
+  - **(a)** the officer identifies such a risk in the particular case; and
 
-  - **(b)** The officer considers that the imposition of the bond is necessary in the particular case to manage that risk.
+  - **(b)** the officer considers that the imposition of the bond is necessary in the particular case to manage that risk.
 
 ## History
 
-- Sections 14A to 14E were inserted, as from 18 November 1991, by section 8 Immigration Amendment Act 1991 (1991 No 113).
-- Subsections (4) to (6) were inserted, as from 1 October 1999, by section 12 Immigration Amendment Act 1999 (1999 No 16).
+- Section 14D: inserted, on 18 November 1991, by section 8 of the Immigration Amendment Act 1991 (1991 No 113).
+- Section 14D(4): inserted, on 1 October 1999, by section 12 of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 14D(5): inserted, on 1 October 1999, by section 12 of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 14D(6): inserted, on 1 October 1999, by section 12 of the Immigration Amendment Act 1999 (1999 No 16).

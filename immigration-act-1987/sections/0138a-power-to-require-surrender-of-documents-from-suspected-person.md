@@ -1,6 +1,6 @@
 # Section 138A: Power to require surrender of documents from suspected person
 
-- **(1)** If an immigration officer has good cause to suspect that a person is in New Zealand unlawfully and is liable to be removed from New Zealand under Part II, or is a person to whom any provision of Part VI applies, the officer may, for the purpose of establishing whether or not that is the case, and after informing the person of that suspicion, request the person—
+- **(1)** If an immigration officer has good cause to suspect that a person is in New Zealand unlawfully and is liable to be removed from New Zealand under Part 2, or is a person to whom any provision of Part 6 applies, the officer may, for the purpose of establishing whether or not that is the case, and after informing the person of that suspicion, request the person—
 
   - **(a)** to give the person's full name (or names, where the person is known by more than 1 name), date of birth, country of birth, nationality, and residential address:
 
@@ -10,7 +10,7 @@
 
     - **(ii)** any documentary or other evidence of the person's identity:
 
-    - **(iii)** any passport or certificate of identity relating to any dependent child of the person who the immigration officer also has good cause to suspect is in New Zealand unlawfully, or is a person to whom Part VI applies:
+    - **(iii)** any passport or certificate of identity relating to any dependent child of the person who the immigration officer also has good cause to suspect is in New Zealand unlawfully, or is a person to whom Part 6 applies:
 
     - **(iv)** any travel tickets, or cash or security in lieu of travel tickets, held by or on behalf of the suspect person:
 
@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 138A was inserted, as from 18 June 2002, by section 13(1) Immigration Amendment Act 2002 (2002 No 22).
+- Section 138A: inserted, on 18 June 2002, by section 13(1) of the Immigration Amendment Act 2002 (2002 No 22).

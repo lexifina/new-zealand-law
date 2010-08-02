@@ -4,14 +4,14 @@
 
 - **(2)** An officer must notify a claimant, in the prescribed manner, of—
 
-  - **(a)** The officer's decision on the claim; and
+  - **(a)** the officer's decision on the claim; and
 
-  - **(b)** The reasons for that decision; and
+  - **(b)** the reasons for that decision; and
 
-  - **(c)** The claimant's right of appeal to the Authority.
+  - **(c)** the claimant's right of appeal to the Authority.
 
 - **(3)** Once the decision is made and notified to the claimant, the officer may not re-open the claim for further consideration.
 
 ## History
 
-- Part 6A (comprising sections 129B to 129ZB) was inserted, as from 1 October 1999, by section 40 Immigration Amendment Act 1999 (1999 No 16).
+- Section 129I: inserted, on 1 October 1999, by section 40 of the Immigration Amendment Act 1999 (1999 No 16).

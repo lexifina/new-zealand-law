@@ -4,4 +4,4 @@ Every member of the Police shall have all the powers of an immigration officer u
 
 ## History
 
-- Section 139 was amended, as from 2 July 2004, by section 6 Immigration Amendment Act 2004 (2004 No 56) by substituting the expression , 138, and 138A for the expression and 138.
+- Section 139: amended, on 2 July 2004, by section 6 of the Immigration Amendment Act 2004 (2004 No 56).

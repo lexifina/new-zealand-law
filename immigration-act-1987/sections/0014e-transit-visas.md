@@ -2,37 +2,37 @@
 
 - **(1)** Subject to any special direction, any person outside New Zealand who—
 
-  - **(a)** Is classified by regulations made under this Act, or by a special direction of the Minister made in accordance with this section, as a person of a type who requires a transit visa; and
+  - **(a)** is classified by regulations made under this Act, or by a special direction of the Minister made in accordance with this section, as a person of a type who requires a transit visa; and
 
-  - **(b)** Is seeking to be in New Zealand only as a transit passenger for a period not exceeding 24 hours,—
+  - **(b)** is seeking to be in New Zealand only as a transit passenger for a period not exceeding 24 hours,—
 
   shall, before proceeding to New Zealand, apply in the prescribed manner for, and obtain, a transit visa.
 
 - **(2)** Any regulations classifying persons as persons who require transit visas for the purposes of this section—
 
-  - **(a)** May, without limiting the generality of the manner in which persons may be classified, classify persons by reference to—
+  - **(a)** may, without limiting the generality of the manner in which persons may be classified, classify persons by reference to—
 
-    - **(i)** Their nationality; or
+    - **(i)** their nationality; or
 
-    - **(ii)** The country or place from which they are travelling (whether it be their original or an intermediate point of departure); or
+    - **(ii)** the country or place from which they are travelling (whether it be their original or an intermediate point of departure); or
 
-    - **(iii)** Their immediate or ultimate destination after transiting through New Zealand; or
+    - **(iii)** their immediate or ultimate destination after transiting through New Zealand; or
 
-    - **(iv)** Whether or not they hold, or are required to hold, any particular type of travel or immigration documentation, by whomever issued; or
+    - **(iv)** whether or not they hold, or are required to hold, any particular type of travel or immigration documentation, by whomever issued; or
 
-    - **(v)** Any combination of the above factors:
+    - **(v)** any combination of the above factors:
 
-  - **(b)** Expire at the expiry of 3 calendar years from the date on which they were made, unless sooner revoked.
+  - **(b)** expire at the expiry of 3 calendar years from the date on which they were made, unless sooner revoked.
 
 - **(2A)** Nothing in subsection (2) prevents regulations being made under subsection (1) that replicate in whole or in part regulations that have expired.
 
 - **(2B)** Any special direction classifying persons as persons who require transit visas for the purpose of this section—
 
-  - **(a)** Must be published in the *Gazette*, and notified in writing to the appropriate diplomatic or consular representative of any country concerned:
+  - **(a)** must be published in the *Gazette*, and notified in writing to the appropriate diplomatic or consular representative of any country concerned:
 
-  - **(b)** Expires at the end of the period of 3 months following the day on which the special direction was made, unless sooner cancelled by the Minister by a further special direction, or by regulations:
+  - **(b)** expires at the end of the period of 3 months following the day on which the special direction was made, unless sooner cancelled by the Minister by a further special direction, or by regulations:
 
-  - **(c)** Is to be treated for the purposes of the Regulations (Disallowance) Act 1989 (but not for the purposes of the Acts and Regulations Publication Act 1989) as if it were a regulation within the meaning of that Act.
+  - **(c)** is to be treated for the purposes of the Regulations (Disallowance) Act 1989 (but not for the purposes of the Acts and Regulations Publication Act 1989) as if it were a regulation within the meaning of that Act.
 
 - **(2C)** Subsection (2)(a) applies to any special direction under this section as if it were a regulation.
 
@@ -46,8 +46,11 @@
 
 ## History
 
-- Sections 14A to 14E were inserted, as from 18 November 1991, by section 8 Immigration Amendment Act 1991 (1991 No 113).
-- Subsection (1)(a) was substituted, as from 1 October 1999, by section 14(1) Immigration Amendment Act 1999 (1999 No 16).
-- Subsection (2)(b) was substituted, as from 1 October 1999, by section 14(2) Immigration Amendment Act 1999 (1999 No 16).
-- Subsections (2A) to (2D) were inserted, as from 1 October 1999, by section 14(3) Immigration Amendment Act 1999 (1999 No 16).
-- Subsection (4) was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27) by substituting a Customs controlled area for the boarding station or examination station.
+- Section 14E: inserted, on 18 November 1991, by section 8 of the Immigration Amendment Act 1991 (1991 No 113).
+- Section 14E(1)(a): substituted, on 1 October 1999, by section 14(1) of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 14E(2)(b): substituted, on 1 October 1999, by section 14(2) of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 14E(2A): inserted, on 1 October 1999, by section 14(3) of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 14E(2B): inserted, on 1 October 1999, by section 14(3) of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 14E(2C): inserted, on 1 October 1999, by section 14(3) of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 14E(2D): inserted, on 1 October 1999, by section 14(3) of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 14E(4): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).

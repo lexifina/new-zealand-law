@@ -6,12 +6,12 @@
 
 - **(3)** An appeal must be lodged with the Authority—
 
-  - **(a)** Within 5 working days after the appellant is notified under section 129I of the refugee status officer's decision, or within such further time as may be allowed under subsection (4), in the case of a person who is detained in custody at the time of notification; or
+  - **(a)** within 5 working days after the appellant is notified under section 129I of the refugee status officer's decision, or within such further time as may be allowed under subsection (4), in the case of a person who is detained in custody at the time of notification; or
 
-  - **(b)** Within 10 working days after receiving notification of the decision under that section, or within such further time as may be allowed under subsection (4), in any other case.
+  - **(b)** within 10 working days after receiving notification of the decision under that section, or within such further time as may be allowed under subsection (4), in any other case.
 
 - **(4)** The Authority may extend the time for lodging an appeal where satisfied that special circumstances warrant such an extension.
 
 ## History
 
-- Part 6A (comprising sections 129B to 129ZB) was inserted, as from 1 October 1999, by section 40 Immigration Amendment Act 1999 (1999 No 16).
+- Section 129O: inserted, on 1 October 1999, by section 40 of the Immigration Amendment Act 1999 (1999 No 16).

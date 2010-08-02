@@ -12,4 +12,4 @@
 
 ## History
 
-- Sections 13D and 13E were inserted, as from 9 September 2003, by section 9 Immigration Amendment Act (No 2) 2003 (2003 No 47).
+- Section 13D: inserted, on 9 September 2003, by section 9 of the Immigration Amendment Act (No 2) 2003 (2003 No 47).

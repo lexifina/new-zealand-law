@@ -48,4 +48,4 @@
 
 ## History
 
-- Section 4A was inserted, as from 21 April 2005, by section 16 Citizenship Amendment Act 2005 (2005 No 43).
+- Section 4A: inserted, on 21 April 2005, by section 16 of the Citizenship Amendment Act 2005 (2005 No 43).

@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 10A was inserted, as from 9 September 2003, by section 6 Immigration Amendment Act (No 2) 2003 (2003 No 47).
+- Section 10A: inserted, on 9 September 2003, by section 6 of the Immigration Amendment Act (No 2) 2003 (2003 No 47).

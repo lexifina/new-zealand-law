@@ -12,7 +12,7 @@ In sections 141AE and 141AF, unless the context otherwise requires,—
 
 - **(b)** a fine or other sum of money to which any of sections 19 to 19E of the Crimes Act 1961 applies:
 
-- **(c)** a fine to which any of sections 43 to 46 of the Misuse of Drugs Amendment Act 1978 applies
+- **(c)** a fine to which any of sections 43 to 46 of the Misuse of Drugs Amendment Act 1978 applies:
 
 - **(d)** any levy payable under the Sentencing Act 2002
 
@@ -40,5 +40,5 @@ In sections 141AE and 141AF, unless the context otherwise requires,—
 
 ## History
 
-- Sections 141AD to 141AG were inserted, as from 10 April 2006, by section 4 Immigration Amendment Act 2006 (2006 No 9).
+- Section 141AD: inserted, on 1 June 2005, by section 204 of the Corrections Act 2004 (2004 No 50).
 - Section 141AD *fine* paragraph (d): added, on 17 November 2009, by section 478 of the Immigration Act 2009 (2009 No 51).

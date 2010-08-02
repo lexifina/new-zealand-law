@@ -1,18 +1,18 @@
 # Schedule 3: Procedural provisions
 
-*Made under Section 104(4)*
+*Made under s 104(4)*
 
 ## 1: Place for filing
 
 Every appeal under section 22 or section 104 of this Act shall be made on a form to be provided by the chief executive of the Department for Courts, and shall be filed in the office of the Tribunals Division of the Department for Courts in Wellington.
 
-> Clause 1 was amended, as from 1 July 1995, by section 10(1) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting chief executive of the Department for Courts for Secretary for Justice. Clause (1) was amended by the same provision by substituting Department for Courts for Department of Justice.
+> Clause 1: amended, on 1 July 1995, by section 10(1) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
 ## 2: Appeals to be referred to Tribunal
 
 As soon as practicable after an appeal under section 22 or section 104 of this Act is filed, the officer of the Department for Courts who is for the time being acting as Secretary of the Tribunal shall refer it to the Tribunal for determination.
 
-> Clause (2) was amended, as from 1 July 1995, by section 10(1) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting Department for Courts for Department of Justice.
+> Clause 2(2): amended, on 1 July 1995, by section 10(1) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
 ## 3: Copy to be forwarded to Minister
 
@@ -38,7 +38,7 @@ The Tribunal may, by notice in writing served on the appellant or the Minister, 
 
 - **(4)** If the appellant or the Minister or both fail to appear before the Tribunal at the time and place appointed, the Tribunal may nevertheless, upon proof of service of the notice of the hearing, proceed to determine the appeal.
 
-> Subclause (1) was substituted, as from 17 December 2002, by section 53 Victims' Rights Act 2002 (2002 No 39).
+> Clause 5(1): substituted, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).
 
 ## 6: Hearing to be open to public
 

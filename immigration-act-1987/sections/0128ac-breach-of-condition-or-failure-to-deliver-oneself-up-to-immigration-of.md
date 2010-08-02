@@ -24,9 +24,9 @@
 
   - **(a)** the person must continue to be treated as a person to whom section 128 applies who is being detained under that section; and
 
-  - **(b)** nothing in Part II applies to the person.
+  - **(b)** nothing in Part 2 applies to the person.
 
 ## History
 
-- Sections 128AA to 128AD were inserted, as from 18 June 2002, by section 10 Immigration Amendment Act 2002 (2002 No 22).
-- Subsection (3)(a) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 128AB: inserted, on 18 June 2002, by section 10 of the Immigration Amendment Act 2002 (2002 No 22).
+- Section 128AC(3)(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

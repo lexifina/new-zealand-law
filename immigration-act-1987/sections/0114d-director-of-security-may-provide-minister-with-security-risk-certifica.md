@@ -2,11 +2,11 @@
 
 - **(1)** If the Director of Security holds classified security information that the Director is satisfied—
 
-  - **(a)** Relates to an identifiable individual who is not a New Zealand citizen and about whom decisions are to be, or can be, made under this Act; and
+  - **(a)** relates to an identifiable individual who is not a New Zealand citizen and about whom decisions are to be, or can be, made under this Act; and
 
-  - **(b)** Is credible, having regard to the source or sources of the information and its nature, and is relevant to the relevant security criterion; and
+  - **(b)** is credible, having regard to the source or sources of the information and its nature, and is relevant to the relevant security criterion; and
 
-  - **(c)** Would mean, when applying a relevant security criterion to the situation of that person in light of that information, that the person meets the criterion,—
+  - **(c)** would mean, when applying a relevant security criterion to the situation of that person in light of that information, that the person meets the criterion,—
 
   the Director may provide a security risk certificate to the Minister to that effect.
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Part 4A (comprising sections 114A to 114R) was inserted, as from 1 April 1999, by section 35 Immigration Amendment Act 1999 (1999 No 16).
+- Section 114D: inserted, on 1 April 1999, by section 35 of the Immigration Amendment Act 1999 (1999 No 16).

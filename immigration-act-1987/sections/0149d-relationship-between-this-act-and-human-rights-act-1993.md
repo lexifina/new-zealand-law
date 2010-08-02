@@ -16,4 +16,4 @@
 
 ## History
 
-- Sections 149C and 149D were inserted, as from 1 January 2002, by section 55 Human Rights Amendment Act 2001 (2001 No 96).
+- Section 149D: inserted, on 1 January 2002, by section 55 of the Human Rights Amendment Act 2001 (2001 No 96).

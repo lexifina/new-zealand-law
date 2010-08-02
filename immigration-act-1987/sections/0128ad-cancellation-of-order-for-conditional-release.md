@@ -22,4 +22,4 @@
 
 ## History
 
-- Sections 128AA to 128AD were inserted, as from 18 June 2002, by section 10 Immigration Amendment Act 2002 (2002 No 22).
+- Section 128AD: inserted, on 18 June 2002, by section 10 of the Immigration Amendment Act 2002 (2002 No 22).

@@ -6,4 +6,4 @@
 
 ## History
 
-- Sections 148A to 148C were inserted, and section 149 was substituted, as from 1 October 1999, by section 54 Immigration Amendment Act 1999 (1999 No 16).
+- Section 149: substituted, on 1 October 1999, by section 54 of the Immigration Amendment Act 1999 (1999 No 16).

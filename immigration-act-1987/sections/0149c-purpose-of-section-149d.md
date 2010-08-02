@@ -4,4 +4,4 @@ Section 149D recognises that immigration matters inherently involve different tr
 
 ## History
 
-- Sections 149C and 149D were inserted, as from 1 January 2002, by section 55 Human Rights Amendment Act 2001 (2001 No 96).
+- Section 149C: inserted, on 1 January 2002, by section 55 of the Human Rights Amendment Act 2001 (2001 No 96).

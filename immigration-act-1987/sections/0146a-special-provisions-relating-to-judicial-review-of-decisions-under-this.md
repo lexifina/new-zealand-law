@@ -4,9 +4,9 @@
 
 - **(2)** Where a person has both—
 
-  - **(a)** Appealed against a decision of the Board or an Authority or the Tribunal under any of sections 115, 115A, and 117; and
+  - **(a)** appealed against a decision of the Board or an Authority or the Tribunal under any of sections 115, 115A, and 117; and
 
-  - **(b)** Brought review proceedings in respect of that same decision,—
+  - **(b)** brought review proceedings in respect of that same decision,—
 
   the High Court is to endeavour to hear both matters together unless it considers it impracticable in the particular circumstances of the case to do so.
 
@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 146A was inserted, as from 1 April 1999, by section 53 Immigration Amendment Act 1999 (1999 No 16).
-- Subsection (2)(a) was amended, as from 9 September 2003, by section 12(2) Immigration Amendment Act (No 2) 2003 (2003 No 47) by inserting the Board or after a decision of.
+- Section 146A: inserted, on 1 April 1999, by section 53 of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 146(2)(a): amended, on 9 September 2003, by section 12(2) of the Immigration Amendment Act (No 2) 2003 (2003 No 47).

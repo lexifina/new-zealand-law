@@ -4,4 +4,4 @@ The holder of a pre-cleared permit who arrives in New Zealand on a pre-clearance
 
 ## History
 
-- Sections 35B to 35I were inserted, as from 15 November 1993, by section 2 Immigration Amendment Act 1993 (1993 No 100).
+- Section 35I: inserted, on 15 November 1993, by section 2 of the Immigration Amendment Act 1993 (1993 No 100).

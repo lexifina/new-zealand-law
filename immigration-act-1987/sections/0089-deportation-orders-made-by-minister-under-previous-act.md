@@ -6,15 +6,15 @@
 
 - **(3)** If any order to which this section applies, or a copy of any such order, or written notice of the making of any such order, was served before the commencement of this Act on the person in respect of whom the order was made, the following provisions shall apply:
 
-  - **(a)** The order shall be deemed to have been served under and in accordance with section 77 of this Act:
+  - **(a)** the order shall be deemed to have been served under and in accordance with section 77 of this Act:
 
-  - **(b)** Where any appeal under section 22G of the Immigration Act 1964 was properly brought but not determined before the commencement of this Act, it shall be deemed to have been brought under section 81 of this Act and shall be determined accordingly:
+  - **(b)** where any appeal under section 22G of the Immigration Act 1964 was properly brought but not determined before the commencement of this Act, it shall be deemed to have been brought under section 81 of this Act and shall be determined accordingly:
 
-  - **(c)** Where the order, copy, or notice was served more than 28 days before the commencement of this Act and no appeal was brought under section 22G of the Immigration Act 1964, no appeal against the order shall lie under section 81 of this Act:
+  - **(c)** where the order, copy, or notice was served more than 28 days before the commencement of this Act and no appeal was brought under section 22G of the Immigration Act 1964, no appeal against the order shall lie under section 81 of this Act:
 
-  - **(d)** Where the order, copy, or notice was served less than 28 days before the commencement of this Act and no appeal was brought under section 22G of the Immigration Act 1964 before that commencement, an appeal may be brought under section 81 of this Act at any time within 28 days after the date of that service.
+  - **(d)** where the order, copy, or notice was served less than 28 days before the commencement of this Act and no appeal was brought under section 22G of the Immigration Act 1964 before that commencement, an appeal may be brought under section 81 of this Act at any time within 28 days after the date of that service.
 
 ## History
 
-- Subsection (2) was amended, as from 1 September 1993, by section 52 Criminal Justice Amendment Act 1993 (1993 No 43) by substituting the expression section 96 for the expression section 92.
-- Subsection (2) was amended, as from 30 June 2002, by section 125 Parole Act 2002 (2002 No 10), by substituting section 55 of the Parole Act 2002 for section 96 of the Criminal Justice Act 1985. *See* clause 2 Parole Act Commencement Order 2002 (2002/177).
+- Section 89(2): amended, on 1 September 1993, by section 52 of the Criminal Justice Amendment Act 1993 (1993 No 43).
+- Section 89(2): amended, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).

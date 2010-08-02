@@ -46,4 +46,4 @@
 
 ## History
 
-- Sections 125AA to 125AE were inserted, as from 2 July 2004, by section 4 Immigration Amendment Act 2004 (2004 No 56).
+- Section 125AD: inserted, on 2 July 2004, by section 4 of the Immigration Amendment Act 2004 (2004 No 56).

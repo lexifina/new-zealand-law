@@ -4,5 +4,5 @@ The repeal of the former Part 2 by section 34 of the Immigration Amendment Act 1
 
 ## History
 
-- Subsection (1) was amended, as from 18 November 1991, by section 23(2) Immigration Amendment 1991 (1991 No 113) by substituting removal order for removal warrant.
-- Part 2 (comprising sections 45 to 70) was substituted for the old Part 2 (comprising sections 45 to 71), as from 1 October 1999, by section 34 Immigration Amendment Act 1999 (1999 No 16).
+- Section 68: substituted, on 1 October 1999, by section 34 of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 68(1): amended, on 18 November 1991, by section 23(2) of the Immigration Amendment 1991 (1991 No 113).

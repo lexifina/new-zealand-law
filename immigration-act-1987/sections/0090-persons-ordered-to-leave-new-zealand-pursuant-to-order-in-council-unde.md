@@ -8,5 +8,5 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 September 1993, by section 52 Criminal Justice Amendment Act 1993 (1993 No 43) by substituting the expression section 96 for the expression section 92.
-- Subsection (2) was amended, as from 30 June 2002, by section 125 Parole Act 2002 (2002 No 10), by substituting section 55 of the Parole Act 2002 for section 96 of the Criminal Justice Act 1985. *See* clause 2 Parole Act Commencement Order 2002 (2002/177).
+- Section 90(2): amended, on 1 September 1993, by section 52 of the Criminal Justice Amendment Act 1993 (1993 No 43).
+- Section 90(2): amended, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).

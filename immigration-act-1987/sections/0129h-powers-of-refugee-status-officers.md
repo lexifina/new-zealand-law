@@ -2,25 +2,25 @@
 
 - **(1)** In carrying out his or her functions under this Part, a refugee status officer may—
 
-  - **(a)** Require a claimant to supply such information, and within such times, as the officer reasonably requires:
+  - **(a)** require a claimant to supply such information, and within such times, as the officer reasonably requires:
 
-  - **(b)** Require the claimant to produce such documents in the claimant's possession or within the claimant's ability to obtain as the officer requires:
+  - **(b)** require the claimant to produce such documents in the claimant's possession or within the claimant's ability to obtain as the officer requires:
 
-  - **(c)** Require the claimant to consent to the release by any other person of any relevant documents or information relating to the claimant:
+  - **(c)** require the claimant to consent to the release by any other person of any relevant documents or information relating to the claimant:
 
-  - **(d)** If the officer has good cause to suspect that a person other than the claimant has in his or her possession or control any document of the claimant (including any passport or travel document), in the prescribed manner request the person to produce any such document:
+  - **(d)** if the officer has good cause to suspect that a person other than the claimant has in his or her possession or control any document of the claimant (including any passport or travel document), in the prescribed manner request the person to produce any such document:
 
-  - **(e)** Require the claimant to provide or allow the taking of such fingerprints or photographs of the claimant as are reasonably necessary for the purpose of ascertaining or confirming the claimant's identity or nationality:
+  - **(e)** require the claimant to provide or allow the taking of such fingerprints or photographs of the claimant as are reasonably necessary for the purpose of ascertaining or confirming the claimant's identity or nationality:
 
-  - **(f)** Require the claimant to attend an interview.
+  - **(f)** require the claimant to attend an interview.
 
 - **(2)** A person who is requested to produce a document under subsection (1)(d) is not entitled to refuse to comply with the request by reason only that the person has a lien over the document.
 
 - **(3)** If a claimant is detained in custody, a refugee status officer may require the relevant member of the Police, manager or other officer in charge of the prison, or other person having custody of the claimant, to—
 
-  - **(a)** Provide the officer with access to the place where the claimant is being detained, and to the claimant; and
+  - **(a)** provide the officer with access to the place where the claimant is being detained, and to the claimant; and
 
-  - **(b)** Produce the claimant for interview.
+  - **(b)** produce the claimant for interview.
 
 - **(4)** The member of the Police, manager, or other officer concerned must comply with any such requirement, and make appropriate facilities available for an interview.
 
@@ -30,6 +30,7 @@
 
 ## History
 
-- Part 6A (comprising sections 129B to 129ZB) was inserted, as from 1 October 1999, by section 40 Immigration Amendment Act 1999 (1999 No 16).
-- Subsection (3) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsections (3) and (4) were amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting manager for Superintendent. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 129H: inserted, on 1 October 1999, by section 40 of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 129H(3): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 129H(3): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 129H(4): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

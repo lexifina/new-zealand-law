@@ -4,9 +4,9 @@
 
 - **(2)** Any such appeal must be brought—
 
-  - **(a)** In the case of a person who is in New Zealand at the time of notification, within 3 working days of being notified of the Inspector-General's decision under section 114J(3)(a):
+  - **(a)** in the case of a person who is in New Zealand at the time of notification, within 3 working days of being notified of the Inspector-General's decision under section 114J(3)(a):
 
-  - **(b)** In the case of a person who is not in New Zealand at the time of notification, within 28 days of being notified of the Inspector-General's decision.
+  - **(b)** in the case of a person who is not in New Zealand at the time of notification, within 28 days of being notified of the Inspector-General's decision.
 
 - **(3)** The Court of Appeal may, at any time on or before determining the appeal, or determining whether or not to grant leave to appeal, give such directions and make such orders as it thinks appropriate in the circumstances of the case.
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Part 4A (comprising sections 114A to 114R) was inserted, as from 1 April 1999, by section 35 Immigration Amendment Act 1999 (1999 No 16).
+- Section 114P: inserted, on 1 April 1999, by section 35 of the Immigration Amendment Act 1999 (1999 No 16).

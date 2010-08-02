@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 133A was inserted, as from 1 October 1999, by section 43 Immigration Amendment Act 1999 (1999 No 16).
+- Section 133A: inserted, on 1 October 1999, by section 43 of the Immigration Amendment Act 1999 (1999 No 16).

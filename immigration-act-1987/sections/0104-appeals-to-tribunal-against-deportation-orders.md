@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (5) was amended, as from 1 July 1995, by section 10(1) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting Department for Courts for Department of Justice.
+- Section 104(5): amended, on 1 July 1995, by section 10(1) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).

@@ -4,6 +4,6 @@
 
 - **(2)** If the respondent gives a notice of intention to appear and be heard, the respondent and the appellant shall be parties to the appeal and shall be entitled—
 
-  - **(a)** To be served with every document thereafter filed or lodged with the Registrar relating to the appeal; and
+  - **(a)** to be served with every document thereafter filed or lodged with the Registrar relating to the appeal; and
 
-  - **(b)** To receive notice of the date set down for the hearing of the appeal.
+  - **(b)** to receive notice of the date set down for the hearing of the appeal.

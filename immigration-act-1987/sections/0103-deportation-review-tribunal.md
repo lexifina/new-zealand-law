@@ -4,9 +4,9 @@
 
 - **(2)** The Tribunal shall consist of—
 
-  - **(a)** One member, being a barrister or solicitor of the High Court who has held a practising certificate as such for not less than 5 years, who shall be appointed as the presiding member of the Tribunal:
+  - **(a)** 1 member, being a barrister or solicitor of the High Court who has held a practising certificate as such for not less than 5 years, who shall be appointed as the presiding member of the Tribunal:
 
-  - **(b)** Two other members.
+  - **(b)** 2 other members.
 
 - **(3)** Every member of the Tribunal shall be appointed by the Governor-General on the recommendation of the Minister of Justice.
 
@@ -18,6 +18,6 @@
 
 ## History
 
-- Subsection (2)(a) was substituted, as from 16 December 1988, by section 2 Immigration Amendment 1988 (1988 No 191).
-- The reference to the State Sector Act 1988 in subsection (4) was substituted, as from 1 April 1988, for a reference to the State Services Act 1962 pursuant to section 88(1) State Sector Act 1988 (1988 No 20).
-- Subsection (5) was amended, as from 1 July 1995, by section 10(1) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting chief executive of the Department for Courts for Secretary for Justice.
+- Section 103(2)(a): substituted, on 16 December 1988, by section 2 of the Immigration Amendment 1988 (1988 No 191).
+- Section 103(4): substituted, on 1 April 1988, by section 88(1) of the State Sector Act 1988 (1988 No 20).
+- Section 103(5): amended, on 1 July 1995, by section 10(1) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).

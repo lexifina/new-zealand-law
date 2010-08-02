@@ -2,13 +2,13 @@
 
 - **(1)** Except as provided in sections 18 and 18E and 52 of this Act,—
 
-  - **(a)** No person is entitled to a residence permit as of right; and
+  - **(a)** no person is entitled to a residence permit as of right; and
 
-  - **(b)** Any question whether or not—
+  - **(b)** any question whether or not—
 
-    - **(i)** To grant a residence permit to any person; or
+    - **(i)** to grant a residence permit to any person; or
 
-    - **(ii)** To impose any requirement on the holder of a residence permit in accordance with section 18A of this Act,—
+    - **(ii)** to impose any requirement on the holder of a residence permit in accordance with section 18A of this Act,—
 
     is a matter for the discretion of the Minister or, subject to any special direction given under this Act and to section 13C of this Act, of the appropriate immigration officer.
 
@@ -18,5 +18,5 @@
 
 ## History
 
-- Sections 8, 9 and 10 were substituted, as from 18 November 1991, by section 5 Immigration Amendment Act 1991 (1991 No 113).
-- Subsection (1) was amended, as from 1 October 1999, by section 6 Immigration Amendment Act 1999 (1999 No 16) by inserting the expression and 52.
+- Section 8: substituted, on 18 November 1991, by section 5 of the Immigration Amendment Act 1991 (1991 No 113).
+- Section 8(1): amended, on 1 October 1999, by section 6 of the Immigration Amendment Act 1999 (1999 No 16).

@@ -2,11 +2,11 @@
 
 - **(1)** No deportation order made under section 73 of this Act shall be executed—
 
-  - **(a)** Except at the request of the person named in the order,—
+  - **(a)** except at the request of the person named in the order,—
 
-    - **(i)** Within 21 days after it is served on the person to whom it applies; or
+    - **(i)** within 21 days after it is served on the person to whom it applies; or
 
-    - **(ii)** While any appeal under section 81 of this Act is pending; or
+    - **(ii)** while any appeal under section 81 of this Act is pending; or
 
   - **(b)** Subject to section 55 of the Parole Act 2002, while the person is undergoing imprisonment in a prison.
 
@@ -14,6 +14,6 @@
 
 ## History
 
-- Subsection (1)(b) was amended, as from 1 September 1993, by section 52 Criminal Justice Amendment Act 1993 (1993 No 43) by substituting the expression section 96 for the expression section 92.
-- Subsection (1)(b) was amended, as from 30 June 2002, by section 125 Parole Act 2002 (2002 No 10), by substituting section 55 of the Parole Act 2002 for section 96 of the Criminal Justice Act 1985. *See* clause 2 Parole Act Commencement Order 2002 (2002/177).
-- Subsection (1)(b) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 83(1)(b): amended, on 1 September 1993, by section 52 of the Criminal Justice Amendment Act 1993 (1993 No 43).
+- Section 83(1)(b): amended, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
+- Section 83(1)(b): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

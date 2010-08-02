@@ -12,13 +12,13 @@
 
 - **(6)** If no such agreement is arrived at, in making the travelling arrangements for the person the immigration officer must consult with and have regard to the advice of—
 
-  - **(a)** The responsible adult nominated in respect of that person in accordance with section 141B; or
+  - **(a)** the responsible adult nominated in respect of that person in accordance with section 141B; or
 
-  - **(b)** If that is not possible or practicable, the chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989.
+  - **(b)** if that is not possible or practicable, the chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989.
 
 ## History
 
-- Section 59 was substituted, as from 18 November 1991, by section 27 Immigration Amendment 1991 (1991 No 113).
-- Part 2 (comprising sections 45 to 70) was substituted for the old Part 2 (comprising sections 45 to 71), as from 1 October 1999, by section 34 Immigration Amendment Act 1999 (1999 No 16).
-- Subsection (5) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by substituting a person under 17 years of age who is not married or in a civil union for an unmarried person who is under 17 years of age.
-- Subsection (6)(b) was amended, as from 1 October 1999, by section 13 Department of Child, Youth and Family Services Act 1999 (1999 No 82) by substituting chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989 for Director-General of Social Welfare.
+- Section 59: substituted, on 1 October 1999, by section 34 of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 59: substituted, on 18 November 1991, by section 27 of the Immigration Amendment 1991 (1991 No 113).
+- Section 59(5): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 59(6)(b): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).

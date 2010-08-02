@@ -1,6 +1,6 @@
 # Schedule 3C: Provisions relating to Refugee Status Appeals Authority
 
-*Made under Section 129N(8)*
+*Made under s 129N(8)*
 
 ## 1: Term of office
 
@@ -18,9 +18,9 @@
 
 - **(3)** Any member holding the office of chairperson may—
 
-  - **(a)** At any time be removed from the office of chairperson by the Minister:
+  - **(a)** at any time be removed from the office of chairperson by the Minister:
 
-  - **(b)** At any time resign the office of chairperson by notice in writing addressed to the Minister.
+  - **(b)** at any time resign the office of chairperson by notice in writing addressed to the Minister.
 
 - **(4)** If the person holding the office of chairperson ceases to be a member of the Authority, he or she immediately vacates the office of chairperson.
 
@@ -62,7 +62,7 @@ The Authority has the powers of a Commission of Inquiry under the Commissions of
 
 - **(2)** Subject to subclause (1) of this clause and to section 143(7), the Evidence Act 2006 applies to the Authority in the same manner as if the Authority were a court within the meaning of that Act.
 
-> Clause 9(2) was amended, as from 1 August 2007, by section 216 Evidence Act 2006 (2006 No 69) by substituting Evidence Act 2006 for Evidence Act 1908. *See* clause 2(2) Evidence Act 2006 Commencement Order 2007 (SR 2007/190).
+> Clause 9(2): amended, on 1 August 2007, by section 216 of the Evidence Act 2006 (2006 No 69).
 
 ## 10: Members of Authority not personally liable
 
@@ -74,17 +74,17 @@ No member of the Authority is personally liable for any act done or omitted to b
 
 - **(2)** The report to the Minister must include the following information:
 
-  - **(a)** The membership of the Authority:
+  - **(a)** the membership of the Authority:
 
-  - **(b)** The number of cases dealt with by the Authority (classified by type, where appropriate):
+  - **(b)** the number of cases dealt with by the Authority (classified by type, where appropriate):
 
-  - **(c)** The number of claims for refugee status upheld, withdrawn, and declined:
+  - **(c)** the number of claims for refugee status upheld, withdrawn, and declined:
 
-  - **(d)** The number of claims excluded on the basis of Article 1F of the Refugee Convention:
+  - **(d)** the number of claims excluded on the basis of Article 1F of the Refugee Convention:
 
-  - **(e)** A breakdown of the gender of claimants:
+  - **(e)** a breakdown of the gender of claimants:
 
-  - **(f)** The number of claimant children.
+  - **(f)** the number of claimant children.
 
 ## 12: Publication of decisions for research purposes
 
@@ -92,4 +92,4 @@ Any publication for research purposes by the Authority of a decision made by it,
 
 ## History
 
-- Schedule 3C was inserted, as from 1 October 1999, by section 59 Immigration Amendment Act 1999 (1999 No 16).
+- Schedule 3C: inserted, on 1 October 1999, by section 59 of the Immigration Amendment Act 1999 (1999 No 16).

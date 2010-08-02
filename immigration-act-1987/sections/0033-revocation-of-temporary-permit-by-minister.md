@@ -4,11 +4,11 @@
 
 - **(2)** A notice given under subsection (1) of this section shall—
 
-  - **(a)** Give the reasons for the revocation of the permit; and
+  - **(a)** give the reasons for the revocation of the permit; and
 
-  - **(b)** In the case of a person to whom subsection (4) of this section applies, notify the person that the revocation is effective immediately upon service of the notice; and
+  - **(b)** in the case of a person to whom subsection (4) of this section applies, notify the person that the revocation is effective immediately upon service of the notice; and
 
-  - **(c)** In any other case, specify a date by which, unless the holder can show good cause why the permit should not be revoked, the holder is required to leave New Zealand.
+  - **(c)** in any other case, specify a date by which, unless the holder can show good cause why the permit should not be revoked, the holder is required to leave New Zealand.
 
 - **(3)** Any date required to be specified by paragraph (c) of subsection (2) of this section shall not be earlier than 14 days after the date on which the notice is served on the holder of the permit and, unless the holder sooner shows good reason why the permit should not be revoked, the revocation shall become effective on that date.
 

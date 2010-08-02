@@ -26,9 +26,11 @@
 
 ## History
 
-- Subsections (1A) to (1C) were inserted, as from 17 June 2003, by section 4(1) Immigration Amendment Act 2002 (2002 No 22).
-- Subsection (2) was amended, as from 17 June 2003, by section 4(2) Immigration Amendment Act 2002 (2002 No 22) by omitting subsection (1) of.
-- Subsection (4) was substituted, as from 18 November 1991, by section 21 Immigration Amendment Act 1991 (1991 No 113).
-- Subsection (4) was substituted, as from 2 October 2000 by section 240 Employment Relations Act 2000 (2000 No 24).
-- Subsection (4) was amended, as from 17 June 2003, by section 4(3) Immigration Amendment Act 2002 (2002 No 22) by inserting or subsection (1A) after subsection (1).
-- Subsection (5) was inserted, as from 17 June 2003, by section 4(4) Immigration Amendment Act 2002 (2002 No 22).
+- Sections 39(1A): inserted, on 17 June 2003, by section 4(1) of the Immigration Amendment Act 2002 (2002 No 22).
+- Sections 39(1B): inserted, on 17 June 2003, by section 4(1) of the Immigration Amendment Act 2002 (2002 No 22).
+- Sections 39(1C): inserted, on 17 June 2003, by section 4(1) of the Immigration Amendment Act 2002 (2002 No 22).
+- Section 39(2): amended, on 17 June 2003, by section 4(2) of the Immigration Amendment Act 2002 (2002 No 22).
+- Section 39(4): substituted, on 18 November 1991, by section 21 of the Immigration Amendment Act 1991 (1991 No 113).
+- Section 39(4): substituted, on 2 October 2000 by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 39(4): amended, on 17 June 2003, by section 4(3) of the Immigration Amendment Act 2002 (2002 No 22).
+- Section 39(5): inserted, on 17 June 2003, by section 4(4) of the Immigration Amendment Act 2002 (2002 No 22).

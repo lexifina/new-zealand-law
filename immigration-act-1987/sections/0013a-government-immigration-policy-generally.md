@@ -4,7 +4,7 @@
 
 - **(2)** Publication for the purposes of this section shall include, but is not restricted to, the insertion of that policy in the departmental manual of immigration instructions and the making available of that manual to the public, and the Minister shall ensure that copies of the manual are available or readily obtainable for inspection, free of charge, at—
 
-  - **(a)** Offices of the Department of Labour; and
+  - **(a)** offices of the Department of Labour; and
 
   - **(b)** New Zealand government offices overseas—
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 13A to 13C were inserted, as from 18 November 1991, by section 7 Immigration Amendment Act 1991 (1991 No 113).
+- Section 13A: inserted, on 18 November 1991, by section 7 of the Immigration Amendment Act 1991 (1991 No 113).

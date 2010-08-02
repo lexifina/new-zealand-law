@@ -8,13 +8,14 @@
 
 - **(4)** Every passport or certificate of identity or boarding pass or tickets produced by a person to an immigration officer under subsection (2) of this section—
 
-  - **(a)** Shall, if the person is a New Zealand citizen or holds a permit or is exempt under this Act from the requirement to hold a permit, be inspected immediately and returned to that person as soon as the inspection has concluded; or
+  - **(a)** shall, if the person is a New Zealand citizen or holds a permit or is exempt under this Act from the requirement to hold a permit, be inspected immediately and returned to that person as soon as the inspection has concluded; or
 
-  - **(b)** May, if the person does not hold a permit, and the officer does not grant that person a permit, be retained by the immigration officer, but after any such retention shall be returned to that person on that person's departure from New Zealand.
+  - **(b)** may, if the person does not hold a permit, and the officer does not grant that person a permit, be retained by the immigration officer, but after any such retention shall be returned to that person on that person's departure from New Zealand.
 
 ## History
 
-- This section was inserted, as from 21 March 1993, by section 8 Air Facilitation Act 1993 (1993 No 6).
-- Subsection (1) was substituted, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27).
-- Subsections (2) and (4) were amended, as from 1 November 1994, by section 12 Air Facilitation (Domestic Passengers and Cargo) Act 1994 (1994 No 100) by substituting tickets for ticketing.
-- Subsection (4)(a) was substituted, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27).
+- Section 126A: inserted, on 21 March 1993, by section 8 of the Air Facilitation Act 1993 (1993 No 6).
+- Section 126A(1): substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 126A(2): amended, on 1 November 1994, by section 12 of the Air Facilitation (Domestic Passengers and Cargo) Act 1994 (1994 No 100).
+- Section 126A(4): amended, on 1 November 1994, by section 12 of the Air Facilitation (Domestic Passengers and Cargo) Act 1994 (1994 No 100).
+- Section 126A(4)(a): substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).

@@ -2,17 +2,17 @@
 
 - **(1)** If a person who is outside New Zealand applies in the prescribed manner for a limited purpose visa, a visa officer may issue a limited purpose visa if the person—
 
-  - **(a)** Wishes to come to New Zealand for an express purpose; and
+  - **(a)** wishes to come to New Zealand for an express purpose; and
 
-  - **(b)** Will not be exempt from the requirement to hold a permit to be in New Zealand.
+  - **(b)** will not be exempt from the requirement to hold a permit to be in New Zealand.
 
 - **(2)** If a person who is outside New Zealand applies in the prescribed manner for a temporary visa (rather than a limited purpose visa), a visa officer may issue a limited purpose visa rather than the temporary visa applied for if, and only if,—
 
-  - **(a)** The person is of a kind described by subsection (1)(a) and (b): and
+  - **(a)** the person is of a kind described by subsection (1)(a) and (b): and
 
-  - **(b)** The visa officer identifies a risk in the particular case that the person will remain in New Zealand beyond the expiry of his or her permit; and
+  - **(b)** the visa officer identifies a risk in the particular case that the person will remain in New Zealand beyond the expiry of his or her permit; and
 
-  - **(c)** The visa officer considers that the issue of a limited purpose visa rather than a temporary visa is necessary in the particular case to manage that risk.
+  - **(c)** the visa officer considers that the issue of a limited purpose visa rather than a temporary visa is necessary in the particular case to manage that risk.
 
 - **(3)** A holder of a limited purpose visa who arrives in New Zealand during the currency of that visa may on arrival apply only for a limited purpose permit.
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 14DA was inserted, as from 1 October 1999, by section 13 Immigration Amendment Act 1999 (1999 No 16).
+- Section 14DA: inserted, on 1 October 1999, by section 13 of the Immigration Amendment Act 1999 (1999 No 16).

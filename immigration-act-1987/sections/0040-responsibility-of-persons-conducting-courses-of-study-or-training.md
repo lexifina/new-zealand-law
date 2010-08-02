@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 January 1990, by section 4(4) Education Amendment Act 1989 (1989 No 156) by omitting (not being a child under 15 years of age or a child undertaking secondary education who, under section 85(1) of the Education Act 1964, is entitled to undertake free secondary education).
+- Section 40(1): amended, on 1 January 1990, by section 4(4) of the Education Amendment Act 1989 (1989 No 156).

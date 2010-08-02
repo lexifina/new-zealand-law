@@ -8,7 +8,7 @@
 
     - **(ii)** must report to an office of the Department of Labour or to a police station at specified times and intervals, and in a specified manner:
 
-  - **(b)** if the released person is a refugee status claimant under Part VIA, must be made subject to a condition relating to attendance at any interview under that Part by a refugee status officer or the Refugee Status Appeal Authority:
+  - **(b)** if the released person is a refugee status claimant under Part 6A, must be made subject to a condition relating to attendance at any interview under that Part by a refugee status officer or the Refugee Status Appeal Authority:
 
   - **(c)** may be made subject to any other conditions the Judge thinks fit to impose in the circumstances.
 
@@ -32,4 +32,4 @@
 
 ## History
 
-- Sections 128AA to 128AD were inserted, as from 18 June 2002, by section 10 Immigration Amendment Act 2002 (2002 No 22).
+- Section 128AB: inserted, on 18 June 2002, by section 10 of the Immigration Amendment Act 2002 (2002 No 22).

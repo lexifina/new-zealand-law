@@ -2,9 +2,9 @@
 
 - **(1)** Every person who applies for any type of visa, permit, or exemption under this Act has the obligation to inform an immigration officer of any relevant fact, including any material change in circumstances that occurs after the application is made, if that fact or change in circumstances—
 
-  - **(a)** May affect the decision on the application; or
+  - **(a)** may affect the decision on the application; or
 
-  - **(b)** May affect a decision to grant a permit in reliance on the visa for which the application is made.
+  - **(b)** may affect a decision to grant a permit in reliance on the visa for which the application is made.
 
 - **(1A)** Every person expressing an interest in obtaining an invitation to apply for residence under section 13E has the obligation to inform a visa officer or an immigration officer of any relevant fact, including any material change in circumstances that occurs after the expression of interest is notified, if that fact or change in circumstances—
 
@@ -16,9 +16,9 @@
 
 - **(3)** Failure to comply with the obligation set out in subsection (1) or subsection (1A)—
 
-  - **(a)** Amounts to *concealment of relevant information* for the purposes of sections 20(1)(b) and (c) and 20A(1)(b) and (c); and
+  - **(a)** amounts to *concealment of relevant information* for the purposes of sections 20(1)(b) and (c) and 20A(1)(b) and (c); and
 
-  - **(b)** Renders any visa or permit granted subject to cancellation or revocation.
+  - **(b)** renders any visa or permit granted subject to cancellation or revocation.
 
 - **(4)** It is sufficient ground for the Minister or a visa officer or immigration officer to decline to issue a visa or grant a permit to a person if the Minister or officer is satisfied that the person,—
 
@@ -32,8 +32,8 @@
 
 ## History
 
-- Section 34G was inserted, as from 1 October 1999, by section 26 Immigration Amendment Act 1999 (1999 No 16).
-- Subsection (1A) was inserted, as from 9 September 2003, by section 15(1) Immigration Amendment Act (No 2) 2003 (2003 No 47).
-- Subsection (2) was amended, as from 9 September 2003, by section 15(2)(a) Immigration Amendment Act (No 2) 2003 (2003 No 47) by substituting the expression subsections (1) and (1A) for the expression subsection (1).
-- Subsection (3) was amended, as from 9 September 2003, by section 15(2)(b) Immigration Amendment Act (No 2) 2003 (2003 No 47) by inserting the expression or subsection (1A) after the expression Subsection (1).
-- Subsection (4) was inserted, as from 9 September 2003, by section 15(3) Immigration Amendment Act (No 2) 2003 (2003 No 47).
+- Section 34G: inserted, on 1 October 1999, by section 26 of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 34G(1A): inserted, on 9 September 2003, by section 15(1) of the Immigration Amendment Act (No 2) 2003 (2003 No 47).
+- Section 34G(2): amended, on 9 September 2003, by section 15(2)(a) of the Immigration Amendment Act (No 2) 2003 (2003 No 47).
+- Section 34G(3): amended, on 9 September 2003, by section 15(2)(b) of the Immigration Amendment Act (No 2) 2003 (2003 No 47).
+- Section 34G(4): inserted, on 9 September 2003, by section 15(3) of the Immigration Amendment Act (No 2) 2003 (2003 No 47).

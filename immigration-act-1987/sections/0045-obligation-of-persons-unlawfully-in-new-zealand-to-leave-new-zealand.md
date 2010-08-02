@@ -6,10 +6,10 @@
 
 - **(3)** The obligation to leave created by subsection (1) arises whether or not the person is aware of the obligation, or of the implications of not meeting it, and—
 
-  - **(a)** That obligation, and any liability of the person to removal or other action under this Part, is not affected by any failure or alleged failure of the chief executive to communicate the obligation and related implications under section 46 (or section 70(4)); but
+  - **(a)** that obligation, and any liability of the person to removal or other action under this Part, is not affected by any failure or alleged failure of the chief executive to communicate the obligation and related implications under section 46 (or section 70(4)); but
 
-  - **(b)** Nothing in paragraph (a) prevents any action from being brought in respect of such a failure or alleged failure in proceedings that are not directed towards preventing the removal of any person.
+  - **(b)** nothing in paragraph (a) prevents any action from being brought in respect of such a failure or alleged failure in proceedings that are not directed towards preventing the removal of any person.
 
 ## History
 
-- Part 2 (comprising sections 45 to 70) was substituted for the old Part 2 (comprising sections 45 to 71), as from 1 October 1999, by section 34 Immigration Amendment Act 1999 (1999 No 16).
+- Section 45: substituted, on 1 October 1999, by section 34 of the Immigration Amendment Act 1999 (1999 No 16).

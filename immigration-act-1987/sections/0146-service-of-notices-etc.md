@@ -14,4 +14,5 @@
 
 ## History
 
-- Subsections (1) and (2) were amended, as from 16 October 1989, by section 2 Immigration Amendment Act 1989 (1989 No 87) by substituting an immigration officer for a District Superintendent.
+- Section 146(1): amended, on 16 October 1989, by section 2 of the Immigration Amendment Act 1989 (1989 No 87).
+- Section 146(2): amended, on 16 October 1989, by section 2 of the Immigration Amendment Act 1989 (1989 No 87).
