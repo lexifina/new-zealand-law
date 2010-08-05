@@ -1,0 +1,29 @@
+# Section 19: New section 25A inserted
+
+The following section is inserted after section 25:
+
+## 25A: Criteria for setting reasonable conditions
+
+- **(1)** In setting, varying, or revoking reasonable conditions under section 25(2), the local authority or other body or person having jurisdiction over the road concerned may consider all or any of the following matters:
+
+  - **(a)** the safe and efficient flow of traffic (whether pedestrian or vehicular):
+
+  - **(b)** the health and safety of any person who is, or class of persons who are, likely to be directly affected by the work on the road:
+
+  - **(c)** the need to lessen the damage that is likely to be caused to property (including structural integrity of the roads) as a result of work on the road:
+
+  - **(d)** the compensation that may be payable under section 51 for property that is likely to be damaged as a result of work on the road:
+
+  - **(e)** the need to lessen disruption to the local community (including businesses):
+
+  - **(f)** the co-ordination of installation of other networks:
+
+  - **(g)** the co-ordination with road construction work by the local authority or other body or person who has jurisdiction over that road:
+
+  - **(h)** the need of the gas operator to establish a gas network in a timely manner.
+
+- **(2)** Nothing in subsection (1) limits a local authority's or other body's or person's ability to impose reasonable conditions under section 25(2).
+
+- **(3)** However, a condition requiring a network operator to increase amenity values (rather than to merely maintain them) must not be imposed unless the work to be done is in an area identified in a district plan as an area in relation to which, under the district plan, there are particular considerations, or rules or requirements, relating to amenity values.
+
+- **(4)** If the cost to the gas operator of complying with a condition referred to in subsection (3) is higher than it would have been if there were not a requirement to increase amenity values, then the person imposing the condition must pay that increase in cost.
