@@ -1,0 +1,17 @@
+# Clause 5: Access to material incorporated by reference
+
+- **(1)** The chief executive of the Ministry—
+
+  - **(a)** must make any material that is incorporated by reference into regulations made under section 18 available for inspection at the head office of the Ministry during working hours, free of charge; and
+
+  - **(b)** must ensure that copies of the material are available for purchase; and
+
+  - **(c)** may make copies of the material available in any other way that the chief executive considers appropriate (for example, on an Internet site); and
+
+  - **(d)** must give notice in the *Gazette*—
+
+    - **(i)** stating that the material is incorporated in the regulations and giving the date on which the regulations were made; and
+
+    - **(ii)** setting out where and when the material may be inspected free of charge, and how it may be purchased.
+
+- **(2)** A failure to comply with subclause (1) does not invalidate the regulations that incorporate the material by reference.
