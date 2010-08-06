@@ -2,15 +2,15 @@
 
 - **(1)** If the making of a motorway has—
 
-  - **(a)** Cut off all access by road to any land other than Crown land; or
+  - **(a)** cut off all access by road to any land other than Crown land; or
 
-  - **(b)** Separated one piece of the land of any person from another piece of land of that person—
+  - **(b)** separated one piece of the land of any person from another piece of land of that person—
 
   and the Agency has not provided access to the land so cut off or between the pieces of land so separated, the Agency shall provide access to the land so cut off or between the pieces of land so separated—
 
-  - **(c)** By constructing a road, access way, or service lane; or
+  - **(c)** by constructing a road, access way, or service lane; or
 
-  - **(d)** By constructing a crossing under or over the motorway between the pieces of land that have been separated.
+  - **(d)** by constructing a crossing under or over the motorway between the pieces of land that have been separated.
 
 - **(2)** No access need be provided under this section as a consequence of the land having been subdivided after the construction of the motorway.
 
@@ -23,4 +23,4 @@
 - Section 76(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 76(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 76(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (4) was amended, as from 1 January 2004, by section 76 Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17) by substituting the word person for the words registered engineer.
+- Section 76(4): amended, on 1 January 2004, by section 76 of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).

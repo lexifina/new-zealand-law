@@ -10,9 +10,7 @@
 
 ### Part 1A: Transfund New Zealand
 
-> Part 1A (comprising sections 3A to 3J) was inserted, as from 1 July 1996, by section 14 Transit New Zealand Amendment Act 1995 (1995 No 42).
-
-> Part 1A (comprising sections 3A to 3J) was repealed, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 92 to 113 of that Act as to the savings provisions.
+> Part 1A: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 
 - [Section 3A: Constitution of Transfund New Zealand](sections/0003a-constitution-of-transfund-new-zealand.md) *(repealed)*
 - [Section 3B: Principal objective of Board](sections/0003b-principal-objective-of-board.md) *(repealed)*
@@ -57,9 +55,7 @@
 
 ### Part 2: Funding of capital projects and outputs
 
-> Part 2, comprising sections 8 to 36 was substituted, as from 1 July 1996, by section 18(1) Transit New Zealand Amendment Act 1995 (1995 No 42). *See* sections 35 to 40 of that Act as to the transitional provisions.
-
-> Part 2 (comprising sections 8 to 36) was repealed, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 92 to 113 of that Act as to the savings provisions.
+> Part 2: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 
 
 *Land transport funding*
@@ -109,9 +105,7 @@
 
 ### Part 3: Safety (administration) and roading programmes
 
-> Part 3, comprising sections 37 to 42N, was substituted, as from 1 July 1996, by section 18(1) Transit New Zealand Amendment Act 1995 (1995 No 42). *See* sections 35 to 40 of that Act as to the transitional provisions.
-
-> Part 3 (comprising sections 37 to 42N) was repealed, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 92 to 113 of that Act as to the savings provisions.
+> Part 3: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 
 
 *Safety (administration) programme*
@@ -190,13 +184,14 @@
 *Motorways*
 
 - [Section 71: Governor-General may authorise and declare motorways](sections/0071-governor-general-may-authorise-and-declare-motorways.md)
-- [Section 72](sections/0072.md) *(repealed)*
+- [Section 72: Middle line procedures](sections/0072-middle-line-procedures.md) *(repealed)*
 - [Section 73: Power to construct motorways](sections/0073-power-to-construct-motorways.md)
 - [Section 74: Land may be temporarily occupied](sections/0074-land-may-be-temporarily-occupied.md)
 - [Section 75: Compensation where road interfered with or wholly closed](sections/0075-compensation-where-road-interfered-with-or-wholly-closed.md)
 - [Section 76: Access to land cut off from road or separated by motorway](sections/0076-access-to-land-cut-off-from-road-or-separated-by-motorway.md)
 - [Section 77: Alterations to roads, drains, etc](sections/0077-alterations-to-roads-drains-etc.md)
 - [Section 78: Restrictions on poles, etc, on motorways](sections/0078-restrictions-on-poles-etc-on-motorways.md)
+- [Section 78A: Response to requests for access to motorway](sections/0078a-response-to-requests-for-access-to-motorway.md)
 - [Section 79: Availability for traffic](sections/0079-availability-for-traffic.md)
 - [Section 80: Maintenance and control of motorways](sections/0080-maintenance-and-control-of-motorways.md)
 - [Section 81: Cost of motorways](sections/0081-cost-of-motorways.md)
@@ -223,7 +218,7 @@
 
 ### Part 5: Excise duty
 
-> Part 5 (comprising sections 99 to 103) was repealed, as from 9 September 2004, by section 44 Land Transport Management Act 2003 (2003 No 118). *See* clause 2 Land Transport Management Act Commencement Order 2004 (SR 2004/237).
+> Part 5: repealed, on 9 September 2004, by section 44 of the Land Transport Management Act 2003 (2003 No 118)..
 
 - [Section 99: Interpretation](sections/0099-interpretation.md) *(repealed)*
 - [Section 100: Apportionment of excise duty](sections/0100-apportionment-of-excise-duty.md) *(repealed)*

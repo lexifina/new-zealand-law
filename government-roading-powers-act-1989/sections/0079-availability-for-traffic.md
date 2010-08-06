@@ -10,9 +10,9 @@
 
 - **(5)** While any land is open for the use of any traffic or category of traffic pursuant to subsection (4) of this section the land shall be deemed to be—
 
-  - **(a)** A road for the purposes of the Transport Act 1962 and the Land Transport Act 1998, and of any regulations or rules in force under either of those Acts; and
+  - **(a)** a road for the purposes of the Transport Act 1962 and the Land Transport Act 1998, and of any regulations or rules in force under either of those Acts; and
 
-  - **(b)** A motorway for the purposes of any regulations in force under this Act relating to motorways and of section 52 of the Transport Act 1962.
+  - **(b)** a motorway for the purposes of any regulations in force under this Act relating to motorways and of section 52 of the Transport Act 1962.
 
 ## History
 
@@ -20,4 +20,4 @@
 - Section 79(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 79(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 79(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (5)(a) was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110) by substituting the words and the Land Transport Act 1998, and of any regulations or rules in force under either of those Acts for the words and of any regulations in force under that Act.
+- Section 79(5)(a): amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).

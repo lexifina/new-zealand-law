@@ -11,11 +11,11 @@
 
 - **(5)** The Agency may from time to time, by notice in the *Gazette* and publicly notified, revoke the status of limited access road from any State highway or part of it—
 
-  - **(a)** Which has been created a limited access road under either subsection (1) or subsection (2) of this section, but subject to section 96(1) of this Act; or
+  - **(a)** which has been created a limited access road under either subsection (1) or subsection (2) of this section, but subject to section 96(1) of this Act; or
 
-  - **(b)** Which has been created a limited access road under section 4 of the Public Works Act Amendment Act 1963, but subject to section 96(1) of this Act; or
+  - **(b)** which has been created a limited access road under section 4 of the Public Works Act Amendment Act 1963, but subject to section 96(1) of this Act; or
 
-  - **(c)** Whose administration has passed to the Agency under section 96(2) of this Act.
+  - **(c)** whose administration has passed to the Agency under section 96(2) of this Act.
 
 - **(6)** Where any land becomes State highway by virtue of section 238(1)(c) of the Resource Management Act 1991 and section 60 of this Act, and such State highway is a limited access road, such land shall thereupon become part of the limited access road.
 
@@ -25,4 +25,4 @@
 - Section 88(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 88(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 88(5)(c): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (6) was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84) by substituting the words section 238(1)(c) of the Resource Management Act 1991 for the words section 306(3)(c) of the Local Government Act 1974. *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+- Section 88(6): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

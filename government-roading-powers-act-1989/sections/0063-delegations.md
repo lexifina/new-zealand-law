@@ -8,11 +8,11 @@
 
 - **(4)** While powers of the Agency are delegated to a territorial authority under this Act—
 
-  - **(a)** The territorial authority shall exercise the delegated powers in its own name and shall be liable accordingly; and
+  - **(a)** the territorial authority shall exercise the delegated powers in its own name and shall be liable accordingly; and
 
-  - **(b)** Neither the Agency nor the Crown shall be answerable for any act or default of the territorial authority in the exercise of any powers so delegated; and
+  - **(b)** neither the Agency nor the Crown shall be answerable for any act or default of the territorial authority in the exercise of any powers so delegated; and
 
-  - **(c)** The Agency shall not have power to exercise any of the powers so delegated without first revoking that delegation pursuant to subsection (2) of this section.
+  - **(c)** the Agency shall not have power to exercise any of the powers so delegated without first revoking that delegation pursuant to subsection (2) of this section.
 
 - **(5)** Any delegation by the National Roads Board to any person or body other than a territorial authority before the commencement of this Act is hereby revoked.
 

@@ -2,11 +2,11 @@
 
 - **(1)** Except as provided in section 63 of the Public Works Act 1981, compensation shall not be payable to any person in respect of—
 
-  - **(a)** Any road being wholly closed under the powers conferred by section 37 of the Public Works Act 1981; or
+  - **(a)** any road being wholly closed under the powers conferred by section 37 of the Public Works Act 1981; or
 
-  - **(b)** The use or occupation of any road for any motorway; or
+  - **(b)** the use or occupation of any road for any motorway; or
 
-  - **(c)** Any inconvenience to the users of any land fronting or adjoining any such road—
+  - **(c)** any inconvenience to the users of any land fronting or adjoining any such road—
 
   if reasonable and sufficient access to the nearest road crossing over or under the motorway is available by some other road, whether it has been provided or constructed by the Agency or not.
 

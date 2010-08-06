@@ -6,13 +6,13 @@
 
 - **(3)** An injunction may be granted under subsection (2) of this section,—
 
-  - **(a)** Notwithstanding that proceedings for the offence constituted by the breach have not been taken; or
+  - **(a)** notwithstanding that proceedings for the offence constituted by the breach have not been taken; or
 
-  - **(b)** Where the person is convicted of such an offence, either,—
+  - **(b)** where the person is convicted of such an offence, either,—
 
-    - **(i)** In the proceedings for the offence, in substitution for or in addition to any penalty awarded for the offence; or
+    - **(i)** in the proceedings for the offence, in substitution for or in addition to any penalty awarded for the offence; or
 
-    - **(ii)** In subsequent proceedings.
+    - **(ii)** in subsequent proceedings.
 
 ## History
 

@@ -2,29 +2,29 @@
 
 - **(1)** In this section, unless the context otherwise requires,—
 
-  **Controlling authority**, in relation to any road, means the authority in which is vested the control of the road; and includes the Minister or the Agency, as the case may be, where the control of the road is vested in the Minister or the Agency
+  **controlling authority**, in relation to any road, means the authority in which is vested the control of the road; and includes the Minister or the Agency, as the case may be, where the control of the road is vested in the Minister or the Agency
 
-  **Road** includes any motorway or service lane
+  **road** includes any motorway or service lane
 
-  **Structure** means any tower, pole, or post lawfully upon or in or over a road or any pipes, cables, chambers, drains, or other services lawfully under a road; and includes any equipment that must be removed with the structure if the structure is removed; but does not include—
+  **structure** means any tower, pole, or post lawfully upon or in or over a road or any pipes, cables, chambers, drains, or other services lawfully under a road; and includes any equipment that must be removed with the structure if the structure is removed; but does not include—
 
-  - **(a)** Any part of a bridge or culvert:
+  - **(a)** any part of a bridge or culvert:
 
-  - **(b)** Any fence, gate, or cattle stop erected in accordance with this Act or the Local Government Act 1974:
+  - **(b)** any fence, gate, or cattle stop erected in accordance with this Act or the Local Government Act 1974:
 
-  - **(c)** Anything provided for the assistance or control of traffic:
+  - **(c)** anything provided for the assistance or control of traffic:
 
-  - **(d)** Any structure that was erected when the land was not a road:
+  - **(d)** any structure that was erected when the land was not a road
 
-  **Utility authority**, in relation to any structure, means the Crown, or any Minister of the Crown, local authority, company, or person lawfully authorised to construct, maintain, utilise, or use the structure.
+  **utility authority**, in relation to any structure, means the Crown, or any Minister of the Crown, local authority, company, or person lawfully authorised to construct, maintain, utilise, or use the structure.
 
 - **(2)** Where any structure has been erected upon, in, over, or under any road by any utility authority, either before or after the commencement of this Act, and the controlling authority has by notice in writing to the utility authority or to a responsible officer of it required the removal of the structure because—
 
-  - **(a)** It is, or is likely to become, dangerous to vehicles and persons in them using the road; or
+  - **(a)** it is, or is likely to become, dangerous to vehicles and persons in them using the road; or
 
-  - **(b)** It is in the way of any work undertaken or proposed for the improvement of the road; or
+  - **(b)** it is in the way of any work undertaken or proposed for the improvement of the road; or
 
-  - **(c)** The controlling authority desires its removal from under the road for the purposes of any work undertaken or proposed for the improvement of the road,—
+  - **(c)** the controlling authority desires its removal from under the road for the purposes of any work undertaken or proposed for the improvement of the road,—
 
   the utility authority shall remove the structure within such period as may be specified in the notice.
 
@@ -36,13 +36,13 @@
 
 - **(6)** Any dispute as to—
 
-  - **(a)** The length of the period within which any structure is required to be so removed; or
+  - **(a)** the length of the period within which any structure is required to be so removed; or
 
-  - **(b)** Whether any structure is or is likely to become dangerous to vehicles and persons in them using a road; or
+  - **(b)** whether any structure is or is likely to become dangerous to vehicles and persons in them using a road; or
 
-  - **(c)** Whether any structure is unsafe or likely to become unsafe because of any work undertaken or proposed to be undertaken for the improvement of the road; or
+  - **(c)** whether any structure is unsafe or likely to become unsafe because of any work undertaken or proposed to be undertaken for the improvement of the road; or
 
-  - **(d)** Where a structure removed under this section (or any equivalent structure) may be re-erected or placed in relation to the road—
+  - **(d)** where a structure removed under this section (or any equivalent structure) may be re-erected or placed in relation to the road—
 
   shall be heard and determined by a District Court on application made to it in that behalf; and the decision of the District Court shall be final and binding on all parties.
   The costs and expenses of determining any dispute under this subsection shall be borne as the District Court may direct.

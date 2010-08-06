@@ -15,8 +15,8 @@
 ## History
 
 - Section 50(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (2) was substituted, as from 1 October 1991, by section 121 Crown Minerals Act 1991 (1991 No 70).
+- Section 50(2): substituted, on 1 October 1991, by section 121 of the Crown Minerals Act 1991 (1991 No 70).
 - Section 50(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (4) was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the words Land Transport Authority for the word Ministry.
-- Subsection (4) was further amended, as from 1 July 1996, by section 20(1) Transit New Zealand Amendment Act 1995 (1995 No 42) by substituting the words Land Transport Safety Authority for the words Land Transport Authority.
-- Subsection (4) was amended, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words Land Transport New Zealand for the words the Land Transport Safety Authority. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+- Section 50(4): amended, on 20 August 1993, by section 35(1) of the Land Transport Act 1993 (1993 No 88).
+- Section 50(4): amended, on 1 July 1996, by section 20(1) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 50(4): amended, on 1 December 2004, by section 19(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).

@@ -2,9 +2,9 @@
 
 - **(1)** Where it is found necessary for the construction of a motorway to alter any road, tramway, watercourse, or drain, or any other public work, or any water supply pipe or gas supply pipe, or any power supply or telecommunication link, the alterations shall be made in such manner as will—
 
-  - **(a)** Interfere as little as possible with the work altered; and
+  - **(a)** interfere as little as possible with the work altered; and
 
-  - **(b)** So far as practicable, provide the public and every person entitled to use the work altered with the equivalent use and convenience as they had before the alteration.
+  - **(b)** so far as practicable, provide the public and every person entitled to use the work altered with the equivalent use and convenience as they had before the alteration.
 
 - **(2)** Before commencing any such alteration, the Agency shall cause a plan of it to be prepared and to be submitted to the local authority having the control of the work proposed to be altered, or to the owner of the water supply pipe or gas supply pipe, power supply, or link, or other work, as the case may be.
 
@@ -18,6 +18,6 @@
 
 - Section 77(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 77(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (3) was amended, as from 1 January 2004, by section 76 Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17) by substituting the word person for the words registered engineer.
+- Section 77(3): amended, on 1 January 2004, by section 76 of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
 - Section 77(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 77(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

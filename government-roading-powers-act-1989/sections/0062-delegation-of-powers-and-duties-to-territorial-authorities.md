@@ -16,4 +16,4 @@
 
 - Section 62(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 62(2): substituted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsections (4)-(6) were repealed, as from 29 July 1995, by section 9 Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 62(4)–(6): repealed, on 29 July 1995, by section 9 of the Transit New Zealand Amendment Act 1995 (1995 No 42).

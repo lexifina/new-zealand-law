@@ -2,9 +2,9 @@
 
 - **(1)** At the request of the Agency, the Governor-General may from time to time, by Order in Council published in the *Gazette*,—
 
-  - **(a)** Authorise the construction of any motorway, and in doing so state as nearly as possible the route of the motorway, and its 2 termini:
+  - **(a)** authorise the construction of any motorway, and in doing so state as nearly as possible the route of the motorway, and its 2 termini:
 
-  - **(b)** Declare any land, or any part of the air space above or the subsoil below the surface of any land, or any road, whether then actually constructed as a motorway or not, to be a motorway.
+  - **(b)** declare any land, or any part of the air space above or the subsoil below the surface of any land, or any road, whether then actually constructed as a motorway or not, to be a motorway.
 
 - **(2)** Every Order in Council under this section may in the same manner from time to time be amended or revoked.
 
@@ -27,7 +27,7 @@
 ## History
 
 - Section 71(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (3) was substituted, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 92 to 113 of that Act as to the savings provisions.
+- Section 71(3): substituted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 71(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (3A) was inserted, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 92 to 113 of that Act as to the savings provisions.
+- Section 71(3A): inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 71(3A): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

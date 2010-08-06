@@ -8,11 +8,11 @@
 
 - **(4)** All rents and profits derived from land under this section shall—
 
-  - **(a)** Be paid into a Crown Bank Account or a Departmental Bank Account in accordance with the Public Finance Act 1989; or
+  - **(a)** be paid into a Crown Bank Account or a Departmental Bank Account in accordance with the Public Finance Act 1989; or
 
-  - **(b)** Be paid into the bank account of the Crown entity (within the meaning of the Public Finance Act 1989) holding or managing the land; or
+  - **(b)** be paid into the bank account of the Crown entity (within the meaning of the Public Finance Act 1989) holding or managing the land; or
 
-  - **(c)** Be paid into the general revenues of the local authority or controlling authority,—
+  - **(c)** be paid into the general revenues of the local authority or controlling authority,—
 
   as the case may require.
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- This section was inserted, as from 29 July 1995, by section 8(1) Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 61A: inserted, on 29 July 1995, by section 8(1) of the Transit New Zealand Amendment Act 1995 (1995 No 42).

@@ -8,27 +8,19 @@
 
   **District Land Registrar** means the District Land Registrar of the District within which any land to be dealt with or affected is situated; and includes the Registrar of Deeds of that district
 
-  **Drain** means a passage, channel, or pipe on, over, or under the ground for the reception and discharge of stormwater or pollutants, whether continuously or intermittently
+  **drain** means a passage, channel, or pipe on, over, or under the ground for the reception and discharge of stormwater or pollutants, whether continuously or intermittently
 
   **Environment Court** means the Environment Court constituted under the Resource Management Act 1991
 
-> Environment Court: this definition was inserted, as from 2 September 1996, for the words Planning Tribunal pursuant to section 6(2)(a) Resource Management Amendment Act 1996 (1996 No 160).
-
   **Government work** means a work or an intended work that is to be constructed, undertaken, established, managed, operated, or maintained by or under the control of the Crown or any Minister of the Crown for any public purpose
 
-  **Land** includes any estate or interest in land
+  **land** includes any estate or interest in land
 
-  **Notice** means a statement conveying the general effect of a matter or thing done or intended to be done
+  **notice** means a statement conveying the general effect of a matter or thing done or intended to be done
 
-  **Planning tribunal**
+  **public work** and **work** mean every Government work or local work that the Crown or any local authority is authorised to construct, undertake, establish, manage, operate, or maintain, and every use of land for any Government work or local work which the Crown or any local authority is authorised to construct, undertake, establish, manage, operate, or maintain by or under this or any other Act; and include anything required directly or indirectly for any such Government work or local work or use
 
-> Planning Tribunal: this definition was amended, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69) by substituting the words Resource Management Act 1991 for the words Town and Country Planning Act 1977.
-
-> Planning Tribunal: this definition was repealed, as from 2 September 1996, pursuant to section 6(2)(a) Resource Management Amendment Act 1996 (1996 No 160).
-
-  **Public work** and **work** mean every Government work or local work that the Crown or any local authority is authorised to construct, undertake, establish, manage, operate, or maintain, and every use of land for any Government work or local work which the Crown or any local authority is authorised to construct, undertake, establish, manage, operate, or maintain by or under this or any other Act; and include anything required directly or indirectly for any such Government work or local work or use
-
-  **Road** means a public highway, whether carriageway, bridle path, or footpath; and includes the soil of—
+  **road** means a public highway, whether carriageway, bridle path, or footpath; and includes the soil of—
 
   - **(a)** Crown land over which a road is laid out and marked on the record maps:
 
@@ -42,18 +34,22 @@
 
   and, unless repugnant to the context, includes all roads which have been or may hereafter be set apart, defined, proclaimed, or declared roads under any law or authority for the time being in force, and all bridges, culverts, drains, ferries, fords, gates, buildings, and other things thereto belonging, upon the line and within the limits of the road
 
-> Road: this definition was amended, as from 31 August 1990, by section 4 Transit New Zealand Amendment Act 1990 (1990 No 122) by inserting the words , the Public Works Act 1981,.
+  **stopping**, in relation to a road, includes diverting
 
-  **Stopping**, in relation to a road, includes diverting
+  **urban area** means any area within the boundaries of any district within the meaning of the Local Government Act 2002 that immediately before the 1st day of November 1989 was or formed part of any borough, town district, or community as those terms were then defined in that Act
 
-  **Urban area** means any area within the boundaries of any district within the meaning of the Local Government Act 2002 that immediately before the 1st day of November 1989 was or formed part of any borough, town district, or community as those terms were then defined in that Act
-
-> Urban area: this definition was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84) by substituting the words Local Government Act 2002 for the words Local Government Act 1974. *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-
-  **Working day** means any day of the week other than—
+  **working day** means any day of the week other than—
 
   - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
   - **(b)** Any day in the period commencing with the 25th day of December in any year and ending with the 15th day of January in the following year.
 
 - **(2)** Where land is taken or acquired under the Public Works Act 1981 for the functioning indirectly of any road, the land so taken or acquired shall not constitute a road for the purposes of frontage to any land; and no person shall have any right of access to, on, under, over, or through the land so taken or acquired without the consent of the authority taking or acquiring the land.
+
+> Section 43 *Environment Court*: inserted, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+
+> Section 43 *Planning Tribunal*: repealed, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+
+> Section 43 *road*: amended, on 31 August 1990, by section 4 of the Transit New Zealand Amendment Act 1990 (1990 No 122).
+
+> Section 43 *urban area*: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
