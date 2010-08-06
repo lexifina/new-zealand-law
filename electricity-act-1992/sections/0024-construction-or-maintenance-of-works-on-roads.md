@@ -16,11 +16,7 @@
 
   - **(c)** alter, repair, or remove any works so constructed or maintained, or any part of any such works.
 
-- **(2)** No electricity operator shall exercise the powers contained in subsection (1) of this section otherwise than in accordance with such reasonable conditions as may be prescribed by—
-
-  - **(a)** the local authority or other body or person having jurisdiction over the road; and
-
-  - **(b)** the owner of the pipe, telecommunications line, or works, as the case may require.
+- **(2)** No electricity operator may exercise the powers contained in subsection (1) otherwise than in accordance with such reasonable conditions as may be prescribed by the local authority or other body or person having jurisdiction over the road.
 
 - **(3)** Without limiting the generality of subsection (2) of this section, a local authority or other body or person having jurisdiction over a road may impose under that subsection, in relation to any work undertaken by any electricity operator, a condition requiring the electricity operator to meet the reasonable costs and expenses of that local authority or other body or person—
 
@@ -43,6 +39,7 @@
 ## History
 
 - Section 24(1): amended, on 9 August 2005, by section 3(1) of the Electricity Amendment Act 2005 (2005 No 88).
+- Section 24(2): substituted, on 6 August 2010, by section 14 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
 - Section 24(4): substituted, on 9 August 2005, by section 3(2) of the Electricity Amendment Act 2005 (2005 No 88).
 - Section 24(5): inserted, on 9 August 2005, by section 3(2) of the Electricity Amendment Act 2005 (2005 No 88).
 - Section 24(6): inserted, on 9 August 2005, by section 3(2) of the Electricity Amendment Act 2005 (2005 No 88).

@@ -53,6 +53,7 @@
 - [Section 23E: Agreements preserved](sections/0023e-agreements-preserved.md)
 - [Section 23F: Disputes about land access](sections/0023f-disputes-about-land-access.md)
 - [Section 24: Construction or maintenance of works on roads](sections/0024-construction-or-maintenance-of-works-on-roads.md)
+- [Section 24A: Criteria for setting reasonable conditions](sections/0024a-criteria-for-setting-reasonable-conditions.md)
 - [Section 25: Notice to be given before work undertaken](sections/0025-notice-to-be-given-before-work-undertaken.md)
 - [Section 26: Offence](sections/0026-offence.md)
 - [Section 27: Appeals in relation to conditions imposed](sections/0027-appeals-in-relation-to-conditions-imposed.md)
