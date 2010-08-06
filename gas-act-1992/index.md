@@ -46,6 +46,7 @@
 - [Section 23: Protection of existing fittings](sections/0023-protection-of-existing-fittings.md)
 - [Section 24: Rights of entry in respect of existing fittings](sections/0024-rights-of-entry-in-respect-of-existing-fittings.md)
 - [Section 25: Construction or maintenance of fittings on roads](sections/0025-construction-or-maintenance-of-fittings-on-roads.md)
+- [Section 25A: Criteria for setting reasonable conditions](sections/0025a-criteria-for-setting-reasonable-conditions.md)
 - [Section 26: Notice to be given before work undertaken](sections/0026-notice-to-be-given-before-work-undertaken.md)
 - [Section 27: Offence](sections/0027-offence.md)
 - [Section 28: Appeals in relation to conditions imposed](sections/0028-appeals-in-relation-to-conditions-imposed.md)
