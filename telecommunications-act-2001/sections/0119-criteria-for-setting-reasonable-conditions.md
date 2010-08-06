@@ -19,3 +19,12 @@
   - **(h)** the need of a network operator to establish a telecommunications network in a timely manner.
 
 - **(2)** Nothing in subsection (1) limits a local authority's or other person's ability to impose reasonable conditions under section 135(2) or section 142(2)(b).
+
+- **(3)** However, a condition requiring a network operator to increase amenity values (rather than to merely maintain them) must not be imposed unless the work to be done is in an area identified in a district plan as an area in relation to which, under the district plan, there are particular considerations, or rules or requirements, relating to amenity values.
+
+- **(4)** If the cost to the network operator of complying with a condition referred to in subsection (3) is higher than it would have been if there were not a requirement to increase amenity values, then the person imposing the condition must pay that increase in cost.
+
+## History
+
+- Section 119(3): added, on 6 August 2010, by section 5 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
+- Section 119(4): added, on 6 August 2010, by section 5 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).

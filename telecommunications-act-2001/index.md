@@ -456,6 +456,8 @@
 
 #### Subpart 2: Maintenance of networks
 
+> Heading: inserted, on 6 August 2010, by section 12 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
+
 
 *Preliminary*
 
@@ -505,6 +507,12 @@
 - [Section 145: Urgency](sections/0145-urgency.md)
 - [Section 146: Offence not to comply with section 142 or section 145](sections/0146-offence-not-to-comply-with-section-142-or-section-145.md)
 - [Section 147: Appeals by network operators to District Court](sections/0147-appeals-by-network-operators-to-district-court.md)
+
+*Local authority, etc, requiring work to be done*
+
+- [Section 147A: Local authority, etc, may require lines, etc, to be moved](sections/0147a-local-authority-etc-may-require-lines-etc-to-be-moved.md)
+- [Section 147B: Cost of work required under section 147A](sections/0147b-cost-of-work-required-under-section-147a.md)
+- [Section 147C: Relationship with section 54 of Government Roading Powers Act 1989](sections/0147c-relationship-with-section-54-of-government-roading-powers-act-1989.md)
 
 *Miscellaneous*
 
