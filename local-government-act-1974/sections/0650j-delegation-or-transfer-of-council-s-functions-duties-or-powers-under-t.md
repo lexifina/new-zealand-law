@@ -2,9 +2,9 @@
 
 - **(1)** A council may, in accordance with this section,—
 
-  - **(a)** Transfer to another public authority any of its functions, duties, or powers (other than this power of transfer) under this Part:
+  - **(a)** transfer to another public authority any of its functions, duties, or powers (other than this power of transfer) under this Part:
 
-  - **(b)** Delegate to a port operator any functions, duties, or powers (other than a power to make bylaws) under this Part that relate to navigation safety.
+  - **(b)** delegate to a port operator any functions, duties, or powers (other than a power to make bylaws) under this Part that relate to navigation safety.
 
 - **(2)** A transferee under subsection (1)(a) may delegate to a port operator any of the functions, duties, and powers transferred under that provision to the transferee that relate to navigation safety.
 
@@ -16,9 +16,9 @@
 
 - **(6)** In this section,—
 
-  **Port operator** includes a port company under the Port Companies Act 1988 and any other operator of facilities for the loading or unloading of cargo or passengers carried by sea
+  **port operator** includes a port company under the Port Companies Act 1988 and any other operator of facilities for the loading or unloading of cargo or passengers carried by sea
 
-  **Public authority** includes any local authority, iwi authority, Government department, or statutory authority.
+  **public authority** includes any local authority, iwi authority, Government department, or statutory authority.
 
 ## History
 

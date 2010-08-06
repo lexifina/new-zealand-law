@@ -2,9 +2,9 @@
 
 - **(1)** A territorial authority may, upon receipt of a petition signed by the occupiers of a majority of the separately rateable properties served by a land drainage scheme or water-race scheme, and with the agreement of the scheme owner, declare the whole or any defined part of the district in which the land drainage scheme or water-race scheme is situated to be constituted—
 
-  - **(a)** A drainage area for the purpose of land drainage works for the drainage of land in the area; or
+  - **(a)** a drainage area for the purpose of land drainage works for the drainage of land in the area; or
 
-  - **(b)** A water-race area for the purpose of the construction and maintenance therein of water races and the supply of water therefrom.
+  - **(b)** a water-race area for the purpose of the construction and maintenance therein of water races and the supply of water therefrom.
 
 - **(2)** Part 29 applies to any drainage area constituted under subsection (1).
 
@@ -12,9 +12,9 @@
 
 - **(4)** Upon a drainage area or water-race area being constituted under subsection (1),—
 
-  - **(a)** The drainage channels and land drainage works relating to the land drainage scheme vest in the territorial authority; and
+  - **(a)** the drainage channels and land drainage works relating to the land drainage scheme vest in the territorial authority; and
 
-  - **(b)** The water races relating to the water-race scheme vest in the territorial authority.
+  - **(b)** the water races relating to the water-race scheme vest in the territorial authority.
 
 ## History
 

@@ -10,17 +10,17 @@
 
 - **(5)** On the hearing of the application, the Court, whose decision shall be final, may—
 
-  - **(a)** Confirm the notice; or
+  - **(a)** confirm the notice; or
 
-  - **(b)** Confirm the notice subject to a reduction in the sum payable to the council by the occupier or owner, as the case may be; or
+  - **(b)** confirm the notice subject to a reduction in the sum payable to the council by the occupier or owner, as the case may be; or
 
-  - **(c)** Set aside the notice.
+  - **(c)** set aside the notice.
 
 - **(6)** Where—
 
-  - **(a)** In any case in which no such objection is made, the occupier or owner, as the case may be, fails to pay to the council the sum specified in the notice within 42 days after the service of the notice; or
+  - **(a)** in any case in which no such objection is made, the occupier or owner, as the case may be, fails to pay to the council the sum specified in the notice within 42 days after the service of the notice; or
 
-  - **(b)** In any case in which objection is made, the notice is confirmed by the Court (whether with or without any reduction in the sum payable to the council), and the occupier or owner, as the case may be, fails to pay to the council the sum specified in the notice, or, as the case may be, the sum specified in the order of the Court, within 14 days after the giving of the decision of the Court,—
+  - **(b)** in any case in which objection is made, the notice is confirmed by the Court (whether with or without any reduction in the sum payable to the council), and the occupier or owner, as the case may be, fails to pay to the council the sum specified in the notice, or, as the case may be, the sum specified in the order of the Court, within 14 days after the giving of the decision of the Court,—
 
   the council may construct the crossing and recover the cost from him.
 

@@ -4,11 +4,11 @@
 
 - **(2)** Any person aggrieved at—
 
-  - **(a)** The refusal of the council to issue a notice to the District Land Registrar under subsection (1) of this section; or
+  - **(a)** the refusal of the council to issue a notice to the District Land Registrar under subsection (1); or
 
-  - **(b)** Any condition subject to which any such notice is issued—
+  - **(b)** any condition subject to which any such notice is issued—
 
-  may object in writing to the Environment Court within one month after being notified of that refusal or condition, or within such further time as the Environment Court may allow, and the objection shall be made and determined by the Environment Court in the manner prescribed by the Resource Management Act 1991 and the regulations under that Act.
+  may object in writing to the Environment Court within 1 month after being notified of that refusal or condition, or within such further time as the Environment Court may allow, and the objection shall be made and determined by the Environment Court in the manner prescribed by the Resource Management Act 1991 and the regulations under that Act.
 
 - **(3)** Subject to section 299 of the Resource Management Act 1991, the decision of the Environment Court on any such objection shall be final.
 

@@ -10,7 +10,7 @@
 
 - **(5)** In this section the term **trunk main** means a main used for the purpose of conveying water from a source of supply to a filter or reservoir, or from one filter or reservoir to another filter or reservoir, or for the purpose of conveying water in bulk from one part of the limits of supply to another part of those limits, or for the purpose of giving or taking a supply of water in bulk.
 
-- **(6)** Where the council is dissatisfied with any decision of the New Zealand Fire Service Commission under this section, it may, within one month after receiving notice of the decision, appeal against that decision to a District Court, whose decision shall be final.
+- **(6)** Where the council is dissatisfied with any decision of the New Zealand Fire Service Commission under this section, it may, within 1 month after receiving notice of the decision, appeal against that decision to a District Court, whose decision shall be final.
 
 ## History
 

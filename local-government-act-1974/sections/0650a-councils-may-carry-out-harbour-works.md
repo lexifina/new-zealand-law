@@ -2,19 +2,19 @@
 
 - **(1)** For the purposes of this Part,—
 
-  - **(a)** A regional council may—
+  - **(a)** a regional council may—
 
-    - **(i)** Erect and maintain navigation aids:
+    - **(i)** erect and maintain navigation aids:
 
-    - **(ii)** Remove obstructions and impediments to navigation, and execute and maintain works which in the opinion of the council tend to improve navigation:
+    - **(ii)** remove obstructions and impediments to navigation, and execute and maintain works which in the opinion of the council tend to improve navigation:
 
-  - **(b)** A territorial authority may—
+  - **(b)** a territorial authority may—
 
-    - **(i)** Erect and maintain quays, docks, piers, wharves, jetties, launching ramps, and any other works for the improvement, protection, management, or utilisation of waters within its district:
+    - **(i)** erect and maintain quays, docks, piers, wharves, jetties, launching ramps, and any other works for the improvement, protection, management, or utilisation of waters within its district:
 
-    - **(ii)** Erect and maintain protective works (other than works undertaken under the Soil Conservation and Rivers Control Act 1941) to prevent the encroachment of waters within its district:
+    - **(ii)** erect and maintain protective works (other than works undertaken under the Soil Conservation and Rivers Control Act 1941) to prevent the encroachment of waters within its district:
 
-    - **(iii)** Carry out such other navigation or harbour-related functions and responsibilities as it may have under a local government reorganisation scheme under this Act.
+    - **(iii)** carry out such other navigation or harbour-related functions and responsibilities as it may have under a local government reorganisation scheme under this Act.
 
 - **(2)** All wharves, jetties and other works constructed by a council under the authority of this section belong to the council.
 

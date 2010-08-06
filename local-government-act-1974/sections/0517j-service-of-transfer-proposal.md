@@ -2,11 +2,11 @@
 
 The proposer of a transfer proposal filed under section 517E, or the proposer's representative, must, as soon as practicable after filing the transfer petition and the transfer proposal under that section, serve a copy of the transfer proposal on—
 
-- **(a)** Every scheme user who is the operator of a drainage system or water supply system that utilises the scheme to which the transfer proposal relates; and
+- **(a)** every scheme user who is the operator of a drainage system or water supply system that utilises the scheme to which the transfer proposal relates; and
 
-- **(b)** Every other scheme user in relation to the scheme to which the transfer proposal relates; and
+- **(b)** every other scheme user in relation to the scheme to which the transfer proposal relates; and
 
-- **(c)** Every local authority within whose district the scheme to which the transfer proposal relates is wholly or partly situated or which is otherwise likely to be affected by the transfer of that scheme (other than the local authority that has control of that scheme).
+- **(c)** every local authority within whose district the scheme to which the transfer proposal relates is wholly or partly situated or which is otherwise likely to be affected by the transfer of that scheme (other than the local authority that has control of that scheme).
 
 ## History
 

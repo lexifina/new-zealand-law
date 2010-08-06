@@ -1,18 +1,18 @@
 # Section 317: Control of roads
 
-- **(1)** Subject to section 318 of this Act, all roads in the district shall be under the control of the council:
+- **(1)** Subject to section 318, all roads in the district shall be under the control of the council:
 
-  Provided that—
+  provided that—
 
-  - **(a)** A State highway or part thereof shall be under the control of the council only where the New Zealand Transport Agency has, under section 62 of the Government Roading Powers Act 1989, delegated that control to the council:
+  - **(a)** a State highway or part thereof shall be under the control of the council only where the New Zealand Transport Agency has, under section 62 of the Government Roading Powers Act 1989, delegated that control to the council:
 
-  - **(b)** A Government road shall be under the control of the Minister of Transport:
+  - **(b)** a government road shall be under the control of the Minister of Transport:
 
   - **(c)**
 
-- **(2)** Any powers conferred on the council by this Part of this Act may be exercised—
+- **(2)** Any powers conferred on the council by this Part may be exercised—
 
-  - **(a)** In relation to any State highway or part thereof, only if that State highway or part is under the control of the council or the exercise of that power by the council has been consented to by the New Zealand Transport Agency:
+  - **(a)** in relation to any State highway or part thereof, only if that State highway or part is under the control of the council or the exercise of that power by the council has been consented to by the New Zealand Transport Agency:
 
   - **(b)**
 

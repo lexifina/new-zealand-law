@@ -1,8 +1,9 @@
-# Schedule 5A
+# Schedule 5A: Form relating to lump sum contributions
 
 *[repealed]*
 
+*Made under s 164F*
+
 ## History
 
-- Schedule 5A was inserted by section 11(2) Local Government Amendment Act (No 2) 1982 (1982 No 166).
 - Schedule 5A was repealed, as from 29 June 1988, by section 209(1) Rating Powers Amendment Act 1988 (1988 No 97).

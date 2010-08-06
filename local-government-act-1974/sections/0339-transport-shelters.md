@@ -8,10 +8,10 @@
 
 - **(3)** Within 14 days after the service of the notice, the occupier or owner, as the case may be, may object in writing to the council against the proposal.
 
-- **(4)** Where any person objects to the proposal in accordance with subsection (3) of this section, the council shall appoint a day for considering the objection and shall give notice to the objector of the time when and place where the objection is to be heard.
+- **(4)** Where any person objects to the proposal in accordance with subsection (3), the council shall appoint a day for considering the objection and shall give notice to the objector of the time when and place where the objection is to be heard.
   Any such time shall be not earlier than 7 days after the date on which the notice of objection was received at the office of the council.
 
-- **(5)** The council shall, at the time and place stated in the notice referred to in subsection (4) of this section, consider the objection, and after hearing any submissions made by or on behalf of the objector, may either dismiss the objection or decide not to proceed with the proposal or make such modifications to the proposal to which the objection relates as it thinks fit.
+- **(5)** The council shall, at the time and place stated in the notice referred to in subsection (4), consider the objection, and after hearing any submissions made by or on behalf of the objector, may either dismiss the objection or decide not to proceed with the proposal or make such modifications to the proposal to which the objection relates as it thinks fit.
   The hearing of any such objection may be adjourned from time to time and from place to place.
 
 - **(6)** Where there are more objectors than one, the council shall, as far as practicable, hear all objections together and give each objector an opportunity of considering and being heard in respect of all other objections.

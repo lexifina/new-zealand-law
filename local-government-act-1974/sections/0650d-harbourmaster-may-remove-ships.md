@@ -2,9 +2,9 @@
 
 - **(1)** For the purposes of ensuring navigation safety or enforcing navigation bylaws, a harbourmaster of a regional council may—
 
-  - **(a)** Direct the master of any ship in waters within the region of the council, or lying at any maritime facility, to moor, unmoor, anchor, weigh anchor, secure, unsecure, place, or move his or her ship; and
+  - **(a)** direct the master of any ship in waters within the region of the council, or lying at any maritime facility, to moor, unmoor, anchor, weigh anchor, secure, unsecure, place, or move his or her ship; and
 
-  - **(b)** Cause the ship to be moored or unmoored or to be anchored or to weigh anchor or to be secured or unsecured or to be placed or removed according to the harbourmaster's directions, and employ a sufficient number of persons for the purpose.
+  - **(b)** cause the ship to be moored or unmoored or to be anchored or to weigh anchor or to be secured or unsecured or to be placed or removed according to the harbourmaster's directions, and employ a sufficient number of persons for the purpose.
 
 - **(2)** A harbourmaster of a regional council may, in relation to any floating, submerged, or stranded object (other than one to which section 650K applies) that the harbourmaster considers is a hazard to navigation, do or cause to be done anything referred to in subsection (1)(b) (as if the object were a ship).
 

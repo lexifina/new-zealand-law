@@ -1,13 +1,13 @@
 # Schedule 10: Conditions as to stopping of roads and the temporary prohibition of traffic on roads
 
-*Made under Sections 319(h), 342*
+*Made under ss 319(h), 342*
 
-### Stopping of roads
+### *Stopping of roads*
 
 ## 1
 
 The council shall prepare a plan of the road proposed to be stopped, together with an explanation as to why the road is to be stopped and the purpose or purposes to which the stopped road will be put, and a survey made and a plan prepared of any new road proposed to be made in lieu thereof, showing the lands through which it is proposed to pass, and the owners and occupiers of those lands so far as known, and shall lodge the plan in the office of the Chief Surveyor of the land district in which the road is situated.
-The plan shall separately show any area of esplanade reserve which will become vested in the council under section 345(3) of this Act.
+The plan shall separately show any area of esplanade reserve which will become vested in the council under section 345(3).
 
 > Clause 1 was amended, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69) by inserting the words why the road is to be stopped and, and the words The plan shall separately show any area of esplanade reserve which will become vested in the council under section 345(3) of this Act.
 
@@ -60,55 +60,55 @@ Two copies of that notice and of the plans hereinbefore referred to shall be tra
 
 The Chief Surveyor shall allocate a new description of the land comprising the stopped road, and shall forward to the District Land Registrar or the Registrar of Deeds, as the case may require, a copy of that description and a copy of the notice and the plans transmitted to him by the council, and the Registrar shall amend his records accordingly.
 
-### Temporary prohibition of traffic
+### *Temporary prohibition of traffic*
 
 ## 11
 
-The council may, subject to such conditions as it thinks fit (including the imposition of a reasonable bond), and after consultation with the Police and the Ministry of Transport, close any road or part of a road to all traffic or any specified type of traffic (including pedestrian traffic)
+The council may, subject to such conditions as it thinks fit (including the imposition of a reasonable bond), and after consultation with the Police and the Ministry of Transport, close any road or part of a road to all traffic or any specified type of traffic (including pedestrian traffic)—
 
-- **(a)** While the road, or any drain, water race, pipe, or apparatus under, upon, or over the road, is being constructed or repaired; or
+- **(a)** while the road, or any drain, water race, pipe, or apparatus under, upon, or over the road, is being constructed or repaired; or
 
-- **(b)** Where, in order to resolve problems associated with traffic operations on a road network, experimental diversions of traffic are required; or
+- **(b)** where, in order to resolve problems associated with traffic operations on a road network, experimental diversions of traffic are required; or
 
-- **(c)** During a period when public disorder exists or is anticipated; or
+- **(c)** during a period when public disorder exists or is anticipated; or
 
-- **(d)** When for any reason it is considered desirable that traffic should be temporarily diverted to other roads; or
+- **(d)** when for any reason it is considered desirable that traffic should be temporarily diverted to other roads; or
 
-- **(e)** For a period or periods not exceeding in the aggregate 31 days in any year for any exhibition, fair, show, market, concert, film-making, race or other sporting event, or public function:
+- **(e)** for a period or periods not exceeding in the aggregate 31 days in any year for any exhibition, fair, show, market, concert, film-making, race or other sporting event, or public function:
 
-Provided that no road may be closed for any purpose specified in paragraph (e) of this clause if that closure would, in the opinion of the council, be likely to impede traffic unreasonably.
+Provided that no road may be closed for any purpose specified in paragraph (e) if that closure would, in the opinion of the council, be likely to impede traffic unreasonably.
 
 > Clause 11 was substituted, as from 14 August 1986, by section 14(1) Local Government Amendment Act (No 3) 1986 (1986 No 50).
 
 ## 11A
 
-The council shall give public notice of its intention to consider closing any road or part of a road under clause 11(e) of this Schedule; and shall give public notice of any decision to close any road or part of a road under that provision.
+The council shall give public notice of its intention to consider closing any road or part of a road under clause 11(e); and shall give public notice of any decision to close any road or part of a road under that provision.
 
 > Clauses 11A to 11C were inserted, as from 14 August 1986, by section 14(1) Local Government Amendment Act (No 3) 1986 (1986 No 50).
 
 ## 11B
 
-Where any road or part of a road is closed under clause 11(e) of this Schedule, the council or, with the consent of the council, the promoter of any activity for the purpose of which the road has been closed may impose charges for the entry of persons and vehicles to the area of closed road, any structure erected on the road, or any structure or area under the control of the council or the promoter on adjoining land.
+Where any road or part of a road is closed under clause 11(e), the council or, with the consent of the council, the promoter of any activity for the purpose of which the road has been closed may impose charges for the entry of persons and vehicles to the area of closed road, any structure erected on the road, or any structure or area under the control of the council or the promoter on adjoining land.
 
 > Clauses 11A to 11C were inserted, as from 14 August 1986, by section 14(1) Local Government Amendment Act (No 3) 1986 (1986 No 50).
 
 ## 11C
 
-Where any road or part of a road is closed under clause 11(e) of this Schedule, the road or part of a road shall be deemed for the purposes of—
+Where any road or part of a road is closed under clause 11(e), the road or part of a road shall be deemed for the purposes of—
 
-- **(a)** The Transport Act 1962 and any bylaws made under section 72 of that Act:
+- **(a)** the Transport Act 1962 and any bylaws made under section 72 of that Act:
 
-- **(b)** The Traffic Regulations 1976:
+- **(b)** the Traffic Regulations 1976:
 
-- **(c)** The Transport (Drivers Licensing) Regulations 1985:
+- **(c)** the Transport (Drivers Licensing) Regulations 1985:
 
-- **(d)** The Transport (Vehicle and Driver Registration and Licensing) Act 1986:
+- **(d)** the Transport (Vehicle and Driver Registration and Licensing) Act 1986:
 
-- **(e)** The Transport (Vehicle Registration and Licensing) Notice 1986:
+- **(e)** the Transport (Vehicle Registration and Licensing) Notice 1986:
 
-- **(ea)** The Land Transport Act 1998:
+- **(ea)** the Land Transport Act 1998:
 
-- **(f)** Any enactment made in substitution for any enactment referred to in paragraphs (a) to (ea) of this clause—
+- **(f)** Any enactment made in substitution for any enactment referred to in paragraphs (a) to (ea)—
 
 not to be a road; but nothing in this clause shall affect the status of the road or part of a road as a public place for the purposes of this or any other enactment.
 
@@ -138,11 +138,11 @@ A copy of every resolution made under clause 13 of this Schedule shall, within 1
 
 No person shall—
 
-- **(a)** Use a vehicle, or permit a vehicle to be used, on any road which is for the time being closed for such vehicles pursuant to clause 11 of this Schedule; or
+- **(a)** use a vehicle, or permit a vehicle to be used, on any road which is for the time being closed for such vehicles pursuant to clause 11 of this Schedule; or
 
-- **(aa)** Without the consent of the council or the promoter of any activity permitted by the council, enter or attempt to enter, or be present, on any road or part of a road that is for the time being closed to pedestrian traffic pursuant to clause 11 of this Schedule; or
+- **(aa)** without the consent of the council or the promoter of any activity permitted by the council, enter or attempt to enter, or be present, on any road or part of a road that is for the time being closed to pedestrian traffic pursuant to clause 11 of this Schedule; or
 
-- **(b)** Use a motor vehicle, or permit a motor vehicle to be used, on any road where its use has for the time being been prohibited by a resolution under clause 13 of this Schedule.
+- **(b)** use a motor vehicle, or permit a motor vehicle to be used, on any road where its use has for the time being been prohibited by a resolution under clause 13 of this Schedule.
 
 > Paragraph (aa) was inserted, as from 14 August 1986, by section 14(2) Local Government Amendment Act (No 3) 1986 (1986 No 50).
 

@@ -1,6 +1,6 @@
 # Section 707ZZZU: Expiry
 
-Section 707ZZZT expires and is repealed on the close of 31 March 2007.
+Section 707ZZZT expires and is repealed on the close of 31 March 2007.
 
 ## History
 

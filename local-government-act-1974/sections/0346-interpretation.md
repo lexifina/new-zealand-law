@@ -1,10 +1,10 @@
 # Section 346: Interpretation
 
-In sections 346A to 346J of this Act, unless the context otherwise requires,—
+In sections 346A to 346J, unless the context otherwise requires,—
 
-**Limited access road** means any road declared to be a limited access road under section 346A of this Act or the corresponding provisions of any former enactment
+**limited access road** means any road declared to be a limited access road under section 346A or the corresponding provisions of any former enactment
 
-**Road** does not include an access way or a service lane.
+**road** does not include an access way or a service lane.
 
 ## History
 

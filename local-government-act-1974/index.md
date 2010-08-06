@@ -11,10 +11,6 @@
 
 ### Part 1: The Local Government Commission
 
-> Part 1 (comprising sections 3 to 37I) was inserted, as from 1 April 1978, by section 2 Local Government Amendment Act (No 2) 1977 (1977 No 109).
-
-> Sections 3 to 14 were repealed, as from 1 April 1990, by section 4(1) Local Government Amendment Act (No 2) 1989 (1989 No 29).
-
 > Sections 15 to 37I were repealed, as from 1 November 1989, by section 3(1) Local Government Amendment Act (No 2) 1989 (1989 No 29).
 
 
@@ -43,6 +39,9 @@
 - [Section 15C: Power of Commission to confirm, in respect of any part of New Zealand, the existing system of local government](sections/0015c-power-of-commission-to-confirm-in-respect-of-any-part-of-new-zealand-t.md) *(repealed)*
 - [Section 15D: Commission's obligation to give priority to preparation of final reorganisation schemes](sections/0015d-commission-s-obligation-to-give-priority-to-preparation-of-final-reorg.md) *(repealed)*
 - [Section 15E: Procedures for preparing final reorganisation schemes](sections/0015e-procedures-for-preparing-final-reorganisation-schemes.md) *(repealed)*
+
+*Regional schemes*
+
 - [Section 16: Commission may direct investigations](sections/0016-commission-may-direct-investigations.md) *(repealed)*
 - [Section 17: Regional schemes](sections/0017-regional-schemes.md) *(repealed)*
 - [Section 18: Procedure for preparation of regional schemes](sections/0018-procedure-for-preparation-of-regional-schemes.md) *(repealed)*
@@ -52,6 +51,9 @@
 - [Section 22: Final regional scheme](sections/0022-final-regional-scheme.md) *(repealed)*
 - [Section 23: Notice of final regional scheme](sections/0023-notice-of-final-regional-scheme.md) *(repealed)*
 - [Section 24: Minister may refer final scheme back to Commission for reconsideration](sections/0024-minister-may-refer-final-scheme-back-to-commission-for-reconsideration.md) *(repealed)*
+
+*Reorganisation schemes*
+
 - [Section 25: Matters which may be included in reorganisation schemes](sections/0025-matters-which-may-be-included-in-reorganisation-schemes.md) *(repealed)*
 - [Section 26: Initiation of reorganisation schemes](sections/0026-initiation-of-reorganisation-schemes.md) *(repealed)*
 - [Section 26A: Commission may decide not to proceed with proposal](sections/0026a-commission-may-decide-not-to-proceed-with-proposal.md) *(repealed)*
@@ -62,6 +64,9 @@
 - [Section 31: Fate of proposal after survey](sections/0031-fate-of-proposal-after-survey.md) *(repealed)*
 - [Section 32: Public notice of provisional reorganisation scheme](sections/0032-public-notice-of-provisional-reorganisation-scheme.md) *(repealed)*
 - [Section 33: Objections to provisional reorganisation scheme](sections/0033-objections-to-provisional-reorganisation-scheme.md) *(repealed)*
+
+*Matters common to regional and reorganisation schemes*
+
 - [Section 34: Final reorganisation scheme](sections/0034-final-reorganisation-scheme.md) *(repealed)*
 - [Section 35: Supplementary provisions for giving effect to schemes](sections/0035-supplementary-provisions-for-giving-effect-to-schemes.md) *(repealed)*
 - [Section 36: Effect to be given to final scheme](sections/0036-effect-to-be-given-to-final-scheme.md) *(repealed)*
@@ -76,6 +81,9 @@
 - [Section 37H: Payment on transfer of trading undertaking](sections/0037h-payment-on-transfer-of-trading-undertaking.md) *(repealed)*
 - [Section 37HA: Certain matters not affected by transfer of functions, duties, or powers](sections/0037ha-certain-matters-not-affected-by-transfer-of-functions-duties-or-powers.md) *(repealed)*
 - [Section 37HB: Registers](sections/0037hb-registers.md) *(repealed)*
+
+*Annual report*
+
 - [Section 37I: Annual report](sections/0037i-annual-report.md) *(repealed)*
 
 ### Part 1A: Purposes and structure of local government
@@ -108,8 +116,6 @@
 
 ### Part 2A: Local Government Commission
 
-> Part 2A, comprising sections 37U to 37ZC, was inserted, as from 1 November 1989, by section 7(1) Local Government Amendment Act (No 2) 1989 (1989 No 29).
-
 > Part 2A was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84).
 
 - [Section 37U: Commencement](sections/0037u-commencement.md) *(repealed)*
@@ -123,8 +129,6 @@
 - [Section 37ZC: Further provisions applying in respect of Commission](sections/0037zc-further-provisions-applying-in-respect-of-commission.md) *(repealed)*
 
 ### Part 2AA: Appeals against decisions of commission
-
-> Part 2AA, comprising sections 37ZD to 37ZM, was inserted, as from 1 November 1989, by section 8(1) Local Government Amendment Act (No 2) 1989 (1989 No 29).
 
 > Part 2AA was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84).
 
@@ -140,10 +144,6 @@
 - [Section 37ZM: Restriction on appeals](sections/0037zm-restriction-on-appeals.md) *(repealed)*
 
 ### Part 2B: Initiation of reorganisation proposals
-
-> Part 2B, comprising sections 37ZN to 37ZZZ, was inserted, as from 1 November 1989, by section 10 Local Government Amendment Act (No 2) 1989 (1989 No 29).
-
-> A new Part 2B, comprising sections 37ZN to 37ZR, was substituted the previous Part 2B, as from 10 October 1992, by section 8(1) Local Government Amendment Act 1992 (1992 No 42).
 
 > Part 2B was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84).
 
@@ -162,12 +162,6 @@
 - [Section 37ZRA: Membership](sections/0037zra-membership.md) *(repealed)*
 
 ### Part 2BA: Consideration of proposals for boundary alterations and transfer of functions
-
-> Part 2B, comprising sections 37ZN to 37ZZZ, was inserted, as from 1 November 1989, by section 10 Local Government Amendment Act (No 2) 1989 (1989 No 29).
-
-> A new Part 2B, comprising sections 37ZN to 37ZR, substituted the previous Part 2B, as from 10 October 1992, by section 8(1) Local Government Amendment Act 1992 (1992 No 42).
-
-> New Parts 2BA to 2BC, comprising sections 37ZS to 37ZZZS, were inserted, as from 10 October 1992, by section 8(1) Local Government Amendment Act 1992 (1992 No 42).
 
 > Parts 2BA to 2BC were repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84).
 
@@ -212,12 +206,6 @@
 - [Section 37ZZNA: Power to decline to consider reorganisation proposal](sections/0037zzna-power-to-decline-to-consider-reorganisation-proposal.md) *(repealed)*
 
 ### Part 2BB: Consideration of proposals for new districts
-
-> Part 2B, comprising sections 37ZN to 37ZZZ, was inserted, as from 1 November 1989, by section 10 Local Government Amendment Act (No 2) 1989 (1989 No 29).
-
-> A new Part 2B, comprising sections 37ZN to 37ZR, substituted the previous Part 2B, as from 10 October 1992, by section 8(1) Local Government Amendment Act 1992 (1992 No 42).
-
-> New Parts 2BA to 2BC, comprising sections 37ZS to 37ZZZS, were inserted, as from 10 October 1992, by section 8(1) Local Government Amendment Act 1992 (1992 No 42).
 
 > Parts 2BA to 2BC were repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84).
 
@@ -286,12 +274,6 @@
 
 ### Part 2BC: Implementation of reorganisation schemes
 
-> Part 2B, comprising sections 37ZN to 37ZZZ, was inserted, as from 1 November 1989, by section 10 Local Government Amendment Act (No 2) 1989 (1989 No 29).
-
-> A new Part 2B, comprising sections 37ZN to 37ZR, was substituted for the previous Part 2B, as from 10 October 1992, by section 8(1) Local Government Amendment Act 1992 (1992 No 42).
-
-> New Parts 2BA to 2BC, comprising sections 37ZS to 37ZZZS, were inserted, as from 10 October 1992, by section 8(1) Local Government Amendment Act 1992 (1992 No 42).
-
 > Parts 2BA to 2BC were repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84).
 
 - [Section 37ZZZJ: Implementation of reorganisation schemes](sections/0037zzzj-implementation-of-reorganisation-schemes.md) *(repealed)*
@@ -310,14 +292,15 @@
 
 ### Part 2: Regions, territorial districts, and communities
 
-> Part 2, comprising sections 38 to 61, was substituted, as from 1 April 1978, by section 2 Local Government Amendment Act (No 3) 1977 (1977 No 122).
-
 > Part 2, comprising sections 38 to 61, was repealed, as from 1 November 1989, by section 6 Local Government Amendment Act (No 2) 1989 (1989 No 29).
 
 > The heading Constitution of Districts of Territorial Authorities was substituted, as from 1 April 1978, by section 2 Local Government Amendment Act (No 3) 1977 (1977 No 122), and repealed, as from 1 November 1989, by section 6 Local Government Amendment Act (No 2) 1989 (1989 No 29).
 
 - [Section 38: This Part to be read subject to Part 1](sections/0038-this-part-to-be-read-subject-to-part-1.md) *(repealed)*
 - [Section 39: Application of this Act](sections/0039-application-of-this-act.md) *(repealed)*
+
+*Regions and regional and united councils*
+
 - [Section 40: Constitution, alteration, union, and abolition of regions](sections/0040-constitution-alteration-union-and-abolition-of-regions.md) *(repealed)*
 - [Section 41: Regional councils and united councils](sections/0041-regional-councils-and-united-councils.md) *(repealed)*
 - [Section 42: Membership of regional councils](sections/0042-membership-of-regional-councils.md) *(repealed)*
@@ -334,6 +317,9 @@
 - [Section 49: Electors may request constitution of new district or alteration of boundaries of existing district](sections/0049-electors-may-request-constitution-of-new-district-or-alteration-of-bou.md) *(repealed)*
 - [Section 50: Boundaries of districts](sections/0050-boundaries-of-districts.md) *(repealed)*
 - [Section 51: New cities](sections/0051-new-cities.md) *(repealed)*
+
+*Councils of districts*
+
 - [Section 52: Councils of districts](sections/0052-councils-of-districts.md) *(repealed)*
 - [Section 53: Incorporation of councils](sections/0053-incorporation-of-councils.md) *(repealed)*
 - [Section 54: District Councils](sections/0054-district-councils.md) *(repealed)*
@@ -343,8 +329,14 @@
 - [Section 56B: Commission to determine wards](sections/0056b-commission-to-determine-wards.md) *(repealed)*
 - [Section 56C: Factors to be used in determining wards](sections/0056c-factors-to-be-used-in-determining-wards.md) *(repealed)*
 - [Section 56D: Ward system where members of territorial authority elected on wards system in 1983](sections/0056d-ward-system-where-members-of-territorial-authority-elected-on-wards-sy.md) *(repealed)*
+
+*Constitution of communities*
+
 - [Section 57: Constitution of communities](sections/0057-constitution-of-communities.md) *(repealed)*
 - [Section 58: Union, alteration, or abolition of communities](sections/0058-union-alteration-or-abolition-of-communities.md) *(repealed)*
+
+*District community councils and community councils*
+
 - [Section 59: District community councils and community councils](sections/0059-district-community-councils-and-community-councils.md) *(repealed)*
 - [Section 60: Membership of district community councils and community councils](sections/0060-membership-of-district-community-councils-and-community-councils.md) *(repealed)*
 - [Section 61: Purpose of community council](sections/0061-purpose-of-community-council.md) *(repealed)*
@@ -363,14 +355,26 @@
 *Members of united council*
 
 - [Section 65: Members of united council](sections/0065-members-of-united-council.md) *(repealed)*
+
+*Special provisions relating to communities*
+
 - [Section 66: Community within jurisdiction of district community council to constitute a ward](sections/0066-community-within-jurisdiction-of-district-community-council-to-constit.md) *(repealed)*
 - [Section 67: Representation of district community council on territorial authority and other bodies](sections/0067-representation-of-district-community-council-on-territorial-authority.md) *(repealed)*
 - [Section 68: Appointment of representative of community council to attend territorial authority meetings](sections/0068-appointment-of-representative-of-community-council-to-attend-territori.md) *(repealed)*
+
+*Electors*
+
 - [Section 69: Parliamentary electors with appropriate residential qualification qualified as electors of territorial authority, ward, or community](sections/0069-parliamentary-electors-with-appropriate-residential-qualification-qual.md) *(repealed)*
 - [Section 70: Electors and voting rights](sections/0070-electors-and-voting-rights.md) *(repealed)*
 - [Section 71: Electors of regions](sections/0071-electors-of-regions.md) *(repealed)*
+
+*Electoral rolls*
+
 - [Section 72: Compilation of electoral roll](sections/0072-compilation-of-electoral-roll.md) *(repealed)*
 - [Section 73: No person to be enrolled more than once](sections/0073-no-person-to-be-enrolled-more-than-once.md) *(repealed)*
+
+*Electoral rolls*
+
 - [Section 74: Roll to be available for public inspection](sections/0074-roll-to-be-available-for-public-inspection.md) *(repealed)*
 - [Section 75: Application for registration as a parliamentary elector](sections/0075-application-for-registration-as-a-parliamentary-elector.md) *(repealed)*
 - [Section 76: Completion of roll](sections/0076-completion-of-roll.md) *(repealed)*
@@ -380,7 +384,7 @@
 - [Section 80: Roll for by-election or poll](sections/0080-roll-for-by-election-or-poll.md) *(repealed)*
 - [Section 81: Use of roll for other local authority election, by election, or poll](sections/0081-use-of-roll-for-other-local-authority-election-by-election-or-poll.md) *(repealed)*
 - [Section 82: When roll in force, and amendment thereto](sections/0082-when-roll-in-force-and-amendment-thereto.md) *(repealed)*
-- [Section 83: Local Elections and Polls Act applied](sections/0083-local-elections-and-polls-act-applied.md) *(repealed)*
+- [Section 83: Local Elections and Polls Act 1976 applied](sections/0083-local-elections-and-polls-act-1976-applied.md) *(repealed)*
 - [Section 84: Revision of rolls](sections/0084-revision-of-rolls.md) *(repealed)*
 - [Section 85: Rolls for purposes of by-elections and polls](sections/0085-rolls-for-purposes-of-by-elections-and-polls.md) *(repealed)*
 - [Section 86: Use of rolls for other local authority elections and polls](sections/0086-use-of-rolls-for-other-local-authority-elections-and-polls.md) *(repealed)*
@@ -392,13 +396,16 @@
 
 - [Section 90: Mayor of borough](sections/0090-mayor-of-borough.md) *(repealed)*
 - [Section 91: Mayor or Chairman of district of district council](sections/0091-mayor-or-chairman-of-district-of-district-council.md) *(repealed)*
-- [Section 92: Election of Mayor](sections/0092-election-of-mayor.md) *(repealed)*
-- [Section 93: Election of Chairman of regional council, united council, county, district of a district council, town district, district community council, or community council](sections/0093-election-of-chairman-of-regional-council-united-council-county-distric.md) *(repealed)*
+- [Section 92: Election of mayor](sections/0092-election-of-mayor.md) *(repealed)*
+- [Section 93: Election of chairman of regional council, united council, county, district of a district council, town district, district community council, or community council](sections/0093-election-of-chairman-of-regional-council-united-council-county-distric.md) *(repealed)*
 - [Section 93A: Regional, united county, district, town, district community, or community council may remove Chairman from office and elect new Chairman](sections/0093a-regional-united-county-district-town-district-community-or-community-c.md) *(repealed)*
 - [Section 93B: Election of Chairman by open voting](sections/0093b-election-of-chairman-by-open-voting.md) *(repealed)*
-- [Section 94: Principal administrative officer to preside at meeting for election of Chairman](sections/0094-principal-administrative-officer-to-preside-at-meeting-for-election-of.md) *(repealed)*
-- [Section 95: Provisions where the same person elected to be both Mayor and a member](sections/0095-provisions-where-the-same-person-elected-to-be-both-mayor-and-a-member.md) *(repealed)*
-- [Section 96: Provisions applying to all Mayors and Chairmen](sections/0096-provisions-applying-to-all-mayors-and-chairmen.md) *(repealed)*
+- [Section 94: Principal administrative officer to preside at meeting for election of chairman](sections/0094-principal-administrative-officer-to-preside-at-meeting-for-election-of.md) *(repealed)*
+- [Section 95: Provisions where the same person elected to be both mayor and a member](sections/0095-provisions-where-the-same-person-elected-to-be-both-mayor-and-a-member.md) *(repealed)*
+- [Section 96: Provisions applying to all mayors and chairmen](sections/0096-provisions-applying-to-all-mayors-and-chairmen.md) *(repealed)*
+
+*Disqualification of members of councils, and filling of extraordinary vacancies*
+
 - [Section 97: Disqualification of members of councils other than united councils](sections/0097-disqualification-of-members-of-councils-other-than-united-councils.md) *(repealed)*
 - [Section 98: Extraordinary vacancies (council other than united councils)](sections/0098-extraordinary-vacancies-council-other-than-united-councils.md) *(repealed)*
 - [Section 99: Vacancies in membership of united council](sections/0099-vacancies-in-membership-of-united-council.md) *(repealed)*
@@ -428,15 +435,15 @@
 *Presiding members of territorial authorities and regional councils*
 
 - [Section 101N: Presiding member](sections/0101n-presiding-member.md) *(repealed)*
-- [Section 101O: Qualification and election of Mayor of territorial authority](sections/0101o-qualification-and-election-of-mayor-of-territorial-authority.md) *(repealed)*
-- [Section 101P: Election of Chairperson of regional council](sections/0101p-election-of-chairperson-of-regional-council.md) *(repealed)*
-- [Section 101Q: Provisions applying to all Mayors and Chairpersons](sections/0101q-provisions-applying-to-all-mayors-and-chairpersons.md) *(repealed)*
-- [Section 101R: Filling of vacancy in office of Mayor](sections/0101r-filling-of-vacancy-in-office-of-mayor.md) *(repealed)*
-- [Section 101S: Filling of vacancy in office of Chairperson](sections/0101s-filling-of-vacancy-in-office-of-chairperson.md) *(repealed)*
-- [Section 101T: Mayors and Chairpersons to be Justices of the Peace](sections/0101t-mayors-and-chairpersons-to-be-justices-of-the-peace.md) *(repealed)*
-- [Section 101U: Election of Deputy Mayor or Deputy Chairperson](sections/0101u-election-of-deputy-mayor-or-deputy-chairperson.md) *(repealed)*
-- [Section 101V: Power of regional council or territorial authority to remove Chairperson, Deputy Chairperson, or Deputy Mayor from office and elect successor](sections/0101v-power-of-regional-council-or-territorial-authority-to-remove-chairpers.md) *(repealed)*
-- [Section 101W: Provisions where same person elected to be both Mayor and a member](sections/0101w-provisions-where-same-person-elected-to-be-both-mayor-and-a-member.md) *(repealed)*
+- [Section 101O: Qualification and election of mayor of territorial authority](sections/0101o-qualification-and-election-of-mayor-of-territorial-authority.md) *(repealed)*
+- [Section 101P: Election of chairperson of regional council](sections/0101p-election-of-chairperson-of-regional-council.md) *(repealed)*
+- [Section 101Q: Provisions applying to all mayors and chairpersons](sections/0101q-provisions-applying-to-all-mayors-and-chairpersons.md) *(repealed)*
+- [Section 101R: Filling of vacancy in office of mayor](sections/0101r-filling-of-vacancy-in-office-of-mayor.md) *(repealed)*
+- [Section 101S: Filling of vacancy in office of chairperson](sections/0101s-filling-of-vacancy-in-office-of-chairperson.md) *(repealed)*
+- [Section 101T: Mayors and chairpersons to be Justices of the Peace](sections/0101t-mayors-and-chairpersons-to-be-justices-of-the-peace.md) *(repealed)*
+- [Section 101U: Election of deputy mayor or deputy chairperson](sections/0101u-election-of-deputy-mayor-or-deputy-chairperson.md) *(repealed)*
+- [Section 101V: Power of regional council or territorial authority to remove chairperson, deputy chairperson, or deputy mayor from office and elect successor](sections/0101v-power-of-regional-council-or-territorial-authority-to-remove-chairpers.md) *(repealed)*
+- [Section 101W: Provisions where same person elected to be both mayor and a member](sections/0101w-provisions-where-same-person-elected-to-be-both-mayor-and-a-member.md) *(repealed)*
 
 *Extraordinary vacancies*
 
@@ -516,23 +523,34 @@
 
 ### Part 5: Procedural matters
 
-> Part 5, comprising sections 102 to 114, was substituted, as from 1 April 1978, by section 3(2) Local Government Act Amendment 1978 (1978 No 43).
-
 > Part 5, comprising sections 102 to 114, was repealed, as from 1 November 1989, by section 17 Local Government Amendment Act (No 2) 1989 (1989 No 29).
 
-- [Section 102](sections/0102.md) *(repealed)*
-- [Section 103](sections/0103.md) *(repealed)*
-- [Section 104](sections/0104.md) *(repealed)*
-- [Section 105](sections/0105.md) *(repealed)*
-- [Section 106](sections/0106.md) *(repealed)*
-- [Section 107](sections/0107.md) *(repealed)*
-- [Section 108](sections/0108.md) *(repealed)*
-- [Section 109](sections/0109.md) *(repealed)*
-- [Section 110](sections/0110.md) *(repealed)*
-- [Section 111](sections/0111.md) *(repealed)*
-- [Section 112](sections/0112.md) *(repealed)*
-- [Section 113](sections/0113.md) *(repealed)*
-- [Section 114](sections/0114.md) *(repealed)*
+- [Section 102: Interpretation](sections/0102-interpretation.md) *(repealed)*
+- [Section 103: Declaration by member](sections/0103-declaration-by-member.md) *(repealed)*
+
+*Committees*
+
+- [Section 104: Standing or special committees](sections/0104-standing-or-special-committees.md) *(repealed)*
+- [Section 105: Joint committees](sections/0105-joint-committees.md) *(repealed)*
+- [Section 106: Subcommittees](sections/0106-subcommittees.md) *(repealed)*
+
+*Meetings*
+
+- [Section 107: Chairman of meetings](sections/0107-chairman-of-meetings.md) *(repealed)*
+- [Section 108: Quorum of councils and committees, and voting at meetings](sections/0108-quorum-of-councils-and-committees-and-voting-at-meetings.md) *(repealed)*
+- [Section 108A: Voting system for certain elections and appointments](sections/0108a-voting-system-for-certain-elections-and-appointments.md) *(repealed)*
+- [Section 109: Proceedings not invalidated by vacancies, irregularities, etc](sections/0109-proceedings-not-invalidated-by-vacancies-irregularities-etc.md) *(repealed)*
+- [Section 110: Ordinary meetings](sections/0110-ordinary-meetings.md) *(repealed)*
+- [Section 111: Special meetings](sections/0111-special-meetings.md) *(repealed)*
+- [Section 112: Minutes of proceedings](sections/0112-minutes-of-proceedings.md) *(repealed)*
+
+*Special orders*
+
+- [Section 113: Special orders](sections/0113-special-orders.md) *(repealed)*
+
+*Procedural rules*
+
+- [Section 114: Rules as to proceedings of council, committees, etc](sections/0114-rules-as-to-proceedings-of-council-committees-etc.md) *(repealed)*
 
 ### Part 5A: Procedural and organisational matters
 
@@ -578,19 +596,15 @@
 
 ### Part 6: Administrative and other facilities
 
-> Part 6, comprising sections 115 to 119, was substituted, as from 1 April 1978, by section 3(2) Local Government Amendment Act 1978.
-
 > Part 6, comprising sections 115 to 119, was repealed, as from 1 November 1989, by section 17 Local Government Amendment Act (No 2) 1989 (1989 No 29).
 
-- [Section 115](sections/0115.md) *(repealed)*
-- [Section 116](sections/0116.md) *(repealed)*
-- [Section 117](sections/0117.md) *(repealed)*
-- [Section 118](sections/0118.md) *(repealed)*
-- [Section 119](sections/0119.md) *(repealed)*
+- [Section 115: Administration of united council](sections/0115-administration-of-united-council.md) *(repealed)*
+- [Section 116: Administering authority to provide staff, land, and other facilities for united council](sections/0116-administering-authority-to-provide-staff-land-and-other-facilities-for.md) *(repealed)*
+- [Section 117: Staff of regional councils and territorial authorities](sections/0117-staff-of-regional-councils-and-territorial-authorities.md) *(repealed)*
+- [Section 118: Provision of administrative and other facilities for district community councils and community councils](sections/0118-provision-of-administrative-and-other-facilities-for-district-communit.md) *(repealed)*
+- [Section 119: Expenses of community councils](sections/0119-expenses-of-community-councils.md) *(repealed)*
 
 ### Part 6A: Employment of staff
-
-> Part 6A, comprising sections 119A to 119J, was inserted, as from 1 November 1989, by section 20 Local Government Amendment Act (No 2) 1989 (1989 No 29).
 
 > Part 6A was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84).
 
@@ -607,8 +621,6 @@
 
 ### Part 7: General revenues and estimates
 
-> Part 7, comprising sections 120 to 122, was substituted, as from 1 April 1978, by section 2 Local Government Amendment Act (No 3) (1977 No 122), and was repealed, as from 1 July 1992, by section 16 Local Government Amendment Act 1992 (1992 No 42).
-
 > Part 7, comprising sections 120 to 122, was repealed, as from 1 July 1992, by section 16 Local Government Amendment Act 1992 (1992 No 42).
 
 - [Section 120: General revenues](sections/0120-general-revenues.md) *(repealed)*
@@ -616,8 +628,6 @@
 - [Section 122: Application of income](sections/0122-application-of-income.md) *(repealed)*
 
 ### Part 7A: Financial management
-
-> Part 7A (comprising sections 122A to 122X) was inserted, as from 27 July 1996, by section 3 Local Government Amendment Act (No 3) 1996 (1996 No 83).
 
 > Part 7A was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84).
 
@@ -648,8 +658,6 @@
 
 ### Part 7AB: Remission and postponement policies and policies for rates relief on Maori freehold land
 
-> Part 7AB (comprising sections 122XA to 122XD) was inserted, as from 1 July 2003, by section 137(1) Local Government (Rating) Act 2002 (2002 No 6). *See* section 137(2) of that Act for the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
-
 > Part 7AB (comprising sections 122XA to 122XD) was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84).
 
 - [Section 122XA: Remission policy](sections/0122xa-remission-policy.md) *(repealed)*
@@ -658,8 +666,6 @@
 - [Section 122XD: Factors applying to policy on rates relief for Maori freehold land](sections/0122xd-factors-applying-to-policy-on-rates-relief-for-maori-freehold-land.md) *(repealed)*
 
 ### Part 7B: Borrowing and security
-
-> Part 7B (comprising sections 122Y to 122ZT) was inserted, as from 1 July 1998, by section 3 Local Government Amendment Act (No 3) 1996 (1996 No 83). *See* section 122Y of this Act as to the commencement of Part 7B.
 
 > Part 7B (comprising sections 122Y to 122ZT) was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84).
 
@@ -707,8 +713,6 @@
 
 ### Part 8: Assessments of united councils
 
-> Part 8 (comprising sections 123 to 132) was substituted, as from 1 April 1978, by section 2 Local Government Amendment Act (No 3) 1977 (1977 No 122).
-
 > Part 8 (comprising sections 123 to 132) was repealed, as from 1 April 1990, by section 21 Local Government Amendment Act (No 2) 1989 (1989 No 29).
 
 - [Section 123: Constituent authorities to meet expenditure](sections/0123-constituent-authorities-to-meet-expenditure.md) *(repealed)*
@@ -725,21 +729,37 @@
 
 ### Part 9: Rates and charges
 
-> Part 9, comprising sections 133 to 164A, was substituted, as from 1 April 1978, by section 2 Local Government Amendment Act (No 3) 1977 (1977 No 122).
-
 > Part 9 (comprising sections 133 to 164K) was repealed, as from 1 April 1989, by section 209(1) Rating Powers Act 1988 (1988 No 97).
 
 - [Section 133: Levying and recovery of rates where property situated in region or out-district](sections/0133-levying-and-recovery-of-rates-where-property-situated-in-region-or-out.md) *(repealed)*
+
+*General rating by regional councils*
+
 - [Section 134: Determination of rating system](sections/0134-determination-of-rating-system.md) *(repealed)*
 - [Section 135: Regional general rate](sections/0135-regional-general-rate.md) *(repealed)*
+
+*Territorial authority general rates*
+
 - [Section 136: Territorial authority general rates](sections/0136-territorial-authority-general-rates.md) *(repealed)*
 - [Section 137: Levying of territorial authority general rate where ward accounts kept](sections/0137-levying-of-territorial-authority-general-rate-where-ward-accounts-kept.md) *(repealed)*
 - [Section 138: Territorial authority may cease to make and levy general rates separately in each ward](sections/0138-territorial-authority-may-cease-to-make-and-levy-general-rates-separat.md) *(repealed)*
+
+*General rating in communities*
+
 - [Section 139: Community general rate](sections/0139-community-general-rate.md) *(repealed)*
+
+*Regional works and services rules*
+
 - [Section 140: Regional works and services rates](sections/0140-regional-works-and-services-rates.md) *(repealed)*
 - [Section 141: Exercise of rating and levying powers of other authorities](sections/0141-exercise-of-rating-and-levying-powers-of-other-authorities.md) *(repealed)*
+
+*Territorial authority separate rates*
+
 - [Section 142: Works and services rates](sections/0142-works-and-services-rates.md) *(repealed)*
 - [Section 143: Separate rates](sections/0143-separate-rates.md) *(repealed)*
+
+*Improvement and development rates in communities*
+
 - [Section 144: Community improvement and development rates](sections/0144-community-improvement-and-development-rates.md) *(repealed)*
 - [Section 145: Territorial authority may exempt farm lands in community from improvement and development rates](sections/0145-territorial-authority-may-exempt-farm-lands-in-community-from-improvem.md) *(repealed)*
 
@@ -759,6 +779,9 @@
 - [Section 155: Appeal against operation of area system](sections/0155-appeal-against-operation-of-area-system.md) *(repealed)*
 - [Section 156: Classification for the purposes of area rate](sections/0156-classification-for-the-purposes-of-area-rate.md) *(repealed)*
 - [Section 157: Fire protection rate on value of improvements](sections/0157-fire-protection-rate-on-value-of-improvements.md) *(repealed)*
+
+*Charges instead of rates*
+
 - [Section 157A: Uniform annual general charge](sections/0157a-uniform-annual-general-charge.md) *(repealed)*
 - [Section 157B: Reduction or cancellation of uniform annual general charge](sections/0157b-reduction-or-cancellation-of-uniform-annual-general-charge.md) *(repealed)*
 - [Section 157C: Uniform annual general charges on properties only partly in district](sections/0157c-uniform-annual-general-charges-on-properties-only-partly-in-district.md) *(repealed)*
@@ -848,8 +871,6 @@
 
 ### Part 11A: Regional petrol tax
 
-> Part 11A, comprising sections 200A to 200N, was inserted, as from 1 July 1992, by section 2 Local Government Amendment Act (No 2) 1992 (1992 No 71).
-
 > Part 11A expired, as from the close of 31 January 1996, pursuant to section 4 of that Act and is deemed to have been repealed as from that date.
 
 - [Section 200A: Interpretation](sections/0200a-interpretation.md) *(repealed)*
@@ -872,22 +893,34 @@
 > Part 12, comprising sections 201 to 223, was inserted, as from 1 April 1978, by section 2 Local Government Amendment Act (No 3) 1977 (1977 No 122).
 
 - [Section 201: Application and interpretation of Part 12](sections/0201-application-and-interpretation-of-part-12.md) *(repealed)*
+
+*Financial records*
+
 - [Section 202: Financial records](sections/0202-financial-records.md) *(repealed)*
 - [Section 203: Allocation of administration costs](sections/0203-allocation-of-administration-costs.md) *(repealed)*
 - [Section 204: Inspection of documents by electors and others](sections/0204-inspection-of-documents-by-electors-and-others.md) *(repealed)*
+
+*Custody of and payment of money*
+
 - [Section 205: Payment to and withdrawal from bank accounts](sections/0205-payment-to-and-withdrawal-from-bank-accounts.md) *(repealed)*
 - [Section 206: Deposit at interest](sections/0206-deposit-at-interest.md) *(repealed)*
 - [Section 207: Council may establish Imprest Accounts](sections/0207-council-may-establish-imprest-accounts.md) *(repealed)*
 - [Section 208: Council may establish special funds](sections/0208-council-may-establish-special-funds.md) *(repealed)*
 - [Section 209: Certain funds deemed to be special funds under this Act](sections/0209-certain-funds-deemed-to-be-special-funds-under-this-act.md) *(repealed)*
+
+*Special provisions as to trading undertakings*
+
 - [Section 210: Asset renewal charge](sections/0210-asset-renewal-charge.md) *(repealed)*
 - [Section 211: Application of asset renewal charge](sections/0211-application-of-asset-renewal-charge.md) *(repealed)*
 - [Section 212: Investment of asset renewal charge](sections/0212-investment-of-asset-renewal-charge.md) *(repealed)*
 - [Section 213: Power to revoke appointment of Commissioners](sections/0213-power-to-revoke-appointment-of-commissioners.md) *(repealed)*
-- [Section 214: Remuneration of Mayor or Chairman and other members](sections/0214-remuneration-of-mayor-or-chairman-and-other-members.md) *(repealed)*
+
+*Remuneration and expenses of, and use of facilities by, mayor or chairman and other members*
+
+- [Section 214: Remuneration of mayor or chairman and other members](sections/0214-remuneration-of-mayor-or-chairman-and-other-members.md) *(repealed)*
 - [Section 214A: Annual allowances to be determined by Higher Salaries Commission](sections/0214a-annual-allowances-to-be-determined-by-higher-salaries-commission.md) *(repealed)*
 - [Section 214B: Annual allowances and remuneration to be determined by Minister following determination by Higher Salaries Commission](sections/0214b-annual-allowances-and-remuneration-to-be-determined-by-minister-follow.md) *(repealed)*
-- [Section 214C: Alteration to annual allowances or remuneration of Chairmen, Deputy Chairmen, chairmen of standing or special committees, and other members of local authorities](sections/0214c-alteration-to-annual-allowances-or-remuneration-of-chairmen-deputy-cha.md) *(repealed)*
+- [Section 214C: Alteration to annual allowances or remuneration of chairmen, deputy chairmen, chairmen of standing or special committees, and other members of local authorities](sections/0214c-alteration-to-annual-allowances-or-remuneration-of-chairmen-deputy-cha.md) *(repealed)*
 - [Section 214D: Payment of annual allowances and remuneration](sections/0214d-payment-of-annual-allowances-and-remuneration.md) *(repealed)*
 - [Section 214E: Attendance at certain conferences and meetings to be remunerated](sections/0214e-attendance-at-certain-conferences-and-meetings-to-be-remunerated.md) *(repealed)*
 - [Section 214F: Remuneration of persons who are neither members nor employees of local authority](sections/0214f-remuneration-of-persons-who-are-neither-members-nor-employees-of-local.md) *(repealed)*
@@ -903,6 +936,9 @@
 - [Section 217: Expenses of members of district community councils and community councils](sections/0217-expenses-of-members-of-district-community-councils-and-community-counc.md) *(repealed)*
 - [Section 218: Use of transport facilities by members](sections/0218-use-of-transport-facilities-by-members.md) *(repealed)*
 - [Section 219: Miscellaneous expenditure](sections/0219-miscellaneous-expenditure.md) *(repealed)*
+
+*Miscellaneous provisions*
+
 - [Section 220: Government not liable for district debts](sections/0220-government-not-liable-for-district-debts.md) *(repealed)*
 - [Section 221: Rates of interest](sections/0221-rates-of-interest.md) *(repealed)*
 - [Section 222: Offences by employees with respect to money or accounts](sections/0222-offences-by-employees-with-respect-to-money-or-accounts.md) *(repealed)*
@@ -928,8 +964,6 @@
 
 ### Part 13: Council property
 
-> Part 13, comprising sections 224 to 228, was inserted, as from 1 April 1978, by section 2 Local Government Amendment Act (No 3) 1977 (1977 No 122).
-
 > Part 13, comprising sections 224 to 228, was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84).
 
 - [Section 224: Interpretation](sections/0224-interpretation.md) *(repealed)*
@@ -953,8 +987,6 @@
 
 ### Part 14: Sale and leasing of land
 
-> Part 14, comprising sections 229 to 236, was inserted, as from 1 April 1978, by section 2 Local Government Amendment Act (No 3) 1977 (1977 No 122).
-
 > Part 14, comprising sections 229 to 236, was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84).
 
 - [Section 229: Interpretation](sections/0229-interpretation.md) *(repealed)*
@@ -967,8 +999,6 @@
 - [Section 236: Transfers and leases to Crown for reserves or public purposes](sections/0236-transfers-and-leases-to-crown-for-reserves-or-public-purposes.md) *(repealed)*
 
 ### Part 15: Works of councils
-
-> Part 15, comprising sections 237 to 243, was inserted, as from 1 April 1978, by section 2 Local Government Amendment Act (No 3) 1977 (1977 No 122).
 
 > Part 15 (comprising sections 237 to 243) was repealed, as from 1 November 1989, by section 25(1) Local Government Amendment Act (No 2) 1989 (1989 No 29).
 
@@ -986,8 +1016,6 @@
 - [Section 243: Protection of permanent reference marks](sections/0243-protection-of-permanent-reference-marks.md) *(repealed)*
 
 ### Part 16: Contracts
-
-> Part 16, comprising sections 244 to 247, was inserted, as from 1 April 1978, by section 2 Local Government Amendment Act (No 3) 1977 (1977 No 122).
 
 > Part 16 (comprising sections 244 to 247) was repealed, as from 1 November 1989, by section 25(1) Local Government Amendment Act (No 2) 1989 (1989 No 29).
 
@@ -1010,8 +1038,6 @@
 - [Section 247H: Local authority not authorised to create nuisance](sections/0247h-local-authority-not-authorised-to-create-nuisance.md) *(repealed)*
 
 ### Part 17: Documents and local archives
-
-> Part 17 (comprising sections 248 to 259) was inserted, as from 1 April 1978, by section 2 Local Government Amendment Act (No 3) 1977 (1977 No 122).
 
 > Part 17 (comprising sections 248 to 259) was repealed, as from 21 April 2005, by section 66(b) Public Records Act 2005 (2005 No 40).
 
@@ -1036,8 +1062,6 @@
 
 ### Part 18: General provisions as to functions and powers
 
-> Part 18 (comprising sections 260 to 263) was inserted, as from 1 April 1979, by section 2 Local Government Amendment Act 1978 (1978 No 43).
-
 > Part 18 (comprising sections 260 to 263) was repealed, as from 1 November 1989, by section 29(1) Local Government Amendment Act (No 2) 1989 (1989 No 29).
 
 - [Section 260: Functions of united councils](sections/0260-functions-of-united-councils.md) *(repealed)*
@@ -1046,8 +1070,6 @@
 - [Section 263: Provisions on transfer of functions](sections/0263-provisions-on-transfer-of-functions.md) *(repealed)*
 
 ### Part 19: Functions of regional and united councils only
-
-> Part 19, comprising sections 264 to 269, was inserted, as from 1 April 1979, by section 2 Local Government Amendment Act 1978 (1978 No 43).
 
 > Part 19 (comprising sections 264 to 269) was repealed, as from 1 November 1989, by section 29(1) Local Government Amendment Act (No 2) 1989 (1989 No 29).
 
@@ -1060,8 +1082,6 @@
 - [Section 269: Out-districts](sections/0269-out-districts.md) *(repealed)*
 
 ### Part 19A: Administration of petroleum rationing by regional councils and united councils
-
-> Part 19A (comprising sections 269A to 269G) was inserted, as from 13 January 1984, by section 12 Local Government Amendment Act 1983 (1983 No 132).
 
 > Part 19A (comprising sections 269A to 269G) was repealed, as from 1 July 1992, by section 33(1) Local Government Amendment Act 1992 (1992 No 42).
 
@@ -1086,6 +1106,9 @@
 - [Section 273A: Application of this Part to developments by local authorities](sections/0273a-application-of-this-part-to-developments-by-local-authorities.md) *(repealed)*
 - [Section 273B: Application of this Part to development by hospital boards](sections/0273b-application-of-this-part-to-development-by-hospital-boards.md) *(repealed)*
 - [Section 273C: Application of this Part to relocatable home parks](sections/0273c-application-of-this-part-to-relocatable-home-parks.md) *(repealed)*
+
+*Subdivision*
+
 - [Section 274: Subdivision not to be permitted in certain circumstances](sections/0274-subdivision-not-to-be-permitted-in-certain-circumstances.md) *(repealed)*
 - [Section 275: Scheme plan to be submitted to council](sections/0275-scheme-plan-to-be-submitted-to-council.md) *(repealed)*
 - [Section 276: Concept plan may be required in certain cases](sections/0276-concept-plan-may-be-required-in-certain-cases.md) *(repealed)*
@@ -1096,6 +1119,9 @@
 - [Section 281: Application of Part 21](sections/0281-application-of-part-21.md) *(repealed)*
 - [Section 282: Minimum frontage and area requirements](sections/0282-minimum-frontage-and-area-requirements.md) *(repealed)*
 - [Section 283: Public water supply, drainage, electricity reticulation, and gas supply](sections/0283-public-water-supply-drainage-electricity-reticulation-and-gas-supply.md) *(repealed)*
+
+*Reserves*
+
 - [Section 284: Reserves policy](sections/0284-reserves-policy.md) *(repealed)*
 - [Section 285: Reserves contributions in case of residential sub-divisions](sections/0285-reserves-contributions-in-case-of-residential-sub-divisions.md) *(repealed)*
 - [Section 286: Reserves contributions in respect of subdivision for commercial or industrial purposes](sections/0286-reserves-contributions-in-respect-of-subdivision-for-commercial-or-ind.md) *(repealed)*
@@ -1105,6 +1131,9 @@
 - [Section 290: Compensation in respect of land along areas of water set aside as reserves](sections/0290-compensation-in-respect-of-land-along-areas-of-water-set-aside-as-rese.md) *(repealed)*
 - [Section 291: Preservation of trees and buildings of historic interest and wildlife habitat](sections/0291-preservation-of-trees-and-buildings-of-historic-interest-and-wildlife.md) *(repealed)*
 - [Section 292: Reserves for future service lanes](sections/0292-reserves-for-future-service-lanes.md) *(repealed)*
+
+*Development*
+
 - [Section 293: Development plans](sections/0293-development-plans.md) *(repealed)*
 - [Section 294: Reserves and public services contributions in respect of development](sections/0294-reserves-and-public-services-contributions-in-respect-of-development.md) *(repealed)*
 - [Section 294A: Calculation of development levy](sections/0294a-calculation-of-development-levy.md) *(repealed)*
@@ -1117,7 +1146,13 @@
 - [Section 294G: Calculation of reserves contributions and development levy when development completed](sections/0294g-calculation-of-reserves-contributions-and-development-levy-when-develo.md) *(repealed)*
 - [Section 294H: Application of development levies fixed by united council or regional council](sections/0294h-application-of-development-levies-fixed-by-united-council-or-regional.md) *(repealed)*
 - [Section 294I: Owner to contribute to certain regional works](sections/0294i-owner-to-contribute-to-certain-regional-works.md) *(repealed)*
+
+*Provision for parking*
+
 - [Section 295: Provision for parking](sections/0295-provision-for-parking.md) *(repealed)*
+
+*General provisions*
+
 - [Section 296: Variation or revocation of scheme plan or conditions imposed](sections/0296-variation-or-revocation-of-scheme-plan-or-conditions-imposed.md) *(repealed)*
 - [Section 297: Refund of money if scheme plan revoked or lapses](sections/0297-refund-of-money-if-scheme-plan-revoked-or-lapses.md) *(repealed)*
 - [Section 297A: Refund of money and return of land where development does not proceed](sections/0297a-refund-of-money-and-return-of-land-where-development-does-not-proceed.md) *(repealed)*
@@ -1236,8 +1271,6 @@
 
 ### Part 22: Regional roads
 
-> Part 22, comprising sections 362 to 374, was inserted, as from 1 April 1979, by section 2 Local Government Amendment Act 1978 (1978 No 43).
-
 > Sections 362 to 374 were repealed, as from 1 July 1992, by section 37(1) Local Government Amendment Act 1992 (1992 No 42).
 
 - [Section 362: Interpretation](sections/0362-interpretation.md) *(repealed)*
@@ -1299,8 +1332,6 @@
 - [Section 397: Council may stop supply of water in certain cases](sections/0397-council-may-stop-supply-of-water-in-certain-cases.md) *(repealed)*
 
 ### Part 24: Regional water supply
-
-> Part 24 (comprising sections 398 to 420) was inserted, as from 1 April 1980, by section 2 Local Government Amendment Act 1979 (1979 No 59).
 
 > Part 24 (comprising sections 398 to 420) was repealed, as from 1 July 1992, by section 42(1) Local Government Amendment Act 1992 (1992 No 42)
 
@@ -1420,8 +1451,6 @@
 
 ### Part 27: Regional drainage
 
-> Part 27 (comprising sections 470 to 487) was inserted, as from 1 April 1980, by section 2 Local Government Amendment Act 1979 (1979 No 59).
-
 > Part 27 (comprising sections 470 to 487) was repealed, as from 1 July 1992, by section 46 Local Government Amendment Act 1992 (1992 No 42).
 
 - [Section 470: This Part to be subject to Resource Management Act 1991](sections/0470-this-part-to-be-subject-to-resource-management-act-1991.md) *(repealed)*
@@ -1441,13 +1470,16 @@
 - [Section 484: Connection of drains outside region](sections/0484-connection-of-drains-outside-region.md) *(repealed)*
 - [Section 485: Reticulation work](sections/0485-reticulation-work.md) *(repealed)*
 - [Section 486: Operation of drainage works](sections/0486-operation-of-drainage-works.md) *(repealed)*
+
+*Offences*
+
 - [Section 487: Unlawful interference with drains](sections/0487-unlawful-interference-with-drains.md) *(repealed)*
 
 ### Part 28: Trade wastes
 
 > Part 28, comprising sections 488 to 501, was inserted, as from 12 December 1979, by section 2 Local Government Amendment Act 1979 (1979 No 59).
 
-> The heading Powers of Local Authority as to Trade Wastes Disposal Outside District was inserted, as from 19 January 1981, by section 42 Local Government Amendment Act 1980 (1980 No 82)
+> The heading Powers of Local Authority as to Trade Wastes Disposal Outside District was inserted, as from 19 January 1981, by section 42 Local Government Amendment Act 1980 (1980 No 82).
 
 - [Section 488: This Part to be subject to Resource Management Act 1991 or Health Act 1956](sections/0488-this-part-to-be-subject-to-resource-management-act-1991-or-health-act.md) *(repealed)*
 - [Section 489: Interpretation](sections/0489-interpretation.md) *(repealed)*
@@ -1569,8 +1601,6 @@
 
 ### Part 30: Supply of energy
 
-> Part 30, comprising sections 518 to 536A, was inserted, as from 1 April 1980, by section 2 Local Government Amendment Act 1979 (1979 No 59).
-
 > Part 30 was repealed, as from 7 October 1994, by section 89(2) Energy Companies Act 1992 (1992 No 56). *See* clause 2 Energy Companies Act Commencement Order 1994 (SR 1994/196).
 
 - [Section 518: Interpretation](sections/0518-interpretation.md) *(repealed)*
@@ -1617,7 +1647,10 @@
 - [Section 542: Bylaws](sections/0542-bylaws.md) *(repealed)*
 - [Section 543: Grants](sections/0543-grants.md) *(repealed)*
 - [Section 544: Allocation of costs](sections/0544-allocation-of-costs.md) *(repealed)*
-- [Section 545: Meaning of *council*](sections/0545-meaning-of-council.md) *(repealed)*
+
+*Regional refuse collection and disposal*
+
+- [Section 545: Meaning of council](sections/0545-meaning-of-council.md) *(repealed)*
 - [Section 546: Council may operate refuse collection and disposal services](sections/0546-council-may-operate-refuse-collection-and-disposal-services.md) *(repealed)*
 - [Section 547: Powers of council in respect of refuse collection and disposal service](sections/0547-powers-of-council-in-respect-of-refuse-collection-and-disposal-service.md) *(repealed)*
 - [Section 548: Use of regional refuse disposal works by local authorities outside region](sections/0548-use-of-regional-refuse-disposal-works-by-local-authorities-outside-reg.md) *(repealed)*
@@ -1695,10 +1728,10 @@
 
 > Part 34 (comprising sections 587 to 594) was inserted, as from 1 April 1980, by section 2 Local Government Amendment Act 1979 (1979 No 59).
 
-- [Section 586A: Interpretation](sections/0586a-interpretation.md) *(repealed)*
 
 *Conveyance of passengers and goods*
 
+- [Section 586A: Interpretation](sections/0586a-interpretation.md) *(repealed)*
 - [Section 587: Territorial authority may establish services for conveyance of passengers and goods](sections/0587-territorial-authority-may-establish-services-for-conveyance-of-passeng.md) *(repealed)*
 - [Section 588: Territorial authority may establish ferry services](sections/0588-territorial-authority-may-establish-ferry-services.md) *(repealed)*
 - [Section 589: Person carrying on transport or ferry service may sell undertaking to territorial authority](sections/0589-person-carrying-on-transport-or-ferry-service-may-sell-undertaking-to.md) *(repealed)*
@@ -1731,11 +1764,7 @@
 
 ### Part 34A: Local authority trading enterprises and divestment of undertakings
 
-> Part 34A, comprising sections 594A to 594ZP, was inserted, as from 1 November 1989, by section 34(1) Local Government Amendment Act (No 2) 1989 (1989 No 29).
-
 > Part 34A was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84).
-
-> Part 34A, comprising sections 594A to 594ZP, was inserted, as from 1 November 1989, by section 34(1) Local Government Amendment Act (No 2) 1989 (1989 No 29).
 
 > Section 594ZD was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84).
 
@@ -1754,7 +1783,7 @@
 - [Section 594J: Function of establishment units](sections/0594j-function-of-establishment-units.md) *(repealed)*
 - [Section 594K: Establishment plan](sections/0594k-establishment-plan.md) *(repealed)*
 - [Section 594L: Application of Local Government Official Information and Meetings Act 1987](sections/0594l-application-of-local-government-official-information-and-meetings-act.md) *(repealed)*
-- [Section 594M: Establishment unit where more than one local authority involved](sections/0594m-establishment-unit-where-more-than-one-local-authority-involved.md) *(repealed)*
+- [Section 594M: Establishment unit where more than 1 local authority involved](sections/0594m-establishment-unit-where-more-than-1-local-authority-involved.md) *(repealed)*
 - [Section 594N: Power of establishment unit in relation to divestment plan](sections/0594n-power-of-establishment-unit-in-relation-to-divestment-plan.md) *(repealed)*
 - [Section 594O: Power of local authority in relation to divestment of undertakings](sections/0594o-power-of-local-authority-in-relation-to-divestment-of-undertakings.md) *(repealed)*
 - [Section 594P: Effect of establishment unit determinations and recommendations](sections/0594p-effect-of-establishment-unit-determinations-and-recommendations.md) *(repealed)*
@@ -1797,8 +1826,6 @@
 - [Section 594ZPA: Restriction on lending to local authority trading enterprise](sections/0594zpa-restriction-on-lending-to-local-authority-trading-enterprise.md) *(repealed)*
 
 ### Part 34B: Transport-related enterprises and divestment of undertakings
-
-> Part 34B (comprising sections 594ZQ to 594ZZK) was inserted, as from 1 November 1989, by section 2 Local Government Amendment Act (No 4) 1989 (1989 No 76).
 
 > Part 34B (comprising sections 594ZQ to 594ZZK) was repealed, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118).
 
@@ -1887,7 +1914,7 @@
 
 ### Part 37: Buildings
 
-- [Section 622: *Council* defined](sections/0622-council-defined.md) *(repealed)*
+- [Section 622: Council defined](sections/0622-council-defined.md) *(repealed)*
 
 *Dangerous, deserted and dilapidated buildings*
 
@@ -1964,7 +1991,7 @@
 
 > Part 39 (comprising sections 645 to 650) was inserted as from 1 April 1980, by section 2 Local Government Amendment Act 1979 (1979 No 59).
 
-- [Section 645: *Council* defined](sections/0645-council-defined.md) *(repealed)*
+- [Section 645: Council defined](sections/0645-council-defined.md) *(repealed)*
 - [Section 646: Fire prevention](sections/0646-fire-prevention.md) *(repealed)*
 - [Section 647: Fire hydrants](sections/0647-fire-hydrants.md)
 - [Section 648: Pipes to be kept charged with water](sections/0648-pipes-to-be-kept-charged-with-water.md)
@@ -1994,7 +2021,7 @@
 
 > Part 40, comprising sections 651 to 664 was inserted, as from 1 April 1980, by section 2 Local Government Amendment Act 1979 (1979 No 59).
 
-- [Section 651: *Council* defined](sections/0651-council-defined.md) *(repealed)*
+- [Section 651: Council defined](sections/0651-council-defined.md) *(repealed)*
 
 *Markets and weighing machines*
 
@@ -2024,8 +2051,6 @@
 
 ### Part 41: Functions and powers of district community councils and community councils
 
-> Part 41, comprising sections 665 to 669, was inserted, as from 1 April 1980, by section 2 Local Government Amendment Act 1979 (1979 No 59).
-
 > Part 41, comprising sections 665 to 669, was repealed, as from 1 November 1989, by section 29 Local Government Amendment Act (No 2) 1989 (1989 No 29).
 
 - [Section 665: Functions and powers of district community councils](sections/0665-functions-and-powers-of-district-community-councils.md) *(repealed)*
@@ -2044,7 +2069,7 @@
 - [Section 673: Council may agree with owner to execute drainage and other works on private land](sections/0673-council-may-agree-with-owner-to-execute-drainage-and-other-works-on-pr.md) *(repealed)*
 - [Section 674: Advances by council to land owners to meet emergency expenditure](sections/0674-advances-by-council-to-land-owners-to-meet-emergency-expenditure.md) *(repealed)*
 - [Section 675: Grants and advances for conversion of domestic fires or installation of electric domestic heating](sections/0675-grants-and-advances-for-conversion-of-domestic-fires-or-installation-o.md) *(repealed)*
-- [Section 675A](sections/0675a.md) *(repealed)*
+- [Section 675A: Council may advance to owner of premises in clean air zone cost of installing electric domestic heating](sections/0675a-council-may-advance-to-owner-of-premises-in-clean-air-zone-cost-of-ins.md) *(repealed)*
 - [Section 676: Council may execute works on default by owner or occupier](sections/0676-council-may-execute-works-on-default-by-owner-or-occupier.md) *(repealed)*
 - [Section 677: Recovery of cost of works by council](sections/0677-recovery-of-cost-of-works-by-council.md) *(repealed)*
 - [Section 678: Amounts payable in respect of private land](sections/0678-amounts-payable-in-respect-of-private-land.md) *(repealed)*
@@ -2209,8 +2234,6 @@
 
 ### Part 44B: Auckland Regional Services Trust
 
-> Part 44B (comprising sections 707N to 707ZZG) was inserted, as from 1 July 1992, by section 68(1) Local Government Amendment Act 1992 (1992 No 42).
-
 > Part 44B (comprising sections 707N to 707ZZG) was repealed, as from 1 October 1998, by section 14(1)(e) Local Government Amendment Act 1998 (1998 No 89).
 
 > This heading) was repealed, as from 1 October 1998, by section 14(1)(e) Local Government Amendment Act 1998 (1998 No 89).
@@ -2231,7 +2254,7 @@
 - [Section 707S: Certain matters not affected by transfer of specified assets or specified liabilities to Trust](sections/0707s-certain-matters-not-affected-by-transfer-of-specified-assets-or-specif.md) *(repealed)*
 - [Section 707T: Provisions relating to transfer of specified assets and specified liabilities to Trust](sections/0707t-provisions-relating-to-transfer-of-specified-assets-and-specified-liab.md) *(repealed)*
 - [Section 707U: Transfer of regulatory powers not authorised](sections/0707u-transfer-of-regulatory-powers-not-authorised.md) *(repealed)*
-- [Section 707UA: Divestment of assets in transport-related enterprises to be subject to Part 34B of this Act](sections/0707ua-divestment-of-assets-in-transport-related-enterprises-to-be-subject-to.md) *(repealed)*
+- [Section 707UA: Divestment of assets in transport-related enterprises to be subject to Part 34B](sections/0707ua-divestment-of-assets-in-transport-related-enterprises-to-be-subject-to.md) *(repealed)*
 - [Section 707V: Stamp duty exemption](sections/0707v-stamp-duty-exemption.md) *(repealed)*
 - [Section 707W: Taxation](sections/0707w-taxation.md) *(repealed)*
 - [Section 707X: Taxes and duties](sections/0707x-taxes-and-duties.md) *(repealed)*
@@ -2450,16 +2473,16 @@
 - [Schedule 3: Payments on transfer of trading undertaking from a territorial authority to a regional or united council](schedules/0003-payments-on-transfer-of-trading-undertaking-from-a-territorial-authori.md) *(repealed)*
 - [Schedule 3A: Provisions relating to Commission](schedules/0003a-provisions-relating-to-commission.md) *(repealed)*
 - [Schedule 3B: Provisions for giving effect to reorganisation schemes](schedules/0003b-provisions-for-giving-effect-to-reorganisation-schemes.md) *(repealed)*
-- [Schedule 4](schedules/0004.md) *(repealed)*
+- [Schedule 4: Declaration by major or chairperson or member](schedules/0004-declaration-by-major-or-chairperson-or-member.md) *(repealed)*
 - [Schedule 4A: Classes of local authorities for the purposes of Part 4C](schedules/0004a-classes-of-local-authorities-for-the-purposes-of-part-4c.md) *(repealed)*
-- [Schedule 5](schedules/0005.md) *(repealed)*
-- [Schedule 5A](schedules/0005a.md) *(repealed)*
+- [Schedule 5: Procedure for classification of lands for purposes of making and levying water race or rural drainage rates](schedules/0005-procedure-for-classification-of-lands-for-purposes-of-making-and-levyi.md) *(repealed)*
+- [Schedule 5A: Form relating to lump sum contributions](schedules/0005a-form-relating-to-lump-sum-contributions.md) *(repealed)*
 - [Schedule 6: Scales of local authorities fuel tax](schedules/0006-scales-of-local-authorities-fuel-tax.md)
 - [Schedule 7](schedules/0007.md)
 - [Schedule 8: Notice of imposition or alteration of local authorities fuel tax](schedules/0008-notice-of-imposition-or-alteration-of-local-authorities-fuel-tax.md)
 - [Schedule 9: Tenders and contracts](schedules/0009-tenders-and-contracts.md) *(repealed)*
 - [Schedule 10: Conditions as to stopping of roads and the temporary prohibition of traffic on roads](schedules/0010-conditions-as-to-stopping-of-roads-and-the-temporary-prohibition-of-tr.md)
-- [Schedule 11](schedules/0011.md) *(repealed)*
+- [Schedule 11: Width of roads, access ways, and service lanes](schedules/0011-width-of-roads-access-ways-and-service-lanes.md) *(repealed)*
 - [Schedule 12](schedules/0012.md)
 - [Schedule 13: Conditions of fixing levels of roads](schedules/0013-conditions-of-fixing-levels-of-roads.md)
 - [Schedule 14: Provisions as to constructing or maintaining waterworks, drainage works, trade wastes systems, and drainage channels, and laying gas pipes or electricity cables, and erecting poles on roads and works not under the control of the Council](schedules/0014-provisions-as-to-constructing-or-maintaining-waterworks-drainage-works.md)

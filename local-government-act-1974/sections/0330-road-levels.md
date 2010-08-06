@@ -7,7 +7,7 @@
 
 - **(3)** Any person who erects any building abutting on a road without regard to the level of the road shall be liable to pay to the council any expenses incurred by the council in altering the level of the road adjacent to the building.
 
-- **(4)** The council may at any time, either before or after the making of any such map, fix the level of any road, subject to the conditions set out in Schedule 13 to this Act:
+- **(4)** The council may at any time, either before or after the making of any such map, fix the level of any road, subject to the conditions set out in Schedule 13:
 
   Provided that where no building or land appurtenant thereto fronts upon any road the conditions numbered (1) to (5) in that Schedule need not apply.
 

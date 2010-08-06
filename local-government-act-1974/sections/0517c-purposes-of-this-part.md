@@ -2,13 +2,13 @@
 
 The purposes of this Part are—
 
-- **(a)** To enable any land drainage scheme or water-race scheme to be transferred to the ownership and responsibility of the ratepayers served by the scheme where that is the wish of those ratepayers; and
+- **(a)** to enable any land drainage scheme or water-race scheme to be transferred to the ownership and responsibility of the ratepayers served by the scheme where that is the wish of those ratepayers; and
 
-- **(b)** To ensure that the manner in which any such scheme is transferred protects—
+- **(b)** to ensure that the manner in which any such scheme is transferred protects—
 
-  - **(i)** The interests of all ratepayers served by the scheme; and
+  - **(i)** the interests of all ratepayers served by the scheme; and
 
-  - **(ii)** The public interest in the effective operation of this Act and other Acts by local authorities.
+  - **(ii)** the public interest in the effective operation of this Act and other Acts by local authorities.
 
 ## History
 

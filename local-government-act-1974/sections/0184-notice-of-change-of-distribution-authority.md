@@ -1,10 +1,10 @@
 # Section 184: Notice of change of distribution authority
 
-Where pursuant to this Part of this Act the functions of a distribution authority are transferred from one component authority to another component authority, the component authority to which the functions are transferred shall give notice accordingly to—
+Where pursuant to this Part the functions of a distribution authority are transferred from one component authority to another component authority, the component authority to which the functions are transferred shall give notice accordingly to—
 
-- **(a)** Every wholesale distributor at his head office in New Zealand; and
+- **(a)** every wholesale distributor at his head office in New Zealand; and
 
-- **(b)** The Secretary.
+- **(b)** the Secretary.
 
 ## History
 

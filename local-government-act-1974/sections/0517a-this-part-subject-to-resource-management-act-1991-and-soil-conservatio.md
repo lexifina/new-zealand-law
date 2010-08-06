@@ -1,6 +1,6 @@
 # Section 517A: This Part subject to Resource Management Act 1991 and Soil Conservation and Rivers Control Act 1941
 
-Nothing in this Part of this Act derogates from the provisions of the Resource Management Act 1991 or the Soil Conservation and Rivers Control Act 1941.
+Nothing in this Part derogates from the provisions of the Resource Management Act 1991 or the Soil Conservation and Rivers Control Act 1941.
 
 ## History
 

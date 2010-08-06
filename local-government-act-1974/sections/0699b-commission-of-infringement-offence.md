@@ -2,9 +2,9 @@
 
 If any person is alleged to have committed an infringement offence, that person may either—
 
-- **(a)** Be proceeded against for the alleged offence under the Summary Proceedings Act 1957; or
+- **(a)** be proceeded against for the alleged offence under the Summary Proceedings Act 1957; or
 
-- **(b)** Be served with an infringement notice as provided for in section 699C.
+- **(b)** be served with an infringement notice as provided for in section 699C.
 
 ## History
 

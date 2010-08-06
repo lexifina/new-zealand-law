@@ -1,6 +1,6 @@
 # Section 506: Subdivision of areas
 
-The council may from time to time divide any drainage area in the district constituted under section 504 or section 505 of this Act into subdivisions, and may define the boundaries of any such subdivisions, and assign names thereto.
+The council may from time to time divide any drainage area in the district constituted under section 504 or section 505 into subdivisions, and may define the boundaries of any such subdivisions, and assign names thereto.
 
 ## History
 

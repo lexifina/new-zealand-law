@@ -2,19 +2,19 @@
 
 - **(1)** The council may from time to time—
 
-  - **(a)** Maintain, repair, or improve any roadway laid out in the district in accordance with Part 14 of Te Ture Whenua Maori Act 1993; or
+  - **(a)** maintain, repair, or improve any roadway laid out in the district in accordance with Part 14 of Te Ture Whenua Maori Act 1993; or
 
-  - **(b)** Contribute towards the cost of maintaining, repairing, widening, or improving any roadway of the kind described in paragraph (a) of this subsection.
+  - **(b)** contribute towards the cost of maintaining, repairing, widening, or improving any roadway of the kind described in paragraph (a).
 
-- **(2)** The council shall, before exercising in respect of any roadway, any of the powers conferred on it by subsection (1) of this section, obtain the written consent of—
+- **(2)** The council shall, before exercising in respect of any roadway, any of the powers conferred on it by subsection (1), obtain the written consent of—
 
-  - **(a)** The owners of the land comprising that roadway; and
+  - **(a)** the owners of the land comprising that roadway; and
 
-  - **(b)** The owners of the land adjoining that roadway if those owners are not the owners of the land comprising the roadway.
+  - **(b)** the owners of the land adjoining that roadway if those owners are not the owners of the land comprising the roadway.
 
-- **(3)** In any case where the owners of land comprising or adjoining a roadway laid out pursuant to Part 14 of Te Ture Whenua Maori Act 1993 are or are believed to be Maori and their whereabouts are unknown, consent under subsection (2) of this section may be obtained by applying to the Maori Land Court for the district in which the land is situated for an order under the provisions of Part 10 of Te Ture Whenua Maori Act 1993.
+- **(3)** In any case where the owners of land comprising or adjoining a roadway laid out pursuant to Part 14 of Te Ture Whenua Maori Act 1993 are or are believed to be Maori and their whereabouts are unknown, consent under subsection (2) may be obtained by applying to the Maori Land Court for the district in which the land is situated for an order under the provisions of Part 10 of Te Ture Whenua Maori Act 1993.
 
-- **(4)** The Maori Land Court shall deal with any application made pursuant to subsection (3) of this section as if a notice under an enactment had been issued to the owners.
+- **(4)** The Maori Land Court shall deal with any application made pursuant to subsection (3) as if a notice under an enactment had been issued to the owners.
 
 ## History
 

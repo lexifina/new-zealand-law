@@ -1,8 +1,7 @@
-# Section 675A
+# Section 675A: Council may advance to owner of premises in clean air zone cost of installing electric domestic heating
 
 *[repealed]*
 
 ## History
 
-- Section 675A was inserted, as from 23 October 1981, by section 23 Local Government Amendment Act (No 2) 1981 (1981 No 111).
 - Section 675A was repealed, as from 14 August 1986, by section 13(1) Local Government Amendment Act (No 3) 1986 (1986 No 50).

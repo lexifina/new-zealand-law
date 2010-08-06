@@ -1,6 +1,6 @@
 # Section 502: This Part to be subject to Resource Management Act 1991
 
-Nothing in this Part of this Act shall derogate from the provisions of the Resource Management Act 1991.
+Nothing in this Part shall derogate from the provisions of the Resource Management Act 1991.
 
 ## History
 

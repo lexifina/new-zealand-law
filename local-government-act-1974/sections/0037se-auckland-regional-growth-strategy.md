@@ -6,13 +6,13 @@
 
 - **(3)** The regional growth strategy prepared under this section may include (but need not be limited to)—
 
-  - **(a)** Identification of the anticipated and preferred locations of growth within the Auckland Region:
+  - **(a)** identification of the anticipated and preferred locations of growth within the Auckland Region:
 
-  - **(b)** A statement of key values for considering growth issues:
+  - **(b)** a statement of key values for considering growth issues:
 
-  - **(c)** Information about future growth to assist regional providers of infrastructure to plan to meet future requirements:
+  - **(c)** information about future growth to assist regional providers of infrastructure to plan to meet future requirements:
 
-  - **(d)** Such other matters as are considered appropriate.
+  - **(d)** such other matters as are considered appropriate.
 
 - **(4)** A regional growth strategy must not be inconsistent with any regional policy statement that is for the time being in force under the Resource Management Act 1991 or any proposed regional policy statement under that Act.
 

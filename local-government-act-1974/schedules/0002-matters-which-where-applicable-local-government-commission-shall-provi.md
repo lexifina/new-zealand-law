@@ -2,6 +2,8 @@
 
 *[repealed]*
 
+*Made under s 35(1)*
+
 ## History
 
 - The original Schedule 2 was repealed, as from 1 April 1978, by section 7(1)(a) Local Government Amendment Act (No 3) 1977 (1977 No 122).

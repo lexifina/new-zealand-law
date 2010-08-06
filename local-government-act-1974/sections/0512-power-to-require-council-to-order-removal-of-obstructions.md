@@ -1,8 +1,8 @@
 # Section 512: Power to require council to order removal of obstructions
 
-- **(1)** In any case where the council might give any notice under section 511(1) of this Act in respect of any land, any resident of the district may, by notice in writing, request the council to do so.
+- **(1)** In any case where the council might give any notice under section 511(1) in respect of any land, any resident of the district may, by notice in writing, request the council to do so.
 
-- **(2)** If for the space of one month after the receipt of the last-mentioned notice the council fails to comply therewith, the resident making the request may apply to a District Court for an order requiring the council to comply with that notice.
+- **(2)** If for the space of 1 month after the receipt of the last-mentioned notice the council fails to comply therewith, the resident making the request may apply to a District Court for an order requiring the council to comply with that notice.
 
 - **(3)** On the hearing of the application, the Court shall determine whether and to what extent the notice shall be complied with by the council, and the decision of the Court shall be final.
 

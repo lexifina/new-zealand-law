@@ -1,6 +1,6 @@
 # Section 510: Inspection of private dams, etc
 
-Subject to section 238 of this Act, the council shall have the power to inspect any private dam, weir, or mill race, and to close or open any sluice or flood gate for the purpose of such inspection.
+Subject to section 238, the council shall have the power to inspect any private dam, weir, or mill race, and to close or open any sluice or flood gate for the purpose of such inspection.
 
 ## History
 

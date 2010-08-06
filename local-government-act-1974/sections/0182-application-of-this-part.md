@@ -2,7 +2,7 @@
 
 - **(1)** Unless the Governor-General by Order in Council determines otherwise, a local authorities fuel tax in accordance with this Part may be levied and collected by the Crown, and is payable on any specified engine fuel purchased in New Zealand.
 
-- **(2)** This Part of this Act shall not apply in the Chatham Islands, or to specified engine fuel sold, or agreed to be sold, or disposed of, for delivery within the Chatham Islands or used there by any wholesale distributor.
+- **(2)** This Part shall not apply in the Chatham Islands, or to specified engine fuel sold, or agreed to be sold, or disposed of, for delivery within the Chatham Islands or used there by any wholesale distributor.
 
 ## History
 

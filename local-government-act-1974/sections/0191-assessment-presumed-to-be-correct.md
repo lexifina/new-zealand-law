@@ -1,6 +1,6 @@
 # Section 191: Assessment presumed to be correct
 
-Every assessment made by the principal administrative officer under this Part of this Act shall be taken to be correct, and the tax shall be payable accordingly, unless, on an appeal under section 192 of this Act or in proceedings taken under this Act in a Court of competent jurisdiction, a different amount is proved to be the tax payable on the specified engine fuel, or it is proved that no tax is payable, as the case may be.
+Every assessment made by the principal administrative officer under this Part shall be taken to be correct, and the tax shall be payable accordingly, unless, on an appeal under section 192 or in proceedings taken under this Act in a Court of competent jurisdiction, a different amount is proved to be the tax payable on the specified engine fuel, or it is proved that no tax is payable, as the case may be.
 
 ## History
 

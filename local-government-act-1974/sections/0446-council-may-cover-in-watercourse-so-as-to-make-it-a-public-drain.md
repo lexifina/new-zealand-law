@@ -4,7 +4,7 @@
 
 - **(2)** For that purpose the council may make, construct, and lay down such drains or do such other works as in the opinion of the council are necessary for the covering in of the watercourse.
 
-- **(3)** The council may do such work as in its opinion is necessary to exclude from any watercourse any pollutant which in the opinion of the council should be excluded therefrom, and for that purpose and for the purposes of subsection (1) of this section the council may straighten or otherwise alter the course and direction of any watercourse, and take up, disconnect, alter, relay, or otherwise deal with any private drains communicating with any watercourse.
+- **(3)** The council may do such work as in its opinion is necessary to exclude from any watercourse any pollutant which in the opinion of the council should be excluded therefrom, and for that purpose and for the purposes of subsection (1) the council may straighten or otherwise alter the course and direction of any watercourse, and take up, disconnect, alter, relay, or otherwise deal with any private drains communicating with any watercourse.
 
 - **(4)** In the exercise of any powers conferred on it by this section, the council shall not be liable to pay compensation in respect of anyone being deprived of the water flowing in the watercourse, or of the right to that water, nor for any damage or inconvenience occasioned to the owners or occupiers of those lands or premises, but shall nevertheless make good any damage or injury caused during the construction of the works:
 

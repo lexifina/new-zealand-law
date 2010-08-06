@@ -1,6 +1,6 @@
 # Schedule 14: Provisions as to constructing or maintaining waterworks, drainage works, trade wastes systems, and drainage channels, and laying gas pipes or electricity cables, and erecting poles on roads and works not under the control of the Council
 
-*Made under Sections 379, 380, 402, 426, 433, 445, 454, 477, 501B, 516, 522(1)(c), (d)*
+*Made under ss 379, 380, 402, 426, 433, 445, 454, 477, 501B, 516, 522(1)(c), (d)*
 
 ## 1
 
@@ -28,7 +28,7 @@ In any sudden emergency or danger to the waterworks or drainage works or trade w
 
 ## 5
 
-The provisions of this Schedule shall, in relation to any public work that is a Government work to which section 241 of this Act applies, be read subject to that section.
+The provisions of this Schedule shall, in relation to any public work that is a government work to which section 241 applies, be read subject to that section.
 
 ## History
 

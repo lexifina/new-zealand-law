@@ -2,11 +2,11 @@
 
 - **(1)** Notwithstanding any Act, rule of law, or agreement, where a transfer proposal becomes a transfer plan under section 517Q or section 517X and that plan is to be given effect to by the transfer of a land drainage scheme or water-race scheme, the local authority must on the transfer day—
 
-  - **(a)** Transfer to the person or group of persons to whom the scheme is transferred, the scheme assets and scheme liabilities; and
+  - **(a)** transfer to the person or group of persons to whom the scheme is transferred, the scheme assets and scheme liabilities; and
 
-  - **(b)** Vest in the person or group of persons to whom the scheme is transferred any rights conferred by designations under district plans applying to any land transferred pursuant to this Part; and
+  - **(b)** vest in the person or group of persons to whom the scheme is transferred any rights conferred by designations under district plans applying to any land transferred pursuant to this Part; and
 
-  - **(c)** Grant to the person or group of persons to whom the scheme is transferred leases, easements, permits, consents, or rights of any kind in respect of any scheme assets or scheme liabilities as provided for by the transfer proposal, the amended transfer proposal, or the Commission's determination, as the case may be.
+  - **(c)** grant to the person or group of persons to whom the scheme is transferred leases, easements, permits, consents, or rights of any kind in respect of any scheme assets or scheme liabilities as provided for by the transfer proposal, the amended transfer proposal, or the Commission's determination, as the case may be.
 
 - **(2)** Where a local authority continues, on behalf of scheme users, to collect revenue from land vested in the local authority in trust or as an endowment for the purposes of or in relation to a land drainage scheme or water-race scheme transferred under this Part, the local authority is entitled to deduct from such revenue all reasonable costs and expenses incurred in the collection of such revenue.
 

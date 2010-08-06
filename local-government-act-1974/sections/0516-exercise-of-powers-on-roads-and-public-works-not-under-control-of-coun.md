@@ -1,6 +1,6 @@
 # Section 516: Exercise of powers on roads and public works not under control of council
 
-Schedule 14 to this Act shall apply with respect to any drainage channels and land drainage works on roads and other public works not under the control of the council.
+Schedule 14 shall apply with respect to any drainage channels and land drainage works on roads and other public works not under the control of the council.
 
 ## History
 

@@ -1,12 +1,12 @@
 # Section 200: Regulations in respect of local authorities fuel tax
 
-Without limiting the power to make regulations conferred by section 723 of this Act, regulations may be made under that section for all or any of the following purposes:
+Without limiting the power to make regulations conferred by section 723, regulations may be made under that section for all or any of the following purposes:
 
-- **(a)** Prescribing such forms, returns, and notices as may be necessary for any purpose under this Part of this Act:
+- **(a)** prescribing such forms, returns, and notices as may be necessary for any purpose under this Part:
 
-- **(b)** Prescribing matters to be included in any returns to be made or accounts or records to be kept by wholesale distributors or other persons for any purpose under this Part of this Act:
+- **(b)** prescribing matters to be included in any returns to be made or accounts or records to be kept by wholesale distributors or other persons for any purpose under this Part:
 
-- **(c)** Providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Part of this Act and for its due administration.
+- **(c)** providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Part and for its due administration.
 
 ## History
 

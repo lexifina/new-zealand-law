@@ -2,9 +2,9 @@
 
 - **(1)** Navigation bylaws may apply—
 
-  - **(a)** Generally to navigation or associated activities in or on waters under the control, and within the region, of a regional council; or
+  - **(a)** generally to navigation or associated activities in or on waters under the control, and within the region, of a regional council; or
 
-  - **(b)** To navigation or associated activities in or on specified waters within the region of a regional council or specified parts of such specified waters.
+  - **(b)** to navigation or associated activities in or on specified waters within the region of a regional council or specified parts of such specified waters.
 
 - **(2)** Despite section 682(c), navigation bylaws may not impose licensing requirements in respect of any aspect of commercial shipping operations that is subject to any requirement contained in any maritime rule, but nothing in this subsection prevents navigation bylaws imposing licensing requirements in respect of other aspects of commercial shipping operations.
 

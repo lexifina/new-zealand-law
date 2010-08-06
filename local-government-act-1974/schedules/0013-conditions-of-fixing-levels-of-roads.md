@@ -1,6 +1,6 @@
 # Schedule 13: Conditions of fixing levels of roads
 
-*Made under Section 330(4)*
+*Made under s 330(4)*
 
 ## 1
 

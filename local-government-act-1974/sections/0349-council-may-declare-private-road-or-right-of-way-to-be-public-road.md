@@ -2,9 +2,9 @@
 
 - **(1)** The council may declare to be a public road—
 
-  - **(a)** Any private road within the meaning of any Act in force at the time of its being laid out:
+  - **(a)** any private road within the meaning of any Act in force at the time of its being laid out:
 
-  - **(b)** Any right of way within the meaning of any Act in force at the time of its being laid out, and which was laid out within the district on or after the 2nd day of November 1878, but before the 1st day of January 1887.
+  - **(b)** any right of way within the meaning of any Act in force at the time of its being laid out, and which was laid out within the district on or after 2 November 1878, but before 1 January 1887.
 
 - **(2)** Notwithstanding anything in the foregoing provisions of this section, the council shall not declare any private road or right of way as aforesaid to be a public road unless and until it is properly formed by the owners thereof or frontagers thereto.
 

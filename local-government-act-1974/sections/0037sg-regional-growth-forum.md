@@ -6,9 +6,9 @@
 
 - **(3)** The persons appointed under subsection (2) must include (but are not to be limited to) representatives of—
 
-  - **(a)** The Auckland Regional Council:
+  - **(a)** the Auckland Regional Council:
 
-  - **(b)** All of the territorial authorities wholly or partly within the region.
+  - **(b)** all of the territorial authorities wholly or partly within the region.
 
 - **(4)** The function of the regional growth forum is to advise on and approve the regional growth strategy prepared under section 37SE and any amendment to that strategy before any such strategy or amendment is adopted by the Auckland Regional Council.
 

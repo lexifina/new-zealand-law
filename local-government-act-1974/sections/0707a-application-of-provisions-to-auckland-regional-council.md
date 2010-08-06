@@ -1,20 +1,20 @@
 # Section 707A: Application of provisions to Auckland Regional Council
 
-- **(1)** Except as provided in subsection (2) of this section, in the event of any inconsistency between any provision of this Act and any provision of—
+- **(1)** Except as provided in subsection (2), in the event of any inconsistency between any provision of this Act and any provision of—
 
-  - **(a)** The Auckland Regional Authority Act 1963; or
+  - **(a)** the Auckland Regional Authority Act 1963; or
 
-  - **(b)** The Auckland Metropolitan Drainage Act 1960; or
+  - **(b)** the Auckland Metropolitan Drainage Act 1960; or
 
-  - **(c)** The Auckland Transport Board Act 1928; or
+  - **(c)** the Auckland Transport Board Act 1928; or
 
-  - **(d)** Any local Act applying specifically to the Auckland Region or the Auckland Regional Council; or
+  - **(d)** any local Act applying specifically to the Auckland Region or the Auckland Regional Council; or
 
-  - **(e)** Any Act or instrument pursuant to or by which the Auckland Regional Council has been appointed to be a refuse disposal authority,—
+  - **(e)** any Act or instrument pursuant to or by which the Auckland Regional Council has been appointed to be a refuse disposal authority,—
 
-  the provision of the Act or instrument specified in paragraphs (a) to (e) of this subsection shall prevail over the inconsistent provision of this Act.
+  the provision of the Act or instrument specified in paragraphs (a) to (e) shall prevail over the inconsistent provision of this Act.
 
-- **(2)** Nothing in subsection (1) of this section shall derogate from any provision of Part 2BC or Part 44C of this Act in its application to the Auckland Region or the Auckland Regional Council or from any Order in Council under Part 2BC of this Act applying to that region or that Council.
+- **(2)** Nothing in subsection (1) shall derogate from any provision of Part 2BC or Part 44Cin its application to the Auckland Region or the Auckland Regional Council or from any Order in Council under Part 2BC applying to that region or that Council.
 
 ## History
 

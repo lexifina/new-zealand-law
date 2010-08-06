@@ -1,12 +1,12 @@
 # Schedule 6: Scales of local authorities fuel tax
 
-*Made under Sections 185(2), 187*
+*Made under ss 185(2), 187*
 
-| Scale | Specified engine fuel that is motor spirit or ethyl alcohol Per Litre | Specified engine fuel that is diesel or biodiesel Per Litre |
-| --- | --- | --- |
-| A | 0.66 cent | 0.33 cent |
-| B | 0.44 cent | 0.22 cent |
-| C | 0.22 cent | 0.11 cent |
+| *Scale* | *Specified engine fuel that is motor spirit or ethyl alcohol**per litre* |  | *Specified engine fuel that is diesel or biodiesel**per litre* |
+| --- | --- | --- | --- |
+| A | 0.66 cent |  | 0.33 cent |
+| B | 0.44 cent |  | 0.22 cent |
+| C | 0.22 cent |  | 0.11 cent |
 
 > Schedule 6 table column 2 heading: amended, on 1 October 2008, by section 20(2)(a) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 

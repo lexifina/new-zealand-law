@@ -2,9 +2,9 @@
 
 - **(1)** No transfer petition or transfer proposal filed under section 517E is of any effect if—
 
-  - **(a)** The number of valid signatures to the transfer petition, is not greater than 50% of the number of separately rateable properties served by the land drainage scheme or water-race scheme; or
+  - **(a)** the number of valid signatures to the transfer petition, is not greater than 50% of the number of separately rateable properties served by the land drainage scheme or water-race scheme; or
 
-  - **(b)** The transfer proposal is the same or substantially similar to any proposal that has been filed with the local authority within the period of 36 months ending with the date on which the transfer petition is filed with the local authority.
+  - **(b)** the transfer proposal is the same or substantially similar to any proposal that has been filed with the local authority within the period of 36 months ending with the date on which the transfer petition is filed with the local authority.
 
 - **(2)** Where any transfer petition or transfer proposal is of no effect under subsection (1), the local authority must notify the proposer or the proposer's representative accordingly.
 

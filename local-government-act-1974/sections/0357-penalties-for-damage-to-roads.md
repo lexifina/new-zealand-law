@@ -2,25 +2,25 @@
 
 - **(1)** Every person commits an offence who, not being authorised by the council or by or under any Act,—
 
-  - **(a)** Encroaches on a road by making or erecting any building, fence, ditch, or other obstacle or work of any kind upon, over, or under the road, or by planting any tree or shrub thereon; or
+  - **(a)** encroaches on a road by making or erecting any building, fence, ditch, or other obstacle or work of any kind upon, over, or under the road, or by planting any tree or shrub thereon; or
 
-  - **(b)** Places or leaves on a road, any timber, earth, stones, or other thing; or
+  - **(b)** places or leaves on a road, any timber, earth, stones, or other thing; or
 
-  - **(c)** Digs up, removes, or alters in any way the soil or surface or scarp of a road; or
+  - **(c)** digs up, removes, or alters in any way the soil or surface or scarp of a road; or
 
-  - **(d)** Damages or, except with the consent of the council, removes or alters any gate or cattle stop lawfully erected across any road; or
+  - **(d)** damages or, except with the consent of the council, removes or alters any gate or cattle stop lawfully erected across any road; or
 
-  - **(e)** Allows any water, tailings, or sludge, or any filthy or noisome matter, to flow from any building or land in his occupation on to a road; or
+  - **(e)** allows any water, tailings, or sludge, or any filthy or noisome matter, to flow from any building or land in his occupation on to a road; or
 
-  - **(f)** Wilfully or negligently causes or allows any oil, or any liquid harmful to sealed or paved road surfaces or likely to create a danger to vehicles on such surfaces, to escape on to any road having a sealed or paved surface; or
+  - **(f)** wilfully or negligently causes or allows any oil, or any liquid harmful to sealed or paved road surfaces or likely to create a danger to vehicles on such surfaces, to escape on to any road having a sealed or paved surface; or
 
-  - **(g)** Causes or permits any timber or other heavy material, not being wholly raised above the ground on wheels, to be dragged on a road; or
+  - **(g)** causes or permits any timber or other heavy material, not being wholly raised above the ground on wheels, to be dragged on a road; or
 
-  - **(h)** Causes or negligently allows any retaining wall, foundation wall, or fence erected on any land, or any batter or slope of earth, or any building, erection, material, or thing, to give way or fall so as to damage or obstruct a road; or
+  - **(h)** causes or negligently allows any retaining wall, foundation wall, or fence erected on any land, or any batter or slope of earth, or any building, erection, material, or thing, to give way or fall so as to damage or obstruct a road; or
 
-  - **(i)** Digs up or removes any stone, gravel, sand, or other material from a river bed within 50 metres of a bridge or ford on any road or any dam on which a road is constructed; or
+  - **(i)** digs up or removes any stone, gravel, sand, or other material from a river bed within 50 metres of a bridge or ford on any road or any dam on which a road is constructed; or
 
-  - **(j)** Does or causes or permits to be done any act whatsoever by which any damage is caused to a road or any work or thing in, on, or under the same,—
+  - **(j)** does or causes or permits to be done any act whatsoever by which any damage is caused to a road or any work or thing in, on, or under the same,—
 
   and is liable to a fine not exceeding $1,000 and, where the offence is a continuing one, to a further fine not exceeding $50 for every day on which the offence has continued and may be ordered to pay the cost incurred by the council in removing any such encroachment, obstruction, or matter, or in repairing any damage caused as aforesaid:
 

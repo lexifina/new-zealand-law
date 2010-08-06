@@ -2,15 +2,15 @@
 
 The Auckland Regional Council, once a regional growth strategy, or any amendment to a regional growth strategy, has been adopted by it,—
 
-- **(a)** Must make that strategy or amendment available for public inspection at the offices of the Auckland Regional Council and at such other places as the Regional Council appoints in the area to which the strategy or amendment applies; and
+- **(a)** must make that strategy or amendment available for public inspection at the offices of the Auckland Regional Council and at such other places as the Regional Council appoints in the area to which the strategy or amendment applies; and
 
-- **(b)** Must make copies of that strategy or amendment available to the public—
+- **(b)** must make copies of that strategy or amendment available to the public—
 
-  - **(i)** Free of charge; or
+  - **(i)** free of charge; or
 
-  - **(ii)** At a reasonable charge; and
+  - **(ii)** at a reasonable charge; and
 
-- **(c)** Must, within 20 working days after approving that strategy or amendment, send copies of that strategy or amendment to the Auckland Regional Transport Authority (as established by section 7 of the Local Government (Auckland) Amendment Act 2004), Auckland Regional Holdings (as established by section 18 of the Local Government (Auckland) Amendment Act 2004),) and each territorial authority in the Auckland Region.
+- **(c)** must, within 20 working days after approving that strategy or amendment, send copies of that strategy or amendment to the Auckland Regional Transport Authority (as established by section 7 of the Local Government (Auckland) Amendment Act 2004), Auckland Regional Holdings (as established by section 18 of the Local Government (Auckland) Amendment Act 2004),) and each territorial authority in the Auckland Region.
 
 ## History
 

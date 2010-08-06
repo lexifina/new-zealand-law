@@ -1,22 +1,24 @@
 # Section 181: Interpretation
 
-- **(1)** In this Part of this Act—
+- **(1)** In this Part—
 
-  **Component authority** means a territorial authority
+  **component authority** means a territorial authority
 
 > Component authority: a proviso was omitted, as from 16 December 1989, by section 23 Local Government Reform (Transitional Provisions) Act 1990 (1990 No 27).
 
 > Component authority: substituted, as from 1 July 1992, by section 18 Local Government Amendment Act 1992 (1992 No 42).
 
-  **Component district** means the district of a component authority
+  **component district** means the district of a component authority
 
 > Component district: substituted, as from 1 July 1992, by section 18 Local Government Amendment Act 1992 (1992 No 42).
 
-  **Distribution authority** means the territorial authority in each tax area whose name is for the time being distinguished by the letter D in that part of the second column of Schedule 7 to this Act which relates to that tax area
+  **distribution authority** means the territorial authority in each tax area whose name is for the time being distinguished by the letter D in that part of the second column of Schedule 7 which relates to that tax area
 
 > Distribution authority: substituted, as from 1 July 1992, by section 18 Local Government Amendment Act 1992 (1992 No 42).
 
   **engine fuel** has the meaning given by section 1B of the Energy (Fuels, Levies, and References) Act 1989
+
+  **petroleum**
 
   **specified engine fuel**—
 
@@ -40,9 +42,9 @@
 
     - **(ii)** engine fuel supplied for use as fuel for any commercial ship within the meaning of section 2(1) of the Maritime Transport Act 1994; or
 
-    - **(iii)** engine fuel used in the manufacture of refined petroleum products at any refinery.
+    - **(iii)** engine fuel used in the manufacture of refined petroleum products at any refinery
 
-  **Tax area** means a tax area under this Part of this Act
+  **tax area** means a tax area under this Part
 
   **wholesale distributor** means a person who, whether exclusively or not,—
 

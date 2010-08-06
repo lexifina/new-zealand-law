@@ -6,13 +6,13 @@
 
 - **(3)** Every such notice must—
 
-  - **(a)** Be signed by the local authority; and
+  - **(a)** be signed by the local authority; and
 
-  - **(b)** Specify the parcel of land affected; and
+  - **(b)** specify the parcel of land affected; and
 
-  - **(c)** Have endorsed on the notice, or refer to, a diagram or plan showing the position or course of the land drainage works, drainage channels, water race, or other facility to which the easement, agreement, or right relates; and
+  - **(c)** have endorsed on the notice, or refer to, a diagram or plan showing the position or course of the land drainage works, drainage channels, water race, or other facility to which the easement, agreement, or right relates; and
 
-  - **(d)** Be lodged by the local authority in the Land Registry Office for the district in which the land affected is situated and registered by the Registrar-General of Land against the title to that land.
+  - **(d)** be lodged by the local authority in the Land Registry Office for the district in which the land affected is situated and registered by the Registrar-General of Land against the title to that land.
 
 - **(4)** Notwithstanding anything in subsection (3)(c), where it is not practicable to show on the diagram or plan the true position or course of the land drainage works, drainage channels, water race, or other facilities to which the easement, agreement, or right relates, the notice registered in accordance with this section must indicate the position or course as nearly as possible, and, until the contrary is proved, the position or course so indicated is deemed to be the true position or course.
 

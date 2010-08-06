@@ -2,13 +2,13 @@
 
 - **(1)** The council may—
 
-  - **(a)** Construct and enclose any part of a road as a pedestrian safety area:
+  - **(a)** construct and enclose any part of a road as a pedestrian safety area:
 
-  - **(b)** Lay out or plant grass plots or flower beds or trees on any road, and prohibit traffic, in whole or in part, on any such plots and flower beds laid out in roads (whether laid out before or after the commencement of this Part of this Act) by or under the authority of the council:
+  - **(b)** lay out or plant grass plots or flower beds or trees on any road, and prohibit traffic, in whole or in part, on any such plots and flower beds laid out in roads (whether laid out before or after the commencement of this Part) by or under the authority of the council:
 
-  - **(c)** Erect on any road a monument, statue, or other such erection:
+  - **(c)** erect on any road a monument, statue, or other such erection:
 
-  - **(d)** Construct or provide on, over, or under any road facilities for the safety, health, or convenience of the public, or for the control of traffic or the enforcement of traffic laws:
+  - **(d)** construct or provide on, over, or under any road facilities for the safety, health, or convenience of the public, or for the control of traffic or the enforcement of traffic laws:
 
   Provided that no such construction, erection, laying out, or planting shall be carried out, unless in the opinion of the council the construction, erection, laying out, or planting will not unduly impede vehicular traffic entering or using the road (not being a road or part of a road that has been declared a pedestrian mall under section 336).
 

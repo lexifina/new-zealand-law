@@ -6,9 +6,9 @@
 
 - **(3)** The Registrar-General of Land upon receipt of the certificate referred to in subsection (1) must,—
 
-  - **(a)** If the land affected or any part of it is not subject to the Land Transfer Act 1952, cause an entry of the particulars of the certificate to be made under the proper heading or title in the index book of the Deeds Register Office; or
+  - **(a)** if the land affected or any part of it is not subject to the Land Transfer Act 1952, cause an entry of the particulars of the certificate to be made under the proper heading or title in the index book of the Deeds Register Office; or
 
-  - **(b)** If the land affected or any part of it is subject to the Land Transfer Act 1952, register the particulars of the certificate against the title to the land or part so subject.
+  - **(b)** if the land affected or any part of it is subject to the Land Transfer Act 1952, register the particulars of the certificate against the title to the land or part so subject.
 
 - **(4)** If the land affected by the certificate to which this section applies or any part of it is not subject to the Land Transfer Act 1952, and dealings with the land or part not so subject are not registrable under the Deeds Registration Act 1908, the person in whose favour the right exists must lodge a true copy of the certificate and memorandum in the office of the Chief Surveyor; and the Chief Surveyor must note the existence of the certificate on plans and records of the land district.
 
@@ -22,11 +22,11 @@
 
   - **(a)** Part 5 of the Public Works Act 1981; or
 
-  - **(b)** Section 708 of this Act; or
+  - **(b)** section 708; or
 
-  - **(c)** Section 29 of the Land Drainage Act 1908; or
+  - **(c)** section 29 of the Land Drainage Act 1908; or
 
-  - **(d)** Section 10 of the Rangitaiki Land Drainage Act 1956,—
+  - **(d)** section 10 of the Rangitaiki Land Drainage Act 1956,—
 
   applies to, or in respect of, any right to which subsection (1) applies.
 

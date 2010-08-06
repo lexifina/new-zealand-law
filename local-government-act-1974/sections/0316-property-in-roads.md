@@ -1,6 +1,6 @@
 # Section 316: Property in roads
 
-- **(1)** Subject to section 318 of this Act, all roads and the soil thereof, and all materials of which they are composed, shall by force of this section vest in fee simple in the council of the district in which they are situated.
+- **(1)** Subject to section 318, all roads and the soil thereof, and all materials of which they are composed, shall by force of this section vest in fee simple in the council of the district in which they are situated.
   There shall also vest in the council all materials placed or laid on any road in order to be used for the purposes thereof.
 
 - **(2)** At the request of the New Zealand Transport Agency, a council may accept or relinquish its property, or any part of its property, in a State highway.
@@ -13,13 +13,13 @@
 
 - **(4)** In this section the term **road** does not include—
 
-  - **(a)** Any Government road:
+  - **(a)** any Government road:
 
-  - **(b)** Any State highway or part of a State highway situated in a county or in that part of the district of a district council which before the constitution of the district was or formed part of a county:
+  - **(b)** any State highway or part of a State highway situated in a county or in that part of the district of a district council which before the constitution of the district was or formed part of a county:
 
-  - **(c)** Any road in respect of which the Minister of Local Government is the council:
+  - **(c)** any road in respect of which the Minister of Local Government is the council:
 
-  - **(d)** Any regional road or part thereof (as defined in Part 22 of this Act) which is vested in the regional or united council.
+  - **(d)** any regional road or part thereof (as defined in Part 22) which is vested in the regional or united council.
 
 ## History
 

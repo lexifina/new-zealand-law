@@ -1,6 +1,6 @@
 # Section 198: Distribution of proceeds
 
-- **(1)** Subject to this Part of this Act, the proceeds of the tax in a tax area in any year shall be distributed by the distribution authority among the component authorities of the tax area (including the distribution authority) according to the proportion which the total rate revenue of each such component authority for the immediately preceding financial year bears to the total rate revenue of all the component authorities for that preceding financial year.
+- **(1)** Subject to this Part, the proceeds of the tax in a tax area in any year shall be distributed by the distribution authority among the component authorities of the tax area (including the distribution authority) according to the proportion which the total rate revenue of each such component authority for the immediately preceding financial year bears to the total rate revenue of all the component authorities for that preceding financial year.
 
 - **(2)** For the purposes of this section, the expression **rate revenue**, in relation to any component authority, means all rates, and all charges and fees deemed under any enactment to be rates set and assessed by that component authority on its own behalf.
 

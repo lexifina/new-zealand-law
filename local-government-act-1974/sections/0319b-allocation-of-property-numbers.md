@@ -4,7 +4,7 @@
 
 - **(2)** The council shall comply with any request from a Chief Surveyor to allocate a number to or change the number of any area of land or building or part of a building in its district.
 
-- **(3)** The principal administrative officer shall advise the Chief Surveyor of the land district in which the land or building is situated of the numbers allocated under subsection (1) or subsection (2) of this section.
+- **(3)** The principal administrative officer shall advise the Chief Surveyor of the land district in which the land or building is situated of the numbers allocated under subsection (1) or subsection (2).
 
 ## History
 

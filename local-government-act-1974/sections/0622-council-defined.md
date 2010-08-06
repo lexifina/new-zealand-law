@@ -1,4 +1,4 @@
-# Section 622: *Council* defined
+# Section 622: Council defined
 
 *[repealed]*
 

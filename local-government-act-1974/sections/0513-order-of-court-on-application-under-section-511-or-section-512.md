@@ -1,18 +1,18 @@
 # Section 513: Order of Court on application under section 511 or section 512
 
-Where under section 511(2) or section 512(2) of this Act application is made to a District Court for an order setting aside a notice under subsection (1) of the said section 511 or, as the case may be, an order requiring the council to comply with a notice under subsection (1) of the said section 512, then, notwithstanding anything in the said section 511 or section 512, the Court may, in its discretion,—
+Where under section 511(2) or section 512(2) application is made to a District Court for an order setting aside a notice under subsection (1) of the said section 511 or, as the case may be, an order requiring the council to comply with a notice under subsection (1) of the said section 512, then, notwithstanding anything in the said section 511 or section 512, the Court may, in its discretion,—
 
-- **(a)** Direct that—
+- **(a)** direct that—
 
-  - **(i)** A portion of the cost of removing the obstruction; and
+  - **(i)** a portion of the cost of removing the obstruction; and
 
-  - **(ii)** A portion of the cost and expenses incurred by the council under section 511 or section 512 in respect of any investigations or supervision carried out by the officers or agents of the council,—
+  - **(ii)** a portion of the cost and expenses incurred by the council under section 511 or section 512 in respect of any investigations or supervision carried out by the officers or agents of the council,—
 
   be borne by any person holding any interest in the land or by any local authority whose district or works will be improved by that removal:
 
-- **(b)** Decide when and to whom that cost is to be paid:
+- **(b)** decide when and to whom that cost is to be paid:
 
-- **(c)** Direct who shall do the work and the time within which it is to be completed.
+- **(c)** direct who shall do the work and the time within which it is to be completed.
 
 ## History
 

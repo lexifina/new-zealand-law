@@ -2,11 +2,11 @@
 
 Subject to section 517F(3), every local authority that receives a transfer petition and transfer proposal under section 517E must, as soon as practicable after such receipt, forward—
 
-- **(a)** To every scheme user who is the operator of a drainage system or water supply system that utilises the scheme to which the transfer proposal relates; and
+- **(a)** to every scheme user who is the operator of a drainage system or water supply system that utilises the scheme to which the transfer proposal relates; and
 
-- **(b)** To every other scheme user in relation to the scheme to which the transfer proposal relates; and
+- **(b)** to every other scheme user in relation to the scheme to which the transfer proposal relates; and
 
-- **(c)** To every local authority entitled under section 517K(c) to object to the transfer proposal,—
+- **(c)** to every local authority entitled under section 517K(c) to object to the transfer proposal,—
 
 a notice complying with section 517M.
 

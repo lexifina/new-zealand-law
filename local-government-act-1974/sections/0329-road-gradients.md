@@ -2,11 +2,11 @@
 
 - **(1)** No road shall be laid out or constructed by the council, and no road or proposed road on any scheme plan shall be approved by the council, with a grade in any part of its length steeper than—
 
-  - **(a)** That fixed by any operative district plan for the district; or
+  - **(a)** that fixed by any operative district plan for the district; or
 
-  - **(b)** Where there is no such district scheme or no such grade is specified in any such district scheme, that fixed by any bylaw or resolution of the council; or
+  - **(b)** where there is no such district scheme or no such grade is specified in any such district scheme, that fixed by any bylaw or resolution of the council; or
 
-  - **(c)** One metre in 8 metres, in any case where that grade is not fixed by any such district plan or by any bylaw or resolution of the council.
+  - **(c)** 1 metre in 8 metres, in any case where that grade is not fixed by any such district plan or by any bylaw or resolution of the council.
 
 - **(2)** In this section the term **road** does not include an access way.
 

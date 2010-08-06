@@ -1,6 +1,6 @@
 # Section 347: Width, etc, of private roads
 
-Subject to the Resource Management Act 1991, the provisions of this Part of this Act relating to the grades, and formation of roads and to building lines shall apply to private roads as they apply to other roads under the control of the council.
+Subject to the Resource Management Act 1991, the provisions of this Part relating to the grades, and formation of roads and to building lines shall apply to private roads as they apply to other roads under the control of the council.
 
 ## History
 

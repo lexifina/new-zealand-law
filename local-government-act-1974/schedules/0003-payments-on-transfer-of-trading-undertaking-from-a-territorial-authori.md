@@ -2,6 +2,8 @@
 
 *[repealed]*
 
+*Made under s 37H*
+
 ## History
 
 - The original Schedule 3 was renumbered to Schedule 10 by section 7(2) Local Government Amendment Act (No 3) 1977, to Schedule 14 by section 3(2) Local Government Amendment Act 1978, and to Schedule 18 by section 8(1)Local Government Amendment Act 1979.

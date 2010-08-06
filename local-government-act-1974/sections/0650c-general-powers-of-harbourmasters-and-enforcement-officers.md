@@ -6,11 +6,11 @@
 
 - **(3)** For the purpose of ensuring navigation safety, a harbourmaster or enforcement officer may give directions regulating—
 
-  - **(a)** The time and manner in which any ship may enter into, depart from, lie, or navigate in those waters:
+  - **(a)** the time and manner in which any ship may enter into, depart from, lie, or navigate in those waters:
 
-  - **(b)** The position, mooring, unmooring, placing, removing, securing, or unsecuring of any ship within those waters:
+  - **(b)** the position, mooring, unmooring, placing, removing, securing, or unsecuring of any ship within those waters:
 
-  - **(c)** The manner in which any ship within those waters, or at any maritime facility, may take in or discharge its cargo or any part of its cargo, and the manner in which cargo is secured or is being handled on a ship where there is a risk of cargo falling overboard and becoming a hazard to navigation.
+  - **(c)** the manner in which any ship within those waters, or at any maritime facility, may take in or discharge its cargo or any part of its cargo, and the manner in which cargo is secured or is being handled on a ship where there is a risk of cargo falling overboard and becoming a hazard to navigation.
 
 ## History
 

@@ -2,28 +2,28 @@
 
 - **(1)** Except with the prior permission of the council, no person shall lay out or form any private road or private way, or grant or reserve a right of way over any private way, in the district.
 
-- **(2)** Subject to section 347 of this Act, in granting any such permission the council may—
+- **(2)** Subject to section 347, in granting any such permission the council may—
 
-  - **(a)** Impose such conditions as to widths, levels, entrances, courses, formation, cost of formation, maximum number of buildings to be erected fronting any such private road or private way, minimum distances between any 2 buildings, position of building line, and otherwise in all respects whatsoever as the council thinks fit; and
+  - **(a)** impose such conditions as to widths, levels, entrances, courses, formation, cost of formation, maximum number of buildings to be erected fronting any such private road or private way, minimum distances between any 2 buildings, position of building line, and otherwise in all respects whatsoever as the council thinks fit; and
 
-  - **(b)** Require the owner or owners to whom permission is given to enter into a bond to comply with any conditions imposed by the council.
+  - **(b)** require the owner or owners to whom permission is given to enter into a bond to comply with any conditions imposed by the council.
     Every such bond shall be deemed—
 
-    - **(i)** To be an instrument creating an interest in each parcel of land to which the conditions apply within the meaning of section 62 of the Land Transfer Act 1952, and may be registered accordingly; and
+    - **(i)** to be an instrument creating an interest in each parcel of land to which the conditions apply within the meaning of section 62 of the Land Transfer Act 1952, and may be registered accordingly; and
 
-    - **(ii)** To be a covenant running with each such parcel of land, and shall bind subsequent owners.
+    - **(ii)** to be a covenant running with each such parcel of land, and shall bind subsequent owners.
 
-- **(3)** Any permission of the council under subsection (1) of this section to lay out or form any private road or private way as aforesaid shall be deemed to lapse on the expiration of 3 years after the grant thereof, unless the work has then been completed to the satisfaction of the council; but may from time to time be extended by the council for a period or periods not exceeding one year at any one time.
+- **(3)** Any permission of the council under subsection (1) to lay out or form any private road or private way as aforesaid shall be deemed to lapse on the expiration of 3 years after the grant thereof, unless the work has then been completed to the satisfaction of the council; but may from time to time be extended by the council for a period or periods not exceeding 1 year at any one time.
 
 - **(4)** With respect to any private road, the council—
 
-  - **(a)** May require any projection or obstruction in or over any part thereof to be removed at the expense of the person causing the same or to whom the same belongs:
+  - **(a)** may require any projection or obstruction in or over any part thereof to be removed at the expense of the person causing the same or to whom the same belongs:
 
-  - **(b)** May by notice in writing require the owners of land or buildings abutting on the private road to construct or repair the road, with the footways, kerbing, and channelling thereof, and every such owner shall be liable for the construction and repair of so much of the private road as the council thinks fit:
+  - **(b)** may by notice in writing require the owners of land or buildings abutting on the private road to construct or repair the road, with the footways, kerbing, and channelling thereof, and every such owner shall be liable for the construction and repair of so much of the private road as the council thinks fit:
 
-  - **(c)** In case of default, may execute the said works, and recover the cost from the owners in the aforesaid proportions.
+  - **(c)** in case of default, may execute the said works, and recover the cost from the owners in the aforesaid proportions.
 
-- **(5)** Subsection (4) of this section shall apply to every private way which for the time being serves as an approach to 2 or more allotments that are separately owned or separately occupied or to any allotment on which there are 2 or more buildings that are separately occupied.
+- **(5)** Subsection (4) shall apply to every private way which for the time being serves as an approach to 2 or more allotments that are separately owned or separately occupied or to any allotment on which there are 2 or more buildings that are separately occupied.
 
 - **(6)** Nothing in this section applies to a private road or right of way lawfully created as part of a subdivision under the Resource Management Act 1991.
 

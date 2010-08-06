@@ -4,19 +4,19 @@
 
 - **(2)** In addition to complying with section 710, before entering a place in the exercise of any power under any of sections 650C to 650E, a harbourmaster, enforcement officer, or honorary enforcement officer must produce the person's written warrant under section 710 to any person appearing to be in charge of the place entered—
 
-  - **(a)** On entering the place (if such a person is then present); and
+  - **(a)** on entering the place (if such a person is then present); and
 
-  - **(b)** At any reasonable time thereafter, if asked to do so by the person.
+  - **(b)** at any reasonable time thereafter, if asked to do so by the person.
 
 - **(3)** If there is no person appearing to be in charge of the place at any time between the time of entry and the time the harbourmaster, enforcement officer, or honorary enforcement officer leaves the place, the harbourmaster or officer must, as soon as is practicable upon leaving the place, give an occupier or person in charge of the place written notice stating that the place has been entered, and specifying the following matters:
 
-  - **(a)** The time and date of entry:
+  - **(a)** the time and date of entry:
 
-  - **(b)** The circumstances and purpose of entry:
+  - **(b)** the circumstances and purpose of entry:
 
-  - **(c)** The name, office or position, and employer of every person entering:
+  - **(c)** the name, office or position, and employer of every person entering:
 
-  - **(d)** Every thing that has been seized, or that nothing has been seized, and every action taken, or that no action has been taken.
+  - **(d)** every thing that has been seized, or that nothing has been seized, and every action taken, or that no action has been taken.
 
 - **(4)** This section applies to a member of the Police who exercises any power under section 650E as if his or her warrant card or other evidence of appointment were a warrant under section 710.
 

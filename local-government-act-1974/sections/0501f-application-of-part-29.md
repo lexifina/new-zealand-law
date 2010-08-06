@@ -2,15 +2,15 @@
 
 This Part—
 
-- **(a)** Applies only in respect of—
+- **(a)** applies only in respect of—
 
-  - **(i)** Drainage channels or land drainage works under the control of a council:
+  - **(i)** drainage channels or land drainage works under the control of a council:
 
-  - **(ii)** Drainage channels or land drainage works under construction by a council:
+  - **(ii)** drainage channels or land drainage works under construction by a council:
 
-  - **(iii)** Drainage channels or land drainage works that a council has agreed to construct; and
+  - **(iii)** drainage channels or land drainage works that a council has agreed to construct; and
 
-- **(b)** Does not apply in respect of drainage channels or land drainage works transferred by a council under Part 29A.
+- **(b)** does not apply in respect of drainage channels or land drainage works transferred by a council under Part 29A.
 
 ## History
 

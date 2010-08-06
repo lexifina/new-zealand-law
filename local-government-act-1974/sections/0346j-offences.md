@@ -2,9 +2,9 @@
 
 Every person commits an offence against this Act who—
 
-- **(a)** Acts in contravention of or fails to comply with any provision of section 346F of this Act; or
+- **(a)** acts in contravention of or fails to comply with any provision of section 346F; or
 
-- **(b)** Uses or makes any crossing place to or from a limited access road that is not a crossing place authorised under section 346E of this Act.
+- **(b)** uses or makes any crossing place to or from a limited access road that is not a crossing place authorised under section 346E.
 
 ## History
 
