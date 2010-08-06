@@ -4,4 +4,4 @@ For the purposes of clarification and the avoidance of doubt, it is hereby decla
 
 ## History
 
-- Section 37A was inserted, as from 31 July 1989, by section 2 New Zealand Railways Corporation Amendment Act 1989 (1989 No 55).
+- Section 37A: inserted, on 31 July 1989, by section 2 of the New Zealand Railways Corporation Amendment Act 1989 (1989 No 55).

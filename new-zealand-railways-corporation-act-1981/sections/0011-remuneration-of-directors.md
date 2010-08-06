@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (2) was repealed, as from 1 July 1989, by section 86(1) Public Finance Act 1989 (1989 No 44).
+- Section 11(2): repealed, on 1 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).

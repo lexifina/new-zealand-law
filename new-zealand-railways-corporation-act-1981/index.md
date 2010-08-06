@@ -9,12 +9,13 @@
 
 ### Part 1: New Zealand Railways Corporation
 
-- [Section 3: Minister of Railways](sections/0003-minister-of-railways.md)
+- [Section 3: Minister of Railways](sections/0003-minister-of-railways.md) *(repealed)*
 - [Section 3A: Relationship to Resource Management Act 1991](sections/0003a-relationship-to-resource-management-act-1991.md)
 - [Section 4: New Zealand Railways Corporation](sections/0004-new-zealand-railways-corporation.md)
 - [Section 5: Transfer of property contracts and liabilities to Corporation](sections/0005-transfer-of-property-contracts-and-liabilities-to-corporation.md)
 - [Section 6: Meetings of directors](sections/0006-meetings-of-directors.md)
 - [Section 7: Disclosure of interests](sections/0007-disclosure-of-interests.md)
+- [Section 7A: Indemnification and insurance](sections/0007a-indemnification-and-insurance.md)
 - [Section 8: Corporation procedure](sections/0008-corporation-procedure.md)
 - [Section 9: General Manager of Corporation](sections/0009-general-manager-of-corporation.md)
 - [Section 10: Delegation of functions and powers](sections/0010-delegation-of-functions-and-powers.md)
@@ -30,20 +31,20 @@
 - [Section 16: Carriage of passengers and goods otherwise than by rail](sections/0016-carriage-of-passengers-and-goods-otherwise-than-by-rail.md)
 - [Section 17: Carriage of passengers and goods by water](sections/0017-carriage-of-passengers-and-goods-by-water.md)
 - [Section 18: Carriage of goods](sections/0018-carriage-of-goods.md)
-- [Section 19](sections/0019.md) *(repealed)*
+- [Section 19: Conveyance of hazardous substances and dangerous goods](sections/0019-conveyance-of-hazardous-substances-and-dangerous-goods.md) *(repealed)*
 - [Section 20: Power to sell goods left by unknown owner](sections/0020-power-to-sell-goods-left-by-unknown-owner.md)
 - [Section 21: Power to act as agent of consignor of any goods to collect the price thereof](sections/0021-power-to-act-as-agent-of-consignor-of-any-goods-to-collect-the-price-t.md)
 - [Section 22: Power to retain goods received for conveyance if subject to unpaid Customs duties](sections/0022-power-to-retain-goods-received-for-conveyance-if-subject-to-unpaid-cus.md)
 - [Section 23: Power to produce, sell, hire, and operate](sections/0023-power-to-produce-sell-hire-and-operate.md)
 - [Section 24: Power in relation to property](sections/0024-power-in-relation-to-property.md)
 - [Section 25: Acquisition and disposal of shares, stock, or interest in company or business](sections/0025-acquisition-and-disposal-of-shares-stock-or-interest-in-company-or-bus.md)
-- [Section 26](sections/0026.md) *(repealed)*
-- [Section 27](sections/0027.md) *(repealed)*
+- [Section 26: Power to purchase and authorise sale of liquor on railway](sections/0026-power-to-purchase-and-authorise-sale-of-liquor-on-railway.md) *(repealed)*
+- [Section 27: Food and entertainment licences under Sale of Liquor Act in respect of railway restaurants](sections/0027-food-and-entertainment-licences-under-sale-of-liquor-act-in-respect-of.md) *(repealed)*
 - [Section 28: Disposal of railways](sections/0028-disposal-of-railways.md)
 - [Section 29: Powers of Corporation as to use of railways, wharves, etc](sections/0029-powers-of-corporation-as-to-use-of-railways-wharves-etc.md)
-- [Section 30: Powers of Minister of Railways and Corporation under Public Works Act 1981](sections/0030-powers-of-minister-of-railways-and-corporation-under-public-works-act.md)
+- [Section 30: Powers of Minister and Corporation under Public Works Act 1981](sections/0030-powers-of-minister-and-corporation-under-public-works-act-1981.md)
 - [Section 31: Power to protect railway](sections/0031-power-to-protect-railway.md)
-- [Section 31A](sections/0031a.md) *(repealed)*
+- [Section 31A: Railway drains](sections/0031a-railway-drains.md) *(repealed)*
 - [Section 32: Certificates of title for railway land](sections/0032-certificates-of-title-for-railway-land.md)
 - [Section 33: Lands and buildings may be leased](sections/0033-lands-and-buildings-may-be-leased.md)
 - [Section 34: Development licences may be granted in respect of unused railway land or buildings](sections/0034-development-licences-may-be-granted-in-respect-of-unused-railway-land.md)
@@ -57,10 +58,10 @@
 - [Section 37B: Financial provisions relating to liability of the Crown in respect of Corporation's debt](sections/0037b-financial-provisions-relating-to-liability-of-the-crown-in-respect-of.md)
 - [Section 38: Investments](sections/0038-investments.md)
 - [Section 39: Bank accounts](sections/0039-bank-accounts.md)
-- [Section 40: Capital works expenditure programme](sections/0040-capital-works-expenditure-programme.md)
-- [Section 41: Unauthorised expenditure](sections/0041-unauthorised-expenditure.md)
+- [Section 40: Capital works expenditure programme](sections/0040-capital-works-expenditure-programme.md) *(repealed)*
+- [Section 41: Unauthorised expenditure](sections/0041-unauthorised-expenditure.md) *(repealed)*
 - [Section 42: Dividends on capital](sections/0042-dividends-on-capital.md)
-- [Section 43](sections/0043.md) *(repealed)*
+- [Section 43: Financial statements and annual report](sections/0043-financial-statements-and-annual-report.md) *(repealed)*
 
 ### Part 4: Inquiries
 
@@ -143,7 +144,7 @@
 
 ### Part 8: New Zealand Railways Staff Welfare Society
 
-> Part 8 (comprising sections 103 to 109) was repealed, as from 1 July 1999, by section 11 New Zealand Railways Staff Welfare Society Dissolution Act 1999 (1999 No 17). *See* clause 2 New Zealand Railways Staff Welfare Society Dissolution Act Commencement Order 1999 (SR 1999/136).
+> Part 8: repealed, on 1 July 1999, by section 11 of the New Zealand Railways Staff Welfare Society Dissolution Act 1999 (1999 No 17).
 
 - [Section 103: Interpretation](sections/0103-interpretation.md) *(repealed)*
 - [Section 104: Constitution and membership of society](sections/0104-constitution-and-membership-of-society.md) *(repealed)*

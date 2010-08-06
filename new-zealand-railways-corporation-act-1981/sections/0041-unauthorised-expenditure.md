@@ -1,3 +1,7 @@
 # Section 41: Unauthorised expenditure
 
-In any financial year the Corporation may expend for purposes not authorised by this or any other Act any sum or sums not amounting in the aggregate to more than $5,000.
+*[repealed]*
+
+## History
+
+- Section 41: repealed, on 6 August 2010, by section 11 of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).

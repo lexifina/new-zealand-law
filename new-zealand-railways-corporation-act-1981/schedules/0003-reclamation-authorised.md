@@ -1,6 +1,6 @@
 # Schedule 3: Reclamation authorised
 
-*Made under Section 119*
+*Made under s 119*
 
 Firstly, all that area in the North Auckland Land District situated in Block VI, Otahuhu Survey District, containing by admeasurement 42 acres 1 rood 10 perches, more or less, being land below high-water mark in the Manukau Harbour (SO plan 40219):
 

@@ -4,4 +4,4 @@
 
 - **(2)** During the time the goods are so held and detained the Corporation shall be responsible only as a warehouseman in respect of any loss or damage that may occur thereto.
 
-- **(3)** The powers by this section conferred upon the Corporation shall not affect the powers vested in it by section 20 of this Act.
+- **(3)** The powers by this section conferred upon the Corporation shall not affect the powers vested in it by section 20.

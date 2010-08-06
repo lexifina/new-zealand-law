@@ -2,15 +2,15 @@
 
 - **(1)** The provisions of the Carriage of Goods Act 1979, so far as they are applicable, shall apply with respect to the receipt, custody, carriage, and delivery of goods under this Act, and, in respect of such matters, the provisions of this Act shall be read subject to the provisions of that Act.
 
-- **(2)** Nothing in subsection (1) of this section shall limit or affect subsections (8) and (9) of this section or section 20 of this Act.
+- **(2)** Nothing in subsection (1) shall limit or affect subsections (8) and (9) or section 20.
 
 - **(3)** All goods received by the Corporation shall, subject to any conditions or regulations in that behalf, be deemed to be in the custody of the Corporation until delivered to the consignee.
 
 - **(4)** No person shall be entitled to recover from the Corporation or any employee, or from any agent of the Corporation for the purposes of this Act, for any loss of or damage to or in connection with any goods any greater amount than that provided for in the Carriage of Goods Act 1979.
 
-- **(5)** When any goods have been received by the Corporation for carriage, and the time during which the goods may, in accordance with any contract or under any terms and conditions imposed by the Corporation under section 111 of this Act, remain on the premises of the Corporation has expired, then, notwithstanding anything in this Act, the Corporation shall be responsible only as a warehouseman for any loss of or damage to the goods that may occur between the time of the expiry and the time of their removal by the consignee or owner of the goods:
+- **(5)** When any goods have been received by the Corporation for carriage, and the time during which the goods may, in accordance with any contract or under any terms and conditions imposed by the Corporation under section 111, remain on the premises of the Corporation has expired, then, notwithstanding anything in this Act, the Corporation shall be responsible only as a warehouseman for any loss of or damage to the goods that may occur between the time of the expiry and the time of their removal by the consignee or owner of the goods:
 
-  Provided that nothing in this Act shall impose on the Corporation any liability in respect of the goods left on the premises of the Corporation if, by virtue of any such terms and conditions, they are so left, or deemed to be so left, at the risk of the person leaving them.
+  provided that nothing in this Act shall impose on the Corporation any liability in respect of the goods left on the premises of the Corporation if, by virtue of any such terms and conditions, they are so left, or deemed to be so left, at the risk of the person leaving them.
 
 - **(6)** The Corporation may make special agreements with any person for insuring any goods delivered upon the railway against all loss or damage from any cause whatever or for insuring the Corporation against all liability in respect of any such loss or damage; and, for the purposes of the premiums in respect of any such insurance, may increase or diminish the charges payable on the goods.
 

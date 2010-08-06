@@ -4,15 +4,15 @@
 
 - **(2)** The Corporation shall consist of not more than 7 directors appointed by the Minister.
 
-- **(3)** The Minister shall appoint one of the directors to be the Chairman of the Corporation.
+- **(3)** The Minister shall appoint one of the directors to be chairperson of the Corporation, and may appoint any other director to be deputy chairperson of the Corporation.
 
 - **(4)** Subject to this section, every director shall be appointed for a term not exceeding 3 years, and may from time to time be reappointed.
 
 - **(5)** Any director may at any time resign from office by written notice given to the Minister.
 
-- **(6)** A director may be removed from office by the Minister by notice in writing for inability to perform the functions of the office, bankruptcy, neglect of duty, conflict of interest, or misconduct, proved to the satisfaction of the Minister.
+- **(6)** The Minister and the Minister of Finance may jointly, at any time and entirely at their discretion, remove any director from office.
 
-- **(7)** If any director dies or resigns his office or is removed from office, the vacancy shall, as soon as practicable, be filled by the appointment of another director; and, if the term of the vacating director has not expired at the time of the appointment, the director appointed to fill the vacancy shall hold office by virtue of that appointment for the residue of the term of the vacating director.
+- **(7)** The deputy chairperson has and may exercise all the functions and powers of the chairperson if the chairperson is absent or otherwise unable to act.
 
 - **(8)** The powers of the Corporation shall not be affected by any vacancy in its membership.
 
@@ -24,6 +24,9 @@
 
 ## History
 
-- Subsections (2), (3) and (6) were substituted, as from 28 August 1990, by section 34 New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
-- Subsection (6) was amended, as from 1 January 2002, by section 70(1) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words inability to perform the functions of the office for the word disability.
+- Section 4(2): substituted, on 28 August 1990, by section 34 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
+- Section 4(3): substituted, on 28 August 1990, by section 34 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
+- Section 4(3): amended, on 6 August 2010, by section 6(1) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
+- Section 4(6): substituted, on 6 August 2010, by section 6(2) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
+- Section 4(7): substituted, on 6 August 2010, by section 6(3) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
 - The State Services Act 1962 and the State Services Conditions of Employment Act 1977 were repealed, as from 1 April 1988, by section 88(1) State Sector Act 1988 (1988 No 20).

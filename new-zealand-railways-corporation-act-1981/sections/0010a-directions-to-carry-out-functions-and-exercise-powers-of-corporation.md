@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 10A was inserted, as from 28 August 1990, by section 34 New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
+- Section 10A: inserted, on 28 August 1990, by section 34 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).

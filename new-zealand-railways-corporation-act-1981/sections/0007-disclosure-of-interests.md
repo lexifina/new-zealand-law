@@ -4,6 +4,6 @@
 
 - **(2)** A disclosure under this section shall be recorded in the minutes of the Corporation, and, except as otherwise provided by resolution of the Corporation, the director—
 
-  - **(a)** Shall not take part or be present after the disclosure in any deliberation or decision of the Corporation relating to the agreement; and
+  - **(a)** shall not take part or be present after the disclosure in any deliberation or decision of the Corporation relating to the agreement; and
 
-  - **(b)** Shall be disregarded for the purpose of forming a quorum of the Corporation for any deliberation or decision.
+  - **(b)** shall be disregarded for the purpose of forming a quorum of the Corporation for any deliberation or decision.

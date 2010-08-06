@@ -4,9 +4,9 @@
 
 - **(2)** The Corporation may, by notice in writing, require the occupier or, where there is no occupier, the owner of any land abutting upon a railway to do any of the following acts:
 
-  - **(a)** To remove, lower, or trim to the satisfaction of the Corporation any tree or hedge where, in the opinion of the Corporation, the removal, lowering, or trimming is necessary in order to prevent injury to the railway or obstruction to the traffic thereon or to any channel, ditch, or drain appertaining thereto:
+  - **(a)** to remove, lower, or trim to the satisfaction of the Corporation any tree or hedge where, in the opinion of the Corporation, the removal, lowering, or trimming is necessary in order to prevent injury to the railway or obstruction to the traffic thereon or to any channel, ditch, or drain appertaining thereto:
 
-  - **(b)** To remove, lower, or trim to the satisfaction of the Corporation any tree or hedge, or to lower any fence or wall, if in the opinion of the Corporation, the tree, hedge, fence, or wall is likely, by reason of its obstructing the view, to cause danger to the traffic on that or any other railway.
+  - **(b)** to remove, lower, or trim to the satisfaction of the Corporation any tree or hedge, or to lower any fence or wall, if in the opinion of the Corporation, the tree, hedge, fence, or wall is likely, by reason of its obstructing the view, to cause danger to the traffic on that or any other railway.
 
 - **(3)** Within 10 days after service of the notice the occupier or owner may apply to a District Court for an order setting aside the notice.
 
@@ -26,7 +26,7 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 April 1988, by section 3 New Zealand Railways Corporation Amendment Act 1988 (1988 No 76) by substituting the words Minister of Transport for the words Minister of Works and Development.
-- Subsection (5A) was inserted, as from 16 December 1983, by section 2 New Zealand Railways Corporation Amendment Act 1983 (1983 No 127).
-- Subsection (7) was amended, as from 1 April 1988, by section 3 New Zealand Railways Corporation Amendment Act 1988 (1988 No 76) by substituting the words Minister of Transport for the words Minister of Works and Development.
-- Subsection (9) was inserted, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69).
+- Section 31(1): amended, on 1 April 1988, by section 3 of the New Zealand Railways Corporation Amendment Act 1988 (1988 No 76).
+- Section 31(5A): inserted, on 16 December 1983, by section 2 of the New Zealand Railways Corporation Amendment Act 1983 (1983 No 127).
+- Section 31(7): amended, on 1 April 1988, by section 3 of the New Zealand Railways Corporation Amendment Act 1988 (1988 No 76).
+- Section 31(9): inserted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

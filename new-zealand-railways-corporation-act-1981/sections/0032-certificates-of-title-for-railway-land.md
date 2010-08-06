@@ -10,4 +10,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 28 August 1990, by section 34 New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105) by substituting the words for the estate in the land or part of the land specified in the request for the words for the land.
+- Section 32(1): amended, on 28 August 1990, by section 34 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).

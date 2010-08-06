@@ -1,6 +1,6 @@
 # Section 10: Delegation of functions and powers
 
-- **(1)** The Corporation may from time to time appoint a committee comprising 2 or more directors of the Corporation, and may from time to time delegate to any such committee any of the functions or powers of the Corporation, other than the power of delegation conferred by this subsection or under subsection (2) of this section.
+- **(1)** The Corporation may from time to time appoint a committee comprising 2 or more directors of the Corporation, and may from time to time delegate to any such committee any of the functions or powers of the Corporation, other than the power of delegation conferred by this subsection or under subsection (2).
 
 - **(2)** The Corporation may from time to time delegate to any director or to the General Manager of the Corporation any of its functions and powers, other than the power of delegation conferred by this subsection.
 
@@ -10,7 +10,7 @@
 
 - **(5)** Every committee or person purporting to act pursuant to any delegation under this section shall be presumed to be acting in accordance with the terms of the delegation, in the absence of proof to the contrary.
 
-- **(6)** Any delegation under subsection (3) of this section may be made to a specified person or to persons of a specified class, or may be made to the holder for the time being of a specified office or appointment, or to the holders of offices or appointments of a specified class.
+- **(6)** Any delegation under subsection (3) may be made to a specified person or to persons of a specified class, or may be made to the holder for the time being of a specified office or appointment, or to the holders of offices or appointments of a specified class.
 
 - **(7)** Any delegation made under this section may be revoked at any time.
 
