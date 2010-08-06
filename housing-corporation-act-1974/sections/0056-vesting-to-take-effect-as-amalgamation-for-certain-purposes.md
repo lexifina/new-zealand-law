@@ -24,6 +24,5 @@
 
 ## History
 
-- Part 6 (comprising sections 51 to 60) and Part 7 (comprising sections 61 to 69) were inserted, as from 1 July 2001, by section 22 Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 56(2)(a): amended, on 1 April 2008, pursuant to section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) sections FE 6(5)(a)(v) and (vi) and FE 7(1)(a)(iv) and (v) of the Income Tax Act 2004 for the words subparagraphs (v) and (vi) of section FE 6(5)(a) and subparagraphs (iv) and (v) of section FE 7(1)(a) of the Income Tax Act 1994Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 56: inserted, on 1 July 2001, by section 22 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 56(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), pursuant to section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

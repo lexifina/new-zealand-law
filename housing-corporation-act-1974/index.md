@@ -10,7 +10,7 @@
 
 ### Part 1: Housing New Zealand Corporation
 
-> This heading was amended, as from 1 July 2001, by section 5(3) Housing Corporation Amendment Act 2001 (2001 No 37) by substituting the words Housing New Zealand Corporation for the words The Housing Corporation of New Zealand.
+> Part 1 heading: amended, on 1 July 2001, by section 5(3) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 - [Section 3: Establishment of Corporation](sections/0003-establishment-of-corporation.md)
 - [Section 3AA: Membership of Corporation](sections/0003aa-membership-of-corporation.md)
@@ -40,7 +40,7 @@
 - [Section 19A: Corporation may sell or dispose of all or part of its property](sections/0019a-corporation-may-sell-or-dispose-of-all-or-part-of-its-property.md) *(repealed)*
 - [Section 19B: Validity of transactions](sections/0019b-validity-of-transactions.md) *(repealed)*
 - [Section 19C: Ministerial reviews](sections/0019c-ministerial-reviews.md) *(repealed)*
-- [Section 20: Corporation to give effect to Government policy](sections/0020-corporation-to-give-effect-to-government-policy.md)
+- [Section 20: Corporation to give effect to government policy](sections/0020-corporation-to-give-effect-to-government-policy.md)
 - [Section 20A: Other provisions relating to directions](sections/0020a-other-provisions-relating-to-directions.md)
 - [Section 20B: Compensation of Corporation for providing certain services](sections/0020b-compensation-of-corporation-for-providing-certain-services.md)
 - [Section 20C: Application of sections 20 to 20B to subsidiaries](sections/0020c-application-of-sections-20-to-20b-to-subsidiaries.md)
@@ -73,7 +73,7 @@
 - [Section 38: Financial year](sections/0038-financial-year.md) *(repealed)*
 - [Section 39: Unauthorised expenditure](sections/0039-unauthorised-expenditure.md) *(repealed)*
 - [Section 40: Distribution of profits](sections/0040-distribution-of-profits.md)
-- [Section 41: Audit of Accounts](sections/0041-audit-of-accounts.md) *(repealed)*
+- [Section 41: Audit of accounts](sections/0041-audit-of-accounts.md) *(repealed)*
 - [Section 41A: Crown entity](sections/0041a-crown-entity.md) *(repealed)*
 - [Section 42: Annual report](sections/0042-annual-report.md) *(repealed)*
 
@@ -92,7 +92,11 @@
 
 ### Part 6: Restructuring of housing entities
 
-> Part 6 (comprising sections 51 to 60) and Part 7 (comprising sections 61 to 69) were inserted, as from 1 July 2001, by section 22 Housing Corporation Amendment Act 2001 (2001 No 37).
+> Part 6: inserted, on 1 July 2001, by section 22 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+
+> Heading: inserted, on 1 July 2001, by section 22 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+
+> Heading: inserted, on 1 July 2001, by section 22 of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 - [Section 51: Interpretation](sections/0051-interpretation.md)
 
@@ -113,7 +117,7 @@
 
 ### Part 7: Transfer of employees to Corporation
 
-> Part 6 (comprising sections 51 to 60) and Part 7 (comprising sections 61 to 69) were inserted, as from 1 July 2001, by section 22 Housing Corporation Amendment Act 2001 (2001 No 37).
+> Part 7: inserted, on 1 July 2001, by section 22 of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 - [Section 61: Interpretation](sections/0061-interpretation.md)
 - [Section 62: Transfer of employees to Corporation](sections/0062-transfer-of-employees-to-corporation.md)
@@ -127,6 +131,6 @@
 
 ### Schedules
 
-- [Schedule 1A: Further provisions relating to Corporation](schedules/0001a-further-provisions-relating-to-corporation.md)
+- [Schedule 1A: Further provisions relating to Corporation](schedules/0001a-further-provisions-relating-to-corporation/index.md)
 - [Schedule 1: Enactments amended](schedules/0001-enactments-amended.md)
 - [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)

@@ -8,4 +8,4 @@ The purpose of this Act is to—
 
 ## History
 
-- Section 1A was inserted, as from 1 July 2001, by section 3 Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 1A: inserted, on 1 July 2001, by section 3 of the Housing Corporation Amendment Act 2001 (2001 No 37).

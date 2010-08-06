@@ -6,8 +6,10 @@
 
   **Corporation** includes a transferee or assignee from the Corporation
 
-> Subsection (2) Corporation: this definition was inserted, as from 8 August 1991, by section 9 Housing Corporation Amendment Act 1991 (1991 No 91).
+  **mortgage** includes a charge
 
-  **Mortgage** includes a charge
+  **registered** means registered under the Land Transfer Act 1952.
 
-  **Registered** means registered under the Land Transfer Act 1952.
+## History
+
+- Section 26(2) *Corporation*: inserted, on 8 August 1991, by section 9 of the Housing Corporation Amendment Act 1991 (1991 No 91).

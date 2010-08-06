@@ -12,6 +12,6 @@
 
 ## History
 
-- Sections 3B to 3D were inserted, as from 1 July 2001, by section 6 Housing Corporation Amendment Act 2001 (2001 No 37).
-- Subsection (2)(b) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by inserting the words Crown entity before the word subsidiaries.
-- Subsection (3) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words sections 141 and 142 of the Crown Entities Act 2004 for the words the Public Finance Act 1989.
+- Section 3C: inserted, on 1 July 2001, by section 6 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 3C(2)(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 3C(3): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

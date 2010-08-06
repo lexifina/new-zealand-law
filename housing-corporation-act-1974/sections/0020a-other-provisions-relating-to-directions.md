@@ -14,8 +14,9 @@
 
 ## History
 
-- Sections 20A to 20C were inserted, as from 1 July 2001, by section 10 Housing Corporation Amendment Act 2001 (2001 No 37).
-- The heading to section 20A was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the word directions for the word requirements.
-- Subsections (1) and (2) were substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (3)(a) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the word direction for the word requirement.
-- Subsection (3)(b) was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 20A: inserted, on 1 July 2001, by section 10 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 20A heading: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 20A(1): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 20A(2): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 20A(3)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 20A(3)(b): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

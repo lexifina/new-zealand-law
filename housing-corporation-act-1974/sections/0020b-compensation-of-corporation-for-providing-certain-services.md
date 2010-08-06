@@ -16,7 +16,7 @@
 
 ## History
 
-- Sections 20A to 20C were inserted, as from 1 July 2001, by section 10 Housing Corporation Amendment Act 2001 (2001 No 37).
-- Subsection (3) was amended, as from 1 July 2006, by section 5(2)(b) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting the words and Tenancy Matters after the word Restructuring.
-- Subsection (4) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words direction under section 20(1)(b) for the words requirement under section 20(1).
-- Subsection (4) was amended, as from 1 July 2006, by section 5(2)(b) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting the words and Tenancy Matters after the word Restructuring.
+- Section 20B: inserted, on 1 July 2001, by section 10 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 20B(3): amended, on 1 July 2006, by section 5(2)(b) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 20B(4): amended, on 1 July 2006, by section 5(2)(b) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 20B(4): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

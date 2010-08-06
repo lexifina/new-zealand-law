@@ -38,6 +38,7 @@
 
 ## History
 
-- Section 30 was substituted, and section 30AA was inserted, as from 1 July 2001, by section 13 Housing Corporation Amendment Act 2001 (2001 No 37).
-- Subsections (2)(b) and (4)(a) were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (5)(a) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words under Part 4 of the Crown Entities Act 2004 for the words under the Public Finance Act 1989.
+- Section 30: replaced, on 1 July 2001, by section 13 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 30(2)(b): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 30(4)(a): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 30(5)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

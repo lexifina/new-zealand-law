@@ -1,9 +1,11 @@
 # Schedule 2: Enactments repealed
 
-*Made under Section 50(2)*
+*Made under s 50(2)*
 
-1965, No 47—The State Advances Corporation Act 1965 (other than sections 40 and 46 of that Act ).
+### State Advances Corporation Act 1965 (1965 No 47)
 
-1970, No 11—The State Advances Corporation Amendment Act 1970.
+*Amendment(s) incorporated in the Act(s)*)
 
-1972, No 104—The State Advances Corporation Amendment Act 1972.
+### State Advances Corporation Amendment Act 1970 (1970 No 11)
+
+### State Advances Corporation Amendment Act 1972 (1972 No 104)
