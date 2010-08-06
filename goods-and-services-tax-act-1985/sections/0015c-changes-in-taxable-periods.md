@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 15C: inserted, on 1October 2007, by section 291(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 15C(3B): inserted, on 1October 2007, by section 214(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 15C(3C): inserted, on 1October 2007, by section 214(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 15C: inserted, on 1 October 2007, by section 291(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 15C(3B): inserted, on 1 October 2007, by section 214(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 15C(3C): inserted, on 1 October 2007, by section 214(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

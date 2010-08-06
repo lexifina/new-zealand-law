@@ -8,6 +8,6 @@
 
 ## History
 
-- Section 1(2): substituted, on 1April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 1(2): amended, on 1October 1996, by section 51 of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
-- Section 1(3): substituted, on 1October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 1(2): substituted, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 1(2): amended, on 1 October 1996, by section 51 of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
+- Section 1(3): substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).

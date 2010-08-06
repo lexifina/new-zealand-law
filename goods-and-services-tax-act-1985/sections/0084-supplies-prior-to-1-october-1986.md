@@ -1,8 +1,8 @@
 # Section 84: Supplies prior to 1 October 1986
 
-- **(1)** For the purposes of this Part of this Act, the expression **time of performance** means,
+- **(1)** For the purposes of this Part of this Act, the expression **time of performance** means,—
 
-  - **(a)** in relation to a supply of goods,
+  - **(a)** in relation to a supply of goods,—
 
     - **(i)** where the goods are to be removed, the time of the removal:
 
@@ -14,13 +14,13 @@
 
   - **(b)** in relation to a supply of services, the time when the services are performed.
 
-- **(1A)** Where any registered person supplies or agrees to supply services by virtue of or pursuant to any contract, agreement, or enactment, (whether conditionally or unconditionally, on the happening of any event or any contingency, or otherwise), and that contract, agreement, or enactment expressly or impliedly provides that for, or in respect of, any period or periods, that
+- **(1A)** Where any registered person supplies or agrees to supply services by virtue of or pursuant to any contract, agreement, or enactment, (whether conditionally or unconditionally, on the happening of any event or any contingency, or otherwise), and that contract, agreement, or enactment expressly or impliedly provides that for, or in respect of, any period or periods, that—
 
   - **(a)** any right is to be granted or exercisable, or any thing is to be done, or omitted to be done; or
 
   - **(b)** any payment is due, or may be made; or
 
-  - **(c)** the contract or agreement is in force, or enforceable, or will have effect,
+  - **(c)** the contract or agreement is in force, or enforceable, or will have effect,—
 
   those services shall for the purposes of subsection (1)(b) of this section be deemed to be performed by that registered person continuously and uniformly during the whole of that period or those periods.
 
@@ -28,11 +28,11 @@
 
 - **(2)** Notwithstanding anything in this Act, for the purposes of subsection (1) of this section, goods supplied under an agreement to hire as defined in section 9(3)(c) of this Act shall be deemed to be a supply of services.
 
-- **(3)** Subject to subsection (4) of this section and notwithstanding anything in section 9 or sections 21 to 21H, where, and to the extent that, the time of performance of any supply of goods and services
+- **(3)** Subject to subsection (4) of this section and notwithstanding anything in section 9 or sections 21 to 21H, where, and to the extent that, the time of performance of any supply of goods and services—
 
   - **(a)** is before the 1st day of October 1986, and that supply would, but for this section, be deemed by section 9 or sections 21 to 21H to take place on or after the 1st day of October 1986, and the value of that supply is ascertainable, that time of performance shall, for the purposes of this Act, be the time when the supply of those goods and services is deemed to take place:
 
-  - **(b)** is on or after the 1st day of October 1986, and that supply would, but for this section, be deemed by section 9 or sections 21 to 21H to take place before the 1st day of October 1986,
+  - **(b)** is on or after the 1st day of October 1986, and that supply would, but for this section, be deemed by section 9 or sections 21 to 21H to take place before the 1st day of October 1986,—
 
     - **(i)** that time of performance shall, for the purposes of section 8 of this Act, be the time when the supply of those goods and services is deemed to take place; and
 
@@ -40,13 +40,13 @@
 
     - **(iii)** for the purposes of sections 20(3)(b)(i) and 20(4)(b)(i) of this Act, where and to the extent that any payment has been made or, as the case may be, received in respect of that supply before the 1st day of October 1986, that payment shall be deemed to have been made or, as the case may be, received on the 1st day of October 1986.
 
-- **(4)** Notwithstanding anything in subsection (3) of this section, where and to the extent that any supply of goods is the construction, major reconstruction, manufacture, or extension of a building or a civil engineering work by the supplier, and the goods
+- **(4)** Notwithstanding anything in subsection (3) of this section, where and to the extent that any supply of goods is the construction, major reconstruction, manufacture, or extension of a building or a civil engineering work by the supplier, and the goods—
 
   - **(a)** are sold pursuant to any written contract entered into before the 1st day of October 1986; and
 
-  - **(b)** are made available to the recipient on or after the 1st day of October 1986,
+  - **(b)** are made available to the recipient on or after the 1st day of October 1986,—
 
-  the value of all work and materials permanently incorporated in or affixed on the site of the building or civil engineering work pursuant to that contract shall be determined as at the close of the 30th day of September 1986, and
+  the value of all work and materials permanently incorporated in or affixed on the site of the building or civil engineering work pursuant to that contract shall be determined as at the close of the 30th day of September 1986, and—
 
   - **(c)** to the extent that the aggregate of the consideration in money for all supplies in respect of the sale of those goods which, pursuant to section 9(1) or section 9(3)(aa)(ii) of this Act, took place before the 1st day of October 1986, exceeds that value, the amount of that excess shall be deemed to be consideration in money for a taxable supply made by that supplier on the 1st day of October 1986 and charged with tax pursuant to section 8(1) of this Act:
 

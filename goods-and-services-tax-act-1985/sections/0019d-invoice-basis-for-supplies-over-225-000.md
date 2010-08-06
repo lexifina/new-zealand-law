@@ -4,7 +4,7 @@
 
 - **(2)** Subsection (1) does not apply if the supply of goods and services is a *short term agreement for the sale and purchase of property or services*, as that term is defined in section YA 1 of the Income Tax Act 2007, except the reference to 93rd day is to be read as on or before the day that is 1 year.
 
-- **(3)** For the purpose of subsection (1), the Commissioner may treat a registered person as having made a supply of goods and services for a consideration of more than $225,000 if
+- **(3)** For the purpose of subsection (1), the Commissioner may treat a registered person as having made a supply of goods and services for a consideration of more than $225,000 if—
 
   - **(a)** the person has made more than one supply and the sum of the consideration for each supply is more than $225,000 irrespective of whether each supply is one to which subsection (2) applies; and
 
@@ -13,5 +13,5 @@
 ## History
 
 - Section 19D: inserted, by section 98(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 19D(2): amended, on 1April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 19D(2): amended, on 1April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 19D(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 19D(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

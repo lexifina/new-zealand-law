@@ -4,7 +4,7 @@
 
 - **(2)** A person must allocate the amount on the date of acquisition or production.
 
-- **(3)** If a person applies section 21C(1)(a) and either acquires or produces new goods and services or acquires goods and services in replacement of goods and services that do not have an existing pattern of use, the person must
+- **(3)** If a person applies section 21C(1)(a) and either acquires or produces new goods and services or acquires goods and services in replacement of goods and services that do not have an existing pattern of use, the person must—
 
   - **(a)** on the date of acquisition or production, allocate an amount to supplies other than taxable supplies provisionally; and
 

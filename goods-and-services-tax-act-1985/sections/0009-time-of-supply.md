@@ -2,9 +2,9 @@
 
 - **(1)** Subject to this Act, for the purposes of this Act a supply of goods and services shall be deemed to take place at the earlier of the time an invoice is issued by the supplier or the recipient or the time any payment is received by the supplier, in respect of that supply.
 
-- **(2)** Notwithstanding anything in subsection (1) of this section, a supply of goods and services shall be deemed to take place
+- **(2)** Notwithstanding anything in subsection (1) of this section, a supply of goods and services shall be deemed to take place—
 
-  - **(a)** if the supply is an associated supply,
+  - **(a)** if the supply is an associated supply,—
 
     - **(i)** in the case of a supply of goods which are to be removed, at the time of the removal; and
 
@@ -34,21 +34,21 @@
 
 - **(2B)** If section 5(11H) applies, the excess consideration is treated as consideration in money for a supply that takes place at the time the token, stamp or voucher is issued.
 
-- **(3)** Notwithstanding anything in subsection (1) or subsection (2) of this section,
+- **(3)** Notwithstanding anything in subsection (1) or subsection (2) of this section,—
 
   - **(a)** where goods are supplied under an agreement to hire, or where services are supplied under any agreement or enactment which provides for periodic payments, they shall be deemed to be successively supplied for successive parts of the period of the agreement or the enactment, and each of the successive supplies shall be deemed to take place when a payment becomes due or is received, whichever is the earlier:
 
-  - **(aa)** where and to the extent that
+  - **(aa)** where and to the extent that—
 
     - **(i)** goods are supplied progressively or periodically pursuant to any agreement or enactment which provides for the consideration for that supply to be paid in instalments or periodically and in relation to the periodic or progressive supply of those goods; or
 
-    - **(ii)** goods and services supplied directly in the construction, major reconstruction, manufacture, or extension of a building or an engineering work are supplied pursuant to any agreement or enactment which provides for the consideration for that supply to become due and payable in instalments or periodically in relation to the progressive nature of that construction, manufacture, or extension
+    - **(ii)** goods and services supplied directly in the construction, major reconstruction, manufacture, or extension of a building or an engineering work are supplied pursuant to any agreement or enactment which provides for the consideration for that supply to become due and payable in instalments or periodically in relation to the progressive nature of that construction, manufacture, or extension—
 
     those goods and services shall be deemed to be successively supplied, and each such successive supply shall be deemed to take place whenever any payment in respect of any supply becomes due, is received, or any invoice relating only to that payment is issued, whichever is the earlier:
 
   - **(b)** where goods and services are supplied under a hire purchase agreement, that supply shall be deemed to take place at the time the agreement is entered into:
 
-  - **(c)** for the purposes of this subsection, the term **agreement to hire** means an agreement for the bailment of goods for hire and includes a lease of goods and a rental agreement; but does not include
+  - **(c)** for the purposes of this subsection, the term **agreement to hire** means an agreement for the bailment of goods for hire and includes a lease of goods and a rental agreement; but does not include—
 
     - **(i)** an agreement under which the property in the goods passes to the bailee or which expressly contemplates that the property in the goods will pass to the bailee; or
 
@@ -73,7 +73,7 @@
 - **(9)** Despite subsection (1), an operator of a loyalty programme who meets the requirements of section 11C may treat a supply of services in a loyalty transaction as taking place at the time at which the loyalty points are redeemed for reward.
   But this subsection does not apply to a token, stamp, or voucher to which section 5(11D) to (11H) applies.
 
-- **(10)** For the purposes of subsection (9), in a case where the operator is not resident in New Zealand but the supply of services is treated under section 8(4B) as made in New Zealand, the purchaser referred to in section 11C may treat the supply as taking place at the time at which the loyalty points are redeemed for reward if
+- **(10)** For the purposes of subsection (9), in a case where the operator is not resident in New Zealand but the supply of services is treated under section 8(4B) as made in New Zealand, the purchaser referred to in section 11C may treat the supply as taking place at the time at which the loyalty points are redeemed for reward if—
 
   - **(a)** the operator meets the first and second requirements set out in section 11C; and
 
@@ -81,29 +81,29 @@
 
 ## History
 
-- Section 9(1): amended, on 24March 1988, by section 6(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
-- Section 9(2)(a): amended, on 3April 2006, by section 286 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 9(2)(a)(iii): amended, on 1January 2005, by section 147 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 9(2)(a)(iv): added, on 1January 2005, by section 147 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003.
-- Section 9(2)(d): substituted, on 3December 1985, by section 7(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 9(2)(e): substituted, on 1July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
-- Section 9(2)(g): substituted, on 1July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 9(1): amended, on 24 March 1988, by section 6(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 9(2)(a): amended, on 3 April 2006, by section 286 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 9(2)(a)(iii): amended, on 1 January 2005, by section 147 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 9(2)(a)(iv): added, on 1 January 2005, by section 147 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003.
+- Section 9(2)(d): substituted, on 3 December 1985, by section 7(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(2)(e): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 9(2)(g): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 9(2A): inserted, by section 88(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 9(2B): inserted, by section 88(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 9(3)(a): amended, on 3December 1985, by section 7(2)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 9(3)(a): amended, on 3December 1985, by section 7(2)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 9(3)(aa): inserted, on 3December 1985, by section 7(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 9(3)(aa)(ii): amended, on 19December 1989, by section 5 of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 9(3)(b): amended, on 1April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
-- Section 9(3)(b): amended, on 1December 1985, by section 7(4)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 9(3)(c)(i): amended, on 1December 1985, by section 7(4)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 9(3)(c)(ii): amended, on 1April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
-- Section 9(4): repealed, on 3December 1985, by section 7(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 9(5): repealed, on 3December 1985, by section 7(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(3)(a): amended, on 3 December 1985, by section 7(2)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(3)(a): amended, on 3 December 1985, by section 7(2)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(3)(aa): inserted, on 3 December 1985, by section 7(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(3)(aa)(ii): amended, on 19 December 1989, by section 5 of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 9(3)(b): amended, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+- Section 9(3)(b): amended, on 1 December 1985, by section 7(4)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(3)(c)(i): amended, on 1 December 1985, by section 7(4)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(3)(c)(ii): amended, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+- Section 9(4): repealed, on 3 December 1985, by section 7(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(5): repealed, on 3 December 1985, by section 7(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 9(6): amended, by section 88(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 9(6): amended, on 24March 1988, by section 6(2) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
-- Section 9(7): added, on 1July 1989, by section 86 of the Public Finance Act 1989 (1989 No 44).
-- Section 9(7): amended, on 10April 1995, by section 4 of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
+- Section 9(6): amended, on 24 March 1988, by section 6(2) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 9(7): added, on 1 July 1989, by section 86 of the Public Finance Act 1989 (1989 No 44).
+- Section 9(7): amended, on 10 April 1995, by section 4 of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Section 9(8): added, by section 88(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 9(9): added, on 6October 2009, by section 707 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No34).
-- Section 9(10): added, on 6October 2009, by section 707 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No34).
+- Section 9(9): added, on 6 October 2009, by section 707 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 9(10): added, on 6 October 2009, by section 707 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

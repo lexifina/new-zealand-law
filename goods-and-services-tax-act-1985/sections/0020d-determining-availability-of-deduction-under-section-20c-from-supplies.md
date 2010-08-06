@@ -4,4 +4,4 @@ If a person makes a return that includes a figure for a deduction under section 
 
 ## History
 
-- Section 20D: inserted, on 1January 2005, by section 155 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122)
+- Section 20D: inserted, on 1 January 2005, by section 155 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122)

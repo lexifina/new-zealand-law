@@ -2,7 +2,7 @@
 
 - **(1)** For the purposes of this Act, where any registered person who is required to account for tax payable on a payments basis pursuant to section 19 of this Act makes application in writing, the Commissioner shall direct that the provisions of this section shall apply to that registered person in respect of any supply or class of supply determined at the discretion of the Commissioner (hereafter in this section referred to as a **specified supply**).
 
-- **(2)** For the purposes of this Act, in respect of any specified supply, where the Commissioner has made a determination in accordance with subsection (1) of this section,
+- **(2)** For the purposes of this Act, in respect of any specified supply, where the Commissioner has made a determination in accordance with subsection (1) of this section,—
 
   - **(a)** the supplier shall be deemed to be required to account for tax payable on an invoice basis pursuant to section 19 of this Act for each such specified supply to which section 84 of this Act applies and in respect of which an invoice has been issued or any payment received prior to the 1st day of October 1986, and shall be deemed to have received payment in full on the 1st day of October 1986 for each such supply:
 

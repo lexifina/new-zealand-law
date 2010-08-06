@@ -1,6 +1,6 @@
 # Section 53: Registered person to notify change of status
 
-- **(1)** Subject to this Act, every registered person shall within 21 days notify the Commissioner in writing of
+- **(1)** Subject to this Act, every registered person shall within 21 days notify the Commissioner in writing of—
 
   - **(a)** any change in the name, address, constitution, or nature of the principal taxable activity or activities of that registered person:
 
@@ -16,7 +16,7 @@
 
   Provided that paragraphs (a) to (cb) of this section shall not apply to the notification of any changes in the ownership of any company.
 
-- **(2)** Any registered person who wishes to change, or to adopt, any trading name used or to be used by the registered person for the purpose of issuing or creating tax invoices and credit and debit notes under this Act, shall notify the Commissioner in writing of
+- **(2)** Any registered person who wishes to change, or to adopt, any trading name used or to be used by the registered person for the purpose of issuing or creating tax invoices and credit and debit notes under this Act, shall notify the Commissioner in writing of—
 
   - **(a)** the new trading name; and
 

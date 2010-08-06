@@ -1,12 +1,12 @@
 # Section 20A: Goods and services tax incurred relating to determination of liability to tax
 
-- **(1)** For the purposes of this section,
+- **(1)** For the purposes of this section,—
 
-  **goods and services tax payable**
+  **goods and services tax payable**—
 
   - **(a)** means an amount of goods and services tax calculated in accordance with sections 19 to 20 of this Act; and
 
-  - **(b)** includes
+  - **(b)** includes—
 
     - **(i)** any amount referred to in section 17(2) or section 51B of this Act; and
 
@@ -14,7 +14,7 @@
 
   **Taxable income**, **tax year** and **taxpayer** have the same meanings as in section YA 1 of the Income Tax Act 2007.
 
-- **(2)** Subject to this section, any goods and services acquired by the registered person in connection with
+- **(2)** Subject to this section, any goods and services acquired by the registered person in connection with—
 
   - **(a)** the calculation of the taxable income of the registered person for any tax year:
 
@@ -22,15 +22,15 @@
 
   - **(c)** the preparation, institution, or presentation of an objection or challenge to or an appeal against or in consequence of any determination or assessment made, in respect of the registered person, by the Commissioner under the provisions of the Tax Administration Act 1994 or the Goods and Services Tax Act 1985:
 
-  - **(d)** any contribution by the registered person towards the expenditure incurred by any other taxpayer or registered person, as the case may be, where
+  - **(d)** any contribution by the registered person towards the expenditure incurred by any other taxpayer or registered person, as the case may be, where—
 
     - **(i)** if the expenditure were incurred by the first-mentioned registered person, it would be an allowable deduction in calculating the taxable income of that person or allowable in the calculation or determination of any goods and services tax payable by that person; and
 
-    - **(ii)** the first-mentioned registered person has objected to or challenged or appealed against an assessment or determination made, in relation to the matter by, the Commissioner under the provisions of the Income Tax Act 1976 or the Tax Administration Act 1994 or the Goods and Services Tax Act 1985,
+    - **(ii)** the first-mentioned registered person has objected to or challenged or appealed against an assessment or determination made, in relation to the matter by, the Commissioner under the provisions of the Income Tax Act 1976 or the Tax Administration Act 1994 or the Goods and Services Tax Act 1985,—
 
   shall be deemed to be goods and services acquired by the registered person for the principal purpose of making taxable supplies; and the Commissioner shall allow that person to make a deduction under section 20(3) of this Act of the tax charged thereon.
 
-- **(3)** This section shall not apply in relation to any goods and services acquired by the registered person in connection with
+- **(3)** This section shall not apply in relation to any goods and services acquired by the registered person in connection with—
 
   - **(a)** any matter or assessment arising from a return (being a return of income furnished under the provisions of the Income Tax Act 1976 or the Tax Administration Act 1994 or a return furnished under the provisions of the Goods and Services Tax Act 1985) that, in the opinion of the Commissioner, was fraudulent or wilfully misleading:
 

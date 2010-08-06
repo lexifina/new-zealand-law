@@ -2,7 +2,7 @@
 
 - **(1)**
 
-- **(2)** Where an unincorporated body that carries on any taxable activity is registered pursuant to this Act,
+- **(2)** Where an unincorporated body that carries on any taxable activity is registered pursuant to this Act,—
 
   - **(a)** the members of that body shall not themselves be registered or liable to be registered under this Act in relation to the carrying on of that taxable activity; and
 
@@ -26,7 +26,7 @@
 
   Provided that any such thing done by one member shall be sufficient compliance with any such requirement.
 
-- **(6)** Notwithstanding anything in this section, but subject to subsections (3) to (3B), where anything is required to be done pursuant to this Act by or on behalf of an unincorporated body, not being a partnership, joint venture, or trustees of a trust, the affairs of which are managed by its members or a committee or committees of its members, it shall be the joint and several responsibility of
+- **(6)** Notwithstanding anything in this section, but subject to subsections (3) to (3B), where anything is required to be done pursuant to this Act by or on behalf of an unincorporated body, not being a partnership, joint venture, or trustees of a trust, the affairs of which are managed by its members or a committee or committees of its members, it shall be the joint and several responsibility of—
 
   - **(a)** every member holding office as president, chairman, treasurer, secretary, or any similar office; or
 

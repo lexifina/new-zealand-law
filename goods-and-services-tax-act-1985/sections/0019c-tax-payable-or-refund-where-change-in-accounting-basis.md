@@ -6,7 +6,7 @@
 
 > a - b
 
-  where
+  where—
 
   - **(a)** is an amount equal to the aggregate amount of the input tax deducted pursuant to section 20(3) of this Act in relation to the amounts due that are required to be shown in the list of creditors required to be prepared by the registered person under section 19B(3)(a)(i) of this Act; and
 
@@ -16,7 +16,7 @@
 
 > a - b
 
-  where
+  where—
 
   - **(a)** is an amount equal to the aggregate amount of output tax that would have been accounted for pursuant to section 20(3) of this Act, in relation to the amounts due that are required to be shown in the list of debtors required to be prepared by the registered person under section 19B(3)(a)(ii) of this Act, if the person had been accounting for tax payable on an invoice basis; and
 
@@ -26,7 +26,7 @@
 
 > a - b
 
-  where
+  where—
 
   - **(a)** is zero; and
 
@@ -36,7 +36,7 @@
 
 > a - b
 
-  where
+  where—
 
   - **(a)** is zero; and
 
@@ -46,7 +46,7 @@
 
 > a - b
 
-  where
+  where—
 
   - **(a)** is an amount equal to the aggregate amount of input tax deducted pursuant to section 20(3) of this Act in relation to the amounts due that are required to be shown in the list of creditors required to be prepared by the registered person under section 19B(3)(b) of this Act; and
 
@@ -56,7 +56,7 @@
 
 > a - b
 
-  where
+  where—
 
   - **(a)** is an amount equal to the aggregate amount of output tax that would have been accounted for pursuant to section 20(3) of this Act, in relation to the amounts due that are required to be shown in the list of debtors required to be prepared by the registered person under section 19B(3)(c) of this Act, if the person had been accounting for tax payable on a hybrid basis; and
 
@@ -64,22 +64,22 @@
 
 - **(8)** Subject to this Act, if, in relation to any particulars required to be furnished by section 19B of this Act, the amount determined in accordance with subsection (2) or subsection (3) or subsection (4) or subsection (5) of this section is a negative amount, the amount of that negative amount shall be refunded to the registered person by the Commissioner pursuant to section 46 of this Act.
 
-- **(9)** For the purposes of this Act, any previous adjustment made to input tax or output tax, as the case may be, when a registered person changed
+- **(9)** For the purposes of this Act, any previous adjustment made to input tax or output tax, as the case may be, when a registered person changed—
 
   - **(a)** from an invoice basis to a payments or a hybrid basis, as the case may be; or
 
   - **(b)** from a payments basis to an invoice or a hybrid basis, as the case may be; or
 
-  - **(c)** from a hybrid basis to an invoice or a payments basis, as the case may be,
+  - **(c)** from a hybrid basis to an invoice or a payments basis, as the case may be,—
 
   shall be deemed to have been deducted, or accounted for, as the case may be, pursuant to section 20(3) of this Act.
 
 ## History
 
-- Section 19C: inserted, on 31March 1991, by section 3(1) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
-- Section 19C(2): substituted, on 13March 1992, by section 6 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
-- Section 19C(3): substituted, on 13March 1992, by section 6 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
-- Section 19C(4): substituted, on 13March 1992, by section 6 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
-- Section 19C(5): substituted, on 13March 1992, by section 6 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
-- Section 19C(6): substituted, on 13March 1992, by section 6 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
-- Section 19C(7): substituted, on 13March 1992, by section 6 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
+- Section 19C: inserted, on 31 March 1991, by section 3(1) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 19C(2): substituted, on 13 March 1992, by section 6 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
+- Section 19C(3): substituted, on 13 March 1992, by section 6 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
+- Section 19C(4): substituted, on 13 March 1992, by section 6 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
+- Section 19C(5): substituted, on 13 March 1992, by section 6 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
+- Section 19C(6): substituted, on 13 March 1992, by section 6 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
+- Section 19C(7): substituted, on 13 March 1992, by section 6 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).

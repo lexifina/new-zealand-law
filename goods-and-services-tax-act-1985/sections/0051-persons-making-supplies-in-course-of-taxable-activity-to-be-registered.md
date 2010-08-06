@@ -1,6 +1,6 @@
 # Section 51: Persons making supplies in course of taxable activity to be registered
 
-- **(1)** Subject to this Act, every person who, on or after the 1st day of October 1986, carries on any taxable activity and is not registered, becomes liable to be registered
+- **(1)** Subject to this Act, every person who, on or after the 1st day of October 1986, carries on any taxable activity and is not registered, becomes liable to be registered—
 
   - **(a)** at the end of any month where the total value of supplies made in New Zealand in that month and the 11 months immediately preceding that month in the course of carrying on all taxable activities has exceeded $60,000 (or such larger amount as the Governor-General may, from time to time, by Order in Council declare):
 
@@ -8,7 +8,7 @@
 
   - **(b)** at the commencement of any month where there are reasonable grounds for believing that the total value of the supplies to be made in New Zealand in that month and the 11 months immediately following that month will exceed the amount specified in paragraph (a) of this section:
 
-    Provided that any such person shall not become liable where the Commissioner is satisfied that that value will exceed that amount in that period solely as a consequence of
+    Provided that any such person shall not become liable where the Commissioner is satisfied that that value will exceed that amount in that period solely as a consequence of—
 
   - **(c)** any ending of, including a premature ending of, or any substantial and permanent reduction in the size or scale of, any taxable activity carried on by that person; or
 
@@ -18,15 +18,15 @@
 
 - **(2)** Every person who, by virtue of subsection (1) of this section, becomes liable to be registered shall apply to the Commissioner in the prescribed form for registration under this Act, within 21 days of becoming so liable, and provide the Commissioner with such further particulars as the Commissioner may require for the purpose of registering that person.
 
-- **(3)** Notwithstanding subsections (1) and (2) of this section, every person who satisfies the Commissioner that, on or after the 1st day of October 1986,
+- **(3)** Notwithstanding subsections (1) and (2) of this section, every person who satisfies the Commissioner that, on or after the 1st day of October 1986,—
 
   - **(a)** that person is carrying on any taxable activity; or
 
-  - **(b)** that person intends to carry on any taxable activity from a specified date,
+  - **(b)** that person intends to carry on any taxable activity from a specified date,—
 
   may apply to the Commissioner in the prescribed form for registration under this Act, and provide the Commissioner with such further particulars as the Commissioner may require for the purpose of registering that person.
 
-- **(4)** Where any person has
+- **(4)** Where any person has—
 
   - **(a)** made application for registration pursuant to subsection (2) or subsection (3) of this section, and the Commissioner is satisfied that that person is eligible to be registered under this Act, that person shall be a registered person for the purposes of this Act with effect from such date as the Commissioner may determine; or
 

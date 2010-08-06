@@ -1,16 +1,16 @@
 # Section 12: Imposition of goods and services tax on imports
 
-- **(1)** Notwithstanding anything in this Act, a tax to be known as goods and services tax shall be levied, collected, and paid in accordance with the provisions of this section at the rate of 12.5 percent on the importation of goods (not being fine metal) into New Zealand, being goods that are
+- **(1)** Notwithstanding anything in this Act, a tax to be known as goods and services tax shall be levied, collected, and paid in accordance with the provisions of this section at the rate of 12.5 percent on the importation of goods (not being fine metal) into New Zealand, being goods that are—
 
   - **(a)** entered therein, or delivered, for home consumption under the Customs and Excise Act 1996; or
 
   - **(b)** entered for delivery to a manufacturing area licensed under section 12 of the Customs and Excise Act 1996; or
 
-  - **(c)** before their entry, or delivery, for home consumption or, as the case may be, entry for delivery to a manufacturing area licensed under section 12 of the Customs and Excise Act 1996, dealt with in breach of any provision of the Customs and Excise Act 1996,
+  - **(c)** before their entry, or delivery, for home consumption or, as the case may be, entry for delivery to a manufacturing area licensed under section 12 of the Customs and Excise Act 1996, dealt with in breach of any provision of the Customs and Excise Act 1996,—
 
   by reference to the value of the goods as determined under subsection (2) of this section.
 
-- **(1A)** Goods and services tax is not payable under subsection (1) for any goods if the Chief Executive of the New Zealand Customs Service is satisfied that, at the time of importation or entry for home consumption under the Customs and Excise Act 1996,
+- **(1A)** Goods and services tax is not payable under subsection (1) for any goods if the Chief Executive of the New Zealand Customs Service is satisfied that, at the time of importation or entry for home consumption under the Customs and Excise Act 1996,—
 
   - **(a)** the goods are intended solely for the use of an organisation, visiting force, expedition, or other body approved by the Chief Executive of the New Zealand Customs Service that may be established or temporarily based in New Zealand under an agreement or arrangement entered into by or on behalf of the Government of New Zealand with the Government of another State, the United Nations, or any other international organisation; or
 
@@ -32,7 +32,7 @@
 
   - **(b)** section 109 of the Customs and Excise Act 1996:
 
-    Provided that this paragraph shall apply only in respect of goods that are imported by the same person as the person who exported them from New Zealand if, at the time of their export from New Zealand, those goods were not
+    Provided that this paragraph shall apply only in respect of goods that are imported by the same person as the person who exported them from New Zealand if, at the time of their export from New Zealand, those goods were not—
 
     - **(i)** a supply of goods charged with tax at the rate of zero percent pursuant to section 11 of this Act; or
 
@@ -42,19 +42,19 @@
 
     Provided that this paragraph shall not apply to any registered person in respect of goods imported for the purpose of carrying on that person's taxable activity if the person is entitled to make an input tax deduction under section 20(3) in respect of the goods; and
 
-  - **(d)** section 117 of the Customs and Excise Act 1996, where
+  - **(d)** section 117 of the Customs and Excise Act 1996, where—
 
     - **(i)** the specifications of the imported goods are not in accordance with the specifications of the goods ordered, or the imported goods are faulty; and
 
     - **(ii)** the recipient is either not a registered person, or is a registered person but is not entitled to make an input tax deduction under section 20(3) in respect of the imported goods; and
 
-    - **(iii)** the person who imported the goods exports the goods
+    - **(iii)** the person who imported the goods exports the goods—
 
       - **(A)** in the case of goods with the wrong specifications, within 2 months after their importation, or such longer period not exceeding 12 months after their importation as may be approved by the Customs; or
 
       - **(B)** in the case of faulty goods, within 12 months after their importation; and
 
-  - **(e)** reference numbers 40, 45, 70, 75, 80, 81, and 82 of Part2 of the Tariff (as defined in section2(1) of the Tariff Act 1988) if
+  - **(e)** reference numbers 40, 45, 70, 75, 80, 81, and 82 of Part 2 of the Tariff (as defined in section 2(1) of the Tariff Act 1988) if—
 
     - **(i)** the goods are entitled to be entered under any of these reference numbers; or
 
@@ -64,7 +64,7 @@
 
 - **(5)** No liability to goods and services tax shall arise under any provision of the Customs and Excise Act 1996 by virtue of the operation of subsection (3) or subsection (4) of this section.
 
-- **(6)** For the purposes of this section,
+- **(6)** For the purposes of this section,—
 
   - **(a)** the terms **fine metal**, **New Zealand**, **person**, and **registered person** have the same meanings as defined in section 2 of this Act:
 
@@ -72,11 +72,11 @@
 
 ## History
 
-- Section 12: substituted, on 1October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 12(1A): inserted, on 27September 2001, by section 3 of the Goods And Services Tax Amendment Act 2001 (2001 No 68).
-- Section 12(4)(c): amended, on 1October 1996, by section 53(1) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 12: substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 12(1A): inserted, on 27 September 2001, by section 3 of the Goods And Services Tax Amendment Act 2001 (2001 No 68).
+- Section 12(4)(c): amended, on 1 October 1996, by section 53(1) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
 - Section 12(4)(c) proviso: amended, by section 91(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 12(4)(d): amended, on 1October 1996, by section 53(2) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
-- Section 12(4)(d)(ii): amended, on 21June 2005, by section 156 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 12(4)(e): substituted, on 1January 2010, by section 9(6) of the Tariff Amendment Act 2009 (2009 No62).
+- Section 12(4)(d): amended, on 1 October 1996, by section 53(2) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 12(4)(d)(ii): amended, on 21 June 2005, by section 156 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 12(4)(e): substituted, on 1 January 2010, by section 9(6) of the Tariff Amendment Act 2009 (2009 No 62).
 - Section 12(4)(f): repealed, by section 91(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

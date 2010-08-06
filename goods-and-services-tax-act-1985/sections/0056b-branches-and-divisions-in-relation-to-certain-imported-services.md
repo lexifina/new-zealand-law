@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to a supply of services that is treated by section 8(4B) as being made in New Zealand.
 
-- **(2)** If a person carries on activities both inside and outside New Zealand through branches or divisions
+- **(2)** If a person carries on activities both inside and outside New Zealand through branches or divisions—
 
   - **(a)** each branch or division is treated as being a separate person; and
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 56B: inserted, on 1January 2005, by section 165 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 56B: inserted, on 1 January 2005, by section 165 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

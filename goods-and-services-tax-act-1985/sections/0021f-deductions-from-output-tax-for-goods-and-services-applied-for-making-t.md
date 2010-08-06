@@ -1,6 +1,6 @@
 # Section 21F: Deductions from output tax for goods and services applied for making taxable supplies
 
-- **(1)** For the purpose of this Act, the goods and services referred to in section 21E are treated as being supplied in the taxable period to the person or partnership, and the Commissioner must, to the extent that the goods and services are applied, allow the person or partnership to make a deduction under section 20(3) for the tax fraction of the lesser of
+- **(1)** For the purpose of this Act, the goods and services referred to in section 21E are treated as being supplied in the taxable period to the person or partnership, and the Commissioner must, to the extent that the goods and services are applied, allow the person or partnership to make a deduction under section 20(3) for the tax fraction of the lesser of—
 
   - **(a)** the cost of the goods and services, including any tax charged or input tax deduction claimed for the goods and services; and
 

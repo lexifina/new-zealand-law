@@ -1,6 +1,6 @@
 # Section 4: Meaning of term *open market value*
 
-- **(1)** For the purposes of this section
+- **(1)** For the purposes of this section—
 
   - **(a)** the term **similar supply**, in relation to a supply of goods and services, means any other supply of goods and services that, in respect of the characteristics, quality, quantity, functional components, materials, and reputation of the goods and services first mentioned, is the same as, or closely or substantially resembles, that supply of goods and services:
 
@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 4(1)(b): substituted, on 3December 1985, by section 4 of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 4(3): amended, on 24March 1988, by section 3 of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 4(1)(b): substituted, on 3 December 1985, by section 4 of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 4(3): amended, on 24 March 1988, by section 3 of the Goods and Services Tax Amendment Act 1988 (1988 No 7).

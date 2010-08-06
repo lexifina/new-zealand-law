@@ -11,4 +11,4 @@
 ## History
 
 - Section 23(2): repealed, by section 101(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 23(3): repealed, on 21December 2004, by section 153(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 23(3): repealed, on 21 December 2004, by section 153(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

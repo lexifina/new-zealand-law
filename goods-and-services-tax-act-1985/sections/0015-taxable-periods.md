@@ -34,5 +34,5 @@
 
 ## History
 
-- Section 15: substituted, on 1October 2007, by section 291(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 15(2)(a): amended, on 1April 2009, by section 25 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section 15: substituted, on 1 October 2007, by section 291(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 15(2)(a): amended, on 1 April 2009, by section 25 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).

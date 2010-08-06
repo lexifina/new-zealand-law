@@ -2,13 +2,13 @@
 
 - **(1)** Except as otherwise provided in this section, a supplier, being a registered person, making a taxable supply to a recipient, being a registered person, shall, at the request of the recipient, provide that recipient, within 28 days of the making of that request, with a tax invoice containing such particulars as are specified in this section:
 
-  Provided that
+  Provided that—
 
   - **(a)** it shall not be lawful to issue more than one tax invoice for each taxable supply:
 
   - **(b)** if a registered person claims to have lost the original tax invoice, the supplier or the recipient, as the case may be, may provide a copy clearly marked *copy only*.
 
-- **(2)** Where a recipient, being a registered person, creates a document containing the particulars specified in this section and purporting to be a tax invoice in respect of a taxable supply of goods and services made to the recipient by a supplier, being a registered person, that document shall be deemed to be a tax invoice provided by the supplier under subsection (1) of this section where
+- **(2)** Where a recipient, being a registered person, creates a document containing the particulars specified in this section and purporting to be a tax invoice in respect of a taxable supply of goods and services made to the recipient by a supplier, being a registered person, that document shall be deemed to be a tax invoice provided by the supplier under subsection (1) of this section where—
 
   - **(a)** the Commissioner has granted prior approval for the issue of such documents by a recipient or class or classes of recipients in relation to the taxable supplies or class or classes of taxable supplies to which the documents relate; and
 
@@ -38,7 +38,7 @@
 
   - **(f)** the quantity or volume of the goods and services supplied:
 
-  - **(g)** either
+  - **(g)** either—
 
     - **(i)** the total amount of the tax charged, the consideration, excluding tax, and the consideration, inclusive of tax for the supply; or
 
@@ -60,7 +60,7 @@
 
 - **(5)** Notwithstanding any other provision of this Act, a supplier shall not be required to provide a tax invoice if the consideration in money for a supply does not exceed $50 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare).
 
-- **(6)** Where the Commissioner is satisfied that there are or will be sufficient records available to establish the particulars of any supply or class of supplies, and that it would be impractical to require that a tax invoice be issued pursuant to this section, the Commissioner may determine that, subject to any conditions that the Commissioner may consider necessary,
+- **(6)** Where the Commissioner is satisfied that there are or will be sufficient records available to establish the particulars of any supply or class of supplies, and that it would be impractical to require that a tax invoice be issued pursuant to this section, the Commissioner may determine that, subject to any conditions that the Commissioner may consider necessary,—
 
   - **(a)** any one or more of the particulars specified in subsection (3) or subsection (4) of this section shall not be contained on a tax invoice; or
 
@@ -82,7 +82,7 @@
 
   Provided that this subsection shall not require that recipient to keep such records where the consideration in money for that supply does not exceed $50 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare).
 
-- **(8)** Where any amount of tax charged is required to be shown on any tax invoice, and that amount consists of any number of dollars and cents together with any fraction or part of a cent, that fraction or part of that cent,
+- **(8)** Where any amount of tax charged is required to be shown on any tax invoice, and that amount consists of any number of dollars and cents together with any fraction or part of a cent, that fraction or part of that cent,—
 
   - **(a)** if less than or equal to half of that cent, may be disregarded for the purposes of this section:
 

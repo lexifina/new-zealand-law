@@ -1,12 +1,12 @@
 # Section 45: Refund of excess tax
 
-- **(1)** Subject to this Part, and to Part 11 of the Tax Administration Act 1994, the Commissioner must refund an amount that a person has paid as tax if
+- **(1)** Subject to this Part, and to Part 11 of the Tax Administration Act 1994, the Commissioner must refund an amount that a person has paid as tax if—
 
   - **(a)** the Commissioner is satisfied that the amount represents an excess over the amount properly payable for a taxable period; and
 
   - **(b)** the 4-year period referred to in section 108A of the Tax Administration Act 1994 has not ended.
 
-- **(2)** Despite section 20(5), the Commissioner must refund an amount that a person has paid as tax if
+- **(2)** Despite section 20(5), the Commissioner must refund an amount that a person has paid as tax if—
 
   - **(a)** the Commissioner is satisfied that the person paid the amount as a result of an amendment to an assessment that increased the amount of tax payable by the registered person; and
 
@@ -14,7 +14,7 @@
 
   - **(c)** the 4-year period beginning from the end of the year in which the assessment was amended has not ended.
 
-- **(3)** Despite section 20(5), the Commissioner must refund an amount to a person if
+- **(3)** Despite section 20(5), the Commissioner must refund an amount to a person if——
 
   - **(a)**
 
@@ -24,11 +24,11 @@
 
   - **(d)** the 4-year period beginning from the end of the year in which the refund was made has not ended.
 
-- **(4)** The Commissioner may refund an overpayment of tax that is referred to in subsection (2) or (3) after the end of the 4-year period referred to in the subsection, if
+- **(4)** The Commissioner may refund an overpayment of tax that is referred to in subsection (2) or (3) after the end of the 4-year period referred to in the subsection, if—
 
   - **(a)** the overpayment of tax is the result of a clear mistake or simple oversight of the person; and
 
-  - **(b)** the refund is made
+  - **(b)** the refund is made—
 
     - **(i)** within the period of 4 years beginning from the end of the 4-year period referred to in the subsection:
 

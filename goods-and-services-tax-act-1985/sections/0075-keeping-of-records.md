@@ -2,7 +2,7 @@
 
 - **(1)** For the purposes of this section, the term **records** includes books of account (whether contained in a manual, mechanical, or electronic format) recording receipts or payments or income or expenditure, and also includes vouchers, bank statements, invoices, tax invoices, credit notes, debit notes, receipts, and such other documents as are necessary to verify the entries in any such books of account.
 
-- **(2)** Without limiting the generality of subsection (1) of this section, the records required to be kept and retained, pursuant to subsection (3) of this section, shall contain
+- **(2)** Without limiting the generality of subsection (1) of this section, the records required to be kept and retained, pursuant to subsection (3) of this section, shall contain—
 
   - **(a)** a record of all goods and services supplied by or to that registered person showing the goods and services, and the suppliers or their agents, in sufficient detail to enable the goods and services, the suppliers, or the agents to be readily identified by the Commissioner, and all invoices, tax invoices, credit notes, and debit notes relating thereto; and
 
@@ -14,13 +14,13 @@
 
   Provided that the Commissioner may, in the Commissioner's discretion, on application in writing being made to the Commissioner in that behalf, authorise any such registered person, by notification in writing, to keep and retain outside New Zealand or, as the case may be, in a language other than the English language, such of those records as the Commissioner determines.
 
-- **(4)** This section shall not require the retention of any records
+- **(4)** This section shall not require the retention of any records—
 
   - **(a)** in respect of which the Commissioner has given notice in writing that retention is not required:
 
   - **(b)** of a company which has been liquidated.
 
-- **(5)** The Commissioner may, by notice in writing given before the expiry of the 7-year retention period specified in subsection (3) of this section, require a registered person to retain the records specified in that subsection for a further period not exceeding 3 years following the expiry of the 7-year period where
+- **(5)** The Commissioner may, by notice in writing given before the expiry of the 7-year retention period specified in subsection (3) of this section, require a registered person to retain the records specified in that subsection for a further period not exceeding 3 years following the expiry of the 7-year period where—
 
   - **(a)** the affairs of the registered person are or have been under audit or investigation by the Commissioner; or
 

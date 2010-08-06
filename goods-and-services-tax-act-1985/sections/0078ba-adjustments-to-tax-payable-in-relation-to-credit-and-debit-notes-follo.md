@@ -1,28 +1,28 @@
 # Section 78BA: Adjustments to tax payable in relation to credit and debit notes following change in rate of tax
 
-- **(1)** Subject to subsection (6) of section 78B of this Act, where
+- **(1)** Subject to subsection (6) of section 78B of this Act, where—
 
   - **(a)** there is a change in the rate of tax imposed by section 8 of this Act; and
 
   - **(b)** any registered person (being a supplier) has made an adjustment pursuant to section 78B of this Act in respect of any qualifying supply made by that person; and
 
-  - **(c)** that registered person subsequently issues a debit note or credit note (in accordance with section 25 of this Act) in respect of a qualifying supply made for which payment has not been received as at the time of the issue of that debit note or credit note,
+  - **(c)** that registered person subsequently issues a debit note or credit note (in accordance with section 25 of this Act) in respect of a qualifying supply made for which payment has not been received as at the time of the issue of that debit note or credit note,—
 
   that registered person shall, in the taxable period in which the debit note or credit note is issued, adjust the amount of tax payable under section 20 of this Act by an amount calculated in accordance with this section.
 
-- **(2)** Where
+- **(2)** Where—
 
   - **(a)** there is a change in the rate of tax imposed by section 8 of this Act; and
 
   - **(b)** any registered person (being a recipient) has made an adjustment pursuant to section 78B of this Act in respect of any qualifying supply received by that person; and
 
-  - **(c)** that registered person has subsequently, in respect of any qualifying supply,
+  - **(c)** that registered person has subsequently, in respect of any qualifying supply,—
 
     - **(i)** been issued with a debit note or credit note; or
 
-    - **(ii)** received written or other notice, or otherwise knows that any tax invoice held is incorrect,
+    - **(ii)** received written or other notice, or otherwise knows that any tax invoice held is incorrect,—
 
-    for which payment has not been made as at the time of the receipt of that debit note or credit note, or other notice, or knowledge,
+    for which payment has not been made as at the time of the receipt of that debit note or credit note, or other notice, or knowledge,—
 
   that registered person shall, in the taxable period in which the debit note or credit note or other notice or knowledge was received, adjust the amount of tax payable under section 20 of this Act by an amount calculated in accordance with this section.
 
@@ -32,13 +32,13 @@
 
   - **(b)** multiply the resulting total by an amount equal to the old tax fraction subtracted from the new tax fraction (as respectively calculated in accordance with section 2 of this Act immediately before and immediately after the new rate of tax comes into force).
 
-- **(4)** For the purposes of subsection (1) of this section, the amount of the adjustment pursuant to this section shall be deemed to be
+- **(4)** For the purposes of subsection (1) of this section, the amount of the adjustment pursuant to this section shall be deemed to be—
 
   - **(a)** output tax where the amount of the adjustment is a positive amount; and
 
   - **(b)** input tax where the amount of the adjustment is a negative amount.
 
-- **(5)** For the purposes of subsection (2) of this section, the amount of the adjustment pursuant to this section shall be deemed to be
+- **(5)** For the purposes of subsection (2) of this section, the amount of the adjustment pursuant to this section shall be deemed to be—
 
   - **(a)** output tax where the amount of the adjustment is a negative amount; and
 

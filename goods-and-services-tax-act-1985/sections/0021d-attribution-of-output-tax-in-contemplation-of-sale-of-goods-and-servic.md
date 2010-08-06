@@ -1,6 +1,6 @@
 # Section 21D: Attribution of output tax in contemplation of sale of goods and services
 
-Despite section 21(1), a registered person is not treated as supplying goods and services in the course or furtherance of their taxable activity if
+Despite section 21(1), a registered person is not treated as supplying goods and services in the course or furtherance of their taxable activity if—
 
 - **(a)** the goods or services are sold after the person has attributed output tax at the time specified in section 21C(1)(a); and
 

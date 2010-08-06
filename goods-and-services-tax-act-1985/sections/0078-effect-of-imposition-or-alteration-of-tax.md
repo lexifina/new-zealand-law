@@ -1,6 +1,6 @@
 # Section 78: Effect of imposition or alteration of tax
 
-- **(1)** For the purposes of this section the expression **alteration in the law** means the coming into force of the provisions of this Act or any amendment to this Act by which
+- **(1)** For the purposes of this section the expression **alteration in the law** means the coming into force of the provisions of this Act or any amendment to this Act by which—
 
   - **(a)** a supply of goods and services is charged with, or exempted from, tax; or
 

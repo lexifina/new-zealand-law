@@ -4,7 +4,7 @@
 
   - **(a)** a person who is not otherwise a registered person but who supplies goods or services, representing that tax is charged on the supply:
 
-  - **(b)** if goods are treated by section 5(2) as being supplied by a person
+  - **(b)** if goods are treated by section 5(2) as being supplied by a person—
 
     - **(i)** the person selling the goods, if subparagraph (ii) does not apply; or
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 51B: inserted, on 21December 2004, by section 158 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 51B: inserted, on 21 December 2004, by section 158 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

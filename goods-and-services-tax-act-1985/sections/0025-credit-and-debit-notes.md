@@ -1,6 +1,6 @@
 # Section 25: Credit and debit notes
 
-- **(1)** This section shall apply where, in relation to the supply of goods and services by any registered person,
+- **(1)** This section shall apply where, in relation to the supply of goods and services by any registered person,—
 
   - **(a)** that supply of goods and services has been cancelled; or
 
@@ -8,21 +8,21 @@
 
   - **(b)** the previously agreed consideration for that supply of goods and services has been altered, whether due to the offer of a discount or otherwise; or
 
-  - **(c)** the goods and services or part of those goods and services supplied have been returned to the supplier,
+  - **(c)** the goods and services or part of those goods and services supplied have been returned to the supplier,—
 
-  and the supplier has
+  and the supplier has—
 
   - **(d)** provided a tax invoice in relation to that supply and as a result of any one or more of the above events, the amount shown thereon as tax charged on that supply is incorrect; or
 
   - **(e)** furnished a return in relation to the taxable period for which output tax on that supply is attributable and, as a result of any one or more of the above events, has accounted for an incorrect amount of output tax on that supply.
 
-- **(2)** Where a supplier has accounted for an incorrect amount of output tax as specified in subsection (1)(e) of this section, that supplier shall make an adjustment in calculating the tax payable by that supplier in the return for the taxable period during which it has become apparent that the output tax is incorrect, and if
+- **(2)** Where a supplier has accounted for an incorrect amount of output tax as specified in subsection (1)(e) of this section, that supplier shall make an adjustment in calculating the tax payable by that supplier in the return for the taxable period during which it has become apparent that the output tax is incorrect, and if—
 
   - **(a)** the output tax properly charged in relation to that supply exceeds the output tax actually accounted for by the supplier, the amount of that excess shall be deemed to be tax charged on a taxable supply made by that supplier and be attributable to the taxable period in which the adjustment is to be made, and not attributable to any prior taxable period:
 
   - **(b)** the output tax actually accounted for exceeds the output tax properly charged in relation to that supply, that supplier shall make a deduction under section 20(3) of this Act of the amount of that excess.
 
-- **(3)** Subject to this section, where a tax invoice has been provided as specified in subsection (1)(d) of this section, and
+- **(3)** Subject to this section, where a tax invoice has been provided as specified in subsection (1)(d) of this section, and—
 
   - **(a)** the amount shown as tax charged on that tax invoice exceeds the actual tax charged in respect of that supply, the supplier shall provide the recipient with a credit note, containing the following particulars:
 
@@ -34,7 +34,7 @@
 
     - **(iv)** the date on which the credit note was issued:
 
-    - **(v)** either
+    - **(v)** either—
 
       - **(A)** the amount of consideration for that supply contained in the tax invoice referred to above, the correct amount of consideration for the supply, the difference between those 2 amounts, and the tax charged in respect of that supply to the extent that it relates to the amount of that difference; or
 
@@ -54,7 +54,7 @@
 
     - **(iv)** the date on which the debit note was issued:
 
-    - **(v)** either
+    - **(v)** either—
 
       - **(A)** the amount of consideration for that supply contained in the tax invoice referred to above, the correct amount of consideration for the supply, the difference between those 2 amounts, and the tax charged in respect of that supply to the extent that it relates to the amount of that difference; or
 
@@ -64,7 +64,7 @@
 
     - **(vii)** a brief explanation of the circumstances giving rise to the issuing of the debit note:
 
-  Provided that
+  Provided that—
 
   - **(c)** it shall not be lawful to issue more than one credit note or debit note for the amount of the excess:
 
@@ -72,7 +72,7 @@
 
   - **(e)** a supplier shall not be required to provide a recipient with a credit note pursuant to paragraph (a) of this subsection in any case where and to the extent that the amount of the excess referred to in that paragraph arises as a result of the recipient taking up a prompt payment discount offered by the supplier and that the terms of the prompt payment discount offer are clearly stated on the face of the tax invoice.
 
-- **(3A)** Where a recipient, being a registered person, creates a document containing the particulars specified in this section and purporting to be a credit note or a debit note in respect of a supply of goods and services made to the recipient by a supplier, being a registered person, that document shall be deemed to be a credit note or, as the case may be, a debit note provided by the supplier under subsection (3) of this section where
+- **(3A)** Where a recipient, being a registered person, creates a document containing the particulars specified in this section and purporting to be a credit note or a debit note in respect of a supply of goods and services made to the recipient by a supplier, being a registered person, that document shall be deemed to be a credit note or, as the case may be, a debit note provided by the supplier under subsection (3) of this section where—
 
   - **(a)** the Commissioner has granted prior approval for the issue of such documents by a recipient or class or classes of recipients in relation to the supplies or class or classes of supplies to which the documents relate; and
 
@@ -80,23 +80,23 @@
 
   - **(c)** a copy of any such document is provided to the supplier and another copy is retained by the recipient:
 
-  Provided that
+  Provided that—
 
   - **(d)** where a credit note is issued pursuant to this subsection, any credit note issued by the supplier in respect of that supply shall be deemed not to be a credit note for the purposes of this Act:
 
   - **(e)** where a debit note is issued pursuant to this subsection, any debit note issued by the supplier in respect of that supply shall be deemed not to be a debit note for the purposes of this Act.
 
-- **(3B)** Where the Commissioner is satisfied that there are or will be sufficient records available to establish the particulars of any supply or class of supplies, and that it would be impractical to require that a credit note or a debit note be issued pursuant to this section, the Commissioner may determine that, subject to any conditions that the Commissioner may consider necessary,
+- **(3B)** Where the Commissioner is satisfied that there are or will be sufficient records available to establish the particulars of any supply or class of supplies, and that it would be impractical to require that a credit note or a debit note be issued pursuant to this section, the Commissioner may determine that, subject to any conditions that the Commissioner may consider necessary,—
 
   - **(a)** any one or more of the particulars specified in paragraph (a) or, as the case may be, paragraph (b) of subsection (3) of this section shall not be contained in a credit note or, as the case may be, a debit note; or
 
   - **(b)** a credit note or, as the case may be, a debit note is not required to be issued.
 
-- **(3C)** Notwithstanding anything in subsection (3) of this section where, in relation to any taxable supplies, or a class or classes of taxable supplies, made by a supplier to a recipient, or a class or classes of recipients,
+- **(3C)** Notwithstanding anything in subsection (3) of this section where, in relation to any taxable supplies, or a class or classes of taxable supplies, made by a supplier to a recipient, or a class or classes of recipients,—
 
   - **(a)** the supplier has provided, in terms of section 24 of this Act, one or more tax invoices to a recipient in respect of those taxable supplies; and
 
-  - **(b)** the Commissioner is satisfied that there are or will be sufficient records available to establish the particulars of those taxable supplies to a recipient,
+  - **(b)** the Commissioner is satisfied that there are or will be sufficient records available to establish the particulars of those taxable supplies to a recipient,—
 
   the Commissioner may determine in respect of any recipient, or class or classes of recipients, that, subject to any conditions that the Commissioner may consider necessary, the supplier may issue one credit note or debit note to each recipient with respect to those tax invoices.
 
@@ -104,7 +104,7 @@
 
 - **(5)** Where any recipient, being a registered person, has been issued with a debit note pursuant to subsection (3)(b) of this section, and has made a deduction of any amount of input tax in any taxable period in respect of that supply of goods and services to which that debit note relates, the recipient shall make a deduction under section 20(3) of this Act of the amount of the excess referred to in subsection (3)(b) of this section in the taxable period in which the debit note is issued, to the extent that the output tax properly charged exceeds the input tax deducted.
 
-- **(6)** Where any amount of tax charged is required to be shown on any credit note or debit note, and that amount consists of any number of dollars and cents together with any fraction or part of a cent, that fraction or part of that cent,
+- **(6)** Where any amount of tax charged is required to be shown on any credit note or debit note, and that amount consists of any number of dollars and cents together with any fraction or part of a cent, that fraction or part of that cent,—
 
   - **(a)** if less than or equal to half of that cent, may be disregarded for the purposes of this section:
 

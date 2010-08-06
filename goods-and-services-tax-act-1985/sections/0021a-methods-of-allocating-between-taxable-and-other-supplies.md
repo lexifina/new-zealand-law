@@ -10,7 +10,7 @@
 
 | Total value of exempt supplies for taxable period |
 | --- |
-|  |
+| ————————————————————————— |
 | Total value of all supplies for taxable period. |
 
 - **(3)** A registered person must choose a method that ensures a fair and reasonable result.

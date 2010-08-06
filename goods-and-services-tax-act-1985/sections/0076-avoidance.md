@@ -2,7 +2,7 @@
 
 - **(1)** A tax avoidance arrangement entered into by a person is void against the Commissioner for tax purposes.
 
-- **(2)** A tax avoidance arrangement is one that directly or indirectly
+- **(2)** A tax avoidance arrangement is one that directly or indirectly—
 
   - **(a)** has tax avoidance as its purpose or effect; or
 
@@ -10,7 +10,7 @@
 
 - **(3)** If a tax avoidance arrangement is void against the Commissioner, the Commissioner may adjust the amount of tax payable by, or the amount of tax refundable to, a registered person affected by the arrangement, whether or not the registered person is a party to the arrangement, in the manner the Commissioner considers appropriate to counteract any tax advantage obtained by the registered person from or under the arrangement.
 
-- **(4)** For the purpose of subsection (3), the Commissioner may, in addition to any other treatment the Commissioner considers appropriate, treat
+- **(4)** For the purpose of subsection (3), the Commissioner may, in addition to any other treatment the Commissioner considers appropriate, treat—
 
   - **(a)** a person who is not a registered person and who is a party to or has participated in an arrangement as being a registered person:
 
@@ -20,11 +20,11 @@
 
   - **(d)** a supply of goods and services as having been made, or consideration for the supply as having been given, at open market value.
 
-- **(5)** Subsection (6) applies if
+- **(5)** Subsection (6) applies if—
 
   - **(a)** a person (person A) enters into an arrangement on or after 22 August 1985 whereby a taxable activity formerly carried on by person A is carried on, in whole or in part, by another person (person B) or other persons; and
 
-  - **(b)** either
+  - **(b)** either—
 
     - **(i)** person A and person B are associated persons; or
 
@@ -34,11 +34,11 @@
 
 - **(7)** The Commissioner may, having regard to the circumstances of the case and if the Commissioner considers it equitable to do so, determine that subsection (6) does not apply to person A, person B or the other persons.
 
-- **(8)** For the purpose of this section
+- **(8)** For the purpose of this section—
 
   **arrangement** means a contract, agreement, plan or understanding, whether enforceable or unenforceable, including all steps and transactions by which it is carried into effect
 
-  **tax avoidance** includes
+  **tax avoidance** includes—
 
   - **(a)** a reduction in the liability of a registered person to pay tax:
 

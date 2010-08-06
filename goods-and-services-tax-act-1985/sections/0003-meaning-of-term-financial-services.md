@@ -22,7 +22,7 @@
 
   - **(j)** the provision, or transfer of ownership, of an interest in a superannuation scheme, or the management of a superannuation scheme:
 
-  - **(k)** the provision or assignment of a futures contract through a defined market or at arm's length if
+  - **(k)** the provision or assignment of a futures contract through a defined market or at arm's length if—
 
     - **(i)** the contract does not provide for the delivery of a commodity; or
 
@@ -36,7 +36,7 @@
 
   - **(l)** agreeing to do, or arranging, any of the activities specified in paragraphs (a) to (ka) of this subsection, other than advising thereon:
 
-  - **(m)** the investment in an entity, if
+  - **(m)** the investment in an entity, if—
 
     - **(i)** the investment is in an equity security equal to or greater than 10% of all equity securities issued by the entity or in a participatory security equal to or greater than 10% of all participatory securities issued by the entity; and
 
@@ -44,7 +44,7 @@
 
   - **(n)** the evaluation by an investor of an investment referred to in paragraph (m) in an entity and the planning or acting by the investor to influence the management of an entity for the principal purpose of preserving or increasing the value of such an investment.
 
-- **(2)** For the purposes of this section
+- **(2)** For the purposes of this section—
 
   **cheque** means a cheque as defined in the Bills of Exchange Act 1908, an instrument specified in section 5(2) of the Cheques Act 1960, a postal note, a money order, a traveller's cheque, or any order or authorisation (whether in writing, by electronic means, or otherwise) to a financial institution to credit or debit any account
 
@@ -56,7 +56,7 @@
 
   **equity security** means any interest in or right to a share in the capital of a body corporate
 
-  **general accounting and record package services**, in relation to financial services, includes
+  **general accounting and record package services**, in relation to financial services, includes—
 
   - **(a)** the provision of any financial clearing system which may form part of a settlement process; and
 
@@ -64,7 +64,7 @@
 
   - **(c)** the maintenance of those customers' accounts; and
 
-  - **(d)** the provision of any ancillary services (such as network management, software support and development) supplied in relation to the services referred to in any of paragraphs (a), (b), and (c) of this definition,
+  - **(d)** the provision of any ancillary services (such as network management, software support and development) supplied in relation to the services referred to in any of paragraphs (a), (b), and (c) of this definition,—
 
   but does not include the services referred to in paragraphs (a) to (d) of this definition where those services are supplied by a supplier of a financial service and are reasonably incidental and necessary to the supply of that financial service by that supplier of the financial service
 
@@ -88,7 +88,7 @@
 
 - **(3C)** Despite subsection (2), a person who is a party to an arrangement that is not a credit contract but is a credit contract under section 7 of the Credit Contracts and Consumer Finance Act 2003 may elect that the arrangement be treated under this section as being a credit contract in relation to the person.
 
-- **(4)** Despite this section, **financial services** does not include
+- **(4)** Despite this section, **financial services** does not include—
 
   - **(a)** the assignment or other transfer of a right to receive payment in relation to a taxable supply if, as a result of the assignment or transfer, output tax for the supply would not be or become attributable to a taxable period for the purpose of section 20(4):
 
@@ -100,20 +100,20 @@
 
 - Section 3(1)(k): substituted, by section 83(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 3(1)(kaa): inserted, by section 83(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 3(1)(ka): inserted, on 3December 1985, by section 3(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 3(1)(l): amended, on 18December 2006, by section 212 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81)
-- Section 3(1)(l): amended, on 3December 1985, by section 3(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 3(1)(m): added, on 18December 2006, by section 212 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 3(1)(n): added, on 18December 2006, by section 212 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 3(2) *credit contract*: substituted, on 1April 2005, by section 284(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 3(2) *general accounting and record package services*: inserted, on 19December 1989, by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 3(1)(ka): inserted, on 3 December 1985, by section 3(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 3(1)(l): amended, on 18 December 2006, by section 212 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81)
+- Section 3(1)(l): amended, on 3 December 1985, by section 3(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 3(1)(m): added, on 18 December 2006, by section 212 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 3(1)(n): added, on 18 December 2006, by section 212 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 3(2) *credit contract*: substituted, on 1 April 2005, by section 284(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(2) *general accounting and record package services*: inserted, on 19 December 1989, by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 3(2) *life insurance contract*: substituted by section 78(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
-- Section 3(2) *life insurance contract*: amended, on 1April 2007, by section 3(2) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
-- Section 3(2) *life insurance contract*: amended, on 26April 2005, by section 3(1) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
-- Section 3(2) *superannuation scheme*: substituted, on 1July 1989, by section 2(3) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- Section 3(3)(b): repealed, on 3April 2006, by section 284(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 3(3)(c): amended, on 1July 1994, by section 142 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 3(3B): inserted, on 1April 2005, by section 284(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 3(3C): inserted, on 1April 2005, by section 284(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(2) *life insurance contract*: amended, on 1 April 2007, by section 3(2) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
+- Section 3(2) *life insurance contract*: amended, on 26 April 2005, by section 3(1) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
+- Section 3(2) *superannuation scheme*: substituted, on 1 July 1989, by section 2(3) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- Section 3(3)(b): repealed, on 3 April 2006, by section 284(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(3)(c): amended, on 1 July 1994, by section 142 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 3(3B): inserted, on 1 April 2005, by section 284(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(3C): inserted, on 1 April 2005, by section 284(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(4): substituted, by section 83(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 3(5): added, on 19December 1989, by section 3(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 3(5): added, on 19 December 1989, by section 3(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).

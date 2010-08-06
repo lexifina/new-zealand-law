@@ -1,6 +1,6 @@
 # Section 78D: Liability to pay past tax, etc, not affected by alteration in the law
 
-Except as otherwise expressly provided in any enactment, the repeal or amendment of any provision of this Act shall not affect any liability or right of any person or of the Crown that existed under that provision immediately before its repeal or amendment, and in particular,
+Except as otherwise expressly provided in any enactment, the repeal or amendment of any provision of this Act shall not affect any liability or right of any person or of the Crown that existed under that provision immediately before its repeal or amendment, and in particular,—
 
 - **(a)** any liability to tax, or to any fine or penalty, of any person pursuant to the repealed or amended provision, and the right of the Crown to any revenue, tax, fee, fine, or penalty pursuant to the repealed or amended provision, shall not be affected by the repeal or amendment; and
 

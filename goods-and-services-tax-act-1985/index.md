@@ -82,7 +82,7 @@
 
 ### Part 4: Assessment of tax
 
-> Part 4: repealed, on 21December 2004, by section 154(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+> Part 4: repealed, on 21 December 2004, by section 154(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 - [Section 27: Assessment of tax](sections/0027-assessment-of-tax.md) *(repealed)*
 - [Section 28: Validity of assessments not affected by failure to comply with Act](sections/0028-validity-of-assessments-not-affected-by-failure-to-comply-with-act.md) *(repealed)*
@@ -92,7 +92,7 @@
 
 ### Part 5: Objections
 
-> Part 5: repealed, on 1October 1996, by section 8(1) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+> Part 5: repealed, on 1 October 1996, by section 8(1) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 - [Section 32: Objections to certain decisions](sections/0032-objections-to-certain-decisions.md) *(repealed)*
 - [Section 33: Objections to assessments](sections/0033-objections-to-assessments.md) *(repealed)*

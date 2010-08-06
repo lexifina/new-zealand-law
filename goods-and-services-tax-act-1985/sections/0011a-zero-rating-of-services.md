@@ -2,7 +2,7 @@
 
 - **(1)** A supply of services that is chargeable with tax under section 8 must be charged at the rate of 0% in the following situations:
 
-  - **(a)** the services, not being ancillary transport activities such as loading, unloading and handling, are the transport of passengers or goods
+  - **(a)** the services, not being ancillary transport activities such as loading, unloading and handling, are the transport of passengers or goods—
 
     - **(i)** from a place outside New Zealand to another place outside New Zealand; or
 
@@ -16,7 +16,7 @@
 
   - **(c)** the services, including ancillary transport activities such as loading, unloading and handling, are the transport of goods from a place in New Zealand to another place in New Zealand to the extent that the services are supplied by the same supplier as part of the supply of services to which paragraph (a)(ii) or (a)(iii) applies; or
 
-  - **(cb)** the services, including ancillary activities such as loading, unloading, handling and storing, are the transport of household goods from a place in New Zealand to another place in New Zealand, if
+  - **(cb)** the services, including ancillary activities such as loading, unloading, handling and storing, are the transport of household goods from a place in New Zealand to another place in New Zealand, if—
 
     - **(i)** the services are supplied to a person who, at the time of the supply, is non-resident and outside New Zealand; and
 
@@ -40,9 +40,9 @@
 
   - **(j)** the services are physically performed outside New Zealand or are the arranging of services that are physically performed outside New Zealand; or
 
-  - **(k)** subject to subsection (2), the services are supplied to a person who is a non-resident and who is outside New Zealand at the time the services are performed, not being services which are
+  - **(k)** subject to subsection (2), the services are supplied to a person who is a non-resident and who is outside New Zealand at the time the services are performed, not being services which are—
 
-    - **(i)** supplied directly in connection with
+    - **(i)** supplied directly in connection with—
 
       - **(A)** land situated in New Zealand or any improvement to the land; or
 
@@ -52,13 +52,13 @@
 
   - **(l)** subject to subsection (2), the services are the supply of information to a person who is a non-resident and who is outside New Zealand at the time the services are performed, if the services are supplied directly in connection with moveable personal property situated in New Zealand at the time the services are performed; or
 
-  - **(m)** the services are supplied
+  - **(m)** the services are supplied—
 
     - **(i)** directly in connection with goods, the supply of which was subject to any one of section 11(1)(a) to (eb); and
 
     - **(ii)** to a recipient who, when the services are performed, is a non-resident and outside New Zealand; or
 
-  - **(ma)** the services relate to goods under warranty to the extent that the services are
+  - **(ma)** the services relate to goods under warranty to the extent that the services are—
 
     - **(i)** provided under the warranty; and
 
@@ -66,7 +66,7 @@
 
     - **(iii)** in respect of goods that were subject to tax under section 12(1); or
 
-  - **(n)** subject to subsection (4), the services are
+  - **(n)** subject to subsection (4), the services are—
 
     - **(i)** the filing, prosecution, granting, maintenance, transfer, assignment, licensing or enforcement of intellectual property rights, including patents, designs, trade marks, copyrights, plant variety rights, know-how, confidential information, trade secrets or similar rights; or
 
@@ -76,15 +76,15 @@
 
   - **(p)** the services are the acceptance of an obligation to refrain from carrying on a taxable activity if the activity would have occurred outside New Zealand; or
 
-  - **(q)** the services are financial services that are supplied in respect of a taxable period, by a registered person who has made an election under section 20F, to a registered person who makes supplies of goods and services such that taxable supplies that are not charged with tax at the rate of 0% under this paragraph or under paragraph (r) make up not less than 75% of the total value of the supplies in respect of
+  - **(q)** the services are financial services that are supplied in respect of a taxable period, by a registered person who has made an election under section 20F, to a registered person who makes supplies of goods and services such that taxable supplies that are not charged with tax at the rate of 0% under this paragraph or under paragraph (r) make up not less than 75% of the total value of the supplies in respect of—
 
     - **(i)** a 12-month period that includes the taxable period; or
 
     - **(ii)** a period acceptable to the Commissioner; or
 
-  - **(r)** the services are financial services that are supplied in respect of a taxable period, by a registered person who has made an election under section 20F, to a person who is a member of a group of companies for the purposes of section IA 6 of the Income Tax Act 2007 and
+  - **(r)** the services are financial services that are supplied in respect of a taxable period, by a registered person who has made an election under section 20F, to a person who is a member of a group of companies for the purposes of section IA 6 of the Income Tax Act 2007 and—
 
-    - **(i)** the members of the group make supplies of goods and services to persons who are not members of the group in respect of
+    - **(i)** the members of the group make supplies of goods and services to persons who are not members of the group in respect of—
 
       - **(A)** a 12-month period that includes the taxable period; or
 
@@ -92,7 +92,7 @@
 
     - **(ii)** not less than 75% of the total value of the supplies referred to in subparagraph (i) consists of taxable supplies that are not charged with tax at the rate of 0% under this paragraph or under paragraph (q); or
 
-  - **(s)** the services are an emissions unit and the supply is the transfer of the emissions unit under
+  - **(s)** the services are an emissions unit and the supply is the transfer of the emissions unit under—
 
     - **(i)** section 64 of the Climate Change Response Act 2002:
 
@@ -106,7 +106,7 @@
 
   - **(v)** the services are an emissions unit and the supply is a sale or other disposal of the emissions unit, other than a transfer of the emissions unit from the Crown without payment of a price; or
 
-  - **(w)** the supply is a sale or other disposal of services that are a unit
+  - **(w)** the supply is a sale or other disposal of services that are a unit—
 
     - **(i)** issued by reference to the sequestration, or avoidance of emission, of human-induced greenhouse gases; and
 
@@ -116,9 +116,9 @@
 
 - **(1B)** Subsection (1)(j) does not apply to a supply of services that is treated by section 8(4B) as being made in New Zealand unless the nature of the services is such that the services can be physically received at no time and place other than the time and place at which the services are physically performed.
 
-- **(2)** Subsection (1)(k) and (1)(l) do not apply to a supply of services under an agreement that is entered into, whether directly or indirectly, with a person (person A) who is a non-resident if
+- **(2)** Subsection (1)(k) and (1)(l) do not apply to a supply of services under an agreement that is entered into, whether directly or indirectly, with a person (person A) who is a non-resident if—
 
-  - **(a)** the performance of the services is, or it is reasonably foreseeable at the time the agreement is entered into that the performance of the services will be, received in New Zealand by another person (person B), including
+  - **(a)** the performance of the services is, or it is reasonably foreseeable at the time the agreement is entered into that the performance of the services will be, received in New Zealand by another person (person B), including—
 
     - **(i)** an employee of person A; or
 
@@ -128,7 +128,7 @@
 
 - **(3)** For the purpose of subsection (1)(k), (1)(l) and (1)(ma), and subsection (1)(n) as modified by subsection (4)(b), **outside New Zealand**, for a company or an unincorporated body that is not resident, includes a minor presence in New Zealand, or a presence that is not effectively connected with the supply.
 
-- **(4)** Subsection (1)(n) applies only to the extent that
+- **(4)** Subsection (1)(n) applies only to the extent that—
 
   - **(a)** the rights are for use outside New Zealand; or
 
@@ -141,31 +141,31 @@
 ## History
 
 - Section 11A: inserted, by section 90(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 11A(1)(b): amended, on 1June 2004, by section 41(3) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 11A(1)(bb): inserted, on 26March 2003, by section 156(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 11A(1)(b): amended, on 1 June 2004, by section 41(3) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 11A(1)(bb): inserted, on 26 March 2003, by section 156(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 11A(1)(cb): inserted, by section 149(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)(d): amended, by section 149(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 11A(1)(k): amended, on 25November 2003, by section 149(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 11A(1)(l): amended, on 25November 2003, by section 149(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 11A(1)(m): substituted, on 25November 2003, by section 149(4) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 11A(1)(m)(i): amended (with effect from 17May 2007), on 19December 2007, by section 274 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11A(1)(k): amended, on 25 November 2003, by section 149(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11A(1)(l): amended, on 25 November 2003, by section 149(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11A(1)(m): substituted, on 25 November 2003, by section 149(4) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11A(1)(m)(i): amended (with effect from 17 May 2007), on 19 December 2007, by section 274 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11A(1)(ma): inserted, by section 100(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 11A(1)(ma)(ii): amended, on 25November 2003, by section 149(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 11A(1)(p): amended, on 1January 2005 by section 149(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 11A(1)(q): added, on 1January 2005 by section 149(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 11A(1)(r): added, on 1January 2005 by section 149(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 11A(1)(r): amended, on 1April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 11A(1)(r): amended, on 1April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 11A(1)(r)(ii): amended, on 1January 2009, by section 80(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 11A(1)(s): substituted, on 6October 2009, by section 710(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No34).
-- Section 11A(1)(t): added, on 1January 2009, by section 80(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 11A(1)(u): added, on 1January 2009, by section 80(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 11A(1)(v): substituted, on 6October 2009, by section 710(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No34).
-- Section 11A(1)(v): amended, on 1April 2010, by section 710(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No34).
-- Section 11A(1)(w): added, on 1April 2010, by section 710(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No34).
-- Section 11A(1B): substituted, on 1January 2005, by section 145(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 11A(2): amended, on 25November 2003, by section 149(7) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11A(1)(ma)(ii): amended, on 25 November 2003, by section 149(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11A(1)(p): amended, on 1 January 2005 by section 149(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11A(1)(q): added, on 1 January 2005 by section 149(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11A(1)(r): added, on 1 January 2005 by section 149(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11A(1)(r): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 11A(1)(r): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 11A(1)(r)(ii): amended, on 1 January 2009, by section 80(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 11A(1)(s): substituted, on 6 October 2009, by section 710(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 11A(1)(t): added, on 1 January 2009, by section 80(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 11A(1)(u): added, on 1 January 2009, by section 80(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 11A(1)(v): substituted, on 6 October 2009, by section 710(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 11A(1)(v): amended, on 1 April 2010, by section 710(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 11A(1)(w): added, on 1 April 2010, by section 710(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 11A(1B): substituted, on 1 January 2005, by section 145(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 11A(2): amended, on 25 November 2003, by section 149(7) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(3): amended, by section 100(2) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 11A(4): amended, on 25November 2003, by section 149(7) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 11A(5): repealed, on 1January 2005, by section 145(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 11A(6): added, on 1January 2005, by section 145(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 11A(4): amended, on 25 November 2003, by section 149(7) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11A(5): repealed, on 1 January 2005, by section 145(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 11A(6): added, on 1 January 2005, by section 145(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

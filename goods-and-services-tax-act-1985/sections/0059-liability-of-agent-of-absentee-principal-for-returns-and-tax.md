@@ -1,6 +1,6 @@
 # Section 59: Liability of agent of absentee principal for returns and tax
 
-- **(1)** For the purposes of this section, the term **absentee** means
+- **(1)** For the purposes of this section, the term **absentee** means—
 
   - **(a)** any person, not being a company, who is for the time being out of New Zealand:
 

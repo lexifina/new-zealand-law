@@ -1,6 +1,6 @@
 # Section 20B: Allocation of taxable supplies following investigation by Commissioner
 
-- **(1)** For the purposes of this section
+- **(1)** For the purposes of this section—
 
   **discrepancy** means any understatement or overstatement of the taxable supplies made or received by a registered person calculated or otherwise ascertained in respect of any specified period
 
@@ -8,7 +8,7 @@
 
   **tax discrepancy**, in relation to a discrepancy, means an amount equal to the tax fraction (being the tax fraction applicable to the taxable period, or any part of a taxable period, in relation to which the discrepancy has been deemed to have occurred) of the amount of the taxable supplies made or received by a registered person that have been understated or overstated.
 
-- **(2)** For the purposes of this Act, in any case where, upon investigation by the Commissioner of the liability of a registered person for tax, the Commissioner has calculated or otherwise ascertained a discrepancy in relation to any specified period then,
+- **(2)** For the purposes of this Act, in any case where, upon investigation by the Commissioner of the liability of a registered person for tax, the Commissioner has calculated or otherwise ascertained a discrepancy in relation to any specified period then,—
 
   - **(a)** subject to paragraphs (b) and (c) of this subsection, the amount of the discrepancy shall be deemed to be taxable supplies made or received (as the case may be) by the registered person at a uniform daily rate throughout that specified period, and those taxable supplies shall be deemed to have been so made or received by the registered person in the taxable periods, or parts thereof, included in the specified period:
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 20B: inserted, on 22March 1989, by section 7(1) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 20B: inserted, on 22 March 1989, by section 7(1) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).

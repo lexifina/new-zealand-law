@@ -1,6 +1,6 @@
 # Section 2A: Meaning of associated persons
 
-- **(1)** In this Act, **associated persons** or persons associated with each other are
+- **(1)** In this Act, **associated persons** or persons associated with each other are—
 
   - **(a)**
 
@@ -10,7 +10,7 @@
 
     - **(iii)** has control of each of those companies by any other means whatsoever:
 
-  - **(b)** a company and a person other than a company if the person has
+  - **(b)** a company and a person other than a company if the person has—
 
     - **(i)** a voting interest in the company of 25% or more; or
 
@@ -18,7 +18,7 @@
 
   - **(bb)** a person, or a branch or division of the person that is treated as a separate person under section 56B, and another branch or division of the person that is treated as a separate person under section 56B:
 
-  - **(c)** two persons who are
+  - **(c)** two persons who are—
 
     - **(i)** connected by blood relationship:
 
@@ -28,7 +28,7 @@
 
     - **(iv)**
 
-  - **(cb)** a trustee of a trust and another person (**person A**), if
+  - **(cb)** a trustee of a trust and another person (**person A**), if—
 
     - **(i)** person A is associated with another person (the **relative**) under paragraph (c); and
 
@@ -38,7 +38,7 @@
 
   - **(e)** a partnership and a person if the person is associated with a partner in the partnership:
 
-  - **(f)** a trustee of a trust and a person who has benefited or is eligible to benefit under the trust, except if, in relation to a supply of goods and services,
+  - **(f)** a trustee of a trust and a person who has benefited or is eligible to benefit under the trust, except if, in relation to a supply of goods and services,—
 
     - **(i)** the trustee is a charitable or non-profit body with wholly or principally charitable, benevolent, philanthropic, or cultural purposes and the supply is made in carrying out these purposes; or
 
@@ -46,13 +46,13 @@
 
   - **(g)** a trustee of a trust and a settlor of the trust, except if the trustee is a charitable or non-profit body with wholly or principally charitable, benevolent, philanthropic or cultural purposes:
 
-  - **(h)** a trustee of a trust and a trustee of another trust if the same person is a settlor of both trusts, except if, in relation to a supply of goods and services,
+  - **(h)** a trustee of a trust and a trustee of another trust if the same person is a settlor of both trusts, except if, in relation to a supply of goods and services,—
 
     - **(i)** either trustee is a charitable or non-profit body with wholly or principally charitable, benevolent, philanthropic, or cultural purposes; and
 
     - **(ii)** the supply is made in, or enables, the carrying out of the charitable, benevolent, philanthropic, or cultural purposes:
 
-  - **(i)** a person (person A) and another person (person B) if
+  - **(i)** a person (person A) and another person (person B) if—
 
     - **(i)** person B is associated with a third person (person C) under any one of paragraphs (a) to (h); and
 
@@ -60,7 +60,7 @@
 
 - **(2)** For the purpose of subsection (1)(a), **group of persons** has the meaning set out in section YA 1 of the Income Tax Act 2007.
 
-- **(3)** For the purpose of subsection (1)(a) and (1)(b)
+- **(3)** For the purpose of subsection (1)(a) and (1)(b)—
 
   - **(a)** **market value circumstance** has the meaning set out in section YA 1 of the Income Tax Act 2007, as if the reference to this Act in paragraph (e) of the definition were to the Goods and Services Tax Act 1985:
 
@@ -72,7 +72,7 @@
 
 - **(5)**
 
-- **(6)** For the purpose of subsection (1)(c)
+- **(6)** For the purpose of subsection (1)(c)—
 
   - **(a)** persons are connected by blood relationship if they are within the second degree of relationship:
 
@@ -87,23 +87,23 @@
 ## History
 
 - Section 2A: inserted, by section 83(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 2A(1)(bb): inserted, on 1January 2005, by section 141 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 2A(1)(c): substituted, on 26April 2005, by section 3(1) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
-- Section 2A(1)(c)(iv): repealed, on 18December 2006, by section 211(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 2A(1)(cb): inserted, on 18December 2006, by section 211(b) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 2A(1)(f): substituted, on 8December 2009, by section 145(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No63).
+- Section 2A(1)(bb): inserted, on 1 January 2005, by section 141 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 2A(1)(c): substituted, on 26 April 2005, by section 3(1) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
+- Section 2A(1)(c)(iv): repealed, on 18 December 2006, by section 211(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 2A(1)(cb): inserted, on 18 December 2006, by section 211(b) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 2A(1)(f): substituted, on 8 December 2009, by section 145(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 2A(1)(g): substituted, by section 61(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
-- Section 2A(1)(h): substituted, on 8December 2009, by section 145(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No63).
-- Section 2A(2): amended, on 1April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2A(2): amended, on 1April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2A(3)(a): amended, on 1April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2A(3)(a): amended, on 1April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2A(3)(b): amended, on 1April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2A(3)(b): amended, on 1April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2A(3)(c): amended, on 1April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2A(3)(c): amended, on 1April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2A(5): repealed, on 26April 2005, by section 3(1) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
-- Section 2A(6): amended, on 26April 2005, by section 3(1) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
-- Section 2A(6)(b): substituted, on 1April 2007, by section 3(2) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
-- Section 2A(7): amended, on 1April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2A(7): amended, on 1April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2A(1)(h): substituted, on 8 December 2009, by section 145(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 2A(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2A(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2A(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2A(3)(a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2A(3)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2A(3)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2A(3)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2A(3)(c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2A(5): repealed, on 26 April 2005, by section 3(1) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
+- Section 2A(6): amended, on 26 April 2005, by section 3(1) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
+- Section 2A(6)(b): substituted, on 1 April 2007, by section 3(2) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
+- Section 2A(7): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2A(7): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

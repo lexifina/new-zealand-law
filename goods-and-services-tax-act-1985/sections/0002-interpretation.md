@@ -1,12 +1,12 @@
 # Section 2: Interpretation
 
-- **(1)** In this Act, other than in section 12, unless the context otherwise requires,
+- **(1)** In this Act, other than in section 12, unless the context otherwise requires,—
 
-  **associated supply** means
+  **associated supply** means—
 
   - **(a)** a supply for which the supplier and recipient are associated persons:
 
-  - **(b)** a supply of a right, under an equity security or participatory security, to receive for no consideration, or consideration at other than the open market value, a supply of goods and services that is
+  - **(b)** a supply of a right, under an equity security or participatory security, to receive for no consideration, or consideration at other than the open market value, a supply of goods and services that is—
 
     - **(i)** not an exempt supply; and
 
@@ -14,15 +14,15 @@
 
   **balance date** is defined in section 15B for the purposes of that section
 
-  **challenge** means
+  **challenge** means—
 
   - **(a)** to commence proceedings under Part 8A of the Tax Administration Act 1994 challenging a disputable decision (as defined in section 3(1) of that Act); or
 
-  - **(b)** the proceedings,
+  - **(b)** the proceedings,—
 
   as the context requires; and any variant of the word *challenge* is to have a like meaning
 
-  **commercial dwelling** means
+  **commercial dwelling** means—
 
   - **(a)** any hotel, motel, inn, hostel, or boardinghouse; or
 
@@ -30,9 +30,9 @@
 
   - **(c)** any convalescent home, nursing home, rest home, or hospice; or
 
-  - **(d)** any establishment similar to any of the kinds referred to in paragraphs (a) to (c) of this definition;
+  - **(d)** any establishment similar to any of the kinds referred to in paragraphs (a) to (c) of this definition;—
 
-  but does not include
+  but does not include—
 
   - **(e)** a hospital except to the extent that that hospital is a residential establishment:
 
@@ -56,7 +56,7 @@
 
   **document** includes any electronic data, computer programmes, computer tapes, and computer discs
 
-  **domestic goods and services** means the right to occupy the whole or part of any commercial dwelling, including, where it is provided as part of the right to so occupy, the supply of
+  **domestic goods and services** means the right to occupy the whole or part of any commercial dwelling, including, where it is provided as part of the right to so occupy, the supply of—
 
   - **(a)** cleaning and maintenance:
 
@@ -74,7 +74,7 @@
 
   **exempt supply** means a supply that is exempt from tax pursuant to section 14 of this Act
 
-  **fine metal** means
+  **fine metal** means—
 
   - **(a)** gold, in any form, being gold of a fineness of not less than 99.5 percent:
 
@@ -84,7 +84,7 @@
 
   - **(d)** any other substance that the Governor-General may, from time to time, by Order in Council, declare to be fine metal for the purposes of this definition:
 
-  **going concern**, in relation to a supplier and a recipient, means the situation where
+  **going concern**, in relation to a supplier and a recipient, means the situation where—
 
   - **(a)** there is a supply of a taxable activity, or of a part of a taxable activity where that part is capable of separate operation; and
 
@@ -98,9 +98,9 @@
 
   **hire purchase agreement** has the same meaning as in section YA 1 of the Income Tax Act 2007; but includes an agreement that would be a hire purchase agreement but for the exclusion in paragraph (f) of the definition of that term in that section
 
-  **hospital**
+  **hospital**—
 
-  - **(a)** means an institution
+  - **(a)** means an institution—
 
     - **(i)** that is a hospital care institution within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001; or
 
@@ -120,11 +120,11 @@
 
   **licence to occupy** means the right to exclusive personal occupancy
 
-  **local authority**
+  **local authority**—
 
   - **(a)** means a local authority within the meaning of the Local Government Act 2002; and
 
-  - **(b)** includes
+  - **(b)** includes—
 
     - **(i)** the administering body within the meaning of the Reserves Act 1977 of any reserve classified under that Act as a scenic reserve or a recreation reserve:
 
@@ -146,17 +146,17 @@
 
   **member** includes a partner, a joint venturer, a trustee, or a member of an unincorporated body
 
-  **money** includes
+  **money** includes—
 
   - **(a)** bank notes and other currency, being any negotiable instruments used or circulated, or intended for use or circulation, as currency; and
 
   - **(b)** postal notes and money orders; and
 
-  - **(c)** promissory notes and bills of exchange,
+  - **(c)** promissory notes and bills of exchange,—
 
   whether of New Zealand or any other country, but does not include a collector's piece, investment article, or item of numismatic interest
 
-  **name**, in relation to a registered person, includes
+  **name**, in relation to a registered person, includes—
 
   - **(a)** the name (if any) specified by the registered person as a trading name in the person's application for registration under this Act; or
 
@@ -166,7 +166,7 @@
 
   **New Zealand** means New Zealand as defined in section YA 1 of the Income Tax Act 2007
 
-  **non-profit body** means any society, association, or organisation, whether incorporated or not,
+  **non-profit body** means any society, association, or organisation, whether incorporated or not,—
 
   - **(a)** which is carried on other than for the purposes of profit or gain to any proprietor, member, or shareholder; and
 
@@ -174,7 +174,7 @@
 
   **non-resident** means a person to the extent that the person is not resident in New Zealand
 
-  **Office of Parliament** means the administrative and support services and staff of
+  **Office of Parliament** means the administrative and support services and staff of—
 
   - **(a)** the Parliamentary Commissioner for the Environment:
 
@@ -206,7 +206,7 @@
 
   **resident** means resident as determined in accordance with sections YD 1 and YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007
 
-  Provided that, notwithstanding anything in those sections,
+  Provided that, notwithstanding anything in those sections,—
 
   - **(a)** a person shall be deemed to be resident in New Zealand to the extent that that person carries on, in New Zealand, any taxable activity or any other activity, while having any fixed or permanent place in New Zealand relating to that taxable activity or other activity:
 
@@ -218,13 +218,13 @@
 
   **return of income** means a return of income required under section 33 of the Tax Administration Act 1994
 
-  **revenue from the Crown** means any amount brought to charge from the Crown (not being revenue received from any other public authority) by any public authority for the supply of outputs (within the meaning of the Public Finance Act 1989) by that public authority; but does not include
+  **revenue from the Crown** means any amount brought to charge from the Crown (not being revenue received from any other public authority) by any public authority for the supply of outputs (within the meaning of the Public Finance Act 1989) by that public authority; but does not include—
 
   - **(a)** any goods and services tax, chargeable in accordance with the provisions of this Act, on the supply of outputs by that public authority:
 
   - **(b)** any revenue collected by that public authority as agent on behalf of the Crown:
 
-  **secondhand goods**, does not include
+  **secondhand goods**, does not include—
 
   - **(a)** secondhand goods consisting of any fine metal; or
 
@@ -246,15 +246,15 @@
 
   **tax fraction** means the fraction calculated in accordance with the following formula
 
-  a 100 + a
+  a ——————— 100 + a
 
-  where
+  where—
 
   - **(a)** is the rate of tax specified in section 8(1) of this Act:
 
   **tax invoice** means a document provided pursuant to sections 24 and 24BA of this Act
 
-  **tax payable** means an amount of tax calculated in accordance with section 19C and section 20 of this Act; and includes
+  **tax payable** means an amount of tax calculated in accordance with section 19C and section 20 of this Act; and includes—
 
   - **(a)** any amount referred to in section 17(2) or section 51B of this Act:
 
@@ -282,7 +282,7 @@
 
   **warranty**, in respect of goods supplied, means an undertaking given under the supply agreement to remedy any defect in the goods that appears during a certain period of time after the goods are supplied or before a certain level of usage is reached.
 
-  **working day** means any day of the week other than
+  **working day** means any day of the week other than—
 
   - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
@@ -295,104 +295,104 @@
 - Section 2(1): amended, by section 82(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *additional tax*: repealed, on 1 April 1997, by section 2(1) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) *associated persons*: repealed, on 1 October 2000, by section 82(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 2(1) *associated supply*: inserted, on 3April 2006, by section 283(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 2(1) *balance date*: substituted, on 1October 2007, by section 283(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 2(1) *challenge*: inserted, on 1October 1996, by section 2(2) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 2(1) *associated supply*: inserted, on 3 April 2006, by section 283(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) *balance date*: substituted, on 1 October 2007, by section 283(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) *challenge*: inserted, on 1 October 1996, by section 2(2) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) *commercial dwelling* paragraph (c): amended by section 2(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *commercial dwelling* paragraph (d): substituted by section 2(8) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *commercial dwelling* paragraph (d): amended, by section 2(1) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
 - Section 2(1) *commercial dwelling* paragraph (e): repealed, by section 2(1) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
 - Section 2(1) *commercial dwelling* paragraph (f): repealed, by section 2(1) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- Section 2(1) *Commissioner*: amended, on 1April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 2(1) *Commissioner*: amended, on 1April 1995, by section 51(1) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
-- Section 2(1) *company*: amended, on 1April 2008, by section 30 of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section 2(1) *Commissioner*: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) *Commissioner*: amended, on 1 April 1995, by section 51(1) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 2(1) *company*: amended, on 1 April 2008, by section 30 of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section 2(1) *consideration*: amended, by section 2(1) of the Goods and Services Tax Amendment Act (No 3) 1988 (1988 No 125).
-- Section 2(1) *consideration*: amended, on 3December 1985, by section 2(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 2(1) *content*: inserted, on 1July 2003, by section 152(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 2(1) *credit note*: inserted, on 13March 1992, by section 2 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
-- Section 2(1) *dealer in fine metal*: inserted, on 3December 1992, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 2(1) *debit note*: inserted, on 13March 1992, by section 2 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
+- Section 2(1) *consideration*: amended, on 3 December 1985, by section 2(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 2(1) *content*: inserted, on 1 July 2003, by section 152(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 2(1) *credit note*: inserted, on 13 March 1992, by section 2 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
+- Section 2(1) *dealer in fine metal*: inserted, on 3 December 1992, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 2(1) *debit note*: inserted, on 13 March 1992, by section 2 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
 - Section 2(1) *due date*: substituted by section 82(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 2(1) *emissions unit*: substituted (with effect on 1January 2009), on 6October 2009, by section 704(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No34).
-- Section 2(1) *fine metal*: inserted, on 3December 1985, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 2(1) *emissions unit*: substituted (with effect on 1 January 2009), on 6 October 2009, by section 704(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 2(1) *fine metal*: inserted, on 3 December 1985, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *going concern*: inserted, on 10 April 1995, by section 2(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 2(1) *goods*: amended, on 1January 2005, by section 140(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003.
-- Section 2(1) *hire purchase agreement*: inserted, on 1April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
-- Section 2(1) *hire purchase agreement*: amended, on 1April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) *hire purchase agreement*: amended, on 1April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2(1) *hospital*: substituted, on 1October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
-- Section 2(1) *income year*: inserted, on 1October 2007, by section 283(5) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 2(1) *income year*: amended, on 1April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) *input tax* paragraph (b): substituted, on 1October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27)
-- Section 2(1) *input tax* paragraph (c): amended, on 12December 1995, by section 2(2) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
-- Section 2(1) *input tax* paragraph (c): amended, on 23March 1989, by section 14 of the Finance Act 1989 (1989 No 13).
+- Section 2(1) *goods*: amended, on 1 January 2005, by section 140(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003.
+- Section 2(1) *hire purchase agreement*: inserted, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+- Section 2(1) *hire purchase agreement*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) *hire purchase agreement*: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) *hospital*: substituted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 2(1) *income year*: inserted, on 1 October 2007, by section 283(5) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) *income year*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) *input tax* paragraph (b): substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27)
+- Section 2(1) *input tax* paragraph (c): amended, on 12 December 1995, by section 2(2) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
+- Section 2(1) *input tax* paragraph (c): amended, on 23 March 1989, by section 14 of the Finance Act 1989 (1989 No 13).
 - Section 2(1) *input tax* paragraph (c): amended, on 22 March 1989, by section 2(2) of the Goods and Services Tax Amendment Act 1989 (1989 No 8)
-- Section 2(1) *input tax* paragraph (c)(i): inserted, on 12December 1995, by section 2(2) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
-- Section 2(1) *input tax* paragraph (c)(i): amended, on 1October 1996, by section 52 of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
-- Section 2(1) *input tax* paragraph (c)(ii): inserted, on 12December 1995, by section 2(2) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
-- Section 2(1) *input tax* proviso: inserted, on 3December 1985, by section 2(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 2(1) *input tax* proviso: amended, on 22March 1989, by section 2(3) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 2(1) *input tax* paragraph (c)(i): inserted, on 12 December 1995, by section 2(2) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
+- Section 2(1) *input tax* paragraph (c)(i): amended, on 1 October 1996, by section 52 of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
+- Section 2(1) *input tax* paragraph (c)(ii): inserted, on 12 December 1995, by section 2(2) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
+- Section 2(1) *input tax* proviso: inserted, on 3 December 1985, by section 2(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 2(1) *input tax* proviso: amended, on 22 March 1989, by section 2(3) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
 - Section 2(1) *late payment penalty*: inserted, by section 2(3) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
-- Section 2(1) *licence to occupy*: inserted, on 1August 1990, by section 2(2) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- Section 2(1) *local authority*: substituted, on 1July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) *local authority* paragraph (b)(vii): substituted, on 1July 2004, by section 47 of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
-- Section 2(1) *loyalty programme*: inserted, on 6October 2009, by section 704(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 4).
+- Section 2(1) *licence to occupy*: inserted, on 1 August 1990, by section 2(2) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) *local authority* paragraph (b)(vii): substituted, on 1 July 2004, by section 47 of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
+- Section 2(1) *loyalty programme*: inserted, on 6 October 2009, by section 704(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No  4).
 - Section 2(1) *member*: inserted, by section 82(5) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 2(1) *name*: inserted, on 13March 1992, by section 2 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
-- Section 2(1) *new fine metal*: inserted, on 3December 1985, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 2(1) *New Zealand*: amended, on 1April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) *New Zealand*: amended, on 1April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2(1) *New Zealand*: amended, on 1April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 2(1) *New Zealand unit*: repealed (with effect on 1January 2009), on 6 October 2009, by section 704(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No34).
-- Section 2(1) *non-profit body*: amended, on 1July 1994, by section 2(b) of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
-- Section 2(1) *non-resident*: inserted, on 25November 2003, by section 140(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 2(1) *Office of Parliament*: inserted, on 1July 1991, by section 2(2) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
-- Section 2(1) *Office of Parliament* paragraph (b): repealed, on 1July 1993, by section 129(1) of the Privacy Act 1993 (1993 No 28).
-- Section 2(1) *Officer of the Department*: inserted, on 1April 1995, by section 51(2) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 2(1) *name*: inserted, on 13 March 1992, by section 2 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
+- Section 2(1) *new fine metal*: inserted, on 3 December 1985, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 2(1) *New Zealand*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) *New Zealand*: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) *New Zealand*: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) *New Zealand unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 704(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 2(1) *non-profit body*: amended, on 1 July 1994, by section 2(b) of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
+- Section 2(1) *non-resident*: inserted, on 25 November 2003, by section 140(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 2(1) *Office of Parliament*: inserted, on 1 July 1991, by section 2(2) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 2(1) *Office of Parliament* paragraph (b): repealed, on 1 July 1993, by section 129(1) of the Privacy Act 1993 (1993 No 28).
+- Section 2(1) *Officer of the Department*: inserted, on 1 April 1995, by section 51(2) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
 - Section 2(1) *Partnership* and *Partner*: inserted, on 10 October 2000, by section 82(6) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *penal tax*: repealed, by section 2(4) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) *provisional tax*: inserted, on 1 October 2007, by section 283(6) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *provisional tax*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) *public authority*: amended (with effect on 1 August 1988), on 6 October 2009, by section 704(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No34).
-- Section 2(1) *public authority*: amended (with effect on 1 October 1986), on 6 October 2009, by section 704(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No34).
-- Section 2(1) *public authority*: amended, on 10April 1995, by section 2(2)(a) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 2(1) *public authority*: amended, on 1July 1991, by section 2(3) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
-- Section 2(1) *refiner of fine metal*: inserted, on 3December 1985, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 2(1) *public authority*: amended (with effect on 1 August 1988), on 6 October 2009, by section 704(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 2(1) *public authority*: amended (with effect on 1 October 1986), on 6 October 2009, by section 704(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 2(1) *public authority*: amended, on 10 April 1995, by section 2(2)(a) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
+- Section 2(1) *public authority*: amended, on 1 July 1991, by section 2(3) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 2(1) *refiner of fine metal*: inserted, on 3 December 1985, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *resident*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) *resident*: amended, on 1April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2(1) *resident*: amended, on 1April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 2(1) *resident* proviso: substituted, on 3December 1985, by section 2(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 2(1) *resident* proviso: amended, on 21December 2004, by section 144(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 2(1) *resident*: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) *resident*: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) *resident* proviso: substituted, on 3 December 1985, by section 2(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 2(1) *resident* proviso: amended, on 21 December 2004, by section 144(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 2(1) *resident* proviso paragraph (b): substituted, by section 82(7) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 2(1) *residential establishment*: inserted, on 3December 1985, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 2(1) *return of income*: inserted, on 1October 2007, by section 283(7) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 2(1) *revenue from the Crown*: substituted, on 1July 1989, by section 2(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 2(1) *revenue from the Crown*: amended, on 10April 1995, by section 2(2)(b) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 2(1) *secondhand goods*: substituted, on 24March 1988, by section 2(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
-- Section 2(1) *secondhand goods* paragraph (b): amended, on 22March 1989, by section 2(4) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
-- Section 2(1) *secondhand goods* paragraph (c): inserted, on 22March 1989, by section 2(4) of the Goods and Services Tax Amendment Act 1989 (1989 No 152).
-- Section 2(1) *service occupancy agreement*: inserted, on 22March 1989, by section 2(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 2(1) *residential establishment*: inserted, on 3 December 1985, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 2(1) *return of income*: inserted, on 1 October 2007, by section 283(7) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) *revenue from the Crown*: substituted, on 1 July 1989, by section 2(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 2(1) *revenue from the Crown*: amended, on 10 April 1995, by section 2(2)(b) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
+- Section 2(1) *secondhand goods*: substituted, on 24 March 1988, by section 2(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 2(1) *secondhand goods* paragraph (b): amended, on 22 March 1989, by section 2(4) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 2(1) *secondhand goods* paragraph (c): inserted, on 22 March 1989, by section 2(4) of the Goods and Services Tax Amendment Act 1989 (1989 No 152).
+- Section 2(1) *service occupancy agreement*: inserted, on 22 March 1989, by section 2(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 2(1) *shortfall penalty*: inserted, by section 2(5) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
-- Section 2(1) *tax file number*: inserted, on 23September 1997, by section 109 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 2(1) *tax file number*: amended, on 1April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) *tax file number*: amended, on 1April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2(1) *tax invoice*: amended, on 19December 2007, by section 271(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 2(1) *tax file number*: inserted, on 23 September 1997, by section 109 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 2(1) *tax file number*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) *tax file number*: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) *tax invoice*: amended, on 19 December 2007, by section 271(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 2(1) *tax payable*: amended, by section 2(7) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
-- Section 2(1) *tax payable*: amended, on 1April 1991, by section 2(4) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
-- Section 2(1) *tax payable* paragraph (a): amended, on 21December 2004, by section 144(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 2(1) *tax payable*: amended, on 1 April 1991, by section 2(4) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 2(1) *tax payable* paragraph (a): amended, on 21 December 2004, by section 144(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 2(1) *tax payable* paragraph (b): substituted, by section 2(6) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
-- Section 2(1) *tax payable* paragraph (c): inserted, on 3December 1985, by section 2(8) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 2(1) *tax year*: inserted, on 1October 2007, by section 283(8) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 2(1) *tax year*: amended, on 1April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) *taxable period*: amended, on 1October 2007, by section 283(9) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 2(1) *taxable period*: amended, on 17March 1988 by section 2(2) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
+- Section 2(1) *tax payable* paragraph (c): inserted, on 3 December 1985, by section 2(8) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 2(1) *tax year*: inserted, on 1 October 2007, by section 283(8) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) *tax year*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) *taxable period*: amended, on 1 October 2007, by section 283(9) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) *taxable period*: amended, on 17 March 1988 by section 2(2) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
 - Section 2(1) *taxable supply*: substituted by section 82(8) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 2(1) *taxable supply*: amended, on 1July 2003, by section 152(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 2(1) *Taxation Review Authority*: amended, on 1April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 2(1) *telecommunications services*: inserted, on 1July 2003, by section 152(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 2(1) *telecommunications supplier*: inserted, on 1July 2003, by section 152(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 2(1) *trustee*: amended, on 1March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 2(1) *unconditional gift*: inserted, on 3December 1985, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 2(1) *unconditional gift*: amended, on 22June 1987, by section 2(1) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
+- Section 2(1) *taxable supply*: amended, on 1 July 2003, by section 152(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 2(1) *Taxation Review Authority*: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) *telecommunications services*: inserted, on 1 July 2003, by section 152(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 2(1) *telecommunications supplier*: inserted, on 1 July 2003, by section 152(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 2(1) *trustee*: amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 2(1) *unconditional gift*: inserted, on 3 December 1985, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 2(1) *unconditional gift*: amended, on 22 June 1987, by section 2(1) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
 - Section 2(1) *unincorporated body*: inserted, by section 82(9) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *warranty*: inserted, by section 96(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).

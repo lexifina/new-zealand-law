@@ -1,8 +1,8 @@
 # Section 84B: Supplies of services made before insertion of section 8(4B)
 
-- **(1)** This section applies to a supply of services that is treated by section 8(4B) as being made in New Zealand if
+- **(1)** This section applies to a supply of services that is treated by section 8(4B) as being made in New Zealand if—
 
-  - **(a)** the supply has a time of performance under section 84(1) to (1B) that is, or would be if the supply were made by a registered person, before the date on which section 146(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 came into force and
+  - **(a)** the supply has a time of performance under section 84(1) to (1B) that is, or would be if the supply were made by a registered person, before the date on which section 146(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 came into force and—
 
     - **(i)** the supply would, but for this section, be treated by section 9 or sections 21 to 21H as taking place on or after that date; and
 
@@ -12,7 +12,7 @@
 
 - **(2)** A supply of services that satisfies subsection (1)(a) is made at the time the services are performed.
 
-- **(3)** A supply of services that satisfies subsection (1)(b) is made at
+- **(3)** A supply of services that satisfies subsection (1)(b) is made at—
 
   - **(a)** the time the services are performed, for the purpose of section 8:
 

@@ -2,13 +2,13 @@
 
 - **(1)** For the purposes of this Act the following provisions of this section shall apply for determining the value of any supply of goods and services.
 
-- **(2)** Subject to this section, the value of a supply of goods and services shall be such amount as, with the addition of the tax charged, is equal to the aggregate of,
+- **(2)** Subject to this section, the value of a supply of goods and services shall be such amount as, with the addition of the tax charged, is equal to the aggregate of,—
 
   - **(a)** to the extent that the consideration for the supply is consideration in money, the amount of the money:
 
   - **(b)** to the extent that the consideration for the supply is not consideration in money, the open market value of that consideration.
 
-- **(3)** Subject to subsections (3A), (3AB), (3B), (3C), (3D) and (8), the consideration for a supply is treated as being the open market value of the supply if
+- **(3)** Subject to subsections (3A), (3AB), (3B), (3C), (3D) and (8), the consideration for a supply is treated as being the open market value of the supply if—
 
   - **(a)** the supply is made by a person for no consideration or for a consideration that is less than the open market value of the supply; and
 
@@ -16,11 +16,11 @@
 
   - **(c)** the supply is not a fringe benefit that the supplier has, or is deemed to have, provided or granted under the FBT rules of the Income Tax Act 2007 to the recipient, being a person employed under a contract of service by the supplier.
 
-- **(3A)** Subsection (3) does not apply to a supply if
+- **(3A)** Subsection (3) does not apply to a supply if—
 
   - **(a)** the recipient acquired the supply for the principal purpose of making taxable supplies; and
 
-  - **(b)** the recipient is entitled to make a deduction under section 20(3) in respect of the supply, or would be entitled to make such a deduction if
+  - **(b)** the recipient is entitled to make a deduction under section 20(3) in respect of the supply, or would be entitled to make such a deduction if—
 
     - **(i)** the amount of the deduction were determined under section 3A(3)(e) instead of under section 3A(3)(a):
 
@@ -30,33 +30,33 @@
 
   - **(c)** the supply is not a supply of financial services to which subsection (3B) applies.
 
-- **(3AB)** Subsection (3) does not apply to a supply of goods and services if the recipient
+- **(3AB)** Subsection (3) does not apply to a supply of goods and services if the recipient—
 
   - **(a)** acquires the supply for no consideration; and
 
   - **(b)** from the time of the supply, applies the goods and services for the purpose of making taxable supplies.
 
-- **(3B)** If a supply of financial services is charged with tax at a rate of 0% under section 11A(1)(q) or (r) or gives rise to a deduction for the supplier under section 20C
+- **(3B)** If a supply of financial services is charged with tax at a rate of 0% under section 11A(1)(q) or (r) or gives rise to a deduction for the supplier under section 20C—
 
   - **(a)** subsection (3) does not apply to the supply; and
 
-  - **(b)** the consideration for the supply is treated as being the open market value of the supply if
+  - **(b)** the consideration for the supply is treated as being the open market value of the supply if—
 
     - **(i)** the supply is made by a person for consideration that is more than the open market value of the supply; and
 
     - **(ii)** the supplier and the recipient are associated persons.
 
-- **(3C)** Subsection (3) does not apply to a supply of services that is treated by section 8(4B) as being made in New Zealand if
+- **(3C)** Subsection (3) does not apply to a supply of services that is treated by section 8(4B) as being made in New Zealand if—
 
   - **(a)** the amount of the consideration for the supply is a deduction under the Income Tax Act 2007 for the recipient of the supply; or
 
   - **(b)** the amount of the consideration for the supply would have been a deduction under the Income Tax Act 2007 for the recipient of the supply if the recipient had given any consideration for the supply.
 
-- **(3D)** Subsection (3) does not apply to a supply of services that is treated by section 8(4B) as being made in New Zealand if
+- **(3D)** Subsection (3) does not apply to a supply of services that is treated by section 8(4B) as being made in New Zealand if—
 
   - **(a)** the recipient of the supply is a branch or division that is treated by section 56B as being a separate person; and
 
-  - **(b)** the amount of the consideration for the supply would have been a deduction under the Income Tax Act 2007 for the branch or division if
+  - **(b)** the amount of the consideration for the supply would have been a deduction under the Income Tax Act 2007 for the branch or division if—
 
     - **(i)** the branch or division were entitled to deductions under the Income Tax Act 2007:
 
@@ -72,7 +72,7 @@
 
 - **(5)** Despite subsection (2), if a supply of goods and services is made under a credit contract, the consideration in money for the supply is treated as being the higher of the cash price of the goods and services and the price the supplier would have charged the purchaser if the purchaser had paid in full at the time the credit contract was entered into.
 
-- **(5A)** In subsection (5),
+- **(5A)** In subsection (5),—
 
   **cash price** has the same meaning as in section 5 of the Credit Contracts and Consumer Finance Act 2003
 
@@ -86,7 +86,7 @@
 
   Provided that to the extent that any supply is a supply of domestic goods and services, and where that commercial dwelling is a residential establishment, and where the supplier and the recipient have agreed that that supply shall be for a period of or in excess of 4 weeks, or for a number of periods which in the aggregate will exceed 4 weeks, the value attributable to that supply of domestic goods and services shall, from the commencement of that supply, be deemed to be reduced to an amount equal to 60 percent of the amount that would, if that supply were chargeable with tax at the rate of 7.5 percent, be the value of that supply of domestic goods and services.
 
-- **(7)** If goods and services are treated by section 21I(1) as being supplied by a person, the consideration in money for the supply is
+- **(7)** If goods and services are treated by section 21I(1) as being supplied by a person, the consideration in money for the supply is—
 
   - **(a)** an amount equal to the taxable value of the fringe benefit as determined by sections CX 20, and RD 54 to RD 57 of the Income Tax Act 2007, if paragraph (b) does not apply; or
 
@@ -94,7 +94,7 @@
 
 - **(7A)** If goods and services are deemed to be supplied by a person under section 5(3), the consideration in money for the supply is treated as being the open market value of the supply.
 
-- **(8)** Where goods and services are deemed to be supplied by a person under section 5(3) and the goods and services were acquired before 1 October 1986 or, where goods and services are treated as being supplied under section 21, the consideration in money for either supply shall be deemed to be the lesser of
+- **(8)** Where goods and services are deemed to be supplied by a person under section 5(3) and the goods and services were acquired before 1 October 1986 or, where goods and services are treated as being supplied under section 21, the consideration in money for either supply shall be deemed to be the lesser of—
 
   - **(a)** the cost of those goods and services to the supplier, including any input tax deduction claimed in respect of the supply of those goods and services to that supplier:
 
@@ -120,7 +120,7 @@
 
 - **(15)** For the purposes of subsection (14), the terms *gambling* and *New Zealand lottery* have the meanings set out in section 4(1) of the Gambling Act 2003.
 
-- **(15A)** If a supply is treated as having been made under section 5(11B), the consideration in money for the supply (less any amount paid out by the casino as winnings in respect of gambling or for the redemption of chips) must be treated
+- **(15A)** If a supply is treated as having been made under section 5(11B), the consideration in money for the supply (less any amount paid out by the casino as winnings in respect of gambling or for the redemption of chips) must be treated—
 
   - **(a)** as the amount of money (including cheques not collected) a person pays to the casino to purchase a chip or otherwise to participate in gambling played or conducted at a casino venue; or
 
@@ -128,15 +128,15 @@
 
 - **(15B)** For the purposes of subsection (15A), the terms **casino venue**, **chip**, and **gambling** have the meanings set out in section 4(1) of the Gambling Act 2003.
 
-- **(15C)** If a non-resident makes a supply of services to a resident who is a member of the same group of companies under section IA 6 of the Income Tax Act 2007 as the supplier, or who is treated by section 56B as being a separate person from the supplier, and the supply is treated by sections 5B and 8(4B) as being made in New Zealand by the recipient of the supply, the value of the supply is determined as if the consideration for the supply did not include
+- **(15C)** If a non-resident makes a supply of services to a resident who is a member of the same group of companies under section IA 6 of the Income Tax Act 2007 as the supplier, or who is treated by section 56B as being a separate person from the supplier, and the supply is treated by sections 5B and 8(4B) as being made in New Zealand by the recipient of the supply, the value of the supply is determined as if the consideration for the supply did not include—
 
-  - **(a)** the amount of the consideration for the supply that represents salary or wages paid to an employee of
+  - **(a)** the amount of the consideration for the supply that represents salary or wages paid to an employee of—
 
     - **(i)** the non-resident:
 
     - **(ii)** a company that is in a wholly-owned group with the non-resident under section IA 6 of the Income Tax Act 2007; and
 
-  - **(b)** the amount of the consideration for the supply that represents interest incurred by
+  - **(b)** the amount of the consideration for the supply that represents interest incurred by—
 
     - **(i)** the non-resident:
 
@@ -158,59 +158,59 @@
 
 ## History
 
-- Section 10(2)(b): amended, on 3December 1985, by section 8(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 10(3): substituted, on 1April 1989, by section 3(1) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
-- Section 10(3): amended, on 1January 2005, by section 148(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 10(3): amended, on 3April 2006, by section 287(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 10(3)(b): substituted, on 3April 2006, by section 287(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 10(3)(c): amended, on 1April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 10(3)(c): amended, on 1April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 10(3)(c): amended, on 1April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 10(3A): substituted, on 1January 2005, by section 148(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 10(3AB): inserted, on 3April 2006, by section 287(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 10(3B): inserted, on 1January 2005, by section 148(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 10(3C): inserted, on 1January 2005, by section 148(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 10(3C): amended, on 1April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 10(3C)(a): amended, on 1April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 10(3C)(b): amended, on 1April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 10(3D): inserted, on 1January 2005, by section 148(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 10(3D): amended, on 1April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 10(3D)(b): amended, on 1April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 10(3D)(b)(i): amended, on 1April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 10(3E): inserted, on 1January 2005, by section 148(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 10(3F): inserted, on 1January 2005, by section 148(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 10(4): substituted, on 3December 1985, by section 8(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 10(4): amended, on 6October 2009, by section 708 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 10(2)(b): amended, on 3 December 1985, by section 8(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 10(3): substituted, on 1 April 1989, by section 3(1) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 10(3): amended, on 1 January 2005, by section 148(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 10(3): amended, on 3 April 2006, by section 287(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 10(3)(b): substituted, on 3 April 2006, by section 287(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 10(3)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(3)(c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 10(3)(c): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 10(3A): substituted, on 1 January 2005, by section 148(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 10(3AB): inserted, on 3 April 2006, by section 287(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 10(3B): inserted, on 1 January 2005, by section 148(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 10(3C): inserted, on 1 January 2005, by section 148(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 10(3C): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 10(3C)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(3C)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(3D): inserted, on 1 January 2005, by section 148(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 10(3D): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 10(3D)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(3D)(b)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(3E): inserted, on 1 January 2005, by section 148(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 10(3F): inserted, on 1 January 2005, by section 148(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 10(4): substituted, on 3 December 1985, by section 8(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 10(4): amended, on 6 October 2009, by section 708 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 10(4): amended, by section 89(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 10(4) first proviso: amended, on 1April 1993, by section 4 of the Goods and Services Tax Amendment Act 1993 (1993 No 10).
+- Section 10(4) first proviso: amended, on 1 April 1993, by section 4 of the Goods and Services Tax Amendment Act 1993 (1993 No 10).
 - Section 10(5): substituted, by section 89(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 10(5A): substituted, on 1April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
-- Section 10(5A) *credit contract*: substituted, on 1April 2005, by section 287(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 10(5B): inserted, on 1April 2005, by section 287(5) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 10(5C): inserted, on 1April 2005, by section 287(5) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 10(6): substituted, on 3December 1985, by section 8(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 10(6): amended, on 1July 1989, by section 16(1) of the Finance Act 1989 (1989 No 13).
-- Section 10(7): substituted, on 18December 2006, by section 213(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 10(7)(a): amended, on 1April 2008, by section 272(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 10(7)(a): amended, on 1April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(5A): substituted, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+- Section 10(5A) *credit contract*: substituted, on 1 April 2005, by section 287(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 10(5B): inserted, on 1 April 2005, by section 287(5) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 10(5C): inserted, on 1 April 2005, by section 287(5) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 10(6): substituted, on 3 December 1985, by section 8(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 10(6): amended, on 1 July 1989, by section 16(1) of the Finance Act 1989 (1989 No 13).
+- Section 10(7): substituted, on 18 December 2006, by section 213(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 10(7)(a): amended, on 1 April 2008, by section 272(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 10(7)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(7A): inserted, by section 89(6) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 10(8): amended, by section 89(7) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 10(8): amended, on 3December 1985, by section 8(7)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 10(8): amended, on 3December 1985, by section 8(7)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 10(8)(a): amended, on 12December 1995, by section 4(1) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
-- Section 10(10): substituted, on 10April 1995, by section 5(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 10(12): substituted, on 1August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
-- Section 10(12A): repealed, on 1August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
-- Section 10(13): substituted, on 1August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
-- Section 10(14): substituted, on 1July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
-- Section 10(15): substituted, on 1July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
-- Section 10(15A): substituted, on 1July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
-- Section 10(15B): substituted, on 1July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
-- Section 10(15C): inserted, on 1January 2005, by section 148(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 10(15C): amended, on 1April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 10(15C): amended, on 1April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 10(15C)(a)(ii): amended, on 1April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 10(15C)(b)(ii): amended, on 1April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(8): amended, on 3 December 1985, by section 8(7)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 10(8): amended, on 3 December 1985, by section 8(7)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 10(8)(a): amended, on 12 December 1995, by section 4(1) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
+- Section 10(10): substituted, on 10 April 1995, by section 5(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
+- Section 10(12): substituted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
+- Section 10(12A): repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
+- Section 10(13): substituted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
+- Section 10(14): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 10(15): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 10(15A): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 10(15B): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 10(15C): inserted, on 1 January 2005, by section 148(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 10(15C): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(15C): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 10(15C)(a)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(15C)(b)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(16): repealed, by section 89(9) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 10(16A): repealed, by section 89(9) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 10(17): repealed, by section 89(9) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
