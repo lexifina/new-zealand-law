@@ -6,6 +6,8 @@ the Building Societies Act 1965.
 
 the Charitable Trusts Act 1957.
 
+Financial Advisers Act 2008
+
 the Financial Reporting Act 1993.
 
 the Friendly Societies and Credit Unions Act 1982.
@@ -18,11 +20,11 @@ the Local Government Act 2002.
 
 Part 5C of the Reserve Bank of New Zealand Act 1989
 
-Securities Markets Act 1988 Part 4.
-
 the Trustee Companies Act 1967.
 
 the Unit Trusts Act 1960.
+
+> Schedule 1: amended, on 16 August 2010, by section 163(7) of the Financial Advisers Act 2008 (2008 No 91).
 
 > Schedule 1: amended, on 24 November 2009, by section 11 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
