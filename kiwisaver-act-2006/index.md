@@ -395,7 +395,7 @@
 
 - [Section 205: No Crown guarantee of KiwiSaver schemes or products](sections/0205-no-crown-guarantee-of-kiwisaver-schemes-or-products.md)
 - [Section 205A: Investment statements must contain responsible investment statement](sections/0205a-investment-statements-must-contain-responsible-investment-statement.md)
-- [Section 206: Factual description of, or transmission of information about, KiwiSaver scheme not investment advice](sections/0206-factual-description-of-or-transmission-of-information-about-kiwisaver.md)
+- [Section 206: Factual description of, or transmission of information about, KiwiSaver scheme not financial adviser service](sections/0206-factual-description-of-or-transmission-of-information-about-kiwisaver.md)
 - [Section 207: Unique identifiers](sections/0207-unique-identifiers.md)
 - [Section 208: Information held by Commissioner in respect of person who has opted out or who should not have been allocated to overall KiwiSaver scheme](sections/0208-information-held-by-commissioner-in-respect-of-person-who-has-opted-ou.md)
 
