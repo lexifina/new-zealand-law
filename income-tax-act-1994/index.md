@@ -64,6 +64,8 @@
 
 > Section MF 10(4D): substituted (with effect on 1 April 1997), on 6 October 2009, by section 851(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Section OB 1 *dependent child* paragraph (da): inserted, on 24 August 2010 (applying for the 1995–96 and subsequent income years and only for the purpose of validating payments of any credits of tax made under subpart KD of the Income Tax Act 1994 in relation to any of those income years), by section 5(1) of the Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104).
+
 > Section OB 1 *expenditure on account of an employee* paragraph (e): added (with effect on 1 October 2001), on 6 October 2009, by section 852(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Section OB 1 *monetary remuneration* paragraph (a): amended (with effect on 1 October 2001), on 6 October 2009, by section 852(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
