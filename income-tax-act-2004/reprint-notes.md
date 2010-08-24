@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Income Tax Act 2004.
-It incorporates all the amendments to the Act as at 7 December 2009.
+It incorporates all the amendments to the Act as at 24 August 2010.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -23,6 +23,8 @@ This eprint has not been officialised.
 For more information about officialisation, please see Making online legislation official under Status of legislation on this site in the About section of this website.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
+
+Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104): section 6
 
 Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): sections 149–163
 

@@ -1264,6 +1264,14 @@ but does not include the Auckland Regional Transport Authority (as established b
 
 - **(d)** who is not a child for whom payments are being made under section 363 of the Children, Young Persons, and Their Families Act 1989; and
 
+- **(da)** despite paragraph (d), who is a child or a young person (as defined in section 2(1) of the Children, Young Persons, and Their Families Act 1989)—
+
+  - **(i)** of whom the person is a parent within the meaning of that Act; and
+
+  - **(ii)** to whom section 361 of that Act applies; and
+
+  - **(iii)** who, under section 362 of that Act, is placed in the charge of the person; and
+
 - **(e)** who is not a child for whom a benefit is being paid under section 28 or 29 of the Social Security Act 1964
 
 **deposit**—
@@ -7276,6 +7284,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *creditable membership* paragraph (b)(i): substituted (with effect on 1 July 2007), on 6 October 2009, by section 844(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *creditable membership* paragraph (c): added (with effect on 1 July 2007), on 7 December 2009, by section 162(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section OB 1 *debt security*: inserted (with effect on 25 February 2008), on 6 October 2009, by section 844(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1 *dependent child* paragraph (da): inserted, on 24 August 2010 (applying for the 2005–06 and later income years and only for the purpose of validating payments of credits of tax made under subpart KD of the Income Tax Act 2004 made in relation to any of those income years), by section 6(1) of the Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104).
 - Section OB 1 *derivative instrument*: inserted (with effect on 1 April 2007), on 6 October 2009, by section 844(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *elected period*: amended (with effect from 1 April 2007), on 19 December 2007, by section 182(8) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - eligible period: paragraph (b) of this definition was substituted, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11).
