@@ -4,4 +4,4 @@ Where an appeal is allowed in whole or in part the Authority, if it considers it
 
 ## History
 
-- Sections 12A to 12R were inserted, as from 1 May 1974, by section 4 Social Security Amendment Act 1973 (1973 No 34).
+- Section 12OA: inserted, on 23 March 1989, by section 3 of the Finance Act 1989 (1989 No 13).

@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (2) was repealed, as from 30 June 1993, by section 30 Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Subsection (2): repealed, on 30 June 1993, by section 30 Social Security Amendment Act (No 3) 1993 (1993 No 57).

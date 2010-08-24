@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 104A was inserted, as from 1 July 2001, by section 31 Social Security Amendment Act 2001 (2001 No 1).
+- Section 104A: inserted, on 1 July 2001, by section 31 Social Security Amendment Act 2001 (2001 No 1).

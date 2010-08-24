@@ -6,7 +6,7 @@
 
 ## History
 
-- Sections 39A to 39F were inserted, as from 18 October 1978, by section 9(1) Social Security Amendment Act 1978 (1978 No 58).
-- Section 39C was amended, as from 1 September 1998, by section 12(4)(a) Social Security Amendment Act 1998 (1998 No 19) by substituting child disability allowance for handicapped child's allowance. It was amended by section 12(4)(b) of that Act by substituting child with a serious disability for seriously handicapped child.
-- The words Director-General were substituted, as from 23 June 1987, for Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Sections 39A to 39F were inserted, on 18 October 1978, by section 9(1) Social Security Amendment Act 1978 (1978 No 58).
+- Section 39C: amended, on 1 September 1998, by section 12(4)(a) Social Security Amendment Act 1998 (1998 No 19) by substituting child disability allowance for handicapped child's allowance. It: amended by section 12(4)(b) of that Act by substituting child with a serious disability for seriously handicapped child.
+- The words Director-General were substituted, on 23 June 1987, for Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
+- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

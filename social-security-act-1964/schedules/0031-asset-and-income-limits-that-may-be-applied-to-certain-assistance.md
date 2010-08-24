@@ -114,18 +114,18 @@
 
 > Schedule 31 clause 14: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
-> Schedule 31: clauses 1 to 14 were amended, as from 1 April 2005, by clause 4 Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42) by substituting 843.17, 1404.94, 1107.11, 1189.27, 385.13, 442.64, 642.90, 537.12, 565.88, 416.21, 478.37, 694.81, 580.48, and 611.56 for 821, 1,368, 1,078, 1,158, 375, 431, 626, 523, 551, 405.27, 465.79, 686.54, 565.22, and 598.48, respectively.
+> Schedule 31: clauses 1 to 14 were amended, on 1 April 2005, by clause 4 Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42) by substituting 843.17, 1404.94, 1107.11, 1189.27, 385.13, 442.64, 642.90, 537.12, 565.88, 416.21, 478.37, 694.81, 580.48, and 611.56 for 821, 1,368, 1,078, 1,158, 375, 431, 626, 523, 551, 405.27, 465.79, 686.54, 565.22, and 598.48, respectively.
 
-> Schedule 31: clauses 2, 7, and 12 were amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting person who is married or in a civil union for married person.
+> Schedule 31: clauses 2, 7, and 12 were amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting person who is married or in a civil union for married person.
 
-> Schedule 31: clauses 1 to 14 were amended, as from 1 April 2006, by clause 4 Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44) by substituting 869.81, 1449.34, 1142.09, 1226.85, 397.30, 456.63, 663.22, 554.09, 583.76, 429.36, 493.49, 716.77, 598.82, and 630.89 for 843.17, 1404.94, 1107.11, 1189.27, 385.13, 442.64, 642.90, 537.12, 565.88, 416.21, 478.37, 694.81, 580.48, and 611.56, respectively.
+> Schedule 31: clauses 1 to 14 were amended, on 1 April 2006, by clause 4 Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44) by substituting 869.81, 1449.34, 1142.09, 1226.85, 397.30, 456.63, 663.22, 554.09, 583.76, 429.36, 493.49, 716.77, 598.82, and 630.89 for 843.17, 1404.94, 1107.11, 1189.27, 385.13, 442.64, 642.90, 537.12, 565.88, 416.21, 478.37, 694.81, 580.48, and 611.56, respectively.
 
-> Schedule 31: clauses 2, 7, and 12 were amended, as from 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21) by inserting or in a de facto relationship after civil union.
+> Schedule 31: clauses 2, 7, and 12 were amended, on 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21) by inserting or in a de facto relationship after civil union.
 
-> Schedule 31: clauses 1 to 14 were amended, as from 1 April 2007, by clause 4 Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60) by substituting 892.69, 1487.46, 1172.13, 1259.12, 407.75, 468.64, 680.66, 568.66, 599.11, 440.65, 506.47, 735.62, 614.57, and 647.48 for 869.81, 1449.34, 1142.09, 1226.85, 397.30, 456.63, 663.22, 554.09, 583.76, 429.36, 493.49, 716.77, 598.82, and 630.89, respectively.
+> Schedule 31: clauses 1 to 14 were amended, on 1 April 2007, by clause 4 Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60) by substituting 892.69, 1487.46, 1172.13, 1259.12, 407.75, 468.64, 680.66, 568.66, 599.11, 440.65, 506.47, 735.62, 614.57, and 647.48 for 869.81, 1449.34, 1142.09, 1226.85, 397.30, 456.63, 663.22, 554.09, 583.76, 429.36, 493.49, 716.77, 598.82, and 630.89, respectively.
 
-> Schedule 31: clauses 11 and 12 were amended, as from 1 April 2007, by clause 6(1) and (2) Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60) by substituting 510.01 and 742.05 for 506.47 and 735.62, respectively.
+> Schedule 31: clauses 11 and 12 were amended, on 1 April 2007, by clause 6(1) and (2) Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60) by substituting 510.01 and 742.05 for 506.47 and 735.62, respectively.
 
 ## History
 
-- Schedule 31 was inserted, as from 1 April 2005, by section 22(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* section 22(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending Schedule 31 that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+- Schedule 31: inserted, on 1 April 2005, by section 22(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* section 22(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending Schedule 31 that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.

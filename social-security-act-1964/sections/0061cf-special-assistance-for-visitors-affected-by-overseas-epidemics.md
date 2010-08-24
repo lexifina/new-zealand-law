@@ -18,4 +18,4 @@
 
 ## History
 
-- Sections 61CB to 61CF were inserted, as from 19 December 2006, by section 5 Social Security Amendment Act 2006 (2006 No 90).
+- Sections 61CB to 61CF were inserted, on 19 December 2006, by section 5 Social Security Amendment Act 2006 (2006 No 90).

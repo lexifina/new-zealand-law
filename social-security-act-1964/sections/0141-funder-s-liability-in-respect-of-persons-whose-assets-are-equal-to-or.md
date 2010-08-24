@@ -14,5 +14,5 @@
 
 ## History
 
-- Part 4 (comprising sections 136 to 155) was inserted, as from 1 July 2005, by section 5 Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101). *See* sections 7 to 11 of that Act for the transitional provisions.
-- Subsection (4) was amended, as from 22 November 2006, by section 9 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67) by substituting 90 for 28 in each place it appears.
+- Part 4 (comprising sections 136 to 155): inserted, on 1 July 2005, by section 5 Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101). *See* sections 7 to 11 of that Act for the transitional provisions.
+- Subsection (4): amended, on 22 November 2006, by section 9 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67) by substituting 90 for 28 in each place it appears.

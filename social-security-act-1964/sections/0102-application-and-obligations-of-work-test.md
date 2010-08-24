@@ -60,9 +60,9 @@
 
 ## History
 
-- Part 2 (sections 87 to 123A) was repealed, as from 1 July 1993, by section 24(1) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- Sections 101 to 123D were inserted, as from 1 October 1998, by section 7 Social Security (Work Test) Amendment Act 1998 (1998 No 94).
-- Section 102 was substituted, as from 1 July 2001, by section 30 Social Security Amendment Act 2001 (2001 No 1).
+- Part 2 (sections 87 to 123A): repealed, on 1 July 1993, by section 24(1) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Sections 101 to 123D were inserted, on 1 October 1998, by section 7 Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 102: substituted, on 1 July 2001, by section 30 Social Security Amendment Act 2001 (2001 No 1).
 - Section 102(2)(da): inserted, on 24 September 2007, by section 40(1) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 102(2)(e): substituted, on 24 September 2007, by section 40(1) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 102(2)(f): substituted, on 24 September 2007, by section 40(1) of the Social Security Amendment Act 2007 (2007 No 20).
@@ -74,6 +74,6 @@
 - Section 102(2C): inserted, on 24 September 2007, by section 40(2) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 102(3): amended, on 24 September 2007, by section 40(3) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 102(6): substituted, on 24 September 2007, by section 40(4) of the Social Security Amendment Act 2007 (2007 No 20).
-- Subsection (6)(a) was repealed, as from 2 July 2007, by section 13(2) Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
-- Subsection (6)(aa) was inserted, as from 26 September 2002, by section 24 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Subsection (6)(aa) was repealed, as from 2 July 2007, by section 13(2) Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
+- Subsection (6)(a): repealed, on 2 July 2007, by section 13(2) Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
+- Subsection (6)(aa): inserted, on 26 September 2002, by section 24 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Subsection (6)(aa): repealed, on 2 July 2007, by section 13(2) Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.

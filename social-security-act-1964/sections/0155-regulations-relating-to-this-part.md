@@ -40,9 +40,9 @@
 
 ## History
 
-- Part 4 (comprising sections 136 to 155) was inserted, as from 1 July 2005, by section 5 Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101). *See* sections 7 to 11 of that Act for the transitional provisions.
-- Subsection (1)(a) was repealed, as from 1 July 2006, by section 9 War Pensions Amendment Act 2006 (2006 No 32).
-- Subsection (1)(e) was amended, as from 22 November 2006, by section 18(1) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67) by substituting section 147A for means assessment.
-- Subsection (1)(k) was amended, as from 22 November 2006, by section 18(2) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67) by omitting , as defined in Part 3 of Schedule 27.
+- Part 4 (comprising sections 136 to 155): inserted, on 1 July 2005, by section 5 Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101). *See* sections 7 to 11 of that Act for the transitional provisions.
+- Subsection (1)(a): repealed, on 1 July 2006, by section 9 War Pensions Amendment Act 2006 (2006 No 32).
+- Subsection (1)(e): amended, on 22 November 2006, by section 18(1) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67) by substituting section 147A for means assessment.
+- Subsection (1)(k): amended, on 22 November 2006, by section 18(2) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67) by omitting , as defined in Part 3 of Schedule 27.
 - Section 155(2): amended, on 7 July 2010, by section 17 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
-- Subsection (2) was amended, as from 22 November 2006, by section 18(3) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67) by substituting 2007 for 2006.
+- Subsection (2): amended, on 22 November 2006, by section 18(3) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67) by substituting 2007 for 2006.

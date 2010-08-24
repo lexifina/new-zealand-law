@@ -10,11 +10,11 @@
 
 - Section 73 heading: amended, on 7 July 2010, by section 10(1) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 73(1): amended, on 7 July 2010, by section 10(2) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
-- Subsection (1) was amended, as from 1 April 1990, by section 14(13) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26) by substituting or a veteran's pension for national superannuation.
-- Subsection (1) was amended, as from 1 April 1991, by section 27 Social Security Amendment Act 1991 (1991 No 1) by substituting or a miner's widow's benefit for a miner's widow's benefit, or a family benefit.
-- Subsection (1) was amended, as from 30 June 1993, by section 5(3)(e) Social Security Amendment Act (No 3) 1993 (1993 No 57) by omitting a miner's benefit, or a miner's widow's benefit.
-- Subsection (1) was amended, as from 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
-- The words Director-General were substituted, as from 23 June 1987, for the words Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
-- The words in the Director-General's discretion were substituted, as from 23 June 1987, for the words in its discretion pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Subsection (1): amended, on 1 April 1990, by section 14(13) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26) by substituting or a veteran's pension for national superannuation.
+- Subsection (1): amended, on 1 April 1991, by section 27 Social Security Amendment Act 1991 (1991 No 1) by substituting or a miner's widow's benefit for a miner's widow's benefit, or a family benefit.
+- Subsection (1): amended, on 30 June 1993, by section 5(3)(e) Social Security Amendment Act (No 3) 1993 (1993 No 57) by omitting a miner's benefit, or a miner's widow's benefit.
+- Subsection (1): amended, on 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
+- The words Director-General were substituted, on 23 June 1987, for the words Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
+- The words in the Director-General's discretion were substituted, on 23 June 1987, for the words in its discretion pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
+- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 73(3): amended, on 7 July 2010, by section 10(3) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).

@@ -22,6 +22,6 @@
 
 ## History
 
-- Sections 60FA to 60FD were inserted, as from 1 January 1998, by section 13(1) Social Security Amendment Act (No 4) 1997 (1997 No 63). *See* section 13(2) of that Act as to the entitlement to an independent youth benefit of a person who was receiving the benefit immediately before 1 January 1998.
-- Subsection (3)(b) was amended, as from 1 July 2001, by section 18 Social Security Amendment Act 2001 (2001 No 1) by inserting, after the words chief executive, the words of the Department of Child, Youth and Family Services.
-- As from 1 October 1998, a reference in this section to Director-General were replaced by a reference to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Sections 60FA to 60FD were inserted, on 1 January 1998, by section 13(1) Social Security Amendment Act (No 4) 1997 (1997 No 63). *See* section 13(2) of that Act as to the entitlement to an independent youth benefit of a person who: receiving the benefit immediately before 1 January 1998.
+- Subsection (3)(b): amended, on 1 July 2001, by section 18 Social Security Amendment Act 2001 (2001 No 1) by inserting, after the words chief executive, the words of the Department of Child, Youth and Family Services.
+- on 1 October 1998, a reference in this section to Director-General were replaced by a reference to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

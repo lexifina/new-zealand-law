@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 86J was inserted, as from 30 June 1993, by section 26 Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 86J was amended, as from 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
+- Section 86J: inserted, on 30 June 1993, by section 26 Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86J: amended, on 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.

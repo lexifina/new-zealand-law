@@ -68,28 +68,28 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
-- Subsection (1)(a) was amended, as from 1 January 1984, by section 3(1) Social Security Amendment Act 1983 (1983 No 138) by omitting under 16 years of age.
-- Subsection (2) was substituted, as from 2 July 2007, by section 10(2) Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
-- Subsections (2A) to (2C) were inserted, as from 1 April 1997, by section 5 Social Security Amendment Act 1996 (1996 No 20).
-- Subsection (2A) was substituted, as from 10 March 2003, by section 6 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Subsection (2B) was substituted, as from 1 October 1998, by section 20(1) Social Security Amendment Act 1998 (1998 No 19).
-- Subsection (2B) was repealed, as from 10 March 2003, by section 6 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Subsection (2C) was amended, as from 1 October 1998, by 20(2) Social Security Amendment Act 1998 (1998 No 19) by substituting an exemption from the work test for , under section 60HD of this Act, an exemption from complying with section 60HC of this Act.
-- Subsection (2C) was repealed, as from 10 March 2003, by section 6 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Subsection (2D), originally numbered (2A), was inserted, as from 23 June 1987, by section 9 Social Security Amendment Act 1987 (1987 No 106).
-- Subsection (2D) was renumbered, as from 1 April 1997, by section 5 Social Security Amendment Act 1996 (1996 No 20).
-- Subsection (2D), was substituted, as from 1 October 1998, by section 59 Social Security Amendment Act 1998 (1998 No 19).
-- Subsection (2D) was repealed, as from 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21). *See* section 6 of that Act as to the transitional provision regarding relationships in the nature of marriage.
-- Subsection (3)(a) was substituted by section 12(2) Status of Children Act 1969 (1969 No 18) and repealed by section 7(1) Social Security Amendment Act 1978 (1978 No 58).
-- Subsection (3)(b)(iii) was amended by section 3(1) Social Security Amendment Act 1975 (1975 No 123) by inserting the word or.
-- Subsection (3)(b)(iv) was inserted by section 3(2) Social Security Amendment Act 1975 (1975 No 123).
-- Subsections (3) and (4) were repealed, as from 2 July 2007, by section 5 Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
-- Subsection (5) was repealed, as from 1 April 1990, by section 37(2) Social Welfare (Transitional Provisions) 1990 (1990 No 26).
-- Subsection (6) was amended by section 7(2) Social Security Amendment Act 1978 (1978 No 58) by substituting The for Notwithstanding anything in subsection (3) of this section, the.
-- The words Director-General in subsection (6) were substituted, as from 23 June 1987, for Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
-- The words in the Director-General's discretion were substituted, as from 23 June 1987, for in its discretion pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Subsection (6) was substituted, as from 2 July 2007, by section 5 Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
-- Subsections (7) and (8) were inserted, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21).
-- Subsections (7) and (8) were repealed, as from 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21). *See* section 6 of that Act as to the transitional provision regarding relationships in the nature of marriage.
+- Subsection (1): amended, on 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
+- Subsection (1)(a): amended, on 1 January 1984, by section 3(1) Social Security Amendment Act 1983 (1983 No 138) by omitting under 16 years of age.
+- Subsection (2): substituted, on 2 July 2007, by section 10(2) Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
+- Subsections (2A) to (2C) were inserted, on 1 April 1997, by section 5 Social Security Amendment Act 1996 (1996 No 20).
+- Subsection (2A): substituted, on 10 March 2003, by section 6 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Subsection (2B): substituted, on 1 October 1998, by section 20(1) Social Security Amendment Act 1998 (1998 No 19).
+- Subsection (2B): repealed, on 10 March 2003, by section 6 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Subsection (2C): amended, on 1 October 1998, by 20(2) Social Security Amendment Act 1998 (1998 No 19) by substituting an exemption from the work test for , under section 60HD of this Act, an exemption from complying with section 60HC of this Act.
+- Subsection (2C): repealed, on 10 March 2003, by section 6 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Subsection (2D), originally numbered (2A),: inserted, on 23 June 1987, by section 9 Social Security Amendment Act 1987 (1987 No 106).
+- Subsection (2D): renumbered, on 1 April 1997, by section 5 Social Security Amendment Act 1996 (1996 No 20).
+- Subsection (2D),: substituted, on 1 October 1998, by section 59 Social Security Amendment Act 1998 (1998 No 19).
+- Subsection (2D): repealed, on 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21). *See* section 6 of that Act as to the transitional provision regarding relationships in the nature of marriage.
+- Subsection (3)(a): substituted by section 12(2) Status of Children Act 1969 (1969 No 18) and repealed by section 7(1) Social Security Amendment Act 1978 (1978 No 58).
+- Subsection (3)(b)(iii): amended by section 3(1) Social Security Amendment Act 1975 (1975 No 123) by inserting the word or.
+- Subsection (3)(b)(iv): inserted by section 3(2) Social Security Amendment Act 1975 (1975 No 123).
+- Subsections (3) and (4) were repealed, on 2 July 2007, by section 5 Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
+- Subsection (5): repealed, on 1 April 1990, by section 37(2) Social Welfare (Transitional Provisions) 1990 (1990 No 26).
+- Subsection (6): amended by section 7(2) Social Security Amendment Act 1978 (1978 No 58) by substituting The for Notwithstanding anything in subsection (3) of this section, the.
+- The words Director-General in subsection (6) were substituted, on 23 June 1987, for Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
+- The words in the Director-General's discretion were substituted, on 23 June 1987, for in its discretion pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
+- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Subsection (6): substituted, on 2 July 2007, by section 5 Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
+- Subsections (7) and (8) were inserted, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21).
+- Subsections (7) and (8) were repealed, on 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21). *See* section 6 of that Act as to the transitional provision regarding relationships in the nature of marriage.

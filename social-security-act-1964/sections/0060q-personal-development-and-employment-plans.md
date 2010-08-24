@@ -76,7 +76,7 @@
 
 ## History
 
-- Sections 60O to 60Z were inserted, as from 10 March 2003, by section 11 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Sections 60O to 60Z were inserted, on 10 March 2003, by section 11 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 60Q(1)(a): substituted, on 24 September 2007, by section 30(1) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 60Q(1)(ab): inserted, on 24 September 2007, by section 30(1) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 60Q(1)(b): substituted, on 24 September 2007, by section 30(1) of the Social Security Amendment Act 2007 (2007 No 20).

@@ -4,5 +4,5 @@ It is the duty of the chief executive to take all reasonable steps to assist any
 
 ## History
 
-- Sections 69G to 69I were inserted, as from 2 October 1996, by section 3 Social Security Amendment Act (No 6) 1996 (1996 No 157).
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Sections 69G to 69I were inserted, on 2 October 1996, by section 3 Social Security Amendment Act (No 6) 1996 (1996 No 157).
+- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

@@ -44,23 +44,17 @@
 
   - **(k)** prescribe transitional arrangements.
 
-- **(2)** If regulations made under subsection (1) prescribe eligibility criteria or amounts of childcare assistance based on the income of the principal caregiver and his or her spouse or partner, the income limits so prescribed must be adjusted, by regulations made under subsection (1), by an amount equal to the percentage movement referred to in paragraph (a) or (b), as the case requires, if,—
+- **(2)**
 
-  - **(a)** the total percentage increase in the movements in the quarterly all groups index number of the New Zealand Consumers Price Index from that applying on 4 October 2004 is 5% or more:
+- **(3)**
 
-  - **(b)** the total percentage increase in the movements in the quarterly all groups index: number of the New Zealand Consumers Price Index from that applying on the date when the requirement to make the immediately preceding adjustment under this subsection arose is 5% or more.
-
-- **(3)** For the purposes of any adjustment required under subsection (2), the amount of—
-
-  - **(a)** any income limit to be adjusted is the amount in force immediately before the adjustment takes effect; and
-
-  - **(b)** any increase must be rounded up to the nearest whole dollar amount, but any subsequent adjustment must be calculated on the amount of the increase without the rounding.
-
-- **(4)** Any adjustment required by subsection (2) contained in regulations made under subsection (1) takes effect on the first day of April following the making of those regulations.
+- **(4)**
 
 ## History
 
-- Section 132AC was inserted, as from 4 June 2004, by section 18 Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.
-- Subsection (1)(a)(i) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by adding the words or partner.
-- Subsections (1)(c) and (2) were amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
-- Section 132AC(3): substituted, on 7 July 2010, by section 16 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
+- Section 132AC: inserted, on 4 June 2004, by section 18 Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.
+- Subsection (1)(a)(i): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by adding the words or partner.
+- Subsections (1)(c) and (2) were amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
+- Section 132AC(2): repealed, on 24 August 2010, by section 30 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 132AC(3): repealed, on 24 August 2010, by section 30 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 132AC(4): repealed, on 24 August 2010, by section 30 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

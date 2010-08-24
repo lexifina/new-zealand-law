@@ -18,10 +18,10 @@
 
 ## History
 
-- Subsection (2) was amended, as from 7 June 1967, by section 11 Social Security Amendment Act 1967 (1967 No 4) by substituting Medical Association of New Zealand for New Zealand Branch of British Medical Association.
-- The words High Court, in subsection (2) were substituted for Supreme Court, as from 1 April 1980, pursuant to section 12 Judicature Amendment Act 1979 (1979 No 124).
-- Part 2 (sections 87 to 123A) was repealed, as from 1 July 1993, by section 24(1) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- Sections 101 to 123D were inserted, as from 1 October 1998, by section 7 Social Security (Work Test) Amendment Act 1998 (1998 No 94).
-- Subsection (1) was amended, as from 1 April 2001, by section 6(1) Social Security Amendment Act 2001 (2001 No 1) by inserting, after the word activities, the words (other than a recognised community activity).
-- Subsection (1A) was inserted, as from 1 April 2001, by section 6(2) Social Security Amendment Act 2001 (2001 No 1).
-- Sections 110 to 112 were substituted, as from 1 July 2001, by section 35 Social Security Amendment Act 2001 (2001 No 1).
+- Subsection (2): amended, on 7 June 1967, by section 11 Social Security Amendment Act 1967 (1967 No 4) by substituting Medical Association of New Zealand for New Zealand Branch of British Medical Association.
+- The words High Court, in subsection (2) were substituted for Supreme Court, on 1 April 1980, pursuant to section 12 Judicature Amendment Act 1979 (1979 No 124).
+- Part 2 (sections 87 to 123A): repealed, on 1 July 1993, by section 24(1) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Sections 101 to 123D were inserted, on 1 October 1998, by section 7 Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Subsection (1): amended, on 1 April 2001, by section 6(1) Social Security Amendment Act 2001 (2001 No 1) by inserting, after the word activities, the words (other than a recognised community activity).
+- Subsection (1A): inserted, on 1 April 2001, by section 6(2) Social Security Amendment Act 2001 (2001 No 1).
+- Sections 110 to 112 were substituted, on 1 July 2001, by section 35 Social Security Amendment Act 2001 (2001 No 1).

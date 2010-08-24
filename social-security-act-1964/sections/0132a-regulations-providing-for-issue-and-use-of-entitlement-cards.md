@@ -50,9 +50,9 @@
 
 ## History
 
-- Section 132A was inserted, as from 1 August 1991, by section 22 Social Security Amendment Act (No 2) 1991 (1991 No 78).
-- Subsection (1)(ba) was inserted, as from 22 May 2007, by section 5(1) Social Security (Entitlement Cards) Amendment Act 2007 (2007 No 17).
-- Subsection (1)(c)(ii) and (iii) were amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
-- Subsection (2) was inserted, as from 30 June 1993, by section 32 Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Subsection (2) was amended, as from 22 May 2007, by section 5(2) Social Security (Entitlement Cards) Amendment Act 2007 (2007 No 17) by substituting all or any of a magnetic stripe or a barcode on them, or a microchip embedded in them, for a magnetic stripe on them,.
-- Subsections (3) and (4) were inserted, as from 22 May 2007, by section 5(3) Social Security (Entitlement Cards) Amendment Act 2007 (2007 No 17).
+- Section 132A: inserted, on 1 August 1991, by section 22 Social Security Amendment Act (No 2) 1991 (1991 No 78).
+- Subsection (1)(ba): inserted, on 22 May 2007, by section 5(1) Social Security (Entitlement Cards) Amendment Act 2007 (2007 No 17).
+- Subsection (1)(c)(ii) and (iii) were amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
+- Subsection (2): inserted, on 30 June 1993, by section 32 Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Subsection (2): amended, on 22 May 2007, by section 5(2) Social Security (Entitlement Cards) Amendment Act 2007 (2007 No 17) by substituting all or any of a magnetic stripe or a barcode on them, or a microchip embedded in them, for a magnetic stripe on them,.
+- Subsections (3) and (4) were inserted, on 22 May 2007, by section 5(3) Social Security (Entitlement Cards) Amendment Act 2007 (2007 No 17).

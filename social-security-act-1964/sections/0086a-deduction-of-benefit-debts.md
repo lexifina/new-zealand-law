@@ -42,9 +42,9 @@
 
 ## History
 
-- Sections 86A to 86I were inserted, as from 30 June 1993, by section 26 Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Subsection (1) was amended, as from 17 September 1997, by section 23(1) Social Security Amendment Act (No 4) 1997 (1997 No 63) by omitting section 86 of.
-- Subsections (1A) to (1C) were inserted, as from 17 September 1997, by section 23(2) Social Security Amendment Act (No 4) 1997 (1997 No 63). *See* section 26(3) of that Act as to the application of subsection (1A) to all debts to the Crown recoverable under this Act.
-- Subsection (1B) was substituted, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
-- Subsection (1B) was substituted, as from 1 April 2002, by section 337(1) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49). *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Sections 86A to 86I were inserted, on 30 June 1993, by section 26 Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Subsection (1): amended, on 17 September 1997, by section 23(1) Social Security Amendment Act (No 4) 1997 (1997 No 63) by omitting section 86 of.
+- Subsections (1A) to (1C) were inserted, on 17 September 1997, by section 23(2) Social Security Amendment Act (No 4) 1997 (1997 No 63). *See* section 26(3) of that Act as to the application of subsection (1A) to all debts to the Crown recoverable under this Act.
+- Subsection (1B): substituted, on 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
+- Subsection (1B): substituted, on 1 April 2002, by section 337(1) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49). *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
+- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

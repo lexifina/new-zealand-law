@@ -18,10 +18,10 @@
 
 ## History
 
-- Section 61A was substituted by section 19 Social Security Amendment Act 1972, and further substituted, as from 25 July 1979, by section 7(1) Social Security Amendment Act 1979 (1979 No 14).
-- Section 61A and the preceding heading were repealed, as from 1 October 1986, by section 14(1)(a) Social Security Amendment Act 1986 (1986 No 39). *See* section 14(7) of that Act for the transitional provisions.
-- A new section 61A was inserted, as from 1 February 1999, by section 73 Social Security Amendment Act 1998 (1998 No 19).
-- The heading to section 61A was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
-- Subsection (1)(a) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
-- Subsection (1)(b) was amended, as from 1 July 2005, by section 13(1) Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101) by substituting section 155 for section 132B. *See* sections 7 to 11 of that Act for the transitional provisions.
+- Section 61A: substituted by section 19 Social Security Amendment Act 1972, and further substituted, on 25 July 1979, by section 7(1) Social Security Amendment Act 1979 (1979 No 14).
+- Section 61A and the preceding heading were repealed, on 1 October 1986, by section 14(1)(a) Social Security Amendment Act 1986 (1986 No 39). *See* section 14(7) of that Act for the transitional provisions.
+- A new section 61A: inserted, on 1 February 1999, by section 73 Social Security Amendment Act 1998 (1998 No 19).
+- The heading to section 61A: amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
+- Subsection (1)(a): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
+- Subsection (1)(b): amended, on 1 July 2005, by section 13(1) Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101) by substituting section 155 for section 132B. *See* sections 7 to 11 of that Act for the transitional provisions.
 - Section 61A(2): substituted, on 24 September 2007, by section 34 of the Social Security Amendment Act 2007 (2007 No 20).

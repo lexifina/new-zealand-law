@@ -30,12 +30,12 @@
 
 ## History
 
-- Section 40 was substituted by section 10 Social Security Amendment Act 1972 (1972 No 133).
-- Section 40 was amended by section 7 Social Security Amendment Act 1976 (1976 No 40) by omitting and who is not qualified to receive an age benefit.
-- The words Director-General were substituted, as from 23 June 1987, for Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
-- Section 40 was amended, as from 1 August 1991, by section 7(1) Social Security Amendment Act (No 2) 1991 (1991 No 78) by substituting 16 for 15.
-- Section 40 was amended, as from 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
-- Section 40 was substituted, and the preceding heading Invalids' benefits was repealed, as from 1 September 1998, by section 13 Social Security Amendment Act 1998 (1998 No 19).
-- Subsection (1AA) was inserted, as from 2 July 2007, by section 10(2) Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
-- Subsection (3A) was inserted, as from 1 July 2004, by section 5(2) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.
+- Section 40: substituted by section 10 Social Security Amendment Act 1972 (1972 No 133).
+- Section 40: amended by section 7 Social Security Amendment Act 1976 (1976 No 40) by omitting and who is not qualified to receive an age benefit.
+- The words Director-General were substituted, on 23 June 1987, for Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
+- Section 40: amended, on 1 August 1991, by section 7(1) Social Security Amendment Act (No 2) 1991 (1991 No 78) by substituting 16 for 15.
+- Section 40: amended, on 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
+- Section 40: substituted, and the preceding heading Invalids' benefits: repealed, on 1 September 1998, by section 13 Social Security Amendment Act 1998 (1998 No 19).
+- Subsection (1AA): inserted, on 2 July 2007, by section 10(2) Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
+- Subsection (3A): inserted, on 1 July 2004, by section 5(2) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.
 - Section 40(6): added, on 24 September 2007, by section 30(4) of the Social Security Amendment Act 2007 (2007 No 20).

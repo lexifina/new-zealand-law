@@ -38,8 +38,8 @@
 
 ## History
 
-- Part 4 (comprising sections 136 to 155) was inserted, as from 1 July 2005, by section 5 Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101). *See* sections 7 to 11 of that Act for the transitional provisions.
-- Subsection (2A) was inserted, as from 22 November 2006, by section 16(1) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Subsection (3) was amended, as from 22 November 2006, by section 16(2) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67) by inserting the words or subsection (2A) after the expression subsection (2).
-- Subsection (4) was substituted, as from 22 November 2006, by section 16(3) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Subsections (4A) and (4B) were inserted, as from 22 November 2006, by section 16(3) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Part 4 (comprising sections 136 to 155): inserted, on 1 July 2005, by section 5 Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101). *See* sections 7 to 11 of that Act for the transitional provisions.
+- Subsection (2A): inserted, on 22 November 2006, by section 16(1) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Subsection (3): amended, on 22 November 2006, by section 16(2) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67) by inserting the words or subsection (2A) after the expression subsection (2).
+- Subsection (4): substituted, on 22 November 2006, by section 16(3) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Subsections (4A) and (4B) were inserted, on 22 November 2006, by section 16(3) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).

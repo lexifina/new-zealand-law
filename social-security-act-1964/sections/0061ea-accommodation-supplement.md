@@ -30,23 +30,23 @@
 
 ## History
 
-- Sections 61E to 61G were inserted, as from 10 October 1975, by section 10(1) Social Security Amendment Act 1975 (1975 No 123).
-- Sections 61E to 61F were substituted by sections 61E to 61EC, as from 1 July 1993, by section 10(1) Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 61EA was amended, as from 15 November 2000, by section 3(3) Social Security Amendment Act 2000 (2000 No 81) by substituting funder wherever the word purchaser appears.
-- Section 61EA was amended, as from 15 November 2000, by section 3(4) Social Security Amendment Act 2000 (2000 No 81) by substituting funded wherever the word purchased appears.
-- Subsection (1) was amended, as from 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
-- Subsection (2) was substituted, and subsection (2A) was inserted, as from 17 November 2000, by section 7(1) Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22). *See* clause 2 Housing Restructuring (Income-Related Rents) Amendment Act Commencement Order 2000 (SR 2000/189).
-- Subsection (2A) was amended, as from 1 July 2006, by section 5(2)(h) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting the words and Tenancy Matters after the word Restructuring.
-- Subsection (3) was amended, as from 1 April 2005, by section 9(a) Social Security (Working for Families) Amendment Act 2004 (2004 No 51) by substituting unless for if. *See* sections 23 to 25 of that Act as to the transitional provisions.
-- Subsection (3) was amended, as from 1 April 2005, by section 9(b) Social Security (Working for Families) Amendment Act 2004 (2004 No 51) by substituting is less than the appropriate amount in Part 2 of Schedule 31 for is such as would prevent payment of an invalid's benefit under this Act. *See* sections 23 to 25 of that Act as to the transitional provisions.
-- Subsection (3) was amended, as from 15 April 2005, by section 5 Social Security (Social Assistance) Amendment Act 2005 (2005 No 30) by inserting the words or a veteran's pension after the word superannuation.
-- Subsection (3) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
-- Subsection (4)(b) was amended, as from October 1998, by regulation 49 Student Allowances Regulations 1998 by substituting a reference to the Student Allowance Regulations 1998 for a reference to the Student Allowance Regulations 1991.
-- Subsection (4)(c) was amended, as from 15 November 2000, by section 3(3) and (4) Social Security Amendment Act 2000 (2000 No 81) by substituting funder and funded for purchaser and purchased, respectively.
-- Subsection (4)(c) was amended, as from 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting funded under the New Zealand Public Health and Disability Act 2000 for purchased by or with the assistance of a purchaser.
-- Subsection (4)(c) was substituted, as from 1 July 2005, by section 4(1) Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101). *See* sections 7 to 11 of that Act for the transitional provisions.
-- Subsection (4)(d) was amended, as from 1 July 1995, by section 14(1)(a) Social Security Amendment Act (No 4) 1997 (1997 No 63) by inserting the word ; or.
-- Subsection (4)(d) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
-- Subsection (4)(e) was inserted, as from 1 July 1995, by section 14(1)(b) Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Subsection (4)(e)(i) and (ii) were substituted, as from 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Sections 61E to 61G were inserted, on 10 October 1975, by section 10(1) Social Security Amendment Act 1975 (1975 No 123).
+- Sections 61E to 61F were substituted by sections 61E to 61EC, on 1 July 1993, by section 10(1) Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 61EA: amended, on 15 November 2000, by section 3(3) Social Security Amendment Act 2000 (2000 No 81) by substituting funder wherever the word purchaser appears.
+- Section 61EA: amended, on 15 November 2000, by section 3(4) Social Security Amendment Act 2000 (2000 No 81) by substituting funded wherever the word purchased appears.
+- Subsection (1): amended, on 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
+- Subsection (2): substituted, and subsection (2A): inserted, on 17 November 2000, by section 7(1) Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22). *See* clause 2 Housing Restructuring (Income-Related Rents) Amendment Act Commencement Order 2000 (SR 2000/189).
+- Subsection (2A): amended, on 1 July 2006, by section 5(2)(h) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting the words and Tenancy Matters after the word Restructuring.
+- Subsection (3): amended, on 1 April 2005, by section 9(a) Social Security (Working for Families) Amendment Act 2004 (2004 No 51) by substituting unless for if. *See* sections 23 to 25 of that Act as to the transitional provisions.
+- Subsection (3): amended, on 1 April 2005, by section 9(b) Social Security (Working for Families) Amendment Act 2004 (2004 No 51) by substituting is less than the appropriate amount in Part 2 of Schedule 31 for is such as would prevent payment of an invalid's benefit under this Act. *See* sections 23 to 25 of that Act as to the transitional provisions.
+- Subsection (3): amended, on 15 April 2005, by section 5 Social Security (Social Assistance) Amendment Act 2005 (2005 No 30) by inserting the words or a veteran's pension after the word superannuation.
+- Subsection (3): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
+- Subsection (4)(b): amended, on October 1998, by regulation 49 Student Allowances Regulations 1998 by substituting a reference to the Student Allowance Regulations 1998 for a reference to the Student Allowance Regulations 1991.
+- Subsection (4)(c): amended, on 15 November 2000, by section 3(3) and (4) Social Security Amendment Act 2000 (2000 No 81) by substituting funder and funded for purchaser and purchased, respectively.
+- Subsection (4)(c): amended, on 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting funded under the New Zealand Public Health and Disability Act 2000 for purchased by or with the assistance of a purchaser.
+- Subsection (4)(c): substituted, on 1 July 2005, by section 4(1) Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101). *See* sections 7 to 11 of that Act for the transitional provisions.
+- Subsection (4)(d): amended, on 1 July 1995, by section 14(1)(a) Social Security Amendment Act (No 4) 1997 (1997 No 63) by inserting the word ; or.
+- Subsection (4)(d): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
+- Subsection (4)(e): inserted, on 1 July 1995, by section 14(1)(b) Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Subsection (4)(e)(i) and (ii) were substituted, on 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

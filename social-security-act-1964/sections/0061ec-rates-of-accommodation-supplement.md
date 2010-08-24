@@ -40,16 +40,16 @@
 
 ## History
 
-- Sections 61E to 61G were inserted, as from 10 October 1975, by section 10(1) Social Security Amendment Act 1975 (1975 No 123).
-- Sections 61E to 61F were substituted by sections 61E to 61EC, as from 1 July 1993, by section 10(1) Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Subsections (2)(a)(i) and (3)(a)(i) were substituted, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21).
-- Subsections (2)(a) and (3)(a) were amended, as from 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21) by inserting or in a de facto relationship after union.
-- Subsection (3A) was inserted, as from 1 April 2002, by section 337(1) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49). *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
-- Subsection (4) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
-- Subsection (4A) was inserted, as from 1 April 2002, by section 337(1) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49). *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
-- Subsection (4A) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
-- Subsection (5) was substituted, as from 3 June 1998, by section 4 Social Security Amendment Act (No 2) 1998 (1998 No 60).
-- Subsection (5) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
-- Subsection (5) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting person who is married or in a civil union for married person.
-- Subsection (5) was amended, as from 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21) by inserting or in a de facto relationship after union.
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Sections 61E to 61G were inserted, on 10 October 1975, by section 10(1) Social Security Amendment Act 1975 (1975 No 123).
+- Sections 61E to 61F were substituted by sections 61E to 61EC, on 1 July 1993, by section 10(1) Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Subsections (2)(a)(i) and (3)(a)(i) were substituted, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21).
+- Subsections (2)(a) and (3)(a) were amended, on 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21) by inserting or in a de facto relationship after union.
+- Subsection (3A): inserted, on 1 April 2002, by section 337(1) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49). *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
+- Subsection (4): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
+- Subsection (4A): inserted, on 1 April 2002, by section 337(1) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49). *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
+- Subsection (4A): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
+- Subsection (5): substituted, on 3 June 1998, by section 4 Social Security Amendment Act (No 2) 1998 (1998 No 60).
+- Subsection (5): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
+- Subsection (5): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting person who is married or in a civil union for married person.
+- Subsection (5): amended, on 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21) by inserting or in a de facto relationship after union.
+- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

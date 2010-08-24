@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 132G was inserted, as from 26 September 2002, by section 29 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 132G: inserted, on 26 September 2002, by section 29 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).

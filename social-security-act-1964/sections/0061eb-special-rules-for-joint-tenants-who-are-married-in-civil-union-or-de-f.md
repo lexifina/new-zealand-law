@@ -18,8 +18,8 @@
 
 ## History
 
-- Sections 61E to 61G were inserted, as from 10 October 1975, by section 10(1) Social Security Amendment Act 1975 (1975 No 123).
-- Sections 61E to 61F were substituted by sections 61E to 61EC, as from 1 July 1993, by section 10(1) Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 61EB was substituted, as from 3 June 1998, by section 3 Social Security Amendment Act (No 2) 1998 (1998 No 60).
-- Section 61EB was substituted, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21).
-- Section 61EB was substituted, as from 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21).
+- Sections 61E to 61G were inserted, on 10 October 1975, by section 10(1) Social Security Amendment Act 1975 (1975 No 123).
+- Sections 61E to 61F were substituted by sections 61E to 61EC, on 1 July 1993, by section 10(1) Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 61EB: substituted, on 3 June 1998, by section 3 Social Security Amendment Act (No 2) 1998 (1998 No 60).
+- Section 61EB: substituted, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21).
+- Section 61EB: substituted, on 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21).

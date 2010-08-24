@@ -8,4 +8,4 @@ Every job seeker contract that was in effect under this Act on 30 June 2001 cont
 
 ## History
 
-- Sections 105A to 105D were inserted, as from 1 July 2001, by section 33 Social Security Amendment Act 2001 (2001 No 1).
+- Sections 105A to 105D were inserted, on 1 July 2001, by section 33 Social Security Amendment Act 2001 (2001 No 1).

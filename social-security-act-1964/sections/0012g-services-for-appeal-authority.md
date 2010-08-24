@@ -4,5 +4,4 @@ The chief executive of the Department for Courts shall designate an officer of t
 
 ## History
 
-- Sections 12A to 12R were inserted, as from 1 May 1974, by section 4 Social Security Amendment Act 1973 (1973 No 34).
-- Section 12G was substituted, as from 1 July 1995, by section 10(1) Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 12G: substituted, on 1 July 1995, by section 10(1) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).

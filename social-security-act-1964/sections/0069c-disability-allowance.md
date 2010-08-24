@@ -84,62 +84,62 @@
 
     - **(ii)** a person who is receiving training or gaining experience under the supervision of a health practitioner.
 
-> health practitioner: this definition was inserted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
+> health practitioner: this definition: inserted, on 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
 
   **Registered health professional**
 
-> Registered health professional: this definition was repealed, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
+> Registered health professional: this definition: repealed, on 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
 
 ## History
 
-- Section 69C was inserted, as from 10 October 1975, by section 12(1) Social Security Amendment Act 1975 (1975 No 123).
-- Section 69C was amended, as from 15 November 2000, by section 3(3) Social Security Amendment Act 2000 (2000 No 81) by substituting funder for purchaser wherever it appears.
-- Section 69C was amended, as from 15 November 2000, by section 3(4) Social Security Amendment Act 2000 (2000 No 81) by substituting funded for purchased.
-- Subsection (1) was substituted, as from 12 December 1985, by section 15(1) Social Security Amendment (No 2) Act 1985 (1985 No 159).
-- Subsection (1)(a) was amended, as from 1 April 1989, by section 35(2) Finance Act 1989 (1989 No 13) by inserting training.
-- Subsection (1)(a) was amended, as from 1 April 1994, by section 5 Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149) by inserting or a transitional retirement benefit.
-- Subsection (1)(a) was amended, as from 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by inserting or a young job seeker's allowance, or an independent youth benefit on the ground specified in section 60F(1)(c)(i),.
-- Subsection (1)(a) was amended, as from 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting section 60F(6) for section 60F(1)(c)(i).
-- Subsection (1)(a) was amended, as from 1 October 1998, by section 44(1) Social Security Amendment Act 1998 (1998 No 19) by substituting an invalid's benefit, a widow's benefit, a domestic purposes benefit, a community wage, for sickness, invalid's, widow's, domestic purposes, training, or unemployment benefit, or a young job seeker's allowance.
-- Subsection (1)(a) was amended, as from 1 July 2001, by section 15(3)(c) Social Security Amendment Act 2001 (2001 No 1) by substituting an unemployment benefit or a sickness benefit for a community wage.
-- Subsection (1)(a) was amended, as from 15 April 2005, by section 6(1) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30) by omitting on the ground specified in section 60F(6), or a transitional retirement benefit.
-- Subsection (1)(b) was repealed, as from 1 April 1990, by section 14(9) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
-- Subsection (1)(c) was amended, as from 1 July 1995, by section 18(1) Social Security Amendment Act (No 4) 1997 (1997 No 63) by inserting and any New Zealand superannuation or veteran's pension payable to the person or the person's spouse.
-- Subsection (1)(c) was amended, as from 1 April 2001, by section 12(a) Social Security Amendment Act 2001 (2001 No 1) by substituting the income less 4.25% of that income for it.
-- Subsection (1)(c) was amended, as from 1 April 2001, by section 12(b) Social Security Amendment Act 2001 (2001 No 1) by substituting an invalid's benefit for any one of the benefits referred to in paragraph (a) of this subsection.
-- Subsection (1)(c) was amended, by clause 4 Social Security (Rates of Benefits and Allowances) Order 2002 (SR 2002/53) by substituting 4.95% for 4.25%.
-- Subsection (1)(c) was amended, as from 1 April 2003, by clause 4 Social Security (Rates of Benefits and Allowances) Order 2003 (SR 2003/44) by substituting 6.47% for 4.95%.
-- Subsection (1)(c) was amended, as from 1 April 2004, by clause 4 Social Security (Rates of Benefits and Allowances) Order 2004 (SR 2004/52) by substituting 7.47% for 6.47%.
-- Subsection (1)(c) was amended, as from 1 April 2005, by section 14 Social Security (Working for Families) Amendment Act 2004 (2004 No 51) by substituting is less than the appropriate amount in Part 3 of Schedule 31 for is such that the income less 7.47% of that income would not prevent the payment of an invalid's benefit. *See* sections 23 to 25 of that Act as to the transitional provisions.
-- Subsection (1)(c) and (d) were amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse wherever it appears.
-- Subsection (2) was substituted by section 7(1) Social Security Amendment Act 1994 (1994 No 86) with application only in respect of: (a) applications for benefits lodged as from 2 October 1994; and (b) applications for benefits lodged, but which have not been granted, before 2 October 1994. *See* sections 8 and 9 of that Act for the transitional and savings provisions.
-- Subsection (2) was substituted, as from 1 July 1995, by section 18(2) Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Subsection (2)(b)(ii) was substituted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
-- Subsections (2A) and (2B) were inserted, as from 1 July 1995, by section 18(2) Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Subsection (2B) was substituted, as from 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Subsection (2B) was substituted, as from 22 November 2006, by section 4(1) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67). *See* section 4(2) and (3) of that Act relating to the payment of disability allowances under subsection (2B)(b).
-- Subsection (2C) was inserted, as from 22 November 2006, by section 4(1) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Subsection (3) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting spouse or partner for wife.
-- Subsection (4) was substituted, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
-- Subsection (4) was amended, as from 1 April 2002, by section 337(1) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49) by substituting or an entitlement under the Injury Prevention, Rehabilitation, and Compensation Act 2001 for or an entitlement under the Accident Insurance Act 1998. *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
-- Subsection (5) was inserted, as from 28 September 1982, by section 11(2) Social Security Amendment Act 1982 (1982 No 16).
-- Subsection (5) was amended, as from 12 December 1985, by section 15(2) Social Security Amendment (No 2) Act 1985 (1985 No 159) by substituting at the rate specified in Schedule 19 to this Act for of $10 a week.
-- Subsection (5) was amended by section 7(2) Social Security Amendment Act 1994 (1994 No 86) by inserting but subject to section 68A of this Act, with application only in respect of: (a) applications for benefits lodged as from 2 October 1994; and (b) applications for benefits lodged, but which have not been granted, before 2 October 1994. *See* sections 8 and 9 of that Act for the transitional and savings provisions.
-- Subsection (5) was amended, as from 6 November 1985, by section 15(2) Social Security Amendment Act (No 2) 1985 (1985 No 159) by substituting at the rate specified in Schedule 19 to this Act for of $10 a week.
-- Subsection (5) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting the recipient for that married person in both places they appear.
-- Subsection (5) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting hospitalisation of the spouse or partner for spouse's hospitalisation.
-- Subsection (5)(a) was substituted, as from 1 April 1990, by section 14(10)(a) and (b) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
-- Subsection (5)(a) was amended, as from 30 June 1993, by section 5(3)(d) Social Security Amendment Act (No 3) (1993 No 57) by omitting miner's.
-- Subsection (5)(a) was substituted, as from 1 April 1994, by section 5 Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
-- Subsection (5)(a) was amended, as from 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by inserting , or a young job seeker's allowance.
-- Subsection (5)(a) was amended, as from 1 October 1998, by section 44(2) Social Security Amendment Act 1998 (1998 No 19) by substituting an invalid's benefit, or a community wage for an invalid's, sickness, or unemployment benefit, or a young job seeker's allowance.
-- Subsection (5)(a) was amended, as from 1 July 2001, by section 15(3)(c) Social Security Amendment Act 2001 (2001 No 1) by substituting an unemployment benefit or a sickness benefit for a community wage.
-- Subsection (5)(a) was amended, as from 15 April 2005, by section 6(2) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30) by omitting or a transitional retirement benefit.
-- Subsection (5)(a) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting person who is married or in a civil union (the recipient) for married person.
-- Subsection (5)(a) was amended, as from 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21) by inserting or in a de facto relationship after union.
+- Section 69C: inserted, on 10 October 1975, by section 12(1) Social Security Amendment Act 1975 (1975 No 123).
+- Section 69C: amended, on 15 November 2000, by section 3(3) Social Security Amendment Act 2000 (2000 No 81) by substituting funder for purchaser wherever it appears.
+- Section 69C: amended, on 15 November 2000, by section 3(4) Social Security Amendment Act 2000 (2000 No 81) by substituting funded for purchased.
+- Subsection (1): substituted, on 12 December 1985, by section 15(1) Social Security Amendment (No 2) Act 1985 (1985 No 159).
+- Subsection (1)(a): amended, on 1 April 1989, by section 35(2) Finance Act 1989 (1989 No 13) by inserting training.
+- Subsection (1)(a): amended, on 1 April 1994, by section 5 Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149) by inserting or a transitional retirement benefit.
+- Subsection (1)(a): amended, on 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by inserting or a young job seeker's allowance, or an independent youth benefit on the ground specified in section 60F(1)(c)(i),.
+- Subsection (1)(a): amended, on 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting section 60F(6) for section 60F(1)(c)(i).
+- Subsection (1)(a): amended, on 1 October 1998, by section 44(1) Social Security Amendment Act 1998 (1998 No 19) by substituting an invalid's benefit, a widow's benefit, a domestic purposes benefit, a community wage, for sickness, invalid's, widow's, domestic purposes, training, or unemployment benefit, or a young job seeker's allowance.
+- Subsection (1)(a): amended, on 1 July 2001, by section 15(3)(c) Social Security Amendment Act 2001 (2001 No 1) by substituting an unemployment benefit or a sickness benefit for a community wage.
+- Subsection (1)(a): amended, on 15 April 2005, by section 6(1) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30) by omitting on the ground specified in section 60F(6), or a transitional retirement benefit.
+- Subsection (1)(b): repealed, on 1 April 1990, by section 14(9) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Subsection (1)(c): amended, on 1 July 1995, by section 18(1) Social Security Amendment Act (No 4) 1997 (1997 No 63) by inserting and any New Zealand superannuation or veteran's pension payable to the person or the person's spouse.
+- Subsection (1)(c): amended, on 1 April 2001, by section 12(a) Social Security Amendment Act 2001 (2001 No 1) by substituting the income less 4.25% of that income for it.
+- Subsection (1)(c): amended, on 1 April 2001, by section 12(b) Social Security Amendment Act 2001 (2001 No 1) by substituting an invalid's benefit for any one of the benefits referred to in paragraph (a) of this subsection.
+- Subsection (1)(c): amended, by clause 4 Social Security (Rates of Benefits and Allowances) Order 2002 (SR 2002/53) by substituting 4.95% for 4.25%.
+- Subsection (1)(c): amended, on 1 April 2003, by clause 4 Social Security (Rates of Benefits and Allowances) Order 2003 (SR 2003/44) by substituting 6.47% for 4.95%.
+- Subsection (1)(c): amended, on 1 April 2004, by clause 4 Social Security (Rates of Benefits and Allowances) Order 2004 (SR 2004/52) by substituting 7.47% for 6.47%.
+- Subsection (1)(c): amended, on 1 April 2005, by section 14 Social Security (Working for Families) Amendment Act 2004 (2004 No 51) by substituting is less than the appropriate amount in Part 3 of Schedule 31 for is such that the income less 7.47% of that income would not prevent the payment of an invalid's benefit. *See* sections 23 to 25 of that Act as to the transitional provisions.
+- Subsection (1)(c) and (d) were amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse wherever it appears.
+- Subsection (2): substituted by section 7(1) Social Security Amendment Act 1994 (1994 No 86) with application only in respect of: (a) applications for benefits lodged on 2 October 1994; and (b) applications for benefits lodged, but which have not been granted, before 2 October 1994. *See* sections 8 and 9 of that Act for the transitional and savings provisions.
+- Subsection (2): substituted, on 1 July 1995, by section 18(2) Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Subsection (2)(b)(ii): substituted, on 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
+- Subsections (2A) and (2B) were inserted, on 1 July 1995, by section 18(2) Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Subsection (2B): substituted, on 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Subsection (2B): substituted, on 22 November 2006, by section 4(1) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67). *See* section 4(2) and (3) of that Act relating to the payment of disability allowances under subsection (2B)(b).
+- Subsection (2C): inserted, on 22 November 2006, by section 4(1) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Subsection (3): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting spouse or partner for wife.
+- Subsection (4): substituted, on 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
+- Subsection (4): amended, on 1 April 2002, by section 337(1) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49) by substituting or an entitlement under the Injury Prevention, Rehabilitation, and Compensation Act 2001 for or an entitlement under the Accident Insurance Act 1998. *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
+- Subsection (5): inserted, on 28 September 1982, by section 11(2) Social Security Amendment Act 1982 (1982 No 16).
+- Subsection (5): amended, on 12 December 1985, by section 15(2) Social Security Amendment (No 2) Act 1985 (1985 No 159) by substituting at the rate specified in Schedule 19 to this Act for of $10 a week.
+- Subsection (5): amended by section 7(2) Social Security Amendment Act 1994 (1994 No 86) by inserting but subject to section 68A of this Act, with application only in respect of: (a) applications for benefits lodged on 2 October 1994; and (b) applications for benefits lodged, but which have not been granted, before 2 October 1994. *See* sections 8 and 9 of that Act for the transitional and savings provisions.
+- Subsection (5): amended, on 6 November 1985, by section 15(2) Social Security Amendment Act (No 2) 1985 (1985 No 159) by substituting at the rate specified in Schedule 19 to this Act for of $10 a week.
+- Subsection (5): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting the recipient for that married person in both places they appear.
+- Subsection (5): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting hospitalisation of the spouse or partner for spouse's hospitalisation.
+- Subsection (5)(a): substituted, on 1 April 1990, by section 14(10)(a) and (b) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Subsection (5)(a): amended, on 30 June 1993, by section 5(3)(d) Social Security Amendment Act (No 3) (1993 No 57) by omitting miner's.
+- Subsection (5)(a): substituted, on 1 April 1994, by section 5 Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Subsection (5)(a): amended, on 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by inserting , or a young job seeker's allowance.
+- Subsection (5)(a): amended, on 1 October 1998, by section 44(2) Social Security Amendment Act 1998 (1998 No 19) by substituting an invalid's benefit, or a community wage for an invalid's, sickness, or unemployment benefit, or a young job seeker's allowance.
+- Subsection (5)(a): amended, on 1 July 2001, by section 15(3)(c) Social Security Amendment Act 2001 (2001 No 1) by substituting an unemployment benefit or a sickness benefit for a community wage.
+- Subsection (5)(a): amended, on 15 April 2005, by section 6(2) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30) by omitting or a transitional retirement benefit.
+- Subsection (5)(a): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting person who is married or in a civil union (the recipient) for married person.
+- Subsection (5)(a): amended, on 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21) by inserting or in a de facto relationship after union.
 - Section 69C(5)(b): substituted, on 7 July 2010, by section 8 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 69C(5)(c): repealed, on 7 July 2010, by section 8 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
-- Subsections (6) to (8) were inserted, as from 1 July 1995, by section 18(3) Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- The words Director-General were substituted, as from 23 June 1987, for the words Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
-- The words in the Director-General's discretion were substituted, as from 23 June 1987, for the words in its discretion pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Subsections (6) to (8) were inserted, on 1 July 1995, by section 18(3) Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- The words Director-General were substituted, on 23 June 1987, for the words Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
+- The words in the Director-General's discretion were substituted, on 23 June 1987, for the words in its discretion pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
+- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

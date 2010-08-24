@@ -21,4 +21,4 @@
 
 ## History
 
-- Sections 136AA and 136AB were inserted, as from 22 November 2006, by section 5 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Sections 136AA and 136AB were inserted, on 22 November 2006, by section 5 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).

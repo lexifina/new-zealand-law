@@ -72,21 +72,21 @@
 
 ## History
 
-- Section 70A was inserted, as from 25 July 1990, by section 18 Social Security Amendment Act (No 2) Act 1990 (1990 No 74).
-- Section 70A was substituted, as from 1 July 1992, by section 9(1) Social Security Amendment (No 5) Act 1991 (1991 No 143).
-- Subsection (1)(b)(iiia) was inserted, as from 1 April 1994, by section 5 Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
-- Subsection (1)(b)(iiia) was repealed, as from 15 April 2005, by section 7(1) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Subsection (1)(b)(iv) was substituted, as from 1 October 1998, by section 45 Social Security Amendment Act 1998 (1998 No 19).
-- Subsection (1)(b)(iv) was substituted, as from 1 July 2001, by section 15(8) Social Security Amendment Act 2001 (2001 No 1).
-- Subsection (1)(b)(v) was amended, as from 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by inserting the words or payable pursuant to section 58(3).
-- Subsection (1)(b)(va) was inserted, as from 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23).
-- Subsection (1)(b)(v) and (va) were repealed, as from 1 October 1998, by section 45 Social Security Amendment Act 1998 (1998 No 19).
-- A new subsection (1)(b)(v) was inserted, as from 1 July 2001, by section 15(8) Social Security Amendment Act 2001 (2001 No 1).
-- Subsection (1)(c) was substituted, as from 15 April 2005, by section 7(2) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Subsection (2) was amended, as from 1 October 1993, by section 92(5) Income Tax Amendment (No 3) Act 1993 (1993 No 130) by substituting the figure $22 for the second of the amount in dollar terms expressed in section 374D of the Income Tax Act 1976.
-- Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section KD 2(1) of the Income Tax Act 1994 for section 374D(2) of the Income Tax Act 1976. That amendment was in error as the section did not read section 374D(2) of the Income Tax Act 1976 at that time.
-- Subsection (2) was amended, as from 10 April 1995, by section 55(a) Income Tax Act 1994 Amendment (No 2) Act 1995 (1995 No 21) by repealing the provision of the Income Tax Act 1994 relating to s 70A(2) of this Act, and treating those items as though they had never been enacted.
-- Subsection (3)(ba) and (bb) was inserted, as from 1 July 2005, by section 7(3) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Subsection (4) was substituted, as from 15 April 2005, by section 7(4) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Subsections (5) to (9) were inserted, as from 15 April 2005, by section 7(4) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30). *See* section 7(5) of that Act as to reductions made under the new section 70A(5).
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 70A: inserted, on 25 July 1990, by section 18 Social Security Amendment Act (No 2) Act 1990 (1990 No 74).
+- Section 70A: substituted, on 1 July 1992, by section 9(1) Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Subsection (1)(b)(iiia): inserted, on 1 April 1994, by section 5 Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Subsection (1)(b)(iiia): repealed, on 15 April 2005, by section 7(1) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+- Subsection (1)(b)(iv): substituted, on 1 October 1998, by section 45 Social Security Amendment Act 1998 (1998 No 19).
+- Subsection (1)(b)(iv): substituted, on 1 July 2001, by section 15(8) Social Security Amendment Act 2001 (2001 No 1).
+- Subsection (1)(b)(v): amended, on 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by inserting the words or payable pursuant to section 58(3).
+- Subsection (1)(b)(va): inserted, on 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23).
+- Subsection (1)(b)(v) and (va) were repealed, on 1 October 1998, by section 45 Social Security Amendment Act 1998 (1998 No 19).
+- A new subsection (1)(b)(v): inserted, on 1 July 2001, by section 15(8) Social Security Amendment Act 2001 (2001 No 1).
+- Subsection (1)(c): substituted, on 15 April 2005, by section 7(2) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+- Subsection (2): amended, on 1 October 1993, by section 92(5) Income Tax Amendment (No 3) Act 1993 (1993 No 130) by substituting the figure $22 for the second of the amount in dollar terms expressed in section 374D of the Income Tax Act 1976.
+- Subsection (2): amended, on 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section KD 2(1) of the Income Tax Act 1994 for section 374D(2) of the Income Tax Act 1976. That amendment: in error as the section did not read section 374D(2) of the Income Tax Act 1976 at that time.
+- Subsection (2): amended, on 10 April 1995, by section 55(a) Income Tax Act 1994 Amendment (No 2) Act 1995 (1995 No 21) by repealing the provision of the Income Tax Act 1994 relating to s 70A(2) of this Act, and treating those items as though they had never been enacted.
+- Subsection (3)(ba) and (bb): inserted, on 1 July 2005, by section 7(3) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+- Subsection (4): substituted, on 15 April 2005, by section 7(4) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+- Subsections (5) to (9) were inserted, on 15 April 2005, by section 7(4) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30). *See* section 7(5) of that Act as to reductions made under the new section 70A(5).
+- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

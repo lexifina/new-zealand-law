@@ -10,6 +10,6 @@ Without limiting the general power to make regulations conferred by section 132,
 
 ## History
 
-- Sections 101 to 123D were inserted, as from 1 October 1998, by section 7 Social Security (Work Test) Amendment Act 1998 (1998 No 94).
-- Paragraph (a) was amended, as from 15 November 2000, by section 5(1) Social Security Amendment Act 2000 (2000 No 81) by substituting persons for beneficiaries.
-- Paragraphs (b) and (c) were repealed, as from 1 July 2001, by section 42 Social Security Amendment Act 2001 (2001 No 1).
+- Sections 101 to 123D were inserted, on 1 October 1998, by section 7 Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Paragraph (a): amended, on 15 November 2000, by section 5(1) Social Security Amendment Act 2000 (2000 No 81) by substituting persons for beneficiaries.
+- Paragraphs (b) and (c) were repealed, on 1 July 2001, by section 42 Social Security Amendment Act 2001 (2001 No 1).

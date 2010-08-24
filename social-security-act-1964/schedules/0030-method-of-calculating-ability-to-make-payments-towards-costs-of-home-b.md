@@ -28,9 +28,9 @@ In this Schedule, **specified outgoings**, in relation to any person, means the 
 
 - **(g)** The cost of the person's regular essential expenses (being expenses other than the cost of food, clothing, travel, running a motor vehicle, life insurance, house and contents insurance, hire purchase, entertainment, and personal savings), calculated on an annual basis.
 
-> Clause 1(c)(i) was substituted, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24).
+> Clause 1(c)(i): substituted, on 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24).
 
-> Clause 1(c) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
+> Clause 1(c): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
 
 ## 2
 
@@ -54,5 +54,5 @@ The chief executive must convert an assessment made under clauses 3 to 5 to a we
 
 ## History
 
-- Schedule 30 was inserted, as from 17 September 1997, by section 29 Social Security Amendment Act (No 4) 1997.
-- Schedule 30 was amended, as from 1 October 1998, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96), by substituting chief executive for Director-General wherever it appears.
+- Schedule 30: inserted, on 17 September 1997, by section 29 Social Security Amendment Act (No 4) 1997.
+- Schedule 30: amended, on 1 October 1998, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96), by substituting chief executive for Director-General wherever it appears.

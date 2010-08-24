@@ -6,4 +6,4 @@
 
 ## History
 
-- Schedule 15 was repealed by section 13(1) Social Security Amendment Act 1979.
+- Schedule 15: repealed by section 13(1) Social Security Amendment Act 1979.

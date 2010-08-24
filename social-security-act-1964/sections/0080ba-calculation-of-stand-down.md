@@ -32,12 +32,12 @@
 
 ## History
 
-- Sections 80BA to 80BD were inserted, as from 1 April 1997, by section 35 Social Security Amendment Act 1996 (1996 No 20).
-- Subsection (1A) was inserted, as from 1 May 2005, by section 10(1) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Subsection (3)(b) was amended, as from 3 June 1998, by section 9(1) Social Security Amendment Act (No 2) 1998 (1998 No 60) by inserting the words day after the.
-- Subsection (4) was substituted, as from 1 April 1997, by section 20(1) Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Subsection (4)(a)(i) and (ii) were amended, as from 3 June 1998, by section 9(2)(a) Social Security Amendment Act (No 2) 1998 (1998 No 60) by omitting after the date.
-- Subsection (4)(b) was amended, as from 3 June 1998, by section 9(2)(b) Social Security Amendment Act (No 2) 1998 (1998 No 60) by substituting commences on the day for commences on the day after the date.
-- Subsection (4)(b)(i) was amended, as from 1 October 1998, by section 51 Social Security Amendment Act 1998 (1998 No 19) by substituting a community wage granted on the grounds of sickness, injury, or disability for a sickness benefit.
-- Subsection (4)(b)(i) was amended, as from 1 July 2001, by section 15(10)(c) Social Security Amendment Act 2001 (2001 No 1) by substituting sickness benefit for community wage granted on the grounds of sickness, injury, or disability.
-- Subsection (4)(b)(i) was amended, as from 15 April 2005, by section 10(2) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30) by substituting or a sickness benefit for a sickness benefit, or a transitional retirement benefit.
+- Sections 80BA to 80BD were inserted, on 1 April 1997, by section 35 Social Security Amendment Act 1996 (1996 No 20).
+- Subsection (1A): inserted, on 1 May 2005, by section 10(1) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+- Subsection (3)(b): amended, on 3 June 1998, by section 9(1) Social Security Amendment Act (No 2) 1998 (1998 No 60) by inserting the words day after the.
+- Subsection (4): substituted, on 1 April 1997, by section 20(1) Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Subsection (4)(a)(i) and (ii) were amended, on 3 June 1998, by section 9(2)(a) Social Security Amendment Act (No 2) 1998 (1998 No 60) by omitting after the date.
+- Subsection (4)(b): amended, on 3 June 1998, by section 9(2)(b) Social Security Amendment Act (No 2) 1998 (1998 No 60) by substituting commences on the day for commences on the day after the date.
+- Subsection (4)(b)(i): amended, on 1 October 1998, by section 51 Social Security Amendment Act 1998 (1998 No 19) by substituting a community wage granted on the grounds of sickness, injury, or disability for a sickness benefit.
+- Subsection (4)(b)(i): amended, on 1 July 2001, by section 15(10)(c) Social Security Amendment Act 2001 (2001 No 1) by substituting sickness benefit for community wage granted on the grounds of sickness, injury, or disability.
+- Subsection (4)(b)(i): amended, on 15 April 2005, by section 10(2) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30) by substituting or a sickness benefit for a sickness benefit, or a transitional retirement benefit.

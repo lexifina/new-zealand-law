@@ -14,8 +14,8 @@
 
 ## History
 
-- The words Director-General were substituted, as from 23 June 1987, for the words Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
-- The words in the Director-General's discretion were substituted, as from 23 June 1987, for the words in its discretion pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
-- Section 69 was amended, as from 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
-- Subsection (2) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting spouse or partner for wife or husband.
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- The words Director-General were substituted, on 23 June 1987, for the words Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
+- The words in the Director-General's discretion were substituted, on 23 June 1987, for the words in its discretion pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
+- Section 69: amended, on 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
+- Subsection (2): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting spouse or partner for wife or husband.
+- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

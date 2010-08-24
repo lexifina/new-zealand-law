@@ -22,5 +22,5 @@
 
 ## History
 
-- Sections 54B to 54F were inserted, as from 1 July 2001, by section 14 Social Security Amendment Act 2001 (2001 No 1).
-- Subsections (3) and (4) were amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
+- Sections 54B to 54F were inserted, on 1 July 2001, by section 14 Social Security Amendment Act 2001 (2001 No 1).
+- Subsections (3) and (4) were amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.

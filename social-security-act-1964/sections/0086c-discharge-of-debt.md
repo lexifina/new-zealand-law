@@ -4,4 +4,4 @@ Where a person to whom a deduction notice has been issued deducts, pursuant to t
 
 ## History
 
-- Sections 86A to 86I were inserted, as from 30 June 1993, by section 26 Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Sections 86A to 86I were inserted, on 30 June 1993, by section 26 Social Security Amendment Act (No 3) 1993 (1993 No 57).

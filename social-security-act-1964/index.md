@@ -10,39 +10,39 @@
 
 ### Part 1: Monetary benefits
 
-> The heading Appeal Authority was inserted, as from 1 May 1974, by section 4 Social Security Amendment Act 1973 (1973 No 34).
+> Heading: inserted, on 1 May 1974, by section 4 of the Social Security Amendment Act 1973 (1973 No 34).
 
-> The heading Domestic Purposes Benefits was inserted, as from 14 November 1973, by section 6(1) Social Security Amendment Act 1973 (1973 No 34).
+> The heading Domestic Purposes Benefits: inserted, on 14 November 1973, by section 6(1) Social Security Amendment Act 1973 (1973 No 34).
 
-> The heading Contribution towards cost of domestic purposes benefits for solo parents was inserted, as from 1 April 1981, by section 7 Social Security Amendment Act 1980 (1980 No 157).
+> The heading Contribution towards cost of domestic purposes benefits for solo parents: inserted, on 1 April 1981, by section 7 Social Security Amendment Act 1980 (1980 No 157).
 
-> The heading Contribution towards cost of domestic purposes benefits for solo parents was repealed, as from 1 July 1992, by section 7(1) Social Security Amendment (No 5) Act 1991 (1991 No 143).
+> The heading Contribution towards cost of domestic purposes benefits for solo parents: repealed, on 1 July 1992, by section 7(1) Social Security Amendment (No 5) Act 1991 (1991 No 143).
 
-> This heading was substituted, as from 1 September 1998, by section 12(5) Social Security Amendment Act 1998 (1998 No 19). The heading previously read Handicapped Child's Allowance.
+> This heading: substituted, on 1 September 1998, by section 12(5) Social Security Amendment Act 1998 (1998 No 19). The heading previously read Handicapped Child's Allowance.
 
-> The heading Invalids' benefits was repealed, as from 1 September 1998, by section 13 Social Security Amendment Act 1998 (1998 No 19).
+> The heading Invalids' benefits: repealed, on 1 September 1998, by section 13 Social Security Amendment Act 1998 (1998 No 19).
 
-> The heading Work Capacity Assessment was inserted, as from 1 September 1998, by section 15(1) Social Security Amendment Act 1998 (1998 No 19). The heading Miner's Benefits immediately following section 46 was repealed by section 15(2) of that Act.
+> The heading Work Capacity Assessment: inserted, on 1 September 1998, by section 15(1) Social Security Amendment Act 1998 (1998 No 19). The heading Miner's Benefits immediately following section 46: repealed by section 15(2) of that Act.
 
-> The heading Work Capacity Assessment was repealed, as from 8 March 2001, by section 4(1) Social Security Amendment Act 2001 (2001 No 1).
+> The heading Work Capacity Assessment: repealed, on 8 March 2001, by section 4(1) Social Security Amendment Act 2001 (2001 No 1).
 
-> The heading Appeals was inserted, as from 1 October 1986, by section 13 Social Security Amendment Act 1986 (1986 No 39).
+> The heading Appeals: inserted, on 1 October 1986, by section 13 Social Security Amendment Act 1986 (1986 No 39).
 
-> The heading Young Job Seekers' Allowances was inserted, as from 1 January 1998, by section 4 Social Security Amendment Act (No 3) 1997 (1997 No 23).
+> The heading Young Job Seekers' Allowances: inserted, on 1 January 1998, by section 4 Social Security Amendment Act (No 3) 1997 (1997 No 23).
 
-> The heading Further Conditions of Benefits was inserted, as from 1 April 1997, by section 16 Social Security Amendment Act 1996 (1996 No 20).
+> The heading Further Conditions of Benefits: inserted, on 1 April 1997, by section 16 Social Security Amendment Act 1996 (1996 No 20).
 
-> This heading was inserted, as from 19 December 2006, by section 5 Social Security Amendment Act 2006 (2006 No 90).
+> This heading: inserted, on 19 December 2006, by section 5 Social Security Amendment Act 2006 (2006 No 90).
 
-> The heading Accommodation Supplement was inserted, as from 2 July 1975, by section 10(1) Social Security Amendment Act 1975 (1975 No 123).
+> The heading Accommodation Supplement: inserted, on 2 July 1975, by section 10(1) Social Security Amendment Act 1975 (1975 No 123).
 
-> The heading Special Benefit was substituted, as from 2 October 1994, by section 5(1) Social Security Amendment Act 1994 (1994 No 86) with application only in respect of: (a) applications for benefits lodged as from 2 October 1994; and (b) applications for benefits lodged, but which have not been granted, before 2 October 1994. *See* sections 8 and 9 of that Act for the transitional and savings provisions.
+> The heading Special Benefit: substituted, on 2 October 1994, by section 5(1) Social Security Amendment Act 1994 (1994 No 86) with application only in respect of: (a) applications for benefits lodged on 2 October 1994; and (b) applications for benefits lodged, but which have not been granted, before 2 October 1994. *See* sections 8 and 9 of that Act for the transitional and savings provisions.
 
-> This heading was substituted, as from 1 April 2006, by section 10 Social Security (Working for Families) Amendment Act 2004 (2004 No 51). It previously read Special benefit. *See* sections 23 to 25 of that Act as to the transitional provisions.
+> This heading: substituted, on 1 April 2006, by section 10 Social Security (Working for Families) Amendment Act 2004 (2004 No 51). It previously read Special benefit. *See* sections 23 to 25 of that Act as to the transitional provisions.
 
-> This heading was inserted, as from 4 October 2004, by section 11(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.
+> This heading: inserted, on 4 October 2004, by section 11(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.
 
-> The heading Overseas Pensions was inserted, as from 2 October 1996, by section 3 Social Security Amendment Act (No 6) 1996 (1996 No 157).
+> The heading Overseas Pensions: inserted, on 2 October 1996, by section 3 Social Security Amendment Act (No 6) 1996 (1996 No 157).
 
 - [Section 2: Administration](sections/0002-administration.md) *(repealed)*
 - [Section 3: Interpretation](sections/0003-interpretation.md)
@@ -50,12 +50,12 @@
 
 *Administration*
 
-- [Section 4](sections/0004.md) *(repealed)*
+- [Section 4: Social Security Department](sections/0004-social-security-department.md) *(repealed)*
 - [Section 5: Chief executive to comply with directions](sections/0005-chief-executive-to-comply-with-directions.md)
-- [Section 6](sections/0006.md) *(repealed)*
-- [Section 7](sections/0007.md) *(repealed)*
-- [Section 8](sections/0008.md) *(repealed)*
-- [Section 9](sections/0009.md) *(repealed)*
+- [Section 6: Social Security Commission](sections/0006-social-security-commission.md) *(repealed)*
+- [Section 7: Acting Commissioners](sections/0007-acting-commissioners.md) *(repealed)*
+- [Section 8: Commissioners, Acting Commissioners, and other officers to be appointed under State Services Act 1962](sections/0008-commissioners-acting-commissioners-and-other-officers-to-be-appointed.md) *(repealed)*
+- [Section 9: Meetings of Commission](sections/0009-meetings-of-commission.md) *(repealed)*
 - [Section 10: Delegation of Director-General's powers](sections/0010-delegation-of-director-general-s-powers.md) *(repealed)*
 - [Section 10A: Review of decisions](sections/0010a-review-of-decisions.md)
 - [Section 11: Power to obtain information](sections/0011-power-to-obtain-information.md)
@@ -410,29 +410,30 @@
 - [Section 86H: Variation or discharge of deduction notice](sections/0086h-variation-or-discharge-of-deduction-notice.md)
 - [Section 86I: Penalty for late deductions](sections/0086i-penalty-for-late-deductions.md)
 - [Section 86J: Notices](sections/0086j-notices.md)
+- [Section 86K: Validation of benefit payments and other payments in respect of certain children in care](sections/0086k-validation-of-benefit-payments-and-other-payments-in-respect-of-certai.md)
 
 ### Part 1A: Family care grants
 
-> This Part, comprising sections 86A to 86P, was inserted, as from 21 November 1984, by section 9 of 1984 No 8 and repealed, as from 1 October 1986, by section 17(1)(a) Social Security Amendment Act 1986 (1986 No 39).
+> This Part, comprising sections 86A to 86P,: inserted, on 21 November 1984, by section 9 of 1984 No 8 and repealed, on 1 October 1986, by section 17(1)(a) Social Security Amendment Act 1986 (1986 No 39).
 
 
 ### Part 2: Unemployment benefit and work testing
 
-> Part 2 (comprising sections 87 to 123A) was repealed, as from 1 July 1993, by section 24(1) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+> Part 2 (comprising sections 87 to 123A): repealed, on 1 July 1993, by section 24(1) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
 
-> A new Part 2 (comprising sections 87 to 100) was inserted, as from 1 October 1998, by section 53 Social Security Amendment Act 1998 (1998 No 19). *See* section 54 of that Act as to the transfer of existing beneficiaries to the community wage.
+> A new Part 2 (comprising sections 87 to 100): inserted, on 1 October 1998, by section 53 Social Security Amendment Act 1998 (1998 No 19). *See* section 54 of that Act as to the transfer of existing beneficiaries to the community wage.
 
 > Part 2 heading: substituted, on 1 July 2001, by section 19 of the Social Security Amendment Act 2001 (2001 No 1).
 
-> The heading Unemployment benefit was inserted, as from 1 July 2001, by section 19 Social Security Amendment Act 2001 (2001 No 1).
+> The heading Unemployment benefit: inserted, on 1 July 2001, by section 19 Social Security Amendment Act 2001 (2001 No 1).
 
-> This heading Job seeker agreements was inserted, as from 1 July 2001, by section 33 Social Security Amendment Act 2001 (2001 No 1).
+> This heading Job seeker agreements: inserted, on 1 July 2001, by section 33 Social Security Amendment Act 2001 (2001 No 1).
 
-> This heading was substituted for the heading Maternity Benefits. by section 24(1) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+> This heading: substituted for the heading Maternity Benefits. by section 24(1) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
 
-> The heading Deferral of Work-Test Obligations was repealed, as from 1 July 2001, by section 34 Social Security Amendment Act 2001 (2001 No 1).
+> The heading Deferral of Work-Test Obligations: repealed, on 1 July 2001, by section 34 Social Security Amendment Act 2001 (2001 No 1).
 
-> This heading was substituted for the heading Organised Activities, as from 1 July 2001, by section 35 Social Security Amendment Act 2001 (2001 No 1).
+> This heading: substituted for the heading Organised Activities, on 1 July 2001, by section 35 Social Security Amendment Act 2001 (2001 No 1).
 
 - [Section 87: Purposes of this Part](sections/0087-purposes-of-this-part.md) *(repealed)*
 - [Section 88: Overview of this Part](sections/0088-overview-of-this-part.md) *(repealed)*
@@ -547,13 +548,14 @@
 - [Section 132H: Rules providing for determination of incomes of certain people by chief executive](sections/0132h-rules-providing-for-determination-of-incomes-of-certain-people-by-chie.md)
 - [Section 132I: Rules relating to determination by chief executive of deprivation of property or income](sections/0132i-rules-relating-to-determination-by-chief-executive-of-deprivation-of-p.md)
 - [Section 132J: Regulations stating pre-benefit activities](sections/0132j-regulations-stating-pre-benefit-activities.md)
+- [Section 132K: Regulations relating to advance payments of benefit](sections/0132k-regulations-relating-to-advance-payments-of-benefit.md)
 - [Section 133: Annual reports](sections/0133-annual-reports.md)
 - [Section 134](sections/0134.md) *(repealed)*
 - [Section 135: Repeals and savings](sections/0135-repeals-and-savings.md)
 
 ### Part 4: Long-term residential care in hospital or rest home
 
-> Part 4 (comprising sections 136 to 155) was inserted, as from 1 July 2005, by section 5 Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101). *See* sections 7 to 11 of that Act for the transitional provisions.
+> Part 4 (comprising sections 136 to 155): inserted, on 1 July 2005, by section 5 Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101). *See* sections 7 to 11 of that Act for the transitional provisions.
 
 - [Section 136AA: Purpose of this Part](sections/0136aa-purpose-of-this-part.md)
 - [Section 136AB: Overview of this Part](sections/0136ab-overview-of-this-part.md)

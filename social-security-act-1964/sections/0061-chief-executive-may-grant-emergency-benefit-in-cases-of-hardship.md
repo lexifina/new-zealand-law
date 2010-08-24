@@ -18,16 +18,16 @@
 
 ## History
 
-- Subsection (1) was amended, as from 6 September 1971, by section 2(1) Social Security Amendment Act 1971 (1971 No 8) by inserting the words and subject to such conditions as it thinks fit to impose.
-- Subsection (1) was amended, as from 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
-- Subsection (1) was amended, as from 1 July 2001, by section 15(3)(a) Social Security Amendment Act 2001 (2001 No 1) by substituting an unemployment benefit or a sickness benefit for a community wage.
-- Subsection (1)(b) was amended, as from 1 April 1991, by section 17(a) Social Security Amendment Act 1991 (1991 No 1) by omitting other than a family benefit.
-- The first and second provisos to subsection (1) were amended, as from 1 April 1991, by section 17(b) Social Security Amendment Act 1991 (1991 No 1) by substituting an unemployment benefit, an independent youth benefit, or a job search allowance for or an unemployment benefit.
-- The first and second provisos to subsection (1) were further amended, as from 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting young job seeker's allowance for job search allowance.
-- The first and second provisos to subsection (1) were further amended, as from 1 October 1998, by 41(1) Social Security Amendment Act 1998 (1998 No 19) by substituting an invalid's benefit, a domestic purposes benefit, a widow's benefit, an independent youth benefit, or a community wage for an invalid's benefit, a sickness benefit, an unemployment benefit, an independent youth benefit, or a young job seeker's allowance.
-- Subsection (1A) was inserted, as from 1 October 1998, by 41(2) Social Security Amendment Act 1998 (1998 No 19).
-- Subsection (1A) was amended, as from 1 July 2001, by section 15(7) Social Security Amendment Act 2001 (2001 No 1) by substituting a sickness benefit under section 54A or an unemployment benefit under section 90 for a community wage under section 89.
-- Subsection (3) was amended, as from 6 September 1971, by section 2(2) Social Security Amendment Act 1971 (1971 No 8) by inserting the words and subject to such conditions.
-- The words Director-General in subsections (1) to (3) were substituted, as from 23 June 1987, for Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
-- The words in the Director-General's discretion in subsection (1) were substituted, as from 23 June 1987, for in its discretion pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Subsection (1): amended, on 6 September 1971, by section 2(1) Social Security Amendment Act 1971 (1971 No 8) by inserting the words and subject to such conditions as it thinks fit to impose.
+- Subsection (1): amended, on 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
+- Subsection (1): amended, on 1 July 2001, by section 15(3)(a) Social Security Amendment Act 2001 (2001 No 1) by substituting an unemployment benefit or a sickness benefit for a community wage.
+- Subsection (1)(b): amended, on 1 April 1991, by section 17(a) Social Security Amendment Act 1991 (1991 No 1) by omitting other than a family benefit.
+- The first and second provisos to subsection (1) were amended, on 1 April 1991, by section 17(b) Social Security Amendment Act 1991 (1991 No 1) by substituting an unemployment benefit, an independent youth benefit, or a job search allowance for or an unemployment benefit.
+- The first and second provisos to subsection (1) were further amended, on 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting young job seeker's allowance for job search allowance.
+- The first and second provisos to subsection (1) were further amended, on 1 October 1998, by 41(1) Social Security Amendment Act 1998 (1998 No 19) by substituting an invalid's benefit, a domestic purposes benefit, a widow's benefit, an independent youth benefit, or a community wage for an invalid's benefit, a sickness benefit, an unemployment benefit, an independent youth benefit, or a young job seeker's allowance.
+- Subsection (1A): inserted, on 1 October 1998, by 41(2) Social Security Amendment Act 1998 (1998 No 19).
+- Subsection (1A): amended, on 1 July 2001, by section 15(7) Social Security Amendment Act 2001 (2001 No 1) by substituting a sickness benefit under section 54A or an unemployment benefit under section 90 for a community wage under section 89.
+- Subsection (3): amended, on 6 September 1971, by section 2(2) Social Security Amendment Act 1971 (1971 No 8) by inserting the words and subject to such conditions.
+- The words Director-General in subsections (1) to (3) were substituted, on 23 June 1987, for Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
+- The words in the Director-General's discretion in subsection (1) were substituted, on 23 June 1987, for in its discretion pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
+- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

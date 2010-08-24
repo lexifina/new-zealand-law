@@ -14,4 +14,4 @@ The chief executive must take reasonable and appropriate steps to make every wor
 
 ## History
 
-- Sections 105A to 105D were inserted, as from 1 July 2001, by section 33 Social Security Amendment Act 2001 (2001 No 1).
+- Sections 105A to 105D were inserted, on 1 July 2001, by section 33 Social Security Amendment Act 2001 (2001 No 1).

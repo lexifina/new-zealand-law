@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (4) was repealed, as from 1 October 1987, by section 3(1)(b) Social Security (Reciprocity with Australia) Act 1987 (1987 No 71).
+- Subsection (4): repealed, on 1 October 1987, by section 3(1)(b) Social Security (Reciprocity with Australia) Act 1987 (1987 No 71).

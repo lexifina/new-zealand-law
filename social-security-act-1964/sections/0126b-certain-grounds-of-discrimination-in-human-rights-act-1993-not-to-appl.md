@@ -22,8 +22,8 @@ to anything done, before 31 December 2001, which—
 
 ## History
 
-- Section 126B was inserted, as from 17 September 1997, by section 25 Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 126B(c)(ii) was amended, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting Minister for Minister of Social Welfare.
-- Sections 126A and 126B were amended, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting department for Department of Social Welfare.
-- Section 126B was amended, as from 1 October 1999, by section 7(a) Human Rights Amendment Act 1999 (1999 No 100) by omitting the expression 31 December 1999 and substituting the expression 31 December 2001.
-- Paragraph (c)(i) was amended, as from 1 October 1999, by section 7(b) Human Rights Amendment Act 1999 (1999 No 100) by omitting the expression section 5(2) and substituting the expression section 5.
+- Section 126B: inserted, on 17 September 1997, by section 25 Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 126B(c)(ii): amended, on 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting Minister for Minister of Social Welfare.
+- Sections 126A and 126B were amended, on 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting department for Department of Social Welfare.
+- Section 126B: amended, on 1 October 1999, by section 7(a) Human Rights Amendment Act 1999 (1999 No 100) by omitting the expression 31 December 1999 and substituting the expression 31 December 2001.
+- Paragraph (c)(i): amended, on 1 October 1999, by section 7(b) Human Rights Amendment Act 1999 (1999 No 100) by omitting the expression section 5(2) and substituting the expression section 5.

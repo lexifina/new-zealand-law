@@ -32,14 +32,14 @@
 
 ## History
 
-- Subsection (1) was amended by section 14(a) Social Security Amendment Act 1972 (1972 No 133) by substituting who has attained the age of 15 years for over the age of 16 years. This was amended, as from 1 August 1991, by section 8(1) Social Security Amendment Act (No 2)) 1991 (1991 No 78) by substituting 16 for 15.
-- Subsection (1) was substituted, as from 1 January 1998, by section 2(1) Social Security Amendment Act (No 3) 1997 (1997 No 23). *See* section 2(3) of that Act for the transitional provisions.
-- Subsection (1) was amended, as from 1 July 1998, by section 2(4) Social Security Amendment Act 1998 (1998 No 19) by substituting Act for Part. It was amended by section 3(1) of that Act by substituting 2 years for 12 months. *See* section 3(2) of that Act as to nothing in section 3(2) affecting a sickness beneficiary's benefit entitlement, if that person was receiving a sickness benefit immediately before 1 July 1998.
-- The words Director-General were substituted for Commission, as from 23 June 1987, pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
-- Subsection (3) was repealed by section 7 Social Security Amendment Act 1975 (1975 No 123).
-- Sections 54 to 56 were repealed, as from 1 October 1998, by section 24(1) Social Security Amendment Act 1998 (1998 No 19).
-- A new section 54 was inserted, as from 1 July 2001, by section 14 Social Security Amendment Act 2001 (2001 No 1).
-- Subsection (2)(b) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or in a civil union after married.
-- Subsection (2)(b) was amended, as from 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21) by inserting or in a de facto relationship after union.
-- Subsection (3) was substituted, as from 2 July 2007, by section 10(2) Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
+- Subsection (1): amended by section 14(a) Social Security Amendment Act 1972 (1972 No 133) by substituting who has attained the age of 15 years for over the age of 16 years. This: amended, on 1 August 1991, by section 8(1) Social Security Amendment Act (No 2)) 1991 (1991 No 78) by substituting 16 for 15.
+- Subsection (1): substituted, on 1 January 1998, by section 2(1) Social Security Amendment Act (No 3) 1997 (1997 No 23). *See* section 2(3) of that Act for the transitional provisions.
+- Subsection (1): amended, on 1 July 1998, by section 2(4) Social Security Amendment Act 1998 (1998 No 19) by substituting Act for Part. It: amended by section 3(1) of that Act by substituting 2 years for 12 months. *See* section 3(2) of that Act as to nothing in section 3(2) affecting a sickness beneficiary's benefit entitlement, if that person: receiving a sickness benefit immediately before 1 July 1998.
+- The words Director-General were substituted for Commission, on 23 June 1987, pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
+- Subsection (3): repealed by section 7 Social Security Amendment Act 1975 (1975 No 123).
+- Sections 54 to 56 were repealed, on 1 October 1998, by section 24(1) Social Security Amendment Act 1998 (1998 No 19).
+- A new section 54: inserted, on 1 July 2001, by section 14 Social Security Amendment Act 2001 (2001 No 1).
+- Subsection (2)(b): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or in a civil union after married.
+- Subsection (2)(b): amended, on 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21) by inserting or in a de facto relationship after union.
+- Subsection (3): substituted, on 2 July 2007, by section 10(2) Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
 - Section 54(7): added, on 24 September 2007, by section 30(4) of the Social Security Amendment Act 2007 (2007 No 20).

@@ -14,11 +14,11 @@
 
     - **(ii)** a person who is receiving training or gaining experience under the supervision of a health practitioner
 
-> health practitioner: this definition was inserted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
+> health practitioner: this definition: inserted, on 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
 
   **Home-based disability support services** means disability services supplied to a person, being services in relation to the person's domestic affairs (other than medical services, personal care services, attendant care services, and relief care services) that support and allow the person to remain in his or her home and are of a kind that are funded under the New Zealand Public Health and Disability Act 2000
 
-> Home-based disability support services: this definition in subsection (1) was amended, as from 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting under the New Zealand Public Health and Disability Act 2000 for by a purchaser. The word purchaser had already been replaced by the word funder by section 3(3) Social Security Amendment Act 2000 (2000 No 81).
+> Home-based disability support services: this definition in subsection (1): amended, on 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting under the New Zealand Public Health and Disability Act 2000 for by a purchaser. The word purchaser had already been replaced by the word funder by section 3(3) Social Security Amendment Act 2000 (2000 No 81).
 
   **Income** has the same meaning as in section 3(1); but includes—
 
@@ -32,13 +32,13 @@
 
   but does not include any amount specified in regulations made under section 132D
 
-> Income: paragraph (a)(i) of this definition was amended, as from 12 October 2001, by section 77 New Zealand Superannuation Act 2001 (2001 No 84) by inserting or the New Zealand Superannuation Act 2001 after Social Welfare (Transitional Provisions) Act 1990.
+> Income: paragraph (a)(i) of this definition: amended, on 12 October 2001, by section 77 New Zealand Superannuation Act 2001 (2001 No 84) by inserting or the New Zealand Superannuation Act 2001 after Social Welfare (Transitional Provisions) Act 1990.
 
-> Income: this definition was amended, as from 21 April 2005, by section 9(1) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting New Zealand Superannuation and Retirement Income Act 2001 for New Zealand Superannuation Act 2001.
+> Income: this definition: amended, on 21 April 2005, by section 9(1) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting New Zealand Superannuation and Retirement Income Act 2001 for New Zealand Superannuation Act 2001.
 
   **medical services** means services supplied to a person by a health practitioner relating to the treatment or relief of the person's disability condition or the rehabilitation of the person from that condition.
 
-> medical services: this definition was substituted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
+> medical services: this definition: substituted, on 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
 
 - **(2)** This section applies to any person who has been assessed by a district health board as requiring home-based disability support services and who—
 
@@ -90,12 +90,12 @@
 
 ## History
 
-- Section 69FA was inserted, as from 17 September 1997, by section 19 Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 69FA was amended, as from 15 November 2000, by section 3(3) Social Security Amendment Act 2000 (2000 No 81) by substituting funder wherever purchaser appears.
-- Subsection (2) was amended, as from 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting district health board for purchaser. The word purchaser had already been replaced by the word funder by section 3(3) Social Security Amendment Act 2000 (2000 No 81).
-- Subsection (4) was substituted, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21).
-- Subsection (4) was amended, as from 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21) by inserting or in a de facto relationship after union in both places it appears.
-- Subsection (5) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
-- Subsection (6) was amended, as from 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting applicable district health board for applicable purchaser. The word purchaser had already been replaced by the word funder by section 3(3)Social Security Amendment Act 2000 (2000 No 81).
-- Subsections (7)(b) and (c), (8), and (9) were amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 69FA: inserted, on 17 September 1997, by section 19 Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 69FA: amended, on 15 November 2000, by section 3(3) Social Security Amendment Act 2000 (2000 No 81) by substituting funder wherever purchaser appears.
+- Subsection (2): amended, on 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting district health board for purchaser. The word purchaser had already been replaced by the word funder by section 3(3) Social Security Amendment Act 2000 (2000 No 81).
+- Subsection (4): substituted, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21).
+- Subsection (4): amended, on 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21) by inserting or in a de facto relationship after union in both places it appears.
+- Subsection (5): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
+- Subsection (6): amended, on 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting applicable district health board for applicable purchaser. The word purchaser had already been replaced by the word funder by section 3(3)Social Security Amendment Act 2000 (2000 No 81).
+- Subsections (7)(b) and (c), (8), and (9) were amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
+- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

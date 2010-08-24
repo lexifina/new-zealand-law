@@ -24,5 +24,5 @@
 
 ## History
 
-- Sections 12A to 12R were inserted, as from 1 May 1974, by section 4 Social Security Amendment Act 1973 (1973 No 34).
-- Subsection (2) was repealed, as from 15 August 1991, by section 3(4) Judicature Amendment Act 1991 (1991 No 60)
+- Section 12Q: inserted, on 1 May 1974, by section 4 of the Social Security Amendment Act 1973 (1973 No 34).
+- Subsection (2): repealed, on 15 August 1991, by section 3(4) Judicature Amendment Act 1991 (1991 No 60)

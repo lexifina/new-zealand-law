@@ -8,4 +8,4 @@ Without limiting the general power to make regulations conferred by section 132,
 
 ## History
 
-- Section 132D was inserted, as from 17 September 1997, by section 27 Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 132D: inserted, on 17 September 1997, by section 27 Social Security Amendment Act (No 4) 1997 (1997 No 63).

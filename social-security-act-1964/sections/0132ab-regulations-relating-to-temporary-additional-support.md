@@ -44,6 +44,6 @@
 
 ## History
 
-- Section 132AB was inserted, as from 4 June 2004, by section 17 Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.
-- Subsection (1)(b), (e) and (f) were amended, as from 26 April 2005, by section 4(1) Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse wherever it appears.
-- Subsection (2) was amended, as from 26 April 2005, by section 4(2) Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner.
+- Section 132AB: inserted, on 4 June 2004, by section 17 Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.
+- Subsection (1)(b), (e) and (f) were amended, on 26 April 2005, by section 4(1) Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse wherever it appears.
+- Subsection (2): amended, on 26 April 2005, by section 4(2) Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner.

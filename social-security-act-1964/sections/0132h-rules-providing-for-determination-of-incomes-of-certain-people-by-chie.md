@@ -72,5 +72,5 @@
 
 ## History
 
-- Sections 132H and 132I were inserted, as from 2 July 2007, by section 15 Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
+- Sections 132H and 132I were inserted, on 2 July 2007, by section 15 Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
 - Section 132H(2)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

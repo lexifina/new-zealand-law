@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 44A was inserted, as from 1 July 2004, by section 5(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.
+- Section 44A: inserted, on 1 July 2004, by section 5(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.

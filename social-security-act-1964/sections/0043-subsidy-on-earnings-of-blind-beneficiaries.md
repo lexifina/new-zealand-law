@@ -6,4 +6,4 @@ Provided that an allowance shall not be granted under this section of such an am
 
 ## History
 
-- The proviso was amended, as from 1 April 1991, by section 11(1) Social Security Amendment Act 1991 (1991 No 1) by omitting (other than a family benefit and an additional benefit for a dependent child or children).
+- The proviso: amended, on 1 April 1991, by section 11(1) Social Security Amendment Act 1991 (1991 No 1) by omitting (other than a family benefit and an additional benefit for a dependent child or children).

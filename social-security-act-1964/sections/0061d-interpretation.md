@@ -10,7 +10,7 @@
 
   - **(c)** Any non-assessable assets, if section 61DB or section 61DD of this Act applies:
 
-> As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+> on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
   **Child** includes a still-born child as defined in section 2 of the Births, Deaths, Marriages, and Relationships Registration Act 1995
 
@@ -26,14 +26,14 @@
 
   - **(c)** Any undivided beneficial interest in common in Maori land.
 
-> Non-assessable assets: this definition was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
+> Non-assessable assets: this definition: amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
 
 - **(2)** In sections 61DB and 61DD of this Act, the annual income of any person shall be that person's estimated income for the 52-week period commencing on the day following the date of death of the deceased in respect of whom the application is made.
 
 ## History
 
-- Section 61D was substituted, as from 28 September 1982, by section 9(1) Social Security Amendment Act 1982 (1982 No 16).
-- Sections 61D to 61DE were substituted, as from 1 August 1991, by section 16(1) Social Security Amendment Act (No 2) 1991 (1991 No 78)
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 61D: substituted, on 28 September 1982, by section 9(1) Social Security Amendment Act 1982 (1982 No 16).
+- Sections 61D to 61DE were substituted, on 1 August 1991, by section 16(1) Social Security Amendment Act (No 2) 1991 (1991 No 78)
+- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61D(1) *child*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- The reference to section 2 of the Births, Deaths, and Marriages Registration Act 1995 was substituted, as from 1 September 1995, for a reference to section 2 of the Births and Deaths Registration Act 1951 by section 96 of the Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).
+- The reference to section 2 of the Births, Deaths, and Marriages Registration Act 1995: substituted, on 1 September 1995, for a reference to section 2 of the Births and Deaths Registration Act 1951 by section 96 of the Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).

@@ -25,9 +25,9 @@
 
 ## History
 
-- Part 2 (sections 87 to 123A) was repealed, as from 1 July 1993, by section 24(1) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- Sections 101 to 123D were inserted, as from 1 October 1998, by section 7 Social Security (Work Test) Amendment Act 1998 (1998 No 94).
-- Subsection (1) was amended, as from 15 November 2000, by section 5(1) Social Security Amendment Act 2000 (2000 No 81) by substituting person for beneficiary.
-- Subsection (5) was amended, as from 15 November 2000, by section 5(2) Social Security Amendment Act 2000 (2000 No 81) substituting the word person for beneficiary where it first appears.
-- Subsection (5) was substituted, as from 1 July 2001, by section 32 Social Security Amendment Act 2001 (2001 No 1).
-- Subsection (5A) was inserted, as from 1 July 2001, by section 32 Social Security Amendment Act 2001 (2001 No 1).
+- Part 2 (sections 87 to 123A): repealed, on 1 July 1993, by section 24(1) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Sections 101 to 123D were inserted, on 1 October 1998, by section 7 Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Subsection (1): amended, on 15 November 2000, by section 5(1) Social Security Amendment Act 2000 (2000 No 81) by substituting person for beneficiary.
+- Subsection (5): amended, on 15 November 2000, by section 5(2) Social Security Amendment Act 2000 (2000 No 81) substituting the word person for beneficiary where it first appears.
+- Subsection (5): substituted, on 1 July 2001, by section 32 Social Security Amendment Act 2001 (2001 No 1).
+- Subsection (5A): inserted, on 1 July 2001, by section 32 Social Security Amendment Act 2001 (2001 No 1).

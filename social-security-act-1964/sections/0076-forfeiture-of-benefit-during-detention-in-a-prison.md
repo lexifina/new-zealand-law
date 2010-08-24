@@ -14,19 +14,19 @@
 
 ## History
 
-- Section 76 was substituted, as from 28 September 1982, by section 13(1) Social Security Amendment Act 1982 (1982 No 16).
-- The heading to section 76 was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- The words Director-General were substituted for Commission, as from 23 June 1987, pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
-- The words in the Director-General's discretion were substituted for the words in its discretion, as from 23 June 1987, pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
-- Subsection (1) was amended, as from 30 June 1993, by section 19(1) Social Security Amendment Act 1993 (1993 No 57) by inserting the words , or is an escapee from,.
-- Subsection (1) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution, as defined in the Penal Institutions Act 1954. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (2) was amended, as from 1 April 1990, by section 14(15) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26) by substituting or a veteran's pension for national superannuation.
-- Subsection (3) was amended, as from 30 June 1993, by section 19(2) Social Security Amendment Act 1993 (1993 No 57) by inserting the words or who has escaped from such imprisonment or detention,.
-- Subsection (3) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse in both places it appears.
-- Subsection (5) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (6) was inserted, as from 1 September 1993, by section 3 Social Security Amendment Act 1993 (1993 No 45).
-- Subsection (6) was repealed, as from 30 June 2002, by section 125 Parole Act 2002 (2002 No 10). *See* clause 2 Parole Act Commencement Order 2002 (SR 2002/177).
-- A second subsection (6) was inserted, as from 30 June 1993, by section 19(3) Social Security Amendment Act 1993 (1993 No 57).
-- Subsection (6) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (6) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting Corrections Act 2004 for Penal Institutions Act 1954. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 76: substituted, on 28 September 1982, by section 13(1) Social Security Amendment Act 1982 (1982 No 16).
+- The heading to section 76: amended, on 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- The words Director-General were substituted for Commission, on 23 June 1987, pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
+- The words in the Director-General's discretion were substituted for the words in its discretion, on 23 June 1987, pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
+- Subsection (1): amended, on 30 June 1993, by section 19(1) Social Security Amendment Act 1993 (1993 No 57) by inserting the words , or is an escapee from,.
+- Subsection (1): amended, on 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution, as defined in the Penal Institutions Act 1954. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Subsection (2): amended, on 1 April 1990, by section 14(15) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26) by substituting or a veteran's pension for national superannuation.
+- Subsection (3): amended, on 30 June 1993, by section 19(2) Social Security Amendment Act 1993 (1993 No 57) by inserting the words or who has escaped from such imprisonment or detention,.
+- Subsection (3): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse in both places it appears.
+- Subsection (5): amended, on 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Subsection (6): inserted, on 1 September 1993, by section 3 Social Security Amendment Act 1993 (1993 No 45).
+- Subsection (6): repealed, on 30 June 2002, by section 125 Parole Act 2002 (2002 No 10). *See* clause 2 Parole Act Commencement Order 2002 (SR 2002/177).
+- A second subsection (6): inserted, on 30 June 1993, by section 19(3) Social Security Amendment Act 1993 (1993 No 57).
+- Subsection (6): amended, on 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Subsection (6): amended, on 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting Corrections Act 2004 for Penal Institutions Act 1954. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

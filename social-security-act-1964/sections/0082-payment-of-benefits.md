@@ -42,18 +42,18 @@
 
 ## History
 
-- Section 82 was substituted, as from 11 October 1978, by section 23(1) Social Security Amendment Act 1978 (1978 No 58).
-- Subsection (1) was amended, as from 17 September 1997, by section 21(1) Social Security Amendment Act (No 4) 1997 (1997 No 63) by inserting the words or such days or dates.
-- Subsection (2A) was inserted, as from 2 July 2007, by section 13(1) Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
-- Subsections (3) and (4) were amended, as from 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
-- Subsection (3)(b)(ii) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting spouse or partner for wife or husband.
-- Subsection (6) was inserted, as from 24 August 1979, by section 11 Social Security Amendment Act 1979 (1979 No 14).
-- Subsection (6) was amended, as from 17 September 1997, by section 21(2) Social Security Amendment Act (No 4) 1997 (1997 No 63) by substituting the amount so paid in advance may be recovered under section 86(1D) for recover the amount so paid in advance from subsequent instalments of the benefit at such rate as the Director-General determines from time to time.
-- Subsection (6) was amended, as from 26 September 2002, by section 19 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28) by substituting 86(1) for 86(1D).
-- Subsection (7) was inserted, as from 28 September 1982, by section 14(1) Social Security Amendment Act 1982 (1982 No 16)
-- Subsection (7) was substituted, as from 26 October 1988, by section 21(1) Social Security Amendment Act (No 2) 1988 (1988 No 147).
-- Subsection (7) was amended, as from 1 April 1990, by section 14(16) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26) by substituting Unless the Director-General in any particular case otherwise determines, it shall be a condition of every benefit that the applicant or beneficiary shall— for It shall be a condition of every benefit payable under this Part of this Act that the applicant or beneficiary shall—.
-- Subsection (7)(a)(iii) and (c) were amended, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting Minister for Minister of Social Welfare.
-- The words Director-General were substituted, as from 23 June 1987, for the words Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
-- The words in the Director-General's discretion were substituted for the words in its discretion, as from 23 June 1987, pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 82: substituted, on 11 October 1978, by section 23(1) Social Security Amendment Act 1978 (1978 No 58).
+- Subsection (1): amended, on 17 September 1997, by section 21(1) Social Security Amendment Act (No 4) 1997 (1997 No 63) by inserting the words or such days or dates.
+- Subsection (2A): inserted, on 2 July 2007, by section 13(1) Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
+- Subsections (3) and (4) were amended, on 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
+- Subsection (3)(b)(ii): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting spouse or partner for wife or husband.
+- Subsection (6): inserted, on 24 August 1979, by section 11 Social Security Amendment Act 1979 (1979 No 14).
+- Subsection (6): amended, on 17 September 1997, by section 21(2) Social Security Amendment Act (No 4) 1997 (1997 No 63) by substituting the amount so paid in advance may be recovered under section 86(1D) for recover the amount so paid in advance from subsequent instalments of the benefit at such rate as the Director-General determines from time to time.
+- Subsection (6): amended, on 26 September 2002, by section 19 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28) by substituting 86(1) for 86(1D).
+- Subsection (7): inserted, on 28 September 1982, by section 14(1) Social Security Amendment Act 1982 (1982 No 16)
+- Subsection (7): substituted, on 26 October 1988, by section 21(1) Social Security Amendment Act (No 2) 1988 (1988 No 147).
+- Subsection (7): amended, on 1 April 1990, by section 14(16) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26) by substituting Unless the Director-General in any particular case otherwise determines, it shall be a condition of every benefit that the applicant or beneficiary shall— for It shall be a condition of every benefit payable under this Part of this Act that the applicant or beneficiary shall—.
+- Subsection (7)(a)(iii) and (c) were amended, on 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting Minister for Minister of Social Welfare.
+- The words Director-General were substituted, on 23 June 1987, for the words Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
+- The words in the Director-General's discretion were substituted for the words in its discretion, on 23 June 1987, pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
+- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

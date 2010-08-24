@@ -30,8 +30,8 @@
 
 ## History
 
-- Section 27BA was inserted by section 5(1) Social Security Amendment Act (No 2) 1991 (1991 No 78).
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Subsection (3) was amended, as from 1 July 2005, by section 151 Care of Children Act 2004 (2004 No 90) by substituting under 1 or more orders made by a Court of competent jurisdiction, and about the role of providing day-to-day care for children for pursuant to a custody order or orders made by a Court of competent jurisdiction.
-- Subsection (5) was substituted, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21).
-- Subsection (5)(b) was amended, as from 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21) by adding or de facto relationship. *See* section 6 of that Act as to the transitional provision regarding relationships in the nature of marriage.
+- Section 27BA: inserted by section 5(1) Social Security Amendment Act (No 2) 1991 (1991 No 78).
+- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Subsection (3): amended, on 1 July 2005, by section 151 Care of Children Act 2004 (2004 No 90) by substituting under 1 or more orders made by a Court of competent jurisdiction, and about the role of providing day-to-day care for children for pursuant to a custody order or orders made by a Court of competent jurisdiction.
+- Subsection (5): substituted, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21).
+- Subsection (5)(b): amended, on 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21) by adding or de facto relationship. *See* section 6 of that Act as to the transitional provision regarding relationships in the nature of marriage.

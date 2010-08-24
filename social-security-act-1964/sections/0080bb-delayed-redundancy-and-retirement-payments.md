@@ -18,6 +18,6 @@
 
 ## History
 
-- Sections 80BA to 80BD were inserted, as from 1 April 1997, by section 35 Social Security Amendment Act 1996 (1996 No 20).
-- Subsection (4) was amended, as from 1 October 1998, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting chief executive for Director-General.
-- Subsection (4) was amended, as from 26 September 2002, by section 16 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28), by substituting 86(1) for 86(1A).
+- Sections 80BA to 80BD were inserted, on 1 April 1997, by section 35 Social Security Amendment Act 1996 (1996 No 20).
+- Subsection (4): amended, on 1 October 1998, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting chief executive for Director-General.
+- Subsection (4): amended, on 26 September 2002, by section 16 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28), by substituting 86(1) for 86(1A).

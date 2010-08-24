@@ -23,5 +23,5 @@
 
 ## History
 
-- Sections 54B to 54F were inserted, as from 1 July 2001, by section 14 Social Security Amendment Act 2001 (2001 No 1).
-- Subsection (1)(b) and (c) was amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting registered. *See* sections 178 to 227 of that Act as to the transitional provisions.
+- Sections 54B to 54F were inserted, on 1 July 2001, by section 14 Social Security Amendment Act 2001 (2001 No 1).
+- Subsection (1)(b) and (c): amended, on 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting registered. *See* sections 178 to 227 of that Act as to the transitional provisions.

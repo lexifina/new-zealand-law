@@ -11,7 +11,7 @@
 
 ## History
 
-- Section 44 was amended, as from 20 October 1972, by section 13 Social Security Amendment Act 1972 (1972 No 133) by substituting and severely restricted in his capacity for incapacitated.
-- The words Director-General were substituted, as from 23 June 1987, for Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
-- The words in the Director-General's discretion were substituted, as from 23 June 1987, for in its discretion pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
-- Section 44 was substituted, as from 1 September 1998, by section 14 Social Security Amendment Act 1998 (1998 No 19).
+- Section 44: amended, on 20 October 1972, by section 13 Social Security Amendment Act 1972 (1972 No 133) by substituting and severely restricted in his capacity for incapacitated.
+- The words Director-General were substituted, on 23 June 1987, for Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
+- The words in the Director-General's discretion were substituted, on 23 June 1987, for in its discretion pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
+- Section 44: substituted, on 1 September 1998, by section 14 Social Security Amendment Act 1998 (1998 No 19).

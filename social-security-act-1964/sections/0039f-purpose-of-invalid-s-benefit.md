@@ -10,6 +10,6 @@
 
 ## History
 
-- Sections 39A to 39F were inserted, as from 18 October 1978, by section 9(1) Social Security Amendment Act 1978 (1978 No 58).
-- Section 39F was repealed, as from 1 October 1986, by section 10(1) Social Security Amendment Act 1986 (1986 No 39).
-- A new section 39F was inserted, as from 1 September 1998, by section 13 Social Security Amendment Act 1998 (1998 No 19).
+- Sections 39A to 39F were inserted, on 18 October 1978, by section 9(1) Social Security Amendment Act 1978 (1978 No 58).
+- Section 39F: repealed, on 1 October 1986, by section 10(1) Social Security Amendment Act 1986 (1986 No 39).
+- A new section 39F: inserted, on 1 September 1998, by section 13 Social Security Amendment Act 1998 (1998 No 19).

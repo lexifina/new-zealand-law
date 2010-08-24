@@ -48,7 +48,7 @@
 
 ## History
 
-- Section 132C was inserted, as from 2 September 1996, by section 5 Social Security Amendment Act (No 6) 1996 (1996 No 157).
-- Subsection (1)(g) was substituted, and paras (h) to (j) were repealed, as from 28 March 1998, by section 3(1) Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).
-- Subsection (2) was inserted, as from 28 March 1998, by section 3(2) Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 132C: inserted, on 2 September 1996, by section 5 Social Security Amendment Act (No 6) 1996 (1996 No 157).
+- Subsection (1)(g): substituted, and paras (h) to (j) were repealed, on 28 March 1998, by section 3(1) Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).
+- Subsection (2): inserted, on 28 March 1998, by section 3(2) Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).
+- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

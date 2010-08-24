@@ -15,12 +15,12 @@
 
 ## History
 
-- Subsections (2) and (3) were repealed, as from 21 November 1984, by section 8 Social Security Amendment Act 1984 (1984 No 8).
-- The words Director-General were substituted, as from 23 June 1987, for the words Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
-- The words in the Director-General's discretion were substituted for the words in its discretion, as from 23 June 1987, pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
-- Section 81 was substituted, as from 1 April 1990, by section 37(8) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
-- Subsection (1) was substituted, as from 30 June 1993, by section 23 Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Subsection (1) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse in both places it appears.
-- Subsection (2) was substituted, as from 30 June 1993, by section 23 Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Subsection (3) was inserted, as from 1 March 1991, by section 34 Social Security Amendment Act 1991 (1991 No 1).
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Subsections (2) and (3) were repealed, on 21 November 1984, by section 8 Social Security Amendment Act 1984 (1984 No 8).
+- The words Director-General were substituted, on 23 June 1987, for the words Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
+- The words in the Director-General's discretion were substituted for the words in its discretion, on 23 June 1987, pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
+- Section 81: substituted, on 1 April 1990, by section 37(8) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Subsection (1): substituted, on 30 June 1993, by section 23 Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Subsection (1): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse in both places it appears.
+- Subsection (2): substituted, on 30 June 1993, by section 23 Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Subsection (3): inserted, on 1 March 1991, by section 34 Social Security Amendment Act 1991 (1991 No 1).
+- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

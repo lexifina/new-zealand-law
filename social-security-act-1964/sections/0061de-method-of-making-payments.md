@@ -16,9 +16,9 @@
 
 ## History
 
-- Sections 61DA to 61DG were inserted, as from 28 September 1982, by section 9(1) Social Security Amendment Act 1982 (1982 No 16).
-- The words Director-General in the previous section 61DE were substituted, as from 23 June 1987, for Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
-- The words in the Director-General's discretion in the previous section 61DE were substituted, as from 23 June 1987, for in its discretion pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
-- Sections 61D to 61DE were substituted, as from 1 August 1991, by section 16(1) Social Security Amendment Act (No 2) 1991 (1991 No 78)
-- Subsection (1)(a) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Sections 61DA to 61DG were inserted, on 28 September 1982, by section 9(1) Social Security Amendment Act 1982 (1982 No 16).
+- The words Director-General in the previous section 61DE were substituted, on 23 June 1987, for Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
+- The words in the Director-General's discretion in the previous section 61DE were substituted, on 23 June 1987, for in its discretion pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
+- Sections 61D to 61DE were substituted, on 1 August 1991, by section 16(1) Social Security Amendment Act (No 2) 1991 (1991 No 78)
+- Subsection (1)(a): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
+- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

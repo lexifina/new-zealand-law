@@ -4,5 +4,5 @@
 
 ## History
 
-- Section 29A was inserted, as from 1 October 1990, by section 11(1) Social Security Amendment Act (No 2) 1990 (1990 No 74)
-- As from 1 October 1998, the reference in this section to Director-General was replaced by a reference to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 29A: inserted, on 1 October 1990, by section 11(1) Social Security Amendment Act (No 2) 1990 (1990 No 74)
+- on 1 October 1998, the reference in this section to Director-General: replaced by a reference to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

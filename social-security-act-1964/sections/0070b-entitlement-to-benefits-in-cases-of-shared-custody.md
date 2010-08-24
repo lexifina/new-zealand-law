@@ -28,5 +28,5 @@
 
 ## History
 
-- Section 70B was inserted, as from 1 October 1991, by section 18(1) Social Security Amendment (No 2) Act 1991 (1991 No 78).
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 70B: inserted, on 1 October 1991, by section 18(1) Social Security Amendment (No 2) Act 1991 (1991 No 78).
+- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

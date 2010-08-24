@@ -24,21 +24,21 @@ Notwithstanding anything to the contrary in this Act,—
 
 ## History
 
-- Section 72 was amended, as from 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
-- Paragraph (a) was substituted, as from 3 June 1998, by section 7 Social Security Amendment Act (No 2) 1998 (1998 No 60).
+- Section 72: amended, on 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
+- Paragraph (a): substituted, on 3 June 1998, by section 7 Social Security Amendment Act (No 2) 1998 (1998 No 60).
 - Section 72(a): amended, on 7 July 2010, by section 9 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
-- Paragraph (a) was amended, as from 17 November 2000, by section 7(1) Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22) by omitting the expression 61FA, 61FC. *See* clause 2 Housing Restructuring (Income-Related Rents) Amendment Act Commencement Order 2000 (SR 2000/189).
-- Paragraph (b)(i) was amended, as from 1 April 1990, by section 14(11)(a) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26) by omitting (as amended by s 16(a) War Pensions Amendment Act (No 2) 1970) (not being an economic pension or a war service pension or a war veteran's allowance).
-- Paragraph (b)(ia) was inserted, as from 15 April 2003, by section 12(1) War Pensions Amendment Act 2003 (2003 No 18).
-- Paragraph (b)(ii) was amended, as from 20 October 1972, by section 24(2) Social Security Amendment Act 1972 (1972 No 133) by substituting or a mother's allowance for not being a mother's allowance
-- Paragraph (b)(iii) was amended, as from 7 June 1967, by section 2(a) Social Security Amendment Act 1967 (1967 No 4) by inserting the word or.
-- Paragraph (b) first proviso was repealed, as from 1 April 1990, by section 14(11)(b) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
-- Paragraph (b) second proviso was inserted, as from 20 October 1972, by section 24(3) Social Security Amendment Act 1972 (1972 No 133).
-- Paragraph (b) the second proviso was amended, as from 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by inserting the words , or an independent youth benefit on the ground specified in section 60F(1)(c)(i),.
-- Paragraph (b) second proviso was amended, as from 1 September 1998, by section 12(4)(c) Social Security Amendment Act 1998 (1998 No 19) by substituting child's disability allowance for handicapped child's allowance.
-- Paragraph (b) the second proviso was amended, as from 1 October 1998, by section 47 Social Security Amendment Act 1998 (1998 No 19) by substituting a community wage on the grounds of sickness, injury, or disability, for a sickness benefit.
-- Paragraph (b) second proviso was amended, as from 1 July 2001, by section 15(1)(d) Social Security Amendment Act 2001 (2001 No 1) by substituting sickness benefit for community wage on the grounds of sickness, injury, or disability.
-- Paragraph (b) third proviso was inserted, as from 20 October 1972, by section 24(3) Social Security Amendment Act 1972 (1972 No 133).
-- Paragraph (b) third proviso was amended, as from 11 October 1978, by section 21(2) Social Security Amendment Act 1978 (1978 No 58) by inserting the words or a handicapped child's allowance,.
-- Paragraph (c) was substituted, as from 1 April 1990, by section 14(11)(c) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
-- Paragraph (c) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse in both places where it appears.
+- Paragraph (a): amended, on 17 November 2000, by section 7(1) Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22) by omitting the expression 61FA, 61FC. *See* clause 2 Housing Restructuring (Income-Related Rents) Amendment Act Commencement Order 2000 (SR 2000/189).
+- Paragraph (b)(i): amended, on 1 April 1990, by section 14(11)(a) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26) by omitting (as amended by s 16(a) War Pensions Amendment Act (No 2) 1970) (not being an economic pension or a war service pension or a war veteran's allowance).
+- Paragraph (b)(ia): inserted, on 15 April 2003, by section 12(1) War Pensions Amendment Act 2003 (2003 No 18).
+- Paragraph (b)(ii): amended, on 20 October 1972, by section 24(2) Social Security Amendment Act 1972 (1972 No 133) by substituting or a mother's allowance for not being a mother's allowance
+- Paragraph (b)(iii): amended, on 7 June 1967, by section 2(a) Social Security Amendment Act 1967 (1967 No 4) by inserting the word or.
+- Paragraph (b) first proviso: repealed, on 1 April 1990, by section 14(11)(b) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Paragraph (b) second proviso: inserted, on 20 October 1972, by section 24(3) Social Security Amendment Act 1972 (1972 No 133).
+- Paragraph (b) the second proviso: amended, on 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by inserting the words , or an independent youth benefit on the ground specified in section 60F(1)(c)(i),.
+- Paragraph (b) second proviso: amended, on 1 September 1998, by section 12(4)(c) Social Security Amendment Act 1998 (1998 No 19) by substituting child's disability allowance for handicapped child's allowance.
+- Paragraph (b) the second proviso: amended, on 1 October 1998, by section 47 Social Security Amendment Act 1998 (1998 No 19) by substituting a community wage on the grounds of sickness, injury, or disability, for a sickness benefit.
+- Paragraph (b) second proviso: amended, on 1 July 2001, by section 15(1)(d) Social Security Amendment Act 2001 (2001 No 1) by substituting sickness benefit for community wage on the grounds of sickness, injury, or disability.
+- Paragraph (b) third proviso: inserted, on 20 October 1972, by section 24(3) Social Security Amendment Act 1972 (1972 No 133).
+- Paragraph (b) third proviso: amended, on 11 October 1978, by section 21(2) Social Security Amendment Act 1978 (1978 No 58) by inserting the words or a handicapped child's allowance,.
+- Paragraph (c): substituted, on 1 April 1990, by section 14(11)(c) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Paragraph (c): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse in both places where it appears.

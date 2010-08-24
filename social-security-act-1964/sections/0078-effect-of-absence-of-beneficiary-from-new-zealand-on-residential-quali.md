@@ -6,5 +6,5 @@
 
 ## History
 
-- Subsection (2) was substituted by section 26 Social Security Amendment Act 1976 (1976 No 40).
-- In subsection (2) the words New Zealand superannuation were substituted for national superannuation, as from 1 April 1994, pursuant to section 2(1) Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Subsection (2): substituted by section 26 Social Security Amendment Act 1976 (1976 No 40).
+- In subsection (2) the words New Zealand superannuation were substituted for national superannuation, on 1 April 1994, pursuant to section 2(1) Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).

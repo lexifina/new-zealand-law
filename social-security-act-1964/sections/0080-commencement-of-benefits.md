@@ -96,43 +96,43 @@
 
 ## History
 
-- Section 80 was substituted, as from 20 October 1972, by section 26(1) Social Security Amendment Act 1972 (1972 No 133).
-- Subsection (1) was amended, as from 1 April 1994, by section 5 Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149) by inserting transitional retirement benefit,.
+- Section 80: substituted, on 20 October 1972, by section 26(1) Social Security Amendment Act 1972 (1972 No 133).
+- Subsection (1): amended, on 1 April 1994, by section 5 Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149) by inserting transitional retirement benefit,.
 - Section 80(2)(a): amended, on 24 September 2007, by section 36 of the Social Security Amendment Act 2007 (2007 No 20).
-- Subsection (2B) was amended, as from 1 April 1994, by section 5 Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149) by inserting or a transitional retirement benefit.
-- Subsection (5A) was inserted, as from 9 December 1994, by section 3 Social Security Amendment Act (No 2) 1994 (1994 No 142).
-- Subsection (8) proviso (a) and (b) were amended, as from 1 April 1994, by section 5 Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149) by inserting or of a transitional retirement benefit.
-- Section 80 was substituted, as from 1 April 1997, by section 34 Social Security Amendment Act 1996 (1996 No 20).
-- Subsection (1) was amended, as from 12 October 2001, by section 77 New Zealand Superannuation Act 2001 (2001 No 84) by inserting or the New Zealand Superannuation Act 2001 after Social Welfare (Transitional Provisions) Act 1990.
-- Subsection (1) was amended, as from 15 April 2003, by section 12(1) War Pensions Amendment Act 2003 (2003 No 18) by inserting or Part 6 of the War Pensions Act 1954 after the Social Welfare (Transitional Provisions) Act 1990.
-- Subsection (1) was amended, as from 21 April 2005, by section 9(1) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting New Zealand Superannuation and Retirement Income Act 2001 for New Zealand Superannuation Act 2001.
-- Subsection (2)(b) was amended, as from 1 October 1998, by section 49(1)(a) Social Security Amendment Act 1998 (1998 No 19) by omitting a sickness benefit,.
-- Subsection (2)(b) was amended, as from 1 July 2001, by section 4 Social Security Amendment Act (No 2) 2001 (2001 No 44) by inserting a sickness benefit.
-- Subsection (2)(b) was amended, as from 10 March 2003, by section 15(1) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28) by substituting a widow's benefit, a domestic purposes benefit for a domestic purposes benefit under section 27G of this Act.
-- Subsection (2)(b) was amended, as from 15 April 2005, by section 8(1) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30) by omitting a transitional retirement benefit,.
-- Subsection (2) was substituted, as from 2 July 2007, by section 11(1) Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people. *See* section 21 of that Act for the commencement of benefits.
-- Subsection (3) was amended, as from 2 July 2007, by section 11(2) Social Security Amendment Act 2007 (2007 No 20) by omitting unless subsection (11) applies. *See* section 20 of that Act for transitional arrangements for financially disadvantaged people. *See* section 21 of that Act for the commencement of benefits.
-- Subsection (4)(a) and (b) were substituted, as from 3 June 1998, by section 8(1) Social Security Amendment Act (No 2) 1998 (1998 No 60).
-- Subsection (4) was substituted, as from 26 September 2002, by section 15(2) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Subsection (5) was amended, as from 3 June 1998, by section 8(2) Social Security Amendment Act (No 2) 1998 (1998 No 60) by inserting day after the.
-- Subsection (5)(a) was substituted, as from 1 October 1998, by section 49(2) Social Security Amendment Act 1998 (1998 No 19).
-- Subsection (5)(a) was amended, as from 1 July 2001, by section 43(2)(a) Social Security Amendment Act 2001 (2001 No 1) by substituting an unemployment benefit for a community wage.
-- Subsection (5)(b) was substituted, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21).
-- Subsection (5)(b) was substituted, as from 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21).
-- Subsection (5)(b) was amended, as from 2 July 2007, by section 11(3) Social Security Amendment Act 2007 (2007 No 20) by inserting , an independent youth benefit, an invalid's benefit, a sickness benefit, or an unemployment benefit after purposes benefit. *See* section 20 of that Act for transitional arrangements for financially disadvantaged people. *See* section 21 of that Act for the commencement of benefits.
-- Subsection (5)(c) was amended, as from 1 October 1998, by section 49(1)(b) Social Security Amendment Act 1998 (1998 No 19) by substituting is a community wage granted on the grounds of sickness, injury, or disability for is a sickness benefit.
-- Subsection (5)(c)(ii) was amended, as from 1 October 1998, by section 49(1)(c) Social Security Amendment Act 1998 (1998 No 19) by inserting , or a community wage on the grounds of sickness, injury, or disability,.
-- Subsection (5)(c) was amended, as from 1 July 2001, by section 15(10)(a) Social Security Amendment Act 2001 (2001 No 1) by substituting sickness benefit for community wage granted on the grounds of sickness, injury, or disability.
-- Subsection (5)(ca) was inserted, as from 1 July 2004, by section 15 Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.
-- Subsection (5)(d)(i) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (5)(d)(i) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting Corrections Act 2004 for Penal Institutions Act 1954. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (5)(d)(ii) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsections (6) and (7) were repealed, as from 1 July 2001, by section 43(2)(b) Social Security Amendment Act 2001 (2001 No 1).
-- Subsection (8) was amended, as from 3 June 1998, by section 8(3) Social Security Amendment Act (No 2) 1998 (1998 No 60) by substituting or the date of the application for the benefit, for , or the day after the date of application for the benefit,.
-- Subsection (8)(b) was amended, as from 1 July 2001, by section 43(2)(c) Social Security Amendment Act 2001 (2001 No 1) by inserting or suspended after was cancelled.
+- Subsection (2B): amended, on 1 April 1994, by section 5 Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149) by inserting or a transitional retirement benefit.
+- Subsection (5A): inserted, on 9 December 1994, by section 3 Social Security Amendment Act (No 2) 1994 (1994 No 142).
+- Subsection (8) proviso (a) and (b) were amended, on 1 April 1994, by section 5 Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149) by inserting or of a transitional retirement benefit.
+- Section 80: substituted, on 1 April 1997, by section 34 Social Security Amendment Act 1996 (1996 No 20).
+- Subsection (1): amended, on 12 October 2001, by section 77 New Zealand Superannuation Act 2001 (2001 No 84) by inserting or the New Zealand Superannuation Act 2001 after Social Welfare (Transitional Provisions) Act 1990.
+- Subsection (1): amended, on 15 April 2003, by section 12(1) War Pensions Amendment Act 2003 (2003 No 18) by inserting or Part 6 of the War Pensions Act 1954 after the Social Welfare (Transitional Provisions) Act 1990.
+- Subsection (1): amended, on 21 April 2005, by section 9(1) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting New Zealand Superannuation and Retirement Income Act 2001 for New Zealand Superannuation Act 2001.
+- Subsection (2)(b): amended, on 1 October 1998, by section 49(1)(a) Social Security Amendment Act 1998 (1998 No 19) by omitting a sickness benefit,.
+- Subsection (2)(b): amended, on 1 July 2001, by section 4 Social Security Amendment Act (No 2) 2001 (2001 No 44) by inserting a sickness benefit.
+- Subsection (2)(b): amended, on 10 March 2003, by section 15(1) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28) by substituting a widow's benefit, a domestic purposes benefit for a domestic purposes benefit under section 27G of this Act.
+- Subsection (2)(b): amended, on 15 April 2005, by section 8(1) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30) by omitting a transitional retirement benefit,.
+- Subsection (2): substituted, on 2 July 2007, by section 11(1) Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people. *See* section 21 of that Act for the commencement of benefits.
+- Subsection (3): amended, on 2 July 2007, by section 11(2) Social Security Amendment Act 2007 (2007 No 20) by omitting unless subsection (11) applies. *See* section 20 of that Act for transitional arrangements for financially disadvantaged people. *See* section 21 of that Act for the commencement of benefits.
+- Subsection (4)(a) and (b) were substituted, on 3 June 1998, by section 8(1) Social Security Amendment Act (No 2) 1998 (1998 No 60).
+- Subsection (4): substituted, on 26 September 2002, by section 15(2) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Subsection (5): amended, on 3 June 1998, by section 8(2) Social Security Amendment Act (No 2) 1998 (1998 No 60) by inserting day after the.
+- Subsection (5)(a): substituted, on 1 October 1998, by section 49(2) Social Security Amendment Act 1998 (1998 No 19).
+- Subsection (5)(a): amended, on 1 July 2001, by section 43(2)(a) Social Security Amendment Act 2001 (2001 No 1) by substituting an unemployment benefit for a community wage.
+- Subsection (5)(b): substituted, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21).
+- Subsection (5)(b): substituted, on 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21).
+- Subsection (5)(b): amended, on 2 July 2007, by section 11(3) Social Security Amendment Act 2007 (2007 No 20) by inserting , an independent youth benefit, an invalid's benefit, a sickness benefit, or an unemployment benefit after purposes benefit. *See* section 20 of that Act for transitional arrangements for financially disadvantaged people. *See* section 21 of that Act for the commencement of benefits.
+- Subsection (5)(c): amended, on 1 October 1998, by section 49(1)(b) Social Security Amendment Act 1998 (1998 No 19) by substituting is a community wage granted on the grounds of sickness, injury, or disability for is a sickness benefit.
+- Subsection (5)(c)(ii): amended, on 1 October 1998, by section 49(1)(c) Social Security Amendment Act 1998 (1998 No 19) by inserting , or a community wage on the grounds of sickness, injury, or disability,.
+- Subsection (5)(c): amended, on 1 July 2001, by section 15(10)(a) Social Security Amendment Act 2001 (2001 No 1) by substituting sickness benefit for community wage granted on the grounds of sickness, injury, or disability.
+- Subsection (5)(ca): inserted, on 1 July 2004, by section 15 Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.
+- Subsection (5)(d)(i): amended, on 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Subsection (5)(d)(i): amended, on 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting Corrections Act 2004 for Penal Institutions Act 1954. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Subsection (5)(d)(ii): amended, on 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Subsections (6) and (7) were repealed, on 1 July 2001, by section 43(2)(b) Social Security Amendment Act 2001 (2001 No 1).
+- Subsection (8): amended, on 3 June 1998, by section 8(3) Social Security Amendment Act (No 2) 1998 (1998 No 60) by substituting or the date of the application for the benefit, for , or the day after the date of application for the benefit,.
+- Subsection (8)(b): amended, on 1 July 2001, by section 43(2)(c) Social Security Amendment Act 2001 (2001 No 1) by inserting or suspended after was cancelled.
 - Section 80(8)(c): substituted, on 7 July 2010, by section 13 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
-- Subsections (9), (11), and (12) were repealed, as from 2 July 2007, by section 11(4) Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people. *See* section 21 of that Act for the commencement of benefits.
-- Subsection (14)(a) was amended, as from 1 October 1998, by section 49(1)(d) Social Security Amendment Act 1998 (1998 No 19) by substituting a community wage granted on the grounds of sickness, injury, or disability for a sickness benefit.
-- Subsection (14)(a) was amended, as from 1 July 2001, by section 15(10)(b) Social Security Amendment Act 2001 (2001 No 1) by substituting sickness benefit for community wage granted on the grounds of sickness, injury, or disability.
-- Subsection (14)(b) was amended, as from 15 April 2005, by section 8(2) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30) by omitting A transitional retirement benefit or.
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Subsections (9), (11), and (12) were repealed, on 2 July 2007, by section 11(4) Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people. *See* section 21 of that Act for the commencement of benefits.
+- Subsection (14)(a): amended, on 1 October 1998, by section 49(1)(d) Social Security Amendment Act 1998 (1998 No 19) by substituting a community wage granted on the grounds of sickness, injury, or disability for a sickness benefit.
+- Subsection (14)(a): amended, on 1 July 2001, by section 15(10)(b) Social Security Amendment Act 2001 (2001 No 1) by substituting sickness benefit for community wage granted on the grounds of sickness, injury, or disability.
+- Subsection (14)(b): amended, on 15 April 2005, by section 8(2) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30) by omitting A transitional retirement benefit or.
+- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

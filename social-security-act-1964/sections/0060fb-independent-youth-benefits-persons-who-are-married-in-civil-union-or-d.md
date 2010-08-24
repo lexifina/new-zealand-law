@@ -4,7 +4,7 @@ A person who is married, in a civil union, or in a de facto relationship is enti
 
 ## History
 
-- Sections 60FA to 60FD were inserted, as from 1 January 1998, by section 13(1) Social Security Amendment Act (No 4) 1997 (1997 No 63). *See* section 13(2) of that Act as to the entitlement to an independent youth benefit of a person who was receiving the benefit immediately before 1 January 1998.
-- The heading to section 60FB was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting persons who are married or in civil union for married persons.
-- Section 60FB was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting person who is married or in a civil union for married person.
-- Section 60FB was substituted, as from 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21).
+- Sections 60FA to 60FD were inserted, on 1 January 1998, by section 13(1) Social Security Amendment Act (No 4) 1997 (1997 No 63). *See* section 13(2) of that Act as to the entitlement to an independent youth benefit of a person who: receiving the benefit immediately before 1 January 1998.
+- The heading to section 60FB: amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting persons who are married or in civil union for married persons.
+- Section 60FB: amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting person who is married or in a civil union for married person.
+- Section 60FB: substituted, on 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21).

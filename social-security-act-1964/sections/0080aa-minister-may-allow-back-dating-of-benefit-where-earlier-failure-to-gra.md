@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 80AA was inserted, as from 2 July 2007, by section 12(1) Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
+- Section 80AA: inserted, on 2 July 2007, by section 12(1) Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.

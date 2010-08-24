@@ -58,19 +58,19 @@
 
 ## History
 
-- Sections 61E to 61G were inserted, as from 10 October 1975, by section 10(1) Social Security Amendment Act 1975 (1975 No 123).
-- Section 61G was substituted, as from 14 October 1981, by section 9(1) Social Security Amendment Act 1981 (1981 No 46).
-- Section 61G was amended, as from 23 June 1987, by section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106) by substituting Director-General for Commission.
-- Section 61G was amended, as from 23 June 1987, by section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106) by substituting in the Director-General's discretion for in its discretion.
-- Section 61G was amended, as from 1 April 1994, by section 5 Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149) by inserting the words or the Social Welfare (Transitional Provisions) Act 1990.
-- Section 61G was substituted, as from 2 October 1994, by section 5(1) Social Security Amendment Act 1994 (1994 No 86) with application only in respect of: (a) applications for benefits lodged as from 2 October 1994; and (b) applications for benefits lodged, but which have not been granted, before 2 October 1994. *See* sections 8 and 9 of that Act for the transitional and savings provisions.
-- Section 61G was amended, as from 3 June 1998, by section 6 Social Security Amendment Act (No 2) 1998 (1998 No 60) by inserting the word allowance.
-- Section 61G was amended, as from 15 November 2000, by section 3(3) Social Security Amendment Act 2000 (2000 No 81) by substituting funder wherever the word purchaser appears.
-- Subsection (1) was amended, as from 1 July 1998, by section 122(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
-- Subsection (1) was amended, as from 12 October 2001, by section 77 New Zealand Superannuation Act 2001 (2001 No 84) by inserting after the expression Social Welfare (Transitional Provisions) Act 1990 in both places where it appears, the words or the New Zealand Superannuation Act 2001.
-- Subsection (1) was amended, as from 21 April 2005, by section 9(1) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting New Zealand Superannuation and Retirement Income Act 2001 for New Zealand Superannuation Act 2001 in both places they appear.
-- Subsection (2) was inserted, as from 1 July 1995, by section 15(1) Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Subsection (2) was substituted, as from 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 61G was substituted, as from 1 April 2006, by section 10 Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.
+- Sections 61E to 61G were inserted, on 10 October 1975, by section 10(1) Social Security Amendment Act 1975 (1975 No 123).
+- Section 61G: substituted, on 14 October 1981, by section 9(1) Social Security Amendment Act 1981 (1981 No 46).
+- Section 61G: amended, on 23 June 1987, by section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106) by substituting Director-General for Commission.
+- Section 61G: amended, on 23 June 1987, by section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106) by substituting in the Director-General's discretion for in its discretion.
+- Section 61G: amended, on 1 April 1994, by section 5 Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149) by inserting the words or the Social Welfare (Transitional Provisions) Act 1990.
+- Section 61G: substituted, on 2 October 1994, by section 5(1) Social Security Amendment Act 1994 (1994 No 86) with application only in respect of: (a) applications for benefits lodged on 2 October 1994; and (b) applications for benefits lodged, but which have not been granted, before 2 October 1994. *See* sections 8 and 9 of that Act for the transitional and savings provisions.
+- Section 61G: amended, on 3 June 1998, by section 6 Social Security Amendment Act (No 2) 1998 (1998 No 60) by inserting the word allowance.
+- Section 61G: amended, on 15 November 2000, by section 3(3) Social Security Amendment Act 2000 (2000 No 81) by substituting funder wherever the word purchaser appears.
+- Subsection (1): amended, on 1 July 1998, by section 122(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
+- Subsection (1): amended, on 12 October 2001, by section 77 New Zealand Superannuation Act 2001 (2001 No 84) by inserting after the expression Social Welfare (Transitional Provisions) Act 1990 in both places where it appears, the words or the New Zealand Superannuation Act 2001.
+- Subsection (1): amended, on 21 April 2005, by section 9(1) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting New Zealand Superannuation and Retirement Income Act 2001 for New Zealand Superannuation Act 2001 in both places they appear.
+- Subsection (2): inserted, on 1 July 1995, by section 15(1) Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Subsection (2): substituted, on 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 61G: substituted, on 1 April 2006, by section 10 Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.
 - Section 61G(7) *tax credit*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

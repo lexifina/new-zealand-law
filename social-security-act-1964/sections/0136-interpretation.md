@@ -10,7 +10,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(b)** accepts payment under a section 88 notice
 
-> contracted care provider: this definition was inserted, as from 22 November 2006, by section 6(2) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+> contracted care provider: this definition: inserted, on 22 November 2006, by section 6(2) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 
 **contracted care services** means services that are—
 
@@ -20,7 +20,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(c)** in relation to a particular person, the services necessary to meet the person's assessed long-term residential care needs
 
-> contracted care services: this definition was substituted, as from 22 November 2006, by section 6(1) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+> contracted care services: this definition: substituted, on 22 November 2006, by section 6(1) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 
 **cost of contracted care services** means, in relation to a resident assessed as requiring care, the amount that—
 
@@ -28,7 +28,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(b)** is specified in the service agreement or section 88 notice that applies to the contracted care provider as the price payable for those services, whether or not the services provided to the resident are wholly or partly funded under that agreement or notice
 
-> cost of contracted care services: this definition was substituted, as from 22 November 2006, by section 6(1) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+> cost of contracted care services: this definition: substituted, on 22 November 2006, by section 6(1) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 
 **date of means assessment** has the meaning given in section 145
 
@@ -56,7 +56,7 @@ In this Part, unless the context otherwise requires,—
 
 **personal allowance** means an amount of benefit, specified in regulations made under section 155, that a person is not required to contribute to the cost of contracted care services provided to the person
 
-> personal allowance: this definition was inserted, as from 22 November 2006, by section 6(2) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+> personal allowance: this definition: inserted, on 22 November 2006, by section 6(2) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 
 **provider** means a person who provides long-term residential care in a hospital or rest home; and, in relation to a resident assessed as requiring care, means the person providing that care to the resident
 
@@ -68,16 +68,16 @@ In this Part, unless the context otherwise requires,—
 
 - **(b)** is receiving contracted care services from a provider irrespective of whether a funder has any liability to pay for any of the cost of his or her care.
 
-> resident assessed as requiring care: paragraph (b) of this definition was amended, as from 22 November 2006, by section 6(3) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67) by adding the words irrespective of whether a funder has any liability to pay for any of the cost of his or her care.
+> resident assessed as requiring care: paragraph (b) of this definition: amended, on 22 November 2006, by section 6(3) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67) by adding the words irrespective of whether a funder has any liability to pay for any of the cost of his or her care.
 
 **section 88 notice** means a notice given under section 88 of the New Zealand Public Health and Disability Act 2000 in respect of the provision of long-term residential care to eligible persons
 
-> section 88 notice: this definition was inserted, as from 22 November 2006, by section 6(2) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+> section 88 notice: this definition: inserted, on 22 November 2006, by section 6(2) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 
 **service agreement** means a service agreement entered into between a funder and provider under section 25 of the New Zealand Public Health and Disability Act 2000 in respect of the provision of long-term residential care to eligible persons.
 
-> service agreement: this definition was inserted, as from 22 November 2006, by section 6(2) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+> service agreement: this definition: inserted, on 22 November 2006, by section 6(2) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 
 ## History
 
-- Part 4 (comprising sections 136 to 155) was inserted, as from 1 July 2005, by section 5 Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101). *See* sections 7 to 11 of that Act for the transitional provisions.
+- Part 4 (comprising sections 136 to 155): inserted, on 1 July 2005, by section 5 Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101). *See* sections 7 to 11 of that Act for the transitional provisions.

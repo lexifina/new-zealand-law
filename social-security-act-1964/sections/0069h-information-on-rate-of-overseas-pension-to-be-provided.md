@@ -32,13 +32,13 @@
 
 ## History
 
-- Sections 69G to 69I were inserted, as from 2 October 1996, by section 3 Social Security Amendment Act (No 6) 1996 (1996 No 157).
-- Subsection (1) was amended, as from 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
-- Subsection (1) was amended, as from 15 April 2003, by section 12(1) War Pensions Amendment Act 2003 (2003 No 18) by inserting the words or under Part 6 of the War Pensions Act 1954 after the words the Social Welfare (Transitional Provisions) Act 1990.
-- Subsection (1) was amended, as from 21 April 2005, by section 9(1) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting New Zealand Superannuation and Retirement Income Act 2001 for New Zealand Superannuation Act 2001 in both places they appear.
-- Subsection (1)(b) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
-- Subsection (3) was amended, as from 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
-- Subsection (3) was amended, as from 15 April 2003, by section 12(1) War Pensions Amendment Act 2003 (2003 No 18) by inserting the words or under Part 6 of the War Pensions Act 1954 after the words the Social Welfare (Transitional Provisions) Act 1990.
-- Subsection (3) was amended, as from 21 April 2005, by section 9(1) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting New Zealand Superannuation and Retirement Income Act 2001 for New Zealand Superannuation Act 2001 in both places they appear.
-- Subsections (3)(b) and (4)(a) were amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Sections 69G to 69I were inserted, on 2 October 1996, by section 3 Social Security Amendment Act (No 6) 1996 (1996 No 157).
+- Subsection (1): amended, on 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
+- Subsection (1): amended, on 15 April 2003, by section 12(1) War Pensions Amendment Act 2003 (2003 No 18) by inserting the words or under Part 6 of the War Pensions Act 1954 after the words the Social Welfare (Transitional Provisions) Act 1990.
+- Subsection (1): amended, on 21 April 2005, by section 9(1) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting New Zealand Superannuation and Retirement Income Act 2001 for New Zealand Superannuation Act 2001 in both places they appear.
+- Subsection (1)(b): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
+- Subsection (3): amended, on 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
+- Subsection (3): amended, on 15 April 2003, by section 12(1) War Pensions Amendment Act 2003 (2003 No 18) by inserting the words or under Part 6 of the War Pensions Act 1954 after the words the Social Welfare (Transitional Provisions) Act 1990.
+- Subsection (3): amended, on 21 April 2005, by section 9(1) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting New Zealand Superannuation and Retirement Income Act 2001 for New Zealand Superannuation Act 2001 in both places they appear.
+- Subsections (3)(b) and (4)(a) were amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
+- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

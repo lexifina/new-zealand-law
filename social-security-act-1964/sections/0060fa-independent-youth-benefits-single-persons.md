@@ -36,9 +36,9 @@
 
 ## History
 
-- Sections 60FA to 60FD were inserted, as from 1 January 1998, by section 13(1) Social Security Amendment Act (No 4) 1997 (1997 No 63). *See* section 13(2) of that Act as to the entitlement to an independent youth benefit of a person who was receiving the benefit immediately before 1 January 1998.
-- The heading to section 60FA was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting single for unmarried.
-- Subsection (1) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting A single for An unmarried.
-- Subsection (2)(ba) was inserted, as from 2 July 2007, by section 8 Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
-- Subsection (3)(b) was amended, as from 1 July 2001, by section 17 Social Security Amendment Act 2001 (2001 No 1) by inserting of the Department of Child, Youth and Family Services after chief executive.
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Sections 60FA to 60FD were inserted, on 1 January 1998, by section 13(1) Social Security Amendment Act (No 4) 1997 (1997 No 63). *See* section 13(2) of that Act as to the entitlement to an independent youth benefit of a person who: receiving the benefit immediately before 1 January 1998.
+- The heading to section 60FA: amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting single for unmarried.
+- Subsection (1): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting A single for An unmarried.
+- Subsection (2)(ba): inserted, on 2 July 2007, by section 8 Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
+- Subsection (3)(b): amended, on 1 July 2001, by section 17 Social Security Amendment Act 2001 (2001 No 1) by inserting of the Department of Child, Youth and Family Services after chief executive.
+- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

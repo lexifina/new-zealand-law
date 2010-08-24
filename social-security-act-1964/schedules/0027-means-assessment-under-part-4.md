@@ -71,9 +71,9 @@ For the purpose of a means assessment as to assets conducted under section 146,â
 
 - **(c)**
 
-> assets: this definition was amended, as from 22 November 2006, by section 20 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67) by substituting assessed for tested.
+> assets: this definition: amended, on 22 November 2006, by section 20 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67) by substituting assessed for tested.
 
-> assets: paragraph (c) of this definition was repealed, as from 22 November 2006, by section 20 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+> assets: paragraph (c) of this definition: repealed, on 22 November 2006, by section 20 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 
 **exempt assets**, in relation to the person being means tested, meansâ€”
 
@@ -97,7 +97,7 @@ For the purpose of a means assessment as to assets conducted under section 146,â
 
 - **(f)** any assets, or amount of assets, of the person or his or her spouse or partner declared by regulations made under section 155 to be exempt assets.
 
-> exempt assets: paragraph (ea) of this definition was inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
+> exempt assets: paragraph (ea) of this definition: inserted, on 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
 
 ### 3: Means assessment relating to income
 
@@ -137,15 +137,15 @@ but does not include the following
 
 - **(k)** any amount or type of income, or amount of a certain type of income, specified in regulations made under section 155
 
-> income: paragraph (a) of this definition was amended, as from 22 November 2006, by section 20 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67) by substituting or for and.
+> income: paragraph (a) of this definition: amended, on 22 November 2006, by section 20 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67) by substituting or for and.
 
-> income: paragraph (c) of this definition was substituted, as from 22 November 2006, by section 20 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+> income: paragraph (c) of this definition: substituted, on 22 November 2006, by section 20 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 
-> income: paragraph (d) of this definition was substituted, as from 22 November 2006, by section 20 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+> income: paragraph (d) of this definition: substituted, on 22 November 2006, by section 20 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 
-> income: paragraph (e) of this definition was repealed, as from 22 November 2006, by section 20 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+> income: paragraph (e) of this definition: repealed, on 22 November 2006, by section 20 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 
-> income: paragraph (i) of this definition was amended, as from 22 November 2006, by section 20 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67) by omitting , and the income-from-assets exemption of the person's spouse or partner.
+> income: paragraph (i) of this definition: amended, on 22 November 2006, by section 20 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67) by omitting , and the income-from-assets exemption of the person's spouse or partner.
 
 **income-from-assets exemption** means the amount of income derived from assets each year not exceeding the following (or such other amount or amounts as may be prescribed by regulations made under section 155)
 
@@ -157,9 +157,9 @@ but does not include the following
 
 **personal allowance**
 
-> personal allowance: this definition was repealed, as from 22 November 2006, by section 20 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+> personal allowance: this definition: repealed, on 22 November 2006, by section 20 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 
-> income-from-assets exemption: this definition was substituted, as from 22 November 2006, by section 19(1) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+> income-from-assets exemption: this definition: substituted, on 22 November 2006, by section 19(1) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 
 > Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (a): amended, on 1Â July 2010, by regulation 3(a) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2010 (SR 2010/125).
 
@@ -185,19 +185,19 @@ A person's weekly income is the person's annual income divided by 52.
 
 The weekly contribution payable by a person whose income is assessed is the person's weekly income less the personal allowance (as defined in section 136).
 
-> Clause 8 was amended, as from 22 November 2006, by section 20 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67) by adding (as defined in section 136).
+> Clause 8: amended, on 22 November 2006, by section 20 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67) by adding (as defined in section 136).
 
 ## History
 
-- Schedule 27 was inserted, as from 30 June 1993, by section 35 Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Part 1: clause 1 was amended, as from 1 December 1998, by clause 2(a) Social Security (Asset Limits) Order 1998 (SR 1998/309) by substituting 15,000 for the expression 6,500.
-- Part 1: clause 1 was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting a single for an unmarried.
-- Part 1: clause 2 was amended, as from 1 December 1998, by clause 2(b) Social Security (Asset Limits) Order 1998 (SR 1998/309) by substituting 30,000 for the expression 13,000.
-- Part 1: clause 2 was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting couple who are married or in a civil union for married couple.
-- Part 1: clause 3 was amended, as from 8 March 1994, by regulation 3 Social Security (Disability Services - Financial Assessment) Regulations 1994 (SR 1994/32) by substituting $40,000 for the expression $20,000.
-- Part 1: clause 3 was amended, as from 1 December 1998, by clause 2(c) Social Security (Asset Limits) Order 1998 (SR 1998/309) by substituting 45,000 for the expression 40,000.
-- Part 1: clause 3 was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting couple who are married or in a civil union for married couple.
-- Part 1 clause 4 was inserted, as from 1 April 2002, by section 337(1) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49). *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
-- Part 2: the heading was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
-- Part 2: clauses 1 to 3 were amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
-- Schedule 27 was substituted, as from 1 July 2005, by section 6 Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101). *See* sections 7 to 11 of that Act for the transitional provisions.
+- Schedule 27: inserted, on 30 June 1993, by section 35 Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Part 1: clause 1: amended, on 1 December 1998, by clause 2(a) Social Security (Asset Limits) Order 1998 (SR 1998/309) by substituting 15,000 for the expression 6,500.
+- Part 1: clause 1: amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting a single for an unmarried.
+- Part 1: clause 2: amended, on 1 December 1998, by clause 2(b) Social Security (Asset Limits) Order 1998 (SR 1998/309) by substituting 30,000 for the expression 13,000.
+- Part 1: clause 2: amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting couple who are married or in a civil union for married couple.
+- Part 1: clause 3: amended, on 8 March 1994, by regulation 3 Social Security (Disability Services - Financial Assessment) Regulations 1994 (SR 1994/32) by substituting $40,000 for the expression $20,000.
+- Part 1: clause 3: amended, on 1 December 1998, by clause 2(c) Social Security (Asset Limits) Order 1998 (SR 1998/309) by substituting 45,000 for the expression 40,000.
+- Part 1: clause 3: amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting couple who are married or in a civil union for married couple.
+- Part 1 clause 4: inserted, on 1 April 2002, by section 337(1) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49). *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
+- Part 2: the heading: amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
+- Part 2: clauses 1 to 3 were amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
+- Schedule 27: substituted, on 1 July 2005, by section 6 Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101). *See* sections 7 to 11 of that Act for the transitional provisions.

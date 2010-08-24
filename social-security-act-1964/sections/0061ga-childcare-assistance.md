@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 61GA was inserted, as from 4 October 2004, by section 11(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.
+- Section 61GA: inserted, on 4 October 2004, by section 11(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.

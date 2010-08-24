@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 132F was inserted, as from 1 October 1998, by section 55 Social Security Amendment Act 1998 (1998 No 19).
+- Section 132F: inserted, on 1 October 1998, by section 55 Social Security Amendment Act 1998 (1998 No 19).

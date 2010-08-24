@@ -20,11 +20,11 @@
 
 ## History
 
-- Part 2 (sections 87 to 123A) was repealed, as from 1 July 1993, by section 24(1) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- Sections 101 to 123D were inserted, as from 1 October 1998, by section 7 Social Security (Work Test) Amendment Act 1998 (1998 No 94).
-- Subsection (1) was amended, as from 1 July 2001, by section 37(1) Social Security Amendment Act 2001 (2001 No 1) by substituting section 117 for section 115 or section 116 or section 118.
-- Subsection (1)(a) was substituted, as from 1 July 2001, by section 37(2) Social Security Amendment Act 2001 (2001 No 1).
-- Subsection (2) was amended, as from 1 July 2001, by section 37(3) Social Security Amendment Act 2001 (2001 No 1) by substituting section 115 or section 116 for any of sections 115, 116, and 118.
+- Part 2 (sections 87 to 123A): repealed, on 1 July 1993, by section 24(1) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Sections 101 to 123D were inserted, on 1 October 1998, by section 7 Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Subsection (1): amended, on 1 July 2001, by section 37(1) Social Security Amendment Act 2001 (2001 No 1) by substituting section 117 for section 115 or section 116 or section 118.
+- Subsection (1)(a): substituted, on 1 July 2001, by section 37(2) Social Security Amendment Act 2001 (2001 No 1).
+- Subsection (2): amended, on 1 July 2001, by section 37(3) Social Security Amendment Act 2001 (2001 No 1) by substituting section 115 or section 116 for any of sections 115, 116, and 118.
 - Section 119(2): amended, on 24 September 2007, by section 42(3)(a) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 119(2): amended, on 24 September 2007, by section 42(3)(b) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 119(4): amended, on 24 September 2007, by section 42(4) of the Social Security Amendment Act 2007 (2007 No 20).

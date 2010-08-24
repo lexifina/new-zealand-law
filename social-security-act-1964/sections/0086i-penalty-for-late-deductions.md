@@ -18,5 +18,5 @@
 
 ## History
 
-- Sections 86A to 86I were inserted, as from 30 June 1993, by section 26 Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Sections 86A to 86I were inserted, on 30 June 1993, by section 26 Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

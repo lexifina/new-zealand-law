@@ -16,23 +16,23 @@
 
   - **(c)** In the case of any other work-tested beneficiary, full-time employment.
 
-> Employment: paragraph (b) was amended, as from 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting young job seeker's allowance for job search allowance.
+> Employment: paragraph (b): amended, on 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting young job seeker's allowance for job search allowance.
 
-> Employment: this definition was substituted, as from 1 October 1998, by section 29(1)(a) Social Security Amendment Act 1998 (1998 No 19).
+> Employment: this definition: substituted, on 1 October 1998, by section 29(1)(a) Social Security Amendment Act 1998 (1998 No 19).
 
-> Employment: paragraph (c) of this definition was substituted, as from 1 July 2001, by section 15(6) Social Security Amendment Act 2001 (2001 No 1).
+> Employment: paragraph (c) of this definition: substituted, on 1 July 2001, by section 15(6) Social Security Amendment Act 2001 (2001 No 1).
 
   **Rate of the benefit**
 
-> Rate of the benefit: this definition was repealed, as from 1 October 1998, by section 4(1) Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+> Rate of the benefit: this definition: repealed, on 1 October 1998, by section 4(1) Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 
   **Regular**
 
-> Regular: this definition was repealed, as from 1 October 1998, by section 29(1)(b) Social Security Amendment Act 1998 (1998 No 19).
+> Regular: this definition: repealed, on 1 October 1998, by section 29(1)(b) Social Security Amendment Act 1998 (1998 No 19).
 
   **Scheme** means a Government-assisted scheme that the chief executive considers analogous to a benefit
 
-> As from 1 October 1998, a reference in this section to Director-General were replaced by a reference to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+> on 1 October 1998, a reference in this section to Director-General were replaced by a reference to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
   **Unemployed** means resigning from or otherwise leaving employment, other than by dismissal.
 
@@ -76,11 +76,11 @@
 
 ## History
 
-- Sections 60H to 60L were inserted, as from 1 March 1991, by section 16 Social Security Amendment Act 1991 (1991 No 1).
-- Section 60H was substituted, as from 1 April 1997, by section 17 Social Security Amendment Act 1996 (1996 No 20). *See* section 21 of that Act as to the transitional provisions.
-- Subsection (2)(c) was amended, as from 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by inserting the words or a young job seeker's allowance.
-- Subsection (2) was substituted, as from 1 October 1998, by section 29(2) Social Security Amendment Act 1998 (1998 No 19).
-- Subsection (2)(b) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse in both places it appears.
-- Subsections (4) and (5) were substituted, as from 1 October 1998, by section 4(2) Social Security (Work Test) Amendment Act 1998 (1998 No 94). *See* section 10 Social Security (Work Test) Amendment Act 1998 (1998 No 94) as to the transitional provisions.
-- Subsection (7) was amended, as from 26 September 2002, by section 10 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28) by substituting 86(1) for 86(1A).
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Sections 60H to 60L were inserted, on 1 March 1991, by section 16 Social Security Amendment Act 1991 (1991 No 1).
+- Section 60H: substituted, on 1 April 1997, by section 17 Social Security Amendment Act 1996 (1996 No 20). *See* section 21 of that Act as to the transitional provisions.
+- Subsection (2)(c): amended, on 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by inserting the words or a young job seeker's allowance.
+- Subsection (2): substituted, on 1 October 1998, by section 29(2) Social Security Amendment Act 1998 (1998 No 19).
+- Subsection (2)(b): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse in both places it appears.
+- Subsections (4) and (5) were substituted, on 1 October 1998, by section 4(2) Social Security (Work Test) Amendment Act 1998 (1998 No 94). *See* section 10 Social Security (Work Test) Amendment Act 1998 (1998 No 94) as to the transitional provisions.
+- Subsection (7): amended, on 26 September 2002, by section 10 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28) by substituting 86(1) for 86(1A).
+- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

@@ -4,17 +4,17 @@
 
 - **(2)** The code of conduct—
 
-  - **(a)** Must include the matters specified in section 11C; and
+  - **(a)** must include the matters specified in section 11C; and
 
-  - **(b)** May include restrictions on obtaining—
+  - **(b)** may include restrictions on obtaining—
 
-    - **(i)** Specified classes of information or documents; and
+    - **(i)** specified classes of information or documents; and
 
-    - **(ii)** Information or documents from specified classes of persons or from persons in specified relationships—
+    - **(ii)** information or documents from specified classes of persons or from persons in specified relationships—
 
     pursuant to a requirement under section 11(1); and
 
-  - **(c)** Must specify procedures applying to the obtaining of information or documents under section 11.
+  - **(c)** must specify procedures applying to the obtaining of information or documents under section 11.
 
 - **(3)** The chief executive may from time to time, in consultation with the Privacy Commissioner, amend the code of conduct, or revoke the code of conduct and issue a new code of conduct.
 
@@ -23,19 +23,19 @@
 
 - **(5)** Without limiting the general power to make regulations conferred by section 132, the Governor-General may, on the advice of the Minister given after consultation with the Privacy Commissioner, by Order in Council, make regulations under that section authorising the chief executive to obtain—
 
-  - **(a)** Any specified class of information or document; or
+  - **(a)** any specified class of information or document; or
 
-  - **(b)** Information or documents from any specified class of persons; or
+  - **(b)** information or documents from any specified class of persons; or
 
-  - **(c)** Information or documents in any specified manner—
+  - **(c)** information or documents in any specified manner—
 
   pursuant to a requirement under section 11(1), despite the fact that the making of that requirement would otherwise be in breach of any code of practice issued by the Privacy Commissioner under Part 6 of the Privacy Act 1993.
 
 - **(6)** Any person who is—
 
-  - **(a)** Required to produce any information or document pursuant to a requirement under section 11(1); or
+  - **(a)** required to produce any information or document pursuant to a requirement under section 11(1); or
 
-  - **(b)** The subject of any such information or document—
+  - **(b)** the subject of any such information or document—
 
   may make a complaint to the Privacy Commissioner that the requirement breaches the code of conduct issued pursuant to this section.
 
@@ -45,6 +45,9 @@
 
 ## History
 
-- Sections 11B and 11C were inserted, as from 17 September 1997, by section 5 Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Subsection (1) was amended, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by omitting pursuant to section 10.
-- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 11B: inserted, on 17 September 1997, by section 5 of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 11B(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 11B(3): words substituted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 11B(4): words substituted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 11B(5): words substituted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 11B(8): words substituted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

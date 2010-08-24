@@ -34,7 +34,7 @@
 
 ## History
 
-- Sections 101 to 123D were inserted, as from 1 October 1998, by section 7 Social Security (Work Test) Amendment Act 1998 (1998 No 94).
-- Sections 123B and 123C were substituted, as from 1 July 2001, by section 41 Social Security Amendment Act 2001 (2001 No 1).
+- Sections 101 to 123D were inserted, on 1 October 1998, by section 7 Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Sections 123B and 123C were substituted, on 1 July 2001, by section 41 Social Security Amendment Act 2001 (2001 No 1).
 - Section 123B(5)(a): amended, on 24 September 2007, by section 42(6) of the Social Security Amendment Act 2007 (2007 No 20).
-- Subsection (7) was amended, as from 26 September 2002, by section 26 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28) by substituting 86(1) for 86(1A).
+- Subsection (7): amended, on 26 September 2002, by section 26 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28) by substituting 86(1) for 86(1A).

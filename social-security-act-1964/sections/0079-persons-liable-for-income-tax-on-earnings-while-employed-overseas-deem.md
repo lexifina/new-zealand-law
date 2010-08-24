@@ -12,8 +12,8 @@
 
 ## History
 
-- Section 79 was substituted, as from 12 December 1985, by section 18 Social Security Amendment Act 1985 (1985 No 159).
+- Section 79: substituted, on 12 December 1985, by section 18 Social Security Amendment Act 1985 (1985 No 159).
 - Section 79(1): amended, on 7 July 2010, by section 12(1) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
-- Subsection (1) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse wherever it appears.
+- Subsection (1): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse wherever it appears.
 - Section 79(1)(a): amended, on 7 July 2010, by section 12(2) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 79(1)(b): amended, on 7 July 2010, by section 12(2) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).

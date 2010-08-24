@@ -10,5 +10,5 @@
 
 ## History
 
-- Sections 12A to 12R were inserted, as from 1 May 1974, by section 4 Social Security Amendment Act 1973 (1973 No 34).
-- Subsection (1) was amended, as from 1 January 2002, by section 70(1) Human Rights Amendment Act 2001 (2001 No 96) by substituting inability to perform the functions of the office for disability.
+- Section 12C: inserted, on 1 May 1974, by section 4 of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 12C(1): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96).
