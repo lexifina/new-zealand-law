@@ -1133,17 +1133,29 @@ Australian wine producer rebate) for the purposes of that section
 
 **defined benefit fund** means a superannuation scheme, registered under the Superannuation Schemes Act 1989, that must comply with section 15(1)(a) of that Act
 
-**dependent child**, for a child and for a person, means a child—
+**dependent child**, for a child and a person,—
 
-- **(a)** whose care is primarily the responsibility of the person; and
+- **(a)** means a child—
 
-- **(b)** who is being maintained as a member of the person’s family; and
+  - **(i)** whose care is primarily the responsibility of the person; and
 
-- **(c)** who is financially dependent on the person; and
+  - **(ii)** who is maintained as a member of that person's family; and
 
-- **(d)** who is not a child for whom payments are being made under section 363 of the Children, Young Persons, and Their Families Act 1989; and
+  - **(iii)** who is financially dependent on that person:
 
-- **(e)** who is not a child for whom a benefit is being paid under section 28 or 29 of the Social Security Act 1964
+- **(b)** does not include a child in relation to whom—
+
+  - **(i)** a payment is made under section 363 of the Children, Young Persons, and Their Families Act 1989:
+
+  - **(ii)** a benefit is being paid under section 28 or 29 of the Social Security Act 1964:
+
+- **(c)** despite paragraph (b)(i), includes a child or a young person, as defined in section 2(1) of the Children, Young Persons, and Their Families Act 1989,—
+
+  - **(i)** of whom the person is a parent within the meaning of that Act; and
+
+  - **(ii)** to whom section 361 of that Act applies; and
+
+  - **(iii)** who, under section 362 of that Act, is placed in the charge of the person
 
 **deposit**—
 
@@ -6015,6 +6027,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *current accounting year*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(38) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *debt security*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(39) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *deductible foreign equity distribution*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 557(40) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *dependent child*: substituted, on 24 August 2010 (applying for the 2008–09 and later income years), by section 7(1) of the Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104).
 - Section YA 1 *derivative instrument*: substituted (with effect on 30 June 2009), on 6 October 2009, by section 557(41) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *derivative instrument*: inserted, on 1 April 2008, by section 550(9) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *development*: amended, on 1 April 2008, by section 550(10) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
