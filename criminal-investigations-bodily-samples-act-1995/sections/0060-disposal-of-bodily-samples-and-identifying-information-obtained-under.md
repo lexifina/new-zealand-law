@@ -14,7 +14,7 @@
 
   is destroyed,—
 
-  - **(d)** subject to section 61, as soon as practicable after the expiry of the period of 12 months beginning on the date on which the sample is taken, if the person is not charged with the offence in relation to which the sample was taken, or a related offence, before the expiry of that period; or
+  - **(d)** subject to section 61, as soon as practicable after the expiry of the period of 24 months beginning on the date on which the sample is taken, if the person is not charged with the offence in relation to which the sample was taken, or a related offence, before the expiry of that period; or
 
   - **(e)** if the person is charged with such an offence before the expiry of that period, as soon as practicable after—
 
@@ -50,4 +50,5 @@
 - Section 60(1)﻿(a): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 60(1)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 60(1)﻿(b): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 60(1)﻿(d): amended, on 6 September 2010, by section 19 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 60(2)﻿(a): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).

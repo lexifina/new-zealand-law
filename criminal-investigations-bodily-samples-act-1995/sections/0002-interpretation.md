@@ -16,6 +16,8 @@
 
   **buccal sample** means a sample of epithelial cells from inside the mouth taken by a device, or provided by other means, approved for the purpose under section 4B(1)﻿(b)
 
+  **charged**, in relation to a person, means that an information charging the person with an offence has been filed in a District Court or Youth Court and a summons or warrant to arrest the person has been issued in respect of the offence charged
+
   **child** means a person of or over the age of 10 years but under the age of 14 years
 
   **Commissioner** means the Commissioner of Police
@@ -62,17 +64,7 @@
 
   **forensic comparison** means the comparison of a DNA profile stored in a DNA profile databank with another DNA profile, where that comparison is undertaken for the purpose of confirming or disproving the involvement of any person in the commission of an offence
 
-  **independent adult**, in relation to a suspect under the age of 17 years who has consented to the taking of a bodily sample as a result of a suspect request or a Part 2A request and who has elected to take a buccal sample himself or herself, means,—
-
-  - **(a)** if a parent or other person having the care of the suspect is present under section 50(1)﻿(b), that parent or person; or
-
-  - **(b)** if a person referred to in paragraph (a) is not present but the suspect or, if section 50(3) applies, the suspect’s parent or other person having care of the suspect, has chosen to have a lawyer or other person present under section 50(1)﻿(a), that lawyer or other person; or
-
-  - **(c)** if none of the persons referred to in paragraphs (a) and (b) is present, any person of or over the age of 17 years, who must not be a constable or a Police employee who is not a constable—
-
-    - **(i)** chosen by the suspect; or
-
-    - **(ii)** if the suspect fails or refuses to choose, chosen by a constable
+  **independent adult** has the meaning given to it in section 2A
 
   **indictable offence** has the same meaning as it has in the Summary Proceedings Act 1957
 
@@ -94,6 +86,8 @@
 
   **Part 2A request** means a request made under section 24D
 
+  **Part 2B temporary databank** means a database maintained under section 24O
+
   **Part 3 order** means an order made by a Judge requiring a bodily sample to be taken pursuant to a databank compulsion notice
 
   **prison officer** means an officer as defined in section 3(1) of the Corrections Act 2004
@@ -104,9 +98,11 @@
 
   - **(b)** an offence against any of the provisions listed in Part 2 of the Schedule; or
 
-  - **(c)** an attempt to commit an offence against any of the provisions listed in Part 1 or Part 2 of the Schedule if the offence is not itself specified as an attempt; or
+  - **(ba)** an offence against any of the provisions listed in Part 3 of the Schedule; or
 
-  - **(d)** conspiring with any person to commit an offence against any of the provisions listed in Part 1 or Part 2 of the Schedule if the offence is not itself specified as a conspiracy; or
+  - **(c)** an attempt to commit an offence against any of the provisions listed in Part 1, 2, or 3 of the Schedule if the offence is not itself specified as an attempt; or
+
+  - **(d)** conspiring with any person to commit an offence against any of the provisions listed in Part 1, 2, or 3 of the Schedule if the offence is not itself specified as a conspiracy; or
 
   - **(e)** an offence punishable by a term of imprisonment of 7 years or more; or
 
@@ -152,9 +148,13 @@
 
   **suspect request** means a request made pursuant to section 6
 
+  **triggering offence** means the particular offence that has triggered the authority to take a bodily sample under section 24J or, as the case may be, section 24K in a given case
+
   **venous sample** means a sample of venous blood taken in accordance with normal medical procedures
 
-  **video record** has the same meaning as in section 4 of the Evidence Act 2006.
+  **video record** has the same meaning as in section 4 of the Evidence Act 2006
+
+  **young person** means a person of or over 14 years of age but under 17 years of age.
 
 - **(2)** For the purposes of this Act, 2 offences are related to one another if the elements of the 2 offences comprise substantially the same act or omission.
 
@@ -165,6 +165,7 @@
 - Section 2(1) *blood sample* or *sample*: repealed, on 15 April 2004, by section 5(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) *bodily sample* or *sample*: inserted, on 15 April 2004, by section 5(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) *buccal sample*: inserted, on 15 April 2004, by section 5(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 2(1) *charged*: inserted, on 6 September 2010, by section 4(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 2(1) *child*: inserted, on 15 April 2004, by section 5(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) *compulsion order*: amended, on 15 April 2004, by section 5(3) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) *conviction* paragraph (c): amended, on 1 September 2004, by section 50(2) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
@@ -174,19 +175,22 @@
 - Section 2(1) *databank compulsion order*: repealed, on 15 April 2004, by section 5(4) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) *detained under a sentence of imprisonment*: inserted, on 15 April 2004, by section 5(5) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) *home detention*: repealed, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 2(1) *independent adult*: inserted, on 15 April 2004, by section 5(6) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 2(1) *independent adult* paragraph (c): amended, on 1 October 2008, pursuant to section 116(a)﻿(vii) of the Policing Act 2008 (2008 No 72).
-- Section 2(1) *independent adult* paragraph (c): amended, on 1 October 2008, pursuant to section 116(d) of the Policing Act 2008 (2008 No 72).
-- Section 2(1) *independent adult* paragraph (c)﻿(ii): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) *independent adult*: substituted, on 6 September 2010, by section 4(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 2(1) *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *nurse*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *parent* paragraph (b): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) *parent* paragraph (c): amended, on 15 April 2004, by section 5(8) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) *Part 2A request*: inserted, on 15 April 2004, by section 5(9) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 2(1) *Part 2B temporary databank*: inserted, on 6 September 2010, by section 4(3) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 2(1) *Part 3 order*: inserted, on 15 April 2004, by section 5(9) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) *prison officer*: substituted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 2(1) *relevant offence*: substituted, on 15 April 2004, by section 5(10) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 2(1) *relevant offence* paragraph (ba): inserted, on 6 September 2010, by section 4(4) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 2(1) *relevant offence* paragraph (c): amended, on 6 September 2010, by section 4(5) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 2(1) *relevant offence* paragraph (d): amended, on 6 September 2010, by section 4(5) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 2(1) *suitably qualified person*: inserted, on 15 April 2004, by section 5(11) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) *suitably qualified person* paragraph (a)﻿(ii): amended, on 15 December 2005, by section 3 of the Criminal Investigations (Bodily Samples) Amendment Act 2005 (2005 No 98).
+- Section 2(1) *triggering offence*: inserted, on 6 September 2010, by section 4(6) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 2(1) *video record*: added, on 27 March 2008, by section 4 of the Criminal Investigations (Bodily Samples) Amendment Act 2008 (2008 No 9).
+- Section 2(1) *young person*: added, on 6 September 2010, by section 4(6) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).

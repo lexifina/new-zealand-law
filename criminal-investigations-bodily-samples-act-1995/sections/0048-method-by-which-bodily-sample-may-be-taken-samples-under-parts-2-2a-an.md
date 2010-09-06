@@ -1,4 +1,4 @@
-# Section 48: Method by which bodily sample may be taken
+# Section 48: Method by which bodily sample may be taken: samples under Parts 2, 2A, and 3
 
 - **(1)** If a bodily sample is being taken as a result of a Part 2A request, it may only be taken by way of a buccal sample.
 
@@ -37,6 +37,7 @@
 ## History
 
 - Section 48: substituted, on 15 April 2004, by section 25 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 48 heading: amended, on 6 September 2010, by section 11 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 48(6): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 48(7): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 48(8): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

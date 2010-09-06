@@ -1,6 +1,6 @@
-# Section 50: Person giving sample entitled to have certain other persons present
+# Section 50: Person giving sample under Part 2, 2A, or 3 entitled to have certain other persons present
 
-- **(1)** A person from whom a bodily sample is taken is entitled to have the following persons present during the taking of the sample:
+- **(1)** A person from whom a bodily sample is taken under Part 2, 2A, or 3 is entitled to have the following persons present during the taking of the sample:
 
   - **(a)** a lawyer, or another person, of the person’s choice; and
 
@@ -20,7 +20,9 @@
 
 ## History
 
+- Section 50 heading: amended, on 6 September 2010, by section 14(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 50(1): substituted, on 15 April 2004, by section 28 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 50(1): amended, on 6 September 2010, by section 14(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 50(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 50(2): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 50(3): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).

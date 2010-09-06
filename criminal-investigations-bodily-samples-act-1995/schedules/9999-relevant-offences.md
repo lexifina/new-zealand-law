@@ -122,6 +122,39 @@
 
 > Schedule Part 2: amended, on 20 May 2005, by section 10 of the Crimes Amendment Act 2005 (2005 No 41).
 
+### Part 3
+
+> Schedule Part 3: added, on 6 September 2010, by section 30 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+
+| *Offences* |  | *Provision of Act* |
+| --- | --- | --- |
+|  |  | *Animal Welfare Act 1999* |
+| Wilful ill-treatment of animals |  | section 28 |
+| Reckless ill-treatment of animals |  | section 28A |
+|  |  | *Arms Act 1983* |
+| Carrying or possession of firearms, airguns, pistols, restricted weapons, or explosives, except for lawful, proper, and sufficient purpose |  | section 45 |
+| Unlawful possession of pistol or restricted weapon |  | section 50 |
+| Unlawful carriage or possession in public place of firearm, airgun, pistol, ammunition, explosive, or restricted weapon |  | section 51 |
+| Possession of firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive at time of committing offence |  | section 54(2) |
+| Carrying firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive with criminal intent |  | section 55 |
+|  |  | *Crimes Act 1961* |
+| Indecent act in public place |  | section 125 |
+| Indecent act with intent to insult or offend |  | section 126 |
+| Aggravated assault |  | section 192 |
+| Assault with intent to injure |  | section 193 |
+| Male assaults female |  | section 194(b) |
+| Cruelty to a child |  | section 195 |
+| Disabling |  | section 197 |
+| Possession of offensive weapons or disabling substances |  | section 202A |
+| Assault with weapon |  | section 202C |
+| Receiving (if the value of the property does not exceed $1,000) |  | section 246 |
+| Threatening acts |  | section 308 |
+|  |  | *Land Transport Act 1998* |
+| Contravention of section 7 or section 22 involving injury or death |  | section 36 |
+| Person in charge of motor vehicle causing injury or death |  | section 61 |
+|  |  | *Summary Offences Act 1981* |
+| Peeping or peering into dwellinghouse |  | section 30 |
+
 ## History
 
 - Schedule: substituted, on 15 April 2004, by section 52 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).

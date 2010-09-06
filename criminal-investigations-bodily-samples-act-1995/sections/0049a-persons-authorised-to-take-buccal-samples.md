@@ -1,6 +1,6 @@
 # Section 49A: Persons authorised to take buccal samples
 
-- **(1)** If a buccal sample is being taken pursuant to a compulsion order or databank compulsion notice from a person of or over the age of 17 years, he or she may elect to—
+- **(1)** If a buccal sample is being taken pursuant to a compulsion order or databank compulsion notice or under Part 2B from a person of or over the age of 17 years, he or she may elect to—
 
   - **(a)** take the buccal sample himself or herself under the supervision of a constable; or
 
@@ -12,7 +12,9 @@
 
   - **(a)** take the buccal sample himself or herself under the supervision of a constable; or
 
-  - **(b)** have the buccal sample taken by a suitably qualified person.
+  - **(b)** have the buccal sample taken by a suitably qualified person; or
+
+  - **(c)** in the case of a sample being taken under Part 2B, have the buccal sample taken by an independent adult under the supervision of a constable.
 
 - **(4)** If a buccal sample is being taken under this Act from a child, he or she may elect—
 
@@ -39,8 +41,11 @@
 ## History
 
 - Section 49A: inserted, on 15 April 2004, by section 27 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 49A(1): amended, on 6 September 2010, by section 13(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 49A(1)﻿(a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 49A(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 49A(3)﻿(a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 49A(3)﻿(b): amended, on 6 September 2010, by section 13(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 49A(3)﻿(c): added, on 6 September 2010, by section 13(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 49A(4)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 49A(6)﻿(a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

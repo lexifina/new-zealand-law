@@ -9,6 +9,7 @@
 ### Part 1: Preliminary provisions
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Meaning of independent adult](sections/0002a-meaning-of-independent-adult.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 4: Application](sections/0004-application.md)
 - [Section 4A: Detained under sentence of imprisonment](sections/0004a-detained-under-sentence-of-imprisonment.md)
@@ -30,6 +31,7 @@
 *Authority to obtain bodily sample from suspects*
 
 - [Section 5: Authority to take bodily sample from suspect](sections/0005-authority-to-take-bodily-sample-from-suspect.md)
+- [Section 5A: Relationship to Part 2B](sections/0005a-relationship-to-part-2b.md)
 
 *Obtaining bodily sample by consent*
 
@@ -87,6 +89,21 @@
 - [Section 24H: Withdrawal of consent](sections/0024h-withdrawal-of-consent.md)
 - [Section 24I: Buccal sample to be forwarded to approved agency as soon as practicable](sections/0024i-buccal-sample-to-be-forwarded-to-approved-agency-as-soon-as-practicabl.md)
 
+### Part 2B: Taking bodily sample from person arrested or intended to be charged with relevant offence
+
+> Part 2B: inserted, on 6 September 2010, by section 7 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+
+- [Section 24J: Authority to take bodily sample from person of or over 17 years arrested or intended to be charged with relevant offence](sections/0024j-authority-to-take-bodily-sample-from-person-of-or-over-17-years-arrest.md)
+- [Section 24K: Authority to take bodily sample from young person arrested or intended to be charged with relevant offence](sections/0024k-authority-to-take-bodily-sample-from-young-person-arrested-or-intended.md)
+- [Section 24L: Relationship to Part 2](sections/0024l-relationship-to-part-2.md)
+- [Section 24M: Information to be given to person](sections/0024m-information-to-be-given-to-person.md)
+- [Section 24N: Form and content of notice](sections/0024n-form-and-content-of-notice.md)
+- [Section 24O: Part 2B temporary databank](sections/0024o-part-2b-temporary-databank.md)
+- [Section 24P: Information that may be kept on Part 2B temporary databank](sections/0024p-information-that-may-be-kept-on-part-2b-temporary-databank.md)
+- [Section 24Q: Removal of DNA profiles from Part 2B temporary databank](sections/0024q-removal-of-dna-profiles-from-part-2b-temporary-databank.md)
+- [Section 24R: Access to and disclosure of information on Part 2B temporary databank](sections/0024r-access-to-and-disclosure-of-information-on-part-2b-temporary-databank.md)
+- [Section 24S: Access to and use of bodily samples taken under this Part](sections/0024s-access-to-and-use-of-bodily-samples-taken-under-this-part.md)
+
 ### Part 3: DNA profile databank
 
 > Heading: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
@@ -106,6 +123,8 @@
 
 - [Section 25: DNA profile databank](sections/0025-dna-profile-databank.md)
 - [Section 26: Information that may be kept on DNA profile databank](sections/0026-information-that-may-be-kept-on-dna-profile-databank.md)
+- [Section 26A: Removal of certain DNA profiles from DNA profile databank](sections/0026a-removal-of-certain-dna-profiles-from-dna-profile-databank.md)
+- [Section 26B: Certain young persons may apply for removal of DNA profiles from DNA profile databank](sections/0026b-certain-young-persons-may-apply-for-removal-of-dna-profiles-from-dna-p.md)
 - [Section 27: Access to and disclosure of information on DNA profile databank](sections/0027-access-to-and-disclosure-of-information-on-dna-profile-databank.md)
 - [Section 28: Access to and use of bodily samples held for DNA profile databank purposes](sections/0028-access-to-and-use-of-bodily-samples-held-for-dna-profile-databank-purp.md)
 
@@ -160,14 +179,16 @@
 
 > Heading: substituted, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
-> Heading: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+> Heading: amended, on 6 September 2010, by section 10 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 
 > Heading: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
 > Heading: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
+> Heading: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
-*Attendance for purpose of taking bodily sample*
+
+*Attendance for purpose of taking bodily sample: Compulsion order or databank compulsion notice*
 
 - [Section 45AA: Date on which bodily sample to be taken](sections/0045aa-date-on-which-bodily-sample-to-be-taken.md)
 - [Section 45: Judge may issue warrant for arrest and detention](sections/0045-judge-may-issue-warrant-for-arrest-and-detention.md)
@@ -178,15 +199,21 @@
 
 *Procedure for taking bodily samples*
 
-- [Section 48: Method by which bodily sample may be taken](sections/0048-method-by-which-bodily-sample-may-be-taken.md)
+- [Section 48: Method by which bodily sample may be taken: samples under Parts 2, 2A, and 3](sections/0048-method-by-which-bodily-sample-may-be-taken-samples-under-parts-2-2a-an.md)
+- [Section 48A: Method by which bodily sample may be taken: samples under Part 2B](sections/0048a-method-by-which-bodily-sample-may-be-taken-samples-under-part-2b.md)
 - [Section 49: Persons authorised to take blood samples](sections/0049-persons-authorised-to-take-blood-samples.md)
 - [Section 49A: Persons authorised to take buccal samples](sections/0049a-persons-authorised-to-take-buccal-samples.md)
-- [Section 50: Person giving sample entitled to have certain other persons present](sections/0050-person-giving-sample-entitled-to-have-certain-other-persons-present.md)
+- [Section 50: Person giving sample under Part 2, 2A, or 3 entitled to have certain other persons present](sections/0050-person-giving-sample-under-part-2-2a-or-3-entitled-to-have-certain-oth.md)
+- [Section 50A: Other person must be present when young person gives sample under Part 2B](sections/0050a-other-person-must-be-present-when-young-person-gives-sample-under-part.md)
+- [Section 50B: Further provision if other person chosen to be present not present when choice made](sections/0050b-further-provision-if-other-person-chosen-to-be-present-not-present-whe.md)
+- [Section 50C: Judge may issue warrant for arrest and detention if young person fails to attend in accordance with notice under section 50B](sections/0050c-judge-may-issue-warrant-for-arrest-and-detention-if-young-person-fails.md)
+- [Section 50D: Form and effect of warrant issued under section 50C](sections/0050d-form-and-effect-of-warrant-issued-under-section-50c.md)
 - [Section 51: Suitably qualified persons and certain other persons, not compelled to take sample or be present](sections/0051-suitably-qualified-persons-and-certain-other-persons-not-compelled-to.md)
 - [Section 52: Who may be present when bodily sample taken](sections/0052-who-may-be-present-when-bodily-sample-taken.md)
 - [Section 52A: Who must be present when suspect under age of 17 years takes own buccal sample for suspect request or Part 2A request](sections/0052a-who-must-be-present-when-suspect-under-age-of-17-years-takes-own-bucca.md)
 - [Section 53: Reasonable privacy to be afforded](sections/0053-reasonable-privacy-to-be-afforded.md)
 - [Section 54: Procedure for taking bodily sample pursuant to compulsion order or databank compulsion notice](sections/0054-procedure-for-taking-bodily-sample-pursuant-to-compulsion-order-or-dat.md)
+- [Section 54A: Procedure for taking bodily sample under Part 2B](sections/0054a-procedure-for-taking-bodily-sample-under-part-2b.md)
 - [Section 55: How venous sample to be dealt with](sections/0055-how-venous-sample-to-be-dealt-with.md)
 - [Section 56: How fingerprick sample to be dealt with](sections/0056-how-fingerprick-sample-to-be-dealt-with.md)
 - [Section 56A: How buccal sample to be dealt with](sections/0056a-how-buccal-sample-to-be-dealt-with.md)
@@ -200,6 +227,7 @@
 *Disposal of bodily samples*
 
 - [Section 60: Disposal of bodily samples and identifying information obtained under Part 2](sections/0060-disposal-of-bodily-samples-and-identifying-information-obtained-under.md)
+- [Section 60A: Disposal of bodily samples and identifying information obtained under Part 2B](sections/0060a-disposal-of-bodily-samples-and-identifying-information-obtained-under.md)
 - [Section 61: Extension of period for which sample may be retained](sections/0061-extension-of-period-for-which-sample-may-be-retained.md)
 - [Section 61A: Disposal of buccal samples and identifying information obtained under Part 2A](sections/0061a-disposal-of-buccal-samples-and-identifying-information-obtained-under.md)
 - [Section 62: Disposal of bodily samples and identifying information obtained under Part 3](sections/0062-disposal-of-bodily-samples-and-identifying-information-obtained-under.md)
@@ -217,7 +245,8 @@
 - [Section 68: Standard of proof](sections/0068-standard-of-proof.md)
 - [Section 69: Non-attendance of persons not to affect admissibility of evidence](sections/0069-non-attendance-of-persons-not-to-affect-admissibility-of-evidence.md)
 - [Section 70: Inference may be drawn from refusal to allow sample to be taken](sections/0070-inference-may-be-drawn-from-refusal-to-allow-sample-to-be-taken.md)
-- [Section 71: Information stored on DNA profile databank not admissible in criminal proceedings](sections/0071-information-stored-on-dna-profile-databank-not-admissible-in-criminal.md)
+- [Section 71: Information stored on DNA profile databank or obtained under Part 2B not admissible in criminal proceedings](sections/0071-information-stored-on-dna-profile-databank-or-obtained-under-part-2b-n.md)
+- [Section 71A: Judge may consent to bodily sample taken under Part 2B being retained and used for evidential purposes](sections/0071a-judge-may-consent-to-bodily-sample-taken-under-part-2b-being-retained.md)
 
 *Miscellaneous provisions*
 

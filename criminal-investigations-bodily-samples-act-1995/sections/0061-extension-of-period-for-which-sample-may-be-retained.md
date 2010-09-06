@@ -1,6 +1,12 @@
 # Section 61: Extension of period for which sample may be retained
 
-- **(1)** Notwithstanding paragraph (d) of subsection (1) of section 60, a High Court Judge may from time to time, on application made in accordance with this section in respect of any bodily sample taken pursuant to Part 2 and any record (of the kind referred to in paragraph (b) or paragraph (c) of that subsection) that relates to that sample, extend the period specified in paragraph (d) of that subsection (in this section referred to as the **relevant period**) after which that sample and those records must be destroyed.
+- **(1)** On application in accordance with this section, a High Court Judge may,—
+
+  - **(a)** in respect of a bodily sample taken under Part 2 and related records as described in section 60(1)﻿(b) and (c), extend the period specified in section 60(1)﻿(d); or
+
+  - **(b)** in respect of records as described in section 60A(1)﻿(b) and (c), extend the period specified in section 60A(3)﻿(a).
+
+- **(1A)** In this section, the period in section 60(1)﻿(d) or, as the case may be, section 60A(3)﻿(a) is referred to as the **relevant period**.
 
 - **(2)** An application under subsection (1)—
 
@@ -12,13 +18,23 @@
 
 - **(3)** An extension or, as the case requires, a further extension of the relevant period may be granted under this section only if the High Court Judge is satisfied—
 
-  - **(a)** that the person from whom the bodily sample was taken has not been charged with the offence in relation to which the sample was taken, or a related offence; and
+  - **(a)** that the person from whom the bodily sample was taken has not been charged with the triggering offence, or a related relevant offence; and
 
-  - **(b)** that there is still good cause to suspect that the person committed such an offence; and
+  - **(b)** either of the circumstances mentioned in subsection (3A) exists.
 
-  - **(c)** that there is a good reason for that person not having been charged with such an offence; and
+- **(3A)** The circumstances referred to in subsection (3) are—
 
-  - **(d)** that it is important to the investigation of such an offence that the bodily sample, and any records that would otherwise be required to be destroyed, be retained.
+  - **(a)** that there is still good cause to suspect that the person committed an offence referred to in subsection (3)﻿(a) and—
+
+    - **(i)** there is a good reason for the person not having been charged; and
+
+    - **(ii)** it is important to the investigation of the offence that the bodily sample, and any records that would otherwise be required to be destroyed, be retained; or
+
+  - **(b)** that—
+
+    - **(i)** there is not, or no longer, good cause to suspect that the person committed an offence referred to in subsection (3)﻿(a); but
+
+    - **(ii)** it is important to the investigation of the offence, or to criminal proceedings in relation to that offence, that the bodily sample, and any records that would otherwise be required to be destroyed, be retained.
 
 - **(4)** An extension or, as the case requires, a further extension of the relevant period may be granted under this section—
 
@@ -28,11 +44,13 @@
 
   commencing on the day after the day on which the relevant period (or, as the case requires, any current extension of the relevant period granted under this section) expires.
 
-- **(5)** Where an application for the extension or, as the case requires, the further extension of the relevant period is duly made before the expiry of that period (or, as the case requires, of any current extension of that period granted under this section), then, until the application is determined, the sample and any records to which the application relates may be retained notwithstanding the expiration of that period or, as the case requires, any extension of that period.
+- **(5)** Where an application for the extension or, as the case requires, the further extension of the relevant period is duly made before the expiry of that period (or, as the case requires, of any current extension of that period granted under this section), then, until the application is determined, the sample (in the case of a sample taken under Part 2) and any records to which the application relates may be retained notwithstanding the expiration of that period or, as the case requires, any extension of that period.
 
 ## History
 
-- Section 61(1): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 61(1): substituted, on 6 September 2010, by section 21(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 61(1A): inserted, on 6 September 2010, by section 21(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 61(2)﻿(a): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
-- Section 61(3)﻿(a): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 61(3)﻿(d): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 61(3): substituted, on 6 September 2010, by section 21(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 61(3A): inserted, on 6 September 2010, by section 21(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 61(5): amended, on 6 September 2010, by section 21(3) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
