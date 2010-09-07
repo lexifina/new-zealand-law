@@ -1,0 +1,25 @@
+# Section 12: New section 40A inserted
+
+The following section is inserted after section 40:
+
+## 40A: Obligation to notify Registrar if new person concerned in management of company
+
+- **(1)** This section applies if—
+
+  - **(a)** a person becomes concerned in the management of a company that is registered under this Act as a motor vehicle trader; and
+
+  - **(b)** the person was not concerned in the management of the company at the time the company last applied for registration or renewal of registration under this Act.
+
+- **(2)** Within 30 working days of the person becoming concerned in the management of the company, the motor vehicle trader must notify the Registrar that a new person has become concerned in the management of the company.
+
+- **(3)** The notification must be in writing and must—
+
+  - **(a)** set out the full name, residential address, date of birth, and occupation of the new person; and
+
+  - **(b)** include a statutory declaration by the new person that states that he or she is not disqualified from registration as a motor vehicle trader in his or her own right; and
+
+  - **(c)** include the prescribed fee (if any) for notification under this section.
+
+- **(4)** If the new person ordinarily spends fewer than 300 days each calendar year in New Zealand, the notification need not include the statutory declaration required by subsection (3)(b), but must instead include a certificate signed by the new person stating that he or she is not disqualified from registration as a motor vehicle trader in his or her own right.
+
+- **(5)** The option referred to in subsection (4) is not available if there are already 3 people concerned in the management of the company who have taken advantage of that option and have not since supplied a statutory declaration of the kind referred to in subsection (3)(b).
