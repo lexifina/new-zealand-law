@@ -10,7 +10,7 @@
 
 - **(3)** In respect of any transfer that does occur under section 9B of the Superannuation Schemes Act 1989 (as applied by section 120 and this section) from one KiwiSaver scheme to another KiwiSaver scheme,—
 
-  - **(a)** a member (*A*) of the KiwiSaver scheme who gives consent to a proposed transfer under section 9B of the Superannuation Schemes Act 1989 (as applied by section 120 and this section) must give to the trustees the following information:
+  - **(a)** a member (**A**) of the KiwiSaver scheme who gives consent to a proposed transfer under section 9B of the Superannuation Schemes Act 1989 (as applied by section 120 and this section) must give to the trustees the following information:
 
     - **(i)** A’s name, address, and date of birth; and
 
@@ -34,4 +34,4 @@
 
 ## History
 
-- Section 121(3)(a): amended, on 19 December 2007, by section 70 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 121(3)(a): amended, on 19 December 2007, by section 70 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

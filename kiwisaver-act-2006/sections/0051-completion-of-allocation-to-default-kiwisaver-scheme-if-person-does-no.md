@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 51(4)(a): amended (with effect on 1 July 2007), on 19 December 2007, by section 44(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 51(5): amended (with effect on 1 July 2007), on 19 December 2007, by section 44(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 51(4)(a): amended (with effect on 1 July 2007), on 19 December 2007, by section 44(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 51(5): amended (with effect on 1 July 2007), on 19 December 2007, by section 44(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 210(2)(b)(ii): amended, on 19 December 2007, by section 89 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 210(2)(b)(ii): amended, on 19 December 2007, by section 89 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

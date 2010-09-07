@@ -28,13 +28,13 @@ The KiwiSaver scheme rules are enforceable by the trustees or any member of the 
 
 - **(5)**
 
-> Schedule 1 clause 2(2): repealed, on 19 December 2007, by section 102(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 2(2): repealed, on 19 December 2007, by section 102(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
-> Schedule 1 clause 2(3): repealed, on 19 December 2007, by section 102(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 2(3): repealed, on 19 December 2007, by section 102(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
-> Schedule 1 clause 2(4): repealed, on 19 December 2007, by section 102(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 2(4): repealed, on 19 December 2007, by section 102(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
-> Schedule 1 clause 2(5): repealed, on 19 December 2007, by section 102(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 2(5): repealed, on 19 December 2007, by section 102(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 ## 3: Minimum contribution for employee member
 
@@ -70,11 +70,11 @@ The KiwiSaver scheme rules are enforceable by the trustees or any member of the 
 
   - **(b)** the provider gives notice to the member that the person’s membership is terminated.
 
-> Schedule 1 clause 4(2)(b): amended, on 1 July 2007, by section 227(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+> Schedule 1 clause 4(2)(b): amended, on 1 July 2007, by section 227(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
-> Schedule 1 clause 4(2)(c): added, on 1 July 2007, by section 227(b) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+> Schedule 1 clause 4(2)(c): added, on 1 July 2007, by section 227(b) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
-> Schedule 1 clause 4(3): amended, on 19 December 2007, by section 102(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 4(3): amended, on 19 December 2007, by section 102(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 ## 5: Trustees must pay permitted withdrawal as lump sum
 
@@ -130,7 +130,7 @@ A trustee may reasonably require a member who applies to make a permitted withdr
 
     - **(ii)** has no reasonable expectation of being entitled to occupy the land as the principal place of residence for the person or the person’s family until the death of the person who currently occupies the land (the **occupier**) or the death of the occupier’s survivor.
 
-- **(6)** In this clause, **estate** means a fee simple estate, a leasehold estate, or a stratum estate.
+- **(6)** In this clause, **estate** means a fee simple estate or a stratum estate.
 
 - **(7)** It is a condition of subclause (3) that—
 
@@ -146,7 +146,9 @@ A trustee may reasonably require a member who applies to make a permitted withdr
 
 - **(8)** This clause is subject to the terms of any participation agreement that restricts or prevents the withdrawal of employer vested contributions that are not compulsory employer contributions in relation to the member.
 
-> Schedule 1 clause 8(1): substituted, on 6 October 2009, by section 733(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 1 clause 8(1): substituted, on 6 October 2009, by section 733(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 1 clause 8(6): amended (with effect on 1 July 2010), on 7 September 2010, by section 189(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 > Schedule 1 clause 8(8): amended, on 1 April 2008, by section 102(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
@@ -158,7 +160,7 @@ If a member dies, the trustees must,––
 
 - **(b)** if the requirements of section 65 of the Administration Act 1969 are met, pay to the relevant person any sum authorised by that section, subject to that Act.
 
-> Schedule 1 clause 9: substituted (with effect on 1 July 2007), on 6 October 2009, by section 733(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 1 clause 9: substituted (with effect on 1 July 2007), on 6 October 2009, by section 733(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ## 10: Withdrawal in cases of significant financial hardship
 
@@ -204,9 +206,9 @@ If a member dies, the trustees must,––
 
   - **(b)** that poses a serious and imminent risk of death.
 
-> Schedule 1 clause 12(2): amended, on 19 December 2007, by section 102(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 12(2): amended, on 19 December 2007, by section 102(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
-> Schedule 1 clause 12(3)(a): amended, on 19 December 2007, by section 102(5) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 12(3)(a): amended, on 19 December 2007, by section 102(5) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 ## 13: Application for withdrawal for significant financial hardship or serious illness
 
@@ -220,9 +222,9 @@ If a member dies, the trustees must,––
 
   - **(b)** may require that any other documents, things, or information produced in support of the application be verified by oath, statutory declaration, or otherwise.
 
-> Schedule 1 clause 13(1): amended, on 19 December 2007, by section 102(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 13(1): amended, on 19 December 2007, by section 102(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
-> Schedule 1 clause 13(1B): inserted, on 19 December 2007, by section 102(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 13(1B): inserted, on 19 December 2007, by section 102(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 ## 14: Withdrawal or transfer to foreign scheme in cases of permanent emigration
 
@@ -242,13 +244,13 @@ If a member dies, the trustees must,––
 
 - **(4)** The trustees may require that any other documents, things, or information produced in an application under subclause (1) or (2) be verified by oath, statutory declaration, or otherwise.
 
-> Schedule 1 clause 14(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 733(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 1 clause 14(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 733(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 1 clause 14(1): amended, on 1 July 2007, by section 69(2) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+> Schedule 1 clause 14(1): amended, on 1 July 2007, by section 69(2) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 
 > Schedule 1 clause 14(2): amended, on 1 April 2008, by section 102(9) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
-> Schedule 1 clause 14(2): amended (with effect on 1 July 2007), on 19 December 2007, by section 102(8) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 14(2): amended (with effect on 1 July 2007), on 19 December 2007, by section 102(8) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 ## 15: Contributions holiday
 
@@ -270,12 +272,12 @@ Despite rules 4 to 14, the amount of the Crown contribution arising from a tax c
 
 - **(b)** to the extent to which the fund provider has notice that their claim for a tax credit is wrong, because they have got the time for which the member meets the requirements of section MK 2 of the Income Tax Act 2007 wrong.
 
-> Schedule 1 clause 17: added, on 1 July 2007, by section 69(3) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+> Schedule 1 clause 17: added, on 1 July 2007, by section 69(3) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 
-> Schedule 1 clause 17: amended (with effect on 1 April 2008), on 6 October 2009, by section 733(5)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 1 clause 17: amended (with effect on 1 April 2008), on 6 October 2009, by section 733(5)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Schedule 1 clause 17(a): substituted (with effect on 1 July 2007), on 6 October 2009, by section 733(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 1 clause 17(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 733(5)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 1 clause 17(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 733(5)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 1 clause 17(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 733(5)(c) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 1 clause 17(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 733(5)(c) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

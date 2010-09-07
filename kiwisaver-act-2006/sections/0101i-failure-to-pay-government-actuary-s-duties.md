@@ -46,4 +46,4 @@
 
 ## History
 
-- Section 101I: inserted, on 1 April 2009, by section 66 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 101I: inserted, on 1 April 2009, by section 66 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

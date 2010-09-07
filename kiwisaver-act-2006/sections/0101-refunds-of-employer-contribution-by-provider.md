@@ -6,6 +6,6 @@
 
 ## History
 
-- Section 101(1): amended, on 19 December 2007, by section 64(1)(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 101(1): amended, on 19 December 2007, by section 64(1)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 101(2): repealed, on 19 December 2007, by section 64(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 101(1): amended, on 19 December 2007, by section 64(1)(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 101(1): amended, on 19 December 2007, by section 64(1)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 101(2): repealed, on 19 December 2007, by section 64(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

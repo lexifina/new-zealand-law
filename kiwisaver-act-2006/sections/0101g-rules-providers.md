@@ -12,6 +12,6 @@
 ## History
 
 - Section 101G: inserted, on 1 April 2008, by section 65 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 101G(3): amended, on 6 October 2009, by section 728(1)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 101G(3): amended, on 6 October 2009, by section 728(1)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 101G(4): added, on 6 October 2009, by section 728(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 101G(3): amended, on 6 October 2009, by section 728(1)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 101G(3): amended, on 6 October 2009, by section 728(1)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 101G(4): added, on 6 October 2009, by section 728(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

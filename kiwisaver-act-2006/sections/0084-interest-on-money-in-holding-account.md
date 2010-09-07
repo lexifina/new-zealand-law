@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 84(2): amended, on 19 December 2007, by section 56(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 84(3): added, on 1 April 2009, by section 56(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 84(2): amended, on 19 December 2007, by section 56(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 84(3): added, on 1 April 2009, by section 56(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

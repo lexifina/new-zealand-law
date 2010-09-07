@@ -8,4 +8,4 @@ If, as a result of amendments in Part 2 of the Taxation (Budget Tax Measures) Ac
 
 ## History
 
-- Section 236: added, on 1 June 2009, by section 6 of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
+- Section 236: added, on 1 June 2009, by section 6 of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).

@@ -1,6 +1,6 @@
 # Section 204: Application of Financial Transactions Reporting Act 1996 to default allocation of members to KiwiSaver schemes
 
-- **(1)** This section applies in respect of any allocation of a person (**A**) to, or any offer by a person (*A*) to become a member of, a KiwiSaver scheme under sections 50 to 52.
+- **(1)** This section applies in respect of any allocation of a person (**A**) to, or any offer by a person (**A**) to become a member of, a KiwiSaver scheme under sections 50 to 52.
 
 - **(2)** For the purposes of section 6 of the Financial Transactions Reporting Act 1996, an offer or allocation to which this section applies is not a request to a financial institution for the person to become a facility holder as defined in section 2(1) of that Act.
 

@@ -63,10 +63,10 @@
 ## History
 
 - Section 101D: inserted, on 1 April 2008, by section 65 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 101D(4)(b): substituted, on 1 April 2009, by section 48 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 101D(4)(c): repealed, on 1 April 2009, by section 48 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 101D(4)(d): repealed, on 1 April 2009, by section 48 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 101D(5)(b)(iii)(B): amended (with effect on 1 April 2008), on 6 October 2009, by section 726(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 101D(5)(b)(iii)(C): added (with effect on 1 April 2008), on 6 October 2009, by section 726(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 101D(5)(c)(i): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).
-- Section 101D(8)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 726(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 101D(4)(b): substituted, on 1 April 2009, by section 48 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 101D(4)(c): repealed, on 1 April 2009, by section 48 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 101D(4)(d): repealed, on 1 April 2009, by section 48 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 101D(5)(b)(iii)(B): amended (with effect on 1 April 2008), on 6 October 2009, by section 726(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 101D(5)(b)(iii)(C): added (with effect on 1 April 2008), on 6 October 2009, by section 726(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 101D(5)(c)(i): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).
+- Section 101D(8)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 726(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

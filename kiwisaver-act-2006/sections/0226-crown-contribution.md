@@ -1,6 +1,6 @@
 # Section 226: Crown contribution
 
-- **(1)** The Crown must pay 1 contribution to the first KiwiSaver scheme of which a person (*A*) is a member.
+- **(1)** The Crown must pay 1 contribution to the first KiwiSaver scheme of which a person (**A**) is a member.
 
 - **(1A)** The contribution must be paid as soon as practicable after the date provided by subsection (1B) or (1C).
 
@@ -22,11 +22,11 @@
 
 ## History
 
-- Section 226(1): substituted (with effect on 1 July 2007), on 19 December 2007, by section 98(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 226(1): amended (with effect on 1 July 2007), on 6 October 2009, by section 731(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 226(1A): inserted (with effect on 1 July 2007), on 19 December 2007, by section 98(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 226(1B): inserted (with effect on 1 July 2007), on 19 December 2007, by section 98(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 226(1C): inserted, on 19 December 2007, by section 98(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 226(2): amended (with effect on 1 July 2007), on 19 December 2007, by section 98(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 226(2B): inserted, on 19 December 2007, by section 98(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(1): substituted (with effect on 1 July 2007), on 19 December 2007, by section 98(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(1): amended (with effect on 1 July 2007), on 6 October 2009, by section 731(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 226(1A): inserted (with effect on 1 July 2007), on 19 December 2007, by section 98(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(1B): inserted (with effect on 1 July 2007), on 19 December 2007, by section 98(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(1C): inserted, on 19 December 2007, by section 98(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(2): amended (with effect on 1 July 2007), on 19 December 2007, by section 98(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(2B): inserted, on 19 December 2007, by section 98(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 226(4): substituted (with effect on 1 July 2007), on 6 October 2009, by section 731(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -14,7 +14,7 @@
 
   - **(b)** pay the member’s accumulation for the person to the Commissioner, if the provider has not already done so.
 
-- **(3)** The Commissioner must pay, in accordance with subsection (4), as soon as practicable and without further authority than this section, an amount (the *refund amount*) equal to the total of—
+- **(3)** The Commissioner must pay, in accordance with subsection (4), as soon as practicable and without further authority than this section, an amount (the **refund amount**) equal to the total of—
 
   - **(a)** the contributions received by the provider (whether directly or via the Commissioner), less the total of—
 
@@ -43,5 +43,5 @@
 
 ## History
 
-- Section 59D: inserted (with effect on 1 July 2007), on 19 December 2007, by section 47 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 59D: inserted (with effect on 1 July 2007), on 19 December 2007, by section 47 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 59D(4): amended (with effect on 1 July 2007), on 6 October 2009, by section 720 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

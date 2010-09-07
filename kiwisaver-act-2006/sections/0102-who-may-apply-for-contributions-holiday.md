@@ -14,5 +14,5 @@ A person to whom subpart 1 (deductions of contributions from salary or wages) ap
 
 ## History
 
-- Section 102(b)(ii): amended, on 19 December 2007, by section 67 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 102(b)(iii): added, on 19 December 2007, by section 67 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 102(b)(ii): amended, on 19 December 2007, by section 67 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 102(b)(iii): added, on 19 December 2007, by section 67 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

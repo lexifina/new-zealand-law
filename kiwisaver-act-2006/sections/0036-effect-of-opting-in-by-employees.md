@@ -28,8 +28,8 @@
 
 ## History
 
-- Section 36(1): amended, on 19 December 2007, by section 39(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 36(1)(a): amended, on 19 December 2007, by section 39(b)(i) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 36(1)(a): amended, on 19 December 2007, by section 39(b)(ii) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 36(1)(a)(i): amended, on 19 December 2007, by section 39(b)(iii) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 36(1B): inserted, on 19 December 2007, by section 39(c) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 36(1): amended, on 19 December 2007, by section 39(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 36(1)(a): amended, on 19 December 2007, by section 39(b)(i) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 36(1)(a): amended, on 19 December 2007, by section 39(b)(ii) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 36(1)(a)(i): amended, on 19 December 2007, by section 39(b)(iii) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 36(1B): inserted, on 19 December 2007, by section 39(c) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

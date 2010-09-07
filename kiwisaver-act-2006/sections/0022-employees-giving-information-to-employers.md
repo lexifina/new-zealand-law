@@ -1,4 +1,4 @@
-# Section 22: Employees must give information to employers
+# Section 22: Employees giving information to employers
 
 - **(1)** Every person who starts new employment must give notice to the employer of—
 
@@ -13,3 +13,10 @@
     - **(ii)** give or show to his or her employer a copy of a notice given by the Commissioner under section 105 that grants a contributions holiday that has not yet ended.
 
 - **(2)** That information must be given as soon as practicable after the person starts the new employment.
+
+- **(3)** A person who is in temporary employment and who is a member of a KiwiSaver scheme may give their temporary employer a KiwiSaver deduction notice.
+
+## History
+
+- Section 22 heading: amended, on 7 September 2010, by section 177(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 22(3): added, on 7 September 2010, by section 177(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

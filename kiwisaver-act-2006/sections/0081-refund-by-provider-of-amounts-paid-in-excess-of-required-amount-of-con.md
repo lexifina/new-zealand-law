@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 81(1): amended, on 19 December 2007, by section 55 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 81(1): amended, on 19 December 2007, by section 55 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

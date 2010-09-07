@@ -17,4 +17,4 @@ On the registration of a KiwiSaver scheme under section 150 taking effect,—
 ## History
 
 - Section 153(d): amended, on 1 April 2008, by section 78(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 153(d): amended (with effect on 1 October 2007), on 19 December 2007, by section 78(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 153(d): amended (with effect on 1 October 2007), on 19 December 2007, by section 78(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

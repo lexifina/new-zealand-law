@@ -7,4 +7,4 @@
 
 ## History
 
-- Section 54: substituted, on 1 July 2007, by section 223 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 54: substituted, on 1 July 2007, by section 223 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

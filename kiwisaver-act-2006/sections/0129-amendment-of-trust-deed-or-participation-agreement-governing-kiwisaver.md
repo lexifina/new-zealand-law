@@ -16,6 +16,6 @@
 
 ## History
 
-- Section 129 heading: amended, on 19 December 2007, by section 77(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 129(1): amended, on 19 December 2007, by section 77(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 129(4): repealed, on 19 December 2007, by section 77(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 129 heading: amended, on 19 December 2007, by section 77(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 129(1): amended, on 19 December 2007, by section 77(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 129(4): repealed, on 19 December 2007, by section 77(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

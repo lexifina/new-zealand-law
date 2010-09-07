@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the KiwiSaver Act 2006.
-The reprint incorporates all the amendments to the Act as at 16 August 2010, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 7 September 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,29 +80,31 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): sections 176(2), 177–182, 185–187, 189(3)
+
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34):
 Part 4
 
-Taxation (Budget Tax Measures) Act 2009 (2009 No 14): sections 5–6
+Taxation (Budget Tax Measures) Act 2009 (2009 No 14): sections 5–6
 
-Employment Relations Amendment Act 2008 (2008 No 106): section 10
+Employment Relations Amendment Act 2008 (2008 No 106): section 10
 
-Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 43–46, 48, 50
+Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 43–46, 48, 50
 
 Financial Advisers Act 2008 (2008 No 91): section 162
 
-Policing Act 2008 (2008 No 72): section 116(a)(vii)
+Policing Act 2008 (2008 No 72): section 116(a)(vii)
 
-Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 (2008 No 58): section 10
+Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 (2008 No 58): section 10
 
-Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): section 58(2)
+Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): section 58(2)
 
 Taxation (KiwiSaver) Act 2007 (2007 No 110): sections 27–62, 63(2), (3), 64–103
 
-Income Tax Act 2007 (2007 No 97): sections ZA 1(1), ZA 2(1)
+Income Tax Act 2007 (2007 No 97): sections ZA 1(1), ZA 2(1)
 
 Taxation (KiwiSaver and Company Tax Rate) Amendment Act 2007 (2007 No 19): sections 58–63, 65–68, 69(2), (3)
 
-Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): sections 221–227
+Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): sections 221–227
 
 KiwiSaver Act Commencement Order 2006

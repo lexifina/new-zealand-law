@@ -4,4 +4,4 @@ If, as a result of amendments provided by the Taxation (KiwiSaver) Act 2007, the
 
 ## History
 
-- Section 234: added, on 19 December 2007, by section 101 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 234: added, on 19 December 2007, by section 101 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

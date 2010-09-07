@@ -21,6 +21,8 @@
 
 #### Subpart 1: Becoming members of overall KiwiSaver scheme
 
+> Heading: amended, on 7 September 2010, by section 177(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
 - [Section 9: Outline of how people become members of overall KiwiSaver scheme](sections/0009-outline-of-how-people-become-members-of-overall-kiwisaver-scheme.md)
 
 *Automatic enrolment rules*
@@ -38,9 +40,9 @@
 - [Section 20: Effect of opting out](sections/0020-effect-of-opting-out.md)
 - [Section 21: Opt-out only applies to employment that triggered automatic enrolment rules](sections/0021-opt-out-only-applies-to-employment-that-triggered-automatic-enrolment.md)
 
-*Notice requirements for people who start new employment*
+*Notice requirements for employees and employers*
 
-- [Section 22: Employees must give information to employers](sections/0022-employees-must-give-information-to-employers.md)
+- [Section 22: Employees giving information to employers](sections/0022-employees-giving-information-to-employers.md)
 - [Section 23: Employers must give information to Commissioner](sections/0023-employers-must-give-information-to-commissioner.md)
 - [Section 23A: PAYE intermediaries](sections/0023a-paye-intermediaries.md)
 
@@ -59,7 +61,7 @@
 *Opting in*
 
 - [Section 33: Certain persons may opt in](sections/0033-certain-persons-may-opt-in.md)
-- [Section 34: How to opt in](sections/0034-how-to-opt-in.md)
+- [Section 34: Opting in by person 18 years or more](sections/0034-opting-in-by-person-18-years-or-more.md)
 - [Section 35: Opting in by persons under 18](sections/0035-opting-in-by-persons-under-18.md)
 - [Section 36: Effect of opting in by employees](sections/0036-effect-of-opting-in-by-employees.md)
 - [Section 37: Effect of opting in by persons other than employees](sections/0037-effect-of-opting-in-by-persons-other-than-employees.md)
@@ -103,7 +105,7 @@
 
 #### Subpart 3: Transfers between KiwiSaver schemes and between complying superannuation fund and KiwiSaver scheme
 
-> Subpart 3 heading: amended, on 1 July 2007, by section 222 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+> Subpart 3 heading: amended, on 1 July 2007, by section 222 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 - [Section 54: Application](sections/0054-application.md)
 
@@ -120,7 +122,7 @@
 
 #### Subpart 4: Initial and confirmed back-dated validation of invalid membership
 
-> Subpart 4: added (with effect on 1 July 2007), on 19 December 2007, by section 47 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Subpart 4: added (with effect on 1 July 2007), on 19 December 2007, by section 47 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 - [Section 59A: When this subpart applies](sections/0059a-when-this-subpart-applies.md)
 - [Section 59B: Initial back-dated validation](sections/0059b-initial-back-dated-validation.md)

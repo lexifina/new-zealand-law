@@ -22,7 +22,7 @@
 
 - **(3)** Subsection (2) does not prevent the provider of a KiwiSaver scheme from crediting amounts on the basis provided for in the trust deed or other document governing employer contributions, rather than in accordance with the calculation under subsection (2).
 
-- **(4)** For the purposes of this section, *employer contribution* does not include compulsory employer contribution to the extent of the employer’s entitlement to a tax credit under section MK 1(2) of the Income Tax Act 2007 in relation to the contribution.
+- **(4)** For the purposes of this section, **employer contribution** does not include compulsory employer contribution to the extent of the employer’s entitlement to a tax credit under section MK 1(2) of the Income Tax Act 2007 in relation to the contribution.
 
 ## History
 

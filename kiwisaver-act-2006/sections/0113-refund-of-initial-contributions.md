@@ -32,5 +32,5 @@
 
 ## History
 
-- Section 113(5): substituted, on 19 December 2007, by section 68 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 113(6): substituted, on 19 December 2007, by section 68 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 113(5): substituted, on 19 December 2007, by section 68 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 113(6): substituted, on 19 December 2007, by section 68 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

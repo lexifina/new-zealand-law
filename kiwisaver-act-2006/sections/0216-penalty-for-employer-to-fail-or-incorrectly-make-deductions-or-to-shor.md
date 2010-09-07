@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 216: repealed, on 1 April 2009, by section 94 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 216: repealed, on 1 April 2009, by section 94 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

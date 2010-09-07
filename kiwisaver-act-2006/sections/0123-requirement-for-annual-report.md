@@ -42,9 +42,9 @@
 
 - Section 123(4)(b): amended, on 1 April 2008, by section 71(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 123(4)(c): added, on 1 April 2008, by section 71(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 123(5)(a): amended, on 19 December 2007, by section 71(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 123(5)(e): amended, on 19 December 2007, by section 71(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 123(5)(f): added, on 19 December 2007, by section 71(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 123(5)(g): added, on 19 December 2007, by section 71(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 123(5)(h): added, on 19 December 2007, by section 71(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 123(6): added, on 19 December 2007, by section 71(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 123(5)(a): amended, on 19 December 2007, by section 71(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 123(5)(e): amended, on 19 December 2007, by section 71(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 123(5)(f): added, on 19 December 2007, by section 71(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 123(5)(g): added, on 19 December 2007, by section 71(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 123(5)(h): added, on 19 December 2007, by section 71(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 123(6): added, on 19 December 2007, by section 71(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
