@@ -1,6 +1,6 @@
 # Section 90AD: Notification of determinations and notices
 
-- **(1)** The Commissioner must publish a determination or notice made under section 90AC in the *Gazette* not later than 30 days after the date the determination or notice is made.
+- **(1)** The Commissioner must publish a determination or notice made under section 90AC not later than 30 days after the date the determination or notice is made, in a publication chosen by the Commissioner.
   The determination or notice must be published in a form that is specified by regulations made under this Act.
 
 - **(2)** A determination or notice is made under section 90AC when it is signed by the Commissioner.
@@ -17,6 +17,8 @@
 
 - Section 90AD: inserted, on 20 May 1999, by section 74(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 90AD heading: amended, on 21 December 2004, by section 106(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 90AA(1): amended, on 21 December 2004, by section 106(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 90AA(2): amended, on 21 December 2004, by section 106(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 90AA(3): substituted, and subsection (4): inserted, by section 206(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 90AD(1): amended, on 7 September 2010, by section 140(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 90AD(1): amended, on 7 September 2010, by section 140(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 90AD(1): amended, on 21 December 2004, by section 106(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 90AD(2): amended, on 21 December 2004, by section 106(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 90AD(3): substituted, and subsection (4): inserted, by section 206(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

@@ -34,7 +34,7 @@
 
 - **(8)** Within 30 days of issuing a determination under subsection (1), the Commissioner must give notice of the determination to the person or group who requested the determination.
 
-- **(9)** Within 30 days of issuing a determination under subsection (1) that is expressed to apply to a class of persons, the Commissioner must publish a notice in the *Gazette* that—
+- **(9)** Within 30 days of issuing a determination under subsection (1) that is expressed to apply to a class of persons, the Commissioner must publish a notice in a publication chosen by the Commissioner that—
 
   - **(a)** gives notice that the determination has been issued; and
 
@@ -48,3 +48,4 @@
 - Section 91AAN(2)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAN(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAN(3)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 91AAN(9): amended, on 7 September 2010, by section 148 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

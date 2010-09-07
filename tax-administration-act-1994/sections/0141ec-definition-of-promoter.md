@@ -1,6 +1,6 @@
 # Section 141EC: Definition of promoter
 
-- **(1)** In section 141EB, **promoter** of an arrangement means—
+- **(1)** In sections 91FC, 91FD, and 141EB, **promoter** of an arrangement means—
 
   - **(a)** a person who is a party to, or is significantly involved in formulating, a plan or programme from which an arrangement is offered; or
 
@@ -11,3 +11,4 @@
 ## History
 
 - Section 141EC: inserted, by section 128(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to arrangements entered into as from 26 March 2003.
+- Section 141EC(1): amended, on 7 September 2010, by section 172 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

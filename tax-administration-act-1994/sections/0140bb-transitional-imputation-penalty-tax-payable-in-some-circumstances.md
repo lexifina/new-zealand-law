@@ -14,15 +14,7 @@
 
   - **(c)** thirdly, the company must add any income tax paid for the 2007–08 or earlier income year in which the company was an ICA company.
 
-- **(1C)** For the purposes of subsection (1), the company must include in its ICA balance the following debits arising in the transitional period for transactions occurring after the end of the company's 2007–08 income year:
-
-  - **(a)** any debit arising from a dividend paid under section OZ 8 of the Income Tax Act 2007 when the ratio is greater than 30/70:
-
-  - **(b)** any debit that relates to the company's ICA balance at the end of the company's 2007–08 income year—
-
-    - **(i)** including any adjustment under subsection (1B):
-
-    - **(ii)** excluding any debit for an imputation credit attached to a dividend at an imputation ratio of 30/70 or less.
+- **(1C)** For the purposes of subsection (1), the company must include in its ICA balance the ICA credits and debits for transactions occurring after the end of the company's 2007–08 income year to the extent to which those credits and debits relate to memorandum account debits, credits, and balances dealt with, arising, or calculated using an old company tax rate, but excluding any amount taken into account under subsection (1B).
 
 - **(2)** The company is liable for a special tax known as imputation penalty tax.
 
@@ -46,5 +38,5 @@
 - Section 140BB(1)(a): repealed (with effect on 1 October 2007), on 6 October 2009, by section 675(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 140BB(1)(b): repealed (with effect on 1 October 2007), on 6 October 2009, by section 675(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 140BB(1B): inserted (with effect on 1 October 2007), on 6 October 2009, by section 675(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 140BB(1C): inserted (with effect on 1 October 2007), on 6 October 2009, by section 675(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 140BB(1C): substituted (with effect on 1 October 2007), on 7 September 2010, by section 170 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 140BB(4): added (with effect on 1 October 2007), on 6 October 2009, by section 675(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -152,6 +152,16 @@
 
   **Commissioner-set instalment date** is defined in section 139C for the purposes of that section
 
+  **Commissioner's official opinion**—
+
+  - **(a)** means, for a taxpayer,––
+
+    - **(i)** an opinion of the Commissioner concerning the tax affairs of the taxpayer, given by the Commissioner, either orally or in writing, after all information relevant to forming the opinion has been provided to the Commissioner, if that information is correct:
+
+    - **(ii)** a finalised official statement of the Commissioner, in writing, if it specifically applies to the taxpayer's situation:
+
+  - **(b)** does not include a private binding ruling
+
   **Commissioner's statement of position** means the statement of position that the Commissioner issues pursuant to a disclosure notice; and includes any additional information the Commissioner provides in respect of the statement under section 89M(8) or section 89M(11)
 
   **Company**—
@@ -364,6 +374,16 @@
 
   **Government agency**, in section 6, includes any department or Crown entity (as those terms are defined in the Public Finance Act 1989) and any public authority (as defined in the Income Tax Act 2007)
 
+  **government screen production payment** means a payment that—
+
+  - **(a)** is in the nature of a large budget screen production grant, post-production digital and visual effects grant, or New Zealand screen production incentive; and
+
+  - **(b)** is authorised by the New Zealand Film Commission in relation to a company that—
+
+    - **(i)** is resident in New Zealand:
+
+    - **(ii)** has a permanent establishment in New Zealand
+
   **GST** means goods and services tax
 
   **GST payable** has the meaning given to *tax payable* by section 2 of the Goods and Services Tax Act 1985
@@ -568,7 +588,9 @@
 
 > Section 3 *Proceedings*: inserted by section 3(46) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
-  **Property**, in section90 of this Act, has the same meaning as in paragraph (b) of the definition of that term in section YA 1 of the Income Tax Act 2007
+  **promoter** is defined in section 141EC
+
+  **Property**, in section 90 of this Act, has the same meaning as in paragraph (b) of the definition of that term in section YA 1 of the Income Tax Act 2007
 
   **Proposed adjustment** means—
 
@@ -577,6 +599,16 @@
   - **(b)** the way the Commissioner proposes to treat differently a tax position or tax positions taken by a disputant in one or more tax returns,—
 
   for the purposes of one or more return periods; and, where the context permits, and **adjustment** is to include a proposed adjustment
+
+  **proscribed question** means—
+
+  - **(a)** whether a fact is correct or exists:
+
+  - **(b)** what is a person’s purpose or intention, for the purpose of any provision of the Income Tax Act 2007 that expressly refers to a person's purpose or intention:
+
+  - **(c)** what is the value of a thing:
+
+  - **(d)** what is commercially acceptable practice, for the purposes of any provision of that Act that expressly refers to commercially acceptable practice
 
   **Provisional tax paid** is defined in section 139C
 
@@ -659,6 +691,8 @@
 > Section 3 *Return period*: inserted by section 3(53) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
   **RWT exemption certificate** has the same meaning as in section YA 1 of the Income Tax Act 2007
+
+  **RWT rate**, for a person and resident passive income, means the basic rate for RWT given by the Income Tax Act 2007, in schedule 1, part D, for the person and the resident passive income
 
   **second payment period**, in sections 47 and 173(1)(b) of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -1002,6 +1036,7 @@
 - Section 3(1) *commercial production*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *commercial production*: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *Commissioner-set instalment date*: inserted by section 3(7) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) *Commissioner's official opinion*: inserted, on 7 September 2010, by section 126(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) *Commissioner's statement of position*: inserted by section 3(7) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *company*: repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *company* paragraph (b): amended by section 3(8) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1081,6 +1116,7 @@
 - Section 3(1) *government agency*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *government agency*: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *government agency*: inserted, on 10 April 1995, by section 3(5) of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 3(1) *government screen production payment*: inserted (with effect on 1 January 2010), on 7 September 2010, by section 126(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) *GST*: inserted by section 3(24) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *GST payable*: inserted, on 1 April 2005, by section 88(5) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) *GST ratio*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -1161,9 +1197,11 @@
 - Section 3(1) *prescribed*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *prescribed*: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *primary employment earnings*: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *promoter*: inserted, on 7 September 2010, by section 126(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) *property*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *property*: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *property*: amended, on 20 May 1999, by section 62(1)(e) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 3(1) *proscribed question*: inserted, on 7 September 2010, by section 126(5) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) *provisional tax paid*: inserted by section 3(47) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *provisional tax payable*: inserted by section 3(47) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *provisional taxpayer*: substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -1192,6 +1230,7 @@
 - Section 3(1) *return date*: repealed, on 1 April 2005, by section 169(3)(c) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 3(1) *return period*: substituted by section 62(1)(f) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) *RWT exemption certificate*: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *RWT rate*: inserted (with effect on 1 April 2010), on 7 September 2010, by section 126(6) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) *second instalment date*: repealed, on 1 October 2007, by section 210(14) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) *second instalment date*: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *second instalment date*: amended by section 3(54) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).

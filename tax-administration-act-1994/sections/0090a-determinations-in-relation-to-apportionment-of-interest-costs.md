@@ -18,7 +18,7 @@
 
 - **(6B)** A person who enters into a financial arrangement before the date of notification or publication of a determination, or notice, that is authorised by subsection (6) is not required to apply the determination to the financial arrangement, or treat the notice as affecting the financial arrangement, until the first tax year that commences after that date of notification or publication.
 
-- **(7)** All determinations made by the Commissioner under subsection (1) shall be published in the *Gazette* within 30 days of the making of the determination, in such form as may be specified by regulations made under this Act.
+- **(7)** All determinations made by the Commissioner under subsection (1) and notices issued by the Commissioner under subsection (6)(b) shall be published within 30 days of the making of the determination or notice, in a publication chosen by the Commissioner and in such form as may be specified by regulations made under this Act.
 
 - **(8)** For the purposes of this section, a determination shall be deemed to be made when it is signed by the Commissioner.
 
@@ -43,6 +43,8 @@
 - Section 90A(6): substituted, on 21 December 2004, by section 108(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90A(6B): inserted, on 21 December 2004, by section 108(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90A(6B): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 90A(7): amended, on 7 September 2010, by section 141(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 90A(7): amended, on 7 September 2010, by section 141(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 90A(7): amended, on 21 December 2004, by section 108(2)(a) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90A(7): amended, on 21 December 2004, by section 108(2)(b) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90A(8): amended, on 21 December 2004, by section 108(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

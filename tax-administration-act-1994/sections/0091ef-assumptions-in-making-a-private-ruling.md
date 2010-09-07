@@ -8,6 +8,9 @@
 
 - **(2)** The Commissioner may not make assumptions about information which the applicant can provide.
 
+- **(3)** The Commissioner may make assumptions about the answer to a proscribed question, and making those assumptions is treated as not determining the proscribed question for the purposes of section 91E(4)(a).
+
 ## History
 
 - Part 5A section 91EF: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91E(3): added, on 7 September 2010, by section 157 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

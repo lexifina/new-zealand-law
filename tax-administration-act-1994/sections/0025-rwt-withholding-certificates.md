@@ -32,13 +32,19 @@
 
 - **(6)** An RWT withholding certificate must include the following:
 
-  - **(a)** a statement as to whether the resident passive income is interest, a dividend treated as interest, or a dividend to which section RE 9(2) of the Income Tax Act 2007 applies:
+  - **(a)** a statement as to whether the resident passive income is interest, a dividend treated as interest, or a dividend to which section RE 9(2) of the Income Tax Act 2007 applies; and
 
-  - **(b)** the date on which the RWT was withheld, or if there is more than 1 instance, the year in which the amounts were withheld:
+  - **(b)** the date on which the RWT was withheld, or if there is more than 1 instance, the year in which the amounts were withheld; and
 
-  - **(c)** the amount of resident passive income and the amount of RWT withheld:
+  - **(c)** the amount of resident passive income and the amount of RWT withheld; and
 
-  - **(d)** the basic tax rate that applied to the resident passive income.
+  - **(d)** the rate for the resident passive income—
+
+    - **(i)** found by dividing the total amount of RWT withheld by the amount of resident passive income:
+
+    - **(ii)** at which RWT would have been withheld if the resident passive income had been paid or derived at the end of the relevant tax year:
+
+    - **(iii)** at which RWT was withheld during the relevant tax year, together with, if more than 1 RWT rate applied for the resident passive income, the amount to which each rate applied and the amount withheld at each rate.
 
 - **(6A)**
 
@@ -90,7 +96,11 @@
 - Section 25(6): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(6): substituted, by section 7(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 25(6)(a): substituted, by section 46(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 25(6)(a): amended (with effect on 1 April 2008), on 7 September 2010, by section 130(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 25(6)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 25(6)(b): amended (with effect on 1 April 2008), on 7 September 2010, by section 130(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 25(6)(c): amended (with effect on 1 April 2008), on 7 September 2010, by section 130(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 25(6)(d): substituted (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010-11 and later tax years), by section 130(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 25(6)(g): amended, by section 15(1) of the Taxation (Tax Rate Increase) Act 1999 (1999 No 143).
 - Section 25 (6)(g): substituted, by section 46(2) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 25(6): substituted, by section 74(2) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).

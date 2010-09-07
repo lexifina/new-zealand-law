@@ -534,7 +534,7 @@
 - [Section 91EG: Right to consultation](sections/0091eg-right-to-consultation.md)
 - [Section 91EH: Content and notification of a private ruling](sections/0091eh-content-and-notification-of-a-private-ruling.md)
 - [Section 91EI: Withdrawal of a private ruling](sections/0091ei-withdrawal-of-a-private-ruling.md)
-- [Section 91EJ: Disclosure of private ruling](sections/0091ej-disclosure-of-private-ruling.md) *(repealed)*
+- [Section 91EJ: Treatment of information](sections/0091ej-treatment-of-information.md)
 
 *Product rulings*
 
@@ -549,6 +549,7 @@
 - [Section 91FH: Content and notification of a product ruling](sections/0091fh-content-and-notification-of-a-product-ruling.md)
 - [Section 91FI: Extension of a product ruling](sections/0091fi-extension-of-a-product-ruling.md) *(repealed)*
 - [Section 91FJ: Withdrawal of a product ruling](sections/0091fj-withdrawal-of-a-product-ruling.md)
+- [Section 91FK: Treatment of information](sections/0091fk-treatment-of-information.md)
 
 *Rulings generally*
 
@@ -664,6 +665,7 @@
 - [Section 120T: Interest on deferrable tax](sections/0120t-interest-on-deferrable-tax.md)
 - [Section 120U: Bond provided for obligation to withhold or deduct amount of tax](sections/0120u-bond-provided-for-obligation-to-withhold-or-deduct-amount-of-tax.md)
 - [Section 120V: Interest on overpaid RWT](sections/0120v-interest-on-overpaid-rwt.md)
+- [Section 120W: Commissioner's official opinions](sections/0120w-commissioner-s-official-opinions.md)
 - [Section 121: Interest to be charged where residual income tax exceeds provisional tax](sections/0121-interest-to-be-charged-where-residual-income-tax-exceeds-provisional-t.md) *(repealed)*
 - [Section 122: Interest on tax overpaid](sections/0122-interest-on-tax-overpaid.md) *(repealed)*
 - [Section 123: Amount in nature of interest to be added to fringe benefit tax paid on annual or income year basis](sections/0123-amount-in-nature-of-interest-to-be-added-to-fringe-benefit-tax-paid-on.md) *(repealed)*

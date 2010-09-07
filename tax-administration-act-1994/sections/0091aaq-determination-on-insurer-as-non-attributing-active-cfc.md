@@ -68,8 +68,9 @@
 
 - **(7)** A determination may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination.
 
-- **(8)** A determination must be published in the *Gazette* within 30 days of the making of the determination.
+- **(8)** A determination must be published in a publication chosen by the Commissioner within 30 days of the making of the determination.
 
 ## History
 
 - Section 91AAQ: inserted (with effect on 30 June 2009), on 6 October 2009, by section 652 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAQ(8): amended, on 7 September 2010, by section 150 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

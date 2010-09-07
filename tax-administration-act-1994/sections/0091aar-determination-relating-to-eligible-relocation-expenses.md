@@ -18,7 +18,7 @@
 
 - **(5)** A person affected by a determination made under this section may dispute or challenge the determination under Parts 4A and 8A.
 
-- **(6)** Within 30 days of issuing or changing a determination under this section, the Commissioner must publish a notice in the *Gazette* that—
+- **(6)** Within 30 days of issuing or changing a determination under this section, the Commissioner must publish a notice in a publication chosen by the Commissioner that—
 
   - **(a)** gives notice that the determination has been issued or changed, as applicable; and
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 91AAR: inserted, on 6 October 2009, by section 653 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAR(6): amended, on 7 September 2010, by section 151 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

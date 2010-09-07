@@ -8,13 +8,13 @@
 
   - **(a)** the Commissioner considers that the correctness of the ruling would depend on which assumptions were made about a future event or other matter; or
 
-  - **(b)** the matter on which the ruling is sought is subject to an objection, challenge, or appeal, whether in relation to the applicant or any other person; or
+  - **(b)** the arrangement on which the ruling is sought, or a separately identifiable part of that arrangement, is substantially the same as an arrangement which is subject to an objection, challenge, or appeal, whether in relation to the applicant or any other person; or
 
   - **(c)** the applicant has outstanding debts relating to earlier binding ruling applications.
 
 - **(4)** The Commissioner may not make a private ruling if—
 
-  - **(a)** the application for the ruling would require the Commissioner to determine questions of fact; or
+  - **(a)** the application for the ruling would require the Commissioner to determine a proscribed question; or
 
   - **(b)** at the time the application is made or at any time before the ruling is issued, the Commissioner considers that the person to whom the ruling is to apply is not seriously contemplating the arrangement for which the ruling is sought; or
 
@@ -32,13 +32,13 @@
 
   - **(g)** the Commissioner is auditing or investigating how the taxation law applies to the person and to the arrangement for a period or a tax year to which the proposed ruling would apply; or
 
-  - **(ga)** the application relates to an arrangement that is the subject of a notice of proposed adjustment; or
+  - **(ga)** the application is for a ruling in respect of a tax type or a separately identifiable issue, for an arrangement, that is the subject of a notice of proposed adjustment for the arrangement; or
 
   - **(h)** in the Commissioner's opinion the applicant has not provided sufficient information in relation to the application after the Commissioner has requested further information; or
 
   - **(i)** in the Commissioner's opinion it would be unreasonable to make a ruling in view of the resources available to the Commissioner; or
 
-  - **(j)** the application for the ruling would require the Commissioner to form an opinion as to a generally accepted accounting practice or to form an opinion as to a commercially acceptable practice.
+  - **(j)** the application for the ruling would require the Commissioner to form an opinion as to a generally accepted accounting practice.
 
 - **(4A)** Subsection (4)(a) does not apply if the application for the ruling relates to how either sections GC 6 to GC 14 or YD 5 of the Income Tax Act 2007 applies, or would apply, to the person applying for the ruling and to the arrangement, whether a single or a recurring arrangement, for which the ruling is sought.
 
@@ -50,9 +50,11 @@
 
 - Part 5A section 91E: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 91E(1): substituted, on 20 May 1999, by section 82(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(3)(b): amended, on 7 September 2010, by section 154(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91E(3)(b): amended, on 1 October 1996, by section 75(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 91E(3)(b): amended, on 20 May 1999, by section 82(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(3)(c): inserted, on 20 May 1999, by section 82(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4)(a): amended, on 7 September 2010, by section 154(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91E(4)(b): substituted, on 20 May 1999, by section 82(3) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(4)(d)(i): substituted, on 20 May 1999, by section 82(4) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(4)(d)(ii): substituted, on 23 September 1997, by section 75(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74)
@@ -61,10 +63,11 @@
 - Section 91E(4)(f): substituted, on 20 May 1999, by section 82(6) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(4)(f): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91E(4)(g): substituted, inserted, on 20 May 1999, by section 82(7) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91E(4)(4)(ga): substituted, inserted, on 20 May 1999, by section 82(7) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(4)(g): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91E(4)(ga): substituted, on 7 September 2010, by section 154(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91E(4)(i): amended, on 26 November 1998, by section 29 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 91E(4)(j): inserted, on 26 November 1998, by section 29 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
+- Section 91E(4)(j): amended, on 7 September 2010, by section 154(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91E(4)(j): amended, on 25 November 2003, by section 121 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 91E(4A): inserted, by section 3(1) of the Tax Administration Amendment Act (No 2) 1995 (1995 No 72).
 - Section 91E(4A): substituted, on 20 May 1999, by section 82(8) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

@@ -8,7 +8,11 @@
 
 - **(2)** For the purposes of subsection (1)(a), the circumstances are as follows:
 
-  - **(a)** an appropriate special rate would not differ from the economic rate already applicable to the item by an amount equal to or more than 50% of the amount by which the next highest or lowest, as applicable, rate in schedule 12 of the Income Tax Act 2007 is more or less than the already applicable economic rate; or
+  - **(a)** the difference between the economic rate already applicable to the item and an appropriate special rate would be less than 50% of the difference between the already applicable economic rate and the next higher or lower rate, as applicable, in—
+
+    - **(i)** schedule 11 of the Income Tax Act 2007, if the item is acquired on or after 1 April 2005; or
+
+    - **(ii)** schedule 12 of that Act, if the item is acquired before 1 April 2005; or
 
   - **(b)** the Commissioner is reviewing the economic rate applicable to the item and intends to set a new economic rate equal to or more than an appropriate special rate within 6 months of the Commissioner's receiving the person's application for a special rate; or
 
@@ -18,7 +22,11 @@
 
   - **(a)** an economic rate, other than a default rate, already applies to the item; or
 
-  - **(ab)** if a default rate applies to the item, the provisional rate would differ from the default rate by an amount that is less than 50% of the amount by which the next highest or lowest rate, as applicable, set out in schedule 12 of the Income Tax Act 2007 is more or less than the default rate; or
+  - **(ab)** if a default rate applies to the item, the difference between the default rate and the provisional rate would be less than 50% of the difference between the default rate and the next higher or lower rate, as applicable, in—
+
+    - **(i)** schedule 11 of the Income Tax Act 2007, if the item is acquired on or after 1 April 2005; or
+
+    - **(ii)** schedule 12 of that Act, if the item is acquired before 1 April 2005; or
 
   - **(b)** the Commissioner is in the process of determining an economic rate applicable to the item for the income year to which the application relates and intends to set it within 6 months of the Commissioner's receiving the person's application for a provisional rate; or
 
@@ -27,6 +35,6 @@
 ## History
 
 - Section 91AAH: inserted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 91AAH(2)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 91AAH(2)(a): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008-09 and later income years), by section 145(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91AAH(3)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 648(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 91AAH(3)(ab): inserted (with effect on 1 April 2008), on 6 October 2009, by section 648(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAH(3)(ab): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008-09 and later income years), by section 145(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

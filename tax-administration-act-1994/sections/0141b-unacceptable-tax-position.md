@@ -20,6 +20,8 @@
 
   - **(e)** the taxpayer has fully-disclosed the IFRS-related tax position.
 
+- **(1D)** A taxpayer does not take an unacceptable tax position to the extent to which they have taken their position because they have relied on a Commissioner's official opinion.
+
 - **(2)** A taxpayer is liable to pay a shortfall penalty if the taxpayer takes an unacceptable tax position in relation to income tax and the tax shortfall arising from the taxpayer's tax position is more than both—
 
   - **(a)** $50,000:
@@ -77,6 +79,7 @@
 - Section 141B(1B): inserted, by section 125(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
 - Section 141B(1B): amended, on 1 April 2008, by section 252(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141B(1C): inserted (with effect from 1 April 2007), on 19 December 2007, by section 252(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 141B(1D): inserted, on 7 September 2010 (applies if the relevant Commissioner's official opinion was given by the Commissioner on or after the day on which this Act receives the Royal assent), by section 171(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 141B(2): substituted, on 1 April 2008, by section 252(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141B(2): substituted, by section 125(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
 - Section 141B(3): amended, by section 475(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).

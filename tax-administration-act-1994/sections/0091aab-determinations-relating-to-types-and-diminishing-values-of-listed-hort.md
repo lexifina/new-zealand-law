@@ -18,7 +18,7 @@
 
 - **(5)** A person affected by a determination made under this section may dispute or challenge the determination under Parts 4A and 8A.
 
-- **(6)** Within 30 days of issuing a determination under this section, the Commissioner must publish a notice in the *Gazette* that—
+- **(6)** Within 30 days of issuing a determination under this section, the Commissioner must publish a notice in a publication chosen by the Commissioner that—
 
   - **(a)** gives notice that the determination has been issued; and
 
@@ -31,3 +31,4 @@
 - Section 91AAB(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91AAB(1)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAB(1)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91AAB(6): amended, on 7 September 2010, by section 143 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

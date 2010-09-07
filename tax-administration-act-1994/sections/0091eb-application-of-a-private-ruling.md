@@ -1,12 +1,12 @@
 # Section 91EB: Application of a private ruling
 
-- **(1)** A private ruling on a taxation law applies to a person in relation to an arrangement—
+- **(1)** A private ruling on a taxation law for a tax type applies to a person in relation to an arrangement—
 
   - **(a)** only if the taxation law is expressly referred to in the ruling; and
 
   - **(b)** only for the period or tax year for which the ruling applies.
 
-- **(2)** A private ruling does not apply to a person in relation to an arrangement if—
+- **(2)** A private ruling does not apply to a person in relation to a tax type for an arrangement, to the extent to which, in relation to the tax type—
 
   - **(a)** the arrangement is materially different from the arrangement identified in the ruling; or
 
@@ -19,7 +19,9 @@
 ## History
 
 - Part 5A section 91EB: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91EB(1): amended, on 7 September 2010, by section 156(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91EB(1)(b): substituted, on 20 May 1999, by section 84(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91EB (1)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91EB(2): amended, on 7 September 2010, by section 156(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91EB(2)(c): substituted, on 20 May 1999, by section 84(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91EB(2)(d): inserted, on 20 May 1999, by section 84(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

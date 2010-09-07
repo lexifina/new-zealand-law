@@ -2,7 +2,7 @@
 
 - **(1)** The Commissioner may at any time withdraw a public ruling.
 
-- **(2)** The Commissioner must notify the withdrawal by giving adequate notice in the *Gazette*.
+- **(2)** The Commissioner must notify the withdrawal by giving adequate notice in a publication chosen by the Commissioner.
 
 - **(3)** A public ruling is withdrawn on the date stated in the notice of withdrawal.
   The date cannot be before the date on which notice is given under subsection (2).
@@ -39,6 +39,7 @@
 
 - Part 5A section 91DE: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 91DE(2): substituted, on 20 May 1999, by section 81(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91DE(2): amended, on 7 September 2010, by section 153 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91DE(3): substituted, on 20 May 1999, by section 81(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91DE(4)(b): substituted, on 20 May 1999, by section 81(3) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91DE(4): substituted, by section 84(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 17 October 2002.

@@ -24,7 +24,7 @@
 
   - **(f)** the amount of resident passive income and the amount of RWT withheld; and
 
-  - **(g)** the tax rate for RWT that applied to the resident passive income; and
+  - **(g)**
 
   - **(h)** further information that the Commissioner considers relevant.
 
@@ -82,6 +82,7 @@
 - Section 51(2)(d): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 51(2)(e): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 51(2)(f): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 51(2)(g): repealed (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010-11 and later tax years), by section 137(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 51(2)(g): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 51(2A): inserted, by section 78(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 51(2A): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
