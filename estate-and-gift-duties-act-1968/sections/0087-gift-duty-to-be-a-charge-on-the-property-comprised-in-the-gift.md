@@ -10,4 +10,4 @@
 
 ## History
 
-- Subsection (4) was repealed, as from 24 May 1999, by section 10 Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 87(4): repealed, on 24 May 1999, by section 10 of the Estate Duty Repeal Act 1999 (1999 No 64).

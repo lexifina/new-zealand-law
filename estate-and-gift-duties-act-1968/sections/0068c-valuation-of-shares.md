@@ -4,10 +4,10 @@
 
 - **(2)** Relevant matters to which the Commissioner must have regard include—
 
-  - **(a)** The contribution to the company made by any relevant shareholder by way of services, management, capital or otherwise; and
+  - **(a)** the contribution to the company made by any relevant shareholder by way of services, management, capital or otherwise; and
 
-  - **(b)** The benefits received from the company by that shareholder.
+  - **(b)** the benefits received from the company by that shareholder.
 
 ## History
 
-- Sections 68A to 68G were inserted, as from 24 May 1999, by section 8 Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 68C: inserted, on 24 May 1999, by section 8 of the Estate Duty Repeal Act 1999 (1999 No 64).

@@ -4,10 +4,10 @@
 
 - **(2)** Relevant matters to which the Commissioner must have regard include—
 
-  - **(a)** The contribution to the partnership made by the respective partners by way of services, management, capital or otherwise; and
+  - **(a)** the contribution to the partnership made by the respective partners by way of services, management, capital or otherwise; and
 
-  - **(b)** The benefits received from the partnership by the respective partners.
+  - **(b)** the benefits received from the partnership by the respective partners.
 
 ## History
 
-- Sections 68A to 68G were inserted, as from 24 May 1999, by section 8 Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 68E: inserted, on 24 May 1999, by section 8 of the Estate Duty Repeal Act 1999 (1999 No 64).

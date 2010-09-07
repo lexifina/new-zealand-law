@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 April 1984, by section 8(2) Estate and Gift Duties Amendment Act 1983 (1983 No 3) by substituting the expression $12,000 for the expression $8,000.
+- Section 80(1): amended, on 1 April 1984, by section 8(2) of the Estate and Gift Duties Amendment Act 1983 (1983 No 3).

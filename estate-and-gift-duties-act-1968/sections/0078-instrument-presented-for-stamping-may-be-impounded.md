@@ -4,5 +4,4 @@ If an instrument is presented to the Commissioner, and he is of the opinion that
 
 ## History
 
-- The reference to the Stamp and Cheque Duties Act 1971 replaced a reference to the repealed Stamp Duties Act 1954.
-- Section 78 was amended, as from 20 May 1999, by section 7 Stamp Duty Abolition Act 1999 (1999 No 61) by substituting the words If an instrument is presented to the Commissioner for the words Where an instrument is presented to the Commissioner for stamping under the Stamp and Cheque Duties Act 1971, or is produced to him for any other purpose.
+- Section 78: amended, on 20 May 1999, by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).

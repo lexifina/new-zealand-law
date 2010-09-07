@@ -9,7 +9,19 @@
 
 ### Part 1: Estate duty
 
-> Parts 1 to 3 (sections 3 to 60) were repealed, as from 24 May 1999, by section 5 Estate Duty Repeal Act 1999 (1999 No 64). *See* section 14 of that Act as to the repealed provisions of section 2, Parts 1 to 3, and Schedule 1 of this Act continuing to apply to the estate of any person who died before 17 December 1992.
+> Part 1: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
+
+> Heading: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
+
+> Heading: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
+
+> Heading: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
+
+> Heading: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
+
+> Heading: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
+
+> Heading: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 
 *Imposition of estate duty*
@@ -23,7 +35,7 @@
 - [Section 6: Dutiable estate](sections/0006-dutiable-estate.md) *(repealed)*
 - [Section 7: Property passing under will or intestacy](sections/0007-property-passing-under-will-or-intestacy.md) *(repealed)*
 - [Section 8: General power of appointment over property](sections/0008-general-power-of-appointment-over-property.md) *(repealed)*
-- [Section 9: Donatio mortis causa](sections/0009-donatio-mortis-causa.md) *(repealed)*
+- [Section 9: *Donatio mortis causa*](sections/0009-donatio-mortis-causa.md) *(repealed)*
 - [Section 10: Dutiable gift made within 3 years of death](sections/0010-dutiable-gift-made-within-3-years-of-death.md) *(repealed)*
 - [Section 11: Gift with reservation](sections/0011-gift-with-reservation.md) *(repealed)*
 - [Section 12: Settlement or other disposition made by deceased](sections/0012-settlement-or-other-disposition-made-by-deceased.md) *(repealed)*
@@ -61,7 +73,9 @@
 
 ### Part 2: Exemptions and reliefs from estate duty
 
-> Parts 1 to 3 (sections 3 to 60) were repealed, as from 24 May 1999, by section 5 Estate Duty Repeal Act 1999 (1999 No 64). *See* section 14 of that Act as to the repealed provisions of section 2, Parts 1 to 3, and Schedule 1 of this Act continuing to apply to the estate of any person who died before 17 December 1992.
+> Heading: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
+
+> Heading: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 
 *Exemptions*
@@ -90,6 +104,8 @@
 - [Section 42: Relief for gift duty](sections/0042-relief-for-gift-duty.md) *(repealed)*
 
 ### Part 3: Assessment and collection of estate duty
+
+> Part 3: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 - [Section 43: Custody and release of administration by Commissioner](sections/0043-custody-and-release-of-administration-by-commissioner.md) *(repealed)*
 - [Section 43A: Commissioner may defer payment of estate duty on certain mining ventures](sections/0043a-commissioner-may-defer-payment-of-estate-duty-on-certain-mining-ventur.md) *(repealed)*
@@ -153,8 +169,8 @@
 - [Section 75: Exemption for certain payments by employers](sections/0075-exemption-for-certain-payments-by-employers.md)
 - [Section 75A: Exemption for certain dispositions of relationship property](sections/0075a-exemption-for-certain-dispositions-of-relationship-property.md)
 - [Section 75B: Exemption for base price adjustment under financial arrangements rules in Income Tax Act 2007](sections/0075b-exemption-for-base-price-adjustment-under-financial-arrangements-rules.md)
-- [Section 75BA: Exemption for gifts of financial arrangements under accrual rules in Income Tax Act 1994 (Part EH, Division 2)](sections/0075ba-exemption-for-gifts-of-financial-arrangements-under-accrual-rules-in-i.md) *(repealed)*
-- [Section 75BB: Exemption for gifts of financial arrangements under accruals rules in Income Tax Act 1994 (Part EH, Division 1)](sections/0075bb-exemption-for-gifts-of-financial-arrangements-under-accruals-rules-in.md) *(repealed)*
+- [Section 75BA: Exemption for gifts of financial arrangements under accrual rules in Income Tax Act 1994 (Part EH, Division 2)](sections/0075ba-exemption-for-gifts-of-financial-arrangements-under-accrual-rules-in-i.md) *(repealed)*
+- [Section 75BB: Exemption for gifts of financial arrangements under accruals rules in Income Tax Act 1994 (Part EH, Division 1)](sections/0075bb-exemption-for-gifts-of-financial-arrangements-under-accruals-rules-in.md) *(repealed)*
 - [Section 75BC: Exemption for gifts of financial arrangements under accruals rules in Income Tax Act 1976](sections/0075bc-exemption-for-gifts-of-financial-arrangements-under-accruals-rules-in.md) *(repealed)*
 - [Section 75C: Exemption for certain dispositions of property under Waikato Electricity Authority Act 1988](sections/0075c-exemption-for-certain-dispositions-of-property-under-waikato-electrici.md)
 - [Section 75D: Exemption for dispositions by raspberry industry entities](sections/0075d-exemption-for-dispositions-by-raspberry-industry-entities.md)
@@ -183,7 +199,7 @@
 
 ### Part 7: Objections
 
-> Part 7 (sections 90 to 94) was repealed, as from 1 October 1996, by section 8(1) Estate and Gift Duties Amendment Act 1996 (1996 No 62). *See* section 8(2) and (3) of that Act as to the transitional provisions. See also section 1(4) of that Act as to the application of this amendment in relation to other provisions of this Act.
+> Part 7: repealed, on 1 October 1996, by section 8(1) of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
 
 - [Section 90: Objections to assessments](sections/0090-objections-to-assessments.md) *(repealed)*
 - [Section 90A: Application of Parts 4A and 8A of Tax Administration Act 1994](sections/0090a-application-of-parts-4a-and-8a-of-tax-administration-act-1994.md)
@@ -209,4 +225,8 @@
 - [Schedule 2](schedules/0002.md)
 - [Schedule 3: Scale of rates of gift duty](schedules/0003-scale-of-rates-of-gift-duty.md)
 - [Schedule 4: Enactments amended](schedules/0004-enactments-amended.md)
-- [Schedule 5: Enactments amended](schedules/0005-enactments-amended.md)
+- [Schedule 5: Enactments repealed](schedules/0005-enactments-repealed.md)
+
+## Other content
+
+> Part 2: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).

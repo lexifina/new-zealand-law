@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 January 1969, by section 7 Estate and Gift Duties Amendment Act 1971 (1971 No 26) by substituting the words on the making of a dutiable gift for the words on the making of a gift.
+- Section 85(1): amended, on 1 January 1969, by section 7 of the Estate and Gift Duties Amendment Act 1971 (1971 No 26).

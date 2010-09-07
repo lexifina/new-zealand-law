@@ -4,5 +4,5 @@ No gift shall constitute a dutiable gift if the donor is a co-operative company 
 
 ## History
 
-- Section 74D was inserted, as from 3 April 2006, by section 299 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for gifts made after 1 October 2005.
+- Section 74D: inserted, on 3 April 2006, by section 299 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 74D: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

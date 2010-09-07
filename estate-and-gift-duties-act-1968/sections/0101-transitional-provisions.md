@@ -4,9 +4,9 @@
 
 - **(2)** Notwithstanding the provisions of paragraph (a) of subsection (1) of section 42 of this Act, where—
 
-  - **(a)** The dutiable gift in respect of which the gift duty was paid was made before the commencement of this Act; and
+  - **(a)** the dutiable gift in respect of which the gift duty was paid was made before the commencement of this Act; and
 
-  - **(b)** The property comprised in the dutiable gift is included in the dutiable estate of the deceased under section 10 of this Act,—
+  - **(b)** the property comprised in the dutiable gift is included in the dutiable estate of the deceased under section 10 of this Act,—
 
   the gift duty refunded under that paragraph shall not be included in the dutiable estate of the donor.
 

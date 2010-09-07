@@ -6,10 +6,10 @@
 
 - **(3)** If an interest in or the value of property will be affected by a widow's remarriage, that possibility—
 
-  - **(a)** Is not treated as a contingency under this section; but
+  - **(a)** is not treated as a contingency under this section; but
 
-  - **(b)** Is taken into account in valuing the interest in accordance with Table C of Schedule 2.
+  - **(b)** is taken into account in valuing the interest in accordance with Table C of Schedule 2.
 
 ## History
 
-- Sections 68A to 68G were inserted, as from 24 May 1999, by section 8 Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 68G: inserted, on 24 May 1999, by section 8 of the Estate Duty Repeal Act 1999 (1999 No 64).

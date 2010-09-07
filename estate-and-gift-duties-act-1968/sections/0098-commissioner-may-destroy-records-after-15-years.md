@@ -4,4 +4,4 @@ At any time after the expiration of 15 years from the date of death of any perso
 
 ## History
 
-- Section 98 was amended, as from 19 December 1989, by section 2 Estate and Gift Duties Amendment Act (No 2) 1989 (1989 No 153) by substituting the expression 15 for the expression 50.
+- Section 98: amended, on 19 December 1989, by section 2 of the Estate and Gift Duties Amendment Act (No 2) 1989 (1989 No 153).

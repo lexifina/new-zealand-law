@@ -2,35 +2,35 @@
 
 - **(1)** For the purposes of this section—
 
-  **Ascertainable** means ascertainable as at the date of the disposition to the satisfaction of the Commissioner
+  **ascertainable** means ascertainable as at the date of the disposition to the satisfaction of the Commissioner
 
-  **Benefit or advantage** means any benefit or advantage whether charged upon or otherwise affecting the property comprised in the disposition or not, and whether—
+  **benefit or advantage** means any benefit or advantage whether charged upon or otherwise affecting the property comprised in the disposition or not, and whether—
 
-  - **(a)** By way of any estate or interest in the same or any other property; or
+  - **(a)** by way of any estate or interest in the same or any other property; or
 
-  - **(b)** By way of mortgage or charge; or
+  - **(b)** by way of mortgage or charge; or
 
-  - **(c)** By way of any annuity or other payment, whether periodical or not; or
+  - **(c)** by way of any annuity or other payment, whether periodical or not; or
 
-  - **(d)** By way of any contract for the benefit of the person making the disposition; or
+  - **(d)** by way of any contract for the benefit of the person making the disposition; or
 
-  - **(e)** By way of any condition or power of revocation or other disposition; or
+  - **(e)** by way of any condition or power of revocation or other disposition; or
 
-  - **(f)** In any other manner whatever;—
+  - **(f)** in any other manner whatever;—
 
   but does not include any annuity or other payment, whether periodical or not, if and so far as the annuity or payment—
 
-  - **(g)** Is of a fixed or ascertainable amount in money payable over a fixed or ascertainable period, or for life, or at a fixed or ascertainable date or dates, or on demand; and
+  - **(g)** is of a fixed or ascertainable amount in money payable over a fixed or ascertainable period, or for life, or at a fixed or ascertainable date or dates, or on demand; and
 
-  - **(h)** Is secured to the person making the disposition—
+  - **(h)** is secured to the person making the disposition—
 
-    - **(i)** By a mortgage or charge over the property comprised in the disposition; or
+    - **(i)** by a mortgage or charge over the property comprised in the disposition; or
 
-    - **(ii)** By an agreement for the sale and purchase of land comprised in the disposition; or
+    - **(ii)** by an agreement for the sale and purchase of land comprised in the disposition; or
 
-    - **(iii)** By an agreement in writing to lease land comprised in the disposition; or
+    - **(iii)** by an agreement in writing to lease land comprised in the disposition; or
 
-    - **(iv)** By deed,—
+    - **(iv)** by deed,—
 
     in each case executed by the person acquiring the beneficial interest under the disposition.
 

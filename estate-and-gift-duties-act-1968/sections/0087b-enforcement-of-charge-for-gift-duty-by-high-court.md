@@ -2,11 +2,11 @@
 
 - **(1)** If gift duty constitutes a charge on property, the High Court may on application by the Commissioner make such order as it thinks fit, either for—
 
-  - **(a)** The payment of all or part of the property to the Commissioner; or
+  - **(a)** the payment of all or part of the property to the Commissioner; or
 
-  - **(b)** The sale or realisation of all or part of the property and the payment of the proceeds to the Commissioner, or
+  - **(b)** the sale or realisation of all or part of the property and the payment of the proceeds to the Commissioner, or
 
-  - **(c)** The appointment of a receiver of the rents, profits or income from the property and the payment of the rents, profits or income to the Commissioner.
+  - **(c)** the appointment of a receiver of the rents, profits or income from the property and the payment of the rents, profits or income to the Commissioner.
 
 - **(2)** An order made under subsection (1) applies to the extent that it is necessary to meet the duty and the costs of the Commissioner.
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Sections 87A and 87B were inserted, as from 24 May 1999, by section 11 Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 87B: inserted, on 24 May 1999, by section 11 of the Estate Duty Repeal Act 1999 (1999 No 64).

@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 90A was inserted, as from 1 October 1996, by section 9 Estate and Gift Duties Amendment Act 1996 (1996 No 62). *See* section 1(4) of that Act as to the application of this amendment in relation to other provisions of this Act.
-- Section 90A was amended by section 246(1) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by substituting the words amended assessment for the word reassessment, wherever it occurs, with application as from the 2002-03 income year.
+- Section 90A: inserted, on 1 October 1996, by section 9 of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
+- Section 90A: amended by section 246(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

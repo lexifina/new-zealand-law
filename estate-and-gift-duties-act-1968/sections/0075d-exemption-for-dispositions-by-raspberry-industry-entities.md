@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 75D was inserted by section 82(1) Taxation (Remedial Matters) Act 1999 (1999 No 98) with application as from 12 July 1999, that date being the date that the Raspberry Marketing Authorities (Dissolution) Regulations 1999 were made.
+- Section 75D: inserted on 12 July 1999 by section 82(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).

@@ -2,9 +2,9 @@
 
 - **(1)** For the purpose of gift duty—
 
-  - **(a)** The life expectation of a person is treated as the period specified in Table A or Table B of Schedule 2, appropriate to the sex and age of the person; and
+  - **(a)** the life expectation of a person is treated as the period specified in Table A or Table B of Schedule 2, appropriate to the sex and age of the person; and
 
-  - **(b)** The expectation of widowhood of a widow is treated as the period specified in Table C of Schedule 2, appropriate to the age of the widow.
+  - **(b)** the expectation of widowhood of a widow is treated as the period specified in Table C of Schedule 2, appropriate to the age of the widow.
 
 - **(2)** Despite subsection (1), the Commissioner must determine the life expectation or widowhood of a person suffering from a mortal illness in such manner as the Commissioner thinks fit.
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Sections 68A to 68G were inserted, as from 24 May 1999, by section 8 Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 68F: inserted, on 24 May 1999, by section 8 of the Estate Duty Repeal Act 1999 (1999 No 64).

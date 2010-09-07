@@ -6,8 +6,6 @@
 
   **child of the civil union** has the meaning given to it by section 2 of the Property (Relationships) Act 1976
 
-> child of the civil union: this definition was inserted, as from 26 April 2005, by section 3(1) Estate and Gift Duties Amendment Act 2005 (2005 No 8).
-
   **child of the de facto relationship** has the meaning given to it by section 2 of the Property (Relationships) Act 1976
 
   **child of the marriage** has the meaning given to it by section 2 of the Property (Relationships) Act 1976
@@ -46,9 +44,7 @@
 
 ## History
 
-- Section 75A was inserted, as from 28 July 1983, by section 7(1) Estate and Gift Duties Amendment Act 1983 (1983 No 3). *See* also section 7(2) of that Act as to its application to all agreements made under section 21 of the Matrimonial Property Act 1976.
-- The original subsection (5) was substituted, as from 28 September 1993, by section 3(1) Estate and Gift Duties Amendment Act 1993 (1993 No 132) and, pursuant to section 3(2) of the amending Act, applies to dispositions made on or after 28 September 1993.
-- Section 75A was substituted, as from 1 August 2001, by section 64(2) Property (Relationships) Amendment Act 2001 (2001 No 5). *See* section 64(6) of that Act, which states that for the purposes of applying the new section 75A during the period between 1 August 2001 and the close of 31 January 2002, the whole of the Property (Relationships) Amendment Act 2001 must be treated as if it were in force during that period.
-- Subsection (5) was amended, as from 26 April 2005, by section 3(1) Estate and Gift Duties Amendment Act 2005 (2005 No 8) by inserting the words , civil union partner after the word spouse in both places that it occurs.
-- Subsection (5) was amended, as from 26 April 2005, by section 3(1) Estate and Gift Duties Amendment Act 2005 (2005 No 8) by substituting the words civil union or de facto relationship for the words de facto relationship.
-- Subsection (6) was amended by section 108(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by substituting the expression 95 for the expression 95(5) with application as from 1 August 2001.
+- Section 75A: substituted, on 1 August 2001, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 75A(1) *child of the civil union*: inserted, on 26 April 2005, by section 3(1) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
+- Section 75A(5): amended, on 26 April 2005, by section 3(1) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
+- Section 75A(6): amended by section 108(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).

@@ -4,9 +4,9 @@
 
 - **(2)** The following regulations are hereby revoked:
 
-  - **(a)** Regulations under the Death Duties Act 1921 made by Order in Council on the 28th day of April 1926 and published in the *Gazette* of the 6th day of May 1926 at page 1195:
+  - **(a)** regulations under the Death Duties Act 1921 made by Order in Council on the 28th day of April 1926 and published in the *Gazette* of the 6th day of May 1926 at page 1195:
 
-  - **(b)** The Death Duties Amending Regulations 1954.
+  - **(b)** the Death Duties Amending Regulations 1954.
 
 - **(3)** The provisions hereby repealed or revoked, so far as they relate to estate duty, shall continue to apply to the estates of all persons who have died before the commencement of this Act, and so far as they relate to gift duty shall continue to apply to all gifts made before the commencement of this Act.
 

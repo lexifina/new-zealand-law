@@ -4,4 +4,4 @@ Where the Commissioner is satisfied that a gift, together with all other gifts m
 
 ## History
 
-- Section 71 was amended, as from 1 April 1984, by section 6(1) Estate and Gift Duties Amendment Act 1983 (1983 No 3) by substituting the expression $2,000 for the expression $1,000. *See* section 6(3) of that Act for the application provisions being to gifts made on or after 1 April 1984.
+- Section 71: amended, on 1 April 1984, by section 6(1)of the Estate and Gift Duties Amendment Act 1983 (1983 No 3).

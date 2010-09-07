@@ -8,4 +8,5 @@
 
 ## History
 
-- Subsections (1) and (2) were repealed by section 5 Estate and Gift Duties Amendment Act 1996 (1996 No 62) with application to tax obligations, liabilities, and rights that are to be performed under or arise with respect to all dutiable gifts made on or after the 1st day of April 1997. *See* section 1(4) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 84(1): repealed on 26 July 1996, by section 5 of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
+- Section 84(2): repealed on 26 July 1996, by section 5 of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
