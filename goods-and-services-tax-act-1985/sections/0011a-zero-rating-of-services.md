@@ -92,19 +92,17 @@
 
     - **(ii)** not less than 75% of the total value of the supplies referred to in subparagraph (i) consists of taxable supplies that are not charged with tax at the rate of 0% under this paragraph or under paragraph (q); or
 
-  - **(s)** the services are an emissions unit and the supply is the transfer of the emissions unit under—
+  - **(s)** the services are an emissions unit and the supply is the transfer of the emissions unit, other than a transfer by the Crown under—
 
-    - **(i)** section 64 of the Climate Change Response Act 2002:
+    - **(i)** an agreement relating to a project to reduce emissions:
 
-    - **(ii)** Part 4, subpart 2 of that Act:
-
-    - **(iii)** a covenant entered under the Forests (Permanent Forest Sink) Regulations 2007; or
+    - **(ii)** a negotiated greenhouse agreement, to a person because the person exceeds the milestone targets under the agreement.
 
   - **(t)** the services are an emissions unit, and the supply is the surrender of the emissions unit under section 63 of the Climate Change Response Act 2002; or
 
   - **(u)** the services are supplied as consideration for a supply that is chargeable at the rate of 0% under paragraph (s) or (t); or
 
-  - **(v)** the services are an emissions unit and the supply is a sale or other disposal of the emissions unit, other than a transfer of the emissions unit from the Crown without payment of a price; or
+  - **(v)**
 
   - **(w)** the supply is a sale or other disposal of services that are a unit—
 
@@ -157,9 +155,11 @@
 - Section 11A(1)(r): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 11A(1)(r): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 11A(1)(r)(ii): amended, on 1 January 2009, by section 80(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 11A(1)(s): substituted (with effect on 1 July 2010), on 7 September 2010, by section 191(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 11A(1)(s): substituted, on 6 October 2009, by section 710(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11A(1)(t): added, on 1 January 2009, by section 80(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 11A(1)(u): added, on 1 January 2009, by section 80(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 11A(1)(v): repealed (with effect on 1 July 2010), on 7 September 2010, by section 191(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 11A(1)(v): substituted, on 6 October 2009, by section 710(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11A(1)(v): amended, on 1 April 2010, by section 710(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11A(1)(w): added, on 1 April 2010, by section 710(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

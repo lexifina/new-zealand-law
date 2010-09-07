@@ -1,4 +1,4 @@
-# Section 78B: Adjustments to tax payable for persons furnishing returns on payments basis following change in rate of tax
+# Section 78B: Adjustments to tax payable for persons furnishing returns following change in rate of tax
 
 - **(1)** Where there is a change in the rate of tax imposed by section 8 of this Act,—
 
@@ -38,11 +38,17 @@
 
   - **(aa)** in relation to a person who, as at the date on which the new rate of tax comes into force, is required to account for tax payable on a hybrid basis,—
 
+    - **(ia)** any supply that is made by the registered person as a private training establishment granted registration by the Qualifications Authority under section 236 of the Education Act 1989 and for which consideration is held in trust on the day before that date, if the registered person includes such supplies in the form referred to in subsection (2); or
+
     - **(i)** any taxable supply made to the registered person; or
 
     - **(ii)** any supply made to the registered person that is a supply of secondhand goods to which section 3A(1)(c) of the *input tax* definition applies; and
 
-  - **(b)** in relation to a person who, as at the date on which the new rate of tax comes into force, is required to account for tax payable on an invoice basis, any supply made to the registered person that is a supply of secondhand goods to which section 3A(1)(c) of the *input tax* definition applies,—
+  - **(b)** in relation to a person who, as at the date on which the new rate of tax comes into force, is required to account for tax payable on an invoice basis,—
+
+    - **(i)** any supply made by the registered person as a private training establishment granted registration by the Qualifications Authority under section 236 of the Education Act 1989 and for which consideration is held in trust on the day before that date, if the registered person includes such supplies in the form referred to in subsection (2); or
+
+    - **(ii)** any supply made to the registered person that is a supply of secondhand goods to which section 3A(1)(c) applies,—
 
   to the extent that—
 
@@ -58,7 +64,11 @@
 
     - **(ii)** any other taxable period ending before the new rate of tax comes into force; and
 
-  - **(e)** the supply is not charged with tax at the rate of zero percent; and
+  - **(e)** the supply is not charged with tax at—
+
+    - **(i)** the rate of zero percent; or
+
+    - **(ii)** a rate that is unaffected by the change to section 8; and
 
   - **(f)** the supply, in the case of a supply made to the registered person, is a supply in respect of which—
 
@@ -67,6 +77,14 @@
     - **(ii)** a tax invoice is not required to be issued pursuant to section 24(5) or section 24(6) of this Act, or a debit note or credit note is not required to be issued pursuant to section 25 of this Act; or
 
     - **(iii)** sufficient records are maintained as required pursuant to section 24(7) of this Act, where the supply is a supply of secondhand goods to which that section relates.
+
+- **(2B)** For the purposes of this section, a taxable supply made by a registered person on or after the date on which the new rate of tax comes into force is treated as being made before that date if—
+
+  - **(a)** the registered person makes the supply as a private training establishment granted registration by the Qualifications Authority under section 236 of the Education Act 1989; and
+
+  - **(b)** the consideration for the supply is held in trust on the day before that date; and
+
+  - **(c)** the registered person includes such supplies in the form referred to in subsection (2).
 
 - **(3)** The adjustment required by this section shall be calculated as follows:
 
@@ -123,13 +141,18 @@
 ## History
 
 - Sections 78A and 78B were inserted, as from 28 July 1988, by section 4(1) Goods and Services Tax Amendment Act (No 3) 1988 (1988 No 125).
+- Section 78B heading: amended, on 7 September 2010, by section 194(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Subsection (1) was substituted, as from 13 July 1989, by section 22(1) Finance Act 1989 (1989 No 51).
 - Subsection (1)(a) was amended, as from 1 April 1991, by section 6(1)(a) Goods and Services Tax Amendment Act 1991 (1991 No 11) by substituting the words basis; or for the word basis,—
 - Subsection (1)(a)(iii) was inserted, , as from 1 April 1991, by section 6(1)(b) Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Subsection (2) was substituted, as from 13 July 1989, by section 22(1) Finance Act 1989 (1989 No 13).
 - Subsection (2A) was inserted, as from 13 July 1989, by section 22(1) Finance Act 1989 (1989 No 51).
 - Subsection (2A)(aa) was inserted, as from 1 April 1991, by section 6(2) Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 78B(2A)(aa)(ia): inserted, on 7 September 2010, by section 194(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Subsection (2A)(a)(iii), (2A)(aa)(ii), and (2A)(b) was amended, by section 117(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words section 3A(1)(c) of the *input tax* definition applies for the words paragraph (c) of the definition of the term *input tax* in section 2(1) of this Act applies, with application as from 10 October 2000.
+- Section 78B(2A)(b): substituted, on 7 September 2010, by section 194(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 78B(2A)(e): substituted, on 7 September 2010, by section 194(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 78B(2B): inserted, on 7 September 2010, by section 194(5) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Subsection (4) was amended, as from 13 July 1989, by section 22(2) Finance Act 1989 (1989 No 51) by substituting the expression subsection (2)(b) for the expression subsection (1)(c).
 - Subsection (6) was amended, as from 1 July 1989, by section 16(2) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152) by inserting the words subject to … this section.
 - Subsections (6A) and (6B) were inserted, as from 1 July 1989, by section 16(1) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
