@@ -11,6 +11,7 @@
 | CG 5 | A benefit received from a superannuation scheme by an employer who has received deductions for making employers' contributions to the scheme is income, rather than a reversal of deductions for contributions made in the 12 months before the benefit's receipt |
 | CU 17 | The amount repaid is treated as income in the year it is repaid or treated as repaid, rather than in the year the deduction was allowed |
 | CW 15(1) | The day of arrival and the day of departure each counts as a whole day for the purpose of calculating the 92 day period |
+| CW 31(3) | The amounts excepted from the exemption are amounts that a public authority receives as trustee. |
 | CW 32(3) | The amounts excepted from the exemption are amounts that a local authority receives as a trustee |
 | CX 34(1) | The exclusion applies to life insurance policies offered or entered into in New Zealand |
 | DB 7(6) | A non-resident company that has a fixed establishment in New Zealand has a deduction for interest incurred on money borrowed to acquire shares in a group company |
@@ -25,6 +26,8 @@
 | EY 44(1) | Both companies in a wholly-owned group must be in the same group at the time of the transfer |
 | EY 44(3) | The pre-existing life insurance business of the transferee is included in the opening actuarial reserves figure |
 | FC 21 | The recharacterisation of amounts derived from New Zealand , from the listed activities, does not apply to a New Zealand company that is under the control of non-residents. |
+
+> Schedule 22A: amended (with effect on 1 April 2005), on 7 September 2010 (applying for the 2005–06 and later income years), by section 208(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 > Schedule 22A, the heading to Column 1, was amended, as from 1 April 2005, by section 268(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words Income Tax Act 2004 for the words Income Tax Act 2002.
 

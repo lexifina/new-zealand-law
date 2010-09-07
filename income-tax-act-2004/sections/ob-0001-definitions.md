@@ -2065,7 +2065,7 @@ where—
 
 > fair dividend rate method: this definition was inserted, as from 1 April 2007, by section 155(15) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 155(49) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
 
-**fair value method** means a method under section EW 15B (IFRS taxpayer method) of calculating income or expenditure for an income year that takes into account movements in fair value as determined under IFRSs
+**fair value method** means a method under section EW 15C (IFRS taxpayer method) of calculating income or expenditure for an income year that takes into account movements in fair value as determined under IFRSs
 
 **family credit abatement**, means the component of the subpart KD credit calculated under section KD 2(6) (Calculation of subpart KD credit).
 
@@ -5733,7 +5733,7 @@ where—
 
 - **(a)** property that is trading stock of the person; or
 
-- **(b)** property that would produce income for the person if they disposed of it (not including income under section EE 41 (Effect of disposal or event));
+- **(b)** property for which an amount derived by the person from its disposal would be income (not including income under section EE 41 (Effect of disposal or event));
 
 - **(c)** an ETS unit of the person
 
@@ -7308,6 +7308,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *ETS unit*: inserted, on 26 September 2008, by section 66(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 *excluded security*: amended (with effect on 25 February 2008), on 6 October 2009, by section 844(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *fair value method*: substituted (with effect on 1 April 2007), on 6 October 2009, by section 844(11) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1 *fair value method*: amended (with effect on 1 April 2007), on 7 September 2010, by section 207(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 1 *family plus*: repealed (with effect from 1 April 2007), on 19 December 2007, by section 182(14) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - family plus: paragraph (a) of this definition was substituted, as from 1 April 2006, by section 19(2) Taxation (Working for Families) Act 2004 (2004 No 52).
 - family support credit: this definition was substituted, as from 1 April 2005, by section 11(6) Taxation (Working for Families) Act 2004 (2004 No 52).
@@ -7482,6 +7483,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *retirement scheme contributor*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(49) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *retirement scheme prescribed rate*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(49) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *retirement scheme withholding rate*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(49) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 *revenue account property* paragraph (b): amended (with effect on 1 April 2005), on 7 September 2010 (applying for the 2005–06 and later income years), by section 207(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 1 *revenue account property* paragraph (b): amended, on 26 September 2008, by section 66(10) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 *revenue account property* paragraph (c): added, on 26 September 2008, by section 66(10) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 *RSCWT rules*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(50) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

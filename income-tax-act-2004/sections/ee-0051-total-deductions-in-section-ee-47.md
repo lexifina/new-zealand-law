@@ -32,6 +32,11 @@
 
   - **(b)** the person would have been allowed if they had used the item wholly in deriving assessable income or carrying on a business for the purpose of deriving assessable income.
 
+### Treatment of mothballed assets
+
+- **(3B)** Subsection (3)(b) does not apply in relation to an amount of depreciation loss for an item that has been withdrawn from use in deriving assessable income or carrying on a business for the purpose of deriving assessable income.
+  However, this exclusion does not apply to an amount of depreciation loss for which the person has a deduction under section EE 32.
+
 ### Method
 
 - **(4)** The method is—
@@ -70,5 +75,7 @@
 - Subsection (1)(c) was inserted, as from 18 December 2006, by section 48(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application (a) to a patent, if the patent is acquired by a person in their 2005–06 or later income year, and (b) to a geothermal well for the 2006–07 and later income years, if the well is completed or acquired on or after 1 April 2003.
 - Subsection (2)(a) and (b) were amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
 - Subsection (3)(a) was substituted, as from 18 December 2006, by section 48(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application (a) to a patent, if the patent is acquired by a person in their 2005–06 or later income year, and (b) to a geothermal well for the 2006–07 and later income years, if the well is completed or acquired on or after 1 April 2003.
+- Section EE 51(3B) heading: inserted (with effect on 1 April 2005), on 7 September 2010 (applying for the 2005–06 and later income years), by section 199(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EE 51(3B): inserted (with effect on 1 April 2005), on 7 September 2010 (applying for the 2005–06 and later income years), by section 199(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Subsection (5)(a) to (d) was substituted, as from 18 December 2006, by section 48(3) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application (a) to a patent, if the patent is acquired by a person in their 2005–06 or later income year, and (b) to a geothermal well for the 2006–07 and later income years, if the well is completed or acquired on or after 1 April 2003.
 - The list of defined terms was amended, as from 18 December 2006, by section 48(4) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by inserting geothermal well with application to a geothermal well for the 2006–07 and later income years, if the well is completed or acquired on or after 1 April 2003.

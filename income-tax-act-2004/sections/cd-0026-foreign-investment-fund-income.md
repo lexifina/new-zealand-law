@@ -4,7 +4,7 @@
 
 - **(1)** An amount paid by a company to a person is not a dividend if,—
 
-  - **(a)** at the time the person derives the amount, the person's interest in the company is an attributing interest (or would have been if the company had not been liquidated); and
+  - **(a)** at the time the person derives the amount, the person's interest in the company is an attributing interest or would have been an attributing interest if the company had not been liquidated; and
 
   - **(b)** the person calculates their FIF income or loss in relation to the interest and the period in which the amount is paid under—
 
@@ -15,8 +15,6 @@
     - **(iii)** the cost method:
 
     - **(iv)** the fair dividend rate method.
-
-  - **(c)**
 
 ### Exclusion for interests in grey list companies
 
@@ -38,7 +36,9 @@
 
 ## History
 
+- Section CD 26(1) heading: substituted (with effect on 19 December 2007), on 7 September 2010, by section 197 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CD 26(1) heading: inserted (with effect on 1 April 2007), on 6 October 2009, by section 739(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 26(1): substituted (with effect on 19 December 2007), on 7 September 2010, by section 197 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CD 26(b): substituted, on 19 December 2007, by section 11 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Paragraph (b) was amended, as from 1 April 2007, by section 5(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting comparative value method, the deemed rate of return method, the cost method, or the fair dividend rate method for comparative value method or the deemed rate of return method. *See* section 5(3) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
 - Section CD 26(1)(b)(iv): amended (with effect on 1 April 2007), on 6 October 2009, by section 739(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

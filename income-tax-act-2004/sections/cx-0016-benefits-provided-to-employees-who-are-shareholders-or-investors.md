@@ -19,7 +19,7 @@
 
 - **(4)** Subsection (2) applies to non-cash benefits that would,—
 
-  - **(a)** if section CD 23 (Employee benefits) did not exist, be dividends under section CD 3 (Transfers of value generally) if provided to a person in their capacity as a shareholder:
+  - **(a)** if section CD 23 (Employee benefits) did not exist, be dividends under section CD 3 (Transfers of value generally) if provided to a person in their capacity as a shareholder; and
 
   - **(b)** if section CX 4 did not exist, be unclassified benefits if provided to a person in their capacity as an employee.
 
@@ -31,4 +31,5 @@
 
 ## History
 
+- Section CX 16(4)(a): amended (with effect on 21 December 2004), on 7 September 2010, by section 198(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Subsection (4)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
