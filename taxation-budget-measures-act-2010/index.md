@@ -13,7 +13,7 @@
 *Amendments to Income Tax Act 2007*
 
 - [Section 3: Income Tax Act 2007](sections/0003-income-tax-act-2007.md)
-- [Section 4: Withdrawals](sections/0004-withdrawals.md)
+- [Section 4: Withdrawals](sections/0004-withdrawals.md) *(repealed)*
 - [Section 5: Attributed income of certain investors in multi-rate PIEs](sections/0005-attributed-income-of-certain-investors-in-multi-rate-pies.md)
 - [Section 6: Calculation of tax liability or tax credit of multi-rate PIEs](sections/0006-calculation-of-tax-liability-or-tax-credit-of-multi-rate-pies.md)
 - [Section 7: Use of foreign tax credits by zero-rated and certain exiting investors](sections/0007-use-of-foreign-tax-credits-by-zero-rated-and-certain-exiting-investors.md)

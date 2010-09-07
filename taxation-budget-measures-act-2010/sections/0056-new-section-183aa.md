@@ -18,6 +18,12 @@ Before section 183A, the following is inserted:
 
 - **(4)** In this section, **GST transitional taxable period** means, for a taxpayer,—
 
-  - **(a)** a taxable period, as defined in the Goods and Services Tax Act 1985 (a *GST taxable period*), that includes 1 October 2010:
+  - **(a)** a taxable period, as defined in the Goods and Services Tax Act 1985 (a **GST taxable period**), that includes 1 October 2010:
 
-  - **(b)** a GST taxable period that includes 1 October 2010 and a later GST taxable period, if that later GST taxable period ends on or before 31 December 2010.
+  - **(b)** a GST taxable period that includes 1 October 2010 and a later GST taxable period, if that later GST taxable period ends on or before 31 December 2010:
+
+  - **(c)** a GST taxable period for which the taxpayer is required to make a return that includes an adjustment under section 78B of the Goods and Services Tax Act 1985 because of the change in the rate of goods and services tax on 1 October 2010.
+
+## History
+
+- Section 56: amended, on 7 September 2010, pursuant to section 174 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
