@@ -4,7 +4,7 @@
 
 - **(1)** An ICA company to which subsection (2) applies may be liable for imputation additional tax under—
 
-  - **(a)** subsection (3) as the company’s first liability under this section; or
+  - **(a)** subsection (3) as the company’s first liability under this section:
 
   - **(b)** subsection (5) as the company’s second liability under this section.
 
@@ -34,21 +34,25 @@
 
 ### Second liability
 
-- **(5)** The company is liable for an amount of imputation additional tax equal to the excess entitlement determined under subsection (6).
+- **(5)** The company is liable for an amount of imputation additional tax, equal to the excess entitlement determined under subsection (6), if a group of people hold common voting interests in the new group that exceed by 67% or more the common voting interests in the former group that are held by the same people immediately before the company joins the new group.
+
+### Possible liability under section OB 72B
+
+- **(5B)** The company is liable for an amount of imputation additional tax given by section OB 72B(8) if the requirements of that provision are met.
 
 ### Excess entitlement
 
 - **(6)** The company’s excess entitlement at a particular time is 1 of the following amounts:
 
-  - **(a)** zero, if the credit balance of the company’s imputation credit account at the time is equal to or more than—
+  - **(a)** zero, if the credit balance of the company's imputation credit account at the time is equal to or more than the amount (the *total refundable amount*) that is the total of the following:
 
-    - **(i)** the amount in the tax pooling account provided by or for the benefit of the company that is more than the company’s liability to pay income tax or provisional tax at the time; or
+    - **(i)** the amount in the tax pooling account provided by or for the benefit of the company that is more than the company's liability to pay income tax or provisional tax at the time:
 
-    - **(ii)** the company’s entitlement to a refund under sections RM 2, and RM 4 to RM 6 (which relate to refunds of excess tax); or
+    - **(ii)** the amount of the refund to which the company is entitled under sections RM 2 and RM 4 to RM 6 (which relate to refunds of excess tax), other than an amount affected by a restriction under section OB 72B(5); or
 
-  - **(b)** the total of the amounts referred to in paragraph (a)(i) and (ii) if no credit balance exists at the time; or
+  - **(b)** the total refundable amount, if there is no credit balance in the company's imputation credit account at the time; or
 
-  - **(c)** the excess of the credit balance over the total of the amounts referred to in paragraph (a)(i) and (ii), if paragraph (b) does not apply.
+  - **(c)** the excess of the total refundable amount over the credit balance in the company's imputation credit account at the time, if paragraph (b) does not apply.
 
 ### Due date
 
@@ -64,3 +68,13 @@
 - **(9)** For a liability under subsections (3) and (5), the company or another company in the new group may choose to satisfy the liability by applying an excess tax payment in discharging it.
 
 *Defined in this Act: amount, Commissioner, company, excess tax payment, ICA company, imputation additional tax, imputation credit account, imputation debit, income tax liability, income year, pay, provisional tax, tax loss, tax pooling account, tax year, wholly-owned group of companies*
+
+## History
+
+- Section OB 72(1)(a): amended (with effect on 1 March 2010), on 7 September 2010, by section 101(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 72(5): substituted (with effect on 1 March 2010), on 7 September 2010, by section 101(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 72(5B) heading: inserted (with effect on 1 March 2010), on 7 September 2010, by section 101(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 72(5B): inserted (with effect on 1 March 2010), on 7 September 2010, by section 101(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 72(6)(a): substituted (with effect on 1 March 2010), on 7 September 2010, by section 101(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 72(6)(b): substituted (with effect on 1 March 2010), on 7 September 2010, by section 101(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 72(6)(c): substituted (with effect on 1 March 2010), on 7 September 2010, by section 101(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

@@ -44,4 +44,4 @@
 
 - **(7)** An amalgamating company is allowed a deduction under section DV 15(3) (Amalgamated companies: property passing on resident’s restricted amalgamation) for an amount of depreciation loss for property transferred to the amalgamated company for the period beginning on the first day of the income year of amalgamation and ending on the day before the date of the amalgamation.
 
-*Defined in this Act: amalgamated company, amalgamating company, amortising property, amount, deduction, financial arrangement, income year, land, market value, resident’s restricted amalgamation, revenue account property, trading stock*
+*Defined in this Act: amalgamated company, amalgamating company, amortising property, amount, deduction, financial arrangement, income year, land, market value, resident’s restricted amalgamation, revenue account property*

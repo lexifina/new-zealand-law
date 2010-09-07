@@ -6,7 +6,7 @@
 
   - **(a)** the deduction is allowed under section DS 1 (Acquiring film rights):
 
-  - **(b)** the deduction is allowed under section DS 2 (Film production expenditure) and the film is one for which a government screen production payment is made.
+  - **(b)** the deduction is allowed under section DS 2 (Film production expenditure) and the film is one for which a large budget film grant is made.
 
 ### Timing of deduction: retention of film right
 
@@ -28,10 +28,13 @@
 
 - **(4)** In this section, **remaining deduction** means, for an income year, the amount of the deduction that has not been allocated to an earlier income year.
 
-*Defined in this Act: amount, completed, deduction, feature film, film, film income, film right, government screen production payment, income year, remaining deduction*
+*Defined in this Act: amount, completed, deduction, feature film, film, film income, film right, income year, large budget film grant, remaining deduction*
 
 ## History
 
 - Section EJ 5(1): substituted, on 1 April 2008, by section 361 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EJ 5(1)(b): substituted, on 1 January 2010, by section 124(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EJ 5(1)(b): amended (with effect on 1 January 2010), on 7 September 2010, by section 33(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EJ 5 list of defined terms *government screen production payment*: repealed (with effect on 1 January 2010), on 7 September 2010, by section 33(2)(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EJ 5 list of defined terms *government screen production payment*: inserted, on 1 January 2010, by section 124(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EJ 5 list of defined terms *large budget film grant*: inserted (with effect on 1 January 2010), on 7 September 2010, by section 33(2)(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

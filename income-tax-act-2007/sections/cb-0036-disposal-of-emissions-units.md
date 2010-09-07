@@ -28,6 +28,10 @@
 
 - **(4)** The person is treated as selling the unit for an amount of zero if the person surrenders the emissions unit for emissions in relation to post-1989 forest land.
 
+### Surrender of unit: under forest sink covenant
+
+- **(4B)** The person is treated as selling the unit for an amount of zero if the person transfers the emissions unit to the Crown under a forest sink covenant under section 67Y of the Forests Act 1949.
+
 ### Surrender of unit: deforestation of some pre-1990 forest land
 
 - **(5)** The person is treated as selling the unit for an amount of zero if—
@@ -36,9 +40,13 @@
 
   - **(b)** the person would derive income, other than exempt income or excluded income, from a disposal of the land without timber at the time of the surrender.
 
-### Surrender of post-1989 forest land unit: emissions not relating to post-1989 forest land
+### Surrender of post-1989 forest land emissions unit or forest sink emissions unit: for other purposes
 
-- **(6)** The person is treated as selling a post-1989 forest land emissions unit for an amount equal to the unit's market value if the person surrenders the emissions unit other than for emissions in relation to post-1989 forest land.
+- **(6)** The person is treated as selling a post-1989 forest land emissions unit or forest sink emissions unit for an amount equal to the unit's market value if the person surrenders the emissions unit other than—
+
+  - **(a)** for emissions in relation to post-1989 forest land:
+
+  - **(b)** by a transfer to the Crown under a forest sink covenant under section 67Y of the Forests Act 1949.
 
 ### Surrender of unit: free unit other than forest land unit
 
@@ -56,13 +64,26 @@
 
   - **(b)** the unit's cost, otherwise.
 
-### Excluded income: post-1989 forest land emissions unit
+### Excluded income: pre-1990 forest land emissions unit
 
 - **(9)** Section CX 51B (Disposal of pre-1990 forest land emissions units) applies to the disposal to another person of a pre-1990 forest land emissions unit.
 
-*Defined in this Act: amount, employee, employer, exempt income, overtime, pay*
+### Excluded income: fishing quota emissions unit
+
+- **(10)** Section CX 51C (Disposal of fishing quota emissions units) applies to the disposal to another person of a fishing quota emissions unit.
+
+*Defined in this Act: amount, employee, employer, exempt income, fishing quota emissions unit, forest sink emissions unit, overtime, pay*
 
 ## History
 
 - Section CB 36: substituted (with effect on 1 January 2009), on 6 October 2009, by section 10 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CB 36: added, on 26 September 2008, by section 68 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section CB 36(4B) heading: inserted (with effect on 1 January 2009), on 7 September 2010, by section 6(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36(4B): inserted (with effect on 1 January 2009), on 7 September 2010, by section 6(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36(6) heading: substituted (with effect on 1 January 2009), on 7 September 2010, by section 6(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36(6): substituted (with effect on 1 January 2009), on 7 September 2010, by section 6(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36(9) heading: substituted (with effect on 1 January 2009), on 7 September 2010, by section 6(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36(10) heading: added (with effect on 1 July 2010), on 7 September 2010, by section 6(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36(10): added (with effect on 1 July 2010), on 7 September 2010, by section 6(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36 list of defined terms *fishing quota emissions unit*: inserted (with effect on 1 July 2010), on 7 September 2010, by section 6(5)(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36 list of defined terms *forest sink emissions unit*: inserted (with effect on 1 January 2009), on 7 September 2010, by section 6(5)(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

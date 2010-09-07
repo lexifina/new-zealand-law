@@ -2,7 +2,11 @@
 
 ### When this section applies
 
-- **(1)** This section applies in a tax year when a consolidated imputation group pays an intermediary an amount that gives rise to an imputation credit under sections OP 8 and OP 9, and the amount is later refunded by the intermediary from the tax pooling account.
+- **(1)** This section applies for a consolidated imputation group when—
+
+  - **(a)** the group has an entitlement to an amount in a tax pooling account and has an imputation credit for the entitlement under sections OP 8 and OP 9; and
+
+  - **(b)** the intermediary refunds the amount from the tax pooling account to the group.
 
 ### Debit
 
@@ -24,3 +28,7 @@
   - **(c)** the last day of the previous tax year for the remainder of the imputation debit.
 
 *Defined in this Act: amount, consolidated imputation group, deposit, imputation credit, imputation credit account, imputation debit, intermediary, pay, tax pooling account, tax year*
+
+## History
+
+- Section OP 32(1): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 107(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

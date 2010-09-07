@@ -14,6 +14,8 @@
 
   - **(e)** are not replacement forest land emissions units; and
 
+  - **(eb)** are not fishing quota emissions units; and
+
   - **(f)** are not assigned a cost under subsection (3)(a) for an earlier income year.
 
 ### Value at end of income year
@@ -74,8 +76,10 @@
 
   - **(b)** if paragraph (a) does not apply, the number of days in the emissions unit period.
 
-*Defined in this Act: emissions unit, income year*
+*Defined in this Act: emissions unit, fishing quota emissions unit, income year*
 
 ## History
 
 - Section ED 1B: inserted (with effect on 1 January 2009), on 6 October 2009, by section 116 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ED 1B(1)(eb): inserted (with effect on 1 July 2010), on 7 September 2010, by section 29(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section ED 1B list of defined terms *fishing quota emissions unit*: inserted (with effect on 1 July 2010), on 7 September 2010, by section 29(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

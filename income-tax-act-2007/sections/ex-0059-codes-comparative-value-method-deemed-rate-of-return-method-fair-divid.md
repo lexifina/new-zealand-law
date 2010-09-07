@@ -48,7 +48,7 @@
 
 - **(4)** The interest is not trading stock in the period and accordingly subpart EB (Valuation of trading stock (including dealer’s livestock)) does not apply.
 
-*Defined in this Act: amount, attributing interest, calculation method, company, comparative value method, cost method, deduction, deemed rate of return method, direct income interest, dividend, fair dividend rate method, FIF, FIF income, FIF loss, foreign PIE equivalent, grey list company, income, life insurance, loss, portfolio investment entity, trading stock*
+*Defined in this Act: amount, attributing interest, calculation method, company, comparative value method, cost method, deduction, deemed rate of return method, direct income interest, dividend, fair dividend rate method, FIF, FIF income, FIF loss, foreign PIE equivalent, grey list company, income, life insurance, loss, portfolio investment entity*
 
 ## History
 

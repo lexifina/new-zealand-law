@@ -18,13 +18,17 @@
 ### Amount of credit
 
 - **(2)** The investor has a tax credit for the income year in which the PIE's tax year ends.
-  The amount of the credit is equal to the amount of income tax paid by the PIE in relation to the attributed PIE income, and may be used to satisfy the investor's income tax liability for the tax year.
+  The amount of the credit is equal to the amount of income tax liability satisfied by the PIE in relation to the attributed PIE income, and may be used to satisfy the investor's income tax liability for the tax year.
 
-*Defined in this Act: amount, attributed PIE income, excluded income, income, income year, investor, multi-rate PIE, pay, PIE, prescribed investor rate, tax credit, tax year*
+*Defined in this Act: amount, attributed PIE income, excluded income, income, income year, investor, multi-rate PIE, PIE, prescribed investor rate, tax credit, tax year*
 
 ## History
 
+- Section LS 2(2) (as it read immediately before substitution on 1 April 2010, relating to the period between 1 April 2008 to 31 March 2010): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 90(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section LS 2 list of defined terms *pay* (as it read immediately before substitution on 1 April 2010, relating to the period between 1 April 2008 to 31 March 2010): repealed (with effect on 1 April 2008), on 7 September 2010, by section 90(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section LS 2: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 348(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LS 2(1): substituted (with effect on 1 April 2009), on 6 October 2009, by section 347(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LS 2(1)(a): amended, on 1 April 2010, by section 347(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LS 2(1)(b)(ii): amended, on 1 April 2010 (applying for income years beginning on or after 1 April 2010), by section 83(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LS 2(2): amended (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 91(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section LS 2 list of defined terms *pay*: repealed (with effect on 1 April 2010), on 7 September 2010, by section 91(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

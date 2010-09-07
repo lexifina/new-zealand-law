@@ -16,6 +16,10 @@
 
   - **(b)** a company that is resident in New Zealand but is treated under and for the purposes of a double tax agreement, as not resident in New Zealand; or
 
-  - **(c)** no longer a qualifying company under section HA 11(4) because its status as an LAQC has ended.
+  - **(c)** no longer a qualifying company under section HA 11B(1) because its status as an LAQC has ended.
 
 *Defined in this Act: company, double tax agreement, flat-owning company, income year, LAQC, qualifying company, resident in New Zealand, shareholder*
+
+## History
+
+- Section HA 6(2)(c): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 58(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

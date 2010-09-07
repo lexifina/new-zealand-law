@@ -199,7 +199,7 @@
 
   - **(b)** the CFC is a network operator under the Telecommunications (Interception Capability) Act 2004 (a **network operator**), or—
 
-    - **(i)** a group of persons has, for the whole of the CFC's accounting period, voting interests and, if a market circumstance exists, market value interests, of more than 50% in the CFC; and
+    - **(i)** a group of persons has, for the whole of the CFC's accounting period, voting interests and, if a market value circumstance exists, market value interests, of more than 50% in the CFC; and
 
     - **(ii)** the group of persons also has, for the whole of the CFC's accounting period, voting interests and, if a market value circumstance exists, market value interests, of more than 50% in a network operator; and
 
@@ -271,6 +271,7 @@
 - Section EX 20B(5)(a)(i): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 157(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 20B(9)(c): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 157(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 20B(11)(b): substituted (with effect on 30 June 2009), on 7 December 2009, by section 23(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20B(11)(b)(i): amended (with effect on 30 June 2009), on 7 September 2010 (applying for the income years beginning on or after 1 July 2009), by section 43(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EX 20B list of defined terms *group of persons*: inserted (with effect on 30 June 2009), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B list of defined terms *market value circumstance*: inserted (with effect on 30 June 2009), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B list of defined terms *market value interest*: inserted (with effect on 30 June 2009), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

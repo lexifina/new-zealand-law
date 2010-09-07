@@ -14,7 +14,7 @@
 
   - **(a)** the month in column H, if—
 
-    - **(i)** the person’s return of income for the income year was linked to a tax agent as described in subsection (3); or
+    - **(i)** the person’s return of income for the income year was linked to a tax agent as described in subsection (4); or
 
     - **(ii)** the person has asked for an income statement under section 80C of the Tax Administration Act 1994 or has been sent an income statement under section 80D of that Act, and the Commissioner has been notified that a tax agent will respond to the income statement sent to the person; or
 
@@ -37,3 +37,4 @@
 ## History
 
 - Section RA 13(1)(b): amended (with effect from 1 April 2008), on 29 May 2008, by section 38(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RA 13(2)(a)(i): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 112(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

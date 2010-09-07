@@ -14,11 +14,23 @@ A contract payment that relates to a non-resident contractor’s contract activi
 
 - **(c)** to a person acting on behalf of the non-resident contractor.
 
-### Part B: Payments of company directors’ fees, examiners’ fees, or honoraria
+### Part B: Payments of company directors’ fees, examiners’ fees, honoraria, and other payments
 
 ## 1
 
 A payment of a company director’s fee, or an examiner’s fee, or an honorarium, has a 0.33 rate of tax for each dollar of the payment.
+
+## 1B
+
+A payment has a 0.33 rate of tax for each dollar of the payment, if it is for work or services performed by––
+
+- **(a)** a local government elected representative:
+
+- **(b)** an official of a community organisation, society, or club:
+
+- **(c)** a chair or member of a committee, board, or council:
+
+- **(d)** an official, chair, or member of a body or organisation similar to one described in paragraph (b) or (c).
 
 ## 2
 
@@ -31,6 +43,10 @@ In this part, **examiner’s fee** means fees or remuneration for work or servic
 - **(c)** examining a candidate orally:
 
 - **(d)** examining a candidate’s practical work or performance.
+
+> Schedule 4 Part B heading: amended (with effect on 1 April 2008), on 7 September 2010, by section 121(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+> Schedule 4 Part B clause 1B: inserted (with effect on 1 April 2008), on 7 September 2010, by section 121(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 ### Part C: Payments for work or services relating to primary production
 
@@ -64,15 +80,13 @@ In this part,—
 
 **cultivation contract work—**
 
-- **(a)** means work or services provided under a contract or arrangement on or in connection with land that is used for the cultivation of fruit crops, vegetables, orchards, or vineyards:
+- **(a)** means work or services provided under a contract or arrangement—
 
-- **(b)** includes work or services provided—
+  - **(i)** for the supply of labour, or substantially for the supply of labour; and
 
-  - **(i)** under a contract or arrangement for the supply of labour, or substantially for the supply of labour:
+  - **(ii)** on or in connection with land that is used or intended to be used for the cultivation of fruit crops, vegetables, orchards, or vineyards:
 
-  - **(ii)** in relation to land that is intended to be used for the cultivation of fruit crops, vegetables, orchards, or vineyards:
-
-- **(c)** does not include work or services provided by—
+- **(b)** excludes work or services provided by—
 
   - **(i)** a post-harvest facility:
 
@@ -93,6 +107,8 @@ In this part,—
 - **(f)** planting or cutting flax:
 
 - **(g)** threshing, chaffcutting, hay making, hay baling, or harvesting or gathering crops
+
+> Schedule 4 Part C clause 2 *cultivation contract work*: substituted (with effect on 1 April 2010), on 7 September 2010, by section 121(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 > Schedule 4 Part C clause 2 *cultivation contract work*: added, on 1 April 2010, by section 579(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 

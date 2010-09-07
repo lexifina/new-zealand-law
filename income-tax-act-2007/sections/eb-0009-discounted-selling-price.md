@@ -39,7 +39,7 @@
 
   - **(b)** include all costs that sections EB 6 to EB 8 require to be included.
 
-*Defined in this Act: closing stock, cost, financial statements, income year, NZIAS 2, trading stock, turnover*
+*Defined in this Act: closing stock, cost, financial statements, income year, NZIAS 2, turnover*
 
 ## History
 

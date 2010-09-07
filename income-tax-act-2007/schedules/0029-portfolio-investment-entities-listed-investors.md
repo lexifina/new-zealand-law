@@ -20,6 +20,10 @@
 
 - **(8)** A boutique investor class, treating interests combined under section HM 16 as held by 1 person.
 
+- **(9)** A community trust.
+
+> Schedule 29 Part A item 9: added (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 123(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
 ### B
 
 - **(1)** A superannuation fund established under the proposal for the restructuring of the National Provident Fund required by the National Provident Fund Restructuring Act 1990.
@@ -28,7 +32,7 @@
 
 - **(3)** A public unit trust.
 
-- **(4)** A community trust.
+- **(4)**
 
 - **(5)** A superannuation fund that—
 
@@ -37,6 +41,8 @@
   - **(ii)** would, if treated as a unit trust, meet the requirements of 1 or more of paragraphs (a) and (c) to (e) of the definition of **public unit trust**; and
 
   - **(iii)** has no investor, other than its manager or trustee, who can control its investment decisions.
+
+> Schedule 29 Part B item 4: repealed (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 123(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 ## History
 

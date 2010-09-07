@@ -16,4 +16,4 @@
 
   - **(b)** does not include an amount of input tax for the supply of the replacement trading stock to the person.
 
-*Defined in this Act: closing stock, financial statements, income year, input tax, trading stock*
+*Defined in this Act: closing stock, financial statements, income year, input tax*

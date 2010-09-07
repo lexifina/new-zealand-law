@@ -36,6 +36,8 @@ CORSO (Incorporated)
 
 Cry for the World Foundation New Zealand Humanitarian Aid Fund
 
+Cure Kids
+
 Cyclone Ofa Relief Fund
 
 Cyclone Val Relief Fund
@@ -183,6 +185,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 > Schedule 32 *Childfund New Zealand Limited*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Schedule 32 *Christian Children's Fund of New Zealand Limited (CCFNZ)*: repealed, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Schedule 32 *Cure Kids*: inserted (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 124(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 > Schedule 32 *Hamlin Charitable Fistula Hospitals Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 

@@ -8,7 +8,7 @@
 
   - **(b)** a single New Zealand resident holds a control interest of 40% or more unless at the same time—
 
-    - **(i)** another person also holds a 40% or more control interest in the same control interest category; and
+    - **(i)** the person's control interest is less than or equal to a control interest in the same category held by another person; and
 
     - **(ii)** the other person is not a New Zealand resident; and
 
@@ -38,6 +38,7 @@
 
 ## History
 
+- Section EX 1(1)(b)(i): substituted (with effect on 1 April 2008), on 7 September 2010, by section 42(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EX 1(2): amended, on 1 April 2008, by section 381 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 1(2)(a): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 149(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 1(2)(b)(ii): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 149(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

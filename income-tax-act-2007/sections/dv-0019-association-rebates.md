@@ -2,11 +2,11 @@
 
 ### When this section applies
 
-- **(1)** This section applies when an association,—
+- **(1)** This section applies when an association—
 
-  - **(a)** enters into a mutual transaction from which it derives income to which section CB 33 (Amounts derived by mutual associations) applies; and
+  - **(a)** enters into a mutual transaction; and
 
-  - **(b)** in relation to the transactions, pays association rebates to its members.
+  - **(b)** in relation to the transaction, pays an association rebate to a member.
 
 ### Deduction
 
@@ -18,7 +18,7 @@
 
 ### Allocation
 
-- **(3)** The deduction is allowed in the income year in which the association derives the income referred to in section CB 33.
+- **(3)** The deduction is allowed in the income year corresponding to the accounting year for which the association rebate is paid.
 
 ### Amount paid
 
@@ -54,4 +54,10 @@
 - **(8)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
 
-*Defined in this Act: amount, assessable income, association, association rebate, capital limitation, deduction, general permission, imputation credit, income, income year, member, mutual transaction, net income, net loss, pay, share, statutory producer board*
+*Defined in this Act: accounting year, amount, assessable income, association, association rebate, capital limitation, deduction, general permission, imputation credit, income, income year, member, mutual transaction, net income, net loss, pay, share, statutory producer board*
+
+## History
+
+- Section DV 19(1): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 25(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section DV 19(3): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 25(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section DV 19 list of defined terms *accounting year*: inserted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 25(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

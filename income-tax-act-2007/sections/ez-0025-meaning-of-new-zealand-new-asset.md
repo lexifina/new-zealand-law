@@ -36,4 +36,4 @@
 
   - **(b)** not an item or part of an item that qualified for a deduction for depreciation under the Income Tax Act 1976 for a period before the date on which the person acquired it.
 
-*Defined in this Act: acquire, new asset, New Zealand, New Zealand-new asset, trading stock*
+*Defined in this Act: acquire, new asset, New Zealand, New Zealand-new asset*

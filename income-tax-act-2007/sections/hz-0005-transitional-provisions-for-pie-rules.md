@@ -19,10 +19,11 @@
 
   - **(a)** a PIE rule that repeals an old law and replaces it with a new law:
 
-  - **(b)** a PIE rule that is amended after the commencement of section 292(2) of this Act, with effect from the date on which the amendment comes into force.
+  - **(b)** a PIE rule that is amended after the commencement of section 292(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009, with effect from the date on which the amendment comes into force.
 
 *Defined in this Act: PIE rules, portfolio investment entity*
 
 ## History
 
 - Section HZ 5: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 295(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HZ 5(3)(b): amended (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 80(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

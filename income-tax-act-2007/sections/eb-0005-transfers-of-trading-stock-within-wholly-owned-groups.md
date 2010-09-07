@@ -27,4 +27,4 @@
 - **(3)** If the companies stop being part of the same wholly-owned group, company B is treated as disposing of and reacquiring the trading stock for its market value at the time.
   If the market value of the trading stock cannot be determined separately from other property, its market value at the time company B acquired it is treated as its value.
 
-*Defined in this Act: business, closing stock, Commissioner, company, cost, income year, market value, net income, resident in New Zealand, trading stock, wholly-owned group of companies*
+*Defined in this Act: business, closing stock, Commissioner, company, cost, income year, market value, net income, resident in New Zealand, wholly-owned group of companies*

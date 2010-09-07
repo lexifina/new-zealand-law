@@ -24,4 +24,4 @@
 
 - **(4)** The value of the excepted financial arrangements or share-lending right, calculated under section ED 1 (Valuation of excepted financial arrangements), is income of the person in the income year.
 
-*Defined in this Act: excepted financial arrangement, income, income year, original share, revenue account property, share-lending right, share supplier, trading stock*
+*Defined in this Act: excepted financial arrangement, income, income year, original share, revenue account property, share-lending right, share supplier*

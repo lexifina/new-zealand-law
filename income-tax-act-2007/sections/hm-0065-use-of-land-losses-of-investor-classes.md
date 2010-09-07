@@ -12,12 +12,28 @@
 
 - **(3)** For the purposes of this section, a **land loss** means a tax loss under section HM 35(7) of an investor class of a PIE for a calculation period if, at the end of the period, the class has, through the investor interests of the members of the class, an entitlement to the distribution of the proceeds of the PIE's investments that—
 
-  - **(a)** are investments in land or shares in a land investment company; and
+  - **(a)** are an investment of the type listed in subsection (4); and
 
   - **(b)** have a value that is more than 50% of the market value of all the PIE's investments in which the class has the entitlement.
 
-*Defined in this Act: amount, calculation period, investor class, investor interest, land, land investment company, land loss, loss balance, market value, multi-rate PIE, pay, PIE, quarter, share, tax loss, taxable income*
+### Investment types
+
+- **(4)** For the purposes of subsection (3)(a), the investment must be—
+
+  - **(a)** an investment in land:
+
+  - **(b)** an investment in a land investment company that is resident in New Zealand:
+
+  - **(c)** an investment in a non-resident land investment company in which the investor class has a voting interest of more than 20%.
+
+*Defined in this Act: amount, calculation period, investor class, investor interest, land, land investment company, land loss, loss balance, market value, multi-rate PIE, non-resident, pay, PIE, quarter, resident in New Zealand, share, tax loss, taxable income, voting interest*
 
 ## History
 
 - Section HM 65: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 65(3)(a): substituted (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 73(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HM 65(4) heading: added (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 73(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HM 65(4): added (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 73(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HM 65 list of defined terms *non-resident*: inserted (with effect on 1 April 2010), on 7 September 2010, by section 73(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HM 65 list of defined terms *resident in New Zealand*: inserted (with effect on 1 April 2010), on 7 September 2010, by section 73(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HM 65 list of defined terms *voting interest*: added (with effect on 1 April 2010), on 7 September 2010, by section 73(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

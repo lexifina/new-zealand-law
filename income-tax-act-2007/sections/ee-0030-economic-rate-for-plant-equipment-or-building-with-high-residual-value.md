@@ -28,7 +28,7 @@
 
   - **(a)** obtains a figure by applying the formula in subsection (4) to items of that kind; and
 
-  - **(b)** rounds the figure up or down to the nearest rate specified in schedule 12, column 1 (Old banded rates of depreciation); and
+  - **(b)** rounds the figure up or down to the nearest rate specified in schedule 11, column 1 (New banded rates of depreciation); and
 
   - **(c)** sets the same rate for some or all of the kinds of items of depreciable property that are similar to one another, if the Commissioner thinks it is appropriate to do so having regard to—
 
@@ -59,4 +59,5 @@
 ## History
 
 - Section EE 30(1)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 118 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EE 30(3)(b): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 30(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EE 30 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).

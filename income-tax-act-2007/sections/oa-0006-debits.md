@@ -2,7 +2,7 @@
 
 ### What this section does
 
-- **(1)** This section defines the debits that arise under this Part in a memorandum account.
+- **(1)** An ICA company has an imputation credit for an amount representing an entitlement to funds held in a tax pooling account if the intermediary transfers the entitlement from another person to the company.
 
 ### Imputation debits
 

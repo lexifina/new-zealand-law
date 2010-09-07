@@ -24,10 +24,14 @@
 
   - **(a)** the service provider is an adult employed substantially full-time in the business of the company; and
 
-  - **(b)** the service provider participates in the management of the company; and
+  - **(b)** the service provider participates in the management or administration of the company; and
 
   - **(c)** the amount provided to the service provider was not influenced by their relationship with a shareholder or director; and
 
   - **(d)** the service provider is a New Zealand resident.
 
 *Defined in this Act: close company, Commissioner, company, director, dividend, New Zealand resident, shareholder*
+
+## History
+
+- Section GB 25(3)(b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 53(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

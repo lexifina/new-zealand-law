@@ -15,7 +15,7 @@
 
     - **(i)** the amount of the life insurer’s closing capital guarantee reserve for the class of policies, for the income year before the current year; or
 
-    - **(ii)** the amount of the life insurer’s capital guarantee reserve under subsection (3) for the class of policies, calculated at the beginning of the current year, if the life insurer has no closing capital guarantee reserve for the income year before the current year:
+    - **(ii)** the amount that would be the capital guarantee reserve for the class of policies, using subsection (3) with necessary modifications, calculated at the end of the income year before the current year, if the life insurer has no closing capital guarantee reserve for the income year before the current year:
 
   - **(b)** *closing capital guarantee reserve* is the amount of the life insurer’s capital guarantee reserve under subsection (3) for the class of policies, calculated at the end of the current year.
 
@@ -37,3 +37,4 @@
 ## History
 
 - Section EY 27: substituted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 27(2)(a)(ii): amended (with effect on 1 July 2010), on 7 September 2010, by section 49(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

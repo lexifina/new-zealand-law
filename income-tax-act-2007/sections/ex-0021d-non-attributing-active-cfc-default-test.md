@@ -70,7 +70,7 @@
 
 ### Attributable adjustments
 
-- **(7)** *Attributable adjustments* is the total of amounts included in the item attributable, in subsection (6), that are—
+- **(7)** *Attributable adjustments* is the total of amounts included in the item *attributable*, in subsection (6), that are—
 
   - **(a)** if the interest holder chooses that this paragraph apply, income derived from the supply of personal services—
 
@@ -105,4 +105,5 @@
 ## History
 
 - Section EX 21D: inserted (with effect on 30 June 2009), on 6 October 2009, by section 162(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21D(7): amended (with effect on 30 June 2009), on 7 September 2010, by section 44 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EX 21D(7)(b): amended (with effect on 30 June 2009), on 7 December 2009, by section 27(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

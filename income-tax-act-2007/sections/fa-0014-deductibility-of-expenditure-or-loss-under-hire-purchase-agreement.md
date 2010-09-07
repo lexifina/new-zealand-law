@@ -16,4 +16,4 @@
 
 - **(4)** The seller is denied a deduction under section DB 14 or DB 31 (which relate to debts sold at a discount and bad debts) for an amount owing under the hire purchase agreement.
 
-*Defined in this Act: amount, deduction, hire purchase agreement, income year, net income, trading stock*
+*Defined in this Act: amount, deduction, hire purchase agreement, income year, net income*

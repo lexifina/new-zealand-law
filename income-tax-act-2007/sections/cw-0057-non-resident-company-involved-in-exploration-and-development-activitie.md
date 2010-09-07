@@ -6,7 +6,7 @@
 
   - **(a)** starts on the beginning of the 2005–06 income year for the non-resident company; and
 
-  - **(b)** ends on 31 December 2009.
+  - **(b)** ends on 31 December 2014.
 
 ### Some definitions
 
@@ -27,3 +27,7 @@
   - **(c)** a permit area or part of a permit area.
 
 *Defined in this Act: amount, exempt income, exploration and development activities, exploratory well, New Zealand, non-resident company, offshore permit area, permit area*
+
+## History
+
+- Section CW 57(1)(b): substituted (with effect on 31 December 2009), on 7 September 2010, by section 14 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

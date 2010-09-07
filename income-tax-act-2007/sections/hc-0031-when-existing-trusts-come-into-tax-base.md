@@ -47,4 +47,4 @@
 
 - **(6)** For the purposes of subsections (1) and (3)(b), assessable income does not include an amount derived only as non-resident passive income.
 
-*Defined in this Act: amount, assessable income, business, charitable trust, consideration, depreciation loss, financial arrangement, financial arrangements rules, income, income tax, income tax liability, income year, non-resident, non-resident passive income, pay, resident in New Zealand, settlor, trading stock, trustee, trustee income*
+*Defined in this Act: amount, assessable income, business, charitable trust, consideration, depreciation loss, financial arrangement, financial arrangements rules, income, income tax, income tax liability, income year, non-resident, non-resident passive income, pay, resident in New Zealand, settlor, trustee, trustee income*

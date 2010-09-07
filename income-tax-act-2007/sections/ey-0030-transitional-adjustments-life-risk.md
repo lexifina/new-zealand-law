@@ -9,41 +9,39 @@
 
   - **(b)** the life insurer being sold, or the life insurer selling its rights and obligations under the old policy.
 
+### Separation of products into separate policies for purposes of transitional adjustment
+
+- **(1B)** If a life insurance policy is comprised of 2 or more life insurance product types that are capable of being sold separately, and the life insurance cover amounts for each product type are separately identified in the policy, then each of the product types may be treated as a separate life insurance policy for the purposes of this section.
+
 ### Life insurance policies
 
-- **(2)** This section applies to a life insurance policy, excluding an annuity, a group life master policy, credit card repayment insurance, and an workplace group policy, if the policy is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day for the policy which is issued after that day, and––
+- **(2)** This section applies to a life insurance policy, excluding an annuity, a multiple life policy through which the life insurer can look to the individual lives covered, credit card repayment insurance, and a workplace group policy, if the policy is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day for the policy which is issued after that day, and––
 
   - **(a)** the life insurer has no policyholder base income or policyholder base allowable deduction for the policy; and
 
   - **(b)** the policy meets the relevant requirements for the relevant period described in subsection (5)(a) to (c); and
 
-  - **(c)** the amount of life insurance cover does not increase for a cover review period that is wholly or partly in the relevant income year by more than the greater of––
+  - **(c)** the amount of life insurance cover at the finish of a cover review period, or at the finish of any shorter period, if the life insurer chooses to measure within the cover review period, has not increased by more than the greater of 10% and the percentage change in the consumer price index for the relevant period, as compared to the amount of life insurance cover at the beginning of the relevant cover review period; and
 
-    - **(i)** 10% of the insurance cover at the beginning of the cover review period; and
+  - **(d)** no new or replacement individual life is covered for a period beginning after the grandparenting start day.
 
-    - **(ii)** the percentage change in consumer price index for the cover review period.
+### Multiple life policies
 
-### Group life master policies
-
-- **(3)** This section applies to a group life master policy, if the policy is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day for the policy which is issued after that day, and––
+- **(3)** This section applies to a multiple life policy through which the life insurer can look to the individual lives covered, if the policy is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day for the policy which is issued after that day, and––
 
   - **(a)** the life insurer has no policyholder base income or policyholder base allowable deduction for the policy; and
 
-  - **(b)** the policy meets the requirements for the period described in subsection (5)(c), or, looking through to the individual lives covered, to the extent to which the policy meets the requirements for the period described in subsection (5)(a); and
+  - **(b)** the policy meets the requirements for the period described in subsection (5)(c), or, looking through to the individual lives covered, to the extent to which the policy meets the requirements for the period described in subsection (5)(a) or (b); and
 
   - **(c)** to the extent to which, looking through to the individual lives covered, the cover was first in place before the grandparenting start day; and
 
   - **(d)** the substantial and material terms and conditions of the policy do not change on or after the grandparenting start day; and
 
-  - **(e)** the amount of life insurance cover, looking through to the individual lives covered, does not increase for a cover review period that is wholly or partly in the relevant income year by more than the greater of––
-
-    - **(i)** 10% of the life insurance cover at the beginning of the cover review period; and
-
-    - **(ii)** the percentage change in consumer price index for the cover review period.
+  - **(e)** to the extent to which, looking through to the individual lives covered, the amount of life insurance cover at the finish of a cover review period, or at the finish of any shorter period, if the life insurer chooses to measure within the cover review period, has not increased by more than the greater of 10% and the percentage change in the consumer price index for the relevant period, as compared to the amount of life insurance cover at the beginning of the relevant cover review period.
 
 ### Credit card repayment insurance and workplace group policies
 
-- **(4)** This section applies to a credit card repayment insurance and to an workplace group policy, if the policy is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day, and––
+- **(4)** This section applies to a credit card repayment insurance and to a workplace group policy, if the policy is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day, and––
 
   - **(a)** the life insurer has no policyholder base income or policyholder base allowable deduction for the policy; and
 
@@ -63,7 +61,7 @@
 
     - **(ii)** finishes on the day that the policy ceases to be in force:
 
-  - **(b)** for a life insurance policy for which the premium is set for a continuous period beginning before the grandparenting start day and the premium does not go up in the period (the *continuous rate period*), the period that starts on the grandparenting start day and ends on the later of the following:
+  - **(b)** for a life insurance policy for which the premium is set for a continuous period beginning before the grandparenting start day and for which the premium does not go up in that period (the *continuous rate period*) ignoring any increase directly linked to the percentage change in the consumer price index if that increase was the subject of agreement before the grandparenting start day, the period that starts on the grandparenting start day and ends on the later of the following:
 
     - **(i)** the day that is the last day of the continuous rate period:
 
@@ -81,13 +79,21 @@
 
     - **(ii)** the day that is before the 3 years anniversary of the grandparenting start day.
 
+### When this section does not apply: life insurance cover increase for whole cover review period
+
+- **(5B)** This section does not apply for a policy for the whole of an income year if a cover review period finishes in the year and, for that cover review period, there has been an increase in the amount of life insurance cover as described in subsection (2)(c) or (3)(e) and the life insurer has not made an election for measuring within the cover review period under those subsections.
+
+### When this section does not apply: continuity
+
+- **(5C)** This section does not apply for a policy for any period after this section has ceased to apply for the policy.
+
 ### When this section does not apply: once-only opt out
 
 - **(6)** This section does not apply to a class of policies after the life insurer irrevocably chooses in a notice received by the Commissioner that this section does not apply for the class.
 
 ### Adjustment
 
-- **(7)** For the income year, a life insurer has an amount of shareholder base allowable deduction calculated for a class of policies using the formula––
+- **(7)** A life insurer has an amount of shareholder base allowable deduction for a policy calculated using the following formula, to the extent to which this section applies for the relevant income year for the policy––
 
 |  | premiums − total net reserving amounts − (1.2 × expected death strain). |
 | --- | --- |
@@ -96,11 +102,11 @@
 
 - **(8)** In the formula,—
 
-  - **(a)** *premiums* is the life insurer’s total premiums for the income year for the policies, but subtracting relevant life reinsurance premiums:
+  - **(a)** *premiums* is the life insurer’s total premiums for the income year or part of the income year, as applicable, for the policy, but subtracting relevant life reinsurance premiums:
 
-  - **(b)** *total net reserving amounts* is the total of reserving amounts for the income year under sections EY 24 to EY 27, but treating amounts that are shareholder base income as negative amounts, and amounts that are shareholder base allowable deductions as positive amounts:
+  - **(b)** *total net reserving amounts* is the total of reserving amounts for the income year or part of the income year, as applicable, for the policy, under sections EY 24 to EY 27, but treating amounts that are shareholder base income as negative amounts, and amounts that are shareholder base allowable deductions as positive amounts:
 
-  - **(c)** *expected death strain* is the amount calculated under the expected death strain formula (life) in accordance with sections EZ 53 to EZ 60 (which relate to the transitional adjustment for expected death strain) for the income year.
+  - **(c)** *expected death strain* is the amount calculated under the expected death strain formula (life) in accordance with sections EZ 53 to EZ 60 (which relate to the transitional adjustment for expected death strain) for the income year or part of the income year, as applicable, for the policy.
 
 ### Negative amounts
 
@@ -116,7 +122,7 @@
 
 ### Meaning of credit card repayment insurance
 
-- **(11)** **Credit card repayment insurance** means a life insurance policy, if the benefits of the cover are for the repayment of an outstanding debt balance of a credit card.
+- **(11)** **Credit card repayment insurance** means a life insurance policy, if the benefits of the cover are for the repayment of an outstanding debt balance of a credit card, or life reinsurance to the extent to which it reinsures such a life insurance policy.
 
 ### Meaning of employer sponsored group policies
 
@@ -130,41 +136,82 @@
 
   - **(b)** a life insurer's early life regime application day, if the life insurer irrevocably chooses that day as their grandparenting start day.
 
-### Meaning of group life master policies
+### Meaning of multiple life policy
 
-- **(14)** **Group life master policy** means a life insurance policy with multiple individual's life insurance cover grouped under it, if the group of individuals is identified in the policy and the general public are excluded.
-  Life reinsurance policies are group life master policies but credit card repayment insurance and workplace group policies are not group life master policies.
+- **(14)** **Multiple life policy**—
+
+  - **(a)** means a life insurance policy with multiple individuals' life insurance cover grouped under it, if the group of individuals is identified in the policy:
+
+  - **(b)** does not include—
+
+    - **(i)** a workplace group policy:
+
+    - **(ii)** credit card repayment insurance:
+
+    - **(iii)** life reinsurance to the extent to which it reinsures a workplace group policy or credit card repayment insurance.
 
 ### Meaning of workplace group policy
 
-- **(15)** **Workplace group policy** means a life insurance policy with multiple individual's life insurance cover grouped under it, if––
+- **(15)** **Workplace group policy** means a life insurance policy with multiple individuals' life insurance cover grouped under it, or life reinsurance to the extent to which it reinsures such a life insurance policy, if—
 
-  - **(a)** the group of individuals is a class of employees of an employer, and the employer is the sponsor of the policy, or are members of a union registered under the Employment Relations Act 2000, and the trade union is the sponsor of the policy; and
+  - **(a)** the individuals under the policy are—
 
-  - **(b)** the general public is excluded; and
+    - **(i)** a group that includes, or consists of, a class of employees of an employer or group of employers, and may include 1 or more of the employers or directors of the employers, and the policy is sponsored by the employers or by the trustees of a superannuation scheme:
 
-  - **(c)** where the sponsor is the employer, joining the life insurance policy is compulsory for the relevant class of employees, and the employer must pay the premiums.
+    - **(ii)** members of a union registered under the Employment Relations Act 2000 or members of an industry association, and the union or association is the sponsor of the policy:
 
-*Defined in this Act: amount, Commissioner, cover review period, credit card repayment insurance, class of policies, early life regime application day, grandparenting start day, group life master policy, income year, life insurance, life insurer, life reinsurance, policyholder base allowable deduction, policyholder base income, shareholder base allowable deduction, shareholder base income, workplace group policy*
+    - **(iii)** the spouses, civil union partners, and de facto partners of employees or members described in subparagraphs (i) and (ii); and
+
+  - **(b)** in the case of the sponsor being the employer,—
+
+    - **(i)** the employer is required to offer an employee who is a member of the relevant class the opportunity to join the life insurance policy; and
+
+    - **(ii)** the life insurer and the employer have entered an agreement about who pays the premium.
+
+*Defined in this Act: amount, Commissioner, cover review period, credit card repayment insurance, class of policies, early life regime application day, grandparenting start day, group life master policy, income year, life insurance, life insurer, life reinsurance, pay, policyholder base allowable deduction, policyholder base income, shareholder base allowable deduction, shareholder base income, workplace group policy*
 
 ## History
 
 - Section EY 30: substituted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 30(1B) heading: inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(1B): inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(2): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(2): amended, on 1 July 2010, by section 38(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(2)(c): substituted (with effect on 1 July 2010), on 7 September 2010, by section 50(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(2)(d): added (with effect on 1 July 2010), on 7 September 2010, by section 50(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(3) heading: substituted (with effect on 1 July 2010), on 7 September 2010, by section 50(4)(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(3): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(4)(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(3)(b): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(4)(c) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(3)(b): amended, on 1 July 2010, by section 38(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(3)(e): substituted (with effect on 1 July 2010), on 7 September 2010, by section 50(5) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(4) heading: amended, on 1 July 2010, by section 38(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(4): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(6) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(4): amended, on 1 July 2010, by section 38(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(4)(b): substituted, on 1 July 2010, by section 38(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(4)(c): repealed, on 1 July 2010, by section 38(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(5): amended, on 1 July 2010, by section 38(6) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(5)(b): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(7) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(5)(c)(ii): amended, on 1 July 2010, by section 38(7) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(5)(d): added, on 1 July 2010, by section 38(7) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(5B) heading: inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(8) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(5B): inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(8) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(5C) heading: inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(8) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(5C): inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(8) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(7): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(9) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(8)(a): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(10) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(8)(b): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(11) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(8)(c): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(12) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(11) heading: substituted, on 1 July 2010, by section 38(8) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(11): substituted, on 1 July 2010, by section 38(8) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(11): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(13) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(12) heading: repealed, on 1 July 2010, by section 38(9) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(12): repealed, on 1 July 2010, by section 38(9) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(14) heading: substituted (with effect on 1 July 2010), on 7 September 2010, by section 50(14) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(14): substituted (with effect on 1 July 2010), on 7 September 2010, by section 50(14) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(14): amended, on 1 July 2010, by section 38(10) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(15) heading: added, on 1 July 2010, by section 38(11) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(15): substituted (with effect on 1 July 2010), on 7 September 2010, by section 50(15) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(15): added, on 1 July 2010, by section 38(11) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30 list of defined terms *employer sponsored group policy*: repealed, on 1 July 2010, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30 list of defined terms *pay*: inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(16) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30 list of defined terms *workplace group policy*: added, on 1 July 2010, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

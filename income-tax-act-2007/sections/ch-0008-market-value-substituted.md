@@ -12,4 +12,4 @@
 
   - **(b)** on the lease of a property under section GC 5 (Leases for inadequate rent).
 
-*Defined in this Act: amount, income, lease, trading stock*
+*Defined in this Act: amount, income, lease*

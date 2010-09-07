@@ -22,4 +22,4 @@
 
   - **(b)** the issue has been excluded by section 3(3) of the Income Tax Act 1976 from treatment as a bonus issue.
 
-*Defined in this Act: amount, bonus issue, company, dividend, trading stock*
+*Defined in this Act: amount, bonus issue, company, dividend*

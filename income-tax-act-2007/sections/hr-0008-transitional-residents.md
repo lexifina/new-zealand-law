@@ -26,7 +26,7 @@
 
   - **(a)** they are resident in New Zealand through acquiring a permanent place of abode as described in section YD 1(2) or through the 183-day rule set out in section YD 1(3); and
 
-  - **(b)** for a continuous period (the **non-residence period**) of at least 10 years immediately before they meet the requirements of section YD 1(2) and (3), ignoring the rule in section YD 1(4), (Residence of natural persons) for becoming resident in New Zealand, they—
+  - **(b)** for a continuous period (the **non-residence period**) of at least 10 years immediately before they meet the requirements of section YD 1(2) or (3), ignoring the rule in section YD 1(4), (Residence of natural persons) for becoming resident in New Zealand, they—
 
     - **(i)** did not meet the requirements of that section:
 
@@ -46,7 +46,7 @@
 
     - **(i)** the day before the person stops being a New Zealand resident:
 
-    - **(ii)** the last day of the 48th month after the month in which they meet the requirements of section YD 1(2) and (3), ignoring the rule in section YD 1(4),.
+    - **(ii)** the last day of the 48th month after the month in which they meet the requirements of section YD 1(2) or (3), ignoring the rule in section YD 1(4),.
 
 ### Choosing not to be transitional resident
 
@@ -83,8 +83,10 @@
 - Section HR 8(1) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 293(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 293(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(2)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 293(2)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HR 8(2)(b): amended (with effect on 1 April 2008), on 7 September 2010, by section 75(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HR 8(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 293(2)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(3)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 293(3)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HR 8(3)(b)(ii): amended (with effect on 1 April 2008), on 7 September 2010, by section 75(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HR 8(3)(b)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 293(3)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(4): amended (with effect on 1 April 2008), on 6 October 2009, by section 293(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 293(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

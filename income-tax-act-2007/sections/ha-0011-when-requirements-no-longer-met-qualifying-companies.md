@@ -1,4 +1,4 @@
-# Section HA 11: When requirements no longer met
+# Section HA 11: When requirements no longer met: qualifying companies
 
 ### When this section applies
 
@@ -15,8 +15,7 @@
 
 ### LAQCs
 
-- **(4)** If the company is an LAQC in an income year, but does not meet the requirements for the next income year, its status as a qualifying company is treated as ended from the start of that next income year.
-  However, the company may become a qualifying company again if it later meets the requirements.
+- **(4)**
 
 ### Distribution of dividends
 
@@ -66,4 +65,7 @@
 
 ## History
 
+- Section HA 11 heading: substituted (with effect on 1 April 2008), on 7 September 2010, by section 59(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HA 11(4) heading: repealed (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), pursuant to section 59(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HA 11(4): repealed (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 59(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HA 11(5): substituted (with effect on 1 April 2008), on 6 October 2009, by section 254(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

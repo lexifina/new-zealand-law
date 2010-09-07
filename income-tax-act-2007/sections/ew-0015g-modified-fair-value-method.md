@@ -12,7 +12,9 @@
 
     - **(i)** is not treated under IFRSs by the person as a hedge; or
 
-    - **(ii)** is treated under IFRSs by the person as a hedge of other financial arrangements, for each of which the person does not use the fair value method; and
+    - **(ii)** is treated under IFRSs by the person as a hedge of other financial arrangements, for each of which the person does not use the fair value method; or
+
+    - **(iii)** is treated under IFRSs by the person as a hedge of something that is not a financial arrangement; and
 
   - **(d)** the person and all companies in a group of companies to which the person belongs have chosen to use the modified fair value method and have notified the Commissioner at the time of filing a return of income.
 
@@ -62,6 +64,8 @@
 
 - Section EW 15G: inserted, on 1 April 2008, by section 366 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 15G(1)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 138(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15G(1)(c)(ii): amended (with effect on 1 April 2008), on 7 September 2010, by section 38 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EW 15G(1)(c)(iii): added (with effect on 1 April 2008), on 7 September 2010, by section 38 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EW 15G(1)(d): substituted (with effect on 1 April 2008), on 6 October 2009, by section 138(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15G(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 138(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15G(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 138(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

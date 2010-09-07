@@ -15,7 +15,7 @@
 ### Using tax credit to satisfy income tax liability
 
 - **(2)** The PIE may use the tax credit under section LS 1 (Tax credits for multi-rate PIEs) to satisfy its income tax liability for the tax year in relation to the investor as a member of the class or of another investor class.
-  A tax credit under this section is used only after the use of any credit under section HM 52.
+  A tax credit under this section is used only after the use of any credit under section HM 51.
 
 ### Amount
 
@@ -26,3 +26,4 @@
 ## History
 
 - Section HM 53: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 53(2): amended (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 70(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

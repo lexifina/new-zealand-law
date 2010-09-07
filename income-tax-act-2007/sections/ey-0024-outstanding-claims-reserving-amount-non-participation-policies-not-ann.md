@@ -15,7 +15,7 @@
 
     - **(i)** the amount of the life insurer’s closing outstanding claims reserve for the class of policies, for the income year before the current year (the *prior year*); or
 
-    - **(ii)** if the life insurer has no closing outstanding claims reserve for the prior year, the amount of the life insurer's outstanding claims reserve under subsections (3) and (4) for the class of policies, calculated at the beginning of the current year, but excluding amounts that were included in the closing sum insured for the calculation of mortality profit for the prior year or an earlier income year:
+    - **(ii)** if the life insurer has no closing outstanding claims reserve for the prior year, the amount that would be the outstanding claims reserve for the class of policies, using subsections (3) and (4) with necessary modifications, calculated at the end of the prior year, but including amounts that were included in the closing sum insured for the calculation of mortality profit for the prior year or an earlier income year:
 
   - **(b)** *closing outstanding claims reserve* is the amount of the life insurer’s outstanding claims reserve calculated under subsections (3) and (4) for the class of policies at the end of the current year.
 
@@ -43,3 +43,4 @@
 ## History
 
 - Section EY 24: substituted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 24(2)(a)(ii): amended (with effect on 1 July 2010), on 7 September 2010, by section 46(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

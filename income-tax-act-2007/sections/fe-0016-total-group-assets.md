@@ -38,7 +38,7 @@
 
 - **(2)** The amount of total group assets must be calculated under generally accepted accounting practice, with the exception of the values referred to in subsection (1)(c) or (d).
 
-*Defined in this Act: adjusted tax value, amount, CFC, double tax agreement, excess debt entity, finance lease, generally accepted accounting practice, income interest, income tax liability, income year, lease, market value, natural person, New Zealand, personal property lease asset, source in New Zealand, specified lease, trading stock*
+*Defined in this Act: adjusted tax value, amount, CFC, double tax agreement, excess debt entity, finance lease, generally accepted accounting practice, income interest, income tax liability, income year, lease, market value, natural person, New Zealand, personal property lease asset, source in New Zealand, specified lease*
 
 ## History
 

@@ -2,7 +2,7 @@
 
 ### Credit
 
-- **(1)** An ICA company has an imputation credit for an amount that represents an entitlement to funds held in a tax pooling account and transferred by an intermediary to the company’s tax account with the Commissioner or refunded to the company.
+- **(1)** An ICA company has an imputation credit for an amount representing an entitlement to funds held in a tax pooling account if the intermediary transfers the entitlement from another person to the company.
 
 ### Table reference
 
@@ -10,10 +10,17 @@
 
 ### Credit date
 
-- **(3)** The credit date is—
+- **(3)** The credit date is,—
 
-  - **(a)** the effective date under sections RP 19 and RP 20 (which relate to transfers from tax pooling account) if the amount is transferred to the company’s tax account with the Commissioner; or
+  - **(a)** for an entitlement to funds that are transferred by the intermediary from the tax pooling account to the company's tax account with the Commissioner, the credit date under section RP 19 (Transfers from tax pooling accounts) for the amount transferred; or
 
-  - **(b)** the day the refund is made to the company.
+  - **(b)** for an entitlement to funds that are refunded by the intermediary from the tax pooling account to the company, the date of the refund; or
+
+  - **(c)** for an entitlement that is transferred by the intermediary from the company to another person, the date of the transfer.
 
 *Defined in this Act: amount, Commissioner, ICA company, imputation credit, intermediary, tax account with the Commissioner, tax pooling account*
+
+## History
+
+- Section OB 6(1): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 95(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 6(3): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 95(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

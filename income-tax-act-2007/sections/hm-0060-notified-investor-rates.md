@@ -16,7 +16,7 @@
 
 ### When chosen rate lower than rate in sections HM 56 to HM 58
 
-- **(4)** If an investor advises a notified investor rate that is lower than their prescribed investor rate that would apply under sections HM 56 to HM 58, income attributed to them by the PIE is not excluded income of the investor under sections CX 56 and CX 56B (which relate to attributed income of and distributions to certain investors in multi-rate PIEs).
+- **(4)** If an investor advises a notified investor rate that is lower than their prescribed investor rate that would apply under sections HM 56 to HM 58, income attributed to them by the PIE is not excluded income of the investor under section CX 56 (Attributed income of certain investors in multi-rate PIEs).
 
 ### When rate disregarded
 
@@ -36,6 +36,7 @@
 - Section HM 60(1): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 50(2)(a) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 60(1): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 50(2)(b) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 60(4) heading: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 50(3)(a) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 60(4): amended (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 72(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HM 60(4): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 50(3)(b) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 60(4): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 50(3)(c) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 60(5): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 50(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

@@ -82,7 +82,7 @@
 
   - **(a)** the company receives an amount, directly or indirectly, for the issue of shares in the class that is in the form of shares in another company; and
 
-  - **(b)** immediately after the issue there are 1 or more persons whose common voting interests (or common market value interests), as measured in section IC 3(3) and (4) (Common ownership: group of companies), in the company and the other company total 10% or greater; and
+  - **(b)** immediately after the issue there are 1 or more persons whose common voting interests (or common market value interests), as measured in section IC 3(3) to (5) (Common ownership: group of companies), in the company and the other company total 10% or greater; and
 
   - **(c)** the receipt is not on an amalgamation.
 
@@ -215,6 +215,7 @@
 ## History
 
 - Section CD 43(8)(b): substituted (with effect on 30 June 2009), on 6 October 2009, by section 20(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 43(9)(b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 10(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CD 43(27)(b): amended, on 1 April 2008, by section 316 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CD 43 list of defined terms *consideration*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 20(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 43 list of defined terms *non-attributing Australian CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 20(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

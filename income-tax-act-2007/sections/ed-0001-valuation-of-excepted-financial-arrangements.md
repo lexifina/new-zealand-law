@@ -32,9 +32,15 @@
 
   - **(b)** post-1989 forest land emissions units:
 
+  - **(bb)** forest sink emissions units:
+
   - **(c)** replacement forest land emissions units:
 
+  - **(cb)** fishing quota emissions units, if the holder of the units would derive income, other than exempt income and excluded income, from a disposal of the individual transferable quota to which the units relate:
+
   - **(d)** pre-1990 forest land emissions units relating to pre-1990 forest land, if the holder of the units would derive no income other than exempt income and excluded income from a disposal of the land without timber:
+
+  - **(db)** fishing quota emissions units, if the holder of the units would derive no income, other than exempt income and excluded income, from a disposal of the individual transferable quota to which the units relate:
 
   - **(e)** emissions units issued for no consideration—
 
@@ -44,7 +50,11 @@
 
 ### Exceptions: types of emissions units pooled with other types
 
-- **(5C)** Despite subsection (5B), emissions units described in paragraphs (a) to (c) of that subsection may be pooled for the purposes of subsection (5).
+- **(5C)** Despite subsection (5B), for the purposes of subsection (5),—
+
+  - **(a)** emissions units described in paragraphs (a) to (cb) may be pooled together:
+
+  - **(b)** emissions units described in paragraphs (d) and (db) may be pooled together.
 
 ### Persons complying with generally accepted accounting practice
 
@@ -92,13 +102,17 @@
 
   - **(b)** the opening value of the excepted financial arrangement for the next income year for the purposes of section DB 49 (Adjustment for opening values of trading stock, livestock, and excepted financial arrangements).
 
-*Defined in this Act: emissions unit, excepted financial arrangement, excluded income, exempt income, forest land emissions unit, generally accepted accounting practice, identical share, income tax liability, income year, NZIAS 8, original share, post-1989 forest land emissions unit, pre-1990 forest land, pre-1990 forest land emissions unit, replacement forest land emissions unit, revenue account property, share-lending arrangement, share-lending right, share supplier, share user*
+*Defined in this Act: emissions unit, excepted financial arrangement, excluded income, exempt income, fishing quota emissions unit, forest land emissions unit, forest sink emissions unit, generally accepted accounting practice, identical share, income tax liability, income year, NZIAS 8, original share, post-1989 forest land emissions unit, pre-1990 forest land, pre-1990 forest land emissions unit, replacement forest land emissions unit, revenue account property, share-lending arrangement, share-lending right, share supplier, share user*
 
 ## History
 
 - Section ED 1(5B) heading: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section ED 1(5B): inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ED 1(5B): inserted (with effect on 1 January 2009), on 6 October 2009, pursuant to section 115(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ED 1(5B)(bb): inserted (with effect on 1 January 2009), on 7 September 2010, by section 28(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section ED 1(5B)(cb): inserted (with effect on 1 July 2010), on 7 September 2010, by section 28(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section ED 1(5B)(db): inserted (with effect on 1 July 2010), on 7 September 2010, by section 28(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section ED 1(5C) heading: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ED 1(5C): substituted (with effect on 1 July 2010), on 7 September 2010, by section 28(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section ED 1(5C): inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1(6): amended, on 1 April 2008, by section 355(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ED 1(7B) heading: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -110,7 +124,9 @@
 - Section ED 1 list of defined terms *emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1 list of defined terms *excluded income*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1 list of defined terms *exempt income*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ED 1 list of defined terms *fishing quota emissions unit*: inserted (with effect on 1 July 2010), on 7 September 2010, by section 28(5)(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section ED 1 list of defined terms *forest land emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ED 1 list of defined terms *forest sink emissions unit*: inserted (with effect on 1 January 2009), on 7 September 2010, by section 28(5)(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section ED 1 list of defined terms *NZIAS 8*: amended, on 1 April 2008, by section 355(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ED 1 list of defined terms *post-1989 forest land emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1 list of defined terms *pre-1990 forest land*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

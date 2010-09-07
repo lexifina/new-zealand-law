@@ -13,7 +13,7 @@
 
   - **(ab)** a refund of income tax paid by a life insurer to satisfy its schedular income tax liability for schedular policyholder base income; or
 
-  - **(b)** a refund of income tax paid before a debit arises under section OB 41, but only to the extent to which the amount of the refund is less than the amount of the debit; or
+  - **(b)** a refund of income tax paid before a debit arises under section OB 41, but only to the extent to which the amount of the refund is less than or equal to the amount of the debit; or
 
   - **(c)** a refund under subpart LP (Tax credits for supplementary dividends) because the supplementary dividend generating the refund was paid before a debit arises under section OB 41, but only to the extent to which the amount of the refund is less than the amount of the debit.
 
@@ -52,6 +52,7 @@
 ## History
 
 - Section OB 32(2)(ab): inserted, on 1 July 2010, by section 388(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 32(2)(b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 97(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 32(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 388(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 32(7): added (with effect on 1 April 2008), on 6 October 2009, by section 388(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 32 list of defined terms *life insurer*: inserted, on 1 July 2010, by section 388(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

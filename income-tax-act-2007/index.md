@@ -251,7 +251,8 @@
 - [Section CD 31: Flat-owning companies](sections/cd-0031-flat-owning-companies.md)
 - [Section CD 32: Employee benefits](sections/cd-0032-employee-benefits.md)
 - [Section CD 33: Payments corresponding to notional distributions of producer boards and co-operative companies](sections/cd-0033-payments-corresponding-to-notional-distributions-of-producer-boards-an.md)
-- [Section CD 34: Distribution to member of co-operative company based on member’s transactions](sections/cd-0034-distribution-to-member-of-co-operative-company-based-on-members-transa.md)
+- [Section CD 34: Distribution to member of co-operative company based on member’s transactions](sections/cd-0034-distribution-to-member-of-co-operative-company-based-on-members-transa.md) *(repealed)*
+- [Section CD 34B: Distributions to members of co-operative companies](sections/cd-0034b-distributions-to-members-of-co-operative-companies.md)
 - [Section CD 35: Resident’s restricted amalgamations](sections/cd-0035-residents-restricted-amalgamations.md)
 - [Section CD 36: Foreign investment fund income](sections/cd-0036-foreign-investment-fund-income.md)
 - [Section CD 37: Maori authority distributions](sections/cd-0037-maori-authority-distributions.md)
@@ -730,6 +731,7 @@
 **Emissions units under Climate Change Response Act 2002**
 
 - [Section CX 51B: Disposal of pre-1990 forest land emissions units](sections/cx-0051b-disposal-of-pre-1990-forest-land-emissions-units.md)
+- [Section CX 51C: Disposal of fishing quota emissions units](sections/cx-0051c-disposal-of-fishing-quota-emissions-units.md)
 
 *Environmental restoration*
 
@@ -942,7 +944,7 @@
 
 - [Section DB 60: Acquisition of emissions units](sections/db-0060-acquisition-of-emissions-units.md)
 - [Section DB 60B: Liabilities for emissions](sections/db-0060b-liabilities-for-emissions.md)
-- [Section DB 61: Surrender of pre-1990 forest land units for post-1989 forest land emissions](sections/db-0061-surrender-of-pre-1990-forest-land-units-for-post-1989-forest-land-emis.md)
+- [Section DB 61: Surrender of certain emissions units for post-1989 forest land emissions](sections/db-0061-surrender-of-certain-emissions-units-for-post-1989-forest-land-emissio.md)
 
 *Legal expenses*
 
@@ -1699,8 +1701,8 @@
 - [Section EJ 4: Expenditure incurred in acquiring film rights in feature films](sections/ej-0004-expenditure-incurred-in-acquiring-film-rights-in-feature-films.md)
 - [Section EJ 5: Expenditure incurred in acquiring film rights in films other than feature films](sections/ej-0005-expenditure-incurred-in-acquiring-film-rights-in-films-other-than-feat.md)
 - [Section EJ 6: Certification of New Zealand films](sections/ej-0006-certification-of-new-zealand-films.md)
-- [Section EJ 7: Film production expenditure for New Zealand films having no government screen production payment](sections/ej-0007-film-production-expenditure-for-new-zealand-films-having-no-government.md)
-- [Section EJ 8: Film production expenditure for other films having no government screen production payment](sections/ej-0008-film-production-expenditure-for-other-films-having-no-government-scree.md)
+- [Section EJ 7: Film production expenditure for New Zealand films having no large budget film grant](sections/ej-0007-film-production-expenditure-for-new-zealand-films-having-no-large-budg.md)
+- [Section EJ 8: Film production expenditure for other films having no large budget film grant](sections/ej-0008-film-production-expenditure-for-other-films-having-no-large-budget-fil.md)
 - [Section EJ 9: Avoidance arrangements](sections/ej-0009-avoidance-arrangements.md)
 
 *Leases*
@@ -2773,6 +2775,7 @@
 - [Section GC 1: Disposals of trading stock at below market value](sections/gc-0001-disposals-of-trading-stock-at-below-market-value.md)
 - [Section GC 2: Disposals of timber rights or standing timber](sections/gc-0002-disposals-of-timber-rights-or-standing-timber.md)
 - [Section GC 3: Disposals by life insurers](sections/gc-0003-disposals-by-life-insurers.md)
+- [Section GC 3B: Disposals of emissions units](sections/gc-0003b-disposals-of-emissions-units.md)
 - [Section GC 4: Disposals and acquisitions of FIF attributing interests](sections/gc-0004-disposals-and-acquisitions-of-fif-attributing-interests.md)
 - [Section GC 4B: Disposals of ETS units at below market value](sections/gc-0004b-disposals-of-ets-units-at-below-market-value.md) *(repealed)*
 
@@ -2819,7 +2822,8 @@
 - [Section HA 8B: No CFC income interests or FIF direct income interests of 10% or more](sections/ha-0008b-no-cfc-income-interests-or-fif-direct-income-interests-of-10-or-more.md)
 - [Section HA 9: Limit on foreign non-dividend income](sections/ha-0009-limit-on-foreign-non-dividend-income.md)
 - [Section HA 10: Nature of LAQC shares](sections/ha-0010-nature-of-laqc-shares.md)
-- [Section HA 11: When requirements no longer met](sections/ha-0011-when-requirements-no-longer-met.md)
+- [Section HA 11: When requirements no longer met: qualifying companies](sections/ha-0011-when-requirements-no-longer-met-qualifying-companies.md)
+- [Section HA 11B: When requirements no longer met: LAQCs](sections/ha-0011b-when-requirements-no-longer-met-laqcs.md)
 - [Section HA 12: Avoidance arrangements](sections/ha-0012-avoidance-arrangements.md)
 
 *Treatment of profits, dividends, and tax losses*
@@ -3308,6 +3312,8 @@
 
 > Heading: added (with effect on 1 April 2008), on 6 October 2009, by section 294(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Heading: amended (with effect on 1 June 2010), on 7 September 2010, by section 76 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
 
 *Partnerships and joint ventures*
 
@@ -3329,10 +3335,11 @@
 
 - [Section HR 8: Transitional residents](sections/hr-0008-transitional-residents.md)
 
-*RMBS special purpose vehicles*
+*Financial institution special purpose vehicles*
 
-- [Section HR 9: RMBS special purpose vehicles are transparent](sections/hr-0009-rmbs-special-purpose-vehicles-are-transparent.md)
-- [Section HR 10: What happens when vehicle stops being RMBS special purpose vehicle?](sections/hr-0010-what-happens-when-vehicle-stops-being-rmbs-special-purpose-vehicle.md)
+- [Section HR 9: Financial institution special purpose vehicles are transparent](sections/hr-0009-financial-institution-special-purpose-vehicles-are-transparent.md)
+- [Section HR 9B: Bankruptcy-remote property during application of section HR 9](sections/hr-0009b-bankruptcy-remote-property-during-application-of-section-hr-9.md)
+- [Section HR 10: What happens when vehicle stops being financial institution special purpose vehicle?](sections/hr-0010-what-happens-when-vehicle-stops-being-financial-institution-special-pu.md)
 
 #### Subpart HZ: Terminating provisions
 
@@ -4054,6 +4061,7 @@
 
 - [Section OB 71: Imputation additional tax on leaving wholly-owned group](sections/ob-0071-imputation-additional-tax-on-leaving-wholly-owned-group.md)
 - [Section OB 72: Imputation additional tax on joining wholly-owned group](sections/ob-0072-imputation-additional-tax-on-joining-wholly-owned-group.md)
+- [Section OB 72B: Limit on using entitlement to refund after joining wholly-owned group](sections/ob-0072b-limit-on-using-entitlement-to-refund-after-joining-wholly-owned-group.md)
 
 *Distributions of statutory producer boards and co-operative companies*
 
@@ -4217,7 +4225,11 @@
 
 #### Subpart OE: Branch equivalent tax accounts (BETA)
 
+> Heading: inserted (with effect on 30 June 2009), on 7 September 2010 (applying for income years beginning on or after 1 July 2009), by section 103(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
 > Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 433(1) the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed (with effect on 30 June 2009), on 7 September 2010, by section 104 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 > Table O7 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by section 436(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -4249,6 +4261,10 @@
 - [Section OE 10: BETA credit for loss of shareholder continuity](sections/oe-0010-beta-credit-for-loss-of-shareholder-continuity.md)
 - [Section OE 11: BETA final balance](sections/oe-0011-beta-final-balance.md)
 
+*Treatment of debits from conduit relief*
+
+- [Section OE 11B: Company with debit balance, including debits from conduit relief, in some income years](sections/oe-0011b-company-with-debit-balance-including-debits-from-conduit-relief-in-som.md)
+
 *Branch equivalent tax debits*
 
 - [Section OE 12: BETA payment of FDP](sections/oe-0012-beta-payment-of-fdp.md) *(repealed)*
@@ -4259,7 +4275,7 @@
 
 **Debit if credit balance at beginning of first affected income year**
 
-- [Section OE 16B: Company with credit balance at beginning of first affected income year](sections/oe-0016b-company-with-credit-balance-at-beginning-of-first-affected-income-year.md)
+- [Section OE 16B: Company with credit balance at beginning of first affected income year](sections/oe-0016b-company-with-credit-balance-at-beginning-of-first-affected-income-year.md) *(repealed)*
 
 *Persons with branch equivalent tax accounts*
 
@@ -4490,7 +4506,11 @@
 
 > Table O24 row 3: repealed (with effect on 30 June 2009), on 6 October 2009, by section 477(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Heading: inserted (with effect on 30 June 2009), on 7 September 2010 (applying for income years beginning on or after 1 July 2009), by section 109(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
 > Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 479(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed (with effect on 30 June 2009), on 7 September 2010, by section 110 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 > Heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 480(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -4560,7 +4580,7 @@
 - [Section OP 30: Consolidated ICA refund of income tax](sections/op-0030-consolidated-ica-refund-of-income-tax.md)
 - [Section OP 31: Consolidated ICA amount applied to pay other taxes](sections/op-0031-consolidated-ica-amount-applied-to-pay-other-taxes.md)
 - [Section OP 32: Consolidated ICA refund from tax pooling account](sections/op-0032-consolidated-ica-refund-from-tax-pooling-account.md)
-- [Section OP 33: Consolidated ICA transfer to tax pooling account](sections/op-0033-consolidated-ica-transfer-to-tax-pooling-account.md)
+- [Section OP 33: Consolidated ICA transfer within tax pooling account](sections/op-0033-consolidated-ica-transfer-within-tax-pooling-account.md)
 - [Section OP 33B: Consolidated ICA debit for transfer from tax pooling account for policyholder base liability](sections/op-0033b-consolidated-ica-debit-for-transfer-from-tax-pooling-account-for-polic.md)
 - [Section OP 34: Consolidated ICA refund of FDP](sections/op-0034-consolidated-ica-refund-of-fdp.md)
 - [Section OP 35: Consolidated ICA refund of tax credit](sections/op-0035-consolidated-ica-refund-of-tax-credit.md)
@@ -4688,6 +4708,10 @@
 - [Section OP 103: Consolidated BETA refund of FDP](sections/op-0103-consolidated-beta-refund-of-fdp.md)
 - [Section OP 104: Consolidated BETA credit for loss of shareholder continuity](sections/op-0104-consolidated-beta-credit-for-loss-of-shareholder-continuity.md)
 
+*Treatment by consolidated BETA groups of BETA debits from conduit relief*
+
+- [Section OP 104B: Consolidated BETA group with debit balance, including debits from conduit relief, in certain income years](sections/op-0104b-consolidated-beta-group-with-debit-balance-including-debits-from-condu.md)
+
 *Branch equivalent tax debits of consolidated BETA groups*
 
 - [Section OP 105: Consolidated BETA payment of FDP](sections/op-0105-consolidated-beta-payment-of-fdp.md) *(repealed)*
@@ -4697,7 +4721,7 @@
 
 **Debit if credit balance at beginning of first affected income year**
 
-- [Section OP 108B: Consolidated BETA group with credit balance at beginning of first affected income year](sections/op-0108b-consolidated-beta-group-with-credit-balance-at-beginning-of-first-affe.md)
+- [Section OP 108B: Consolidated BETA group with credit balance at beginning of first affected income year](sections/op-0108b-consolidated-beta-group-with-credit-balance-at-beginning-of-first-affe.md) *(repealed)*
 
 *Table O25 : branch equivalent tax credits of consolidated BETA groups*
 
@@ -5394,6 +5418,7 @@
 #### Subpart YF: Currency conversion
 
 - [Section YF 1: General rules for currency conversion](sections/yf-0001-general-rules-for-currency-conversion.md)
+- [Section YF 2: Other rules for currency conversion: approved alternatives](sections/yf-0002-other-rules-for-currency-conversion-approved-alternatives.md)
 
 #### Subpart YZ: Terminating provisions
 

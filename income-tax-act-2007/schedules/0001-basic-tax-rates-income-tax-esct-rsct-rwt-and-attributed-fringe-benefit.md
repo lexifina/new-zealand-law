@@ -130,6 +130,9 @@ If clause 4 does not apply does not apply, the payment rate for a payment of res
 | 3 | For a person who chooses the payment rate of 0.380, the payer of the interest— |  |  |  |
 |  | (a) |  | has been supplied with the tax file number of the person; and |  |
 |  | (b) |  | has received a payment rate election from the person. | 0.380 |
+| 3B | For a person who chooses the payment rate of 0.390 before 1 April 2010, the payer of the interest— |  |  |  |
+|  | (a) |  | has been supplied with the tax file number of the person; and |  |
+|  | (b) |  | has received a payment rate election from the person. | 0.380 |
 | 4 | For a person who chooses the payment rate of 0.330, the payer of the interest— |  |  |  |
 |  | (a) |  | has been supplied with the tax file number of the person; and |  |
 |  | (b) |  | has received a payment rate election from the person. | 0.330 |
@@ -159,32 +162,37 @@ If clause 4 does not apply does not apply, the payment rate for a payment of res
 
 > Schedule 1 Part D table 2: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 122(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
+> Schedule 1 Part D table 2 item 3B: inserted (with effect on 1 April 2010), on 7 September 2010, by section 120(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
 ## 4: Interest: most companies
 
-The payment rate for a payment of resident passive income that consists of interest is set out in table 3 if the recipient of the payment is a company that is not:
+The payment rate for a payment of resident passive income that consists of interest is set out in table 3 if the recipient of the payment is a company that is not a trustee or a Maori authority.
+However, this restriction does not apply if the trustee is a portfolio investment entity.
 
-- **(a)** a trustee:
+| *Table 3* |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| *Row* | *Conditions* | *Payment rate* |  |  |
+| 1 | The payer of the interest— |  |  |  |
+|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |  |
+|  | (b) | has not received a payment rate election from the recipient of the interest. | 0.33 |  |
+| 2 | The payer of the interest— |  |  |  |
+|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |  |
+|  | (b) | has received a payment rate election from the recipient of the interest, choosing the 0.33 payment rate. | 0.33 |  |
+| 3 | The payer of the interest— |  |  |  |
+|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |  |
+|  | (b) | either— |  |  |
+|  |  | (i) | has received a payment rate election from the recipient of the interest, choosing the 0.38 payment rate; or |  |
+|  |  | (ii) | has received a payment rate election from the recipient of the interest, choosing the 0.39 payment rate before 1 April 2010. | 0.38 |
+| 4 | The payer of the interest has not been supplied with the tax file number of a person who is paid the interest. | 0.38 |  |  |
+| *How to use this table* |  |  |  |  |
+| Find the applicable condition, in the second column, in order to find the relevant rate to apply, in the third column. |  |  |  |  |
+|  |  |  |  |  |
 
-- **(b)** a Maori authority.
-
-| *Row* | *Conditions* | *Payment rate* |  |
-| --- | --- | --- | --- |
-| 1 | The payer of the interest: |  |  |
-|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |
-|  | (b) | has not received a payment rate election from the recipient of the interest. | 0.33 |
-| 2 | The payer of the interest: |  |  |
-|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |
-|  | (b) | has received a payment rate election from the recipient of the interest, choosing the 0.33 payment rate. | 0.33 |
-| 3 | The payer of the interest: |  |  |
-|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |
-|  | (b) | has received a payment rate election from the recipient of the interest, choosing the 0.38 payment rate. | 0.38 |
-| 4 | The payer of the interest has not been supplied with the tax file number of a person who is paid the interest. | 0.38 |  |
-
-| *How to use this table* |
-| --- |
-| Find the applicable condition, in the second column, in order to find the relevant rate to apply, in the third column. |
+> Schedule 1 Part D clause 4: substituted (with effect on 1 April 2010), on 7 September 2010, by section 120(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 > Schedule 1 Part D clause 4: amended (with effect on 1 April 2008), on 7 December 2009, by section 122(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+> Schedule 1 Part D table 3: substituted (with effect on 1 April 2010), on 7 September 2010, by section 120(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 > Schedule 1 Part D table 3 row 3(b): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 122(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 

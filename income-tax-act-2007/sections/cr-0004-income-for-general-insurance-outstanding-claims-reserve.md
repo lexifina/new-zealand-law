@@ -32,8 +32,10 @@
 
   - **(b)** *closing outstanding claims reserve* is the amount of the insurer’s outstanding claims reserve, calculated at the end of the current year.
 
-*Defined in this Act: amount, general insurance contract, IFRS 4, income, income year, insurer, life insurer, outstanding claims reserve*
+*Defined in this Act: amount, IFRS 4, income, income year, insurer, life insurer, outstanding claims reserve, premium*
 
 ## History
 
 - Section CR 4: added (with effect on 1 April 2008), on 6 October 2009, by section 34(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CR 4 list of defined terms *general insurance contract*: repealed (with effect on 1 April 2008), on 7 September 2010, by section 11(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CR 4 list of defined terms *premium*: added (with effect on 1 April 2008), on 7 September 2010, by section 11(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

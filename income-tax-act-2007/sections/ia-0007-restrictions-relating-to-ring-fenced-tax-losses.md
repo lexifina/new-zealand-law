@@ -10,8 +10,9 @@
 
 ### Tax losses of LAQCs
 
-- **(2)** The general rules do not apply in relation to a loss-attributing qualifying company (LAQC) to an amount that would have been a loss balance carried forward under section IA 3(4) in the absence of sections HA 21 and HA 24(5) (which relate to the treatment of losses by LAQCs).
-  The provisions that deal with these losses are sections HA 24 to HA 27.
+- **(2)** The general rules do not apply in relation to a loss-attributing qualifying company (LAQC) to an amount that would have been a loss balance carried forward under section IA 3(4) if section HA 21 (Loss balances not carried forward) did not exist.
+  The provisions that deal generally with these losses are sections HA 24 to HA 27.
+  But this subsection does not apply to a pre-LAQC loss balance dealt with under section HA 24(5) to (5C) (Treatment of tax losses other than certain foreign losses).
 
 ### Policyholder net losses
 
@@ -59,6 +60,7 @@
 
 - Section IA 7(1B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by section 59(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 7(1B): inserted (with effect on 1 April 2008), on 7 December 2009, by section 59(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 7(2): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 81(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section IA 7(2): substituted (with effect on 1 April 2008), on 7 December 2009, by section 59(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 7(3) heading: repealed, on 1 July 2010, pursuant to section 296(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(3): repealed, on 1 July 2010, by section 296(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
