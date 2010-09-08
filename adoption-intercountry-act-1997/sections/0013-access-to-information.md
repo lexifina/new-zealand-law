@@ -4,8 +4,9 @@
 
 - **(2)** Every New Zealand accredited body that prepares or receives a report under paragraph 1 of Article 16 of the Convention must give a copy to the New Zealand Central Authority.
 
-- **(3)** A person who is adopted in accordance with the Convention may make an information privacy request under the Privacy Act 1993 for information concerning the person’s origin, notwithstanding that the person may not be a New Zealand citizen or a permanent resident of New Zealand or an individual who is in New Zealand, and section 34 of that Act is to be read subject to this subsection.
+- **(3)**
 
 ## History
 
 - Section 13(1): amended, on 21 April 2005, by section 67(1) of the Public Records Act 2005 (2005 No 40).
+- Section 13(3): repealed, on 8 September 2010, by section 12 of the Privacy (Cross-border Information) Amendment Act 2010 (2010 No 113).

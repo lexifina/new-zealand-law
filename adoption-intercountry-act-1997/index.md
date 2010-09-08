@@ -49,7 +49,7 @@
 
 - [Section 29: Special provisions relating to parentage](sections/0029-special-provisions-relating-to-parentage.md)
 
-*Amendment to Births, Deaths, And Marriages Registration Act 1995*
+*Amendment to Births, Deaths, and Marriages Registration Act 1995*
 
 - [Section 30: Registration of overseas adoptions](sections/0030-registration-of-overseas-adoptions.md)
 
