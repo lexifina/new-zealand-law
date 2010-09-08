@@ -34,7 +34,7 @@
 
   **financial institution** means any person including a body of persons whether incorporated or not, who carries on the business of borrowing and lending money, or providing financial services, or both, and without limiting the generality of the foregoing includes—
 
-  - **(a)** a life insurance company, being a company as defined in section 2 of the Life Insurance Act 1908; and includes any branch, division, or office of that company; and
+  - **(a)** an insurer that issues, or is liable under, life policies within the meaning of section 6(1) of the Insurance (Prudential Supervision) Act 2010; and includes any branch, division, or office of that insurer; and
 
   - **(b)** a building society as defined in section 2 of the Building Societies Act 1965; and
 
@@ -67,6 +67,8 @@
   - **(a)** in the case of an overseas person that is a body corporate, the country in which that body is incorporated:
 
   - **(b)** in the case of an overseas person that is an unincorporated body, the country in which that body has its head office or principal place of business
+
+  **licensed insurer** has the same meaning as in section 6(1) of the Insurance (Prudential Supervision) Act 2010
 
   **Minister** means the Treasurer, or other Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act or particular provisions of this Act
 
@@ -220,11 +222,13 @@
 - Section 2(1) *designated settlement system*: inserted, on 24 November 2009, by section 4(2) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) *director*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *disclosure statement*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) *financial institution* paragraph (a): substituted, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) *financial institution* paragraph (d): amended, on 1 November 2006, by section 4 of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
 - Section 2(1) *financial year*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *holding company*: inserted, on 24 March 1995, by section 2 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 - Section 2(1) *home country supervisor*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *home jurisdiction*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) *licensed insurer*: inserted, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) *Minister*: substituted, on 25 June 1997, by section 2 of the Treasurer (Statutory References) Act 1997 (1997 No 20).
 - Section 2(1) *net income*: inserted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) *New Zealand chief executive officer*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

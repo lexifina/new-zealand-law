@@ -4,7 +4,7 @@ No person shall be appointed, or reappointed, to the office of non-executive dir
 
 - **(a)** is a member of Parliament; or
 
-- **(b)** is an employee of a registered bank; or
+- **(b)** is an employee of a registered bank or a licensed insurer; or
 
 - **(c)** is a bankrupt who has not obtained a final order of discharge, or whose order of discharge has been suspended for a term not yet expired, or is subject to a condition not yet fulfilled; or
 
@@ -22,6 +22,7 @@ No person shall be appointed, or reappointed, to the office of non-executive dir
 
 ## History
 
+- Section 58(b): amended, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 58(f): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 58(g): repealed, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
 - Section 58(h): substituted, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).

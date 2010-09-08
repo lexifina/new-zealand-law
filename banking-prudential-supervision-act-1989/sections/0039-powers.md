@@ -1,6 +1,6 @@
 # Section 39: Powers
 
-Without limiting section 5 or any other provision of this Act, the Bank has power, whether in New Zealand or elsewhere, to—
+Without limiting section 5 or any other provision of this Act or the Insurance (Prudential Supervision) Act 2010, the Bank has power, whether in New Zealand or elsewhere, to—
 
 - **(a)** carry on the business of banking:
 
@@ -13,3 +13,7 @@ Without limiting section 5 or any other provision of this Act, the Bank has powe
 - **(e)** enter into agreements or arrangements and obtain assurances necessary or desirable for carrying out its functions and exercising its powers:
 
 - **(f)** carry on any business or exercise any powers, not inconsistent with any other function of the Bank, which can be conveniently carried on, or exercised in conjunction with its functions and the exercise of its powers.
+
+## History
+
+- Section 39: amended, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).

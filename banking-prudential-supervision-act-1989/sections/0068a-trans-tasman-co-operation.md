@@ -1,6 +1,6 @@
 # Section 68A: Trans-Tasman co-operation
 
-- **(1)** When performing functions or duties or exercising powers under this Part, the Bank must—
+- **(1)** When performing functions or duties or exercising powers under this Part or the Insurance (Prudential Supervision) Act 2010, the Bank must—
 
   - **(a)** support prescribed Australian financial authorities in meeting their statutory responsibilities relating to prudential regulation and financial system stability in Australia; and
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 68A: inserted, on 15 December 2006, by section 6 of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
+- Section 68A(1): amended, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
