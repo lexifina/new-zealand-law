@@ -1,6 +1,6 @@
 # Section 82: Proceedings before Human Rights Review Tribunal
 
-- **(1)** This section applies to any person—
+- **(1)** This section applies to any person
 
   - **(a)** in respect of whom an investigation has been conducted under this Part of this Act in relation to any action alleged to be an interference with the privacy of an individual; or
 

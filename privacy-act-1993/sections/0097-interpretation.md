@@ -1,8 +1,8 @@
 # Section 97: Interpretation
 
-In this Part of this Act, unless the context otherwise requires,—
+In this Part of this Act, unless the context otherwise requires,
 
-**adverse action** means any action that may adversely affect the rights, benefits, privileges, obligations, or interests of any specific individual; and, without limiting the generality of the foregoing, includes any decision—
+**adverse action** means any action that may adversely affect the rights, benefits, privileges, obligations, or interests of any specific individual; and, without limiting the generality of the foregoing, includes any decision
 
 - **(a)** to cancel or suspend any monetary payment:
 
@@ -30,7 +30,7 @@ In this Part of this Act, unless the context otherwise requires,—
 
 **information matching rules** means the rules for the time being set out in Schedule 4 to this Act
 
-**Monetary payment** includes—
+**Monetary payment** includes
 
 - **(a)** a benefit within the meaning of section 3(1) of the Social Security Act 1964:
 
@@ -106,4 +106,4 @@ In this Part of this Act, unless the context otherwise requires,—
 - Section 97 *specified agency* paragraph (gd): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 97 *specified agency* paragraph (ha): inserted, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Section 97 *specified agency* paragraph (k): added, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
-- Section 97 *specified agency* paragraph (l): added, on 20 May 2010, by section 78(2) of the Education Amendment Act 2010 (2010 No 25).
+- Section 97 *specified agency* paragraph (l): added, on 20May 2010, by section78(2) of the Education Amendment Act 2010 (2010 No25).

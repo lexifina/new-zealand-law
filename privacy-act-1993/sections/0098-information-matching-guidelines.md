@@ -10,7 +10,7 @@ The following matters are the matters referred to in section 13(1)(f) of this Ac
 
 - **(d)** whether or not the public interest in allowing the programme to proceed outweighs the public interest in adhering to the information privacy principles that the programme would otherwise contravene:
 
-- **(e)** whether or not the programme involves information matching on a scale that is excessive, having regard to—
+- **(e)** whether or not the programme involves information matching on a scale that is excessive, having regard to
 
   - **(i)** the number of agencies that will be involved in the programme; and
 

@@ -1,8 +1,8 @@
 # Privacy Act 1993: long title
 
-An Act to promote and protect individual privacy in general accordance with the Recommendation of the Council of the Organisation for Economic Co-operation and Development Concerning Guidelines Governing the Protection of Privacy and Transborder Flows of Personal Data, and, in particular,—
+An Act to promote and protect individual privacy in general accordance with the Recommendation of the Council of the Organisation for Economic Co-operation and Development Concerning Guidelines Governing the Protection of Privacy and Transborder Flows of Personal Data, and, in particular,
 
-- **(a)** to establish certain principles with respect to—
+- **(a)** to establish certain principles with respect to
 
   - **(i)** the collection, use, and disclosure, by public and private sector agencies, of information relating to individuals; and
 

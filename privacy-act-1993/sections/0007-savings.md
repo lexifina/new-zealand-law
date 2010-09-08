@@ -2,15 +2,15 @@
 
 - **(1)** Nothing in principle 6 or principle 11 derogates from any provision that is contained in any enactment and that authorises or requires personal information to be made available.
 
-- **(2)** Nothing in principle 6 or principle 11 derogates from any provision that is contained in any other Act of Parliament and that—
+- **(2)** Nothing in principle 6 or principle 11 derogates from any provision that is contained in any other Act of Parliament and that
 
   - **(a)** imposes a prohibition or restriction in relation to the availability of personal information; or
 
   - **(b)** regulates the manner in which personal information may be obtained or made available.
 
-- **(3)** Nothing in principle 6 or principle 11 derogates from any provision—
+- **(3)** Nothing in principle 6 or principle 11 derogates from any provision
 
-  - **(a)** that is contained in any regulations within the meaning of the Regulations (Disallowance) Act 1989 made by Order in Council and in force—
+  - **(a)** that is contained in any regulations within the meaning of the Regulations (Disallowance) Act 1989 made by Order in Council and in force
 
     - **(i)** in so far as those principles apply to a department, a Minister, an organisation, or a public sector agency (as defined in paragraph (b) of the definition of that term in section 2(1)) that is established for the purposes of assisting or advising, or performing functions connected with, a Department, a Minister, or an organisation, immediately before 1 July 1983; and
 
@@ -18,7 +18,7 @@
 
     - **(iii)** in so far as those principles apply to any other agency, immediately before the 1st day of July 1993; and
 
-  - **(b)** that—
+  - **(b)** that
 
     - **(i)** imposes a prohibition or restriction in relation to the availability of personal information; or
 

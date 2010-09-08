@@ -1,10 +1,10 @@
 # Section 105: Information matching programmes to be reported on in annual report
 
-- **(1)** The Commissioner shall include in every annual report of the Commissioner under section 150 of the Crown Entities Act 2004, in relation to each authorised information matching programme that is carried out (in whole or in part) during the year to which the report relates,—
+- **(1)** The Commissioner shall include in every annual report of the Commissioner under section 150 of the Crown Entities Act 2004, in relation to each authorised information matching programme that is carried out (in whole or in part) during the year to which the report relates,
 
   - **(a)** an outline of the programme; and
 
-  - **(b)** an assessment of the extent of the programme's compliance, during that year, with—
+  - **(b)** an assessment of the extent of the programme's compliance, during that year, with
 
     - **(i)** sections 99 to 103 of this Act; and
 

@@ -1,12 +1,12 @@
 # Section 76: Compulsory conferences
 
-- **(1)** The Commissioner may call a conference of the parties to a complaint by—
+- **(1)** The Commissioner may call a conference of the parties to a complaint by
 
   - **(a)** posting to each of them a notice requesting their attendance at a time and place specified; or
 
   - **(b)** such other means as is agreed to by the parties concerned.
 
-- **(2)** The objectives of the conference shall be—
+- **(2)** The objectives of the conference shall be
 
   - **(a)** to identify the matters in issue between the parties; and
 

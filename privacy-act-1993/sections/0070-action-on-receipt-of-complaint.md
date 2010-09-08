@@ -1,6 +1,6 @@
 # Section 70: Action on receipt of complaint
 
-- **(1)** On receiving a complaint under this Part of this Act, the Commissioner may—
+- **(1)** On receiving a complaint under this Part of this Act, the Commissioner may
 
   - **(a)** investigate the complaint; or
 

@@ -12,7 +12,7 @@
 
   - **(d)** where an agency dispenses with the giving of notice under section 103 of this Act, the reasons why such a dispensation is made, and the grounds in support of those reasons:
 
-  - **(e)** the details of the operation of an authorised information matching programme, including—
+  - **(e)** the details of the operation of an authorised information matching programme, including
 
     - **(i)** the number of matches undertaken:
 

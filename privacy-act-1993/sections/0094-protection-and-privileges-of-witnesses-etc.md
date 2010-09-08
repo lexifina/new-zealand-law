@@ -2,17 +2,17 @@
 
 - **(1)** Except as provided in section 119 of this Act, every person shall have the same privileges in relation to the giving of information to, the answering of questions put by, and the production of documents and things to, the Commissioner or any employee of the Commissioner as witnesses have in any court.
 
-- **(1A)** Nothing in subsection (1) prevents the Commissioner or any employee of the Commissioner from—
+- **(1A)** Nothing in subsection (1) prevents the Commissioner or any employee of the Commissioner from
 
   - **(a)** requiring, under section 91, the furnishing of any information or the production of any document or thing which is the subject of a complaint under Part 8 and in respect of which privilege is claimed by any person; and
 
-  - **(b)** considering the information or inspecting any such document or thing—
+  - **(b)** considering the information or inspecting any such document or thing
 
   for the purpose of determining whether the information, document, or thing would be properly withheld, but not so as to give the Commissioner or employee any information, or enable the Commissioner or employee to make any use of the information, document, or thing, that he or she would not, apart from this subsection, be entitled to.
 
-- **(1B)** On the production of any information, document, or thing pursuant to subsection (1A), the Commissioner or any employee of the Commissioner—
+- **(1B)** On the production of any information, document, or thing pursuant to subsection (1A), the Commissioner or any employee of the Commissioner
 
-  - **(a)** must not, without the consent of the producer of the information, document, or thing, and of any person who is the subject of the information, document, or thing, release the information, document, or thing, or any information derived from the document or thing, to any person other than—
+  - **(a)** must not, without the consent of the producer of the information, document, or thing, and of any person who is the subject of the information, document, or thing, release the information, document, or thing, or any information derived from the document or thing, to any person other than
 
     - **(i)** the producer of the information, document, or thing; or
 

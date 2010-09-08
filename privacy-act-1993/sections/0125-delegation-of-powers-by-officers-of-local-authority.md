@@ -1,6 +1,6 @@
 # Section 125: Delegation of powers by officers of local authority
 
-- **(1)** Any officer or employee of a local authority may from time to time, by writing under that officer's or employee's hand, either generally or particularly, delegate to any other officer or employee of the local authority all or any of the powers exercisable by the first-mentioned officer or employee under this Act, except—
+- **(1)** Any officer or employee of a local authority may from time to time, by writing under that officer's or employee's hand, either generally or particularly, delegate to any other officer or employee of the local authority all or any of the powers exercisable by the first-mentioned officer or employee under this Act, except
 
   - **(a)** the power to delegate under this section; and
 

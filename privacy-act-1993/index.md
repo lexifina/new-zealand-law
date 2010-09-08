@@ -52,7 +52,7 @@
 ### Part 5: Procedural provisions relating to access to and correction of personal information
 
 - [Section 33: Application](sections/0033-application.md)
-- [Section 34: Who may make requests](sections/0034-who-may-make-requests.md)
+- [Section 34: Individuals may make information privacy requests](sections/0034-individuals-may-make-information-privacy-requests.md)
 - [Section 35: Charges](sections/0035-charges.md)
 - [Section 36: Commissioner may authorise public sector agency to charge](sections/0036-commissioner-may-authorise-public-sector-agency-to-charge.md)
 - [Section 37: Urgency](sections/0037-urgency.md)
@@ -121,6 +121,7 @@
 - [Section 72: Referral of complaint to Ombudsman](sections/0072-referral-of-complaint-to-ombudsman.md)
 - [Section 72A: Referral of complaint to Health and Disability Commissioner](sections/0072a-referral-of-complaint-to-health-and-disability-commissioner.md)
 - [Section 72B: Referral of complaint to Inspector-General of Intelligence and Security](sections/0072b-referral-of-complaint-to-inspector-general-of-intelligence-and-securit.md)
+- [Section 72C: Referral of complaint to overseas privacy enforcement authority](sections/0072c-referral-of-complaint-to-overseas-privacy-enforcement-authority.md)
 
 *Proceedings of Commissioner*
 
@@ -194,6 +195,19 @@
 - [Section 113: Amendment of Schedule 5](sections/0113-amendment-of-schedule-5.md) *(repealed)*
 - [Section 114: Expiry of power to amend Schedule 5 by Order in Council](sections/0114-expiry-of-power-to-amend-schedule-5-by-order-in-council.md)
 
+### Part 11A: Transfer of personal information outside New Zealand
+
+> Part 11A: inserted, on 8September 2010, by section 8 of the Privacy (Cross-border Information) Amendment Act2010 (2010 No 113).
+
+- [Section 114A: Interpretation](sections/0114a-interpretation.md)
+- [Section 114B: Prohibition on transfer of personal information outside New Zealand](sections/0114b-prohibition-on-transfer-of-personal-information-outside-new-zealand.md)
+- [Section 114C: Commissioner's power to obtain information](sections/0114c-commissioner-s-power-to-obtain-information.md)
+- [Section 114D: Transfer prohibition notice](sections/0114d-transfer-prohibition-notice.md)
+- [Section 114E: Commissioner may vary or cancel notice](sections/0114e-commissioner-may-vary-or-cancel-notice.md)
+- [Section 114F: Offence in relation to transfer prohibition notice](sections/0114f-offence-in-relation-to-transfer-prohibition-notice.md)
+- [Section 114G: Appeals against transfer prohibition notice](sections/0114g-appeals-against-transfer-prohibition-notice.md)
+- [Section 114H: Application of Human Rights Act 1993](sections/0114h-application-of-human-rights-act-1993.md)
+
 ### Part 12: Miscellaneous provisions
 
 
@@ -224,6 +238,7 @@
 *Regulations*
 
 - [Section 128: Regulations](sections/0128-regulations.md)
+- [Section 128A: Power to amend Schedule 5A](sections/0128a-power-to-amend-schedule-5a.md)
 
 *Amendments, repeals, and revocations*
 
@@ -243,6 +258,7 @@
 - [Schedule 3: Information matching provisions](schedules/0003-information-matching-provisions.md)
 - [Schedule 4: Information matching rules](schedules/0004-information-matching-rules.md)
 - [Schedule 5: Law enforcement information](schedules/0005-law-enforcement-information.md)
+- [Schedule 5A: Basic principles of national application set out in Part Two of the OECD Guidelines](schedules/0005a-basic-principles-of-national-application-set-out-in-part-two-of-the-oe.md)
 - [Schedule 6: Enactments amended](schedules/0006-enactments-amended.md)
 - [Schedule 7: Enactments repealed](schedules/0007-enactments-repealed.md)
 - [Schedule 8: Orders revoked](schedules/0008-orders-revoked.md)

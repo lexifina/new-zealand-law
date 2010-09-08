@@ -1,6 +1,6 @@
 # Section 71: Commissioner may decide to take no action on complaint
 
-- **(1)** The Commissioner may in his or her discretion decide to take no action or, as the case may require, no further action, on any complaint if, in the Commissioner's opinion,—
+- **(1)** The Commissioner may in his or her discretion decide to take no action or, as the case may require, no further action, on any complaint if, in the Commissioner's opinion,
 
   - **(a)** the length of time that has elapsed between the date when the subject-matter of the complaint arose and the date when the complaint was made is such that an investigation of the complaint is no longer practicable or desirable; or
 
@@ -12,11 +12,11 @@
 
   - **(e)** the complainant does not have a sufficient personal interest in the subject-matter of the complaint; or
 
-  - **(f)** where—
+  - **(f)** where
 
     - **(i)** the complaint relates to a matter in respect of which a code of practice issued under section 46 of this Act is in force; and
 
-    - **(ii)** the code of practice makes provision for a complaints procedure,—
+    - **(ii)** the code of practice makes provision for a complaints procedure,
 
     the complainant has failed to pursue, or to pursue fully, an avenue of redress available under that complaints procedure that it would be reasonable for the complainant to pursue; or
 

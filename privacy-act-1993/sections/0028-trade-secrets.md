@@ -1,6 +1,6 @@
 # Section 28: Trade secrets
 
-- **(1)** Subject to subsection (2) of this section, an agency may refuse to disclose any information requested pursuant to principle 6 if the withholding of the information is necessary to protect information where the making available of the information—
+- **(1)** Subject to subsection (2) of this section, an agency may refuse to disclose any information requested pursuant to principle 6 if the withholding of the information is necessary to protect information where the making available of the information
 
   - **(a)** would disclose a trade secret; or
 

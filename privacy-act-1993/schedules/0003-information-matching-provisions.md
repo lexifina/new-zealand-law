@@ -21,7 +21,7 @@
 | Student Loan Scheme Act 1992 | Section 62A |
 | Tax Administration Act 1994 | Sections 46A, 82, 83, 84, 85, 85A, and 85B, 85E and, 85G, and 85H |
 
-> Schedule 3: amended, on 20 May 2010, by section 78(3) of the Education Amendment Act 2010 (2010 No 25).
+> Schedule 3: amended, on 20May 2010, by section78(3) of the Education Amendment Act 2010 (2010 No25).
 
 > Schedule 3: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
@@ -57,7 +57,7 @@
 
 > Schedule 3: amended, on 19 December 2002, by section 4 of the Citizenship Amendment Act 2002 (2002 No 62).
 
-> Schedule 3: amended, on 27 April 2002, by section 9 of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
+> Schedule 3: amended, on 27 April 2002, by section 9 of the Social Welfare (Transitional ProvisionsOverseas Pensions) Amendment Act 2002 (2002 No 8).
 
 > Schedule 3: amended, on 18 March 2002, by section 101(3) of the Electoral Amendment Act 2002 (2002 No 1).
 

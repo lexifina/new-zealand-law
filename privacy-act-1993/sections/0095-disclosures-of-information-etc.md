@@ -4,18 +4,18 @@
 
 - **(2)** Compliance with a requirement of the Commissioner (being a requirement made pursuant to subsection (1) of this section) is not a breach of the relevant obligation of secrecy or non-disclosure or of the enactment by which that obligation is imposed.
 
-- **(3)** Where—
+- **(3)** Where
 
-  - **(a)** the Prime Minister certifies that the giving of any information, or the production of any document or thing, might prejudice—
+  - **(a)** the Prime Minister certifies that the giving of any information, or the production of any document or thing, might prejudice
 
     - **(i)** the security or defence of New Zealand, or the international relations of the Government of New Zealand; or
 
     - **(ii)** any interest protected by section 7 of the Official Information Act 1982 (which relates to the Cook Islands, Niue, Tokelau, and the Ross Dependency); or
 
-  - **(b)** the Attorney-General certifies that the giving of any information, or the production of any document or thing,—
+  - **(b)** the Attorney-General certifies that the giving of any information, or the production of any document or thing,
 
     - **(i)** might prejudice the prevention, investigation, or detection of offences; or
 
-    - **(ii)** might involve the disclosure of proceedings of Cabinet, or any committee of Cabinet, relating to matters of a secret or confidential nature, and such disclosure would be injurious to the public interest,—
+    - **(ii)** might involve the disclosure of proceedings of Cabinet, or any committee of Cabinet, relating to matters of a secret or confidential nature, and such disclosure would be injurious to the public interest,
 
   neither the Commissioner nor any employee of the Commissioner shall require the information to be given or, as the case may be, the document or thing to be produced.

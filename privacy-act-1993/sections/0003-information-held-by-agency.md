@@ -6,12 +6,12 @@
 
 - **(3)** Nothing in subsection (1) applies in respect of any information that any officer or employee or member of any agency (not being a public sector agency) would not hold but for that person's membership of, or connection with, any other agency, except where that membership or connection is in that person's capacity as an officer or an employee or a member of that first-mentioned agency.
 
-- **(4)** For the purposes of this Act, where an agency holds information—
+- **(4)** For the purposes of this Act, where an agency holds information
 
   - **(a)** solely as agent; or
 
   - **(b)** for the sole purpose of safe custody; or
 
-  - **(c)** for the sole purpose of processing the information on behalf of another agency,—
+  - **(c)** for the sole purpose of processing the information on behalf of another agency,
 
   and does not use or disclose the information for its own purposes, the information shall be deemed to be held by the agency on whose behalf that information is so held or, as the case may be, is so processed.

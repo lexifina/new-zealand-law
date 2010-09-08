@@ -13,8 +13,8 @@
 ### 1: General
 
 This is an eprint of the Privacy Act 1993.
-The eprint incorporates all the amendments to the Act as at 20 May 2010.
-The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+The eprint incorporates all the amendments to the Act as at 8September 2010.
+The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -23,19 +23,21 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised.
 For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
-### 3: List of amendments incorporated in this eprint(most recent first)
+### 3: List of amendments incorporated in this eprint(mostrecentfirst)
 
-Education Amendment Act 2010 (2010 No 25): section 78
+Privacy (Cross-border Information) Amendment Act2010
 
-Insolvency Amendment Act 2009 (2009 No 52): section 21(2)
+Education Amendment Act 2010 (2010 No25): section 78
+
+Insolvency Amendment Act 2009 (2009 No52): section 21(2)
 
 Privacy Amendment Act 2009
 
-Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): section 861
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No34): section 861
 
 Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97): section 81
 
-Real Estate Agents Act 2008 (2008 No 66): section 173
+Real Estate Agents Act 2008 (2008 No66): section 173
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
 
@@ -59,9 +61,9 @@ Sentencing Amendment Act 2007 (2007 No 27): section 58
 
 Immigration Advisers Licensing Act 2007 (2007 No 15): section 96
 
-Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): section 185
+Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No74): section 185
 
-Electricity Amendment Act 2006 (2006 No 70): section 43
+Electricity Amendment Act 2006 (2006 No70): section 43
 
 Insolvency Act 2006 (2006 No 55): section 445
 

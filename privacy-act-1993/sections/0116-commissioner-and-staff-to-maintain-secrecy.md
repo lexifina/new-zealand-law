@@ -4,9 +4,9 @@
 
 - **(2)** Notwithstanding anything in subsection (1) of this section, the Commissioner may disclose such matters as in the Commissioner's opinion ought to be disclosed for the purposes of giving effect to this Act.
 
-- **(3)** Except where it is necessary to do so for the purposes of referring a matter to the Director of Human Rights Proceedings pursuant to section 77(2) of this Act, the power conferred by subsection (2) of this section shall not extend to—
+- **(3)** Except where it is necessary to do so for the purposes of referring a matter to the Director of Human Rights Proceedings pursuant to section 77(2) of this Act, the power conferred by subsection (2) of this section shall not extend to
 
-  - **(a)** any matter that might prejudice—
+  - **(a)** any matter that might prejudice
 
     - **(i)** the security, defence, or international relations of New Zealand (including New Zealand's relations with the government of any other country or with any international organisation); or
 

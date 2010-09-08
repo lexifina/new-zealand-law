@@ -2,7 +2,7 @@
 
 - **(1)** Every investigation under Part 8 of this Act by the Commissioner shall be conducted in private.
 
-- **(2)** Subject to section 120 of this Act,—
+- **(2)** Subject to section 120 of this Act,
 
   - **(a)** the Commissioner may hear or obtain information from such persons as the Commissioner thinks fit:
 

@@ -4,13 +4,13 @@
 
 - **(2)** Without limiting subsection (1) of this section, but subject to subsection (3) of this section, any person may apply to the Commissioner for the issue of a code of practice in the form submitted by the applicant.
 
-- **(3)** An application may be made pursuant to subsection (2) of this section only—
+- **(3)** An application may be made pursuant to subsection (2) of this section only
 
   - **(a)** by a body the purpose of which, or one of the purposes of which, is to represent the interests of any class or classes of agency, or of any industry, profession, or calling; and
 
   - **(b)** where the code of practice sought by the applicant is intended to apply in respect of the class or classes of agency, or the industry, profession, or calling, that the applicant represents, or any activity of any such class or classes of agency or of any such industry, profession, or calling.
 
-- **(4)** Where an application is made to the Commissioner pursuant to subsection (2) of this section, the Commissioner shall give public notice that the application has been received by the Commissioner, which notice shall contain a statement that—
+- **(4)** Where an application is made to the Commissioner pursuant to subsection (2) of this section, the Commissioner shall give public notice that the application has been received by the Commissioner, which notice shall contain a statement that
 
   - **(a)** the details of the code of practice sought by the applicant, including a draft of the proposed code, may be obtained from the Commissioner; and
 

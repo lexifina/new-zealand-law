@@ -26,13 +26,13 @@ Except as provided in any other enactment, unique identifiers shall not be used 
 
 - **(2)** The technical standards established by an agency in accordance with subclause (1) of this clause shall deal with the following matters:
 
-  - **(a)** the integrity of the information to be matched, with particular reference to—
+  - **(a)** the integrity of the information to be matched, with particular reference to
 
     - **(i)** key terms and their definition; and
 
     - **(ii)** relevance, timeliness, and completeness:
 
-  - **(b)** the matching techniques to be used in the programme, with particular reference to—
+  - **(b)** the matching techniques to be used in the programme, with particular reference to
 
     - **(i)** the matching algorithm:
 
@@ -72,11 +72,11 @@ Except as provided in any other enactment, unique identifiers shall not be used 
 
 - **(1)** Personal information that is disclosed, pursuant to an information matching provision, to an agency for use in an authorised information matching programme and that does not reveal a discrepancy shall be destroyed as soon as practicable by that agency.
 
-- **(2)** Where—
+- **(2)** Where
 
   - **(a)** personal information is disclosed, pursuant to an information matching provision, to an agency for use in an authorised information matching programme; and
 
-  - **(b)** that information reveals a discrepancy,—
+  - **(b)** that information reveals a discrepancy,
 
   that information shall be destroyed by that agency as soon as practicable after that information is no longer needed by that agency for the purposes of taking any adverse action against any individual.
 

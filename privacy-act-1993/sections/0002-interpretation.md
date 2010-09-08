@@ -1,14 +1,14 @@
 # Section 2: Interpretation
 
-- **(1)** In this Act, unless the context otherwise requires,—
+- **(1)** In this Act, unless the context otherwise requires,
 
   **action** includes failure to act; and also includes any policy or practice
 
-  **agency**—
+  **agency**
 
   - **(a)** means any person or body of persons, whether corporate or unincorporate, and whether in the public sector or the private sector; and, for the avoidance of doubt, includes a Department; but
 
-  - **(b)** does not include—
+  - **(b)** does not include
 
     - **(i)** the Sovereign; or
 
@@ -48,7 +48,7 @@
 
   **Director of Human Rights Proceedings** means the Director of Human Rights Proceedings or alternate Director of Human Rights Proceedings appointed under section 20A of the Human Rights Act 1993
 
-  **document** means a document in any form; and includes—
+  **document** means a document in any form; and includes
 
   - **(a)** any writing on any material:
 
@@ -60,7 +60,7 @@
 
   - **(e)** any photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
 
-  **enactment** means any provision of—
+  **enactment** means any provision of
 
   - **(a)** any Act of Parliament; or
 
@@ -78,7 +78,7 @@
 
   **information privacy request** has the meaning given to it by section 33
 
-  **intelligence organisation** means—
+  **intelligence organisation** means
 
   - **(a)** the New Zealand Security Intelligence Service; and
 
@@ -86,11 +86,11 @@
 
   **international organisation** means any organisation of States or Governments of States or any organ or agency of any such organisation; and includes the Commonwealth Secretariat
 
-  **local authority**—
+  **local authority**
 
   - **(a)** means a local authority or public body named or specified in Schedule 1 of the Local Government Official Information and Meetings Act 1987; and
 
-  - **(b)** includes—
+  - **(b)** includes
 
     - **(i)** any committee or subcommittee or standing committee or special committee or joint standing committee or joint special committee which the local authority is empowered to appoint under its standing orders or rules of procedure or under any enactment or Order in Council constituting the local authority or regulating its proceedings; and
 
@@ -98,11 +98,11 @@
 
   **Minister** means a Minister of the Crown in his or her official capacity
 
-  **news activity** means—
+  **news activity** means
 
   - **(a)** the gathering of news, or the preparation or compiling of articles or programmes of or concerning news, observations on news, or current affairs, for the purposes of dissemination to the public or any section of the public:
 
-  - **(b)** the dissemination, to the public or any section of the public, of any article or programme of or concerning—
+  - **(b)** the dissemination, to the public or any section of the public, of any article or programme of or concerning
 
     - **(i)** news:
 
@@ -114,25 +114,25 @@
 
   **Ombudsman** means an Ombudsman appointed under the Ombudsmen Act 1975
 
-  **organisation**—
+  **organisation**
 
-  - **(a)** means—
+  - **(a)** means
 
     - **(i)** an organisation named in Part 2 of Schedule 1 of the Ombudsmen Act 1975; and
 
     - **(ii)** an organisation named in Schedule 1 of the Official Information Act 1982; and
 
-  - **(b)** includes—
+  - **(b)** includes
 
     - **(i)** the Office of the Clerk of the House of Representatives:
 
     - **(ii)** an intelligence organisation
 
-  **permanent resident of New Zealand** means a person who—
+  **permanent resident of New Zealand** means a person who
 
   - **(a)** resides in New Zealand; and
 
-  - **(b)** is not—
+  - **(b)** is not
 
     - **(i)** a person to whom section 7 of the Immigration Act 1987 applies; or
 
@@ -146,11 +146,11 @@
 
   **public register privacy principle** has the meaning given to it in section 58
 
-  **public sector agency**—
+  **public sector agency**
 
   - **(a)** means an agency that is a Minister, a Department, an organisation, or a local authority; and
 
-  - **(b)** includes any agency that is an unincorporated body (being a board, council, committee, or other body)—
+  - **(b)** includes any agency that is an unincorporated body (being a board, council, committee, or other body)
 
     - **(i)** which is established for the purpose of assisting or advising, or performing functions connected with, any public sector agency within the meaning of paragraph (a); and
 
@@ -162,21 +162,21 @@
 
   **responsible Minister** means the Minister of Justice
 
-  **statutory officer** means a person—
+  **statutory officer** means a person
 
   - **(a)** holding or performing the duties of an office established by an enactment; or
 
   - **(b)** performing duties expressly conferred on that person by virtue of that person's office by an enactment
 
-  **unique identifier** means an identifier—
+  **unique identifier** means an identifier
 
   - **(a)** that is assigned to an individual by an agency for the purposes of the operations of the agency; and
 
-  - **(b)** that uniquely identifies that individual in relation to that agency;—
+  - **(b)** that uniquely identifies that individual in relation to that agency;
 
   but, for the avoidance of doubt, does not include an individual's name used to identify that individual
 
-  **working day** means any day of the week other than—
+  **working day** means any day of the week other than
 
   - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
