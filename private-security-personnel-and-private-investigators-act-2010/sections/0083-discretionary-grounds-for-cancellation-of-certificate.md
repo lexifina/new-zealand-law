@@ -1,0 +1,23 @@
+# Section 83: Discretionary grounds for cancellation of certificate
+
+This section applies (and, under section 81, the Authority may cancel the licence) if—
+
+- **(a)** the certificate holder has breached a condition of the certificate of approval imposed under section 53(7):
+
+- **(b)** the certificate holder has been convicted of an offence under any of the provisions specified in Schedule 1:
+
+- **(c)** the certificate holder, in the course of carrying on the business to which the certificate relates, uses any dog and, in respect of that dog, is convicted of an offence against any of the provisions of the Dog Control Act 1996:
+
+- **(d)** the certificate holder, having been convicted of an offence against this Act is, within 3 years after the date of the conviction, again convicted of an offence against this Act:
+
+- **(e)** the certificate holder has been guilty of misconduct or gross negligence in the course of carrying out the work to which the certificate relates:
+
+- **(f)** the certificate holder has—
+
+  - **(i)** been convicted outside New Zealand of an offence; or
+
+  - **(ii)** had an order imposed in relation to him or her by any court or tribunal outside New Zealand, instead of passing sentence, that he or she be treated or cared for in relation to his or her mental impairment:
+
+- **(g)** the certificate holder is adjudged bankrupt, or makes any assignment for the benefit of his or her creditors, or makes any composition with his or her creditors:
+
+- **(h)** the Licensing Authority determines that a false statement was made in the application for the certificate.

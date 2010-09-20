@@ -1,0 +1,15 @@
+# Section 65: Production of licence
+
+- **(1)** A licensee must produce his or her licence on demand to—
+
+  - **(a)** the Licensing Authority; or
+
+  - **(b)** any constable; or
+
+  - **(c)** a person authorised by the chief investigator of the Complaints, Investigation, and Prosecution Unit; or
+
+  - **(d)** any person with whom the licensee is dealing when carrying on or attempting to carry on any private security business to which the licence relates.
+
+- **(2)** If the licensee is a company, it is sufficient compliance with the requirements of subsection (1) if the licence is kept in the company's registered office and is made available for inspection on demand by any of the persons referred to in that subsection.
+
+- **(3)** A licensee who knowingly contravenes subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $2,000.

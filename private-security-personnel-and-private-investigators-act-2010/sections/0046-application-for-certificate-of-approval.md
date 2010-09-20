@@ -1,0 +1,27 @@
+# Section 46: Application for certificate of approval
+
+- **(1)** An application for a certificate of approval must be made to the Licensing Authority in the manner prescribed by regulations made under this Act and must—
+
+  - **(a)** be in the prescribed form; and
+
+  - **(b)** be accompanied by a photograph of the applicant, authenticated in accordance with any prescribed requirements; and
+
+  - **(c)** be accompanied by the prescribed fee.
+
+- **(2)** The application must specify—
+
+  - **(a)** the applicant's full name, residential address, occupation, and date of birth; and
+
+  - **(b)** the particular class or classes of responsible employee in relation to which a certificate of approval is sought by the applicant; and
+
+  - **(c)** if the applicant is employed, the name of the applicant's current employer, or employers if more than 1; and
+
+  - **(d)** whether or not any of the grounds of disqualification in section 62 apply to the applicant; and
+
+  - **(e)** whether the applicant has ever—
+
+    - **(i)** been convicted outside New Zealand of an offence; or
+
+    - **(ii)** had an order imposed in relation to him or her by any court or tribunal outside New Zealand, instead of passing sentence, that he or she be treated or cared for in relation to his or her mental impairment; and
+
+  - **(f)** any other prescribed information.
