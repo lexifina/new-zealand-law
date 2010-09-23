@@ -12,4 +12,4 @@ On receiving an application made in accordance with section 43, the Commission m
 
 ## History
 
-- Section 44(b): amended, on 22 December 2006, by section 19 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 44(b): amended, on 22 December 2006, by section 19 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

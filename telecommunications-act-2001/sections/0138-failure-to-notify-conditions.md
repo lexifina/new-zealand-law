@@ -4,4 +4,4 @@ If a local authority or other person who has jurisdiction over the road fails to
 
 ## History
 
-- Section 138: amended, on 6 August 2010, by section 8 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
+- Section 138: amended, on 6 August 2010, by section 8 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).

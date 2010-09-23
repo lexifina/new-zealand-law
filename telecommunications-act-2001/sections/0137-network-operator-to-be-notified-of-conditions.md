@@ -4,4 +4,4 @@ Not later than 15 working days after the receipt of the written notice of the in
 
 ## History
 
-- Section 137: amended, on 6 August 2010, by section 7 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
+- Section 137: amended, on 6 August 2010, by section 7 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).

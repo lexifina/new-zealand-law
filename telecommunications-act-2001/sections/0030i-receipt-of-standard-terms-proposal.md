@@ -14,4 +14,4 @@ As soon as practicable after receiving a standard terms proposal that complies w
 
 ## History
 
-- Section 30I: inserted, on 22 December 2006, by section 13 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 30I: inserted, on 22 December 2006, by section 13 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

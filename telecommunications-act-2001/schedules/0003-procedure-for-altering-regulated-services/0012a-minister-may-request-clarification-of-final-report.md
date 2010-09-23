@@ -12,4 +12,4 @@
 
 ## History
 
-- Schedule 3 clause 12A: inserted, on 22 December 2006, by section 58 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Schedule 3 clause 12A: inserted, on 22 December 2006, by section 58 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

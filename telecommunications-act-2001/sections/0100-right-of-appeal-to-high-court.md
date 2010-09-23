@@ -14,10 +14,10 @@
 
 ## History
 
-- Section 100(1)(a): amended, on 22 December 2006, by section 49(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 100(1)(a): amended, on 22 December 2006, by section 49(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 100(1)(b): amended, on 22 December 2006, by section 49(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 100(1)(b): amended, on 22 December 2006, by section 49(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 100(1)(c): amended, on 22 December 2006, by section 49(4) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 100(1)(d): amended, on 22 December 2006, by section 49(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 100(1)(d): amended, on 22 December 2006, by section 49(5) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 100(1)(a): amended, on 22 December 2006, by section 49(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 100(1)(a): amended, on 22 December 2006, by section 49(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 100(1)(b): amended, on 22 December 2006, by section 49(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 100(1)(b): amended, on 22 December 2006, by section 49(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 100(1)(c): amended, on 22 December 2006, by section 49(4) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 100(1)(d): amended, on 22 December 2006, by section 49(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 100(1)(d): amended, on 22 December 2006, by section 49(5) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

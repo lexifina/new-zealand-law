@@ -18,4 +18,4 @@ An application under section 42 must—
 
 ## History
 
-- Section 43(b): substituted, on 22 December 2006, by section 18 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 43(b): substituted, on 22 December 2006, by section 18 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

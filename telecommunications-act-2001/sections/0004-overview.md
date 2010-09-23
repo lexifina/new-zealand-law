@@ -36,9 +36,9 @@ In this Act,—
 
 ## History
 
-- Section 4(c)(ii): amended, on 22 December 2006, by section 4(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 4(e): amended, on 22 December 2006, by section 4(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 4(ea): inserted, on 22 December 2006, by section 4(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 4(eb): inserted, on 22 December 2006, by section 4(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 4(ga): inserted, on 22 December 2006, by section 4(4) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 4(gb): inserted, on 22 December 2006, by section 4(4) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 4(c)(ii): amended, on 22 December 2006, by section 4(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 4(e): amended, on 22 December 2006, by section 4(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 4(ea): inserted, on 22 December 2006, by section 4(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 4(eb): inserted, on 22 December 2006, by section 4(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 4(ga): inserted, on 22 December 2006, by section 4(4) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 4(gb): inserted, on 22 December 2006, by section 4(4) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

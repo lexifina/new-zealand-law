@@ -10,4 +10,4 @@ Despite clauses 9 and 10, the Commission must refuse to approve a draft code if 
 
 ## History
 
-- Schedule 2 clause 10A: inserted, on 22 December 2006, by section 57 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Schedule 2 clause 10A: inserted, on 22 December 2006, by section 57 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

@@ -4,4 +4,4 @@ Not later than 15 working days after the receipt of the written notice of the ne
 
 ## History
 
-- Section 143: amended, on 6 August 2010, by section 10 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
+- Section 143: amended, on 6 August 2010, by section 10 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).

@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 30Z: inserted, on 22 December 2006, by section 13 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 30Z: inserted, on 22 December 2006, by section 13 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

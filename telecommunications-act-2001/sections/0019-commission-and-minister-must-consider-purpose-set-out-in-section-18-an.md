@@ -10,5 +10,5 @@ If the Commission or the Minister (as the case may be) is required under this Pa
 
 ## History
 
-- Section 19: amended, on 22 December 2006, by section 8(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 19(c): amended, on 22 December 2006, by section 8(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 19: amended, on 22 December 2006, by section 8(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 19(c): amended, on 22 December 2006, by section 8(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 136(1): substituted, on 6 August 2010, by section 6 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
+- Section 136(1): substituted, on 6 August 2010, by section 6 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).

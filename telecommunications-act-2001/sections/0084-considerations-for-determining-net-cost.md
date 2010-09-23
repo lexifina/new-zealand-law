@@ -24,7 +24,7 @@
 
 ## History
 
-- Section 84(1): amended, on 22 December 2006, by section 42(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 84(2): amended, on 22 December 2006, by section 42(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 84(2)(b): amended, on 22 December 2006, by section 42(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 84(3): amended, on 22 December 2006, by section 42(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 84(1): amended, on 22 December 2006, by section 42(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 84(2): amended, on 22 December 2006, by section 42(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 84(2)(b): amended, on 22 December 2006, by section 42(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 84(3): amended, on 22 December 2006, by section 42(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

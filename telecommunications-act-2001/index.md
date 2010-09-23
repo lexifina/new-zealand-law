@@ -82,7 +82,7 @@
 
 #### Subpart 2A: Standard terms determinations for designated access services and specified services
 
-> Subpart 2A: inserted, on 22 December 2006, by section 13 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Subpart 2A: inserted, on 22 December 2006, by section 13 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
 > Heading: inserted, on 22 December 2006, by section 13 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
@@ -243,9 +243,9 @@
 
 ### Part 2A: Operational separation of Telecom
 
-> Part 2A: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Part 2A: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
-> Heading: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Heading: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
 > Heading: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
@@ -302,7 +302,7 @@
 
 ### Part 2B: Information disclosure requirements
 
-> Part 2B: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Part 2B: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
 - [Section 69Y: Purpose](sections/0069y-purpose.md)
 - [Section 69Z: Parameters of Part](sections/0069z-parameters-of-part.md)
@@ -334,17 +334,17 @@
 
 #### Subpart 2: Annual procedure for determining amounts payable by liable persons
 
-> Heading: inserted, on 22 December 2006, by section 38 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Heading: inserted, on 22 December 2006, by section 38 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
-> Heading: substituted, on 22 December 2006, by section 44 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Heading: substituted, on 22 December 2006, by section 44 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
-> Heading: inserted, on 22 December 2006, by section 44 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Heading: inserted, on 22 December 2006, by section 44 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
-> Heading: inserted, on 22 December 2006, by section 44 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Heading: inserted, on 22 December 2006, by section 44 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
-> Heading: inserted, on 22 December 2006, by section 44 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Heading: inserted, on 22 December 2006, by section 44 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
-> Heading: inserted, on 22 December 2006, by section 46 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Heading: inserted, on 22 December 2006, by section 46 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
 
 *Assessment of compliance*
@@ -420,7 +420,7 @@
 
 #### Subpart 1: Network operators and networks generally
 
-> Heading: inserted, on 22 December 2006, by section 53 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Heading: inserted, on 22 December 2006, by section 53 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
 
 *Declarations of network operator status*
@@ -528,7 +528,7 @@
 
 ### Part 4A: Enforcement
 
-> Part 4A: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Part 4A: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
 
 #### Subpart 1: Enforcement of statutory and regulatory provisions

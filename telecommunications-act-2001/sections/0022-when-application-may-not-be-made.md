@@ -28,9 +28,9 @@
 
 ## History
 
-- Section 22(1)(a): repealed, on 22 December 2006, by section 10(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 22(1)(b): repealed, on 22 December 2006, by section 10(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 22(1)(ca): inserted, on 22 December 2006, by section 10(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 22(2): added, on 22 December 2006, by section 10(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 22(3): added, on 22 December 2006, by section 10(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 22(4): added, on 22 December 2006, by section 10(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 22(1)(a): repealed, on 22 December 2006, by section 10(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 22(1)(b): repealed, on 22 December 2006, by section 10(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 22(1)(ca): inserted, on 22 December 2006, by section 10(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 22(2): added, on 22 December 2006, by section 10(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 22(3): added, on 22 December 2006, by section 10(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 22(4): added, on 22 December 2006, by section 10(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

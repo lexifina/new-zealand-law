@@ -28,11 +28,11 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 ## History
 
-- Section 157(ca): inserted, on 22 December 2006, by section 55 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 157(cb): inserted, on 22 December 2006, by section 55 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 157(cc): inserted, on 22 December 2006, by section 55 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 157(cd): inserted, on 22 December 2006, by section 55 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 157(ce): inserted, on 22 December 2006, by section 55 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 157(cf): inserted, on 22 December 2006, by section 55 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 157(cg): inserted, on 22 December 2006, by section 55 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 157(ch): inserted, on 22 December 2006, by section 55 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 157(ca): inserted, on 22 December 2006, by section 55 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 157(cb): inserted, on 22 December 2006, by section 55 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 157(cc): inserted, on 22 December 2006, by section 55 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 157(cd): inserted, on 22 December 2006, by section 55 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 157(ce): inserted, on 22 December 2006, by section 55 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 157(cf): inserted, on 22 December 2006, by section 55 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 157(cg): inserted, on 22 December 2006, by section 55 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 157(ch): inserted, on 22 December 2006, by section 55 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

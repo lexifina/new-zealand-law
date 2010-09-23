@@ -12,4 +12,4 @@ Not later than 60 working days after the end of each financial year of a TSO pro
 
 ## History
 
-- Section 83: amended, on 22 December 2006, by section 41 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 83: amended, on 22 December 2006, by section 41 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

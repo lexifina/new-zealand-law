@@ -12,7 +12,7 @@ Not later than 60 working days after the end of each financial year of a TSO pro
 
 ## History
 
-- Section 81 heading: amended, on 22 December 2006, by section 39(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 81: amended, on 22 December 2006, by section 39(2)(c) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 81(a): amended, on 22 December 2006, by section 39(2)(a) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 81(b): amended, on 22 December 2006, by section 39(2)(b) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 81 heading: amended, on 22 December 2006, by section 39(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 81: amended, on 22 December 2006, by section 39(2)(c) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 81(a): amended, on 22 December 2006, by section 39(2)(a) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 81(b): amended, on 22 December 2006, by section 39(2)(b) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

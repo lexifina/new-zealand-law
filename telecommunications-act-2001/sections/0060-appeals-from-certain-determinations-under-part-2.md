@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 60(5): repealed, on 1 January 2004, by section 48(2) of the Supreme Court Act 2003 (2003 No 53).
+- Section 60(5): repealed, on 1 January 2004, by section 48(2) of the Supreme Court Act 2003 (2003 No 53).

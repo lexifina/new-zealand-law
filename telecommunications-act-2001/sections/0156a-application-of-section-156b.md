@@ -36,4 +36,4 @@ Section 156B applies to a person who commits any of the following breaches:
 
 ## History
 
-- Section 156A: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 156A: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

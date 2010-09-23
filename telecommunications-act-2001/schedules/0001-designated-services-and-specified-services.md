@@ -80,7 +80,7 @@ The following standard access principles apply to designated access services and
 
 - **(d)** *principle 4*: the access provider must, if requested, provide an access seeker with information about a designated access service or specified service at the same level of detail, and within the same time frame, that the access provider would provide that information had it been requested by one of its own business units.
 
-> Schedule 1 clause 5(d): added, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Schedule 1 clause 5(d): added, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
 ## 6: Limits on application of standard access principles set out in clause 5
 
@@ -102,9 +102,9 @@ The following standard access principles apply to designated access services and
 
   - **(b)** is subject to the requirement that any confidential information provided to the access seeker, in accordance with that principle, must be kept confidential to that access seeker.
 
-> Schedule 1 clause 6(1): amended, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Schedule 1 clause 6(1): amended, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
-> Schedule 1 clause 6(2): added, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Schedule 1 clause 6(2): added, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
 ### Part 2: Designated services
 
@@ -180,7 +180,7 @@ The following standard access principles apply to designated access services and
 | *Requirement referred to in section 45 for final pricing principle:* |  | Nil |
 | *Additional matters that must be considered regarding application of section 18:* |  | Nil |
 | *Telecom's unbundled bitstream access* |  |  |
-| *Description of service:* |  | A digital subscriber line enabled service (and its associated functions, including the associated functions of Telecom's operational support systems) that enables access to, and interconnection with, that part of Telecom's fixed PDN that connects the end-user's building (or, where relevant, the building distribution frames) to Telecom's first data switch (or equivalent facility), other than a digital subscriber line access multiplexer (*DSLAM*) |
+| *Description of service:* |  | A digital subscriber line enabled service (and its associated functions, including the associated functions of Telecom's operational support systems) that enables access to, and interconnection with, that part of Telecom's fixed PDN that connects the end-user's building (or, where relevant, the building distribution frames) to Telecom's first data switch (or equivalent facility), other than a digital subscriber line access multiplexer (**DSLAM**) |
 |  |  | To avoid doubt, unless requested by the access seeker, the supply of this service must not be conditional on a requirement that the access seeker, the end-user, or any other person must purchase any other service from the access provider |
 | *Conditions applicable before the expiry of 3 years from the date on which the Telecommunications Amendment Act (No 2) 2006 receives the Royal assent:* |  | Nil |
 | *Conditions applicable after the expiry of 3 years from the date on which the Telecommunications Amendment Act (No 2) 2006 receives the Royal assent:* |  | That either—aTelecom faces limited, or is likely to face lessened, competition in a relevant market; orbTelecom does not face limited, or is not likely to face lessened, competition in a relevant market, and the Commission has decided to require Telecom's unbundled bitstream access to be wholesaled in that market |
@@ -194,7 +194,7 @@ The following standard access principles apply to designated access services and
 | *Requirement referred to in section 45 for final pricing principle:* |  | Nil |
 | *Additional matters that must be considered regarding application of section 18:* |  | The Commission must consider relativity between this service and Telecom's unbundled copper local loop network service (to the extent that terms and conditions have been determined for that service) |
 | *Telecom's unbundled bitstream access backhaul* |  |  |
-| *Description of service:* |  | A service (and its associated functions, including the associated functions of Telecom's operational support systems) that provides transmission capacity in Telecom's network (whether the transmission capacity is copper, fibre, or anything else) between the trunk side of Telecom's first data switch (or equivalent facility), other than a digital subscriber line access multiplexer (*DSLAM*), that is connected to the end-user's building (or, where relevant, the building distribution frames) and the access seeker's nearest available point of interconnection |
+| *Description of service:* |  | A service (and its associated functions, including the associated functions of Telecom's operational support systems) that provides transmission capacity in Telecom's network (whether the transmission capacity is copper, fibre, or anything else) between the trunk side of Telecom's first data switch (or equivalent facility), other than a digital subscriber line access multiplexer (**DSLAM**), that is connected to the end-user's building (or, where relevant, the building distribution frames) and the access seeker's nearest available point of interconnection |
 | *Conditions applicable before the expiry of 3 years from the date on which the Telecommunications Amendment Act (No 2) 2006 receives the Royal assent:* |  | Any of the following:aan application for a determination by the access seeker of the service is pending in respect of Telecom's unbundled bitstream access; orba standard terms development process has been initiated under subpart 2A of Part 2 in respect of Telecom's unbundled bitstream access; orcthe access seeker of the service is a party to a determination under section 27 that has not expired, or is a party to a standard terms determination under section 30M, in respect of Telecom's unbundled bitstream access; ordan agreement for Telecom's unbundled bitstream access (or similar unbundled bitstream access service) is in force between the access seeker of the service and Telecom |
 | *Conditions applicable after the expiry of 3 years from the date on which the Telecommunications Amendment Act (No 2) 2006 receives the Royal assent:* |  | Both of the following:aany of the following—ian application for a determination by the access seeker of the service is pending in respect of Telecom's unbundled bitstream access; oriia standard terms development process has been initiated under subpart 2A of Part 2 in respect of Telecom's unbundled bitstream access; oriiithe access seeker of the service is a party to a determination under section 27 that has not expired, or is a party to a standard terms determination under section 30M, in respect of Telecom's unbundled bitstream access; orivan agreement for Telecom's unbundled bitstream access (or similar unbundled bitstream access service) is in force between the access seeker of the service and Telecom; andbeither—iTelecom faces limited, or is likely to face lessened, competition in a market for transmission capacity between Telecom's first data switch (or equivalent facility) and the access seeker's nearest available point of interconnection; oriiTelecom does not face limited, or is not likely to face lessened, competition in a market for transmission capacity between Telecom's first data switch (or equivalent facility) and the access seeker's nearest available point of interconnection, and the Commission has decided to require Telecom's unbundled bitstream access backhaul to be wholesaled in that market |
 | *Access provider:* |  | Telecom |
@@ -249,6 +249,19 @@ The following standard access principles apply to designated access services and
 | *Final pricing principle:* |  | TSLRIC |
 | *Requirement referred to in section 45 for final pricing principles:* |  | Nil |
 | *Additional matters that must be considered regarding application of section 18:* |  | Nil |
+| *Mobile termination access services (MTAS)* |  |  |
+| *Description of service:* |  | Termination (and its associated functions) on a cellular mobile telephone network of any, or any combination, of the following:avoice calls originating on a fixed telephone network:bvoice calls originating on another cellular mobile telephone network:cshort-message-service (SMS) originating on another cellular mobile telephone networkFor the avoidance of doubt, these services include the termination of internationally originated voice calls and SMS, and voice-over-Internet-protocol-originated voice calls, where these are handed over at a mobile switching centre in New Zealand |
+| *Conditions:* |  | Nil |
+| *Access provider:* |  | A person who operates a cellular mobile telephone network |
+| *Access seeker:* |  | A service provider who seeks access to the service |
+| *Access principles:* |  | The standard access principles set out in clause 5 |
+| *Limits on access principles:* |  | The limits set out in clause 6 |
+| *Initial pricing principle:* |  | Benchmarking against the costs of providing similar services in comparable countries that result from the application of—aa forward-looking cost-based methodology; orbif the Commission considers that a forward-looking cost-based methodology does not best give effect to the purpose set out in section 18, whichever of the following methods that the Commission considers best gives effect to that purpose:ia pure bill and keep method; oriia pure bill and keep method applied to two-way traffic in balance (or to a specified margin of out-of-balance traffic) and a forward-looking cost-based methodology applied to out-of-balance traffic (or traffic beyond a specified out-of-balance margin) |
+| *Final pricing principle:* |  | Either—aTSLRIC; orbif the Commission considers that TSLRIC does not best give effect to the purpose set out in section 18, whichever of the following methods that the Commission considers best gives effect to that purpose:ia pure bill and keep method; oriia pure bill and keep method applied to two-way traffic in balance (or to a specified margin of out-of-balance traffic) and TSLRIC applied to out-of-balance traffic (or traffic beyond a specified out-of-balance margin) |
+| *Requirement referred to in section 45 for final pricing principle:* |  | Nil |
+| *Additional matters that must be considered regarding the application of section 18:* |  | Nil |
+
+> Schedule 1 Part 2 subpart 1: amended, on 23 September 2010, by clause 3 of the Telecommunications (Mobile Termination Access Services) Order 2010 (SR 2010/262).
 
 ### Subpart 2: Designated multinetwork services
 
@@ -274,25 +287,25 @@ The following standard access principles apply to designated access services and
 | *Access provider:* |  | Telecom |
 | *Access seeker:* |  | A service provider who seeks access to the service |
 
-> Schedule 1 *Access to, and interconnection with, Telecom's fixed PDN*: repealed, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Schedule 1 *Access to, and interconnection with, Telecom's fixed PDN*: repealed, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
 > Schedule 1 *Bundle of retail services offered by means of Telecom's fixed telecommunications network*: substituted, on 8 January 2004, by clause 3 of the Telecommunications (Initial Pricing Principle) Order 2003 (SR 2003/357).
 
-> Schedule 1 *Interconnection with fixed PSTN other than Telecom's*: amended, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Schedule 1 *Interconnection with fixed PSTN other than Telecom's*: amended, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
-> Schedule 1 *Telecom's fixed PDN backhaul*: repealed, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Schedule 1 *Telecom's fixed PDN backhaul*: repealed, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
-> Schedule 1 *Telecom's unbundled bitstream access*: inserted, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Schedule 1 *Telecom's unbundled bitstream access*: inserted, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
-> Schedule 1 *Telecom's unbundled bitstream access backhaul*: inserted, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Schedule 1 *Telecom's unbundled bitstream access backhaul*: inserted, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
-> Schedule 1 *Telecom's unbundled copper local loop network*: inserted, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Schedule 1 *Telecom's unbundled copper local loop network*: inserted, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
-> Schedule 1 *Telecom's unbundled copper local loop network backhaul (distribution cabinet to telephone exchange)*: inserted, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Schedule 1 *Telecom's unbundled copper local loop network backhaul (distribution cabinet to telephone exchange)*: inserted, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
-> Schedule 1 *Telecom's unbundled copper local loop network backhaul (telephone exchange to interconnect point)*: inserted, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Schedule 1 *Telecom's unbundled copper local loop network backhaul (telephone exchange to interconnect point)*: inserted, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
-> Schedule 1 *Telecom's unbundled copper local loop network co-location*: inserted, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Schedule 1 *Telecom's unbundled copper local loop network co-location*: inserted, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
 ### Part 3: Specified services
 
@@ -306,7 +319,7 @@ The following standard access principles apply to designated access services and
 | *Limits on access principles:* |  | The limits set out in clause 6 and additional limits, which must be set by taking the following matters into account:awhether the access provider has, for each relevant cellsite within an area, sufficient available capacity to provide the service, taking into account its reasonable anticipated requirements for capacity at that cellsite:ball legal requirements and all existing contractual obligations that the access provider has with third parties:cthe requirement on the access provider to provide the service to the access seeker will cease on the earlier of—iany failure by the access seeker to comply with the agreed network roll-out plan, as determined by the Commission; oriiany other events specified by the Commission in its determination |
 | *Additional matters that must be considered regarding application of section 18:* |  | The Commission must establish roll-out milestones and roll-out thresholds that ensure that the access seeker has strong incentives to roll out its cellular mobile telephone network in an efficient and timely manner |
 | *Co-location on cellular mobile transmission sites* |  |  |
-| *Description of service:* |  | A service that enables co-location of cellular mobile telephone network transmission and reception equipment (including any necessary supporting equipment on or with the following facilities (*relevant facilities*)):aany towers, poles, masts, or other similar structures—ithat are used for the transmission or reception of telecommunications via a cellular mobile telephone network; andiithat are owned, managed, or leased by the access provider:ball sites, buildings, or utility services that are associated with the kinds of structures referred to in paragraph (a) |
+| *Description of service:* |  | A service that enables co-location of cellular mobile telephone network transmission and reception equipment (including any necessary supporting equipment on or with the following facilities (**relevant facilities**)):aany towers, poles, masts, or other similar structures—ithat are used for the transmission or reception of telecommunications via a cellular mobile telephone network; andiithat are owned, managed, or leased by the access provider:ball sites, buildings, or utility services that are associated with the kinds of structures referred to in paragraph (a) |
 | *Conditions:* |  | Nil |
 | *Access provider:* |  | Every person who operates a cellular mobile telephone network |
 | *Access seeker:* |  | Any person who—aoperates, or is likely to operate, a cellular mobile telephone network; andbseeks access to the service |
@@ -314,7 +327,7 @@ The following standard access principles apply to designated access services and
 | *Limits on access principles:* |  | The limits set out in clause 6 and additional limits, which must be set by taking the following matters into account:athe access provider's current and reasonable forecast requirements for capacity on the relevant facilities:bthe management of existing or potential radio spectrum interference arising from use of the relevant facilities:call relevant requirements under the Resource Management Act 1991:dall relevant health and safety requirements under any enactment:eall existing contractual obligations to third parties, including lessors of land on which relevant facilities are located:fthe interests of third parties who use the relevant facilities |
 | *Additional matters that must be considered regarding application of section 18:* |  | Nil |
 | *Co-location of equipment for fixed telecommunications services at sites used by Broadcast Communications Limited* |  |  |
-| *Description of service:* |  | A service that enables a telecommunications network operator to co-locate transmission and reception equipment (including any necessary supporting equipment), used to provide fixed telecommunications links directly to several end-users of fixed telecommunications services, on or with the following facilities (*relevant facilities*):aany towers, poles, masts, or other similar structures—ithat are used for the transmission or reception of radiocommunications (as defined in section 2(1) of the Radiocommunications Act 1989); andiithat are owned, managed, or leased by the access provider:ball sites, buildings, or utility services that are associated with the kinds of structures referred to in paragraph (a) |
+| *Description of service:* |  | A service that enables a telecommunications network operator to co-locate transmission and reception equipment (including any necessary supporting equipment), used to provide fixed telecommunications links directly to several end-users of fixed telecommunications services, on or with the following facilities (**relevant facilities**):aany towers, poles, masts, or other similar structures—ithat are used for the transmission or reception of radiocommunications (as defined in section 2(1) of the Radiocommunications Act 1989); andiithat are owned, managed, or leased by the access provider:ball sites, buildings, or utility services that are associated with the kinds of structures referred to in paragraph (a) |
 | *Conditions:* |  | Nil |
 | *Access provider:* |  | Broadcast Communications Limited or any of its subsidiaries |
 | *Access seeker:* |  | Any person who—aoperates, or is likely to operate, a radio based fixed telecommunications network that offers data transmission capability in excess of voice band capacity to serval end-users of fixed telecommunications services; andbseeks access to the service |

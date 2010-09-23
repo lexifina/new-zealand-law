@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Telecommunications Act 2001.
-The reprint incorporates all the amendments to the Act as at 6 August 2010, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 23 September 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,7 +80,9 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
-Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99): sections 5–12
+Telecommunications (Mobile Termination Access Services) Order 2010
+
+Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99): sections 5–12
 
 Telecommunications Amendment Act 2010
 
@@ -90,12 +92,12 @@ Telecommunications Amendment Act (No 2) 2006
 
 Telecommunications Amendment Act 2005
 
-Crown Entities Act 2004 (2004 No 115): section 200
+Crown Entities Act 2004 (2004 No 115): section 200
 
 Telecommunications (Initial Pricing Principle) Order 2003
 
-Supreme Court Act 2003 (2003 No 53): section 48(2)
+Supreme Court Act 2003 (2003 No 53): section 48(2)
 
-Crimes Amendment Act 2003 (2003 No 39): section 35
+Crimes Amendment Act 2003 (2003 No 39): section 35
 
-Local Government Act 2002 (2002 No 84): section 262
+Local Government Act 2002 (2002 No 84): section 262

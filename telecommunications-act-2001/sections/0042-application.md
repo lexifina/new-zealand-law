@@ -12,7 +12,7 @@
 
 ## History
 
-- Section 42(1): amended, on 22 December 2006, by section 17(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 42(1A): inserted, on 22 December 2006, by section 17(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 42(2): amended, on 22 December 2006, by section 17(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 42(3): amended, on 22 December 2006, by section 17(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 42(1): amended, on 22 December 2006, by section 17(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 42(1A): inserted, on 22 December 2006, by section 17(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 42(2): amended, on 22 December 2006, by section 17(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 42(3): amended, on 22 December 2006, by section 17(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

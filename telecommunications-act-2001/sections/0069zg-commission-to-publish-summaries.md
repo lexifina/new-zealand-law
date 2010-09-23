@@ -8,4 +8,4 @@ The Commission must, as soon as practicable after the Commission is supplied wit
 
 ## History
 
-- Section 69ZG: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69ZG: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

@@ -28,7 +28,7 @@
 
 ## History
 
-- Section 85(1): amended, on 22 December 2006, by section 43(1)(a) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 85(1)(a): amended, on 22 December 2006, by section 43(1)(b) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 85(1)(b): amended, on 22 December 2006, by section 43(1)(b) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 85(4)(b): amended, on 22 December 2006, by section 43(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 85(1): amended, on 22 December 2006, by section 43(1)(a) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 85(1)(a): amended, on 22 December 2006, by section 43(1)(b) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 85(1)(b): amended, on 22 December 2006, by section 43(1)(b) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 85(4)(b): amended, on 22 December 2006, by section 43(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

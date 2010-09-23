@@ -4,4 +4,4 @@ The Commission's requirements under this Part must be reasonable, having regard 
 
 ## History
 
-- Section 69Z: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69Z: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

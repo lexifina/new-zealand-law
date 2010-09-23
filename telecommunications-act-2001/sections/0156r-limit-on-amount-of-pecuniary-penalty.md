@@ -4,4 +4,4 @@ The amount of any pecuniary penalty imposed under section 156Q(2) must not excee
 
 ## History
 
-- Section 156R: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 156R: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

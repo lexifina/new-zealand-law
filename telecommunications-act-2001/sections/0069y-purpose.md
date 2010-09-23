@@ -8,4 +8,4 @@ The purpose of this Part is to promote competition in telecommunications markets
 
 ## History
 
-- Section 69Y: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69Y: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

@@ -10,8 +10,8 @@
 
 ## History
 
-- Section 94 heading: amended, on 22 December 2006, by section 45(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 94 heading: amended, on 22 December 2006, by section 45(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 94(1): amended, on 7 July 2010, by section 5 of the Telecommunications Amendment Act 2010 (2010 No 90).
-- Section 94(1): amended, on 22 December 2006, by section 45(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 94(2): amended, on 22 December 2006, by section 45(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 94(3): amended, on 22 December 2006, by section 45(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 94(1): amended, on 22 December 2006, by section 45(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 94(2): amended, on 22 December 2006, by section 45(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 94(3): amended, on 22 December 2006, by section 45(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

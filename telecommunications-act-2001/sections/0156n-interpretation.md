@@ -22,4 +22,4 @@ In sections 156O to 156R,—
 
 ## History
 
-- Section 156N: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 156N: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

@@ -20,4 +20,4 @@ The draft pricing review determination must include—
 
 ## History
 
-- Section 49(a)(ii): substituted, on 22 December 2006, by section 22 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 49(a)(ii): substituted, on 22 December 2006, by section 22 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

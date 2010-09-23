@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 102(1): amended, on 17 May 2005, by section 4 of the Telecommunications Amendment Act 2005 (2005 No 70).
-- Section 102(3): substituted, on 22 December 2006, by section 52 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 102(4): added, on 22 December 2006, by section 52 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 102(5): added, on 22 December 2006, by section 52 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 102(1): amended, on 17 May 2005, by section 4 of the Telecommunications Amendment Act 2005 (2005 No 70).
+- Section 102(3): substituted, on 22 December 2006, by section 52 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 102(4): added, on 22 December 2006, by section 52 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 102(5): added, on 22 December 2006, by section 52 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

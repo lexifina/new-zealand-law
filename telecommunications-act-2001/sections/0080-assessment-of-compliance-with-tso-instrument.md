@@ -8,6 +8,6 @@ Not later than 60 working days after the end of each financial year of a TSO pro
 
 ## History
 
-- Section 80: amended, on 22 December 2006, by section 37(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 80(a): amended, on 22 December 2006, by section 37(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 80(b): amended, on 22 December 2006, by section 37(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 80: amended, on 22 December 2006, by section 37(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 80(a): amended, on 22 December 2006, by section 37(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 80(b): amended, on 22 December 2006, by section 37(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

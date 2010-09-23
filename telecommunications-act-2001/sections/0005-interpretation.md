@@ -276,20 +276,20 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 5 *access provider*: substituted, on 22 December 2006, by section 5(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 5 *access seeker*: substituted, on 22 December 2006, by section 5(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 5 *existing works*: substituted, on 17 May 2005, by section 3(1) of the Telecommunications Amendment Act 2005 (2005 No 70).
-- Section 5 *financial year*: substituted, on 22 December 2006, by section 5(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 5 *liable person*: amended, on 22 December 2006, by section 5(4) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 5 *liable person's TSO-qualified revenue*: inserted, on 22 December 2006, by section 5(5) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 5 *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 5 *local loop network*: repealed, on 22 December 2006, by section 5(6) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 5 *party* or *parties*: substituted, on 22 December 2006, by section 5(7) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 5 *registered undertaking*: inserted, on 22 December 2006, by section 5(8) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 5 *specified amount*: amended, on 22 December 2006, by section 5(9) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 5 *telecommunication*: substituted, on 17 May 2005, by section 3(2) of the Telecommunications Amendment Act 2005 (2005 No 70).
-- Section 5 *TSO cost allocation determination*: inserted, on 22 December 2006, by section 5(10) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 5 *TSO cost calculation determination*: inserted, on 22 December 2006, by section 5(10) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 5 *TSO provider* or *telecommunications service obligation provider*: inserted, on 22 December 2006, by section 5(11) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 5 *TSO provider's TSO-qualified revenue*: inserted, on 22 December 2006, by section 5(11) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 5 *TSP* or *telecommunications service provider*: repealed, on 22 December 2006, by section 5(11) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *access provider*: substituted, on 22 December 2006, by section 5(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *access seeker*: substituted, on 22 December 2006, by section 5(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *existing works*: substituted, on 17 May 2005, by section 3(1) of the Telecommunications Amendment Act 2005 (2005 No 70).
+- Section 5 *financial year*: substituted, on 22 December 2006, by section 5(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *liable person*: amended, on 22 December 2006, by section 5(4) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *liable person's TSO-qualified revenue*: inserted, on 22 December 2006, by section 5(5) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 5 *local loop network*: repealed, on 22 December 2006, by section 5(6) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *party* or *parties*: substituted, on 22 December 2006, by section 5(7) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *registered undertaking*: inserted, on 22 December 2006, by section 5(8) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *specified amount*: amended, on 22 December 2006, by section 5(9) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *telecommunication*: substituted, on 17 May 2005, by section 3(2) of the Telecommunications Amendment Act 2005 (2005 No 70).
+- Section 5 *TSO cost allocation determination*: inserted, on 22 December 2006, by section 5(10) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *TSO cost calculation determination*: inserted, on 22 December 2006, by section 5(10) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *TSO provider* or *telecommunications service obligation provider*: inserted, on 22 December 2006, by section 5(11) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *TSO provider's TSO-qualified revenue*: inserted, on 22 December 2006, by section 5(11) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *TSP* or *telecommunications service provider*: repealed, on 22 December 2006, by section 5(11) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

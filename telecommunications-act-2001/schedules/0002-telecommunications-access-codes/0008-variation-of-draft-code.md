@@ -16,6 +16,6 @@
 
 ## History
 
-- Schedule 2 clause 8(1AA): inserted, on 22 December 2006, by section 57 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Schedule 2 clause 8(1): amended, on 22 December 2006, by section 57 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Schedule 2 clause 8(2): amended, on 22 December 2006, by section 57 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Schedule 2 clause 8(1AA): inserted, on 22 December 2006, by section 57 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Schedule 2 clause 8(1): amended, on 22 December 2006, by section 57 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Schedule 2 clause 8(2): amended, on 22 December 2006, by section 57 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

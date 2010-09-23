@@ -22,5 +22,5 @@ A final cost calculation determination made under section 93C must include,—
 
 ## History
 
-- Section 93E: inserted, on 22 December 2006, by section 44 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 93E: inserted, on 22 December 2006, by section 44 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 93E(e): amended, on 7 July 2010, by section 4 of the Telecommunications Amendment Act 2010 (2010 No 90).

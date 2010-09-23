@@ -7,7 +7,7 @@
 
 ### Part 1: Telecommunications access codes prepared by Forum
 
-> Schedule 2 Part 1 heading: inserted, on 22 December 2006, by section 57 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Schedule 2 Part 1 heading: inserted, on 22 December 2006, by section 57 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
 - [Clause 1: Forum may prepare code](0001-forum-may-prepare-code.md)
 - [Clause 2: Requirements for draft codes for designated access services and specified services](0002-requirements-for-draft-codes-for-designated-access-services-and-specif.md)
@@ -31,6 +31,6 @@
 
 ### Part 2: Telecommunications access codes prepared by Commission
 
-> Schedule 2 Part 2: added, on 22 December 2006, by section 57 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Schedule 2 Part 2: added, on 22 December 2006, by section 57 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
 - [Clause 17: Commission may prepare code](0017-commission-may-prepare-code.md)
