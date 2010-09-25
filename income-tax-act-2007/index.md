@@ -2257,6 +2257,8 @@
 - [Section EZ 51: Transitional adjustment when changing to financial arrangements rules](sections/ez-0051-transitional-adjustment-when-changing-to-financial-arrangements-rules.md)
 - [Section EZ 52: References to new rules include old rules](sections/ez-0052-references-to-new-rules-include-old-rules.md)
 - [Section EZ 52B: Consistency of use of IFRS method: *Determination G3* change allowed](sections/ez-0052b-consistency-of-use-of-ifrs-method-determination-g3-change-allowed.md)
+- [Section EZ 52C: Change of spreading method: *Determination G22* to *Determination G22A*](sections/ez-0052c-change-of-spreading-method-determination-g22-to-determination-g22a.md)
+- [Section EZ 52D: Base price adjustment: financial arrangements to which *Determination G22* and *Determination G22A* applied](sections/ez-0052d-base-price-adjustment-financial-arrangements-to-which-determination-g2.md)
 
 **Life insurance transitional adjustment: expected death strain**
 

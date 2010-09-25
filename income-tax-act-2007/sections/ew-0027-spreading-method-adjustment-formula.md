@@ -38,4 +38,13 @@
 
 - **(8)** **Expenditure (old method)** is expenditure incurred by the person under the financial arrangement in earlier income years.
 
+### Modification
+
+- **(9)** Section EZ 52C (Change of spreading method: *Determination G22* to *Determination G22A*) modifies this section.
+
 *Defined in this Act: amount, financial arrangement, income, income year, spreading method*
+
+## History
+
+- Section EW 27(9) heading: added, on 26 September 2010, by section 40 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EW 27(9): added, on 26 September 2010, by section 40 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
